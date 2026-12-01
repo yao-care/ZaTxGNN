@@ -21,12 +21,12 @@
   "items_current": 11859
  },
  "reviews": {
-  "records": 777,
-  "pages": 377,
-  "public_pages_with_records": 346,
+  "records": 787,
+  "pages": 378,
+  "public_pages_with_records": 347,
   "by_action": {
    "annotate": 1,
-   "correct": 506,
+   "correct": 516,
    "mechanism": 270
   }
  },
@@ -250,6 +250,54 @@
  },
  "recent_reviews": [
   {
+   "t": "Sulfadoxine",
+   "u": "/drugs/sulfadoxine/",
+   "s": "“…is registered in South Africa as Fansidar tablets…” → used with pyrimethamine against malaria; SAHPRA data…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Pramocaine",
+   "u": "/drugs/pramocaine/",
+   "s": "“the only registered South African product is a suppository” → dosage form in the SAHPRA data is a suppository",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Potassium",
+   "u": "/drugs/potassium/",
+   "s": "“…registered in South Africa mainly as a component…” → appears in the SAHPRA data mainly as a component…",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Norelgestromin",
+   "u": "/drugs/norelgestromin/",
+   "s": "“…(Evra), registered in South Africa…” → status statement removed",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Insulin Glulisine",
+   "u": "/drugs/insulin-glulisine/",
+   "s": "“…currently marketed in South Africa” → status statement removed",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Insulin Detemir",
+   "u": "/drugs/insulin-detemir/",
+   "s": "“…registered and marketed in South Africa” → status statement removed",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Dexmedetomidine",
+   "u": "/drugs/dexmedetomidine/",
+   "s": "“…show no cancelled registrations” → registrations include single-ingredient products; pointer",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Cupric Chloride Dihydrate",
+   "u": "/drugs/cupric-chloride-dihydrate/",
+   "s": "“…registered in South Africa only as part of a combination…” → appears in the SAHPRA data as part of a…",
+   "d": "2026-12-01"
+  },
+  {
    "t": "Zinc Acetate",
    "u": "/drugs/zinc-acetate/",
    "s": "Corrected: \"the registered forms are parenteral, and an oral\"",
@@ -344,104 +392,56 @@
    "u": "/drugs/rivaroxaban/",
    "s": "Corrected: \"(the approved indication text in both SAHPRA registrations is empty)\"",
    "d": "2026-11-24"
-  },
-  {
-   "t": "Resorcinol",
-   "u": "/drugs/resorcinol/",
-   "s": "Corrected: \"The only local product is a suppository, which does not match a topical dermatological use.\"",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Pyridoxine",
-   "u": "/drugs/pyridoxine/",
-   "s": "Removed: \"Only part of the licence list is held in the data; the list may be incomplete.\"",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Progesterone",
-   "u": "/drugs/progesterone/",
-   "s": "Corrected: \"that is marketed in South Africa as an oral capsule.\"",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Procaine",
-   "u": "/drugs/procaine/",
-   "s": "Corrected: \"(the single SAHPRA registration lists no approved indication text)\"",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Potassium Iodide",
-   "u": "/drugs/potassium-iodide/",
-   "s": "Corrected: \"The locally registered products are infusion formulations, not suited to nasal use.\"",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Potassium Acetate",
-   "u": "/drugs/potassium-acetate/",
-   "s": "Corrected: \"Potassium acetate in these products is a component of parenteral nutrition or infusion…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Phenylalanine",
-   "u": "/drugs/phenylalanine/",
-   "s": "Corrected: \"(all 11 SAHPRA registrations are amino acid-containing infusion products)\"",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Phenol",
-   "u": "/drugs/phenol/",
-   "s": "Corrected: \"The only registered South African product is an oral syrup, and the label safety review is…",
-   "d": "2026-11-24"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Zinc Acetate",
-   "u": "/drugs/zinc-acetate/",
-   "s": "Corrected: \"the registered forms are parenteral, and an oral\"",
-   "d": "2026-11-24"
+   "t": "Sulfadoxine",
+   "u": "/drugs/sulfadoxine/",
+   "s": "“…is registered in South Africa as Fansidar tablets…” → used with pyrimethamine against malaria; SAHPRA data…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Zidovudine",
-   "u": "/drugs/zidovudine/",
-   "s": "Removed: \"Verification of the \"Simayla Simvastatin 40\" entry in the registration list\"",
-   "d": "2026-11-24"
+   "t": "Pramocaine",
+   "u": "/drugs/pramocaine/",
+   "s": "“the only registered South African product is a suppository” → dosage form in the SAHPRA data is a suppository",
+   "d": "2026-12-01"
   },
   {
-   "t": "Vitamin E",
-   "u": "/drugs/vitamin-e/",
-   "s": "Corrected: \"as the registered South African products are all parenteral\"",
-   "d": "2026-11-24"
+   "t": "Potassium",
+   "u": "/drugs/potassium/",
+   "s": "“…registered in South Africa mainly as a component…” → appears in the SAHPRA data mainly as a component…",
+   "d": "2026-12-01"
   },
   {
-   "t": "Vilanterol",
-   "u": "/drugs/vilanterol/",
-   "s": "Corrected: \"contraindications) for both registered products,\"",
-   "d": "2026-11-24"
+   "t": "Norelgestromin",
+   "u": "/drugs/norelgestromin/",
+   "s": "“…(Evra), registered in South Africa…” → status statement removed",
+   "d": "2026-12-01"
   },
   {
-   "t": "Valsartan",
-   "u": "/drugs/valsartan/",
-   "s": "Corrected: \"approved indications for the 20 registrations\"",
-   "d": "2026-11-24"
+   "t": "Insulin Glulisine",
+   "u": "/drugs/insulin-glulisine/",
+   "s": "“…currently marketed in South Africa” → status statement removed",
+   "d": "2026-12-01"
   },
   {
-   "t": "Valproic Acid",
-   "u": "/drugs/valproic-acid/",
-   "s": "Corrected: \"Indication text for the three SAHPRA registrations\"",
-   "d": "2026-11-24"
+   "t": "Insulin Detemir",
+   "u": "/drugs/insulin-detemir/",
+   "s": "“…registered and marketed in South Africa” → status statement removed",
+   "d": "2026-12-01"
   },
   {
-   "t": "Triamcinolone",
-   "u": "/drugs/triamcinolone/",
-   "s": "Corrected: \"(paste, nasal spray, cream, ointment)\"",
-   "d": "2026-11-24"
+   "t": "Dexmedetomidine",
+   "u": "/drugs/dexmedetomidine/",
+   "s": "“…show no cancelled registrations” → registrations include single-ingredient products; pointer",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tretinoin",
-   "u": "/drugs/tretinoin/",
-   "s": "Corrected: \"since the registered products are topical only\"",
-   "d": "2026-11-24"
+   "t": "Cupric Chloride Dihydrate",
+   "u": "/drugs/cupric-chloride-dihydrate/",
+   "s": "“…registered in South Africa only as part of a combination…” → appears in the SAHPRA data as part of a…",
+   "d": "2026-12-01"
   }
  ],
  "files": {

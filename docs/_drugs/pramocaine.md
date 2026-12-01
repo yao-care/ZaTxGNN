@@ -112,7 +112,13 @@ Please refer to the SAHPRA-approved Professional Information (PI) for warnings, 
 **Decision: Hold**
 
 **Rationale:**
-The prediction rests on a model score alone (L5), with no clinical trials, no literature and no supporting mechanism. The ocular route is not established for this product, and the only registered South African product is a suppository.
+The prediction rests on a model score alone (L5), with no clinical trials, no literature and no supporting mechanism. The ocular route is not established for this product, and the dosage form in the SAHPRA data compiled for this report is a suppository.
+
+<!-- review:begin za-lic-20261201s-pramocaine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "and the only registered South African product is a suppository." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly SAHPRA registration data. The Quick Overview and the table under South Africa Market Information show the current figures. Source: [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData).
+
+<!-- review:end za-lic-20261201s-pramocaine-1 -->
 
 **To proceed, the following is needed:**
 - The SAHPRA Professional Information, to establish approved indications, warnings and contraindications
@@ -121,6 +127,19 @@ The prediction rests on a model score alone (L5), with no clinical trials, no li
 - Route and formulation compatibility assessment (an ophthalmic formulation would be required)
 - Ocular safety data, including corneal toxicity risk
 - Preclinical or mechanistic evidence that pramocaine affects the pathology of papillary conjunctivitis, beyond transient symptom relief
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against SAHPRA registration data (the SAHPRA medicine register export). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | “the only registered South African product is a suppository” → dosage form in the SAHPRA data is a suppository | Corrected | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

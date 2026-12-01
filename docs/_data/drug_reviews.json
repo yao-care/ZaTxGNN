@@ -10927,9 +10927,9 @@
    "file": "icodextrin.md",
    "action": "correct",
    "claim": "Only one valid single-ingredient registration exists.",
-   "replacement": "Only one valid registration exists.",
-   "note": "Removed: it described the products as single-ingredient or combination products in a way that did not match the SAHPRA registration data as of 2026-11-06. The Quick Overview and the table under South Africa Market Information show the current figures.",
-   "finding": "依成分重建後（SAHPRA 2026-11-06）本藥註冊 1 張、有效 1 張，其中單方 0 張（依各註冊的有效成分數）；句子說全部（或 N 張）是單方，與事實不符；只刪「單方」這個詞或子句，其餘保留（2026-11-06 用戶決定：單方／複方說法跟事實不符只刪錯的詞或子句）",
+   "replacement": "The Quick Overview and the table above show the current number and status of SAHPRA registrations.",
+   "note": "Removed: it described the products as single-ingredient or combination products in a way that did not match the SAHPRA registration data as of 2026-11-06. The Quick Overview and the table under South Africa Market Information show the current figures. Updated 2026-12-01: fixed licence counts or status removed; the current figures are in the Quick Overview and the table under South Africa Market Information.",
+   "finding": "依成分重建後（SAHPRA 2026-11-06）本藥註冊 1 張、有效 1 張，其中單方 0 張（依各註冊的有效成分數）；句子說全部（或 N 張）是單方，與事實不符；只刪「單方」這個詞或子句，其餘保留（2026-11-06 用戶決定：單方／複方說法跟事實不符只刪錯的詞或子句）；2026-12-01 寫死狀態句改寫：record replacement still hard-codes count and status",
    "sources": [
     {
      "title": "SAHPRA medicine register (medapps export)",
@@ -10942,9 +10942,9 @@
      "accessed": "2026-11-06"
     }
    ],
-   "checked": "2026-11-06",
+   "checked": "2026-12-01",
    "summary": "Removed: \"single-ingredient\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：3f897ce6f（2026-11-06）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "za-lic-20261106-icodextrin-1",
@@ -10972,6 +10972,33 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：3f897ce6f（2026-11-06）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：說明文字裡寫死的註冊總數／有效數拿掉，張數見本頁概覽表與程式許可證表"
+    },
+    {
+     "id": "za-lic-20261106-icodextrin-1",
+     "drug": "icodextrin",
+     "file": "icodextrin.md",
+     "action": "correct",
+     "claim": "Only one valid single-ingredient registration exists.",
+     "replacement": "Only one valid registration exists.",
+     "note": "Removed: it described the products as single-ingredient or combination products in a way that did not match the SAHPRA registration data as of 2026-11-06. The Quick Overview and the table under South Africa Market Information show the current figures.",
+     "finding": "依成分重建後（SAHPRA 2026-11-06）本藥註冊 1 張、有效 1 張，其中單方 0 張（依各註冊的有效成分數）；句子說全部（或 N 張）是單方，與事實不符；只刪「單方」這個詞或子句，其餘保留（2026-11-06 用戶決定：單方／複方說法跟事實不符只刪錯的詞或子句）",
+     "sources": [
+      {
+       "title": "SAHPRA medicine register (medapps export)",
+       "url": "https://medapps.sahpra.org.za:6006/DateSearch/ExportData",
+       "accessed": "2026-11-06"
+      },
+      {
+       "title": "SAHPRA",
+       "url": "https://www.sahpra.org.za/",
+       "accessed": "2026-11-06"
+      }
+     ],
+     "checked": "2026-11-06",
+     "summary": "Removed: \"single-ingredient\"",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：3f897ce6f（2026-11-06）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
    ]
   },
@@ -30796,6 +30823,206 @@
    "checked": "2026-11-24",
    "summary": "Corrected: \"The locally registered products are infusion formulations, not suited to nasal use.\"",
    "method": "2026-11-24 第二輪人工查核（用戶決定：待查清單逐句、劑型說法全站掃、缺表頁補程式表；逐句對照證據包 data-20261123-184252 全部紀錄與快照事實層）"
+  },
+  {
+   "id": "za-lic-20261201s-cupric_chloride_dihydrate-1",
+   "drug": "cupric_chloride_dihydrate",
+   "file": "cupric_chloride_dihydrate.md",
+   "action": "correct",
+   "claim": "The status is marketed, with 1 valid combination licence and no single-ingredient licence.",
+   "replacement": "In the data compiled for this report, cupric chloride appears in a combination product and not as a single-ingredient product. The Quick Overview and the table above show the current number and status of SAHPRA registrations.",
+   "summary": "“The status is marketed, with 1 valid combination licence…” → combination product only; pointer to overview and table",
+   "note": "Removed fixed licence counts or status (review 2026-12-01): they change with the weekly SAHPRA registration data. The Quick Overview and the table under South Africa Market Information show the current figures.",
+   "finding": "hard-coded status and count; combination fact kept; pointer added",
+   "sources": [
+    {
+     "title": "SAHPRA medicine register (medapps export)",
+     "url": "https://medapps.sahpra.org.za:6006/DateSearch/ExportData",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "za-lic-20261201s-dexmedetomidine-1",
+   "drug": "dexmedetomidine",
+   "file": "dexmedetomidine.md",
+   "action": "correct",
+   "claim": "At least one valid single-ingredient registration exists, and the data compiled for this report show no cancelled registrations.",
+   "replacement": "The registrations include single-ingredient products. The Quick Overview and the table above show the current number and status of SAHPRA registrations.",
+   "summary": "“…show no cancelled registrations” → registrations include single-ingredient products; pointer",
+   "note": "Removed fixed licence counts or status (review 2026-12-01): they change with the weekly SAHPRA registration data. The Quick Overview and the table under South Africa Market Information show the current figures.",
+   "finding": "hard-coded status ('no cancelled registrations'); single-ingredient fact kept",
+   "sources": [
+    {
+     "title": "SAHPRA medicine register (medapps export)",
+     "url": "https://medapps.sahpra.org.za:6006/DateSearch/ExportData",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "za-lic-20261201s-insulin_detemir-1",
+   "drug": "insulin_detemir",
+   "file": "insulin_detemir.md",
+   "action": "correct",
+   "claim": "Insulin detemir is a long-acting basal insulin analogue that is registered and marketed in South Africa.",
+   "replacement": "Insulin detemir is a long-acting basal insulin analogue.",
+   "summary": "“…registered and marketed in South Africa” → status statement removed",
+   "note": "Removed fixed licence counts or status (review 2026-12-01): they change with the weekly SAHPRA registration data. The Quick Overview and the table under South Africa Market Information show the current figures.",
+   "finding": "hard-coded registration/market status; pharmacology kept",
+   "sources": [
+    {
+     "title": "SAHPRA medicine register (medapps export)",
+     "url": "https://medapps.sahpra.org.za:6006/DateSearch/ExportData",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "za-lic-20261201s-insulin_glulisine-1",
+   "drug": "insulin_glulisine",
+   "file": "insulin_glulisine.md",
+   "action": "correct",
+   "claim": "Insulin glulisine is a rapid-acting insulin analogue that is currently marketed in South Africa.",
+   "replacement": "Insulin glulisine is a rapid-acting insulin analogue.",
+   "summary": "“…currently marketed in South Africa” → status statement removed",
+   "note": "Removed fixed licence counts or status (review 2026-12-01): they change with the weekly SAHPRA registration data. The Quick Overview and the table under South Africa Market Information show the current figures.",
+   "finding": "hard-coded market status; pharmacology kept",
+   "sources": [
+    {
+     "title": "SAHPRA medicine register (medapps export)",
+     "url": "https://medapps.sahpra.org.za:6006/DateSearch/ExportData",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "za-lic-20261201s-norelgestromin-1",
+   "drug": "norelgestromin",
+   "file": "norelgestromin.md",
+   "action": "correct",
+   "claim": "- Assessment of route and formulation suitability, since only a transdermal patch is registered",
+   "replacement": "- Assessment of route and formulation suitability, based on the dosage forms in the table under South Africa Market Information",
+   "summary": "“…since only a transdermal patch is registered” → based on the dosage forms in the table",
+   "note": "Removed fixed licence counts or status (review 2026-12-01): they change with the weekly SAHPRA registration data. The Quick Overview and the table under South Africa Market Information show the current figures.",
+   "finding": "to-do item: registration-status premise removed; step kept",
+   "sources": [
+    {
+     "title": "SAHPRA medicine register (medapps export)",
+     "url": "https://medapps.sahpra.org.za:6006/DateSearch/ExportData",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "za-lic-20261201s-sulfadoxine-1",
+   "drug": "sulfadoxine",
+   "file": "sulfadoxine.md",
+   "action": "correct",
+   "claim": "Sulfadoxine is a long-acting sulfonamide that inhibits the folate pathway of microbes and is registered in South Africa as Fansidar tablets, where it is used mainly with pyrimethamine against malaria.",
+   "replacement": "Sulfadoxine is a long-acting sulfonamide that inhibits the folate pathway of microbes and is used mainly with pyrimethamine against malaria; the SAHPRA registration data for South Africa (Fansidar tablets) are in the table under South Africa Market Information.",
+   "summary": "“…is registered in South Africa as Fansidar tablets…” → used with pyrimethamine against malaria; SAHPRA data in the table",
+   "note": "Removed fixed licence counts or status (review 2026-12-01): they change with the weekly SAHPRA registration data. The Quick Overview and the table under South Africa Market Information show the current figures.",
+   "finding": "hard-coded registration status; pharmacology and product/form (shown in table) kept",
+   "sources": [
+    {
+     "title": "SAHPRA medicine register (medapps export)",
+     "url": "https://medapps.sahpra.org.za:6006/DateSearch/ExportData",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "za-lic-20261201s-cupric_chloride_dihydrate-2",
+   "drug": "cupric_chloride_dihydrate",
+   "file": "cupric_chloride_dihydrate.md",
+   "action": "correct",
+   "claim": "Cupric chloride dihydrate is a copper trace-element salt, registered in South Africa only as part of a combination infusion product.",
+   "replacement": "Cupric chloride dihydrate is a copper trace-element salt; in the SAHPRA data compiled for this report it appears as part of a combination infusion product.",
+   "summary": "“…registered in South Africa only as part of a combination…” → appears in the SAHPRA data as part of a combination infusion product",
+   "note": "Removed fixed licence counts or status (review 2026-12-01): they change with the weekly SAHPRA registration data. The Quick Overview and the table under South Africa Market Information show the current figures.",
+   "finding": "single registration; 'registered in South Africa' becomes false if it is cancelled; product fact kept",
+   "sources": [
+    {
+     "title": "SAHPRA medicine register (medapps export)",
+     "url": "https://medapps.sahpra.org.za:6006/DateSearch/ExportData",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "za-lic-20261201s-norelgestromin-2",
+   "drug": "norelgestromin",
+   "file": "norelgestromin.md",
+   "action": "correct",
+   "claim": "Norelgestromin is a progestin delivered through a transdermal contraceptive patch (Evra), registered in South Africa for hormonal contraception use.",
+   "replacement": "Norelgestromin is a progestin delivered through a transdermal contraceptive patch (Evra) for hormonal contraception.",
+   "summary": "“…(Evra), registered in South Africa…” → status statement removed",
+   "note": "Removed fixed licence counts or status (review 2026-12-01): they change with the weekly SAHPRA registration data. The Quick Overview and the table under South Africa Market Information show the current figures.",
+   "finding": "single registration; registration status hard-coded; pharmacology/product kept",
+   "sources": [
+    {
+     "title": "SAHPRA medicine register (medapps export)",
+     "url": "https://medapps.sahpra.org.za:6006/DateSearch/ExportData",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "za-lic-20261201s-potassium-1",
+   "drug": "potassium",
+   "file": "potassium.md",
+   "action": "correct",
+   "claim": "Potassium is an essential electrolyte, registered in South Africa mainly as a component of parenteral nutrition and infusion products.",
+   "replacement": "Potassium is an essential electrolyte; in the SAHPRA data compiled for this report it appears mainly as a component of parenteral nutrition and infusion products.",
+   "summary": "“…registered in South Africa mainly as a component…” → appears in the SAHPRA data mainly as a component…",
+   "note": "Removed fixed licence counts or status (review 2026-12-01): they change with the weekly SAHPRA registration data. The Quick Overview and the table under South Africa Market Information show the current figures.",
+   "finding": "single valid registration; registration status hard-coded; product type kept",
+   "sources": [
+    {
+     "title": "SAHPRA medicine register (medapps export)",
+     "url": "https://medapps.sahpra.org.za:6006/DateSearch/ExportData",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "za-lic-20261201s-pramocaine-1",
+   "drug": "pramocaine",
+   "file": "pramocaine.md",
+   "action": "correct",
+   "claim": "and the only registered South African product is a suppository.",
+   "replacement": "and the dosage form in the SAHPRA data compiled for this report is a suppository.",
+   "summary": "“the only registered South African product is a suppository” → dosage form in the SAHPRA data is a suppository",
+   "note": "Removed fixed licence counts or status (review 2026-12-01): they change with the weekly SAHPRA registration data. The Quick Overview and the table under South Africa Market Information show the current figures.",
+   "finding": "decision rationale: single registration; status premise removed, dosage-form fact (in table) kept",
+   "sources": [
+    {
+     "title": "SAHPRA medicine register (medapps export)",
+     "url": "https://medapps.sahpra.org.za:6006/DateSearch/ExportData",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
   }
  ]
 }

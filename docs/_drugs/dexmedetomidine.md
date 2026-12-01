@@ -99,7 +99,13 @@ Showing 5 of 31 registrations (valid registrations first).
 
 <!-- licenses:end -->
 
-At least one valid single-ingredient registration exists, and the data compiled for this report show no cancelled registrations.
+The registrations include single-ingredient products. The Quick Overview and the table above show the current number and status of SAHPRA registrations.
+
+<!-- review:begin za-lic-20261201s-dexmedetomidine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "At least one valid single-ingredient registration exists, and the data compiled for this report show no cancelled registrations." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly SAHPRA registration data. The Quick Overview and the table under South Africa Market Information show the current figures. Source: [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData).
+
+<!-- review:end za-lic-20261201s-dexmedetomidine-1 -->
 
 ---
 
@@ -134,6 +140,7 @@ Below is the review log for this page: statements checked against SAHPRA registr
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Precedex (dexmedetomidine hydrochloride) prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=92b7ddaa-e45a-4b64-a802-bb5df8771dd6) |
 | 2026-11-24 | Corrected: "injection registered in South Africa as Precedex." | Corrected | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
+| 2026-12-01 | “…show no cancelled registrations” → registrations include single-ingredient products; pointer | Corrected | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData) |
 
 <!-- review:end log -->
 

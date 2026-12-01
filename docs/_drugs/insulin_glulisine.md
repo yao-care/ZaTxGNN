@@ -38,9 +38,15 @@ Evidence Level: **L5** | Predicted Indications: **9**
 
 ## One-Sentence Summary
 
-Insulin glulisine is a rapid-acting insulin analogue that is currently marketed in South Africa.
+Insulin glulisine is a rapid-acting insulin analogue.
 The TxGNN model predicts it may be relevant to **thiamine-responsive dysfunction syndrome**, with a score of 0.9947.
 **No clinical trials and no publications** were found for this drug in this disease, so the prediction rests on the model alone.
+
+<!-- review:begin za-lic-20261201s-insulin_glulisine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Insulin glulisine is a rapid-acting insulin analogue that is currently marketed in South Africa." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly SAHPRA registration data. The Quick Overview and the table under South Africa Market Information show the current figures. Source: [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData).
+
+<!-- review:end za-lic-20261201s-insulin_glulisine-1 -->
 
 ## Quick Overview
 
@@ -122,6 +128,7 @@ Below is the review log for this page: statements checked against SAHPRA registr
 |------|------|------|------|
 | 2026-11-05 | Removed: "The product is a single-ingredient registration with valid status" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Apidra (insulin glulisine) prescribing information, sanofi-aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e7af6a7a-8046-4fb4-9979-4ec4230b23aa) |
+| 2026-12-01 | “…currently marketed in South Africa” → status statement removed | Corrected | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData) |
 
 <!-- review:end log -->
 

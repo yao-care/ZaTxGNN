@@ -38,8 +38,14 @@ Evidence Level: **L5** | Predicted Indications: **1**
 
 ## One-Sentence Summary
 
-Sulfadoxine is a long-acting sulfonamide that inhibits the folate pathway of microbes and is registered in South Africa as Fansidar tablets, where it is used mainly with pyrimethamine against malaria.
+Sulfadoxine is a long-acting sulfonamide that inhibits the folate pathway of microbes and is used mainly with pyrimethamine against malaria; the SAHPRA registration data for South Africa (Fansidar tablets) are in the table under South Africa Market Information.
 The TxGNN model predicts it may be effective for **gout**, but **no clinical trials and no relevant publications** support this prediction.
+
+<!-- review:begin za-lic-20261201s-sulfadoxine-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Sulfadoxine is a long-acting sulfonamide that inhibits the folate pathway of microbes and is registered in South Africa as Fansidar tablets, where it is used mainly with pyrimethamine against malaria." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly SAHPRA registration data. The Quick Overview and the table under South Africa Market Information show the current figures. Source: [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData).
+
+<!-- review:end za-lic-20261201s-sulfadoxine-1 -->
 
 ---
 
@@ -134,11 +140,12 @@ The gout prediction rests only on a TxGNN model (deep learning) score, with no t
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against SAHPRA registration data (the SAHPRA medicine register export). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1539 (sulfadoxine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1539) |
+| 2026-12-01 | “…is registered in South Africa as Fansidar tablets…” → used with pyrimethamine against malaria; SAHPRA data in the table | Corrected | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData) |
 
 <!-- review:end log -->
 

@@ -29,8 +29,8 @@
     "i": "hypertensive disorder",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Removed: \"None of the four registrations has an approved indication text in the available data\"",
+    "r": 2,
+    "rs": "“…registered in South Africa mainly as a component…” → appears in the SAHPRA data mainly as a component…",
     "x": 0
    },
    {
@@ -679,7 +679,7 @@
   "with_current": 281,
   "none_current": 5,
   "without_data": 1,
-  "with_reviews": 283,
+  "with_reviews": 284,
   "rows": [
    {
     "t": "Amlodipine",
@@ -1667,8 +1667,8 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 31,
     "lv": 31,
-    "r": 2,
-    "rs": "Corrected: \"injection registered in South Africa as Precedex.\"",
+    "r": 3,
+    "rs": "“…show no cancelled registrations” → registrations include single-ingredient products; pointer",
     "x": 0
    },
    {
@@ -3669,8 +3669,8 @@
     "i": "primary release disorder of platelets",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Removed: \"and no SAHPRA-registered products, original indications, safety warnings, or supporting evidence…",
+    "r": 3,
+    "rs": "“…registered in South Africa only as part of a combination…” → appears in the SAHPRA data as part of a…",
     "x": 0
    },
    {
@@ -3680,8 +3680,8 @@
     "i": "autoimmune oophoritis",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
+    "r": 2,
+    "rs": "“…registered and marketed in South Africa” → status statement removed",
     "x": 0
    },
    {
@@ -3691,8 +3691,8 @@
     "i": "thiamine-responsive dysfunction syndrome",
     "lt": 2,
     "lv": 1,
-    "r": 2,
-    "rs": "Removed: \"The product is a single-ingredient registration with valid status\"",
+    "r": 3,
+    "rs": "“…currently marketed in South Africa” → status statement removed",
     "x": 0
    },
    {
@@ -3713,8 +3713,8 @@
     "i": "amenorrhea (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
+    "r": 3,
+    "rs": "“…(Evra), registered in South Africa…” → status statement removed",
     "x": 0
    },
    {
@@ -3724,8 +3724,8 @@
     "i": "papillary conjunctivitis",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "“the only registered South African product is a suppository” → dosage form in the SAHPRA data is a suppository",
     "x": 0
    },
    {
@@ -3735,8 +3735,8 @@
     "i": "gout",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
+    "r": 2,
+    "rs": "“…is registered in South Africa as Fansidar tablets…” → used with pyrimethamine against malaria; SAHPRA data…",
     "x": 0
    },
    {

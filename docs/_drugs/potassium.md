@@ -38,7 +38,13 @@ Evidence Level: **L1** | Predicted Indications: **5**
 
 ## One-Sentence Summary
 
-Potassium is an essential electrolyte, registered in South Africa mainly as a component of parenteral nutrition and infusion products. The TxGNN model predicts it may be useful for **hypertensive disorder**, with **22 registered clinical trials** and **20 publications** retrieved for this indication. Only a handful of those trials actually test potassium as a therapy, and none are large efficacy trials. The most relevant evidence comes from meta-analyses of dietary and supplemental potassium and blood pressure.
+Potassium is an essential electrolyte; in the SAHPRA data compiled for this report it appears mainly as a component of parenteral nutrition and infusion products. The TxGNN model predicts it may be useful for **hypertensive disorder**, with **22 registered clinical trials** and **20 publications** retrieved for this indication. Only a handful of those trials actually test potassium as a therapy, and none are large efficacy trials. The most relevant evidence comes from meta-analyses of dietary and supplemental potassium and blood pressure.
+
+<!-- review:begin za-lic-20261201s-potassium-1 -->
+
+> **Review correction (2026-12-01)**: Originally stated: "Potassium is an essential electrolyte, registered in South Africa mainly as a component of parenteral nutrition and infusion products." Removed fixed licence counts or status (review 2026-12-01): they change with the weekly SAHPRA registration data. The Quick Overview and the table under South Africa Market Information show the current figures. Source: [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData).
+
+<!-- review:end za-lic-20261201s-potassium-1 -->
 
 ## Quick Overview
 
@@ -151,6 +157,7 @@ Below is the review log for this page: statements checked against SAHPRA registr
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-05 | Removed: "None of the four registrations has an approved indication text in the available data" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
+| 2026-12-01 | “…registered in South Africa mainly as a component…” → appears in the SAHPRA data mainly as a component… | Corrected | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData) |
 
 <!-- review:end log -->
 
