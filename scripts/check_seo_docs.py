@@ -786,6 +786,13 @@ from build_mechanism_reviews import gate_errors as _moa_errors  # noqa: E402
 errors += _moa_errors()
 from rewrite_license_counts import check_errors as _count_errors  # noqa: E402
 errors += _count_errors()  # 22) 正文許可證張數＝程式改寫結果（2026-11-24）
+import importlib.util as _ilk  # noqa: E402
+_spk = _ilk.spec_from_file_location("sync_known_rows", Path(__file__).resolve().parent / "sync_known_rows.py")
+_skr = _ilk.module_from_spec(_spk)
+_spk.loader.exec_module(_skr)
+_kr = _skr.problems()
+if _kr:
+    errors.append(f"概覽表同義列跟程式狀態列／張數列不一致 {len(_kr)} 列：{'；'.join(_kr[:5])}")  # 23) 2026-12-01
 # 說明頁／證據等級頁的在地資料檔（2026-11-19；docs/_data/local_facts.json、evidence_tier_facts.json，說明見 scripts/local_facts.py）
 import subprocess as _lf_sp  # noqa: E402
 _lf = _lf_sp.run([sys.executable, str(DOCS.parent / "scripts/local_facts.py"), "--check"], capture_output=True, text=True)
