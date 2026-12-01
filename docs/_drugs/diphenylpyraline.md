@@ -54,7 +54,7 @@ Diphenylpyraline is a first-generation antihistamine. The relations recorded in 
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Based on general pharmacology, diphenylpyraline is a first-generation H1 antihistamine. Blocking H1 receptors would be expected to reduce histamine-mediated nasal congestion, runny nose and mucosal swelling. First-generation agents also have anticholinergic drying effects. These points come from general knowledge and could not be verified against the supplied data.
+ChEMBL (EMBL-EBI) records the mechanism of action of diphenylpyraline as: Histamine H1 receptor antagonist ([ChEMBL CHEMBL1564 (diphenylpyraline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1564), CC BY-SA 3.0; accessed 2026-12-01.) Based on general pharmacology, diphenylpyraline is a first-generation H1 antihistamine. Blocking H1 receptors would be expected to reduce histamine-mediated nasal congestion, runny nose and mucosal swelling. First-generation agents also have anticholinergic drying effects. These points come from general knowledge and could not be verified against the supplied data.
 
 The drug is already used for allergic rhinitis, vasomotor rhinitis, pharyngitis and the common cold. These are all conditions of the nose and upper airway. "Nasal cavity disease" is a broad umbrella term that covers them. The high score (0.9915) comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence. It probably does not point to a genuinely new repurposing opportunity. The novelty and specificity of this prediction are low.
 
@@ -123,11 +123,12 @@ The prediction score is very high, but no clinical trial or publication directly
 
 ## Review Log
 
-Below is the review log for this page: statements checked against SAHPRA registration data (the SAHPRA medicine register export). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against SAHPRA registration data (the SAHPRA medicine register export). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-05 | Removed: "All three registrations are single-ingredient products and are currently valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1564 (diphenylpyraline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1564) |
 
 <!-- review:end log -->
 

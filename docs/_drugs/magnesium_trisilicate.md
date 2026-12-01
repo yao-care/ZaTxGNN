@@ -59,7 +59,7 @@ There are currently **no registered clinical trials** and only **2 publications*
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on known information, magnesium trisilicate is an antacid that neutralises gastric acid. Its use in acid-related upper gastrointestinal disease is long established, and mechanistically it is applicable to active peptic ulcer disease.
+ChEMBL (EMBL-EBI) records the mechanism of action of magnesium trisilicate as: Neutralises acid ([ChEMBL CHEMBL2096633 (magnesium trisilicate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2096633), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, magnesium trisilicate is an antacid that neutralises gastric acid. Its use in acid-related upper gastrointestinal disease is long established, and mechanistically it is applicable to active peptic ulcer disease.
 
 The predicted indication is essentially the same as the drug's existing indication.
 
@@ -146,6 +146,19 @@ The top predictions largely restate the drug's existing antacid indications rath
 - A clear determination of whether any prediction is genuinely new, or only reflects the existing labelled indications
 - Modern, direct evidence for magnesium trisilicate as a single agent, if a new indication is pursued
 - Confirmation of EML status and of the registered product's approved indication
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2096633 (magnesium trisilicate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2096633) |
+
+<!-- review:end log -->
+
 ## Disclaimer
 
 This content is for research purposes only and does not constitute medical advice.

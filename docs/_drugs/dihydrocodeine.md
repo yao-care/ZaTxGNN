@@ -55,7 +55,7 @@ The TxGNN model predicts it may be relevant to **nasal cavity disease**, but **n
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not currently available for dihydrocodeine. It is an opioid, and opioids act mainly on central cough and pain pathways. They do not act on nasal tissue pathology.
+ChEMBL (EMBL-EBI) records the mechanism of action of dihydrocodeine as: Mu opioid receptor agonist ([ChEMBL CHEMBL2062266 (dihydrocodeine bitartrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2062266), CC BY-SA 3.0; accessed 2026-12-01.) It is an opioid, and opioids act mainly on central cough and pain pathways. They do not act on nasal tissue pathology.
 
 The high score probably reflects similarity to the nasal and upper-airway conditions that dihydrocodeine-containing products are known to be used for symptomatically. It probably does not reflect a new disease-modifying mechanism. Because the mechanism data is missing, the link between the drug and nasal cavity disease cannot be verified. The prediction should be treated as a hypothesis only.
 
@@ -113,11 +113,12 @@ The score is very high, but there are no clinical trials or publications for nas
 
 ## Review Log
 
-Below is the review log for this page: statements checked against SAHPRA registration data (the SAHPRA medicine register export). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against SAHPRA registration data (the SAHPRA medicine register export). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-05 | Removed: "Both registrations are single-ingredient products with valid status" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
+| 2026-12-01 | "Detailed mechanism of action data is not currently available for dihydrocodeine" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL2062266 (dihydrocodeine bitartrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2062266) |
 
 <!-- review:end log -->
 

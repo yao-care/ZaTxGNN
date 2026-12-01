@@ -66,7 +66,7 @@ No clinical trials are registered for this prediction, and only **5 publications
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Procaine is known as a local anaesthetic that blocks sodium channels. Pharmacology data compiled for this report also list the ryanodine receptors RyR1 and RyR2 as proposed molecular targets. However, no public bioactivity data were found to confirm these targets.
+ChEMBL (EMBL-EBI) records the mechanism of action of procaine as: Sodium channel alpha subunit blocker ([ChEMBL CHEMBL1200841 (procaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200841), CC BY-SA 3.0; accessed 2026-12-01.) Procaine is known as a local anaesthetic that blocks sodium channels. Pharmacology data compiled for this report also list the ryanodine receptors RyR1 and RyR2 as proposed molecular targets. However, no public bioactivity data were found to confirm these targets.
 
 For methemoglobinemia, the published literature points in the opposite direction from the prediction. Reports describe procaine and related local anaesthetics such as lignocaine as **causing** methemoglobin formation (for example, "Methemoglobinemia due to intravenous procaine", 1970). The high TxGNN score (0.9950) comes from the TxGNN model (deep learning) and may reflect similarities the model learned between related diseases, not biological evidence. On current evidence, using procaine for this indication would be a safety concern.
 
@@ -162,12 +162,13 @@ The prediction for methemoglobinemia is not supported. The evidence shows procai
 
 ## Review Log
 
-Below is the review log for this page: statements checked against SAHPRA registration data (the SAHPRA medicine register export). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against SAHPRA registration data (the SAHPRA medicine register export). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-05 | Removed: "Only one registration (single-ingredient, valid) was identified, and it is for an injectable product. The product name refers to ceftriaxone" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-24 | Corrected: "(the single SAHPRA registration lists no approved indication text)" | Corrected | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200841 (procaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200841) |
 
 <!-- review:end log -->
 

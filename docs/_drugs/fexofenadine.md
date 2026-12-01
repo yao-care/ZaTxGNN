@@ -65,7 +65,7 @@ The TxGNN model predicts it may be relevant for **rosacea conjunctivitis**, but 
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data are not available in the data compiled for this report. Fexofenadine is known as a selective peripheral H1-receptor antagonist. A plausible link is attenuation of histamine-mediated inflammation of the ocular surface.
+ChEMBL (EMBL-EBI) records the mechanism of action of fexofenadine as: Histamine H1 receptor antagonist ([ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618), CC BY-SA 3.0; accessed 2026-12-01.) Fexofenadine is known as a selective peripheral H1-receptor antagonist. A plausible link is attenuation of histamine-mediated inflammation of the ocular surface.
 
 However, rosacea conjunctivitis is driven mainly by meibomian gland dysfunction, microbial or Demodex factors, and innate immune dysregulation. H1 blockade is therefore likely at best a minor adjunct, not a core treatment. The high TxGNN score (0.9985) probably reflects the model's proximity between this drug and related conjunctival conditions rather than independent evidence for this disease. The prediction should be treated as a hypothesis only.
 
@@ -146,13 +146,14 @@ The prediction rests only on model output (Evidence Level L5). No trial or publi
 
 ## Review Log
 
-Below is the review log for this page: statements checked against SAHPRA registration data (the SAHPRA medicine register export). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against SAHPRA registration data (the SAHPRA medicine register export). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-24 | Removed: "A single valid single-ingredient registration is recorded." | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-24 | Corrected: "that is marketed in South Africa as an oral tablet." | Corrected | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-24 | Corrected: "(oral tablet versus a possible ocular formulation)" | Corrected | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
+| 2026-12-01 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618) |
 
 <!-- review:end log -->
 

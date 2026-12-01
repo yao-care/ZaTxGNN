@@ -60,7 +60,7 @@ Currently there are **0 registered clinical trials** and **3 publications** (1 h
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available in the data compiled for this report. Based on known pharmacology, phenylpropanolamine is a sympathomimetic (alpha-adrenergic agonist) with both direct and indirect actions. It constricts the blood vessels of the nasal mucosa and so reduces congestion.
+ChEMBL (EMBL-EBI) records the mechanism of action of phenylpropanolamine as: Alpha-1a adrenergic receptor agonist; Norepinephrine transporter releasing agent ([ChEMBL CHEMBL1201535 (phenylpropanolamine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201535), CC BY-SA 3.0; accessed 2026-12-01.) Based on known pharmacology, phenylpropanolamine is a sympathomimetic (alpha-adrenergic agonist) with both direct and indirect actions. It constricts the blood vessels of the nasal mucosa and so reduces congestion.
 
 "Nasal cavity disease" is a broad category that includes the conditions for which the drug is already used (rhinitis, nasopharyngitis, common cold). The prediction therefore mostly restates the existing label rather than pointing to a new therapeutic area. The mechanism (vasoconstriction and decongestion) is plausible for this group of conditions, but it relieves symptoms only and does not treat the underlying cause.
 
@@ -148,12 +148,13 @@ The predicted indication "nasal cavity disease" largely overlaps with the existi
 
 ## Review Log
 
-Below is the review log for this page: statements checked against SAHPRA registration data (the SAHPRA medicine register export). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against SAHPRA registration data (the SAHPRA medicine register export). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-05 | Removed: "All 6 registrations are valid single-ingredient products" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-05 | Removed: "One further registration is held for Sinutab With Codeine (Reg. No. F/5.8/279, tablet)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1201535 (phenylpropanolamine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201535) |
 
 <!-- review:end log -->
 

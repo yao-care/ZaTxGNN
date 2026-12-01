@@ -21,13 +21,13 @@
   "items_current": 11859
  },
  "reviews": {
-  "records": 795,
-  "pages": 378,
-  "public_pages_with_records": 347,
+  "records": 809,
+  "pages": 379,
+  "public_pages_with_records": 348,
   "by_action": {
    "annotate": 1,
    "correct": 516,
-   "mechanism": 278
+   "mechanism": 292
   }
  },
  "fhir": {
@@ -230,13 +230,13 @@
    "i": "punctate epithelial keratoconjunctivitis"
   },
   {
-   "t": "Cyanocobalamin",
-   "u": "/drugs/cyanocobalamin/",
+   "t": "Clavulanic Acid",
+   "u": "/drugs/clavulanic-acid/",
    "l": "L5",
-   "lt": 44,
-   "lv": 27,
+   "lt": 140,
+   "lv": 115,
    "r": 4,
-   "i": "biotin metabolic disease"
+   "i": "Ureaplasma urethritis"
   }
  ],
  "example": {

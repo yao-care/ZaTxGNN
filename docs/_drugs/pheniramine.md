@@ -55,7 +55,7 @@ but there are currently **no registered clinical trials** and **no directly supp
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available for this drug. Based on known information, pheniramine belongs to the first-generation H1-antihistamine class. It is expected to block histamine at H1 receptors, and this class effect is the basis for its use in allergic conditions.
+ChEMBL (EMBL-EBI) records the mechanism of action of pheniramine as: Histamine H1 receptor antagonist ([ChEMBL CHEMBL1653 (pheniramine maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1653), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, pheniramine belongs to the first-generation H1-antihistamine class. It is expected to block histamine at H1 receptors, and this class effect is the basis for its use in allergic conditions.
 
 Urticaria and angioedema are already among pheniramine's recorded indications. This is largely an extension of an existing indication rather than a true repurposing. Because the link rests on class pharmacology rather than drug-specific data, it should be treated as a reasonable hypothesis and not as confirmed evidence.
 
@@ -140,12 +140,13 @@ The prediction is mechanistically plausible, but it largely duplicates an existi
 
 ## Review Log
 
-Below is the review log for this page: statements checked against SAHPRA registration data (the SAHPRA medicine register export). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against SAHPRA registration data (the SAHPRA medicine register export). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-05 | Removed: "This is the only SAHPRA registration, and it is a valid single-ingredient product" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-24 | Corrected: "Route compatibility assessment (only an oral effervescent tablet is currently registered)" | Corrected | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
+| 2026-12-01 | "Detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1653 (pheniramine maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1653) |
 
 <!-- review:end log -->
 

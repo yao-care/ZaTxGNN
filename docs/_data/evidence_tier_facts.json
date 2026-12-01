@@ -557,7 +557,7 @@
     "i": "methemoglobinemia",
     "lt": 22,
     "lv": 17,
-    "r": 2,
+    "r": 3,
     "rs": "Corrected: \"(the single SAHPRA registration lists no approved indication text)\"",
     "x": 0
    },
@@ -679,7 +679,7 @@
   "with_current": 281,
   "none_current": 5,
   "without_data": 1,
-  "with_reviews": 284,
+  "with_reviews": 285,
   "rows": [
    {
     "t": "Amlodipine",
@@ -809,7 +809,7 @@
     "i": "Ureaplasma urethritis",
     "lt": 140,
     "lv": 115,
-    "r": 3,
+    "r": 4,
     "rs": "Corrected: \"Verification of the SAHPRA licence list, since several entries appear to be unrelated products.\"",
     "x": 0
    },
@@ -1095,7 +1095,7 @@
     "i": "nasal cavity disease",
     "lt": 124,
     "lv": 64,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"for the 19 SAHPRA registrations\"",
     "x": 0
    },
@@ -1524,7 +1524,7 @@
     "i": "rosacea conjunctivitis",
     "lt": 40,
     "lv": 36,
-    "r": 3,
+    "r": 4,
     "rs": "Corrected: \"(oral tablet versus a possible ocular formulation)\"",
     "x": 0
    },
@@ -1755,7 +1755,7 @@
     "i": "nasal cavity disease",
     "lt": 54,
     "lv": 28,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"Eight further syrup registrations exist. There is also one topical cream, Medaspor topical…",
     "x": 0
    },
@@ -2239,7 +2239,7 @@
     "i": "nasal cavity disease",
     "lt": 38,
     "lv": 19,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"One further registration is held for Sinutab With Codeine (Reg. No. F/5.8/279, tablet)\"",
     "x": 0
    },
@@ -2283,7 +2283,7 @@
     "i": "allergic urticaria",
     "lt": 31,
     "lv": 18,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"The product is a single-ingredient registration with a valid status\"",
     "x": 0
    },
@@ -2481,7 +2481,7 @@
     "i": "hypotrichosis simplex of the scalp",
     "lt": 18,
     "lv": 16,
-    "r": 2,
+    "r": 3,
     "rs": "Corrected: \"(currently only ophthalmic drops are registered)\"",
     "x": 0
    },
@@ -2580,8 +2580,8 @@
     "i": "gastroduodenitis",
     "lt": 32,
     "lv": 14,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
     "x": 0
    },
    {
@@ -2668,7 +2668,7 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 12,
     "lv": 12,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"The registrations are nonetheless classified as single-entry products in the source data\"",
     "x": 0
    },
@@ -3273,7 +3273,7 @@
     "i": "nasal cavity disease",
     "lt": 9,
     "lv": 5,
-    "r": 2,
+    "r": 3,
     "rs": "Corrected: \"Route compatibility assessment (only an oral effervescent tablet is currently registered)\"",
     "x": 0
    },
@@ -3339,7 +3339,7 @@
     "i": "nasal cavity disease",
     "lt": 8,
     "lv": 4,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"All three registrations are single-ingredient products and are currently valid\"",
     "x": 0
    },
@@ -3438,7 +3438,7 @@
     "i": "hypervitaminosis",
     "lt": 8,
     "lv": 4,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"The registration is a valid single-ingredient product\"",
     "x": 0
    },
@@ -3460,7 +3460,7 @@
     "i": "nasal cavity disease",
     "lt": 4,
     "lv": 3,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"Both registrations are single-ingredient products with valid status\"",
     "x": 0
    },

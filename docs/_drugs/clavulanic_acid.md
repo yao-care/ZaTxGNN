@@ -59,7 +59,7 @@ The TxGNN model's top-ranked prediction is **Ureaplasma urethritis**, but this p
 
 ## Why is This Prediction Reasonable?
 
-Currently, detailed mechanism of action data is not available. Based on known information, clavulanic acid is a beta-lactamase inhibitor given in combination with amoxicillin. Its efficacy against beta-lactamase-producing bacteria is established, and mechanistically it may be applicable to some urogenital infections.
+ChEMBL (EMBL-EBI) records the mechanism of action of clavulanic acid as: Bacterial beta-lactamase TEM inhibitor ([ChEMBL CHEMBL1003 (clavulanate potassium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1003), CC BY-SA 3.0; accessed 2026-12-01.) Based on known information, clavulanic acid is a beta-lactamase inhibitor given in combination with amoxicillin. Its efficacy against beta-lactamase-producing bacteria is established, and mechanistically it may be applicable to some urogenital infections.
 
 **Ureaplasma urethritis (top prediction):** The prediction is unlikely to hold. *Ureaplasma* has no cell wall, so it is intrinsically resistant to beta-lactams, and clavulanic acid has no activity against it. The high score probably reflects the model's network proximity to other urethritis indications rather than a real mechanistic link. The retrieved literature covers general urethritis diagnosis and empirical treatment and contains no direct evidence for amoxicillin-clavulanate against *Ureaplasma*.
 
@@ -170,13 +170,14 @@ Label-based warnings and contraindications could not be retrieved. Please refer 
 
 ## Review Log
 
-Below is the review log for this page: statements checked against SAHPRA registration data (the SAHPRA medicine register export). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against SAHPRA registration data (the SAHPRA medicine register export). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-05 | Removed: "in 14 valid single-ingredient licences" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-05 | Removed: "Note: several other licences in the source records (for example Ventolin inhaler, Trandate, Kivexa, Trizivar, Stiemycin lotion, and Simayla " | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-24 | Corrected: "Verification of the SAHPRA licence list, since several entries appear to be unrelated products." | Corrected | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
+| 2026-12-01 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL1003 (clavulanate potassium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1003) |
 
 <!-- review:end log -->
 
