@@ -679,3 +679,12 @@ python3 scripts/check_seo_docs.py              # 必須 exit 0
 驗證：拿掉 abacavir（後接 Safety Considerations）、benzoyl_peroxide（後接 Cytotoxicity）兩個公開頁與 noindex 的 amitriptyline_hydrochloride 的市場段落：gate 擋 abacavir（noindex 不擋），
 adapter sync_tables 補回的程式表與原頁一字不差（AI 寫的段落說明句與錨在上面的查核框不會補回，預期內）、noindex 不補、再跑 0 頁；`--add-missing` 同樣補得回；
 另以拿掉市場／安全性／結論段的 abacavir 確認段落放在 log 區塊之前、可重複執行；之後還原原頁。checker 全量 0、gate exit 0。
+
+## 正文寫死的許可證狀態改成不寫死（2026-12-01）
+
+用戶 2026-12-01 決定（DE、ES 試點後，其餘站照同做法分批做）：每週主管機關資料一改某張許可的狀態，正文寫死狀態或張數的句子（「全部有效」「唯一一張已註銷」「N 張中 N 張有效」「沒有註銷」等）就跟新事實矛盾，checker 擋頁、排程失敗；程式張數改寫（count_prose）管不到這類全稱／唯一／在市說法。
+- 找法：母目錄 `.claude/status_claim_sim.py <站> <輸出.json>` 模擬「每頁許可證狀態變一張（一張失效，或多一張新許可）」，先套 count_prose、再跑 checker M3，留下會被擋的句子（程式區塊不算）；另寫獨立寬掃（全稱／唯一＋許可＋狀態字樣）逐句讀過。
+- 2026-12-01 處理：新紀錄 `za-lic-20261201s-*` 10 筆、既有紀錄同 id 重發約 1 筆（前版存 history）。只拿掉寫死的狀態與張數，其他事實保留，改成指向概覽表與程式許可證表；待辦與決策理由只拿掉前提，模型預測、證據等級、決策不動。本機排程用 ZA_SAHPRA_RAW 指向 Release 的 sahpra_status.json（medapps 6006 埠雲端連不到）。
+- 部分收錄頁：逐頁掃過，沒有沒保留語的全稱或寫死張數的狀態句（「至少 N」這類保留句不動）。
+- 驗證：同一支模擬重掃 0 句；checker 全量 0、row-status 0；gate 通過；本機排程 exit 0（另註明者除外）；full_check.sh 通過。
+- 之後新寫或重產的報告若又出現這類句子，重跑模擬即可找出。
