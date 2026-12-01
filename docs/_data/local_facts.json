@@ -21,13 +21,13 @@
   "items_current": 11859
  },
  "reviews": {
-  "records": 787,
+  "records": 795,
   "pages": 378,
   "public_pages_with_records": 347,
   "by_action": {
    "annotate": 1,
    "correct": 516,
-   "mechanism": 270
+   "mechanism": 278
   }
  },
  "fhir": {
@@ -104,7 +104,7 @@
    "l": "L4",
    "lt": 179,
    "lv": 148,
-   "r": 1,
+   "r": 2,
    "i": "simian immunodeficiency virus infection"
   }
  ],
@@ -133,7 +133,7 @@
    "l": "L5",
    "lt": 2,
    "lv": 0,
-   "r": 1,
+   "r": 2,
    "i": "calcium-alkali syndrome"
   },
   {
@@ -185,20 +185,20 @@
  "no_current_more": 0,
  "most_reviewed": [
   {
-   "t": "Alanine",
-   "u": "/drugs/alanine/",
-   "l": "L5",
-   "lt": 55,
-   "lv": 36,
-   "r": 5,
-   "i": "gastroparesis (disease)"
-  },
-  {
    "t": "Arginine",
    "u": "/drugs/arginine/",
    "l": "L4",
    "lt": 54,
    "lv": 35,
+   "r": 6,
+   "i": "gastroparesis (disease)"
+  },
+  {
+   "t": "Alanine",
+   "u": "/drugs/alanine/",
+   "l": "L5",
+   "lt": 55,
+   "lv": 36,
    "r": 5,
    "i": "gastroparesis (disease)"
   },

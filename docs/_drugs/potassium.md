@@ -5,7 +5,7 @@ parent: High Evidence (L1-L2)
 nav_order: 379
 evidence_level: L1
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Potassium: predicted new indication Hypertensive disorder (evidence level L1). Approved use: Not stated in the available SAHPRA registration data"
 monitor_inn: "Potassium"
 predicted_indications: ["hypertensive disorder", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "malignant hypertensive renal disease", "malignant renovascular hypertension"]
@@ -62,7 +62,7 @@ Potassium is an essential electrolyte; in the SAHPRA data compiled for this repo
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism-of-action data for potassium are not available in the data compiled for this report. Based on known physiology, potassium is the main intracellular cation. It is essential for cell membrane function and for renal sodium and potassium handling.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for potassium: "The potassium ion (K + ) is the principal intracellular cation of most body tissues. Potassium ions participate in a number of essential physiological processes including the maintenance of intracellular tonicity; the transmission of nerve impulse; the contraction of cardiac, skeletal and smooth muscle; and the maintenance of normal renal function." ([DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514), label version 2026-11-03; accessed 2026-12-01.) Based on known physiology, potassium is the main intracellular cation. It is essential for cell membrane function and for renal sodium and potassium handling.
 
 Increased potassium intake promotes sodium excretion (natriuresis), supports vasodilation through endothelial effects, and attenuates the blood pressure rise seen with high sodium intake. Meta-analyses of randomised trials show a dose-dependent blood pressure reduction. The effect is greater with high sodium intake and a high sodium-to-potassium ratio.
 
@@ -152,12 +152,13 @@ Meta-analyses of randomised trials consistently show that higher potassium intak
 
 ## Review Log
 
-Below is the review log for this page: statements checked against SAHPRA registration data (the SAHPRA medicine register export). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against SAHPRA registration data (the SAHPRA medicine register export). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-05 | Removed: "None of the four registrations has an approved indication text in the available data" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-12-01 | “…registered in South Africa mainly as a component…” → appears in the SAHPRA data mainly as a component… | Corrected | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData) |
+| 2026-12-01 | "Detailed mechanism-of-action data for potassium are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514) |
 
 <!-- review:end log -->
 

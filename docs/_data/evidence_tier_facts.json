@@ -29,7 +29,7 @@
     "i": "hypertensive disorder",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "“…registered in South Africa mainly as a component…” → appears in the SAHPRA data mainly as a component…",
     "x": 0
    },
@@ -260,7 +260,7 @@
     "i": "seborrheic keratosis",
     "lt": 9,
     "lv": 8,
-    "r": 2,
+    "r": 3,
     "rs": "Corrected: \"registered in South Africa in combination dermatological products (Dovobet ointment and Xamiol…",
     "x": 0
    },
@@ -359,7 +359,7 @@
     "i": "gastroparesis (disease)",
     "lt": 54,
     "lv": 35,
-    "r": 5,
+    "r": 6,
     "rs": "Corrected: \"(all 10 registered products are amino acid-containing nutrition or dialysis preparations)\"",
     "x": 0
    },
@@ -524,7 +524,7 @@
     "i": "renal tubular acidosis",
     "lt": 173,
     "lv": 114,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"The other nine registrations are mostly infusion or solution products (for example Ringer-lactate…",
     "x": 0
    },
@@ -590,7 +590,7 @@
     "i": "simian immunodeficiency virus infection",
     "lt": 179,
     "lv": 148,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"All six registrations are valid single-ingredient tablet products\"",
     "x": 0
    },
@@ -776,7 +776,7 @@
     "i": "malignant hypertensive renal disease",
     "lt": 134,
     "lv": 128,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"Four further registrations are valid: Cosyrel 5/5 (film-coated tablet), Pearinda, Preterax…",
     "x": 0
    },
@@ -1128,7 +1128,7 @@
     "i": "Elevated plasma zinc",
     "lt": 75,
     "lv": 60,
-    "r": 2,
+    "r": 3,
     "rs": "Removed: \"in 20 single-ingredient products\"",
     "x": 0
    },
@@ -3779,7 +3779,7 @@
     "i": "calcium-alkali syndrome",
     "lt": 2,
     "lv": 0,
-    "r": 1,
+    "r": 2,
     "rs": "Removed: \"Both registrations are valid single-ingredient products\"",
     "x": 0
    },

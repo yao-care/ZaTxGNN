@@ -5,7 +5,7 @@ parent: Moderate Evidence (L3-L4)
 nav_order: 381
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "POTASSIUM CHLORIDE"
 predicted_indications: ["renal tubular acidosis"]
 description: "Potassium Chloride: predicted new indication Renal tubular acidosis (evidence level L4). In South Africa: 173 SAHPRA registrations (114 valid)"
@@ -62,7 +62,7 @@ There are **no registered clinical trials** and **18 publications** (mostly case
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available for this report. Potassium is the main intracellular cation. Replacing it restores normal nerve, muscle and cardiac function when levels are low.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for potassium chloride: "The potassium ion (K + ) is the principal intracellular cation of most body tissues. Potassium ions participate in a number of essential physiological processes including the maintenance of intracellular tonicity; the transmission of nerve impulse; the contraction of cardiac, skeletal and smooth muscle; and the maintenance of normal renal function." ([DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514), label version 2026-11-03; accessed 2026-12-01.) Potassium is the main intracellular cation. Replacing it restores normal nerve, muscle and cardiac function when levels are low.
 
 The link to renal tubular acidosis is supportive and symptomatic, not disease-modifying. In distal (type 1) RTA, the kidney cannot secrete hydrogen ions properly, which leads to urinary potassium wasting and hypokalaemia. Potassium chloride corrects this low potassium. Several case reports describe patients with RTA, often linked to Sjögren's syndrome, who presented with severe hypokalaemia and muscle paralysis and were treated with intravenous or oral potassium chloride.
 
@@ -160,12 +160,13 @@ The prediction is biologically plausible, but only as adjunctive correction of h
 
 ## Review Log
 
-Below is the review log for this page: statements checked against SAHPRA registration data (the SAHPRA medicine register export). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against SAHPRA registration data (the SAHPRA medicine register export). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-05 | Removed: "All are single-ingredient products, and" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-05 | Removed: "The other nine registrations are mostly infusion or solution products (for example Ringer-lactate, cardioplegic solutions, a dialysis concen" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
+| 2026-12-01 | "Detailed mechanism of action data is not available for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514) |
 
 <!-- review:end log -->
 

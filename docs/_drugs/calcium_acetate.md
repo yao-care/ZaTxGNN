@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "CALCIUM ACETATE"
 predicted_indications: ["calcium-alkali syndrome", "primary bone dysplasia with defective bone mineralization"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Calcium Acetate: predicted new indication calcium-alkali syndrome (evidence level L5). In South Africa: 2 SAHPRA registrations (0 valid)"
 ---
 
@@ -58,7 +58,7 @@ Calcium acetate is a calcium salt used to manage calcium and phosphate balance. 
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available for this drug. Calcium acetate is a calcium salt that binds dietary phosphate in the gut and supplies calcium.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for calcium acetate: "Calcium acetate, when taken with meals, combines with dietary phosphate to form an insoluble calcium phosphate complex, which is excreted in the feces, resulting in decreased serum phosphorus concentration." ([DailyMed: calcium acetate prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2072d9f4-abb1-4699-bde5-6041dd79cad5), label version 2026-11-11; accessed 2026-12-01.) Calcium acetate is a calcium salt that binds dietary phosphate in the gut and supplies calcium.
 
 Calcium-alkali syndrome is characterised by hypercalcaemia, metabolic alkalosis and acute kidney injury. It is classically caused by excess calcium intake together with absorbable alkali. The high model score most likely reflects this causal or adverse-effect relationship rather than a therapeutic one. Because the drug can contribute to the condition, using it as a treatment would be inappropriate. This prediction is therefore not a valid repurposing candidate on the current information.
 
@@ -137,11 +137,12 @@ Please refer to the SAHPRA-approved Professional Information (PI) for full warni
 
 ## Review Log
 
-Below is the review log for this page: statements checked against SAHPRA registration data (the SAHPRA medicine register export). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against SAHPRA registration data (the SAHPRA medicine register export). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-05 | Removed: "Both registrations are valid single-ingredient products" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
+| 2026-12-01 | "Detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: calcium acetate prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2072d9f4-abb1-4699-bde5-6041dd79cad5) |
 
 <!-- review:end log -->
 

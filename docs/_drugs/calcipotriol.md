@@ -5,7 +5,7 @@ parent: Moderate Evidence (L3-L4)
 nav_order: 88
 evidence_level: L3
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Calcipotriol: predicted new indication Seborrheic keratosis (evidence level L3). Approved use: Not stated in the SAHPRA registration data compiled for this report (…"
 monitor_inn: "CALCIPOTRIOL"
 predicted_indications: ["seborrheic keratosis", "vulvar inverted follicular keratosis", "vulvovaginitis", "vulvitis", "vulvar neoplasm", "ulceration of vulva", "vulvar squamous neoplasm", "postmenopausal atrophic vaginitis", "bone Paget disease", "breast fibrocystic disease"]
@@ -60,7 +60,7 @@ Calcipotriol is a topical vitamin D3 analogue, registered in South Africa as sin
 
 ## Why is This Prediction Reasonable?
 
-Detailed mechanism of action data is not available in the data compiled for this report. Based on known pharmacology, calcipotriol is a vitamin D3 analogue that activates the vitamin D receptor in keratinocytes. This inhibits proliferation, promotes differentiation and may induce apoptosis.
+According to the Mechanism of Action section of the US FDA-approved prescribing information for calcipotriol: "Calcipotriene is a synthetic vitamin D3 analog that has a similar receptor binding affinity as natural vitamin D3. However, the exact mechanism of action contributing to the clinical efficacy in the treatment of psoriasis is unknown." ([DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe), label version 2024-05-09; accessed 2026-12-01.) Based on known pharmacology, calcipotriol is a vitamin D3 analogue that activates the vitamin D receptor in keratinocytes. This inhibits proliferation, promotes differentiation and may induce apoptosis.
 
 Seborrheic keratosis is a common, benign epidermal hyperproliferative lesion. Because calcipotriol normalises keratinocyte growth in hyperproliferative skin disease such as psoriasis, the same effect is biologically plausible here. A 2023 case series and earlier Japanese reports of topical vitamin D3 clearing senile warts (seborrheic keratoses), possibly through apoptosis, support this idea. The evidence remains small-scale and uncontrolled.
 
@@ -133,12 +133,13 @@ The prediction is biologically plausible and supported by a small case series an
 
 ## Review Log
 
-Below is the review log for this page: statements checked against SAHPRA registration data (the SAHPRA medicine register export). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against SAHPRA registration data (the SAHPRA medicine register export). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-12 | Removed: "Calcipotriol is registered in South Africa only in two products, both listed as valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-24 | Corrected: "registered in South Africa in combination dermatological products (Dovobet ointment and Xamiol gel)." | Corrected | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
+| 2026-12-01 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe) |
 
 <!-- review:end log -->
 
