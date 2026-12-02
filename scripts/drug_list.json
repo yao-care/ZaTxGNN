@@ -1,6 +1,6 @@
 {
   "total": 344,
-  "generated_at": "2026-12-01T01:08:54.875159",
+  "generated_at": "2026-12-02T10:10:57.574399",
   "drugs": [
     {
       "name": "Abacavir",
@@ -14,7 +14,7 @@
         "simian immunodeficiency virus infection",
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
-      "approved_indication": "HIV infectious disease; AIDS"
+      "approved_indication": "HIV infectious disease and AIDS (relations recorde"
     },
     {
       "name": "Acetic Acid",
@@ -34,7 +34,7 @@
         "pityriasis simplex",
         "tinea corporis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Acetylsalicylic Acid",
@@ -52,7 +52,7 @@
         "trigeminal autonomic cephalalgia",
         "thrombophilia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Acyclovir",
@@ -73,7 +73,7 @@
         "disease of orbital region",
         "epidemic keratoconjunctivitis"
       ],
-      "approved_indication": "herpes simplex infectious disease; herpes zoster; chickenpox; herpes labialis; herpes simplex encephalitis; genital herpes"
+      "approved_indication": "Herpes simplex, herpes zoster, chickenpox, herpes"
     },
     {
       "name": "Adapalene",
@@ -85,7 +85,7 @@
       "predicted_indications": [
         "zinc, elevated plasma"
       ],
-      "approved_indication": "acne (disease)"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Alanine",
@@ -97,7 +97,7 @@
       "predicted_indications": [
         "gastroparesis (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not stated in the registration data compiled for t"
     },
     {
       "name": "Albendazole",
@@ -109,7 +109,7 @@
       "predicted_indications": [
         "coenurosis"
       ],
-      "approved_indication": "cystic echinococcosis; cysticercosis; echinococcus granulosus infectious disease"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Alfuzosin",
@@ -130,7 +130,7 @@
         "hypotrichosis simplex of the scalp",
         "congenital hypotrichosis milia"
       ],
-      "approved_indication": "benign prostatic hyperplasia (disease)"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Allopurinol",
@@ -151,7 +151,7 @@
         "antisynthetase syndrome",
         "idiopathic eosinophilic myositis"
       ],
-      "approved_indication": "gout; obsolete hyperuricemia (disease); acute urate nephropathy"
+      "approved_indication": "Gout (relation recorded in the knowledge graph; th"
     },
     {
       "name": "Alprazolam",
@@ -164,7 +164,7 @@
         "insomnia (disease)",
         "benign paroxysmal torticollis of infancy"
       ],
-      "approved_indication": "anxiety disorder; anxiety; mixed anxiety and depressive disorder"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Amiloride",
@@ -180,7 +180,7 @@
         "Braddock syndrome",
         "chronic pulmonary heart disease"
       ],
-      "approved_indication": "hypertensive disorder; hypertension; congestive heart failure"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Amiodarone",
@@ -200,7 +200,7 @@
         "colobomatous microphthalmia-rhizomelic dysplasia syndrome",
         "gout"
       ],
-      "approved_indication": "ventricular fibrillation (disease)"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Amlodipine",
@@ -220,7 +220,7 @@
         "ABri amyloidosis",
         "intracerebral hemorrhage"
       ],
-      "approved_indication": "hypertensive disorder; hypertension; stroke disorder; cerebrovascular disorder; obsolete susceptibility to ischemic stroke; cerebral infarction; Prinzmetal angina"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Ammonium Chloride",
@@ -232,7 +232,7 @@
       "predicted_indications": [
         "nasal cavity disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "Pharyngitis, common cold, nasopharyngitis (relatio"
     },
     {
       "name": "Amoxicillin",
@@ -251,7 +251,7 @@
         "hematological disease associated with an acquired peripheral neuropathy",
         "septicemic plague"
       ],
-      "approved_indication": "urinary tract infection (disease); infectious otitis media; streptococcal infection; bacterial pneumonia; staphylococcus aureus infection; staphylococcal infection; streptococcal pneumonia; pharyngitis; rhinoscleroma; escherichia coli infection; staphylococcus aureus pneumonia; Klebsiella pneumonia"
+      "approved_indication": "Bacterial infections such as urinary tract infecti"
     },
     {
       "name": "Ampicillin",
@@ -271,7 +271,7 @@
         "conjunctivitis",
         "pericoronitis"
       ],
-      "approved_indication": "urinary tract infection (disease); infectious otitis media; bacterial pneumonia; meningococcal infection; cholangitis; suppurative cholangitis; sclerosing cholangitis; IgG4-related sclerosing cholangitis; bacterial meningitis; viral meningitis; pneumococcal meningitis; staphylococcus aureus infection; staphylococcal infection; streptococcal pneumonia; dysentery"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Amylmetacresol",
@@ -292,7 +292,7 @@
         "ciliary body cancer",
         "benign neoplasm of ciliary body"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not stated in the SAHPRA registration data compile"
     },
     {
       "name": "Apixaban",
@@ -304,7 +304,7 @@
       "predicted_indications": [
         "migraine disorder"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Arginine",
@@ -316,7 +316,7 @@
       "predicted_indications": [
         "gastroparesis (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not stated in the registration data compiled for t"
     },
     {
       "name": "Aripiprazole",
@@ -335,7 +335,7 @@
         "retinal dystrophy with or without extraocular anomalies",
         "hydranencephaly (disease)"
       ],
-      "approved_indication": "manic bipolar affective disorder; bipolar disorder; schizophrenia; autism (disease); autism susceptibility 1; autism spectrum disorder"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Artemether",
@@ -354,7 +354,7 @@
         "conjunctivitis",
         "renin-angiotensin-aldosterone system-blocker-induced angioedema"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Ascorbic Acid",
@@ -374,7 +374,7 @@
         "perinatal disease",
         "disease by subcellular system affected"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Aspartic Acid",
@@ -386,7 +386,7 @@
       "predicted_indications": [
         "renal tubular acidosis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Potassium deficiency disease"
     },
     {
       "name": "Atazanavir",
@@ -401,7 +401,7 @@
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter",
         "obsolete familial combined hyperlipidemia"
       ],
-      "approved_indication": "HIV infectious disease; AIDS"
+      "approved_indication": "HIV infection and AIDS (relation recorded in the k"
     },
     {
       "name": "Atenolol",
@@ -417,7 +417,7 @@
         "Braddock syndrome",
         "chronic pulmonary heart disease"
       ],
-      "approved_indication": "hypertensive disorder; hypertension; myocardial infarction (disease); coronary thrombosis; myocardial infarction; hemoglobinopathy"
+      "approved_indication": "Hypertension and myocardial infarction (relations"
     },
     {
       "name": "Atorvastatin",
@@ -432,7 +432,7 @@
         "cholesterol-ester transfer protein deficiency",
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
-      "approved_indication": "hypertriglyceridemia (disease); stroke disorder; cerebrovascular disorder; obsolete susceptibility to ischemic stroke; cerebral infarction; arteriosclerosis disorder; atherosclerosis; obsolete familial combined hyperlipidemia; hyperlipidemia, familial combined, LPL related; Prinzmetal angina; hyperlipoproteinemia; homozygous familial hypercholesterolemia"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Atropine",
@@ -445,7 +445,7 @@
         "migraine disorder",
         "migraine with brainstem aura"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Azathioprine",
@@ -463,7 +463,7 @@
         "granulomatous disease with defect in neutrophil chemotaxis",
         "acromesomelic dysplasia, Hunter-Thompson type"
       ],
-      "approved_indication": "rheumatoid arthritis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Azithromycin",
@@ -484,7 +484,7 @@
         "septicemic plague",
         "congenital hematological disorder"
       ],
-      "approved_indication": "streptococcal infection; bacterial pneumonia; staphylococcus aureus infection; staphylococcal infection; streptococcal pneumonia; acute gonococcal cervicitis; conjunctivitis; acute contagious conjunctivitis; chancroid; leptospirosis; lymphogranuloma venereum; yaws; necrotizing ulcerative gingivitis; staphylococcus aureus pneumonia; Mycoplasma pneumoniae pneumonia"
+      "approved_indication": "Streptococcal infection, bacterial pneumonia, stap"
     },
     {
       "name": "Bacitracin",
@@ -505,7 +505,7 @@
         "infection-related hemolytic uremic syndrome",
         "Chagas cardiomyopathy"
       ],
-      "approved_indication": "keratitis; keratoconjunctivitis; blepharoconjunctivitis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Benazepril",
@@ -520,7 +520,7 @@
         "pulmonary hypertension with unclear multifactorial mechanism",
         "Braddock syndrome"
       ],
-      "approved_indication": "hypertensive disorder; hypertension"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Benzocaine",
@@ -532,7 +532,7 @@
       "predicted_indications": [
         "papillary conjunctivitis"
       ],
-      "approved_indication": "tinea pedis; dermatitis; pharyngitis; tinea corporis; tinea infection"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Benzoyl Peroxide",
@@ -547,7 +547,7 @@
         "acrodermatitis chronica atrophicans",
         "acne keloid"
       ],
-      "approved_indication": ""
+      "approved_indication": "Acne (the knowledge graph also lists atopic eczema"
     },
     {
       "name": "Benzylpenicillin",
@@ -565,7 +565,7 @@
         "chemotherapy-induced oral mucositis",
         "leukoplakia of gingiva"
       ],
-      "approved_indication": "infectious otitis media; streptococcal infection; meningococcal infection; inhalational anthrax; anthrax infection; pneumococcal meningitis; streptococcal meningitis; gastrointestinal anthrax; respiratory tract infectious disease; common cold; staphylococcus aureus infection; staphylococcal infection; streptococcal pneumonia; endocarditis; subacute bacterial endocarditis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Betamethasone",
@@ -583,7 +583,7 @@
         "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome",
         "atrichia with papular lesions"
       ],
-      "approved_indication": "tinea pedis; autoimmune disease; exanthem (disease); humoral hypercalcemia of malignancy; acute lymphoblastic leukemia (disease); leukemia, lymphocytic, susceptibility to; acute lymphoblastic/lymphocytic leukemia; precursor T-cell acute lymphoblastic leukemia; eosinophilic pneumonia; pulmonary eosinophilia; adrenocortical insufficiency; Addison disease; Crohn disease; inflammatory bowel disease; Crohn's colitis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Bimatoprost",
@@ -604,7 +604,7 @@
         "genetic alopecia",
         "pulmonary arteriovenous malformation (disease)"
       ],
-      "approved_indication": "open-angle glaucoma; ocular hypertension; hypertrichosis of eyelid; hypertrichosis (disease)"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Biotin",
@@ -617,7 +617,7 @@
         "dyspepsia",
         "gastroparesis (disease)"
       ],
-      "approved_indication": "nutritional biotin deficiency"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Bismuth Subcarbonate",
@@ -629,7 +629,7 @@
       "predicted_indications": [
         "insomnia (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Bisoprolol",
@@ -644,7 +644,7 @@
         "pulmonary hypertension with unclear multifactorial mechanism",
         "Braddock syndrome"
       ],
-      "approved_indication": "hypertensive disorder; hypertension"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Budesonide",
@@ -665,7 +665,7 @@
         "polyp of frontal sinus",
         "polyp of external auditory canal"
       ],
-      "approved_indication": "Crohn disease; inflammatory bowel disease; Crohn's colitis; asthma; intrinsic asthma; allergic asthma; allergic rhinitis; vasomotor rhinitis"
+      "approved_indication": "Asthma, allergic rhinitis, Crohn disease and infla"
     },
     {
       "name": "Bupropion",
@@ -686,7 +686,7 @@
         "trigeminal nerve neoplasm",
         "obsolete hypertelorism (disease)"
       ],
-      "approved_indication": "anxiety disorder; neurotic disorder; dysthymic disorder; obesity disorder; monogenic obesity; unipolar depression; endogenous depression; major depressive disorder; major affective disorder; nicotine dependence"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Caffeine",
@@ -705,7 +705,7 @@
         "trigeminal autonomic cephalalgia",
         "vein disease"
       ],
-      "approved_indication": "allergic rhinitis; vasomotor rhinitis; migraine disorder; migraine with or without aura, susceptibility to; pharyngitis; common cold; nasopharyngitis; headache disorder; obsolete vascular headache; cluster headache syndrome; paroxysmal Hemicrania; hemicrania continua"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Calcifediol",
@@ -717,7 +717,7 @@
       "predicted_indications": [
         "renal tubular acidosis"
       ],
-      "approved_indication": "hypercalcemia disease; nephrocalcinosis; phosphorus metabolism disease; hypophosphatemia (disease); rickets (disease); osteomalacia (disease); renal osteodystrophy"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Calcipotriol",
@@ -738,7 +738,7 @@
         "bone Paget disease",
         "breast fibrocystic disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not stated in the SAHPRA registration data compile"
     },
     {
       "name": "Calcium Acetate",
@@ -751,7 +751,7 @@
         "calcium-alkali syndrome",
         "primary bone dysplasia with defective bone mineralization"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Candesartan",
@@ -771,7 +771,7 @@
         "benign prostatic hyperplasia (disease)",
         "alopecia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Candesartan Cilexetil",
@@ -786,7 +786,7 @@
         "pulmonary hypertension owing to lung disease and/or hypoxia",
         "Braddock syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Captopril",
@@ -800,7 +800,7 @@
         "pulmonary hypertension with unclear multifactorial mechanism",
         "pulmonary hypertension owing to lung disease and/or hypoxia"
       ],
-      "approved_indication": "hypertensive disorder; hypertension; diabetic nephropathy"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Carbamazepine",
@@ -814,7 +814,7 @@
         "beta-ketothiolase deficiency",
         "Rett syndrome, congenital variant"
       ],
-      "approved_indication": "epilepsy; epilepsy with generalized tonic-clonic seizures; manic bipolar affective disorder; partial epilepsy; bipolar disorder; Lennox-Gastaut syndrome; cutis verticis gyrata; partial motor epilepsy; visual epilepsy; glossopharyngeal neuralgia; glossopharyngeal motor neuropathy; trigeminal neuralgia"
+      "approved_indication": "Epilepsy (including partial epilepsy, generalised"
     },
     {
       "name": "Carbocisteine",
@@ -826,7 +826,7 @@
       "predicted_indications": [
         "gout"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Carvedilol",
@@ -841,7 +841,7 @@
         "pulmonary hypertension owing to lung disease and/or hypoxia",
         "Braddock syndrome"
       ],
-      "approved_indication": "hypertensive disorder; hypertension"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Cefazolin",
@@ -860,7 +860,7 @@
         "non-suppurative otitis media",
         "allergic otitis media"
       ],
-      "approved_indication": "bacterial pneumonia; cholangitis; suppurative cholangitis; sclerosing cholangitis; IgG4-related sclerosing cholangitis; streptococcal pneumonia; endocarditis; subacute bacterial endocarditis; arthropathy; bacterial arthritis; staphylococcal pneumonia"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Cefpodoxime",
@@ -873,7 +873,7 @@
         "osteoarthritis",
         "rheumatoid arthritis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not stated in the SAHPRA licence records compiled"
     },
     {
       "name": "Ceftriaxone",
@@ -889,7 +889,7 @@
         "blood group incompatibility",
         "chronic otitis media"
       ],
-      "approved_indication": "streptococcal infection; bacterial pneumonia; meningococcal infection; bacterial meningitis; viral meningitis; pneumococcal meningitis; streptococcal meningitis; streptococcal pneumonia; acute gonococcal cervicitis; gonorrhea; salmonellosis; invasive non-typhoidal salmonellosis; rhinoscleroma; arthropathy; bacterial arthritis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Cefuroxime",
@@ -908,7 +908,7 @@
         "monoclonal gammopathy",
         "hematological disease associated with an acquired peripheral neuropathy"
       ],
-      "approved_indication": "infectious otitis media; streptococcal infection; bacterial pneumonia; bacterial meningitis; viral meningitis; streptococcal meningitis; staphylococcus aureus infection; staphylococcal infection; streptococcal pneumonia; acute gonococcal cervicitis; maxillary sinusitis; gonorrhea; Lyme disease; rhinoscleroma; arthropathy"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Celecoxib",
@@ -926,7 +926,7 @@
         "rheumatoid nodulosis",
         "WHIM syndrome"
       ],
-      "approved_indication": "rheumatoid arthritis; ankylosing spondylitis; spondyloarthropathy, susceptibility to; osteoarthritis susceptibility; osteoarthritis; arthropathy; juvenile idiopathic arthritis; juvenile arthritis due to defect in LACC1; spondyloarthropathy"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Chloramphenicol",
@@ -945,7 +945,7 @@
         "infection-related hemolytic uremic syndrome",
         "punctate epithelial keratoconjunctivitis"
       ],
-      "approved_indication": "typhoid fever; salmonellosis; paratyphoid fever; meningococcal infection; streptococcal meningitis; otitis externa; external ear disease; skin disease caused by infection; boutonneuse fever; spotted fever; Rickettsiosis; trypanosomiasis; typhus; Q fever"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Chlorobutanol",
@@ -965,7 +965,7 @@
         "faciodigitogenital syndrome",
         "atrophoderma vermiculata"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Chloroquine",
@@ -980,7 +980,7 @@
         "juvenile chronic polyarthritis",
         "juvenile idiopathic arthritis"
       ],
-      "approved_indication": "rheumatoid arthritis; systemic lupus erythematosus (disease); pediatric systemic lupus erythematosus; Plasmodium vivax malaria; Plasmodium falciparum malaria; malaria; Plasmodium ovale malaria; discoid lupus erythematosus; chronic cutaneous lupus erythematosus; lupus erythematosus; Plasmodium malariae malaria"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Chlorpheniramine",
@@ -992,7 +992,7 @@
       "predicted_indications": [
         "nasal cavity disease"
       ],
-      "approved_indication": "allergic rhinitis; vasomotor rhinitis; pharyngitis; common cold; atopic conjunctivitis; papillary conjunctivitis; vernal conjunctivitis; nasopharyngitis; familial dermatographia; urticaria (disease); angioedema"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Chlorthalidone",
@@ -1012,7 +1012,7 @@
         "acute pulmonary heart disease",
         "congenital hypotrichosis milia"
       ],
-      "approved_indication": "hypertensive disorder; hypertension; congestive heart failure"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Cholecalciferol",
@@ -1027,7 +1027,7 @@
         "renal osteodystrophy",
         "renal tubular acidosis"
       ],
-      "approved_indication": "osteoporosis; postmenopausal osteoporosis; hypercalcemia disease; nephrocalcinosis; phosphorus metabolism disease; vitamin deficiency disorder; obsolete vitamin D deficiency; osteomalacia (disease); rickets (disease); hypoparathyroidism"
+      "approved_indication": "Not recorded in the local data (the SAHPRA licence"
     },
     {
       "name": "Cilazapril",
@@ -1041,7 +1041,7 @@
         "pulmonary hypertension with unclear multifactorial mechanism",
         "malignant hypertensive renal disease"
       ],
-      "approved_indication": "hypertensive disorder; hypertension"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Cinchocaine",
@@ -1059,7 +1059,7 @@
         "hydroa vacciniforme, familial",
         "amyopathic dermatomyositis"
       ],
-      "approved_indication": "dermatitis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Ciprofloxacin",
@@ -1079,7 +1079,7 @@
         "monoclonal gammopathy",
         "hematological disease associated with an acquired peripheral neuropathy"
       ],
-      "approved_indication": "typhoid fever; salmonellosis; paratyphoid fever; streptococcal infection; bacterial pneumonia; Pseudomonas aeruginosa infectious disease; anthrax infection; staphylococcus aureus infection; staphylococcal infection; streptococcal pneumonia; dysentery; diarrheal disease; infectious diarrheal disease; intestinal infectious disease; shigellosis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Citalopram",
@@ -1095,7 +1095,7 @@
         "schizoid personality disorder",
         "histrionic personality disorder (disease)"
       ],
-      "approved_indication": "anxiety disorder; neurotic disorder; dysthymic disorder; unipolar depression; endogenous depression; major depressive disorder"
+      "approved_indication": "Depressive and anxiety disorders (major depressive"
     },
     {
       "name": "Citric Acid",
@@ -1114,7 +1114,7 @@
         "blepharoconjunctivitis",
         "rhinitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Clarithromycin",
@@ -1130,7 +1130,7 @@
         "punctate epithelial keratoconjunctivitis",
         "blood group incompatibility"
       ],
-      "approved_indication": "infectious otitis media; streptococcal infection; bacterial pneumonia; staphylococcus aureus infection; staphylococcal infection; streptococcal pneumonia; maxillary sinusitis; Mycoplasma pneumoniae pneumonia; pneumonia caused by chlamydia"
+      "approved_indication": "Relations recorded in the knowledge graph: infecti"
     },
     {
       "name": "Clavulanic Acid",
@@ -1151,7 +1151,7 @@
         "lymph node palisaded myofibroblastoma",
         "disease of uterine broad ligament"
       ],
-      "approved_indication": ""
+      "approved_indication": "Urinary tract infection, bacterial pneumonia, stap"
     },
     {
       "name": "Clindamycin",
@@ -1168,7 +1168,7 @@
         "epidemic keratoconjunctivitis",
         "postmenopausal atrophic vaginitis"
       ],
-      "approved_indication": "acne (disease); streptococcal infection; staphylococcus aureus infection; staphylococcal infection; streptococcal pneumonia; anaerobic bacteria infectious disease; arthropathy; bacterial arthritis; staphylococcal pneumonia; bacterial vaginosis; vaginitis (disease); vulvitis; vulvovaginitis; aspiration pneumonia (disease); pneumonitis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Clioquinol",
@@ -1181,7 +1181,7 @@
         "ectothrix infectious disease",
         "endothrix infectious disease"
       ],
-      "approved_indication": "tinea pedis; tinea corporis; tinea infection; dermatophytosis of groin and perianal area"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Clobetasol",
@@ -1193,7 +1193,7 @@
       "predicted_indications": [
         "primary cutaneous T-cell lymphoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not stated in the SAHPRA registration data compile"
     },
     {
       "name": "Clobetasol Propionate",
@@ -1211,7 +1211,7 @@
         "secondary interstitial lung disease specific to childhood associated with a connective tissue disease",
         "amyopathic dermatomyositis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Clomipramine",
@@ -1230,7 +1230,7 @@
         "agoraphobia",
         "attention deficit-hyperactivity disorder"
       ],
-      "approved_indication": "obsessive-compulsive disorder"
+      "approved_indication": "Obsessive-compulsive disorder (the SAHPRA registra"
     },
     {
       "name": "Clonazepam",
@@ -1244,7 +1244,7 @@
         "insomnia (disease)",
         "trigeminal nerve neoplasm"
       ],
-      "approved_indication": "early myoclonic encephalopathy; absence epilepsy; Lennox-Gastaut syndrome; cutis verticis gyrata; anxiety disorder; visual epilepsy"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Clopidogrel",
@@ -1262,7 +1262,7 @@
         "myositis fibrosa",
         "rheumatoid arthritis"
       ],
-      "approved_indication": "acute coronary syndrome; intracranial embolism; ST-elevation myocardial infarction"
+      "approved_indication": "Acute coronary syndrome; intracranial embolism; ST"
     },
     {
       "name": "Clotrimazole",
@@ -1275,7 +1275,7 @@
         "acne (disease)",
         "postmenopausal atrophic vaginitis"
       ],
-      "approved_indication": "tinea pedis; tinea corporis; tinea infection; cutaneous candidiasis; pityriasis versicolor; dermatophytosis of groin and perianal area; oral candidiasis; candidiasis; vulvovaginal candidiasis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Cocaine",
@@ -1296,7 +1296,7 @@
         "food-dependent exercise-induced anaphylaxis",
         "pharyngitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the SAHPRA registration data. The"
     },
     {
       "name": "Codeine",
@@ -1310,7 +1310,7 @@
         "trigeminal autonomic cephalalgia",
         "allergic urticaria"
       ],
-      "approved_indication": "allergic rhinitis; vasomotor rhinitis; pharyngitis; common cold; rhinitis; nasopharyngitis; headache disorder"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Colchicine",
@@ -1323,7 +1323,7 @@
         "Plasmodium falciparum malaria",
         "dermatofibrosarcoma protuberans"
       ],
-      "approved_indication": "gout; familial Mediterranean fever; autosomal recessive familial Mediterranean fever"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Conjugated Estrogens",
@@ -1343,7 +1343,7 @@
         "hemoglobinopathy",
         "thrombophilia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Cupric Chloride Dihydrate",
@@ -1357,7 +1357,7 @@
         "pseudo-von Willebrand disease",
         "thrombocytopenia due to immune destruction"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Cyanocobalamin",
@@ -1369,7 +1369,7 @@
       "predicted_indications": [
         "biotin metabolic disease"
       ],
-      "approved_indication": "vitamin deficiency disorder; folic acid deficiency anemia; vitamin B12 deficiency; iron deficiency anemia; hypochromic anemia; deficiency anemia; microcytic anemia; pernicious anemia"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Cyclizine",
@@ -1387,7 +1387,7 @@
         "trigeminal autonomic cephalalgia",
         "recalcitrant atopic dermatitis"
       ],
-      "approved_indication": "allergic rhinitis; vasomotor rhinitis; pharyngitis; common cold; atopic conjunctivitis; papillary conjunctivitis; vernal conjunctivitis; nasopharyngitis; motion sickness"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Cycloserine",
@@ -1405,7 +1405,7 @@
         "pharyngitis",
         "nasal cavity disease"
       ],
-      "approved_indication": "pulmonary tuberculosis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Cyproterone Acetate",
@@ -1425,7 +1425,7 @@
         "breast fibrocystic disease",
         "thrombophilia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not stated in the SAHPRA registration data compile"
     },
     {
       "name": "Cysteine",
@@ -1443,7 +1443,7 @@
         "exercise-induced malignant hyperthermia",
         "angle-closure glaucoma"
       ],
-      "approved_indication": "bronchitis; paracetamol poisoning; cystic fibrosis; bronchiectasis; idiopathic bronchiectasis; amyloidosis (disease); AH amyloidosis; AL amyloidosis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Dabigatran Etexilate",
@@ -1459,7 +1459,7 @@
         "homozygous familial hypercholesterolemia",
         "primary release disorder of platelets"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not available in the registration data (the antico"
     },
     {
       "name": "Darunavir",
@@ -1474,7 +1474,7 @@
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter",
         "obsolete familial combined hyperlipidemia"
       ],
-      "approved_indication": "HIV infectious disease; AIDS"
+      "approved_indication": "HIV infection / AIDS (the registration record in S"
     },
     {
       "name": "Desogestrel",
@@ -1495,7 +1495,7 @@
         "primary ovarian failure",
         "symptomatic form of fragile X syndrome in female carrier"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not stated in the registration data compiled for t"
     },
     {
       "name": "Desvenlafaxine",
@@ -1514,7 +1514,7 @@
         "benign paroxysmal torticollis of infancy",
         "agoraphobia"
       ],
-      "approved_indication": "unipolar depression; endogenous depression; major depressive disorder; anxiety disorder"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Dexamethasone",
@@ -1534,7 +1534,7 @@
         "alopecia universalis onychodystrophy vitiligo",
         "prolapse of lacrimal gland"
       ],
-      "approved_indication": "exanthem (disease); humoral hypercalcemia of malignancy; acute lymphoblastic leukemia (disease); leukemia, lymphocytic, susceptibility to; acute lymphoblastic/lymphocytic leukemia; precursor T-cell acute lymphoblastic leukemia; eosinophilic pneumonia; pulmonary eosinophilia; adrenocortical insufficiency; Addison disease; Crohn disease; inflammatory bowel disease; Crohn's colitis; congenital adrenal hyperplasia; adrenogenital syndrome"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Dexchlorpheniramine Maleate",
@@ -1546,7 +1546,7 @@
       "predicted_indications": [
         "acute intermittent porphyria"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Dexmedetomidine",
@@ -1562,7 +1562,7 @@
         "headache disorder",
         "trigeminal autonomic cephalalgia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Dexpanthenol",
@@ -1580,7 +1580,7 @@
         "exanthem (disease)",
         "punctate epithelial keratoconjunctivitis"
       ],
-      "approved_indication": "paralytic ileus (disease); intestinal obstruction; familial visceral myopathy; skin disease; actinic keratosis (disease); seborrheic keratosis; gastroparesis (disease); atopic eczema; dermatitis; obsolete contact dermatitis caused by poison oak"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Dextromethorphan",
@@ -1596,7 +1596,7 @@
         "cervical disc degenerative disorder",
         "allergic urticaria"
       ],
-      "approved_indication": "allergic rhinitis; vasomotor rhinitis; pharyngitis; common cold; rhinitis; nasopharyngitis; headache disorder"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Dextropropoxyphene",
@@ -1608,7 +1608,7 @@
       "predicted_indications": [
         "nephrogenic syndrome of inappropriate antidiuresis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the SAHPRA registration data"
     },
     {
       "name": "Diazepam",
@@ -1629,7 +1629,7 @@
         "attention deficit-hyperactivity disorder",
         "obsolete neurogenic bladder (disease)"
       ],
-      "approved_indication": "epilepsy; status epilepticus; alcohol withdrawal delirium; alcohol withdrawal; Wernicke-Korsakoff syndrome; anxiety; tetanus"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Diclofenac",
@@ -1650,7 +1650,7 @@
         "juvenile idiopathic arthritis",
         "WHIM syndrome"
       ],
-      "approved_indication": "actinic keratosis (disease); keratoacanthoma; skin disease; seborrheic keratosis; actinic cheilitis; inverted follicular keratosis; melanoacanthoma; rheumatoid arthritis; ankylosing spondylitis; spondyloarthropathy, susceptibility to; osteoarthritis susceptibility; osteoarthritis; arthropathy"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Dicyclomine",
@@ -1663,7 +1663,7 @@
         "cauda equina syndrome",
         "obsolete neurogenic bladder (disease)"
       ],
-      "approved_indication": "irritable bowel syndrome; Clostridium difficile colitis; neurocirculatory asthenia"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Dienogest",
@@ -1684,7 +1684,7 @@
         "blepharophimosis-epicanthus inversus-ptosis due to 3q23 rearrangement syndrome",
         "partial trisomy/tetrasomy of the short arm of chromosome 18"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not available in the data compiled for this report"
     },
     {
       "name": "Digoxin",
@@ -1700,7 +1700,7 @@
         "duodenogastric reflux",
         "hypoalphalipoproteinemia"
       ],
-      "approved_indication": "atrial fibrillation (disease); digitalis poisoning"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Dihydrocodeine",
@@ -1719,7 +1719,7 @@
         "cold urticaria",
         "trigeminal autonomic cephalalgia"
       ],
-      "approved_indication": "allergic rhinitis; vasomotor rhinitis; pharyngitis; common cold; rhinitis; nasopharyngitis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Diphenhydramine",
@@ -1731,7 +1731,7 @@
       "predicted_indications": [
         "rosacea conjunctivitis"
       ],
-      "approved_indication": "insomnia (disease); vasomotor rhinitis; allergic rhinitis; atopic conjunctivitis; papillary conjunctivitis; vernal conjunctivitis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Diphenylpyraline",
@@ -1743,7 +1743,7 @@
       "predicted_indications": [
         "nasal cavity disease"
       ],
-      "approved_indication": "allergic rhinitis; vasomotor rhinitis; pharyngitis; common cold; atopic conjunctivitis; papillary conjunctivitis; vernal conjunctivitis; familial dermatographia; urticaria (disease); angioedema"
+      "approved_indication": "Allergic rhinitis (a relation recorded in the know"
     },
     {
       "name": "Dipyridamole",
@@ -1760,7 +1760,7 @@
         "cavernous sinus thrombosis",
         "lateral sinus thrombosis"
       ],
-      "approved_indication": "atrial fibrillation (disease)"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Dl-Alpha-Tocopherol",
@@ -1781,7 +1781,7 @@
         "senile cataract",
         "antithrombin deficiency type 2"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not stated in the SAHPRA licence data compiled for"
     },
     {
       "name": "Docetaxel",
@@ -1799,7 +1799,7 @@
         "embryonal extrahepatic bile duct rhabdomyosarcoma",
         "parameningeal embryonal rhabdomyosarcoma"
       ],
-      "approved_indication": "non-small cell lung carcinoma (disease); lung cancer; prostate cancer; familial prostate carcinoma; prostate carcinoma; head and neck cancer; upper aerodigestive tract neoplasm; gastric cancer; gastric neoplasm; diffuse gastric adenocarcinoma; gastric linitis plastica; gastric carcinoma; breast carcinoma; breast neoplasm"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Dolutegravir",
@@ -1813,7 +1813,7 @@
         "simian immunodeficiency virus infection",
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
-      "approved_indication": "HIV infectious disease; AIDS"
+      "approved_indication": "HIV infectious disease; AIDS (the SAHPRA registrat"
     },
     {
       "name": "Domperidone",
@@ -1825,7 +1825,7 @@
       "predicted_indications": [
         "nephrogenic syndrome of inappropriate antidiuresis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not stated in the SAHPRA registration data. Pharma"
     },
     {
       "name": "Donepezil",
@@ -1844,7 +1844,7 @@
         "benign paroxysmal tonic upgaze of childhood with ataxia",
         "lingual-facial-buccal dyskinesia"
       ],
-      "approved_indication": "Alzheimer disease; Alzheimer disease without neurofibrillary tangles; cerebellar degeneration; Reye syndrome; Pick disease"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Doravirine",
@@ -1858,7 +1858,7 @@
         "simian immunodeficiency virus infection",
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
-      "approved_indication": "HIV infectious disease; AIDS"
+      "approved_indication": "HIV infectious disease and AIDS (relations recorde"
     },
     {
       "name": "Dorzolamide",
@@ -1876,7 +1876,7 @@
         "acute pulmonary heart disease",
         "respiratory failure"
       ],
-      "approved_indication": "open-angle glaucoma; ocular hypertension"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Doxycycline",
@@ -1897,7 +1897,7 @@
         "exposure keratitis",
         "chronic gingivitis"
       ],
-      "approved_indication": "bronchitis; acne (disease); bacterial pneumonia; inhalational anthrax; anthrax infection; gastrointestinal anthrax; acute gonococcal cervicitis; gonorrhea; pharyngitis; actinomycosis; erythrasma; Actinomycetales infectious disease; chancroid; leptospirosis; lymphogranuloma venereum"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Doxylamine",
@@ -1909,7 +1909,7 @@
       "predicted_indications": [
         "nasal cavity disease"
       ],
-      "approved_indication": "allergic rhinitis; vasomotor rhinitis; pharyngitis; common cold; atopic conjunctivitis; papillary conjunctivitis; vernal conjunctivitis; nasopharyngitis; familial dermatographia; urticaria (disease); angioedema"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Duloxetine",
@@ -1930,7 +1930,7 @@
         "ligneous conjunctivitis",
         "blepharophimosis - intellectual disability syndrome, Ohdo type"
       ],
-      "approved_indication": "unipolar depression; endogenous depression; major depressive disorder; anxiety disorder; fibromyalgia; myofascial pain syndrome; female stress incontinence"
+      "approved_indication": "Major depressive disorder (also anxiety disorder,"
     },
     {
       "name": "Dutasteride",
@@ -1951,7 +1951,7 @@
         "migraine with brainstem aura",
         "familial isolated trichomegaly"
       ],
-      "approved_indication": "benign prostatic hyperplasia (disease)"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Econazole",
@@ -1964,7 +1964,7 @@
         "ectothrix infectious disease",
         "endothrix infectious disease"
       ],
-      "approved_indication": "tinea pedis; tinea corporis; tinea infection; cutaneous candidiasis; pityriasis versicolor; dermatophytosis of groin and perianal area"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Efavirenz",
@@ -1978,7 +1978,7 @@
         "feline acquired immunodeficiency syndrome",
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
-      "approved_indication": "HIV infectious disease; AIDS"
+      "approved_indication": "HIV infectious disease; AIDS (the SAHPRA records c"
     },
     {
       "name": "Empagliflozin",
@@ -1992,7 +1992,7 @@
         "focal stiff limb syndrome",
         "opsismodysplasia"
       ],
-      "approved_indication": "type 2 diabetes mellitus; diabetes mellitus (disease)"
+      "approved_indication": "Type 2 diabetes mellitus (relation recorded in the"
     },
     {
       "name": "Emtricitabine",
@@ -2006,7 +2006,7 @@
         "simian immunodeficiency virus infection",
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
-      "approved_indication": "HIV infectious disease; AIDS"
+      "approved_indication": "HIV infectious disease; AIDS (relations recorded i"
     },
     {
       "name": "Entacapone",
@@ -2027,7 +2027,7 @@
         "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis",
         "progressive supranuclear palsy-corticobasal syndrome"
       ],
-      "approved_indication": "Parkinson disease; parkinsonian-pyramidal syndrome; X-linked parkinsonism-spasticity syndrome; early-onset parkinsonism-intellectual disability syndrome; juvenile onset Parkinson disease 19A; hemiparkinsonism-hemiatrophy syndrome; atypical juvenile parkinsonism; hereditary late onset Parkinson disease"
+      "approved_indication": "Parkinson disease and related parkinsonian syndrom"
     },
     {
       "name": "Ephedrine",
@@ -2040,7 +2040,7 @@
         "nasal cavity disease",
         "trigeminal autonomic cephalalgia"
       ],
-      "approved_indication": "allergic rhinitis; vasomotor rhinitis; bronchitis; pharyngitis; common cold; atopic conjunctivitis; papillary conjunctivitis; vernal conjunctivitis; rhinitis; nasopharyngitis; headache disorder; bronchial disease"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Ergocalciferol",
@@ -2056,7 +2056,7 @@
         "renal osteodystrophy",
         "calcium-alkali syndrome"
       ],
-      "approved_indication": "osteoporosis; postmenopausal osteoporosis; hypercalcemia disease; nephrocalcinosis; phosphorus metabolism disease; vitamin deficiency disorder; obsolete vitamin D deficiency; osteomalacia (disease); rickets (disease); hypoparathyroidism; hereditary hypophosphatemic rickets"
+      "approved_indication": "Rickets, osteomalacia, osteoporosis, vitamin defic"
     },
     {
       "name": "Erythromycin",
@@ -2071,7 +2071,7 @@
         "lymphogranuloma venereum",
         "necrotizing ulcerative gingivitis"
       ],
-      "approved_indication": "acne (disease); infectious otitis media; streptococcal infection; bacterial pneumonia; staphylococcus aureus infection; staphylococcal infection; streptococcal pneumonia; acute gonococcal cervicitis; gonorrhea; Mycoplasma pneumoniae pneumonia; pneumonia caused by chlamydia; pertussis; urethritis (disease); acute gonococcal endometritis; conjunctivitis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Esomeprazole",
@@ -2083,7 +2083,7 @@
       "predicted_indications": [
         "duodenal obstruction"
       ],
-      "approved_indication": "peptic ulcer disease; gastroesophageal reflux disease; esophagitis (disease); peptic esophagitis; Zollinger-Ellison syndrome; gastrin secretion abnormality; hyperinsulinism (disease)"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Estradiol Valerate",
@@ -2104,7 +2104,7 @@
         "luteoma of pregnancy",
         "ovarian dysfunction"
       ],
-      "approved_indication": ""
+      "approved_indication": "Primary ovarian failure"
     },
     {
       "name": "Ethinylestradiol",
@@ -2116,7 +2116,7 @@
       "predicted_indications": [
         "zinc, elevated plasma"
       ],
-      "approved_indication": "acne (disease); postmenopausal osteoporosis; osteoporosis; obsolete atrophic vulva; postmenopausal atrophic vaginitis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Etonogestrel",
@@ -2132,7 +2132,7 @@
         "blunt duct adenosis of breast",
         "benign mammary dysplasia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Etoricoxib",
@@ -2152,7 +2152,7 @@
         "headache disorder",
         "trigeminal autonomic cephalalgia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not stated in the SAHPRA registration data (genera"
     },
     {
       "name": "Ezetimibe",
@@ -2164,7 +2164,7 @@
       "predicted_indications": [
         "cholesterol-ester transfer protein deficiency"
       ],
-      "approved_indication": "hyperlipidemia; familial hyperlipidemia; obsolete familial combined hyperlipidemia; hyperlipidemia, familial combined, LPL related; homozygous familial hypercholesterolemia; sitosterolemia"
+      "approved_indication": "Hyperlipidaemia (relation recorded in the knowledg"
     },
     {
       "name": "Famciclovir",
@@ -2184,7 +2184,7 @@
         "sarcomatoid mesothelioma",
         "malignant visceral pleura tumor"
       ],
-      "approved_indication": "herpes zoster"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Felodipine",
@@ -2200,7 +2200,7 @@
         "Braddock syndrome",
         "chronic pulmonary heart disease"
       ],
-      "approved_indication": "hypertensive disorder; hypertension"
+      "approved_indication": "Hypertension / hypertensive disorder (relation rec"
     },
     {
       "name": "Fenofibrate",
@@ -2212,7 +2212,7 @@
       "predicted_indications": [
         "cholesterol-ester transfer protein deficiency"
       ],
-      "approved_indication": "hypertriglyceridemia (disease); hyperlipidemia; familial hyperlipidemia; obsolete familial combined hyperlipidemia; hyperlipidemia, familial combined, LPL related; hypoalphalipoproteinemia"
+      "approved_indication": "Hypertriglyceridaemia, hyperlipidaemia, familial h"
     },
     {
       "name": "Fenoterol",
@@ -2231,7 +2231,7 @@
         "sinoatrial block",
         "sinoatrial node disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Fentanyl",
@@ -2244,7 +2244,7 @@
         "nephrogenic syndrome of inappropriate antidiuresis",
         "Tourette syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Ferrous Fumarate",
@@ -2256,7 +2256,7 @@
       "predicted_indications": [
         "non-syndromic esophageal malformation"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Ferrous Gluconate",
@@ -2271,7 +2271,7 @@
         "biotin metabolic disease",
         "vitamin deficiency disorder"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Ferrous Sulfate Anhydrous",
@@ -2285,7 +2285,7 @@
         "biotin metabolic disease",
         "non-syndromic esophageal malformation"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Fexofenadine",
@@ -2297,7 +2297,7 @@
       "predicted_indications": [
         "rosacea conjunctivitis"
       ],
-      "approved_indication": "allergic rhinitis; vasomotor rhinitis; atopic conjunctivitis; papillary conjunctivitis; vernal conjunctivitis; idiopathic urticaria"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Finasteride",
@@ -2314,7 +2314,7 @@
         "isolated genetic hair shaft abnormality",
         "familial isolated trichomegaly"
       ],
-      "approved_indication": "benign prostatic hyperplasia (disease)"
+      "approved_indication": "Benign prostatic hyperplasia (no approved indicati"
     },
     {
       "name": "Flucloxacillin",
@@ -2335,7 +2335,7 @@
         "antithrombin deficiency type 2",
         "factor 5 excess with spontaneous thrombosis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Fluconazole",
@@ -2347,7 +2347,7 @@
       "predicted_indications": [
         "punctate epithelial keratoconjunctivitis"
       ],
-      "approved_indication": "oral candidiasis; candidiasis; vulvovaginal candidiasis; esophageal candidiasis; Cryptococcal meningitis; candidemia; disseminated candidiasis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Fluocinolone Acetonide",
@@ -2359,7 +2359,7 @@
       "predicted_indications": [
         "lichen planus pemphigoides"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Fluoxetine",
@@ -2378,7 +2378,7 @@
         "phobic disorder",
         "Ohdo syndrome and variants"
       ],
-      "approved_indication": "anxiety disorder; neurotic disorder; dysthymic disorder; bipolar disorder; unipolar depression; endogenous depression; major depressive disorder; bulimia nervosa; obsessive-compulsive disorder"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Fluticasone Furoate",
@@ -2396,7 +2396,7 @@
         "occupational dermatitis",
         "phototoxic dermatitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Folic Acid",
@@ -2408,7 +2408,7 @@
       "predicted_indications": [
         "biotin metabolic disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "Vitamin deficiency disorder; folic acid deficiency"
     },
     {
       "name": "Formoterol",
@@ -2421,7 +2421,7 @@
         "respiratory malformation",
         "Rienhoff syndrome"
       ],
-      "approved_indication": "pulmonary emphysema; intrinsic asthma; allergic asthma"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Fosinopril",
@@ -2436,7 +2436,7 @@
         "pulmonary hypertension owing to lung disease and/or hypoxia",
         "Braddock syndrome"
       ],
-      "approved_indication": "hypertensive disorder; hypertension"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Framycetin",
@@ -2454,7 +2454,7 @@
         "uterine inflammatory disease",
         "xanthogranulomatous pyelonephritis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Fusidic Acid",
@@ -2475,7 +2475,7 @@
         "infection-related hemolytic uremic syndrome",
         "parasitic eyelid infestation"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Ginseng",
@@ -2496,7 +2496,7 @@
         "immature cataract",
         "diabetes mellitus type 2 associated cataract"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not stated in the registration records"
     },
     {
       "name": "Glimepiride",
@@ -2516,7 +2516,7 @@
         "idiopathic localized lipodystrophy",
         "pancreatic agenesis"
       ],
-      "approved_indication": "type 2 diabetes mellitus; diabetes mellitus (disease)"
+      "approved_indication": "Type 2 diabetes mellitus (relation recorded in the"
     },
     {
       "name": "Glutamic Acid",
@@ -2531,7 +2531,7 @@
         "primary hereditary glaucoma",
         "gastroparesis (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not stated in the SAHPRA registration data (all fi"
     },
     {
       "name": "Glycine",
@@ -2543,7 +2543,7 @@
       "predicted_indications": [
         "nasal cavity disease"
       ],
-      "approved_indication": "allergic rhinitis; vasomotor rhinitis; pharyngitis; common cold; rhinitis; nasopharyngitis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Griseofulvin",
@@ -2559,7 +2559,7 @@
         "wound myiasis",
         "echinococcus granulosus infectious disease"
       ],
-      "approved_indication": "tinea pedis; tinea corporis; tinea infection; tinea unguium; dermatophytosis of groin and perianal area; tinea barbae; dermatophytosis of scalp or beard"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Guaifenesin",
@@ -2574,7 +2574,7 @@
         "cervical disc degenerative disorder",
         "papillary conjunctivitis"
       ],
-      "approved_indication": "allergic rhinitis; vasomotor rhinitis; pharyngitis; common cold; rhinitis; nasopharyngitis; headache disorder"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Haloperidol",
@@ -2594,7 +2594,7 @@
         "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis",
         "atypical glycine encephalopathy"
       ],
-      "approved_indication": "psychotic disorder; schizophreniform disorder; mental disorder; schizoaffective disorder; schizophrenia; Tourette syndrome"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Histidine",
@@ -2607,7 +2607,7 @@
         "gastroparesis (disease)",
         "sclerosing cholangitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Hydrocortisone",
@@ -2627,7 +2627,7 @@
         "atrichia with papular lesions",
         "alopecia universalis onychodystrophy vitiligo"
       ],
-      "approved_indication": "tinea pedis; autoimmune disease; exanthem (disease); humoral hypercalcemia of malignancy; acute lymphoblastic leukemia (disease); leukemia, lymphocytic, susceptibility to; acute lymphoblastic/lymphocytic leukemia; precursor T-cell acute lymphoblastic leukemia; eosinophilic pneumonia; pulmonary eosinophilia; adrenocortical insufficiency; Addison disease; Crohn disease; inflammatory bowel disease; Crohn's colitis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Hydrocortisone Acetate",
@@ -2647,7 +2647,7 @@
         "atrichia with papular lesions",
         "seborrheic keratosis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Autoimmune disease (other listed indications inclu"
     },
     {
       "name": "Ibuprofen",
@@ -2665,7 +2665,7 @@
         "pseudoachondroplasia",
         "colobomatous microphthalmia-rhizomelic dysplasia syndrome"
       ],
-      "approved_indication": "rheumatoid arthritis; headache disorder; osteoarthritis susceptibility; osteoarthritis; arthropathy; juvenile idiopathic arthritis; juvenile arthritis due to defect in LACC1; spondyloarthropathy; patent ductus arteriosus"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Imatinib",
@@ -2686,7 +2686,7 @@
         "ovarian myxoid liposarcoma",
         "familial rhabdoid tumor"
       ],
-      "approved_indication": "systemic mastocytosis; mastocytosis; gastrointestinal stromal tumor; chronic myelogenous leukemia, BCR-ABL1 positive; blast phase chronic myelogenous leukemia, BCR-ABL1 positive; chronic eosinophilic leukemia; chronic eosinophilic leukemia, not otherwise specified; dermatofibrosarcoma protuberans; idiopathic hypereosinophilic syndrome; hypereosinophilic syndrome"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Indacaterol",
@@ -2707,7 +2707,7 @@
         "anaphylaxis",
         "Ambras type hypertrichosis universalis congenita"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the SAHPRA licence data compiled f"
     },
     {
       "name": "Insulin Aspart",
@@ -2726,7 +2726,7 @@
         "drug-induced localized lipodystrophy",
         "centrifugal lipodystrophy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Insulin Degludec",
@@ -2742,7 +2742,7 @@
         "focal stiff limb syndrome",
         "classic stiff person syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Insulin Detemir",
@@ -2762,7 +2762,7 @@
         "centrifugal lipodystrophy",
         "pressure-induced localized lipoatrophy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Insulin Glargine",
@@ -2783,7 +2783,7 @@
         "pressure-induced localized lipoatrophy",
         "idiopathic localized lipodystrophy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Insulin Glulisine",
@@ -2803,7 +2803,7 @@
         "centrifugal lipodystrophy",
         "pressure-induced localized lipoatrophy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Insulin Lispro",
@@ -2823,7 +2823,7 @@
         "centrifugal lipodystrophy",
         "pressure-induced localized lipoatrophy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Type 1 and type 2 diabetes mellitus, diabetic keto"
     },
     {
       "name": "Ipratropium",
@@ -2843,7 +2843,7 @@
         "anaphylaxis",
         "food-dependent exercise-induced anaphylaxis"
       ],
-      "approved_indication": "chronic obstructive pulmonary disease; COPD, severe early onset; allergic rhinitis; vasomotor rhinitis; bronchitis; common cold; pulmonary emphysema; bronchial disease"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Irbesartan",
@@ -2857,7 +2857,7 @@
         "pulmonary hypertension with unclear multifactorial mechanism",
         "pulmonary hypertension owing to lung disease and/or hypoxia"
       ],
-      "approved_indication": "hypertensive disorder; hypertension; diabetic nephropathy"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Iron",
@@ -2873,7 +2873,7 @@
         "vitamin deficiency disorder",
         "esophageal disease"
       ],
-      "approved_indication": "folic acid deficiency anemia; anemia of prematurity; iron deficiency anemia; hypochromic anemia; deficiency anemia; microcytic anemia"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Isoleucine",
@@ -2885,7 +2885,7 @@
       "predicted_indications": [
         "gastroparesis (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not stated in the SAHPRA registration data (all re"
     },
     {
       "name": "Isoniazid",
@@ -2897,7 +2897,7 @@
       "predicted_indications": [
         "conjunctivitis"
       ],
-      "approved_indication": "pulmonary tuberculosis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Isotretinoin",
@@ -2909,7 +2909,7 @@
       "predicted_indications": [
         "malignant hypertensive renal disease"
       ],
-      "approved_indication": "hypertensive disorder; hypertension"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Itraconazole",
@@ -2921,7 +2921,7 @@
       "predicted_indications": [
         "pneumocystosis"
       ],
-      "approved_indication": "esophageal candidiasis; candidemia; histoplasmosis; white piedra; aspergillosis; black piedra; coccidioidomycosis; sporotrichosis; disseminated candidiasis; blastomycosis; fusariosis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Ivermectin",
@@ -2941,7 +2941,7 @@
         "postmenopausal atrophic vaginitis",
         "candidiasis, invasive"
       ],
-      "approved_indication": "strongyloidiasis; onchocerciasis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Ketoconazole",
@@ -2953,7 +2953,7 @@
       "predicted_indications": [
         "acne (disease)"
       ],
-      "approved_indication": "tinea pedis; seborrheic dermatitis; pityriasis simplex; seborrheic keratosis; tinea corporis; tinea infection; cutaneous candidiasis; pityriasis versicolor; dermatophytosis of groin and perianal area; chromomycosis; oral candidiasis; candidiasis; histoplasmosis; white piedra; aspergillosis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "L-Lysine",
@@ -2967,7 +2967,7 @@
         "congenital prothrombin deficiency",
         "obsolete vitamin D deficiency"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Labetalol",
@@ -2981,7 +2981,7 @@
         "pulmonary hypertension with unclear multifactorial mechanism",
         "pulmonary hypertension owing to lung disease and/or hypoxia"
       ],
-      "approved_indication": "hypertensive disorder; hypertension"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Lamivudine",
@@ -2997,7 +2997,7 @@
         "obsolete familial combined hyperlipidemia",
         "chronic hepatitis C virus infection"
       ],
-      "approved_indication": "chronic hepatitis B virus infection; HIV infectious disease; AIDS"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Lamotrigine",
@@ -3010,7 +3010,7 @@
         "trigeminal nerve neoplasm",
         "trigeminal neuralgia"
       ],
-      "approved_indication": "epilepsy; partial epilepsy; Lennox-Gastaut syndrome; cutis verticis gyrata; visual epilepsy"
+      "approved_indication": "Epilepsy (partial epilepsy, Lennox-Gastaut syndrom"
     },
     {
       "name": "Lansoprazole",
@@ -3022,7 +3022,7 @@
       "predicted_indications": [
         "duodenal obstruction"
       ],
-      "approved_indication": "gastric ulcer (disease); peptic ulcer disease; gastroesophageal reflux disease; esophagitis (disease); peptic esophagitis; duodenal ulcer (disease); Zollinger-Ellison syndrome; gastrin secretion abnormality; hyperinsulinism (disease)"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Latanoprost",
@@ -3042,7 +3042,7 @@
         "blue toe syndrome",
         "lymphangiectasis"
       ],
-      "approved_indication": "open-angle glaucoma; ocular hypertension"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Latanoprostene Bunod",
@@ -3062,7 +3062,7 @@
         "lymphangiectasis",
         "hemangioendothelioma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Open-angle glaucoma; ocular hypertension (SAHPRA i"
     },
     {
       "name": "Leucovorin",
@@ -3075,7 +3075,7 @@
         "primary hyperoxaluria",
         "congenital intrinsic factor deficiency"
       ],
-      "approved_indication": "megaloblastic anemia (disease)"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Levetiracetam",
@@ -3087,7 +3087,7 @@
       "predicted_indications": [
         "beta-ketothiolase deficiency"
       ],
-      "approved_indication": "partial epilepsy"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Levodopa",
@@ -3099,7 +3099,7 @@
       "predicted_indications": [
         "Rasmussen subacute encephalitis"
       ],
-      "approved_indication": "Parkinson disease; parkinsonian-pyramidal syndrome; X-linked parkinsonism-spasticity syndrome; early-onset parkinsonism-intellectual disability syndrome; juvenile onset Parkinson disease 19A; hemiparkinsonism-hemiatrophy syndrome; atypical juvenile parkinsonism; hereditary late onset Parkinson disease; postencephalitic Parkinson disease; parkinsonian disorder"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Levofloxacin",
@@ -3119,7 +3119,7 @@
         "hematological disease associated with an acquired peripheral neuropathy",
         "congenital hematological disorder"
       ],
-      "approved_indication": "streptococcal infection; bacterial pneumonia; anthrax infection; staphylococcus aureus infection; staphylococcal infection; streptococcal pneumonia; maxillary sinusitis; conjunctivitis; acute contagious conjunctivitis; Mycoplasma pneumoniae pneumonia; pneumonia caused by chlamydia; pyelonephritis; staphylococcal pneumonia"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Levonorgestrel",
@@ -3135,7 +3135,7 @@
         "apocrine adenosis of breast",
         "blunt duct adenosis of breast"
       ],
-      "approved_indication": "postmenopausal osteoporosis; osteoporosis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Levothyroxine",
@@ -3150,7 +3150,7 @@
         "Potter sequence",
         "Carney complex"
       ],
-      "approved_indication": "hypothyroidism; myxedema; congenital hypothyroidism; goiter (disease); thyroid gland disease; Hashimoto thyroiditis; hyperlipidemia; familial hyperlipidemia; thyroid cancer; thyroid gland undifferentiated (anaplastic) carcinoma; familial thyroid carcinoma; familial papillary thyroid carcinoma with renal papillary neoplasia; medullary thyroid gland carcinoma; differentiated thyroid carcinoma; familial papillary or follicular thyroid carcinoma"
+      "approved_indication": "Hypothyroidism and related thyroid conditions (rel"
     },
     {
       "name": "Lidocaine",
@@ -3171,7 +3171,7 @@
         "tinea corporis",
         "sporadic idiopathic steroid-resistant nephrotic syndrome"
       ],
-      "approved_indication": "dermatitis; neuralgia; Pthirus pubis infestation; Pediculus humanus capitis infestation; hemorrhoid; urethritis (disease); premature ejaculation (disease); psychologic dyspareunia; postherpetic neuralgia; scabies; Norwegian scabies; mite infestation"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Lisinopril",
@@ -3188,7 +3188,7 @@
         "chronic pulmonary heart disease",
         "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome"
       ],
-      "approved_indication": "hypertensive disorder; hypertension; myocardial infarction (disease); coronary thrombosis; myocardial infarction; hemoglobinopathy"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Loperamide",
@@ -3209,7 +3209,7 @@
         "serous conjunctivitis except viral",
         "Angelucci syndrome"
       ],
-      "approved_indication": "diarrheal disease; dysentery"
+      "approved_indication": "Diarrhoeal disease, dysentery"
     },
     {
       "name": "Lopinavir",
@@ -3223,7 +3223,7 @@
         "simian immunodeficiency virus infection",
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
-      "approved_indication": "HIV infectious disease; AIDS"
+      "approved_indication": "HIV infection / AIDS (the SAHPRA records compiled"
     },
     {
       "name": "Lorazepam",
@@ -3235,7 +3235,7 @@
       "predicted_indications": [
         "trigeminal nerve neoplasm"
       ],
-      "approved_indication": "early myoclonic encephalopathy; absence epilepsy; Lennox-Gastaut syndrome; cutis verticis gyrata; anxiety disorder; status epilepticus; visual epilepsy; anxiety"
+      "approved_indication": "Anxiety disorder and seizure conditions (status ep"
     },
     {
       "name": "Losartan",
@@ -3253,7 +3253,7 @@
         "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome",
         "brain small vessel disease 1 with or without ocular anomalies"
       ],
-      "approved_indication": "hypertensive disorder; hypertension; diabetic nephropathy"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Magnesium Carbonate",
@@ -3268,7 +3268,7 @@
         "stomach disease",
         "duodenal obstruction"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Magnesium Hydroxide",
@@ -3280,7 +3280,7 @@
       "predicted_indications": [
         "stomach disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "Peptic ulcer disease, gastroesophageal reflux dise"
     },
     {
       "name": "Magnesium Trisilicate",
@@ -3292,7 +3292,7 @@
       "predicted_indications": [
         "gastroduodenitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Mannitol",
@@ -3312,7 +3312,7 @@
         "nephrogenic diabetes insipidus",
         "central core myopathy"
       ],
-      "approved_indication": "congestive heart failure; brain edema; ocular hypertension; pseudotumor cerebri; intracranial hypertension; cystic fibrosis"
+      "approved_indication": "No approved indication text is available for the l"
     },
     {
       "name": "Mebendazole",
@@ -3324,7 +3324,7 @@
       "predicted_indications": [
         "acne (disease)"
       ],
-      "approved_indication": "enterobiasis; ascaridiasis; trichuriasis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Medroxyprogesterone Acetate",
@@ -3341,7 +3341,7 @@
         "blunt duct adenosis of breast",
         "apocrine adenosis of breast"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Meloxicam",
@@ -3360,7 +3360,7 @@
         "WHIM syndrome",
         "colobomatous microphthalmia-rhizomelic dysplasia syndrome"
       ],
-      "approved_indication": "rheumatoid arthritis; osteoarthritis susceptibility; osteoarthritis; arthropathy; juvenile idiopathic arthritis; juvenile arthritis due to defect in LACC1; spondyloarthropathy"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Mepyramine",
@@ -3372,7 +3372,7 @@
       "predicted_indications": [
         "nasal cavity disease"
       ],
-      "approved_indication": "allergic rhinitis; vasomotor rhinitis; pharyngitis; common cold; atopic conjunctivitis; papillary conjunctivitis; vernal conjunctivitis; nasopharyngitis; familial dermatographia; urticaria (disease); angioedema"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Metformin",
@@ -3388,7 +3388,7 @@
         "thiamine-responsive dysfunction syndrome",
         "drug-induced localized lipodystrophy"
       ],
-      "approved_indication": "type 2 diabetes mellitus; diabetes mellitus (disease)"
+      "approved_indication": "Type 2 diabetes mellitus"
     },
     {
       "name": "Methionine",
@@ -3409,7 +3409,7 @@
         "diabetes mellitus type 2 associated cataract",
         "diabetic cataract"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not stated in the licence records (the registered"
     },
     {
       "name": "Methylprednisolone",
@@ -3428,7 +3428,7 @@
         "atrichia with papular lesions",
         "alopecia universalis onychodystrophy vitiligo"
       ],
-      "approved_indication": "autoimmune disease; exanthem (disease); humoral hypercalcemia of malignancy; acute lymphoblastic leukemia (disease); leukemia, lymphocytic, susceptibility to; acute lymphoblastic/lymphocytic leukemia; precursor T-cell acute lymphoblastic leukemia; eosinophilic pneumonia; pulmonary eosinophilia; adrenocortical insufficiency; Addison disease; Crohn disease; inflammatory bowel disease; Crohn's colitis; congenital adrenal hyperplasia"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Metoclopramide",
@@ -3441,7 +3441,7 @@
         "gastroduodenitis",
         "peptic ulcer perforation"
       ],
-      "approved_indication": "gastroesophageal reflux disease; esophagitis (disease); peptic esophagitis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Metoprolol",
@@ -3458,7 +3458,7 @@
         "chronic pulmonary heart disease",
         "trichotillomania"
       ],
-      "approved_indication": "hypertensive disorder; hypertension; acute coronary syndrome; myocardial infarction (disease); coronary thrombosis; myocardial infarction; hemoglobinopathy"
+      "approved_indication": "Hypertension and myocardial infarction (relations"
     },
     {
       "name": "Metronidazole",
@@ -3479,7 +3479,7 @@
         "cap polyposis",
         "ulceration of vulva"
       ],
-      "approved_indication": "peritonitis; endocarditis; subacute bacterial endocarditis; anaerobic bacteria infectious disease; arthropathy; bacterial arthritis; giardiasis; rosacea; endometritis; bacterial vaginosis; vaginitis (disease); vulvitis; vulvovaginitis; Peptostreptococcus infectious disease; intracranial abscess"
+      "approved_indication": "Anaerobic bacterial infections, giardiasis, bacter"
     },
     {
       "name": "Miconazole",
@@ -3491,7 +3491,7 @@
       "predicted_indications": [
         "acne (disease)"
       ],
-      "approved_indication": "tinea pedis; tinea corporis; tinea infection; cutaneous candidiasis; tinea unguium; pityriasis versicolor; dermatophytosis of groin and perianal area; vulvovaginal candidiasis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Midazolam",
@@ -3503,7 +3503,7 @@
       "predicted_indications": [
         "insomnia (disease)"
       ],
-      "approved_indication": "anxiety"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Minocycline",
@@ -3516,7 +3516,7 @@
         "punctate epithelial keratoconjunctivitis",
         "exposure keratitis"
       ],
-      "approved_indication": "urinary tract infection (disease); bronchitis; acne (disease); anthrax infection; Campylobacter fetus infectious disease; periodontitis; acute gonococcal cervicitis; gonorrhea; pharyngitis; actinomycosis; erythrasma; Actinomycetales infectious disease; necrotizing ulcerative gingivitis; gingivitis; chancroid"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Mirtazapine",
@@ -3530,7 +3530,7 @@
         "blepharophimosis - intellectual disability syndrome, Ohdo type",
         "benign paroxysmal torticollis of infancy"
       ],
-      "approved_indication": "unipolar depression; endogenous depression; major depressive disorder; anxiety disorder"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Misoprostol",
@@ -3543,7 +3543,7 @@
         "amenorrhea (disease)",
         "atypical coarctation of aorta"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not available (the SAHPRA registration entries con"
     },
     {
       "name": "Moclobemide",
@@ -3556,7 +3556,7 @@
         "agoraphobia",
         "benign paroxysmal torticollis of infancy"
       ],
-      "approved_indication": "anxiety disorder; neurotic disorder; dysthymic disorder"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Mometasone",
@@ -3568,7 +3568,7 @@
       "predicted_indications": [
         "primary cutaneous T-cell lymphoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not stated in the SAHPRA registration data compile"
     },
     {
       "name": "Montelukast",
@@ -3581,7 +3581,7 @@
         "bronchitis",
         "atopic eczema"
       ],
-      "approved_indication": "allergic rhinitis; vasomotor rhinitis; intrinsic asthma; allergic asthma"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Morphine",
@@ -3602,7 +3602,7 @@
         "migraine with brainstem aura",
         "specific developmental disorder"
       ],
-      "approved_indication": "diarrheal disease"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Moxifloxacin",
@@ -3622,7 +3622,7 @@
         "congenital hematological disorder",
         "hematopoietic and lymphoid system neoplasm"
       ],
-      "approved_indication": "streptococcal infection; bacterial pneumonia; peritonitis; staphylococcus aureus infection; staphylococcal infection; streptococcal pneumonia; conjunctivitis; acute contagious conjunctivitis; rhinoscleroma; Klebsiella pneumonia; Mycoplasma pneumoniae pneumonia; pneumonia caused by chlamydia; staphylococcal pneumonia; pneumonic plague; plague"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Mupirocin",
@@ -3635,7 +3635,7 @@
         "pleural empyema (disease)",
         "punctate epithelial keratoconjunctivitis"
       ],
-      "approved_indication": "impetigo; bullous impetigo"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Mycophenolate Mofetil",
@@ -3656,7 +3656,7 @@
         "African iron overload",
         "neonatal hemochromatosis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not stated in the registration data compiled for t"
     },
     {
       "name": "Naphazoline",
@@ -3677,7 +3677,7 @@
         "malformation syndrome with odontal and/or periodontal component",
         "syndrome with a Dandy-Walker malformation as major feature"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not stated in the SAHPRA registration data; pharma"
     },
     {
       "name": "Naproxen",
@@ -3692,7 +3692,7 @@
         "acromesomelic dysplasia, Hunter-Thompson type",
         "brachyolmia-amelogenesis imperfecta syndrome"
       ],
-      "approved_indication": "bursitis; rheumatoid arthritis; ankylosing spondylitis; spondyloarthropathy, susceptibility to; tendinitis; exostosis; periarthritis; gout; migraine disorder; migraine with or without aura, susceptibility to; common cold; headache disorder; osteoarthritis susceptibility; osteoarthritis; arthropathy"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Nevirapine",
@@ -3706,7 +3706,7 @@
         "feline acquired immunodeficiency syndrome",
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
-      "approved_indication": "HIV infectious disease; AIDS"
+      "approved_indication": "HIV infectious disease; AIDS (the SAHPRA registrat"
     },
     {
       "name": "Nitrofurantoin",
@@ -3727,7 +3727,7 @@
         "gout",
         "methemoglobinemia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not stated in the SAHPRA registration data compile"
     },
     {
       "name": "Nitrogen",
@@ -3742,7 +3742,7 @@
         "isolated pulmonary capillaritis",
         "congenital pulmonary lymphangiectasia"
       ],
-      "approved_indication": "congenital alveolar capillary dysplasia; persistent fetal circulation syndrome"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Nitroglycerin",
@@ -3757,7 +3757,7 @@
         "primary hereditary glaucoma",
         "congenital hypotrichosis milia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not stated in the SAHPRA registration data compile"
     },
     {
       "name": "Norelgestromin",
@@ -3769,7 +3769,7 @@
       "predicted_indications": [
         "amenorrhea (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not stated in the registration data compiled for t"
     },
     {
       "name": "Norfloxacin",
@@ -3790,7 +3790,7 @@
         "hematological disease associated with an acquired peripheral neuropathy",
         "septicemic plague"
       ],
-      "approved_indication": "typhoid fever; salmonellosis; paratyphoid fever; urinary tract infection (disease); bronchitis; streptococcal infection; bacterial pneumonia; Pseudomonas aeruginosa infectious disease; peritonitis; anthrax infection; staphylococcus aureus infection; staphylococcal infection; streptococcal pneumonia; dysentery; diarrheal disease"
+      "approved_indication": "Urinary tract infection, typhoid fever and other b"
     },
     {
       "name": "Norgestimate",
@@ -3802,7 +3802,7 @@
       "predicted_indications": [
         "zinc, elevated plasma"
       ],
-      "approved_indication": "acne (disease); postmenopausal osteoporosis; osteoporosis; obsolete atrophic vulva; postmenopausal atrophic vaginitis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Nystatin",
@@ -3822,7 +3822,7 @@
         "commissural lip fistula",
         "osteoradionecrosis of the mandible"
       ],
-      "approved_indication": "cutaneous candidiasis; oral candidiasis; candidiasis; vulvovaginal candidiasis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Ofloxacin",
@@ -3843,7 +3843,7 @@
         "congenital hematological disorder",
         "punctate epithelial keratoconjunctivitis"
       ],
-      "approved_indication": "typhoid fever; salmonellosis; paratyphoid fever; urinary tract infection (disease); bronchitis; streptococcal infection; bacterial pneumonia; Pseudomonas aeruginosa infectious disease; anthrax infection; staphylococcus aureus infection; staphylococcal infection; streptococcal pneumonia; dysentery; diarrheal disease; infectious diarrheal disease"
+      "approved_indication": "Bacterial infections (relations recorded in the kn"
     },
     {
       "name": "Olanzapine",
@@ -3856,7 +3856,7 @@
         "benign paroxysmal torticollis of infancy",
         "agoraphobia"
       ],
-      "approved_indication": "bipolar disorder; manic bipolar affective disorder; unipolar depression; endogenous depression; major depressive disorder; anxiety disorder; schizophrenia"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Olopatadine",
@@ -3868,7 +3868,7 @@
       "predicted_indications": [
         "rosacea conjunctivitis"
       ],
-      "approved_indication": "allergic rhinitis; vasomotor rhinitis; atopic conjunctivitis; papillary conjunctivitis; vernal conjunctivitis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Omega-3 Fatty Acids",
@@ -3894,7 +3894,7 @@
       "predicted_indications": [
         "duodenal obstruction"
       ],
-      "approved_indication": "gastric ulcer (disease); peptic ulcer disease; gastroesophageal reflux disease; esophagitis (disease); peptic esophagitis; duodenal ulcer (disease); Zollinger-Ellison syndrome; gastrin secretion abnormality; hyperinsulinism (disease)"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Orphenadrine",
@@ -3912,7 +3912,7 @@
         "myopia X-linked",
         "myopia 26, X-linked, female-limited"
       ],
-      "approved_indication": "parkinsonian disorder; Parkinson disease"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Oxymetazoline",
@@ -3925,7 +3925,7 @@
         "nasal cavity disease",
         "headache disorder"
       ],
-      "approved_indication": "pharyngitis; common cold"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Oxytetracycline",
@@ -3946,7 +3946,7 @@
         "Chagas cardiomyopathy",
         "otitis externa"
       ],
-      "approved_indication": "urinary tract infection (disease); bronchitis; anthrax infection; acute gonococcal cervicitis; pharyngitis; actinomycosis; erythrasma; Actinomycetales infectious disease; gingivitis; conjunctivitis; acute contagious conjunctivitis; acute gonococcal endometritis; pneumonia; cat-scratch disease; Rocky mountain spotted fever"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Pantoprazole",
@@ -3958,7 +3958,7 @@
       "predicted_indications": [
         "duodenal obstruction"
       ],
-      "approved_indication": "peptic ulcer disease; gastroesophageal reflux disease; esophagitis (disease); peptic esophagitis; Zollinger-Ellison syndrome; gastrin secretion abnormality; hyperinsulinism (disease); multiple endocrine neoplasia"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Pantothenic Acid",
@@ -3978,7 +3978,7 @@
         "gonococcal urethritis",
         "Ureaplasma urethritis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Paroxetine",
@@ -3990,7 +3990,7 @@
       "predicted_indications": [
         "Ohdo syndrome and variants"
       ],
-      "approved_indication": "anxiety disorder; neurotic disorder; dysthymic disorder; unipolar depression; endogenous depression; major depressive disorder; post-traumatic stress disorder; social phobia; phobic disorder; obsessive-compulsive disorder"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Perindopril",
@@ -4005,7 +4005,7 @@
         "pulmonary hypertension with unclear multifactorial mechanism",
         "Braddock syndrome"
       ],
-      "approved_indication": "hypertensive disorder; hypertension"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Pheniramine",
@@ -4017,7 +4017,7 @@
       "predicted_indications": [
         "nasal cavity disease"
       ],
-      "approved_indication": "allergic rhinitis; vasomotor rhinitis; pharyngitis; common cold; atopic conjunctivitis; papillary conjunctivitis; vernal conjunctivitis; nasopharyngitis; headache disorder; familial dermatographia; urticaria (disease); angioedema"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Phenobarbital",
@@ -4031,7 +4031,7 @@
         "trigeminal neuralgia",
         "beta-ketothiolase deficiency"
       ],
-      "approved_indication": "epilepsy; epilepsy with generalized tonic-clonic seizures; partial epilepsy; migraine disorder; migraine with or without aura, susceptibility to; Lennox-Gastaut syndrome; cutis verticis gyrata; obsolete vascular headache; visual epilepsy; cluster headache syndrome; paroxysmal Hemicrania; hemicrania continua"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Phenol",
@@ -4050,7 +4050,7 @@
         "severe nonproliferative diabetic retinopathy",
         "dry eye syndrome"
       ],
-      "approved_indication": "dermatitis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Phenoxymethylpenicillin",
@@ -4063,7 +4063,7 @@
         "epiglottitis",
         "laryngitis"
       ],
-      "approved_indication": "infectious otitis media; streptococcal infection; respiratory tract infectious disease; common cold; staphylococcus aureus infection; staphylococcal infection; pharyngitis; necrotizing ulcerative gingivitis; erysipelas; gingivitis; scarlet fever; staphylococcal scarlet fever"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Phenylalanine",
@@ -4076,7 +4076,7 @@
         "sclerosing cholangitis",
         "congenital prothrombin deficiency"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not stated in the registration data compiled for t"
     },
     {
       "name": "Phenylephrine",
@@ -4089,7 +4089,7 @@
         "nasal cavity disease",
         "trigeminal autonomic cephalalgia"
       ],
-      "approved_indication": "allergic rhinitis; vasomotor rhinitis; pharyngitis; common cold; atopic conjunctivitis; papillary conjunctivitis; vernal conjunctivitis; rhinitis; nasopharyngitis; headache disorder; hemorrhoid; proctitis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Phenylpropanolamine",
@@ -4104,7 +4104,7 @@
         "faucial diphtheria",
         "cervical disc degenerative disorder"
       ],
-      "approved_indication": "allergic rhinitis; vasomotor rhinitis; pharyngitis; common cold; atopic conjunctivitis; papillary conjunctivitis; vernal conjunctivitis; rhinitis; nasopharyngitis"
+      "approved_indication": "Allergic rhinitis, vasomotor rhinitis, pharyngitis"
     },
     {
       "name": "Phenytoin",
@@ -4118,7 +4118,7 @@
         "trigeminal neuralgia",
         "beta-ketothiolase deficiency"
       ],
-      "approved_indication": "epilepsy; epilepsy with generalized tonic-clonic seizures; partial epilepsy; Lennox-Gastaut syndrome; cutis verticis gyrata; status epilepticus; partial motor epilepsy; visual epilepsy; primary motor cortex epilepsy"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Pioglitazone",
@@ -4138,7 +4138,7 @@
         "idiopathic localized lipodystrophy",
         "pancreatic agenesis"
       ],
-      "approved_indication": "type 2 diabetes mellitus; diabetes mellitus (disease)"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Polymyxin B",
@@ -4151,7 +4151,7 @@
         "bronchitis",
         "laryngotracheitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Potassium",
@@ -4167,7 +4167,7 @@
         "malignant hypertensive renal disease",
         "malignant renovascular hypertension"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not stated in the available SAHPRA registration da"
     },
     {
       "name": "Potassium Acetate",
@@ -4179,7 +4179,7 @@
       "predicted_indications": [
         "renal tubular acidosis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Potassium Chloride",
@@ -4191,7 +4191,7 @@
       "predicted_indications": [
         "renal tubular acidosis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Potassium Iodide",
@@ -4203,7 +4203,7 @@
       "predicted_indications": [
         "nasal cavity disease"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Pramipexole",
@@ -4224,7 +4224,7 @@
         "schizophrenia",
         "atypical glycine encephalopathy"
       ],
-      "approved_indication": "restless legs syndrome; Parkinson disease; parkinsonian-pyramidal syndrome; X-linked parkinsonism-spasticity syndrome; early-onset parkinsonism-intellectual disability syndrome; juvenile onset Parkinson disease 19A; hemiparkinsonism-hemiatrophy syndrome; atypical juvenile parkinsonism; hereditary late onset Parkinson disease"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Pramocaine",
@@ -4236,7 +4236,7 @@
       "predicted_indications": [
         "papillary conjunctivitis"
       ],
-      "approved_indication": "tinea pedis; exanthem (disease); dermatitis; tinea corporis; tinea infection; dermatophytosis of groin and perianal area; otitis externa; external ear disease; hemorrhoid; burn; proctitis; injury"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Pravastatin",
@@ -4253,7 +4253,7 @@
         "hypoalphalipoproteinemia",
         "cholesterol-ester transfer protein deficiency"
       ],
-      "approved_indication": "hypertriglyceridemia (disease); stroke disorder; cerebrovascular disorder; obsolete susceptibility to ischemic stroke; cerebral infarction; arteriosclerosis disorder; atherosclerosis; obsolete familial combined hyperlipidemia; hyperlipidemia, familial combined, LPL related; hyperlipoproteinemia"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Prednisolone",
@@ -4273,7 +4273,7 @@
         "atrichia with papular lesions",
         "prolapse of lacrimal gland"
       ],
-      "approved_indication": "autoimmune disease; exanthem (disease); humoral hypercalcemia of malignancy; acute lymphoblastic leukemia (disease); leukemia, lymphocytic, susceptibility to; acute lymphoblastic/lymphocytic leukemia; precursor T-cell acute lymphoblastic leukemia; eosinophilic pneumonia; pulmonary eosinophilia; adrenocortical insufficiency; Addison disease; Crohn disease; inflammatory bowel disease; Crohn's colitis; congenital adrenal hyperplasia"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Prednisolone Acetate",
@@ -4294,7 +4294,7 @@
         "vernal conjunctivitis",
         "postinfectious vasculitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Uveitis, iridocyclitis, conjunctivitis and related"
     },
     {
       "name": "Prednisone",
@@ -4314,7 +4314,7 @@
         "atrichia with papular lesions",
         "prolapse of lacrimal gland"
       ],
-      "approved_indication": "autoimmune disease; humoral hypercalcemia of malignancy; acute lymphoblastic leukemia (disease); leukemia, lymphocytic, susceptibility to; acute lymphoblastic/lymphocytic leukemia; precursor T-cell acute lymphoblastic leukemia; eosinophilic pneumonia; pulmonary eosinophilia; adrenocortical insufficiency; Addison disease; Crohn disease; inflammatory bowel disease; Crohn's colitis; congenital adrenal hyperplasia; adrenogenital syndrome"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Procaine",
@@ -4335,7 +4335,7 @@
         "idiopathic granulomatous myositis",
         "myositis fibrosa"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not available (the SAHPRA registrations list no ap"
     },
     {
       "name": "Progesterone",
@@ -4352,7 +4352,7 @@
         "apocrine adenosis of breast",
         "blunt duct adenosis of breast"
       ],
-      "approved_indication": "endometriosis (disease); endometriosis of uterus; endometrial carcinoma (disease); endometrial cancer; endometrium neoplasm; uterine corpus cancer; postmenopausal osteoporosis; osteoporosis; postmenopausal atrophic vaginitis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Propranolol",
@@ -4367,7 +4367,7 @@
         "chondroma",
         "cirrhotic cardiomyopathy"
       ],
-      "approved_indication": "hypertensive disorder; hypertension; atrial fibrillation (disease); hypertrophic cardiomyopathy; multifocal atrial tachycardia (disease); His bundle tachycardia; familial hypertrophic cardiomyopathy; hemangioma; cavernous hemangioma; hereditary neurocutaneous angioma; cavernous hemangiomas of face-supraumbilical midline raphe syndrome; Kasabach-Merritt syndrome; pulmonary venoocclusive disease; primary intraosseous venous malformation; tufted angioma (disease)"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Pseudoephedrine",
@@ -4380,7 +4380,7 @@
         "nasal cavity disease",
         "allergic urticaria"
       ],
-      "approved_indication": "allergic rhinitis; vasomotor rhinitis; pharyngitis; common cold; atopic conjunctivitis; papillary conjunctivitis; vernal conjunctivitis; rhinitis; nasopharyngitis; headache disorder"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Quetiapine",
@@ -4401,7 +4401,7 @@
         "syndromic myopia",
         "myopia 26, X-linked, female-limited"
       ],
-      "approved_indication": "bipolar disorder; major affective disorder; manic bipolar affective disorder; schizophrenia"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Quinapril",
@@ -4416,7 +4416,7 @@
         "pulmonary hypertension owing to lung disease and/or hypoxia",
         "Braddock syndrome"
       ],
-      "approved_indication": "hypertensive disorder; hypertension"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Ramipril",
@@ -4436,7 +4436,7 @@
         "ABri amyloidosis",
         "cerebral artery occlusion"
       ],
-      "approved_indication": "hypertensive disorder; hypertension; stroke disorder; cerebrovascular disorder; obsolete susceptibility to ischemic stroke; cerebral infarction"
+      "approved_indication": "Hypertension and stroke-related conditions (relati"
     },
     {
       "name": "Ranitidine",
@@ -4453,7 +4453,7 @@
         "abnormality of glucagon secretion",
         "lymphoadenopathic mastocytosis with eosinophilia"
       ],
-      "approved_indication": "gastric ulcer (disease); gastroesophageal reflux disease; esophagitis (disease); peptic esophagitis; dyspepsia; duodenal ulcer (disease); Zollinger-Ellison syndrome; gastrin secretion abnormality; hyperinsulinism (disease)"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Resorcinol",
@@ -4470,7 +4470,7 @@
         "acrodermatitis chronica atrophicans",
         "hydroa vacciniforme, familial"
       ],
-      "approved_indication": "acne (disease); dermatitis; acneiform dermatitis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Rilpivirine",
@@ -4484,7 +4484,7 @@
         "simian immunodeficiency virus infection",
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
-      "approved_indication": "HIV infectious disease; AIDS"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Risperidone",
@@ -4499,7 +4499,7 @@
         "Phelan-McDermid syndrome",
         "trichotillomania"
       ],
-      "approved_indication": "manic bipolar affective disorder; bipolar disorder; schizophrenia; autism (disease); autism susceptibility 1; autism spectrum disorder"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Ritonavir",
@@ -4513,7 +4513,7 @@
         "simian immunodeficiency virus infection",
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
-      "approved_indication": "chronic hepatitis C virus infection; hepatitis C virus infection; HIV infectious disease; AIDS"
+      "approved_indication": "HIV infectious disease, AIDS, and hepatitis C viru"
     },
     {
       "name": "Rivaroxaban",
@@ -4528,7 +4528,7 @@
         "HIV infectious disease",
         "brachydactyly-syndactyly syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not available (the approved indication text in the"
     },
     {
       "name": "Ropinirole",
@@ -4549,7 +4549,7 @@
         "myopia 26, X-linked, female-limited",
         "Charcot-Marie-Tooth disease, demyelinating, type 1G"
       ],
-      "approved_indication": "restless legs syndrome; Parkinson disease; parkinsonian-pyramidal syndrome; X-linked parkinsonism-spasticity syndrome; early-onset parkinsonism-intellectual disability syndrome; juvenile onset Parkinson disease 19A; hemiparkinsonism-hemiatrophy syndrome; atypical juvenile parkinsonism; hereditary late onset Parkinson disease"
+      "approved_indication": "Restless legs syndrome; Parkinson disease (SAHPRA"
     },
     {
       "name": "Rosuvastatin",
@@ -4566,7 +4566,7 @@
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter",
         "ABri amyloidosis"
       ],
-      "approved_indication": "hypertriglyceridemia (disease); stroke disorder; cerebrovascular disorder; obsolete susceptibility to ischemic stroke; cerebral infarction; arteriosclerosis disorder; atherosclerosis; obsolete familial combined hyperlipidemia; hyperlipidemia, familial combined, LPL related; hyperlipoproteinemia; homozygous familial hypercholesterolemia"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Roxithromycin",
@@ -4585,7 +4585,7 @@
         "nephrogenic syndrome of inappropriate antidiuresis",
         "pulmonary hypertension"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Sacubitril",
@@ -4601,7 +4601,7 @@
         "rheumatoid arthritis",
         "hemoglobinopathy"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not available (the SAHPRA registration data contai"
     },
     {
       "name": "Salbutamol",
@@ -4620,7 +4620,7 @@
         "atopic conjunctivitis",
         "anorectal stricture"
       ],
-      "approved_indication": "asthma; bronchial disease"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Salicylamide",
@@ -4640,7 +4640,7 @@
         "respiratory syncytial virus bronchiolitis",
         "hantavirus infectious disease"
       ],
-      "approved_indication": "headache disorder"
+      "approved_indication": "Headache disorder (the SAHPRA licence records cont"
     },
     {
       "name": "Salicylic Acid",
@@ -4660,7 +4660,7 @@
         "myosclerosis",
         "brachyolmia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Salmeterol",
@@ -4674,7 +4674,7 @@
         "Rienhoff syndrome",
         "atopic eczema"
       ],
-      "approved_indication": "pulmonary emphysema; intrinsic asthma; allergic asthma"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Selenium",
@@ -4686,7 +4686,7 @@
       "predicted_indications": [
         "sclerosing cholangitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not stated in the SAHPRA registration data (the re"
     },
     {
       "name": "Serine",
@@ -4705,7 +4705,7 @@
         "exercise-induced malignant hyperthermia",
         "aqueous misdirection"
       ],
-      "approved_indication": "open-angle glaucoma; pulmonary tuberculosis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Sertraline",
@@ -4723,7 +4723,7 @@
         "dependent personality disorder",
         "narcissistic personality disorder"
       ],
-      "approved_indication": "anxiety disorder; neurotic disorder; dysthymic disorder; post-traumatic stress disorder; social phobia; phobic disorder; obsessive-compulsive disorder"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Sibutramine",
@@ -4738,7 +4738,7 @@
         "obsolete hypertelorism (disease)",
         "frontorhiny"
       ],
-      "approved_indication": "obesity disorder; monogenic obesity"
+      "approved_indication": "Obesity disorder; monogenic obesity (the SAHPRA re"
     },
     {
       "name": "Simvastatin",
@@ -4754,7 +4754,7 @@
         "ABri amyloidosis",
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
-      "approved_indication": "hypertriglyceridemia (disease); stroke disorder; cerebrovascular disorder; obsolete susceptibility to ischemic stroke; cerebral infarction; arteriosclerosis disorder; atherosclerosis; obsolete familial combined hyperlipidemia; hyperlipidemia, familial combined, LPL related; hypoalphalipoproteinemia; hyperlipoproteinemia; homozygous familial hypercholesterolemia"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Sodium Acetate",
@@ -4775,7 +4775,7 @@
         "gastroparesis (disease)",
         "xanthogranulomatous pyelonephritis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not stated in the registration data (registered pr"
     },
     {
       "name": "Sodium Citrate",
@@ -4794,7 +4794,7 @@
         "rosacea conjunctivitis",
         "allergic urticaria"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Sodium Fluoride",
@@ -4812,7 +4812,7 @@
         "xanthogranulomatous pyelonephritis",
         "laryngitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Soybean Oil",
@@ -4824,7 +4824,7 @@
       "predicted_indications": [
         "amenorrhea (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not stated in the SAHPRA registration data (the pr"
     },
     {
       "name": "Spironolactone",
@@ -4837,7 +4837,7 @@
         "hypotrichosis simplex of the scalp",
         "congenital hypotrichosis milia"
       ],
-      "approved_indication": "hypertensive disorder; hypertension; congestive heart failure; hyperaldosteronism; primary aldosteronism; Bartter disease; Waterhouse-Friderichsen syndrome"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Stavudine",
@@ -4851,7 +4851,7 @@
         "simian immunodeficiency virus infection",
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
-      "approved_indication": "HIV infectious disease; AIDS"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Sulfadoxine",
@@ -4863,7 +4863,7 @@
       "predicted_indications": [
         "gout"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Sulfamethoxazole",
@@ -4875,7 +4875,7 @@
       "predicted_indications": [
         "acute contagious conjunctivitis"
       ],
-      "approved_indication": "infectious otitis media; nocardiosis; toxoplasmosis; hirudiniasis; myiasis; pneumocystosis; shigellosis; conjunctivitis; cat-scratch disease"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Sulfanilamide",
@@ -4890,7 +4890,7 @@
         "vulvar neoplasm",
         "trichomonal vulvovaginitis"
       ],
-      "approved_indication": "vulvovaginal candidiasis; vulvovaginitis; vaginitis (disease); bacterial vaginosis; vulvitis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Tacrolimus",
@@ -4903,7 +4903,7 @@
         "seborrheic dermatitis",
         "parapsoriasis"
       ],
-      "approved_indication": "atopic eczema; dermatitis, atopic"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Tadalafil",
@@ -4922,7 +4922,7 @@
         "kyphoscoliotic heart disease",
         "migraine with brainstem aura"
       ],
-      "approved_indication": "benign prostatic hyperplasia (disease); pulmonary hypertension; erectile dysfunction (disease); psychologic dyspareunia; premature ejaculation (disease)"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Tamsulosin",
@@ -4943,7 +4943,7 @@
         "alopecia",
         "migraine with brainstem aura"
       ],
-      "approved_indication": "benign prostatic hyperplasia (disease)"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Telmisartan",
@@ -4963,7 +4963,7 @@
         "intracerebral hemorrhage",
         "Braddock syndrome"
       ],
-      "approved_indication": "hypertensive disorder; hypertension; stroke disorder; cerebrovascular disorder; obsolete susceptibility to ischemic stroke; cerebral infarction"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Temozolomide",
@@ -4975,7 +4975,7 @@
       "predicted_indications": [
         "cauda equina neoplasm"
       ],
-      "approved_indication": "anaplastic astrocytoma; astrocytoma (excluding glioblastoma); brain glioblastoma"
+      "approved_indication": "Anaplastic astrocytoma, astrocytoma (excluding gli"
     },
     {
       "name": "Tenofovir",
@@ -4989,7 +4989,7 @@
         "feline acquired immunodeficiency syndrome",
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
-      "approved_indication": "chronic hepatitis B virus infection; HIV infectious disease; AIDS"
+      "approved_indication": "Chronic hepatitis B virus infection, HIV infection"
     },
     {
       "name": "Tenofovir Alafenamide",
@@ -5003,7 +5003,7 @@
         "feline acquired immunodeficiency syndrome",
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"
       ],
-      "approved_indication": ""
+      "approved_indication": "HIV infectious disease; AIDS (relation recorded in"
     },
     {
       "name": "Tenofovir Disoproxil",
@@ -5018,7 +5018,7 @@
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter",
         "obsolete familial combined hyperlipidemia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Tetracycline",
@@ -5033,7 +5033,7 @@
         "chronic rhinosinusitis",
         "paranasal sinus neoplasm (disease)"
       ],
-      "approved_indication": "urinary tract infection (disease); bronchitis; acne (disease); anthrax infection; acute gonococcal cervicitis; gonorrhea; pharyngitis; actinomycosis; erythrasma; Actinomycetales infectious disease; gingivitis; conjunctivitis; acute contagious conjunctivitis; acute gonococcal endometritis; pneumonia"
+      "approved_indication": "Bacterial infections, including urinary tract infe"
     },
     {
       "name": "Theophylline",
@@ -5050,7 +5050,7 @@
         "pharyngitis",
         "acute laryngopharyngitis"
       ],
-      "approved_indication": "asthma; intrinsic asthma; allergic asthma; bronchitis; lung disease; obsolete rare pulmonary disease; pulmonary emphysema; bronchial disease"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Thiamine",
@@ -5064,7 +5064,7 @@
         "primary hereditary glaucoma",
         "open-angle glaucoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not available (no approved indication text in the"
     },
     {
       "name": "Threonine",
@@ -5076,7 +5076,7 @@
       "predicted_indications": [
         "gastroparesis (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not available (no approved indication text in the"
     },
     {
       "name": "Tiotropium",
@@ -5091,7 +5091,7 @@
         "hyperlucent lung",
         "tracheal stenosis"
       ],
-      "approved_indication": "bronchitis; asthma; intrinsic asthma; allergic asthma; pulmonary emphysema"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Tobramycin",
@@ -5112,7 +5112,7 @@
         "infection-related hemolytic uremic syndrome",
         "epidemic keratoconjunctivitis"
       ],
-      "approved_indication": "bacterial meningitis; viral meningitis; uveitis; iris disease; ciliary body disease; panuveitis (disease); atopic conjunctivitis; papillary conjunctivitis; vernal conjunctivitis; staphylococcus aureus infection; staphylococcal infection; iridocyclitis (disease); conjunctivitis; acute contagious conjunctivitis; rhinoscleroma"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Tocilizumab",
@@ -5128,7 +5128,7 @@
         "Kummell disease",
         "vertebral disease"
       ],
-      "approved_indication": "rheumatoid arthritis; juvenile idiopathic arthritis; juvenile arthritis due to defect in LACC1; spondyloarthropathy; temporal arteritis; Castleman disease; Kimura disease"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Tramadol",
@@ -5148,7 +5148,7 @@
         "rheumatoid nodulosis",
         "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis"
       ],
-      "approved_indication": "osteoarthritis susceptibility; osteoarthritis; arthropathy"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Trandolapril",
@@ -5164,7 +5164,7 @@
         "Braddock syndrome",
         "chronic pulmonary heart disease"
       ],
-      "approved_indication": "hypertensive disorder; hypertension"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Travoprost",
@@ -5185,7 +5185,7 @@
         "lymphangiectasis",
         "hemangioendothelioma"
       ],
-      "approved_indication": "open-angle glaucoma; ocular hypertension"
+      "approved_indication": "Open-angle glaucoma; ocular hypertension"
     },
     {
       "name": "Trazodone",
@@ -5205,7 +5205,7 @@
         "phobic disorder",
         "Ohdo syndrome and variants"
       ],
-      "approved_indication": "unipolar depression; endogenous depression; major depressive disorder; anxiety disorder"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Tretinoin",
@@ -5225,7 +5225,7 @@
         "acromesomelic dysplasia, Hunter-Thompson type",
         "Quinquaud's folliculitis decalvans"
       ],
-      "approved_indication": "acne (disease); acute promyelocytic leukemia; acquired keratosis; palmoplantar keratoderma"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Triamcinolone",
@@ -5244,7 +5244,7 @@
         "atrichia with papular lesions",
         "alopecia universalis onychodystrophy vitiligo"
       ],
-      "approved_indication": "autoimmune disease; exanthem (disease); humoral hypercalcemia of malignancy; acute lymphoblastic leukemia (disease); leukemia, lymphocytic, susceptibility to; acute lymphoblastic/lymphocytic leukemia; precursor T-cell acute lymphoblastic leukemia; eosinophilic pneumonia; pulmonary eosinophilia; adrenocortical insufficiency; Addison disease; Crohn disease; inflammatory bowel disease; Crohn's colitis; congenital adrenal hyperplasia"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Triamterene",
@@ -5260,7 +5260,7 @@
         "Braddock syndrome",
         "chronic pulmonary heart disease"
       ],
-      "approved_indication": "hypertensive disorder; hypertension; congestive heart failure"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Trimethoprim",
@@ -5272,7 +5272,7 @@
       "predicted_indications": [
         "punctate epithelial keratoconjunctivitis"
       ],
-      "approved_indication": "urinary tract infection (disease); infectious otitis media; pneumocystosis; shigellosis; conjunctivitis; acute contagious conjunctivitis; blepharoconjunctivitis"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Triprolidine",
@@ -5288,7 +5288,7 @@
         "recalcitrant atopic dermatitis",
         "IgE responsiveness, atopic"
       ],
-      "approved_indication": "allergic rhinitis; vasomotor rhinitis; common cold; atopic conjunctivitis; papillary conjunctivitis; vernal conjunctivitis; nasopharyngitis; familial dermatographia; urticaria (disease); angioedema"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Tryptophan",
@@ -5307,7 +5307,7 @@
         "methemoglobin reductase deficiency",
         "congenital prothrombin deficiency"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not stated (the approved indication text is empty"
     },
     {
       "name": "Tyrosine",
@@ -5328,7 +5328,7 @@
         "aqueous misdirection",
         "neovascular glaucoma"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not stated in the registration data (products are"
     },
     {
       "name": "Valine",
@@ -5349,7 +5349,7 @@
         "obsolete bundle branch block",
         "hyperthyroxinemia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not available. The SAHPRA registrations in the dat"
     },
     {
       "name": "Valproic Acid",
@@ -5362,7 +5362,7 @@
         "trigeminal nerve neoplasm",
         "trigeminal neuralgia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Epilepsy; manic bipolar affective disorder; absenc"
     },
     {
       "name": "Valsartan",
@@ -5379,7 +5379,7 @@
         "chronic pulmonary heart disease",
         "Prinzmetal angina"
       ],
-      "approved_indication": "hypertensive disorder; hypertension"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Vancomycin",
@@ -5400,7 +5400,7 @@
         "streptococcal pneumonia",
         "premalignant hematological system disease"
       ],
-      "approved_indication": "Clostridium difficile colitis; perinatal necrotizing enterocolitis; staphylococcus aureus infection; staphylococcal infection; endocarditis; subacute bacterial endocarditis; arthropathy; bacterial arthritis; staphylococcal pneumonia"
+      "approved_indication": "Clostridium difficile colitis, staphylococcal infe"
     },
     {
       "name": "Verapamil",
@@ -5417,7 +5417,7 @@
         "Braddock syndrome",
         "periodic paralysis with transient compartment-like syndrome"
       ],
-      "approved_indication": "hypertensive disorder; hypertension; atrial fibrillation (disease); acute coronary syndrome; Prinzmetal angina; ventricular tachycardia"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Vilanterol",
@@ -5434,7 +5434,7 @@
         "tracheal calcification",
         "laryngotracheitis"
       ],
-      "approved_indication": "chronic obstructive pulmonary disease; COPD, severe early onset; bronchitis; asthma; intrinsic asthma; allergic asthma; pulmonary emphysema"
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Vildagliptin",
@@ -5454,7 +5454,7 @@
         "idiopathic localized lipodystrophy",
         "pancreatic agenesis"
       ],
-      "approved_indication": "type 2 diabetes mellitus; diabetes mellitus (disease)"
+      "approved_indication": "Type 2 diabetes mellitus (SAHPRA indication text i"
     },
     {
       "name": "Vitamin A",
@@ -5475,7 +5475,7 @@
         "disease by subcellular system affected",
         "radiation or chemically induced disorder"
       ],
-      "approved_indication": ""
+      "approved_indication": "Vitamin deficiency disorder; vitamin A deficiency"
     },
     {
       "name": "Vitamin E",
@@ -5496,7 +5496,7 @@
         "adult-onset multiple mitochondrial DNA deletion syndrome due to DGUOK deficiency",
         "mitochondrial DNA depletion syndrome, hepatocerebral form"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Warfarin",
@@ -5514,7 +5514,7 @@
         "breast fibrocystic disease",
         "benign mammary dysplasia"
       ],
-      "approved_indication": "pulmonary embolism (disease); thrombotic disease; intracranial embolism"
+      "approved_indication": "Pulmonary embolism, thrombotic disease, intracrani"
     },
     {
       "name": "Zidovudine",
@@ -5529,7 +5529,7 @@
         "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter",
         "obsolete familial combined hyperlipidemia"
       ],
-      "approved_indication": "HIV infectious disease; AIDS"
+      "approved_indication": "HIV infection; AIDS"
     },
     {
       "name": "Zinc Acetate",
@@ -5550,7 +5550,7 @@
         "amyopathic dermatomyositis",
         "urinary tract infection (disease)"
       ],
-      "approved_indication": ""
+      "approved_indication": "Wilson disease, dermatitis, exanthem, burns, hered"
     },
     {
       "name": "Zinc Chloride",
@@ -5564,7 +5564,7 @@
         "Sjogren syndrome",
         "dry eye syndrome"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Zinc Gluconate",
@@ -5585,7 +5585,7 @@
         "iatrogenic disease",
         "regional odontodysplasia"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Zinc Oxide",
@@ -5601,7 +5601,7 @@
         "papillary conjunctivitis",
         "postinfectious vasculitis"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Zinc Sulfate",
@@ -5616,7 +5616,7 @@
         "acute laryngopharyngitis",
         "congenital prothrombin deficiency"
       ],
-      "approved_indication": ""
+      "approved_indication": "Not recorded in the local data"
     },
     {
       "name": "Zolpidem",
@@ -5629,7 +5629,7 @@
         "benign paroxysmal torticollis of infancy",
         "agoraphobia"
       ],
-      "approved_indication": "insomnia (disease)"
+      "approved_indication": "Not recorded in the local data"
     }
   ]
 }
