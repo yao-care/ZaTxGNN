@@ -1,0 +1,241 @@
+---
+layout: default
+title: "Duloxetine News"
+parent: Health News
+nav_exclude: true
+description: "Health news related to Duloxetine. 10 predicted indications."
+permalink: /news/duloxetine/
+last_modified_at: 2026-12-02
+---
+
+# Duloxetine News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Duloxetine?">
+<strong>Duloxetine</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Duloxetine with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (10)</strong>:<ul>
+<li>benign paroxysmal torticollis of infancy</li>
+<li>agoraphobia</li>
+<li>obsessive-compulsive disorder</li>
+<li>paranoid personality disorder</li>
+<li>histrionic personality disorder (disease)</li>
+<li>schizotypal personality disorder</li>
+<li>schizoid personality disorder</li>
+<li>Ohdo syndrome and variants</li>
+<li>ligneous conjunctivitis</li>
+<li>blepharophimosis - intellectual disability syndrome, Ohdo type</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/duloxetine/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (15)
+
+### [Rising Psychological Risk Factor May Fuel Young Adult Anxiety - Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVXVMTS0tUkRZYnF4bVBDRTc4OS12d2g5c0x0OWVjd2oxTHpubmJIQjBWeFljRnM4Y2NQdzRqY2llVDdPN0tmZGxQTDFZdHNKaUdPc1BEenhyaUFtcnJ4eV8wVmt3V29NZk1KbVRjRkN0UG0xenMtQklwNTk4QmFBUU1GZW5sWlVPbWlF?oc=5)
+
+2026-12-02 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVXVMTS0tUkRZYnF4bVBDRTc4OS12d2g5c0x0OWVjd2oxTHpubmJIQjBWeFljRnM4Y2NQdzRqY2llVDdPN0tmZGxQTDFZdHNKaUdPc1BEenhyaUFtcnJ4eV8wVmt3V29NZk1KbVRjRkN0UG0xenMtQklwNTk4QmFBUU1GZW5sWlVPbWlF?oc=5)
+
+---
+
+### [Long COVID: Depression, Anxiety Linked To Higher Brain White Matter Volume, Study Finds - Health and Me](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUNMUGM4aVNjMUkxYXFzM00zaEhPZnY3el9MTWhCaVpuZnhrWU8zYUZ1eVk0TkJHWjhpVlRFdXptUGZMYktZMUtBNUNPcG1KMEtTVGJQT3BrV0cwd2QtMzJZRnl1a3FyUjl4YnpFN2d3TkdhTVBDdWxKZDM5T3VLWHdIaURoLTZ3ZGZPMUFsRTZQdWNSUWdZbU53SzBmUDdaVTVtR3BMQlprdEVncnNvZ1hHRkktcDhzbks2TmQzSFdLM0JHVnpoZEF4N1F0c0wtN0NtZjkyS1Axdw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication; “anxiety” → original (approved) indication</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUNMUGM4aVNjMUkxYXFzM00zaEhPZnY3el9MTWhCaVpuZnhrWU8zYUZ1eVk0TkJHWjhpVlRFdXptUGZMYktZMUtBNUNPcG1KMEtTVGJQT3BrV0cwd2QtMzJZRnl1a3FyUjl4YnpFN2d3TkdhTVBDdWxKZDM5T3VLWHdIaURoLTZ3ZGZPMUFsRTZQdWNSUWdZbU53SzBmUDdaVTVtR3BMQlprdEVncnNvZ1hHRkktcDhzbks2TmQzSFdLM0JHVnpoZEF4N1F0c0wtN0NtZjkyS1Axdw?oc=5)
+
+---
+
+### [RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety](https://news.google.com/rss/articles/CBMipAFBVV95cUxOZHY1Q1MtZzhzT2VFcEZUdWI5ZWxTSmdCelFCZlRaM0NpLUlqZTM0dnlBOGc1dkkzclJMc1JEQWZfSEZfOGRocU1Lbk52TjFvMXNLbnNYLTgxeEY0V1dhckVtTmZkOC15WmhGQ3VKU3FmYWJwSXltSkVTdGswaTFxNC1QdmE0ZTFXVUlVS3Y0MjN6VVdQNTRDMFdkRnQ5LTZNTG8tZg?oc=5)
+
+2026-12-02 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [STAT](https://news.google.com/rss/articles/CBMipAFBVV95cUxOZHY1Q1MtZzhzT2VFcEZUdWI5ZWxTSmdCelFCZlRaM0NpLUlqZTM0dnlBOGc1dkkzclJMc1JEQWZfSEZfOGRocU1Lbk52TjFvMXNLbnNYLTgxeEY0V1dhckVtTmZkOC15WmhGQ3VKU3FmYWJwSXltSkVTdGswaTFxNC1QdmE0ZTFXVUlVS3Y0MjN6VVdQNTRDMFdkRnQ5LTZNTG8tZg?oc=5)
+
+---
+
+### [Inside the student struggle with ADHD and anxiety](https://news.google.com/rss/articles/CBMikAFBVV95cUxQc3JvVDJZSm43amljOGZTUVp4SjhWNjVoT0ZuSG1fRFVvT0RlUEgzTnJIemhwY21zaEpVd1VhTEFjbUxGZ2hKaWo4TWJ4N1p0bEJNd09xZWlOOXRwd3RoTHAyWTNFRVY5ZkM2SzZiZ0VVdldqNFhQZ1U4M1VwRjFDTVZ1WllVRlpfR200dkRueHLSAaQBQVVfeXFMT093ZEd0SnVmSFRHQzFqcElYN0FiQU1NVEtfN0t3b1FWN1dTZVB4Q2lLMmtQbW1sNk1KR3IxbTk2U1dQY0dNZURmeTJWaFE3RC04akZLUUdqQmFXNXUzaHFJVDlHNUZsU1gwaHg3LTNPelFuM0dfLTdsMnlWWlQ1eFRrUHFkYWNZVUx5TXE0eU5DbllIZ0RlNHQxd25FMENZOEJYdnk?oc=5)
+
+2026-12-02 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [WIFR](https://news.google.com/rss/articles/CBMikAFBVV95cUxQc3JvVDJZSm43amljOGZTUVp4SjhWNjVoT0ZuSG1fRFVvT0RlUEgzTnJIemhwY21zaEpVd1VhTEFjbUxGZ2hKaWo4TWJ4N1p0bEJNd09xZWlOOXRwd3RoTHAyWTNFRVY5ZkM2SzZiZ0VVdldqNFhQZ1U4M1VwRjFDTVZ1WllVRlpfR200dkRueHLSAaQBQVVfeXFMT093ZEd0SnVmSFRHQzFqcElYN0FiQU1NVEtfN0t3b1FWN1dTZVB4Q2lLMmtQbW1sNk1KR3IxbTk2U1dQY0dNZURmeTJWaFE3RC04akZLUUdqQmFXNXUzaHFJVDlHNUZsU1gwaHg3LTNPelFuM0dfLTdsMnlWWlQ1eFRrUHFkYWNZVUx5TXE0eU5DbllIZ0RlNHQxd25FMENZOEJYdnk?oc=5)
+
+---
+
+### [Taylor Swift Gets Personal With Julia Roberts: “I Can Love the Moment I’m in Without Anxiety” - The Hollywood Reporter](https://news.google.com/rss/articles/CBMipgFBVV95cUxOTmw1RVpib1Z1U0lGbm1mdFJpa0pLcG9Ia3BhYjhhbWVLUjV4dEJVT09rb1lMRUI4c3VMOGpDSS1zSmZtNGdHQWItNnJCdFNxdnhyWmVNMm1QM3VuaHdCY0FRQWxtdmpfZng1ZzZiSFNDaThmZnlqNUo4bFJSTG1LVGJzbi13RExvMlA1bnVBdjFyeDdWWUdnazloaHpiVDJjdlFIVWVR?oc=5)
+
+2026-12-02 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [The Hollywood Reporter](https://news.google.com/rss/articles/CBMipgFBVV95cUxOTmw1RVpib1Z1U0lGbm1mdFJpa0pLcG9Ia3BhYjhhbWVLUjV4dEJVT09rb1lMRUI4c3VMOGpDSS1zSmZtNGdHQWItNnJCdFNxdnhyWmVNMm1QM3VuaHdCY0FRQWxtdmpfZng1ZzZiSFNDaThmZnlqNUo4bFJSTG1LVGJzbi13RExvMlA1bnVBdjFyeDdWWUdnazloaHpiVDJjdlFIVWVR?oc=5)
+
+---
+
+### [Constantly following war-related news can cause worry and anxiety](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GN0JzUXZjeGpZRjFDU25IalJzMDdZR0U3bzVSR3B4QVBqaDZpdG5Uci1KdEpTaE13U3pxdkp3UUwwc0xKNC12MnV6LXEyYllBWUVUQmVmN3lSNU9E?oc=5)
+
+2026-12-02 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GN0JzUXZjeGpZRjFDU25IalJzMDdZR0U3bzVSR3B4QVBqaDZpdG5Uci1KdEpTaE13U3pxdkp3UUwwc0xKNC12MnV6LXEyYllBWUVUQmVmN3lSNU9E?oc=5)
+
+---
+
+### [Anxiety and Depression Together: What the Research Says About Treating Both at Once](https://news.google.com/rss/articles/CBMisAFBVV95cUxNaHMzdDRMMFE0RzFyUWVfbmxJY1BPSElhdTFTQ0lDdl84M1ZxcnM4djZSVnNnQU1RaXQtT2dKUjF5aG95aGZnaDAxMkZ0MklGb3lSYkMxR0tEeVlHR294UUN3ZEVROEZSNlg1djFsZW9reUJwLU1TRDNjS3VpRzlXUEVDUWxfUllsU3NoQ2RRODJNVnVQSW4yWFdKVFRNalJJZEVlRkVWQVB3bUtCdWpnbQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication; “anxiety” → original (approved) indication</span>
+
+Source: [MedicalResearch.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxNaHMzdDRMMFE0RzFyUWVfbmxJY1BPSElhdTFTQ0lDdl84M1ZxcnM4djZSVnNnQU1RaXQtT2dKUjF5aG95aGZnaDAxMkZ0MklGb3lSYkMxR0tEeVlHR294UUN3ZEVROEZSNlg1djFsZW9reUJwLU1TRDNjS3VpRzlXUEVDUWxfUllsU3NoQ2RRODJNVnVQSW4yWFdKVFRNalJJZEVlRkVWQVB3bUtCdWpnbQ?oc=5)
+
+---
+
+### [Managing Holiday Stress: The holiday season is often associated with joy, celebration and time spent with loved ones. But for many people, it can also bring feelings of stress, anxiety, grief and loneliness. Nearly 2 in 5 adults report higher stress levels during th](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfQUp1c1F3bC1icnZfT2MxZXlhVEFxU0tVNThoMVJab25Va0x3dm5nSnZfeXpCa29YYXQ4U09nUGdYM2FfZUI2bWJHTWlkTTVEMXc?oc=5)
+
+2026-12-02 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfQUp1c1F3bC1icnZfT2MxZXlhVEFxU0tVNThoMVJab25Va0x3dm5nSnZfeXpCa29YYXQ4U09nUGdYM2FfZUI2bWJHTWlkTTVEMXc?oc=5)
+
+---
+
+### [Pantone’s color of the year is an antidote to American anxiety - The Washington Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxPWHJnajU4TmpWWGZON3JIdDRZUWc5eDdoRkFYTkg0X0NqaW5uYnNhaE5DOFdQSEdPYVozS1B3aDlmM1hrVE4wU0E5cUI0dU1WVHhuZEJNWTFvbjJ3WlJIMFlha3JBajBELS1SVl9rTThOZVd4cVdibkF2b3kxYkcxVjN5Y2VNejk4UnJHdFFnRXA5dm1KcGVXRlN2aGNDSTFhNjJHNlp0SmJEeXhvTUFXUDdR?oc=5)
+
+2026-12-02 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [The Washington Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxPWHJnajU4TmpWWGZON3JIdDRZUWc5eDdoRkFYTkg0X0NqaW5uYnNhaE5DOFdQSEdPYVozS1B3aDlmM1hrVE4wU0E5cUI0dU1WVHhuZEJNWTFvbjJ3WlJIMFlha3JBajBELS1SVl9rTThOZVd4cVdibkF2b3kxYkcxVjN5Y2VNejk4UnJHdFFnRXA5dm1KcGVXRlN2aGNDSTFhNjJHNlp0SmJEeXhvTUFXUDdR?oc=5)
+
+---
+
+### [Silo Pharma Secures U.S. Patent Allowance for Intranasal PTSD Drug Candidate SPC-15, Expanding Claims Across Multiple Anxiety Disorders - The Manila Times](https://news.google.com/rss/articles/CBMitAJBVV95cUxQNlgyVDE3bDVMdF9aaFVRR2JmSmJzaUFxZlNBSGRlSW1SWm5qZU9ZMDYya0NQdi11bTV1eE9ueWxoVEdqMHcyRnY1ZERYYVV1S0lvdF9TeTVOakgtSGdjam4tNEdDTjZYOUV2YUF1bzJnTFlXUmVZejU0eHNTOHN4M3R1MnJwUEpLa01ua3QtYndjX1QtTUIxUEFfV1o3Y3lxOXpEUlNpanhSLTVzSUJ6aDJwWVpkUHZZQjdUaTJzdWNnUllrQ1g2N2ctd2VUX2dNS0VjMG1mSk41RExJdEF4YTJLSm01cFNXaTU0Vk1jZ2tvLTN1MWpqdmRMMDB4MGhpM2hCMUdZSDhjYWpKdUtMUlowMXFtTXZkMG9BNlZXd1I5ckZXMUlfMVNYVEhES285QldLSdIBtAJBVV95cUxQNlgyVDE3bDVMdF9aaFVRR2JmSmJzaUFxZlNBSGRlSW1SWm5qZU9ZMDYya0NQdi11bTV1eE9ueWxoVEdqMHcyRnY1ZERYYVV1S0lvdF9TeTVOakgtSGdjam4tNEdDTjZYOUV2YUF1bzJnTFlXUmVZejU0eHNTOHN4M3R1MnJwUEpLa01ua3QtYndjX1QtTUIxUEFfV1o3Y3lxOXpEUlNpanhSLTVzSUJ6aDJwWVpkUHZZQjdUaTJzdWNnUllrQ1g2N2ctd2VUX2dNS0VjMG1mSk41RExJdEF4YTJLSm01cFNXaTU0Vk1jZ2tvLTN1MWpqdmRMMDB4MGhpM2hCMUdZSDhjYWpKdUtMUlowMXFtTXZkMG9BNlZXd1I5ckZXMUlfMVNYVEhES285QldLSQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMitAJBVV95cUxQNlgyVDE3bDVMdF9aaFVRR2JmSmJzaUFxZlNBSGRlSW1SWm5qZU9ZMDYya0NQdi11bTV1eE9ueWxoVEdqMHcyRnY1ZERYYVV1S0lvdF9TeTVOakgtSGdjam4tNEdDTjZYOUV2YUF1bzJnTFlXUmVZejU0eHNTOHN4M3R1MnJwUEpLa01ua3QtYndjX1QtTUIxUEFfV1o3Y3lxOXpEUlNpanhSLTVzSUJ6aDJwWVpkUHZZQjdUaTJzdWNnUllrQ1g2N2ctd2VUX2dNS0VjMG1mSk41RExJdEF4YTJLSm01cFNXaTU0Vk1jZ2tvLTN1MWpqdmRMMDB4MGhpM2hCMUdZSDhjYWpKdUtMUlowMXFtTXZkMG9BNlZXd1I5ckZXMUlfMVNYVEhES285QldLSdIBtAJBVV95cUxQNlgyVDE3bDVMdF9aaFVRR2JmSmJzaUFxZlNBSGRlSW1SWm5qZU9ZMDYya0NQdi11bTV1eE9ueWxoVEdqMHcyRnY1ZERYYVV1S0lvdF9TeTVOakgtSGdjam4tNEdDTjZYOUV2YUF1bzJnTFlXUmVZejU0eHNTOHN4M3R1MnJwUEpLa01ua3QtYndjX1QtTUIxUEFfV1o3Y3lxOXpEUlNpanhSLTVzSUJ6aDJwWVpkUHZZQjdUaTJzdWNnUllrQ1g2N2ctd2VUX2dNS0VjMG1mSk41RExJdEF4YTJLSm01cFNXaTU0Vk1jZ2tvLTN1MWpqdmRMMDB4MGhpM2hCMUdZSDhjYWpKdUtMUlowMXFtTXZkMG9BNlZXd1I5ckZXMUlfMVNYVEhES285QldLSQ?oc=5)
+
+---
+
+### [Silo Pharma Receives USPTO Notice of Allowance for SPC-15 Patent Covering Stress-Related Anxiety and PTSD Prevention - Quiver Quantitative](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWkV0VGpoeldfeE1xTWNhdHdrd21nSUN2cEZyQXhrMGVtMDVFc01RTGtSdkxZZlJuYzdRaC1aYmVzbUpmbG04cEpKcTZsRkxVMm95eHl4dHhCNW9kaC00REdldVVhZ0tEbFlMRWcySV93WHg4QlZSbjhUaU1QajVuTDZEQzliT295NWJXYmt5YlhjRmg0a25lTzFsUG1JQWNDdURoSnN4aTcxYzNiRHpQR1J2MkhyWW8xWFpfNDVOQUxhTVBMUXg4ZXFEcVVNQ09vZG5xdDlGd2ZoMThOeG4yZTFDZw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Quiver Quantitative](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWkV0VGpoeldfeE1xTWNhdHdrd21nSUN2cEZyQXhrMGVtMDVFc01RTGtSdkxZZlJuYzdRaC1aYmVzbUpmbG04cEpKcTZsRkxVMm95eHl4dHhCNW9kaC00REdldVVhZ0tEbFlMRWcySV93WHg4QlZSbjhUaU1QajVuTDZEQzliT295NWJXYmt5YlhjRmg0a25lTzFsUG1JQWNDdURoSnN4aTcxYzNiRHpQR1J2MkhyWW8xWFpfNDVOQUxhTVBMUXg4ZXFEcVVNQ09vZG5xdDlGd2ZoMThOeG4yZTFDZw?oc=5)
+
+---
+
+### [Anxiety increases the risk of stroke by 71%: Heart patients should not be complacent.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQdEV0YVF5WkEzMFFYVDlXWlNhOHJ6NmtCLS1YZFhLMEFlc0VnMFVydFE5d0d5NFVYZUZpWldZZkluWjROVkFPOFJJc01EMWpZREpYR2ZqNmEwOWZGZm9UcnBHRUtJXzhPdHV5MVJWYVd1RE1tRElTemItTWwzWXVFMkdQUlh0T25uV2xnaE9CT0s?oc=5)
+
+2026-12-02 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQdEV0YVF5WkEzMFFYVDlXWlNhOHJ6NmtCLS1YZFhLMEFlc0VnMFVydFE5d0d5NFVYZUZpWldZZkluWjROVkFPOFJJc01EMWpZREpYR2ZqNmEwOWZGZm9UcnBHRUtJXzhPdHV5MVJWYVd1RE1tRElTemItTWwzWXVFMkdQUlh0T25uV2xnaE9CT0s?oc=5)
+
+---
+
+### [Multimodal attention model predicts depression and anxiety on public interview datasets](https://news.google.com/rss/articles/CBMisgFBVV95cUxQOVdOSVN1SWNycXhXQ1R5R1Q4cm54ZFAtYkpKeVVoR05GNVVfX0lzMUlIa3ZZODdnRjFlSkN5N3FaMzlEQ2s5N0N3Z2E5YmZMYnBmR3hyMC1fNkxsUGhyUW5DcVBUVFJ0TWwwalhrVDA1bjhqR2FHXzJBTTRpN0RGLW81UVJhQjEwVks1VHhBbmEzMlV0Ym4tRWxFdk5uVm5EN2luNzhpWlFVVHYxRWxrQ0hB?oc=5)
+
+2026-12-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication; “anxiety” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxQOVdOSVN1SWNycXhXQ1R5R1Q4cm54ZFAtYkpKeVVoR05GNVVfX0lzMUlIa3ZZODdnRjFlSkN5N3FaMzlEQ2s5N0N3Z2E5YmZMYnBmR3hyMC1fNkxsUGhyUW5DcVBUVFJ0TWwwalhrVDA1bjhqR2FHXzJBTTRpN0RGLW81UVJhQjEwVks1VHhBbmEzMlV0Ym4tRWxFdk5uVm5EN2luNzhpWlFVVHYxRWxrQ0hB?oc=5)
+
+---
+
+### [Network Analysis Links Anxiety, Sleep, and FSH in Women With Depression](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRGtZTTNIN29JV0tQaXRKVlVZaXJONEk3Tnd1bk9YeHZPaG1PcHlTanhvQ0hxNUpVQ1NNY2NuZjJLOGhqY29aRWdNQXJLaEtlajNlQ2NMc0NyTDU3MGNHd3k0ejRIOGhXODhlRzI0aXlMNTd0WUp3Q21kbXlWanFoWm5DcmRVa2xDQ29iY2lsaUtZYmFYaHRNMHB3?oc=5)
+
+2026-12-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication; “anxiety” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRGtZTTNIN29JV0tQaXRKVlVZaXJONEk3Tnd1bk9YeHZPaG1PcHlTanhvQ0hxNUpVQ1NNY2NuZjJLOGhqY29aRWdNQXJLaEtlajNlQ2NMc0NyTDU3MGNHd3k0ejRIOGhXODhlRzI0aXlMNTd0WUp3Q21kbXlWanFoWm5DcmRVa2xDQ29iY2lsaUtZYmFYaHRNMHB3?oc=5)
+
+---
+
+### [Sleep markers associated with cognitive decline in anxiety and insomnia cohort](https://news.google.com/rss/articles/CBMipgFBVV95cUxQS3ZXa1pIci1lTHBibnpwUlE0YTFaQllxOENvZm9MUFY5VE5oX1FQQnZxNG9CSHRuUjduY2ZBVWZvUEppRS0xSk8zSnN6dGhmY3EtY3VpTlgxTUhaVmJ0OWxtNkJVblMwemJMQWEyOW10VzZXem9KZWdSVUdZTE1BZHc5bnBwZW5ldEhzeHpaNDJfTDhHaE1xTUl3aFFlMmN3YUNqSGZ3?oc=5)
+
+2026-12-02 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQS3ZXa1pIci1lTHBibnpwUlE0YTFaQllxOENvZm9MUFY5VE5oX1FQQnZxNG9CSHRuUjduY2ZBVWZvUEppRS0xSk8zSnN6dGhmY3EtY3VpTlgxTUhaVmJ0OWxtNkJVblMwemJMQWEyOW10VzZXem9KZWdSVUdZTE1BZHc5bnBwZW5ldEhzeHpaNDJfTDhHaE1xTUl3aFFlMmN3YUNqSGZ3?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

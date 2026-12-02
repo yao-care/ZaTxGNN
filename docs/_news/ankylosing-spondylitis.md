@@ -1,0 +1,86 @@
+---
+layout: default
+title: "axial spondyloarthritis (ankylosing spondylitis) News"
+parent: Health News
+nav_exclude: true
+description: "Health news about axial spondyloarthritis (ankylosing spondylitis). 6 articles, 1 related drugs."
+permalink: /news/ankylosing-spondylitis/
+last_modified_at: 2026-12-02
+---
+
+# axial spondyloarthritis (ankylosing spondylitis) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about axial spondyloarthritis (ankylosing spondylitis)?">
+<strong>axial spondyloarthritis (ankylosing spondylitis)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “axial spondyloarthritis” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs with a related predicted indication</strong>
+<p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
+<ul>
+<li><a href="{{ '/drugs/tocilizumab/' | relative_url }}">Tocilizumab</a></li>
+</ul>
+</div>
+
+## Related News (6)
+
+### [Applying 2026 Guidance to Axial Spondyloarthritis Care - Physicians Weekly](https://news.google.com/rss/articles/CBMimgFBVV95cUxOZHJxendqbjFiYjhoTVNGZVpTcVhfSkVZdW9LUjdYcFJWMTJfWHBubEhBa2NTSmNoald0SGdHM25KeFR0NXI5VERyYUVVajA5ZWEwc0oyQWRwM3RQWlh5Y0ZRb3BpYW9ZVGJjRk1jN1F5azRsZjNhcHA1NVp3VVdidE1BbGZmcUN1S0J4WVZfamVieFJUd3RackFR?oc=5)
+
+2026-12-02
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMimgFBVV95cUxOZHJxendqbjFiYjhoTVNGZVpTcVhfSkVZdW9LUjdYcFJWMTJfWHBubEhBa2NTSmNoald0SGdHM25KeFR0NXI5VERyYUVVajA5ZWEwc0oyQWRwM3RQWlh5Y0ZRb3BpYW9ZVGJjRk1jN1F5azRsZjNhcHA1NVp3VVdidE1BbGZmcUN1S0J4WVZfamVieFJUd3RackFR?oc=5)
+
+---
+
+### [What’s Changing in Axial Spondyloarthritis Management - Physicians Weekly](https://news.google.com/rss/articles/CBMilwFBVV95cUxQUFlhQXFicXZRMnpiSjA0Uk1hWDlaR2RIVDYzS2ViamtCeTZpVTc5ZW5yQVdfeDJuMkU1eUFPck4yNE9IZUwzSXpiOXNCX0tuT3pUQUpMQUR3djBMMk1RS1RBX0lKVjFXVkZ3b0lpRDluRy1xU2tWcFJYU2xoOTQyRk9zcXk5c1BJMm85TndZR0R0OG4tRzZR?oc=5)
+
+2026-12-02
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMilwFBVV95cUxQUFlhQXFicXZRMnpiSjA0Uk1hWDlaR2RIVDYzS2ViamtCeTZpVTc5ZW5yQVdfeDJuMkU1eUFPck4yNE9IZUwzSXpiOXNCX0tuT3pUQUpMQUR3djBMMk1RS1RBX0lKVjFXVkZ3b0lpRDluRy1xU2tWcFJYU2xoOTQyRk9zcXk5c1BJMm85TndZR0R0OG4tRzZR?oc=5)
+
+---
+
+### [The Axial Spondyloarthritis (axSpA) Market is Projected to Grow at an 8.5% CAGR Until 2030](https://news.google.com/rss/articles/CBMingFBVV95cUxQTkd0aWJNczZpRWlydjVWTFQ4YVdUT0pHOUpVWkRKdG1Bc2tZMzNicjFURmJISXA4aWhBY0JXRnRFV3V2TWZnekg3QVJPZEJHeW1obDg1OGNYZlVDYmYyeTZZTDNOTTh4bHpPQWRHTURQRDdvTWFWTERmeDgwNWZ0ZWROVFZ6TWgxdDhteEZXTWtuUkhpbld5cVRvUGVpUQ?oc=5)
+
+2026-12-02
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxQTkd0aWJNczZpRWlydjVWTFQ4YVdUT0pHOUpVWkRKdG1Bc2tZMzNicjFURmJISXA4aWhBY0JXRnRFV3V2TWZnekg3QVJPZEJHeW1obDg1OGNYZlVDYmYyeTZZTDNOTTh4bHpPQWRHTURQRDdvTWFWTERmeDgwNWZ0ZWROVFZ6TWgxdDhteEZXTWtuUkhpbld5cVRvUGVpUQ?oc=5)
+
+---
+
+### [[Interview] ‘No reason to delay effective treatment’: EULAR chief on changing ankylosing spondylitis care - Korea Biomedical Review](https://news.google.com/rss/articles/CBMickFVX3lxTE5KSnhTNHVuTmR4dTZhRFpKanp3dE44YzNiXy1Fang0Z01iSjkxX2I1THFZd1lTc2NwSFVTem5TcDRJekMtOXlSR1dSRk5oNmFjVHJkWVByaXQ2XzFIN00tVUZLZ294SDUtX0JQck0xSnpMd9IBckFVX3lxTE5KSnhTNHVuTmR4dTZhRFpKanp3dE44YzNiXy1Fang0Z01iSjkxX2I1THFZd1lTc2NwSFVTem5TcDRJekMtOXlSR1dSRk5oNmFjVHJkWVByaXQ2XzFIN00tVUZLZ294SDUtX0JQck0xSnpMdw?oc=5)
+
+2026-12-02
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMickFVX3lxTE5KSnhTNHVuTmR4dTZhRFpKanp3dE44YzNiXy1Fang0Z01iSjkxX2I1THFZd1lTc2NwSFVTem5TcDRJekMtOXlSR1dSRk5oNmFjVHJkWVByaXQ2XzFIN00tVUZLZ294SDUtX0JQck0xSnpMd9IBckFVX3lxTE5KSnhTNHVuTmR4dTZhRFpKanp3dE44YzNiXy1Fang0Z01iSjkxX2I1THFZd1lTc2NwSFVTem5TcDRJekMtOXlSR1dSRk5oNmFjVHJkWVByaXQ2XzFIN00tVUZLZ294SDUtX0JQck0xSnpMdw?oc=5)
+
+---
+
+### [Ankylosing Spondylitis Market: How Regulatory Developments Are Shaping Future Market Trends](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdHlTM0pEa1N6YjE1U1UtNjZuSWliTnh6VE9USmJlX3NkeHhpWk1MTWhwUlVwenljZVBjejJqdGVWTHQ3ZEpXSEtYbGlFaVVxclhVVVdGSW4ycWZNRW9lcE1JVHJWQW11OTNUbl9kcFdlOVBxeUFmNVlkVE9DdGtKc2tmdHUzOVdaVG9qRjYtd3ZZZHNaejdCVw?oc=5)
+
+2026-12-01
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdHlTM0pEa1N6YjE1U1UtNjZuSWliTnh6VE9USmJlX3NkeHhpWk1MTWhwUlVwenljZVBjejJqdGVWTHQ3ZEpXSEtYbGlFaVVxclhVVVdGSW4ycWZNRW9lcE1JVHJWQW11OTNUbl9kcFdlOVBxeUFmNVlkVE9DdGtKc2tmdHUzOVdaVG9qRjYtd3ZZZHNaejdCVw?oc=5)
+
+---
+
+### [MHRA approves Alfasigma's Jyseleca for axial spondyloarthritis, with NICE review pending - The Pharma Letter](https://news.google.com/rss/articles/CBMiygFBVV95cUxPTTkzcWtFSXJObjFuaE02NWNMYUVKUFRBU2pJVTN5RmpzbDFkUl9pMjE1YUpMV2R2ZGhsTmhHdWFuaGJyRHplTHlFNENmQU5qVkVkanB1VjAtZVFmZ3RHN2hENEJwdGc1dEp6VnJ0cENQNGQzRWhxR1hFWFlObzhnWUtZWkJ4RHlJZkxuSHhXMjhfakZIdXZTQURBcjdsblU0R2R0bFdWSG1jM3AwNThOa1RYRlQ1X211dU8tRVI2S3hUQXdVQ015eUpR?oc=5)
+
+2026-11-27
+
+Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMiygFBVV95cUxPTTkzcWtFSXJObjFuaE02NWNMYUVKUFRBU2pJVTN5RmpzbDFkUl9pMjE1YUpMV2R2ZGhsTmhHdWFuaGJyRHplTHlFNENmQU5qVkVkanB1VjAtZVFmZ3RHN2hENEJwdGc1dEp6VnJ0cENQNGQzRWhxR1hFWFlObzhnWUtZWkJ4RHlJZkxuSHhXMjhfakZIdXZTQURBcjdsblU0R2R0bFdWSG1jM3AwNThOa1RYRlQ1X211dU8tRVI2S3hUQXdVQ015eUpR?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
