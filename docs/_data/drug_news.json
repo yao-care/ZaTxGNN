@@ -1,4 +1,52 @@
 {
+  "/drugs/abacavir/": [
+    {
+      "url": "/news/abacavir/",
+      "title": "Abacavir News",
+      "count": 2
+    },
+    {
+      "url": "/news/hiv-infection/",
+      "title": "AIDS (HIV infection) News",
+      "count": 2
+    }
+  ],
+  "/drugs/alfuzosin/": [
+    {
+      "url": "/news/alfuzosin/",
+      "title": "Alfuzosin News",
+      "count": 1
+    },
+    {
+      "url": "/news/persistent-fetal-circulation-syndrome/",
+      "title": "PPHN (persistent fetal circulation syndrome) News",
+      "count": 1
+    }
+  ],
+  "/drugs/allopurinol/": [
+    {
+      "url": "/news/allopurinol/",
+      "title": "Allopurinol News",
+      "count": 6
+    },
+    {
+      "url": "/news/immune-mediated-necrotizing-myopathy/",
+      "title": "IMNM (immune-mediated necrotizing myopathy) News",
+      "count": 6
+    }
+  ],
+  "/drugs/amiloride/": [
+    {
+      "url": "/news/amiloride/",
+      "title": "Amiloride News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
   "/drugs/amiodarone/": [
     {
       "url": "/news/amiodarone/",
@@ -15,11 +63,28 @@
     {
       "url": "/news/amlodipine/",
       "title": "Amlodipine News",
+      "count": 3
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
       "count": 1
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "bleed on the brain (intracerebral hemorrhage) News",
+      "count": 1
+    }
+  ],
+  "/drugs/amoxicillin/": [
+    {
+      "url": "/news/amoxicillin/",
+      "title": "Amoxicillin News",
+      "count": 1
+    },
+    {
+      "url": "/news/monoclonal-gammopathy/",
+      "title": "monoclonal gammopathy News",
       "count": 1
     }
   ],
@@ -39,17 +104,41 @@
     {
       "url": "/news/artemether/",
       "title": "Artemether News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/angioedema/",
       "title": "angioedema News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hereditary-angioedema/",
       "title": "hereditary angioedema News",
       "count": 5
+    }
+  ],
+  "/drugs/atazanavir/": [
+    {
+      "url": "/news/atazanavir/",
+      "title": "Atazanavir News",
+      "count": 2
+    },
+    {
+      "url": "/news/hiv-infection/",
+      "title": "AIDS (HIV infection) News",
+      "count": 2
+    }
+  ],
+  "/drugs/atenolol/": [
+    {
+      "url": "/news/atenolol/",
+      "title": "Atenolol News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
     }
   ],
   "/drugs/atropine/": [
@@ -76,6 +165,42 @@
       "count": 8
     }
   ],
+  "/drugs/azithromycin/": [
+    {
+      "url": "/news/azithromycin/",
+      "title": "Azithromycin News",
+      "count": 1
+    },
+    {
+      "url": "/news/monoclonal-gammopathy/",
+      "title": "monoclonal gammopathy News",
+      "count": 1
+    }
+  ],
+  "/drugs/bacitracin/": [
+    {
+      "url": "/news/bacitracin/",
+      "title": "Bacitracin News",
+      "count": 1
+    },
+    {
+      "url": "/news/chagas-cardiomyopathy/",
+      "title": "Chagas disease (chagas cardiomyopathy) News",
+      "count": 1
+    }
+  ],
+  "/drugs/benazepril/": [
+    {
+      "url": "/news/benazepril/",
+      "title": "Benazepril News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
   "/drugs/bimatoprost/": [
     {
       "url": "/news/bimatoprost/",
@@ -88,16 +213,28 @@
       "count": 5
     }
   ],
+  "/drugs/bisoprolol/": [
+    {
+      "url": "/news/bisoprolol/",
+      "title": "Bisoprolol News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
   "/drugs/bupropion/": [
     {
       "url": "/news/bupropion/",
       "title": "Bupropion News",
-      "count": 9
+      "count": 14
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 9
+      "count": 14
     }
   ],
   "/drugs/caffeine/": [
@@ -129,16 +266,40 @@
       "count": 1
     }
   ],
+  "/drugs/captopril/": [
+    {
+      "url": "/news/captopril/",
+      "title": "Captopril News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
   "/drugs/carbamazepine/": [
     {
       "url": "/news/carbamazepine/",
       "title": "Carbamazepine News",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/cancer/",
       "title": "carcinoma (cancer) News",
-      "count": 9
+      "count": 12
+    }
+  ],
+  "/drugs/carvedilol/": [
+    {
+      "url": "/news/carvedilol/",
+      "title": "Carvedilol News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
     }
   ],
   "/drugs/cefpodoxime/": [
@@ -158,20 +319,85 @@
       "count": 3
     }
   ],
+  "/drugs/cefuroxime/": [
+    {
+      "url": "/news/cefuroxime/",
+      "title": "Cefuroxime News",
+      "count": 1
+    },
+    {
+      "url": "/news/monoclonal-gammopathy/",
+      "title": "monoclonal gammopathy News",
+      "count": 1
+    }
+  ],
+  "/drugs/chloramphenicol/": [
+    {
+      "url": "/news/chloramphenicol/",
+      "title": "Chloramphenicol News",
+      "count": 1
+    },
+    {
+      "url": "/news/chagas-cardiomyopathy/",
+      "title": "Chagas disease (chagas cardiomyopathy) News",
+      "count": 1
+    }
+  ],
   "/drugs/chlorobutanol/": [
     {
       "url": "/news/chlorobutanol/",
       "title": "Chlorobutanol News",
-      "count": 10
+      "count": 21
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 9
+      "count": 14
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Tourette's (tourette syndrome) News",
+      "count": 6
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
+      "count": 1
+    }
+  ],
+  "/drugs/chlorthalidone/": [
+    {
+      "url": "/news/chlorthalidone/",
+      "title": "Chlorthalidone News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
+  "/drugs/cilazapril/": [
+    {
+      "url": "/news/cilazapril/",
+      "title": "Cilazapril News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
+  "/drugs/ciprofloxacin/": [
+    {
+      "url": "/news/ciprofloxacin/",
+      "title": "Ciprofloxacin News",
+      "count": 1
+    },
+    {
+      "url": "/news/monoclonal-gammopathy/",
+      "title": "monoclonal gammopathy News",
       "count": 1
     }
   ],
@@ -191,19 +417,19 @@
     {
       "url": "/news/clobetasol/",
       "title": "Clobetasol News",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/cancer/",
       "title": "carcinoma (cancer) News",
-      "count": 9
+      "count": 12
     }
   ],
   "/drugs/clomipramine/": [
     {
       "url": "/news/clomipramine/",
       "title": "Clomipramine News",
-      "count": 23
+      "count": 28
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -213,7 +439,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 9
+      "count": 14
     }
   ],
   "/drugs/clopidogrel/": [
@@ -250,6 +476,18 @@
       "count": 2
     }
   ],
+  "/drugs/darunavir/": [
+    {
+      "url": "/news/darunavir/",
+      "title": "Darunavir News",
+      "count": 2
+    },
+    {
+      "url": "/news/hiv-infection/",
+      "title": "AIDS (HIV infection) News",
+      "count": 2
+    }
+  ],
   "/drugs/dexmedetomidine/": [
     {
       "url": "/news/dexmedetomidine/",
@@ -278,12 +516,12 @@
     {
       "url": "/news/diazepam/",
       "title": "Diazepam News",
-      "count": 10
+      "count": 15
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 9
+      "count": 14
     },
     {
       "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
@@ -291,16 +529,59 @@
       "count": 1
     }
   ],
+  "/drugs/dienogest/": [
+    {
+      "url": "/news/dienogest/",
+      "title": "Dienogest News",
+      "count": 1
+    },
+    {
+      "url": "/news/hypogonadotropic-hypogonadism-with-or-without-anosmia/",
+      "title": "Kallmann syndrome (hypogonadotropic hypogonadism with or without anosmia) News",
+      "count": 1
+    }
+  ],
+  "/drugs/diltiazem/": [
+    {
+      "url": "/news/diltiazem/",
+      "title": "Diltiazem News",
+      "count": 2
+    }
+  ],
   "/drugs/docetaxel/": [
     {
       "url": "/news/docetaxel/",
       "title": "Docetaxel News",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/cancer/",
       "title": "carcinoma (cancer) News",
-      "count": 9
+      "count": 12
+    }
+  ],
+  "/drugs/dolutegravir/": [
+    {
+      "url": "/news/dolutegravir/",
+      "title": "Dolutegravir News",
+      "count": 2
+    },
+    {
+      "url": "/news/hiv-infection/",
+      "title": "AIDS (HIV infection) News",
+      "count": 2
+    }
+  ],
+  "/drugs/doravirine/": [
+    {
+      "url": "/news/doravirine/",
+      "title": "Doravirine News",
+      "count": 2
+    },
+    {
+      "url": "/news/hiv-infection/",
+      "title": "AIDS (HIV infection) News",
+      "count": 2
     }
   ],
   "/drugs/dorzolamide/": [
@@ -318,6 +599,18 @@
       "url": "/news/congestive-heart-failure/",
       "title": "heart failure (congestive heart failure) News",
       "count": 2
+    }
+  ],
+  "/drugs/doxycycline/": [
+    {
+      "url": "/news/doxycycline/",
+      "title": "Doxycycline News",
+      "count": 1
+    },
+    {
+      "url": "/news/chagas-cardiomyopathy/",
+      "title": "Chagas disease (chagas cardiomyopathy) News",
+      "count": 1
     }
   ],
   "/drugs/duloxetine/": [
@@ -344,6 +637,30 @@
       "count": 1
     }
   ],
+  "/drugs/efavirenz/": [
+    {
+      "url": "/news/efavirenz/",
+      "title": "Efavirenz News",
+      "count": 2
+    },
+    {
+      "url": "/news/hiv-infection/",
+      "title": "AIDS (HIV infection) News",
+      "count": 2
+    }
+  ],
+  "/drugs/emtricitabine/": [
+    {
+      "url": "/news/emtricitabine/",
+      "title": "Emtricitabine News",
+      "count": 2
+    },
+    {
+      "url": "/news/hiv-infection/",
+      "title": "AIDS (HIV infection) News",
+      "count": 2
+    }
+  ],
   "/drugs/etoricoxib/": [
     {
       "url": "/news/etoricoxib/",
@@ -354,6 +671,42 @@
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
       "count": 1
+    }
+  ],
+  "/drugs/felodipine/": [
+    {
+      "url": "/news/felodipine/",
+      "title": "Felodipine News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
+  "/drugs/fenoterol/": [
+    {
+      "url": "/news/fenoterol/",
+      "title": "Fenoterol News",
+      "count": 10
+    },
+    {
+      "url": "/news/postural-orthostatic-tachycardia-syndrome/",
+      "title": "POTS (postural orthostatic tachycardia syndrome) News",
+      "count": 10
+    }
+  ],
+  "/drugs/fentanyl/": [
+    {
+      "url": "/news/fentanyl/",
+      "title": "Fentanyl News",
+      "count": 6
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Tourette's (tourette syndrome) News",
+      "count": 6
     }
   ],
   "/drugs/finasteride/": [
@@ -367,7 +720,7 @@
     {
       "url": "/news/flucloxacillin/",
       "title": "Flucloxacillin News",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -375,9 +728,26 @@
       "count": 5
     },
     {
+      "url": "/news/leprosy/",
+      "title": "leprosy News",
+      "count": 3
+    },
+    {
       "url": "/news/rheumatoid-arthritis/",
       "title": "rheumatoid arthritis News",
       "count": 3
+    }
+  ],
+  "/drugs/fosinopril/": [
+    {
+      "url": "/news/fosinopril/",
+      "title": "Fosinopril News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
     }
   ],
   "/drugs/indacaterol/": [
@@ -409,16 +779,88 @@
       "count": 2
     }
   ],
+  "/drugs/irbesartan/": [
+    {
+      "url": "/news/irbesartan/",
+      "title": "Irbesartan News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
+  "/drugs/labetalol/": [
+    {
+      "url": "/news/labetalol/",
+      "title": "Labetalol News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
+  "/drugs/lamivudine/": [
+    {
+      "url": "/news/chronic-hepatitis-c-virus-infection/",
+      "title": "hepatitis C (chronic hepatitis c virus infection) News",
+      "count": 1
+    }
+  ],
+  "/drugs/levofloxacin/": [
+    {
+      "url": "/news/levofloxacin/",
+      "title": "Levofloxacin News",
+      "count": 1
+    },
+    {
+      "url": "/news/monoclonal-gammopathy/",
+      "title": "monoclonal gammopathy News",
+      "count": 1
+    }
+  ],
   "/drugs/levothyroxine/": [
     {
       "url": "/news/levothyroxine/",
       "title": "Levothyroxine News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/bilateral-renal-agenesis/",
       "title": "bilateral renal agenesis News",
       "count": 1
+    },
+    {
+      "url": "/news/potter-sequence/",
+      "title": "Potter syndrome (potter sequence) News",
+      "count": 1
+    }
+  ],
+  "/drugs/lisinopril/": [
+    {
+      "url": "/news/lisinopril/",
+      "title": "Lisinopril News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
+  "/drugs/lopinavir/": [
+    {
+      "url": "/news/lopinavir/",
+      "title": "Lopinavir News",
+      "count": 2
+    },
+    {
+      "url": "/news/hiv-infection/",
+      "title": "AIDS (HIV infection) News",
+      "count": 2
     }
   ],
   "/drugs/lorazepam/": [
@@ -433,11 +875,40 @@
       "count": 15
     }
   ],
+  "/drugs/losartan/": [
+    {
+      "url": "/news/losartan/",
+      "title": "Losartan News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
+  "/drugs/metoprolol/": [
+    {
+      "url": "/news/metoprolol/",
+      "title": "Metoprolol News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
   "/drugs/morphine/": [
     {
       "url": "/news/morphine/",
       "title": "Morphine News",
-      "count": 1
+      "count": 7
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Tourette's (tourette syndrome) News",
+      "count": 6
     },
     {
       "url": "/news/migraine-disorder/",
@@ -449,12 +920,17 @@
     {
       "url": "/news/moxifloxacin/",
       "title": "Moxifloxacin News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/hematopoietic-and-lymphoid-system-neoplasm/",
       "title": "blood cancer (hematopoietic and lymphoid system neoplasm) News",
       "count": 8
+    },
+    {
+      "url": "/news/monoclonal-gammopathy/",
+      "title": "monoclonal gammopathy News",
+      "count": 1
     }
   ],
   "/drugs/naphazoline/": [
@@ -469,6 +945,18 @@
       "count": 5
     }
   ],
+  "/drugs/nevirapine/": [
+    {
+      "url": "/news/nevirapine/",
+      "title": "Nevirapine News",
+      "count": 2
+    },
+    {
+      "url": "/news/hiv-infection/",
+      "title": "AIDS (HIV infection) News",
+      "count": 2
+    }
+  ],
   "/drugs/nitrofurantoin/": [
     {
       "url": "/news/nitrofurantoin/",
@@ -479,6 +967,30 @@
       "url": "/news/rheumatoid-arthritis/",
       "title": "rheumatoid arthritis News",
       "count": 3
+    }
+  ],
+  "/drugs/norfloxacin/": [
+    {
+      "url": "/news/norfloxacin/",
+      "title": "Norfloxacin News",
+      "count": 1
+    },
+    {
+      "url": "/news/monoclonal-gammopathy/",
+      "title": "monoclonal gammopathy News",
+      "count": 1
+    }
+  ],
+  "/drugs/ofloxacin/": [
+    {
+      "url": "/news/ofloxacin/",
+      "title": "Ofloxacin News",
+      "count": 1
+    },
+    {
+      "url": "/news/monoclonal-gammopathy/",
+      "title": "monoclonal gammopathy News",
+      "count": 1
     }
   ],
   "/drugs/orphenadrine/": [
@@ -493,16 +1005,52 @@
       "count": 1
     }
   ],
+  "/drugs/oxytetracycline/": [
+    {
+      "url": "/news/oxytetracycline/",
+      "title": "Oxytetracycline News",
+      "count": 1
+    },
+    {
+      "url": "/news/chagas-cardiomyopathy/",
+      "title": "Chagas disease (chagas cardiomyopathy) News",
+      "count": 1
+    }
+  ],
+  "/drugs/perindopril/": [
+    {
+      "url": "/news/perindopril/",
+      "title": "Perindopril News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
+  "/drugs/potassium/": [
+    {
+      "url": "/news/potassium/",
+      "title": "Potassium News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
   "/drugs/pramipexole/": [
     {
       "url": "/news/pramipexole/",
       "title": "Pramipexole News",
-      "count": 10
+      "count": 15
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 9
+      "count": 14
     },
     {
       "url": "/news/schizophrenia/",
@@ -514,7 +1062,12 @@
     {
       "url": "/news/procaine/",
       "title": "Procaine News",
-      "count": 2
+      "count": 8
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Tourette's (tourette syndrome) News",
+      "count": 6
     },
     {
       "url": "/news/anaphylaxis/",
@@ -522,15 +1075,54 @@
       "count": 2
     }
   ],
+  "/drugs/quinapril/": [
+    {
+      "url": "/news/quinapril/",
+      "title": "Quinapril News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
   "/drugs/ramipril/": [
     {
       "url": "/news/ramipril/",
       "title": "Ramipril News",
+      "count": 2
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
       "count": 1
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "bleed on the brain (intracerebral hemorrhage) News",
+      "count": 1
+    }
+  ],
+  "/drugs/ritonavir/": [
+    {
+      "url": "/news/ritonavir/",
+      "title": "Ritonavir News",
+      "count": 3
+    },
+    {
+      "url": "/news/hiv-infection/",
+      "title": "AIDS (HIV infection) News",
+      "count": 2
+    },
+    {
+      "url": "/news/hepatitis-c/",
+      "title": "hepatitis c (hepatitis C) News",
+      "count": 1
+    },
+    {
+      "url": "/news/chronic-hepatitis-c-virus-infection/",
+      "title": "hepatitis C (chronic hepatitis c virus infection) News",
       "count": 1
     }
   ],
@@ -550,17 +1142,29 @@
     {
       "url": "/news/ropinirole/",
       "title": "Ropinirole News",
-      "count": 10
+      "count": 15
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 9
+      "count": 14
     },
     {
       "url": "/news/schizophrenia/",
       "title": "schizophrenia News",
       "count": 1
+    }
+  ],
+  "/drugs/roxithromycin/": [
+    {
+      "url": "/news/roxithromycin/",
+      "title": "Roxithromycin News",
+      "count": 3
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "leprosy News",
+      "count": 3
     }
   ],
   "/drugs/sacubitril/": [
@@ -608,12 +1212,29 @@
     {
       "url": "/news/telmisartan/",
       "title": "Telmisartan News",
+      "count": 2
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
       "count": 1
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "bleed on the brain (intracerebral hemorrhage) News",
       "count": 1
+    }
+  ],
+  "/drugs/tenofovir/": [
+    {
+      "url": "/news/tenofovir/",
+      "title": "Tenofovir News",
+      "count": 2
+    },
+    {
+      "url": "/news/hiv-infection/",
+      "title": "AIDS (HIV infection) News",
+      "count": 2
     }
   ],
   "/drugs/theophylline/": [
@@ -628,6 +1249,18 @@
       "count": 5
     }
   ],
+  "/drugs/tobramycin/": [
+    {
+      "url": "/news/tobramycin/",
+      "title": "Tobramycin News",
+      "count": 1
+    },
+    {
+      "url": "/news/chagas-cardiomyopathy/",
+      "title": "Chagas disease (chagas cardiomyopathy) News",
+      "count": 1
+    }
+  ],
   "/drugs/tocilizumab/": [
     {
       "url": "/news/tocilizumab/",
@@ -640,16 +1273,33 @@
       "count": 6
     }
   ],
+  "/drugs/trandolapril/": [
+    {
+      "url": "/news/trandolapril/",
+      "title": "Trandolapril News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
   "/drugs/travoprost/": [
     {
       "url": "/news/travoprost/",
       "title": "Travoprost News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
       "count": 2
+    },
+    {
+      "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
+      "title": "SCAD (idiopathic spontaneous coronary artery dissection) News",
+      "count": 1
     }
   ],
   "/drugs/tretinoin/": [
@@ -662,6 +1312,54 @@
       "url": "/news/osteoarthritis/",
       "title": "arthritis (osteoarthritis) News",
       "count": 8
+    }
+  ],
+  "/drugs/triamterene/": [
+    {
+      "url": "/news/triamterene/",
+      "title": "Triamterene News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
+  "/drugs/tyrosine/": [
+    {
+      "url": "/news/tyrosine/",
+      "title": "Tyrosine News",
+      "count": 10
+    },
+    {
+      "url": "/news/postural-orthostatic-tachycardia-syndrome/",
+      "title": "POTS (postural orthostatic tachycardia syndrome) News",
+      "count": 10
+    }
+  ],
+  "/drugs/valsartan/": [
+    {
+      "url": "/news/valsartan/",
+      "title": "Valsartan News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
+    }
+  ],
+  "/drugs/verapamil/": [
+    {
+      "url": "/news/verapamil/",
+      "title": "Verapamil News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
+      "title": "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News",
+      "count": 1
     }
   ],
   "/drugs/warfarin/": [
@@ -679,6 +1377,18 @@
       "url": "/news/rheumatoid-arthritis/",
       "title": "rheumatoid arthritis News",
       "count": 3
+    }
+  ],
+  "/drugs/zidovudine/": [
+    {
+      "url": "/news/zidovudine/",
+      "title": "Zidovudine News",
+      "count": 2
+    },
+    {
+      "url": "/news/hiv-infection/",
+      "title": "AIDS (HIV infection) News",
+      "count": 2
     }
   ]
 }
