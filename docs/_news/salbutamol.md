@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salbutamol. 8 predicted indications."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-04
 ---
 
 # Salbutamol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="What news is there about Salbutamol?">
-<strong>Salbutamol</strong> currently has <strong>3 news articles</strong>, with 8 predicted indications.
+<strong>Salbutamol</strong> currently has <strong>4 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [MPP Laura Smith & MPP Paul Vickers Introduce a Private Member’s Bill to Strengthen Anaphylaxis Awareness in Ontario Overnight Recreational Camps - Laura Smith, MPP | Thornhill](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOcjlWWW4tQzYyVG9QQVRYa2FYQ1dpaG5fbmc1MW90S0R4dEgyN0tiaGU4RFRCVnhWSXBJSWlVc1A3QmpWbnRIUVBnallJSGN3eXc1Y29XRlphYkVGd1JVMmttdjYxclVreFdhd2p2ZUVaQk9JOF9aeXUwOTJqT0JUdUJMVWR3V1JzLWdZSXJXSG5PYWVUcEFJN3Y4R191SWxfRWtaM1R3VDJua1BEWjBaNFlVcGFuLVR3eTgyLUV6cUdmZVJWSkQ5Qld4bno1bnMyT2dXTlM1dkx0bkRzeUdpV3pBd3pTTURndnkyS3Q4cGlBOGZJQnNiVzY2WQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Laura Smith, MPP | Thornhill](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOcjlWWW4tQzYyVG9QQVRYa2FYQ1dpaG5fbmc1MW90S0R4dEgyN0tiaGU4RFRCVnhWSXBJSWlVc1A3QmpWbnRIUVBnallJSGN3eXc1Y29XRlphYkVGd1JVMmttdjYxclVreFdhd2p2ZUVaQk9JOF9aeXUwOTJqT0JUdUJMVWR3V1JzLWdZSXJXSG5PYWVUcEFJN3Y4R191SWxfRWtaM1R3VDJua1BEWjBaNFlVcGFuLVR3eTgyLUV6cUdmZVJWSkQ5Qld4bno1bnMyT2dXTlM1dkx0bkRzeUdpV3pBd3pTTURndnkyS3Q4cGlBOGZJQnNiVzY2WQ?oc=5)
+
+---
 
 ### [Postoperative Anal Stenosis Outcomes Linked to Specific Traditional Chinese Medicine Syndromes](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ2U2WU1uSWRHazlKR2s1MUlCc25hWHBHR29KRHZ4V3dTRVlqMDFZYUpaV1d4dzBOY2FhMFlEYUJHcEI4eEsxbDZPaWdGR2lPUEE0MTlfRnJ1Yml6cEY5UXpPTGpWTnV6ZklHRF83OXhmVmQ1ZVhMZjNLU1k0SDVtamQtZWJfZV9pWWRUcmFfSFc2NnJWUFlxWFVlbm1CLUE1V3lUMzlUX05iSTdDWVJ6eklBb2Y5S01ua2Nj?oc=5)
 

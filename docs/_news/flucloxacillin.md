@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flucloxacillin. 10 predicted indications."
 permalink: /news/flucloxacillin/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Flucloxacillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Flucloxacillin?">
-<strong>Flucloxacillin</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Flucloxacillin</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Flucloxacillin with the late
 <p><a href="{{ '/drugs/flucloxacillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Gilead and Eisai update on Jyseleca development in rheumatoid arthritis - The Pharma Letter](https://news.google.com/rss/articles/CBMitgFBVV95cUxPejVWeHYxMEVkRXRhZUFHVWZUektOYkxnejBxOTNreGktN1dnTnlpemdQaU9ocUx1eVAtcjZBSXg0U1lERXVIQmlQSFlYU0ZxNHE0TWk4djJ1OFJTakFTSjJVazhtRVVNb1A3dGtDOUs0NUhYTTdPWHNrMF9kMjBjU0lOa01TajEwNXA3Qmdxb0RuUUFaRUk2TXRVQnJ2QXdRekFzb0lUeFVzUnZmb1RyVENUODVMQQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMitgFBVV95cUxPejVWeHYxMEVkRXRhZUFHVWZUektOYkxnejBxOTNreGktN1dnTnlpemdQaU9ocUx1eVAtcjZBSXg0U1lERXVIQmlQSFlYU0ZxNHE0TWk4djJ1OFJTakFTSjJVazhtRVVNb1A3dGtDOUs0NUhYTTdPWHNrMF9kMjBjU0lOa01TajEwNXA3Qmdxb0RuUUFaRUk2TXRVQnJ2QXdRekFzb0lUeFVzUnZmb1RyVENUODVMQQ?oc=5)
+
+---
 
 ### [Teaching inclusion, building belonging: challenging stigma against leprosy (Hansen’s disease) through inclusive education - Education International](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQS3otcklZYmQyMWF1QmNPV2NDdWcxTHJoN1RHQ2Jqai1SdXJfNWdndmFVNGVuS2VmZmpibEJFSXVPOUI0YS14aFNIQTI5ZThnbFdyb1JTNGx0X2NhWXJyV2lGT0owZnhfTHZuQTJCdGJaYm1IUjZ2Q3ZoT0J3TEZ1bHNYX0REUDZuYmktRWE5WG9HdzFpOUxlN0JDeVdWTEpYYnRrS2VRTTJvdWtrTV9PbTRDSVVDbmNDRVVMcGZFUTVUUHBCU25Fa1JFZE5yaTdOaVlBSk1MWUx3anBPMnNTeVQ1cmVSa00?oc=5)
 

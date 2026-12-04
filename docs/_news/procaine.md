@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Procaine. 10 predicted indications."
 permalink: /news/procaine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Procaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Procaine?">
-<strong>Procaine</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
+<strong>Procaine</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Procaine with the latest hea
 <p><a href="{{ '/drugs/procaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [MPP Laura Smith & MPP Paul Vickers Introduce a Private Member’s Bill to Strengthen Anaphylaxis Awareness in Ontario Overnight Recreational Camps - Laura Smith, MPP | Thornhill](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOcjlWWW4tQzYyVG9QQVRYa2FYQ1dpaG5fbmc1MW90S0R4dEgyN0tiaGU4RFRCVnhWSXBJSWlVc1A3QmpWbnRIUVBnallJSGN3eXc1Y29XRlphYkVGd1JVMmttdjYxclVreFdhd2p2ZUVaQk9JOF9aeXUwOTJqT0JUdUJMVWR3V1JzLWdZSXJXSG5PYWVUcEFJN3Y4R191SWxfRWtaM1R3VDJua1BEWjBaNFlVcGFuLVR3eTgyLUV6cUdmZVJWSkQ5Qld4bno1bnMyT2dXTlM1dkx0bkRzeUdpV3pBd3pTTURndnkyS3Q4cGlBOGZJQnNiVzY2WQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Laura Smith, MPP | Thornhill](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOcjlWWW4tQzYyVG9QQVRYa2FYQ1dpaG5fbmc1MW90S0R4dEgyN0tiaGU4RFRCVnhWSXBJSWlVc1A3QmpWbnRIUVBnallJSGN3eXc1Y29XRlphYkVGd1JVMmttdjYxclVreFdhd2p2ZUVaQk9JOF9aeXUwOTJqT0JUdUJMVWR3V1JzLWdZSXJXSG5PYWVUcEFJN3Y4R191SWxfRWtaM1R3VDJua1BEWjBaNFlVcGFuLVR3eTgyLUV6cUdmZVJWSkQ5Qld4bno1bnMyT2dXTlM1dkx0bkRzeUdpV3pBd3pTTURndnkyS3Q4cGlBOGZJQnNiVzY2WQ?oc=5)
+
+---
 
 ### [Mum's heartbreaking plea as daughter with Tourette's is left isolated at school - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJ1SFZLUWlwWXFYSmR5dnNfa09OMDhWZ05zRE95WjJPenBlaG93NWZ1ay1ydTdYR1hLaDRGazlCT0ZkV0doUWFQM1NJVG5sVkdnbFVWVGJxRnJRQ3FXY2xSbEpzOVoxbllpWTk2X0tlUzBuWXdfeXVhZ1JMbVR1elEzdGk0SWhhYU5LdF9FaFk3UlVaQ3FFcWVyZjRaajg?oc=5)
 

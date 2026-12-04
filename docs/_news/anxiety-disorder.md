@@ -3,9 +3,9 @@ layout: default
 title: "anxiety (anxiety disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxiety (anxiety disorder). 15 articles, 4 related drugs."
+description: "Health news about anxiety (anxiety disorder). 30 articles, 4 related drugs."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-04
 ---
 
 # anxiety (anxiety disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="What news is there about anxiety (anxiety disorder)?">
-<strong>anxiety (anxiety disorder)</strong> currently has <strong>15 news articles</strong> and 4 related drugs.
+<strong>anxiety (anxiety disorder)</strong> currently has <strong>30 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,95 @@ This page brings together the latest health news about “anxiety” and lists t
 </ul>
 </div>
 
-## Related News (15)
+## Related News (30)
+
+### [More than 1 in 3 young adults in Italy report anxiety or depression - Anadolu Ajansı](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUGlwUWtiSnZaYUlvdVEyZGtLS1ZpTTEyUGV2dzREeVNoMGhRYlpwOXRvS2hyTXdLb1c0aXhQLWM3emdPUzQ3cnJvWFo5WUdHOE92eU5ETHFUUkZIdnNRLUJfX0tNMHQ2bVNkNV9vMGdTWDFWZEc0MW5lbE1vdk5fbW5MUWk4OEFyVEhEQWVCZ2U5NUhYYjRyakw4Uy1OZUN1bl90V2tfWTljQlU?oc=5)
+
+2026-12-04
+
+Source: [Anadolu Ajansı](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUGlwUWtiSnZaYUlvdVEyZGtLS1ZpTTEyUGV2dzREeVNoMGhRYlpwOXRvS2hyTXdLb1c0aXhQLWM3emdPUzQ3cnJvWFo5WUdHOE92eU5ETHFUUkZIdnNRLUJfX0tNMHQ2bVNkNV9vMGdTWDFWZEc0MW5lbE1vdk5fbW5MUWk4OEFyVEhEQWVCZ2U5NUhYYjRyakw4Uy1OZUN1bl90V2tfWTljQlU?oc=5)
+
+---
+
+### [Crisis anxiety fuels supermarket boom](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSTZrMWdrakpTNWRuYURzem9relotV0IxLVBaQ2J1dHE1NWNNSS0tQ3FTOGJkdDZQODkxNWZ1cmE5WGItWERLcm1YRWhPdGd4S3lXd0pQM3RwclBqcG5tZ0dremdVMmdJTWpqWGNScjQycnA5OWNUUG5lZ3dmU0p6Q3BEMkp6cjQwQWRv?oc=5)
+
+2026-12-04
+
+Source: [eKathimerini.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSTZrMWdrakpTNWRuYURzem9relotV0IxLVBaQ2J1dHE1NWNNSS0tQ3FTOGJkdDZQODkxNWZ1cmE5WGItWERLcm1YRWhPdGd4S3lXd0pQM3RwclBqcG5tZ0dremdVMmdJTWpqWGNScjQycnA5OWNUUG5lZ3dmU0p6Q3BEMkp6cjQwQWRv?oc=5)
+
+---
+
+### [Prince Harry uses it for anxiety, Miley Cyrus said it saved her life. What is EMDR? - Yahoo News Canada](https://news.google.com/rss/articles/CBMifEFVX3lxTE91dXJHbm4wdTcyYUdCd0psV1BabjgzUXBKMVFBN1I1eWNpWWR1NGJmSndIdS02M2RFQTh3SkVoYW1OdUJJQTh1WmtyVkdSR1pDY0paaml3ZDRuNzhDNkRNcGdxQjhQWFdvcWc5THR4TVJ1eVV1bG92b3U2N28?oc=5)
+
+2026-12-04
+
+Source: [Yahoo News Canada](https://news.google.com/rss/articles/CBMifEFVX3lxTE91dXJHbm4wdTcyYUdCd0psV1BabjgzUXBKMVFBN1I1eWNpWWR1NGJmSndIdS02M2RFQTh3SkVoYW1OdUJJQTh1WmtyVkdSR1pDY0paaml3ZDRuNzhDNkRNcGdxQjhQWFdvcWc5THR4TVJ1eVV1bG92b3U2N28?oc=5)
+
+---
+
+### [Treating anxiety and OCD in neurodivergent youth: What individualized care looks like](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQkU5VnZ4azhtUVVVeGNSMU00X3dreXN4alhzNWw3UDNqeTVLMWxqZzBoRkZPdHNPaTRZeWEwMThPLVAwZF82MnUtV1JwdkwyNUFQbGxEWDFmUWRwU1NwTUNvb3YyVGplN0FPcTlNdDliZjY4b2VOMktMV2NEcUNsU241TEV0R0NYY3JWSlVuYjhBTlMwMDFYeXNEdF8wTHA1bkZjSHhkLVJfN3Rqbnc3V2NWSjdONWlRdllSaTdsYnUzMTJSdGpGTGxlV3BuakhT?oc=5)
+
+2026-12-04
+
+Source: [KVIA](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQkU5VnZ4azhtUVVVeGNSMU00X3dreXN4alhzNWw3UDNqeTVLMWxqZzBoRkZPdHNPaTRZeWEwMThPLVAwZF82MnUtV1JwdkwyNUFQbGxEWDFmUWRwU1NwTUNvb3YyVGplN0FPcTlNdDliZjY4b2VOMktMV2NEcUNsU241TEV0R0NYY3JWSlVuYjhBTlMwMDFYeXNEdF8wTHA1bkZjSHhkLVJfN3Rqbnc3V2NWSjdONWlRdllSaTdsYnUzMTJSdGpGTGxlV3BuakhT?oc=5)
+
+---
+
+### [The herb linked to better memory, lower anxiety and Alzheimer’s protection - The Independent](https://news.google.com/rss/articles/CBMivAFBVV95cUxPS2tvODJ5ZW44dXpwbmI4S3ZJaVl1OWg2WnRqd2xIU2dBX1QxTWJEdzZjeWtkWkVoTEtRT0xFcGZzX1p1QVZkaGJxTTZISURiQl9mSEYyR0lMVnZabzlCQjc1QnQ0aXFFSFZCNi1uTjFrSDFnOVI0TzlHSXdjTjNvR1Q5WG1QYzBJX1NGWUFxX3diWk0wNUZZRWtJN0pmeFU1Y0pKUjVrWkNhMERIcWl1RFZzS3VBakpJbjdocA?oc=5)
+
+2026-12-04
+
+Source: [The Independent](https://news.google.com/rss/articles/CBMivAFBVV95cUxPS2tvODJ5ZW44dXpwbmI4S3ZJaVl1OWg2WnRqd2xIU2dBX1QxTWJEdzZjeWtkWkVoTEtRT0xFcGZzX1p1QVZkaGJxTTZISURiQl9mSEYyR0lMVnZabzlCQjc1QnQ0aXFFSFZCNi1uTjFrSDFnOVI0TzlHSXdjTjNvR1Q5WG1QYzBJX1NGWUFxX3diWk0wNUZZRWtJN0pmeFU1Y0pKUjVrWkNhMERIcWl1RFZzS3VBakpJbjdocA?oc=5)
+
+---
+
+### [Load shedding causes frustration, anxiety for local businesses](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZk5JUVRsM0xlUGlCdE1fRFBvR0xZQ2NsUjVYQlJ1dUJMc0kycVFwdmVIV1F0ZGprNUdOVGdpWl9iWVFxNl9tZmk3bEVOa25aODVOQkhsb0VtRXJHdHhqSFRMc1hmRmw1aVE0VENWWDdrWDRRdmVzRHhsc3BaRlZraWd1TlNGMTNnMnFNSjdjQ1NRUDRXYXFZMFNBbG9FVFU?oc=5)
+
+2026-12-04
+
+Source: [KUAM](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZk5JUVRsM0xlUGlCdE1fRFBvR0xZQ2NsUjVYQlJ1dUJMc0kycVFwdmVIV1F0ZGprNUdOVGdpWl9iWVFxNl9tZmk3bEVOa25aODVOQkhsb0VtRXJHdHhqSFRMc1hmRmw1aVE0VENWWDdrWDRRdmVzRHhsc3BaRlZraWd1TlNGMTNnMnFNSjdjQ1NRUDRXYXFZMFNBbG9FVFU?oc=5)
+
+---
+
+### [Supportive employment helps Charlotte woman with anxiety rebuild confidence and find work - The Business Journals](https://news.google.com/rss/articles/CBMipAFBVV95cUxORXU2N0dIS1pvU1Y4Vy15ZUVpNVJTeHAtbm40QXdPdWRzLUxFam85enVhWmhUdUtyZ2szeXZEWXhFT2hZWk1RTS1kTzJkWDZiOWU5RmpTdVRqc3puYjEtMDVfczJNTXZIWHBqWWEwdVVLMEM1QUNqQW5ZVHVTamxPakFkZ0VFUl9KaC02T1dJXzd1Y0ZRWlA1TXVYQ0ZUazJ3emc5Uw?oc=5)
+
+2026-12-04
+
+Source: [The Business Journals](https://news.google.com/rss/articles/CBMipAFBVV95cUxORXU2N0dIS1pvU1Y4Vy15ZUVpNVJTeHAtbm40QXdPdWRzLUxFam85enVhWmhUdUtyZ2szeXZEWXhFT2hZWk1RTS1kTzJkWDZiOWU5RmpTdVRqc3puYjEtMDVfczJNTXZIWHBqWWEwdVVLMEM1QUNqQW5ZVHVTamxPakFkZ0VFUl9KaC02T1dJXzd1Y0ZRWlA1TXVYQ0ZUazJ3emc5Uw?oc=5)
+
+---
+
+### [Big Tech warning fuels fresh anxiety over crypto security - Middle East Online](https://news.google.com/rss/articles/CBMilgFBVV95cUxQMzB3UEo3amQ3Nmh1ZlNSLXI1aWdsTG54eHJ5TFprZk96dTFFOWp3dllMSVpSb1BnSnp6Q1lpUzAwVnJraURQN20zOGU0SHNVSEd2R2Zub01OZ0ZBbXdYTHlqWHFOQ3puOHFxMl82RVlBWEdyX3REal9Rd1Z2cUIwNnI4T2ZPbERqYVl4NW5ERDM0QkRFZXc?oc=5)
+
+2026-12-04
+
+Source: [Middle East Online](https://news.google.com/rss/articles/CBMilgFBVV95cUxQMzB3UEo3amQ3Nmh1ZlNSLXI1aWdsTG54eHJ5TFprZk96dTFFOWp3dllMSVpSb1BnSnp6Q1lpUzAwVnJraURQN20zOGU0SHNVSEd2R2Zub01OZ0ZBbXdYTHlqWHFOQ3puOHFxMl82RVlBWEdyX3REal9Rd1Z2cUIwNnI4T2ZPbERqYVl4NW5ERDM0QkRFZXc?oc=5)
+
+---
+
+### [Beware of the vicious cycle of cardiovascular disease and anxiety.](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
+
+2026-12-04
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
+
+---
+
+### [Initial UCSF Gender Psychiatry Cohort Reports High Mood, Anxiety, and Self-Harm](https://news.google.com/rss/articles/CBMipAFBVV95cUxOTElwMjNHczFOMjd1aHJodXlIaDJDTnU5TVdSZElDQWs4cW9ZbWV6TkhTUlF0c0pCeWpINS1nUWpodUtPdHNoMm9aRXRfVkZQY3VBYXlNT1VRbHg5ZWNQTG5vNWhZOUo1a1F0VTNZWVZwdFl0enZnYW5hWlp4ZVpSYzJsVERCaEFURmpnM1hpa3c3c1Vlbm16LWpmTURYa3RqdXNfcg?oc=5)
+
+2026-12-03
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxOTElwMjNHczFOMjd1aHJodXlIaDJDTnU5TVdSZElDQWs4cW9ZbWV6TkhTUlF0c0pCeWpINS1nUWpodUtPdHNoMm9aRXRfVkZQY3VBYXlNT1VRbHg5ZWNQTG5vNWhZOUo1a1F0VTNZWVZwdFl0enZnYW5hWlp4ZVpSYzJsVERCaEFURmpnM1hpa3c3c1Vlbm16LWpmTURYa3RqdXNfcg?oc=5)
+
+---
+
+### [Anticipatory anxiety undermines return-to-work plans: Beneva - Benefits and Pensions Monitor](https://news.google.com/rss/articles/CBMixwFBVV95cUxQUTRVWFZSelpUU2RZSS1Gb1ZVTGJZLWxIQVR2czlWdHhMcldmdzdfS0pROXhtS0JDbmxOWkx1eUNxQW5TVEh6R0VZZWtTTGNSWjdOS09jTXZoUVV3RVhXc09GTFlpYTZlN1gyeHlrT0Z5bDNMNE9FRGIwaVdFeEFYWFpCY1FNNVBQNGxUSzJ4VXN0b3pmNXh1b2hWTF9ETVdRRXlKNXBZSmliN0NKU1R3VXRRRDc0empVbEkzZjN0VGlpS1FPYzZ3?oc=5)
+
+2026-12-03
+
+Source: [Benefits and Pensions Monitor](https://news.google.com/rss/articles/CBMixwFBVV95cUxQUTRVWFZSelpUU2RZSS1Gb1ZVTGJZLWxIQVR2czlWdHhMcldmdzdfS0pROXhtS0JDbmxOWkx1eUNxQW5TVEh6R0VZZWtTTGNSWjdOS09jTXZoUVV3RVhXc09GTFlpYTZlN1gyeHlrT0Z5bDNMNE9FRGIwaVdFeEFYWFpCY1FNNVBQNGxUSzJ4VXN0b3pmNXh1b2hWTF9ETVdRRXlKNXBZSmliN0NKU1R3VXRRRDc0empVbEkzZjN0VGlpS1FPYzZ3?oc=5)
+
+---
 
 ### [Rising Psychological Risk Factor May Fuel Young Adult Anxiety - Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVXVMTS0tUkRZYnF4bVBDRTc4OS12d2g5c0x0OWVjd2oxTHpubmJIQjBWeFljRnM4Y2NQdzRqY2llVDdPN0tmZGxQTDFZdHNKaUdPc1BEenhyaUFtcnJ4eV8wVmt3V29NZk1KbVRjRkN0UG0xenMtQklwNTk4QmFBUU1GZW5sWlVPbWlF?oc=5)
 
@@ -159,6 +247,38 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPR
 2026-12-02
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQS3ZXa1pIci1lTHBibnpwUlE0YTFaQllxOENvZm9MUFY5VE5oX1FQQnZxNG9CSHRuUjduY2ZBVWZvUEppRS0xSk8zSnN6dGhmY3EtY3VpTlgxTUhaVmJ0OWxtNkJVblMwemJMQWEyOW10VzZXem9KZWdSVUdZTE1BZHc5bnBwZW5ldEhzeHpaNDJfTDhHaE1xTUl3aFFlMmN3YUNqSGZ3?oc=5)
+
+---
+
+### [Is Fear of the Unknown Fueling Anxiety in Young Adults?](https://news.google.com/rss/articles/CBMilgFBVV95cUxNc3g1TTZKUWZIelZ6VEVpQUxwd09JR2xhM2dJcjJ6bXpuNzlBZ20zX2dEM2RLUkZKb0hqanNJbG1wTDZmU1BPeEp6d1BVSDE5SV9VZkJZYlNZOEl2U0oxS3FGR3JwdkFuZ0E1WkRSY3MzekIzd0VQazhiT3k5aVo4eWJqbWp1YkowTW1sZVZJQkJwaG56ZHc?oc=5)
+
+2026-12-01
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMilgFBVV95cUxNc3g1TTZKUWZIelZ6VEVpQUxwd09JR2xhM2dJcjJ6bXpuNzlBZ20zX2dEM2RLUkZKb0hqanNJbG1wTDZmU1BPeEp6d1BVSDE5SV9VZkJZYlNZOEl2U0oxS3FGR3JwdkFuZ0E1WkRSY3MzekIzd0VQazhiT3k5aVo4eWJqbWp1YkowTW1sZVZJQkJwaG56ZHc?oc=5)
+
+---
+
+### [Chatbots Offer Short-Term Youth Depression Relief but Lack Consistent Anxiety Benefits](https://news.google.com/rss/articles/CBMisAFBVV95cUxPcTdCZHY5LXk5RUp4Z0JZYldXVHhSeDAySHRRdHNaWWh4S1UweVZHNF9xT1FyUy1mT2dxLVZPdC1sZ1c5Y2ZubVRIM0RrdV9qTlpaeUt5WHR0Ymg5QTdCMkUwMy1qX2ViWFc1dUc3T3kzak82R2s1djc3QWh1RVZ5dUN3U0pzcUc1NmFuc3NNUFdxcWFBamVtS2VFUnZjZ0RoZzAyWDZRT21Rdm1NbjgwZQ?oc=5)
+
+2026-11-30
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxPcTdCZHY5LXk5RUp4Z0JZYldXVHhSeDAySHRRdHNaWWh4S1UweVZHNF9xT1FyUy1mT2dxLVZPdC1sZ1c5Y2ZubVRIM0RrdV9qTlpaeUt5WHR0Ymg5QTdCMkUwMy1qX2ViWFc1dUc3T3kzak82R2s1djc3QWh1RVZ5dUN3U0pzcUc1NmFuc3NNUFdxcWFBamVtS2VFUnZjZ0RoZzAyWDZRT21Rdm1NbjgwZQ?oc=5)
+
+---
+
+### [Internet-Based Therapy Reduces Anxiety and Depression Symptoms in Children and Adolescents](https://news.google.com/rss/articles/CBMitgFBVV95cUxPWVZQUDljcTRfZEhMZ0hLNFhxbVlkMGNGZFNyQ09FelpkUEw1WnNQeW9JX1lMV04xdDJWS1ZTMWgwS1NkSUJndDBzY0NFbjhyMFAzMGMtdzg3cE5NTHNDRTZDX3VSVFJvZHE2SEN2UTBNaEc3MGdMemcxZ004enRZY3RJUGtmWE90a3dYLU9GSDRlMHBsRXlsRzdFUExGNW9iNjVNdDkwRWZLa0ZLaV9PcC14UWlrdw?oc=5)
+
+2026-11-27
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitgFBVV95cUxPWVZQUDljcTRfZEhMZ0hLNFhxbVlkMGNGZFNyQ09FelpkUEw1WnNQeW9JX1lMV04xdDJWS1ZTMWgwS1NkSUJndDBzY0NFbjhyMFAzMGMtdzg3cE5NTHNDRTZDX3VSVFJvZHE2SEN2UTBNaEc3MGdMemcxZ004enRZY3RJUGtmWE90a3dYLU9GSDRlMHBsRXlsRzdFUExGNW9iNjVNdDkwRWZLa0ZLaV9PcC14UWlrdw?oc=5)
+
+---
+
+### [“Had Been Waiting” ILLIT’s MOKA Returns After a Hiatus Due to Anxiety Symptoms [Health Talk]](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4VXNaS0hzTnI0OHJoc1ZSNV9icGtlY0IxdG01QW5KVXZMZjE3OEViMDZVWVYyWmMyRmIyWEVZZTZ3RTZ3SzFQRHNobVdmWkx2UHNKQWFyNDM?oc=5)
+
+2026-11-27
+
+Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4VXNaS0hzTnI0OHJoc1ZSNV9icGtlY0IxdG01QW5KVXZMZjE3OEViMDZVWVYyWmMyRmIyWEVZZTZ3RTZ3SzFQRHNobVdmWkx2UHNKQWFyNDM?oc=5)
 
 ---
 

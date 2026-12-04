@@ -3,9 +3,9 @@ layout: default
 title: "carcinoma (cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about carcinoma (cancer). 12 articles, 3 related drugs."
+description: "Health news about carcinoma (cancer). 22 articles, 3 related drugs."
 permalink: /news/cancer/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # carcinoma (cancer) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about carcinoma (cancer)?">
-<strong>carcinoma (cancer)</strong> currently has <strong>12 news articles</strong> and 3 related drugs.
+<strong>carcinoma (cancer)</strong> currently has <strong>22 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,87 @@ This page brings together the latest health news about “carcinoma” and lists
 </ul>
 </div>
 
-## Related News (12)
+## Related News (22)
+
+### [Blood tests for cancer are on the rise. One of them saved her life - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fbFc3cElJRG1hdVcxZVhlaW1mRVZSdENUZmF3WXEtYTU3cVkyOGRiWEYwSXdaQ2swdi0yTWRES3VOVlppR0hvZVktMURaMVcwdU5B?oc=5)
+
+2026-12-04
+
+Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fbFc3cElJRG1hdVcxZVhlaW1mRVZSdENUZmF3WXEtYTU3cVkyOGRiWEYwSXdaQ2swdi0yTWRES3VOVlppR0hvZVktMURaMVcwdU5B?oc=5)
+
+---
+
+### [Jin Sung, battling blood cancer, shares story of wife's fall accident: "She needed six stitches on her head" [Jeon Hyun-moo Plan 4] [Byeolbyeol TV]](https://news.google.com/rss/articles/CBMihAFBVV95cUxOYno3ajhqOGMtRjF3T0I3czJrQ2RJRWdzbUhKM2Y4UG9IamhScWJKYkN2bFZzYVBJbVBRenZRSGlESGJlZDlZTUM3ZWFrQXEyWHRIUlcwTEowcGNuRDJnSU5XQzRkbkVqTGZEaW1jRzljaDN4NXJWWnhwbWxaUzRiUHRtRlc?oc=5)
+
+2026-12-04
+
+Source: [스타뉴스](https://news.google.com/rss/articles/CBMihAFBVV95cUxOYno3ajhqOGMtRjF3T0I3czJrQ2RJRWdzbUhKM2Y4UG9IamhScWJKYkN2bFZzYVBJbVBRenZRSGlESGJlZDlZTUM3ZWFrQXEyWHRIUlcwTEowcGNuRDJnSU5XQzRkbkVqTGZEaW1jRzljaDN4NXJWWnhwbWxaUzRiUHRtRlc?oc=5)
+
+---
+
+### [Young adults lived near hazardous waste sites. One cancer pattern stood out](https://news.google.com/rss/articles/CBMingFBVV95cUxOVzE5Q0lBaDZBQ1h2b25CTUJlbTB6REFtZEdpZkxSb0ZkQ3B0U1MxYkhyeWZyTm9JVGJ2eW5YVGJEdU9lV2NGdUdrWlhaampXSHJoNG00ZFBsWkdCN0IzTEoxOVdmVzlxQXdNY25uMkthbXRIeXdBMml5ZDR6RnFheEZCMkc5c1Q3MUY4S0FFXzEyNEh6eGxWVG5uS0lCUQ?oc=5)
+
+2026-12-04
+
+Source: [Newsweek](https://news.google.com/rss/articles/CBMingFBVV95cUxOVzE5Q0lBaDZBQ1h2b25CTUJlbTB6REFtZEdpZkxSb0ZkQ3B0U1MxYkhyeWZyTm9JVGJ2eW5YVGJEdU9lV2NGdUdrWlhaampXSHJoNG00ZFBsWkdCN0IzTEoxOVdmVzlxQXdNY25uMkthbXRIeXdBMml5ZDR6RnFheEZCMkc5c1Q3MUY4S0FFXzEyNEh6eGxWVG5uS0lCUQ?oc=5)
+
+---
+
+### [“A mixture of grief and relief”: Olympic champion Elinor Barker forced to retire from cycling early after serious crash and lingering concussion; French pro Aurélien Paret-Peintre diagnosed with blood cancer + more on the live blog](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DY0cyeEtKd0VvVHJ3Vy1oNEhlbWR4dXVpalcyNzN1WFVtNDNmbTliWHgwQ01NZ2VlbzRXNnFDcW9xc1hTbFlIeGl0WjNWTW5ieXdzY1JuZ1lGeWZxdk1qM1YwaC0?oc=5)
+
+2026-12-04
+
+Source: [Road.cc](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DY0cyeEtKd0VvVHJ3Vy1oNEhlbWR4dXVpalcyNzN1WFVtNDNmbTliWHgwQ01NZ2VlbzRXNnFDcW9xc1hTbFlIeGl0WjNWTW5ieXdzY1JuZ1lGeWZxdk1qM1YwaC0?oc=5)
+
+---
+
+### [Decathlon’s Aurelien Paret-Peintre announces ‘malignant’ blood cancer diagnosis - The New York Times](https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ1dscG1oM1dwX2VDSm14VVZnRzRjenNTWFU1Q3dWR3pYNElxb2JhSUt4ZTNpdG81QTBGM2g5alc3TGVWb3lEN1VmMFF5aFNVZHlfTzl1d3NyWk5KZktPdWlRSllaT21rY1UwVXhpSjlES3Z1V0xYZXRUNXh0Sll5aEdYQmFSTlE4a09VUC14ZkJES2ItUEtkWkJaTlFKdjlRTUlhU2UtOVVWSUF2MnR6eGZaSDlRUQ?oc=5)
+
+2026-12-04
+
+Source: [The New York Times](https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ1dscG1oM1dwX2VDSm14VVZnRzRjenNTWFU1Q3dWR3pYNElxb2JhSUt4ZTNpdG81QTBGM2g5alc3TGVWb3lEN1VmMFF5aFNVZHlfTzl1d3NyWk5KZktPdWlRSllaT21rY1UwVXhpSjlES3Z1V0xYZXRUNXh0Sll5aEdYQmFSTlE4a09VUC14ZkJES2ItUEtkWkJaTlFKdjlRTUlhU2UtOVVWSUF2MnR6eGZaSDlRUQ?oc=5)
+
+---
+
+### [My itchy legs turned out to be the first sign of a deadly cancer - Daily Mail](https://news.google.com/rss/articles/CBMipgFBVV95cUxOU1o4MGkzOUp1ZkNnSi1XeE5qOS1SakFkZ1VDZU1Udml1QmpDamozeFRmZ1VFRVlUdVZ1T1lrZndYcDRJaGJWdVdwM0lPakJBNGk1VHdVQ0RmTzFubWxYcVZ2QlZVWnBRbTU1QVF2dFRNRlE0VEtnNloyMmV3VkVSOFVJWjg4aGpUcmpYeVI1X0xJZWlFeDV2MGF5TXlzYW04Z0RWUnZ3?oc=5)
+
+2026-12-04
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMipgFBVV95cUxOU1o4MGkzOUp1ZkNnSi1XeE5qOS1SakFkZ1VDZU1Udml1QmpDamozeFRmZ1VFRVlUdVZ1T1lrZndYcDRJaGJWdVdwM0lPakJBNGk1VHdVQ0RmTzFubWxYcVZ2QlZVWnBRbTU1QVF2dFRNRlE0VEtnNloyMmV3VkVSOFVJWjg4aGpUcmpYeVI1X0xJZWlFeDV2MGF5TXlzYW04Z0RWUnZ3?oc=5)
+
+---
+
+### [﻿﻿Celltrion’s blood cancer treatment ‘Truxima’ holds No. 1 U.S. market share for 9 straight months](https://news.google.com/rss/articles/CBMicEFVX3lxTE5EQXlweWhWNVZ1VzZ1YnQ3NUpxV3h1LWdzNV9OZk52YzNUUmtKVmRHRnBJa243MVRQbm95VDB5QmtaNWVOU3RocXJlMHB6dlRVREhTbnpKQS1USTRhZ2VIWm51ZG1XM1BwcVhocGNibFfSAXBBVV95cUxOREF5cHloVjVWdVc2dWJ0NzVKcVd4dS1nczVfTmZOdmMzVFJrSlZkR0ZwSWtuNzFUUG5veVQweUJrWjVlTlN0aHFyZTBwenZUVURIU256SkEtVEk0YWdlSFpudWRtVzNQcHFYaHBjYmxX?oc=5)
+
+2026-12-04
+
+Source: [더바이오](https://news.google.com/rss/articles/CBMicEFVX3lxTE5EQXlweWhWNVZ1VzZ1YnQ3NUpxV3h1LWdzNV9OZk52YzNUUmtKVmRHRnBJa243MVRQbm95VDB5QmtaNWVOU3RocXJlMHB6dlRVREhTbnpKQS1USTRhZ2VIWm51ZG1XM1BwcVhocGNibFfSAXBBVV95cUxOREF5cHloVjVWdVc2dWJ0NzVKcVd4dS1nczVfTmZOdmMzVFJrSlZkR0ZwSWtuNzFUUG5veVQweUJrWjVlTlN0aHFyZTBwenZUVURIU256SkEtVEk0YWdlSFpudWRtVzNQcHFYaHBjYmxX?oc=5)
+
+---
+
+### [Arizona Lt. Gov.-elect John Giles diagnosed with blood cancer](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOb2ZQVk1FWkx6aGhzTzBlanhyTVNmZ0xmaHJELS1NOWNjTW9xR3FpRHM1M0NOZm5aNUE5eHhTeE90RnROdnpDNi1jOG82Z0Ftc2R5V1JZRTE4MHZadklYcm5sRXExT19IaF9NWFI4eEVsWmtUUGFjajlsX1ZlVFI0bXVXWkQ3a3hkdzVLc2dLRmQ2MEs2aW5fV3NFSTc5TDJRdmt0b1oySFNPVktLM20xNWU0RG9NMkRGTkpmZVJtUzRjMmE5SnVSb2hTSTdmUXNR?oc=5)
+
+2026-12-04
+
+Source: [KVOA](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOb2ZQVk1FWkx6aGhzTzBlanhyTVNmZ0xmaHJELS1NOWNjTW9xR3FpRHM1M0NOZm5aNUE5eHhTeE90RnROdnpDNi1jOG82Z0Ftc2R5V1JZRTE4MHZadklYcm5sRXExT19IaF9NWFI4eEVsWmtUUGFjajlsX1ZlVFI0bXVXWkQ3a3hkdzVLc2dLRmQ2MEs2aW5fV3NFSTc5TDJRdmt0b1oySFNPVktLM20xNWU0RG9NMkRGTkpmZVJtUzRjMmE5SnVSb2hTSTdmUXNR?oc=5)
+
+---
+
+### [Gold in an old arthritis drug carries a compound that kills cancer cells in the lab](https://news.google.com/rss/articles/CBMiekFVX3lxTE4zVVdaR2dFV3hGemRzNFBfZ25KQ0JLRUx1cGFvWmZYc29EZy1RUXdpZTF3NW5wTXlvVEJLaUxFazV4UzdBOWl3ZGtLTEFDYjQzR2NmR2gzdmlUOG9TUWIxMnFDb3VfcTMzOXZEMnNQOUFEcVV4LTlfTTlB?oc=5)
+
+2026-12-03
+
+Source: [Phys.org](https://news.google.com/rss/articles/CBMiekFVX3lxTE4zVVdaR2dFV3hGemRzNFBfZ25KQ0JLRUx1cGFvWmZYc29EZy1RUXdpZTF3NW5wTXlvVEJLaUxFazV4UzdBOWl3ZGtLTEFDYjQzR2NmR2gzdmlUOG9TUWIxMnFDb3VfcTMzOXZEMnNQOUFEcVV4LTlfTTlB?oc=5)
+
+---
+
+### [Does DMARD Use After Lung Cancer in RA Affect Survival?](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLXlSNkpmeE81dkdGdG00ZV9QU1hhRnJHeWI2OXpyV1h6akh3VEdtbkIxRlF6RGtycWFlcUFTNVlLc01qOHk2Mm96RkRiRDV0OUx0XzhjbVNvbVUzQ21jOGlZNHk1OEo4SktKM19hdFdaa0lzUVdQUWJPWTVDdjl5ZTFhSXhBOFU2ZUxsemtkZWV6VlcwaEU5a2pDM3J4ZmkxSUNOWDFTWDlMdw?oc=5)
+
+2026-12-03
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLXlSNkpmeE81dkdGdG00ZV9QU1hhRnJHeWI2OXpyV1h6akh3VEdtbkIxRlF6RGtycWFlcUFTNVlLc01qOHk2Mm96RkRiRDV0OUx0XzhjbVNvbVUzQ21jOGlZNHk1OEo4SktKM19hdFdaa0lzUVdQUWJPWTVDdjl5ZTFhSXhBOFU2ZUxsemtkZWV6VlcwaEU5a2pDM3J4ZmkxSUNOWDFTWDlMdw?oc=5)
+
+---
 
 ### [Rutgers Cancer Institute and RWJBarnabas Health to Share Discoveries in Blood Cancer Research at Expo - Rutgers University](https://news.google.com/rss/articles/CBMivgFBVV95cUxON3NuT2s0RF9zOGIwNEJvckd5NUNlWnlXWmFXZFZfRTlKLTJnb0JtcU9LelBkSkt6ampwY2ktcXJVQndwWkJoMkZoVGFXZmZhQll5SjRoZVlVZFRFMU1KNmVFVEJvZXAwOWljb3Q4T3I5ejFXMi1xNmtnb3AyX0p5YVpSaWkxWDZCUGM5RXg3dV81LXM4VDRUbmNRM3lyd3VEc0U0ZlQydXctbUhPcy1EVkg4VFhqV3Nhd2k1OUh3?oc=5)
 

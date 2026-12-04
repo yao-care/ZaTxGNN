@@ -3,9 +3,9 @@ layout: default
 title: "angioedema News"
 parent: Health News
 nav_exclude: true
-description: "Health news about angioedema. 7 articles, 1 related drugs."
+description: "Health news about angioedema. 10 articles, 1 related drugs."
 permalink: /news/angioedema/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # angioedema News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about angioedema?">
-<strong>angioedema</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<strong>angioedema</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ This page brings together the latest health news about “angioedema” and list
 </ul>
 </div>
 
-## Related News (7)
+## Related News (10)
+
+### [Production pause may limit US supplies of acute HAE treatment - Angioedema News](https://news.google.com/rss/articles/CBMikAFBVV95cUxOY3FscW5JVVdlVEhta3BqT0R0Mmc4QmVSNG5pYUJyVl9wQmZMbk5KRldZWWFfVTNjdlBsSzE0eEJXaDVyMlMzLVlPQkFlanpUTWJ2RlZ4WW1pVWdvSHF4NU1IRVdMakRLdmhESm9fRkhjak85MVZWR3ZjUGphLUdfSnRCbDhXWWJURDhFUUVPTk0?oc=5)
+
+2026-12-03
+
+Source: [Angioedema News](https://news.google.com/rss/articles/CBMikAFBVV95cUxOY3FscW5JVVdlVEhta3BqT0R0Mmc4QmVSNG5pYUJyVl9wQmZMbk5KRldZWWFfVTNjdlBsSzE0eEJXaDVyMlMzLVlPQkFlanpUTWJ2RlZ4WW1pVWdvSHF4NU1IRVdMakRLdmhESm9fRkhjak85MVZWR3ZjUGphLUdfSnRCbDhXWWJURDhFUUVPTk0?oc=5)
+
+---
 
 ### [Neuraxial Anesthesia for Vaginal Hysterectomy in a Patient With Angioedema of Uncertain Mechanism: A Case Report](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd25EOU9hU2FnU1E1Z0dWMV95R2daSWg0MGQteDhhZHJEY3FRdy1lRDRzcloyZzV1MGVXX0RlcHRTZzBNdkRHYVNjYVVvVERLY3F5NWRyR3Z3LWhfeE1XMDBhVTdTWS1QTDM5RS1FOGJGM0NHY3h1MDRrN1NLOTkzLXRmMEZlQlZ4cFJoVm1BelVmeDhaSl9xNkM4RFIwNzdGdlFTZGhLZGxyUmUzNlFfaXU2ODAxSThzZVR1eEc0RmFKQVNnNm1UNUVnNHRCNlJrUHNBT0V3RFlrZWZLNG04dFNVUWo?oc=5)
 
 2026-12-03
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd25EOU9hU2FnU1E1Z0dWMV95R2daSWg0MGQteDhhZHJEY3FRdy1lRDRzcloyZzV1MGVXX0RlcHRTZzBNdkRHYVNjYVVvVERLY3F5NWRyR3Z3LWhfeE1XMDBhVTdTWS1QTDM5RS1FOGJGM0NHY3h1MDRrN1NLOTkzLXRmMEZlQlZ4cFJoVm1BelVmeDhaSl9xNkM4RFIwNzdGdlFTZGhLZGxyUmUzNlFfaXU2ODAxSThzZVR1eEc0RmFKQVNnNm1UNUVnNHRCNlJrUHNBT0V3RFlrZWZLNG04dFNVUWo?oc=5)
+
+---
+
+### [Hereditary Angioedema (HAE) Market to Reach US$9.7 Billion](https://news.google.com/rss/articles/CBMilwFBVV95cUxOc1k2TnlUY0VRVlg4d1lDZHh1dVgwSFlDQUJ4OHBOQnUwWEtVbVF4NWJqRWJFM1JsMTJ2ZWFoMjRXNVdRZmE3RlgwN0NJOE1CVWtub0NiUTdwVjRTcHRqUnRmdmFsS1hDbmRraU12cU8zX3lwR3U5Wmt2dDBHSDFFZ1JHYkNPUEQ5ZklXRU5UVG9uRTVtWVdZ?oc=5)
+
+2026-12-03
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxOc1k2TnlUY0VRVlg4d1lDZHh1dVgwSFlDQUJ4OHBOQnUwWEtVbVF4NWJqRWJFM1JsMTJ2ZWFoMjRXNVdRZmE3RlgwN0NJOE1CVWtub0NiUTdwVjRTcHRqUnRmdmFsS1hDbmRraU12cU8zX3lwR3U5Wmt2dDBHSDFFZ1JHYkNPUEQ5ZklXRU5UVG9uRTVtWVdZ?oc=5)
 
 ---
 
@@ -61,6 +77,14 @@ Source: [Angioedema News](https://news.google.com/rss/articles/CBMikwFBVV95cUxPV
 2026-11-30
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EYWg4N3ZfTmhGX3ppaG9hT1lCak9VWjVWdnRNYVNPT1gtczNoSldiMkYyaEVlZmNlcnJLMFRWdkdBT3R6TTZWM0Q4bXF2QUtsTG9GVDFGanZXZnhD?oc=5)
+
+---
+
+### [Symptom-Free Child Carries Pathogenic SERPING1 Variant in Hereditary Angioedema Pedigree Study](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYUlucDZ5TERpZ25TdjdDYjJvRmN3N19GZTlWTUVhOUxnMmF5aERpSVF6cWlKTVR0SWo2OU96czN1V3hjQUNPSnZWd0RYQmFwM3FFbnhPQ0E5UUs1OXh4MVllMTVyT2dqazFJZ0pDSDlzVkhpSi1DWVd5dTBUUjdBM0p2U244d2pnWjcwelRIdDBYcjMteDQtYjN0VkxGLUJ0a21aU0NtN0JyVkkzcHQ4SGV1WnRXT2hFenlv?oc=5)
+
+2026-11-30
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYUlucDZ5TERpZ25TdjdDYjJvRmN3N19GZTlWTUVhOUxnMmF5aERpSVF6cWlKTVR0SWo2OU96czN1V3hjQUNPSnZWd0RYQmFwM3FFbnhPQ0E5UUs1OXh4MVllMTVyT2dqazFJZ0pDSDlzVkhpSi1DWVd5dTBUUjdBM0p2U244d2pnWjcwelRIdDBYcjMteDQtYjN0VkxGLUJ0a21aU0NtN0JyVkkzcHQ4SGV1WnRXT2hFenlv?oc=5)
 
 ---
 

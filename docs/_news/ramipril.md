@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ramipril. 9 predicted indications."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Ramipril News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Ramipril?">
-<strong>Ramipril</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
+<strong>Ramipril</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Ramipril with the latest hea
 <li>Braddock syndrome</li>
 <li>brain stem infarction</li>
 <li>Prinzmetal angina</li>
-<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 bleed on the brain</span></li>
+<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 brain bleed</span></li>
 <li>ABri amyloidosis</li>
 <li>cerebral artery occlusion</li>
 </ul></li>
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Ramipril with the latest hea
 <p><a href="{{ '/drugs/ramipril/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
 
 ### [Man in his sixties suffers fractured skull and bleed on the brain in Aldi car park attack - West Bridgford Wire](https://news.google.com/rss/articles/CBMivAFBVV95cUxPVkpxcU9PenB5eS1udmViNFpZVUI3bXhKeGdUMHlBUjUxNzF0NDF5a3VvbndnSkcwaVBVYi1rZV9xcVRtaE9MUi1NQTREWHQya3NSQ1BPWUVvMF9xeWxHblo4R1FzRlhLU2djZjBFS1ZBanBsVElDSUFiQU9fejBDeUphSVd2UUZ2LXJwdjlDNUg2NHBWTG5KZmlDQ3p5bXM4SlZFSlVodWZRNnczWkNqSVFURkZfLUxpQ21VdA?oc=5)
 
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Ramipril with the latest hea
 <span class="news-basis">Link: “bleed on the brain” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [West Bridgford Wire](https://news.google.com/rss/articles/CBMivAFBVV95cUxPVkpxcU9PenB5eS1udmViNFpZVUI3bXhKeGdUMHlBUjUxNzF0NDF5a3VvbndnSkcwaVBVYi1rZV9xcVRtaE9MUi1NQTREWHQya3NSQ1BPWUVvMF9xeWxHblo4R1FzRlhLU2djZjBFS1ZBanBsVElDSUFiQU9fejBDeUphSVd2UUZ2LXJwdjlDNUg2NHBWTG5KZmlDQ3p5bXM4SlZFSlVodWZRNnczWkNqSVFURkZfLUxpQ21VdA?oc=5)
+
+---
+
+### [TikTok prank driver jailed after friend flew off bonnet and suffered brain bleed](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sOGN3WXdISlBJSDNsX201RUlmc2dFbll4MjNtM3F4T0R1TTJMWFRvUlRobUNiVy03ODNPeGRYX1A2QlYxc1BVRTdGSjJnSUZkd1VIVjlLZHJnXzA?oc=5)
+
+2026-12-01 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sOGN3WXdISlBJSDNsX201RUlmc2dFbll4MjNtM3F4T0R1TTJMWFRvUlRobUNiVy03ODNPeGRYX1A2QlYxc1BVRTdGSjJnSUZkd1VIVjlLZHJnXzA?oc=5)
 
 ---
 

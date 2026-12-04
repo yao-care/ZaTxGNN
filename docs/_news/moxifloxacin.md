@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Moxifloxacin. 9 predicted indications."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Moxifloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Moxifloxacin?">
-<strong>Moxifloxacin</strong> currently has <strong>9 news articles</strong>, with 9 predicted indications.
+<strong>Moxifloxacin</strong> currently has <strong>14 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ This page combines the AI-predicted indications for Moxifloxacin with the latest
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (14)
+
+### [Jin Sung, battling blood cancer, shares story of wife's fall accident: "She needed six stitches on her head" [Jeon Hyun-moo Plan 4] [Byeolbyeol TV]](https://news.google.com/rss/articles/CBMihAFBVV95cUxOYno3ajhqOGMtRjF3T0I3czJrQ2RJRWdzbUhKM2Y4UG9IamhScWJKYkN2bFZzYVBJbVBRenZRSGlESGJlZDlZTUM3ZWFrQXEyWHRIUlcwTEowcGNuRDJnSU5XQzRkbkVqTGZEaW1jRzljaDN4NXJWWnhwbWxaUzRiUHRtRlc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [스타뉴스](https://news.google.com/rss/articles/CBMihAFBVV95cUxOYno3ajhqOGMtRjF3T0I3czJrQ2RJRWdzbUhKM2Y4UG9IamhScWJKYkN2bFZzYVBJbVBRenZRSGlESGJlZDlZTUM3ZWFrQXEyWHRIUlcwTEowcGNuRDJnSU5XQzRkbkVqTGZEaW1jRzljaDN4NXJWWnhwbWxaUzRiUHRtRlc?oc=5)
+
+---
+
+### [“A mixture of grief and relief”: Olympic champion Elinor Barker forced to retire from cycling early after serious crash and lingering concussion; French pro Aurélien Paret-Peintre diagnosed with blood cancer + more on the live blog](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DY0cyeEtKd0VvVHJ3Vy1oNEhlbWR4dXVpalcyNzN1WFVtNDNmbTliWHgwQ01NZ2VlbzRXNnFDcW9xc1hTbFlIeGl0WjNWTW5ieXdzY1JuZ1lGeWZxdk1qM1YwaC0?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [Road.cc](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DY0cyeEtKd0VvVHJ3Vy1oNEhlbWR4dXVpalcyNzN1WFVtNDNmbTliWHgwQ01NZ2VlbzRXNnFDcW9xc1hTbFlIeGl0WjNWTW5ieXdzY1JuZ1lGeWZxdk1qM1YwaC0?oc=5)
+
+---
+
+### [Decathlon’s Aurelien Paret-Peintre announces ‘malignant’ blood cancer diagnosis - The New York Times](https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ1dscG1oM1dwX2VDSm14VVZnRzRjenNTWFU1Q3dWR3pYNElxb2JhSUt4ZTNpdG81QTBGM2g5alc3TGVWb3lEN1VmMFF5aFNVZHlfTzl1d3NyWk5KZktPdWlRSllaT21rY1UwVXhpSjlES3Z1V0xYZXRUNXh0Sll5aEdYQmFSTlE4a09VUC14ZkJES2ItUEtkWkJaTlFKdjlRTUlhU2UtOVVWSUF2MnR6eGZaSDlRUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [The New York Times](https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ1dscG1oM1dwX2VDSm14VVZnRzRjenNTWFU1Q3dWR3pYNElxb2JhSUt4ZTNpdG81QTBGM2g5alc3TGVWb3lEN1VmMFF5aFNVZHlfTzl1d3NyWk5KZktPdWlRSllaT21rY1UwVXhpSjlES3Z1V0xYZXRUNXh0Sll5aEdYQmFSTlE4a09VUC14ZkJES2ItUEtkWkJaTlFKdjlRTUlhU2UtOVVWSUF2MnR6eGZaSDlRUQ?oc=5)
+
+---
+
+### [﻿﻿Celltrion’s blood cancer treatment ‘Truxima’ holds No. 1 U.S. market share for 9 straight months](https://news.google.com/rss/articles/CBMicEFVX3lxTE5EQXlweWhWNVZ1VzZ1YnQ3NUpxV3h1LWdzNV9OZk52YzNUUmtKVmRHRnBJa243MVRQbm95VDB5QmtaNWVOU3RocXJlMHB6dlRVREhTbnpKQS1USTRhZ2VIWm51ZG1XM1BwcVhocGNibFfSAXBBVV95cUxOREF5cHloVjVWdVc2dWJ0NzVKcVd4dS1nczVfTmZOdmMzVFJrSlZkR0ZwSWtuNzFUUG5veVQweUJrWjVlTlN0aHFyZTBwenZUVURIU256SkEtVEk0YWdlSFpudWRtVzNQcHFYaHBjYmxX?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [더바이오](https://news.google.com/rss/articles/CBMicEFVX3lxTE5EQXlweWhWNVZ1VzZ1YnQ3NUpxV3h1LWdzNV9OZk52YzNUUmtKVmRHRnBJa243MVRQbm95VDB5QmtaNWVOU3RocXJlMHB6dlRVREhTbnpKQS1USTRhZ2VIWm51ZG1XM1BwcVhocGNibFfSAXBBVV95cUxOREF5cHloVjVWdVc2dWJ0NzVKcVd4dS1nczVfTmZOdmMzVFJrSlZkR0ZwSWtuNzFUUG5veVQweUJrWjVlTlN0aHFyZTBwenZUVURIU256SkEtVEk0YWdlSFpudWRtVzNQcHFYaHBjYmxX?oc=5)
+
+---
+
+### [Arizona Lt. Gov.-elect John Giles diagnosed with blood cancer](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOb2ZQVk1FWkx6aGhzTzBlanhyTVNmZ0xmaHJELS1NOWNjTW9xR3FpRHM1M0NOZm5aNUE5eHhTeE90RnROdnpDNi1jOG82Z0Ftc2R5V1JZRTE4MHZadklYcm5sRXExT19IaF9NWFI4eEVsWmtUUGFjajlsX1ZlVFI0bXVXWkQ3a3hkdzVLc2dLRmQ2MEs2aW5fV3NFSTc5TDJRdmt0b1oySFNPVktLM20xNWU0RG9NMkRGTkpmZVJtUzRjMmE5SnVSb2hTSTdmUXNR?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [KVOA](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOb2ZQVk1FWkx6aGhzTzBlanhyTVNmZ0xmaHJELS1NOWNjTW9xR3FpRHM1M0NOZm5aNUE5eHhTeE90RnROdnpDNi1jOG82Z0Ftc2R5V1JZRTE4MHZadklYcm5sRXExT19IaF9NWFI4eEVsWmtUUGFjajlsX1ZlVFI0bXVXWkQ3a3hkdzVLc2dLRmQ2MEs2aW5fV3NFSTc5TDJRdmt0b1oySFNPVktLM20xNWU0RG9NMkRGTkpmZVJtUzRjMmE5SnVSb2hTSTdmUXNR?oc=5)
+
+---
 
 ### [Is It Time to Screen for Monoclonal Gammopathy of Undetermined Significance? - MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTFBheTQ0VUxHMDJjWDZGdnhxNHRVZDFMYndXS29SZEk1MnBKblNmSWszU2JnWGJ6LURHaVJjclNZaU1pTEg2VUJKN2VwTlhycElOZWl3anFzQnJ4OXdaRDZ2VDlIRlJidWZuYWNYSWdqaw?oc=5)
 

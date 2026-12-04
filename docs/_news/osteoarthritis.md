@@ -3,9 +3,9 @@ layout: default
 title: "arthritis (osteoarthritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about arthritis (osteoarthritis). 8 articles, 4 related drugs."
+description: "Health news about arthritis (osteoarthritis). 15 articles, 4 related drugs."
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-04
 ---
 
 # arthritis (osteoarthritis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="What news is there about arthritis (osteoarthritis)?">
-<strong>arthritis (osteoarthritis)</strong> currently has <strong>8 news articles</strong> and 4 related drugs.
+<strong>arthritis (osteoarthritis)</strong> currently has <strong>15 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,63 @@ This page brings together the latest health news about “arthritis” and lists
 </ul>
 </div>
 
-## Related News (8)
+## Related News (15)
+
+### [2une In Previews: WBRZ anchor emceeing Arthritis Foundation's Jingle Bell Run](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDBoQ3JCZW9EOWxteVhPOW4waEFVbzl1X2I0N3h6SXNDY2ZaeXBZcGd0M2swUE1xTHN5UWNKMlBTMGkwZHNwZEUxd3lIdkt4RGtBanJNMXZyc3hiS3J1RHQ3alNUSVpHc2pxTFpjdjBYckVyVHhkT1FCZHpOQ0VRSTg0SGxiRnp5WWlObFhWb214VTllTjhFUHU3QlBQMVR0am1HUDJn?oc=5)
+
+2026-12-04
+
+Source: [WBRZ](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDBoQ3JCZW9EOWxteVhPOW4waEFVbzl1X2I0N3h6SXNDY2ZaeXBZcGd0M2swUE1xTHN5UWNKMlBTMGkwZHNwZEUxd3lIdkt4RGtBanJNMXZyc3hiS3J1RHQ3alNUSVpHc2pxTFpjdjBYckVyVHhkT1FCZHpOQ0VRSTg0SGxiRnp5WWlObFhWb214VTllTjhFUHU3QlBQMVR0am1HUDJn?oc=5)
+
+---
+
+### [Gold in an old arthritis drug carries a compound that kills cancer cells in the lab](https://news.google.com/rss/articles/CBMiekFVX3lxTE4zVVdaR2dFV3hGemRzNFBfZ25KQ0JLRUx1cGFvWmZYc29EZy1RUXdpZTF3NW5wTXlvVEJLaUxFazV4UzdBOWl3ZGtLTEFDYjQzR2NmR2gzdmlUOG9TUWIxMnFDb3VfcTMzOXZEMnNQOUFEcVV4LTlfTTlB?oc=5)
+
+2026-12-03
+
+Source: [Phys.org](https://news.google.com/rss/articles/CBMiekFVX3lxTE4zVVdaR2dFV3hGemRzNFBfZ25KQ0JLRUx1cGFvWmZYc29EZy1RUXdpZTF3NW5wTXlvVEJLaUxFazV4UzdBOWl3ZGtLTEFDYjQzR2NmR2gzdmlUOG9TUWIxMnFDb3VfcTMzOXZEMnNQOUFEcVV4LTlfTTlB?oc=5)
+
+---
+
+### [Psoriatic Arthritis: Very Low Disease Activity Proves Elusive in the Real World - MedPage Today](https://news.google.com/rss/articles/CBMiakFVX3lxTE11aVJ1elI4UkpMN0pwWC1wTVdCeHZORFppeWRNTVlqQzd5M0U2dTl2TzR6OS1CSDVnenlxZ1F3YXJWLVJPX0QyemMwQlNHeWtER1FtSDdpY2pHOHFoem1Kc1R4ajI4WGdub2c?oc=5)
+
+2026-12-03
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiakFVX3lxTE11aVJ1elI4UkpMN0pwWC1wTVdCeHZORFppeWRNTVlqQzd5M0U2dTl2TzR6OS1CSDVnenlxZ1F3YXJWLVJPX0QyemMwQlNHeWtER1FtSDdpY2pHOHFoem1Kc1R4ajI4WGdub2c?oc=5)
+
+---
+
+### [Gilead and Eisai update on Jyseleca development in rheumatoid arthritis - The Pharma Letter](https://news.google.com/rss/articles/CBMitgFBVV95cUxPejVWeHYxMEVkRXRhZUFHVWZUektOYkxnejBxOTNreGktN1dnTnlpemdQaU9ocUx1eVAtcjZBSXg0U1lERXVIQmlQSFlYU0ZxNHE0TWk4djJ1OFJTakFTSjJVazhtRVVNb1A3dGtDOUs0NUhYTTdPWHNrMF9kMjBjU0lOa01TajEwNXA3Qmdxb0RuUUFaRUk2TXRVQnJ2QXdRekFzb0lUeFVzUnZmb1RyVENUODVMQQ?oc=5)
+
+2026-12-03
+
+Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMitgFBVV95cUxPejVWeHYxMEVkRXRhZUFHVWZUektOYkxnejBxOTNreGktN1dnTnlpemdQaU9ocUx1eVAtcjZBSXg0U1lERXVIQmlQSFlYU0ZxNHE0TWk4djJ1OFJTakFTSjJVazhtRVVNb1A3dGtDOUs0NUhYTTdPWHNrMF9kMjBjU0lOa01TajEwNXA3Qmdxb0RuUUFaRUk2TXRVQnJ2QXdRekFzb0lUeFVzUnZmb1RyVENUODVMQQ?oc=5)
+
+---
+
+### [A new approach for psoriasis and psoriatic arthritis care - Open Access Government](https://news.google.com/rss/articles/CBMipAFBVV95cUxOMGdOeGtPWV9LT1Zrc3ViNFJ4dE9LQ01BVm1KUU14aTQycFFUZWh2ZmhTX0hwM1ByZm5BT095ZFladTc5c0pheG1wZ0IxQnJKcmJzaEVrWHVXY2xrUTJCWGJXelgyM3ZIYXBya1BkTi1Hd1Vad2YzemhXRlExOGNiUmxIYUgwVWh5TDdadXZ5dHhJQ3U3V0NwdFV3Uy1hZHpLNjFYbg?oc=5)
+
+2026-12-03
+
+Source: [Open Access Government](https://news.google.com/rss/articles/CBMipAFBVV95cUxOMGdOeGtPWV9LT1Zrc3ViNFJ4dE9LQ01BVm1KUU14aTQycFFUZWh2ZmhTX0hwM1ByZm5BT095ZFladTc5c0pheG1wZ0IxQnJKcmJzaEVrWHVXY2xrUTJCWGJXelgyM3ZIYXBya1BkTi1Hd1Vad2YzemhXRlExOGNiUmxIYUgwVWh5TDdadXZ5dHhJQ3U3V0NwdFV3Uy1hZHpLNjFYbg?oc=5)
+
+---
+
+### [New Research Questions Effectiveness of Turmeric Supplements in Managing Arthritis Pain - Medical Dialogues](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQY0ppbkFEemEzdDUzeXRuSkVmM2liaWxPRll1SVZJX0tJU0VoVWVVNnBtaWtfOTlWdnVuSnFfRjIwc2dNWEhQTTZ3N1hqWGgzZUV5MGVIV1NTaHplVDVzMjR5WWI5YURVRHFSWkZBckRvX3B5UlNMTVlyUFM4UnJEb3BKaWg2WjE1QXdWZzBFTTY2UndfM0lteThSYlNnYmNXM09xMzBwb241anFPN3RMdFZwVjZ4aG9sNnhncWFkWGFDTFNITnlIcW9DMl9PS3ZZOWhTTjA0SFdoUkJ2cWlwV1hGX2JTQdIB5gFBVV95cUxQY0ppbkFEemEzdDUzeXRuSkVmM2liaWxPRll1SVZJX0tJU0VoVWVVNnBtaWtfOTlWdnVuSnFfRjIwc2dNWEhQTTZ3N1hqWGgzZUV5MGVIV1NTaHplVDVzMjR5WWI5YURVRHFSWkZBckRvX3B5UlNMTVlyUFM4UnJEb3BKaWg2WjE1QXdWZzBFTTY2UndfM0lteThSYlNnYmNXM09xMzBwb241anFPN3RMdFZwVjZ4aG9sNnhncWFkWGFDTFNITnlIcW9DMl9PS3ZZOWhTTjA0SFdoUkJ2cWlwV1hGX2JTQQ?oc=5)
+
+2026-12-03
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQY0ppbkFEemEzdDUzeXRuSkVmM2liaWxPRll1SVZJX0tJU0VoVWVVNnBtaWtfOTlWdnVuSnFfRjIwc2dNWEhQTTZ3N1hqWGgzZUV5MGVIV1NTaHplVDVzMjR5WWI5YURVRHFSWkZBckRvX3B5UlNMTVlyUFM4UnJEb3BKaWg2WjE1QXdWZzBFTTY2UndfM0lteThSYlNnYmNXM09xMzBwb241anFPN3RMdFZwVjZ4aG9sNnhncWFkWGFDTFNITnlIcW9DMl9PS3ZZOWhTTjA0SFdoUkJ2cWlwV1hGX2JTQdIB5gFBVV95cUxQY0ppbkFEemEzdDUzeXRuSkVmM2liaWxPRll1SVZJX0tJU0VoVWVVNnBtaWtfOTlWdnVuSnFfRjIwc2dNWEhQTTZ3N1hqWGgzZUV5MGVIV1NTaHplVDVzMjR5WWI5YURVRHFSWkZBckRvX3B5UlNMTVlyUFM4UnJEb3BKaWg2WjE1QXdWZzBFTTY2UndfM0lteThSYlNnYmNXM09xMzBwb241anFPN3RMdFZwVjZ4aG9sNnhncWFkWGFDTFNITnlIcW9DMl9PS3ZZOWhTTjA0SFdoUkJ2cWlwV1hGX2JTQQ?oc=5)
+
+---
+
+### [Korea expands coverage of UCB’s Bimzelx to treat psoriatic arthritis and ankylosing spondylitis - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16NDBoYWxnbU1LTDdHVnA2VzA2QXlSb1lmRWNkdmptMGVCdFpLelJneFV0X3FRSFFDbFB6NnBZSHoyNWVzUFBhTi1OWnNfSHhiZ0g4NEpoa1RXZ01kV2lmRURYYTRIdmpxMmdzX0ln0gFyQVVfeXFMTW1JSndBYkhEVExCMEpENHVEMVdZeEhHWmpPam0ycWc5elIwaTJOazd1RjVvYk5zUlQzYnk4Y3plSG9VdXJCbnJrUHpCZjZ2MHV3VE1BVUVRNUdLbVFKMzJnLUlqMko4Zi1BUEFIYU9penV3?oc=5)
+
+2026-12-03
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16NDBoYWxnbU1LTDdHVnA2VzA2QXlSb1lmRWNkdmptMGVCdFpLelJneFV0X3FRSFFDbFB6NnBZSHoyNWVzUFBhTi1OWnNfSHhiZ0g4NEpoa1RXZ01kV2lmRURYYTRIdmpxMmdzX0ln0gFyQVVfeXFMTW1JSndBYkhEVExCMEpENHVEMVdZeEhHWmpPam0ycWc5elIwaTJOazd1RjVvYk5zUlQzYnk4Y3plSG9VdXJCbnJrUHpCZjZ2MHV3VE1BVUVRNUdLbVFKMzJnLUlqMko4Zi1BUEFIYU9penV3?oc=5)
+
+---
 
 ### [Arthritis, Pain Support & Emerge ACT supports people with invisible disability - The Canberra Times](https://news.google.com/rss/articles/CBMiswFBVV95cUxPcVBnVzR2WVdWMEhSNmFjWXZZbUdKZlRCalczZUJXMmZNUDZQR2hiSkJTWk9mYkxSc1ExamEyd29uYVN2a3VjeHFnZkFHeS0taF81bzFtWkx1NHZHOUVCOEpoM0FqN0p2ZE1hWDFvQU04MC1EdnFmMkVJM3FpaW5tVUR1Q2RkOGNPdGZaR0I1alpkZVNzU2l5TEdpU20wdWFmWFNuMjdwOUNTNG5lOTlfRF9jRQ?oc=5)
 
