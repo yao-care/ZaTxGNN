@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Cocaine?">
-<strong>Cocaine</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Cocaine</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Cocaine with the latest heal
 <li>cauda equina syndrome</li>
 <li>obsolete neurogenic bladder (disease)</li>
 <li>papillary conjunctivitis</li>
-<li>rhinitis</li>
+<li class="indication-matched">rhinitis<span class="indication-tag">📰 rhinitis</span></li>
 <li>irritable bowel syndrome</li>
 <li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anaphylaxis</span></li>
 <li>neurocirculatory asthenia</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Cocaine with the latest heal
 <p><a href="{{ '/drugs/cocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (7)
+
+### [Managing Allergic Rhinitis Nasal Symptoms Amid Rising Flu Season Cases](https://news.google.com/rss/articles/CBMivwFBVV95cUxNWnRsUm8wcFNOeldmV3hwcFk2dDdKS21QSXRrY2dReTBhZ21LVTkyaUlSTVlBbWJTOGNKb0M2TnpNUXJJbmJiUHEtci12bElkcmhSbmEtLTRSTG1PRVpESmY1X2JmQS01NkZCcThKZ3BFQm1rYUpRRHdkQ0x1cG4zYkU5VFhCVFpBa0twaUtxblU0NVExbXZHU2xEZnB5Vy01WDFzeWduMlFURGFDWTI5aUtQUDBxRjE3X1hHNGNpQQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">allergic rhinitis</span> <span class="news-indication-tag">rhinitis</span>
+
+<span class="news-basis">Link: “rhinitis” → predicted indication “rhinitis” (L4)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMivwFBVV95cUxNWnRsUm8wcFNOeldmV3hwcFk2dDdKS21QSXRrY2dReTBhZ21LVTkyaUlSTVlBbWJTOGNKb0M2TnpNUXJJbmJiUHEtci12bElkcmhSbmEtLTRSTG1PRVpESmY1X2JmQS01NkZCcThKZ3BFQm1rYUpRRHdkQ0x1cG4zYkU5VFhCVFpBa0twaUtxblU0NVExbXZHU2xEZnB5Vy01WDFzeWduMlFURGFDWTI5aUtQUDBxRjE3X1hHNGNpQQ?oc=5)
+
+---
 
 ### ['Fantastic' Rhyl RNLI volunteer died after medical diagnosis triggered cocaine relapse - North Wales Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxPeGlNdldURE16clU3NW5rU2pqcjJzSFB5eWlPXzMxNnJ5MVc2MV9XUFdxU2ZIX3RKUlZUdjNnV1BaVVgydFY2ejVUSFRsYmlfVFZTcVNLSzBjNmxqOXpSVm80ZHlUZUlxUkhILWg1VENaRVUtS0tGaHRJckFsbUVXYVh5WlFnei1ZbFJNbW1wRmsxenRWT1h3LQ?oc=5)
 
@@ -54,6 +64,16 @@ Source: [North Wales Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxP
 
 ---
 
+### [South Korean Study Links Dual Smoking to Up to 2.37-Fold Rhinitis Risk](https://news.google.com/rss/articles/CBMigAFBVV95cUxOR1RuaUhsQ18tb2E3bTV6LU5ScFNGSFlnbjl3RjJhT3NmcW12Sk5mVEJfWTB0THdrZ0xlRDVxQjIzRlc1c215NTV2MEMzVHY4aENyVDFoX3kyVlJxelZBQS1WMUVieXdvZGtDYy1LLTBHWGlEWW5YdXBhcU11Q1FWaA?oc=5)
+
+2026-12-03 <span class="news-indication-tag">rhinitis</span>
+
+<span class="news-basis">Link: “rhinitis” → predicted indication “rhinitis” (L4)</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxOR1RuaUhsQ18tb2E3bTV6LU5ScFNGSFlnbjl3RjJhT3NmcW12Sk5mVEJfWTB0THdrZ0xlRDVxQjIzRlc1c215NTV2MEMzVHY4aENyVDFoX3kyVlJxelZBQS1WMUVieXdvZGtDYy1LLTBHWGlEWW5YdXBhcU11Q1FWaA?oc=5)
+
+---
+
 ### [MPP Laura Smith & MPP Paul Vickers Introduce a Private Member’s Bill to Strengthen Anaphylaxis Awareness in Ontario Overnight Recreational Camps - Laura Smith, MPP | Thornhill](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOcjlWWW4tQzYyVG9QQVRYa2FYQ1dpaG5fbmc1MW90S0R4dEgyN0tiaGU4RFRCVnhWSXBJSWlVc1A3QmpWbnRIUVBnallJSGN3eXc1Y29XRlphYkVGd1JVMmttdjYxclVreFdhd2p2ZUVaQk9JOF9aeXUwOTJqT0JUdUJMVWR3V1JzLWdZSXJXSG5PYWVUcEFJN3Y4R191SWxfRWtaM1R3VDJua1BEWjBaNFlVcGFuLVR3eTgyLUV6cUdmZVJWSkQ5Qld4bno1bnMyT2dXTlM1dkx0bkRzeUdpV3pBd3pTTURndnkyS3Q4cGlBOGZJQnNiVzY2WQ?oc=5)
 
 2026-12-03 <span class="news-indication-tag">anaphylaxis</span>
@@ -61,6 +81,16 @@ Source: [North Wales Live](https://news.google.com/rss/articles/CBMimAFBVV95cUxP
 <span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L4)</span>
 
 Source: [Laura Smith, MPP | Thornhill](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOcjlWWW4tQzYyVG9QQVRYa2FYQ1dpaG5fbmc1MW90S0R4dEgyN0tiaGU4RFRCVnhWSXBJSWlVc1A3QmpWbnRIUVBnallJSGN3eXc1Y29XRlphYkVGd1JVMmttdjYxclVreFdhd2p2ZUVaQk9JOF9aeXUwOTJqT0JUdUJMVWR3V1JzLWdZSXJXSG5PYWVUcEFJN3Y4R191SWxfRWtaM1R3VDJua1BEWjBaNFlVcGFuLVR3eTgyLUV6cUdmZVJWSkQ5Qld4bno1bnMyT2dXTlM1dkx0bkRzeUdpV3pBd3pTTURndnkyS3Q4cGlBOGZJQnNiVzY2WQ?oc=5)
+
+---
+
+### [Health Talk: Dual Use of Cigarettes and E-Cigarettes Linked to Higher Rhinitis Risk](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1keXdTRjRCVlJ2cldLTEd2VnlBRHZLWm5zQV9fZXVMbWdFbjFId0x6bFc1SHZZeFhLdGhET3dWd2ZZa095bkJxRXExSzM0c04ycUtXQk9jR18?oc=5)
+
+2026-12-03 <span class="news-indication-tag">rhinitis</span>
+
+<span class="news-basis">Link: “rhinitis” → predicted indication “rhinitis” (L4)</span>
+
+Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1keXdTRjRCVlJ2cldLTEd2VnlBRHZLWm5zQV9fZXVMbWdFbjFId0x6bFc1SHZZeFhLdGhET3dWd2ZZa095bkJxRXExSzM0c04ycUtXQk9jR18?oc=5)
 
 ---
 

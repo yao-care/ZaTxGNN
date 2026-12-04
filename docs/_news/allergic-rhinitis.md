@@ -1,0 +1,48 @@
+---
+layout: default
+title: "allergic rhinitis News"
+parent: Health News
+nav_exclude: true
+description: "Health news about allergic rhinitis. 1 articles, 3 related drugs."
+permalink: /news/allergic-rhinitis/
+last_modified_at: 2026-12-04
+---
+
+# allergic rhinitis News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about allergic rhinitis?">
+<strong>allergic rhinitis</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “allergic rhinitis” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/budesonide/' | relative_url }}">Budesonide</a></li>
+<li><a href="{{ '/drugs/diphenylpyraline/' | relative_url }}">Diphenylpyraline</a></li>
+<li><a href="{{ '/drugs/phenylpropanolamine/' | relative_url }}">Phenylpropanolamine</a></li>
+</ul>
+</div>
+
+## Related News (1)
+
+### [Managing Allergic Rhinitis Nasal Symptoms Amid Rising Flu Season Cases](https://news.google.com/rss/articles/CBMivwFBVV95cUxNWnRsUm8wcFNOeldmV3hwcFk2dDdKS21QSXRrY2dReTBhZ21LVTkyaUlSTVlBbWJTOGNKb0M2TnpNUXJJbmJiUHEtci12bElkcmhSbmEtLTRSTG1PRVpESmY1X2JmQS01NkZCcThKZ3BFQm1rYUpRRHdkQ0x1cG4zYkU5VFhCVFpBa0twaUtxblU0NVExbXZHU2xEZnB5Vy01WDFzeWduMlFURGFDWTI5aUtQUDBxRjE3X1hHNGNpQQ?oc=5)
+
+2026-12-04
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMivwFBVV95cUxNWnRsUm8wcFNOeldmV3hwcFk2dDdKS21QSXRrY2dReTBhZ21LVTkyaUlSTVlBbWJTOGNKb0M2TnpNUXJJbmJiUHEtci12bElkcmhSbmEtLTRSTG1PRVpESmY1X2JmQS01NkZCcThKZ3BFQm1rYUpRRHdkQ0x1cG4zYkU5VFhCVFpBa0twaUtxblU0NVExbXZHU2xEZnB5Vy01WDFzeWduMlFURGFDWTI5aUtQUDBxRjE3X1hHNGNpQQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

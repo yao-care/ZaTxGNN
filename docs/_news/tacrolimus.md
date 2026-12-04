@@ -1,16 +1,123 @@
 ---
-layout: id_redirect
-permalink: /news/tacrolimus/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Tacrolimus News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Tacrolimus. 2 predicted indications."
+permalink: /news/tacrolimus/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/tacrolimus/">
-<meta http-equiv="refresh" content="0; url=/drugs/tacrolimus/">
-<script>location="/drugs/tacrolimus/"</script>
-<a href="/drugs/tacrolimus/">/drugs/tacrolimus/</a>
-</html>
+
+# Tacrolimus News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Tacrolimus?">
+<strong>Tacrolimus</strong> currently has <strong>4 news articles</strong>, with 2 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Tacrolimus with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L1</li>
+<li><strong>Predicted indications (2)</strong>:<ul>
+<li class="indication-matched">seborrheic dermatitis<span class="indication-tag">📰 seborrheic dermatitis</span></li>
+<li>parapsoriasis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/tacrolimus/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (4)
+
+### [Why Vehicle Design Matters for Seborrheic Dermatitis Topicals - Dermatology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxQd3pobWhaUWJtVWZIbWZDTTlqWmtRRlJVS2pHZlZUQWZwSEdocGpucVY4NUhGME44YkJrQk5tS1hWNVUzRFlRZ1N3RnJRMzRJTkdfV0dxcUlvYVFaOC1GczUxVnFDT2tDVzFmbGcwN2llZ085eHBlN3lWOEhVODVjLWtkWmEzLVYtLUdMa29KTS1ienU1Y2tvOHJ3?oc=5)
+
+2026-12-04 <span class="news-indication-tag">seborrheic dermatitis</span>
+
+<span class="news-basis">Link: “seborrheic dermatitis” → predicted indication “seborrheic dermatitis” (L1)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxQd3pobWhaUWJtVWZIbWZDTTlqWmtRRlJVS2pHZlZUQWZwSEdocGpucVY4NUhGME44YkJrQk5tS1hWNVUzRFlRZ1N3RnJRMzRJTkdfV0dxcUlvYVFaOC1GczUxVnFDT2tDVzFmbGcwN2llZ085eHBlN3lWOEhVODVjLWtkWmEzLVYtLUdMa29KTS1ienU1Y2tvOHJ3?oc=5)
+
+---
+
+### [Differential Diagnosis and Beard Disease in Seborrheic Dermatitis - Dermatology Times](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ2ZYNUtfVHRGNHJlQmpNUmF1Q0hoeFlsdUJaaE1va2RsdU1lTTVLbThZMTNGcTJ0T25PWFVMT2RyY2dOcmpQR0hHckdNSWtkNVd5bHAxUlMxdV9FTGJtcmRPT3lhelBNSEl0U053SVpqSy1Sd2doU244N0hqNGI5QnoyM2J1c3ZkdzUyZm54M0RGRTVTNmxuZkR0cm1wQXQ5WTU4QlF3?oc=5)
+
+2026-12-04 <span class="news-indication-tag">seborrheic dermatitis</span>
+
+<span class="news-basis">Link: “seborrheic dermatitis” → predicted indication “seborrheic dermatitis” (L1)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ2ZYNUtfVHRGNHJlQmpNUmF1Q0hoeFlsdUJaaE1va2RsdU1lTTVLbThZMTNGcTJ0T25PWFVMT2RyY2dOcmpQR0hHckdNSWtkNVd5bHAxUlMxdV9FTGJtcmRPT3lhelBNSEl0U053SVpqSy1Sd2doU244N0hqNGI5QnoyM2J1c3ZkdzUyZm54M0RGRTVTNmxuZkR0cm1wQXQ5WTU4QlF3?oc=5)
+
+---
+
+### [Ask the doctors: Seborrheic dermatitis is a mild form of eczema - The Spokesman](https://news.google.com/rss/articles/CBMingFBVV95cUxPYVZmMU9yNWN0UTJuNE42WV8za1ZWdW1OMTJkODhYbUgwN0ZBLXlaN2I2NU5WU1VpaFRDcXh0YWZCMXJCaWxXOG95eVg1bWtqdkZGbm5yaEtrN2F0OXJKYWtyWDVmbzFLa0xkUWhBMGN0bkVzQnBOdVY4ZXZ1WHhBS25pcHlwbXViT3VMc1luTHhDOGZlNXpzdXdLYm9oUQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">seborrheic dermatitis</span>
+
+<span class="news-basis">Link: “seborrheic dermatitis” → predicted indication “seborrheic dermatitis” (L1)</span>
+
+Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxPYVZmMU9yNWN0UTJuNE42WV8za1ZWdW1OMTJkODhYbUgwN0ZBLXlaN2I2NU5WU1VpaFRDcXh0YWZCMXJCaWxXOG95eVg1bWtqdkZGbm5yaEtrN2F0OXJKYWtyWDVmbzFLa0xkUWhBMGN0bkVzQnBOdVY4ZXZ1WHhBS25pcHlwbXViT3VMc1luTHhDOGZlNXpzdXdLYm9oUQ?oc=5)
+
+---
+
+### [ASK THE DOCTORS: Seborrheic Dermatitis Is a Mild Form of Eczema - Jackson Progress](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNjgtZTNzSkE5aWVJbFJoOE5IWW5JUTNwdkpiNGFPT0FoNjFWOXFCcm9haWhLeEFXS2VmeHRxdUw2bDlDYVA5VEtjNXlYTVJuaGt1TllGejA4X3Z0NzJ4Ulc2OG5KR1BUdWM5dmJxM2gtaDN5VXprbHMwQllLX1gta1pRbnIzZjZJSHMwZUNBRGVGeGpkeG1DZDNJeGlvT1M1dklLMGl1dFdhZ1NlejZIT3dVb3dQa2NhOVo3T2lzSWpZamUweWhWSjJ4VV9zd3ZtNmlhOExCTHRSZzZCNno3LUxHLU1kN3pjckNoUg?oc=5)
+
+2026-12-02 <span class="news-indication-tag">seborrheic dermatitis</span>
+
+<span class="news-basis">Link: “seborrheic dermatitis” → predicted indication “seborrheic dermatitis” (L1)</span>
+
+Source: [Jackson Progress-Argus](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNjgtZTNzSkE5aWVJbFJoOE5IWW5JUTNwdkpiNGFPT0FoNjFWOXFCcm9haWhLeEFXS2VmeHRxdUw2bDlDYVA5VEtjNXlYTVJuaGt1TllGejA4X3Z0NzJ4Ulc2OG5KR1BUdWM5dmJxM2gtaDN5VXprbHMwQllLX1gta1pRbnIzZjZJSHMwZUNBRGVGeGpkeG1DZDNJeGlvT1M1dklLMGl1dFdhZ1NlejZIT3dVb3dQa2NhOVo3T2lzSWpZamUweWhWSjJ4VV9zd3ZtNmlhOExCTHRSZzZCNno3LUxHLU1kN3pjckNoUg?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

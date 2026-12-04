@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Carbamazepine?">
-<strong>Carbamazepine</strong> currently has <strong>22 news articles</strong>, with 3 predicted indications.
+<strong>Carbamazepine</strong> currently has <strong>27 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Carbamazepine with the lates
 <p><a href="{{ '/drugs/carbamazepine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (27)
 
 ### [Blood tests for cancer are on the rise. One of them saved her life - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fbFc3cElJRG1hdVcxZVhlaW1mRVZSdENUZmF3WXEtYTU3cVkyOGRiWEYwSXdaQ2swdi0yTWRES3VOVlppR0hvZVktMURaMVcwdU5B?oc=5)
 
@@ -137,6 +137,16 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLXlSNkpm
 
 ---
 
+### [Case Report Describes Probable IgG4-Related Liver Pseudotumor Mimicking Metastatic Cancer](https://news.google.com/rss/articles/CBMitAFBVV95cUxQN1R2c0lfYTJFa2U0Z3dKVnVsZUN6Ylc2Y3hzRWY0U0Q3VkFGUEtnZzBSU3lGZGlNS21pX0FFaVkxanJUNTdkMmlpOVFGaklQMFlaajNZSzRQV0Y5OTl1d002QzNoQlg3UU9PQjBHZzBabmo0T1h4RDR4S21rS18xcGFOWlNnS19TV0JnWjRsaVNMN1JxM2hKM0h0MEhwUjRPMGFHVzlETi1LeGQ0cFFxTHUxeFY?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitAFBVV95cUxQN1R2c0lfYTJFa2U0Z3dKVnVsZUN6Ylc2Y3hzRWY0U0Q3VkFGUEtnZzBSU3lGZGlNS21pX0FFaVkxanJUNTdkMmlpOVFGaklQMFlaajNZSzRQV0Y5OTl1d002QzNoQlg3UU9PQjBHZzBabmo0T1h4RDR4S21rS18xcGFOWlNnS19TV0JnWjRsaVNMN1JxM2hKM0h0MEhwUjRPMGFHVzlETi1LeGQ0cFFxTHUxeFY?oc=5)
+
+---
+
 ### [Rutgers Cancer Institute and RWJBarnabas Health to Share Discoveries in Blood Cancer Research at Expo - Rutgers University](https://news.google.com/rss/articles/CBMivgFBVV95cUxON3NuT2s0RF9zOGIwNEJvckd5NUNlWnlXWmFXZFZfRTlKLTJnb0JtcU9LelBkSkt6ampwY2ktcXJVQndwWkJoMkZoVGFXZmZhQll5SjRoZVlVZFRFMU1KNmVFVEJvZXAwOWljb3Q4T3I5ejFXMi1xNmtnb3AyX0p5YVpSaWkxWDZCUGM5RXg3dV81LXM4VDRUbmNRM3lyd3VEc0U0ZlQydXctbUhPcy1EVkg4VFhqV3Nhd2k1OUh3?oc=5)
 
 2026-12-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
@@ -227,6 +237,16 @@ Source: [Stock Titan](https://news.google.com/rss/articles/CBMivgFBVV95cUxNVXROZ
 
 ---
 
+### [There Was One Thing Cancer Wouldn’t Keep Him From Doing - The New York Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxONW1fcHRMeGlZUXVpTlJ1eTBSNGZPRW5neXVqWVNtSmNqMTRiaHB5YXlxRUJTMUkza1V1T1BtUWFaNUhqXzJKQk9KTkdrTmZGMmZKM04zSTNmLXc5OEVpS0ZqSlIxWkFSLTB2OFJDbTZVYjlvTFE0dFBPQWoyZ19DWVNpelA3SGlSLVlSZThmMU94N2gyWVZvOUJn?oc=5)
+
+2026-12-02 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
+
+Source: [The New York Times](https://news.google.com/rss/articles/CBMimgFBVV95cUxONW1fcHRMeGlZUXVpTlJ1eTBSNGZPRW5neXVqWVNtSmNqMTRiaHB5YXlxRUJTMUkza1V1T1BtUWFaNUhqXzJKQk9KTkdrTmZGMmZKM04zSTNmLXc5OEVpS0ZqSlIxWkFSLTB2OFJDbTZVYjlvTFE0dFBPQWoyZ19DWVNpelA3SGlSLVlSZThmMU94N2gyWVZvOUJn?oc=5)
+
+---
+
 ### [Dermatomyositis as an Initial Presentation of Gastric Carcinoma: A Case Report and Literature Review of a Rare Paraneoplastic Manifestation](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOMWhrTXJELURnemI3M2dTV3dZMy14azJwUE9Zb3c0WU5LbVlQZFJMNVhSeGJyd2ptNkFSM1lfN0QzTXE4Tl82MHpmN05nM0VZM1hfUkhFT3A4eVpOT2xmWWUwQlUwZ2xIT3FkSHo1Z2FIQ1ZhNU0yWGdnbkUzYzdGS2pYRWRRX1N6OWRROGN2RHRreW1IRDJ6STRBaGlrSWZEQXJ0S3hoR3cyazQ2TUJrbDVqRHhUSkNCaVlUQUdyRm85dXFZcmt5YVh5Y0xiVHktSUpXWm9QWWprU2l6OVFRaUtRMkppOGlsQUh1bUZWZmwtVXhucFVma2hLWFlKaVRtRG1lU09jOUo?oc=5)
 
 2026-12-02 <span class="news-indication-tag">carcinoma</span>
@@ -234,6 +254,36 @@ Source: [Stock Titan](https://news.google.com/rss/articles/CBMivgFBVV95cUxNVXROZ
 <span class="news-basis">Link: “carcinoma” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOMWhrTXJELURnemI3M2dTV3dZMy14azJwUE9Zb3c0WU5LbVlQZFJMNVhSeGJyd2ptNkFSM1lfN0QzTXE4Tl82MHpmN05nM0VZM1hfUkhFT3A4eVpOT2xmWWUwQlUwZ2xIT3FkSHo1Z2FIQ1ZhNU0yWGdnbkUzYzdGS2pYRWRRX1N6OWRROGN2RHRreW1IRDJ6STRBaGlrSWZEQXJ0S3hoR3cyazQ2TUJrbDVqRHhUSkNCaVlUQUdyRm85dXFZcmt5YVh5Y0xiVHktSUpXWm9QWWprU2l6OVFRaUtRMkppOGlsQUh1bUZWZmwtVXhucFVma2hLWFlKaVRtRG1lU09jOUo?oc=5)
+
+---
+
+### [Study finds 10 AI skin cancer apps fail accuracy standards - Daily Beirut](https://news.google.com/rss/articles/CBMimAFBVV95cUxNLVRYWVBmRXUwME1EeEpPcTVHZnJlcXlCd3pxMXFvemZ6UG9NZXF5YVphT0stQVQ2MDlRd0lXcFpwcmlOQWQtYWFzWmdyVnJZX1hjdDEyRlg4RFJWS3JZbVVIZHcxUGRZVmYtTkZjWFNYLXU4b0VFcDlGLVZ1aHJYak1CVkZLWUFSc1dOWDRxZVpzX296UHN4aw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
+
+Source: [Daily Beirut](https://news.google.com/rss/articles/CBMimAFBVV95cUxNLVRYWVBmRXUwME1EeEpPcTVHZnJlcXlCd3pxMXFvemZ6UG9NZXF5YVphT0stQVQ2MDlRd0lXcFpwcmlOQWQtYWFzWmdyVnJZX1hjdDEyRlg4RFJWS3JZbVVIZHcxUGRZVmYtTkZjWFNYLXU4b0VFcDlGLVZ1aHJYak1CVkZLWUFSc1dOWDRxZVpzX296UHN4aw?oc=5)
+
+---
+
+### [Seborrheic Keratosis Linked to Increased Breast and Colorectal Cancer Risk, finds study - Medical Dialogues](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeTRzdHlpVEJxclVYSFJtcG9NWVlaZUNiM2JZZkNiaVM5LTVsQkh0WjUzNDVBUjlfV0NtUjlBcy1FZXliMmhuYnNMd0Q1TkFxVjc1QnFMNnBzc2lOd2NjUjJScnhNS3psVWttSkFYSGYzRnZObUtsQWFxYW1VTGh0c1RVYjBsY251OG05YzdlNDE3TmtXY2QtWHM4ZncxZkl3ZkxINUJFa252My1nSFBHeDQxcnFzUW4xd0tiVWlaT3NxeGxELTBzaGt3SFUzbWlOWWczbEFDV1JWQdIB2gFBVV95cUxQeTRzdHlpVEJxclVYSFJtcG9NWVlaZUNiM2JZZkNiaVM5LTVsQkh0WjUzNDVBUjlfV0NtUjlBcy1FZXliMmhuYnNMd0Q1TkFxVjc1QnFMNnBzc2lOd2NjUjJScnhNS3psVWttSkFYSGYzRnZObUtsQWFxYW1VTGh0c1RVYjBsY251OG05YzdlNDE3TmtXY2QtWHM4ZncxZkl3ZkxINUJFa252My1nSFBHeDQxcnFzUW4xd0tiVWlaT3NxeGxELTBzaGt3SFUzbWlOWWczbEFDV1JWQQ?oc=5)
+
+2026-11-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">seborrheic keratosis</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeTRzdHlpVEJxclVYSFJtcG9NWVlaZUNiM2JZZkNiaVM5LTVsQkh0WjUzNDVBUjlfV0NtUjlBcy1FZXliMmhuYnNMd0Q1TkFxVjc1QnFMNnBzc2lOd2NjUjJScnhNS3psVWttSkFYSGYzRnZObUtsQWFxYW1VTGh0c1RVYjBsY251OG05YzdlNDE3TmtXY2QtWHM4ZncxZkl3ZkxINUJFa252My1nSFBHeDQxcnFzUW4xd0tiVWlaT3NxeGxELTBzaGt3SFUzbWlOWWczbEFDV1JWQdIB2gFBVV95cUxQeTRzdHlpVEJxclVYSFJtcG9NWVlaZUNiM2JZZkNiaVM5LTVsQkh0WjUzNDVBUjlfV0NtUjlBcy1FZXliMmhuYnNMd0Q1TkFxVjc1QnFMNnBzc2lOd2NjUjJScnhNS3psVWttSkFYSGYzRnZObUtsQWFxYW1VTGh0c1RVYjBsY251OG05YzdlNDE3TmtXY2QtWHM4ZncxZkl3ZkxINUJFa252My1nSFBHeDQxcnFzUW4xd0tiVWlaT3NxeGxELTBzaGt3SFUzbWlOWWczbEFDV1JWQQ?oc=5)
+
+---
+
+### [About 100 Skin Growths Erupted Alongside a Tiny Lung Cancer and Stayed After Surgery - Medical Daily](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTVB2VV94UThWbzZEb0VMMWJ6OU9pVENVQUF4MTR4UW9Ick8taS1YWkx6bzM0SFFYeU1ldzdMQVdaTXdNTWdaOEp3R2NMMUpTQ0wwWmRxMVdPOEdnb2gyeDd2NDllRUpJUEh2S196Z2FCaDdTNzBGdU5pRzRUSjczdkdRRFdEWHcw?oc=5)
+
+2026-11-29 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTVB2VV94UThWbzZEb0VMMWJ6OU9pVENVQUF4MTR4UW9Ick8taS1YWkx6bzM0SFFYeU1ldzdMQVdaTXdNTWdaOEp3R2NMMUpTQ0wwWmRxMVdPOEdnb2gyeDd2NDllRUpJUEh2S196Z2FCaDdTNzBGdU5pRzRUSjczdkdRRFdEWHcw?oc=5)
 
 ---
 

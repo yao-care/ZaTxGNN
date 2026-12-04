@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Duloxetine?">
-<strong>Duloxetine</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
+<strong>Duloxetine</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 <li>paranoid personality disorder</li>
 <li>histrionic personality disorder (disease)</li>
 <li>schizotypal personality disorder</li>
-<li>schizoid personality disorder</li>
+<li class="indication-matched">schizoid personality disorder<span class="indication-tag">📰 schizoid personality disorder</span></li>
 <li>Ohdo syndrome and variants</li>
 <li>ligneous conjunctivitis</li>
 <li>blepharophimosis - intellectual disability syndrome, Ohdo type</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 <p><a href="{{ '/drugs/duloxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (32)
+
+### [Anxiety attack? No. She was having a heart attack at age 31](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [www.heart.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
+
+---
 
 ### [More than 1 in 3 young adults in Italy report anxiety or depression - Anadolu Ajansı](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUGlwUWtiSnZaYUlvdVEyZGtLS1ZpTTEyUGV2dzREeVNoMGhRYlpwOXRvS2hyTXdLb1c0aXhQLWM3emdPUzQ3cnJvWFo5WUdHOE92eU5ETHFUUkZIdnNRLUJfX0tNMHQ2bVNkNV9vMGdTWDFWZEc0MW5lbE1vdk5fbW5MUWk4OEFyVEhEQWVCZ2U5NUhYYjRyakw4Uy1OZUN1bl90V2tfWTljQlU?oc=5)
 
@@ -321,6 +331,16 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMilgFBVV95cUxNc3g1TTZK
 <span class="news-basis">Link: “depression” → original (approved) indication; “anxiety” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxPcTdCZHY5LXk5RUp4Z0JZYldXVHhSeDAySHRRdHNaWWh4S1UweVZHNF9xT1FyUy1mT2dxLVZPdC1sZ1c5Y2ZubVRIM0RrdV9qTlpaeUt5WHR0Ymg5QTdCMkUwMy1qX2ViWFc1dUc3T3kzak82R2s1djc3QWh1RVZ5dUN3U0pzcUc1NmFuc3NNUFdxcWFBamVtS2VFUnZjZ0RoZzAyWDZRT21Rdm1NbjgwZQ?oc=5)
+
+---
+
+### [A soldier with schizoid personality disorder tried to prove the connection of the illness with defending the Homeland: why the court refused to intervene - Судово-юридична газета](https://news.google.com/rss/articles/CBMikwJBVV95cUxQOVdSakMtamR1UVlXQnZDYmhPYnZNMDBLTjhvTmR4a3Nod2FReGV6YVZqVHNKVExQVmU2YnI0MXl4U0dmaEFsMGRUb1FyV25DMFFWSlR2Q1VERUpHSktPWFhHNWVxWjFWRXZnNVpuUXBsalVkazJEc19iX2ZFbkJWWldZUUFKVDJQTjRRZDJSRjJDOFUtVUNlUUNXVVVzVGk0eGlwM0gwZy1iMkpDa01zZ1RDRDdWU01TYzNRQU81RTQtQlpXMGNoMDBYUnJFXy11cXAzdXhTakJOeHRMZlphM1ltbWk0ZlY1N2x2c3psSDN2WXlDUkFpbGlBTVUyQ3otLXQ1aURXV3RhMFprVkYxbmY2VQ?oc=5)
+
+2026-11-29 <span class="news-indication-tag">schizoid personality disorder</span>
+
+<span class="news-basis">Link: “schizoid personality disorder” → predicted indication “schizoid personality disorder” (L5)</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMikwJBVV95cUxQOVdSakMtamR1UVlXQnZDYmhPYnZNMDBLTjhvTmR4a3Nod2FReGV6YVZqVHNKVExQVmU2YnI0MXl4U0dmaEFsMGRUb1FyV25DMFFWSlR2Q1VERUpHSktPWFhHNWVxWjFWRXZnNVpuUXBsalVkazJEc19iX2ZFbkJWWldZUUFKVDJQTjRRZDJSRjJDOFUtVUNlUUNXVVVzVGk0eGlwM0gwZy1iMkpDa01zZ1RDRDdWU01TYzNRQU81RTQtQlpXMGNoMDBYUnJFXy11cXAzdXhTakJOeHRMZlphM1ltbWk0ZlY1N2x2c3psSDN2WXlDUkFpbGlBTVUyQ3otLXQ1aURXV3RhMFprVkYxbmY2VQ?oc=5)
 
 ---
 

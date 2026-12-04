@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Clomipramine?">
-<strong>Clomipramine</strong> currently has <strong>48 news articles</strong>, with 8 predicted indications.
+<strong>Clomipramine</strong> currently has <strong>50 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 <li>benign paroxysmal torticollis of infancy</li>
 <li>schizotypal personality disorder</li>
 <li>histrionic personality disorder (disease)</li>
-<li>schizoid personality disorder</li>
+<li class="indication-matched">schizoid personality disorder<span class="indication-tag">📰 schizoid personality disorder</span></li>
 <li>paranoid personality disorder</li>
 <li>agoraphobia</li>
 <li class="indication-matched">attention deficit-hyperactivity disorder<span class="indication-tag">📰 ADHD</span></li>
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (50)
+
+### [Anxiety attack? No. She was having a heart attack at age 31](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
+
+Source: [www.heart.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
+
+---
 
 ### [More than 1 in 3 young adults in Italy report anxiety or depression - Anadolu Ajansı](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUGlwUWtiSnZaYUlvdVEyZGtLS1ZpTTEyUGV2dzREeVNoMGhRYlpwOXRvS2hyTXdLb1c0aXhQLWM3emdPUzQ3cnJvWFo5WUdHOE92eU5ETHFUUkZIdnNRLUJfX0tNMHQ2bVNkNV9vMGdTWDFWZEc0MW5lbE1vdk5fbW5MUWk4OEFyVEhEQWVCZ2U5NUhYYjRyakw4Uy1OZUN1bl90V2tfWTljQlU?oc=5)
 
@@ -462,6 +472,26 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivAFBVV95cUxOU
 
 ---
 
+### [A soldier with schizoid personality disorder tried to prove the connection of the illness with defending the Homeland: why the court refused to intervene - Судово-юридична газета](https://news.google.com/rss/articles/CBMikwJBVV95cUxQOVdSakMtamR1UVlXQnZDYmhPYnZNMDBLTjhvTmR4a3Nod2FReGV6YVZqVHNKVExQVmU2YnI0MXl4U0dmaEFsMGRUb1FyV25DMFFWSlR2Q1VERUpHSktPWFhHNWVxWjFWRXZnNVpuUXBsalVkazJEc19iX2ZFbkJWWldZUUFKVDJQTjRRZDJSRjJDOFUtVUNlUUNXVVVzVGk0eGlwM0gwZy1iMkpDa01zZ1RDRDdWU01TYzNRQU81RTQtQlpXMGNoMDBYUnJFXy11cXAzdXhTakJOeHRMZlphM1ltbWk0ZlY1N2x2c3psSDN2WXlDUkFpbGlBTVUyQ3otLXQ1aURXV3RhMFprVkYxbmY2VQ?oc=5)
+
+2026-11-29 <span class="news-indication-tag">schizoid personality disorder</span>
+
+<span class="news-basis">Link: “schizoid personality disorder” → predicted indication “schizoid personality disorder” (L5)</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMikwJBVV95cUxQOVdSakMtamR1UVlXQnZDYmhPYnZNMDBLTjhvTmR4a3Nod2FReGV6YVZqVHNKVExQVmU2YnI0MXl4U0dmaEFsMGRUb1FyV25DMFFWSlR2Q1VERUpHSktPWFhHNWVxWjFWRXZnNVpuUXBsalVkazJEc19iX2ZFbkJWWldZUUFKVDJQTjRRZDJSRjJDOFUtVUNlUUNXVVVzVGk0eGlwM0gwZy1iMkpDa01zZ1RDRDdWU01TYzNRQU81RTQtQlpXMGNoMDBYUnJFXy11cXAzdXhTakJOeHRMZlphM1ltbWk0ZlY1N2x2c3psSDN2WXlDUkFpbGlBTVUyQ3otLXQ1aURXV3RhMFprVkYxbmY2VQ?oc=5)
+
+---
+
+### [Why Your ADHD Brain Won’t Switch Off At Bedtime – And What To Do About It - HuffPost UK](https://news.google.com/rss/articles/CBMimAFBVV95cUxPam81MnpfSExJWDVjNW1rcHFXZVBMdS0ydm5ZdnZQUmpFeVQ5Yk9odFBSa0xFWmw0dEhYTnlxXzZVSWVzMTNoT1ZBaW02a292WTZnY0hNb2hYUnJCYTdjR01lekMzd2xHeWJIYWR6WHNTNHJsTDVMQk82S2FtNlRrTm5XU2VzZ2VaaDI5TFRtbGJrTllJMTJnSw?oc=5)
+
+2026-11-28 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [HuffPost UK](https://news.google.com/rss/articles/CBMimAFBVV95cUxPam81MnpfSExJWDVjNW1rcHFXZVBMdS0ydm5ZdnZQUmpFeVQ5Yk9odFBSa0xFWmw0dEhYTnlxXzZVSWVzMTNoT1ZBaW02a292WTZnY0hNb2hYUnJCYTdjR01lekMzd2xHeWJIYWR6WHNTNHJsTDVMQk82S2FtNlRrTm5XU2VzZ2VaaDI5TFRtbGJrTllJMTJnSw?oc=5)
+
+---
+
 ### [Internet-Based Therapy Reduces Anxiety and Depression Symptoms in Children and Adolescents](https://news.google.com/rss/articles/CBMitgFBVV95cUxPWVZQUDljcTRfZEhMZ0hLNFhxbVlkMGNGZFNyQ09FelpkUEw1WnNQeW9JX1lMV04xdDJWS1ZTMWgwS1NkSUJndDBzY0NFbjhyMFAzMGMtdzg3cE5NTHNDRTZDX3VSVFJvZHE2SEN2UTBNaEc3MGdMemcxZ004enRZY3RJUGtmWE90a3dYLU9GSDRlMHBsRXlsRzdFUExGNW9iNjVNdDkwRWZLa0ZLaV9PcC14UWlrdw?oc=5)
 
 2026-11-27 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
@@ -509,16 +539,6 @@ Source: [WAVY.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMWdoeDVF
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [Asian Scientist Magazine](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeE95SE1vUm9zcW5yTGlwdXQ1S0dLblotWnRweVB4OS1kc0hjSnd0eVNzYmJlY0JKblBpdmdUb21pTW9IU2lJRmpQTkdUeWJ1SldKWDVKX2V3eFRyOW00SlBwbGlXQ3ZWSF9YdkFDYXVvdEhyUXZHY0c5bUU0MkQtMm9KSG9tNjgtdkVSdkZNVTN0TW5USWJueTVkSTFWcjc5ZUE5aFFhRjVndXdXa1Vwb1pLcXMxbTY0?oc=5)
-
----
-
-### [Global Experts Publish Updated International Consensus Statement on ADHD - Voice of Healthcare](https://news.google.com/rss/articles/CBMilAFBVV95cUxQWFB5RmMzN0ROOGNJdFRneXFEV08zM3pwRF9wNzZ0UC1obmQzaFM4TFlVUHlVdVpEamVMclJWVkxJZ1c3cVBHLXFSNzZYUDd2MXhIenAtWjJaRTR3Vmx1bld3ekgwOUFqOEFsNVNJM1BoWl9HVjY4c1g2UmQwU3lGRmI4Xzg4bExPMlJiZTZpZGxCcFJW?oc=5)
-
-2026-11-26 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Voice of Healthcare](https://news.google.com/rss/articles/CBMilAFBVV95cUxQWFB5RmMzN0ROOGNJdFRneXFEV08zM3pwRF9wNzZ0UC1obmQzaFM4TFlVUHlVdVpEamVMclJWVkxJZ1c3cVBHLXFSNzZYUDd2MXhIenAtWjJaRTR3Vmx1bld3ekgwOUFqOEFsNVNJM1BoWl9HVjY4c1g2UmQwU3lGRmI4Xzg4bExPMlJiZTZpZGxCcFJW?oc=5)
 
 ---
 

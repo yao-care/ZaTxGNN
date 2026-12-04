@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Lorazepam?">
-<strong>Lorazepam</strong> currently has <strong>30 news articles</strong>, with 1 predicted indications.
+<strong>Lorazepam</strong> currently has <strong>31 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Lorazepam with the latest he
 <p><a href="{{ '/drugs/lorazepam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
+
+### [Anxiety attack? No. She was having a heart attack at age 31](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [www.heart.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
+
+---
 
 ### [More than 1 in 3 young adults in Italy report anxiety or depression - Anadolu Ajansı](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUGlwUWtiSnZaYUlvdVEyZGtLS1ZpTTEyUGV2dzREeVNoMGhRYlpwOXRvS2hyTXdLb1c0aXhQLWM3emdPUzQ3cnJvWFo5WUdHOE92eU5ETHFUUkZIdnNRLUJfX0tNMHQ2bVNkNV9vMGdTWDFWZEc0MW5lbE1vdk5fbW5MUWk4OEFyVEhEQWVCZ2U5NUhYYjRyakw4Uy1OZUN1bl90V2tfWTljQlU?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: "ADHD (attention deficit-hyperactivity disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ADHD (attention deficit-hyperactivity disorder). 19 articles, 6 related drugs."
+description: "Health news about ADHD (attention deficit-hyperactivity disorder). 20 articles, 6 related drugs."
 permalink: /news/attention-deficit-hyperactivity-disorder/
 last_modified_at: 2026-12-04
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>19 news articles</strong> and 6 related drugs.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>20 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page brings together the latest health news about “ADHD” and lists the 
 </ul>
 </div>
 
-## Related News (19)
+## Related News (20)
 
 ### [DEA rule keeps telehealth an option for ADHD patients' prescriptions](https://news.google.com/rss/articles/CBMisgFBVV95cUxNZEVmRVhPOV9UdDNOU3hETWJNckluUE90VjFZQWp1aDB6OURJalhNOFNWb3hENGZrTjZ0cDJicDJFUXMzajZLQ0UybEFma2o5bVRWcEZVbktHX0lWVTYxbkd3djdsdUVWNlYySWJFTms0UUktYzIycmktVWZFZ2g2cGNHN1R0ZGFrTXFva3hjaEhGZXpEeE45NXZoWU5jbXpvek5sMW5yTGhDWVdFLWJkRGl3?oc=5)
 
@@ -154,6 +154,14 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMingFBVV95cUx
 2026-11-29
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUk1VX0V6T0lEX1NPb0V3dXktSXFxRlZNRFVJX2duLXRrUzdyOWdhdDRiQzN5VDBYaDNYNU95WFpTUkdRMmtyZmFoYklMMERHLThJQ0hLM3ZiRFVqbFVtSUR4QUJmdTVLa2ZlTTJKX0hCS2tBSW1NdHhRT052TURJX0xYX2FjbEFpMEtTSm9PeGtBQ1EzTi1jMllfa2tVUDJHOUtIX2N4LUh0b1laTl9wejBSMWZuNzR3U3hVRg?oc=5)
+
+---
+
+### [Why Your ADHD Brain Won’t Switch Off At Bedtime – And What To Do About It - HuffPost UK](https://news.google.com/rss/articles/CBMimAFBVV95cUxPam81MnpfSExJWDVjNW1rcHFXZVBMdS0ydm5ZdnZQUmpFeVQ5Yk9odFBSa0xFWmw0dEhYTnlxXzZVSWVzMTNoT1ZBaW02a292WTZnY0hNb2hYUnJCYTdjR01lekMzd2xHeWJIYWR6WHNTNHJsTDVMQk82S2FtNlRrTm5XU2VzZ2VaaDI5TFRtbGJrTllJMTJnSw?oc=5)
+
+2026-11-28
+
+Source: [HuffPost UK](https://news.google.com/rss/articles/CBMimAFBVV95cUxPam81MnpfSExJWDVjNW1rcHFXZVBMdS0ydm5ZdnZQUmpFeVQ5Yk9odFBSa0xFWmw0dEhYTnlxXzZVSWVzMTNoT1ZBaW02a292WTZnY0hNb2hYUnJCYTdjR01lekMzd2xHeWJIYWR6WHNTNHJsTDVMQk82S2FtNlRrTm5XU2VzZ2VaaDI5TFRtbGJrTllJMTJnSw?oc=5)
 
 ---
 

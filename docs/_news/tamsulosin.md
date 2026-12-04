@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Tamsulosin?">
-<strong>Tamsulosin</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Tamsulosin</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Tamsulosin with the latest h
 <p><a href="{{ '/drugs/tamsulosin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (9)
 
 ### [An electric comb could help reverse baldness. It has outperformed minoxidil in mice](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPci0tS0Q2SW9NREtfSnJBSjhtQ0RPZzRVQWRjVmFWV0pST1VHNDlqY0ktX0FzTl8xUnExNW12dHc0VXpZNW9WWDN2RVVZTkxXRkttX3VqVGdXUERTV1phNmVCby04R01yakpPeG04U2JfTjhMTXZBQTdwYjIwTVpkUXhlUlp5U3l5eThCclVEcjJfWmRHa0hYczV4ZURLa0ROWE8xZFFKVndEWGdHNS1iRjRlOFNFdG1ZNDNv0gHAAUFVX3lxTE1WZlc2ekI2OWh5Qzl0SFhWUlJlaG4xWng2ZkJ1Ulc1OHg1MmJWSDZoWmtKVUt3akcxLWVIOXRfcC04YmtfTW1LTWNaZ1UtZkVoZGl3ZEtlN0dKWlRZLV9oaVRLRWVHbTZISXZPaFFORXlWSHM2MnJHcDdWSmNOc3ozLWdOWWpuYW0yaEtxeVRXNkpmWm96eHZBcE1iZE1ZYU81MUVremdKUGNJb19SUFhGZV9aNDNmWm5LYmdCdFRlZw?oc=5)
 
@@ -61,6 +61,26 @@ Source: [ThePrint](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPci0tS0Q2
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Bol News](https://news.google.com/rss/articles/CBMieEFVX3lxTE1GS2M2WURzM29IbGd4YVVZWDN1MGVYNV9PVUd4aFhySTF5YkwyQzlzV29COVpZOHF0OHZSUHlCb3RJVGRId2RZR1ljcXA3c2V0OURYQUc5TFVqN3hpdi1LeWk3VnAtR1Y0VHZlN3NNSUxzdnpVdW1VNw?oc=5)
+
+---
+
+### [Pharmacist urges tamsulosin users ask their GP one question - Cambridge News](https://news.google.com/rss/articles/CBMimwFBVV95cUxPQkNkSUhUTjFvQzdHU1lmc3BUdlk2RFVlUEZUbDJxQmtUbmVTTlZRUGx0MkY2cVZBTklwMGtKU285c01wVUV3RUJGZTcyUjhRRzc2Sml0NlVFN2FfOE85R002UlM5c1RnUEQybU9SOVdUQXF6bE5Seko0YjZDWHN5VjJhU2dHVmI2Y3V2aUhMUUtlYkFROUYyVW1fMA?oc=5)
+
+2026-12-02 <span class="news-drug-tag">Tamsulosin</span>
+
+<span class="news-basis">Link: “tamsulosin” → the news mentions this drug</span>
+
+Source: [Cambridge News](https://news.google.com/rss/articles/CBMimwFBVV95cUxPQkNkSUhUTjFvQzdHU1lmc3BUdlk2RFVlUEZUbDJxQmtUbmVTTlZRUGx0MkY2cVZBTklwMGtKU285c01wVUV3RUJGZTcyUjhRRzc2Sml0NlVFN2FfOE85R002UlM5c1RnUEQybU9SOVdUQXF6bE5Seko0YjZDWHN5VjJhU2dHVmI2Y3V2aUhMUUtlYkFROUYyVW1fMA?oc=5)
+
+---
+
+### [Anyone on tamsulosin told ‘call NHS 111’ if they have 1 symptom - The Mirror](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPclZaUmRPV01mV2ttZkZ2VXRTSlF5VXdtWnRWa3BwLWI0MzB3THVZTDJWcURIbWxJNkFmd0UtM2lmVldna3JndnB0QWpPNVVXWlVrZ1dUSWdpTHVCNHRYQU90SklsUkNMTTI4RDFJcVd2RXFoNjJfVGVLbk9EYUVXaXdTb2JCWTNw0gGIAUFVX3lxTE9yVlpSZE9XTWZXa21mRnZVdFNKUXlVd21adFZrcHAtYjQzMHdMdVlMMlZxREhtbEk2QWZ3RS0zaWZWV2drcmd2cHRBak81VVdaVWtnV1RJZ2lMdUI0dFhBT3RKSWxSQ0xNMjhEMUlxV3ZFcWg2Ml9UZUtuT0RhRVdpd1NvYkJZM3A?oc=5)
+
+2026-12-02 <span class="news-drug-tag">Tamsulosin</span>
+
+<span class="news-basis">Link: “tamsulosin” → the news mentions this drug</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPclZaUmRPV01mV2ttZkZ2VXRTSlF5VXdtWnRWa3BwLWI0MzB3THVZTDJWcURIbWxJNkFmd0UtM2lmVldna3JndnB0QWpPNVVXWlVrZ1dUSWdpTHVCNHRYQU90SklsUkNMTTI4RDFJcVd2RXFoNjJfVGVLbk9EYUVXaXdTb2JCWTNw0gGIAUFVX3lxTE9yVlpSZE9XTWZXa21mRnZVdFNKUXlVd21adFZrcHAtYjQzMHdMdVlMMlZxREhtbEk2QWZ3RS0zaWZWV2drcmd2cHRBak81VVdaVWtnV1RJZ2lMdUI0dFhBT3RKSWxSQ0xNMjhEMUlxV3ZFcWg2Ml9UZUtuT0RhRVdpd1NvYkJZM3A?oc=5)
 
 ---
 
