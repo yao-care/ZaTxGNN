@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Azithromycin?">
-<strong>Azithromycin</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Azithromycin</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Azithromycin with the latest
 <p><a href="{{ '/drugs/azithromycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
 
 ### [Is It Time to Screen for Monoclonal Gammopathy of Undetermined Significance? - MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTFBheTQ0VUxHMDJjWDZGdnhxNHRVZDFMYndXS29SZEk1MnBKblNmSWszU2JnWGJ6LURHaVJjclNZaU1pTEg2VUJKN2VwTlhycElOZWl3anFzQnJ4OXdaRDZ2VDlIRlJidWZuYWNYSWdqaw?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Azithromycin with the latest
 <span class="news-basis">Link: “monoclonal gammopathy” → predicted indication “monoclonal gammopathy” (L5)</span>
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTFBheTQ0VUxHMDJjWDZGdnhxNHRVZDFMYndXS29SZEk1MnBKblNmSWszU2JnWGJ6LURHaVJjclNZaU1pTEg2VUJKN2VwTlhycElOZWl3anFzQnJ4OXdaRDZ2VDlIRlJidWZuYWNYSWdqaw?oc=5)
+
+---
+
+### [Some strong pain meds linked to higher odds of pneumonia hospitalization in COPD patients - Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE90QWt5am9OQlRTSEs1UXBERFRlTnhKSzBILWZDd21CTjR6RWFGaUFrdG5RVE45TDZ1Z0NsT3IwYS0zeVh1NVh4bTlieVBfakdSRFZyWlVVSmlocS1DTVdEaW55UGhLUFFqc2Y3UDlsNXZaYmlJblhBREhvTWRfZEE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">pneumonia</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE90QWt5am9OQlRTSEs1UXBERFRlTnhKSzBILWZDd21CTjR6RWFGaUFrdG5RVE45TDZ1Z0NsT3IwYS0zeVh1NVh4bTlieVBfakdSRFZyWlVVSmlocS1DTVdEaW55UGhLUFFqc2Y3UDlsNXZaYmlJblhBREhvTWRfZEE?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "anxiety (anxiety disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxiety (anxiety disorder). 31 articles, 4 related drugs."
+description: "Health news about anxiety (anxiety disorder). 33 articles, 4 related drugs."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # anxiety (anxiety disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about anxiety (anxiety disorder)?">
-<strong>anxiety (anxiety disorder)</strong> currently has <strong>31 news articles</strong> and 4 related drugs.
+<strong>anxiety (anxiety disorder)</strong> currently has <strong>33 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ This page brings together the latest health news about “anxiety” and lists t
 </ul>
 </div>
 
-## Related News (31)
+## Related News (33)
+
+### [Anti-anxiety drug prescribed to millions is ‘far from safe’ warns pharmacist - Cambridge News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTnA0Y0lCcENneXRobFh5VWFTS3FkYmpTeXItY05XRkFXV1N3YlNKcXFMaHVQQ2lUNlV3R2Y1T3ZEWGtMZl9hT3RqY2dMVnJURDRZeVNiNmExdlhpN2hfZ21rNGlVMi1ZbVVHMThBS0FwOG4xWGRIZGdSbjhqTzJCN1dmWHJEalhlSHVUZDZCZ0RLNW5WOUE?oc=5)
+
+2026-12-05
+
+Source: [Cambridge News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTnA0Y0lCcENneXRobFh5VWFTS3FkYmpTeXItY05XRkFXV1N3YlNKcXFMaHVQQ2lUNlV3R2Y1T3ZEWGtMZl9hT3RqY2dMVnJURDRZeVNiNmExdlhpN2hfZ21rNGlVMi1ZbVVHMThBS0FwOG4xWGRIZGdSbjhqTzJCN1dmWHJEalhlSHVUZDZCZ0RLNW5WOUE?oc=5) · [Edinburgh Live](https://news.google.com/rss/articles/CBMingFBVV95cUxNMjJ1V1h0cDNyQXdaUXFHV0xYTlRkQ1k2RkxMOVJKcjFiNFpXWVNaRGFNTF9GVm1xUWx5UUdyVW9iUWRLSVZqVmVoaU8yVWJ5S2R6QnV6cElkb3RHT3BkSXV4bG5CQ3llWHhtVFgxcVJEMkd6aU5rVUdBNFFWeU9yeDZTZUtRTDBBSmc0Zkw3YXlyMlhDYjByVnhpU09Bdw?oc=5) · [Leeds Live](https://news.google.com/rss/articles/CBMimgFBVV95cUxQX0lkbFJPSml0LUI0TzNKLXgzSHJ6ZGJ2ZmRXcmRxcnVSbUN2SUFhOHJHWkVFd012R3BMdVpNY1JVZ1JvcDUtT2dlWG9YdW03VF9YakJOZkMwMFMzS3A1V3FDU083NFN0QUZqWnNFZG9vRjJEOXRzNUJMUnBDX2lWeGFfNl8zZk04MUN4OW9MYVNhWExWakVqeENB?oc=5)
+
+---
 
 ### [Anxiety attack? No. She was having a heart attack at age 31](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
 
@@ -207,6 +215,14 @@ Source: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfQUp1c1F
 2026-12-02
 
 Source: [The Washington Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxPWHJnajU4TmpWWGZON3JIdDRZUWc5eDdoRkFYTkg0X0NqaW5uYnNhaE5DOFdQSEdPYVozS1B3aDlmM1hrVE4wU0E5cUI0dU1WVHhuZEJNWTFvbjJ3WlJIMFlha3JBajBELS1SVl9rTThOZVd4cVdibkF2b3kxYkcxVjN5Y2VNejk4UnJHdFFnRXA5dm1KcGVXRlN2aGNDSTFhNjJHNlp0SmJEeXhvTUFXUDdR?oc=5)
+
+---
+
+### [Silo Pharma Secures U.S. Patent Allowance for Intranasal PTSD Drug Candidate SPC-15, Expanding Claims Across Multiple Anxiety Disorders - The Manila Times](https://news.google.com/rss/articles/CBMirwJBVV95cUxQcVJiV29Hc0ZsQ3BCMExlQzI2VnpKX1hSc3N0TUVINzVWRVI1NlJJaUFVejVFQ1FUMVVfaXVGWl8tRUVUSXRwLVViWEFkeFJmUjdxM0d6YzJvMzZpbS0wSFN1SmV2TElhUXVpMDZwa2Y1U3V0NGJIZ0RtX0lZRm11SEtZMlk5anBYZ2FrbE0zd0hPdmNkUG04WVkyT2FCTV9hWWd5TmcyYXRkcm15QWxMQ2RkY0dOY0N2bENhUlBGby1Qam52ZVJkblpxdjRYNXg4TzhHaDZxa1ZNb2tBcHczaTBkQWZ1ZXo1STdpanlUWTN2Y3JnR3piX0tDcEJfc2FUcjVKT0JFenJIZ2ZUV05SU2xfdXBwLUMxb3JTTDF6b0NKV3d6OTRpLU1nd0ltdVnSAbQCQVVfeXFMUDZYMlQxN2w1THRfWmhVUUdiZkpic2lBcWZTQUhkZUltUlpuamVPWTA2MmtDUHYtdW01dXhPbnlsaFRHajB3MkZ2NWREWGFVdUtJb3RfU3k1TmpILUhnY2puLTRHQ042WDlFdmFBdW8yZ0xZV1JlWXo1NHhzUzhzeDN0dTJycFBKS2tNbmt0LWJ3Y19ULU1CMVBBX1daN2N5cTl6RFJTaWp4Ui01c0lCemgycFlaZFB2WUI3VGkyc3VjZ1JZa0NYNjdnLXdlVF9nTUtFYzBtZkpONURMSXRBeGEyS0ptNXBTV2k1NFZNY2drby0zdTFqanZkTDAweDBoaTNoQjFHWUg4Y2FqSnVLTFJaMDFxbU12ZDBvQTZWV3dSOXJGVzFJXzFTWFRIREtvOUJXS0k?oc=5)
+
+2026-12-02
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMirwJBVV95cUxQcVJiV29Hc0ZsQ3BCMExlQzI2VnpKX1hSc3N0TUVINzVWRVI1NlJJaUFVejVFQ1FUMVVfaXVGWl8tRUVUSXRwLVViWEFkeFJmUjdxM0d6YzJvMzZpbS0wSFN1SmV2TElhUXVpMDZwa2Y1U3V0NGJIZ0RtX0lZRm11SEtZMlk5anBYZ2FrbE0zd0hPdmNkUG04WVkyT2FCTV9hWWd5TmcyYXRkcm15QWxMQ2RkY0dOY0N2bENhUlBGby1Qam52ZVJkblpxdjRYNXg4TzhHaDZxa1ZNb2tBcHczaTBkQWZ1ZXo1STdpanlUWTN2Y3JnR3piX0tDcEJfc2FUcjVKT0JFenJIZ2ZUV05SU2xfdXBwLUMxb3JTTDF6b0NKV3d6OTRpLU1nd0ltdVnSAbQCQVVfeXFMUDZYMlQxN2w1THRfWmhVUUdiZkpic2lBcWZTQUhkZUltUlpuamVPWTA2MmtDUHYtdW01dXhPbnlsaFRHajB3MkZ2NWREWGFVdUtJb3RfU3k1TmpILUhnY2puLTRHQ042WDlFdmFBdW8yZ0xZV1JlWXo1NHhzUzhzeDN0dTJycFBKS2tNbmt0LWJ3Y19ULU1CMVBBX1daN2N5cTl6RFJTaWp4Ui01c0lCemgycFlaZFB2WUI3VGkyc3VjZ1JZa0NYNjdnLXdlVF9nTUtFYzBtZkpONURMSXRBeGEyS0ptNXBTV2k1NFZNY2drby0zdTFqanZkTDAweDBoaTNoQjFHWUg4Y2FqSnVLTFJaMDFxbU12ZDBvQTZWV3dSOXJGVzFJXzFTWFRIREtvOUJXS0k?oc=5)
 
 ---
 

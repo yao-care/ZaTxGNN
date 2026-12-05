@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 
 ## Related News (50)
 
+### [Anti-anxiety drug prescribed to millions is ‘far from safe’ warns pharmacist - Cambridge News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTnA0Y0lCcENneXRobFh5VWFTS3FkYmpTeXItY05XRkFXV1N3YlNKcXFMaHVQQ2lUNlV3R2Y1T3ZEWGtMZl9hT3RqY2dMVnJURDRZeVNiNmExdlhpN2hfZ21rNGlVMi1ZbVVHMThBS0FwOG4xWGRIZGdSbjhqTzJCN1dmWHJEalhlSHVUZDZCZ0RLNW5WOUE?oc=5)
+
+2026-12-05 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
+
+Source: [Cambridge News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTnA0Y0lCcENneXRobFh5VWFTS3FkYmpTeXItY05XRkFXV1N3YlNKcXFMaHVQQ2lUNlV3R2Y1T3ZEWGtMZl9hT3RqY2dMVnJURDRZeVNiNmExdlhpN2hfZ21rNGlVMi1ZbVVHMThBS0FwOG4xWGRIZGdSbjhqTzJCN1dmWHJEalhlSHVUZDZCZ0RLNW5WOUE?oc=5) · [Edinburgh Live](https://news.google.com/rss/articles/CBMingFBVV95cUxNMjJ1V1h0cDNyQXdaUXFHV0xYTlRkQ1k2RkxMOVJKcjFiNFpXWVNaRGFNTF9GVm1xUWx5UUdyVW9iUWRLSVZqVmVoaU8yVWJ5S2R6QnV6cElkb3RHT3BkSXV4bG5CQ3llWHhtVFgxcVJEMkd6aU5rVUdBNFFWeU9yeDZTZUtRTDBBSmc0Zkw3YXlyMlhDYjByVnhpU09Bdw?oc=5) · [Leeds Live](https://news.google.com/rss/articles/CBMimgFBVV95cUxQX0lkbFJPSml0LUI0TzNKLXgzSHJ6ZGJ2ZmRXcmRxcnVSbUN2SUFhOHJHWkVFd012R3BMdVpNY1JVZ1JvcDUtT2dlWG9YdW03VF9YakJOZkMwMFMzS3A1V3FDU083NFN0QUZqWnNFZG9vRjJEOXRzNUJMUnBDX2lWeGFfNl8zZk04MUN4OW9MYVNhWExWakVqeENB?oc=5)
+
+---
+
 ### [Juan D. Oms, MD, FAPA, on Diagnosing and Treating Adult ADHD in 2026 - Psychiatric Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxQMV9iaHF4RGU4NWV5MWFQR2JzZVV1dG5kWDBPZFA1eDJxMktNbUo0Y0tXd29kdjgwZTRoMFl0SEpJZ05yS1I4RV9BVVphby1MWUozNlpwV2lMX2NSV3FGclE1Z2V3MlpOeXFZOUhaY2R1LUduT2hJem5NOGhySmdxaS02cV9uS0d4YlQ3LV9DeWZrUEJWR1ZxczMydE9LN2JaREMyVQ?oc=5)
 
 2026-12-05 <span class="news-indication-tag">ADHD</span>
@@ -412,6 +422,16 @@ Source: [The Washington Post](https://news.google.com/rss/articles/CBMisgFBVV95c
 
 ---
 
+### [Silo Pharma Secures U.S. Patent Allowance for Intranasal PTSD Drug Candidate SPC-15, Expanding Claims Across Multiple Anxiety Disorders - The Manila Times](https://news.google.com/rss/articles/CBMirwJBVV95cUxQcVJiV29Hc0ZsQ3BCMExlQzI2VnpKX1hSc3N0TUVINzVWRVI1NlJJaUFVejVFQ1FUMVVfaXVGWl8tRUVUSXRwLVViWEFkeFJmUjdxM0d6YzJvMzZpbS0wSFN1SmV2TElhUXVpMDZwa2Y1U3V0NGJIZ0RtX0lZRm11SEtZMlk5anBYZ2FrbE0zd0hPdmNkUG04WVkyT2FCTV9hWWd5TmcyYXRkcm15QWxMQ2RkY0dOY0N2bENhUlBGby1Qam52ZVJkblpxdjRYNXg4TzhHaDZxa1ZNb2tBcHczaTBkQWZ1ZXo1STdpanlUWTN2Y3JnR3piX0tDcEJfc2FUcjVKT0JFenJIZ2ZUV05SU2xfdXBwLUMxb3JTTDF6b0NKV3d6OTRpLU1nd0ltdVnSAbQCQVVfeXFMUDZYMlQxN2w1THRfWmhVUUdiZkpic2lBcWZTQUhkZUltUlpuamVPWTA2MmtDUHYtdW01dXhPbnlsaFRHajB3MkZ2NWREWGFVdUtJb3RfU3k1TmpILUhnY2puLTRHQ042WDlFdmFBdW8yZ0xZV1JlWXo1NHhzUzhzeDN0dTJycFBKS2tNbmt0LWJ3Y19ULU1CMVBBX1daN2N5cTl6RFJTaWp4Ui01c0lCemgycFlaZFB2WUI3VGkyc3VjZ1JZa0NYNjdnLXdlVF9nTUtFYzBtZkpONURMSXRBeGEyS0ptNXBTV2k1NFZNY2drby0zdTFqanZkTDAweDBoaTNoQjFHWUg4Y2FqSnVLTFJaMDFxbU12ZDBvQTZWV3dSOXJGVzFJXzFTWFRIREtvOUJXS0k?oc=5)
+
+2026-12-02 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMirwJBVV95cUxQcVJiV29Hc0ZsQ3BCMExlQzI2VnpKX1hSc3N0TUVINzVWRVI1NlJJaUFVejVFQ1FUMVVfaXVGWl8tRUVUSXRwLVViWEFkeFJmUjdxM0d6YzJvMzZpbS0wSFN1SmV2TElhUXVpMDZwa2Y1U3V0NGJIZ0RtX0lZRm11SEtZMlk5anBYZ2FrbE0zd0hPdmNkUG04WVkyT2FCTV9hWWd5TmcyYXRkcm15QWxMQ2RkY0dOY0N2bENhUlBGby1Qam52ZVJkblpxdjRYNXg4TzhHaDZxa1ZNb2tBcHczaTBkQWZ1ZXo1STdpanlUWTN2Y3JnR3piX0tDcEJfc2FUcjVKT0JFenJIZ2ZUV05SU2xfdXBwLUMxb3JTTDF6b0NKV3d6OTRpLU1nd0ltdVnSAbQCQVVfeXFMUDZYMlQxN2w1THRfWmhVUUdiZkpic2lBcWZTQUhkZUltUlpuamVPWTA2MmtDUHYtdW01dXhPbnlsaFRHajB3MkZ2NWREWGFVdUtJb3RfU3k1TmpILUhnY2puLTRHQ042WDlFdmFBdW8yZ0xZV1JlWXo1NHhzUzhzeDN0dTJycFBKS2tNbmt0LWJ3Y19ULU1CMVBBX1daN2N5cTl6RFJTaWp4Ui01c0lCemgycFlaZFB2WUI3VGkyc3VjZ1JZa0NYNjdnLXdlVF9nTUtFYzBtZkpONURMSXRBeGEyS0ptNXBTV2k1NFZNY2drby0zdTFqanZkTDAweDBoaTNoQjFHWUg4Y2FqSnVLTFJaMDFxbU12ZDBvQTZWV3dSOXJGVzFJXzFTWFRIREtvOUJXS0k?oc=5)
+
+---
+
 ### [Silo Pharma Secures U.S. Patent Allowance for Intranasal PTSD Drug Candidate SPC-15, Expanding Claims Across Multiple Anxiety Disorders - The Manila Times](https://news.google.com/rss/articles/CBMitAJBVV95cUxQNlgyVDE3bDVMdF9aaFVRR2JmSmJzaUFxZlNBSGRlSW1SWm5qZU9ZMDYya0NQdi11bTV1eE9ueWxoVEdqMHcyRnY1ZERYYVV1S0lvdF9TeTVOakgtSGdjam4tNEdDTjZYOUV2YUF1bzJnTFlXUmVZejU0eHNTOHN4M3R1MnJwUEpLa01ua3QtYndjX1QtTUIxUEFfV1o3Y3lxOXpEUlNpanhSLTVzSUJ6aDJwWVpkUHZZQjdUaTJzdWNnUllrQ1g2N2ctd2VUX2dNS0VjMG1mSk41RExJdEF4YTJLSm01cFNXaTU0Vk1jZ2tvLTN1MWpqdmRMMDB4MGhpM2hCMUdZSDhjYWpKdUtMUlowMXFtTXZkMG9BNlZXd1I5ckZXMUlfMVNYVEhES285QldLSdIBtAJBVV95cUxQNlgyVDE3bDVMdF9aaFVRR2JmSmJzaUFxZlNBSGRlSW1SWm5qZU9ZMDYya0NQdi11bTV1eE9ueWxoVEdqMHcyRnY1ZERYYVV1S0lvdF9TeTVOakgtSGdjam4tNEdDTjZYOUV2YUF1bzJnTFlXUmVZejU0eHNTOHN4M3R1MnJwUEpLa01ua3QtYndjX1QtTUIxUEFfV1o3Y3lxOXpEUlNpanhSLTVzSUJ6aDJwWVpkUHZZQjdUaTJzdWNnUllrQ1g2N2ctd2VUX2dNS0VjMG1mSk41RExJdEF4YTJLSm01cFNXaTU0Vk1jZ2tvLTN1MWpqdmRMMDB4MGhpM2hCMUdZSDhjYWpKdUtMUlowMXFtTXZkMG9BNlZXd1I5ckZXMUlfMVNYVEhES285QldLSQ?oc=5)
 
 2026-12-02 <span class="news-indication-tag">anxiety</span>
@@ -519,26 +539,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxPc
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [Newsmax](https://news.google.com/rss/articles/CBMivwFBVV95cUxQd1Mzam9jYk9nODZFYmVrRVhreWd0WGo1dlRKSF9JOENFVXRkZ0VPbXkteXlOdkVOUmtlT3lSTzBWTWNYZmdKR2tGQ0dkZU80cUl1Y0J6clcxLXVtS2pNVm1LUGtVcm1OSHVpSkVjT2pZd1B6V2VKNGxkVlRRZVpkYVlqYldtb3lBbTk2WEN5eG1vRGtsOVJSbVM3d2N3Xy1YVTNGODAybUl2cWc3V1VqLXFtUDdvY0dCSkwwRXk5SQ?oc=5)
-
----
-
-### [Late-Life ADHD Diagnosis: Lessons From an 82-Year-Old Patient - Psychiatric Times](https://news.google.com/rss/articles/CBMingFBVV95cUxQTFd2a0hzUlRJNGhnRXY1MGVmMkxVNEdhTVVNaUFZWG50dHA1U0t3dmZBSGV0TFI1ODR5bHpJY2ZkNkp6N2p1YzNhQm4zV3hqUVBGN0hXRGJOTWlMUUhfWmJ4aHZZSWsxOGl2Q0tBN0otbGZXRWdjNFRxRUlzaWJXRENQN2hRV0hVRmNRRHdzRkNLdm4tRXN6UXlzcnZ0dw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMingFBVV95cUxQTFd2a0hzUlRJNGhnRXY1MGVmMkxVNEdhTVVNaUFZWG50dHA1U0t3dmZBSGV0TFI1ODR5bHpJY2ZkNkp6N2p1YzNhQm4zV3hqUVBGN0hXRGJOTWlMUUhfWmJ4aHZZSWsxOGl2Q0tBN0otbGZXRWdjNFRxRUlzaWJXRENQN2hRV0hVRmNRRHdzRkNLdm4tRXN6UXlzcnZ0dw?oc=5)
-
----
-
-### [Obsessive-Compulsive Symptoms in Youth With ADHD Link Closely to Broader Emotional Difficulties](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUk1VX0V6T0lEX1NPb0V3dXktSXFxRlZNRFVJX2duLXRrUzdyOWdhdDRiQzN5VDBYaDNYNU95WFpTUkdRMmtyZmFoYklMMERHLThJQ0hLM3ZiRFVqbFVtSUR4QUJmdTVLa2ZlTTJKX0hCS2tBSW1NdHhRT052TURJX0xYX2FjbEFpMEtTSm9PeGtBQ1EzTi1jMllfa2tVUDJHOUtIX2N4LUh0b1laTl9wejBSMWZuNzR3U3hVRg?oc=5)
-
-2026-11-29 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUk1VX0V6T0lEX1NPb0V3dXktSXFxRlZNRFVJX2duLXRrUzdyOWdhdDRiQzN5VDBYaDNYNU95WFpTUkdRMmtyZmFoYklMMERHLThJQ0hLM3ZiRFVqbFVtSUR4QUJmdTVLa2ZlTTJKX0hCS2tBSW1NdHhRT052TURJX0xYX2FjbEFpMEtTSm9PeGtBQ1EzTi1jMllfa2tVUDJHOUtIX2N4LUh0b1laTl9wejBSMWZuNzR3U3hVRg?oc=5)
 
 ---
 

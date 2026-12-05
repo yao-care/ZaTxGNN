@@ -1,1838 +1,1461 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-05T13:26:27.984135+00:00",
-  "count": 136,
+  "fetched_at": "2026-12-05T21:55:50.739801+00:00",
+  "count": 107,
   "queries": [
-    "worth syndrome",
-    "wound myiasis",
-    "xanthogranulomatous pyelonephritis",
-    "yeast infection",
-    "zinc toxicity",
-    "zinc, elevated plasma",
-    "16p11.2 deletion",
-    "16q24.1 microdeletion syndrome",
-    "2-hydroxyethyl methacrylate sensitization",
-    "ACE inhibitor angioedema",
-    "ADHD",
-    "Aarskog syndrome",
-    "BPES",
-    "Bechterew's disease",
-    "CETP deficiency",
-    "CPVT",
-    "Chagas disease",
-    "DFSP",
-    "Da Costa's syndrome",
-    "Evans tumor",
-    "Ewing's sarcoma",
-    "HIV infection",
-    "Hansen's disease",
-    "Hep C",
-    "HoFH",
-    "IMNM",
-    "Kallmann syndrome",
-    "Kohlschütter-Tönz syndrome",
-    "MGUS",
-    "Malan syndrome",
-    "Miller-Dieker syndrome",
-    "Ohdo syndrome",
-    "PH-COPD",
-    "PH-ILD",
-    "POTS",
-    "PPHN",
-    "Paget's disease of bone",
-    "Paget-Schroetter syndrome",
-    "Pallister-Killian syndrome",
-    "Phelan McDermid syndrome",
-    "Potter sequence",
-    "Potter syndrome",
-    "RSV bronchiolitis",
-    "Rasmussen's encephalitis",
-    "Raynaud's",
-    "Raynaud's disease",
-    "Raynaud's phenomenon",
-    "Rh incompatibility",
-    "Rogers syndrome",
-    "SA block",
-    "SCAD",
-    "Sjogren's syndrome",
-    "TRMA",
-    "Tourette's",
-    "Tourettes",
-    "Willis-Ekbom disease",
-    "Woringer-Kolopp disease",
-    "abdominal cystic lymphangioma",
-    "abdominal ectopic pregnancy",
-    "abri amyloidosis"
+    "myofascial pain syndrome",
+    "myopathic intestinal pseudoobstruction",
+    "myopia x-linked",
+    "myosclerosis",
+    "myositis",
+    "myositis fibrosa",
+    "naevus of ito",
+    "narcissistic personality disorder",
+    "narrow-angle glaucoma",
+    "narrowed windpipe",
+    "nasal cavity disease",
+    "navajo neurohepatopathy",
+    "neck arthritis",
+    "necrotising ulcerative gingivitis",
+    "necrotizing myopathy",
+    "necrotizing ulcerative gingivitis",
+    "neonatal candidiasis",
+    "neonatal dermatomyositis",
+    "neonatal haemochromatosis",
+    "neonatal hemochromatosis",
+    "neonatal thrush",
+    "neovascular glaucoma",
+    "nephrogenic diabetes insipidus",
+    "nephrotic syndrome",
+    "nerve pain",
+    "neuralgia",
+    "neurocirculatory asthenia",
+    "neurotrophic keratitis",
+    "neurotrophic keratopathy",
+    "nevus of ito",
+    "nocardiosis",
+    "non-human animal disease",
+    "non-suppurative otitis media",
+    "non-syndromic esophageal malformation",
+    "not ovulating",
+    "nuclear senile cataract",
+    "obsessive-compulsive disorder",
+    "occupational contact dermatitis",
+    "occupational dermatitis",
+    "occupational skin disease",
+    "ochronosis",
+    "ochronosis disorder",
+    "ocular rosacea",
+    "oesophageal candidiasis",
+    "oesophageal thrush",
+    "oncology",
+    "open-angle glaucoma",
+    "opsismodysplasia",
+    "oral mucositis",
+    "orthostatic tremor",
+    "osteoarthritis",
+    "otitis externa",
+    "otosalpingitis",
+    "outer ear infection",
+    "ovarian dysfunction",
+    "ovarian myxoid liposarcoma",
+    "ovarian remnant syndrome",
+    "overactive thyroid",
+    "pancreatic agenesis",
+    "papillary conjunctivitis"
   ],
-  "failed": 0,
+  "failed": 2,
   "news": [
     {
-      "id": "80452a23b4cb",
-      "title": "Trichomoniasis: how it spreads, symptoms, testing, treatment and prevention - Head Topics",
-      "published": "2026-12-04T22:22:00+00:00",
-      "summary": "Trichomoniasis: how it spreads, symptoms, testing, treatment and prevention&nbsp;&nbsp;Head Topics",
+      "id": "aff8bdf22d6c",
+      "title": "When chronic pain won’t go away: A different approach to healing - ROI-NJ",
+      "published": "2026-12-01T15:14:51+00:00",
+      "summary": "When chronic pain won’t go away: A different approach to healing&nbsp;&nbsp;ROI-NJ",
       "sources": [
         {
-          "name": "Head Topics",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYjZkRV9xZnRnV21MMVNpU1QtX2Z1bFd0NTcyblZWclNuQk92RVlNVnF6cm5uSU5qNFl5Z1pPM3JUN3UyZ2J0bHhzLW0xcUltZnlsRWJvTjFYM3JaM1VTZHZNc29hYnA0Zll2V2hDVE51X3hOam90WlFnVkJPMzhOeUU3d05KeGozcS0ySjdEcm5RSG5aeDh6YUR4eGhmb2tuRnc?oc=5"
+          "name": "ROI-NJ",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSVNXc0pGa2F1clpBTkZSWEJJUTZ1VkhoQTdJbXFqQVBpbmZHdU0xMmdlTlVoQkdUVnRKZ2ZuQlhDWFB3cW5CRlJ1TjgwVzFYVTZ2UmxyYWpzcnRUX0FMNmRzeDlyY1JZR2psOWRheGpwMFRuTXkyRmdReDNBSjJiVXp1VzhDcXYxUkFCY1RHaTZMN0pvZk5salVadlZhcE4xaUxIMHlwVEszT2h3dWJ3VnNyUDIyUQ?oc=5"
         }
       ],
-      "query": "yeast infection"
+      "query": "myofascial pain syndrome"
     },
     {
-      "id": "b8a0b729dbb0",
-      "title": "Is My Penis Too Small? The Top 3 Questions People Asked About Their Bodies in 2026. - Rewire News Group",
-      "published": "2026-12-04T12:00:00+00:00",
-      "summary": "Is My Penis Too Small? The Top 3 Questions People Asked About Their Bodies in 2026.&nbsp;&nbsp;Rewire News Group",
+      "id": "84702eb6fce1",
+      "title": "ASTR Institute Addresses Ongoing Pain After Surgery When Imaging Appears Normal - EIN News",
+      "published": "2026-12-01T14:00:00+00:00",
+      "summary": "ASTR Institute Addresses Ongoing Pain After Surgery When Imaging Appears Normal&nbsp;&nbsp;EIN News",
       "sources": [
         {
-          "name": "Rewire News Group",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TNUhNbXk3T3g4bEZpZ3E4SVluVkdaWFk5bV9jQlI3V3FlaUs3OXlYWTZSSDI0blNaemZRVG00UnZ3NUtmNmp2dm9scTlhREozYlZhUF9IeGlpbGVZZThLMExMZW9Jc1ByM1VvQWIwQWhSVzA?oc=5"
+          "name": "EIN News",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUUNhTDhtY3pwbXRlREZlUVN2RzJxdWxNNzdWbi00cGh3WmtHeUdtVHFOTjFvV3lnRHhZbWctRlhsbXFROU5PRkdTamozNndCSlQwbklQTElFUG9ab090bWVDcHBCaC1hZlp6T0tPOXNzTGtObXRRRGdjZHNHRGo0YXIzVnBDWWtWRGRiY3Y1UWpQQzNBaU1pWWJ0SWRtSFVqTHNMcHFVNWFCSnVUMVdub0g1RXhtZHN6M1liYXFR?oc=5"
         }
       ],
-      "query": "yeast infection"
+      "query": "myofascial pain syndrome"
     },
     {
-      "id": "9bba63146459",
-      "title": "Organicare Nature’s Science Updates FemiClear Yeast Infection Treatment Documentation on DailyMed - GeneOnline",
-      "published": "2026-12-04T05:34:47+00:00",
-      "summary": "Organicare Nature’s Science Updates FemiClear Yeast Infection Treatment Documentation on DailyMed&nbsp;&nbsp;GeneOnline",
+      "id": "7f4aa2fe81fc",
+      "title": "The Key to Treating Cervicogenic Headache? Get Your Diagnosis Right - DynamicChiropractic.com",
+      "published": "2026-11-30T19:13:08+00:00",
+      "summary": "The Key to Treating Cervicogenic Headache? Get Your Diagnosis Right&nbsp;&nbsp;DynamicChiropractic.com",
       "sources": [
         {
-          "name": "GeneOnline",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNGVkaUg3eDQxdWZJaWloUXF1c1JCWWU1OC1pUjRHd21Cd2FiZERZQjl1WTNHRWxYQ2duaHl0QzBfYVpNeVhrQmNmcTRhalZCWUVHaUNuS3puNmYtOEV6bWtuN1FxSFZvRnNvU243WXM5TVVTektsNC02ZXRFM21sZ0tiQVVNbEJMV0phWmVQT0EzM19Ea0VVWUZfV3RncWxkcWMyWnRzN2UxNHpKWXg2V3h4UWVfNFlRQlFRVVVBUF91dw?oc=5"
+          "name": "DynamicChiropractic.com",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWU10LThyVHF0T2JmdDBnVkJSX1k2TkYyS0NHbFg2YTVxZXBxbFJmYm8wYkpxMGVaa21EM3NSQW5kV3pmVHNXcFFxNDlENUM5ZENWeVU3T1JzZ3FZVk02YzB6Y015LVNHQkJoN2tBbzhzQ0ZMNjlpd19XdDZNNnpGT1FmeTE5c2lLM0tXX1FvYWR4aW1tSUNqalZYay1rc3hQNWlYZHkzSWpLdnExLXNvWGRVZw?oc=5"
         }
       ],
-      "query": "yeast infection"
+      "query": "myofascial pain syndrome"
     },
     {
-      "id": "aa48a968fd39",
-      "title": "Jax Taylor Gets Clear Margins After Cancer Surgery, Celebrates 2 Years Sober - TMZ",
-      "published": "2026-12-04T01:30:14+00:00",
-      "summary": "Jax Taylor Gets Clear Margins After Cancer Surgery, Celebrates 2 Years Sober&nbsp;&nbsp;TMZ",
+      "id": "5fcd33269625",
+      "title": "Cartesian Therapeutics Announces New Employment Inducement Grants - The Manila Times",
+      "published": "2026-12-04T22:09:53+00:00",
+      "summary": "Cartesian Therapeutics Announces New Employment Inducement Grants&nbsp;&nbsp;The Manila Times",
       "sources": [
         {
-          "name": "TMZ",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yek9aUTFnc1V4MS0tT1cyd0p4b2JpZ2ZLVER0Z05wVDBoTFZjN3N5VVdvbklfb1JORkNWS1JVYTE3UFpsSFlKTDVCUUdva0tIZVdnTFJxNDdHQmhic19ERm1QbXNvQTVQc2FBUVEyUmhLT0xjdmlpaFN3?oc=5"
+          "name": "The Manila Times",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWGljZXJDZVFvYjFaemlyaHFCRWpRUmNzQTBOTzBaNWZpMFVkc1c1UTlsclBva2xEa3lHWUxBU2x6azN0dXVmMko2aHNTcTBBdzZ3cm9tQlp6ZWpKd01WSllYcHlaTTNrd3RiZW90N3BDVzlzYXRKUllhS2pad01adnlKSjl6QzFWVmpwVDlkTlJCX0t0a3ZUT2hUV2lMRXZZWmZXbUNybk5iOUo0U2s1VnNTbno5X1lLa1UwcmJ0VzV4d09RcVdWYVhtWHVTNHVPY21BckJ30gHbAUFVX3lxTE0zVFJGR1VDRjNZMFBqa1dCNlk4ajFEcEo5VUNZckszVGhSbE1HbnhfT2kweXFEcGhrdWp3UGdUMXA4a3FOS3RZdHBab0RuUVI1OE4tODF4dWlwTVFma2I5NW8yclY2Wk5fS05KbzB1Yl9nY0FOeFZReVVyeHV4WVVwYXJhNTJ6amV0U3VnclNmZzhSb0xxSlpFSm5YZ3E4akhreGxsUjdab1prblhxTnBnRXVrV3RPLXh6Zk9GRElpWldJMXUtdUlHeWNhRElYaVkwR1kzeE5DdGpwZw?oc=5"
         }
       ],
-      "query": "yeast infection"
+      "query": "myositis"
     },
     {
-      "id": "41f205aae6bf",
-      "title": "Nutraboost nail fungus reviews - View 8UzA0YZlL - European Open Science",
-      "published": "2026-12-03T03:19:52+00:00",
-      "summary": "Nutraboost nail fungus reviews - View 8UzA0YZlL&nbsp;&nbsp;European Open Science",
+      "id": "b036ec99b311",
+      "title": "Mike Leigh believes 'Tender Loving Care' is his last movie. If so, it's some capstone. - Bozeman Daily Chronicle",
+      "published": "2026-12-02T11:00:38+00:00",
+      "summary": "Mike Leigh believes 'Tender Loving Care' is his last movie. If so, it's some capstone.&nbsp;&nbsp;Bozeman Daily Chronicle",
       "sources": [
         {
-          "name": "European Open Science",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWFNkbHkwYkY1dHpRQ08wWXZPbHd6WWE5WjFTbm9JZnh6QXFLMmRlemcwYngxdzlFcnBhYzVZbHp4enBweGRscGRrR2R1dFdFWFhncGt5aDB3T0F1cEtQUmY5UGNKdUUzZ1Q1ZWxlcWd3RDV1dnJuNGY0MDN4czUweVJvYzllTXdQY0RoMUpseGtLTHZEanE4eEpR?oc=5"
+          "name": "Bozeman Daily Chronicle",
+          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQWFlEWFJIUVRxdkdFS05JZ2c4RDdQRDRJTVpKYTJJLXNtb0hjY3hYeXBFQmxyNXNwOFdUUW9vR1Q0YlFnX2dBV3htMXZqbEhmaVVKUVpOd2FtQ3hxV0l4Wlp6UmN0YTN3NHdfLWhUb1RiNGgyOTUycG5YX0lEcmpKbDFWNVcyTUV5Sm91MmhqWS0wek0yZ29GeHF6VHlHVmw0MjhqdnR5ZXBOQlJiX2VPeldnTThQYTJUX0JlYUFrYjhVWGwxcjI5RFJGX1JEZjZfWmh1d2wtN3lFYVBRbVVQUUdVbmE0bDZyZGMtNEdkWjBaMDVKSjFHZkRqZmg0S19KNzRXUng5RzFKQ1ZCS2xhbW5B?oc=5"
         }
       ],
-      "query": "yeast infection"
+      "query": "myositis"
     },
     {
-      "id": "914a2b9841e6",
-      "title": "Benign vs malignant tumors: What's the difference? - Tua Saúde",
-      "published": "2026-11-30T08:00:00+00:00",
-      "summary": "Benign vs malignant tumors: What's the difference?&nbsp;&nbsp;Tua Saúde",
+      "id": "e0b687db8f9f",
+      "title": "Myosites and rods: a unique combination that should not be overlooked - Institut Myologie",
+      "published": "2026-12-02T09:08:36+00:00",
+      "summary": "Myosites and rods: a unique combination that should not be overlooked&nbsp;&nbsp;Institut Myologie",
       "sources": [
         {
-          "name": "Tua Saúde",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vaTI1NDM1am53ZWFiTDlyTUwzRTcwMk5QVUxlcTR3enN2UUtlSXdDUDRMclhRX1c1WXM0Y2Z5R1dxQ3BLa1NITWJ2Sl8zdUkzVmRsclBJTmgyNHZtTzRGb0FLaXVXdHFNQ1ZLWg?oc=5"
+          "name": "Institut Myologie",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeE1kZXRURVk0TWJJRDdOVG8zdVZWMC01cWF3eGJ6V0lnYlhLXzUxQUNtcVdKSEp1QmdrM2RGTnRpR2tIVXRicTZCVTZ6U0hmX1NzZFMtY0pfWUpCbzc4TXUxOF9oMDgySU00WXJyc1ZqMGEzLXhXMGZuM29YdmYxeWVPM0g2STY0TEVmOUZqdGRJbGltRGgxTDA5NWlqeU9GQWxwZXNYWXFZcHhhOUg2TFlDSFQ4Uk1ZaGt3NjVmeDE1dw?oc=5"
         }
       ],
-      "query": "yeast infection"
+      "query": "myositis"
     },
     {
-      "id": "087cf3e146ce",
-      "title": "Louisiana Woman Gets Sick, Has To Go To Urgent Care. Then She Has To Do Her Own Exam: ‘I Checked My Own Ears, Throat, And Lungs’ - BroBible",
-      "published": "2026-11-29T13:00:39+00:00",
-      "summary": "Louisiana Woman Gets Sick, Has To Go To Urgent Care. Then She Has To Do Her Own Exam: ‘I Checked My Own Ears, Throat, And Lungs’&nbsp;&nbsp;BroBible",
+      "id": "052dc08ac7fb",
+      "title": "The strange warning sign Peter Frampton ignored years before his muscle disease diagnosis - Legit.ng",
+      "published": "2026-12-02T06:56:34+00:00",
+      "summary": "The strange warning sign Peter Frampton ignored years before his muscle disease diagnosis&nbsp;&nbsp;Legit.ng",
       "sources": [
         {
-          "name": "BroBible",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41bTFhNWF4M3RGZS1WVFhia2hkUUYxME51Y3ljOHBTLTZVX1gyay1DeEJfbFBLUWFyTTEtT2F4d0Zpb3Ztbmg2TEVRaDE0MzQ3aGJ5TV9UWWZSMWpSREJaekI2dGs3UGtfWDRVOEl1YVpiOV90?oc=5"
+          "name": "Legit.ng",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRUhTQWxWQkh0V0NIaS03Q0xYaHBjZ29fajNjTmNwVHZVNFdxMWV2dloyMWJoM0xoaGFhdFA3MVlReEVfRFZvMkQyc0xnMFZkcE81c3ZkV0xreXZIY2hiNUJCUXlCb00tNGNyVmhyUEROY3loNy1kQkdBYUo5NzlYQ1pLaHhycEtSZG5wNzFZX2kxTVQya2M3eXJ3dG55TDFPMERWZ0pXYmxPWjB1dnVDMUV4T2Jaamd6WWRwdzdGTQ?oc=5"
         }
       ],
-      "query": "yeast infection"
+      "query": "myositis"
     },
     {
-      "id": "22dcf7546a93",
-      "title": "Juan D. Oms, MD, FAPA, on Diagnosing and Treating Adult ADHD in 2026 - Psychiatric Times",
-      "published": "2026-12-05T13:10:46+00:00",
-      "summary": "Juan D. Oms, MD, FAPA, on Diagnosing and Treating Adult ADHD in 2026&nbsp;&nbsp;Psychiatric Times",
-      "sources": [
-        {
-          "name": "Psychiatric Times",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMV9iaHF4RGU4NWV5MWFQR2JzZVV1dG5kWDBPZFA1eDJxMktNbUo0Y0tXd29kdjgwZTRoMFl0SEpJZ05yS1I4RV9BVVphby1MWUozNlpwV2lMX2NSV3FGclE1Z2V3MlpOeXFZOUhaY2R1LUduT2hJem5NOGhySmdxaS02cV9uS0d4YlQ3LV9DeWZrUEJWR1ZxczMydE9LN2JaREMyVQ?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "608f41815d82",
-      "title": "Flintshire author's ADHD diagnosis inspired challenge to idea of 'normal' - Wrexham and Flintshire News, Sport, Events | The Leader",
-      "published": "2026-12-05T07:00:00+00:00",
-      "summary": "Flintshire author's ADHD diagnosis inspired challenge to idea of 'normal'&nbsp;&nbsp;Wrexham and Flintshire News, Sport, Events | The Leader",
-      "sources": [
-        {
-          "name": "Wrexham and Flintshire News, Sport, Events | The Leader",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRk8yLUI0S040SHJjS05qbDZJTzlBeC1wSmhySVN3UkxfRlVCSHhOYVV3VWN3bWVzVzVvQlNnaThWeUJNT0YzRXo0RUpwX2tDVW5palk0Um5NWjIxNWdkYmREbXZQbEdmbkRBUTJnTzI3cldTZTV3aTVqY2dqSlMyWERfU19BQ2VhX1g3RHpVOUJFLUU3S0ZodDItMG9VZHhC?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "2ef45aa8e986",
-      "title": "Over 100k Brits on disability benefits for ADHD can get reduced train fares - The Sun",
-      "published": "2026-12-05T00:01:00+00:00",
-      "summary": "Over 100k Brits on disability benefits for ADHD can get reduced train fares&nbsp;&nbsp;The Sun",
-      "sources": [
-        {
-          "name": "The Sun",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcFZqbHFKUFJUOWY5QWdGQ3hWUm9RUTkza0JaWVRydTBRdmdpSFdJR2YwOFZaWUhJZ1VSTzFxQ1hGQ0lrQklQcU1kdXdTQ3p2NHU2VDhnVTNKWDNMMHlJMUpWTGlZQ3libFdOajFQMUdiWS1UaFRXQk1zbUVSaXBoVmsxNA?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "e9b023f8dffd",
-      "title": "Funny Marco Reflects on Taking Adderall to Concentrate - Yahoo",
-      "published": "2026-12-04T23:58:37+00:00",
-      "summary": "Funny Marco Reflects on Taking Adderall to Concentrate&nbsp;&nbsp;Yahoo",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNME9XU05LdXNCUXJ3OURmWGNuRDlmRWlDb2RNbm1lVW9YeHNiVEotNzBHaC1ra2tNWnpGZjlMUldXSzg1ZlotYWtZNm9ydzJ0azdkYm55NTMweVNYUm1ST0VreHdDUHloU2tyVjRzY2x0emlhWUdpTmp3cVgzNTRDRkJtUEZtdkl6azl5RVhNeW01NmlST2dQWU9iS0w5NEkzWEwxTXA0dGRHd2k0LXZzLW96Mi1hUE5X?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "2c4b96e71910",
-      "title": "Katie Thurston Reveals She Was Diagnosed with ADHD amid Breast Cancer Journey - شبكة تواصل الإخبارية",
-      "published": "2026-12-04T22:29:56+00:00",
-      "summary": "Katie Thurston Reveals She Was Diagnosed with ADHD amid Breast Cancer Journey&nbsp;&nbsp;شبكة تواصل الإخبارية",
-      "sources": [
-        {
-          "name": "شبكة تواصل الإخبارية",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05azlXT0ZIRlhtbDdPMTVaYmdnQ1c0ckI4bkFGRFczN1kwWXNJWjk2bnFSUVVvZ0ZnbDBmRk85NmZYZWJqLXZjQmNoQkkwbHJBYTNr?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "7a049a3f5f28",
-      "title": "Katie Thurston Reveals She Was Diagnosed with ADHD amid Breast Cancer Journey - People.com",
-      "published": "2026-12-04T22:28:49+00:00",
-      "summary": "Katie Thurston Reveals She Was Diagnosed with ADHD amid Breast Cancer Journey&nbsp;&nbsp;People.com",
-      "sources": [
-        {
-          "name": "People.com",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNemJ0VDhrUzJ0cFNLSXQ4bUY3Qmx2eGZhM2VvMWx3ODctRXVKYmJJeXdXdUgwN29WTHZjVWlrb1RPVk5OeEZQZzJMREpKc1V3MmtNQUVqNVN4X09fTFh0WC0tRXlLU2gtaVBXeWhzQWJvVHhwTFdJRkdheUtEYzk4Y0ZNMFRNTS1zSnVfd01HZkRndkpRUkZfLVBZLVZYNzg4bGNMaVlna0d5VDg?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "9a28fbbee686",
-      "title": "Live Webinar January 13: Female Hormones and ADHD: The Impact on Brain and Body - ADDitude",
-      "published": "2026-12-04T20:16:21+00:00",
-      "summary": "Live Webinar January 13: Female Hormones and ADHD: The Impact on Brain and Body&nbsp;&nbsp;ADDitude",
-      "sources": [
-        {
-          "name": "ADDitude",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uOVVPekZxYjF3Y2U3aTJaYWJEdzlWeEhpMU9wVEdJUnRGcXBBaERTTDQtMHdfUllPRlFCLW9xWEFCZXJDeTBIbFY4dDVIM2ZnRVNSbFhsRnYzQ3hrVHZfU2dYZjNuRkZm?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "14a79a6d561d",
-      "title": "Undiagnosed ADHD may lead to illicit drug use - Experts - Sinar Daily",
-      "published": "2026-12-04T18:33:17+00:00",
-      "summary": "Undiagnosed ADHD may lead to illicit drug use - Experts&nbsp;&nbsp;Sinar Daily",
-      "sources": [
-        {
-          "name": "Sinar Daily",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQW1oR01ySDdXYW1qY0ROQnpZZGYyZnF0OTdjbVViY0F5aWZpTUIxSHE5UXZUa1Rsc0FUa0pKT0VaYjBnd2VlMVJLb3A4LW9yWlBTMXZmQWEzMXZpaDZxajMwRU5LZExqQzRFZi1pckhhRGRYTmdoUV9uWGZDTTgtemk2bGNoWmp4UFZWM2hnY0xqTWRJOFhrbXktbXdPX0VjZDc4TEw1S1hLSlFUclI4ZQ?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "7e2b6b9a4cbd",
-      "title": "ADHD drugs in pregnancy not linked to neurodevelopmental disorders in children, Nordic study finds - Managed Healthcare Executive",
-      "published": "2026-12-04T18:22:22+00:00",
-      "summary": "ADHD drugs in pregnancy not linked to neurodevelopmental disorders in children, Nordic study finds&nbsp;&nbsp;Managed Healthcare Executive",
-      "sources": [
-        {
-          "name": "Managed Healthcare Executive",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbElfOHFDYl91RnpnT2tqUmNielpXbWQwblM3Wmt6ZzNwR2g4eGJTQnc1Ym0yM3ZncFZORWlhckRSckcyUU9tZTF6ZEJiZ3RsaHRqS0dvdlNHOUtNelVXeHc3Yk91N0JiR285a0FmOVV1NGMzN0I3bkZwQWZtWklYd2pRSE50LXNEb3ppSVFuRHN3OVNucE0xWU5OLWdPUjVtRXc2RzV0ZDlYZGRyT2ctaFIydXJQcWtEWDFiOWJNWnMzcTZrT1k5RjNkWGNwUk1ZdE9jNll1OFFqOVFyMVE?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "107ce28dad99",
-      "title": "Do You Experience Food Noise? Take This Quiz to Find Out - ADDitude",
-      "published": "2026-12-04T18:20:34+00:00",
-      "summary": "Do You Experience Food Noise? Take This Quiz to Find Out&nbsp;&nbsp;ADDitude",
-      "sources": [
-        {
-          "name": "ADDitude",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DZEtyMy00RWF6ZW42R09hN1BEbngtQzM4MFB3R3Q2NUZKNzJqRTlZcExYenl5Mm9oQnBUSWt4Nkg5SG1feExtdHdDR3dEdTkyRlNmeTB1b2xHQ0w2emtr?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "db194df8932e",
-      "title": "Auniati University Time Table 2026 Out - Check UG and PG Exam Date Online @ auniv.ac.in - FreeJobAlert.Com",
-      "published": "2026-12-02T12:57:28+00:00",
-      "summary": "Auniati University Time Table 2026 Out - Check UG and PG Exam Date Online @ auniv.ac.in&nbsp;&nbsp;FreeJobAlert.Com",
-      "sources": [
-        {
-          "name": "FreeJobAlert.Com",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ19GVzVNMldEUV9RbG9jMzJnTXo3TkRHVGhhR1BiNWkybjFmdGp2d2xOOExVWUFfemUySEhVZEN6S2RyM2Q1eC1LUzNBX3NmcWNDbUM0djNaMmtvSkplaURfcVRHYmFJVVhkS0dOVlJKQkV4anhIU0JLZ3o2TTdSR3NpY0hCM0swRjFpeVUwekstMWM4dTNIVExwMUJFLWhnb2FoREpwMTB6WV9EX2ZiY0RSajF6aTlS?oc=5"
-        }
-      ],
-      "query": "BPES"
-    },
-    {
-      "id": "077e05dce520",
-      "title": "Mum who was left unable to speak or walk properly after brutal 'single punch' attack shares plea - LADbible",
-      "published": "2026-12-05T10:34:03+00:00",
-      "summary": "Mum who was left unable to speak or walk properly after brutal 'single punch' attack shares plea&nbsp;&nbsp;LADbible",
-      "sources": [
-        {
-          "name": "LADbible",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZWc5b2pqUk1GcFo1XzlrTGljOVdoNUxMeV9IN2xVaFVueHM0SGlsM3h4MTlodGhuNTk1WUlIWTBFM2ZKSUZiQkR1Q2ZVZWJrZXV5YkhXTURlMnZ6Z3YtRHR0R0ZhMGZJQm1CZWIxWHRBMTFselo2R0xDX1FWSjU2ckNkWUZHMTlRM1V6cVhPZWJTZ1JEUmo3VGF1TVFuQS16?oc=5"
-        }
-      ],
-      "query": "CPVT"
-    },
-    {
-      "id": "b14730b54536",
-      "title": "Uncovering the structural basis behind the binding site of an anti-arrhythmic therapeutic - Medical Xpress",
-      "published": "2026-12-03T22:20:04+00:00",
-      "summary": "Uncovering the structural basis behind the binding site of an anti-arrhythmic therapeutic&nbsp;&nbsp;Medical Xpress",
-      "sources": [
-        {
-          "name": "Medical Xpress",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWDRHVmZLcnhTVzFIdTJ0SWxuZmM0dTlOZ3VrbU53eTVIWE8zZ0hyZDZkMElqZ1IwbjNqU2Jxdy15ZmdnMGJreU0yU3d0RDByRDJzdHM2bE4tNlpqZDhQTmxDcEt2RkV5dmFLbngtQUVEZVJkWTB0RndCQ1puZlkyQWRPZmJ1em5j?oc=5"
-        }
-      ],
-      "query": "CPVT"
-    },
-    {
-      "id": "9a33e87c2bf1",
-      "title": "Being Prepared: Handle pigs safely to reduce threat through diseases - Tyler Morning Telegraph",
-      "published": "2026-12-05T05:31:23+00:00",
-      "summary": "Being Prepared: Handle pigs safely to reduce threat through diseases&nbsp;&nbsp;Tyler Morning Telegraph",
-      "sources": [
-        {
-          "name": "Tyler Morning Telegraph",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc01HU2dISWlNRGVhRXBxZG9rUl82bS0zbVJrV3RyS3h2a2lmNW80OC1qREliYVU3M2d1eGNnRlhITklnRmg5UG1sOEpqS2RvX0F5VGpvSHdoY05TV2V2eS03ZFl1VF9JOFhFSV9yb0pYQjNUWGhLdHNLNWc4Q2RYaDlqUmM0RHNwVm9EWC1YRW9mbjZUVG84N0JDNFI4UllKUHBoYQ?oc=5"
-        }
-      ],
-      "query": "Chagas disease"
-    },
-    {
-      "id": "b1c316dc70cc",
-      "title": "Antigenic sugars identified for Chagas disease - Chemistry World",
-      "published": "2026-12-03T22:01:36+00:00",
-      "summary": "Antigenic sugars identified for Chagas disease&nbsp;&nbsp;Chemistry World",
-      "sources": [
-        {
-          "name": "Chemistry World",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ2xySDRpZUVCc2RyOGtoZW5XMjFRLXR0d2JuLUhxbXJzMjVmUnJEMXFEbjZKMVo0RmpHVWVaRFdzb21lODdtTWlZQWxrdmtndWp4MHM3bnFjQ0h1ZGFxZjNOX295LVF2VWRVRERPbC03dGVHYi0zQ1JvNjdwNmVPREJPS0ZUV1IwWFF3TmNKQkI3UnB5ZXdaVWRRZw?oc=5"
-        }
-      ],
-      "query": "Chagas disease"
-    },
-    {
-      "id": "38d70fb04694",
-      "title": "Analysis of Disease Forecasting Platform Market Size Predicts Expansion to $7.96 Billion by 2030 - openPR.com",
-      "published": "2026-12-03T11:06:00+00:00",
-      "summary": "Analysis of Disease Forecasting Platform Market Size Predicts Expansion to $7.96 Billion by 2030&nbsp;&nbsp;openPR.com",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLTQ0NmpITVVpdFRrWktEcVJJWWhJTUhWRmVmMDhWcFRXX0l4c1JTSEpMcnNsNWstWExZYXFpU25ZQjN6UDZZUmxUaDAwbUU5cDFHVlRnblpIbC1wMm9qWW9Da3JzZ2xfLXl6VHljX3B0VWtGSTh6dlo0UU1iRnFRcGJyN0tzUjRYSFJ1TFYwRG43LWtraHNtVzR6eU9pUQ?oc=5"
-        }
-      ],
-      "query": "Chagas disease"
-    },
-    {
-      "id": "b19310a380c1",
-      "title": "Form 424B5 AN2 Therapeutics Inc For: 3 December By Investing.com - Investing.com Canada",
-      "published": "2026-12-03T07:20:34+00:00",
-      "summary": "Form 424B5 AN2 Therapeutics Inc For: 3 December By Investing.com&nbsp;&nbsp;Investing.com Canada",
-      "sources": [
-        {
-          "name": "Investing.com Canada",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd1pzcENIdXU5MW1hcEhPQmo0U2pJY1owWUlfZHlnZzJlRXpKTGwyQWM5S01lSEpUWGpMNzVzNm8ydk5tMUdwczd1UjJ3Tkk2UG0xY3pRUTE3Z2F0N2I0aEl3a01xWnNiclVKY2NYcHNWY0RxWGlBNzNDR0s2NUVZbjNhZmpaTW55cVd6WjFTdFNRWEFtZ2ZPbGs3Q1VyNUNVc2pFejNmajVub1U?oc=5"
-        }
-      ],
-      "query": "Chagas disease"
-    },
-    {
-      "id": "8259fd49433b",
-      "title": "The critters lurking beneath London’s streets – and how they can help mankind - The Telegraph",
-      "published": "2026-12-03T06:00:00+00:00",
-      "summary": "The critters lurking beneath London’s streets – and how they can help mankind&nbsp;&nbsp;The Telegraph",
-      "sources": [
-        {
-          "name": "The Telegraph",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOW1SSm4wSU9NbFRyaEZlMi1TanAzdFhVb29KMWZZemY5MmlHT1V5VXRYenM4RXlJVzl6UU9pekxHaEdJWXBvUzVaeWpFNGttQlhvbVJuZXM3bDYxRW1heXpHMmtoUm1SNDB6dG9sWW10UHhFX1ZTRXpKUXNFQ2hkdW5OTFpXcjNqSllxWkpET3dZN1ZxcnlRTmtUQWh5ejVUT0wxOC1HQ210RUo3WG1YbXMwcFZjYmtsc29zRk9RSE4wc0tKQVE?oc=5"
-        }
-      ],
-      "query": "Chagas disease"
-    },
-    {
-      "id": "d5a49a04fcbe",
-      "title": "Texas Cat Sheds Omicron KP.3.1.1 Virus Amid Unresolved Technician Transmission Case - Bioengineer.org",
-      "published": "2026-12-02T02:24:42+00:00",
-      "summary": "Texas Cat Sheds Omicron KP.3.1.1 Virus Amid Unresolved Technician Transmission Case&nbsp;&nbsp;Bioengineer.org",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMUtZaDNLekpwUjFfRlhVM0N4Njh0YWVJbm1ndFVhc3R0QnFuRG4wS1dvUUxfS2ptNjFBbk5lRENDb3l4VWc1VTh4M2FmdklKbERQVlhvVjRPV1RUaDJMX0lvUEd0S2FGdlZzQWZKem40Q0tELTZSS2I1QlN5dHpBSmo5MHdjNGJkMHlmUUhnRFFyVVYyQlRUbXlWdHVCekJCOWZfTHFRclZob2lm?oc=5"
-        }
-      ],
-      "query": "Chagas disease"
-    },
-    {
-      "id": "9499309a314d",
-      "title": "AN2 Therapeutics (Nasdaq:ANTX) - Stock Analysis - Simply Wall St",
-      "published": "2026-12-01T08:00:00+00:00",
-      "summary": "AN2 Therapeutics (Nasdaq:ANTX) - Stock Analysis&nbsp;&nbsp;Simply Wall St",
-      "sources": [
-        {
-          "name": "Simply Wall St",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRHl5TGZJRndyUzhtM1lqdkFXZXRhUFdYeU84STRtYVNsa3dUV0dQb2FsTE8xcUE3NUxNQVc2UWNIdG83Q3Z6R0kzakE4Sk8xTkVOeHR5eE5pbkRCYjVBWmd1Q2xqSk4xRUw5Y3VXYkFxWjkzeW8xOENrakNPRjBWQ25fMTFqSzBNWkdZaA?oc=5"
-        }
-      ],
-      "query": "Chagas disease"
-    },
-    {
-      "id": "8b1610d2b19e",
-      "title": "Elevated Pretreatment ctDNA Linked to Poor Outcomes in Ewing’s Sarcoma - Physicians Weekly",
-      "published": "2026-12-04T17:48:10+00:00",
-      "summary": "Elevated Pretreatment ctDNA Linked to Poor Outcomes in Ewing’s Sarcoma&nbsp;&nbsp;Physicians Weekly",
-      "sources": [
-        {
-          "name": "Physicians Weekly",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWkx3aGZmX1JDWFpyYUEyZGJCMzROamZsbHJnR2R0cUk5WVJUUTQ3TUdJMy1BZGJhTDNBMlVLNktJY05YUk5DVlBxd2dkbVJPcmNxWmxqMGZzUGNtTXVkR1RwTkhuOF9ENEFDeXdRWVg0eE1hTHNSQ2lBelZoRHVRTzRrTlhqSTJDWDJUdmtXcjdmVTRCUmRpWWlzV1dpcUpvd1VCY0M0bkZORlU?oc=5"
-        }
-      ],
-      "query": "Ewing's sarcoma"
-    },
-    {
-      "id": "28efa392d1e6",
-      "title": "Joe’s Bagel & Grill in Beachwood Hosts a Special Christmas Fundraiser for Local Teen Battling Cancer - 92.7 WOBM",
-      "published": "2026-12-04T13:45:24+00:00",
-      "summary": "Joe’s Bagel & Grill in Beachwood Hosts a Special Christmas Fundraiser for Local Teen Battling Cancer&nbsp;&nbsp;92.7 WOBM",
-      "sources": [
-        {
-          "name": "92.7 WOBM",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Yak9jbEFaYlpQSk9iY3ZreEZQZnkxVm94ZTZuLUh0SGw5REFaRlFsbGoxdzNtckxGOTRkWF9YYXFxUi11blpkZ0ZmZlk3V3RNcG9GTnhTWlktSHBnLXg3d3pMR0VWU2RZ?oc=5"
-        }
-      ],
-      "query": "Ewing's sarcoma"
-    },
-    {
-      "id": "9ab822411d7f",
-      "title": "Rolling out a ‘World of Joy’ - UKNow",
-      "published": "2026-12-04T08:00:33+00:00",
-      "summary": "Rolling out a ‘World of Joy’&nbsp;&nbsp;UKNow",
-      "sources": [
-        {
-          "name": "UKNow",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94ZTRQckx0UG90aHZzNERzdlhIZWw4Q09aWXRwWmlENEVnR0lOaVkwRWk0VUFIcWpWQU9ZLUVyTzdIVTNFZ2Y0RV9IWUdOV3NuQ1dWblZoUlRWRUprdk1QWC1xRnYtb0Vp?oc=5"
-        }
-      ],
-      "query": "Ewing's sarcoma"
-    },
-    {
-      "id": "3a91011fa284",
-      "title": "Vihiga County has recorded 175 new HIV infections as of November 2026, with adolescents and young people accounting for a significant proportion of the cases, the County HIV/AIDS and STIs Coordinator, John Shigali, has said.\n\nSpeaking to the Kenya News Agency (KNA), Shigali said the county had 19,602 people living with HIV, including 884 children, who were receiving medical care and treatment.\n\nHe said the county’s HIV prevalence rate stood at 3.8 per cent, with women recording a higher prevalence of 5.0 per cent compared to 2.59 per cent among men.\n\nOf the new infections reported in November, 96 were among women, 36 among men and 43 among children.\n\nShigali said the county had also recorded 257 deaths among people living with HIV, comprising 202 adults aged 15 years and above, 27 adolescents and 28 children.\n\nHe expressed concern over the continued vulnerability of adolescents and young people to HIV infection, noting that they accounted for 51 per cent of the county’s new infections. - Facebook",
-      "published": "2026-12-05T13:21:22+00:00",
-      "summary": "Vihiga County has recorded 175 new HIV infections as of November 2026, with adolescents and young people accounting for a significant proportion of the cases, the County HIV/AIDS and STIs Coordinator, John Shigali, has said. Speaking to the Kenya News Agency (KNA), Shigali said the county had 19,602 people living with HIV, including 884 children, who were receiving medical care and treatment. He said the county’s HIV prevalence rate stood at 3.8 per cent, with women recording a higher prevalence",
-      "sources": [
-        {
-          "name": "Facebook",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONU5BZUo2U016NVpWV1VIOEdFMzhXcVMzRHdKTWRObUpRWGhrWFBRWDN2Uk9VMUp4Y0xiTHc1YnpJNkd2Nm45dlV6U08xYzVqRU1mV2lsdnJqcGhsYnJ2UUdvRndhcm50STZHRkZOYklkeUhtRlNDX3BHSjU5cmgxOFp3REVkVmZ1dEY0QjZaaVJtcy1aRnFGZzFjbnhpMGdWQ2d1NTNQZmVlTmVwdS02dXI1Q0pDaHhjdlY4cmpQTm5EbXNhV2xIT0pPTDlGa2RYUHQ5dThRTDVWLTJEU2Fj?oc=5"
-        }
-      ],
-      "query": "HIV infection"
-    },
-    {
-      "id": "b8d1b3feeab3",
-      "title": "Vox pops: Rwandans weigh in on new HIV prevention injection| The New Times - The New Times",
-      "published": "2026-12-05T08:10:38+00:00",
-      "summary": "Vox pops: Rwandans weigh in on new HIV prevention injection| The New Times&nbsp;&nbsp;The New Times",
-      "sources": [
-        {
-          "name": "The New Times",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTFIyXzlfbHdCR2VuVmQzbWM4SVhBbGZpWlNYaHMwMnlaV0Q5RWVQMVgtT1NfT0FaQ2d2NmxmZ0lwV1d0bGRrei13czd3UFV3c0JrWXdKeEJwWGdldGVuZl85NnRRUm10Qml0QWhSMnZDWjRGeWtHRmtPMUlfdktQMDZ5RmQ5aVdsRElGcloyenlFWlhVNl9ncktGT3hZUC1OcUtNUk1ydXYxWjduVWNFLUxHSTlKZ9IBtgFBVV95cUxNTFIyXzlfbHdCR2VuVmQzbWM4SVhBbGZpWlNYaHMwMnlaV0Q5RWVQMVgtT1NfT0FaQ2d2NmxmZ0lwV1d0bGRrei13czd3UFV3c0JrWXdKeEJwWGdldGVuZl85NnRRUm10Qml0QWhSMnZDWjRGeWtHRmtPMUlfdktQMDZ5RmQ5aVdsRElGcloyenlFWlhVNl9ncktGT3hZUC1OcUtNUk1ydXYxWjduVWNFLUxHSTlKZw?oc=5"
-        }
-      ],
-      "query": "HIV infection"
-    },
-    {
-      "id": "75fa330555eb",
-      "title": "Nauru imposes mandatory HIV testing for travellers from Fiji - NST Online",
-      "published": "2026-12-05T05:53:41+00:00",
-      "summary": "Nauru imposes mandatory HIV testing for travellers from Fiji&nbsp;&nbsp;NST Online",
-      "sources": [
-        {
-          "name": "NST Online",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSHZ2TDBZVkpTcGV3dE1LVWFvR1pOOEdkVHdMNG5kUGd2Z04zNi1ITnh1TXJqZ1RQRktrU0ducXVkN1llTVRSU19qcW5oTTRxU0I1Qjh0YTlnTDNGcl9kUWIyWE41RlV3cl80YVpWZ1dwd3E0dk5UbzlKVWxtWEdpSDNTYWpKMFk5TFl5RS14YzdkbTI1ZnhfNTdFSHlmLUk4R1d1cDJFNi11Z9IBqgFBVV95cUxOSHZ2TDBZVkpTcGV3dE1LVWFvR1pOOEdkVHdMNG5kUGd2Z04zNi1ITnh1TXJqZ1RQRktrU0ducXVkN1llTVRSU19qcW5oTTRxU0I1Qjh0YTlnTDNGcl9kUWIyWE41RlV3cl80YVpWZ1dwd3E0dk5UbzlKVWxtWEdpSDNTYWpKMFk5TFl5RS14YzdkbTI1ZnhfNTdFSHlmLUk4R1d1cDJFNi11Zw?oc=5"
-        }
-      ],
-      "query": "HIV infection"
-    },
-    {
-      "id": "1a2c01acb322",
-      "title": "Nauru imposes mandatory HIV testing for travellers from Fiji - France 24",
-      "published": "2026-12-05T05:17:20+00:00",
-      "summary": "Nauru imposes mandatory HIV testing for travellers from Fiji&nbsp;&nbsp;France 24",
-      "sources": [
-        {
-          "name": "France 24",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd2FvNEhqeF9rNWt4akJWREx5aTFqcjZ0cmZ2RVJ1UjFfejBvalhEV1hzNkJha3B5VWs0QUpoSG5GVV9jQVVCb2F1QjRWMUNmaW4wZ0N4UWJlUmZaNU9QcG1TM2VKSTdFbFItejIxWk1yUFVLcHk0V1RObFU3VWI3Y1lOYzZoY3pPUXlVbGtHTGp2ZkFRMjZTRXhTdFhxa2tjbHk2RFBHRWV5a1E?oc=5"
-        }
-      ],
-      "query": "HIV infection"
-    },
-    {
-      "id": "0ca59aeef2e9",
-      "title": "HIV was diagnosed in 17 people in Mykolaiv Oblast in one month - Корабелов.ІНФО",
-      "published": "2026-12-04T16:49:26+00:00",
-      "summary": "HIV was diagnosed in 17 people in Mykolaiv Oblast in one month&nbsp;&nbsp;Корабелов.ІНФО",
-      "sources": [
-        {
-          "name": "Корабелов.ІНФО",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTFJlQWxVekpfVWdwelNCQ3ZVdjZQaWQ2OC1TNXQ0NWlTbFB0NENhQmZ1S1VwY2FDckpDZEtObTFKU3ExN09rQnphS2taWUxXZmljdThTY1didDNudDhUZG9PaDJOSjZKUDNjTlphUFpGVXRKMjNGRWNTaG54N2dxTzdvN2tIYjZvUmZlYkdRQXl3MnFrU0IzcjdFMkpLd25ibUlxWW9Ybw?oc=5"
-        }
-      ],
-      "query": "HIV infection"
-    },
-    {
-      "id": "423be4d8ea5c",
-      "title": "AIDS Commission urges youth to prioritise HIV prevention and testing - Ghana News Agency",
-      "published": "2026-12-04T13:24:55+00:00",
-      "summary": "AIDS Commission urges youth to prioritise HIV prevention and testing&nbsp;&nbsp;Ghana News Agency",
-      "sources": [
-        {
-          "name": "Ghana News Agency",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcnljWFU3bVYtNTRIbDJfQlJSazM4SnBLMjBFT1VHQlZYMmFYWk5YSWZlMjNnanE5eHN5UnFDa0FiNWUtY045ZHhERlltSnFjLTltN0dVQVVibkYtQ2RLNnp0QzdJWko4SGpvbE9LVHJxUWVyYjdlTHNxbjBiT2k5elJIQ25qVGpLcnZEcGdBYWZtT2t4U0swTUd0V2Y?oc=5"
-        }
-      ],
-      "query": "HIV infection"
-    },
-    {
-      "id": "2074e5e7712e",
-      "title": "Suburban Cook County HIV diagnosis rate falls, but racial gaps persist - Crain's Chicago Business",
-      "published": "2026-12-04T11:18:24+00:00",
-      "summary": "Suburban Cook County HIV diagnosis rate falls, but racial gaps persist&nbsp;&nbsp;Crain's Chicago Business",
-      "sources": [
-        {
-          "name": "Crain's Chicago Business",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOXFzekRnS2FfX1ktaXdWaS1NcklWN3Z2MUs3cm5TN3BiQTVLa0JnTlRLcmtmOXVQZlk5bTZDZ3RHVVNRcWo3VWdNS3Vaa05UZUphZlJpWmp6emo0UVZrN2VIbkVLYXZzdzNnVHhKUmRNcUlNZlJOUFk1MVBKY0dHODJQekpYQWQ0emFNV0dn?oc=5"
-        }
-      ],
-      "query": "HIV infection"
-    },
-    {
-      "id": "7b935584da27",
-      "title": "HIV and AIDS: What to know about testing, prevention, treatment and care - Inquirer.net",
-      "published": "2026-12-04T03:42:17+00:00",
-      "summary": "HIV and AIDS: What to know about testing, prevention, treatment and care&nbsp;&nbsp;Inquirer.net",
-      "sources": [
-        {
-          "name": "Inquirer.net",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaE0xREJNaGlIN2F2cHlpeW5OUVprM25CaER2TktUeDc1cU1XdkowZ2ZtT0tnUl9kbUZSZkdLVTRuU01YbmdfbUgybWR6QkpvenlYN29nRTZHSGJoX0FhaFhnMVZhNWlSZk1EOEpDR2NBZ05SUGpJc1RHNmFQay1hak9EWU5lVVdwUlUzZVJUZVczdFlqaW9xU1JUV3ViaWNPUkNrUUJCc3V2U1U?oc=5"
-        }
-      ],
-      "query": "HIV infection"
-    },
-    {
-      "id": "df7843ad51ae",
-      "title": "Putin Faces HIV Epidemic in Russia Alongside Record War Deaths - Newsweek",
-      "published": "2026-12-03T18:06:00+00:00",
-      "summary": "Putin Faces HIV Epidemic in Russia Alongside Record War Deaths&nbsp;&nbsp;Newsweek",
-      "sources": [
-        {
-          "name": "Newsweek",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTWVlT1BHN2EySlZQdTc1ODNWTUlPbDROR25ZWGUza21zWTJvOTNfYm52NnFYNmVrYU1MZGJxQndLV3dCOW9CSDhuTjlicGRnelRFdVJpM25maEQ3QkFzTk10Z1U3dko2cEhEbTlweUxmek1VSkVRclJfbi1xTmc0QVRrWGVIRmFWcGpqVHFfZ3hsX1VEeTNNVFBzdWs?oc=5"
-        }
-      ],
-      "query": "HIV infection"
-    },
-    {
-      "id": "0c464539b49e",
-      "title": "Ending HIV/AIDS Begins With Ending Gender-Based Violence - Nilepost",
-      "published": "2026-12-03T16:29:52+00:00",
-      "summary": "Ending HIV/AIDS Begins With Ending Gender-Based Violence&nbsp;&nbsp;Nilepost",
-      "sources": [
-        {
-          "name": "Nilepost",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZUVaZHRiN0lRVGdHeHg4QVM1SG9iMTBieklmSFlFNmRYQ1c1c3RrOEtqaXNVRUhpUS1Zd2ZqaFNLZ0l4LXppS1N1aGxIY245NlNBZEpaQUw1SlZ3aHUwWENDMXg0ZV9ZN1VfOHdLYnhTQ3ZBSXNVQ0FfMjhXb3dhem9NZmNkU0RaWHNzaVFlTnUxZjZWTEh0NzQ1aw?oc=5"
-        }
-      ],
-      "query": "HIV infection"
-    },
-    {
-      "id": "748aac0e28b5",
-      "title": "Beyond the Cure: Confronting the Stigma of Hansen’s Disease - Countercurrents",
-      "published": "2026-12-05T05:49:34+00:00",
-      "summary": "Beyond the Cure: Confronting the Stigma of Hansen’s Disease&nbsp;&nbsp;Countercurrents",
-      "sources": [
-        {
-          "name": "Countercurrents",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX3VBWlRlV25OT0MwT2lQTmpXbU51enBrcnpQaFN5VVJ3UGdCZjJVcnh0ZTFlWDkwazJVZ0lqSy1FSWVjWXkwMTlLbW4wZVhRUzlNd2tKQThVT1RLSVdVcm1xcFliZEFOMkZmZldiQno3R3Y2VnNiQTZiSExvMVNUWFNWbm1wUDh3N3U0Q3M2RTdOLVdQVFhKZlhn?oc=5"
-        }
-      ],
-      "query": "Hansen's disease"
-    },
-    {
-      "id": "8943918f30e7",
-      "title": "Teaching inclusion, building belonging: challenging stigma against leprosy (Hansen’s disease) through inclusive education - Education International",
-      "published": "2026-12-03T11:29:20+00:00",
-      "summary": "Teaching inclusion, building belonging: challenging stigma against leprosy (Hansen’s disease) through inclusive education&nbsp;&nbsp;Education International",
-      "sources": [
-        {
-          "name": "Education International",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQS3otcklZYmQyMWF1QmNPV2NDdWcxTHJoN1RHQ2Jqai1SdXJfNWdndmFVNGVuS2VmZmpibEJFSXVPOUI0YS14aFNIQTI5ZThnbFdyb1JTNGx0X2NhWXJyV2lGT0owZnhfTHZuQTJCdGJaYm1IUjZ2Q3ZoT0J3TEZ1bHNYX0REUDZuYmktRWE5WG9HdzFpOUxlN0JDeVdWTEpYYnRrS2VRTTJvdWtrTV9PbTRDSVVDbmNDRVVMcGZFUTVUUHBCU25Fa1JFZE5yaTdOaVlBSk1MWUx3anBPMnNTeVQ1cmVSa00?oc=5"
-        }
-      ],
-      "query": "Hansen's disease"
-    },
-    {
-      "id": "0753ad1b4e20",
-      "title": "South Korea Revives Committee to Recover Pro-Japanese Asset Proceeds After Sales - 매일경제",
-      "published": "2026-12-03T07:34:28+00:00",
-      "summary": "South Korea Revives Committee to Recover Pro-Japanese Asset Proceeds After Sales&nbsp;&nbsp;매일경제",
-      "sources": [
-        {
-          "name": "매일경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fSkJ4eHZaWE5PX2hGMmRyRndmVWJxemY2ODl5Rmp1MURyZXJnZnNnLTZab2E2bDZRQ3FUTzE0WWZLaFBqY29PQWxFdFZTWXVpVXc?oc=5"
-        }
-      ],
-      "query": "Hansen's disease"
-    },
-    {
-      "id": "ad6d1e5b9b61",
-      "title": "University of Malta offers online course on the history of the Order of St Lazarus - The Malta Independent Online",
-      "published": "2026-12-02T10:34:00+00:00",
-      "summary": "University of Malta offers online course on the history of the Order of St Lazarus&nbsp;&nbsp;The Malta Independent Online",
-      "sources": [
-        {
-          "name": "The Malta Independent Online",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUUtmaDFiSXVHSEpYWEhxVVl2MWREUmp2MXVGckFydUN3WHRrdW9Sc3FTLXBPY1VJaWV3cWcwNFcxRm9vc29kVkxXeEJBamRRSHJram50YjFRekY0WHh3aG9wVXpCNkdYdjVpUWE5N2JRb2VSbExKOW9hMmFBenhQeGNPSVMteF90akpWTmZxX0FsY0dEcDI3NFBadUxPcUo1MHFoU3owTWMzNFFWS1pXdTlKcWczLVJOU190QlZwY2JuNTlsdlVYcFpoRVBpMUtoV2ZtSGZUd3hEdS1wRmE3b3d0TEg4d0E1TVE?oc=5"
-        }
-      ],
-      "query": "Hansen's disease"
-    },
-    {
-      "id": "8ec54c29d4fb",
-      "title": "Black Jack: Deluxe Edition Volume 1 Review - Anime UK News",
-      "published": "2026-11-29T10:00:36+00:00",
-      "summary": "Black Jack: Deluxe Edition Volume 1 Review&nbsp;&nbsp;Anime UK News",
-      "sources": [
-        {
-          "name": "Anime UK News",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90Tzh5d1Zva3l1eFFRM29GNGRZZjN0WDN1VjVRbEZxRGdIUnkxVDlQRnpmeVd4MC05Y1R1eWlfLUlPbFl5SUFIZWtNWWpYRkROd0M2T3c3ZFVabmJwNnF2akRHNGo4NUlKNElsLWFubGt1bE5YWmQ2RHZCZTh5Z3M?oc=5"
-        }
-      ],
-      "query": "Hansen's disease"
-    },
-    {
-      "id": "eaccbed8254a",
-      "title": "HKBU launches first neon light credit course to preserve craft - TVB",
-      "published": "2026-12-02T15:41:00+00:00",
-      "summary": "HKBU launches first neon light credit course to preserve craft&nbsp;&nbsp;TVB",
-      "sources": [
-        {
-          "name": "TVB",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM2wxYVhRV1oxZ2hvVWtiWUlpeVB5QkhEQWZPNG5OTEFiU1pkbTBPMkl1VjRhaTVoM29IQ1FWcFlwVkJVRXVkZ3kyclBmc0NZOTFxYnlZaGluTlBWQkFTcUhHcllGVmhuNWZrSThVWm1tR2NUbjROOWpHVjkyVGdkLWlSTU91QW40OWIzWThn?oc=5"
-        }
-      ],
-      "query": "Hep C"
-    },
-    {
-      "id": "fe08798ced94",
-      "title": "More states nix barriers to hepatitis C cure — but many people still don’t get treated - The Miami Times",
-      "published": "2026-12-01T17:20:00+00:00",
-      "summary": "More states nix barriers to hepatitis C cure — but many people still don’t get treated&nbsp;&nbsp;The Miami Times",
-      "sources": [
-        {
-          "name": "The Miami Times",
-          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPR0d4OGRGVjI1U2NxUS13U2xFTmtBdWRjc20wd1Y0SHd1VVJRbmQ3T0w1dDYwcUFlanNEOV9DR2FGWmJuS3ZPUEI3dWRGbl9ONWxHY2JNcUYxbHFSWjlVX1Y2QTlTVWx5bEkxWVZwcm5mclg1Q1JOVjd2QUFydUhTWExvb1lqb1VXUDFCSkVhdmkwNTY4SElpTXZRUnBaOUVOTkYxdlNKS2YwZ0RqTURRRVp1bDUyaWtJOVNNWmZ1TC1ReXpCX3FPQ2ZhcWZoSWMwdzBmUjY2WVRqa0JudWhPYlMzLXZiaTVIQTF0QVZqQ0xfZlVJZE80WEhNXy1aR25HRG9PeDhlVjN0NlppZ2VaOURXeUPSAZoCQVVfeXFMT1VTaE5MMFRLdnVleFV0VkxCMHh6X1BiOXlXRC02T0F1N09lemQ5dFJ0NmNIdk9PV29Qa3VZaHZyYlloNWN2T3ctTkhPV3F5M2RZVEhmcnpSVURLSlM0Nm5SYUdaLVZwdFN1YTJrRUZmemxfM0pTVWo3NmZVODVvcU1rOEpDX0RLcGEyVTA0SVRhT0RveXhLUWJURkJRWFdxNllQTy1UVGlZQTJURUV3QnpDR0Z3RVhSQVhqdWVTWEhsc2lZTkRtd3M5V0QzblpnS2VSWDdOOUV2dEVUMHpUZjNUOVhiOVhVU0lQc3FjTUczV1YxeDBFREN6MUNsM2laVXNxU0pOQVRxOXRONWpwV1BtMG9WV05tNjNR?oc=5"
-        }
-      ],
-      "query": "Hep C"
-    },
-    {
-      "id": "5cd5bb6b2f9a",
-      "title": "November 29 – December 5: Finals prep and hot cocoa - USI | student newspaper",
-      "published": "2026-11-30T08:00:00+00:00",
-      "summary": "November 29 – December 5: Finals prep and hot cocoa&nbsp;&nbsp;USI | student newspaper",
-      "sources": [
-        {
-          "name": "USI | student newspaper",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQW4wX3NyMkJpNUhwQnlkd05JekRVZG5zRU5FMjNGSzI0cmU5Nk9DVTZfMWtOYTdTMFczbFVUcXBSUV9xekVuLUpHUU1zM0pIek1Jc01LX1B6RFpVMDlRdTlHcjE2VHdoQmdYb29WSmx4amN1RWlPdHZseWVOZlBRQmNzSmRUNWlRcU02ZVRSRQ?oc=5"
-        }
-      ],
-      "query": "Hep C"
-    },
-    {
-      "id": "c4ae81125bf3",
-      "title": "Health chief on drug formulary, community pharmacy & ICH - TVB",
-      "published": "2026-11-29T11:36:00+00:00",
-      "summary": "Health chief on drug formulary, community pharmacy & ICH&nbsp;&nbsp;TVB",
-      "sources": [
-        {
-          "name": "TVB",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRFFpMWg3aXZGR2RnVGVjTDJIZllaOTVIWl84RXZhdVdhbGsxdTQtc0tKR29VblZWLUFKSlM5TkE1SnFpaHA3b2pGR2xCLU40cUo0Uk1QWmFwX0EtZE5uR1UtdzNBV2VTZnZYb3locHBkaE5Bald4NktkVjA4Z1NTdG5qYUE?oc=5"
-        }
-      ],
-      "query": "Hep C"
-    },
-    {
-      "id": "c8c236b61fc1",
-      "title": "Evolocumab in FH: Real-World Data Show Gaps in Therapy, Testing - Pharmacy Times",
-      "published": "2026-12-04T19:07:26+00:00",
-      "summary": "Evolocumab in FH: Real-World Data Show Gaps in Therapy, Testing&nbsp;&nbsp;Pharmacy Times",
-      "sources": [
-        {
-          "name": "Pharmacy Times",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd1UweVZtb0lBczFLWU5xUzdvQ3dMeTd2Z0ZUWlFDQThBY1d6V2RGQkUxbmowSW03NmpOZFlNUUVrZWVWRzBYWTRseWJHZmVfZ3RtRGpTZUpvWXRGOUxLR0lRay1UVldHaVN4bzlWZGR1dmRhLVVESFY0ZVoyd25HSExTaENJWk4xellIbDlSZXljSksyQzhFV3Zld1c?oc=5"
-        }
-      ],
-      "query": "HoFH"
-    },
-    {
-      "id": "07c501c83743",
-      "title": "IMNM,CABA,PFX,FFIN,ELUT,HYPD,ZBIO,AVBC,ALT,BLCO,FRST,TSLX,ENTX,GRNT,BLIN,SSP,PCF,GAIA,SPMC,GEF-B,APCX,IRIX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada",
-      "published": "2026-12-05T05:33:30+00:00",
-      "summary": "IMNM,CABA,PFX,FFIN,ELUT,HYPD,ZBIO,AVBC,ALT,BLCO,FRST,TSLX,ENTX,GRNT,BLIN,SSP,PCF,GAIA,SPMC,GEF-B,APCX,IRIX,RAL | Stock Prices | Quote Comparison - Yahoo Finance&nbsp;&nbsp;Yahoo! Finance Canada",
-      "sources": [
-        {
-          "name": "Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSU4zN1ZRRy1zVDY0X1IwS0Y2SXhhX240OUcwcWRHWlJSN2YwUnA1RWUzUU9oYXZ1ak1iN0JPNXBURUNGQzVnZnlrdVFnaU5WVWFSeGpIRWQtaWJzR1lXb2NIa055azJCblNfWTdEbEwyVXRkbjVuY1VEVWdzbHVoeVV1SzhmcHF5M2o5ZUpSa0NRWmQ4eW80MFhESDQyYURvakFLUG1yTmhoaDRyQWhSOWJDVnJyRkZFQWFhSTZhbUpBcDlDQU5abHZWeDlDTURjRkwxSmV5a0hackRWNzVfSQ?oc=5"
-        }
-      ],
-      "query": "IMNM"
-    },
-    {
-      "id": "29fc56513ff6",
-      "title": "IMNM Apr 2027 15.000 call (IMNM270416C00015000) interactive stock chart - Yahoo Finance UK",
-      "published": "2026-12-05T00:27:30+00:00",
-      "summary": "IMNM Apr 2027 15.000 call (IMNM270416C00015000) interactive stock chart&nbsp;&nbsp;Yahoo Finance UK",
-      "sources": [
-        {
-          "name": "Yahoo Finance UK",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BYThDcmkxaDBhLUtGOTF3QVZaNzJkOEtHRjlQOTVGRlhXamhtZ2Ftby11cHVQN1lOYjdJT3RlVEJoM2tseXRpOGVNVU9DSVpaU1U3X0c2bkdBZlV5MDVLakRScnlnZXhNazY2MnVB?oc=5"
-        }
-      ],
-      "query": "IMNM"
-    },
-    {
-      "id": "b5558be7f4ea",
-      "title": "IMNM Dec 2026 23.000 call (IMNM261218C00023000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
-      "published": "2026-12-04T23:16:07+00:00",
-      "summary": "IMNM Dec 2026 23.000 call (IMNM261218C00023000) Interactive Stock Chart - Yahoo Finance&nbsp;&nbsp;Yahoo! Finance Canada",
-      "sources": [
-        {
-          "name": "Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xM1pBLVhnWjIzbUxaZUxWZHQ5aGhSLVlXV0NWSFJjbm83WDdTRzNzTUxxZ1NYcW5uYVdxeUpxN1RmWVl1cWo4eDNWcEdFdFg5d3RSSk1XTVU3Q2JmUkJqT1gydXJwc0ZCc19Kd1ZR?oc=5"
-        }
-      ],
-      "query": "IMNM"
-    },
-    {
-      "id": "3e46fce1b37c",
-      "title": "Immunome, Inc. (IMNM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "published": "2026-12-04T14:16:13+00:00",
-      "summary": "Immunome, Inc. (IMNM) Stock Price, News, Quote & History&nbsp;&nbsp;Yahoo! Finance Canada",
-      "sources": [
-        {
-          "name": "Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NaG14bldiUGhvSFgzZXhBTFJYSEF0QnhSM0pwRzFsWk5KOFVDWVFBejlVYzNydmV4WlVMa19SaVU3aldIalNlcEszUDJyNXdJS3c?oc=5"
-        }
-      ],
-      "query": "IMNM"
-    },
-    {
-      "id": "ae07245c7730",
-      "title": "IMNM261218P00018000 interactive stock chart | IMNM Dec 2026 18.000 put stock - Yahoo Finance UK",
-      "published": "2026-12-04T12:24:43+00:00",
-      "summary": "IMNM261218P00018000 interactive stock chart | IMNM Dec 2026 18.000 put stock&nbsp;&nbsp;Yahoo Finance UK",
-      "sources": [
-        {
-          "name": "Yahoo Finance UK",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43LW5BWmV2M1RJdVFMd1hsdUd4SVliSnYxamhUUDRfcVVBOFhUYjVGTHk1dFNpNUplcWxHYWZtRzZCdmNxdHhkTTZrb09zQVpSdXp5LXQ5d2xzZi1aREVQNko5Tm0?oc=5"
-        }
-      ],
-      "query": "IMNM"
-    },
-    {
-      "id": "32f5d504b2d0",
-      "title": "IMNM Jan 2027 14.000 call (IMNM270115C00014000) stock price, news, quote and history - Yahoo Finance UK",
-      "published": "2026-12-04T10:53:23+00:00",
-      "summary": "IMNM Jan 2027 14.000 call (IMNM270115C00014000) stock price, news, quote and history&nbsp;&nbsp;Yahoo Finance UK",
-      "sources": [
-        {
-          "name": "Yahoo Finance UK",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lTGNacW52UkRfdlp4S3JDZm9UTF80VFVyU0dYUlRCd05WUFJlUTJ2WUpGVGRlWUxTQTF5UlB4X0VHZUIzUUh6Z2VLU2dvX19KSEhGWXdpblgzb3B6NzZiRXlPd29Ydw?oc=5"
-        }
-      ],
-      "query": "IMNM"
-    },
-    {
-      "id": "dfadb7d477a0",
-      "title": "IMNM270115C00014000 Interactive Stock Chart | IMNM Jan 2027 14.000 call Stock - Yahoo Finance",
-      "published": "2026-12-04T10:52:55+00:00",
-      "summary": "IMNM270115C00014000 Interactive Stock Chart | IMNM Jan 2027 14.000 call Stock&nbsp;&nbsp;Yahoo Finance",
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SckZ6b2YxYzhwcWFYZzVhTUpHWS13QXl2TFVmWEtWNFhsZ0JQSGdZYU5kRkNma3BjTE1TTkxYVUJHYkJ4VXpidDJ2b2FRYk1kN1MxcW10UnNNY0E2a215bg?oc=5"
-        }
-      ],
-      "query": "IMNM"
-    },
-    {
-      "id": "6f934eeb6893",
-      "title": "Immunome, Inc. (IMNM) stock price, news, quote and history - Yahoo Finance UK",
-      "published": "2026-12-03T21:22:08+00:00",
-      "summary": "Immunome, Inc. (IMNM) stock price, news, quote and history&nbsp;&nbsp;Yahoo Finance UK",
-      "sources": [
-        {
-          "name": "Yahoo Finance UK",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jLTVoX2pwR3FUQXEtMjZ0Rzc5S1RrZVVVd1BZYlViVFVLb1FZSGx3bFRhRkhxRVBWSS1pNWJabEtMeWVNc1NIdnViU3RBRkNyR0E?oc=5"
-        }
-      ],
-      "query": "IMNM"
-    },
-    {
-      "id": "c1ccfddac479",
-      "title": "Immunome Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4) - Business Wire",
-      "published": "2026-12-03T21:00:00+00:00",
-      "summary": "Immunome Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)&nbsp;&nbsp;Business Wire",
-      "sources": [
-        {
-          "name": "Business Wire",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTkxiQ0FFcXdaQ2dTQ1c1czQxMENHam04RHhDa1NVRXpKT2hYYlF2UzZpQmZnYmlvR1lCVkVYZUlnbmhycW1vRTJCM2ZLRkJYYmdUZ1J1dFlPQk5PaWYxY3hKMWtwcTdSOVEtU2oyQkI3R1BNTUFhM3BPS2VkRG1mQWdHa2NwSlFQbG1WSWJ5SmdkQXNVbTZ5MDEzTFh6Rkc3Mkt0LVd4Y2ZQUlo1NzBORTFpNFpZdEpIaWZkemwyTEhWQQ?oc=5"
-        }
-      ],
-      "query": "IMNM"
-    },
-    {
-      "id": "965ae9ca16a3",
-      "title": "IMNM Dec 2026 19.000 put (IMNM261218P00019000) interactive stock chart - Yahoo Finance UK",
-      "published": "2026-12-03T20:03:16+00:00",
-      "summary": "IMNM Dec 2026 19.000 put (IMNM261218P00019000) interactive stock chart&nbsp;&nbsp;Yahoo Finance UK",
-      "sources": [
-        {
-          "name": "Yahoo Finance UK",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xQ3l1SXVmZDBKZnZrZW5DTEd2c01NMlp5M3I0VDM3cFBrZlZOZVU0NVh5VlNJOGFjWDZYaWRzdTRmem1CSjEzekt5TnZJWUZPaHVQWTFkTUhaZ0JfNlJhRGVpVy05aDFUQlJKRUN3?oc=5"
-        }
-      ],
-      "query": "IMNM"
-    },
-    {
-      "id": "f4a64c4fa380",
-      "title": "Delayed Kallmann Syndrome Diagnosis in Woman Followed Lifelong Anosmia and Amenorrhea - Bioengineer.org",
-      "published": "2026-11-30T20:29:28+00:00",
-      "summary": "Delayed Kallmann Syndrome Diagnosis in Woman Followed Lifelong Anosmia and Amenorrhea&nbsp;&nbsp;Bioengineer.org",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMl9uMFdJeHFTRGhmX3V4OTVFU084QnhOTVZZWDhOQzVLcXM3UXJ3alJMaFdYTko1R25mM0ZKOTNPTWhiaXh6UktrVzR2TjRZRTlSY0p2MGJqZjZHdnppRmpnaUo5ZjJBdHk0UTBZZGJtR1dPbkptSkJiTWM2b3NlZlNZOVlTVnlCeDZnbXZ3ekFOUFh1VXhGM1lFUkpNMWwzRnNkS1JKWXE4NzFCcXJB?oc=5"
-        }
-      ],
-      "query": "Kallmann syndrome"
-    },
-    {
-      "id": "671c25bd496a",
-      "title": "Health In Tech Highlights Technology Collaboration with Benefit Administrative Solutions, Inc. (dba Mint Health Plans) to Support Stop-Loss Placement Efficiencies - Kosmo Online",
-      "published": "2026-12-04T13:13:53+00:00",
-      "summary": "Health In Tech Highlights Technology Collaboration with Benefit Administrative Solutions, Inc. (dba Mint Health Plans) to Support Stop-Loss Placement Efficiencies&nbsp;&nbsp;Kosmo Online",
-      "sources": [
-        {
-          "name": "Kosmo Online",
-          "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPLVlUSTg2R2J4Tkl4YUZPZGdld045Y3VENm1ZVWRKa3BOU1VDVE1IV211Ymc5VDc3Y1BGRmlROC1zZUVtdGJoLUlZRzVYVTFHcVpsQ1R3NHVOQTJwZllScWFuZW82VWVGWkR0UFVwZVk2bi1rZ091TGo3ZlZaRDR5M2hoaXJXdTh6a0trZ2RvZTJ5eTRMYjVXQ2RjRkVHRVBKeXluT0VSMXE3bHluMDVCSTRJdmxUUFFpUmJmQzlvSzV3RTM4YjJ5YVliZmdpWEFKYWpYWDk4R3R0VElZbk00eGZLa1FHUlVZaU5SU0RIZUJGMFFCdlNxX2gwMVZENkMtRHpWRnhHQl9Ud1pTT2xRZkwwbU1oQm9XMzk0bG53b2E?oc=5"
-        }
-      ],
-      "query": "MGUS"
-    },
-    {
-      "id": "272e294b2e29",
-      "title": "Is It Time to Screen for Monoclonal Gammopathy of Undetermined Significance? - MedPage Today",
-      "published": "2026-12-03T20:54:30+00:00",
-      "summary": "Is It Time to Screen for Monoclonal Gammopathy of Undetermined Significance?&nbsp;&nbsp;MedPage Today",
-      "sources": [
-        {
-          "name": "MedPage Today",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBheTQ0VUxHMDJjWDZGdnhxNHRVZDFMYndXS29SZEk1MnBKblNmSWszU2JnWGJ6LURHaVJjclNZaU1pTEg2VUJKN2VwTlhycElOZWl3anFzQnJ4OXdaRDZ2VDlIRlJidWZuYWNYSWdqaw?oc=5"
-        }
-      ],
-      "query": "MGUS"
-    },
-    {
-      "id": "5b87eb985780",
-      "title": "XS Global Selects Duck Creek to Unify Core Operations and Data Across its International Specialty Business as part of its Digital Transformation Journey - The Malaysian Reserve",
-      "published": "2026-12-03T13:46:22+00:00",
-      "summary": "XS Global Selects Duck Creek to Unify Core Operations and Data Across its International Specialty Business as part of its Digital Transformation Journey&nbsp;&nbsp;The Malaysian Reserve",
-      "sources": [
-        {
-          "name": "The Malaysian Reserve",
-          "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNTzVmVlZiWGNwamMwdERnTG82MkJBYnRxcU5pLTV0WWpCaWVvdkZBWmFibGE0cFg4TGtMbGNwN1dSZTRpbUxveGQxeFJLUWVwLS1fakxaYlRQdmZBSHZxRXk4UWo4dHhEakVBeE5hSFVVZkZpZTBVTXhMTC0xemtLTHJ0MzN2SUw1YmFiT3BIX2ItYWdoR2x0bXVBLVZYRTItZXYwMV9EUFRWY2lNblJoMFNUSjBJLUxFcEFORmFJY2t0dHdLS2oxMmRBUENBckM0bjV0Mk5FdFRsWXRETlFLM0hOZUJyVUNQcEN2eVJENF9RODhLSUxqemVKNUlyc1FOb192Qnp0RVdqc2VuOVlNWU9DSXo1NVRxM0RGYTRGdHRZbFhqVFJz?oc=5"
-        }
-      ],
-      "query": "MGUS"
-    },
-    {
-      "id": "5fd46b35ea55",
-      "title": "Gossamer Bio's seralutinib NDA gets FDA standard review with a September 2027 target date - Mugglehead Investment Magazine",
-      "published": "2026-12-01T14:06:23+00:00",
-      "summary": "Gossamer Bio's seralutinib NDA gets FDA standard review with a September 2027 target date&nbsp;&nbsp;Mugglehead Investment Magazine",
-      "sources": [
-        {
-          "name": "Mugglehead Investment Magazine",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLUWwtVUU3aWhoMjc2bkIyOVE5UW92clp1QUtvbFBqV3JGdnBvZXBHSGgydFlrOE1YcE40bUhKNW4tWWx1TllYNW9rRXpjZlQ0N2NSZWp6RnRmNklSRmNjTXY0ZHZqZ2JmcV8wUEtJMWNzNm1zcXJfcTEwMEMzdw?oc=5"
-        }
-      ],
-      "query": "PH-ILD"
-    },
-    {
-      "id": "736b605a0c4b",
-      "title": "Cereno Scientific’s Nomination Committee presents proposal for Board composition with Joakim Söderström as returning Chairperson of the Board - TradingView",
-      "published": "2026-11-30T20:30:00+00:00",
-      "summary": "Cereno Scientific’s Nomination Committee presents proposal for Board composition with Joakim Söderström as returning Chairperson of the Board&nbsp;&nbsp;TradingView",
-      "sources": [
-        {
-          "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPT3psdmd0LU9GUkg0QVFVNGFTSjVNV3pBN21NVkIzcnRUdlpKMm9wVDZKYXRXMkF2X05mbVhxOHd2SVNsRnowMnYxNkt3Q3ZQUDR4TXFVVVR4STJXZmxjZUU0Snp4ZEQtcGdZZC10bmxjMjNocjM3QmRKLVNQNGQ2TW5VOUxBU21yVHBXX2VYR1h6X3ptWml2aWtCMTNxNEVfQXFlRk5GN1hKaHFHWDlvYlFTSVlmZUU0NWNRTzJYbDZYZVVYQ052NXJxM1pBZmdGckZkX1M2emNoOTFTU1NqUjVmWHBHenZIaEowTGlZUGk2QVF5VVNzMVhWSW95WXRRZjhyaFM0VUN6MkZDQm1iS01WaEhLSGtfWkJFejNFT255anM5UkFZZ21aMnlXMVha?oc=5"
-        }
-      ],
-      "query": "PH-ILD"
-    },
-    {
-      "id": "b13956af1105",
-      "title": "IRLA: Q1 2027 BOS data will guide pivotal planning, while PH-ILD development advances on PVR results - TradingView",
-      "published": "2026-11-30T19:11:11+00:00",
-      "summary": "IRLA: Q1 2027 BOS data will guide pivotal planning, while PH-ILD development advances on PVR results&nbsp;&nbsp;TradingView",
-      "sources": [
-        {
-          "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPb1Z0dWxuY1EzcHF0dllFU3FnWmhzWm5fWTl5YXZVcmdSNTNVYi02TWRodXFqenN6eTNEVF9tSWM0NjVVNUk2MC1HTFFTVkYzN2pnYlVJN1V4bEpLM1hTQXhhRnVVM2pOb1ZhVzFkUTZnLXdtaWRZcTFudmZFNFdkUHNfaWY3ZmdLdEhWRW40ZVVXektvWVNzOHF5VktJcXlnQWxCX1I4LWU0NkNBSkRjYjB6U01uUVctUDlCYmdaYllxckNtSXpxZ1RFWExobU4tQWNmSkJ5bzlYSzVOeUttSmo2R3FySDhWaXhFTW1oVUREVDNKejBRM1Y3Zy1Id2VjdUFEQVcwSVBjelAyM1dydko3OA?oc=5"
-        }
-      ],
-      "query": "PH-ILD"
-    },
-    {
-      "id": "35205a6c0d7b",
-      "title": "IRulya at 9th Annual Evercore ISI HealthCONx Conference: bos data looms - Investing.com",
-      "published": "2026-11-30T18:29:07+00:00",
-      "summary": "IRulya at 9th Annual Evercore ISI HealthCONx Conference: bos data looms&nbsp;&nbsp;Investing.com",
-      "sources": [
-        {
-          "name": "Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONmpNM0pyYzJ4LVN6VmhfTGplS2J5LUdWaXBLazlrakZ6THFiNXZ5SHNvNmh6MEJsUWxId0lpREJnZmFrWERTUUdGdVVSWkFZaEJ5MVNfMnBINGJyMldiaVRSaml0YU5PXzV3dWYzUGJBTGtnSU5XWWNmTDBFTjlXSlhhY0RSYUF5bVdXVFZ2ZllYMHlCblJwT1pMNjNVX1VGU0dGS3RuOVlsZW9EX0FvUUtyci1jX2tGT3dpQjZnc0tNOHRO?oc=5"
-        }
-      ],
-      "query": "PH-ILD"
-    },
-    {
-      "id": "6dde3b7e40dd",
-      "title": "Sabres' Josh Norris: Pots goal Friday - CBS Sports",
-      "published": "2026-12-05T07:07:15+00:00",
-      "summary": "Sabres' Josh Norris: Pots goal Friday&nbsp;&nbsp;CBS Sports",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVWtTNXFHLXk1OEtLam1tSk01MVhhcENLWERKVkduT082OXRlZU5JbE5FbldHUkZvTkV3TmJTUGZNLWJJeVZFQkN1ZTdvQnVOVVZTMjNnTEp6RXVTdzlUQWprTThGNHNfWGZqbmU0SHNfc21GWUdNdlNGZkFxa0g1Y00tU2ZzUi1BY3c?oc=5"
-        }
-      ],
-      "query": "POTS"
-    },
-    {
-      "id": "05171526b8f6",
-      "title": "Pablo Capati IV on Paburo Pots, His Father's Craft, and Doing Things Differently - L'Officiel Philippines",
-      "published": "2026-12-05T02:59:26+00:00",
-      "summary": "Pablo Capati IV on Paburo Pots, His Father's Craft, and Doing Things Differently&nbsp;&nbsp;L'Officiel Philippines",
-      "sources": [
-        {
-          "name": "L'Officiel Philippines",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5DMkFLQXBJT0JRTkczb3lNcHhqUXloa1VXeVhkYURLNE1OZlpBYUhIeEdfd0gzYWNHX2h1bVNkcTdRVmxpWHI2WjRlR1UxWG9weTI5aXFrazlEMjN0TzZPY0JUTTk3bFdxQVJwbVh4UnZxUmtoOGNFWEhXdnRhZw?oc=5"
-        }
-      ],
-      "query": "POTS"
-    },
-    {
-      "id": "f4fa028b9404",
-      "title": "Writers' picks: Dream Champions League ties - Manchester United Website",
-      "published": "2026-12-05T00:47:01+00:00",
-      "summary": "Writers' picks: Dream Champions League ties&nbsp;&nbsp;Manchester United Website",
-      "sources": [
-        {
-          "name": "Manchester United Website",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUklPcnJicFpVRFIzaHRQVEpGR2NNTlNDdldWM2diVTJsM25TMzFaMkRIMzF3eFc2NWNKQzVJU1FoRFNtNHFZT0FhbXJiX0tMQTU0LUVXYWQtZU1SdDhJU0wza2RORl9YWWhzODBOWHNwdFVmYjdnVnZsTU95MWdlWHBkNVo4RThwQVo4?oc=5"
-        }
-      ],
-      "query": "POTS"
-    },
-    {
-      "id": "abedfbfdbb6d",
-      "title": "Need new pots and pans? Walmart has 3 cookware sets starting at just $49 - Yahoo",
-      "published": "2026-12-05T00:36:00+00:00",
-      "summary": "Need new pots and pans? Walmart has 3 cookware sets starting at just $49&nbsp;&nbsp;Yahoo",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOTgxVHlrZlhRRWpvRjdsM1NMNFJFMUxDd0ZWOHlYdWVndW0ycUdtZHdGVGxadG84NHh2Ty1yOXNkTGhYQjU1cWEwbUxJVVpLSVV2Slk4YWF3OVc4ZXctU2FzNllDSGh4dUdDM1JTNDZ1U3Y0QWFpMFpoNGtoaXU1Ri1JVGlWVjd3enRBTmpkZF8zTk1va2w5eVJBdm1XUmVv?oc=5"
-        }
-      ],
-      "query": "POTS"
-    },
-    {
-      "id": "2c5631a6e792",
-      "title": "Need new pots and pans? Walmart has 3 cookware sets starting at just $49 - PennLive.com",
-      "published": "2026-12-05T00:34:00+00:00",
-      "summary": "Need new pots and pans? Walmart has 3 cookware sets starting at just $49&nbsp;&nbsp;PennLive.com",
-      "sources": [
-        {
-          "name": "PennLive.com",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYmd0LWlMQThUaFdkQi1GMFp4Z19JX0VXdkZaX3NJV0MtbTRpSFF4ZG9rYXh3Sy1iZHVzUkl0QWdaa2Z4Qk84a2FSdXRhbElKVk1Bdmdwal9kay1HVUR0VXBFODgxOHE4YkhtNXlnTXVWclJFTTlBY0pKdm52S01wLWZjUUdjQ0xZd3lha0R6LVdnRm5IbF9TMU9wbjF4RHV5VjJPWF9QVkZqSlZqUEhVVFBjRmN5R3NpcUxFQUZ4NjU?oc=5"
-        }
-      ],
-      "query": "POTS"
-    },
-    {
-      "id": "b659301fbcea",
-      "title": "All set: here's how the EURO 2028 qualifying draw pots will look 🏆 - OneFootball",
-      "published": "2026-12-04T23:27:29+00:00",
-      "summary": "All set: here's how the EURO 2028 qualifying draw pots will look 🏆&nbsp;&nbsp;OneFootball",
-      "sources": [
-        {
-          "name": "OneFootball",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObTd4am9CdmJqMVRuRmF6dERsWGtiMXFMOGVxTlg0Qi1scV9DczhCRkVuSE5GUUpZV3MyTHRqMzNqaTJBbUxxeGJnOWo5WVRzWkRfNmpPdFNoRXRWYkNPN25UNmdlUWVZVDczcERpb3pNeW9VeldVVTVxdnNMLU8yMTNYTFpkYWZWLTFsV1hlUDFna0dVcTZOYndyVl9MQXJZQXNCdEVR?oc=5"
-        }
-      ],
-      "query": "POTS"
-    },
-    {
-      "id": "882477b0f8e9",
-      "title": "When is Euro 2028 qualifying draw and how does it work? Pots, permutations and how to watch - London Evening Standard",
-      "published": "2026-12-04T21:37:12+00:00",
-      "summary": "When is Euro 2028 qualifying draw and how does it work? Pots, permutations and how to watch&nbsp;&nbsp;London Evening Standard",
-      "sources": [
-        {
-          "name": "London Evening Standard",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONWw2TGFza3FMNmZsMTlQcC12REl2UkZ3UGNSbnUxZ0xXR01BZUczeUZMajVacTlPTWtMOG43alVaUVhJWTJTNUFDc0dPUVd1aTM5amk0NnRTVUZBTEhyd3BsT1Q1OVctX2VBZXQ3bHdoekhfQ29XVndtZWVUSWpSdG9SbU52Yi1jQWg1QUwxeVM0Z2dSSzV4SUxGWjdBLTJlcXZzTTdvM1d5eWh6Sy1UdWZ3RXFsYURZM3RyMw?oc=5"
-        }
-      ],
-      "query": "POTS"
-    },
-    {
-      "id": "8c937ea87045",
-      "title": "Pots – Teaser Trailer | Co-op Treasure Hunting Game - YouTube",
-      "published": "2026-12-04T20:30:15+00:00",
-      "summary": "Pots – Teaser Trailer | Co-op Treasure Hunting Game&nbsp;&nbsp;YouTube",
-      "sources": [
-        {
-          "name": "YouTube",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9iWW0yV2NHcmlUNUZIUEdUVnBXT3VQU191UWJpTE5xRFhMNHE5Rmw0V3dvdVR1Wl9KZkU3U2JyaUxCZw?oc=5"
-        }
-      ],
-      "query": "POTS"
-    },
-    {
-      "id": "56c5d9d41ede",
-      "title": "Senators' Shane Pinto: Pots lone goal in loss - CBS Sports",
-      "published": "2026-12-04T18:58:06+00:00",
-      "summary": "Senators' Shane Pinto: Pots lone goal in loss&nbsp;&nbsp;CBS Sports",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZVZiWG9YMDNEOEhWWFNFUTJ6XzIzcWpqX1VKeDhHM2xiTi1fWUZnUFRjaGw1RDQycENYMDFmcXRRSmhsYmwtZGpqcHFqaURsYzAyRWg1Z1lDeVJEYlQ5LTJwdnR3NXR3SElNQXZVbVJaZl8wcWRhdkN3ZHE3M210NnVraHlvdkhaQnNLQ1JHSi1vMlAt?oc=5"
-        }
-      ],
-      "query": "POTS"
-    },
-    {
-      "id": "d363ee25ee81",
-      "title": "Euro 2028 qualifying draw date, start time, format and confirmed pots - talkSPORT",
-      "published": "2026-12-04T16:01:53+00:00",
-      "summary": "Euro 2028 qualifying draw date, start time, format and confirmed pots&nbsp;&nbsp;talkSPORT",
-      "sources": [
-        {
-          "name": "talkSPORT",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSUF3aDYzeTdReFdtQ3VsRW03M2lPQ0lSekVBdjJmSjI4YVBQdnV0Q1hzZmZPTG1NUkdJMlljMzlDN2NuaHd2dnVaSm5fNElsbzllYTZORkktbjRpcGFCdzFZZHJjNG51aUtyU3FQQ0VOazYzV01vZVl4bVEydFpnenJraXFrdXJya2Z0ZENJanB0cXJXR01RZk9R?oc=5"
-        }
-      ],
-      "query": "POTS"
-    },
-    {
-      "id": "e013f8cc5153",
-      "title": "Bone tumours: Separating fact from fear - Trinidad Guardian",
-      "published": "2026-12-04T08:22:27+00:00",
-      "summary": "Bone tumours: Separating fact from fear&nbsp;&nbsp;Trinidad Guardian",
-      "sources": [
-        {
-          "name": "Trinidad Guardian",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQll3MG9SN1Z1U2ppWW5jZFNPN2NqVVM4bDZVanNVUDQ5ZDBaWGR3Ykh0eFVYbXlra1doTUJvV0hPLVlON2xwRnBlSWdIX2t1MEZ1ZzVlY3VyZTlHaDB6azhuWmNBcDB4MHgzZF9IdmpYd1VaQmUxaHQ2OUJzTHBtVWhrR1VIV0FmaVVIMjJTazJXVmZPRUIyRUE5TQ?oc=5"
-        }
-      ],
-      "query": "Paget's disease of bone"
-    },
-    {
-      "id": "0d46ec1ad0d0",
-      "title": "Neuren Pharmaceuticals receives US patent allowance lasting until 2042 - grafa.com",
-      "published": "2026-12-04T03:11:26+00:00",
-      "summary": "Neuren Pharmaceuticals receives US patent allowance lasting until 2042&nbsp;&nbsp;grafa.com",
-      "sources": [
-        {
-          "name": "grafa.com",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaGVnc04zTklRX24zbm53amJJeTk0S1R4RmhCT28xbmIxUjFXWjAweGxfX3RNa0YwM3pmbUlDQjk4Z1hhX1dYNnUzZkpZMlRTQzV3RUtZWmdBOERBYU9xcEVZQXdBOURwUFFRakZtWGpnaDByektGZUc0ZkR4d2VYbTZmRkdCb2ctV3ZKa3A2UUQ1VTFFSFJ3bkc3ZjFhcnF4R1JveERaNGc2dw?oc=5"
-        }
-      ],
-      "query": "Phelan McDermid syndrome"
-    },
-    {
-      "id": "e51584884f21",
-      "title": "Neuren Pharmaceuticals (ASX:NEU): How Is the ASX 200 Rare Disease Developer Turning DAYBUE Royalties Into a Self-Funded Pipeline? - Kalkine Media",
-      "published": "2026-12-03T06:30:00+00:00",
-      "summary": "Neuren Pharmaceuticals (ASX:NEU): How Is the ASX 200 Rare Disease Developer Turning DAYBUE Royalties Into a Self-Funded Pipeline?&nbsp;&nbsp;Kalkine Media",
-      "sources": [
-        {
-          "name": "Kalkine Media",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZnpkbHg0T1BWM2FleUx1RVBrM1U5R1E1eDNjVklWdmo1MGZ4SmNrZHFEMkdnSG9Zc0xaNUtBNUk0cUFzUGdEM1JWVzlmT3lQaGRhemlXRDM4STRnX3JkNC1KRVpjLW9wVnN4VXJXV25SeWUyV0V1ZF81aklNRFJBOHQ0TW5rMlBZRVRFeEdVTW13U2Q4cWFiTW1mOVpvZHhaQ20tMHNPVm1QYjUybnVjcE83Wl9QamVuZlJhZnVrdFZQSGdVSVpKa3hUcFliQ2JhZ2pDN28ycEJzbDNmNW40NnBEakhJWUtqbmcyLV93Vmt2OHk4bjBMNFQ0c0g0QVE?oc=5"
-        }
-      ],
-      "query": "Phelan McDermid syndrome"
-    },
-    {
-      "id": "e9a7d69343d4",
-      "title": "PYC Therapeutics (ASX:PYC) Rallies With Rare Disease Trials in View - Kalkine",
-      "published": "2026-12-03T04:12:00+00:00",
-      "summary": "PYC Therapeutics (ASX:PYC) Rallies With Rare Disease Trials in View&nbsp;&nbsp;Kalkine",
-      "sources": [
-        {
-          "name": "Kalkine",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbnBfWUR0aXdObU1YZ3UyenRVZURRODRqd1dNSFhEQ1Z2bXlUaVlwWE5yNGR2aWhPUllxZDdVOTBZb3oyZGJfRGRYbzJIa21Fd3h5NUFDbk44eUhrNFZQSDQweFpXVFVqZk1JYnptRmd6T3BTUkVERm9WSTJpRFpTZnZwTC1EbTQ4UkZoTWhfVjUwbkZfNWN2QmdmLXJWWHhtQkhxVmtlN1lVdw?oc=5"
-        }
-      ],
-      "query": "Phelan McDermid syndrome"
-    },
-    {
-      "id": "7e74be9da2bb",
-      "title": "Neuren Pharmaceuticals (ASX:NEU) Banks Milestone From European Rett Syndrome Launch - Kalkine",
-      "published": "2026-12-03T04:12:00+00:00",
-      "summary": "Neuren Pharmaceuticals (ASX:NEU) Banks Milestone From European Rett Syndrome Launch&nbsp;&nbsp;Kalkine",
-      "sources": [
-        {
-          "name": "Kalkine",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSmMxLWVfc0JJS0dTLU9sakgyVDFtRVpiX2xRSTB6RVMtbDBZNGhWZnFLV2ZsOFl5a2Eya3ozRTdMbnpSdE55UEJxVWQzdFI0TGp3dDUxanF3aWhISXZ5T2NtdFZBNGZiNUh5ZVF4dnpRQnRNbzhBaGFWVTFUc2t0UWVyYXZENnZlbEUycENjbDNyMHdKeGxqZnhpVDVNUF9SZTgxU1FOakhTM3J4TGdsVW9XbXMyT2RSODNz?oc=5"
-        }
-      ],
-      "query": "Phelan McDermid syndrome"
-    },
-    {
-      "id": "81415536563b",
-      "title": "Neuren banks US$35 million as European launch of Rett syndrome drug triggers milestone - BiotechDispatch",
-      "published": "2026-12-02T23:22:48+00:00",
-      "summary": "Neuren banks US$35 million as European launch of Rett syndrome drug triggers milestone&nbsp;&nbsp;BiotechDispatch",
-      "sources": [
-        {
-          "name": "BiotechDispatch",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbzNIZXdnOGZsV1hqMEN4aEJCdkQwMFdjMENnNFhBd0t0TGt0SUJPNHR5RWxoTXNVVjNnUGJlQnFZcjJ6dlNsMGJ6N2U1Z0pIa01fcGtwUFlCMUVrSEVPVVhKS3l1SW1tU3NYQjhPTnRqT0V2ZEFrM0pCZWMxel9oYmh5QnprSXpIQ3hXU0ZhOEJKWjFmdnVjRHZQVEZsVUJ1RTVteVN6X25pMFctR0xoczFfRndkUWdMSUhiNEpn?oc=5"
-        }
-      ],
-      "query": "Phelan McDermid syndrome"
-    },
-    {
-      "id": "8750e7b1f67c",
-      "title": "Neuren Pharmaceuticals (ASX:NEU): Why Has the ASX 200 Drug Developer Joined ASX Dividend Stocks While Funding a Late-Stage Trial? - Kalkine Media",
-      "published": "2026-12-02T08:34:00+00:00",
-      "summary": "Neuren Pharmaceuticals (ASX:NEU): Why Has the ASX 200 Drug Developer Joined ASX Dividend Stocks While Funding a Late-Stage Trial?&nbsp;&nbsp;Kalkine Media",
-      "sources": [
-        {
-          "name": "Kalkine Media",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQbVJIQjZueVBBMW1wYkl4WGhoTUIxWm1WVXQ2b0hXUUVqb2psWngxVktIQnZMZnZwdTdNb29ZbE80LXdwMmZrU1VFU3lfdURtcklURnE0QXRCLVhtV3dHZ1RDd3l3THZBZGNQU1FRdUVEdUlYSkc1UWEyaUpEemw1cHg4UEdtNGNsWFRUNlRCOExJWHFjeGVjcVlSQXZTTzVjYTVBSTcwNEp0MUxPNWxoWU5FTFhOM1NHdkd2dHJlTlZnQkY2dVNWOWJVOHVES1VUaVI3TzZVcTdUbnB5bF9qa0dPckdTQ2x2VUpYZy1BZG84Tkp5Z1VEWUJlTHFnYTQ?oc=5"
-        }
-      ],
-      "query": "Phelan McDermid syndrome"
-    },
-    {
-      "id": "c0add99e4260",
-      "title": "Neuren banks US$35m from Acadia after Rett syndrome drug's first European sale - Business News Australia",
-      "published": "2026-12-02T06:02:23+00:00",
-      "summary": "Neuren banks US$35m from Acadia after Rett syndrome drug's first European sale&nbsp;&nbsp;Business News Australia",
-      "sources": [
-        {
-          "name": "Business News Australia",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSmlXVUR5R1hwUXZyajRUckZjZVZxTmk1NzB3SUxLaUZDcGo1WE1KUXM3R055OGVhYnRlMFRGRjNqWS1jYkFJLXZENGtaMkNnbU9VcFBxRHM3MHNOLXRxYnI3RmhIbnZwU1FXQjBIUDFndUhzcTJFYWNMZmJXbV9ZT0xSYzZxb3dDLVRWR1hpYy1vd09fVmhOaHNTbTZwMXNqTDRwWmo1ZnF4RmFmQ2tIc0x4QjZQUXFCZU1WMk8tR1BCMVhUMjdscXdnZnJOLXFIOG9J0gHTAUFVX3lxTFBKaVdVRHlHWHBRdnJqNFRyRmNlVnFOaTU3MHdJTEtpRkNwajVYTUpRczdHTnk4ZWFidGUwVEZGM2pZLWNiQUktdkQ0a1oyQ2dtT1VwUHFEczcwc04tdHFicjdGaEhudnBTUVdCMEhQMWd1SHNxMkVhY0xmYldtX1lPTFJjNnFvd0MtVFZHWGljLW93T19WaE5oc1NtNnAxc2pMNHBaajVmcXhGYWZDa0hzTHhCNlBRcUJlTVYyTy1HUEIxWFQyN2xxd2dmck4tcUg4b0k?oc=5"
-        }
-      ],
-      "query": "Phelan McDermid syndrome"
-    },
-    {
-      "id": "6363951d1505",
-      "title": "Neuren Pharmaceuticals (ASX:NEU): Can the Biotech Look Past Its Pitt Hopkins Setback? - Kalkine Media",
-      "published": "2026-12-01T05:11:00+00:00",
-      "summary": "Neuren Pharmaceuticals (ASX:NEU): Can the Biotech Look Past Its Pitt Hopkins Setback?&nbsp;&nbsp;Kalkine Media",
-      "sources": [
-        {
-          "name": "Kalkine Media",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTFM4VmVla3h4WjRtbWVleHBsWDlsOGpTVnd2T1JGd3hjWWc1Uzl1ZFRWeE9qeExtTzRBYm5pcWVQM2JoelRNODB4QU56RW5sS282UzRyQy05TmRxbE8tNTlqdFlMWXlWNkFJYkgzSEhVaEpnQ1hJb1FqTEtJMEdSUHhabDQ3NmphMHR3RUhUMzYwZjV6VkZMT2lqQmljNF8yV0ZfdnVCbVdJMk1VaER4LXE2ajhBaWZGaEhVZGcwZnJqS2Ny?oc=5"
-        }
-      ],
-      "query": "Phelan McDermid syndrome"
-    },
-    {
-      "id": "ec0ca736ea21",
-      "title": "A Michigan Mom Says Her 3-Year-Old Lost the Ability to Walk in July 2025. The Diagnosis Was Rasmussen’s Encephalitis, Which Affects 2 in 10,000,000 People - AOL.com",
-      "published": "2026-12-04T19:15:00+00:00",
-      "summary": "A Michigan Mom Says Her 3-Year-Old Lost the Ability to Walk in July 2025. The Diagnosis Was Rasmussen’s Encephalitis, Which Affects 2 in 10,000,000 People&nbsp;&nbsp;AOL.com",
-      "sources": [
-        {
-          "name": "AOL.com",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VdjBnM3QyYVFfMjNzSGQ4dThvQVllQkJkQ0dEeDlfcTdSempxRjJ0YkEyTEwxMGZ0OGhGQ3VucmJub2VXS3VfUEpaajZiRGM4MXc3RDFwSHVBMkdtQXhQcTdEWlVaMW8zYTdiWTFxNjM1Y2h5Z1E?oc=5"
-        }
-      ],
-      "query": "Rasmussen's encephalitis"
-    },
-    {
-      "id": "36e4819e183d",
-      "title": "Scoping review finds elevated TSPO PET signals in autoimmune encephalitis - Bioengineer.org",
-      "published": "2026-12-02T11:24:17+00:00",
-      "summary": "Scoping review finds elevated TSPO PET signals in autoimmune encephalitis&nbsp;&nbsp;Bioengineer.org",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZVR1ZVZBTXlPQ0d5c1lRbnlXd2stVTdBSTdPRGcyQ2xJODZKT2hqbWM0b2l4azlIR3N6Sndva012WGY2a2xQZ2tjbVBOX0luc2h2TzRrZkU3TlgtSWJIdVlrdjFYMFRVSkJpdmphZlhIX3JDcDdRY3dZWmFPTkFMY1QxY3VvaGhpZVVGMFQwTWZubDliZWpudzVfSFhxVlk?oc=5"
-        }
-      ],
-      "query": "Rasmussen's encephalitis"
-    },
-    {
-      "id": "43a773861c4e",
-      "title": "Michigan Sen.-elect Abdul El-Sayed meets with JD Vance - WSMH",
-      "published": "2026-12-02T07:52:58+00:00",
-      "summary": "Michigan Sen.-elect Abdul El-Sayed meets with JD Vance&nbsp;&nbsp;WSMH",
-      "sources": [
-        {
-          "name": "WSMH",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaHIyczAwTE9ndzh1enZ6TzgydkxJNUJHUDctVlZRMUMyQlFqSDBJM0pzQjh4Tl9GQ0xUUy1jVnpTV0lmc1NFQ0hwYjNmREhIUXFETnFWRzFSWkhOUTRncVdLSnlyWkpEWTBDbWdSSmNiQVNuVVBIY01LRlRnU2JUUmV1VDZqenQyYzV6VVJpWklQTmVtVVlhV0VUcEFLRWV3QjcwN2l0d042a2dBcTFxV293VQ?oc=5"
-        }
-      ],
-      "query": "Rasmussen's encephalitis"
-    },
-    {
-      "id": "ae3c2e7212e6",
-      "title": "Linden family shares daughter's journey with 2 in 10,000,000 disease - WSMH",
-      "published": "2026-12-02T04:00:46+00:00",
-      "summary": "Linden family shares daughter's journey with 2 in 10,000,000 disease&nbsp;&nbsp;WSMH",
-      "sources": [
-        {
-          "name": "WSMH",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcEgtVS1FYTJmNWpGV0xjZk9iQVhvTWh3VnNQOHFpS2IxZVhKRmJWSklhRnExSzVZWnNTZ1Vjc3l0TmJvZ05EblhSVndYUUpjOWdEMlg5cmc5a3FaVTdaN0lCZjRkV0wwbDExSkw1aXl4YTZCQTNzLW9veGY3Vkh6aUowakY1MmU4Q1FLU3BNTUhRc1A4am4xb3JzUFNSQUVCV2hEVnpn?oc=5"
-        }
-      ],
-      "query": "Rasmussen's encephalitis"
-    },
-    {
-      "id": "2c68293a604f",
-      "title": "Footy-loving boy prepares to have half of shrinking brain switched off - ABC News & Headlines – Australian Broadcasting Corporation",
-      "published": "2026-12-01T18:00:00+00:00",
-      "summary": "Footy-loving boy prepares to have half of shrinking brain switched off&nbsp;&nbsp;ABC News & Headlines – Australian Broadcasting Corporation",
-      "sources": [
-        {
-          "name": "ABC News & Headlines – Australian Broadcasting Corporation",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNEhYemNvZ1RKYjRWeEo5UEM4dWt1cThEQkt0ZEdMTU5jN05RVHVmLU84NHBUV1BlemFhMi1vS0dXM3ltSGlDVHVQUVFNRTJVRVhTTjNka0FSazNhT3hoRi1PWlB3SHkwYkpBdHNxaVlYRzJFalpxbWV2OTFpZml0bmlNc1lrUVNjV25DbjY0SXYwWUdUV3NjRzM5c0w?oc=5"
-        }
-      ],
-      "query": "Rasmussen's encephalitis"
-    },
-    {
-      "id": "43981d8d07da",
-      "title": "EYERZ Rechargeable Hand Warmers Receive Amazon’s Choice Designation - USA Today",
-      "published": "2026-12-03T14:04:31+00:00",
-      "summary": "EYERZ Rechargeable Hand Warmers Receive Amazon’s Choice Designation&nbsp;&nbsp;USA Today",
-      "sources": [
-        {
-          "name": "USA Today",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYnpPeHFpaFdicTEza2c1bFhWaXlqbFZnVkFUbklrc3MweE1RamdJMWZ4dmhrRjJ2M3JHU3h3MmdUbTZFNHo0bzd5QU5ncWpyc0d6NDdqNHhvamNORGN0TUxfNEUwaG9QcEJhbVRvbzhOS2pRbkRZSnZOYnJaRXpMUUVROUxZOUplQmZVUXAzYm9fSTloSEZVM0lYN0loRW9lSjJCeUhOeXl4R2V5RmhqazZiM2dNSWoyY1E?oc=5"
-        }
-      ],
-      "query": "Raynaud's"
-    },
-    {
-      "id": "de597fa622fd",
-      "title": "BBC doctor shares '20-second rule' for warming up freezing hands safely - The Mirror",
-      "published": "2026-12-03T12:46:00+00:00",
-      "summary": "BBC doctor shares '20-second rule' for warming up freezing hands safely&nbsp;&nbsp;The Mirror",
-      "sources": [
-        {
-          "name": "The Mirror",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzVVVTYmQ4MHV0NFliWFNWaFQySGtmbEFGdThkTWZaa29uV0pHMkdfMW54ZENqM2VzdGpIbkJkTzJFOW5HWV94YlhmYlVsR1JPRWp4UmJIQ2JmN0xPU3NjYzM2Sm9iNVNaYlh1ZjZJMXppUy0zdUJNMUdQeGk1QdIBgwFBVV95cUxNZmttZF96b3VRbkhCbEp4dHpKMnZiSDVYVldqejNPV01Dc25UZUFzWjJXM3lGaVhtQS1CR203anNhZVZ6SUpEc2N6OGU0eDJLeG5kcE1ZaGVZcGJCeEpUNzhpVGlxRnBBZE5xNlNlSFNHQldSMXl5ZWkzODRUN1dheUJBUQ?oc=5"
-        }
-      ],
-      "query": "Raynaud's"
-    },
-    {
-      "id": "f1973e15fafc",
-      "title": "Oak Ridge HC Casey Taylor on Ending 26-Game Skid vs. Folsom, Doing so in the Section Championship - Sactown Sports",
-      "published": "2026-12-02T23:19:30+00:00",
-      "summary": "Oak Ridge HC Casey Taylor on Ending 26-Game Skid vs. Folsom, Doing so in the Section Championship&nbsp;&nbsp;Sactown Sports",
-      "sources": [
-        {
-          "name": "Sactown Sports",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZTgzT1F1MEZXN05ZTWdPYTdIcUpVdTdJaXBET2JhZS1TQThlVnhGQTNTOXg0X2Z1Y1FLbHR4NlR0UDZOeUdDck9aVHJyaXhxRXBsQ1lXNGxOQUwwQkhxRTFabTRnaGxlWFkwclVfdzVfZ0N0RVlZYXdadUVtanVvcC1xS25xUDFBU0Q2dG9IbUhUb3pVOGNlSGMtYTl3UTUtSnRZSjBHak5RaUZZSml1VmRNcGZjN0paVlN3MUxLN3E1aEF1X1hHWTV3MlRWNHVqR2pocGdlUE9VZF94SFRWS2IxckxfT3ZWdXozSGFBQTBFVi1LWEY4?oc=5"
-        }
-      ],
-      "query": "Raynaud's"
-    },
-    {
-      "id": "9542cafc474d",
-      "title": "How Will Maxime Raynaud's Return Change the Kings’ Rotation? - Sactown Sports",
-      "published": "2026-12-02T17:32:47+00:00",
-      "summary": "How Will Maxime Raynaud's Return Change the Kings’ Rotation?&nbsp;&nbsp;Sactown Sports",
-      "sources": [
-        {
-          "name": "Sactown Sports",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOE5seDJFR253bDFnbUhHakFrdlozWnFCTFFNLXRCVURWVUo1a1BMR2l6cE5jR2k5RDI2UHR1TzN5VkpRb3Juck1nYUhTcV9NOXkwUlJOdlhIVVVuOVNRQktSRVZFaTZGTkVrS1g2dlpZYU9LOFE1VXV1MjBGTV9LdGRGanppdmZscVdEUG5YaV9XRVJBdTlVaEVNb0VQanRTd1F5eFN4NmZ5RTM4dlVPZm92MWhoYnZTdVNuZ1ByQUNQREU4Zm1jZXJ0WDBmUQ?oc=5"
-        }
-      ],
-      "query": "Raynaud's"
-    },
-    {
-      "id": "877ea31dc31d",
-      "title": "How Will Maxime Raynaud's Return Change the Kings’ Rotation? - Sactown Sports 1140 AM",
-      "published": "2026-12-02T17:32:47+00:00",
-      "summary": "How Will Maxime Raynaud's Return Change the Kings’ Rotation?&nbsp;&nbsp;Sactown Sports 1140 AM",
-      "sources": [
-        {
-          "name": "Sactown Sports 1140 AM",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWlhiWGdBVWRUT1gxVjZtdERFY1lUZVAwb2pZZ3NhMkZzN2plMHg0Z3pVRXNNeF85U2JIR1ZTcENlNGlsSDZJeWMwVVBoRTZMa1IzOVlobHVBYUJvd0tBT2xJNEVMdHdoaVFmd2ttR2JtcjgtTUt5bW1fbGhHX3hNTTBHQXhneERsWmd1MXZZNTlYRDY5d0ZDNlJucUlvQlVURlljSWJSYjI3cHdGeWQ3LVFpTnhjb2lQak93WjJLWmRkMVBk?oc=5"
-        }
-      ],
-      "query": "Raynaud's"
-    },
-    {
-      "id": "c895079edd71",
-      "title": "What Maxime Raynaud's Return Means For Struggling Kings - Sports Illustrated",
-      "published": "2026-12-02T15:00:00+00:00",
-      "summary": "What Maxime Raynaud's Return Means For Struggling Kings&nbsp;&nbsp;Sports Illustrated",
-      "sources": [
-        {
-          "name": "Sports Illustrated",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMVVQU0k2aTM3Y05VdzFoNU16SzZWcGY5RXJLeW1OZThwa1hGYlNJMi1uY1JJTmlXWHR4MWp1Vno2cDFER29oZ3llc3VFMU81aGRHelgza3VDb2hFSWNXSGw5R2lUM0k4U1ZtWkVKWXpBbmtXYURxdEc3WEQwdFdNV2tnbUljV1ZWVk5mZURnbW4zM3c?oc=5"
-        }
-      ],
-      "query": "Raynaud's"
-    },
-    {
-      "id": "c8f0b120e3d6",
-      "title": "Cardinals Sign Pete Fairbanks - MLB Trade Rumors",
-      "published": "2026-12-01T22:49:56+00:00",
-      "summary": "Cardinals Sign Pete Fairbanks&nbsp;&nbsp;MLB Trade Rumors",
-      "sources": [
-        {
-          "name": "MLB Trade Rumors",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNekFWdVZfVGFYRjc0SXpWbUZDUzBNS29HSm9EU1J1YUJHeDRPTzRlemxNQko1TWFsYWpqUmN3dnB0S055NXJ4bGVsNm0wcVN4d29jZzVjYWgzTk95UGo1YVdSTFZ1QTlQd0VSYnVpVG9xSlhuVTNYUFJwdzZzazFXUGNn?oc=5"
-        }
-      ],
-      "query": "Raynaud's"
-    },
-    {
-      "id": "b17a44cf2cb6",
-      "title": "Amlodipine: Uses, benefits, side effects - Harvard Health",
-      "published": "2026-12-01T05:00:00+00:00",
-      "summary": "Amlodipine: Uses, benefits, side effects&nbsp;&nbsp;Harvard Health",
-      "sources": [
-        {
-          "name": "Harvard Health",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcVVvbWc0SHdDOU02RmROTjRoTjNMcnRQb2xjM1BKV1BDYWpaQW1rZjNZMUxRLWZJR2dSM3NscktsbHVrT0ppYW96Y08tVFB3RHRnUE9neDVKdFZIbXk2YUxiblc5ckx4YlpFWmdyWTVSZl9IUXdycmpmZnRmQmdMdVZ6eE9vdWZmLXppVmxnaG5FTFBuejR5U2F3?oc=5"
-        }
-      ],
-      "query": "Raynaud's"
-    },
-    {
-      "id": "d4cc593a743d",
-      "title": "Oprah and our Style Director can’t get enough of this ‘ultimate strength’ hand cream, and it’s 30% off - Page Six",
-      "published": "2026-11-30T22:14:00+00:00",
-      "summary": "Oprah and our Style Director can’t get enough of this ‘ultimate strength’ hand cream, and it’s 30% off&nbsp;&nbsp;Page Six",
-      "sources": [
-        {
-          "name": "Page Six",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNM0RGTGo1YW5LYk5oRVRwTVV1NnpUcTM1ZzBaUnJFMHc1dml6RGJIblhrMVFpVHM1eXhPMnRDUzREeU5HcWd5a0tkdmoyMEhRZkI5OGxDRGNjNlhHR25HZTVxOGJYOXVnNHFhdTZHWFhlTzBlSzUtTkFMRU01dFl0dklsSEhnNXBnOE9TMzB0MVpPUU9BYnZYdzl6SkoxY1h4Mk55LTN6WkJVVHlmaGhsUzJ3?oc=5"
-        }
-      ],
-      "query": "Raynaud's"
-    },
-    {
-      "id": "d1f1537b4c2f",
-      "title": "Can't warm up even with heating on? It may be this medical condition - Irish Mirror",
-      "published": "2026-11-30T14:43:19+00:00",
-      "summary": "Can't warm up even with heating on? It may be this medical condition&nbsp;&nbsp;Irish Mirror",
-      "sources": [
-        {
-          "name": "Irish Mirror",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNlV2V2pma1RRNFUyZ0J1Si1HQlhscjNjR3RVRWdpMnlQMjItUVBxelZSUnpqeGJXN2tFNER3bGI1UE5PakxraVVVLVF5SC1XRENtLXQ1RHUzTzhKcWVOTkNsOElXWFB5RE9uNmxLN1NHeThqeDd1b0pBeUFLZWk5bG55eWtnNE5PWlB0NWNuRE9IMjg?oc=5"
-        }
-      ],
-      "query": "Raynaud's"
-    },
-    {
-      "id": "b659bfea88ce",
-      "title": "DWP confirms full list of 35 heart conditions that qualify for £748 monthly payment - Manchester Evening News",
-      "published": "2026-11-29T05:45:00+00:00",
-      "summary": "DWP confirms full list of 35 heart conditions that qualify for £748 monthly payment&nbsp;&nbsp;Manchester Evening News",
-      "sources": [
-        {
-          "name": "Manchester Evening News",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVmlTWTdPRXdST0dwMDBBS2NXZHpqT21FXzNYTE9tRXo4MVhJempRZTVQVi1KemJ0bnhDeW9uZDFmOTgwSGRKam1Pc19iM1Jya0JRQUZaZlF1NG5heGc4ZDF6QnlveW93RUNvVjctMUl1RWV3R3NSWEpCV09KQVNxV25LemZKeUZNSFdkWWhxOEdwei13dDlYMXZn0gGfAUFVX3lxTE9wSHdFR3lqSUVVajJ0eEVNQVRsM1RsTlllbHZ5ZVlCOTIzcHFQc3o0ekp4b09PTTlOQTl4ZlJid0FpVDVWV2ptZTYyQ0lpd2xnV1otdjQzenhTOHVuekptSWR3ZFFUUmdfYXhYSGdQZVpydjFfQURhanZrS2lFYnJxMEcyeGZzanpZRGFQbXc0UWFTbnVJRmlJbjhBRFIxVQ?oc=5"
-        }
-      ],
-      "query": "Raynaud's disease"
-    },
-    {
-      "id": "aef84533a62b",
-      "title": "Systemic Sclerosis Market Outlook 2036: Growth Trends, - openPR.com",
-      "published": "2026-12-03T10:23:40+00:00",
-      "summary": "Systemic Sclerosis Market Outlook 2036: Growth Trends,&nbsp;&nbsp;openPR.com",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTno3SHNBUHZXOUw5eWJFVmdfbHRXWGdwS3FCaHcyRnJYck1GUTJ3Mk5PYjVNemRhVXlyeUVDUVBHaktVclhJUU03Mmh2b0ZjR2E5cVlHc1dscFhTUFEtLXBDcU1RZXZPanhDaXNPaFl5U2hqVlJPdnozdWx6ODdnYkk5XzJ5aTBwN05zcGU2QVo2UQ?oc=5"
-        }
-      ],
-      "query": "Raynaud's phenomenon"
-    },
-    {
-      "id": "95579e57e6a4",
-      "title": "AbbVie Announces Positive Phase 3 UBRELVY® (ubrogepant) Results... - Quantisnow",
-      "published": "2026-12-01T14:21:44+00:00",
-      "summary": "AbbVie Announces Positive Phase 3 UBRELVY® (ubrogepant) Results...&nbsp;&nbsp;Quantisnow",
-      "sources": [
-        {
-          "name": "Quantisnow",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ3ZIRWZVdTE1ZHlKbVhiOURzLTFqSFdZR1J6MjNpRHNocVZIQXQwMlMyZFNDVHdDRmZFakFwQlhHSnBROHJDUloxYUNFWFdoMUI0YkNkcjM3OEpLeVZRWFNqaEdZbVJiZVQ1OThzMl95LWJoQlNoNnVHeG5zTUtzRVQwVnk5V2N1cm0tRVZhd1RGQnRnbGtlWTM1MGI5QmdPaEVMSkJaaEswQ2ZySDF5T1VrVEktSlVp?oc=5"
-        }
-      ],
-      "query": "Raynaud's phenomenon"
-    },
-    {
-      "id": "6733fff24337",
-      "title": "Pharmacist shares 'suitable alternative' alert after diltiazem supply notice warning - Wales Online",
-      "published": "2026-12-01T10:43:00+00:00",
-      "summary": "Pharmacist shares 'suitable alternative' alert after diltiazem supply notice warning&nbsp;&nbsp;Wales Online",
-      "sources": [
-        {
-          "name": "Wales Online",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVkFzUVZZaXJJY2Q0UHRsVm1sV2FoRUc1THNwWUJLVEVhRWwycEFDT3c3Sk1HX2c4T1l5UzJ4NWVNVFlIZ0VlVS16dTRzQWwwcDBVTXRmVE5XVUVST2VnUHdaMmJBVFZoWFYwZWNIVmhLNVlKQ1QwWndKb1dxRUhRUEVXRUZ0ZFh4OFBGUFVTR2ZIUlpJdDdzSVBORdIBoAFBVV95cUxPaGxoZ3VZNlhNNEFDUUJhakppMlZwQkc1VWtXWTlNUHJCY3NGTkJIWGluaWE2SjRHV2VPZldaX1JpOE44TEhPMDdoTDJyaUV3ZEFfUGp4bEtOTlhTcUk4RmNJeHZINjltUnJnUHlfSWY4d3JmWTdsLVFvZ2gtMTR5YVlLY193Tk4zd2RXdUhOMFJCQmxMeW5kdnptSEdYYkRV?oc=5"
-        }
-      ],
-      "query": "Raynaud's phenomenon"
-    },
-    {
-      "id": "ebdbedce0c28",
-      "title": "Pharmacist issues 'call your pharmacist' alert for diltiazem users - Wales Online",
-      "published": "2026-11-28T16:23:38+00:00",
-      "summary": "Pharmacist issues 'call your pharmacist' alert for diltiazem users&nbsp;&nbsp;Wales Online",
-      "sources": [
-        {
-          "name": "Wales Online",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdGttSjNuOUI4UEVDREtfYWJ1elZYQVZvSDdvSXV0dDRIOG05bDRmb2xkRnBWVXBmVERBNnhxcTI4aEthbkJMdFdXdzZ2ZWRmU3B4NWxiUHlXRkcxLV9aNzFIWm1SVjRRTUxEZEcwd2lyZ0V3b3dhRzF3WXJWOEpIN2M5YVAyMU50MXNfV0pQRDNjZ1HSAZgBQVVfeXFMTnV4emY4dFFTbUNMNjhkSE5kODVnZUJsb3pTbWttdEprM2lDRWxRRkMwek5JdjFRMjdZV3BYXzFtQjlQeldIVzdjeXAxRUhHdWw5WU1vYWt4OUhlTXFxN01SeS12YXU5ZFhJX2Ezb3FJMlduYi1FVWZyTW5PdHFpRlB5djBKMkxMeHFtZzJXWjlNMjRDMXo0bU4?oc=5"
-        }
-      ],
-      "query": "Raynaud's phenomenon"
-    },
-    {
-      "id": "fadaac20c82c",
-      "title": "5 Things Your Hands Can Tell You About Your Health, According to Science - VICE",
-      "published": "2026-11-28T15:25:04+00:00",
-      "summary": "5 Things Your Hands Can Tell You About Your Health, According to Science&nbsp;&nbsp;VICE",
-      "sources": [
-        {
-          "name": "VICE",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTzVaaVVOdjdnOWIwaGJxNWFKcFcyRzFpS2ZGUDl3djJJM2VpT3ZqT2VsMVRwVlNhenU0cklFLVFrdkNXblV1OFU3SmxRbE40Tll1T2RMUDNpdmlEdmFWUm93dE1DZTNVcHFJQXNycEY3aEFQSW9WSG5pWWZOandhWEo3bFIxdUlyZkJxQkxaSF9vektkUFdaT1pBcWFoUHRteEl3WE5MYw?oc=5"
-        }
-      ],
-      "query": "Raynaud's phenomenon"
-    },
-    {
-      "id": "9cf19b47d803",
-      "title": "How has testing donated blood for HIV made blood transfusions safer? - Britannica",
-      "published": "2026-12-05T04:04:49+00:00",
-      "summary": "How has testing donated blood for HIV made blood transfusions safer?&nbsp;&nbsp;Britannica",
-      "sources": [
-        {
-          "name": "Britannica",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcUtuOW9la2h3SEdfUXdtSER3dkFqWmlOZ0QycjktYXFQd1FNNVBXd1h3T24xeG91U1VLTGxkNzdzdkQtMmN5WjYwNDRYRVp4R1hlRHR2OHZnWklUR3NZemY5dzhWbG5hTHBodUpGbFd3ZW1IZzhIZzlBUEl4TXFtSHVHV3U4RlpsZTBVTDFTZ2ZDVG8xUWdYenFsLUdiSUVTSXVjTg?oc=5"
-        }
-      ],
-      "query": "Rh incompatibility"
-    },
-    {
-      "id": "befe417795fa",
-      "title": "Rhesus monkey | Behavior, Social Structure, Diet - Britannica",
-      "published": "2026-11-30T08:00:00+00:00",
-      "summary": "Rhesus monkey | Behavior, Social Structure, Diet&nbsp;&nbsp;Britannica",
-      "sources": [
-        {
-          "name": "Britannica",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GbGczWUE0NFkxd3l0VmVpMFVXalNNS3kyb2ZaRlBhbW9Tb2sweUliYVpEMDh0N2hKdlp3RDhGX3RsT21DT19qd01kcGJyM0hVSjJPUEs1ZVpraDg?oc=5"
-        }
-      ],
-      "query": "Rh incompatibility"
-    },
-    {
-      "id": "f35623e0c0aa",
-      "title": "Five Maclay athletes celebrate signings Friday - WCTV",
-      "published": "2026-12-04T23:21:00+00:00",
-      "summary": "Five Maclay athletes celebrate signings Friday&nbsp;&nbsp;WCTV",
-      "sources": [
-        {
-          "name": "WCTV",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMjR0M0pjS1p6Wmp6d3c4Vm5HZFdkVXczanhsZjFPZHZuWlBjc1lfUnFTZ2RFZVRVb3FuQ3FTN3ctRnY5Q0xPR2lHS05fT2xldVlITnA0QUM1bFZWNmQzajgyWldtS21hZkVldkVCeXJ2Uk9SRFZ5bTJlR1FiOGtKMVpQZFjSAZgBQVVfeXFMTmFpbF9qWDJfcmpudlBKT2tvOHVxWUludlF0LVpYSXpNaENyWFF6b0NJLTNKYW43SjNEaTJ4dGdTb3pHMUw5bE42NVpDR2Y0ZExvMG5veDlaU0VRelpzV2JBRDBrVUhteW44enpxV2NEZC1OTkpGb1RSQTBnWVJwWVJHejdCVHE2UXRVMmdBaXJTd1JvSXV1eUE?oc=5"
-        }
-      ],
-      "query": "SCAD"
-    },
-    {
-      "id": "af74fae7b6a8",
-      "title": "This week’s Take Ten guest is ‘Club Kid’ writer-director-producer-actor Jordan Firstman. In this episode we get into his favorite quotes from ‘Club Kid,’ the most meaningful feedback he’s had, and why the next thing on his list is to make a “romantic love story.” I - Facebook",
-      "published": "2026-12-04T19:57:40+00:00",
-      "summary": "This week’s Take Ten guest is ‘Club Kid’ writer-director-producer-actor Jordan Firstman. In this episode we get into his favorite quotes from ‘Club Kid,’ the most meaningful feedback he’s had, and why the next thing on his list is to make a “romantic love story.” I&nbsp;&nbsp;Facebook",
-      "sources": [
-        {
-          "name": "Facebook",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbFZPWnVNRWxIZDdLWHlNY2tLMzItd3BSQWdpT3NaR1NsX3hqWHFXaFhtZVRDZU1LRmlNN1hwRUZRdXM4TFVYS213VEJIeXVpa3BGb1NoNlhQSmFfWTlfaUczb3ZnU3lwV2s4QjJ6NE9FUml2Zmh5cU5NdkVCYklGdGxYaDEtTjlPNGI1M3hic1FPZjlFZHE0eHFaV001MUxFTDk0NGZnWFFQZVdnNUdYZjdNWU1jcEtuTDlESTJxVXlCRU51bEdjdFFMRnFxTXBSV2ZpSDln?oc=5"
-        }
-      ],
-      "query": "SCAD"
-    },
-    {
-      "id": "0bcc776a6ed4",
-      "title": "Feminist Architectural History With Despina Stratigakos - District",
-      "published": "2026-12-04T18:43:24+00:00",
-      "summary": "Feminist Architectural History With Despina Stratigakos&nbsp;&nbsp;District",
-      "sources": [
-        {
-          "name": "District",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR25Ecm9ld1NHZVJ4VVh2bXE3Y0lia2w1NjZIMTl2OTl1cnJRWHRNTFgzN2V0Z2ppWndELS0tMTlvUUlRWVp3NjlfcG1JYkhuaVo2Y2oyOGx0dVJEZnhhQUplT3kzUFZEeTF6UXBVSWRLWUwzdVhlY1hudmFuQzJIQVVlWFRBU19T?oc=5"
-        }
-      ],
-      "query": "SCAD"
-    },
-    {
-      "id": "fd586f2215ab",
-      "title": "Anxiety attack? No. She was having a heart attack at age 31 - www.heart.org",
-      "published": "2026-12-04T17:26:08+00:00",
-      "summary": "Anxiety attack? No. She was having a heart attack at age 31&nbsp;&nbsp;www.heart.org",
-      "sources": [
-        {
-          "name": "www.heart.org",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5"
-        }
-      ],
-      "query": "SCAD"
-    },
-    {
-      "id": "5337e2551fed",
-      "title": "A close call, a calling found: Local teen’s science video in running for worldwide prize - Claremont COURIER",
-      "published": "2026-12-03T21:57:43+00:00",
-      "summary": "A close call, a calling found: Local teen’s science video in running for worldwide prize&nbsp;&nbsp;Claremont COURIER",
-      "sources": [
-        {
-          "name": "Claremont COURIER",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQT1V1NHhYLVdiMk8wYmFoM2FhbTk5bWdUcmtrVC01SkVNbnM3MWs2R1BidmdEY3BSNzVqTDdnTVNsS0lldkdPRUxfX2hFWnRjYTdabHdaR2pHNnU3ZVY1cTlQR3A0NHJETWkyS19MWjVjRWhhTGlhQ3BqVkg5aEFIV1d4N0d5MHIxS2ZSY0EtNXgtVzNWLWx6d2hjcXhDWFpfdmttZERTbU5Ubm9pMzh3a3pNalpmN1B6NVQxNnNnclRfQ25IdjlWREZwZnpMUQ?oc=5"
-        }
-      ],
-      "query": "SCAD"
-    },
-    {
-      "id": "07bcc295e3ac",
-      "title": "How ‘One in a Million’ Co-Directors Navigated Legal and Logistical Concerns While Filming Syrian Refugee’s Family - The Hollywood Reporter",
-      "published": "2026-12-03T16:22:13+00:00",
-      "summary": "How ‘One in a Million’ Co-Directors Navigated Legal and Logistical Concerns While Filming Syrian Refugee’s Family&nbsp;&nbsp;The Hollywood Reporter",
-      "sources": [
-        {
-          "name": "The Hollywood Reporter",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZms3LWljdmNJVENJSXl5S3lOZUplQTc5VGNBQXN3M3AtaGRjdnNjbHI2ZXhlUGhNdjV3R1psWmkycWNrSEROYTBqbWJnSjhKMlNNaXR4bGtHdkRtQmhrOXA4WFBoNm1ncU56U0RmTmw5ZTUwRHgwaFFtbmZrWVRhZDl6QU5QODVrVXB5bmdMelBRaVVaZTV6OHMyMllmOW14Q2NaMmJ2bk16cFRld1B0d2JUQlFsZjEwaHNpclIyQzViUEk?oc=5"
-        }
-      ],
-      "query": "SCAD"
-    },
-    {
-      "id": "9287a9e06a7b",
-      "title": "Telugu-Origin Man Seriously Injured In Motor Vehicle Mishap In Atlanta - Deccan Chronicle",
-      "published": "2026-12-03T16:09:47+00:00",
-      "summary": "Telugu-Origin Man Seriously Injured In Motor Vehicle Mishap In Atlanta&nbsp;&nbsp;Deccan Chronicle",
-      "sources": [
-        {
-          "name": "Deccan Chronicle",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbWZnMUlHLTIweXc3U1FySnlnM2gzdnpSdVZrS0d4SWNLWHRmZm4xQW9XZXlUMGp2bzZFc0lvbXJfeldHekhVRDdlU2VNN0dwYnUwVWZxb2JNcV8zYXhvWTdjUlBObnJUcXpaV0lTX3ZEdEZiZ1RXLVRRX0djWHFzQUpHY0I2YVJiZnFReHdJeENqT05uR2M3cUhZb0swSUtaYmNVVjFGcEhUSy1zY3VfVHU2czNxMTgxY1NWUzdicm1BMi1wTThHS0s1eFpXakh1Y1HSAdcBQVVfeXFMT09ubW9uY1RfX05jRGVFLUhuSWIxdkVFMDFLM1ppb1F6M3ZOa3hqdDBPYXFvdmN1X0xSOWdJNXdZWDNrbHIxYkNURC1GOVdXWVJxd00zX2ZvQkRDUHdWRzlvX19DMmpfSmIzVEpyTFVkd0pITGJyWTZycHB3UlFmV1A1blRkMmtadGRuTnhQYW9QazV2SjdORVdLdkJPOFpLTzc5akhuam5sQTBHeUdhN19yOE9XbU9iSXlUbHhta19KdmFTWjZXRVdNcWNUbmhmMWl1UXhUU00?oc=5"
-        }
-      ],
-      "query": "SCAD"
-    },
-    {
-      "id": "66bd69f4dd00",
-      "title": "SCAD Returns to Design Miami 2026 - whitewall.art",
-      "published": "2026-12-03T16:01:46+00:00",
-      "summary": "SCAD Returns to Design Miami 2026&nbsp;&nbsp;whitewall.art",
-      "sources": [
-        {
-          "name": "whitewall.art",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBubmxQclR4UG1wejFQRmcxUjhHRzVKeEh3ZFdOTFB6YnE1a3k1RUhHSU4zYndxaUpYN3Zod3FPemM4WHdEaE83TDNpR2ZvQWR2d0swa19UTm9xdVdJWnhRYXFn?oc=5"
-        }
-      ],
-      "query": "SCAD"
-    },
-    {
-      "id": "cb1b9888a065",
-      "title": "Telangana man injured in US road accident, friends start fundraiser - The Siasat Daily",
-      "published": "2026-12-03T07:54:25+00:00",
-      "summary": "Telangana man injured in US road accident, friends start fundraiser&nbsp;&nbsp;The Siasat Daily",
-      "sources": [
-        {
-          "name": "The Siasat Daily",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNejZFUEUza0VIdGRvWWp6NlhycHBNUW1TeXc1el9GakRVTVhIWkp6WmJlenByQm1ZUEpfSjBLQXBhZHJxMjhKUVZTQV82eXZNTEc0T3d0Vm52UFFpQmZTZnotWlFOYTZjN2JPcmJhbWpSdzctVGRsSG1fX0FzNG5VWlhpSjBVa3NZLWg0N1F1NEdjN1ZISi0xOHRLVGtFRTTSAaQBQVVfeXFMT0JxeUc5QkkyXy1icTFpYTNBUE5xY0dsdmFibG5FQ2Rzb2ZoeVcxanFKR1o2M19wOG9ubVNadUpMNzdJMjI4QjBvT2NreXpNMlozOGlFS0I1a2hPbW1pNlk3SlBIZHlObllhUFdCRjdMOEpVMHJBQkxzRndhMHlpdG1Pbm9jWjE4eFhoMkMtYUtYYWdYc0tRV1VQZFJBU1lLSGFkX28?oc=5"
-        }
-      ],
-      "query": "SCAD"
-    },
-    {
-      "id": "51ba049313c0",
-      "title": "Kelsey Grammer on 'magic of Florida,' 'holy' landscapes for 'America the Beautiful' film - KRCR",
-      "published": "2026-12-03T07:37:40+00:00",
-      "summary": "Kelsey Grammer on 'magic of Florida,' 'holy' landscapes for 'America the Beautiful' film&nbsp;&nbsp;KRCR",
-      "sources": [
-        {
-          "name": "KRCR",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQVRRZHc3Ymp4QzdCeUh3Q1BybDZvMFQ2aVlhTWREZXg5dWU3MmtyQlF3aE1Cb3J1aG1VZUR6Xy03bjJxcU1KU0ZLWTBVRTF6NDZGYnV2bmxiZ213ZVNIZ0U5Snh1RUlkQ0tvLWtEZF92SHdXSkxCbGcycnRRUlpDZkliSkxmSFRBRV91aWFLbzVFUFdEdkFiUDFvTm91dWNUN2hLdTBfU1NsZHl0X1FtVnBJc1dlaXRPN3JhZ0JLYXVfaEp6bktiSUUwUXY2MUo1?oc=5"
-        }
-      ],
-      "query": "SCAD"
-    },
-    {
-      "id": "b9705d239efa",
-      "title": "Beyond Diagnosis: Are We Addressing What Matters Most to Patients With Sjögren’s Disease? - Cureus",
-      "published": "2026-12-02T15:55:34+00:00",
-      "summary": "Beyond Diagnosis: Are We Addressing What Matters Most to Patients With Sjögren’s Disease?&nbsp;&nbsp;Cureus",
+      "id": "817365764d4f",
+      "title": "Dermatomyositis as an Initial Presentation of Gastric Carcinoma: A Case Report and Literature Review of a Rare Paraneoplastic Manifestation - Cureus",
+      "published": "2026-12-02T05:05:33+00:00",
+      "summary": "Dermatomyositis as an Initial Presentation of Gastric Carcinoma: A Case Report and Literature Review of a Rare Paraneoplastic Manifestation&nbsp;&nbsp;Cureus",
       "sources": [
         {
           "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOT3FRcE14MnlhVm9yNjRkZVB4dEpLOHJlcTY0THpjR2pGenpsVGY0V3NmeUpqbHc5Rld6ZmUydHZjU3VYQ2tBbjdSVk5iaFpqOFltUThsVnU2bWU4NnA2c29xRVJXTkphWU8wQlR3cXZwbDlvM05XNlktaEdKYUpvc2xxeGJuNGZSVFg0LVo5Slg0VkxQVDNUNUFfb0xobkE5QmRHZlZBNXhBSkFjQ3FqNGd2cHdjSWdzM29PZGdwbXd6Zw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOMWhrTXJELURnemI3M2dTV3dZMy14azJwUE9Zb3c0WU5LbVlQZFJMNVhSeGJyd2ptNkFSM1lfN0QzTXE4Tl82MHpmN05nM0VZM1hfUkhFT3A4eVpOT2xmWWUwQlUwZ2xIT3FkSHo1Z2FIQ1ZhNU0yWGdnbkUzYzdGS2pYRWRRX1N6OWRROGN2RHRreW1IRDJ6STRBaGlrSWZEQXJ0S3hoR3cyazQ2TUJrbDVqRHhUSkNCaVlUQUdyRm85dXFZcmt5YVh5Y0xiVHktSUpXWm9QWWprU2l6OVFRaUtRMkppOGlsQUh1bUZWZmwtVXhucFVma2hLWFlKaVRtRG1lU09jOUo?oc=5"
         }
       ],
-      "query": "Sjogren's syndrome"
+      "query": "myositis"
     },
     {
-      "id": "87be0c90fc87",
-      "title": "Tips for speaking to someone with Tourette’s after council mishap - CBC",
-      "published": "2026-12-05T00:55:30+00:00",
-      "summary": "Tips for speaking to someone with Tourette’s after council mishap&nbsp;&nbsp;CBC",
+      "id": "29f819a9d1f6",
+      "title": "“Exagen Forward: Building the Autoimmune Platform” Webcast Set for December 15, 2026 - GlobeNewswire",
+      "published": "2026-12-01T14:00:00+00:00",
+      "summary": "“Exagen Forward: Building the Autoimmune Platform” Webcast Set for December 15, 2026&nbsp;&nbsp;GlobeNewswire",
       "sources": [
         {
-          "name": "CBC",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OQ0QtSWw2WlRCZzdBcElDQVNuMWtQc1QwZ1pPbzR0ekVES3FGdFFNSEZnVksxYjc2VGgtX2dJRjA3Ym1jV0N5OTVCVkVQMVlqeVlOWDNjeVg0UQ?oc=5"
+          "name": "GlobeNewswire",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMFVlU2dZUTJMenA1WTF5YVhJTGgyeDRkRndSYVFsMVBZbFY2aVNVaGE2UU5hSlJ0N2dXWmd5QVc0dXozSmFNOWJBaWIyaWltVzE2WGF5bXdnOC1TNVJOczdzVlN2clBRd0prbVRVSmt6RVBJempaVDdBRkNUak5vTGpHb0JXMjhjRkhFMExMcmJ3T19xb2hLRklGMElJNzNRaHJJaTJvVWI0RFc0NUdfMEd1LURXU3NUemMteFlWeHNpb0hKWG5naXYxaTk1d0NFaVpBTU9wdC0zVEs3RjNZbnBBTXoxZkFjem14YQ?oc=5"
         }
       ],
-      "query": "Tourette's"
+      "query": "myositis"
     },
     {
-      "id": "fbd1d6c25db0",
-      "title": "Huntley man fighting for deep brain stimulation, device for Tourette’s treatment - Shaw Local",
-      "published": "2026-12-04T12:00:01+00:00",
-      "summary": "Huntley man fighting for deep brain stimulation, device for Tourette’s treatment&nbsp;&nbsp;Shaw Local",
+      "id": "bb9fa7b7f7bd",
+      "title": "A rheumatologist will join Exagen to discuss care needs for muscle inflammation and product plans. - Stock Titan",
+      "published": "2026-12-01T14:00:00+00:00",
+      "summary": "A rheumatologist will join Exagen to discuss care needs for muscle inflammation and product plans.&nbsp;&nbsp;Stock Titan",
       "sources": [
         {
-          "name": "Shaw Local",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObVlxS1FEc3NwdkFSdDhnWDVsbGt4c1J2anpsZVJpRXlnckNnWHN6OEhtb2k1Nk0tRFFNektzWWZtamF1cjNCWXdEUjdfLS1tTDdFb09jdHlTVnotRGZKRnRndFVycEtGYm9aaHhURWdoSk53SjF4ekRZYnBGaFhRbzJybkl4MHN2RkpnYzR1ZHRfMEotODVVRnc0ZlVVXzF1SGdJOEhxSzZPTjlncGxPSXNwUHloeENtdVd2SG9SWjNMM21NeDhWYVZkZzFfdw?oc=5"
+          "name": "Stock Titan",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZlRaSFg2YmJfYU9JUXhUR3hjQUMwQ3hMTi1oMmtHd2J6bXhjcmtqbGItZnI5Ny0xWWJlRUtsZjFhM2hHQ3pPalN3djAtcW5mbXFDaHZtVW5WUDFJR25KUUxLY0hxbFVMX3FkV2RSc3VxU09QRTJmTnB5YUYxMXhZQXJiczgwTTYxWlM0cVdSWURMSHdwSGd5eGk2Z3ZIeENqdHQ4QUZ6dm1Ndl9tdEIzWXcyeG1xUnYw?oc=5"
         }
       ],
-      "query": "Tourette's"
+      "query": "myositis"
     },
     {
-      "id": "c529a8cc8b84",
-      "title": "Mum with Tourette's battling to raise cash for life-changing watch after watching I Swear - Daily Record",
-      "published": "2026-12-04T08:05:00+00:00",
-      "summary": "Mum with Tourette's battling to raise cash for life-changing watch after watching I Swear&nbsp;&nbsp;Daily Record",
+      "id": "5806780b2c94",
+      "title": "Efgartigimod Meets Primary Endpoint in Myositis Trial - Wisevoter",
+      "published": "2026-12-01T13:17:00+00:00",
+      "summary": "Efgartigimod Meets Primary Endpoint in Myositis Trial&nbsp;&nbsp;Wisevoter",
       "sources": [
         {
-          "name": "Daily Record",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTk8tdEVJRmdZd0lBbXdTa2FLekI0akNXNW1pMHBpSmgycDFvU1N4Z0JSUEFzTl9DY1JWbmVkOG1fazI5OXUzUTUtMHh1S2dDOEt6eW1qeWVjRjhDYkhZNGhvTkV2bElhTTlsWlNTZTcyanp2MTNWNmMwRTZ2d3RlV0VJQnpTdUloRWszeEg0aG9SMHhTc0HSAZsBQVVfeXFMT3IybHlKeDBmYmhESVJRdnBuVEFGSXNtQ25INEQwMVk0QTgzS2RwaDdHZE41RldrZXQ3eTctRG43LVhmajJGVUN6cVB1NmZnV0ZDZ3ZhMFp4c0ttdHRta0dDblBqSk1paVlDd2d4RzNURk80M09yNEpYRkZLWjZIcGJ5ZjltRGJuVllISlVHWm9DYkdtRGNMR0FsNjA?oc=5"
+          "name": "Wisevoter",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcUxkSkNKamxkcXRNMWFZYTcwNmRkQi1YeFcwN1NpOU1BaS1uQVY0bFR3OUZuVkZCYmZJb0daRll6cUFJYkdlOVJmdm5UQmpGbUh0cmFmdmlBZGswbkRveGM4T3ZGc3VYekJMNmhCMnZnM2FjUzhPME1sR3YzWk9xTkdpeDNKSk5WbXRN?oc=5"
         }
       ],
-      "query": "Tourette's"
+      "query": "myositis"
     },
     {
-      "id": "f741e8573fba",
-      "title": "Rugby makes difference for local boy with Tourette’s - Newtownards Chronicle",
-      "published": "2026-12-03T10:24:48+00:00",
-      "summary": "Rugby makes difference for local boy with Tourette’s&nbsp;&nbsp;Newtownards Chronicle",
+      "id": "dc1c0dcb69a0",
+      "title": "Myositis Subtypes Respond to Efgartigimod in Phase 3 Trial - Medscape",
+      "published": "2026-12-01T12:29:26+00:00",
+      "summary": "Myositis Subtypes Respond to Efgartigimod in Phase 3 Trial&nbsp;&nbsp;Medscape",
       "sources": [
         {
-          "name": "Newtownards Chronicle",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOW83ajZQUlFnaV9Sb0ZEVEcwcWtsalZiODdINEw5MTZUd0ZsSDR5Q2dXZ1JXQlAwWTRiZDk5Z3dJUGtLRnh3TUVXMU1Wc195amxPeUN5b2pKSV80ZkFfZG9PNjZnb3ZQWjJvc3NzODRYVHd3dE5aUWJ5MzQ2TU81eVFJMUpoS29fZUh0bHRsREpSdw?oc=5"
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN2V6V2JwdWZlRTZHdTVxOGQxQTZaZmZfcjVNNWoyZjRPbFZjWnJwV3hoQkJhNUM2eXJtOVh0cTZyVU1UTWJkWEVwMVExclV6UzJiUnlacW5HNkcyVmk1TEh3TGNuR013Vm13Q1V0bTJQYWRzVXVxaDhQTGo2V2JXYzlhc2I4MVJ3RXZnWDItUmRFenFYRHRyZGRnNTZvYXhx?oc=5"
         }
       ],
-      "query": "Tourette's"
+      "query": "myositis"
     },
     {
-      "id": "b42ccd3a47b0",
-      "title": "Zara Beth: Living with Tourette’s, FND and Autism - Enable Magazine",
-      "published": "2026-12-03T00:02:42+00:00",
-      "summary": "Zara Beth: Living with Tourette’s, FND and Autism&nbsp;&nbsp;Enable Magazine",
+      "id": "c6a51c28ae4c",
+      "title": "Geraldine P. McIlduff Obituary (2026) - Stamford, CT - Thomas M. Gallagher Funeral Home - Legacy obituary",
+      "published": "2026-11-30T18:40:08+00:00",
+      "summary": "Geraldine P. McIlduff Obituary (2026) - Stamford, CT - Thomas M. Gallagher Funeral Home&nbsp;&nbsp;Legacy obituary",
       "sources": [
         {
-          "name": "Enable Magazine",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbmdOdndXT01xdzJLcTRKa2wzbFhXd1Z3V3ExNi1Va3Q1VnBwWEp3VFpwNTZxd1NzaV91UkE1VkphZ3FqTmxUS1JtS0xhaExoWkQ4WVhTMWNneHJpd1pjYURFRjl6MnhkQ0VDcExRaUNFQ2V2S0tadncwRmRCa2xuczhn?oc=5"
+          "name": "Legacy obituary",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON0dhTXdrVi1vbVpOMnNLNVdJWGRMQzU5QVA2RDJYX3V6Q0dtaUg5TXFRa1NQNkFiZ013bnlQZGFNTXhhSUhtSVdLYUV4UUxfemJIdTIycWY2NXZTcXpPWHhGZlgtYmFsXzA2dlg3NVVOdk9FaGc3N0c3N1JqTmFxSnM4M2VuYmlO?oc=5"
         }
       ],
-      "query": "Tourette's"
+      "query": "myositis"
     },
     {
-      "id": "dfadbd0982a7",
-      "title": "Mum's heartbreaking plea as daughter with Tourette's is left isolated at school - The Bolton News",
-      "published": "2026-12-02T05:13:00+00:00",
-      "summary": "Mum's heartbreaking plea as daughter with Tourette's is left isolated at school&nbsp;&nbsp;The Bolton News",
+      "id": "ce31ea61507f",
+      "title": "Is it fascism we are facing…or something worse? - Daily Kos",
+      "published": "2026-12-05T18:01:20+00:00",
+      "summary": "Is it fascism we are facing…or something worse?&nbsp;&nbsp;Daily Kos",
       "sources": [
         {
-          "name": "The Bolton News",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJ1SFZLUWlwWXFYSmR5dnNfa09OMDhWZ05zRE95WjJPenBlaG93NWZ1ay1ydTdYR1hLaDRGazlCT0ZkV0doUWFQM1NJVG5sVkdnbFVWVGJxRnJRQ3FXY2xSbEpzOVoxbllpWTk2X0tlUzBuWXdfeXVhZ1JMbVR1elEzdGk0SWhhYU5LdF9FaFk3UlVaQ3FFcWVyZjRaajg?oc=5"
+          "name": "Daily Kos",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaHdEUEpEYWM0SlBla1g2dEowSl9FbHB6T2ZCZXdKS3hxbENSb1N3a0hNYjFXREhZeHYxX2RfdFZoY3QwbnYtSEZJTVRUZnd0ZFoxRnNkYXNXVi0tLVBxZkJVWThlZVp5Mk5YSV9wYWhqYXo3YWFuSFpUbF9xTUN1NWFIZTF6RTdsR3Vxa2lkWnp6STJ6SjhaZW1zcFBjRk9jSVg5bVlWZGVPQVI5bFE?oc=5"
         }
       ],
-      "query": "Tourette's"
+      "query": "narcissistic personality disorder"
     },
     {
-      "id": "b406f3282d53",
-      "title": "Calgary mayor apologizes to man with Tourette’s syndrome after tense public hearing - CityNews Calgary",
-      "published": "2026-12-01T13:20:36+00:00",
-      "summary": "Calgary mayor apologizes to man with Tourette’s syndrome after tense public hearing&nbsp;&nbsp;CityNews Calgary",
+      "id": "2cd1b9f8b0dc",
+      "title": "Neuroscience Peers into the Narcissistic Bubble - Psychology Today",
+      "published": "2026-12-05T15:17:20+00:00",
+      "summary": "Neuroscience Peers into the Narcissistic Bubble&nbsp;&nbsp;Psychology Today",
       "sources": [
         {
-          "name": "CityNews Calgary",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSVlRTDVZSUgtdi01ZV9zQWVjT1RjQUdRall3QUw1alBYRjkyQ1FzMTBvc0pvMlFZLXY1LTJqUTh1UFVMWHpTa0lOem5Kb01yUWhXcERPUGJJTGlNbXJtWU1sa2lranVMLXdETjVtRlBFZy1fZ0hGZVdHSlJld0dqSGNuQl9yZ0IxcXE5d193RmJaRXZLODV6UC16ZXRObEg2cHp6VnZ3LVZBWFRLTm5VV250T3RSQ0FMdVJ1SFdtTQ?oc=5"
+          "name": "Psychology Today",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYVlKN2cxT0l0UV9LMXcwb01CbHRWZEtGbDRJNFhaVDM2RGJyamZmZkpmbm5RWU9qTWtEMHA1Snc4eUxBSThpbHRtVTNnRWd1QWlkb2E4Q19RTTNxQTgzMDlpTGgwc1hsa0c0WTlWQm5lVlZzMVAweFg1ajRqcTItV0xFZUhmWm84QlhtWkJIeXdIWXpIQ0VIUHRxbW93THRIaU5aLVp1S2NCTGxSU3NsZVByOHNyLWVm?oc=5"
         }
       ],
-      "query": "Tourette's"
+      "query": "narcissistic personality disorder"
     },
     {
-      "id": "46c3acfa4088",
-      "title": "Calgarian with Tourette syndrome calls for change at city hall after public hearing cut off - CBC",
-      "published": "2026-12-01T02:09:00+00:00",
-      "summary": "Calgarian with Tourette syndrome calls for change at city hall after public hearing cut off&nbsp;&nbsp;CBC",
+      "id": "1c26526a3215",
+      "title": "Psychosocial Prerequisites for Peacefulness, or: “Look at yourself, little man! It’s your only hope!” - Pressenza - International Press Agency",
+      "published": "2026-12-04T03:37:50+00:00",
+      "summary": "Psychosocial Prerequisites for Peacefulness, or: “Look at yourself, little man! It’s your only hope!”&nbsp;&nbsp;Pressenza - International Press Agency",
       "sources": [
         {
-          "name": "CBC",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ2ZteWVTR0kxd1FwMnNHUWNyemtqUVAxMWtMbkV4SThJUV9fRV9VaXR1ZjVuX0dxQklfeDNiTUpEcDdfd3V0OGw5TC1hdzA5RDNRbmhYeDFvUjZ2QVJ4MndaX1dIcTBZNFFBNDMxYndUOVlGMmQtUHlHLUNITWxpSUxBelQzYVFvSVE?oc=5"
+          "name": "Pressenza - International Press Agency",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRE8wckpHTm9ZRHp5aW5xWnhHZnUxTDFmM1N2a21KLWNaWmh4aFItUW4yS2dkMkRvRlpXb3duRXQydXBkdVpvZWRHWVZRN3F6YnBfYlg5d0JENkJhMWJGZHhjRVJ2bGlydXFxMkVfcUh2QzBvTzlickhveDVSUEo1X0dIU2xfN1ZkNE5hOHRUQVdYbmlXT1dVblhoZnl5WS1ralpIa3l0ejZvV2xSOGpZbHVFd08wYl84a0ZpSi0xLXQyZExxZ1dV?oc=5"
         }
       ],
-      "query": "Tourette's"
+      "query": "narcissistic personality disorder"
     },
     {
-      "id": "090fa7bba781",
-      "title": "‘I just really wanted to stand up and be heard’: Public hearing presenter with Tourette’s syndrome speaks out - Yahoo News Canada",
-      "published": "2026-11-30T22:18:41+00:00",
-      "summary": "‘I just really wanted to stand up and be heard’: Public hearing presenter with Tourette’s syndrome speaks out&nbsp;&nbsp;Yahoo News Canada",
+      "id": "fd9f200e29c3",
+      "title": "Over 200 health experts believe Donald Trump has a dangerous personality disorder - Bota Sot",
+      "published": "2026-12-03T02:21:30+00:00",
+      "summary": "Over 200 health experts believe Donald Trump has a dangerous personality disorder&nbsp;&nbsp;Bota Sot",
       "sources": [
         {
-          "name": "Yahoo News Canada",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1DMHVWamMtYkN4emlZcnJyUmdwMXBLYXNZUlh2eFpNTjdFV1NiSW5EY09tVkNYcE05a3pNd2NBQ2M5Ml9iOFduRmdNNjh3Z1A5d05HamJZT0RVNEtkVHE3c1Z2c2psTXR5QUprNThmQ2hPeU9lLTB6ODduTQ?oc=5"
+          "name": "Bota Sot",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMTg2VS12Qm9lMWRhQ2JSZFNhemc2RkdjN0RSTl9udlk1enplVllaaFg3MnZYU0lyazZXdHJ4V0k5dS10LWhPcGthMDRjUy1NaDItb081dWJxNlN0bG9mY29Ld3hJUnZKOVlGV0wyN3ltcHVuLVI1RnZuVzF1bUZKUU0tYVh0OExmbXFLLVlJRmpvUDg0VElQOU5lQ0phd0VUOTNYLVNucmRpR0c2c0kzZlpEXzluQzRDWlB0Q3l1bTRwNWlacE9wbEhBenlmNDV4eGFZV2dxekk5RllyM0dUcWI3WEZXck9GeW9XU1Rn?oc=5"
         }
       ],
-      "query": "Tourette's"
+      "query": "narcissistic personality disorder"
     },
     {
-      "id": "d5a376155fcd",
-      "title": "'I just really wanted to stand up and be heard': Public hearing presenter with Tourette's syndrome speaks out - Calgary Herald",
-      "published": "2026-11-30T22:18:41+00:00",
-      "summary": "'I just really wanted to stand up and be heard': Public hearing presenter with Tourette's syndrome speaks out&nbsp;&nbsp;Calgary Herald",
+      "id": "463962ed3ab8",
+      "title": "Trump Is Buying the Historic Red Cross Building For A DC Library? Oh HELL NO! - PolitiZoom",
+      "published": "2026-12-02T04:50:32+00:00",
+      "summary": "Trump Is Buying the Historic Red Cross Building For A DC Library? Oh HELL NO!&nbsp;&nbsp;PolitiZoom",
       "sources": [
         {
-          "name": "Calgary Herald",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUFR4dzNuSXJRaWZzZ240S2NpUkI2QXllbklRVVRZY1NHX3Jzb0toYU50RkV1UlZPYlZvWk4xZ29FYzNNYmZYcno4Mkc2ZFB0eEdzTENHSGhSbkRUSzFKdmF2U0g1TkRUNElvSjlMWmROU0VVZGtMQXB4UDQ0ajBaUzZ0SU5JOG9QQUM1MDhyMVlicmJqSm40RzN1YmVjaGdsbmpNdHpRZw?oc=5"
+          "name": "PolitiZoom",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONjFUdWFTN0ZxZDlPMElZNzRPVkR1RXFxWV81Nnl0Ym5ldzlZb013ZjVqM0h1cFB6cXRkcEFoaUlfdTQzLWdmLW1wc0g4eTlDMDA5dzdrUEJBN0hsOHFleTl4YkhnelhwaXRaVko4emg3dlhkSVVhTm5neFJReDdncVhSSDl0WGZ0ajNLVjZWOWlLYUNaM3ZaaUs3LTBHemhs?oc=5"
         }
       ],
-      "query": "Tourette's"
+      "query": "narcissistic personality disorder"
     },
     {
-      "id": "3bc5490c68e3",
-      "title": "Farkas apologizes to Calgary resident with Tourette syndrome over Friday council mishap - CTV News",
-      "published": "2026-11-30T21:44:27+00:00",
-      "summary": "Farkas apologizes to Calgary resident with Tourette syndrome over Friday council mishap&nbsp;&nbsp;CTV News",
+      "id": "34ac9b3415a9",
+      "title": "Every president has a massive ego. Only Trump gets a psychiatric workup - Washington Examiner",
+      "published": "2026-12-01T16:00:00+00:00",
+      "summary": "Every president has a massive ego. Only Trump gets a psychiatric workup&nbsp;&nbsp;Washington Examiner",
       "sources": [
         {
-          "name": "CTV News",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnJ4ZF9CMGNsUUppQVp2dVd4SlV6U0gyOEFLQU94ckZjWXhqcFd6Z243WUN5ck94MUtHNnQ3aENtVjRFeUFTSm9Jcy11ZWp0UDAySWVoRnpGZ2JjZzIybGNKVWFEQnRrOExwRlRyY0JYZ043TlloeHlkOVFlYU16WVY3amNya3BpR095SndPa29iQ0VKbHgtMEhHeURrMWpPV2F1dVdvdHFVc2QtY09sd1RRX0VXa05lTlpv?oc=5"
+          "name": "Washington Examiner",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa3U3UHR6M2dnNWN0OTRFeWR6SEVhLUJDYWgtTU9yZ2dGNVM5cVBFaVBEbmpCenktQW9SVkpGZlBXUERCbF9WTWRWajVYdnlCdHNyV1RKWUNfbGFvYTZSSVpZbEtRQWtPU1lfZmpTNVcyV3hYZUx4a3NQa3haV2RzSkR0NlFJYmNpNGlXM190d3NZWjFfVnVrQw?oc=5"
         }
       ],
-      "query": "Tourettes"
+      "query": "narcissistic personality disorder"
     },
     {
-      "id": "a072bcdc354e",
-      "title": "Councillor accused of discrimination after cutting off presenter with Tourette’s syndrome - Calgary Herald",
-      "published": "2026-11-28T16:13:53+00:00",
-      "summary": "Councillor accused of discrimination after cutting off presenter with Tourette’s syndrome&nbsp;&nbsp;Calgary Herald",
+      "id": "4d1d3e862290",
+      "title": "Psychopathy: Key Traits, Causes, and How To Get Help - www.health.com",
+      "published": "2026-11-30T08:00:00+00:00",
+      "summary": "Psychopathy: Key Traits, Causes, and How To Get Help&nbsp;&nbsp;www.health.com",
       "sources": [
         {
-          "name": "Calgary Herald",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPb3FCM0RoLUhENzBMb2RwUGZZZTVhYVNZd3JfU2JSZENBZlAtbHU4Sm0xZ1lnQVh4MHBYQldMY0VWYVRLbXdBYndFeHIyTjJOV1gxdUVQTndudnNrdEVESEhjU2ptOFRXWVhISGtieGFpUV9iazFpWi1YRFU2N0ZvSjVqVm9lSTh6Z21tdlc4QVZGNEpBdEdhNnBndTJhVXlINFJ1OFhnc1lHaXpLOF9ETGwtVTQ5cW5VSjk5ajdza0R4ZWxweDl0V3U2YnNKU2FENlc2XzRYam1EX1NmbUw1WjRYYWFtUGI5WURpQUVMWk8wbkcya0Zr?oc=5"
+          "name": "www.health.com",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FdHdNc3p6dVhpOUV0TEQyMFhiQlZoS1ZveG92U0tRQS0wRElpRnRyaEtWTEQ2REhNZHNhOWRTaTZINXc1TExFZDFNd1JwbVdyWWY0Ug?oc=5"
         }
       ],
-      "query": "Tourettes"
+      "query": "narcissistic personality disorder"
     },
     {
-      "id": "9fab4ccf5fc1",
-      "title": "'Crawling' sensation in leg could mean you need to see GP - Irish Mirror",
-      "published": "2026-12-05T04:36:31+00:00",
-      "summary": "'Crawling' sensation in leg could mean you need to see GP&nbsp;&nbsp;Irish Mirror",
+      "id": "adecaa9b091e",
+      "title": "Beyond The Gates: Winterfest Brings Danger - Vocal",
+      "published": "2026-11-29T20:32:22+00:00",
+      "summary": "Beyond The Gates: Winterfest Brings Danger&nbsp;&nbsp;Vocal",
       "sources": [
         {
-          "name": "Irish Mirror",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR1V6c0RyYjN4R3BUYzNhNU9uTVVKRDhlam1ZWmRXR2lpdjg3a19EUW5YX3Z1dnZPdnBsR3BTOHlXNFRFU0VaT1FaLUtsZWo1R3BnbFpGOERTWk5BVGFDejl2ZlFFYU10X0hYQVlNbTV1V1Z1NXV0LU5IWWJ6SFBoT2s4Zi1ZVjJtUGhqRWJLa0NhblVURHpUUVZ0RFh1UdIBowFBVV95cUxOT3hnLUVpalZCOUJVbGlxbzVmRENmdjBjTWJTN3lsUnBId016NG9BYjFHUkc0el9HRmpjMUtKcHVRcFNWUVFJQWRGWk5zbkl6aGdvZUFtNVBQX2Rzb1BsNmUyT3FoV05zUlNRTW5wNjZhOE1ETGJNSml4Sk9hRnk3WTRESW1SRmVvWUtYYnF6RnplVGVzWHdiSURPNjlVVkc4QmZj?oc=5"
+          "name": "Vocal",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GeF9IazBucmQ5X3R1THVxSmduYnRqanRVbFVOUkdBZGozV3paVk5idFZvN0VvcnFOWXpKVDJCVGU4SE1IdlVtak5maVl0dUtjWVNSTUwyWDl1NG5zekZva0lNc3ZzT0U3Z3ZaVW90cWRNdTNnX2c?oc=5"
         }
       ],
-      "query": "Willis-Ekbom disease"
+      "query": "narcissistic personality disorder"
     },
     {
-      "id": "b3d49b5509ca",
-      "title": "Little-known condition that appears in legs at night - and it may be why you're tired - AOL.co.uk",
-      "published": "2026-12-05T04:08:00+00:00",
-      "summary": "Little-known condition that appears in legs at night - and it may be why you're tired&nbsp;&nbsp;AOL.co.uk",
+      "id": "dd22d9b0ee16",
+      "title": "NEURELIS TO PARTICIPATE IN AMERICAN EPILEPSY SOCIETY ANNUAL MEETING - PR Newswire",
+      "published": "2026-12-04T14:00:00+00:00",
+      "summary": "NEURELIS TO PARTICIPATE IN AMERICAN EPILEPSY SOCIETY ANNUAL MEETING&nbsp;&nbsp;PR Newswire",
       "sources": [
         {
-          "name": "AOL.co.uk",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLU5Td3JQQ0gzLTRfaXhiSVhkOWtmd2F5UVJlXzZYbHlHMjJ0UXZYV3dBXzYtUVRlYWwzSW0zcUkxRXBiQnVKM2otczB0NUptM2YxVV83MHVwY3MxZUpCaHVXbFFkSE1pdkl1X2dNYUNRYl9Oa2pXRmkweDVRUlc1XzNEci1SVWJh?oc=5"
+          "name": "PR Newswire",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONXd6THNPYmtpVWFSWXNjcC1SNWtQQmZ2dE1vTHBMZXRvajFzUFRmMkY2SXJIdmRVYzZRSzloVnROSWw2aGhtLXpjWjNCd0wxMHFKcUN5ZXBfa3hKTEplVGRsci1qa0RRM1VCbDlJZjFDZVBWWXhYNGotSHZCMUFhWElRd3RoQU1sRG9oUkpnVk1PVV9wTmRKVmlMaDhGbWRzalZoSGRzeGIyNHZwUUpVNllGYTVLWEphN1NUX3o4eEE?oc=5"
         }
       ],
-      "query": "Willis-Ekbom disease"
+      "query": "narrow-angle glaucoma"
     },
     {
-      "id": "96f413cfc41b",
-      "title": "Little-known condition that appears in legs at night - and it may be why you're tired - Daily Express",
-      "published": "2026-12-05T04:08:00+00:00",
-      "summary": "Little-known condition that appears in legs at night - and it may be why you're tired&nbsp;&nbsp;Daily Express",
+      "id": "128db19c81e1",
+      "title": "NEURELIS CEO CRAIG CHAMBLISS RECOGNIZED AS EY ENTREPRENEUR OF THE YEAR® 2026 NATIONAL OVERALL AWARD WINNER - PR Newswire",
+      "published": "2026-12-01T14:00:00+00:00",
+      "summary": "NEURELIS CEO CRAIG CHAMBLISS RECOGNIZED AS EY ENTREPRENEUR OF THE YEAR® 2026 NATIONAL OVERALL AWARD WINNER&nbsp;&nbsp;PR Newswire",
       "sources": [
         {
-          "name": "Daily Express",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPakpvdktCQ2l3aDgtUWJZNllFUjBPdzhoLXRUX3NOa09va1BLUmNnek9xTHhvWHcxQVJBWkhwVFNId2Rua2hFcE1sLUVLRnprcndKWWZRNE9LeFR2ZXFHZHRtVkpqdjJpTWo0Q1ZNWmFLUzJOMWRFeXpXRldQR2pscm0tTHRlU2xlRF9vYzBqVldIN3pUdnlr0gGXAUFVX3lxTE9qSm92S0JDaXdoOC1RYlk2WUVSME93OGgtdFRfc05rT29rUEtSY2d6T3FMeG9YdzFBUkFaSHBUU0h3ZG5raEVwTWwtRUtGemtyd0pZZlE0T0t4VHZlcUdkdG1WSmp2MmlNajRDVk1aYUtTMk4xZEV5eldGV1BHamxybS1MdGVTbGVEX29jMGpWV0g3elR2eWs?oc=5"
+          "name": "PR Newswire",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUGN0MWw2T3pDUHV1NEFtbU1HV1NoLXI0c3U1c3NSM1IwcDh3b2dweDQ4MlpPaUNGVmJKVkhIMWFmRkFpdUd3bVo2cmkwNjF5R2dBTWhLai1xemNncUhpT0hON0Q1Tk5QLXA3NXI4bkVIaDF4TG9aY0JSY1pUWHBOZHFFQjBGeVJxVF9VLXE2azgyTEJGUEdPZGhkOGRjcEtMb2sxT3NCaHJZbmk5VmRKRjBfT3htSkxpUEJiNW9TMEwtZXlnMnJNRlV2Sjd0OHFKM1dFaGVtUEw1X3YyUEJjV0NBSkJNdkIwWEZNeWt5bFNCODg?oc=5"
         }
       ],
-      "query": "Willis-Ekbom disease"
+      "query": "narrow-angle glaucoma"
+    },
+    {
+      "id": "2341a2b427e1",
+      "title": "FDA approves new indication for Roche’s Gazyva - The Pharma Letter",
+      "published": "2026-12-05T18:25:34+00:00",
+      "summary": "FDA approves new indication for Roche’s Gazyva&nbsp;&nbsp;The Pharma Letter",
+      "sources": [
+        {
+          "name": "The Pharma Letter",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRmFkS3pacGpDTU1rb2Y4U1RZcXNlaTNMYVVfZWs0ZDhTY3JhMzFOR01tRXhYaHo4aGtIQjFNZTU3R3FnWVRUbUxVYTg1cUoyZWRyQ3l4Y1NJY3REcUxjOGVVdUtFYTVjOENXa2Y0YjBRRHg1YjgzSkdCYjU3UktZY3RTWWM5MjNLZjVUUTAzWGxLdWlz?oc=5"
+        }
+      ],
+      "query": "nephrotic syndrome"
+    },
+    {
+      "id": "7aeb2b8d32c4",
+      "title": "Roche’s Gazyva expands autoimmune reach with FDA approval in systemic lupus - Fierce Pharma",
+      "published": "2026-12-04T21:35:00+00:00",
+      "summary": "Roche’s Gazyva expands autoimmune reach with FDA approval in systemic lupus&nbsp;&nbsp;Fierce Pharma",
+      "sources": [
+        {
+          "name": "Fierce Pharma",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEwtSGdpVDFvT250M3VCekIyaUo4a1F5NlMwbmFrYW1qZ3hsQ3VwSjc1MWttQWk1ZWpMNlZ2V2NVY2t0UU8zZm9JOVhVZjNXWHhMUWZKYUo4Zi1tMjY2UkRuYU9BUFVQcm1OWFVyb2xQODZRc2Q3YzREZTdKVjQxRFZYd2t6UGhmZUtXb1l2SFhwYVNjTm9scFI2aV9UME9CZDdR?oc=5"
+        }
+      ],
+      "query": "nephrotic syndrome"
+    },
+    {
+      "id": "ff29c02cb7a1",
+      "title": "FDA Approves Roche’s Gazyva for Adults With Moderate-to-Severe Lupus - www.tokenpost.com",
+      "published": "2026-12-04T20:31:06+00:00",
+      "summary": "FDA Approves Roche’s Gazyva for Adults With Moderate-to-Severe Lupus&nbsp;&nbsp;www.tokenpost.com",
+      "sources": [
+        {
+          "name": "www.tokenpost.com",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfZUV0dG9RMXVLLUI3RmltTlc3Qko5TWc1cnBCREt5WkNnbkJHbTJpeEdIT0swaE5qRWhHY2Mtb2NRRUM5YlZMWWxsUWNWYzdaX0VaeDBaMjFaYXM?oc=5"
+        }
+      ],
+      "query": "nephrotic syndrome"
+    },
+    {
+      "id": "7ef4522202d1",
+      "title": "FDA Approves Obinutuzumab for Systemic Lupus Erythematosus - Medscape",
+      "published": "2026-12-04T20:22:04+00:00",
+      "summary": "FDA Approves Obinutuzumab for Systemic Lupus Erythematosus&nbsp;&nbsp;Medscape",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNWZRNWk5UWR4cER3VmFTX1I2enBXdjVUZjdpMXJmNWVQRnpZS3ExZlY2Y1JHX1dNNXJUTFlKTC1nZkNjRUE4Y3FMcWlSdXpabWZHYmZuWE5nVmxnbDJ4ZnNpaTBDbmpJNWMxc3REZkRpeFR4UTRtUl85Tks1TVlhQjFiUG4xZGtvRDlqRWxYRTBZVzFMcnhaLV9RUF9lem1qZUlfSkRDdw?oc=5"
+        }
+      ],
+      "query": "nephrotic syndrome"
+    },
+    {
+      "id": "5204817a92fe",
+      "title": "Roche adds second lupus indication to Gazyva's US label - FirstWord Pharma",
+      "published": "2026-12-04T19:43:10+00:00",
+      "summary": "Roche adds second lupus indication to Gazyva's US label&nbsp;&nbsp;FirstWord Pharma",
+      "sources": [
+        {
+          "name": "FirstWord Pharma",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CT3RXMW9oRjBuaEJkRG5QamNST2RNTUpNNkdDZHNUZkhwY1N6RllNcWo0Ukd1SHlxN05JNm9iTnU2dm56aGhELUU5cWhzRmV6bDMw?oc=5"
+        }
+      ],
+      "query": "nephrotic syndrome"
+    },
+    {
+      "id": "03fa02deb26a",
+      "title": "Roche wins FDA approval for Gazyva in systemic lupus erythematosus - Mugglehead Investment Magazine",
+      "published": "2026-12-04T17:22:06+00:00",
+      "summary": "Roche wins FDA approval for Gazyva in systemic lupus erythematosus&nbsp;&nbsp;Mugglehead Investment Magazine",
+      "sources": [
+        {
+          "name": "Mugglehead Investment Magazine",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMkVLcjBoaWZQdHJ0cG5veUNnUl9WNkg5bWxUUjNMNnd0OW1fOTdzQXgwU0g4YzFrZTE1WThuREZPRGhhN1g1dVBVWWVyWWt1bVdDRG5nSG1uMXhCZkwwalRRbEFMckxmS3RGM1NEVktjU0trRkhuSGs4d2ktNlE1Z29BZnc?oc=5"
+        }
+      ],
+      "query": "nephrotic syndrome"
+    },
+    {
+      "id": "b13276031c5e",
+      "title": "Zuberitamab Shows No Significant Remission Difference From Rituximab in Retrospective Study - Bioengineer.org",
+      "published": "2026-12-02T21:30:33+00:00",
+      "summary": "Zuberitamab Shows No Significant Remission Difference From Rituximab in Retrospective Study&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcTFWMllydjM3cVdBZnpqVFhUS2JlZ2h3WGFmNnNXcjU5clVUT2FBS2xDaFJGUTJyYUlkWGRWX3ZaNkpLdUdibVdJNnZCaVVVa0ZVUS1JaXdKLVN5TFRRd2tUNENjMzZTOWQ2RHV4ejAtWnN1TVZLY0xFdVQtZm1EZXREV09MQXpZSGVZdFNNcmNZQU9tcEhWNmEyd0lBVGJrSzNkY1NHTy1uRm1PR0dZYU9TNHV1QW8?oc=5"
+        }
+      ],
+      "query": "nephrotic syndrome"
+    },
+    {
+      "id": "1326b8d24e29",
+      "title": "Editorial finds pediatric AI sensing tools outpace clinical evidence across five studies - Bioengineer.org",
+      "published": "2026-12-02T13:55:03+00:00",
+      "summary": "Editorial finds pediatric AI sensing tools outpace clinical evidence across five studies&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSlJDelhoN29wN1Uwdk1UaDdES2RYX3pCQ3NVNTMza0lLZlo4cTgybS1XTEFhTlN3b1d0RXRKMXl4aTFGZ013WFlqQ3pGVktmN3dvUzJGQ1NObWo2YXRvYllUSzFmcjZQbVAwRFh5MUZnYzZaNjBncnZ4UkVBR016R1VsNHBNZFJOMnIxWnRxbkU5Q21HbUpXVXNDNGVjaTktQzJvcTc4ajZDc2dIUjJkSzZEbw?oc=5"
+        }
+      ],
+      "query": "nephrotic syndrome"
+    },
+    {
+      "id": "8c4ccde84f44",
+      "title": "Gedling youngster who has raised £20,000 to fight rare kidney condition wins top county award - Gedling Eye",
+      "published": "2026-12-02T07:33:11+00:00",
+      "summary": "Gedling youngster who has raised £20,000 to fight rare kidney condition wins top county award&nbsp;&nbsp;Gedling Eye",
+      "sources": [
+        {
+          "name": "Gedling Eye",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSDJ3dzVUSVhMbm5HQnRXVkhMRjlVQ1NqOWJkWXc2bFlVejZBYnFRbElXdkNTM3hXQVFiMVlRQXI3ZldSdFVYRVR1bXNTdjNXNHJsb3ZuVldaRGVUVmx2ZHdXOUdranBNMWgzdUdnYkwtc3V3N0xqdDlrZkdtQnFEcg?oc=5"
+        }
+      ],
+      "query": "nephrotic syndrome"
+    },
+    {
+      "id": "2f997fc8cbee",
+      "title": "Internal Medicine Residents Take Home Awards at National, Regional Conferences - Elson S. Floyd College of Medicine",
+      "published": "2026-11-30T22:09:28+00:00",
+      "summary": "Internal Medicine Residents Take Home Awards at National, Regional Conferences&nbsp;&nbsp;Elson S. Floyd College of Medicine",
+      "sources": [
+        {
+          "name": "Elson S. Floyd College of Medicine",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYlJuazl1TXBXT0JZOUpaQWFCMGxyY0lJUnQ4Y0FpanFhNDdGcFdnTG0wcFB1N3VDdTVVeHAzaWlmWUZxTXoxOHJNRHRpX3JhLTlpblJTOXRocndMWVdjeTUzN1NsaWctVzhULXpUNTc3dTZtMk8zemtJcGZrSmtoVHdyeUNtaTlaLUwwUzFhd0tKM2k3Nnl2bjFzLU8?oc=5"
+        }
+      ],
+      "query": "nephrotic syndrome"
+    },
+    {
+      "id": "5a73fd1d0ff8",
+      "title": "Anti-anxiety drug prescribed to millions is ‘far from safe’ warns pharmacist - Cambridge News",
+      "published": "2026-12-05T15:19:00+00:00",
+      "summary": "Anti-anxiety drug prescribed to millions is ‘far from safe’ warns pharmacist&nbsp;&nbsp;Cambridge News",
+      "sources": [
+        {
+          "name": "Cambridge News",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTnA0Y0lCcENneXRobFh5VWFTS3FkYmpTeXItY05XRkFXV1N3YlNKcXFMaHVQQ2lUNlV3R2Y1T3ZEWGtMZl9hT3RqY2dMVnJURDRZeVNiNmExdlhpN2hfZ21rNGlVMi1ZbVVHMThBS0FwOG4xWGRIZGdSbjhqTzJCN1dmWHJEalhlSHVUZDZCZ0RLNW5WOUE?oc=5"
+        }
+      ],
+      "query": "nerve pain"
+    },
+    {
+      "id": "7530cb2e8364",
+      "title": "Anti-anxiety drug prescribed to millions is ‘far from safe’ warns pharmacist - Edinburgh Live",
+      "published": "2026-12-05T15:19:00+00:00",
+      "summary": "Anti-anxiety drug prescribed to millions is ‘far from safe’ warns pharmacist&nbsp;&nbsp;Edinburgh Live",
+      "sources": [
+        {
+          "name": "Edinburgh Live",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMjJ1V1h0cDNyQXdaUXFHV0xYTlRkQ1k2RkxMOVJKcjFiNFpXWVNaRGFNTF9GVm1xUWx5UUdyVW9iUWRLSVZqVmVoaU8yVWJ5S2R6QnV6cElkb3RHT3BkSXV4bG5CQ3llWHhtVFgxcVJEMkd6aU5rVUdBNFFWeU9yeDZTZUtRTDBBSmc0Zkw3YXlyMlhDYjByVnhpU09Bdw?oc=5"
+        }
+      ],
+      "query": "nerve pain"
+    },
+    {
+      "id": "f7686e10c3d6",
+      "title": "Anti-anxiety drug prescribed to millions is ‘far from safe’ warns pharmacist - Leeds Live",
+      "published": "2026-12-05T15:19:00+00:00",
+      "summary": "Anti-anxiety drug prescribed to millions is ‘far from safe’ warns pharmacist&nbsp;&nbsp;Leeds Live",
+      "sources": [
+        {
+          "name": "Leeds Live",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX0lkbFJPSml0LUI0TzNKLXgzSHJ6ZGJ2ZmRXcmRxcnVSbUN2SUFhOHJHWkVFd012R3BMdVpNY1JVZ1JvcDUtT2dlWG9YdW03VF9YakJOZkMwMFMzS3A1V3FDU083NFN0QUZqWnNFZG9vRjJEOXRzNUJMUnBDX2lWeGFfNl8zZk04MUN4OW9MYVNhWExWakVqeENB?oc=5"
+        }
+      ],
+      "query": "nerve pain"
+    },
+    {
+      "id": "16f00d1091ee",
+      "title": "Pharmacist issues ‘far from safe’ warning for anyone on pregabalin - The Mirror",
+      "published": "2026-12-05T15:18:00+00:00",
+      "summary": "Pharmacist issues ‘far from safe’ warning for anyone on pregabalin&nbsp;&nbsp;The Mirror",
+      "sources": [
+        {
+          "name": "The Mirror",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQM2RsMkVIZERxaDNVNzd6cHRwd2UtZUYwX0lmOFdZX2lMS1BKczNLM0hKN0hwY0JuUjBFYzQ2c19veWRISm1BaWE1ZXVST0RYTi1rUVpmLTY0VTFSV0l0TnhscmtEVG13SVRoQm9WMzdFbkttaExJTHRhd2pWelBta2ZNX1NUNDDSAYwBQVVfeXFMT0NJYzA4R1EzcHdxeURfVXU4bWhZQ1UyVmZ3ZkJzSjZxYnpHLXRuN0puMTNwVDhVTmY2LW1xQ2JDajdIM1ZmTEIzV01PUWtyVmtXQVprR3hYREV6bG9MRy0xNzZ4N1RGdGRsY1NFcll1WmtfQ21nUHdmeFVBLVlYZUs1QmZlTzVLSVRhREg?oc=5"
+        }
+      ],
+      "query": "nerve pain"
+    },
+    {
+      "id": "255a1ba2cd33",
+      "title": "Precise treatment for complex pain - Sunnybrook Health Sciences Centre",
+      "published": "2026-12-03T20:57:11+00:00",
+      "summary": "Precise treatment for complex pain&nbsp;&nbsp;Sunnybrook Health Sciences Centre",
+      "sources": [
+        {
+          "name": "Sunnybrook Health Sciences Centre",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lOUxKdWk0enBhZ1ZkbEJadlZ5Skd4UWJfVTN1SWlXbGthc1JJWGJEM0hRa2R6NkRVVHkxLXY4OHIxWHdBMHFHSlZvZ2pWaWtjOU0tUmVpRUdVVWpEajhucW5kMnFnaXQtUV9jM1FQSzNMaHM?oc=5"
+        }
+      ],
+      "query": "nerve pain"
+    },
+    {
+      "id": "3dfe7a6d083a",
+      "title": "Some strong pain meds linked to higher odds of pneumonia hospitalization in COPD patients - Medical Xpress",
+      "published": "2026-12-03T18:00:02+00:00",
+      "summary": "Some strong pain meds linked to higher odds of pneumonia hospitalization in COPD patients&nbsp;&nbsp;Medical Xpress",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90QWt5am9OQlRTSEs1UXBERFRlTnhKSzBILWZDd21CTjR6RWFGaUFrdG5RVE45TDZ1Z0NsT3IwYS0zeVh1NVh4bTlieVBfakdSRFZyWlVVSmlocS1DTVdEaW55UGhLUFFqc2Y3UDlsNXZaYmlJblhBREhvTWRfZEE?oc=5"
+        }
+      ],
+      "query": "nerve pain"
+    },
+    {
+      "id": "239f74d65f93",
+      "title": "Jonathan Isaac provides update on knee recovery - TalkBasket.net",
+      "published": "2026-12-03T17:01:25+00:00",
+      "summary": "Jonathan Isaac provides update on knee recovery&nbsp;&nbsp;TalkBasket.net",
+      "sources": [
+        {
+          "name": "TalkBasket.net",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTEJNZjhIb1RLZGdpR2NwUHJDc003S2JSMUhqWmFkbDM3NF9ON3Z1X3U3VUZKVjZna1l5MFhKOW1STUpQbHhpLVp5ZkF1VGxrZkkxN2dWLVE5aVdaUXNQbk5RLUgtcEY3VmdUbDhVZ0dyMHNacWFwUWI2ZlNoZkZmSVNWVUlhM2h2?oc=5"
+        }
+      ],
+      "query": "nerve pain"
+    },
+    {
+      "id": "4a9d70e5f7b3",
+      "title": "Mexico's Sheinbaum Optimistic on US Tariff Relief Ahead of G20 - Newsmax",
+      "published": "2026-12-03T16:40:18+00:00",
+      "summary": "Mexico's Sheinbaum Optimistic on US Tariff Relief Ahead of G20&nbsp;&nbsp;Newsmax",
+      "sources": [
+        {
+          "name": "Newsmax",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMFJxb0E0dUdpZHFBb0ZDYkZQMEZnOUpJR2l0Wi1jLUVaQnFoVm1Yc3IyOEFDZ3J2REpyWFZuQTl1N0xVZks4aVVhT01hNVpMMGdqVVJJbjJhTmdqLVB5a2c1V2FUbGNNVm85V2tSRkU3NWdXQjRDek5QTTR6cDBEU2U4d3RZTFprcGd4UWVCZw?oc=5"
+        }
+      ],
+      "query": "nerve pain"
+    },
+    {
+      "id": "56ee48617f25",
+      "title": "Millions Live With Nerve Pain That Today's Drugs Barely Touch. A Newly Patented, Non-Opioid Pill Aims to Change That - Barchart.com",
+      "published": "2026-12-03T15:59:01+00:00",
+      "summary": "Millions Live With Nerve Pain That Today's Drugs Barely Touch. A Newly Patented, Non-Opioid Pill Aims to Change That&nbsp;&nbsp;Barchart.com",
+      "sources": [
+        {
+          "name": "Barchart.com",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONDZVZzNNRWVJREJZZUZhSklMYWlIbGE5UzlwandOTUllY2R3eXZJanh2VFZfU0N5LVNRN3hUckx3R1E5RnB6TWlJSllXVHRWLTd5blRuaDJ1bkE2QTAtQzVHemp1cHZsNGF5X216SGQxZjdncWV1M3dqRFljaFBsQ203enk4MktJRXlqODBMQTVhNzBZWXJ2OEJvWGFrMU9yR1doX09WbUlvM3lZNUVfaWJxeWtpWW5JTExVNzRCNHdpejR1MkVOUTJUWUVTbHVDRlNzTTJHelY5T1hRQ3ZiRkRvTUlUcm1qZzVHWXc5cw?oc=5"
+        }
+      ],
+      "query": "nerve pain"
+    },
+    {
+      "id": "84f975b40343",
+      "title": "Citigroup Sees S&P 500 Index Hitting 8,300 by End of 2027 - Newsmax",
+      "published": "2026-12-03T15:33:57+00:00",
+      "summary": "Citigroup Sees S&amp;P 500 Index Hitting 8,300 by End of 2027&nbsp;&nbsp;Newsmax",
+      "sources": [
+        {
+          "name": "Newsmax",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSEhDQzQydjhaMEp5VTZHaG5hSm0tcDVDLXNBUnd3azhiNjh4d2VRTFYwQUxJRWcycG5mWWRFUUdHMEExTk9wMTUtZDU1TjYxc0FvcWkyR1FHQmplX0V3MHk5anZwMTVuSERTZ3ZVSWIwVjA5aXdpT3ZpbFAwZDYwMG5EQi1hT1hadENn?oc=5"
+        }
+      ],
+      "query": "nerve pain"
+    },
+    {
+      "id": "fa48d4120ca8",
+      "title": "Krystal Biotech at Citi annual global healthcare conference: growth and buybacks - Investing.com",
+      "published": "2026-12-02T16:38:56+00:00",
+      "summary": "Krystal Biotech at Citi annual global healthcare conference: growth and buybacks&nbsp;&nbsp;Investing.com",
+      "sources": [
+        {
+          "name": "Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeW9RdGR3UlNvV1hyX0lBT2UtdzBJTTBFanpta3VyVlQ1a25hMGZZdVVnSDYyc0ExcUM0b1RLeDZlYUhzTV9YTlBXQXFnRFFVdWdmX210VlhOdXdnSlZNSFdDMlJTRDJrZ2NyT3BYS0hLblgxRXFlQnJOM1RkZGJKai1uY1Z4R2l4bHQ0Zk5RR0lRaHpNSDBjV0dVSHhvTnNxQU9WNG1zeW5jeThhOTF5amJ5SmhDQm1nclcxMkJqaXJiNDk1c2VIdFlTRVdLTTdk?oc=5"
+        }
+      ],
+      "query": "neurotrophic keratitis"
+    },
+    {
+      "id": "5269745b8e3c",
+      "title": "NovaBridge at Evercore ISI HealthCONx: late-stage path sharpens - Investing.com",
+      "published": "2026-11-30T18:29:07+00:00",
+      "summary": "NovaBridge at Evercore ISI HealthCONx: late-stage path sharpens&nbsp;&nbsp;Investing.com",
+      "sources": [
+        {
+          "name": "Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSjNwbkw5cWUwWDkwWUM0WnJmRVdNcHlxakt0OHJ6Q1laWGVndUttYWpCcU5zekRwZnR0ZkRUNzBkWEVJTlc3WWJLbEoxV21janNHZ19VSHZHOHJnMWQwMHNfdW40VU1tSWlZdWhPM253ZUpwdDBIajQzRldiTGhDenhlRERHUHR0SHJrdFZ5QVNyVEJpeTJJeENSbFdUWnVJMGdYS1MyX3BqTFFnbjMyUFdQQ3VwSmVv?oc=5"
+        }
+      ],
+      "query": "neurotrophic keratitis"
+    },
+    {
+      "id": "d3221184a3b3",
+      "title": "AIIMS Jodhpur Performs First Deep Brain Stimulation Surgery In Rajasthan Government Hospital - ETV Bharat",
+      "published": "2026-12-05T10:46:18+00:00",
+      "summary": "AIIMS Jodhpur Performs First Deep Brain Stimulation Surgery In Rajasthan Government Hospital&nbsp;&nbsp;ETV Bharat",
+      "sources": [
+        {
+          "name": "ETV Bharat",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNU2NLdlVjbWtSMjFfN19GU2RFcHZNNGpkQl9raXp5Z0R6SUt0RkNCRzVibnk2MVNkRTllVFNIWFpkZVZEYTVfZ3NxdW9mRUtIb1JBWXhQaEdSZHZxSkdmQlc1OV9GczQySFVPQjNBRjZkY05rcFVndG9kZTFvWkw0bkxMQ0RfaFI5cjl6REVhT2RfZVc4M2dVSHgyZy1pZi1Zb3p5VTJDa2tHWUN4QmxVaDBDYlN5RHpoMWRWZmZmaFcxSVFvTC1raGtibVA0MGJ0OHB6U2RqN2NxeTDSAeABQVVfeXFMTzZRdzJMam1QUEdxSU9TdEVxSkdMSkw5NUVBZFJaai0wWDZveFBlcW43Skd0WmdubXFlUlRiclZHa3QxMU1Qd1V5LS1pNTFyRlVVYzNnYzhubXhINGoxc3lRTHFUNkRjTmtYTHpRSzhHX05zenZBU2hXaldkZkJ2Qlc4RUVxRmdXcGwwWG1mMDE2TGhPM2JyOXpoTks4Q1oxeHd0Y3dGNnJaUVpLaTRCWGhuV1o4TXhaMHVIQ0xNOTdldGpTYUhEZE9wZ1BIR1paM3RvU3cxNUw4Qm5JbXVIajE?oc=5"
+        }
+      ],
+      "query": "obsessive-compulsive disorder"
+    },
+    {
+      "id": "eff6e7187ff0",
+      "title": "GRACE FOR THE DAY: Your diagnosis, their burden - Muskogee Phoenix",
+      "published": "2026-12-04T20:45:00+00:00",
+      "summary": "GRACE FOR THE DAY: Your diagnosis, their burden&nbsp;&nbsp;Muskogee Phoenix",
+      "sources": [
+        {
+          "name": "Muskogee Phoenix",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdlBYZ0RXb015cVlkekpLeVlzSFBhRERnZnY3M0xyU2tidjZRemZuNGVLNWk3NEtScDNrbGplMVZQVjRJVkhUZG04UTdaUU5YM3otTzBrSjNqc2RMMWhMcDB3U3JNWUJ5ZUtCaU16VDRlbkN0Rm9RS1U5M2JEemFLRENhbWhIOGZLWGRNVnpoX3ZlUWVhUDRfLU1rVkJUODBlaGNmd0JGWHlpM2U2LWlhdjNJcWJHNWhKb3AwVjgwMmEyOGVGbjhISXRDWFc5Y2ta?oc=5"
+        }
+      ],
+      "query": "obsessive-compulsive disorder"
+    },
+    {
+      "id": "1e868f2a620d",
+      "title": "Charley Hull captures attention in behind-the-scenes videos of new magazine cover photoshoot - Yahoo Sports",
+      "published": "2026-12-04T18:25:07+00:00",
+      "summary": "Charley Hull captures attention in behind-the-scenes videos of new magazine cover photoshoot&nbsp;&nbsp;Yahoo Sports",
+      "sources": [
+        {
+          "name": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNczlZX08zR3NMR3ZCUUpKV1RzdmxDbE1sQUtJS214RllvNVJsRGN3SjhlTWdxUGp1YmZOTm9EOXJWQ292NDl4U0NKVFExeGlmWk9PVEczZ3NqMUx1LVY3aGRYRFZzaEdpTXRGNGM1aXRGeGoxbVVQXzZ5Skd3enI3ZDYxdURqeVZVcTcyOWJKSUdIc054MkF3?oc=5"
+        }
+      ],
+      "query": "obsessive-compulsive disorder"
+    },
+    {
+      "id": "230a134a0e3a",
+      "title": "Inside the ‘Treatment Room of the Future’ using AI avatars to treat OCD - The Australian",
+      "published": "2026-12-04T13:00:00+00:00",
+      "summary": "Inside the ‘Treatment Room of the Future’ using AI avatars to treat OCD&nbsp;&nbsp;The Australian",
+      "sources": [
+        {
+          "name": "The Australian",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPYTUzUG9rNndVZEpvZzVBRWZDVXZQWFZZcWRGRl91aU1xRHM4Y3pfSnhTQmV2cHZfS293cV92ZFdFQTdFWUdTN2UzaDd6R2FKdXM0bEJGaTBuWGFBRHd1MU0tclF6M1ptWG5tV3g1cWVQSzVqbWdxdkt3VUxDbUgtd0taQk94ZEx5LWFvMWxzeHBOd1ZoUlh1NW5MUXJIT0FhX2tWVzVwOFFRejFJeC1IeTdYU29jNUtvM1NEaGdqbXZmUWl3ZkxfMEprSzNDZ21HR0ZvZHdsNk9lemRpVnBVYVNqUm4zR1NkbUJLVHNsR2U1bTFJeFhJ?oc=5"
+        }
+      ],
+      "query": "obsessive-compulsive disorder"
+    },
+    {
+      "id": "7742be4b67ae",
+      "title": "Therapy at the touch of a button? Almost half of Britons are turning to AI for mental health support - Female First",
+      "published": "2026-12-04T10:36:17+00:00",
+      "summary": "Therapy at the touch of a button? Almost half of Britons are turning to AI for mental health support&nbsp;&nbsp;Female First",
+      "sources": [
+        {
+          "name": "Female First",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRkFYRjFENW5Ea2t4ejVVa3BmbEZ6Ym5PS28tcHAzVFY5S3dlUWx6ckNRRzdvQ0NZNF9JQzNMY1ZCSnl2Y1ljaElwV1lWcGtyaUdncFM2TlVLM2hjRmJCNjNFblE4d2RyR0NXTDhKTUZFbEpUZVV5ZkljcmxlLWFiTHRlaldGQS0zb3h3TDZqRWpwaGc3QVNka0cwMnFtNnFKX0VXMGs4d283T3BSNXpYa0xuM1d2Vm4zREM2SA?oc=5"
+        }
+      ],
+      "query": "obsessive-compulsive disorder"
+    },
+    {
+      "id": "f78af89c6291",
+      "title": "Man who 'kept dismembered woman in freezer with her guinea pigs' says he loved her - The Mirror",
+      "published": "2026-12-03T21:10:00+00:00",
+      "summary": "Man who 'kept dismembered woman in freezer with her guinea pigs' says he loved her&nbsp;&nbsp;The Mirror",
+      "sources": [
+        {
+          "name": "The Mirror",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWHFKRERhaFU3cUdXTWpxWUpXejVzSFN0ODRvVTYxazNXa3ZvYzdhZ2Zla1lGZm11MjJUZ2JVR01VNVRqeXRUaDBRU0x3RTBoNkxTTXRTSjZ3Qjl6emJZTDViYnRTU3YtOUxfTmNFTjRING9sVWhfR1dKTm9YWHhjMkJCd3Uxb0oxRU5aTDdn0gGOAUFVX3lxTE1YcUpERGFoVTdxR1dNanFZSld6NXNIU3Q4NG9VNjFrM1drdm9jN2FnZmVrWUZmbXUyMlRnYlVHTVU1VGp5dFRoMFFTTHdFMGg2TFNNdFNKNndCOXp6YllMNWJidFNTdi05TF9OY0VONEg0b2xVaF9HV0pOb1hYeGMyQkJ3dTFvSjFFTlpMN2c?oc=5"
+        }
+      ],
+      "query": "obsessive-compulsive disorder"
+    },
+    {
+      "id": "f03b24573016",
+      "title": "Trinity brain research app goes global with major citizen science partnership - Trinity College Dublin",
+      "published": "2026-12-03T13:41:15+00:00",
+      "summary": "Trinity brain research app goes global with major citizen science partnership&nbsp;&nbsp;Trinity College Dublin",
+      "sources": [
+        {
+          "name": "Trinity College Dublin",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LX0RkQkhSQ3VVTXItREh5TnBrbTJVdDFQQl9zdExSR3U2a3huUUFYMmRKakdOYUlCc2ZrRzFNeENfZjYtVUh3YVRNV3o0NC1kU1pTNHBaOVFYaHBraXhMUXFSN3Nqekk4bzNwZEMxcW5HRkJjYlI5ZmpIaFg?oc=5"
+        }
+      ],
+      "query": "obsessive-compulsive disorder"
+    },
+    {
+      "id": "b0eaff92bb11",
+      "title": "What is Madison Beer battling? Justin Herbert’s fiancée opens up about her ‘Debilitating’ health conditio - The Times of India",
+      "published": "2026-12-03T02:30:00+00:00",
+      "summary": "What is Madison Beer battling? Justin Herbert’s fiancée opens up about her ‘Debilitating’ health conditio&nbsp;&nbsp;The Times of India",
+      "sources": [
+        {
+          "name": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNT0FidWM0bm56em1zNmxHRXFjVDR5bjUxcFQ3M3J4VWQ1YXlYbGhFRkxiMll4Wi1tMVJMZGFhcXVyR0VUZHlXMW1Bb1FuU3dLWFJfRDNUOHZyQWZfTGVkd2pMNVVVU1I4RDdRSGo3ZlhvTTExRVREazBRMDF3OG5HM3ZfSGl3SGZvRTh0UjU2WUxISGVwdnJFT0R3N3RkVkdTeWRxTWZFSlJTRkZiYm1KWXJrcF94TmI1eVBlZkJpcWRiYkpXRmVWSXkwTFZjQW92U3JkdW5ZNG9GUmtnNGRXS1Z6QzY0X1pRZTZOU0RKMHEyV3l6XzlraktFeE5UblRlWlRuU3dDelZGOFnSAZACQVVfeXFMT2dFSkhlNVI2QkdmZ2tCekFuSk1qalhPSlAtVm9zTnRGcTdTclpyWWYtXzlfT2lVZnZ0UnRXX1V2UE1vZlQxRFlENlV4TEtzT29XTWVNR3V4NzlGM1BxQUtZZGt4NGk2bEZGamJ2TnhfOHJOdWZWOVZvdXcxSlJ3Zk9fRHZRMGhQLXVGeU5ILVpwSmFRc2YzbktTUjhWeEo1QkZoOFZQN0diM1lLQ0lxRGtSdEtzME1scmZlaElsQVhRdzBDUEhNeXVma01RdVllcnkzcFFzOHBreHJyall3eldoT2FiS2Z1X2NRQzU4VnJsbUh4R0lEOUZoR012ZjZrNVVXRmxlM3JPSmZNUkQ2TGk?oc=5"
+        }
+      ],
+      "query": "obsessive-compulsive disorder"
+    },
+    {
+      "id": "7a656307861c",
+      "title": "Psychiatric brain-computer interfaces show feasibility but lack proven routine efficacy - Bioengineer.org",
+      "published": "2026-12-02T20:40:27+00:00",
+      "summary": "Psychiatric brain-computer interfaces show feasibility but lack proven routine efficacy&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMHRxUGhRcHF3MDl6UXJkb3phMHR2X1Q5ZzViOHNTN014VnY0LW1nQ0NIcUtQNkd4SWJkRUZkdDlTVDROQl9GblJ3eDNSXzVVNklvd2FmdXlUaVpkWTY5Snp2QzFYMFJ1ZEEwazJQWVJ0TXAzR0dVYmE1QzhHQWIxNVBoam9nc095LTdOLVBjWnMwS3VnYURLVnhxd21tOXVwaDBmNzVCcUgwbjhPMFlBbmN3?oc=5"
+        }
+      ],
+      "query": "obsessive-compulsive disorder"
+    },
+    {
+      "id": "00012623b8fa",
+      "title": "Silo Pharma Secures U.S. Patent Allowance for Intranasal PTSD Drug Candidate SPC-15, Expanding Claims Across Multiple Anxiety Disorders - The Manila Times",
+      "published": "2026-12-02T13:27:04+00:00",
+      "summary": "Silo Pharma Secures U.S. Patent Allowance for Intranasal PTSD Drug Candidate SPC-15, Expanding Claims Across Multiple Anxiety Disorders&nbsp;&nbsp;The Manila Times",
+      "sources": [
+        {
+          "name": "The Manila Times",
+          "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQcVJiV29Hc0ZsQ3BCMExlQzI2VnpKX1hSc3N0TUVINzVWRVI1NlJJaUFVejVFQ1FUMVVfaXVGWl8tRUVUSXRwLVViWEFkeFJmUjdxM0d6YzJvMzZpbS0wSFN1SmV2TElhUXVpMDZwa2Y1U3V0NGJIZ0RtX0lZRm11SEtZMlk5anBYZ2FrbE0zd0hPdmNkUG04WVkyT2FCTV9hWWd5TmcyYXRkcm15QWxMQ2RkY0dOY0N2bENhUlBGby1Qam52ZVJkblpxdjRYNXg4TzhHaDZxa1ZNb2tBcHczaTBkQWZ1ZXo1STdpanlUWTN2Y3JnR3piX0tDcEJfc2FUcjVKT0JFenJIZ2ZUV05SU2xfdXBwLUMxb3JTTDF6b0NKV3d6OTRpLU1nd0ltdVnSAbQCQVVfeXFMUDZYMlQxN2w1THRfWmhVUUdiZkpic2lBcWZTQUhkZUltUlpuamVPWTA2MmtDUHYtdW01dXhPbnlsaFRHajB3MkZ2NWREWGFVdUtJb3RfU3k1TmpILUhnY2puLTRHQ042WDlFdmFBdW8yZ0xZV1JlWXo1NHhzUzhzeDN0dTJycFBKS2tNbmt0LWJ3Y19ULU1CMVBBX1daN2N5cTl6RFJTaWp4Ui01c0lCemgycFlaZFB2WUI3VGkyc3VjZ1JZa0NYNjdnLXdlVF9nTUtFYzBtZkpONURMSXRBeGEyS0ptNXBTV2k1NFZNY2drby0zdTFqanZkTDAweDBoaTNoQjFHWUg4Y2FqSnVLTFJaMDFxbU12ZDBvQTZWV3dSOXJGVzFJXzFTWFRIREtvOUJXS0k?oc=5"
+        }
+      ],
+      "query": "obsessive-compulsive disorder"
+    },
+    {
+      "id": "9185c1bd9e15",
+      "title": "Kwun Tong Centre to Offer Free Occupational Safety and Health Courses in Early 2027 - 巴士的報",
+      "published": "2026-12-04T03:00:00+00:00",
+      "summary": "Kwun Tong Centre to Offer Free Occupational Safety and Health Courses in Early 2027&nbsp;&nbsp;巴士的報",
+      "sources": [
+        {
+          "name": "巴士的報",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaTB6ZmhsNTJGdTEyNGRIZFNocU9XSmxLQmNjd2M2Z0xxQnBNdFVZNmVIM253aUlmT1BqR2ZhWlRpVk1VSEk4TVVHLWFiLUtHSEkyV2hqTXNlUGEtRXJEWW1ZSnVPYkJWYnE0b0hXdzBGUGV6bkctMS1aV3FIX3QwcWx3ZUFCcV9jbDU5S2llLU1EMWZtTkZFamN0dGQyVUN6NmUxOGRSV0FNckJCMElRVlVhUGVidExxeXhvb1N1MGVzelJnMk1fQmRlLWtJNVU3?oc=5"
+        }
+      ],
+      "query": "occupational contact dermatitis"
+    },
+    {
+      "id": "54faadc36232",
+      "title": "Tarsus Pharmaceuticals to attend Wells Fargo, H.C. Wainwright investor conferences - scanx.trade",
+      "published": "2026-12-02T15:28:16+00:00",
+      "summary": "Tarsus Pharmaceuticals to attend Wells Fargo, H.C. Wainwright investor conferences&nbsp;&nbsp;scanx.trade",
+      "sources": [
+        {
+          "name": "scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSW52enJOQkNLUHY2UXkzOVl5aHFBU3FiaFpTSl91dmd3QkQ2NUw3TzZXREd4akprVFlSNC1Qak9jOXhkYnhjQndQdDZVN0VNZmRpRDJnczdPa2FVaXA5ZzRxSmFBb3hXSkUyT2I3d3Q0aTZ4UE1td20zejI5a05WZ1Z1UHBKeThFUGMzN2JHUVg0bnVBUnZmbzZHeENuSWZwMF9EX3l0RlJWYXA1QV9PTmxPVnE4MlZ0OTNCanJsMA?oc=5"
+        }
+      ],
+      "query": "ocular rosacea"
+    },
+    {
+      "id": "9c25f0e8b121",
+      "title": "Rosacea Review Identifies Diagnostic Clues and Treatment Considerations for Darker Skin Tones - Bioengineer.org",
+      "published": "2026-12-02T02:34:48+00:00",
+      "summary": "Rosacea Review Identifies Diagnostic Clues and Treatment Considerations for Darker Skin Tones&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQak9WY1lYSjZGS2xvc0d1UDdja21KUGNrXzVXNEdndnNVZVBRZUVaUnVqeHpJNE0xY1ZRWjVMVW4xRWM0eGVlcUIxYTM5UV9ENjNoeXc2Q29obHQ2d0RLQTcwbTFEbU1ObDlYZ0d1MXE4UGF1a2lpQkVlZW5tUXhSZkdXb00tWEh6bFlLNXQwR3FVRUs5VEtsYjNiWTZCUkNwZUFkZVhZZHM5cXVtaUdPTVFYMlpGUmV4Q1E?oc=5"
+        }
+      ],
+      "query": "ocular rosacea"
+    },
+    {
+      "id": "d970dbd90489",
+      "title": "Bishal Gyawali: An Invitation to Subscribe to the Oncology BG Lab Monthly Newsletter and Explore Classic Papers - Oncodaily",
+      "published": "2026-12-05T20:50:19+00:00",
+      "summary": "Bishal Gyawali: An Invitation to Subscribe to the Oncology BG Lab Monthly Newsletter and Explore Classic Papers&nbsp;&nbsp;Oncodaily",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPOG9mTUs4bGlwYWZkbGdKaXVObW1hS2pwZklobThhYzVScTk5ZDRZXzBQdzBzVHRpd3M1ZzgwSkJ6RkUtd3hmWWJBTHVBeTRlWEpfakhETG5zejhHNDdJ?oc=5"
+        }
+      ],
+      "query": "oncology"
+    },
+    {
+      "id": "a417f323fc73",
+      "title": "Collection policies | Antibody–Drug Conjugates (ADCs) and Next-Gen Targeted Payload Delivery Systems - Nature",
+      "published": "2026-12-05T18:22:27+00:00",
+      "summary": "Collection policies | Antibody–Drug Conjugates (ADCs) and Next-Gen Targeted Payload Delivery Systems&nbsp;&nbsp;Nature",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JcGVOaXRvZWdTLXgxWnJHWVBTZzgxbi0wdlFobFZhaDhEb2ZGWFZnM1NlX2c0RFRIYWcxakRJVW5JSXFjZUJibjJXMWNndktTZXRaU0tOSHJUbXpSTWVkVFpnNWhYaEwxUkh2bHctYlB1WUU?oc=5"
+        }
+      ],
+      "query": "oncology"
+    },
+    {
+      "id": "3d73cfe04181",
+      "title": "KWF Dutch Cancer Society Proof of Concept Grants 2027 - Oncodaily",
+      "published": "2026-12-05T18:07:32+00:00",
+      "summary": "KWF Dutch Cancer Society Proof of Concept Grants 2027&nbsp;&nbsp;Oncodaily",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lbFZKa3l5UW55T0JCV240dzBpZHJBcTVDNTU3NXpqcHMwT0JqTU8wTnBzZUFmdnBjTFVqOTVyUXhncGc4S05HZmpFWFNKZWVpSmtBdDVwUFJSV1RDM291Zw?oc=5"
+        }
+      ],
+      "query": "oncology"
+    },
+    {
+      "id": "466c7d7c148d",
+      "title": "The OncFive: Top Oncology Articles for the Week of 11/29 - OncLive",
+      "published": "2026-12-05T13:10:07+00:00",
+      "summary": "The OncFive: Top Oncology Articles for the Week of 11/29&nbsp;&nbsp;OncLive",
+      "sources": [
+        {
+          "name": "OncLive",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPamhmY0M4NmZXMVh3RGh2bDdWOVJUaE9ETDB6SWlnZWc3cTd0Z19YTzNtOXpSS1hYaTRRQTdSSkY2VGhTeWVMcWNwTkpiSVQ1SnBLQ0lvNXAyMmJWcEFMUGRnRnJ1SDBUeU1NYVRIU19OVHc0a3FfLUlRS2N6QjhsSDRhdjlDZmJ6a0NfVQ?oc=5"
+        }
+      ],
+      "query": "oncology"
+    },
+    {
+      "id": "e8acc4f65d5a",
+      "title": "NCCN Adds AI Chat Tool to Free Guidelines Navigator - Oncology Nursing News",
+      "published": "2026-12-05T13:04:37+00:00",
+      "summary": "NCCN Adds AI Chat Tool to Free Guidelines Navigator&nbsp;&nbsp;Oncology Nursing News",
+      "sources": [
+        {
+          "name": "Oncology Nursing News",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa2hPb1JJT2QxMGNHc3NuU0pSQVBXQnNCS0gtVUtDQjdrXzh6Z2NyVmxZeVFTMFI0TzBWdkVUeVBZU0M4LWxGYTZ6VFhxNjFWeUNmLUg2QmNoWlVwX1UtWVdkd0R0aTNJU1NmMDJGaGg1TUhObGh2X1VRMmJXcmRqX1U5TkhCQXZDci1FWG5WQy0?oc=5"
+        }
+      ],
+      "query": "oncology"
+    },
+    {
+      "id": "d28e4875b9d7",
+      "title": "AI in oncology has entered the reasoning era - Nature",
+      "published": "2026-12-05T09:46:09+00:00",
+      "summary": "AI in oncology has entered the reasoning era&nbsp;&nbsp;Nature",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NTnB5RDJLVk45Skd0Q08xZTQ2cWxFZ0JLTkZNb0ZJT20tN2dTTXBqVlJtNmg1RElSS0VaZHFjSk1PX3JlM3dIQjlQU0VZcnVMcmUzRXY2TWRyc2pweXNN?oc=5"
+        }
+      ],
+      "query": "oncology"
+    },
+    {
+      "id": "e8aea8a3d185",
+      "title": "ONCO 2027 – 28th Annual Cancer Congress - Oncodaily",
+      "published": "2026-12-05T07:10:38+00:00",
+      "summary": "ONCO 2027 – 28th Annual Cancer Congress&nbsp;&nbsp;Oncodaily",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tdExmREpBVFo0LWoyaEc5bEJVMW96RjRzTXIwb0diVWtWT2ZxSEFDRkVDbFBrTjRYVTlydXFzdVJ4Z2ZfakpvblFiS3o1R2w3RzdESDh3MA?oc=5"
+        }
+      ],
+      "query": "oncology"
+    },
+    {
+      "id": "3556c11c5389",
+      "title": "2026 IC-OS Welcome Breakfast at SABCS - Oncodaily",
+      "published": "2026-12-05T07:08:26+00:00",
+      "summary": "2026 IC-OS Welcome Breakfast at SABCS&nbsp;&nbsp;Oncodaily",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fS0hscS1mczZXUlpiRDVOck1rZzBESWRPR01sS3dIT2N3Mms0MXNQdzIycUtmZWdwNVVKZmR3UGZSN0UyNTNvUFN3X2ozY1F4QlE?oc=5"
+        }
+      ],
+      "query": "oncology"
+    },
+    {
+      "id": "b461ecea893a",
+      "title": "Highlights of ASH in Asia-Pacific 2027 - Oncodaily",
+      "published": "2026-12-05T02:28:04+00:00",
+      "summary": "Highlights of ASH in Asia-Pacific 2027&nbsp;&nbsp;Oncodaily",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hQ3lSTC1BMW9sZGZzdHZ4VkR4ZzlWX1NrYTBIVFp5QmJZanBTdXNOR1lzaDJGcmZVYzVTMVNvbW1NdF9pNmZtLVlPaXhBdHJjZjdsZlFXMnE3c0N4cFUxM3NR?oc=5"
+        }
+      ],
+      "query": "oncology"
+    },
+    {
+      "id": "3ade59b6009f",
+      "title": "AI for Oncology and Cancer Research 2027 - Oncodaily",
+      "published": "2026-12-05T01:08:59+00:00",
+      "summary": "AI for Oncology and Cancer Research 2027&nbsp;&nbsp;Oncodaily",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMT3JiWldGTDRUa1FsbGxrNGJQcnZvdnRSYlRVczlsc1Q2dkVDcG9ESHJxM3lpbnp1bzhpelBZS05ZM0JucFUtOWFkNDBSd3Zxc3hqYS0xRFlVZzVWYkpB?oc=5"
+        }
+      ],
+      "query": "oncology"
+    },
+    {
+      "id": "cecf890b5b36",
+      "title": "EyeWorld Weekly, December 4, 2026 - EyeWorld",
+      "published": "2026-12-04T17:40:04+00:00",
+      "summary": "EyeWorld Weekly, December 4, 2026&nbsp;&nbsp;EyeWorld",
+      "sources": [
+        {
+          "name": "EyeWorld",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WVlM1OUFFSkJzZmtxTFVoSExBYTNoQ2cxcVBPRmlsbXItM3pTaUIwdzdOTmxuT3hVQjdqWkRqMnJwdzh3Y3VvZVd6ZUZBVldrc3gyQkZOVEV3bXhTYU9GUXl1c3hvMmFMVmZFNDZ2dw?oc=5"
+        }
+      ],
+      "query": "open-angle glaucoma"
+    },
+    {
+      "id": "0e7a51557c28",
+      "title": "Latanoprostene bunod linked to higher macular vessel density in normal-tension glaucoma - Bioengineer.org",
+      "published": "2026-12-04T01:49:57+00:00",
+      "summary": "Latanoprostene bunod linked to higher macular vessel density in normal-tension glaucoma&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1BBX2hlVERLMks1VE5hVml1WmxTQmg5QVJkRmJZdkx2UWxBUk9pS3pjN0xJZnFIRHl3UW9IQTR6dlJyQUdsSkpnTnNlQkFMT0FDelBBZ0JCZmJQRm55MTFHd0xrRndtdmZwLWt3dlF1b2dfT3JESVM0QlNJTGVpN2c5OS02NzE4aDEzeUNEeU8ycjlxX0dKVzFXSG9mY1JVM2hvZFd4cGV3OFVFa1BYUURn?oc=5"
+        }
+      ],
+      "query": "open-angle glaucoma"
+    },
+    {
+      "id": "2d673a5d1c83",
+      "title": "PXG Associated with Higher Hazard of Anterior Uveitis Than POAG - Review of Optometry",
+      "published": "2026-12-03T15:02:08+00:00",
+      "summary": "PXG Associated with Higher Hazard of Anterior Uveitis Than POAG&nbsp;&nbsp;Review of Optometry",
+      "sources": [
+        {
+          "name": "Review of Optometry",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYUI1YnVsd2stNzdvQlVacy1YdmFrbEFvVnVBcnpPemV1aGJsbDNsRkRMelYwbUpub2p2azlkSDB6Z1ZIM0xXTXNiLWVBOVkzSlFKWFV0NFNKTmc2eTNGTzBZRVhTQUVIc2NpMGxDbDBFZHFObWZDUFpYQTdSc1k3Y0FWZE1UUWdzaXVVblBINTV6NmNmTGRXVnYwa2ppQkUxaEZVbFdXT05DQzkwQXZr?oc=5"
+        }
+      ],
+      "query": "open-angle glaucoma"
+    },
+    {
+      "id": "fb74b2933abd",
+      "title": "Let optometrists wield lasers - Reason Foundation",
+      "published": "2026-12-02T05:00:00+00:00",
+      "summary": "Let optometrists wield lasers&nbsp;&nbsp;Reason Foundation",
+      "sources": [
+        {
+          "name": "Reason Foundation",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OeXoxYnJuaFR2T1RtSWc3Y3pfb2prbkF4dlFhbUJfVU05am9OZ0NaQnBEcmdBSHFITm5rYmhaRnpsSlNSZGtzMWtudWJRNXJfSE5NOTRvcEEzY2RueGZ5WEQyQXVUQ014Z1Nldg?oc=5"
+        }
+      ],
+      "query": "open-angle glaucoma"
+    },
+    {
+      "id": "b9e0a1960cfd",
+      "title": "Ten-Year Retrospective Study Finds Sustained Glaucoma Pressure Control After Hydrus Microstent - Bioengineer.org",
+      "published": "2026-12-02T02:34:48+00:00",
+      "summary": "Ten-Year Retrospective Study Finds Sustained Glaucoma Pressure Control After Hydrus Microstent&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcHdTd2g4Rnd2M1ZUeDk2WFlUNmhrdThxNlhMQm53Y3o2bm41b3JqZGxJU2pYUjZ1Zzl4X0h1T29uS0ZzLWszTGZBLTNVMGlQWnZGSmtyNW5Fc09LeW5zNmlxd1dIamF3VDU2VHNRWE5NQmlIVmpJWlI2cFpETU9ON2FXV0QtdnJQWUJHNjlUcHo1X09pU1FJSXNsSnZ5eDZSQ3I4TlNMWXZxd3dFcnJyX24yMFJhSlVJZkVF?oc=5"
+        }
+      ],
+      "query": "open-angle glaucoma"
+    },
+    {
+      "id": "91aa4853eb97",
+      "title": "ARPO vs CNST stock comparison - side by side - Quantisnow",
+      "published": "2026-11-30T19:31:26+00:00",
+      "summary": "ARPO vs CNST stock comparison - side by side&nbsp;&nbsp;Quantisnow",
+      "sources": [
+        {
+          "name": "Quantisnow",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3NGUwMGVVbDZ6MWFHVGZzUTBUY3ZhdGZId0tOa1FVa0x4eHY1Q1NOUHdwRjlVMjc2eTJFTG9naHRNaW56Mm9xUGpyZC1TWERCUGRQSVBTY2NxRTQ?oc=5"
+        }
+      ],
+      "query": "open-angle glaucoma"
+    },
+    {
+      "id": "0e412ea26eee",
+      "title": "Ultrasound Biomicroscopy Identifies Ciliary Cleft Narrowing in Glaucoma-Predisposed Canine Eyes - Bioengineer.org",
+      "published": "2026-11-30T13:05:36+00:00",
+      "summary": "Ultrasound Biomicroscopy Identifies Ciliary Cleft Narrowing in Glaucoma-Predisposed Canine Eyes&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDd0N2VSOE1wV3FpdGtTaTlrOVpaX00wT0x6VTdyMGN3azk2SWFKQS1JamV3RVpRZVFibnVoZWJwOVdUZWpReWtfbVVUc2dyUnBiLWtMMnVNdU1Tcy0wekkzMUFYQW5xOGE4OUgteUNuRW9scnEzRHBNZm85VWNxR0ZhTHpMdGFaYUtZWUFOa3AtMk1LTFNocWc4TTJUTEZmUmpLN0xDMW5udmhhTGkwaUx6eE5wSzlVTnJGcw?oc=5"
+        }
+      ],
+      "query": "open-angle glaucoma"
+    },
+    {
+      "id": "54a09ce47912",
+      "title": "Ellex launches ASTRAL platform to support wider SLT adoption - Insight News",
+      "published": "2026-11-30T01:19:39+00:00",
+      "summary": "Ellex launches ASTRAL platform to support wider SLT adoption&nbsp;&nbsp;Insight News",
+      "sources": [
+        {
+          "name": "Insight News",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ19sN0tlTzJBZ2xrcmhkck95U2RZc2h1NF95OXZtckw1cDU5SWVtVnlYMkItWi1oSkhhbFgwQldRYXFMcm43TjFWMXFiSmltLVhMNF9uN281ZkVfMF81UnlpUGNYXzZPcm91VzF2NlU2NTF1cEQtQzRIVGdyX1RNT1dqdEVNRVN0REJlbnkzWktVX2lGaWxv?oc=5"
+        }
+      ],
+      "query": "open-angle glaucoma"
+    },
+    {
+      "id": "08f8a7165529",
+      "title": "Hannah Wardill: Oral Cavity as an Under-Recognised Site of Overlapping ADC–ICI Toxicity - Oncodaily",
+      "published": "2026-12-05T10:07:15+00:00",
+      "summary": "Hannah Wardill: Oral Cavity as an Under-Recognised Site of Overlapping ADC–ICI Toxicity&nbsp;&nbsp;Oncodaily",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PZzVDQktRRjVfZk83MklWTXhyYUUwaVpqRy1DUF8zS29wZEN2RTdGV1g0UGEzQXhYNUxHcTdIdHRGWmVUQXBHZUtmaEUwV1NPNDg2em1FU0NBenMtbjN3Tg?oc=5"
+        }
+      ],
+      "query": "oral mucositis"
+    },
+    {
+      "id": "ad7038c8f4ad",
+      "title": "Revolution Medicines Announces Availability of RASONQUE (daraxonrasib) in Germany and Austria, the First European Union Countries to Commercialize the Broad RAS-Targeted Medicine for Metastatic Pancreatic Cancer - riauone.com",
+      "published": "2026-12-04T20:21:26+00:00",
+      "summary": "Revolution Medicines Announces Availability of RASONQUE (daraxonrasib) in Germany and Austria, the First European Union Countries to Commercialize the Broad RAS-Targeted Medicine for Metastatic Pancreatic Cancer&nbsp;&nbsp;riauone.com",
+      "sources": [
+        {
+          "name": "riauone.com",
+          "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNOHhib05xYXkzYkpyQzJidW1udGxlajNVUmFkMDBQU0NyLWNrb09Wamkzc1pSMU9YWXU1OTRxekNvY1NsZmlxV295bkNqWGd6NmxqcHBZd0F4Q3p0dDNKMnJyT2FjWkdjdzZQS19GMEhvTkoxSHMyT3lNS2VqQWVENGxaT05OOGtyQlFpNkJ6N1RfRDVUTldkVmRYMWtubEZieHZvODJkUzZaTjlxLVhXeS0wZUtrRVo0OC1CZTcyWlUtVHBRZEVhN2FsaktwZzhYUDhETEtSa3Y2TzF0bEVMYnltWDM3UnAzenpPRzJST2JHSElNeHQwelZ5Rkl3ZmhreTkwQU4tb3NaeTBRUC0tYzZudV9IdngtdDFOaHUyX0dlalJtVFhfeXk3S0RiWHFVTnRVSkdyV29RNmxLeGtuNFVzSGFjNnpZN3llN2RKbDluRkEyNUo5T0xORDBCd05VRld5bDdUQS16dEo1Uk9zZWhMTlRyVEk?oc=5"
+        }
+      ],
+      "query": "oral mucositis"
+    },
+    {
+      "id": "81fb4ab15325",
+      "title": "MASCC Clinical Practice Statement Guides Nutrition Symptom Management in Advanced Cancer - Bioengineer.org",
+      "published": "2026-12-03T20:17:13+00:00",
+      "summary": "MASCC Clinical Practice Statement Guides Nutrition Symptom Management in Advanced Cancer&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM2xabldQMVlwTVpWR2pIQ3g4d2gtNXlJQ01TdkpjWDR4NjcydTMxSVVjVzVhQTdBMk9DOS1zSEFHaGxKR2ZMMlNtZS0xbGk3X3dnbk54MHlRaEs0a0dCTFNNVVU3MzhUTU52MVpWdFJDUmNZNlFoYkxYZXAxeE5WaTVpSDRKV3JNSERWazNnaUY0OFNmVkhJcXBwdlpVUnNnYmVCVnBuaHBZMldwcXhob09KWQ?oc=5"
+        }
+      ],
+      "query": "oral mucositis"
+    },
+    {
+      "id": "20b12ef21ee9",
+      "title": "Multidisciplinary panel issues consensus protocol for sirolimus in kaposiform hemangioendothelioma - Bioengineer.org",
+      "published": "2026-12-02T16:03:01+00:00",
+      "summary": "Multidisciplinary panel issues consensus protocol for sirolimus in kaposiform hemangioendothelioma&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGZWOG9LVjlhQ1RUa0xxVzdJaGJTWXRKcjREa3JuODZJQmZFSXpFTHdjMDBnN2p4UTFYTkdpSlBOQWRBRzNyNzExMktobTdjbWlMY01ua0RVN01nRkVrMGlCR05TcDhGWjVzN1JlQUdhbVZDZVQ3b1Y1YTZnUHA0cml6V2VkSEtGaHA3WnlrZ0t4R1ZuTzRWZnhVcWZ5V3drQ1JOX2R3Q3ZHWWtZUndhMmJmLXViZVRPd3dsbnhLbXE?oc=5"
+        }
+      ],
+      "query": "oral mucositis"
+    },
+    {
+      "id": "afae164b7060",
+      "title": "Systematic review documents nine cancer cases of antibody-drug conjugate oral toxicity - Bioengineer.org",
+      "published": "2026-12-02T12:30:37+00:00",
+      "summary": "Systematic review documents nine cancer cases of antibody-drug conjugate oral toxicity&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd096TEUySlo4NEFWSFk1ME5uZGhjdm1zNGhvbU5KYmY0VV9QWlpiT3FfVG1iM3JwakttM0tZakdIOUxlcVR3T0VVVkhCbGczemF6TGF2NUhNVlYtZVdpZ2xObGlOVUNjWjB1OF9LTk1DQ1JGUjdTcmxGejZwZVZWMzNFRXNQYjhrczBqcVBobHQwaGZkN0ZFMndMRkNfNm00dFBRSzVLYmU3M2VZeC1scA?oc=5"
+        }
+      ],
+      "query": "oral mucositis"
+    },
+    {
+      "id": "61f12182caf2",
+      "title": "Four Symptom Clusters Show Distinct Trajectories During Head and Neck Radiotherapy - Bioengineer.org",
+      "published": "2026-12-02T03:29:54+00:00",
+      "summary": "Four Symptom Clusters Show Distinct Trajectories During Head and Neck Radiotherapy&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ1BuZ25rT0dKY2NSNnlmME9NV2tvbXRnVmcwbWdUQzBnUlF0dEVpc1hKOWxJMEdEMzl6TjdMTXo1enZuZGxqSHN6YWlGU2pqTXJiUVVFd2Z5Q2VKWmlwXzhOTmxCN284amptaFBKVGxTR3cwVVl0NVdpVUJrd09DcVdERV91OW5KZmRoNS1sb1FUZmVsakF3d25vdHViVVZpZkxQckxtb09YdFE?oc=5"
+        }
+      ],
+      "query": "oral mucositis"
+    },
+    {
+      "id": "09bbe5ba045a",
+      "title": "Analysis names braces, hydrotherapy and exercise as most promising for knee osteoarthritis — ScienceDaily - UA.NEWS",
+      "published": "2026-12-05T18:26:46+00:00",
+      "summary": "Analysis names braces, hydrotherapy and exercise as most promising for knee osteoarthritis — ScienceDaily&nbsp;&nbsp;UA.NEWS",
+      "sources": [
+        {
+          "name": "UA.NEWS",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRm8tRG56VzBoQlJGTU5qOFpITDZpd25TYmZfbHZPOF9EZjNWODBxZGNaUUZTR0NjUTU4bU9NdlpIMlVsOWhYd2gzdUJwV1RVR1FqbmZYRnBpQk02UHZJa3lBWmFxWmR4WGVjazhrX0haUkNEOHdHTm9ienpPWHFMRVJxTUptZERjdm03cFZybmM5dzRnNlMzc2NBODFWU3hvN1NBeUR0T09US3E3Znc4RFNvZU9NRVdnZzlxQ0tVaWtaeWJIcFU2bQ?oc=5"
+        }
+      ],
+      "query": "osteoarthritis"
+    },
+    {
+      "id": "97220d34d890",
+      "title": "Nearly 10,000 patients reveal what really works for knee arthritis pain - Science Daily",
+      "published": "2026-12-05T17:51:46+00:00",
+      "summary": "Nearly 10,000 patients reveal what really works for knee arthritis pain&nbsp;&nbsp;Science Daily",
+      "sources": [
+        {
+          "name": "Science Daily",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xbklOQ1lYdDRrSmVKMmhpTFlrRnNTdXNRX0t5RVFoemI4a1Fad3h3TXcxRFBMbmJac0tVaktPeTRmRXRMOUdPLVhLTXhGd0stMF85UWo0YUpaSWxVMFVOb1k1aFMwekk5azNLYmFFYw?oc=5"
+        }
+      ],
+      "query": "osteoarthritis"
+    },
+    {
+      "id": "38f60164b3c8",
+      "title": "Knee Braces, Hydrotherapy and Exercise Lead Drug-Free Treatments for Knee Osteoarthritis - SSBCrack",
+      "published": "2026-12-05T17:51:16+00:00",
+      "summary": "Knee Braces, Hydrotherapy and Exercise Lead Drug-Free Treatments for Knee Osteoarthritis&nbsp;&nbsp;SSBCrack",
+      "sources": [
+        {
+          "name": "SSBCrack",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeWpxZElZSVZTbk9XZTlhaGdjTEdZeGc5TjFjUUcxUjJhRHhyaG0ya0pCSjV3Q2NWamVaMC1kaEk3ajZZTU9ycDNEVTItWk9Gc254ZEtia1pqVmVVSEw5VDl0NXVGY0IzSjFSSjV6cEVKSDZncUE0OHhhMFdTd3hCbFJfY3djWVdGVGpRODM3TDVFbjRDdFpvVWlkY2s2ZUZCT2wxYjAwSmJJUklhbEpmOEtZUXU?oc=5"
+        }
+      ],
+      "query": "osteoarthritis"
+    },
+    {
+      "id": "3da9446fcf43",
+      "title": "Lizzo Opens Up About Weight, Joint Pain And Finding A Healthier Balance - Blavity News",
+      "published": "2026-12-05T15:10:14+00:00",
+      "summary": "Lizzo Opens Up About Weight, Joint Pain And Finding A Healthier Balance&nbsp;&nbsp;Blavity News",
+      "sources": [
+        {
+          "name": "Blavity News",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvTDh4dlk5Q1oyYjZ3Z2pDV3FGeG1sb3g2a0JRUUNSTFdSOWlKY0NlZnhrX0VEclZKbWFuR18zeG5ZaklfbnFDb2pBM3M2bUFMbDllNmRDTkt4blhZcHVOU1JuSXc0VWhuTDNR?oc=5"
+        }
+      ],
+      "query": "osteoarthritis"
+    },
+    {
+      "id": "90fdad2c3cf0",
+      "title": "Cold Weather Tests Georgia Joint Health - Wisevoter",
+      "published": "2026-12-05T11:23:00+00:00",
+      "summary": "Cold Weather Tests Georgia Joint Health&nbsp;&nbsp;Wisevoter",
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVVhpbGNGcndkelcyMm1HUUl4bWxWUkIyeHA2Ni1VeHRtLTlGTGhLSlJTTTdLZ2JCZnFZTHEwSGxrRmtwNnI2ZnlvUkI2VjZUV0Z2N1g2WU9VYXQxbENPWmR1ZDMzVDlsZzJobnZBTWdhRFFDb3ZpVXUyUkRzOEJSd2s0ZzBRQQ?oc=5"
+        }
+      ],
+      "query": "osteoarthritis"
+    },
+    {
+      "id": "f412fb223075",
+      "title": "Researchers identify ‘hugely exciting’ osteoarthritis treatment - Vet Times",
+      "published": "2026-12-05T06:12:38+00:00",
+      "summary": "Researchers identify ‘hugely exciting’ osteoarthritis treatment&nbsp;&nbsp;Vet Times",
+      "sources": [
+        {
+          "name": "Vet Times",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb3l3cWV0eFBwWHE4cTVlZWZvWG9VcXpBUDlzbTRXazRQcjNUMklyS2ZSN2QwalFPVmVyRmZDVkNfejZXQ3BPYy1rUnlIRmpTZUM1aTNZcGcyZms1dGlRbzhuTm1vSTgzX05Kc1kxdmlHU19SanpyanE1eWk1aDJRVzYzQ0Z2NFgxZEFVeWxzdU12VmN6ekJNdFlHS212T2U4OC1HVg?oc=5"
+        }
+      ],
+      "query": "osteoarthritis"
+    },
+    {
+      "id": "dcce0cffc2c1",
+      "title": "Stem cell therapy hope raised for treatment of OA in cats and dogs - Vet Times",
+      "published": "2026-12-05T02:25:44+00:00",
+      "summary": "Stem cell therapy hope raised for treatment of OA in cats and dogs&nbsp;&nbsp;Vet Times",
+      "sources": [
+        {
+          "name": "Vet Times",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMTZlRmxFY0dVRTlVYnpEcV9ndnZXUjJlV1BzaGdnYW05Szh4OW51dGZxVnlzX1kwLXFvM0lucGtUa2o4bWxzVGxPSnlHd0FuYm1aVzBwU1dYbk0zUzE2OFJJd2d3WktaSTIzM0drbDlwanlQb2tEQ0xXWTVsTXlvcDV0ckJvNjB3ZHdpaGRWeG9UWmZqaHZfTlV1VVJodTJad2tqOFlKMy1JUTZlaVZHaEFiM2l2Zw?oc=5"
+        }
+      ],
+      "query": "osteoarthritis"
+    },
+    {
+      "id": "ea862154d80b",
+      "title": "Joint Pain Is Not Always Rheumatoid, Rheumatology Professor Says - Seoul Economic Daily",
+      "published": "2026-12-04T22:30:11+00:00",
+      "summary": "Joint Pain Is Not Always Rheumatoid, Rheumatology Professor Says&nbsp;&nbsp;Seoul Economic Daily",
+      "sources": [
+        {
+          "name": "Seoul Economic Daily",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOS2JselZEMERhRUVqT2M1M0g3RTZUNEtPR1V3TWFaVGJta1U5djlDS2tWWWwtNmhRLVROajIxMWF0aXloV3c2TF8tT2FyY0ltY2U5OEZScUh3RUJlZFhOSnpDa0JMRzl1S1NLSjVpcVRXSlVTR1ZfelNDc2NpbzRTX1dlZFBfQm9EZ0pYODhBNFI4OS1PZmNoVms4N3JITGxKT1BZ?oc=5"
+        }
+      ],
+      "query": "osteoarthritis"
+    },
+    {
+      "id": "ee1ceb4b4f1c",
+      "title": "Ultra-Processed Food Intake Linked to Smaller, Weaker Thigh Muscles in Knee Osteoarthritis Study - Applied Radiology",
+      "published": "2026-12-04T15:15:08+00:00",
+      "summary": "Ultra-Processed Food Intake Linked to Smaller, Weaker Thigh Muscles in Knee Osteoarthritis Study&nbsp;&nbsp;Applied Radiology",
+      "sources": [
+        {
+          "name": "Applied Radiology",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZGZyQ0dCNnp0ZzdBQl96YXJITlAtQm1xZURDREVUVzlyYXdXVmdvdmhlS0lKQTFxZkhLN1YtMG50eHlKOV84ZVdTNEJQTlR3c0NNN1hkMDJrUkVHQ09zVVpCMVNhNTJRQlU4QjBCbktONFNfRFJnYVQxazUwYm1HU2RoQWRRQjNHTEJXanRLdk5Qb2lpUzZXczFWM3ItRXFnZkdFaVl2em5YZTVPeUJIcWFnTWtUVnNScXhpSVg1RDQyangtUVNtWl9wMkNRZw?oc=5"
+        }
+      ],
+      "query": "osteoarthritis"
+    },
+    {
+      "id": "5915c667e9c7",
+      "title": "Does Turmeric Help Osteoarthritis? Review Finds Limited Benefit - EMJ",
+      "published": "2026-12-04T15:03:08+00:00",
+      "summary": "Does Turmeric Help Osteoarthritis? Review Finds Limited Benefit&nbsp;&nbsp;EMJ",
+      "sources": [
+        {
+          "name": "EMJ",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLV9sYm01TzkyclVkNk9PT3dmamRZV0gtcmI0b0Rpd05wZlY1Y0w1TV80cmEwSTF3Uzhzal9nZlNpek9PT0kyTWJiRGpqQUJLM3lkSzBQVDRvbFNxelVyemJmZFNuQllzTUh4bXZPTEsya1dhaFpDZVpCclNMZVlYZkFFVGdtNDZFODdfUWx6NVFCbUJwaWhqZFpfQVRkQ2NwY0tZZlIyOUE3NWhM?oc=5"
+        }
+      ],
+      "query": "osteoarthritis"
+    },
+    {
+      "id": "88f13087f232",
+      "title": "36-Year-Old UK Dentist Dies Of Bacterial Meningitis After ‘Swimmer’s Ear’ Diagnosis - Health and Me",
+      "published": "2026-12-03T18:30:00+00:00",
+      "summary": "36-Year-Old UK Dentist Dies Of Bacterial Meningitis After ‘Swimmer’s Ear’ Diagnosis&nbsp;&nbsp;Health and Me",
+      "sources": [
+        {
+          "name": "Health and Me",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQS05lM1FGcGt1UmtidE02WXY2NzVQTjdyNVlCVmFPYjluOEVMbkVuZWFNdVQwekoxWHlCZHdiZHRQOTRPLTdzTmJWNnZ3VDdNbGJKSXhrWEV4bVowR19ZY1BsX0Z3NVVIREZPREN6d3lRZjlYUGxnUm41VDhmRjFoUkt5VWlJMkh5MWVvVElkOVp0eU02SDhDVm1NSnpRMV9DLXNXeTFmM3k0MVVJd01LNUMtX2xEbVZZZFF1bDJvYWZiRHhhMkVSeDc5RjU1RXlBeTUwTW42X3lndkdiNzd1TzVNUWpyZVRZN0ppLWNn?oc=5"
+        }
+      ],
+      "query": "otitis externa"
+    },
+    {
+      "id": "f170f3c44320",
+      "title": "Clinical director defends diagnosis before meningitis death - BBC",
+      "published": "2026-12-02T15:38:22+00:00",
+      "summary": "Clinical director defends diagnosis before meningitis death&nbsp;&nbsp;BBC",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YckdqSzBwTGpnWVJZX2tYdWlLV3hnZGF1anZpcmxhVVZDN0IxaHQ3NmVRTk41enJSVFV3LVZ1UmRzVmhqZEN2czMtS01GWFE0VkZIM3JteEloZ0E?oc=5"
+        }
+      ],
+      "query": "otitis externa"
+    },
+    {
+      "id": "67d4f6b81be7",
+      "title": "Fewer than 400 pharmacies sign up to deliver prescribing services - The Pharmacist",
+      "published": "2026-12-02T14:19:26+00:00",
+      "summary": "Fewer than 400 pharmacies sign up to deliver prescribing services&nbsp;&nbsp;The Pharmacist",
+      "sources": [
+        {
+          "name": "The Pharmacist",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV3psOUhmaVhFTFBFVDNEdUZCSmRwZkpiM0tkU2d5YWZ2cC1EYkdiUU1Vdjl3TjJBTzk5ZlhsZTREZndMVEhWTU5uc19PZkF6M1J4R0xITm9XYkZFS252TXpXM1RuWW1lb2pLWWRVZ2NaanZqS2d6UFlxNTNIMnZEdWx6Wm5VNXJEM0hlUm91MjQ2NDg2MXFTRnZkVGFpRlBkVkVxSjJGZm0yZ1dCb0pWSnNNVklna2w0eXVxUDZGM0JlZ1htREdWYi03TQ?oc=5"
+        }
+      ],
+      "query": "otitis externa"
+    },
+    {
+      "id": "ea990d975b40",
+      "title": "People's Pharmacy: Can coconut oil help eliminate skin tags? - The Crescent-News",
+      "published": "2026-12-02T14:00:00+00:00",
+      "summary": "People's Pharmacy: Can coconut oil help eliminate skin tags?&nbsp;&nbsp;The Crescent-News",
+      "sources": [
+        {
+          "name": "The Crescent-News",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxON2tFUE84SmlXYi02RlF0ZVY1aEp2S21YbmtKNHRZNW5BbWZpcGFUZzh5ZFk4ZEtoYTdHYTlSVk5BZnZlZVFPUWMxMWVqSGh1NTlvRVlLR3ZKMVBWRkduTHp1UERFV1Y0MGI0bGp1N1Boam1OYXdoSjZNNmZxY2RpX1ZFVDZwRnZSLUxQUEw4azdjOEVCckdFbmVNLUZ4am03NmRaOUlvTTk3S0ZQQklDTi13QWFyRjVpTGJXZVZjUDBBYkY5RE9yQU9QTGRVdXQ0V0REdVdwbVNpbnZYS2JOM3JNT013LV9XNGQwLVF2bURoWUdXN09PLUZLMk1SRjg?oc=5"
+        }
+      ],
+      "query": "otitis externa"
+    },
+    {
+      "id": "3f7685c2b7b3",
+      "title": "Dad-of-two, 36, dies from meningitis days after ‘swimmer’s ear’ diagnosis: Early warning signs, risk fact - The Times of India",
+      "published": "2026-12-02T03:54:00+00:00",
+      "summary": "Dad-of-two, 36, dies from meningitis days after ‘swimmer’s ear’ diagnosis: Early warning signs, risk fact&nbsp;&nbsp;The Times of India",
+      "sources": [
+        {
+          "name": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOVHVtUmlvMWdYQnVZbFo5SlpGVjlabk15VFY2RHZDT1FSM29JbUVKNXpwaTZSV2tIMHJPd0E0Qkc1NUV3NkhHWTQxZUl1Mmk2S0ROYTFaeWRpWDVQWjVPVVFSX3EyNW8xdGhTczdzdnM4cDNuM3F4akFYdUJCeGcwWVRhNU1lTk5VRVVQV1RjRXc0eHFmRGV1bUhGVEVjMm5kcWJQTGMxWGs3dDlrQmFwZ3FRSkpJT19FV1V0Wmd1blV3eTN2UnpRNlYxa24yQjdHSTd0cXJSUTk4UUlWU0NyREFqYUlZU29aRmh4XzI5bXlPTkxwbjNlWE8zQ3V1Xy1sTDNGTjNnWWJVcmhCVE9lQ0JKM253T0JZbE4yVWJzai1YeE5SeUYyalhjcWVYWGdLYXJBZ0t30gG7AkFVX3lxTE1iS25BdFpKRGdDYTYxVFYxSlRaR21BR1hVX2lFVnNfcVo1YXFxYkdMcERqYzhLeERqTXVwdzVfbGMxNTBJZVg4TjFHZEVsQmc3RVowYlN5NFJ5alROX1JKWUVPQUFqX3FOakhXd0JLaUVHalF6Rl9JVzYtUm1vQmxpZkF6cGJVbndXZUh1VHZsYmt6Z2M2SDFYREhZSTdka0Q2OUh3UjY2emhpQWNjOS1yRkRwUWZuLVRoOFlicVFiWl9ZdTI1RHpvMjhoS1lGdDJSblk2TUpKUk1kMlhYM0liTUdnMWYxWFJNQTk3SDN3bWxOekU3aVRUbE1lVU1fZThTVTNqS0ZmdV9ieEREWTRoWEZxU1NubElOX1N5MWFWZG43UnVuRzgzZFBSYmN1VjZPajY4SlI4SnNFVQ?oc=5"
+        }
+      ],
+      "query": "otitis externa"
+    },
+    {
+      "id": "7c930d197c1a",
+      "title": "Doctor Defends Meningitis Diagnosis at Teesside Inquest - cwibc.co.id",
+      "published": "2026-12-01T17:00:00+00:00",
+      "summary": "Doctor Defends Meningitis Diagnosis at Teesside Inquest&nbsp;&nbsp;cwibc.co.id",
+      "sources": [
+        {
+          "name": "cwibc.co.id",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFbXJ4M3BQeERvRnAtTFdpUFpuNC12UjhkXzBUN2dsMEJFUHQ0WUtzVWxxQjNiTTB3WXFoMkY0bGFrTFB1d0Y3ZXZuTDN5Wkd3TktfWmIzUEU1UWNaWjllLUFPT3JLLXpveHc?oc=5"
+        }
+      ],
+      "query": "otitis externa"
+    },
+    {
+      "id": "2cfba40c356e",
+      "title": "Doctor defends diagnosis before meningitis death - Yahoo News Australia",
+      "published": "2026-12-01T16:33:28+00:00",
+      "summary": "Doctor defends diagnosis before meningitis death&nbsp;&nbsp;Yahoo News Australia",
+      "sources": [
+        {
+          "name": "Yahoo News Australia",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaXlFS3YtcGpLbXI5dkVUc1RjalBSenk0Vk82M29ycE9wUU9Wdlh4Z1BwMVNXbEZ0cTNkbHAyM0lKR0RnQjd3NEFwakdnOHliWWtTMzctMXhiX0kyYndiaU9GZGxZNmhreE9HM2p5YVF6N0p0cElTSHQtRVJ6ckR6TGlZbmRfaVgyd2c?oc=5"
+        }
+      ],
+      "query": "otitis externa"
+    },
+    {
+      "id": "6c3e8c8c44b6",
+      "title": "What happened to the dentist who died of meningitis after a swimmer's ear diagnosis? - Attack of the Fanboy",
+      "published": "2026-12-01T00:15:00+00:00",
+      "summary": "What happened to the dentist who died of meningitis after a swimmer's ear diagnosis?&nbsp;&nbsp;Attack of the Fanboy",
+      "sources": [
+        {
+          "name": "Attack of the Fanboy",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVFFyellfUnA3R1ZKZmxlSEE1TFpfSkR3TlJWR0h3SmFLa0xmN04zaTB4bXhaOERxOUY1eDYwRHNYSDlzM21NNURZelBYZm1XRzR0TzRRYnpJUjVmeVNOdTllLXI2U2NRZ0xiemFDVmNmNXNGRncwcG1iMGlvcjJKZXJyeU00M1pHUjZocGVXYk9ObGhHLW1GSUZBTnlRNDlrdk9renYwLTdsaFJtcEsyVldqVDh5YTQwMDg3LUJRdDhPZVRFRDdtbWpJSTlOWTNpdTJnaEFuMUpmWlZzMl80MUYzdk43b05CenlTRDgxV1BNUnVhTnhrc2tkRG8?oc=5"
+        }
+      ],
+      "query": "otitis externa"
+    },
+    {
+      "id": "c382317b9a9d",
+      "title": "Doctor Patong Takecare Clinic Brings Portable ECG and Rapid Dengue Testing to Phuket Hotel Rooms Around the Clock - Laurel Leader-Call",
+      "published": "2026-12-01T23:40:03+00:00",
+      "summary": "Doctor Patong Takecare Clinic Brings Portable ECG and Rapid Dengue Testing to Phuket Hotel Rooms Around the Clock&nbsp;&nbsp;Laurel Leader-Call",
+      "sources": [
+        {
+          "name": "Laurel Leader-Call",
+          "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOTVpjV2FCSE9EZ1l3cUZIRGJaUU5zUTlVVS03VUQ2NnBLbmpFa0d4N2djMXJibVdWS0RnWE5VNWpHMVpzN21KYm9Bem9jc0dXTTdPYV9WOGtZVHI1MU9mTzB4N0YxeGRQTkY3VkZ2bmRBWTVZRERDTFM3UnpENzU5aTVHQ1lKMktPMUR5cjY5YXNtS2dJWEhucG0yRGplOUhGR2ZGUVpRc0V3cTNxYmg0VjFfTklEOWloRDZTQWpOZjJzUFB0UnhRVGpLTnZjc29ISlAwTUs0eTBwSXQ4VTlCQlJtOWtteWxlbDNPeHF4VThLaTdYWHdndnozYTlfZW9uVVRTd1AyU3B4NF9RMFVyeVg1aHRDWk1KZ0dKTG9sZVZxSEt1UUw1Xy1uemE4Zw?oc=5"
+        }
+      ],
+      "query": "outer ear infection"
+    },
+    {
+      "id": "6a24ee338bfc",
+      "title": "Doctor Defends Meningitis Diagnosis at Teesside Inquest - Demokratis.co.id",
+      "published": "2026-12-01T16:58:53+00:00",
+      "summary": "Doctor Defends Meningitis Diagnosis at Teesside Inquest&nbsp;&nbsp;Demokratis.co.id",
+      "sources": [
+        {
+          "name": "Demokratis.co.id",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55OEpDaHFDSWtHSzJ4X0pQdmk1NkstSGhwSUh1eHJQMnRGYlA2Q0QxSVFYMWJXMnctclJ3c1p4QTVxZlY1WDVWb3QtSDZLdHlpbTA0b3AtaXROVXh5bVY0QUF6N1U3MnJSY3hQREtORHA?oc=5"
+        }
+      ],
+      "query": "outer ear infection"
+    },
+    {
+      "id": "59ac7a9d20b9",
+      "title": "Higher Insulin Linked to Earlier Menopause; Lowering Insulin Preserves Mouse Fertility - Bioengineer.org",
+      "published": "2026-12-04T16:34:05+00:00",
+      "summary": "Higher Insulin Linked to Earlier Menopause; Lowering Insulin Preserves Mouse Fertility&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQzFjbXk4ZEkxa2tJNGVhLVh6a0xFaWcxZnRXSC1DY3UwWUdJcDNYVnBLdmZyLW81aEdjZ2dDMElPYWtib0tZS0laV1luQkowbUZNZ0ZvV09yaXIteWtnc1JiMHJ6S1lGVVpFSmQwa1NEZmZKTVN5NklJako0M2Y1MnBZRDdLSUF3MzRYUDlQNEJPaGdCbjdBMVROYkMzZlVsZ0EtSlU5dll0SEVMZ1pn?oc=5"
+        }
+      ],
+      "query": "ovarian dysfunction"
+    },
+    {
+      "id": "4df2f0bbf63d",
+      "title": "Melatonin Counteracts PFUnA Induced Ovarian and Metabolic Damage in Rat Study - Bioengineer.org",
+      "published": "2026-11-30T18:49:23+00:00",
+      "summary": "Melatonin Counteracts PFUnA Induced Ovarian and Metabolic Damage in Rat Study&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTng1UHNpaXBFdC1qcVYxVzBfbE9yaVlYd1N3MUI1U0FTVnVEb3J5U3VTR2NwNFVRSWdXcVJvRlV4Ym5TVVpuZ0ZBZmRNS1JnUlhkbUVockk1TUthOXhNSEdIR3RfU1k3LURxQzBhZ1JqMloyTlc3bzIxTnpaMWFtQW5TN1l4T2Q0WDhmT0llMTNfTm5kNlppTGZnQ3BVR0VmSlpWeQ?oc=5"
+        }
+      ],
+      "query": "ovarian dysfunction"
+    },
+    {
+      "id": "7354af99345f",
+      "title": "International Consensus Proposes Three-Domain Diagnostic Framework for - Bioengineer.org",
+      "published": "2026-11-30T14:14:16+00:00",
+      "summary": "International Consensus Proposes Three-Domain Diagnostic Framework for&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNT3hlMkxMX3FaRWdTYU5VX3FMYzZUTWo2bHJtWVkydnpONm1MWVRPb2RURmlYUlh1a1lFNVBZbFhxRjBwYlJJcTY2ejZVY2dhc1pwSXhaRDFGVGNBWXNVVllvOEhvT2dfTTZIdkxiaTZYNUhmUkl3bFVLWEJXcUpWMDN5R3lqSkhiY05VQ3VWRVNldUFjeHNEUDB5dVZpV0lQaDY4X2NuZElCZlhVRjkwWkF2M2FPamRHV2NJTU9wLWFWSDhrYTdBc0ZiZjZFMm1IQkE?oc=5"
+        }
+      ],
+      "query": "ovarian dysfunction"
+    },
+    {
+      "id": "1f1fa89fba84",
+      "title": "Donald Trump fingernail photos trigger health questions as expert says 'room to improve' - Irish Star",
+      "published": "2026-12-03T09:11:00+00:00",
+      "summary": "Donald Trump fingernail photos trigger health questions as expert says 'room to improve'&nbsp;&nbsp;Irish Star",
+      "sources": [
+        {
+          "name": "Irish Star",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcGxmM1NKSFg1RF8xX25xcFV6bno5U2luTFd2QTgyQ0Z2c1IyUW5RbG5rc09tdV9DcFhobnphTVV4Ym1ISWxCdEFSOVZwaDNmdi1uLVFpcTduUVA3eDV5d3VuYUMwOWNERTd2LU5kdVlhOWtTMjlmdEUwUTNpbVdlUGxxSEtEN1R4ZVBrQS1hY9IBlAFBVV95cUxNa3BkMkg3MWlSOE44MjZXb25sZGVfQzhqcWRFcWhFdVNwcjJoempYcm9xa0xaaVVUb1BmVjFhdEt3N21YYXMxX3U0Wl9oMlZXUnJfV3V1ODNDNnM1blZjeVVQMFZHeUhNcWtrc2VXdUQ5TldKN0V5LXJGZ3pTaHRGaW8zMlJWRzBWX1prbTNaeXRsMk9Z?oc=5"
+        }
+      ],
+      "query": "overactive thyroid"
+    },
+    {
+      "id": "3aa4e0c6f42d",
+      "title": "Heavy Or Light Periods? Your Thyroid Could Be Behind Changes In Menstrual Flow, Gynaecologist Explains - Onlymyhealth",
+      "published": "2026-11-30T17:04:29+00:00",
+      "summary": "Heavy Or Light Periods? Your Thyroid Could Be Behind Changes In Menstrual Flow, Gynaecologist Explains&nbsp;&nbsp;Onlymyhealth",
+      "sources": [
+        {
+          "name": "Onlymyhealth",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRkh2VWZfMmNaU29HTEl5WkMya2dIM3N3UV84cXdHVFNYdVBPVk9wXzJpaFdCcFhkdm9WTnVSMEJCd1hUVVVVQXdpLVluT0VqRWlfSVN4NXA0VFB3dFJ2NUp1Wk9yUUlRNGw0Vl93REZfYzZoRmNWVkswUnc5VlJ0YXRKUlRQZjdtcFdKVngtMVROb3pic2l5XzZuOHBxaUd1ZFNLeVBtdVVsdw?oc=5"
+        }
+      ],
+      "query": "overactive thyroid"
     }
   ]
 }
