@@ -3,9 +3,9 @@ layout: default
 title: "IMNM (immune-mediated necrotizing myopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about IMNM (immune-mediated necrotizing myopathy). 6 articles, 1 related drugs."
+description: "Health news about IMNM (immune-mediated necrotizing myopathy). 14 articles, 1 related drugs."
 permalink: /news/immune-mediated-necrotizing-myopathy/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # IMNM (immune-mediated necrotizing myopathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about IMNM (immune-mediated necrotizing myopathy)?">
-<strong>IMNM (immune-mediated necrotizing myopathy)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>IMNM (immune-mediated necrotizing myopathy)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,71 @@ This page brings together the latest health news about “IMNM” and lists the 
 </ul>
 </div>
 
-## Related News (6)
+## Related News (14)
+
+### [IMNM,CABA,PFX,FFIN,ELUT,HYPD,ZBIO,AVBC,ALT,BLCO,FRST,TSLX,ENTX,GRNT,BLIN,SSP,PCF,GAIA,SPMC,GEF-B,APCX,IRIX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSU4zN1ZRRy1zVDY0X1IwS0Y2SXhhX240OUcwcWRHWlJSN2YwUnA1RWUzUU9oYXZ1ak1iN0JPNXBURUNGQzVnZnlrdVFnaU5WVWFSeGpIRWQtaWJzR1lXb2NIa055azJCblNfWTdEbEwyVXRkbjVuY1VEVWdzbHVoeVV1SzhmcHF5M2o5ZUpSa0NRWmQ4eW80MFhESDQyYURvakFLUG1yTmhoaDRyQWhSOWJDVnJyRkZFQWFhSTZhbUpBcDlDQU5abHZWeDlDTURjRkwxSmV5a0hackRWNzVfSQ?oc=5)
+
+2026-12-05
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSU4zN1ZRRy1zVDY0X1IwS0Y2SXhhX240OUcwcWRHWlJSN2YwUnA1RWUzUU9oYXZ1ak1iN0JPNXBURUNGQzVnZnlrdVFnaU5WVWFSeGpIRWQtaWJzR1lXb2NIa055azJCblNfWTdEbEwyVXRkbjVuY1VEVWdzbHVoeVV1SzhmcHF5M2o5ZUpSa0NRWmQ4eW80MFhESDQyYURvakFLUG1yTmhoaDRyQWhSOWJDVnJyRkZFQWFhSTZhbUpBcDlDQU5abHZWeDlDTURjRkwxSmV5a0hackRWNzVfSQ?oc=5)
+
+---
+
+### [IMNM Apr 2027 15.000 call (IMNM270416C00015000) interactive stock chart - Yahoo Finance UK](https://news.google.com/rss/articles/CBMibkFVX3lxTE9BYThDcmkxaDBhLUtGOTF3QVZaNzJkOEtHRjlQOTVGRlhXamhtZ2Ftby11cHVQN1lOYjdJT3RlVEJoM2tseXRpOGVNVU9DSVpaU1U3X0c2bkdBZlV5MDVLakRScnlnZXhNazY2MnVB?oc=5)
+
+2026-12-05
+
+Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMibkFVX3lxTE9BYThDcmkxaDBhLUtGOTF3QVZaNzJkOEtHRjlQOTVGRlhXamhtZ2Ftby11cHVQN1lOYjdJT3RlVEJoM2tseXRpOGVNVU9DSVpaU1U3X0c2bkdBZlV5MDVLakRScnlnZXhNazY2MnVB?oc=5)
+
+---
+
+### [IMNM Dec 2026 23.000 call (IMNM261218C00023000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMibkFVX3lxTE9xM1pBLVhnWjIzbUxaZUxWZHQ5aGhSLVlXV0NWSFJjbm83WDdTRzNzTUxxZ1NYcW5uYVdxeUpxN1RmWVl1cWo4eDNWcEdFdFg5d3RSSk1XTVU3Q2JmUkJqT1gydXJwc0ZCc19Kd1ZR?oc=5)
+
+2026-12-04
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMibkFVX3lxTE9xM1pBLVhnWjIzbUxaZUxWZHQ5aGhSLVlXV0NWSFJjbm83WDdTRzNzTUxxZ1NYcW5uYVdxeUpxN1RmWVl1cWo4eDNWcEdFdFg5d3RSSk1XTVU3Q2JmUkJqT1gydXJwc0ZCc19Kd1ZR?oc=5)
+
+---
+
+### [IMNM261218P00018000 interactive stock chart | IMNM Dec 2026 18.000 put stock - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZEFVX3lxTE43LW5BWmV2M1RJdVFMd1hsdUd4SVliSnYxamhUUDRfcVVBOFhUYjVGTHk1dFNpNUplcWxHYWZtRzZCdmNxdHhkTTZrb09zQVpSdXp5LXQ5d2xzZi1aREVQNko5Tm0?oc=5)
+
+2026-12-04
+
+Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZEFVX3lxTE43LW5BWmV2M1RJdVFMd1hsdUd4SVliSnYxamhUUDRfcVVBOFhUYjVGTHk1dFNpNUplcWxHYWZtRzZCdmNxdHhkTTZrb09zQVpSdXp5LXQ5d2xzZi1aREVQNko5Tm0?oc=5)
+
+---
+
+### [IMNM Jan 2027 14.000 call (IMNM270115C00014000) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lTGNacW52UkRfdlp4S3JDZm9UTF80VFVyU0dYUlRCd05WUFJlUTJ2WUpGVGRlWUxTQTF5UlB4X0VHZUIzUUh6Z2VLU2dvX19KSEhGWXdpblgzb3B6NzZiRXlPd29Ydw?oc=5)
+
+2026-12-04
+
+Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lTGNacW52UkRfdlp4S3JDZm9UTF80VFVyU0dYUlRCd05WUFJlUTJ2WUpGVGRlWUxTQTF5UlB4X0VHZUIzUUh6Z2VLU2dvX19KSEhGWXdpblgzb3B6NzZiRXlPd29Ydw?oc=5)
+
+---
+
+### [IMNM270115C00014000 Interactive Stock Chart | IMNM Jan 2027 14.000 call Stock - Yahoo Finance](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SckZ6b2YxYzhwcWFYZzVhTUpHWS13QXl2TFVmWEtWNFhsZ0JQSGdZYU5kRkNma3BjTE1TTkxYVUJHYkJ4VXpidDJ2b2FRYk1kN1MxcW10UnNNY0E2a215bg?oc=5)
+
+2026-12-04
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SckZ6b2YxYzhwcWFYZzVhTUpHWS13QXl2TFVmWEtWNFhsZ0JQSGdZYU5kRkNma3BjTE1TTkxYVUJHYkJ4VXpidDJ2b2FRYk1kN1MxcW10UnNNY0E2a215bg?oc=5)
+
+---
+
+### [Immunome, Inc. (IMNM) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NaG14bldiUGhvSFgzZXhBTFJYSEF0QnhSM0pwRzFsWk5KOFVDWVFBejlVYzNydmV4WlVMa19SaVU3aldIalNlcEszUDJyNXdJS3c?oc=5)
+
+2026-12-03
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NaG14bldiUGhvSFgzZXhBTFJYSEF0QnhSM0pwRzFsWk5KOFVDWVFBejlVYzNydmV4WlVMa19SaVU3aldIalNlcEszUDJyNXdJS3c?oc=5) · [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jLTVoX2pwR3FUQXEtMjZ0Rzc5S1RrZVVVd1BZYlViVFVLb1FZSGx3bFRhRkhxRVBWSS1pNWJabEtMeWVNc1NIdnViU3RBRkNyR0E?oc=5)
+
+---
+
+### [IMNM Dec 2026 19.000 put (IMNM261218P00019000) interactive stock chart - Yahoo Finance UK](https://news.google.com/rss/articles/CBMibkFVX3lxTE1xQ3l1SXVmZDBKZnZrZW5DTEd2c01NMlp5M3I0VDM3cFBrZlZOZVU0NVh5VlNJOGFjWDZYaWRzdTRmem1CSjEzekt5TnZJWUZPaHVQWTFkTUhaZ0JfNlJhRGVpVy05aDFUQlJKRUN3?oc=5)
+
+2026-12-03
+
+Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMibkFVX3lxTE1xQ3l1SXVmZDBKZnZrZW5DTEd2c01NMlp5M3I0VDM3cFBrZlZOZVU0NVh5VlNJOGFjWDZYaWRzdTRmem1CSjEzekt5TnZJWUZPaHVQWTFkTUhaZ0JfNlJhRGVpVy05aDFUQlJKRUN3?oc=5)
+
+---
 
 ### [What Is Immunome's (NASDAQ:IMNM) IM-1340 and How Is Its First-in-Human Phase 1 Trial Designed?](https://news.google.com/rss/articles/CBMixwFBVV95cUxPeVJoWjdYamoteE1Vb3lTNWRzVllkTXA5VXZYMG1LQXhtUGhQVW8xc1d1N0lmVGo5MHBRM1J2OGUyS3VURENEOXFSd0tHZnZZUkhuWnZxNXZCaFU2dWtmUnlhajFpUUxPbTUxRks5ODdqNXRZUm4zWTQ5d2ZEWGlQN04xTGFNNGlGazNUdVpoQzJpMFBNQmlpanNsdW9tUGhNT0QtLUxFcDNrbzJtMzE2dGxtcHh6YWlQVTQ4QXlSblVuTThjWUlB?oc=5)
 

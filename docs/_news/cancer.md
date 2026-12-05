@@ -3,7 +3,7 @@ layout: default
 title: "carcinoma (cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about carcinoma (cancer). 48 articles, 3 related drugs."
+description: "Health news about carcinoma (cancer). 50 articles, 3 related drugs."
 permalink: /news/cancer/
 last_modified_at: 2026-12-05
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about carcinoma (cancer)?">
-<strong>carcinoma (cancer)</strong> currently has <strong>48 news articles</strong> and 3 related drugs.
+<strong>carcinoma (cancer)</strong> currently has <strong>50 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page brings together the latest health news about “carcinoma” and lists
 </ul>
 </div>
 
-## Related News (48)
+## Related News (50)
 
 ### [Multi-omics advances clinically actionable precision medicine in breast cancer](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTE8xaWRnd0Z5OTExV1k3ZmVHb1FjTi1Yc0FFU3hDOE9UWnFRZ0xmeHZjdkYyN1NESGE0d2YyR3F1WmFvellySmlrX3ZGR0tFTzFQc3p0Wk1wVi1VczF5MDlUbTl4Q0V0ZXJSQkptUlMwclRlZ09WOGk1TlQyN2lWcWMzYlhuR01uYlRNRGR5MVFQRlV3dFpFdS1GYVJXWGJPN1lJZkJYaEhLazBqdkcxcWNKYzdsS21fSXJMekdkQ3p2X2NG?oc=5)
 
@@ -47,6 +47,14 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTE8x
 2026-12-05
 
 Source: [Vogue India](https://news.google.com/rss/articles/CBMidkFVX3lxTE55cXlsTV95Ykh6T2x0QWtZUlQyWjdkcVdvbVhFdjRSNlpNbkQ4ZWpBeXdNeF90Q3JWNmw4VnFFOHhaLWZGdE1qX2VUQjRFY0ZOOXNMaUNNdzF0SFZBM3JaOUNwLW9ieWZHa05XbjZVSWVkMXlhVlE?oc=5)
+
+---
+
+### [Katie Thurston Reveals She Was Diagnosed with ADHD amid Breast Cancer Journey - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE05azlXT0ZIRlhtbDdPMTVaYmdnQ1c0ckI4bkFGRFczN1kwWXNJWjk2bnFSUVVvZ0ZnbDBmRk85NmZYZWJqLXZjQmNoQkkwbHJBYTNr?oc=5)
+
+2026-12-04
+
+Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE05azlXT0ZIRlhtbDdPMTVaYmdnQ1c0ckI4bkFGRFczN1kwWXNJWjk2bnFSUVVvZ0ZnbDBmRk85NmZYZWJqLXZjQmNoQkkwbHJBYTNr?oc=5) · [People.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNemJ0VDhrUzJ0cFNLSXQ4bUY3Qmx2eGZhM2VvMWx3ODctRXVKYmJJeXdXdUgwN29WTHZjVWlrb1RPVk5OeEZQZzJMREpKc1V3MmtNQUVqNVN4X09fTFh0WC0tRXlLU2gtaVBXeWhzQWJvVHhwTFdJRkdheUtEYzk4Y0ZNMFRNTS1zSnVfd01HZkRndkpRUkZfLVBZLVZYNzg4bGNMaVlna0d5VDg?oc=5)
 
 ---
 
@@ -178,6 +186,14 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdERxMF
 
 ---
 
+### [Joe’s Bagel & Grill in Beachwood Hosts a Special Christmas Fundraiser for Local Teen Battling Cancer - 92.7 WOBM](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Yak9jbEFaYlpQSk9iY3ZreEZQZnkxVm94ZTZuLUh0SGw5REFaRlFsbGoxdzNtckxGOTRkWF9YYXFxUi11blpkZ0ZmZlk3V3RNcG9GTnhTWlktSHBnLXg3d3pMR0VWU2RZ?oc=5)
+
+2026-12-04
+
+Source: [92.7 WOBM](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Yak9jbEFaYlpQSk9iY3ZreEZQZnkxVm94ZTZuLUh0SGw5REFaRlFsbGoxdzNtckxGOTRkWF9YYXFxUi11blpkZ0ZmZlk3V3RNcG9GTnhTWlktSHBnLXg3d3pMR0VWU2RZ?oc=5)
+
+---
+
 ### [Blood tests for cancer are on the rise. One of them saved her life - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fbFc3cElJRG1hdVcxZVhlaW1mRVZSdENUZmF3WXEtYTU3cVkyOGRiWEYwSXdaQ2swdi0yTWRES3VOVlppR0hvZVktMURaMVcwdU5B?oc=5)
 
 2026-12-04
@@ -247,6 +263,14 @@ Source: [더바이오](https://news.google.com/rss/articles/CBMicEFVX3lxTE5EQXlw
 2026-12-04
 
 Source: [KVOA](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOb2ZQVk1FWkx6aGhzTzBlanhyTVNmZ0xmaHJELS1NOWNjTW9xR3FpRHM1M0NOZm5aNUE5eHhTeE90RnROdnpDNi1jOG82Z0Ftc2R5V1JZRTE4MHZadklYcm5sRXExT19IaF9NWFI4eEVsWmtUUGFjajlsX1ZlVFI0bXVXWkQ3a3hkdzVLc2dLRmQ2MEs2aW5fV3NFSTc5TDJRdmt0b1oySFNPVktLM20xNWU0RG9NMkRGTkpmZVJtUzRjMmE5SnVSb2hTSTdmUXNR?oc=5)
+
+---
+
+### [Jax Taylor Gets Clear Margins After Cancer Surgery, Celebrates 2 Years Sober](https://news.google.com/rss/articles/CBMiekFVX3lxTE8yek9aUTFnc1V4MS0tT1cyd0p4b2JpZ2ZLVER0Z05wVDBoTFZjN3N5VVdvbklfb1JORkNWS1JVYTE3UFpsSFlKTDVCUUdva0tIZVdnTFJxNDdHQmhic19ERm1QbXNvQTVQc2FBUVEyUmhLT0xjdmlpaFN3?oc=5)
+
+2026-12-04
+
+Source: [TMZ](https://news.google.com/rss/articles/CBMiekFVX3lxTE8yek9aUTFnc1V4MS0tT1cyd0p4b2JpZ2ZLVER0Z05wVDBoTFZjN3N5VVdvbklfb1JORkNWS1JVYTE3UFpsSFlKTDVCUUdva0tIZVdnTFJxNDdHQmhic19ERm1QbXNvQTVQc2FBUVEyUmhLT0xjdmlpaFN3?oc=5)
 
 ---
 
@@ -407,14 +431,6 @@ Source: [The Observer](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRllE
 2026-11-28
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZTl0R0VtckJrNERHYTc4V3JQMzBhcDdja2dwdC1lWFVELWlRZFFUbW8xVTJvR0ROeGtoaFRBUlZaR0NfLV8xMjRxcWd1bTlIN1pHN2NZTFVHN0R3RTVfMldidFJiLU12VFFqVXFETDRpcHRmdjVEc0pxMzB4VGx5ZDZma1RyOFlTM1NRVGN0Z2FHRTJUT2IwcWJQZFBxUU5xckJhRnJOZGRfcFkydTIxMDAySUJfWjVJTFNzcVQ0U0dxbnUzLU11Z2Y2SXZZQUNJcEVwSzNKdUE4dnlyQTB4X1RHbHNpcnBmdGo0bFBLNkdQeXI3MmU5bkRuWUo?oc=5)
-
----
-
-### [Host Gene Interactions Influence Liver Cancer Risk in Chronic Hepatitis C](https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2FzTG5JNHhCTHlMeElVQjltVUNfeEJMRnZsOXd0SWN6U1ZGcm9ITHJBenFmSFZYdGFzSXNxSFhUWE9qV3JWbmxtTXBpLXlIUEloMXgxRl9LU1d1cWVDLTJTT1A3Z2F2c3JmeHF6YTZwaExMaTJRMURFcjI1dC1iLWdGTE8takltS2FmTzNLcVB6aGV5V3piMU5EUVRwWHM?oc=5)
-
-2026-11-28
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2FzTG5JNHhCTHlMeElVQjltVUNfeEJMRnZsOXd0SWN6U1ZGcm9ITHJBenFmSFZYdGFzSXNxSFhUWE9qV3JWbmxtTXBpLXlIUEloMXgxRl9LU1d1cWVDLTJTT1A3Z2F2c3JmeHF6YTZwaExMaTJRMURFcjI1dC1iLWdGTE8takltS2FmTzNLcVB6aGV5V3piMU5EUVRwWHM?oc=5)
 
 ---
 

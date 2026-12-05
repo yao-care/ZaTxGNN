@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Oxytetracycline?">
-<strong>Oxytetracycline</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Oxytetracycline</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Oxytetracycline with the lat
 <p><a href="{{ '/drugs/oxytetracycline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Antigenic sugars identified for Chagas disease - Chemistry World](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ2xySDRpZUVCc2RyOGtoZW5XMjFRLXR0d2JuLUhxbXJzMjVmUnJEMXFEbjZKMVo0RmpHVWVaRFdzb21lODdtTWlZQWxrdmtndWp4MHM3bnFjQ0h1ZGFxZjNOX295LVF2VWRVRERPbC03dGVHYi0zQ1JvNjdwNmVPREJPS0ZUV1IwWFF3TmNKQkI3UnB5ZXdaVWRRZw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Chagas disease</span>
+
+<span class="news-basis">Link: “Chagas disease” → predicted indication “Chagas cardiomyopathy” (L5)</span>
+
+Source: [Chemistry World](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ2xySDRpZUVCc2RyOGtoZW5XMjFRLXR0d2JuLUhxbXJzMjVmUnJEMXFEbjZKMVo0RmpHVWVaRFdzb21lODdtTWlZQWxrdmtndWp4MHM3bnFjQ0h1ZGFxZjNOX295LVF2VWRVRERPbC03dGVHYi0zQ1JvNjdwNmVPREJPS0ZUV1IwWFF3TmNKQkI3UnB5ZXdaVWRRZw?oc=5)
+
+---
 
 ### [New-Onset Vitiligo Associated With Dupilumab Therapy in a Patient With Chronic Rhinosinusitis With Nasal Polyps: A Case Report](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUEJXWHVWYnZUal9wVnU0UzRPd3h4R05EcTZQaVVQckowcmtLT1dJOERuaWk2cG9xaXVWRlFjczN4VEJVVV9NNFBUQXlSWHZkSHZVVkg1dVkxWXVmVURaZml4WHRnNVl5a3Y1OXRRcEZ3anhPU3Bxb2lfWUY4NDg2ZU12cmZ1c1hRbm5iM0NWaFBMQ0lTUHFxcktqS280Q2dmY09MNnJWWkRYMk1WY0FMYTdiNHg5ZWZGME5BdUJDb3pNWnk1Y0M2M3VONXFuTGN4V3JDeXgtT2lnVE9HeGpBa1oxcW0wcTJ6cnJaalRadDZDbnlsTFlR?oc=5)
 

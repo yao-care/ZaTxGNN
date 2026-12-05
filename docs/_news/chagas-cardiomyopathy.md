@@ -3,9 +3,9 @@ layout: default
 title: "Chagas disease (chagas cardiomyopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Chagas disease (chagas cardiomyopathy). 1 articles, 7 related drugs."
+description: "Health news about Chagas disease (chagas cardiomyopathy). 2 articles, 7 related drugs."
 permalink: /news/chagas-cardiomyopathy/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Chagas disease (chagas cardiomyopathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Chagas disease (chagas cardiomyopathy)?">
-<strong>Chagas disease (chagas cardiomyopathy)</strong> currently has <strong>1 news articles</strong> and 7 related drugs.
+<strong>Chagas disease (chagas cardiomyopathy)</strong> currently has <strong>2 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “Chagas disease” and 
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Antigenic sugars identified for Chagas disease - Chemistry World](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ2xySDRpZUVCc2RyOGtoZW5XMjFRLXR0d2JuLUhxbXJzMjVmUnJEMXFEbjZKMVo0RmpHVWVaRFdzb21lODdtTWlZQWxrdmtndWp4MHM3bnFjQ0h1ZGFxZjNOX295LVF2VWRVRERPbC03dGVHYi0zQ1JvNjdwNmVPREJPS0ZUV1IwWFF3TmNKQkI3UnB5ZXdaVWRRZw?oc=5)
+
+2026-12-03
+
+Source: [Chemistry World](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ2xySDRpZUVCc2RyOGtoZW5XMjFRLXR0d2JuLUhxbXJzMjVmUnJEMXFEbjZKMVo0RmpHVWVaRFdzb21lODdtTWlZQWxrdmtndWp4MHM3bnFjQ0h1ZGFxZjNOX295LVF2VWRVRERPbC03dGVHYi0zQ1JvNjdwNmVPREJPS0ZUV1IwWFF3TmNKQkI3UnB5ZXdaVWRRZw?oc=5)
+
+---
 
 ### [Collection of genomic and transcriptomic resources for Rhodnius kissing bugs, vectors of Chagas disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GNHd6d2RwMG4wTTAyVU9qdGlJc0E0Yl9Od3czdGpqOXU5MHVQQ2tFMDQyYXVEM2hEakpJd2ozVHNjakdmU1NqVlVOeVJSejllRmZ0NktMcFZDVmdlV0h3?oc=5)
 

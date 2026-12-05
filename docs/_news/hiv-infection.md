@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "AIDS (HIV infection) News"
+title: "hiv infection (HIV infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AIDS (HIV infection). 3 articles, 13 related drugs."
+description: "Health news about hiv infection (HIV infection). 6 articles, 13 related drugs."
 permalink: /news/hiv-infection/
 last_modified_at: 2026-12-05
 ---
 
-# AIDS (HIV infection) News
+# hiv infection (HIV infection) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about AIDS (HIV infection)?">
-<strong>AIDS (HIV infection)</strong> currently has <strong>3 news articles</strong> and 13 related drugs.
+<p class="key-answer" data-question="What news is there about hiv infection (HIV infection)?">
+<strong>hiv infection (HIV infection)</strong> currently has <strong>6 news articles</strong> and 13 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “AIDS” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “hiv infection” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -41,13 +41,47 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (6)
+
+### [Vihiga County has recorded 175 new HIV infections as of November 2026, with adolescents and young people accounting for a significant proportion of the cases, the County HIV/AIDS and STIs Coordinator, John Shigali, has said.
+
+Speaking to the Kenya News Agency (KNA), Shigali said the county had 19,602 people living with HIV, including 884 children, who were receiving medical care and treatment.
+
+He said the county’s HIV prevalence rate stood at 3.8 per cent, with women recording a higher prevalence of 5.0 per cent compared to 2.59 per cent among men.
+
+Of the new infections reported in November, 96 were among women, 36 among men and 43 among children.
+
+Shigali said the county had also recorded 257 deaths among people living with HIV, comprising 202 adults aged 15 years and above, 27 adolescents and 28 children.
+
+He expressed concern over the continued vulnerability of adolescents and young people to HIV infection, noting that they accounted for 51 per cent of the county’s new infections.](https://news.google.com/rss/articles/CBMi3wFBVV95cUxONU5BZUo2U016NVpWV1VIOEdFMzhXcVMzRHdKTWRObUpRWGhrWFBRWDN2Uk9VMUp4Y0xiTHc1YnpJNkd2Nm45dlV6U08xYzVqRU1mV2lsdnJqcGhsYnJ2UUdvRndhcm50STZHRkZOYklkeUhtRlNDX3BHSjU5cmgxOFp3REVkVmZ1dEY0QjZaaVJtcy1aRnFGZzFjbnhpMGdWQ2d1NTNQZmVlTmVwdS02dXI1Q0pDaHhjdlY4cmpQTm5EbXNhV2xIT0pPTDlGa2RYUHQ5dThRTDVWLTJEU2Fj?oc=5)
+
+2026-12-05
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi3wFBVV95cUxONU5BZUo2U016NVpWV1VIOEdFMzhXcVMzRHdKTWRObUpRWGhrWFBRWDN2Uk9VMUp4Y0xiTHc1YnpJNkd2Nm45dlV6U08xYzVqRU1mV2lsdnJqcGhsYnJ2UUdvRndhcm50STZHRkZOYklkeUhtRlNDX3BHSjU5cmgxOFp3REVkVmZ1dEY0QjZaaVJtcy1aRnFGZzFjbnhpMGdWQ2d1NTNQZmVlTmVwdS02dXI1Q0pDaHhjdlY4cmpQTm5EbXNhV2xIT0pPTDlGa2RYUHQ5dThRTDVWLTJEU2Fj?oc=5)
+
+---
 
 ### [WHO | Guyana's innovative approach helps eliminate mother-to-child transmission of HIV and syphilis - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMixgFBVV95cUxPdW4zV1JNUnJvRW9GYWxxTzNQZ3QzSlAxM3ZKWWZpa3ZYdmRNaEx0bllKZU9USXFEdFBZVXVBMTlkUmlhRFlzdm1MSjZLLVlHVU5hWFhkNFIzVXNteVVCWlBIWEV5emp2V09wWS1vSUdPQklTWDVZMEstQWQ4T2IzZ0EzY3g3OUsyTW81N19jeS1QZFFNbjZQWW1FRkRwdWFFd0FlUzR0VEh3Y3VFLTZfc1YtYjJyRTE4OWJnTnV3aThyYXJDZWc?oc=5)
 
 2026-12-04
 
 Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMixgFBVV95cUxPdW4zV1JNUnJvRW9GYWxxTzNQZ3QzSlAxM3ZKWWZpa3ZYdmRNaEx0bllKZU9USXFEdFBZVXVBMTlkUmlhRFlzdm1MSjZLLVlHVU5hWFhkNFIzVXNteVVCWlBIWEV5emp2V09wWS1vSUdPQklTWDVZMEstQWQ4T2IzZ0EzY3g3OUsyTW81N19jeS1QZFFNbjZQWW1FRkRwdWFFd0FlUzR0VEh3Y3VFLTZfc1YtYjJyRTE4OWJnTnV3aThyYXJDZWc?oc=5)
+
+---
+
+### [AIDS Commission urges youth to prioritise HIV prevention and testing - Ghana News Agency](https://news.google.com/rss/articles/CBMinAFBVV95cUxNcnljWFU3bVYtNTRIbDJfQlJSazM4SnBLMjBFT1VHQlZYMmFYWk5YSWZlMjNnanE5eHN5UnFDa0FiNWUtY045ZHhERlltSnFjLTltN0dVQVVibkYtQ2RLNnp0QzdJWko4SGpvbE9LVHJxUWVyYjdlTHNxbjBiT2k5elJIQ25qVGpLcnZEcGdBYWZtT2t4U0swTUd0V2Y?oc=5)
+
+2026-12-04
+
+Source: [Ghana News Agency](https://news.google.com/rss/articles/CBMinAFBVV95cUxNcnljWFU3bVYtNTRIbDJfQlJSazM4SnBLMjBFT1VHQlZYMmFYWk5YSWZlMjNnanE5eHN5UnFDa0FiNWUtY045ZHhERlltSnFjLTltN0dVQVVibkYtQ2RLNnp0QzdJWko4SGpvbE9LVHJxUWVyYjdlTHNxbjBiT2k5elJIQ25qVGpLcnZEcGdBYWZtT2t4U0swTUd0V2Y?oc=5)
+
+---
+
+### [HIV and AIDS: What to know about testing, prevention, treatment and care](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaE0xREJNaGlIN2F2cHlpeW5OUVprM25CaER2TktUeDc1cU1XdkowZ2ZtT0tnUl9kbUZSZkdLVTRuU01YbmdfbUgybWR6QkpvenlYN29nRTZHSGJoX0FhaFhnMVZhNWlSZk1EOEpDR2NBZ05SUGpJc1RHNmFQay1hak9EWU5lVVdwUlUzZVJUZVczdFlqaW9xU1JUV3ViaWNPUkNrUUJCc3V2U1U?oc=5)
+
+2026-12-04
+
+Source: [Inquirer.net](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaE0xREJNaGlIN2F2cHlpeW5OUVprM25CaER2TktUeDc1cU1XdkowZ2ZtT0tnUl9kbUZSZkdLVTRuU01YbmdfbUgybWR6QkpvenlYN29nRTZHSGJoX0FhaFhnMVZhNWlSZk1EOEpDR2NBZ05SUGpJc1RHNmFQay1hak9EWU5lVVdwUlUzZVJUZVczdFlqaW9xU1JUV3ViaWNPUkNrUUJCc3V2U1U?oc=5)
 
 ---
 

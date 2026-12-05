@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rivaroxaban. 4 predicted indications."
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Rivaroxaban News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Rivaroxaban?">
-<strong>Rivaroxaban</strong> currently has <strong>4 news articles</strong>, with 4 predicted indications.
+<strong>Rivaroxaban</strong> currently has <strong>5 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ This page combines the AI-predicted indications for Rivaroxaban with the latest 
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Vihiga County has recorded 175 new HIV infections as of November 2026, with adolescents and young people accounting for a significant proportion of the cases, the County HIV/AIDS and STIs Coordinator, John Shigali, has said.
+
+Speaking to the Kenya News Agency (KNA), Shigali said the county had 19,602 people living with HIV, including 884 children, who were receiving medical care and treatment.
+
+He said the county’s HIV prevalence rate stood at 3.8 per cent, with women recording a higher prevalence of 5.0 per cent compared to 2.59 per cent among men.
+
+Of the new infections reported in November, 96 were among women, 36 among men and 43 among children.
+
+Shigali said the county had also recorded 257 deaths among people living with HIV, comprising 202 adults aged 15 years and above, 27 adolescents and 28 children.
+
+He expressed concern over the continued vulnerability of adolescents and young people to HIV infection, noting that they accounted for 51 per cent of the county’s new infections.](https://news.google.com/rss/articles/CBMi3wFBVV95cUxONU5BZUo2U016NVpWV1VIOEdFMzhXcVMzRHdKTWRObUpRWGhrWFBRWDN2Uk9VMUp4Y0xiTHc1YnpJNkd2Nm45dlV6U08xYzVqRU1mV2lsdnJqcGhsYnJ2UUdvRndhcm50STZHRkZOYklkeUhtRlNDX3BHSjU5cmgxOFp3REVkVmZ1dEY0QjZaaVJtcy1aRnFGZzFjbnhpMGdWQ2d1NTNQZmVlTmVwdS02dXI1Q0pDaHhjdlY4cmpQTm5EbXNhV2xIT0pPTDlGa2RYUHQ5dThRTDVWLTJEU2Fj?oc=5)
+
+2026-12-05 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L4)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi3wFBVV95cUxONU5BZUo2U016NVpWV1VIOEdFMzhXcVMzRHdKTWRObUpRWGhrWFBRWDN2Uk9VMUp4Y0xiTHc1YnpJNkd2Nm45dlV6U08xYzVqRU1mV2lsdnJqcGhsYnJ2UUdvRndhcm50STZHRkZOYklkeUhtRlNDX3BHSjU5cmgxOFp3REVkVmZ1dEY0QjZaaVJtcy1aRnFGZzFjbnhpMGdWQ2d1NTNQZmVlTmVwdS02dXI1Q0pDaHhjdlY4cmpQTm5EbXNhV2xIT0pPTDlGa2RYUHQ5dThRTDVWLTJEU2Fj?oc=5)
+
+---
 
 ### [Gilead and Eisai update on Jyseleca development in rheumatoid arthritis - The Pharma Letter](https://news.google.com/rss/articles/CBMitgFBVV95cUxPejVWeHYxMEVkRXRhZUFHVWZUektOYkxnejBxOTNreGktN1dnTnlpemdQaU9ocUx1eVAtcjZBSXg0U1lERXVIQmlQSFlYU0ZxNHE0TWk4djJ1OFJTakFTSjJVazhtRVVNb1A3dGtDOUs0NUhYTTdPWHNrMF9kMjBjU0lOa01TajEwNXA3Qmdxb0RuUUFaRUk2TXRVQnJ2QXdRekFzb0lUeFVzUnZmb1RyVENUODVMQQ?oc=5)
 
