@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Caffeine. 8 predicted indications."
 permalink: /news/caffeine/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-05
 ---
 
 # Caffeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="What news is there about Caffeine?">
-<strong>Caffeine</strong> currently has <strong>5 news articles</strong>, with 8 predicted indications.
+<strong>Caffeine</strong> currently has <strong>8 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,14 +33,24 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <li>neuralgia</li>
 <li>glossodynia</li>
 <li>coccygodynia</li>
-<li>trigeminal autonomic cephalalgia</li>
+<li class="indication-matched">trigeminal autonomic cephalalgia<span class="indication-tag">📰 cluster headache</span></li>
 <li>vein disease</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (8)
+
+### [Cluster Headache Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmVWZzE5Q3p6dVUxU0pzclBRaWp1WjBTY25FV09GMHl4RU5tSmt6ZFNkVkVONkhSdnE0MDNzd1hYZ2o2U3Nvb1JwOVdXdTdTTE5zTldlc3BIRGZ5SHJuMHRSM1ltOUE2THNpNkN0Y3BGUmtPTUZpNFByZGtsRHB0cmQ5WkVlekdZZkZCcTliYw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cluster headache</span>
+
+<span class="news-basis">Link: “cluster headache” → predicted indication “trigeminal autonomic cephalalgia” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmVWZzE5Q3p6dVUxU0pzclBRaWp1WjBTY25FV09GMHl4RU5tSmt6ZFNkVkVONkhSdnE0MDNzd1hYZ2o2U3Nvb1JwOVdXdTdTTE5zTldlc3BIRGZ5SHJuMHRSM1ltOUE2THNpNkN0Y3BGUmtPTUZpNFByZGtsRHB0cmQ5WkVlekdZZkZCcTliYw?oc=5)
+
+---
 
 ### [A Recent Study Links "Keto-Friendly" Sweeteners to Blood Clots. Doctors Explain Which to Avoid - Men's Journal](https://news.google.com/rss/articles/CBMiekFVX3lxTE5kdlpSVkJiVWo2bVV4VGVmT1B5WlBFWUxSOU9MdnJ6S3BUcW5zRU8tanBJY0piT1ZhMTgtSmxxczJaTjVHWjZnaXpsTHR5VFVKWW5DRXdTUm05eThQdWJMOF96bHU2blp0ekgwdGllRlpjVFBOQ0QyQmFB?oc=5)
 
@@ -49,6 +59,16 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
 
 Source: [Men's Journal](https://news.google.com/rss/articles/CBMiekFVX3lxTE5kdlpSVkJiVWo2bVV4VGVmT1B5WlBFWUxSOU9MdnJ6S3BUcW5zRU8tanBJY0piT1ZhMTgtSmxxczJaTjVHWjZnaXpsTHR5VFVKWW5DRXdTUm05eThQdWJMOF96bHU2blp0ekgwdGllRlpjVFBOQ0QyQmFB?oc=5)
+
+---
+
+### [Study Links Cluster Headache With High Rates of Burnout | Neuro Therapy Today](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE9zY21kRFpOZGMwYy1TbFhTZGNFUjhrS0h1dzRtb1AtQ2tXZERxUi1JZ2c1M3ZSb2pjajRWb0RHRnVnV2xkQkpuOU9Ka042NURwRFZ3UWRKMktJR2lpS0pWdXFobmotZ05kZHBIbXV5RjJDem1NQkhBa1g4dW41MkVNSHlLTXAtb0x1NEtaWHdRa01aYTZ5dGFYYUlBbVRDZ0E?oc=5)
+
+2026-12-01 <span class="news-indication-tag">cluster headache</span>
+
+<span class="news-basis">Link: “cluster headache” → predicted indication “trigeminal autonomic cephalalgia” (L5)</span>
+
+Source: [DocWireNews](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE9zY21kRFpOZGMwYy1TbFhTZGNFUjhrS0h1dzRtb1AtQ2tXZERxUi1JZ2c1M3ZSb2pjajRWb0RHRnVnV2xkQkpuOU9Ka042NURwRFZ3UWRKMktJR2lpS0pWdXFobmotZ05kZHBIbXV5RjJDem1NQkhBa1g4dW41MkVNSHlLTXAtb0x1NEtaWHdRa01aYTZ5dGFYYUlBbVRDZ0E?oc=5)
 
 ---
 
@@ -89,6 +109,16 @@ Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KeXR2ejR
 <span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9BMER5aG05c1luMUZHTjl6NnRsNzJVNGVtMjB0SXRyY2dhOXNHR1pVbDhxZzRDQi04MGt5b3lTR3oybHNtSnJxVmpMRHRnU25zcmY2VGpFaHhJMnJaVGFfSEdYT1c3N2NyOFc2RW9mTQ?oc=5)
+
+---
+
+### [Confused About Headache & Its 3 Major Types Explained 🧠 | Migraine Tension & Cluster Headache.Watch](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iRHM1M01uX08zZ0d6amg4WUFGM05oX2JzM2RhT0tJSDhnVmhWcFV6eldnRklkREhuNGI2T0dPUE1COVpYTm1xWHdTLU5pTnlKMkhSeU5sWm9uTno2?oc=5)
+
+2026-11-30 <span class="news-indication-tag">cluster headache</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “cluster headache” → predicted indication “trigeminal autonomic cephalalgia” (L5)</span>
+
+Source: [YouTube](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iRHM1M01uX08zZ0d6amg4WUFGM05oX2JzM2RhT0tJSDhnVmhWcFV6eldnRklkREhuNGI2T0dPUE1COVpYTm1xWHdTLU5pTnlKMkhSeU5sWm9uTno2?oc=5)
 
 ---
 

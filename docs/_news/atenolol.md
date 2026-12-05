@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atenolol. 5 predicted indications."
 permalink: /news/atenolol/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Atenolol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Atenolol?">
-<strong>Atenolol</strong> currently has <strong>4 news articles</strong>, with 5 predicted indications.
+<strong>Atenolol</strong> currently has <strong>5 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 <p><a href="{{ '/drugs/atenolol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
 
 ### [Anxiety attack? No. She was having a heart attack at age 31](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
 
@@ -46,6 +46,16 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
 Source: [www.heart.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
+
+---
+
+### [What started as a common cold turned into a heart attack on the fifth day, with the heart nearly stopping pumping blood.](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMHFpTUV5UHl2M1ZfV0NpRW9PV283Tk5VSDl0X3hPT1JSelFianJUbVVBaDNYekhnYTZoVGdIeUxkMnZBaEdKNmFmNlg0d1VxQlpONHZ3NDMxM2tQSFhHUDdULWtmU2M1UENKRGE2R1ZyT0c4LWpLMll0LWxHNXFsYUJOOGVqM3c?oc=5)
+
+2026-12-04 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMHFpTUV5UHl2M1ZfV0NpRW9PV283Tk5VSDl0X3hPT1JSelFianJUbVVBaDNYekhnYTZoVGdIeUxkMnZBaEdKNmFmNlg0d1VxQlpONHZ3NDMxM2tQSFhHUDdULWtmU2M1UENKRGE2R1ZyT0c4LWpLMll0LWxHNXFsYUJOOGVqM3c?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clopidogrel. 7 predicted indications."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Clopidogrel News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Clopidogrel?">
-<strong>Clopidogrel</strong> currently has <strong>16 news articles</strong>, with 7 predicted indications.
+<strong>Clopidogrel</strong> currently has <strong>17 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
 
 ### [2une In Previews: WBRZ anchor emceeing Arthritis Foundation's Jingle Bell Run](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDBoQ3JCZW9EOWxteVhPOW4waEFVbzl1X2I0N3h6SXNDY2ZaeXBZcGd0M2swUE1xTHN5UWNKMlBTMGkwZHNwZEUxd3lIdkt4RGtBanJNMXZyc3hiS3J1RHQ3alNUSVpHc2pxTFpjdjBYckVyVHhkT1FCZHpOQ0VRSTg0SGxiRnp5WWlObFhWb214VTllTjhFUHU3QlBQMVR0am1HUDJn?oc=5)
 
@@ -188,6 +188,16 @@ Source: [Labroots](https://news.google.com/rss/articles/CBMimwFBVV95cUxOM2g1Qmlf
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5); “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeDQxdzZ3UlVTRm41Q1pEYmZCNUZLOThHQzdJUkN1cHAwZ3ZHSEZRNTBCcTlNSmhYNXRNRm03TzRKVUZKVmJUay1RNFlmNDNGYTRDcVRWX1JkUzhURnkzbXBBemNIWFVuTXRSMGtTRFFKTjNUTE1JUlVob1VjM3E0TTROeTd4ZTZzaTMwcTZGOUtIcXdWblBhaFpGTWk2eFE?oc=5)
+
+---
+
+### [Confused About Headache & Its 3 Major Types Explained 🧠 | Migraine Tension & Cluster Headache.Watch](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iRHM1M01uX08zZ0d6amg4WUFGM05oX2JzM2RhT0tJSDhnVmhWcFV6eldnRklkREhuNGI2T0dPUE1COVpYTm1xWHdTLU5pTnlKMkhSeU5sWm9uTno2?oc=5)
+
+2026-11-30 <span class="news-indication-tag">cluster headache</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [YouTube](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iRHM1M01uX08zZ0d6amg4WUFGM05oX2JzM2RhT0tJSDhnVmhWcFV6eldnRklkREhuNGI2T0dPUE1COVpYTm1xWHdTLU5pTnlKMkhSeU5sWm9uTno2?oc=5)
 
 ---
 

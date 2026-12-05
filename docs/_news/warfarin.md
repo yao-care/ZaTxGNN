@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Warfarin. 7 predicted indications."
 permalink: /news/warfarin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Warfarin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Warfarin?">
-<strong>Warfarin</strong> currently has <strong>9 news articles</strong>, with 7 predicted indications.
+<strong>Warfarin</strong> currently has <strong>10 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Warfarin with the latest hea
 <p><a href="{{ '/drugs/warfarin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [Gilead and Eisai update on Jyseleca development in rheumatoid arthritis - The Pharma Letter](https://news.google.com/rss/articles/CBMitgFBVV95cUxPejVWeHYxMEVkRXRhZUFHVWZUektOYkxnejBxOTNreGktN1dnTnlpemdQaU9ocUx1eVAtcjZBSXg0U1lERXVIQmlQSFlYU0ZxNHE0TWk4djJ1OFJTakFTSjJVazhtRVVNb1A3dGtDOUs0NUhYTTdPWHNrMF9kMjBjU0lOa01TajEwNXA3Qmdxb0RuUUFaRUk2TXRVQnJ2QXdRekFzb0lUeFVzUnZmb1RyVENUODVMQQ?oc=5)
 
@@ -128,6 +128,16 @@ Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KeXR2ejR
 <span class="news-basis">Link: “blood clots” → original (approved) indication</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9BMER5aG05c1luMUZHTjl6NnRsNzJVNGVtMjB0SXRyY2dhOXNHR1pVbDhxZzRDQi04MGt5b3lTR3oybHNtSnJxVmpMRHRnU25zcmY2VGpFaHhJMnJaVGFfSEdYT1c3N2NyOFc2RW9mTQ?oc=5)
+
+---
+
+### [Bilateral Segmental Pulmonary Embolism With Marked Troponin Elevation and Preserved Right Ventricular Function in a 19-Year-Old With Rhinovirus-Positive Illness](https://news.google.com/rss/articles/CBMipgJBVV95cUxPMXZOd0ttRDV3Z3UybkgyQ0RoeFltb2lKakV0RW44OVluRFF2QXRyUjJpNEx2M01PX0FkdmZ1akcwNzNVdk1rb1NyMXBNQ1FNR1M1MkhyVTE2REtUdWp3SGhsdTViaTBQanFnRllYSmRaYVoxNFRvemdBbkVVaGZOR0wzWkV2Zk50NjJ0YTRTZzVDZjVoWHdZX0c1TUdhZnRPVzdmMVVXbjk3MU1ZSjNPTUg1MURkTzRYWHQtTFdOdXpHeUNRZFhmYlMweXhmZ0VwMjBFRlVoclN4NHluSkNYd095V2NPYkhubGo4MUhhVkcxajBySUwwc1d1MDBLd0h3UVF3Y0o3TmFZR3RPcElmYWhFdXlKYVM0U0ZpMm9yNm9ZZkVEX0E?oc=5)
+
+2026-11-30 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMipgJBVV95cUxPMXZOd0ttRDV3Z3UybkgyQ0RoeFltb2lKakV0RW44OVluRFF2QXRyUjJpNEx2M01PX0FkdmZ1akcwNzNVdk1rb1NyMXBNQ1FNR1M1MkhyVTE2REtUdWp3SGhsdTViaTBQanFnRllYSmRaYVoxNFRvemdBbkVVaGZOR0wzWkV2Zk50NjJ0YTRTZzVDZjVoWHdZX0c1TUdhZnRPVzdmMVVXbjk3MU1ZSjNPTUg1MURkTzRYWHQtTFdOdXpHeUNRZFhmYlMweXhmZ0VwMjBFRlVoclN4NHluSkNYd095V2NPYkhubGo4MUhhVkcxajBySUwwc1d1MDBLd0h3UVF3Y0o3TmFZR3RPcElmYWhFdXlKYVM0U0ZpMm9yNm9ZZkVEX0E?oc=5)
 
 ---
 

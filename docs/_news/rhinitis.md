@@ -3,9 +3,9 @@ layout: default
 title: "rhinitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about rhinitis. 3 articles, 5 related drugs."
+description: "Health news about rhinitis. 4 articles, 5 related drugs."
 permalink: /news/rhinitis/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # rhinitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about rhinitis?">
-<strong>rhinitis</strong> currently has <strong>3 news articles</strong> and 5 related drugs.
+<strong>rhinitis</strong> currently has <strong>4 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ This page brings together the latest health news about “rhinitis” and lists 
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Cold weather makes symptoms of allergic rhinitis and sinusitis easily worsen](https://news.google.com/rss/articles/CBMivAFBVV95cUxQUjlXN3Rpb1VjSUVEb3FFNkQzek1jT1Z0R3NQWWxrVkNtRjFrRlRVTWhDbnFtN0k3cDIzSDc1Z2U5MFVoWUppRGo5Y2tjNExCVHBfeHp4TTR1cWxHS3NONWxITGtZRkZQQklaT2RGT3dCdV90WXBVZEw4NFRVSDhkTTFrcl9EazFPenFnMi0yeTRkUWJCZnFKZHR6ZHpfLUUzRVNoSXp3bUFsZnUtdVpZOV9sa29QeThMYVpTbw?oc=5)
+
+2026-12-05
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMivAFBVV95cUxQUjlXN3Rpb1VjSUVEb3FFNkQzek1jT1Z0R3NQWWxrVkNtRjFrRlRVTWhDbnFtN0k3cDIzSDc1Z2U5MFVoWUppRGo5Y2tjNExCVHBfeHp4TTR1cWxHS3NONWxITGtZRkZQQklaT2RGT3dCdV90WXBVZEw4NFRVSDhkTTFrcl9EazFPenFnMi0yeTRkUWJCZnFKZHR6ZHpfLUUzRVNoSXp3bUFsZnUtdVpZOV9sa29QeThMYVpTbw?oc=5)
+
+---
 
 ### [Managing Allergic Rhinitis Nasal Symptoms Amid Rising Flu Season Cases](https://news.google.com/rss/articles/CBMivwFBVV95cUxNWnRsUm8wcFNOeldmV3hwcFk2dDdKS21QSXRrY2dReTBhZ21LVTkyaUlSTVlBbWJTOGNKb0M2TnpNUXJJbmJiUHEtci12bElkcmhSbmEtLTRSTG1PRVpESmY1X2JmQS01NkZCcThKZ3BFQm1rYUpRRHdkQ0x1cG4zYkU5VFhCVFpBa0twaUtxblU0NVExbXZHU2xEZnB5Vy01WDFzeWduMlFURGFDWTI5aUtQUDBxRjE3X1hHNGNpQQ?oc=5)
 

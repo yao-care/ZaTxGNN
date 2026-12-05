@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salbutamol. 8 predicted indications."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Salbutamol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Salbutamol?">
-<strong>Salbutamol</strong> currently has <strong>4 news articles</strong>, with 8 predicted indications.
+<strong>Salbutamol</strong> currently has <strong>7 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <li>pharyngitis</li>
 <li>acute laryngopharyngitis</li>
 <li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anaphylaxis</span></li>
-<li>common cold</li>
+<li class="indication-matched">common cold<span class="indication-tag">📰 common cold</span></li>
 <li>atopic conjunctivitis</li>
 <li class="indication-matched">anorectal stricture<span class="indication-tag">📰 anal stenosis</span></li>
 </ul></li>
@@ -40,7 +40,37 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (7)
+
+### [Common Cold: Symptoms, Treatment, and Prevention - Mass General Brigham](https://news.google.com/rss/articles/CBMigAFBVV95cUxOVFZxOF9BZ1ZhNGJoS2IwUTViVURjWmdybW1JV3RQNEJKZVUxUVpQZ08xcThickFaTG0xc1pNU3NqdUJfWWFoT1psVXZCS3R6cEt6ZHlFODY2SFg5MWt4UURhQzRXTTVhWWx3V0cwdGR2MXJJRkVvSlFWSnBmR0VEOQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [Mass General Brigham](https://news.google.com/rss/articles/CBMigAFBVV95cUxOVFZxOF9BZ1ZhNGJoS2IwUTViVURjWmdybW1JV3RQNEJKZVUxUVpQZ08xcThickFaTG0xc1pNU3NqdUJfWWFoT1psVXZCS3R6cEt6ZHlFODY2SFg5MWt4UURhQzRXTTVhWWx3V0cwdGR2MXJJRkVvSlFWSnBmR0VEOQ?oc=5)
+
+---
+
+### [What started as a common cold turned into a heart attack on the fifth day, with the heart nearly stopping pumping blood.](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMHFpTUV5UHl2M1ZfV0NpRW9PV283Tk5VSDl0X3hPT1JSelFianJUbVVBaDNYekhnYTZoVGdIeUxkMnZBaEdKNmFmNlg0d1VxQlpONHZ3NDMxM2tQSFhHUDdULWtmU2M1UENKRGE2R1ZyT0c4LWpLMll0LWxHNXFsYUJOOGVqM3c?oc=5)
+
+2026-12-04 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMHFpTUV5UHl2M1ZfV0NpRW9PV283Tk5VSDl0X3hPT1JSelFianJUbVVBaDNYekhnYTZoVGdIeUxkMnZBaEdKNmFmNlg0d1VxQlpONHZ3NDMxM2tQSFhHUDdULWtmU2M1UENKRGE2R1ZyT0c4LWpLMll0LWxHNXFsYUJOOGVqM3c?oc=5)
+
+---
+
+### [The 2026 Mystery Illness Is Likely Just a Nasty Common Cold](https://news.google.com/rss/articles/CBMijwFBVV95cUxOSEJYTmx3bmozUDhaRHlXeURWdXNhSUw0X3RUdV9EUEJyMW1zMDNUdDNrbnhqbjkzR3ZSUnNSdjZKaTAtQXoteTFaNkZnVEduMThIZzA1QmZIMnBPYzhMT2FpR2tjN3Jvby1sNTRKLTlCQTNFbGtHN2NHcXBUdFotME5KUHdhM3JicDBJTFFERQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMijwFBVV95cUxOSEJYTmx3bmozUDhaRHlXeURWdXNhSUw0X3RUdV9EUEJyMW1zMDNUdDNrbnhqbjkzR3ZSUnNSdjZKaTAtQXoteTFaNkZnVEduMThIZzA1QmZIMnBPYzhMT2FpR2tjN3Jvby1sNTRKLTlCQTNFbGtHN2NHcXBUdFotME5KUHdhM3JicDBJTFFERQ?oc=5)
+
+---
 
 ### [MPP Laura Smith & MPP Paul Vickers Introduce a Private Member’s Bill to Strengthen Anaphylaxis Awareness in Ontario Overnight Recreational Camps - Laura Smith, MPP | Thornhill](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOcjlWWW4tQzYyVG9QQVRYa2FYQ1dpaG5fbmc1MW90S0R4dEgyN0tiaGU4RFRCVnhWSXBJSWlVc1A3QmpWbnRIUVBnallJSGN3eXc1Y29XRlphYkVGd1JVMmttdjYxclVreFdhd2p2ZUVaQk9JOF9aeXUwOTJqT0JUdUJMVWR3V1JzLWdZSXJXSG5PYWVUcEFJN3Y4R191SWxfRWtaM1R3VDJua1BEWjBaNFlVcGFuLVR3eTgyLUV6cUdmZVJWSkQ5Qld4bno1bnMyT2dXTlM1dkx0bkRzeUdpV3pBd3pTTURndnkyS3Q4cGlBOGZJQnNiVzY2WQ?oc=5)
 

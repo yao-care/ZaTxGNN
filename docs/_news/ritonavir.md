@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ritonavir. 3 predicted indications."
 permalink: /news/ritonavir/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Ritonavir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Ritonavir?">
-<strong>Ritonavir</strong> currently has <strong>3 news articles</strong>, with 3 predicted indications.
+<strong>Ritonavir</strong> currently has <strong>7 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Ritonavir with the latest he
 <p><a href="{{ '/drugs/ritonavir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (7)
+
+### [WHO | Guyana's innovative approach helps eliminate mother-to-child transmission of HIV and syphilis - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMixgFBVV95cUxPdW4zV1JNUnJvRW9GYWxxTzNQZ3QzSlAxM3ZKWWZpa3ZYdmRNaEx0bllKZU9USXFEdFBZVXVBMTlkUmlhRFlzdm1MSjZLLVlHVU5hWFhkNFIzVXNteVVCWlBIWEV5emp2V09wWS1vSUdPQklTWDVZMEstQWQ4T2IzZ0EzY3g3OUsyTW81N19jeS1QZFFNbjZQWW1FRkRwdWFFd0FlUzR0VEh3Y3VFLTZfc1YtYjJyRTE4OWJnTnV3aThyYXJDZWc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
+
+Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMixgFBVV95cUxPdW4zV1JNUnJvRW9GYWxxTzNQZ3QzSlAxM3ZKWWZpa3ZYdmRNaEx0bllKZU9USXFEdFBZVXVBMTlkUmlhRFlzdm1MSjZLLVlHVU5hWFhkNFIzVXNteVVCWlBIWEV5emp2V09wWS1vSUdPQklTWDVZMEstQWQ4T2IzZ0EzY3g3OUsyTW81N19jeS1QZFFNbjZQWW1FRkRwdWFFd0FlUzR0VEh3Y3VFLTZfc1YtYjJyRTE4OWJnTnV3aThyYXJDZWc?oc=5)
+
+---
 
 ### [Ending HIV/AIDS Begins With Ending Gender-Based Violence](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZUVaZHRiN0lRVGdHeHg4QVM1SG9iMTBieklmSFlFNmRYQ1c1c3RrOEtqaXNVRUhpUS1Zd2ZqaFNLZ0l4LXppS1N1aGxIY245NlNBZEpaQUw1SlZ3aHUwWENDMXg0ZV9ZN1VfOHdLYnhTQ3ZBSXNVQ0FfMjhXb3dhem9NZmNkU0RaWHNzaVFlTnUxZjZWTEh0NzQ1aw?oc=5)
 
@@ -57,6 +67,16 @@ Source: [Euronews.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxQazlL
 
 ---
 
+### [Lower Nitric Oxide Linked to Liver Cancer After Antiviral Hepatitis C Cure](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
+
+2026-12-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">hepatitis c</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
+
+---
+
 ### [More states nix barriers to hepatitis C cure — but many people still don’t get treated - The Miami Times](https://news.google.com/rss/articles/CBMimgJBVV95cUxPVVNoTkwwVEt2dWV4VXRWTEIweHpfUGI5eVdELTZPQXU3T2V6ZDl0UnQ2Y0h2T09Xb1BrdVlodnJiWWg1Y3ZPdy1OSE9XcXkzZFlUSGZyelJVREtKUzQ2blJhR1otVnB0U3VhMmtFRmZ6bF8zSlNVajc2ZlU4NW9xTWs4SkNfREtwYTJVMDRJVGFPRG95eEtRYlRGQlFYV3E2WVBPLVRUaVlBMlRFRXdCekNHRndFWFJBWGp1ZVNYSGxzaVlORG13czlXRDNuWmdLZVJYN045RXZ0RVQwelRmM1Q5WGI5WFVTSVBzcWNNRzNXVjF4MEVEQ3oxQ2wzaVpVc3FTSk5BVHE5dE41anBXUG0wb1ZXTm02M1HSAZoCQVVfeXFMT1VTaE5MMFRLdnVleFV0VkxCMHh6X1BiOXlXRC02T0F1N09lemQ5dFJ0NmNIdk9PV29Qa3VZaHZyYlloNWN2T3ctTkhPV3F5M2RZVEhmcnpSVURLSlM0Nm5SYUdaLVZwdFN1YTJrRUZmemxfM0pTVWo3NmZVODVvcU1rOEpDX0RLcGEyVTA0SVRhT0RveXhLUWJURkJRWFdxNllQTy1UVGlZQTJURUV3QnpDR0Z3RVhSQVhqdWVTWEhsc2lZTkRtd3M5V0QzblpnS2VSWDdOOUV2dEVUMHpUZjNUOVhiOVhVU0lQc3FjTUczV1YxeDBFREN6MUNsM2laVXNxU0pOQVRxOXRONWpwV1BtMG9WV05tNjNR?oc=5)
 
 2026-12-01 <span class="news-indication-tag">hepatitis c</span> <span class="news-indication-tag">hepatitis C</span>
@@ -64,6 +84,26 @@ Source: [Euronews.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxQazlL
 <span class="news-basis">Link: “hepatitis c” → original (approved) indication; “hepatitis C” → original (approved) indication</span>
 
 Source: [The Miami Times](https://news.google.com/rss/articles/CBMimgJBVV95cUxPVVNoTkwwVEt2dWV4VXRWTEIweHpfUGI5eVdELTZPQXU3T2V6ZDl0UnQ2Y0h2T09Xb1BrdVlodnJiWWg1Y3ZPdy1OSE9XcXkzZFlUSGZyelJVREtKUzQ2blJhR1otVnB0U3VhMmtFRmZ6bF8zSlNVajc2ZlU4NW9xTWs4SkNfREtwYTJVMDRJVGFPRG95eEtRYlRGQlFYV3E2WVBPLVRUaVlBMlRFRXdCekNHRndFWFJBWGp1ZVNYSGxzaVlORG13czlXRDNuWmdLZVJYN045RXZ0RVQwelRmM1Q5WGI5WFVTSVBzcWNNRzNXVjF4MEVEQ3oxQ2wzaVpVc3FTSk5BVHE5dE41anBXUG0wb1ZXTm02M1HSAZoCQVVfeXFMT1VTaE5MMFRLdnVleFV0VkxCMHh6X1BiOXlXRC02T0F1N09lemQ5dFJ0NmNIdk9PV29Qa3VZaHZyYlloNWN2T3ctTkhPV3F5M2RZVEhmcnpSVURLSlM0Nm5SYUdaLVZwdFN1YTJrRUZmemxfM0pTVWo3NmZVODVvcU1rOEpDX0RLcGEyVTA0SVRhT0RveXhLUWJURkJRWFdxNllQTy1UVGlZQTJURUV3QnpDR0Z3RVhSQVhqdWVTWEhsc2lZTkRtd3M5V0QzblpnS2VSWDdOOUV2dEVUMHpUZjNUOVhiOVhVU0lQc3FjTUczV1YxeDBFREN6MUNsM2laVXNxU0pOQVRxOXRONWpwV1BtMG9WV05tNjNR?oc=5)
+
+---
+
+### [More states nix barriers to hepatitis C cure — but many people still don’t get treated](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVJFTGEwbEtmZmJhcEZnMVZmOEw5MHZxZTRNdkZocExFZ3RLS25vSEI1MzZWRklZMVdPNFpSb0xua0stcTRlNVUyY0J2Z1hCTDhLTjJiRXpSRlZBMFAxUHN5VkVKUDhmc01uRllUN2hlUEJBLXNmSTNndzQtWTIxMEVObGVjVnJwODNWakp1QTJ3RGloT1dQblFZQ0l2dFVPOUF0TV9ZQjZvUlFvTURDTGJNc09PVXkt?oc=5)
+
+2026-11-30 <span class="news-indication-tag">hepatitis c</span> <span class="news-indication-tag">hepatitis C</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication; “hepatitis C” → original (approved) indication</span>
+
+Source: [Stateline](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVJFTGEwbEtmZmJhcEZnMVZmOEw5MHZxZTRNdkZocExFZ3RLS25vSEI1MzZWRklZMVdPNFpSb0xua0stcTRlNVUyY0J2Z1hCTDhLTjJiRXpSRlZBMFAxUHN5VkVKUDhmc01uRllUN2hlUEJBLXNmSTNndzQtWTIxMEVObGVjVnJwODNWakp1QTJ3RGloT1dQblFZQ0l2dFVPOUF0TV9ZQjZvUlFvTURDTGJNc09PVXkt?oc=5)
+
+---
+
+### [Host Gene Interactions Influence Liver Cancer Risk in Chronic Hepatitis C](https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2FzTG5JNHhCTHlMeElVQjltVUNfeEJMRnZsOXd0SWN6U1ZGcm9ITHJBenFmSFZYdGFzSXNxSFhUWE9qV3JWbmxtTXBpLXlIUEloMXgxRl9LU1d1cWVDLTJTT1A3Z2F2c3JmeHF6YTZwaExMaTJRMURFcjI1dC1iLWdGTE8takltS2FmTzNLcVB6aGV5V3piMU5EUVRwWHM?oc=5)
+
+2026-11-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">hepatitis c</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2FzTG5JNHhCTHlMeElVQjltVUNfeEJMRnZsOXd0SWN6U1ZGcm9ITHJBenFmSFZYdGFzSXNxSFhUWE9qV3JWbmxtTXBpLXlIUEloMXgxRl9LU1d1cWVDLTJTT1A3Z2F2c3JmeHF6YTZwaExMaTJRMURFcjI1dC1iLWdGTE8takltS2FmTzNLcVB6aGV5V3piMU5EUVRwWHM?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Budesonide. 10 predicted indications."
 permalink: /news/budesonide/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Budesonide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Budesonide?">
-<strong>Budesonide</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Budesonide</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>atopic eczema</li>
-<li>bronchitis</li>
+<li class="indication-matched">bronchitis<span class="indication-tag">📰 bronchitis</span></li>
 <li>dermatitis, atopic</li>
 <li>polyp of vocal cord</li>
 <li>polyp of middle ear</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (8)
+
+### [Cold weather makes symptoms of allergic rhinitis and sinusitis easily worsen](https://news.google.com/rss/articles/CBMivAFBVV95cUxQUjlXN3Rpb1VjSUVEb3FFNkQzek1jT1Z0R3NQWWxrVkNtRjFrRlRVTWhDbnFtN0k3cDIzSDc1Z2U5MFVoWUppRGo5Y2tjNExCVHBfeHp4TTR1cWxHS3NONWxITGtZRkZQQklaT2RGT3dCdV90WXBVZEw4NFRVSDhkTTFrcl9EazFPenFnMi0yeTRkUWJCZnFKZHR6ZHpfLUUzRVNoSXp3bUFsZnUtdVpZOV9sa29QeThMYVpTbw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">allergic rhinitis</span> <span class="news-indication-tag">rhinitis</span>
+
+<span class="news-basis">Link: “allergic rhinitis” → original (approved) indication; “rhinitis” → original (approved) indication</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMivAFBVV95cUxQUjlXN3Rpb1VjSUVEb3FFNkQzek1jT1Z0R3NQWWxrVkNtRjFrRlRVTWhDbnFtN0k3cDIzSDc1Z2U5MFVoWUppRGo5Y2tjNExCVHBfeHp4TTR1cWxHS3NONWxITGtZRkZQQklaT2RGT3dCdV90WXBVZEw4NFRVSDhkTTFrcl9EazFPenFnMi0yeTRkUWJCZnFKZHR6ZHpfLUUzRVNoSXp3bUFsZnUtdVpZOV9sa29QeThMYVpTbw?oc=5)
+
+---
 
 ### [Managing Allergic Rhinitis Nasal Symptoms Amid Rising Flu Season Cases](https://news.google.com/rss/articles/CBMivwFBVV95cUxNWnRsUm8wcFNOeldmV3hwcFk2dDdKS21QSXRrY2dReTBhZ21LVTkyaUlSTVlBbWJTOGNKb0M2TnpNUXJJbmJiUHEtci12bElkcmhSbmEtLTRSTG1PRVpESmY1X2JmQS01NkZCcThKZ3BFQm1rYUpRRHdkQ0x1cG4zYkU5VFhCVFpBa0twaUtxblU0NVExbXZHU2xEZnB5Vy01WDFzeWduMlFURGFDWTI5aUtQUDBxRjE3X1hHNGNpQQ?oc=5)
 
@@ -74,6 +84,16 @@ Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95
 
 ---
 
+### [A genetic test to assess asthma risk will become available in Belarus - Наша Ніва](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBVaExHZkphNElJa1VkYlhXR2hoVS1qcjZuUnpZcHV4dTVxcVIyXzVVcGJEYU5Qa1BuOV9rc1hvZkRwdGhFdVHSAUtBVV95cUxOSVZ1b2w3NVNxWjliTkNWem5wMTluZGJqb1Fad0hra2p4X0dicUwzMHpKMm5QMU5aWUl4Q2g0cnBGTlFLYVFBdF8yZHc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Наша Ніва](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBVaExHZkphNElJa1VkYlhXR2hoVS1qcjZuUnpZcHV4dTVxcVIyXzVVcGJEYU5Qa1BuOV9rc1hvZkRwdGhFdVHSAUtBVV95cUxOSVZ1b2w3NVNxWjliTkNWem5wMTluZGJqb1Fad0hra2p4X0dicUwzMHpKMm5QMU5aWUl4Q2g0cnBGTlFLYVFBdF8yZHc?oc=5)
+
+---
+
 ### [Health Talk: Dual Use of Cigarettes and E-Cigarettes Linked to Higher Rhinitis Risk](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1keXdTRjRCVlJ2cldLTEd2VnlBRHZLWm5zQV9fZXVMbWdFbjFId0x6bFc1SHZZeFhLdGhET3dWd2ZZa095bkJxRXExSzM0c04ycUtXQk9jR18?oc=5)
 
 2026-12-03 <span class="news-indication-tag">rhinitis</span>
@@ -81,6 +101,16 @@ Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95
 <span class="news-basis">Link: “rhinitis” → original (approved) indication</span>
 
 Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1keXdTRjRCVlJ2cldLTEd2VnlBRHZLWm5zQV9fZXVMbWdFbjFId0x6bFc1SHZZeFhLdGhET3dWd2ZZa095bkJxRXExSzM0c04ycUtXQk9jR18?oc=5)
+
+---
+
+### [Amanda Marshall Postpones Kitchener, Hamilton Shows Due to Bronchitis](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZm5lTGRtRlJoWUphRl9KeFRqUXZ5WUgxU2RDcnBabXh4bWhha2E3TjBCOUZqVENRYmt6aXBNR0l6bkF5ME41SUhvZDZtMzR5b1ZLalRqMC1JRlAxZ01OY3ROc0ktYl9GZFpZZTJsdXVkODZMb1lnWkhSb2tPMmlIaEIyTHFMWGswbm5rbmxkMWZZOGxaYlpLZkRlZ1RoRXVCRnQyOVI0ZGhnYXRnY1hR?oc=5)
+
+2026-12-02 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [Exclaim!](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZm5lTGRtRlJoWUphRl9KeFRqUXZ5WUgxU2RDcnBabXh4bWhha2E3TjBCOUZqVENRYmt6aXBNR0l6bkF5ME41SUhvZDZtMzR5b1ZLalRqMC1JRlAxZ01OY3ROc0ktYl9GZFpZZTJsdXVkODZMb1lnWkhSb2tPMmlIaEIyTHFMWGswbm5rbmxkMWZZOGxaYlpLZkRlZ1RoRXVCRnQyOVI0ZGhnYXRnY1hR?oc=5)
 
 ---
 

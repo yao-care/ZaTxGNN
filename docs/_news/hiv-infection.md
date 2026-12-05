@@ -3,9 +3,9 @@ layout: default
 title: "AIDS (HIV infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AIDS (HIV infection). 2 articles, 13 related drugs."
+description: "Health news about AIDS (HIV infection). 3 articles, 13 related drugs."
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # AIDS (HIV infection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about AIDS (HIV infection)?">
-<strong>AIDS (HIV infection)</strong> currently has <strong>2 news articles</strong> and 13 related drugs.
+<strong>AIDS (HIV infection)</strong> currently has <strong>3 news articles</strong> and 13 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [WHO | Guyana's innovative approach helps eliminate mother-to-child transmission of HIV and syphilis - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMixgFBVV95cUxPdW4zV1JNUnJvRW9GYWxxTzNQZ3QzSlAxM3ZKWWZpa3ZYdmRNaEx0bllKZU9USXFEdFBZVXVBMTlkUmlhRFlzdm1MSjZLLVlHVU5hWFhkNFIzVXNteVVCWlBIWEV5emp2V09wWS1vSUdPQklTWDVZMEstQWQ4T2IzZ0EzY3g3OUsyTW81N19jeS1QZFFNbjZQWW1FRkRwdWFFd0FlUzR0VEh3Y3VFLTZfc1YtYjJyRTE4OWJnTnV3aThyYXJDZWc?oc=5)
+
+2026-12-04
+
+Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMixgFBVV95cUxPdW4zV1JNUnJvRW9GYWxxTzNQZ3QzSlAxM3ZKWWZpa3ZYdmRNaEx0bllKZU9USXFEdFBZVXVBMTlkUmlhRFlzdm1MSjZLLVlHVU5hWFhkNFIzVXNteVVCWlBIWEV5emp2V09wWS1vSUdPQklTWDVZMEstQWQ4T2IzZ0EzY3g3OUsyTW81N19jeS1QZFFNbjZQWW1FRkRwdWFFd0FlUzR0VEh3Y3VFLTZfc1YtYjJyRTE4OWJnTnV3aThyYXJDZWc?oc=5)
+
+---
 
 ### [Ending HIV/AIDS Begins With Ending Gender-Based Violence](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZUVaZHRiN0lRVGdHeHg4QVM1SG9iMTBieklmSFlFNmRYQ1c1c3RrOEtqaXNVRUhpUS1Zd2ZqaFNLZ0l4LXppS1N1aGxIY245NlNBZEpaQUw1SlZ3aHUwWENDMXg0ZV9ZN1VfOHdLYnhTQ3ZBSXNVQ0FfMjhXb3dhem9NZmNkU0RaWHNzaVFlTnUxZjZWTEh0NzQ1aw?oc=5)
 
