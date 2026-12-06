@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clomipramine. 8 predicted indications."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Clomipramine News
@@ -42,6 +42,36 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 
 ## Related News (50)
 
+### [Fitness trackers and smartwatches could spark anxiety over overwhelming healthcare systems](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTW9yd3dYZ1FuclFkOHhJU2lFcDV5eE5OWVFCcF9oODNuVmtEdXpLXzZibTI2aHpjRm9kdmRnblJ3aVZaVXF0djRTeXB6SXp2ejVSX0RqN1BvaVR5Nno2NWZrTjJ4c3VOOTBSeC1QQTJEUXp4NVZLd1J1dXo3VHo1dHJfU2ptMlhmWFhIakpYbkdMU0M0c1ZZV1FTUGlERkt0YjBONHlaUGtHY2w3RlBGVG9KWlBCVkwzY3NVX3Z6cTBzblBONFdaaTJoLVBQYzc5RGNEZWg2S2xINHpQN3Fial9GQkJ4QlNJSVE?oc=5)
+
+2026-12-05 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
+
+Source: [ScienceNorway](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTW9yd3dYZ1FuclFkOHhJU2lFcDV5eE5OWVFCcF9oODNuVmtEdXpLXzZibTI2aHpjRm9kdmRnblJ3aVZaVXF0djRTeXB6SXp2ejVSX0RqN1BvaVR5Nno2NWZrTjJ4c3VOOTBSeC1QQTJEUXp4NVZLd1J1dXo3VHo1dHJfU2ptMlhmWFhIakpYbkdMU0M0c1ZZV1FTUGlERkt0YjBONHlaUGtHY2w3RlBGVG9KWlBCVkwzY3NVX3Z6cTBzblBONFdaaTJoLVBQYzc5RGNEZWg2S2xINHpQN3Fial9GQkJ4QlNJSVE?oc=5)
+
+---
+
+### [Nvidia's 10-Q delay adds to investor anxiety over Huang testimony](https://news.google.com/rss/articles/CBMickFVX3lxTFA2bzdDSmJGZ1JfRzU0MnNQZEVPc3pyZThZLXl2WUVZLTNRVHJueEFBWGtuTmhkTXpnSW5QTW9YTVU4QnhQS3R3eWFYTTZna1U4TXkxTHZ2VF9wRG40SXR4UkpqQXNQdXRjamZUY1ZVek1KQdIBd0FVX3lxTE1wd1RXWEtPUGFEQXlwS1hkWEh3R2hYdk9BZ1hVWUZ1azY1X1JzZjZ5aDduNkFudWM0TnMxTzgxdFJLVVdBZ0ZiMndMZEV4d28tb1BiZ2g5by1BNG1FV1Y4dmM1bU5JUGdQd1luSzFuVlM0RWpvWlNn?oc=5)
+
+2026-12-05 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
+
+Source: [CNBC](https://news.google.com/rss/articles/CBMickFVX3lxTFA2bzdDSmJGZ1JfRzU0MnNQZEVPc3pyZThZLXl2WUVZLTNRVHJueEFBWGtuTmhkTXpnSW5QTW9YTVU4QnhQS3R3eWFYTTZna1U4TXkxTHZ2VF9wRG40SXR4UkpqQXNQdXRjamZUY1ZVek1KQdIBd0FVX3lxTE1wd1RXWEtPUGFEQXlwS1hkWEh3R2hYdk9BZ1hVWUZ1azY1X1JzZjZ5aDduNkFudWM0TnMxTzgxdFJLVVdBZ0ZiMndMZEV4d28tb1BiZ2g5by1BNG1FV1Y4dmM1bU5JUGdQd1luSzFuVlM0RWpvWlNn?oc=5)
+
+---
+
+### [Single-Tooth Implant Rehabilitation After Blood Pressure Reassessment in a Patient With Hypertension and Dental Anxiety: A Case Report](https://news.google.com/rss/articles/CBMiggJBVV95cUxORXFwcUt2TjdZY0pBbktiWnhheWRnaTVxejdDNVVMOFIyY1VwUDlZbTZvOVBIakFWaFM5Mk02YVAyekFMWUNPbzFCZGxkdDEtOUJRZjhkY3NMb1h2dEZRWk5qSkJJOFIxaTZjN2h1cU1RVjVzaFREeTI3dWp5eWtQTy1JbTU3SlAzUFg4eE9UQ3BOWHlvV21jcjZ6ZnBOYjJVc0pBdjNMNmZfaWN3RU1Gd3R2cnotdlVidkdPLXNab0VPY3pCWGZ0c1RaM1Bpbkd1SE9tVFVHdjQwVUJpQ1JuMjNka01FajUwRGRoaHFjVHBJQW95QkphXzJ4dnBpZVFPcVE?oc=5)
+
+2026-12-05 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiggJBVV95cUxORXFwcUt2TjdZY0pBbktiWnhheWRnaTVxejdDNVVMOFIyY1VwUDlZbTZvOVBIakFWaFM5Mk02YVAyekFMWUNPbzFCZGxkdDEtOUJRZjhkY3NMb1h2dEZRWk5qSkJJOFIxaTZjN2h1cU1RVjVzaFREeTI3dWp5eWtQTy1JbTU3SlAzUFg4eE9UQ3BOWHlvV21jcjZ6ZnBOYjJVc0pBdjNMNmZfaWN3RU1Gd3R2cnotdlVidkdPLXNab0VPY3pCWGZ0c1RaM1Bpbkd1SE9tVFVHdjQwVUJpQ1JuMjNka01FajUwRGRoaHFjVHBJQW95QkphXzJ4dnBpZVFPcVE?oc=5)
+
+---
+
 ### [Anti-anxiety drug prescribed to millions is ‘far from safe’ warns pharmacist - Cambridge News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTnA0Y0lCcENneXRobFh5VWFTS3FkYmpTeXItY05XRkFXV1N3YlNKcXFMaHVQQ2lUNlV3R2Y1T3ZEWGtMZl9hT3RqY2dMVnJURDRZeVNiNmExdlhpN2hfZ21rNGlVMi1ZbVVHMThBS0FwOG4xWGRIZGdSbjhqTzJCN1dmWHJEalhlSHVUZDZCZ0RLNW5WOUE?oc=5)
 
 2026-12-05 <span class="news-indication-tag">anxiety</span>
@@ -49,6 +79,26 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
 
 Source: [Cambridge News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTnA0Y0lCcENneXRobFh5VWFTS3FkYmpTeXItY05XRkFXV1N3YlNKcXFMaHVQQ2lUNlV3R2Y1T3ZEWGtMZl9hT3RqY2dMVnJURDRZeVNiNmExdlhpN2hfZ21rNGlVMi1ZbVVHMThBS0FwOG4xWGRIZGdSbjhqTzJCN1dmWHJEalhlSHVUZDZCZ0RLNW5WOUE?oc=5) · [Edinburgh Live](https://news.google.com/rss/articles/CBMingFBVV95cUxNMjJ1V1h0cDNyQXdaUXFHV0xYTlRkQ1k2RkxMOVJKcjFiNFpXWVNaRGFNTF9GVm1xUWx5UUdyVW9iUWRLSVZqVmVoaU8yVWJ5S2R6QnV6cElkb3RHT3BkSXV4bG5CQ3llWHhtVFgxcVJEMkd6aU5rVUdBNFFWeU9yeDZTZUtRTDBBSmc0Zkw3YXlyMlhDYjByVnhpU09Bdw?oc=5) · [Leeds Live](https://news.google.com/rss/articles/CBMimgFBVV95cUxQX0lkbFJPSml0LUI0TzNKLXgzSHJ6ZGJ2ZmRXcmRxcnVSbUN2SUFhOHJHWkVFd012R3BMdVpNY1JVZ1JvcDUtT2dlWG9YdW03VF9YakJOZkMwMFMzS3A1V3FDU083NFN0QUZqWnNFZG9vRjJEOXRzNUJMUnBDX2lWeGFfNl8zZk04MUN4OW9MYVNhWExWakVqeENB?oc=5)
+
+---
+
+### [How to recognize and treat separation anxiety in dogs](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDJvZ09aY2N2WmU1WWd5OWpzUXpYS1d0a3hFWHIzcm5KS2ZrRGg1d0V4RlVVVDVBXzk0TE5aZGdGVmZIcDFyUmhfcTZKQ3ZLSl8zMXJFZ3NHT2R4QnYwUVhQb0JsYU9WRDJrT3FFRC1EOXIxLTUtV3ByRS1UWlg4b0JXd0hodFVs?oc=5)
+
+2026-12-05 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
+
+Source: [DVM360](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDJvZ09aY2N2WmU1WWd5OWpzUXpYS1d0a3hFWHIzcm5KS2ZrRGg1d0V4RlVVVDVBXzk0TE5aZGdGVmZIcDFyUmhfcTZKQ3ZLSl8zMXJFZ3NHT2R4QnYwUVhQb0JsYU9WRDJrT3FFRC1EOXIxLTUtV3ByRS1UWlg4b0JXd0hodFVs?oc=5)
+
+---
+
+### [How ADHD Treatment Could Reduce The Risk Of Life-Threatening Health Outcomes - Blavity News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWdQYndtM2NzZmo4MFV5TVdJNWRSTlAwaks3LW1kNmRSNkxJeUp5U3lTN3M4UmZsZTN5enRaUlJYZENWZlFPajFVTTNCaFRrZ01pUnNBbFFaNy1mZHVmSWhkSWcyWThVTm03azB0Vml3M2tUV2JPQW4tVVpLOHFqbTNiWTZudw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [Blavity News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWdQYndtM2NzZmo4MFV5TVdJNWRSTlAwaks3LW1kNmRSNkxJeUp5U3lTN3M4UmZsZTN5enRaUlJYZENWZlFPajFVTTNCaFRrZ01pUnNBbFFaNy1mZHVmSWhkSWcyWThVTm03azB0Vml3M2tUV2JPQW4tVVpLOHFqbTNiWTZudw?oc=5)
 
 ---
 
@@ -62,6 +112,76 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMipAFBVV95cUx
 
 ---
 
+### [Election Anxiety Prayer: Find Peace in Uncertain Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUk9ELUdNelBsNUNqeHRYQmlualV0MklkWXRXTk9wVVRrNXA2Uk1pdHlnU3hYd2dTb1Y5MG0xRUZLeE4wcFdCelM0MEN2OTBDQURlTU4xaHNNZGMtOTd3TlN6bmZZaURZUVFiTlJUN3llTlBXTnJPZVMtZE5qM0lQUDdkMUIyQ0l5ZkhzVlp4RGFaeklLUUc1cXNkR1JfLVZEbzlMb0lDYWxjM0xIUTc2Mw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
+
+Source: [Crosswalk.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUk9ELUdNelBsNUNqeHRYQmlualV0MklkWXRXTk9wVVRrNXA2Uk1pdHlnU3hYd2dTb1Y5MG0xRUZLeE4wcFdCelM0MEN2OTBDQURlTU4xaHNNZGMtOTd3TlN6bmZZaURZUVFiTlJUN3llTlBXTnJPZVMtZE5qM0lQUDdkMUIyQ0l5ZkhzVlp4RGFaeklLUUc1cXNkR1JfLVZEbzlMb0lDYWxjM0xIUTc2Mw?oc=5)
+
+---
+
+### [Bitcoin tumbles below $50,000 as AI advances spread anxiety about the security of cryptocurrencies - Tech Xplore](https://news.google.com/rss/articles/CBMijgFBVV95cUxOak4tS3cwLXIwcS0wQ1E1c2YyeldueEhXYjIxMnBDMW4ta0Z2LWZRY0RaRFV4R2h3MnFta1NudzYzT3J1YzZPaTRJX0xDT1Zsb0U2YjI3N0stVEkyNlE3ZXo3RFdQLWhfZTNLczlZUG82OVF3N1RuVU8wci0tTk8xX2NCLWVubUtRQWVJaFBR?oc=5)
+
+2026-12-05 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
+
+Source: [Tech Xplore](https://news.google.com/rss/articles/CBMijgFBVV95cUxOak4tS3cwLXIwcS0wQ1E1c2YyeldueEhXYjIxMnBDMW4ta0Z2LWZRY0RaRFV4R2h3MnFta1NudzYzT3J1YzZPaTRJX0xDT1Zsb0U2YjI3N0stVEkyNlE3ZXo3RFdQLWhfZTNLczlZUG82OVF3N1RuVU8wci0tTk8xX2NCLWVubUtRQWVJaFBR?oc=5)
+
+---
+
+### [Video: How Jesse Eisenberg Deals With Guilt and Anxiety - The New York Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxQSFFpeHA1THRwWGY4UlczSnZjSVBCVVR0T2lNQ1lKRzVHbkFwOGdzTjFUQTdtUFV1dmZtYmtDQ2xCM0Y0N0dnVEpWRkxLbmR4TjM1b2dydUxpRGI1bDJJSjBXVkY3LTdOMTlWOTItaWRFaXd2cExHaFJyLWZLcUV5Q0VRc29HMjhrR2FRcXFwRFdrVDlM?oc=5)
+
+2026-12-05 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
+
+Source: [The New York Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxQSFFpeHA1THRwWGY4UlczSnZjSVBCVVR0T2lNQ1lKRzVHbkFwOGdzTjFUQTdtUFV1dmZtYmtDQ2xCM0Y0N0dnVEpWRkxLbmR4TjM1b2dydUxpRGI1bDJJSjBXVkY3LTdOMTlWOTItaWRFaXd2cExHaFJyLWZLcUV5Q0VRc29HMjhrR2FRcXFwRFdrVDlM?oc=5)
+
+---
+
+### [Experts Weigh In on Whether Anxiety Rings Actually Work or If They Fail to Tackle the Root Cause - Trend Hunter](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZFN4ektuOENNajIwTkVuOFBiZGNZRjE4b2psaGNnU2xYVVhHY1Q2amk5U3V6SmI1NlJhQlZPdUYwUHFZN054a0N4TU1raTZsdm5rMXFFZlJKZE0wdk1hVzJ6RFNvNmlJTng5bHFOZ0o4WVNPb0JlYkctX3g2bmpaRnBMdkhKbWZuR1JlVTV4a05WQVhZS2pnV2ZXTktLQkk?oc=5)
+
+2026-12-05 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
+
+Source: [Trend Hunter](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZFN4ektuOENNajIwTkVuOFBiZGNZRjE4b2psaGNnU2xYVVhHY1Q2amk5U3V6SmI1NlJhQlZPdUYwUHFZN054a0N4TU1raTZsdm5rMXFFZlJKZE0wdk1hVzJ6RFNvNmlJTng5bHFOZ0o4WVNPb0JlYkctX3g2bmpaRnBMdkhKbWZuR1JlVTV4a05WQVhZS2pnV2ZXTktLQkk?oc=5)
+
+---
+
+### [Jung Hyung-don Leaves ‘Please Take Care of My Refrigerator’ Due to Anxiety Disorder... ‘It Was Originally Ahn Jung-hwan’s’](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jcU1EUFNIQzJNUWN3UWpZNmZPTEtTUGp3UDBURTZpek9Fa1lwQXdSYklGbGZXMlFfRThZVW1NNnBkVEdDSWhCd2lPbnFCaUZ2a3BHNGtRY2dnUFJHLXhtTDZsTQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">anxiety disorder</span>
+
+<span class="news-basis">Link: “anxiety disorder” → predicted indication “anxiety disorder” (L1)</span>
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jcU1EUFNIQzJNUWN3UWpZNmZPTEtTUGp3UDBURTZpek9Fa1lwQXdSYklGbGZXMlFfRThZVW1NNnBkVEdDSWhCd2lPbnFCaUZ2a3BHNGtRY2dnUFJHLXhtTDZsTQ?oc=5)
+
+---
+
+### [Forget Range Anxiety. EV Drivers Are Apparently Facing 'Hot Dog Anxiety’](https://news.google.com/rss/articles/CBMigAFBVV95cUxNeEN2MlM5OFBxdDdXck5fVFJDS013YktJMXJpbXpJMl9FcHJaamp0YTg1QnMwOW5idFFDbHpHRDByZEhrdUxKMjQ3U3htOWNHQ1BZMzhPdXdBamdCeGpTdHhGcG5uUDhyN0VobUNCSkphUzdPTmlLRElGVTdkYnk3Rw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
+
+Source: [InsideEVs](https://news.google.com/rss/articles/CBMigAFBVV95cUxNeEN2MlM5OFBxdDdXck5fVFJDS013YktJMXJpbXpJMl9FcHJaamp0YTg1QnMwOW5idFFDbHpHRDByZEhrdUxKMjQ3U3htOWNHQ1BZMzhPdXdBamdCeGpTdHhGcG5uUDhyN0VobUNCSkphUzdPTmlLRElGVTdkYnk3Rw?oc=5)
+
+---
+
+### [Anxiety Rings Are Gen Z’s Everyday Stress Tool: Here's Why - Trend Hunter](https://news.google.com/rss/articles/CBMinwFBVV95cUxOc1dqSDVxa2pXbHhBS3RmSjFuSlQ5emZycDEycFdhcUx0c2l2Q2RIc2Vvc2xHQWZ2cl9FeUZ6OVJhSGxwd0M0NEFKVXVnTlhqT3E0c3lWa2x6VkxubDEtWE1lMGVJNThzejN2Wmd3eHBLTGFJZHZ5ZlFIYi01SlBxQ3pJUmozS3Q5WTZsUEpvNXQ1TWRvbzJDMUFvMFhYU00?oc=5)
+
+2026-12-05 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
+
+Source: [Trend Hunter](https://news.google.com/rss/articles/CBMinwFBVV95cUxOc1dqSDVxa2pXbHhBS3RmSjFuSlQ5emZycDEycFdhcUx0c2l2Q2RIc2Vvc2xHQWZ2cl9FeUZ6OVJhSGxwd0M0NEFKVXVnTlhqT3E0c3lWa2x6VkxubDEtWE1lMGVJNThzejN2Wmd3eHBLTGFJZHZ5ZlFIYi01SlBxQ3pJUmozS3Q5WTZsUEpvNXQ1TWRvbzJDMUFvMFhYU00?oc=5)
+
+---
+
 ### [Flintshire author's ADHD diagnosis inspired challenge to idea of 'normal' - Wrexham and Flintshire News, Sport, Events | The Leader](https://news.google.com/rss/articles/CBMioAFBVV95cUxQRk8yLUI0S040SHJjS05qbDZJTzlBeC1wSmhySVN3UkxfRlVCSHhOYVV3VWN3bWVzVzVvQlNnaThWeUJNT0YzRXo0RUpwX2tDVW5palk0Um5NWjIxNWdkYmREbXZQbEdmbkRBUTJnTzI3cldTZTV3aTVqY2dqSlMyWERfU19BQ2VhX1g3RHpVOUJFLUU3S0ZodDItMG9VZHhC?oc=5)
 
 2026-12-05 <span class="news-indication-tag">ADHD</span>
@@ -69,6 +189,16 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMipAFBVV95cUx
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [Wrexham and Flintshire News, Sport, Events | The Leader](https://news.google.com/rss/articles/CBMioAFBVV95cUxQRk8yLUI0S040SHJjS05qbDZJTzlBeC1wSmhySVN3UkxfRlVCSHhOYVV3VWN3bWVzVzVvQlNnaThWeUJNT0YzRXo0RUpwX2tDVW5palk0Um5NWjIxNWdkYmREbXZQbEdmbkRBUTJnTzI3cldTZTV3aTVqY2dqSlMyWERfU19BQ2VhX1g3RHpVOUJFLUU3S0ZodDItMG9VZHhC?oc=5)
+
+---
+
+### [Jung Hyung-don Cites Anxiety for Exit, Says Ahn Jung-hwan Had Role First](https://news.google.com/rss/articles/CBMigwFBVV95cUxQMVNSMGhYdW9UbDRENExlTXg3aTJmdTlXTmlJWS0tZGlySno2WHpkWnpmWGVEd0NrcEdBMk9QaEp2WEsxci1IUm1WTEhid1VheG1jWkJKU1hrelVYNDNVQnY2ZTNMWDRLcExNcWcycE9lWnRaSEx3OVJPcmR3bEpmTk82MA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxQMVNSMGhYdW9UbDRENExlTXg3aTJmdTlXTmlJWS0tZGlySno2WHpkWnpmWGVEd0NrcEdBMk9QaEp2WEsxci1IUm1WTEhid1VheG1jWkJKU1hrelVYNDNVQnY2ZTNMWDRLcExNcWcycE9lWnRaSEx3OVJPcmR3bEpmTk82MA?oc=5)
 
 ---
 
@@ -89,6 +219,16 @@ Source: [The Sun](https://news.google.com/rss/articles/CBMigwFBVV95cUxPcFZqbHFKU
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE05azlXT0ZIRlhtbDdPMTVaYmdnQ1c0ckI4bkFGRFczN1kwWXNJWjk2bnFSUVVvZ0ZnbDBmRk85NmZYZWJqLXZjQmNoQkkwbHJBYTNr?oc=5) · [People.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNemJ0VDhrUzJ0cFNLSXQ4bUY3Qmx2eGZhM2VvMWx3ODctRXVKYmJJeXdXdUgwN29WTHZjVWlrb1RPVk5OeEZQZzJMREpKc1V3MmtNQUVqNVN4X09fTFh0WC0tRXlLU2gtaVBXeWhzQWJvVHhwTFdJRkdheUtEYzk4Y0ZNMFRNTS1zSnVfd01HZkRndkpRUkZfLVBZLVZYNzg4bGNMaVlna0d5VDg?oc=5)
+
+---
+
+### [A Video Game Is Being Tested as an Anxiety Treatment for Teens: What to Know - Trend Hunter](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUEVGQVhwTkJ3U3hjakxuUzVWRDA2dndUSU15TU1sUU42MUxkTHBTdlVlUk9vT3pGZkwwMnN3Vy1VRkRWZ2hZWVFiWW5qZU0xOENjVC1id1J6RXlzd0w0eElqMi0xMWhsdEdlbE9hblJWMklaQ2FEZ1ZQcEhJN0xhd0JldkxUcVp2eE5aX3ktRk0tdXQ4NHNtb0RYR2p6Tld1Q0g2dTNvZnc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
+
+Source: [Trend Hunter](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUEVGQVhwTkJ3U3hjakxuUzVWRDA2dndUSU15TU1sUU42MUxkTHBTdlVlUk9vT3pGZkwwMnN3Vy1VRkRWZ2hZWVFiWW5qZU0xOENjVC1id1J6RXlzd0w0eElqMi0xMWhsdEdlbE9hblJWMklaQ2FEZ1ZQcEhJN0xhd0JldkxUcVp2eE5aX3ktRk0tdXQ4NHNtb0RYR2p6Tld1Q0g2dTNvZnc?oc=5)
 
 ---
 
@@ -129,6 +269,16 @@ Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMi
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
 
 Source: [www.heart.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
+
+---
+
+### [Nearly 8% of U.S. Adults Report an ADHD Diagnosis, Rising to 14.7% Among Those Ages 18 to 24](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjF2R0QxLWhNVWpVSU01Y2RYeUZkbk1iUTlXcElpd0FBNHduc09FNVExZ2NPWWl5anBTXzNIdUp5MnhYQWhZWjNlZDNxcm85TmtGRGVTcHctdHNHa0N4VkFkallrM0pWNFh3VzBZSGpWOTV4dUU3bExNdDk1UWtCWWRGNmc3eXpYcHVxSmRUZWFmZGZ5d3kyQUd1ckg5cGpfWWVfaHMtcXVvc1Awc3BUZEdsT0U?oc=5)
+
+2026-12-04 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [inkl](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjF2R0QxLWhNVWpVSU01Y2RYeUZkbk1iUTlXcElpd0FBNHduc09FNVExZ2NPWWl5anBTXzNIdUp5MnhYQWhZWjNlZDNxcm85TmtGRGVTcHctdHNHa0N4VkFkallrM0pWNFh3VzBZSGpWOTV4dUU3bExNdDk1UWtCWWRGNmc3eXpYcHVxSmRUZWFmZGZ5d3kyQUd1ckg5cGpfWWVfaHMtcXVvc1Awc3BUZEdsT0U?oc=5)
 
 ---
 
@@ -302,6 +452,16 @@ Source: [Benefits and Pensions Monitor](https://news.google.com/rss/articles/CBM
 
 ---
 
+### [Friendly Recovery Center Publishes New Resource on Anxiety-Related Chest Tightness and Outpatient Care - citybuzz -](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUGVkanVfVk1pWUVrUVViYkJEdG9oMHMxNjc0cE5RTjZKZDdkSXdtZ2wxZXVaSFZWWWVwYWZ5R2xDelNhVFVRTWZHNWdNcDdobEYzWlBINkI2ZFlVLUlnZzc3Y3RCRzRjRkZLRUpmdmxWTE5HbVVXZzFaSVRMajhpci13RFhoMktfMEVGWVVDajFYTVFNaWJzbFJiTWQ2STl3U2wyS25JX09wOHNoNzdBYzdJMTZrRnY3ci1zMkU2R2psbF9wMGQydXFPVEJ0TmVnb0ppNw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
+
+Source: [citybuzz -](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUGVkanVfVk1pWUVrUVViYkJEdG9oMHMxNjc0cE5RTjZKZDdkSXdtZ2wxZXVaSFZWWWVwYWZ5R2xDelNhVFVRTWZHNWdNcDdobEYzWlBINkI2ZFlVLUlnZzc3Y3RCRzRjRkZLRUpmdmxWTE5HbVVXZzFaSVRMajhpci13RFhoMktfMEVGWVVDajFYTVFNaWJzbFJiTWQ2STl3U2wyS25JX09wOHNoNzdBYzdJMTZrRnY3ci1zMkU2R2psbF9wMGQydXFPVEJ0TmVnb0ppNw?oc=5)
+
+---
+
 ### [Journal Club: Noninvasive brain stimulation might be useful for treating ADHD - Contemporary Pediatrics](https://news.google.com/rss/articles/CBMivAFBVV95cUxNSGJnb2JJYkJRTDk3YlZHY3ZsWkJYbUs4QkpmSXB5eHBDR2dIRmV6blAzUnNyeFZ3ektEZko1azF1dTdlU0RiWEU4amlpeDV2ZVd6cUxuMjVUTFJWdG5PcThwcEJRcnFtNmZqRkVRX3lzR0thVWREZlZ6ODA2RWc4YWNGUGFQYno4VW4waW1ydUtaRkJ3c19zRnhGdW55UWNUM2dTSXprTTMwMUJhMzhERk9qN1RLUnJPdm9hWg?oc=5)
 
 2026-12-02 <span class="news-indication-tag">ADHD</span>
@@ -379,166 +539,6 @@ Source: [The Hollywood Reporter](https://news.google.com/rss/articles/CBMipgFBVV
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GN0JzUXZjeGpZRjFDU25IalJzMDdZR0U3bzVSR3B4QVBqaDZpdG5Uci1KdEpTaE13U3pxdkp3UUwwc0xKNC12MnV6LXEyYllBWUVUQmVmN3lSNU9E?oc=5)
-
----
-
-### [Stuttering and ADHD: Revisiting an Overlooked Comorbidity in Adults - Psychiatric Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxNT1puQ2xwdHVoUHlUYXZPY05vUlVnLUhGazV6aHdDYVdwcUtRMXFrNjRsOGJpRU4tVmJ2TGFWbldYZ180TnRoNDBvLTlFc2ZGbDBlRG9aMTVmdXpmbmVnNVBRM2dsRndsZGxnazlWUlhkaGJlRkFZaFI5Mk9lTExnVnRuR0V1TU04MnU4dnZ3TjFKWHd0V0JmV3NnSlpRVXpwclV4U1M1TQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMipwFBVV95cUxNT1puQ2xwdHVoUHlUYXZPY05vUlVnLUhGazV6aHdDYVdwcUtRMXFrNjRsOGJpRU4tVmJ2TGFWbldYZ180TnRoNDBvLTlFc2ZGbDBlRG9aMTVmdXpmbmVnNVBRM2dsRndsZGxnazlWUlhkaGJlRkFZaFI5Mk9lTExnVnRuR0V1TU04MnU4dnZ3TjFKWHd0V0JmV3NnSlpRVXpwclV4U1M1TQ?oc=5)
-
----
-
-### [Anxiety and Depression Together: What the Research Says About Treating Both at Once](https://news.google.com/rss/articles/CBMisAFBVV95cUxNaHMzdDRMMFE0RzFyUWVfbmxJY1BPSElhdTFTQ0lDdl84M1ZxcnM4djZSVnNnQU1RaXQtT2dKUjF5aG95aGZnaDAxMkZ0MklGb3lSYkMxR0tEeVlHR294UUN3ZEVROEZSNlg1djFsZW9reUJwLU1TRDNjS3VpRzlXUEVDUWxfUllsU3NoQ2RRODJNVnVQSW4yWFdKVFRNalJJZEVlRkVWQVB3bUtCdWpnbQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
-
-Source: [MedicalResearch.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxNaHMzdDRMMFE0RzFyUWVfbmxJY1BPSElhdTFTQ0lDdl84M1ZxcnM4djZSVnNnQU1RaXQtT2dKUjF5aG95aGZnaDAxMkZ0MklGb3lSYkMxR0tEeVlHR294UUN3ZEVROEZSNlg1djFsZW9reUJwLU1TRDNjS3VpRzlXUEVDUWxfUllsU3NoQ2RRODJNVnVQSW4yWFdKVFRNalJJZEVlRkVWQVB3bUtCdWpnbQ?oc=5)
-
----
-
-### [Managing Holiday Stress: The holiday season is often associated with joy, celebration and time spent with loved ones. But for many people, it can also bring feelings of stress, anxiety, grief and loneliness. Nearly 2 in 5 adults report higher stress levels during th](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfQUp1c1F3bC1icnZfT2MxZXlhVEFxU0tVNThoMVJab25Va0x3dm5nSnZfeXpCa29YYXQ4U09nUGdYM2FfZUI2bWJHTWlkTTVEMXc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
-
-Source: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfQUp1c1F3bC1icnZfT2MxZXlhVEFxU0tVNThoMVJab25Va0x3dm5nSnZfeXpCa29YYXQ4U09nUGdYM2FfZUI2bWJHTWlkTTVEMXc?oc=5)
-
----
-
-### [Pantone’s color of the year is an antidote to American anxiety - The Washington Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxPWHJnajU4TmpWWGZON3JIdDRZUWc5eDdoRkFYTkg0X0NqaW5uYnNhaE5DOFdQSEdPYVozS1B3aDlmM1hrVE4wU0E5cUI0dU1WVHhuZEJNWTFvbjJ3WlJIMFlha3JBajBELS1SVl9rTThOZVd4cVdibkF2b3kxYkcxVjN5Y2VNejk4UnJHdFFnRXA5dm1KcGVXRlN2aGNDSTFhNjJHNlp0SmJEeXhvTUFXUDdR?oc=5)
-
-2026-12-02 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
-
-Source: [The Washington Post](https://news.google.com/rss/articles/CBMisgFBVV95cUxPWHJnajU4TmpWWGZON3JIdDRZUWc5eDdoRkFYTkg0X0NqaW5uYnNhaE5DOFdQSEdPYVozS1B3aDlmM1hrVE4wU0E5cUI0dU1WVHhuZEJNWTFvbjJ3WlJIMFlha3JBajBELS1SVl9rTThOZVd4cVdibkF2b3kxYkcxVjN5Y2VNejk4UnJHdFFnRXA5dm1KcGVXRlN2aGNDSTFhNjJHNlp0SmJEeXhvTUFXUDdR?oc=5)
-
----
-
-### [Silo Pharma Secures U.S. Patent Allowance for Intranasal PTSD Drug Candidate SPC-15, Expanding Claims Across Multiple Anxiety Disorders - The Manila Times](https://news.google.com/rss/articles/CBMirwJBVV95cUxQcVJiV29Hc0ZsQ3BCMExlQzI2VnpKX1hSc3N0TUVINzVWRVI1NlJJaUFVejVFQ1FUMVVfaXVGWl8tRUVUSXRwLVViWEFkeFJmUjdxM0d6YzJvMzZpbS0wSFN1SmV2TElhUXVpMDZwa2Y1U3V0NGJIZ0RtX0lZRm11SEtZMlk5anBYZ2FrbE0zd0hPdmNkUG04WVkyT2FCTV9hWWd5TmcyYXRkcm15QWxMQ2RkY0dOY0N2bENhUlBGby1Qam52ZVJkblpxdjRYNXg4TzhHaDZxa1ZNb2tBcHczaTBkQWZ1ZXo1STdpanlUWTN2Y3JnR3piX0tDcEJfc2FUcjVKT0JFenJIZ2ZUV05SU2xfdXBwLUMxb3JTTDF6b0NKV3d6OTRpLU1nd0ltdVnSAbQCQVVfeXFMUDZYMlQxN2w1THRfWmhVUUdiZkpic2lBcWZTQUhkZUltUlpuamVPWTA2MmtDUHYtdW01dXhPbnlsaFRHajB3MkZ2NWREWGFVdUtJb3RfU3k1TmpILUhnY2puLTRHQ042WDlFdmFBdW8yZ0xZV1JlWXo1NHhzUzhzeDN0dTJycFBKS2tNbmt0LWJ3Y19ULU1CMVBBX1daN2N5cTl6RFJTaWp4Ui01c0lCemgycFlaZFB2WUI3VGkyc3VjZ1JZa0NYNjdnLXdlVF9nTUtFYzBtZkpONURMSXRBeGEyS0ptNXBTV2k1NFZNY2drby0zdTFqanZkTDAweDBoaTNoQjFHWUg4Y2FqSnVLTFJaMDFxbU12ZDBvQTZWV3dSOXJGVzFJXzFTWFRIREtvOUJXS0k?oc=5)
-
-2026-12-02 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMirwJBVV95cUxQcVJiV29Hc0ZsQ3BCMExlQzI2VnpKX1hSc3N0TUVINzVWRVI1NlJJaUFVejVFQ1FUMVVfaXVGWl8tRUVUSXRwLVViWEFkeFJmUjdxM0d6YzJvMzZpbS0wSFN1SmV2TElhUXVpMDZwa2Y1U3V0NGJIZ0RtX0lZRm11SEtZMlk5anBYZ2FrbE0zd0hPdmNkUG04WVkyT2FCTV9hWWd5TmcyYXRkcm15QWxMQ2RkY0dOY0N2bENhUlBGby1Qam52ZVJkblpxdjRYNXg4TzhHaDZxa1ZNb2tBcHczaTBkQWZ1ZXo1STdpanlUWTN2Y3JnR3piX0tDcEJfc2FUcjVKT0JFenJIZ2ZUV05SU2xfdXBwLUMxb3JTTDF6b0NKV3d6OTRpLU1nd0ltdVnSAbQCQVVfeXFMUDZYMlQxN2w1THRfWmhVUUdiZkpic2lBcWZTQUhkZUltUlpuamVPWTA2MmtDUHYtdW01dXhPbnlsaFRHajB3MkZ2NWREWGFVdUtJb3RfU3k1TmpILUhnY2puLTRHQ042WDlFdmFBdW8yZ0xZV1JlWXo1NHhzUzhzeDN0dTJycFBKS2tNbmt0LWJ3Y19ULU1CMVBBX1daN2N5cTl6RFJTaWp4Ui01c0lCemgycFlaZFB2WUI3VGkyc3VjZ1JZa0NYNjdnLXdlVF9nTUtFYzBtZkpONURMSXRBeGEyS0ptNXBTV2k1NFZNY2drby0zdTFqanZkTDAweDBoaTNoQjFHWUg4Y2FqSnVLTFJaMDFxbU12ZDBvQTZWV3dSOXJGVzFJXzFTWFRIREtvOUJXS0k?oc=5)
-
----
-
-### [Silo Pharma Secures U.S. Patent Allowance for Intranasal PTSD Drug Candidate SPC-15, Expanding Claims Across Multiple Anxiety Disorders - The Manila Times](https://news.google.com/rss/articles/CBMitAJBVV95cUxQNlgyVDE3bDVMdF9aaFVRR2JmSmJzaUFxZlNBSGRlSW1SWm5qZU9ZMDYya0NQdi11bTV1eE9ueWxoVEdqMHcyRnY1ZERYYVV1S0lvdF9TeTVOakgtSGdjam4tNEdDTjZYOUV2YUF1bzJnTFlXUmVZejU0eHNTOHN4M3R1MnJwUEpLa01ua3QtYndjX1QtTUIxUEFfV1o3Y3lxOXpEUlNpanhSLTVzSUJ6aDJwWVpkUHZZQjdUaTJzdWNnUllrQ1g2N2ctd2VUX2dNS0VjMG1mSk41RExJdEF4YTJLSm01cFNXaTU0Vk1jZ2tvLTN1MWpqdmRMMDB4MGhpM2hCMUdZSDhjYWpKdUtMUlowMXFtTXZkMG9BNlZXd1I5ckZXMUlfMVNYVEhES285QldLSdIBtAJBVV95cUxQNlgyVDE3bDVMdF9aaFVRR2JmSmJzaUFxZlNBSGRlSW1SWm5qZU9ZMDYya0NQdi11bTV1eE9ueWxoVEdqMHcyRnY1ZERYYVV1S0lvdF9TeTVOakgtSGdjam4tNEdDTjZYOUV2YUF1bzJnTFlXUmVZejU0eHNTOHN4M3R1MnJwUEpLa01ua3QtYndjX1QtTUIxUEFfV1o3Y3lxOXpEUlNpanhSLTVzSUJ6aDJwWVpkUHZZQjdUaTJzdWNnUllrQ1g2N2ctd2VUX2dNS0VjMG1mSk41RExJdEF4YTJLSm01cFNXaTU0Vk1jZ2tvLTN1MWpqdmRMMDB4MGhpM2hCMUdZSDhjYWpKdUtMUlowMXFtTXZkMG9BNlZXd1I5ckZXMUlfMVNYVEhES285QldLSQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
-
-Source: [The Manila Times](https://news.google.com/rss/articles/CBMitAJBVV95cUxQNlgyVDE3bDVMdF9aaFVRR2JmSmJzaUFxZlNBSGRlSW1SWm5qZU9ZMDYya0NQdi11bTV1eE9ueWxoVEdqMHcyRnY1ZERYYVV1S0lvdF9TeTVOakgtSGdjam4tNEdDTjZYOUV2YUF1bzJnTFlXUmVZejU0eHNTOHN4M3R1MnJwUEpLa01ua3QtYndjX1QtTUIxUEFfV1o3Y3lxOXpEUlNpanhSLTVzSUJ6aDJwWVpkUHZZQjdUaTJzdWNnUllrQ1g2N2ctd2VUX2dNS0VjMG1mSk41RExJdEF4YTJLSm01cFNXaTU0Vk1jZ2tvLTN1MWpqdmRMMDB4MGhpM2hCMUdZSDhjYWpKdUtMUlowMXFtTXZkMG9BNlZXd1I5ckZXMUlfMVNYVEhES285QldLSdIBtAJBVV95cUxQNlgyVDE3bDVMdF9aaFVRR2JmSmJzaUFxZlNBSGRlSW1SWm5qZU9ZMDYya0NQdi11bTV1eE9ueWxoVEdqMHcyRnY1ZERYYVV1S0lvdF9TeTVOakgtSGdjam4tNEdDTjZYOUV2YUF1bzJnTFlXUmVZejU0eHNTOHN4M3R1MnJwUEpLa01ua3QtYndjX1QtTUIxUEFfV1o3Y3lxOXpEUlNpanhSLTVzSUJ6aDJwWVpkUHZZQjdUaTJzdWNnUllrQ1g2N2ctd2VUX2dNS0VjMG1mSk41RExJdEF4YTJLSm01cFNXaTU0Vk1jZ2tvLTN1MWpqdmRMMDB4MGhpM2hCMUdZSDhjYWpKdUtMUlowMXFtTXZkMG9BNlZXd1I5ckZXMUlfMVNYVEhES285QldLSQ?oc=5)
-
----
-
-### [Silo Pharma Receives USPTO Notice of Allowance for SPC-15 Patent Covering Stress-Related Anxiety and PTSD Prevention - Quiver Quantitative](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWkV0VGpoeldfeE1xTWNhdHdrd21nSUN2cEZyQXhrMGVtMDVFc01RTGtSdkxZZlJuYzdRaC1aYmVzbUpmbG04cEpKcTZsRkxVMm95eHl4dHhCNW9kaC00REdldVVhZ0tEbFlMRWcySV93WHg4QlZSbjhUaU1QajVuTDZEQzliT295NWJXYmt5YlhjRmg0a25lTzFsUG1JQWNDdURoSnN4aTcxYzNiRHpQR1J2MkhyWW8xWFpfNDVOQUxhTVBMUXg4ZXFEcVVNQ09vZG5xdDlGd2ZoMThOeG4yZTFDZw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
-
-Source: [Quiver Quantitative](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWkV0VGpoeldfeE1xTWNhdHdrd21nSUN2cEZyQXhrMGVtMDVFc01RTGtSdkxZZlJuYzdRaC1aYmVzbUpmbG04cEpKcTZsRkxVMm95eHl4dHhCNW9kaC00REdldVVhZ0tEbFlMRWcySV93WHg4QlZSbjhUaU1QajVuTDZEQzliT295NWJXYmt5YlhjRmg0a25lTzFsUG1JQWNDdURoSnN4aTcxYzNiRHpQR1J2MkhyWW8xWFpfNDVOQUxhTVBMUXg4ZXFEcVVNQ09vZG5xdDlGd2ZoMThOeG4yZTFDZw?oc=5)
-
----
-
-### [Anxiety increases the risk of stroke by 71%: Heart patients should not be complacent.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQdEV0YVF5WkEzMFFYVDlXWlNhOHJ6NmtCLS1YZFhLMEFlc0VnMFVydFE5d0d5NFVYZUZpWldZZkluWjROVkFPOFJJc01EMWpZREpYR2ZqNmEwOWZGZm9UcnBHRUtJXzhPdHV5MVJWYVd1RE1tRElTemItTWwzWXVFMkdQUlh0T25uV2xnaE9CT0s?oc=5)
-
-2026-12-02 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQdEV0YVF5WkEzMFFYVDlXWlNhOHJ6NmtCLS1YZFhLMEFlc0VnMFVydFE5d0d5NFVYZUZpWldZZkluWjROVkFPOFJJc01EMWpZREpYR2ZqNmEwOWZGZm9UcnBHRUtJXzhPdHV5MVJWYVd1RE1tRElTemItTWwzWXVFMkdQUlh0T25uV2xnaE9CT0s?oc=5)
-
----
-
-### [Multimodal attention model predicts depression and anxiety on public interview datasets](https://news.google.com/rss/articles/CBMisgFBVV95cUxQOVdOSVN1SWNycXhXQ1R5R1Q4cm54ZFAtYkpKeVVoR05GNVVfX0lzMUlIa3ZZODdnRjFlSkN5N3FaMzlEQ2s5N0N3Z2E5YmZMYnBmR3hyMC1fNkxsUGhyUW5DcVBUVFJ0TWwwalhrVDA1bjhqR2FHXzJBTTRpN0RGLW81UVJhQjEwVks1VHhBbmEzMlV0Ym4tRWxFdk5uVm5EN2luNzhpWlFVVHYxRWxrQ0hB?oc=5)
-
-2026-12-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxQOVdOSVN1SWNycXhXQ1R5R1Q4cm54ZFAtYkpKeVVoR05GNVVfX0lzMUlIa3ZZODdnRjFlSkN5N3FaMzlEQ2s5N0N3Z2E5YmZMYnBmR3hyMC1fNkxsUGhyUW5DcVBUVFJ0TWwwalhrVDA1bjhqR2FHXzJBTTRpN0RGLW81UVJhQjEwVks1VHhBbmEzMlV0Ym4tRWxFdk5uVm5EN2luNzhpWlFVVHYxRWxrQ0hB?oc=5)
-
----
-
-### [Network Analysis Links Anxiety, Sleep, and FSH in Women With Depression](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRGtZTTNIN29JV0tQaXRKVlVZaXJONEk3Tnd1bk9YeHZPaG1PcHlTanhvQ0hxNUpVQ1NNY2NuZjJLOGhqY29aRWdNQXJLaEtlajNlQ2NMc0NyTDU3MGNHd3k0ejRIOGhXODhlRzI0aXlMNTd0WUp3Q21kbXlWanFoWm5DcmRVa2xDQ29iY2lsaUtZYmFYaHRNMHB3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRGtZTTNIN29JV0tQaXRKVlVZaXJONEk3Tnd1bk9YeHZPaG1PcHlTanhvQ0hxNUpVQ1NNY2NuZjJLOGhqY29aRWdNQXJLaEtlajNlQ2NMc0NyTDU3MGNHd3k0ejRIOGhXODhlRzI0aXlMNTd0WUp3Q21kbXlWanFoWm5DcmRVa2xDQ29iY2lsaUtZYmFYaHRNMHB3?oc=5)
-
----
-
-### [Sleep markers associated with cognitive decline in anxiety and insomnia cohort](https://news.google.com/rss/articles/CBMipgFBVV95cUxQS3ZXa1pIci1lTHBibnpwUlE0YTFaQllxOENvZm9MUFY5VE5oX1FQQnZxNG9CSHRuUjduY2ZBVWZvUEppRS0xSk8zSnN6dGhmY3EtY3VpTlgxTUhaVmJ0OWxtNkJVblMwemJMQWEyOW10VzZXem9KZWdSVUdZTE1BZHc5bnBwZW5ldEhzeHpaNDJfTDhHaE1xTUl3aFFlMmN3YUNqSGZ3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">insomnia</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQS3ZXa1pIci1lTHBibnpwUlE0YTFaQllxOENvZm9MUFY5VE5oX1FQQnZxNG9CSHRuUjduY2ZBVWZvUEppRS0xSk8zSnN6dGhmY3EtY3VpTlgxTUhaVmJ0OWxtNkJVblMwemJMQWEyOW10VzZXem9KZWdSVUdZTE1BZHc5bnBwZW5ldEhzeHpaNDJfTDhHaE1xTUl3aFFlMmN3YUNqSGZ3?oc=5)
-
----
-
-### [Tylenol During Pregnancy Autism/ADHD Lawsuit | Update 2026 - Sokolove Law](https://news.google.com/rss/articles/CBMiYkFVX3lxTE11dzNDdEdOcnN6Z1kycVZqS3lIS2J2MVdPbnNXSkIwdU5ZZnd0bW1kU1VjYWo3dWMwa3ZHb0lqYmk4SjNHVXY1ZjZMMm9ocXp5ZTdoNjI2UnBKemNURG1CODV3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Sokolove Law](https://news.google.com/rss/articles/CBMiYkFVX3lxTE11dzNDdEdOcnN6Z1kycVZqS3lIS2J2MVdPbnNXSkIwdU5ZZnd0bW1kU1VjYWo3dWMwa3ZHb0lqYmk4SjNHVXY1ZjZMMm9ocXp5ZTdoNjI2UnBKemNURG1CODV3?oc=5)
-
----
-
-### [Is Fear of the Unknown Fueling Anxiety in Young Adults?](https://news.google.com/rss/articles/CBMilgFBVV95cUxNc3g1TTZKUWZIelZ6VEVpQUxwd09JR2xhM2dJcjJ6bXpuNzlBZ20zX2dEM2RLUkZKb0hqanNJbG1wTDZmU1BPeEp6d1BVSDE5SV9VZkJZYlNZOEl2U0oxS3FGR3JwdkFuZ0E1WkRSY3MzekIzd0VQazhiT3k5aVo4eWJqbWp1YkowTW1sZVZJQkJwaG56ZHc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMilgFBVV95cUxNc3g1TTZKUWZIelZ6VEVpQUxwd09JR2xhM2dJcjJ6bXpuNzlBZ20zX2dEM2RLUkZKb0hqanNJbG1wTDZmU1BPeEp6d1BVSDE5SV9VZkJZYlNZOEl2U0oxS3FGR3JwdkFuZ0E1WkRSY3MzekIzd0VQazhiT3k5aVo4eWJqbWp1YkowTW1sZVZJQkJwaG56ZHc?oc=5)
-
----
-
-### [Analysis of the Attention Deficit Hyperactivity Disorder (ADHD) Apps Market Reveals Major Growth Prospects](https://news.google.com/rss/articles/CBMilwFBVV95cUxOY0p2NHZJN0hXN1R0dEhSVFhpSjk0Rm0yNHhCVEVEcTUwYTdjTmg0SHlhclc2Z0pDLWNMbl9rUmlsc2xQc2ozSWhuY2piekZuLVVPWFhEYnNLTDFwbmVpSXJ3UDNvdk5CR3A2MTJhZGpXNkg1ZW5TNFlKUnd6cTN4cVlsc1BaM3lXRXdYd0JFVmpqWFlVR21j?oc=5)
-
-2026-12-01 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxOY0p2NHZJN0hXN1R0dEhSVFhpSjk0Rm0yNHhCVEVEcTUwYTdjTmg0SHlhclc2Z0pDLWNMbl9rUmlsc2xQc2ozSWhuY2piekZuLVVPWFhEYnNLTDFwbmVpSXJ3UDNvdk5CR3A2MTJhZGpXNkg1ZW5TNFlKUnd6cTN4cVlsc1BaM3lXRXdYd0JFVmpqWFlVR21j?oc=5)
-
----
-
-### [Chatbots Offer Short-Term Youth Depression Relief but Lack Consistent Anxiety Benefits](https://news.google.com/rss/articles/CBMisAFBVV95cUxPcTdCZHY5LXk5RUp4Z0JZYldXVHhSeDAySHRRdHNaWWh4S1UweVZHNF9xT1FyUy1mT2dxLVZPdC1sZ1c5Y2ZubVRIM0RrdV9qTlpaeUt5WHR0Ymg5QTdCMkUwMy1qX2ViWFc1dUc3T3kzak82R2s1djc3QWh1RVZ5dUN3U0pzcUc1NmFuc3NNUFdxcWFBamVtS2VFUnZjZ0RoZzAyWDZRT21Rdm1NbjgwZQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxPcTdCZHY5LXk5RUp4Z0JZYldXVHhSeDAySHRRdHNaWWh4S1UweVZHNF9xT1FyUy1mT2dxLVZPdC1sZ1c5Y2ZubVRIM0RrdV9qTlpaeUt5WHR0Ymg5QTdCMkUwMy1qX2ViWFc1dUc3T3kzak82R2s1djc3QWh1RVZ5dUN3U0pzcUc1NmFuc3NNUFdxcWFBamVtS2VFUnZjZ0RoZzAyWDZRT21Rdm1NbjgwZQ?oc=5)
-
----
-
-### [ADHD Meds in Pregnancy Won't Affect Baby Development](https://news.google.com/rss/articles/CBMivwFBVV95cUxQd1Mzam9jYk9nODZFYmVrRVhreWd0WGo1dlRKSF9JOENFVXRkZ0VPbXkteXlOdkVOUmtlT3lSTzBWTWNYZmdKR2tGQ0dkZU80cUl1Y0J6clcxLXVtS2pNVm1LUGtVcm1OSHVpSkVjT2pZd1B6V2VKNGxkVlRRZVpkYVlqYldtb3lBbTk2WEN5eG1vRGtsOVJSbVM3d2N3Xy1YVTNGODAybUl2cWc3V1VqLXFtUDdvY0dCSkwwRXk5SQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Newsmax](https://news.google.com/rss/articles/CBMivwFBVV95cUxQd1Mzam9jYk9nODZFYmVrRVhreWd0WGo1dlRKSF9JOENFVXRkZ0VPbXkteXlOdkVOUmtlT3lSTzBWTWNYZmdKR2tGQ0dkZU80cUl1Y0J6clcxLXVtS2pNVm1LUGtVcm1OSHVpSkVjT2pZd1B6V2VKNGxkVlRRZVpkYVlqYldtb3lBbTk2WEN5eG1vRGtsOVJSbVM3d2N3Xy1YVTNGODAybUl2cWc3V1VqLXFtUDdvY0dCSkwwRXk5SQ?oc=5)
 
 ---
 

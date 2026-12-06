@@ -1,0 +1,46 @@
+---
+layout: default
+title: "overweight (obesity) News"
+parent: Health News
+nav_exclude: true
+description: "Health news about overweight (obesity). 1 articles, 1 related drugs."
+permalink: /news/obesity/
+last_modified_at: 2026-12-06
+---
+
+# overweight (obesity) News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about overweight (obesity)?">
+<strong>overweight (obesity)</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+</p>
+
+<div class="key-takeaway">
+This page brings together the latest health news about “overweight” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
+</div>
+
+<div class="related-drugs-card">
+<strong>Drugs whose approved use mentions this disease</strong>
+<p>The approved-use text of the following drugs mentions this disease. This is an existing use, not a prediction:</p>
+<ul>
+<li><a href="{{ '/drugs/sibutramine/' | relative_url }}">Sibutramine</a></li>
+</ul>
+</div>
+
+## Related News (1)
+
+### [UCB stock upgraded by Barclays to Overweight with EUR 360 target - AD HOC NEWS](https://news.google.com/rss/articles/CBMixgFBVV95cUxOWGdpakVLNUpaNHNtai1SRmlieV9xeklEVWUxQklRRUExNHBCQ2hQM0hmRk52R3VhV3gxUk5LNnFrdDJ1em5SUnE5RFRPZmlTRXJONm5Dem1kbkJVTVRRcDUtRldYQ2kxRzNmUXgxMWVOT3I1T3UwdFZRbWpJdW1jRWtZSk1GSHo4dEJMeHVlMzhYSTd3Qk94LUZYM0YxLTdoUm5KdG9tckpIR2NNXzlEZU9wT0phc0R4emtFeGJEeDlzTTV2V0E?oc=5)
+
+2026-12-04
+
+Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMixgFBVV95cUxOWGdpakVLNUpaNHNtai1SRmlieV9xeklEVWUxQklRRUExNHBCQ2hQM0hmRk52R3VhV3gxUk5LNnFrdDJ1em5SUnE5RFRPZmlTRXJONm5Dem1kbkJVTVRRcDUtRldYQ2kxRzNmUXgxMWVOT3I1T3UwdFZRbWpJdW1jRWtZSk1GSHo4dEJMeHVlMzhYSTd3Qk94LUZYM0YxLTdoUm5KdG9tckpIR2NNXzlEZU9wT0phc0R4emtFeGJEeDlzTTV2V0E?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>

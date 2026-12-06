@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Finasteride. 6 predicted indications."
 permalink: /news/finasteride/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-06
 ---
 
 # Finasteride News
@@ -46,7 +46,7 @@ This page combines the AI-predicted indications for Finasteride with the latest 
 
 <span class="news-basis">Link: “finasteride” → the news mentions this drug</span>
 
-Source: [SMH.com.au](https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWVnOGxIWlNsS3FLeGpHc09DcWd3Y09IUGF2SlZwdmFrTHJ5dEFFdjF0VjJPYTN4LTRsY2dBc2NQeGc3Mnphakw0OUpNUTk5YWtuWUlsbk5PcmVBaUVCRjJvSkF2SGQzdmhEemZCTzBvckFYV2piN041QTNTYXQ3N2hSa1Z1Z29YSlFtN0tpTGJJZURCTE1iR081bVFSckloR2RuNE1ZLUI0V0N1TFVR?oc=5) · [The Age](https://news.google.com/rss/articles/CBMiswFBVV95cUxNNXJTeDE3TUVsZjA1TmFzQW1rNkJkbm43NUNYb2FIVDBvZzdZSWJUZy04TFdLZG9oYTY2VURIVm8tV2I3czB4Q0pEeTJ0NkpmRTJBVjBaSFJHbF9JN1Jyd3RVMjNHNHlXNFVZR0JsMXVna29LNUhSM3BtYWJBblRBSFM4azE2Sk5rODBIcGgyYktPSEhxeUhtQ18tdFdrNnk0NFJZclNTbWlka3V5a2xPSFViRQ?oc=5)
+Source: [SMH.com.au](https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWVnOGxIWlNsS3FLeGpHc09DcWd3Y09IUGF2SlZwdmFrTHJ5dEFFdjF0VjJPYTN4LTRsY2dBc2NQeGc3Mnphakw0OUpNUTk5YWtuWUlsbk5PcmVBaUVCRjJvSkF2SGQzdmhEemZCTzBvckFYV2piN041QTNTYXQ3N2hSa1Z1Z29YSlFtN0tpTGJJZURCTE1iR081bVFSckloR2RuNE1ZLUI0V0N1TFVR?oc=5)
 
 ---
 

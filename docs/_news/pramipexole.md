@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pramipexole. 10 predicted indications."
 permalink: /news/pramipexole/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Pramipexole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Pramipexole?">
-<strong>Pramipexole</strong> currently has <strong>46 news articles</strong>, with 10 predicted indications.
+<strong>Pramipexole</strong> currently has <strong>48 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Pramipexole with the latest 
 <p><a href="{{ '/drugs/pramipexole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (48)
+
+### [How ADHD Treatment Could Reduce The Risk Of Life-Threatening Health Outcomes - Blavity News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWdQYndtM2NzZmo4MFV5TVdJNWRSTlAwaks3LW1kNmRSNkxJeUp5U3lTN3M4UmZsZTN5enRaUlJYZENWZlFPajFVTTNCaFRrZ01pUnNBbFFaNy1mZHVmSWhkSWcyWThVTm03azB0Vml3M2tUV2JPQW4tVVpLOHFqbTNiWTZudw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
+
+Source: [Blavity News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWdQYndtM2NzZmo4MFV5TVdJNWRSTlAwaks3LW1kNmRSNkxJeUp5U3lTN3M4UmZsZTN5enRaUlJYZENWZlFPajFVTTNCaFRrZ01pUnNBbFFaNy1mZHVmSWhkSWcyWThVTm03azB0Vml3M2tUV2JPQW4tVVpLOHFqbTNiWTZudw?oc=5)
+
+---
 
 ### [Juan D. Oms, MD, FAPA, on Diagnosing and Treating Adult ADHD in 2026 - Psychiatric Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxQMV9iaHF4RGU4NWV5MWFQR2JzZVV1dG5kWDBPZFA1eDJxMktNbUo0Y0tXd29kdjgwZTRoMFl0SEpJZ05yS1I4RV9BVVphby1MWUozNlpwV2lMX2NSV3FGclE1Z2V3MlpOeXFZOUhaY2R1LUduT2hJem5NOGhySmdxaS02cV9uS0d4YlQ3LV9DeWZrUEJWR1ZxczMydE9LN2JaREMyVQ?oc=5)
 
@@ -151,6 +161,16 @@ Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiywFBVV95cUxNelJP
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [Новая газета Европа](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWDRQRXhpcHFSZmVpZG1EVmRwVmNZblJtRFlxZFZQUHAzSVVaSDRvYXlxejFkTFdJb09GUmZyalM5S1BWTUVNNXh5QmVNM2ZvTGl5THcwWkF4WU5HVDE5cUVPaTVPOVBFUFdSWlBUdi1GQ0VXRzMzT2pqTUZXWlJZc0lCWEk0ZHQ4eGhqcVc2Yk1WZ1dKUG1zNGVfSEhkZWJqeWh2SlkzMVJqdFp4bzVBOGdKNTEyZ0ZBc0tHMlMwR18zU29VZ3BOMHRaQUJneGowSUlFX0xuN25HSVZ4YWlRZkUwNF9UZ9IB5gFBVV95cUxQWDRQRXhpcHFSZmVpZG1EVmRwVmNZblJtRFlxZFZQUHAzSVVaSDRvYXlxejFkTFdJb09GUmZyalM5S1BWTUVNNXh5QmVNM2ZvTGl5THcwWkF4WU5HVDE5cUVPaTVPOVBFUFdSWlBUdi1GQ0VXRzMzT2pqTUZXWlJZc0lCWEk0ZHQ4eGhqcVc2Yk1WZ1dKUG1zNGVfSEhkZWJqeWh2SlkzMVJqdFp4bzVBOGdKNTEyZ0ZBc0tHMlMwR18zU29VZ3BOMHRaQUJneGowSUlFX0xuN25HSVZ4YWlRZkUwNF9UZw?oc=5)
+
+---
+
+### [Nearly 8% of U.S. Adults Report an ADHD Diagnosis, Rising to 14.7% Among Those Ages 18 to 24](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjF2R0QxLWhNVWpVSU01Y2RYeUZkbk1iUTlXcElpd0FBNHduc09FNVExZ2NPWWl5anBTXzNIdUp5MnhYQWhZWjNlZDNxcm85TmtGRGVTcHctdHNHa0N4VkFkallrM0pWNFh3VzBZSGpWOTV4dUU3bExNdDk1UWtCWWRGNmc3eXpYcHVxSmRUZWFmZGZ5d3kyQUd1ckg5cGpfWWVfaHMtcXVvc1Awc3BUZEdsT0U?oc=5)
+
+2026-12-04 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
+
+Source: [inkl](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjF2R0QxLWhNVWpVSU01Y2RYeUZkbk1iUTlXcElpd0FBNHduc09FNVExZ2NPWWl5anBTXzNIdUp5MnhYQWhZWjNlZDNxcm85TmtGRGVTcHctdHNHa0N4VkFkallrM0pWNFh3VzBZSGpWOTV4dUU3bExNdDk1UWtCWWRGNmc3eXpYcHVxSmRUZWFmZGZ5d3kyQUd1ckg5cGpfWWVfaHMtcXVvc1Awc3BUZEdsT0U?oc=5)
 
 ---
 
