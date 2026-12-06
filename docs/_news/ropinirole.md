@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 
 ## Related News (50)
 
+### [Insomnia and Appetite Loss Dominate Admission Records in Retrospective Schizophrenia Study](https://news.google.com/rss/articles/CBMitgFBVV95cUxPbFhXU011OGpEcVl4d1c3d2NvQW0xbm9QSGRIT3lqS0RuTHhFNDBObGVIakJSSDh4REpwQnktZ21BaDZfeHFPSHI1cldKQVdyNXRpRUNzcWtZSGhFWFFzZHU1dVZXVXA5d2FnNkI1ZWRxbGVNZm1HNlRzSng1cFUxN2RmRm9nTHg1ZUJ0Y3NsV3FZXzQ3UGp1dUJpZ2VsbURRSjJONGtGVUp2dk13SEFwbmduY0d2UQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">schizophrenia</span> <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitgFBVV95cUxPbFhXU011OGpEcVl4d1c3d2NvQW0xbm9QSGRIT3lqS0RuTHhFNDBObGVIakJSSDh4REpwQnktZ21BaDZfeHFPSHI1cldKQVdyNXRpRUNzcWtZSGhFWFFzZHU1dVZXVXA5d2FnNkI1ZWRxbGVNZm1HNlRzSng1cFUxN2RmRm9nTHg1ZUJ0Y3NsV3FZXzQ3UGp1dUJpZ2VsbURRSjJONGtGVUp2dk13SEFwbmduY0d2UQ?oc=5)
+
+---
+
 ### [How ADHD Treatment Could Reduce The Risk Of Life-Threatening Health Outcomes - Blavity News](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTWdQYndtM2NzZmo4MFV5TVdJNWRSTlAwaks3LW1kNmRSNkxJeUp5U3lTN3M4UmZsZTN5enRaUlJYZENWZlFPajFVTTNCaFRrZ01pUnNBbFFaNy1mZHVmSWhkSWcyWThVTm03azB0Vml3M2tUV2JPQW4tVVpLOHFqbTNiWTZudw?oc=5)
 
 2026-12-05 <span class="news-indication-tag">ADHD</span>
@@ -324,6 +334,16 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMipwFBVV95cUx
 
 ---
 
+### [Psychiatrists testify that Lindsay Clancy did not show signs of psychosis - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMingFBVV95cUxNVDdBSnZTVWxpX1JBQ0ZrWWh2cHMzQXpoZHJicW5kaUY5b2MxNXdDMlZJN1Y0Z2ttVnRPQUVIVFpLYTRBbDRxRWVWXzlfZ3lPSktXQU5LRmtydTRwUHFvaDI3ZEFNV0lxdDliamNzWkFJVXgtOVFVVXpubDBMc1RQM2pPSW5EdHJuQnZVV2xUT2NBNGt4aU1iNER5QmxoUdIBowFBVV95cUxPTnRvLV92TVFZT1RSZnBVTXdMQmxiaUk4Zkd0Z0lEeE9DRml2RjNBbmc2TmQ3S21GWExQUjBGSl9tMXpoMGFJLThzWEZBVHNyZU95RjlrUTdxUHI0TFBRWHJ6N1RaaWwtTEN3b2VfeUZUMHFLYW1nZGg3SHJKSEd3ZkpmMmJvWm9xZ2lhcFhfRnVZQlBxc25iRzNKendiZFFMbDV3?oc=5)
+
+2026-12-02 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMingFBVV95cUxNVDdBSnZTVWxpX1JBQ0ZrWWh2cHMzQXpoZHJicW5kaUY5b2MxNXdDMlZJN1Y0Z2ttVnRPQUVIVFpLYTRBbDRxRWVWXzlfZ3lPSktXQU5LRmtydTRwUHFvaDI3ZEFNV0lxdDliamNzWkFJVXgtOVFVVXpubDBMc1RQM2pPSW5EdHJuQnZVV2xUT2NBNGt4aU1iNER5QmxoUdIBowFBVV95cUxPTnRvLV92TVFZT1RSZnBVTXdMQmxiaUk4Zkd0Z0lEeE9DRml2RjNBbmc2TmQ3S21GWExQUjBGSl9tMXpoMGFJLThzWEZBVHNyZU95RjlrUTdxUHI0TFBRWHJ6N1RaaWwtTEN3b2VfeUZUMHFLYW1nZGg3SHJKSEd3ZkpmMmJvWm9xZ2lhcFhfRnVZQlBxc25iRzNKendiZFFMbDV3?oc=5)
+
+---
+
 ### [Tylenol During Pregnancy Autism/ADHD Lawsuit | Update 2026 - Sokolove Law](https://news.google.com/rss/articles/CBMiYkFVX3lxTE11dzNDdEdOcnN6Z1kycVZqS3lIS2J2MVdPbnNXSkIwdU5ZZnd0bW1kU1VjYWo3dWMwa3ZHb0lqYmk4SjNHVXY1ZjZMMm9ocXp5ZTdoNjI2UnBKemNURG1CODV3?oc=5)
 
 2026-12-02 <span class="news-indication-tag">ADHD</span>
@@ -521,26 +541,6 @@ Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMijAFBVV95cUxNelI4eVN
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [WAVY.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMWdoeDVFcnpmWVRwOTRzYVJ5VExyV3MtQVBUc1VKSkJSc2VUUHNyNmlfZGprczQtWTZWaDAyck9TcGkyTVNyQkhCYXNWUmdqVEdlQnR5WjRHY05MejVoNjZlYmdDWmlyWVY3bW5ST0ZpSlN0N3VpRVNSeDF0QjZWYUdkaVNXYkNBWjFNWTc5eDZGcVZVcnNJX2k1dnXSAZwBQVVfeXFMUDFnaHg1RXJ6ZllUcDk0c2FSeVRMcldzLUFQVHNVSkpCUnNlVFBzcjZpX2Rqa3M0LVk2VmgwMnJPU3BpMk1TckJIQmFzVlJnalRHZUJ0eVo0R2NOTHo1aDY2ZWJnQ1ppcllWN21uUk9GaUpTdDd1aUVTUngxdEI2VmFHZGlTV2JDQVoxTVk3OXg2RnFWVXJzSV9pNXZ1?oc=5)
-
----
-
-### [Children Aged 10–14 Bear The Highest Burden Of ADHD-Related Disability - Asian Scientist Magazine](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeE95SE1vUm9zcW5yTGlwdXQ1S0dLblotWnRweVB4OS1kc0hjSnd0eVNzYmJlY0JKblBpdmdUb21pTW9IU2lJRmpQTkdUeWJ1SldKWDVKX2V3eFRyOW00SlBwbGlXQ3ZWSF9YdkFDYXVvdEhyUXZHY0c5bUU0MkQtMm9KSG9tNjgtdkVSdkZNVTN0TW5USWJueTVkSTFWcjc5ZUE5aFFhRjVndXdXa1Vwb1pLcXMxbTY0?oc=5)
-
-2026-11-27 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Asian Scientist Magazine](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeE95SE1vUm9zcW5yTGlwdXQ1S0dLblotWnRweVB4OS1kc0hjSnd0eVNzYmJlY0JKblBpdmdUb21pTW9IU2lJRmpQTkdUeWJ1SldKWDVKX2V3eFRyOW00SlBwbGlXQ3ZWSF9YdkFDYXVvdEhyUXZHY0c5bUU0MkQtMm9KSG9tNjgtdkVSdkZNVTN0TW5USWJueTVkSTFWcjc5ZUE5aFFhRjVndXdXa1Vwb1pLcXMxbTY0?oc=5)
-
----
-
-### [Global Experts Publish Updated International Consensus Statement on ADHD - Voice of Healthcare](https://news.google.com/rss/articles/CBMilAFBVV95cUxQWFB5RmMzN0ROOGNJdFRneXFEV08zM3pwRF9wNzZ0UC1obmQzaFM4TFlVUHlVdVpEamVMclJWVkxJZ1c3cVBHLXFSNzZYUDd2MXhIenAtWjJaRTR3Vmx1bld3ekgwOUFqOEFsNVNJM1BoWl9HVjY4c1g2UmQwU3lGRmI4Xzg4bExPMlJiZTZpZGxCcFJW?oc=5)
-
-2026-11-26 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Voice of Healthcare](https://news.google.com/rss/articles/CBMilAFBVV95cUxQWFB5RmMzN0ROOGNJdFRneXFEV08zM3pwRF9wNzZ0UC1obmQzaFM4TFlVUHlVdVpEamVMclJWVkxJZ1c3cVBHLXFSNzZYUDd2MXhIenAtWjJaRTR3Vmx1bld3ekgwOUFqOEFsNVNJM1BoWl9HVjY4c1g2UmQwU3lGRmI4Xzg4bExPMlJiZTZpZGxCcFJW?oc=5)
 
 ---
 

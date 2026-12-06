@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Lorazepam?">
-<strong>Lorazepam</strong> currently has <strong>48 news articles</strong>, with 1 predicted indications.
+<strong>Lorazepam</strong> currently has <strong>49 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Lorazepam with the latest he
 <p><a href="{{ '/drugs/lorazepam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (49)
+
+### [Asylum staff at risk of anxiety and depression from traumatic cases](https://news.google.com/rss/articles/CBMitwFBVV95cUxPWmducnFPVHNtRm9LRDV6WEVSY1IxRExYWmM4VWxtc2JJX1ltRFVPUWMtRFlCYV9fNWgybHdmT1JwUGtLZ0ljQkxGTk9TbWVzSVE5blVZeHM2UlpqZng1b2p5dEE5SWkzUTVHaUhfTnJlb2VSRzVBdzhxR0NGOXR5WVpDNzFyR2dRMHRQeXAxMjB1Tzdaa3NQTzFGLTM1UHNPR2tTb1Y2NVRTMFFQYUd4NkhkM0FUTTQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [BreakingNews.ie](https://news.google.com/rss/articles/CBMitwFBVV95cUxPWmducnFPVHNtRm9LRDV6WEVSY1IxRExYWmM4VWxtc2JJX1ltRFVPUWMtRFlCYV9fNWgybHdmT1JwUGtLZ0ljQkxGTk9TbWVzSVE5blVZeHM2UlpqZng1b2p5dEE5SWkzUTVHaUhfTnJlb2VSRzVBdzhxR0NGOXR5WVpDNzFyR2dRMHRQeXAxMjB1Tzdaa3NQTzFGLTM1UHNPR2tTb1Y2NVRTMFFQYUd4NkhkM0FUTTQ?oc=5)
+
+---
 
 ### [Fitness trackers and smartwatches could spark anxiety over overwhelming healthcare systems](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTW9yd3dYZ1FuclFkOHhJU2lFcDV5eE5OWVFCcF9oODNuVmtEdXpLXzZibTI2aHpjRm9kdmRnblJ3aVZaVXF0djRTeXB6SXp2ejVSX0RqN1BvaVR5Nno2NWZrTjJ4c3VOOTBSeC1QQTJEUXp4NVZLd1J1dXo3VHo1dHJfU2ptMlhmWFhIakpYbkdMU0M0c1ZZV1FTUGlERkt0YjBONHlaUGtHY2w3RlBGVG9KWlBCVkwzY3NVX3Z6cTBzblBONFdaaTJoLVBQYzc5RGNEZWg2S2xINHpQN3Fial9GQkJ4QlNJSVE?oc=5)
 

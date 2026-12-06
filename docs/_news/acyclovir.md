@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Real-world US study finds greater risk of long COVID in 1 EDS type - Ehlers-Danlos News](https://news.google.com/rss/articles/CBMimwFBVV95cUxNbDVVbFd4bkFhajR0ZVB0NW9sc2lwOUIzSzYyMmFCQnowbnhhUExCdDV6Q21tbnc2b1RZOHgwUk1ZZ20xWkR0TFB3dGNVMFVYeHBOWXNodTdWcmplT0Ywc0RKLThrN2M5ZVhaX2N6WUlBaEpMdFYxMGdYQXNlcjhHUklQendRbFB5SEI0dkFvWl9HOFFkeFNtNFBPbw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Ehlers-Danlos News](https://news.google.com/rss/articles/CBMimwFBVV95cUxNbDVVbFd4bkFhajR0ZVB0NW9sc2lwOUIzSzYyMmFCQnowbnhhUExCdDV6Q21tbnc2b1RZOHgwUk1ZZ20xWkR0TFB3dGNVMFVYeHBOWXNodTdWcmplT0Ywc0RKLThrN2M5ZVhaX2N6WUlBaEpMdFYxMGdYQXNlcjhHUklQendRbFB5SEI0dkFvWl9HOFFkeFNtNFBPbw?oc=5)
+
+---
 
 ### [Man, 35, dies after two months of non-stop hiccups turned out to be CHICKENPOX attacking his brain - The Irish Sun](https://news.google.com/rss/articles/CBMilgFBVV95cUxNUzl0cGZuQUJBRHIyZ2FDbmQ4OU5OVS11Tnc2UXM2QmdDVlR4dXpxQ3B2eGFhV1Z2aXlCUl9KNWt3T29XWllhN3BsamhsOUNzeFhkRzk2V2JFd2ZTQ1Z6R0EybzdZS28xV2JvenVxRzNiOVdqSi1nRjBscXVHemxxZXpjV3ljeXhJY3pWWVV4SnRBM2VGdnc?oc=5)
 
