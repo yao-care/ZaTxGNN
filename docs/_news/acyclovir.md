@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (11)
 
 ### [Man, 35, dies after two months of non-stop hiccups turned out to be CHICKENPOX attacking his brain - The Irish Sun](https://news.google.com/rss/articles/CBMilgFBVV95cUxNUzl0cGZuQUJBRHIyZ2FDbmQ4OU5OVS11Tnc2UXM2QmdDVlR4dXpxQ3B2eGFhV1Z2aXlCUl9KNWt3T29XWllhN3BsamhsOUNzeFhkRzk2V2JFd2ZTQ1Z6R0EybzdZS28xV2JvenVxRzNiOVdqSi1nRjBscXVHemxxZXpjV3ljeXhJY3pWWVV4SnRBM2VGdnc?oc=5)
 
@@ -131,6 +131,26 @@ Source: [rocketcitynow.com](https://news.google.com/rss/articles/CBMi_gFBVV95cUx
 <span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
 
 Source: [WHNT.com](https://news.google.com/rss/articles/CBMivwFBVV95cUxQb0NQYm9ER3FvOWMxSDRWN3FqanB6b09GMy16N2d3U0xnOVdpb0psQXVIeXhUM3l6ODZaUVZ2eEN0RWZRRDh1UjB6aGx1RVJTVW5lZTY3ZGhqUnUzeno1X2JyV3FzMDhLWWxiWF9KS2p4M0JQaGVmaTZEbHBLN2pwQXpYRVJZdzJNVVBVRDNyNGRVSUwtNTVqOGJrVnI0dHl6VDBSSkNDd0E3bmZycHRoc2dqbk5UUWdFcnYzLURjZw?oc=5)
+
+---
+
+### [Athens medical office alerts patients of possible chickenpox exposure - Athens The News Courier](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOEZvNG5zR2tVSkw1R3I0M3hLTG5KN1BJdXdyamxvNmhrWk1YR2V2U0hRaXdkYms5NG53NmlWS0pPZXF4Y3NsQy02Y1JJaG5hSXdPOV9EM2RKbkhEcGpIN3ZRbTBGdkY0NkdBYWhOX3ROaGQ1RXpvYXNjaUJqUWJoSFkzUTR5RXBXRFVaR3R5YVZSSmtOX1BNNVNpV1ctMzJSVXFmcHJUWWZ3QQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
+
+Source: [Athens The News Courier](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOEZvNG5zR2tVSkw1R3I0M3hLTG5KN1BJdXdyamxvNmhrWk1YR2V2U0hRaXdkYms5NG53NmlWS0pPZXF4Y3NsQy02Y1JJaG5hSXdPOV9EM2RKbkhEcGpIN3ZRbTBGdkY0NkdBYWhOX3ROaGQ1RXpvYXNjaUJqUWJoSFkzUTR5RXBXRFVaR3R5YVZSSmtOX1BNNVNpV1ctMzJSVXFmcHJUWWZ3QQ?oc=5)
+
+---
+
+### [Chickenpox in adults: A few blisters can quickly become life-threatening.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYUhIRldJMHJxaG1EMjl4ZEp0bEYzSmdsd1NPTnhjbzU0eUtmdmZmVHozRjRLV1hURm1hTG5EMVh6Qk10SGZrVTNWS2VQT2JUdzI2cXpLaWRURlU3U0tJR1BSaDViYmNfanU5VkM1NDhqMTlsQXFWcFdKV1RQOHlGNHNzSHFyeERwb1ZPYVd1TVdpWjd5ZGRiWWNLdGM?oc=5)
+
+2026-11-30 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYUhIRldJMHJxaG1EMjl4ZEp0bEYzSmdsd1NPTnhjbzU0eUtmdmZmVHozRjRLV1hURm1hTG5EMVh6Qk10SGZrVTNWS2VQT2JUdzI2cXpLaWRURlU3U0tJR1BSaDViYmNfanU5VkM1NDhqMTlsQXFWcFdKV1RQOHlGNHNzSHFyeERwb1ZPYVd1TVdpWjd5ZGRiWWNLdGM?oc=5)
 
 ---
 
