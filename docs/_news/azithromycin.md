@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Azithromycin. 10 predicted indications."
 permalink: /news/azithromycin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Azithromycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Azithromycin?">
-<strong>Azithromycin</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Azithromycin</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Azithromycin with the latest
 <p><a href="{{ '/drugs/azithromycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Bolsonaro leaves the hospital after 16 days admitted for intestinal obstruction and pneumonia](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX1QwNDFuUXU0WTk4UGtHcUpJWDlfQnN3b2I0TWVCd1pzN1RvT19nQ1JGVE13a3Q5Z0tvWXFHVm80UmdDZ0ZGaUNkSkwzOWR2VEVqMjlZNS1KdGlUMU9FMkVlWnYtR3B6UGR5MWZ3R0xnWHJNbmpiTHAyVXotdHN3bHNKZEpLcmllR2FhUVhYbC1vUTlaSFpMMEZZalFCajRmM3BfRzhtVXVUOU5RY0tzT3QxazR0TlNkcklxMmI5ZHZ1ZlhoN3lFczluTzB6OEY3WGfSAdcBQVVfeXFMT0UxRE5rWnJZZng1QnhVYzZzbXgwMXVLSHNyeFkwOTJZNWEtN2cyOHU1OHV5QVpHRGV2cXhXV1RtTTdES1lZTGVhb3BFeVp4dGRjczBrdFNwVzdBT2dBcld3S0dHcF9aVEtPZHJqMThKMUFvNE1Qd29xVlVoT09OdkVSNmRhNDJPajhHWmFrQ05NNWl4VFJwUG0wTTFFRXFoTVpOa0xVNHBfejlKZWhyQ3Q5WG1yVjVHR1lTdU9xWlNBYTZSYXkzcUlUbTV6LThFV3Npdm9rdTA?oc=5)
+
+2026-12-06 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">intestinal obstruction</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX1QwNDFuUXU0WTk4UGtHcUpJWDlfQnN3b2I0TWVCd1pzN1RvT19nQ1JGVE13a3Q5Z0tvWXFHVm80UmdDZ0ZGaUNkSkwzOWR2VEVqMjlZNS1KdGlUMU9FMkVlWnYtR3B6UGR5MWZ3R0xnWHJNbmpiTHAyVXotdHN3bHNKZEpLcmllR2FhUVhYbC1vUTlaSFpMMEZZalFCajRmM3BfRzhtVXVUOU5RY0tzT3QxazR0TlNkcklxMmI5ZHZ1ZlhoN3lFczluTzB6OEY3WGfSAdcBQVVfeXFMT0UxRE5rWnJZZng1QnhVYzZzbXgwMXVLSHNyeFkwOTJZNWEtN2cyOHU1OHV5QVpHRGV2cXhXV1RtTTdES1lZTGVhb3BFeVp4dGRjczBrdFNwVzdBT2dBcld3S0dHcF9aVEtPZHJqMThKMUFvNE1Qd29xVlVoT09OdkVSNmRhNDJPajhHWmFrQ05NNWl4VFJwUG0wTTFFRXFoTVpOa0xVNHBfejlKZWhyQ3Q5WG1yVjVHR1lTdU9xWlNBYTZSYXkzcUlUbTV6LThFV3Npdm9rdTA?oc=5)
+
+---
 
 ### [Is It Time to Screen for Monoclonal Gammopathy of Undetermined Significance? - MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTFBheTQ0VUxHMDJjWDZGdnhxNHRVZDFMYndXS29SZEk1MnBKblNmSWszU2JnWGJ6LURHaVJjclNZaU1pTEg2VUJKN2VwTlhycElOZWl3anFzQnJ4OXdaRDZ2VDlIRlJidWZuYWNYSWdqaw?oc=5)
 

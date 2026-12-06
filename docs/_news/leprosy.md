@@ -3,9 +3,9 @@ layout: default
 title: "leprosy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about leprosy. 3 articles, 2 related drugs."
+description: "Health news about leprosy. 8 articles, 2 related drugs."
 permalink: /news/leprosy/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # leprosy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about leprosy?">
-<strong>leprosy</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<strong>leprosy</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,47 @@ This page brings together the latest health news about “leprosy” and lists t
 </ul>
 </div>
 
-## Related News (3)
+## Related News (8)
+
+### [Lincoln dig reveals remains of a medieval leprosy hospital](https://news.google.com/rss/articles/CBMivgFBVV95cUxQWDRRWS1KeDhJb29JWmwxYmpCMkM2bFJjclhBcFVQci1vbjMxU1haenlxZHNNR0IxSFZfbGlzN3ZXZS1MTi1fU0ZEaTBVem92TjBzTVhSZVZ0T0hsYnNxemlXWlQzMXVmSFN2ek1sWlVTQ1pTMXNNbjA3bWIwZWdaeXdsdnlLOE5LY0psTS1YXzJrWlJGX3d6ZXZfSXhjdGhFU2k2YVk1RVBaaEc4QkVDVGJsMDQ0cU5VbVBOd2JR?oc=5)
+
+2026-12-06
+
+Source: [KarloBag.eu](https://news.google.com/rss/articles/CBMivgFBVV95cUxQWDRRWS1KeDhJb29JWmwxYmpCMkM2bFJjclhBcFVQci1vbjMxU1haenlxZHNNR0IxSFZfbGlzN3ZXZS1MTi1fU0ZEaTBVem92TjBzTVhSZVZ0T0hsYnNxemlXWlQzMXVmSFN2ek1sWlVTQ1pTMXNNbjA3bWIwZWdaeXdsdnlLOE5LY0psTS1YXzJrWlJGX3d6ZXZfSXhjdGhFU2k2YVk1RVBaaEc4QkVDVGJsMDQ0cU5VbVBOd2JR?oc=5)
+
+---
+
+### [Reported cases of leprosy, 2024 | Global Health - Our World in Data](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOUhVeFA4N0llTlR5djdyemM1ampfQTk2MFc1V1RodHVmZUZnQnVUMktXTGdQTTJNU3J6bXJmTWRWZjA5VmVxV1gwQWVicEpVbUVQYnhpSkJiNmQ0NF9wZ3VQS29SdHhGcXM3OFNYSUtWOTc0VEUxVHh1TjNGY294NXppTWFiMTdacDJHWnhuQmRZcTVJem4yWVBXNUJMd1VNcXp1bXZEN3NmcGVfYnhhcURXa2gzS2ZGZ3E4SnNsTndaTno1c0JQOVA5V29jbGJZYkVEUVVn?oc=5)
+
+2026-12-06
+
+Source: [Our World in Data](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOUhVeFA4N0llTlR5djdyemM1ampfQTk2MFc1V1RodHVmZUZnQnVUMktXTGdQTTJNU3J6bXJmTWRWZjA5VmVxV1gwQWVicEpVbUVQYnhpSkJiNmQ0NF9wZ3VQS29SdHhGcXM3OFNYSUtWOTc0VEUxVHh1TjNGY294NXppTWFiMTdacDJHWnhuQmRZcTVJem4yWVBXNUJMd1VNcXp1bXZEN3NmcGVfYnhhcURXa2gzS2ZGZ3E4SnNsTndaTno1c0JQOVA5V29jbGJZYkVEUVVn?oc=5)
+
+---
+
+### [Leprosy-Affected Adults in Pakistan Report Greater Confidence After Storytelling Programme](https://news.google.com/rss/articles/CBMitgFBVV95cUxOVW9maXQwTXdxaVdaSDlnZld0Mko5ZDBWbkJLSVdTei10OE5HUTkxRlJvWnZkQmt1ZmthWTlGWF8xQWRXandNVWdQcVlPQVJvWlJfX3Utb2JPa2p4bFEzczA0VE1NbzRBV184M3FsSDcxa05fQjZTSTVWVVFraFYtWS1hV0JTZjFrNzRYTlFLT2V1amt4c3dYOXpaYUpWNEZGWWNjaE44WWh3YmxhSHFlbnJ5M1dEUQ?oc=5)
+
+2026-12-06
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitgFBVV95cUxOVW9maXQwTXdxaVdaSDlnZld0Mko5ZDBWbkJLSVdTei10OE5HUTkxRlJvWnZkQmt1ZmthWTlGWF8xQWRXandNVWdQcVlPQVJvWlJfX3Utb2JPa2p4bFEzczA0VE1NbzRBV184M3FsSDcxa05fQjZTSTVWVVFraFYtWS1hV0JTZjFrNzRYTlFLT2V1amt4c3dYOXpaYUpWNEZGWWNjaE44WWh3YmxhSHFlbnJ5M1dEUQ?oc=5)
+
+---
+
+### [2027: IPC laments the plight of people with Leprosy, says Nigeria’s 20m PWD still need more inclusion - the authority news](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOElWNVlGRXZuTzZNenVmSGxUYTdhc2FvNV94YmdYWGU4a0dqMENFZTJyNDhWX0xyZURVQ2tvOE1nd0gtRERvR2FLUjJhbG81aUR0MzlpdmJVODlheWp0ZGVyLXVEZDdCQmdWM0R0c21SSXJ6YUMtXzk4dGRTNTdSd2NrYXdwS2ZId2JmWlBjTVUxTkd1VHdEV1VCbFdnOVVZTHJHYXlWMzZpUTlYeTBfOE12Y3o5WWFlazdBY0p3Mi1nZDVZWThxdkJRa2JyRjlk?oc=5)
+
+2026-12-05
+
+Source: [the authority news](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOElWNVlGRXZuTzZNenVmSGxUYTdhc2FvNV94YmdYWGU4a0dqMENFZTJyNDhWX0xyZURVQ2tvOE1nd0gtRERvR2FLUjJhbG81aUR0MzlpdmJVODlheWp0ZGVyLXVEZDdCQmdWM0R0c21SSXJ6YUMtXzk4dGRTNTdSd2NrYXdwS2ZId2JmWlBjTVUxTkd1VHdEV1VCbFdnOVVZTHJHYXlWMzZpUTlYeTBfOE12Y3o5WWFlazdBY0p3Mi1nZDVZWThxdkJRa2JyRjlk?oc=5)
+
+---
+
+### [HC halts evictions of leprosy patients until shelter is ready - Pioneer Edge](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNl9falNIaUFXRjhnTU1DcjRYSVN5Y001bkVwdWxEc0xVRGxfYmUtbFNhSl9PS2staUZmaGo0U2RHR0JyTGNfWlh5SHZtQS1FN3FnVHpWUkpJWjFmdXhDRVR6NGlidENEbEJLSUE0eVl6TFlzUFAwMTc2MU0tS01iVTVBbFV2alVvelJxRkxn?oc=5)
+
+2026-12-05
+
+Source: [Pioneer Edge](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNl9falNIaUFXRjhnTU1DcjRYSVN5Y001bkVwdWxEc0xVRGxfYmUtbFNhSl9PS2staUZmaGo0U2RHR0JyTGNfWlh5SHZtQS1FN3FnVHpWUkpJWjFmdXhDRVR6NGlidENEbEJLSUE0eVl6TFlzUFAwMTc2MU0tS01iVTVBbFV2alVvelJxRkxn?oc=5)
+
+---
 
 ### [Teaching inclusion, building belonging: challenging stigma against leprosy (Hansen’s disease) through inclusive education - Education International](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQS3otcklZYmQyMWF1QmNPV2NDdWcxTHJoN1RHQ2Jqai1SdXJfNWdndmFVNGVuS2VmZmpibEJFSXVPOUI0YS14aFNIQTI5ZThnbFdyb1JTNGx0X2NhWXJyV2lGT0owZnhfTHZuQTJCdGJaYm1IUjZ2Q3ZoT0J3TEZ1bHNYX0REUDZuYmktRWE5WG9HdzFpOUxlN0JDeVdWTEpYYnRrS2VRTTJvdWtrTV9PbTRDSVVDbmNDRVVMcGZFUTVUUHBCU25Fa1JFZE5yaTdOaVlBSk1MWUx3anBPMnNTeVQ1cmVSa00?oc=5)
 

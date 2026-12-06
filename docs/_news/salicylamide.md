@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salicylamide. 9 predicted indications."
 permalink: /news/salicylamide/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Salicylamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Salicylamide?">
-<strong>Salicylamide</strong> currently has <strong>3 news articles</strong>, with 9 predicted indications.
+<strong>Salicylamide</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Salicylamide with the latest
 <li>acute laryngopharyngitis</li>
 <li class="indication-matched">trigeminal autonomic cephalalgia<span class="indication-tag">📰 cluster headache</span></li>
 <li>allergic urticaria</li>
-<li>lung disease</li>
+<li class="indication-matched">lung disease<span class="indication-tag">📰 lung disease</span></li>
 <li>massive neonatal aspiration syndrome</li>
 <li>respiratory syncytial virus bronchiolitis</li>
 <li>hantavirus infectious disease</li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Salicylamide with the latest
 <p><a href="{{ '/drugs/salicylamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [North India Tops the Country for Obstructive Lung Disease, and Most People Don't Know It, Warns Doctor](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdm5RZTZ0Wi1FbndueklIMzVnOGdxTjR6aktKa2FaUFIyV2xWVEhNVDl6Qk82WEp3bG1oOGxBY2V4U2lSVXc2Nko2cEJnRm5ILVZmSXVUcmRMWURURVNrMFlyaUVfeVNJMzVTc2hVdEI2eW1FSU1rWW1BWEJ2NVZUdDlWWWlwNFUwQ3M0dnlUM2E0enB6SUY1RVRuN3BhXzVXYmZnOW9RUUMtXzd5LXhNLW82dzdoSWhZZWZBN0tOTnFYZDZSQjA4VFpPZko4V1NYVWNDNE9RNE9QSkdMbzkyb1UtcTNDSU10a3h5T3Z0ZUtIcnFrdVE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdm5RZTZ0Wi1FbndueklIMzVnOGdxTjR6aktKa2FaUFIyV2xWVEhNVDl6Qk82WEp3bG1oOGxBY2V4U2lSVXc2Nko2cEJnRm5ILVZmSXVUcmRMWURURVNrMFlyaUVfeVNJMzVTc2hVdEI2eW1FSU1rWW1BWEJ2NVZUdDlWWWlwNFUwQ3M0dnlUM2E0enB6SUY1RVRuN3BhXzVXYmZnOW9RUUMtXzd5LXhNLW82dzdoSWhZZWZBN0tOTnFYZDZSQjA4VFpPZko4V1NYVWNDNE9RNE9QSkdMbzkyb1UtcTNDSU10a3h5T3Z0ZUtIcnFrdVE?oc=5)
+
+---
 
 ### [Cluster Headache Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmVWZzE5Q3p6dVUxU0pzclBRaWp1WjBTY25FV09GMHl4RU5tSmt6ZFNkVkVONkhSdnE0MDNzd1hYZ2o2U3Nvb1JwOVdXdTdTTE5zTldlc3BIRGZ5SHJuMHRSM1ltOUE2THNpNkN0Y3BGUmtPTUZpNFByZGtsRHB0cmQ5WkVlekdZZkZCcTliYw?oc=5)
 
