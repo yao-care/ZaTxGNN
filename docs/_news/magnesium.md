@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Magnesium. 0 predicted indications."
 permalink: /news/magnesium/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-07
 ---
 
 # Magnesium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Magnesium?">
-<strong>Magnesium</strong> currently has <strong>1 news articles</strong>, with 0 predicted indications.
+<strong>Magnesium</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Magnesium with the latest he
 <p><a href="{{ '/drugs/magnesium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Oral Magnesium Hydride Preserves Ovarian Function in Cisplatin-Treated Rats](https://news.google.com/rss/articles/CBMiogFBVV95cUxPWHlwR3h1RC04VFRiWVpWVWRhNWQzd1dNazdXUWs3dE5JY0JhZHNUai1qS1BtaGhFVVB6cjJKMjM3TmxYc3N2LWVJVU8zYTFfb1JQaGp5MHVWdXpmUmFCMWtTd2x6Ukc5b25Vb3dpaXVtZVdWblhrbGIyVVJJYWZ1REZZVjE5cFNxdGRIX1N0T3VSSzBYcms5aEt0dkxiV3l0bWc?oc=5)
+
+2026-12-06 <span class="news-drug-tag">Magnesium</span>
+
+<span class="news-basis">Link: “magnesium” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxPWHlwR3h1RC04VFRiWVpWVWRhNWQzd1dNazdXUWs3dE5JY0JhZHNUai1qS1BtaGhFVVB6cjJKMjM3TmxYc3N2LWVJVU8zYTFfb1JQaGp5MHVWdXpmUmFCMWtTd2x6Ukc5b25Vb3dpaXVtZVdWblhrbGIyVVJJYWZ1REZZVjE5cFNxdGRIX1N0T3VSSzBYcms5aEt0dkxiV3l0bWc?oc=5)
+
+---
 
 ### [Magnesium Supplements Review & Top Picks](https://news.google.com/rss/articles/CBMif0FVX3lxTE52T0xlb0sxbUh4VmNfMXQzeHlvbXc1NHFvelZZQUxkTWJwMVY2R3VoNGVVTXFweW9Ic2JNMkRfS2I4UTVKN2FXUkIzU1lwX3o1YnBtMFJjOFVBc1M0RW1SLXhqOVowdEUySm54Z3V4eHFKUWFvQ2hvZjMzcVQ2YVk?oc=5)
 
