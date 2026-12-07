@@ -3,9 +3,9 @@ layout: default
 title: "chickenpox News"
 parent: Health News
 nav_exclude: true
-description: "Health news about chickenpox. 9 articles, 2 related drugs."
+description: "Health news about chickenpox. 10 articles, 2 related drugs."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # chickenpox News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about chickenpox?">
-<strong>chickenpox</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
+<strong>chickenpox</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “chickenpox” and list
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Tuscola County warns of chickenpox exposure at 2 local events - WJRT ABC12](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaU8xTU1hNHpqc0ZvLUhJSnBReEczLTZHbUgtOThFMjJLZllhd05TNEZMY2lqaU5wOWdGcGczZEJxZ3VUZU1MUC12cFRILXMyUnBIN0dSN084d2VlaUNvZ1kzZ2dyTlByVldpVUJXb0UtX2tfUzJJY0RrRnJzX2NJTGtwSHhwQXFtbFE5dzdSSjRoZnZ0ejZPYXBhQzl5LU1reWtoQ3JxVTlqTmZjaDlUWUlNRC1pX2lzX0M3QWJpUUgtbEpROW91RDBYN2tETzRMVng0MlV6VHBmLWJDcWc?oc=5)
+
+2026-12-07
+
+Source: [WJRT ABC12](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaU8xTU1hNHpqc0ZvLUhJSnBReEczLTZHbUgtOThFMjJLZllhd05TNEZMY2lqaU5wOWdGcGczZEJxZ3VUZU1MUC12cFRILXMyUnBIN0dSN084d2VlaUNvZ1kzZ2dyTlByVldpVUJXb0UtX2tfUzJJY0RrRnJzX2NJTGtwSHhwQXFtbFE5dzdSSjRoZnZ0ejZPYXBhQzl5LU1reWtoQ3JxVTlqTmZjaDlUWUlNRC1pX2lzX0M3QWJpUUgtbEpROW91RDBYN2tETzRMVng0MlV6VHBmLWJDcWc?oc=5)
+
+---
 
 ### [Man, 35, dies after two months of non-stop hiccups turned out to be CHICKENPOX attacking his brain - The Irish Sun](https://news.google.com/rss/articles/CBMilgFBVV95cUxNUzl0cGZuQUJBRHIyZ2FDbmQ4OU5OVS11Tnc2UXM2QmdDVlR4dXpxQ3B2eGFhV1Z2aXlCUl9KNWt3T29XWllhN3BsamhsOUNzeFhkRzk2V2JFd2ZTQ1Z6R0EybzdZS28xV2JvenVxRzNiOVdqSi1nRjBscXVHemxxZXpjV3ljeXhJY3pWWVV4SnRBM2VGdnc?oc=5)
 

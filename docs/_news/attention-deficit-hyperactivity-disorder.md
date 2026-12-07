@@ -3,7 +3,7 @@ layout: default
 title: "ADHD (attention deficit-hyperactivity disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about ADHD (attention deficit-hyperactivity disorder). 37 articles, 6 related drugs."
+description: "Health news about ADHD (attention deficit-hyperactivity disorder). 47 articles, 6 related drugs."
 permalink: /news/attention-deficit-hyperactivity-disorder/
 last_modified_at: 2026-12-07
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>37 news articles</strong> and 6 related drugs.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> currently has <strong>47 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,87 @@ This page brings together the latest health news about “ADHD” and lists the 
 </ul>
 </div>
 
-## Related News (37)
+## Related News (47)
+
+### [FDA Approves Arayhu as Oral Treatment for ADHD](https://news.google.com/rss/articles/CBMiekFVX3lxTFBnbWhfM2lOTTR5Ylc3OUtRV2x3VkxFaGdCTEZDaDJWZWxjTXV6YXVFV3MxaUVqb0JtbFd1UHA1VTFjTjlWNHN5WGlQZ01TVjhCZElMcGxEMVBhUlltT2V1d3g1eHdPQ25fTEdMSnpjR21KUS1lMnNHc2F3?oc=5)
+
+2026-12-07
+
+Source: [PharmExec.com](https://news.google.com/rss/articles/CBMiekFVX3lxTFBnbWhfM2lOTTR5Ylc3OUtRV2x3VkxFaGdCTEZDaDJWZWxjTXV6YXVFV3MxaUVqb0JtbFd1UHA1VTFjTjlWNHN5WGlQZ01TVjhCZElMcGxEMVBhUlltT2V1d3g1eHdPQ25fTEdMSnpjR21KUS1lMnNHc2F3?oc=5)
+
+---
+
+### [Thesis provides new insights into the role of ADHD and ADHD medications in type 2 diabetes - The National Tribune](https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ29yTHZSZnFLTjBweUo0RTNnb3BQME5VN3pKZnh4TThiRUJ1TWdHOGw5VFFDbjlrNGxmZXNlQ21PM0NXNDh3SUZxbDhhMklMLV9MUHpPaXVXLVptSFdzQmswT2N3Q0trNXBhSk1PVENUUnI4Z29adUFVSFJNbzg4bS1zT1RkT0hvN3ljOXZHMnNlclphYnY1OFhSTlk0UDdzekhqSGI4djBuV1JoQnM0d0NsUkJ1dXVDcWlWX3hkZVNZQ3BF?oc=5)
+
+2026-12-07
+
+Source: [The National Tribune](https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ29yTHZSZnFLTjBweUo0RTNnb3BQME5VN3pKZnh4TThiRUJ1TWdHOGw5VFFDbjlrNGxmZXNlQ21PM0NXNDh3SUZxbDhhMklMLV9MUHpPaXVXLVptSFdzQmswT2N3Q0trNXBhSk1PVENUUnI4Z29adUFVSFJNbzg4bS1zT1RkT0hvN3ljOXZHMnNlclphYnY1OFhSTlk0UDdzekhqSGI4djBuV1JoQnM0d0NsUkJ1dXVDcWlWX3hkZVNZQ3BF?oc=5)
+
+---
+
+### [Otsuka’s First-in-Class SIMTRIYO® (centanafadine) Now Available in the United States for the Treatment of Attention-Deficit Hyperactivity Disorder (ADHD) in Adults and Pediatric Patients Aged 6 Years and Older](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQMDNtNkUxakpSZEg5ZTRjLTRTa1BMczEtRHBCSGQ4NWw4cUR3QU1BXzZsbVdvcURtV1BkX3BEY2xIOFhrYWRtWkJUd09lMjNHR2E4QUlIclluYTlTRlF2U0hQbjBxdFQ4UkZ3bEN1bTJfQWMxN3R0NzdaTVpDVVR5S0dZVUN2SUh1bkdHRVNLRENZbU11aWlMYkI2THJ6Y1hBYjJod0MwVEV6OUoxSUdjN3hDeHlSZnJJTzZSZTN4WkpzRXAyZ1JQZi1HTVRhaFBRNkE2RDI5aC1rNmV0UzRQT0FweG5UZGRiYTVRZ25DaGdMZDV6NzZhVTJnLVRfbk1wWVppQXdfdVBCX1p5a1l0OUd1MVB0QXhfTUk1NjNWMnpPWVpTcXpMZ2VsYVJzRmFqdThRX0hLZ0tURTdRZUxWeTU1Yk1pN1I3bTMyd0tJRGtjdkJSS3JVYkNCYTZQQTAy?oc=5)
+
+2026-12-07
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMi4AJBVV95cUxQMDNtNkUxakpSZEg5ZTRjLTRTa1BMczEtRHBCSGQ4NWw4cUR3QU1BXzZsbVdvcURtV1BkX3BEY2xIOFhrYWRtWkJUd09lMjNHR2E4QUlIclluYTlTRlF2U0hQbjBxdFQ4UkZ3bEN1bTJfQWMxN3R0NzdaTVpDVVR5S0dZVUN2SUh1bkdHRVNLRENZbU11aWlMYkI2THJ6Y1hBYjJod0MwVEV6OUoxSUdjN3hDeHlSZnJJTzZSZTN4WkpzRXAyZ1JQZi1HTVRhaFBRNkE2RDI5aC1rNmV0UzRQT0FweG5UZGRiYTVRZ25DaGdMZDV6NzZhVTJnLVRfbk1wWVppQXdfdVBCX1p5a1l0OUd1MVB0QXhfTUk1NjNWMnpPWVpTcXpMZ2VsYVJzRmFqdThRX0hLZ0tURTdRZUxWeTU1Yk1pN1I3bTMyd0tJRGtjdkJSS3JVYkNCYTZQQTAy?oc=5)
+
+---
+
+### [Prescription trends suggest ADHD may go unrecognized for years in some women - Medical Xpress](https://news.google.com/rss/articles/CBMikAFBVV95cUxOUEJOVTBHQkN6NUxGRFJTZEIzVWRjYnhEQ3VtdjRPazFaUENjM1EySWdPZExQV0J6M2tRTUtjOWRXbExzbXJXd1oyaGUyYkVhODEySy1JYllRQWwwYWdBR0ROQzZ3dWRWMS1aSGYwSHFVYVlFNmd3Y25LZFZBdjY0SVQ4M2JieFZJZWFlMXh6b2k?oc=5)
+
+2026-12-07
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMikAFBVV95cUxOUEJOVTBHQkN6NUxGRFJTZEIzVWRjYnhEQ3VtdjRPazFaUENjM1EySWdPZExQV0J6M2tRTUtjOWRXbExzbXJXd1oyaGUyYkVhODEySy1JYllRQWwwYWdBR0ROQzZ3dWRWMS1aSGYwSHFVYVlFNmd3Y25LZFZBdjY0SVQ4M2JieFZJZWFlMXh6b2k?oc=5)
+
+---
+
+### [Schools give extra time and frequent breaks to children with ADHD. More and more research casts doubt on whether accommodations work - The Hechinger Report](https://news.google.com/rss/articles/CBMibkFVX3lxTE5uRFg1VGVIV2VxRFpuOEVWMXN2QUdmSUxFMHBaMXFfZERUVkl2cVdQUmtab3lHZlk4ZE1YYXVRaTctVExzRnBwXy1vbEtkTVlURVdGN3V1Mk01cldFNjUzZGdzVHlHVVNPaGxIeXJB?oc=5)
+
+2026-12-07
+
+Source: [The Hechinger Report](https://news.google.com/rss/articles/CBMibkFVX3lxTE5uRFg1VGVIV2VxRFpuOEVWMXN2QUdmSUxFMHBaMXFfZERUVkl2cVdQUmtab3lHZlk4ZE1YYXVRaTctVExzRnBwXy1vbEtkTVlURVdGN3V1Mk01cldFNjUzZGdzVHlHVVNPaGxIeXJB?oc=5)
+
+---
+
+### [Weekly Recap: Convertible-note pricing and ADHD products' 36% share](https://news.google.com/rss/articles/CBMixAFBVV95cUxNdlloMTAtVk5nQmRKTC1tVEhTSXVkQUw0TnFzTFF0MlBNakc5LUJhUlVWV0xac0VZaE1nRzZxcU1tV2dobEJzQkFYZk9pS3VzanYzdHNfWXRSUzV5NjNjSHNKZzdCOWQ1OHJjQzlOeGRmWTFHeUkwZndjMTVhUEtOR0loSm53M0hQdEJrME5DZ2k0MTQya3RvNGZzVlNObjAtaEVkNzJrTE00TDBJR3VNQ09ia1gxR1dsNElvaXVrN3d5cDVY?oc=5)
+
+2026-12-07
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMixAFBVV95cUxNdlloMTAtVk5nQmRKTC1tVEhTSXVkQUw0TnFzTFF0MlBNakc5LUJhUlVWV0xac0VZaE1nRzZxcU1tV2dobEJzQkFYZk9pS3VzanYzdHNfWXRSUzV5NjNjSHNKZzdCOWQ1OHJjQzlOeGRmWTFHeUkwZndjMTVhUEtOR0loSm53M0hQdEJrME5DZ2k0MTQya3RvNGZzVlNObjAtaEVkNzJrTE00TDBJR3VNQ09ia1gxR1dsNElvaXVrN3d5cDVY?oc=5)
+
+---
+
+### [Extra Time and Frequent Breaks for Students with ADHD? More Research Casts Doubt on Effectiveness of Accommodations](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPY25ZckxTQUp6aFpxMVdLZGh5c3BwdjBIV3BNc3k2NlF4U1RZMG5tSURqaFY2eTZ0Smg1b2RuX084V29OUFFVMXhtd3RqSGxDeFg0Vmw3SXEza3ptUGQ0YkNETmxLTzRaSEhYS0RZYV9sQ2FVekt5VndKdndaTDRTQmxlNGh0QWtTUW95a3JFRktWTlRpcmZYY2dDQzlvV2liZXNhRllKT1g5QkwzVUpJdWE0U3EzQzB6dDlMZTNyWW5MdHp0Z0o0dGZVZXZSdVp2bVlxLXVJRVF2Z1VnalBEZm5XTmJrUDZfNjh1ay13?oc=5)
+
+2026-12-07
+
+Source: [KQED](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPY25ZckxTQUp6aFpxMVdLZGh5c3BwdjBIV3BNc3k2NlF4U1RZMG5tSURqaFY2eTZ0Smg1b2RuX084V29OUFFVMXhtd3RqSGxDeFg0Vmw3SXEza3ptUGQ0YkNETmxLTzRaSEhYS0RZYV9sQ2FVekt5VndKdndaTDRTQmxlNGh0QWtTUW95a3JFRktWTlRpcmZYY2dDQzlvV2liZXNhRllKT1g5QkwzVUpJdWE0U3EzQzB6dDlMZTNyWW5MdHp0Z0o0dGZVZXZSdVp2bVlxLXVJRVF2Z1VnalBEZm5XTmJrUDZfNjh1ay13?oc=5)
+
+---
+
+### [Three Brain Biotypes May Help Explain ADHD and Anxiety Overlap - Technology Networks](https://news.google.com/rss/articles/CBMivwFBVV95cUxPZF8yR3BUZDNLMVJxTmdFWW5aLVVPeG94SGlGWFBvTExVay1pYndMd0xEMFdIUllQVURWT1ZiNE9yaEdIRGlkU0xIdDVnTkl4cEwxdjdYV3NjUVl5bWdHU1FDRXNNOE94ZklfZ20wSGZKYjJ2ZmwwaWZvWV9UUmhReHY3MkZuYnRvM3hjbHVFc0pvT002T0N4a0g5VmFscms5YlB5M1VyckRVeUpwVndWUTBnd1J2b01fZk1YRzJVYw?oc=5)
+
+2026-12-07
+
+Source: [Technology Networks](https://news.google.com/rss/articles/CBMivwFBVV95cUxPZF8yR3BUZDNLMVJxTmdFWW5aLVVPeG94SGlGWFBvTExVay1pYndMd0xEMFdIUllQVURWT1ZiNE9yaEdIRGlkU0xIdDVnTkl4cEwxdjdYV3NjUVl5bWdHU1FDRXNNOE94ZklfZ20wSGZKYjJ2ZmwwaWZvWV9UUmhReHY3MkZuYnRvM3hjbHVFc0pvT002T0N4a0g5VmFscms5YlB5M1VyckRVeUpwVndWUTBnd1J2b01fZk1YRzJVYw?oc=5)
+
+---
+
+### [5 Links Between ADHD, Autism, And Chronic Pain - HuffPost UK](https://news.google.com/rss/articles/CBMilgFBVV95cUxPbkxYTVk4Y2Vtc1AzOGdaa1hmRWE4aGJKU0d0TktjNTFPeFZxUVVSZ3BoNzBJZVV1MUxrWFY0MHctWEJTVEstel8xNjF6OG92Z25WanQ2TVpoZnl1eWZRdUhfTFZMaDRZbFNmMUQ3ek1GRDhBRHVRZ0VRTXl1QWlHaVlmNktPMkVGTmVaTFRabGIweEw0clE?oc=5)
+
+2026-12-07
+
+Source: [HuffPost UK](https://news.google.com/rss/articles/CBMilgFBVV95cUxPbkxYTVk4Y2Vtc1AzOGdaa1hmRWE4aGJKU0d0TktjNTFPeFZxUVVSZ3BoNzBJZVV1MUxrWFY0MHctWEJTVEstel8xNjF6OG92Z25WanQ2TVpoZnl1eWZRdUhfTFZMaDRZbFNmMUQ3ek1GRDhBRHVRZ0VRTXl1QWlHaVlmNktPMkVGTmVaTFRabGIweEw0clE?oc=5)
+
+---
+
+### [Prenatal Exposure to ADHD Medications Not Tied to Neurodevelopmental Disorders - Infectious Disease Advisor](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSl90Q3pUekNhdG9iMjJvYTRCSHFPc2ZTSWM2VE5QUGx5RzdOWWlUcFNIRGJmY0FudUUxYU1nZHl1RGYtM2tCbVVPUDV6cmZoeWFNZVAtS29pbmthZ0VsdXFtOGlzMmh5bldyNXpRS2JkN0lYRTVYZWlUek1YWG5IaEJlaUJUdXNqWGdEdVptaFlLcnVuTmdTdUxDbnZjUDRsZks4M2E2VFR3NXd1bnpGZDYwYWFBUXQydVl2VDNObWtVYnc?oc=5)
+
+2026-12-07
+
+Source: [Infectious Disease Advisor](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSl90Q3pUekNhdG9iMjJvYTRCSHFPc2ZTSWM2VE5QUGx5RzdOWWlUcFNIRGJmY0FudUUxYU1nZHl1RGYtM2tCbVVPUDV6cmZoeWFNZVAtS29pbmthZ0VsdXFtOGlzMmh5bldyNXpRS2JkN0lYRTVYZWlUek1YWG5IaEJlaUJUdXNqWGdEdVptaFlLcnVuTmdTdUxDbnZjUDRsZks4M2E2VFR3NXd1bnpGZDYwYWFBUXQydVl2VDNObWtVYnc?oc=5)
+
+---
 
 ### [Prescription Trends Point To Overlooked ADHD - The National Tribune](https://news.google.com/rss/articles/CBMihwFBVV95cUxORDdlc1JDYV9NVFpkcmFONFJ0Rzh6ZkNyS0tfSzhGanluY2hRSkRmZGFZT2labVNXRkU4clNrdXNhV0VHcU4tNnl5SkVqaWFJTm9fcmFjTm11Snk5X292Vm9hd3NrNDQ5RlREMzFGY0s1Nl9QRC00Q2xzUDFCLV9zN0N4Q2RDR3c?oc=5)
 

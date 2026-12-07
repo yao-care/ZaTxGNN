@@ -3,9 +3,9 @@ layout: default
 title: "anxiety (anxiety disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxiety (anxiety disorder). 49 articles, 4 related drugs."
+description: "Health news about anxiety (anxiety disorder). 50 articles, 4 related drugs."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # anxiety (anxiety disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about anxiety (anxiety disorder)?">
-<strong>anxiety (anxiety disorder)</strong> currently has <strong>49 news articles</strong> and 4 related drugs.
+<strong>anxiety (anxiety disorder)</strong> currently has <strong>50 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ This page brings together the latest health news about “anxiety” and lists t
 </ul>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [Three Brain Biotypes May Help Explain ADHD and Anxiety Overlap - Technology Networks](https://news.google.com/rss/articles/CBMivwFBVV95cUxPZF8yR3BUZDNLMVJxTmdFWW5aLVVPeG94SGlGWFBvTExVay1pYndMd0xEMFdIUllQVURWT1ZiNE9yaEdIRGlkU0xIdDVnTkl4cEwxdjdYV3NjUVl5bWdHU1FDRXNNOE94ZklfZ20wSGZKYjJ2ZmwwaWZvWV9UUmhReHY3MkZuYnRvM3hjbHVFc0pvT002T0N4a0g5VmFscms5YlB5M1VyckRVeUpwVndWUTBnd1J2b01fZk1YRzJVYw?oc=5)
+
+2026-12-07
+
+Source: [Technology Networks](https://news.google.com/rss/articles/CBMivwFBVV95cUxPZF8yR3BUZDNLMVJxTmdFWW5aLVVPeG94SGlGWFBvTExVay1pYndMd0xEMFdIUllQVURWT1ZiNE9yaEdIRGlkU0xIdDVnTkl4cEwxdjdYV3NjUVl5bWdHU1FDRXNNOE94ZklfZ20wSGZKYjJ2ZmwwaWZvWV9UUmhReHY3MkZuYnRvM3hjbHVFc0pvT002T0N4a0g5VmFscms5YlB5M1VyckRVeUpwVndWUTBnd1J2b01fZk1YRzJVYw?oc=5)
+
+---
 
 ### [Asylum staff at risk of anxiety and depression from traumatic cases](https://news.google.com/rss/articles/CBMitwFBVV95cUxPWmducnFPVHNtRm9LRDV6WEVSY1IxRExYWmM4VWxtc2JJX1ltRFVPUWMtRFlCYV9fNWgybHdmT1JwUGtLZ0ljQkxGTk9TbWVzSVE5blVZeHM2UlpqZng1b2p5dEE5SWkzUTVHaUhfTnJlb2VSRzVBdzhxR0NGOXR5WVpDNzFyR2dRMHRQeXAxMjB1Tzdaa3NQTzFGLTM1UHNPR2tTb1Y2NVRTMFFQYUd4NkhkM0FUTTQ?oc=5)
 

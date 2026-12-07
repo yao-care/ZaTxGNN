@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carbamazepine. 3 predicted indications."
 permalink: /news/carbamazepine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Carbamazepine News
@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Carbamazepine with the lates
 </div>
 
 ## Related News (50)
+
+### [European Commission Approves Corcept’s Lifyorli® (Relacorilant) Plus Nab-Paclitaxel for Patients with Platinum-Resistant Ovarian Cancer - Stock Titan](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMTBvejRoU2FMaml1QUdiQUpiWXVzMmRyOC1ubTVmSFBxWUg4NWtzbkYtekRlVWp6clhkRjNSOU4yeTJEcnRxai1JTENrUFUxeTBXeTR5VjdMaE5VWHdrb3lEQ3lCdW5JX3Mwb0hMX2dtOGhuQmJibGV3ZHNQX2NlcGd4eEpDSVRZSFhtU3lPbTlVbmxxcmZmWXF6bVVaV2I2M3Z2TUxSWmRmc0k0RHdCUkVEaFpYdlpobEVJdg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
+
+Source: [Stock Titan](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMTBvejRoU2FMaml1QUdiQUpiWXVzMmRyOC1ubTVmSFBxWUg4NWtzbkYtekRlVWp6clhkRjNSOU4yeTJEcnRxai1JTENrUFUxeTBXeTR5VjdMaE5VWHdrb3lEQ3lCdW5JX3Mwb0hMX2dtOGhuQmJibGV3ZHNQX2NlcGd4eEpDSVRZSFhtU3lPbTlVbmxxcmZmWXF6bVVaV2I2M3Z2TUxSWmRmc0k0RHdCUkVEaFpYdlpobEVJdg?oc=5)
+
+---
 
 ### [I found out I had incurable bowel cancer at 21 - you're never 'too young'](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzVWp5RUllMVBaS2JvRGxrTFpoQUtDNS1PR2dkY3JTMnBDMnhORWpUNERYQ3FMRjQ0Qi1XTDZkcjZocHFFaTRqbGJQV0ZQUEp2ckRhOFBJVC03VXc?oc=5)
 
@@ -287,6 +297,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tdExmREp
 
 ---
 
+### [Does the Newborn Vitamin K Shot Cause Childhood Cancer? No, the Old Link Was Not Confirmed - Fact Crescendo Sri Lanka](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdm5GMXhKTURLcE9mc0lLVnlaZ3doTm9SUDh1M1BXOW1HRUxaUzNfM2k1bk80am9nRHpobEVqbWd4S3h1dU13NG50MExpaXBxX0E2ZUlIMXc5NmNaWEg5QjdPOFllSl9KeDdyUHFFeHZHMFBQZW1HaFpjRnZVekdpZ25qLWhJWjVuZGdFQlNEZVItNENSZzJPNGpQcXY0MXhRMmU3ZC13ZVk?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
+
+Source: [Fact Crescendo Sri Lanka](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdm5GMXhKTURLcE9mc0lLVnlaZ3doTm9SUDh1M1BXOW1HRUxaUzNfM2k1bk80am9nRHpobEVqbWd4S3h1dU13NG50MExpaXBxX0E2ZUlIMXc5NmNaWEg5QjdPOFllSl9KeDdyUHFFeHZHMFBQZW1HaFpjRnZVekdpZ25qLWhJWjVuZGdFQlNEZVItNENSZzJPNGpQcXY0MXhRMmU3ZC13ZVk?oc=5)
+
+---
+
 ### [Multi-omics advances clinically actionable precision medicine in breast cancer](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTE8xaWRnd0Z5OTExV1k3ZmVHb1FjTi1Yc0FFU3hDOE9UWnFRZ0xmeHZjdkYyN1NESGE0d2YyR3F1WmFvellySmlrX3ZGR0tFTzFQc3p0Wk1wVi1VczF5MDlUbTl4Q0V0ZXJSQkptUlMwclRlZ09WOGk1TlQyN2lWcWMzYlhuR01uYlRNRGR5MVFQRlV3dFpFdS1GYVJXWGJPN1lJZkJYaEhLazBqdkcxcWNKYzdsS21fSXJMekdkQ3p2X2NG?oc=5)
 
 2026-12-05 <span class="news-indication-tag">cancer</span>
@@ -514,26 +534,6 @@ Source: [GreaterGood](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUpSN
 <span class="news-basis">Link: “epilepsy” → original (approved) indication</span>
 
 Source: [PR Newswire](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONXd6THNPYmtpVWFSWXNjcC1SNWtQQmZ2dE1vTHBMZXRvajFzUFRmMkY2SXJIdmRVYzZRSzloVnROSWw2aGhtLXpjWjNCd0wxMHFKcUN5ZXBfa3hKTEplVGRsci1qa0RRM1VCbDlJZjFDZVBWWXhYNGotSHZCMUFhWElRd3RoQU1sRG9oUkpnVk1PVV9wTmRKVmlMaDhGbWRzalZoSGRzeGIyNHZwUUpVNllGYTVLWEphN1NUX3o4eEE?oc=5)
-
----
-
-### [Forecasts Project the Head and Neck Squamous Cell Carcinoma Market to Reach $3.02 Billion by 2030](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdERxMFM0RFA4bjA0SlBxNGNRZ0x3MTlQbUlDZWYwUlFnZ2t1Mm0zbTYyX0hDa1VDLVVCNFdxcGkxQXFtNHRkM0R5a1F0RW9ibTh3QnRXRGRHUzF1NDlNRHlDWTdDYXNmVDIxZ0pCYUxCd190VGtCanFLdW80Z0JyNG1ndFRtb25NOWN6VG03Y2FRZThWc1pNVzVHMA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">carcinoma</span>
-
-<span class="news-basis">Link: “carcinoma” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxOdERxMFM0RFA4bjA0SlBxNGNRZ0x3MTlQbUlDZWYwUlFnZ2t1Mm0zbTYyX0hDa1VDLVVCNFdxcGkxQXFtNHRkM0R5a1F0RW9ibTh3QnRXRGRHUzF1NDlNRHlDWTdDYXNmVDIxZ0pCYUxCd190VGtCanFLdW80Z0JyNG1ndFRtb25NOWN6VG03Y2FRZThWc1pNVzVHMA?oc=5)
-
----
-
-### [Joe’s Bagel & Grill in Beachwood Hosts a Special Christmas Fundraiser for Local Teen Battling Cancer - 92.7 WOBM](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Yak9jbEFaYlpQSk9iY3ZreEZQZnkxVm94ZTZuLUh0SGw5REFaRlFsbGoxdzNtckxGOTRkWF9YYXFxUi11blpkZ0ZmZlk3V3RNcG9GTnhTWlktSHBnLXg3d3pMR0VWU2RZ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
-
-Source: [92.7 WOBM](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Yak9jbEFaYlpQSk9iY3ZreEZQZnkxVm94ZTZuLUh0SGw5REFaRlFsbGoxdzNtckxGOTRkWF9YYXFxUi11blpkZ0ZmZlk3V3RNcG9GTnhTWlktSHBnLXg3d3pMR0VWU2RZ?oc=5)
 
 ---
 

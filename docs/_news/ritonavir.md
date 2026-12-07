@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Ritonavir?">
-<strong>Ritonavir</strong> currently has <strong>16 news articles</strong>, with 3 predicted indications.
+<strong>Ritonavir</strong> currently has <strong>17 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Ritonavir with the latest he
 <p><a href="{{ '/drugs/ritonavir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
 
 ### [AIDS healthcare foundation highlights overlap between GBV and HIV](https://news.google.com/rss/articles/CBMimAFBVV95cUxNckdsTENYeGhDTUtLVzFhai00bWJZZGtwdlk1X1Fvb095NGluX2hVLWZOR1JfcnBzMmNfZTFvMTRORTB2MnlzTzZNT1gybkxKaWJJZks1Z1hIdU9fTV9tcDRWbGJ1aENWWUVNaHNUUmNqSFdZbWxVdldmalAwbzJCUnU1NUlQbHdkd21iMnZxQXFEbDZqYTBxYg?oc=5)
 
@@ -164,6 +164,16 @@ Source: [The Miami Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxPR
 <span class="news-basis">Link: “hepatitis c” → original (approved) indication; “hepatitis C” → original (approved) indication</span>
 
 Source: [The Miami Times](https://news.google.com/rss/articles/CBMimgJBVV95cUxPVVNoTkwwVEt2dWV4VXRWTEIweHpfUGI5eVdELTZPQXU3T2V6ZDl0UnQ2Y0h2T09Xb1BrdVlodnJiWWg1Y3ZPdy1OSE9XcXkzZFlUSGZyelJVREtKUzQ2blJhR1otVnB0U3VhMmtFRmZ6bF8zSlNVajc2ZlU4NW9xTWs4SkNfREtwYTJVMDRJVGFPRG95eEtRYlRGQlFYV3E2WVBPLVRUaVlBMlRFRXdCekNHRndFWFJBWGp1ZVNYSGxzaVlORG13czlXRDNuWmdLZVJYN045RXZ0RVQwelRmM1Q5WGI5WFVTSVBzcWNNRzNXVjF4MEVEQ3oxQ2wzaVpVc3FTSk5BVHE5dE41anBXUG0wb1ZXTm02M1HSAZoCQVVfeXFMT1VTaE5MMFRLdnVleFV0VkxCMHh6X1BiOXlXRC02T0F1N09lemQ5dFJ0NmNIdk9PV29Qa3VZaHZyYlloNWN2T3ctTkhPV3F5M2RZVEhmcnpSVURLSlM0Nm5SYUdaLVZwdFN1YTJrRUZmemxfM0pTVWo3NmZVODVvcU1rOEpDX0RLcGEyVTA0SVRhT0RveXhLUWJURkJRWFdxNllQTy1UVGlZQTJURUV3QnpDR0Z3RVhSQVhqdWVTWEhsc2lZTkRtd3M5V0QzblpnS2VSWDdOOUV2dEVUMHpUZjNUOVhiOVhVU0lQc3FjTUczV1YxeDBFREN6MUNsM2laVXNxU0pOQVRxOXRONWpwV1BtMG9WV05tNjNR?oc=5)
+
+---
+
+### [HIV and Cancer: The Hidden Burden Beyond AIDS](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QZUxLVl9MaVBTYUptcXNIUzJ1NEpaQ0dYSHlzSzFNV2dFRnAtSU1scG9OVTFteGVtLTRVMzdvQU1YSlg2RXh0Mzk0TmltSllVRmVRTU9yaDNLQ1Ut?oc=5)
+
+2026-12-01 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QZUxLVl9MaVBTYUptcXNIUzJ1NEpaQ0dYSHlzSzFNV2dFRnAtSU1scG9OVTFteGVtLTRVMzdvQU1YSlg2RXh0Mzk0TmltSllVRmVRTU9yaDNLQ1Ut?oc=5)
 
 ---
 

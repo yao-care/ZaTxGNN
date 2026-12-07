@@ -3,12 +3,12 @@
     {
       "url": "/news/abacavir/",
       "title": "Abacavir News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hiv-infection/",
       "title": "AIDS (HIV infection) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -20,17 +20,17 @@
     {
       "url": "/news/acyclovir/",
       "title": "Acyclovir News",
-      "count": 15
+      "count": 18
     },
     {
       "url": "/news/chickenpox/",
       "title": "chickenpox News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/common-wart/",
-      "title": "wart (common wart) News",
-      "count": 5
+      "title": "warts (common wart) News",
+      "count": 7
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -199,12 +199,12 @@
     {
       "url": "/news/atazanavir/",
       "title": "Atazanavir News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hiv-infection/",
       "title": "AIDS (HIV infection) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -216,7 +216,7 @@
     {
       "url": "/news/atenolol/",
       "title": "Atenolol News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/myocardial-infarction/",
@@ -226,7 +226,7 @@
     {
       "url": "/news/hypertension/",
       "title": "hypertension News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
@@ -383,12 +383,12 @@
     {
       "url": "/news/bupropion/",
       "title": "Bupropion News",
-      "count": 37
+      "count": 47
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 37
+      "count": 47
     }
   ],
   "/drugs/caffeine/": [
@@ -436,7 +436,7 @@
     {
       "url": "/news/candesartan/",
       "title": "Candesartan News",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/alopecia/",
@@ -447,6 +447,11 @@
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
       "count": 3
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "pulmonary hypertension News",
+      "count": 1
     }
   ],
   "/drugs/captopril/": [
@@ -559,12 +564,12 @@
     {
       "url": "/news/chlorobutanol/",
       "title": "Chlorobutanol News",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 37
+      "count": 47
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -639,7 +644,7 @@
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/schizoid-personality-disorder/",
@@ -668,12 +673,12 @@
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 37
+      "count": 47
     },
     {
       "url": "/news/schizoid-personality-disorder/",
@@ -794,12 +799,12 @@
     {
       "url": "/news/darunavir/",
       "title": "Darunavir News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hiv-infection/",
       "title": "AIDS (HIV infection) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -864,12 +869,12 @@
     {
       "url": "/news/diazepam/",
       "title": "Diazepam News",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 37
+      "count": 47
     },
     {
       "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
@@ -941,12 +946,12 @@
     {
       "url": "/news/dolutegravir/",
       "title": "Dolutegravir News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hiv-infection/",
       "title": "AIDS (HIV infection) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -970,12 +975,12 @@
     {
       "url": "/news/doravirine/",
       "title": "Doravirine News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hiv-infection/",
       "title": "AIDS (HIV infection) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1031,7 +1036,7 @@
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/depression/",
@@ -1055,12 +1060,12 @@
     {
       "url": "/news/efavirenz/",
       "title": "Efavirenz News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hiv-infection/",
       "title": "AIDS (HIV infection) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1072,24 +1077,24 @@
     {
       "url": "/news/empagliflozin/",
       "title": "Empagliflozin News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "diabetes (diabetes mellitus) News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/emtricitabine/": [
     {
       "url": "/news/emtricitabine/",
       "title": "Emtricitabine News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hiv-infection/",
       "title": "AIDS (HIV infection) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1125,7 +1130,7 @@
     {
       "url": "/news/etoricoxib/",
       "title": "Etoricoxib News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1136,18 +1141,23 @@
       "url": "/news/trigeminal-autonomic-cephalalgia/",
       "title": "cluster headache (trigeminal autonomic cephalalgia) News",
       "count": 3
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "pulmonary hypertension News",
+      "count": 1
     }
   ],
   "/drugs/famciclovir/": [
     {
       "url": "/news/famciclovir/",
       "title": "Famciclovir News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/chickenpox/",
       "title": "chickenpox News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -1159,12 +1169,12 @@
     {
       "url": "/news/felodipine/",
       "title": "Felodipine News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/hypertension/",
       "title": "hypertension News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
@@ -1270,12 +1280,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "Glimepiride News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "diabetes (diabetes mellitus) News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/histidine/": [
@@ -1388,6 +1398,11 @@
     {
       "url": "/news/ivermectin/",
       "title": "Ivermectin News",
+      "count": 2
+    },
+    {
+      "url": "/news/anogenital-human-papillomavirus-infection/",
+      "title": "genital warts (anogenital human papillomavirus infection) News",
       "count": 1
     },
     {
@@ -1477,12 +1492,12 @@
     {
       "url": "/news/lopinavir/",
       "title": "Lopinavir News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hiv-infection/",
       "title": "AIDS (HIV infection) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1494,12 +1509,12 @@
     {
       "url": "/news/lorazepam/",
       "title": "Lorazepam News",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/anxiety-disorder/",
       "title": "anxiety (anxiety disorder) News",
-      "count": 49
+      "count": 50
     }
   ],
   "/drugs/losartan/": [
@@ -1525,19 +1540,19 @@
     {
       "url": "/news/metformin/",
       "title": "Metformin News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "diabetes (diabetes mellitus) News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/metoprolol/": [
     {
       "url": "/news/metoprolol/",
       "title": "Metoprolol News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/myocardial-infarction/",
@@ -1547,7 +1562,7 @@
     {
       "url": "/news/hypertension/",
       "title": "hypertension News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/trichotillomania/",
@@ -1644,12 +1659,12 @@
     {
       "url": "/news/nevirapine/",
       "title": "Nevirapine News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hiv-infection/",
       "title": "AIDS (HIV infection) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1676,6 +1691,18 @@
     {
       "url": "/news/sclerosing-cholangitis/",
       "title": "sclerosing cholangitis News",
+      "count": 1
+    }
+  ],
+  "/drugs/nitroglycerin/": [
+    {
+      "url": "/news/nitroglycerin/",
+      "title": "Nitroglycerin News",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "pulmonary hypertension News",
       "count": 1
     }
   ],
@@ -1845,7 +1872,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 37
+      "count": 47
     },
     {
       "url": "/news/schizophrenia/",
@@ -1944,7 +1971,7 @@
     {
       "url": "/news/ramipril/",
       "title": "Ramipril News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
@@ -1954,7 +1981,7 @@
     {
       "url": "/news/hypertension/",
       "title": "hypertension News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
@@ -1978,12 +2005,12 @@
     {
       "url": "/news/ritonavir/",
       "title": "Ritonavir News",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/hiv-infection/",
       "title": "AIDS (HIV infection) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hepatitis-c/",
@@ -2032,7 +2059,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 37
+      "count": 47
     },
     {
       "url": "/news/schizophrenia/",
@@ -2061,12 +2088,17 @@
     {
       "url": "/news/roxithromycin/",
       "title": "Roxithromycin News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/leprosy/",
       "title": "leprosy News",
       "count": 8
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "pulmonary hypertension News",
+      "count": 1
     }
   ],
   "/drugs/sacubitril/": [
@@ -2266,12 +2298,12 @@
     {
       "url": "/news/tenofovir/",
       "title": "Tenofovir News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hiv-infection/",
       "title": "AIDS (HIV infection) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -2353,7 +2385,7 @@
     {
       "url": "/news/travoprost/",
       "title": "Travoprost News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/glaucoma/",
@@ -2361,18 +2393,18 @@
       "count": 5
     },
     {
-      "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
-      "title": "SCAD (idiopathic spontaneous coronary artery dissection) News",
-      "count": 2
-    },
-    {
       "url": "/news/hypertension/",
       "title": "hypertension News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/vascular-disease/",
       "title": "vascular disease News",
+      "count": 2
+    },
+    {
+      "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
+      "title": "SCAD (idiopathic spontaneous coronary artery dissection) News",
       "count": 2
     },
     {
@@ -2515,12 +2547,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Vildagliptin News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "diabetes (diabetes mellitus) News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/warfarin/": [
@@ -2549,12 +2581,12 @@
     {
       "url": "/news/zidovudine/",
       "title": "Zidovudine News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hiv-infection/",
       "title": "AIDS (HIV infection) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hiv-infectious-disease/",
