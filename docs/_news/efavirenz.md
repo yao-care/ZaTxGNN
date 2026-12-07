@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Efavirenz. 3 predicted indications."
 permalink: /news/efavirenz/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Efavirenz News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Efavirenz?">
-<strong>Efavirenz</strong> currently has <strong>6 news articles</strong>, with 3 predicted indications.
+<strong>Efavirenz</strong> currently has <strong>9 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,37 @@ This page combines the AI-predicted indications for Efavirenz with the latest he
 <p><a href="{{ '/drugs/efavirenz/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (9)
+
+### [AIDS healthcare foundation highlights overlap between GBV and HIV](https://news.google.com/rss/articles/CBMimAFBVV95cUxNckdsTENYeGhDTUtLVzFhai00bWJZZGtwdlk1X1Fvb095NGluX2hVLWZOR1JfcnBzMmNfZTFvMTRORTB2MnlzTzZNT1gybkxKaWJJZks1Z1hIdU9fTV9tcDRWbGJ1aENWWUVNaHNUUmNqSFdZbWxVdldmalAwbzJCUnU1NUlQbHdkd21iMnZxQXFEbDZqYTBxYg?oc=5)
+
+2026-12-05 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
+
+Source: [eNCA](https://news.google.com/rss/articles/CBMimAFBVV95cUxNckdsTENYeGhDTUtLVzFhai00bWJZZGtwdlk1X1Fvb095NGluX2hVLWZOR1JfcnBzMmNfZTFvMTRORTB2MnlzTzZNT1gybkxKaWJJZks1Z1hIdU9fTV9tcDRWbGJ1aENWWUVNaHNUUmNqSFdZbWxVdldmalAwbzJCUnU1NUlQbHdkd21iMnZxQXFEbDZqYTBxYg?oc=5)
+
+---
+
+### [Know Your Status: Why Early, Accessible HIV Testing Is the Fastest Route to an AIDS-Free India - Health and Me](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTkE4QmlMVkpiLUFVekNwQzAzWkRYZEx3aU94T2c4Rlp2VnROeE12eV9ocG9LVlVCTmtlenRFbDBfcGQ2R29iNnVyTWRPUXpJM1NPNURwQjFsNWNYak40dk9iMUJXWF82bWxiM0NzODFFTVJLUEZDc2ctd1JWd19XVUZiangzendFTDIwYVN1WlVVVE5WaW1GQ09rNkxmV0VZMFdZaGNPakZIX1Ntckd5RDc2dFFoSTRpRGVZazdleUxUNWJ1SHU0ekRDWmRPSE9qV01WMko2RHlfQlJEaFd0aVRyS1V6V19zWlE?oc=5)
+
+2026-12-05 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTkE4QmlMVkpiLUFVekNwQzAzWkRYZEx3aU94T2c4Rlp2VnROeE12eV9ocG9LVlVCTmtlenRFbDBfcGQ2R29iNnVyTWRPUXpJM1NPNURwQjFsNWNYak40dk9iMUJXWF82bWxiM0NzODFFTVJLUEZDc2ctd1JWd19XVUZiangzendFTDIwYVN1WlVVVE5WaW1GQ09rNkxmV0VZMFdZaGNPakZIX1Ntckd5RDc2dFFoSTRpRGVZazdleUxUNWJ1SHU0ekRDWmRPSE9qV01WMko2RHlfQlJEaFd0aVRyS1V6V19zWlE?oc=5)
+
+---
+
+### [Vihiga County has recorded 175 new HIV infections as of November 2026, with adolescents and young people accounting for a significant proportion of the cases, the County HIV/AIDS and STIs Coordinator, John Shigali, has said. Speaking to the Kenya New](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcTVBdFZKYjdlaUxnVEtIWEx3Zll0cVVhSFZjQVA1RjBPU1ZoeXItVWstWjZQZUt4RHRTb0lDckdjQjlCM1JreWxhQ280bG1sUkU2UmdiZkNIYXhyWXhUMFl0Wng4VWc5Nk52Y2otYldhWkJzclZteXg1OGE1QlRVQ2RTamlSMmE0NjVyNi1JVEs2QzBYVUNrSVExa3g1cjN4VUluWUcyMzZnZXBYdkxMMjR2a3hKUlVnZ3pHbkdjcUZiSmdpWTZ1TEpQSEV0M0J4djMyY21laU5xYXE1VWc?oc=5)
+
+2026-12-05 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcTVBdFZKYjdlaUxnVEtIWEx3Zll0cVVhSFZjQVA1RjBPU1ZoeXItVWstWjZQZUt4RHRTb0lDckdjQjlCM1JreWxhQ280bG1sUkU2UmdiZkNIYXhyWXhUMFl0Wng4VWc5Nk52Y2otYldhWkJzclZteXg1OGE1QlRVQ2RTamlSMmE0NjVyNi1JVEs2QzBYVUNrSVExa3g1cjN4VUluWUcyMzZnZXBYdkxMMjR2a3hKUlVnZ3pHbkdjcUZiSmdpWTZ1TEpQSEV0M0J4djMyY21laU5xYXE1VWc?oc=5)
+
+---
 
 ### [Vihiga County has recorded 175 new HIV infections as of November 2026, with adolescents and young people accounting for a significant proportion of the cases, the County HIV/AIDS and STIs Coordinator, John Shigali, has said.
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (15)
+
+### [Y&R's Cane Ashby Made An Off The Books Call And The Wart Man Might Have Answered - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY3VkakhIelJpWXpkdEdiNjAxeW5iUHNMSmVPVEtkb2NjVURJS0VPZW80V1hLN05kUHdPYzZGSmFHcGhWWFdMQW9rRUw1NDhhOFRFMmxTUHJqeUVvZnhQUG5BdVhMTzBrcloxRGxSZE9TdGtGNnlyelBDdnRUUW9GRTBGOFAyOVlGQ19mdGQyUnZSTE5QYjN3eTVlZGxkX3NpcGwyMGRiYUd0MG11RC1fOWJVVXpyd1hDRVAwLU1Rd1BYLXZ3WGUwY01GUEZYM1lLeDhRWjFZOW1XUm5JNGlHelFGSm0?oc=5)
+
+2026-12-06 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY3VkakhIelJpWXpkdEdiNjAxeW5iUHNMSmVPVEtkb2NjVURJS0VPZW80V1hLN05kUHdPYzZGSmFHcGhWWFdMQW9rRUw1NDhhOFRFMmxTUHJqeUVvZnhQUG5BdVhMTzBrcloxRGxSZE9TdGtGNnlyelBDdnRUUW9GRTBGOFAyOVlGQ19mdGQyUnZSTE5QYjN3eTVlZGxkX3NpcGwyMGRiYUd0MG11RC1fOWJVVXpyd1hDRVAwLU1Rd1BYLXZ3WGUwY01GUEZYM1lLeDhRWjFZOW1XUm5JNGlHelFGSm0?oc=5)
+
+---
 
 ### [Real-world US study finds greater risk of long COVID in 1 EDS type - Ehlers-Danlos News](https://news.google.com/rss/articles/CBMimwFBVV95cUxNbDVVbFd4bkFhajR0ZVB0NW9sc2lwOUIzSzYyMmFCQnowbnhhUExCdDV6Q21tbnc2b1RZOHgwUk1ZZ20xWkR0TFB3dGNVMFVYeHBOWXNodTdWcmplT0Ywc0RKLThrN2M5ZVhaX2N6WUlBaEpMdFYxMGdYQXNlcjhHUklQendRbFB5SEI0dkFvWl9HOFFkeFNtNFBPbw?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
 
 Source: [Ehlers-Danlos News](https://news.google.com/rss/articles/CBMimwFBVV95cUxNbDVVbFd4bkFhajR0ZVB0NW9sc2lwOUIzSzYyMmFCQnowbnhhUExCdDV6Q21tbnc2b1RZOHgwUk1ZZ20xWkR0TFB3dGNVMFVYeHBOWXNodTdWcmplT0Ywc0RKLThrN2M5ZVhaX2N6WUlBaEpMdFYxMGdYQXNlcjhHUklQendRbFB5SEI0dkFvWl9HOFFkeFNtNFBPbw?oc=5)
+
+---
+
+### [Local Author Paul Feist Launches New Humour Book, Warts and All, at Bracebridge Library - South Muskoka Doppler](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaUtvZ04wS2szdlA0T3RSRnhJQlFqX3MtVkRHdHhJT1JzVEZ5UFFxZ2twWGZhWlhPcXZRaksxZmt2WDhFcU9GNk1lQzFvQnNTYTl3Tm1yaEtPVE82R3k4TS11QWE0YXhpYjJ2MXgxVXkxdm5NNVpCYlBidzVXYVVNX3d3UHgtNDgwR1c0U21CbTlBbEE3dTBXQXR4Q0cxWmVfUDJaVUlSd2s4aE90TGlyNUJrZ1hWTnZrbGZ4SFBydWxmUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">warts</span>
+
+<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
+
+Source: [South Muskoka Doppler](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaUtvZ04wS2szdlA0T3RSRnhJQlFqX3MtVkRHdHhJT1JzVEZ5UFFxZ2twWGZhWlhPcXZRaksxZmt2WDhFcU9GNk1lQzFvQnNTYTl3Tm1yaEtPVE82R3k4TS11QWE0YXhpYjJ2MXgxVXkxdm5NNVpCYlBidzVXYVVNX3d3UHgtNDgwR1c0U21CbTlBbEE3dTBXQXR4Q0cxWmVfUDJaVUlSd2s4aE90TGlyNUJrZ1hWTnZrbGZ4SFBydWxmUQ?oc=5)
 
 ---
 
@@ -74,16 +94,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOMVBJN0
 
 ---
 
-### [About 22 million Americans have common warts; no FDA-approved prescription drug treats them. Both trials are fully enrolled. - Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb0xJUlUyQ3VZMTdvUGRCR25za0tiUjJJSEdYUVRTelBHSEgtM091SDYxTkJNR0hVTWVJVHdqVm85eE5yay1Ud2VSd2xwY1lpakNYVHlUZzAwanVEaDdJVWFSRWp5R3ktUG5xTVdNNGxhNXFpQWlGZjNmYlFzbTV6bkZKSmxfVjhoR3JQSjJiMTRNVXZPTTVFMm5EcHNuQ3Y1cVRna3FXQThZVGQxTnVWRXE0dDJNU2VHbDhTUVo3eTU?oc=5)
-
-2026-12-03 <span class="news-indication-tag">warts</span>
-
-<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
-
-Source: [Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb0xJUlUyQ3VZMTdvUGRCR25za0tiUjJJSEdYUVRTelBHSEgtM091SDYxTkJNR0hVTWVJVHdqVm85eE5yay1Ud2VSd2xwY1lpakNYVHlUZzAwanVEaDdJVWFSRWp5R3ktUG5xTVdNNGxhNXFpQWlGZjNmYlFzbTV6bkZKSmxfVjhoR3JQSjJiMTRNVXZPTTVFMm5EcHNuQ3Y1cVRna3FXQThZVGQxTnVWRXE0dDJNU2VHbDhTUVo3eTU?oc=5)
-
----
-
 ### [People’s Pharmacy: Reader says coconut oil helped deal with wart, skin tags - The Spokesman](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
 
 2026-12-03 <span class="news-indication-tag">wart</span> <span class="news-indication-tag">skin tags</span>
@@ -91,6 +101,16 @@ Source: [Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb0xJU
 <span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
 
 Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
+
+---
+
+### [About 22 million Americans have common warts; no FDA-approved prescription drug treats them. Both trials are fully enrolled. - Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb0xJUlUyQ3VZMTdvUGRCR25za0tiUjJJSEdYUVRTelBHSEgtM091SDYxTkJNR0hVTWVJVHdqVm85eE5yay1Ud2VSd2xwY1lpakNYVHlUZzAwanVEaDdJVWFSRWp5R3ktUG5xTVdNNGxhNXFpQWlGZjNmYlFzbTV6bkZKSmxfVjhoR3JQSjJiMTRNVXZPTTVFMm5EcHNuQ3Y1cVRna3FXQThZVGQxTnVWRXE0dDJNU2VHbDhTUVo3eTU?oc=5)
+
+2026-12-03 <span class="news-indication-tag">warts</span>
+
+<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
+
+Source: [Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb0xJUlUyQ3VZMTdvUGRCR25za0tiUjJJSEdYUVRTelBHSEgtM091SDYxTkJNR0hVTWVJVHdqVm85eE5yay1Ud2VSd2xwY1lpakNYVHlUZzAwanVEaDdJVWFSRWp5R3ktUG5xTVdNNGxhNXFpQWlGZjNmYlFzbTV6bkZKSmxfVjhoR3JQSjJiMTRNVXZPTTVFMm5EcHNuQ3Y1cVRna3FXQThZVGQxTnVWRXE0dDJNU2VHbDhTUVo3eTU?oc=5)
 
 ---
 
@@ -151,6 +171,16 @@ Source: [WHNT.com](https://news.google.com/rss/articles/CBMivwFBVV95cUxQb0NQYm9E
 <span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
 
 Source: [Athens The News Courier](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOEZvNG5zR2tVSkw1R3I0M3hLTG5KN1BJdXdyamxvNmhrWk1YR2V2U0hRaXdkYms5NG53NmlWS0pPZXF4Y3NsQy02Y1JJaG5hSXdPOV9EM2RKbkhEcGpIN3ZRbTBGdkY0NkdBYWhOX3ROaGQ1RXpvYXNjaUJqUWJoSFkzUTR5RXBXRFVaR3R5YVZSSmtOX1BNNVNpV1ctMzJSVXFmcHJUWWZ3QQ?oc=5)
+
+---
+
+### [Y&R Spoilers December 1: The Wart Man Fills In the Blanks About Matt Clark - Soap Central](https://news.google.com/rss/articles/CBMivgFBVV95cUxPQllnd05COHJ3Q3I2YXJqWTJQamI1T21DZElrYV9ENW40STY4OEFRdC1YU1laTXVfaFR6QnRUWkZBaXNnWWxVQlVYVml1bC13bFR2RC1GLWpIRFVXMGMxeHAyQWZ0dEZycjFqcFNKcDRZVkNnYkkxY201REs2MVAtdGU0Nnh1eFQ0RUVob2JpVWxfLXpmVmNodmZieGZtXy1fRFdaWFdBay1TVzlZNElMVVItcmtDakJyLWhEdDZ3?oc=5)
+
+2026-11-30 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [Soap Central](https://news.google.com/rss/articles/CBMivgFBVV95cUxPQllnd05COHJ3Q3I2YXJqWTJQamI1T21DZElrYV9ENW40STY4OEFRdC1YU1laTXVfaFR6QnRUWkZBaXNnWWxVQlVYVml1bC13bFR2RC1GLWpIRFVXMGMxeHAyQWZ0dEZycjFqcFNKcDRZVkNnYkkxY201REs2MVAtdGU0Nnh1eFQ0RUVob2JpVWxfLXpmVmNodmZieGZtXy1fRFdaWFdBay1TVzlZNElMVVItcmtDakJyLWhEdDZ3?oc=5)
 
 ---
 

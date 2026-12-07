@@ -3,12 +3,12 @@
     {
       "url": "/news/abacavir/",
       "title": "Abacavir News",
-      "count": 6
+      "count": 9
     },
     {
       "url": "/news/hiv-infection/",
-      "title": "hiv infection (HIV infection) News",
-      "count": 6
+      "title": "AIDS (HIV infection) News",
+      "count": 9
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -20,7 +20,7 @@
     {
       "url": "/news/acyclovir/",
       "title": "Acyclovir News",
-      "count": 12
+      "count": 15
     },
     {
       "url": "/news/chickenpox/",
@@ -29,8 +29,8 @@
     },
     {
       "url": "/news/common-wart/",
-      "title": "warts (common wart) News",
-      "count": 2
+      "title": "wart (common wart) News",
+      "count": 5
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -54,12 +54,12 @@
     {
       "url": "/news/allopurinol/",
       "title": "Allopurinol News",
-      "count": 15
+      "count": 19
     },
     {
       "url": "/news/immune-mediated-necrotizing-myopathy/",
       "title": "IMNM (immune-mediated necrotizing myopathy) News",
-      "count": 14
+      "count": 18
     },
     {
       "url": "/news/gout/",
@@ -199,12 +199,12 @@
     {
       "url": "/news/atazanavir/",
       "title": "Atazanavir News",
-      "count": 6
+      "count": 9
     },
     {
       "url": "/news/hiv-infection/",
-      "title": "hiv infection (HIV infection) News",
-      "count": 6
+      "title": "AIDS (HIV infection) News",
+      "count": 9
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -383,12 +383,12 @@
     {
       "url": "/news/bupropion/",
       "title": "Bupropion News",
-      "count": 29
+      "count": 37
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 29
+      "count": 37
     }
   ],
   "/drugs/caffeine/": [
@@ -559,12 +559,12 @@
     {
       "url": "/news/chlorobutanol/",
       "title": "Chlorobutanol News",
-      "count": 41
+      "count": 49
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 29
+      "count": 37
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -673,7 +673,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 29
+      "count": 37
     },
     {
       "url": "/news/schizoid-personality-disorder/",
@@ -765,12 +765,12 @@
     {
       "url": "/news/darunavir/",
       "title": "Darunavir News",
-      "count": 6
+      "count": 9
     },
     {
       "url": "/news/hiv-infection/",
-      "title": "hiv infection (HIV infection) News",
-      "count": 6
+      "title": "AIDS (HIV infection) News",
+      "count": 9
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -835,12 +835,12 @@
     {
       "url": "/news/diazepam/",
       "title": "Diazepam News",
-      "count": 34
+      "count": 42
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 29
+      "count": 37
     },
     {
       "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
@@ -912,12 +912,12 @@
     {
       "url": "/news/dolutegravir/",
       "title": "Dolutegravir News",
-      "count": 6
+      "count": 9
     },
     {
       "url": "/news/hiv-infection/",
-      "title": "hiv infection (HIV infection) News",
-      "count": 6
+      "title": "AIDS (HIV infection) News",
+      "count": 9
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -941,12 +941,12 @@
     {
       "url": "/news/doravirine/",
       "title": "Doravirine News",
-      "count": 6
+      "count": 9
     },
     {
       "url": "/news/hiv-infection/",
-      "title": "hiv infection (HIV infection) News",
-      "count": 6
+      "title": "AIDS (HIV infection) News",
+      "count": 9
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1026,12 +1026,12 @@
     {
       "url": "/news/efavirenz/",
       "title": "Efavirenz News",
-      "count": 6
+      "count": 9
     },
     {
       "url": "/news/hiv-infection/",
-      "title": "hiv infection (HIV infection) News",
-      "count": 6
+      "title": "AIDS (HIV infection) News",
+      "count": 9
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1055,12 +1055,12 @@
     {
       "url": "/news/emtricitabine/",
       "title": "Emtricitabine News",
-      "count": 6
+      "count": 9
     },
     {
       "url": "/news/hiv-infection/",
-      "title": "hiv infection (HIV infection) News",
-      "count": 6
+      "title": "AIDS (HIV infection) News",
+      "count": 9
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1135,12 +1135,12 @@
     {
       "url": "/news/fenoterol/",
       "title": "Fenoterol News",
-      "count": 17
+      "count": 24
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "POTS (postural orthostatic tachycardia syndrome) News",
-      "count": 17
+      "count": 24
     }
   ],
   "/drugs/fentanyl/": [
@@ -1414,12 +1414,12 @@
     {
       "url": "/news/lopinavir/",
       "title": "Lopinavir News",
-      "count": 6
+      "count": 9
     },
     {
       "url": "/news/hiv-infection/",
-      "title": "hiv infection (HIV infection) News",
-      "count": 6
+      "title": "AIDS (HIV infection) News",
+      "count": 9
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1569,12 +1569,12 @@
     {
       "url": "/news/nevirapine/",
       "title": "Nevirapine News",
-      "count": 6
+      "count": 9
     },
     {
       "url": "/news/hiv-infection/",
-      "title": "hiv infection (HIV infection) News",
-      "count": 6
+      "title": "AIDS (HIV infection) News",
+      "count": 9
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1765,7 +1765,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 29
+      "count": 37
     },
     {
       "url": "/news/schizophrenia/",
@@ -1898,12 +1898,12 @@
     {
       "url": "/news/ritonavir/",
       "title": "Ritonavir News",
-      "count": 11
+      "count": 14
     },
     {
       "url": "/news/hiv-infection/",
-      "title": "hiv infection (HIV infection) News",
-      "count": 6
+      "title": "AIDS (HIV infection) News",
+      "count": 9
     },
     {
       "url": "/news/hepatitis-c/",
@@ -1952,7 +1952,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 29
+      "count": 37
     },
     {
       "url": "/news/schizophrenia/",
@@ -2169,12 +2169,12 @@
     {
       "url": "/news/tenofovir/",
       "title": "Tenofovir News",
-      "count": 6
+      "count": 9
     },
     {
       "url": "/news/hiv-infection/",
-      "title": "hiv infection (HIV infection) News",
-      "count": 6
+      "title": "AIDS (HIV infection) News",
+      "count": 9
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -2251,12 +2251,17 @@
     {
       "url": "/news/travoprost/",
       "title": "Travoprost News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
       "count": 5
+    },
+    {
+      "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
+      "title": "SCAD (idiopathic spontaneous coronary artery dissection) News",
+      "count": 2
     },
     {
       "url": "/news/hypertension/",
@@ -2271,11 +2276,6 @@
     {
       "url": "/news/hemangioendothelioma/",
       "title": "hemangioendothelioma News",
-      "count": 1
-    },
-    {
-      "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
-      "title": "SCAD (idiopathic spontaneous coronary artery dissection) News",
       "count": 1
     }
   ],
@@ -2331,12 +2331,12 @@
     {
       "url": "/news/tyrosine/",
       "title": "Tyrosine News",
-      "count": 17
+      "count": 24
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "POTS (postural orthostatic tachycardia syndrome) News",
-      "count": 17
+      "count": 24
     }
   ],
   "/drugs/valine/": [
@@ -2430,12 +2430,12 @@
     {
       "url": "/news/zidovudine/",
       "title": "Zidovudine News",
-      "count": 6
+      "count": 9
     },
     {
       "url": "/news/hiv-infection/",
-      "title": "hiv infection (HIV infection) News",
-      "count": 6
+      "title": "AIDS (HIV infection) News",
+      "count": 9
     },
     {
       "url": "/news/hiv-infectious-disease/",

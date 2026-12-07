@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "hiv infection (HIV infection) News"
+title: "AIDS (HIV infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hiv infection (HIV infection). 6 articles, 13 related drugs."
+description: "Health news about AIDS (HIV infection). 9 articles, 13 related drugs."
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
-# hiv infection (HIV infection) News
+# AIDS (HIV infection) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about hiv infection (HIV infection)?">
-<strong>hiv infection (HIV infection)</strong> currently has <strong>6 news articles</strong> and 13 related drugs.
+<p class="key-answer" data-question="What news is there about AIDS (HIV infection)?">
+<strong>AIDS (HIV infection)</strong> currently has <strong>9 news articles</strong> and 13 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “hiv infection” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “AIDS” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -41,7 +41,31 @@ This page brings together the latest health news about “hiv infection” and l
 </ul>
 </div>
 
-## Related News (6)
+## Related News (9)
+
+### [AIDS healthcare foundation highlights overlap between GBV and HIV](https://news.google.com/rss/articles/CBMimAFBVV95cUxNckdsTENYeGhDTUtLVzFhai00bWJZZGtwdlk1X1Fvb095NGluX2hVLWZOR1JfcnBzMmNfZTFvMTRORTB2MnlzTzZNT1gybkxKaWJJZks1Z1hIdU9fTV9tcDRWbGJ1aENWWUVNaHNUUmNqSFdZbWxVdldmalAwbzJCUnU1NUlQbHdkd21iMnZxQXFEbDZqYTBxYg?oc=5)
+
+2026-12-05
+
+Source: [eNCA](https://news.google.com/rss/articles/CBMimAFBVV95cUxNckdsTENYeGhDTUtLVzFhai00bWJZZGtwdlk1X1Fvb095NGluX2hVLWZOR1JfcnBzMmNfZTFvMTRORTB2MnlzTzZNT1gybkxKaWJJZks1Z1hIdU9fTV9tcDRWbGJ1aENWWUVNaHNUUmNqSFdZbWxVdldmalAwbzJCUnU1NUlQbHdkd21iMnZxQXFEbDZqYTBxYg?oc=5)
+
+---
+
+### [Know Your Status: Why Early, Accessible HIV Testing Is the Fastest Route to an AIDS-Free India - Health and Me](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTkE4QmlMVkpiLUFVekNwQzAzWkRYZEx3aU94T2c4Rlp2VnROeE12eV9ocG9LVlVCTmtlenRFbDBfcGQ2R29iNnVyTWRPUXpJM1NPNURwQjFsNWNYak40dk9iMUJXWF82bWxiM0NzODFFTVJLUEZDc2ctd1JWd19XVUZiangzendFTDIwYVN1WlVVVE5WaW1GQ09rNkxmV0VZMFdZaGNPakZIX1Ntckd5RDc2dFFoSTRpRGVZazdleUxUNWJ1SHU0ekRDWmRPSE9qV01WMko2RHlfQlJEaFd0aVRyS1V6V19zWlE?oc=5)
+
+2026-12-05
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTkE4QmlMVkpiLUFVekNwQzAzWkRYZEx3aU94T2c4Rlp2VnROeE12eV9ocG9LVlVCTmtlenRFbDBfcGQ2R29iNnVyTWRPUXpJM1NPNURwQjFsNWNYak40dk9iMUJXWF82bWxiM0NzODFFTVJLUEZDc2ctd1JWd19XVUZiangzendFTDIwYVN1WlVVVE5WaW1GQ09rNkxmV0VZMFdZaGNPakZIX1Ntckd5RDc2dFFoSTRpRGVZazdleUxUNWJ1SHU0ekRDWmRPSE9qV01WMko2RHlfQlJEaFd0aVRyS1V6V19zWlE?oc=5)
+
+---
+
+### [Vihiga County has recorded 175 new HIV infections as of November 2026, with adolescents and young people accounting for a significant proportion of the cases, the County HIV/AIDS and STIs Coordinator, John Shigali, has said. Speaking to the Kenya New](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcTVBdFZKYjdlaUxnVEtIWEx3Zll0cVVhSFZjQVA1RjBPU1ZoeXItVWstWjZQZUt4RHRTb0lDckdjQjlCM1JreWxhQ280bG1sUkU2UmdiZkNIYXhyWXhUMFl0Wng4VWc5Nk52Y2otYldhWkJzclZteXg1OGE1QlRVQ2RTamlSMmE0NjVyNi1JVEs2QzBYVUNrSVExa3g1cjN4VUluWUcyMzZnZXBYdkxMMjR2a3hKUlVnZ3pHbkdjcUZiSmdpWTZ1TEpQSEV0M0J4djMyY21laU5xYXE1VWc?oc=5)
+
+2026-12-05
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcTVBdFZKYjdlaUxnVEtIWEx3Zll0cVVhSFZjQVA1RjBPU1ZoeXItVWstWjZQZUt4RHRTb0lDckdjQjlCM1JreWxhQ280bG1sUkU2UmdiZkNIYXhyWXhUMFl0Wng4VWc5Nk52Y2otYldhWkJzclZteXg1OGE1QlRVQ2RTamlSMmE0NjVyNi1JVEs2QzBYVUNrSVExa3g1cjN4VUluWUcyMzZnZXBYdkxMMjR2a3hKUlVnZ3pHbkdjcUZiSmdpWTZ1TEpQSEV0M0J4djMyY21laU5xYXE1VWc?oc=5)
+
+---
 
 ### [Vihiga County has recorded 175 new HIV infections as of November 2026, with adolescents and young people accounting for a significant proportion of the cases, the County HIV/AIDS and STIs Coordinator, John Shigali, has said.
 
