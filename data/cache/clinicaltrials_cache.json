@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-07T06:28:57.921139",
+  "last_check": "2026-12-08T01:23:26.840525",
   "seen_trials": {
     "Acetaminophen": [
       "NCT05039619",
@@ -1058,7 +1058,8 @@
       "NCT07695883",
       "NCT07197905",
       "NCT07518901",
-      "NCT07014371"
+      "NCT07014371",
+      "NCT07978568"
     ],
     "Zinc": [
       "NCT06479226"
@@ -1152,7 +1153,8 @@
       "NCT06372496"
     ],
     "Vilanterol": [
-      "NCT06372496"
+      "NCT06372496",
+      "NCT04536675"
     ],
     "Magnesium Hydroxide": [
       "NCT05216328"
@@ -1767,6 +1769,9 @@
     "Clobetasol Propionate": [
       "NCT07924865",
       "NCT07278999"
+    ],
+    "Acyclovir": [
+      "NCT07978256"
     ]
   }
 }
