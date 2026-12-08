@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 <li>histrionic personality disorder (disease)</li>
 <li>schizoid personality disorder</li>
 <li>paranoid personality disorder</li>
-<li>agoraphobia</li>
+<li class="indication-matched">agoraphobia<span class="indication-tag">📰 agoraphobia</span></li>
 <li class="indication-matched">attention deficit-hyperactivity disorder<span class="indication-tag">📰 ADHD</span></li>
 </ul></li>
 </ul>
@@ -442,6 +442,16 @@ Source: [ADDitude](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uOVVPekZx
 
 ---
 
+### [The Girl teaser explores a young woman's struggle with agoraphobia - Cinema Express](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUEd2c1ZxX3R1bjd5czBmNHhFd25LTDJJNmZyTXMxU3AyeWNqSzA2WXJaZEJ2cGxXVTRBRWw5ZWxxOUJSeFZqU3ltYzh3bDhyVGl4bzFPV2VjTnRuNGlMbURwY1d3bjlmSm5tTl9hNi0yT3BLX21LVmZabHVrV0VNeDFYMmNpLW4tamVpRHN2T19LajZ0djBFNG1PWWtvTlQ4VUpkTk5hVkNxZ3JjbWFJTTZnTmVEVUI2R3h4ctIBygFBVV95cUxQeTZkbUVuRnNCZ2pvQk0yM19hUTZqS1Q5R2h0eEVhR0lWRURPLTk3X3BuYXo2ZGJKc283eTJlY0pwRHJKUkR3Vk1IRm5aNTJEemRQaTd3OFpPcmliQnN3N0trb2hwSkJCZUxBNTY0TEl5VU5jaUI4d24zS0NqYmRwMi1pQWR5YmVSNGRLNDNjOGs5S0ZmdnpzR09WMElUakVWUlpFYUdLQXZSQlRneFBCT3pMUzcySVktWDN2M01MUkEzWVpwWkJubEhn?oc=5)
+
+2026-12-04 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L3)</span>
+
+Source: [Cinema Express](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUEd2c1ZxX3R1bjd5czBmNHhFd25LTDJJNmZyTXMxU3AyeWNqSzA2WXJaZEJ2cGxXVTRBRWw5ZWxxOUJSeFZqU3ltYzh3bDhyVGl4bzFPV2VjTnRuNGlMbURwY1d3bjlmSm5tTl9hNi0yT3BLX21LVmZabHVrV0VNeDFYMmNpLW4tamVpRHN2T19LajZ0djBFNG1PWWtvTlQ4VUpkTk5hVkNxZ3JjbWFJTTZnTmVEVUI2R3h4ctIBygFBVV95cUxQeTZkbUVuRnNCZ2pvQk0yM19hUTZqS1Q5R2h0eEVhR0lWRURPLTk3X3BuYXo2ZGJKc283eTJlY0pwRHJKUkR3Vk1IRm5aNTJEemRQaTd3OFpPcmliQnN3N0trb2hwSkJCZUxBNTY0TEl5VU5jaUI4d24zS0NqYmRwMi1pQWR5YmVSNGRLNDNjOGs5S0ZmdnpzR09WMElUakVWUlpFYUdLQXZSQlRneFBCT3pMUzcySVktWDN2M01MUkEzWVpwWkJubEhn?oc=5)
+
+---
+
 ### [Undiagnosed ADHD may lead to illicit drug use - Experts - Sinar Daily](https://news.google.com/rss/articles/CBMisAFBVV95cUxPQW1oR01ySDdXYW1qY0ROQnpZZGYyZnF0OTdjbVViY0F5aWZpTUIxSHE5UXZUa1Rsc0FUa0pKT0VaYjBnd2VlMVJLb3A4LW9yWlBTMXZmQWEzMXZpaDZxajMwRU5LZExqQzRFZi1pckhhRGRYTmdoUV9uWGZDTTgtemk2bGNoWmp4UFZWM2hnY0xqTWRJOFhrbXktbXdPX0VjZDc4TEw1S1hLSlFUclI4ZQ?oc=5)
 
 2026-12-04 <span class="news-indication-tag">ADHD</span>
@@ -529,16 +539,6 @@ Source: [KVIA](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQkU5VnZ4azht
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
 
 Source: [The Independent](https://news.google.com/rss/articles/CBMivAFBVV95cUxPS2tvODJ5ZW44dXpwbmI4S3ZJaVl1OWg2WnRqd2xIU2dBX1QxTWJEdzZjeWtkWkVoTEtRT0xFcGZzX1p1QVZkaGJxTTZISURiQl9mSEYyR0lMVnZabzlCQjc1QnQ0aXFFSFZCNi1uTjFrSDFnOVI0TzlHSXdjTjNvR1Q5WG1QYzBJX1NGWUFxX3diWk0wNUZZRWtJN0pmeFU1Y0pKUjVrWkNhMERIcWl1RFZzS3VBakpJbjdocA?oc=5)
-
----
-
-### [Load shedding causes frustration, anxiety for local businesses](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZk5JUVRsM0xlUGlCdE1fRFBvR0xZQ2NsUjVYQlJ1dUJMc0kycVFwdmVIV1F0ZGprNUdOVGdpWl9iWVFxNl9tZmk3bEVOa25aODVOQkhsb0VtRXJHdHhqSFRMc1hmRmw1aVE0VENWWDdrWDRRdmVzRHhsc3BaRlZraWd1TlNGMTNnMnFNSjdjQ1NRUDRXYXFZMFNBbG9FVFU?oc=5)
-
-2026-12-04 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
-
-Source: [KUAM](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZk5JUVRsM0xlUGlCdE1fRFBvR0xZQ2NsUjVYQlJ1dUJMc0kycVFwdmVIV1F0ZGprNUdOVGdpWl9iWVFxNl9tZmk3bEVOa25aODVOQkhsb0VtRXJHdHhqSFRMc1hmRmw1aVE0VENWWDdrWDRRdmVzRHhsc3BaRlZraWd1TlNGMTNnMnFNSjdjQ1NRUDRXYXFZMFNBbG9FVFU?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "POTS (postural orthostatic tachycardia syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about POTS (postural orthostatic tachycardia syndrome). 24 articles, 2 related drugs."
+description: "Health news about POTS (postural orthostatic tachycardia syndrome). 31 articles, 2 related drugs."
 permalink: /news/postural-orthostatic-tachycardia-syndrome/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # POTS (postural orthostatic tachycardia syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about POTS (postural orthostatic tachycardia syndrome)?">
-<strong>POTS (postural orthostatic tachycardia syndrome)</strong> currently has <strong>24 news articles</strong> and 2 related drugs.
+<strong>POTS (postural orthostatic tachycardia syndrome)</strong> currently has <strong>31 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,63 @@ This page brings together the latest health news about “POTS” and lists the 
 </ul>
 </div>
 
-## Related News (24)
+## Related News (31)
+
+### [Beautiful Christmas Pots — only $15 each!🎄✨](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZeWxUeXRUVmxqUHlXYTJyRDA0LWE4TFFhMkljMDVuU2c3RDQyZlVGMW1heGwzUkFMbWhpQVpwQlVtTFNzWWtiT0g4UHkwQmpjcTRpTE50bnpqSkc5TndEMlQycVg1Tk5zT3drRVhDVFRfa0lLUkFQcEN1OA?oc=5)
+
+2026-12-07
+
+Source: [SooToday.com](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZeWxUeXRUVmxqUHlXYTJyRDA0LWE4TFFhMkljMDVuU2c3RDQyZlVGMW1heGwzUkFMbWhpQVpwQlVtTFNzWWtiT0g4UHkwQmpjcTRpTE50bnpqSkc5TndEMlQycVg1Tk5zT3drRVhDVFRfa0lLUkFQcEN1OA?oc=5)
+
+---
+
+### [2027 Women’s World Cup draw pots confirmed: What are USA’s best, worst draws? - NBC Sports](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ0hvb3Z0Zmd1WUZzZ1M0RjVxUXFXMXNXVFFDMm1XUS1ja25LdlN2Q0lmMU42U2Zlc0RpUTdQZl80enpsSXlrTlM2dzBWTDh6NkQxdFQxbzc5eGQxajAwMVdyTDlfN2o1VFpNV2RNd0JRcUtPWTBvT3pLTm5YNFl5V3NEYmR2Z1ZYUmFHN1BPTTk1WkJSakFwXzlKdzNIUGdGZ21LWENMcmt4dW1nVFVv?oc=5)
+
+2026-12-07
+
+Source: [NBC Sports](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ0hvb3Z0Zmd1WUZzZ1M0RjVxUXFXMXNXVFFDMm1XUS1ja25LdlN2Q0lmMU42U2Zlc0RpUTdQZl80enpsSXlrTlM2dzBWTDh6NkQxdFQxbzc5eGQxajAwMVdyTDlfN2o1VFpNV2RNd0JRcUtPWTBvT3pLTm5YNFl5V3NEYmR2Z1ZYUmFHN1BPTTk1WkJSakFwXzlKdzNIUGdGZ21LWENMcmt4dW1nVFVv?oc=5)
+
+---
+
+### [2027 Women's World Cup pots set after FIFA releases latest rankings - USA Today](https://news.google.com/rss/articles/CBMisgFBVV95cUxQeXJTUks1NERBUGxZcGlkQjJFNjFtQ01HQVB4WkFIWTBHd3A5SlZIbTFRc3VlcGo1ZUEwNkNKNkJDLWJVSnhRZlA4NFVYWWNGaU9vMHIwYWt6R29yd3BtTWM3QWpFaV9Zd19sTzZTSXdXN2VlbGhfcHBCUWhKeUhuTlUwVFdpRW9oUmZHNDg4dnh1Qzg2M2pGTHRGeExiWnl6N2JmNDI4eVduTU1BN056ZzFR?oc=5)
+
+2026-12-07
+
+Source: [USA Today](https://news.google.com/rss/articles/CBMisgFBVV95cUxQeXJTUks1NERBUGxZcGlkQjJFNjFtQ01HQVB4WkFIWTBHd3A5SlZIbTFRc3VlcGo1ZUEwNkNKNkJDLWJVSnhRZlA4NFVYWWNGaU9vMHIwYWt6R29yd3BtTWM3QWpFaV9Zd19sTzZTSXdXN2VlbGhfcHBCUWhKeUhuTlUwVFdpRW9oUmZHNDg4dnh1Qzg2M2pGTHRGeExiWnl6N2JmNDI4eVduTU1BN056ZzFR?oc=5)
+
+---
+
+### [Headache, brain fog, and a racing heart: When POTS belongs on the differential](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUWV4c21mMEk4OGhXUkYyeEJTa25hMnBwb2Jmd05LaFZNYndQWE9qRWJHemFwQTBxdlkyYXczaUVKLXNBQ3Z6UXVHYngwV1dyUGNuNUQzMmtaaWRib0Ewb2tvRXNLX285UDkyeDZJUmJKdGdYMW0xZHp4UlFkY3c0TGRUX01URHd6amlQVmZlZmVkdld5Z1Fac2E5TGFrRWxVV2lWMnJKMTJmRHMzZEJpLUxUdzNwWm13SzczU0ttd2drR1JtcmtBdQ?oc=5)
+
+2026-12-07
+
+Source: [MDLinx](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUWV4c21mMEk4OGhXUkYyeEJTa25hMnBwb2Jmd05LaFZNYndQWE9qRWJHemFwQTBxdlkyYXczaUVKLXNBQ3Z6UXVHYngwV1dyUGNuNUQzMmtaaWRib0Ewb2tvRXNLX285UDkyeDZJUmJKdGdYMW0xZHp4UlFkY3c0TGRUX01URHd6amlQVmZlZmVkdld5Z1Fac2E5TGFrRWxVV2lWMnJKMTJmRHMzZEJpLUxUdzNwWm13SzczU0ttd2drR1JtcmtBdQ?oc=5)
+
+---
+
+### [CSF leak, POTS, or craniocervical instability? Evaluating positional headache in hypermobile patients](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeHpVemViV3BoMVNGU3BpT21sbFh1bC10dzJnTzhkWURZa29WdHJiZTR5SzFUYUJ0dkxza2d3Y3NyYVVtd0RUZWpMSmtBZm5tOGxLQU51MGsxa3BLTjFCeWRKY05VZkRwaUFRdWlydGJnTEpJc3RCUVExZ1RMcndCa1ZsY2dhMFI3TTdocFEybjlMR2xUcEtYUE94TmhnbHFMYjFCcEp1dW5HOXRYazZGRWJZM0RSVURabHlOT3RWRjRueHgzeTNkZ0h2RzBLS3BPWE1maXRCUEwzWlNNSExkdVlRQTI2Y2M?oc=5)
+
+2026-12-07
+
+Source: [MDLinx](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeHpVemViV3BoMVNGU3BpT21sbFh1bC10dzJnTzhkWURZa29WdHJiZTR5SzFUYUJ0dkxza2d3Y3NyYVVtd0RUZWpMSmtBZm5tOGxLQU51MGsxa3BLTjFCeWRKY05VZkRwaUFRdWlydGJnTEpJc3RCUVExZ1RMcndCa1ZsY2dhMFI3TTdocFEybjlMR2xUcEtYUE94TmhnbHFMYjFCcEp1dW5HOXRYazZGRWJZM0RSVURabHlOT3RWRjRueHgzeTNkZ0h2RzBLS3BPWE1maXRCUEwzWlNNSExkdVlRQTI2Y2M?oc=5)
+
+---
+
+### [Intermediate Rhizobium doses improve vetch dry matter and protein in pots](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd0tfSThiWG5SaDZ3TEN3Wmc5eGdZZG9OSUdMX0VNZnN2ZzUzZGgxVTdUd3EzRUZGRkNYY2xYdlNMTTl0eEdLTEZ6UHp1Mk9sNFZ4SWR1UDNtSmJKUlNMOURGMFVSaUh5YzkyYVhib2U4YlFWQkRIOXRiYi13VUpjOU5JN19JdHE0ZER4TWkxdjFWMkQzRGRqOHQ4SWVEZ00?oc=5)
+
+2026-12-07
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd0tfSThiWG5SaDZ3TEN3Wmc5eGdZZG9OSUdMX0VNZnN2ZzUzZGgxVTdUd3EzRUZGRkNYY2xYdlNMTTl0eEdLTEZ6UHp1Mk9sNFZ4SWR1UDNtSmJKUlNMOURGMFVSaUh5YzkyYVhib2U4YlFWQkRIOXRiYi13VUpjOU5JN19JdHE0ZER4TWkxdjFWMkQzRGRqOHQ4SWVEZ00?oc=5)
+
+---
+
+### [9 Pots of Gold Casinos - Eight UK Brands That Carry It - The Independent](https://news.google.com/rss/articles/CBMie0FVX3lxTE1nTXd2d0lTdzZOSUs4ZC1seU5BZ3NzNnVsT2pGckc1bDZMdzFkY3I3NXliNk1EbGVxNzVjelJPSzg3Z0d4SHFEX0tpZGtHZktodjVySkkwTlprZmhXYnRELTNJUXdNZkxad0VRU01NaE0wOVVmYWZOYUF5Yw?oc=5)
+
+2026-12-07
+
+Source: [The Independent](https://news.google.com/rss/articles/CBMie0FVX3lxTE1nTXd2d0lTdzZOSUs4ZC1seU5BZ3NzNnVsT2pGckc1bDZMdzFkY3I3NXliNk1EbGVxNzVjelJPSzg3Z0d4SHFEX0tpZGtHZktodjVySkkwTlprZmhXYnRELTNJUXdNZkxad0VRU01NaE0wOVVmYWZOYUF5Yw?oc=5)
+
+---
 
 ### [Pots & Pans (ca. 1960) by LeRoy Neiman - For Sale](https://news.google.com/rss/articles/CBMiakFVX3lxTE50eGtzYXVzTjBmT2FCbWg2TXhfREIxbi1PZ0xXb0FIWHBiZjljM196QnFvdWx4bWwyNTNYRDlGTERjRHNXN0dLZlNpZXZ6N1FBdDVES3RwUTl5bDhoX0RSaXZaOHVjeHRwdnc?oc=5)
 
