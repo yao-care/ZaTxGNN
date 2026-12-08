@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Candesartan. 9 predicted indications."
 permalink: /news/candesartan/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Candesartan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Candesartan?">
-<strong>Candesartan</strong> currently has <strong>23 news articles</strong>, with 9 predicted indications.
+<strong>Candesartan</strong> currently has <strong>24 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Candesartan with the latest 
 <p><a href="{{ '/drugs/candesartan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (24)
 
 ### [TRPM6 variant rs3750425 linked to pulmonary hypertension risk in exploratory study](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYkVYVGVZLUNTX21JeW1LRlRlWmJnb3haRE1lYjdBbU1OOVVCSHQ4WmduS3V3c0lWSm9memY2T2xKbVgxemlrYmtKTkVGdlZVaGlXSEFJY1VYaHNwTnEtNXpoYjJZNXcxNWxjMEZzbXlKLWIxV2FybVFEOTVhSHFGS3BYcWZXNjZxZW5xdldxMFk4QXFyemQ4dWduV3RGV2xCYzhlcDZ1WWdXdDQ?oc=5)
 
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Candesartan with the latest 
 <span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYkVYVGVZLUNTX21JeW1LRlRlWmJnb3haRE1lYjdBbU1OOVVCSHQ4WmduS3V3c0lWSm9memY2T2xKbVgxemlrYmtKTkVGdlZVaGlXSEFJY1VYaHNwTnEtNXpoYjJZNXcxNWxjMEZzbXlKLWIxV2FybVFEOTVhSHFGS3BYcWZXNjZxZW5xdldxMFk4QXFyemQ4dWduV3RGV2xCYzhlcDZ1WWdXdDQ?oc=5)
+
+---
+
+### [Topical Cetirizine Shows Promise in Androgenetic Alopecia, but Evidence Remains Limited: Review Shows - Medical Dialogues](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNTFGZWswNUNEd1RhbzBINXpwYUtBcWxBM0N4dXg3dG55WFVsa25TTjdpc2NCWkF5RjdDZXhheVF0RkdvWTRmZTRRUmlLN1NwU2RVY3ZsYVVYUmFfT2lwTGV1STVkaENGeXZLRHUzdW5IaHRTOTdlNE1CX3czc1U4a05Qb3ZHUVZ2TkVPRGRqUUh6RWZDNEFqWDJKZFo2cjk5SFIybTNzVkQ2dVhzSnljSDJaVXRhRzFZalM3T2hJaHVpbUQ2MTVacGx2Zk11T2N5MXYzcXdFUUZVSFFDNHJ6MjlfN0hmWVFTeUtn0gHrAUFVX3lxTE01MUZlazA1Q0R3VGFvMEg1enBhS0FxbEEzQ3h1eDd0bnlYVWxrblNON2lzY0JaQXlGN0NleGF5UXRGR29ZNGZlNFFSaUs3U3BTZFVjdmxhVVhSYV9PaXBMZXVJNWRoQ0Z5dktEdTN1bkhodFM5N2U0TUJfdzNzVThrTlBvdkdRVnZORU9EZGpRSHpFZkM0QWpYMkpkWjZyOTlIUjJtM3NWRDZ1WHNKeWNIMlpVdGFHMVlqUzdPaElodWltRDYxNVpwbHZmTXVPY3kxdjNxd0VRRlVIUUM0cnoyOV83SGZZUVN5S2c?oc=5)
+
+2026-12-06 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNTFGZWswNUNEd1RhbzBINXpwYUtBcWxBM0N4dXg3dG55WFVsa25TTjdpc2NCWkF5RjdDZXhheVF0RkdvWTRmZTRRUmlLN1NwU2RVY3ZsYVVYUmFfT2lwTGV1STVkaENGeXZLRHUzdW5IaHRTOTdlNE1CX3czc1U4a05Qb3ZHUVZ2TkVPRGRqUUh6RWZDNEFqWDJKZFo2cjk5SFIybTNzVkQ2dVhzSnljSDJaVXRhRzFZalM3T2hJaHVpbUQ2MTVacGx2Zk11T2N5MXYzcXdFUUZVSFFDNHJ6MjlfN0hmWVFTeUtn0gHrAUFVX3lxTE01MUZlazA1Q0R3VGFvMEg1enBhS0FxbEEzQ3h1eDd0bnlYVWxrblNON2lzY0JaQXlGN0NleGF5UXRGR29ZNGZlNFFSaUs3U3BTZFVjdmxhVVhSYV9PaXBMZXVJNWRoQ0Z5dktEdTN1bkhodFM5N2U0TUJfdzNzVThrTlBvdkdRVnZORU9EZGpRSHpFZkM0QWpYMkpkWjZyOTlIUjJtM3NWRDZ1WHNKeWNIMlpVdGFHMVlqUzdPaElodWltRDYxNVpwbHZmTXVPY3kxdjNxd0VRRlVIUUM0cnoyOV83SGZZUVN5S2c?oc=5)
 
 ---
 

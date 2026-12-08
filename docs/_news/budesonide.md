@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Budesonide. 10 predicted indications."
 permalink: /news/budesonide/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Budesonide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Budesonide?">
-<strong>Budesonide</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Budesonide</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (12)
+
+### [Vasomotor rhinitis](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1la1lyWHFUNGlERTB1RTlpQmplZFJtN3ZmbVQ1N0V3Zks5WVBTNkVQcDJuV2UwdXZBWEhxclpZUzFGbU44TWtwektJOUFMOGRnTmc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">rhinitis</span>
+
+<span class="news-basis">Link: “rhinitis” → original (approved) indication</span>
+
+Source: [CMAJ.ca](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1la1lyWHFUNGlERTB1RTlpQmplZFJtN3ZmbVQ1N0V3Zks5WVBTNkVQcDJuV2UwdXZBWEhxclpZUzFGbU44TWtwektJOUFMOGRnTmc?oc=5)
+
+---
 
 ### [Allergic Rhinitis Linked to Sex-Specific Corneal and Pupil Differences in Children](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHVnSm9FUFdhNllIdEx0Z0E4YnlSZ0xFZ2NvZ2JpSU1ycGFkUTEtdDlJRXBxYkM1algxYkV5WW1feGtCV3dxOVNtUVlLRWRIZzNSWWxhYXVJNVQ0OFJOeXQzQV84bmh5UjVncmJVMEhDcGhCRzV1SlRnQ01qbGNMTkw3Q2JCRS0zaE53ZEVHbXN5ZnhnUG1LX0RSUTFPVmw4by1mWDJ5UWlGQTA?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <span class="news-basis">Link: “allergic rhinitis” → original (approved) indication; “rhinitis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHVnSm9FUFdhNllIdEx0Z0E4YnlSZ0xFZ2NvZ2JpSU1ycGFkUTEtdDlJRXBxYkM1algxYkV5WW1feGtCV3dxOVNtUVlLRWRIZzNSWWxhYXVJNVQ0OFJOeXQzQV84bmh5UjVncmJVMEhDcGhCRzV1SlRnQ01qbGNMTkw3Q2JCRS0zaE53ZEVHbXN5ZnhnUG1LX0RSUTFPVmw4by1mWDJ5UWlGQTA?oc=5)
+
+---
+
+### [The Rhinitis Revelation (2011)](https://news.google.com/rss/articles/CBMiggFBVV95cUxNenYyVUl5aGN3ZF91eFktSHJpQ2ZSSzB5Q19mMkZWYWhHY0o0aU93Y2Z3OE10d3JmZzEySFlIRHVtOFhtcUFURVZtd2RkRjFNMVNTNEZuempKd3JGMVFKR19FNkdrQTd0RjhsQ29VTDBrYVdwZlZRc2ljeXRUZm5kemJB?oc=5)
+
+2026-12-05 <span class="news-indication-tag">rhinitis</span>
+
+<span class="news-basis">Link: “rhinitis” → original (approved) indication</span>
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMiggFBVV95cUxNenYyVUl5aGN3ZF91eFktSHJpQ2ZSSzB5Q19mMkZWYWhHY0o0aU93Y2Z3OE10d3JmZzEySFlIRHVtOFhtcUFURVZtd2RkRjFNMVNTNEZuempKd3JGMVFKR19FNkdrQTd0RjhsQ29VTDBrYVdwZlZRc2ljeXRUZm5kemJB?oc=5)
 
 ---
 
@@ -101,6 +121,16 @@ Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [Наша Ніва](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBVaExHZkphNElJa1VkYlhXR2hoVS1qcjZuUnpZcHV4dTVxcVIyXzVVcGJEYU5Qa1BuOV9rc1hvZkRwdGhFdVHSAUtBVV95cUxOSVZ1b2w3NVNxWjliTkNWem5wMTluZGJqb1Fad0hra2p4X0dicUwzMHpKMm5QMU5aWUl4Q2g0cnBGTlFLYVFBdF8yZHc?oc=5)
+
+---
+
+### [Allergic Rhinitis and Nasal Irrigation: Quitting Smoking May Ease Runny Nose Symptoms](https://news.google.com/rss/articles/CBMiigFBVV95cUxOR3ZFZlI2MV9PVzF6dVZNZjZHbkVDYjhMSS1oNXFKZGliODZRQ09WWkZFZnZkaTM4YVZkSXNBRUxzbjJEWTN3bUk0OG9NUnJxXzNpZ0JkeVJ4MkR4WDE0ODBYVE9lV1NKRFV4cTZULVNIZ095OVd3N0RuNXNBUWZzQ1hJMkFlUFJBOWc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">allergic rhinitis</span> <span class="news-indication-tag">rhinitis</span>
+
+<span class="news-basis">Link: “allergic rhinitis” → original (approved) indication; “rhinitis” → original (approved) indication</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOR3ZFZlI2MV9PVzF6dVZNZjZHbkVDYjhMSS1oNXFKZGliODZRQ09WWkZFZnZkaTM4YVZkSXNBRUxzbjJEWTN3bUk0OG9NUnJxXzNpZ0JkeVJ4MkR4WDE0ODBYVE9lV1NKRFV4cTZULVNIZ095OVd3N0RuNXNBUWZzQ1hJMkFlUFJBOWc?oc=5)
 
 ---
 

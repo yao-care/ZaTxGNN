@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clomipramine. 8 predicted indications."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Clomipramine News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 </div>
 
 ## Related News (50)
+
+### [Only ADHD Symptoms Consistently Predict Mind Wandering in Non-Clinical Sample](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZDY01NNUx4U1l5TTF0TUNLcnVPS0hzN29lbzRJM0dpODJnMHZGVGVBNjNfZURkV185Y3E5UkduYlprekh4UUQ3a1dtb0VobF9qenNhdnU5MEY0VU1seWpJNVJLcXV4VEF3T1dLeTlWSjV0ZFJOWnBpX0hMY3FrcnpTSERPcm1vZldCaFpKU0dpOEdkU1R3Ty1sNkZsQkJTYmR6bQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZDY01NNUx4U1l5TTF0TUNLcnVPS0hzN29lbzRJM0dpODJnMHZGVGVBNjNfZURkV185Y3E5UkduYlprekh4UUQ3a1dtb0VobF9qenNhdnU5MEY0VU1seWpJNVJLcXV4VEF3T1dLeTlWSjV0ZFJOWnBpX0hMY3FrcnpTSERPcm1vZldCaFpKU0dpOEdkU1R3Ty1sNkZsQkJTYmR6bQ?oc=5)
+
+---
 
 ### [FDA Approves Arayhu as Oral Treatment for ADHD](https://news.google.com/rss/articles/CBMiekFVX3lxTFBnbWhfM2lOTTR5Ylc3OUtRV2x3VkxFaGdCTEZDaDJWZWxjTXV6YXVFV3MxaUVqb0JtbFd1UHA1VTFjTjlWNHN5WGlQZ01TVjhCZElMcGxEMVBhUlltT2V1d3g1eHdPQ25fTEdMSnpjR21KUS1lMnNHc2F3?oc=5)
 
@@ -529,16 +539,6 @@ Source: [The Independent](https://news.google.com/rss/articles/CBMivAFBVV95cUxPS
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
 
 Source: [KUAM](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZk5JUVRsM0xlUGlCdE1fRFBvR0xZQ2NsUjVYQlJ1dUJMc0kycVFwdmVIV1F0ZGprNUdOVGdpWl9iWVFxNl9tZmk3bEVOa25aODVOQkhsb0VtRXJHdHhqSFRMc1hmRmw1aVE0VENWWDdrWDRRdmVzRHhsc3BaRlZraWd1TlNGMTNnMnFNSjdjQ1NRUDRXYXFZMFNBbG9FVFU?oc=5)
-
----
-
-### [Supportive employment helps Charlotte woman with anxiety rebuild confidence and find work - The Business Journals](https://news.google.com/rss/articles/CBMipAFBVV95cUxORXU2N0dIS1pvU1Y4Vy15ZUVpNVJTeHAtbm40QXdPdWRzLUxFam85enVhWmhUdUtyZ2szeXZEWXhFT2hZWk1RTS1kTzJkWDZiOWU5RmpTdVRqc3puYjEtMDVfczJNTXZIWHBqWWEwdVVLMEM1QUNqQW5ZVHVTamxPakFkZ0VFUl9KaC02T1dJXzd1Y0ZRWlA1TXVYQ0ZUazJ3emc5Uw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
-
-Source: [The Business Journals](https://news.google.com/rss/articles/CBMipAFBVV95cUxORXU2N0dIS1pvU1Y4Vy15ZUVpNVJTeHAtbm40QXdPdWRzLUxFam85enVhWmhUdUtyZ2szeXZEWXhFT2hZWk1RTS1kTzJkWDZiOWU5RmpTdVRqc3puYjEtMDVfczJNTXZIWHBqWWEwdVVLMEM1QUNqQW5ZVHVTamxPakFkZ0VFUl9KaC02T1dJXzd1Y0ZRWlA1TXVYQ0ZUazJ3emc5Uw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenylpropanolamine. 4 predicted indications."
 permalink: /news/phenylpropanolamine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Phenylpropanolamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Phenylpropanolamine?">
-<strong>Phenylpropanolamine</strong> currently has <strong>6 news articles</strong>, with 4 predicted indications.
+<strong>Phenylpropanolamine</strong> currently has <strong>10 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ This page combines the AI-predicted indications for Phenylpropanolamine with the
 <p><a href="{{ '/drugs/phenylpropanolamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (10)
+
+### [Sore Throat That Won't Go Away: Causes and When to Worry](https://news.google.com/rss/articles/CBMicEFVX3lxTE5oRlY4NlBYa25hc2pCNHZMNnNLTUtUcHEtMC1BcjNHd0ZUaDc4QUNEWmFmOGNOTTZSa2NGUkcxMTBGUnRrWlNDbEEwcXk2S0F4bkhyUmIwNDdNelY2LU5ZYThUdW9NdXZrQ2stZzAzSF8?oc=5)
+
+2026-12-07 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → original (approved) indication</span>
+
+Source: [Reporteri.net](https://news.google.com/rss/articles/CBMicEFVX3lxTE5oRlY4NlBYa25hc2pCNHZMNnNLTUtUcHEtMC1BcjNHd0ZUaDc4QUNEWmFmOGNOTTZSa2NGUkcxMTBGUnRrWlNDbEEwcXk2S0F4bkhyUmIwNDdNelY2LU5ZYThUdW9NdXZrQ2stZzAzSF8?oc=5)
+
+---
+
+### [Vasomotor rhinitis](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1la1lyWHFUNGlERTB1RTlpQmplZFJtN3ZmbVQ1N0V3Zks5WVBTNkVQcDJuV2UwdXZBWEhxclpZUzFGbU44TWtwektJOUFMOGRnTmc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">rhinitis</span>
+
+<span class="news-basis">Link: “rhinitis” → original (approved) indication</span>
+
+Source: [CMAJ.ca](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1la1lyWHFUNGlERTB1RTlpQmplZFJtN3ZmbVQ1N0V3Zks5WVBTNkVQcDJuV2UwdXZBWEhxclpZUzFGbU44TWtwektJOUFMOGRnTmc?oc=5)
+
+---
 
 ### [Severe Acute Disseminated Encephalomyelitis Temporally Associated With Group A Streptococcal Pharyngitis in a Young Adult: A Case Report](https://news.google.com/rss/articles/CBMihAJBVV95cUxPUlZ2czhOYWxzd25CTHZQMXZTa182cWU4eDdRLUEtM25zWWJPSUE1MnVTcl9pT3dES2ZGWHFrZzBSWklQU0RkaU8zNW1yOXNYVU5xMW40a1dyX0pkT1BpcVFiVjJ1dUNmTU52dE1vUE81dzl5RE9HamxUSUlBWGZTamZuRC0yU1M2NFM0Mm5nZGYySThWLXpxLTVfM1pkMDBndUtKTUFDWHlUcndEMlNhTVdsRTNCZTlxTEZLSUdvdU80ZFVZMGtnbXluNjJfWTBGR0NkRjg0TkVTZTR4YlFsc0xCdEZHa2RGQ0JXZ3E1Q0RyY2QzSmNhUFJmekhzcVA1VDdtYw?oc=5)
 
@@ -55,6 +75,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMihAJBVV95cUxPUlZ2czhOYW
 <span class="news-basis">Link: “allergic rhinitis” → original (approved) indication; “rhinitis” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHVnSm9FUFdhNllIdEx0Z0E4YnlSZ0xFZ2NvZ2JpSU1ycGFkUTEtdDlJRXBxYkM1algxYkV5WW1feGtCV3dxOVNtUVlLRWRIZzNSWWxhYXVJNVQ0OFJOeXQzQV84bmh5UjVncmJVMEhDcGhCRzV1SlRnQ01qbGNMTkw3Q2JCRS0zaE53ZEVHbXN5ZnhnUG1LX0RSUTFPVmw4by1mWDJ5UWlGQTA?oc=5)
+
+---
+
+### [The Rhinitis Revelation (2011)](https://news.google.com/rss/articles/CBMiggFBVV95cUxNenYyVUl5aGN3ZF91eFktSHJpQ2ZSSzB5Q19mMkZWYWhHY0o0aU93Y2Z3OE10d3JmZzEySFlIRHVtOFhtcUFURVZtd2RkRjFNMVNTNEZuempKd3JGMVFKR19FNkdrQTd0RjhsQ29VTDBrYVdwZlZRc2ljeXRUZm5kemJB?oc=5)
+
+2026-12-05 <span class="news-indication-tag">rhinitis</span>
+
+<span class="news-basis">Link: “rhinitis” → original (approved) indication</span>
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMiggFBVV95cUxNenYyVUl5aGN3ZF91eFktSHJpQ2ZSSzB5Q19mMkZWYWhHY0o0aU93Y2Z3OE10d3JmZzEySFlIRHVtOFhtcUFURVZtd2RkRjFNMVNTNEZuempKd3JGMVFKR19FNkdrQTd0RjhsQ29VTDBrYVdwZlZRc2ljeXRUZm5kemJB?oc=5)
 
 ---
 
@@ -85,6 +115,16 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMivwFBVV95cUxNWnRsUm8wcFNOe
 <span class="news-basis">Link: “rhinitis” → original (approved) indication</span>
 
 Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxOR1RuaUhsQ18tb2E3bTV6LU5ScFNGSFlnbjl3RjJhT3NmcW12Sk5mVEJfWTB0THdrZ0xlRDVxQjIzRlc1c215NTV2MEMzVHY4aENyVDFoX3kyVlJxelZBQS1WMUVieXdvZGtDYy1LLTBHWGlEWW5YdXBhcU11Q1FWaA?oc=5)
+
+---
+
+### [Allergic Rhinitis and Nasal Irrigation: Quitting Smoking May Ease Runny Nose Symptoms](https://news.google.com/rss/articles/CBMiigFBVV95cUxOR3ZFZlI2MV9PVzF6dVZNZjZHbkVDYjhMSS1oNXFKZGliODZRQ09WWkZFZnZkaTM4YVZkSXNBRUxzbjJEWTN3bUk0OG9NUnJxXzNpZ0JkeVJ4MkR4WDE0ODBYVE9lV1NKRFV4cTZULVNIZ095OVd3N0RuNXNBUWZzQ1hJMkFlUFJBOWc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">allergic rhinitis</span> <span class="news-indication-tag">rhinitis</span>
+
+<span class="news-basis">Link: “allergic rhinitis” → original (approved) indication; “rhinitis” → original (approved) indication</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOR3ZFZlI2MV9PVzF6dVZNZjZHbkVDYjhMSS1oNXFKZGliODZRQ09WWkZFZnZkaTM4YVZkSXNBRUxzbjJEWTN3bUk0OG9NUnJxXzNpZ0JkeVJ4MkR4WDE0ODBYVE9lV1NKRFV4cTZULVNIZ095OVd3N0RuNXNBUWZzQ1hJMkFlUFJBOWc?oc=5)
 
 ---
 

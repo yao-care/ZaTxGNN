@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salbutamol. 8 predicted indications."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Salbutamol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Salbutamol?">
-<strong>Salbutamol</strong> currently has <strong>10 news articles</strong>, with 8 predicted indications.
+<strong>Salbutamol</strong> currently has <strong>11 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Sore Throat That Won't Go Away: Causes and When to Worry](https://news.google.com/rss/articles/CBMicEFVX3lxTE5oRlY4NlBYa25hc2pCNHZMNnNLTUtUcHEtMC1BcjNHd0ZUaDc4QUNEWmFmOGNOTTZSa2NGUkcxMTBGUnRrWlNDbEEwcXk2S0F4bkhyUmIwNDdNelY2LU5ZYThUdW9NdXZrQ2stZzAzSF8?oc=5)
+
+2026-12-07 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Reporteri.net](https://news.google.com/rss/articles/CBMicEFVX3lxTE5oRlY4NlBYa25hc2pCNHZMNnNLTUtUcHEtMC1BcjNHd0ZUaDc4QUNEWmFmOGNOTTZSa2NGUkcxMTBGUnRrWlNDbEEwcXk2S0F4bkhyUmIwNDdNelY2LU5ZYThUdW9NdXZrQ2stZzAzSF8?oc=5)
+
+---
 
 ### [Severe Acute Disseminated Encephalomyelitis Temporally Associated With Group A Streptococcal Pharyngitis in a Young Adult: A Case Report](https://news.google.com/rss/articles/CBMihAJBVV95cUxPUlZ2czhOYWxzd25CTHZQMXZTa182cWU4eDdRLUEtM25zWWJPSUE1MnVTcl9pT3dES2ZGWHFrZzBSWklQU0RkaU8zNW1yOXNYVU5xMW40a1dyX0pkT1BpcVFiVjJ1dUNmTU52dE1vUE81dzl5RE9HamxUSUlBWGZTamZuRC0yU1M2NFM0Mm5nZGYySThWLXpxLTVfM1pkMDBndUtKTUFDWHlUcndEMlNhTVdsRTNCZTlxTEZLSUdvdU80ZFVZMGtnbXluNjJfWTBGR0NkRjg0TkVTZTR4YlFsc0xCdEZHa2RGQ0JXZ3E1Q0RyY2QzSmNhUFJmekhzcVA1VDdtYw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Diazepam. 10 predicted indications."
 permalink: /news/diazepam/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Diazepam News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Diazepam with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Only ADHD Symptoms Consistently Predict Mind Wandering in Non-Clinical Sample](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZDY01NNUx4U1l5TTF0TUNLcnVPS0hzN29lbzRJM0dpODJnMHZGVGVBNjNfZURkV185Y3E5UkduYlprekh4UUQ3a1dtb0VobF9qenNhdnU5MEY0VU1seWpJNVJLcXV4VEF3T1dLeTlWSjV0ZFJOWnBpX0hMY3FrcnpTSERPcm1vZldCaFpKU0dpOEdkU1R3Ty1sNkZsQkJTYmR6bQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZDY01NNUx4U1l5TTF0TUNLcnVPS0hzN29lbzRJM0dpODJnMHZGVGVBNjNfZURkV185Y3E5UkduYlprekh4UUQ3a1dtb0VobF9qenNhdnU5MEY0VU1seWpJNVJLcXV4VEF3T1dLeTlWSjV0ZFJOWnBpX0hMY3FrcnpTSERPcm1vZldCaFpKU0dpOEdkU1R3Ty1sNkZsQkJTYmR6bQ?oc=5)
+
+---
 
 ### [FDA Approves Arayhu as Oral Treatment for ADHD](https://news.google.com/rss/articles/CBMiekFVX3lxTFBnbWhfM2lOTTR5Ylc3OUtRV2x3VkxFaGdCTEZDaDJWZWxjTXV6YXVFV3MxaUVqb0JtbFd1UHA1VTFjTjlWNHN5WGlQZ01TVjhCZElMcGxEMVBhUlltT2V1d3g1eHdPQ25fTEdMSnpjR21KUS1lMnNHc2F3?oc=5)
 
@@ -531,16 +541,6 @@ Source: [HuffPost UK](https://news.google.com/rss/articles/CBMimAFBVV95cUxPam81M
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMijAFBVV95cUxNelI4eVNvUGNydllYaUVQV1pZdVU4NC1nX0pvUk44eEV2SURvcFk2RlBMMk16OThjZXJLV0pRYVlWcWZuY09VN3ptSkdUdERtRm53bjAtRG9jRW00MS1yZ0FvV1lfUEozdXlUaUJnb1VZLUNhSUJTNTZINTcta2xyYkdoNDQ2Y28xUi01Mw?oc=5)
-
----
-
-### [Exemptions for ADHD drugs in MLB drop again to record-low 49](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMWdoeDVFcnpmWVRwOTRzYVJ5VExyV3MtQVBUc1VKSkJSc2VUUHNyNmlfZGprczQtWTZWaDAyck9TcGkyTVNyQkhCYXNWUmdqVEdlQnR5WjRHY05MejVoNjZlYmdDWmlyWVY3bW5ST0ZpSlN0N3VpRVNSeDF0QjZWYUdkaVNXYkNBWjFNWTc5eDZGcVZVcnNJX2k1dnXSAZwBQVVfeXFMUDFnaHg1RXJ6ZllUcDk0c2FSeVRMcldzLUFQVHNVSkpCUnNlVFBzcjZpX2Rqa3M0LVk2VmgwMnJPU3BpMk1TckJIQmFzVlJnalRHZUJ0eVo0R2NOTHo1aDY2ZWJnQ1ppcllWN21uUk9GaUpTdDd1aUVTUngxdEI2VmFHZGlTV2JDQVoxTVk3OXg2RnFWVXJzSV9pNXZ1?oc=5)
-
-2026-11-27 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [WAVY.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMWdoeDVFcnpmWVRwOTRzYVJ5VExyV3MtQVBUc1VKSkJSc2VUUHNyNmlfZGprczQtWTZWaDAyck9TcGkyTVNyQkhCYXNWUmdqVEdlQnR5WjRHY05MejVoNjZlYmdDWmlyWVY3bW5ST0ZpSlN0N3VpRVNSeDF0QjZWYUdkaVNXYkNBWjFNWTc5eDZGcVZVcnNJX2k1dnXSAZwBQVVfeXFMUDFnaHg1RXJ6ZllUcDk0c2FSeVRMcldzLUFQVHNVSkpCUnNlVFBzcjZpX2Rqa3M0LVk2VmgwMnJPU3BpMk1TckJIQmFzVlJnalRHZUJ0eVo0R2NOTHo1aDY2ZWJnQ1ppcllWN21uUk9GaUpTdDd1aUVTUngxdEI2VmFHZGlTV2JDQVoxTVk3OXg2RnFWVXJzSV9pNXZ1?oc=5)
 
 ---
 

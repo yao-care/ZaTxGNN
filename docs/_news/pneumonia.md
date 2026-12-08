@@ -3,9 +3,9 @@ layout: default
 title: "pneumonia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pneumonia. 5 articles, 2 related drugs."
+description: "Health news about pneumonia. 6 articles, 2 related drugs."
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # pneumonia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about pneumonia?">
-<strong>pneumonia</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
+<strong>pneumonia</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “pneumonia” and lists
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Be aware of the risk of pneumonia complications when you have seasonal flu.](https://news.google.com/rss/articles/CBMifEFVX3lxTE8yRFdRMUg3TUxNcE5TaDVqbkFwSGozN2lMOUNaNkVOczR4cWhhdERGN0syQktFcjJnSjhiRkVUMThBUFM0d09vM2NTN3RzQTFjS194cmw0Wk1VdG9lWmxNT19Wb3M0Ym5jUXJhTmpZdVpmM0oyZlU2TnE3cFg?oc=5)
+
+2026-12-07
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE8yRFdRMUg3TUxNcE5TaDVqbkFwSGozN2lMOUNaNkVOczR4cWhhdERGN0syQktFcjJnSjhiRkVUMThBUFM0d09vM2NTN3RzQTFjS194cmw0Wk1VdG9lWmxNT19Wb3M0Ym5jUXJhTmpZdVpmM0oyZlU2TnE3cFg?oc=5)
+
+---
 
 ### [Bolsonaro leaves the hospital after 16 days admitted for intestinal obstruction and pneumonia](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX1QwNDFuUXU0WTk4UGtHcUpJWDlfQnN3b2I0TWVCd1pzN1RvT19nQ1JGVE13a3Q5Z0tvWXFHVm80UmdDZ0ZGaUNkSkwzOWR2VEVqMjlZNS1KdGlUMU9FMkVlWnYtR3B6UGR5MWZ3R0xnWHJNbmpiTHAyVXotdHN3bHNKZEpLcmllR2FhUVhYbC1vUTlaSFpMMEZZalFCajRmM3BfRzhtVXVUOU5RY0tzT3QxazR0TlNkcklxMmI5ZHZ1ZlhoN3lFczluTzB6OEY3WGfSAdcBQVVfeXFMT0UxRE5rWnJZZng1QnhVYzZzbXgwMXVLSHNyeFkwOTJZNWEtN2cyOHU1OHV5QVpHRGV2cXhXV1RtTTdES1lZTGVhb3BFeVp4dGRjczBrdFNwVzdBT2dBcld3S0dHcF9aVEtPZHJqMThKMUFvNE1Qd29xVlVoT09OdkVSNmRhNDJPajhHWmFrQ05NNWl4VFJwUG0wTTFFRXFoTVpOa0xVNHBfejlKZWhyQ3Q5WG1yVjVHR1lTdU9xWlNBYTZSYXkzcUlUbTV6LThFV3Npdm9rdTA?oc=5)
 

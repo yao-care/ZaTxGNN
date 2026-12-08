@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Magnesium. 0 predicted indications."
 permalink: /news/magnesium/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Magnesium News
@@ -48,7 +48,7 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxPW
 
 <span class="news-basis">Link: “magnesium” → the news mentions this drug</span>
 
-Source: [ConsumerLab.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE52T0xlb0sxbUh4VmNfMXQzeHlvbXc1NHFvelZZQUxkTWJwMVY2R3VoNGVVTXFweW9Ic2JNMkRfS2I4UTVKN2FXUkIzU1lwX3o1YnBtMFJjOFVBc1M0RW1SLXhqOVowdEUySm54Z3V4eHFKUWFvQ2hvZjMzcVQ2YVk?oc=5)
+Source: [ConsumerLab.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE52T0xlb0sxbUh4VmNfMXQzeHlvbXc1NHFvelZZQUxkTWJwMVY2R3VoNGVVTXFweW9Ic2JNMkRfS2I4UTVKN2FXUkIzU1lwX3o1YnBtMFJjOFVBc1M0RW1SLXhqOVowdEUySm54Z3V4eHFKUWFvQ2hvZjMzcVQ2YVk?oc=5) · [ConsumerLab.com](https://news.google.com/rss/articles/CBMigAFBVV95cUxQTW5qQ3pQUjhfbmMtMXdXSU1vMGlPUnZXWnZhV3BjM3Y1R3ZsYzFIb1V2R3FzaXQzb3Awd0hKY0VwaGVtM0tHcm5mS29VUkZhdWh2R3pNMFI3Y1hSUnpfcS1sVy1JZ1NoRjdaOERzQV9qQ2ZDMHVfT3dWT1hvWExtaA?oc=5)
 
 ---
 

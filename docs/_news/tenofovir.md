@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tenofovir. 3 predicted indications."
 permalink: /news/tenofovir/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Tenofovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Tenofovir?">
-<strong>Tenofovir</strong> currently has <strong>12 news articles</strong>, with 3 predicted indications.
+<strong>Tenofovir</strong> currently has <strong>13 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Tenofovir with the latest he
 <p><a href="{{ '/drugs/tenofovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Proximal Renal Tubulopathy Associated With Tenofovir Disoproxil Fumarate in Pregnancy: A Case of Fanconi Syndrome in a Woman Living With HIV](https://news.google.com/rss/articles/CBMiigJBVV95cUxOWnBDR08wZTl2d3BwOHdaVmg1M25panNjcGxsYTNZYzFxbHdSQVlJQmhkcTdoaXNaemhvVTdHRm1ob0kwTFFDRW5lR0xydW1naTJhY3liVTNob1I4ZDJ0WjRNSlBwMmVYeHNuZWltN09UMWY2Q2UzUWJuOEtCd0cwZHY2My12LWQwa014Z0IzaWNtemlCVXplSGotdHhJUTBENUlmaWpvZnQtemQ3N2Y4blFtd25QcFhYUW5ibHlFUHdRMmRlZ0x3V1hVeGx2OEVUNEN1eGhpZEdCN2pZelJjM25DeE8yR0l0REVvQnBxUkJoekxBQkYydzRkU25ubHF3Q3hPQmk0Ql91Zw?oc=5)
+
+2026-12-08 <span class="news-drug-tag">Tenofovir</span> <span class="news-drug-tag">Tenofovir Disoproxil</span>
+
+<span class="news-basis">Link: “tenofovir” → the news mentions this drug</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiigJBVV95cUxOWnBDR08wZTl2d3BwOHdaVmg1M25panNjcGxsYTNZYzFxbHdSQVlJQmhkcTdoaXNaemhvVTdHRm1ob0kwTFFDRW5lR0xydW1naTJhY3liVTNob1I4ZDJ0WjRNSlBwMmVYeHNuZWltN09UMWY2Q2UzUWJuOEtCd0cwZHY2My12LWQwa014Z0IzaWNtemlCVXplSGotdHhJUTBENUlmaWpvZnQtemQ3N2Y4blFtd25QcFhYUW5ibHlFUHdRMmRlZ0x3V1hVeGx2OEVUNEN1eGhpZEdCN2pZelJjM25DeE8yR0l0REVvQnBxUkJoekxBQkYydzRkU25ubHF3Q3hPQmk0Ql91Zw?oc=5)
+
+---
 
 ### [AIDS healthcare foundation highlights overlap between GBV and HIV](https://news.google.com/rss/articles/CBMimAFBVV95cUxNckdsTENYeGhDTUtLVzFhai00bWJZZGtwdlk1X1Fvb095NGluX2hVLWZOR1JfcnBzMmNfZTFvMTRORTB2MnlzTzZNT1gybkxKaWJJZks1Z1hIdU9fTV9tcDRWbGJ1aENWWUVNaHNUUmNqSFdZbWxVdldmalAwbzJCUnU1NUlQbHdkd21iMnZxQXFEbDZqYTBxYg?oc=5)
 

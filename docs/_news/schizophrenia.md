@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "psychosis (schizophrenia) News"
+title: "schizophrenic (schizophrenia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about psychosis (schizophrenia). 21 articles, 3 related drugs."
+description: "Health news about schizophrenic (schizophrenia). 28 articles, 3 related drugs."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
-# psychosis (schizophrenia) News
+# schizophrenic (schizophrenia) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about psychosis (schizophrenia)?">
-<strong>psychosis (schizophrenia)</strong> currently has <strong>21 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about schizophrenic (schizophrenia)?">
+<strong>schizophrenic (schizophrenia)</strong> currently has <strong>28 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “psychosis” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “schizophrenic” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,63 @@ This page brings together the latest health news about “psychosis” and lists
 </ul>
 </div>
 
-## Related News (21)
+## Related News (28)
+
+### [Emily Compagno: This is the schizophrenia of the left - Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HbHpVb1UwMXZnUml4akwyMWRXbWZBODA2NTRlWm1aZWVsTjdsQ2lLZkkwZXp5Ny12a2N0WU5yVHNERjZJcmtSXzhranh5SWdBRDhMdVdR?oc=5)
+
+2026-12-07
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HbHpVb1UwMXZnUml4akwyMWRXbWZBODA2NTRlWm1aZWVsTjdsQ2lLZkkwZXp5Ny12a2N0WU5yVHNERjZJcmtSXzhranh5SWdBRDhMdVdR?oc=5)
+
+---
+
+### [Hope Place channels food aid to struggling couple caring for schizophrenic son - Borneo Post](https://news.google.com/rss/articles/CBMivAFBVV95cUxPQjZ3bVktZHdPVDgzLWJhT0NCZE41clBRV2J4VnJwdk1BNTZmekxlQjlCWkZ4b0IzRVk3V0ktcGo2NllxdDhsY3RBNTRwUEM3NnB2ajU3QjRiUVBrbGVPZDJESkFLamNRYnFVRkt6Z2lBMWJLWllDdkJLNC0ycmNiX0FhRHRHb3ZraG81MldBYlVLaXpZSW1EaVRXbmNxQXN5NnhJMW9kNXh6bkFKeG55VEpQVmRCclFxXzNxTw?oc=5)
+
+2026-12-07
+
+Source: [Borneo Post](https://news.google.com/rss/articles/CBMivAFBVV95cUxPQjZ3bVktZHdPVDgzLWJhT0NCZE41clBRV2J4VnJwdk1BNTZmekxlQjlCWkZ4b0IzRVk3V0ktcGo2NllxdDhsY3RBNTRwUEM3NnB2ajU3QjRiUVBrbGVPZDJESkFLamNRYnFVRkt6Z2lBMWJLWllDdkJLNC0ycmNiX0FhRHRHb3ZraG81MldBYlVLaXpZSW1EaVRXbmNxQXN5NnhJMW9kNXh6bkFKeG55VEpQVmRCclFxXzNxTw?oc=5)
+
+---
+
+### [Ultrasound Eases Delusions in Pilot Psychosis Study](https://news.google.com/rss/articles/CBMimAFBVV95cUxQbndJMW5BdXZCdmNLQl80dGZUV1l5YXpsLUNzaXdaSnphNC1VY1B6dFVadzJsS0hyWHlibjBYRzlRVHlhaUVZWWZBQTJPTGw2UW9iZERNSzJnSjBsLVRPanRJTmFxRDlhSUltZXN1UDN4U01DX2FXeVJoemlaN2xlUThIYnBteTAwMUY4UTRLUndLSEJuVDR6ag?oc=5)
+
+2026-12-07
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMimAFBVV95cUxQbndJMW5BdXZCdmNLQl80dGZUV1l5YXpsLUNzaXdaSnphNC1VY1B6dFVadzJsS0hyWHlibjBYRzlRVHlhaUVZWWZBQTJPTGw2UW9iZERNSzJnSjBsLVRPanRJTmFxRDlhSUltZXN1UDN4U01DX2FXeVJoemlaN2xlUThIYnBteTAwMUY4UTRLUndLSEJuVDR6ag?oc=5)
+
+---
+
+### [Low-Intensity Ultrasound Shows Promise in Early Study for Schizophrenia Delusions - MedPage Today](https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZQ1JhQTRiTUd1M0QxRUJBSDdyNG5YTGV5YkhxZUg5aVlsMFVOb2N5dE9ZNUlNR29DTVU4cFFSN3lqMlJjaHIzME1BVDBXalZYaHNwQlNwdkVJbGxSQ0dYZ1R3d3pONUVXTGo0?oc=5)
+
+2026-12-07
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZQ1JhQTRiTUd1M0QxRUJBSDdyNG5YTGV5YkhxZUg5aVlsMFVOb2N5dE9ZNUlNR29DTVU4cFFSN3lqMlJjaHIzME1BVDBXalZYaHNwQlNwdkVJbGxSQ0dYZ1R3d3pONUVXTGo0?oc=5)
+
+---
+
+### [Ice cream seller killer had schizophrenia, court told](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wQ2pua29pM3FWeGZSeUlyODNMWDN2NlBOVlcySmc0QVB4eG55S3NsN2h3amdNM2F1dUJ0R2JZa2lpRjZrcnhpMElYT0IzLWlEUWtGRTQ4Z1N2Wk0?oc=5)
+
+2026-12-07
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wQ2pua29pM3FWeGZSeUlyODNMWDN2NlBOVlcySmc0QVB4eG55S3NsN2h3amdNM2F1dUJ0R2JZa2lpRjZrcnhpMElYT0IzLWlEUWtGRTQ4Z1N2Wk0?oc=5)
+
+---
+
+### [New Study Explores Global Lifetime Prevalence of Schizophrenia - Psychology Today](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWENjSlJRYUY4cHhPTWtJTWVkX3F6NTR3Zk95Uk1WMHBXQUppNWlIQzEwQm9sYVZoZkN2WGdrWGtKYkJILVJrRDVNT2QwR1phaXBPSTdwT2hVbEwybUZCcE5uR0w3Uy1HdmlyWXlOOWRJQlNGZk1UaXEweGJjajd3azdydVFlbDJRLU1ZVmFzU25OaDhyUzVnX3FaQzdTSTRYVzVQZFFocURHSUJCdFVtVUJoTnRlN1RoVS1mLWlJU3IxSDhyd1k0VU93?oc=5)
+
+2026-12-07
+
+Source: [Psychology Today](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWENjSlJRYUY4cHhPTWtJTWVkX3F6NTR3Zk95Uk1WMHBXQUppNWlIQzEwQm9sYVZoZkN2WGdrWGtKYkJILVJrRDVNT2QwR1phaXBPSTdwT2hVbEwybUZCcE5uR0w3Uy1HdmlyWXlOOWRJQlNGZk1UaXEweGJjajd3azdydVFlbDJRLU1ZVmFzU25OaDhyUzVnX3FaQzdTSTRYVzVQZFFocURHSUJCdFVtVUJoTnRlN1RoVS1mLWlJU3IxSDhyd1k0VU93?oc=5)
+
+---
+
+### [Hope Place Reaches Out To Family Coping With Schizophrenia - Sarawak Tribune](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZzFYTGdoTldkTTFNU0tUNnJwZ3Zrem5JY1lBSk9VUEpZeWVHRXQtUFBIRXdycU9ONE9nNS01bE5kenc3Zk1NSlVPemhxOHpFX1I1YThKU0ViUmRwUUZzc0d2ejJOS1Rqa3BzN1l6N0lXOXVfYXdpdEdkSnR4Y0xjZUpFeFhLMDA5X3UzR19GMGZieDRB?oc=5)
+
+2026-12-07
+
+Source: [Sarawak Tribune](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZzFYTGdoTldkTTFNU0tUNnJwZ3Zrem5JY1lBSk9VUEpZeWVHRXQtUFBIRXdycU9ONE9nNS01bE5kenc3Zk1NSlVPemhxOHpFX1I1YThKU0ViUmRwUUZzc0d2ejJOS1Rqa3BzN1l6N0lXOXVfYXdpdEdkSnR4Y0xjZUpFeFhLMDA5X3UzR19GMGZieDRB?oc=5)
+
+---
 
 ### [Insomnia and Appetite Loss Dominate Admission Records in Retrospective Schizophrenia Study](https://news.google.com/rss/articles/CBMitgFBVV95cUxPbFhXU011OGpEcVl4d1c3d2NvQW0xbm9QSGRIT3lqS0RuTHhFNDBObGVIakJSSDh4REpwQnktZ21BaDZfeHFPSHI1cldKQVdyNXRpRUNzcWtZSGhFWFFzZHU1dVZXVXA5d2FnNkI1ZWRxbGVNZm1HNlRzSng1cFUxN2RmRm9nTHg1ZUJ0Y3NsV3FZXzQ3UGp1dUJpZ2VsbURRSjJONGtGVUp2dk13SEFwbmduY0d2UQ?oc=5)
 
@@ -130,6 +186,14 @@ Source: [Patch](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcGdVZUFMSGp
 
 ---
 
+### [Tyson Fury cleared to fight Joshua after schizophrenia claim edited](https://news.google.com/rss/articles/CBMimAFBVV95cUxQa2Nsc2R3MTlBQWRyQlVfcUdTdEFqTkdlUFpsYzRsdFBIM01RQ1dyOWJNU0pIa2V6cWQyUDkzMTJSVXZoblBTeGctbVF1SEU3WjJNb3RtQzd0MGo2RjRaSS1kV0N0N0doRHpiM3VrMXQxVURZX3hiNUFFLUR4dnB2TDFJN19CZGJBOHNOYk52ZkJTVzVVZWVjUQ?oc=5)
+
+2026-12-01
+
+Source: [NewsGhana](https://news.google.com/rss/articles/CBMimAFBVV95cUxQa2Nsc2R3MTlBQWRyQlVfcUdTdEFqTkdlUFpsYzRsdFBIM01RQ1dyOWJNU0pIa2V6cWQyUDkzMTJSVXZoblBTeGctbVF1SEU3WjJNb3RtQzd0MGo2RjRaSS1kV0N0N0doRHpiM3VrMXQxVURZX3hiNUFFLUR4dnB2TDFJN19CZGJBOHNOYk52ZkJTVzVVZWVjUQ?oc=5)
+
+---
+
 ### [Fury insider issues health update after injury rumour & schizophrenia confusion - The Irish Sun](https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ3VoRVJSVkJpUzZ5dXNKTy1tSDNYcS1MS0tadW1LRGpEbDVGa2JIUjZTMUJvenZFOW5sOVQ2V1htVWw5NkVxN2FPSUtmX2RtN05DaThZS0tUVEk3OGdnYzM5eFN3a3BuUzhaQ19mSlVBMUtlajJISUw2WUFKSXoxVE5zQmFiUnJWS0Vid1Z1a3d1LUwy?oc=5)
 
 2026-12-01
@@ -167,14 +231,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMixAJBVV95cUxOd19VRU5OOE
 2026-11-30
 
 Source: [The Sun](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUmpfZHpvYTBGT2FDV2kzRWROcE16TFEyM0paWDVTamtEaWdhVEV1RjhBZV9GRl9wX2lLeHN2SFZ0eXdXeVZ1TW96dEhVcDVsZXl0eVFRQkxRR2o5c19VWjE0YUdGWExEZjlQV1JMZlpuYmZTTGlEaEswTmZjYWwwNF9icnRqd0V0YmxNV2VodUlYb25M?oc=5)
-
----
-
-### [Tyson Fury cleared to fight Joshua after schizophrenia claim edited](https://news.google.com/rss/articles/CBMimAFBVV95cUxQa2Nsc2R3MTlBQWRyQlVfcUdTdEFqTkdlUFpsYzRsdFBIM01RQ1dyOWJNU0pIa2V6cWQyUDkzMTJSVXZoblBTeGctbVF1SEU3WjJNb3RtQzd0MGo2RjRaSS1kV0N0N0doRHpiM3VrMXQxVURZX3hiNUFFLUR4dnB2TDFJN19CZGJBOHNOYk52ZkJTVzVVZWVjUQ?oc=5)
-
-2026-11-29
-
-Source: [NewsGhana](https://news.google.com/rss/articles/CBMimAFBVV95cUxQa2Nsc2R3MTlBQWRyQlVfcUdTdEFqTkdlUFpsYzRsdFBIM01RQ1dyOWJNU0pIa2V6cWQyUDkzMTJSVXZoblBTeGctbVF1SEU3WjJNb3RtQzd0MGo2RjRaSS1kV0N0N0doRHpiM3VrMXQxVURZX3hiNUFFLUR4dnB2TDFJN19CZGJBOHNOYk52ZkJTVzVVZWVjUQ?oc=5)
 
 ---
 
