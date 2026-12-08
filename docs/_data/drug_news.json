@@ -267,12 +267,12 @@
     {
       "url": "/news/azathioprine/",
       "title": "Azathioprine News",
-      "count": 35
+      "count": 38
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "arthritis (osteoarthritis) News",
-      "count": 35
+      "count": 38
     }
   ],
   "/drugs/azithromycin/": [
@@ -479,7 +479,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "malignancy (cancer) News",
+      "title": "oncology (cancer) News",
       "count": 50
     },
     {
@@ -528,12 +528,12 @@
     {
       "url": "/news/cefpodoxime/",
       "title": "Cefpodoxime News",
-      "count": 36
+      "count": 39
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "arthritis (osteoarthritis) News",
-      "count": 35
+      "count": 38
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -672,7 +672,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "malignancy (cancer) News",
+      "title": "oncology (cancer) News",
       "count": 50
     }
   ],
@@ -719,12 +719,12 @@
     {
       "url": "/news/clopidogrel/",
       "title": "Clopidogrel News",
-      "count": 40
+      "count": 43
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "arthritis (osteoarthritis) News",
-      "count": 35
+      "count": 38
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -960,7 +960,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "malignancy (cancer) News",
+      "title": "oncology (cancer) News",
       "count": 50
     }
   ],
@@ -1104,12 +1104,12 @@
     {
       "url": "/news/empagliflozin/",
       "title": "Empagliflozin News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "diabetes (diabetes mellitus) News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/emtricitabine/": [
@@ -1307,12 +1307,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "Glimepiride News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "diabetes (diabetes mellitus) News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/histidine/": [
@@ -1579,12 +1579,12 @@
     {
       "url": "/news/metformin/",
       "title": "Metformin News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "diabetes (diabetes mellitus) News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/metoprolol/": [
@@ -2458,12 +2458,12 @@
     {
       "url": "/news/travoprost/",
       "title": "Travoprost News",
-      "count": 13
+      "count": 17
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 5
+      "count": 9
     },
     {
       "url": "/news/hypertension/",
@@ -2512,12 +2512,12 @@
     {
       "url": "/news/tretinoin/",
       "title": "Tretinoin News",
-      "count": 35
+      "count": 38
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "arthritis (osteoarthritis) News",
-      "count": 35
+      "count": 38
     }
   ],
   "/drugs/triamterene/": [
@@ -2625,12 +2625,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Vildagliptin News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "diabetes (diabetes mellitus) News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/warfarin/": [

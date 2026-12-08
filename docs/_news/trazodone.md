@@ -45,7 +45,7 @@ This page combines the AI-predicted indications for Trazodone with the latest he
 
 ### [On losing two phobias ...](https://news.google.com/rss/articles/CBMid0FVX3lxTE9rMXJaTFFaQjUyR21sSXMybEtGTmF3SnN6emh3LWtBVEhNMXNQa2lORHhCbHgxNjFRdEUxdkhwNDJNWHcwWUEzUWZSYXQydDZORmdfTzNXQXlPTzlkcWp6QS0tMGxPZjlqUkdrdGFNa1VOUl9xY05z?oc=5)
 
-2026-12-07 <span class="news-indication-tag">phobias</span>
+2026-12-06 <span class="news-indication-tag">phobias</span>
 
 <span class="news-basis">Link: “phobias” → predicted indication “phobic disorder” (L5)</span>
 

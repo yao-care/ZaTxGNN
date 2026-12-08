@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about phobias (phobic disorder). 7 articles, 2 related drugs."
 permalink: /news/phobic-disorder/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # phobias (phobic disorder) News
@@ -35,7 +35,7 @@ This page brings together the latest health news about “phobias” and lists t
 
 ### [On losing two phobias ...](https://news.google.com/rss/articles/CBMid0FVX3lxTE9rMXJaTFFaQjUyR21sSXMybEtGTmF3SnN6emh3LWtBVEhNMXNQa2lORHhCbHgxNjFRdEUxdkhwNDJNWHcwWUEzUWZSYXQydDZORmdfTzNXQXlPTzlkcWp6QS0tMGxPZjlqUkdrdGFNa1VOUl9xY05z?oc=5)
 
-2026-12-07
+2026-12-06
 
 Source: [JNS](https://news.google.com/rss/articles/CBMid0FVX3lxTE9rMXJaTFFaQjUyR21sSXMybEtGTmF3SnN6emh3LWtBVEhNMXNQa2lORHhCbHgxNjFRdEUxdkhwNDJNWHcwWUEzUWZSYXQydDZORmdfTzNXQXlPTzlkcWp6QS0tMGxPZjlqUkdrdGFNa1VOUl9xY05z?oc=5)
 

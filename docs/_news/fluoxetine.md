@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluoxetine. 8 predicted indications."
 permalink: /news/fluoxetine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Fluoxetine News
@@ -44,7 +44,7 @@ This page combines the AI-predicted indications for Fluoxetine with the latest h
 
 ### [On losing two phobias ...](https://news.google.com/rss/articles/CBMid0FVX3lxTE9rMXJaTFFaQjUyR21sSXMybEtGTmF3SnN6emh3LWtBVEhNMXNQa2lORHhCbHgxNjFRdEUxdkhwNDJNWHcwWUEzUWZSYXQydDZORmdfTzNXQXlPTzlkcWp6QS0tMGxPZjlqUkdrdGFNa1VOUl9xY05z?oc=5)
 
-2026-12-07 <span class="news-indication-tag">phobias</span>
+2026-12-06 <span class="news-indication-tag">phobias</span>
 
 <span class="news-basis">Link: “phobias” → predicted indication “phobic disorder” (L5)</span>
 
