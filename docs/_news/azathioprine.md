@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Azathioprine?">
-<strong>Azathioprine</strong> currently has <strong>38 news articles</strong>, with 7 predicted indications.
+<strong>Azathioprine</strong> currently has <strong>40 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ This page combines the AI-predicted indications for Azathioprine with the latest
 <p><a href="{{ '/drugs/azathioprine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (40)
+
+### [The inspiring teenager helping young arthritis patients through a tough winter](https://news.google.com/rss/articles/CBMisgFBVV95cUxOb09wSUxXQzhZeUpVVkFNbnloSkZhV3hXcWR2S1d3NVo0S294djlQNFg3TXlEVzZhMGJBQkh3azFGUjJJRnFQS0haMTd4Znd2UTM4T3BacUx2LUZUbC1kOGV4TnVTSzB0WlRxUEVhb2R5bldkTDE0UjZVV1BGb3VRQklwUEQtYXlQMWQxV2dlTlVCVGJ5bGVpdXlmeEZDNTRiakdZV3ZCMDQzU3ZrbElwVFJ3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [InYourArea](https://news.google.com/rss/articles/CBMisgFBVV95cUxOb09wSUxXQzhZeUpVVkFNbnloSkZhV3hXcWR2S1d3NVo0S294djlQNFg3TXlEVzZhMGJBQkh3azFGUjJJRnFQS0haMTd4Znd2UTM4T3BacUx2LUZUbC1kOGV4TnVTSzB0WlRxUEVhb2R5bldkTDE0UjZVV1BGb3VRQklwUEQtYXlQMWQxV2dlTlVCVGJ5bGVpdXlmeEZDNTRiakdZV3ZCMDQzU3ZrbElwVFJ3?oc=5)
+
+---
+
+### [newsGP - New resources support effort to cut juvenile arthritis delays - Royal Australian College of General Practitioners (RACGP)](https://news.google.com/rss/articles/CBMilwFBVV95cUxPS183WnZmcjFSQ2JBaGdnUWt4cTE5QlMzRXV0SnRQNkU4c0lmMlhndXpJd2JTVWREVjA5cFBSNDBmT25fMThzRjdzMVNkd2VqZEtuSlpvcTR6QkN0bDRFQUFma2EzTlJfdjNZRUZSQy1zREx2ajhtaklZOGU3RUpVNll5T0YyVlpUenpRSmhOZG9Kb0dzaHlB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">juvenile arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Royal Australian College of General Practitioners (RACGP)](https://news.google.com/rss/articles/CBMilwFBVV95cUxPS183WnZmcjFSQ2JBaGdnUWt4cTE5QlMzRXV0SnRQNkU4c0lmMlhndXpJd2JTVWREVjA5cFBSNDBmT25fMThzRjdzMVNkd2VqZEtuSlpvcTR6QkN0bDRFQUFma2EzTlJfdjNZRUZSQy1zREx2ajhtaklZOGU3RUpVNll5T0YyVlpUenpRSmhOZG9Kb0dzaHlB?oc=5)
+
+---
 
 ### [Study of Nearly 10,000 Patients Reveals Effective Treatments for Knee Arthritis Pain - Medical Dialogues](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOFZyZFJ3THhoVElmUjQ1TnVZOUNNV3RqWjhiYmlWTW5iaDBiLXdMUHdBTWRqSDRPRGJBZ3RXMHdWUW5lMEtHTVdlN0xiU2lJYndwWklmVmJDM083eDNHM2I0X3R5cm5kUFJFeXV3OVlOVTN4Mm9leGJxYk5hT3JRcjNCNDdDZlFQWlE1ZnhTTHJtdEFMNWRkcHkwTUZPR3ZKeUhMeHQ3Rnd3ZVdoNEV1bzZzd0g1YkN6NEEyc0o0cmtzYnRDandac01uNFpOTjhmZGVXNm9IUGxqSWs?oc=5)
 

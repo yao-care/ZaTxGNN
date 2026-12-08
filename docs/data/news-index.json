@@ -1,7 +1,1184 @@
 {
-  "generated": "2026-12-08T13:42:10.034354+00:00",
-  "count": 556,
+  "generated": "2026-12-08T16:50:23.993732+00:00",
+  "count": 573,
   "news": [
+    {
+      "id": "f1ed89572a5a",
+      "title": "Michigan health officials tracking chickenpox cases, exposure in Tuscola County - CBS News",
+      "published": "2026-12-08T16:29:00+00:00",
+      "sources": [
+        {
+          "name": "CBS News",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSmpnc3N5YkMzTktuNmtRcHJHMW1tdXJmSURJZndYaFdhZE1yZFpibHdNazhCYXlXWlVsM3Jqa2syakUwTHJSS3RteDVlRmtYd1JzY3loT2RUdlZzdFlnUXNyTjdSLWtISHU3NXZ4TVVlbHFOQzN4X1g2Y3B1RzFqZmswLWhJelIt?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "48763bb892c9",
+      "title": "Software Can Measure Brain Tumor Marker on Standard MRI Scanners - Imaging Technology News",
+      "published": "2026-12-08T15:37:16+00:00",
+      "sources": [
+        {
+          "name": "Imaging Technology News",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcWYxb3ZSUlFwRWlaSmswX202b0dUeDhUSlpvRGh6NTRPdTRXS3NJRUplOUV6R3RxWTVLVEVqSHhaWTR6UWRDc0ZZNFZyMG5qbVg5eFk3ZEo0VVh6MGlzM0x4Uzlkb1IzVDN6aWxTUk9qRHotVzBQS2RLbkMtcWd6YnRBa3JSTUtkbDJvOHV6S1lSeXNka2NHUENJbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1352fd87e726",
+      "title": "Review details how KRAS alleles and tumor context shape treatment resistance",
+      "published": "2026-12-08T15:33:50+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR2JoUDZMTlJVU2EtLWwtb2NhdnJQYVY4YWRTNnZNcnRQMkhlVmtsWXVIUXJsSEJ2enRBTkwyeld5NUZ0VERzUnZ1OVZyLWk1VmFiUjNIUjd5VlhvY01HX2ZMZWxabU50TTktYy1WTl9HSEEwUWhFZkxIQmpXOExtOHVzVkxPN00tMG55TXZQbVNtQUZwaUNUZWwtR3NITURjc20w?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a721247bbaa5",
+      "title": "The inspiring teenager helping young arthritis patients through a tough winter",
+      "published": "2026-12-08T14:31:15+00:00",
+      "sources": [
+        {
+          "name": "InYourArea",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb09wSUxXQzhZeUpVVkFNbnloSkZhV3hXcWR2S1d3NVo0S294djlQNFg3TXlEVzZhMGJBQkh3azFGUjJJRnFQS0haMTd4Znd2UTM4T3BacUx2LUZUbC1kOGV4TnVTSzB0WlRxUEVhb2R5bldkTDE0UjZVV1BGb3VRQklwUEQtYXlQMWQxV2dlTlVCVGJ5bGVpdXlmeEZDNTRiakdZV3ZCMDQzU3ZrbElwVFJ3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aee75fd1455c",
+      "title": "Dynamic microfluidic culture enhances ATP-based viability and proliferation of 3D tumor models for pancreatic ductal adenocarcinoma and cholangiocellular carcinoma",
+      "published": "2026-12-08T13:59:17+00:00",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ub1BnX3JPUkhqZWxRY1NwZE1sQ29uU1pNR2J0dWZ4UEhfWFhtbG9NTmYzNkpycHlwaGljRmZpUk8tZ0RVSW80MW9mdUM0UU5RRE5lbjUwMWtvc0VPblhn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a9200bafdf2d",
+      "title": "Quarter of brain tumor MRI test images had training duplicates, audit finds",
+      "published": "2026-12-08T13:41:15+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONEd5dTVIc2RVeDlxVzNTTDRaeE1qTW00aTVYVUM2SWFfckpZOUdEVlBDNzc4eEwzdlBCYmdKZlRMQUg3ZzZjTzRVMGpTdEYtSENGWjFESUVsNmFMRXZNQ3RnU1N5UmpGbDkzb284bXN3RkhaUnFaZWhqTDg4eWUzU1BZZ0ZmYzJ0dkF4MU1rUS15dW9KRzV0UGFEbjJaYkpq?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3c2896a02529",
+      "title": "Tumor enzyme CYP27A1 linked to lower recurrence in ER-positive breast cancer",
+      "published": "2026-12-08T12:58:03+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX1BKblVuVXlwMjZBNGxjQjNJX19rUkhMQi1BdGNCWE1BOUZtNnVSMVd1RVNZakNOY3BxMC1HQ1RhVXNPWEFFamhZckt0aDRDX3ZrWTRkQXlFWTRxTndGbHVCYnJ2TlV6OUFWc1laNlhnaVY0a3dWWXhMcmNKSkFCTXgxbHo2QzVaZEtONVltNHk1aFJOZFNPcjJBVjVCQ21ITFhv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b0817d15eda0",
+      "title": "AI reveals a hidden weakness in the deadliest form of brain cancer - Science Daily",
+      "published": "2026-12-08T12:49:46+00:00",
+      "sources": [
+        {
+          "name": "Science Daily",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yR3BBb0thNXVSUHFzTmZEbkNNblh1TlVtT3oxMVN2aFFxcjZJVUY3alZfLXJ2ZHhXRWNfV2Fhd0hKVmNDdXJ1RUlwekNQYW9CbnN0TzJtSU1UWms5ek5xQVdLT0VYd1BxVnVCMXVibw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7391ef15aaf7",
+      "title": "Chemical cloak lets a tumor-associated enzyme switch on mRNA payloads",
+      "published": "2026-12-08T12:14:22+00:00",
+      "sources": [
+        {
+          "name": "AllSci",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUEp3WTVVY0JZNE9qd3pac2JDSWZ3VnZUMXJ2YWRCY2FKcTUzWWRmWk5SZGVGUmhOeENaMGxRbXhIdVFQblhMa3U3Q29oZDJ6QmRuTHhEeHhTTE9WTU1uMTV5OXFOejlrSWttOEhrU2JfTFZOakZYdmNHYmNDU3FRLWcxTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0b6af98ba278",
+      "title": "Preclinical platforms for cancer immunotherapy: model fidelity, tumor–immune dynamics, and translational barriers",
+      "published": "2026-12-08T11:35:41+00:00",
+      "sources": [
+        {
+          "name": "springermedicine.com",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLWxjaXdjVTZKTV95RmZfaDBiV2wzc1MtUGNOd0ZWUEpiOXJwTWNGTk1iTjFMNFJMd1ozWWo2OUVnV3YybVZPVmI2NFhLdHdtUDh1Y0VmNWFjM053akt0Snl4MWNBcEpyYTBqaHI5a0Q4a2habFFSTHplT2lSS293QzB2dHVCaEotYmU2aHdQeGlOY1RFRmNvazhiaVJXUjduUGYwV2M5U2l2dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b57428ef22b5",
+      "title": "Pro golfer announces brain tumor diagnosis - Yahoo Sports",
+      "published": "2026-12-08T11:01:55+00:00",
+      "sources": [
+        {
+          "name": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNEY1cVlNTHpLS1hIMEJvSDFGTlExVHhLT00yRFJBQUt4LUh4OG5KOWx3bFo4V1pRaHJJRVBMcW5zVzJvdWpPaHRKTVg5SUthNzBVeFZqLVFPeVFMdGN1VnV2YU15R0luU0psU0NnY1B0X0Vtbk1KdHZiUlZtWndNVlhaY0N3RmFfMmJrQWlsTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "499ac016b5a8",
+      "title": "newsGP - New resources support effort to cut juvenile arthritis delays - Royal Australian College of General Practitioners (RACGP)",
+      "published": "2026-12-08T03:43:35+00:00",
+      "sources": [
+        {
+          "name": "Royal Australian College of General Practitioners (RACGP)",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS183WnZmcjFSQ2JBaGdnUWt4cTE5QlMzRXV0SnRQNkU4c0lmMlhndXpJd2JTVWREVjA5cFBSNDBmT25fMThzRjdzMVNkd2VqZEtuSlpvcTR6QkN0bDRFQUFma2EzTlJfdjNZRUZSQy1zREx2ajhtaklZOGU3RUpVNll5T0YyVlpUenpRSmhOZG9Kb0dzaHlB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "juvenile idiopathic arthritis",
+          "keyword": "juvenile arthritis",
+          "related_drugs": [
+            {
+              "slug": "chloroquine",
+              "name": "Chloroquine",
+              "url": "/drugs/chloroquine/"
+            },
+            {
+              "slug": "diclofenac",
+              "name": "Diclofenac",
+              "url": "/drugs/diclofenac/"
+            },
+            {
+              "slug": "tramadol",
+              "name": "Tramadol",
+              "url": "/drugs/tramadol/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d453ece82469",
+      "title": "Mumbai Doctors Warn: Dengue Risks Can Spike After Fever Breaks; Avoid Ibuprofen and Watch for Warning Signs - Mumbai Mirror",
+      "published": "2026-12-07T22:30:00+00:00",
+      "sources": [
+        {
+          "name": "Mumbai Mirror",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iQjduNFF6TU5JQ01lMVZhQTdaYW1xNkZaeGlQLXRqSkt3UUd2SWtqRVFCMGE3bk9CYU1uejI2TW50NDN5M2ZSLVlHOWN3UVlTcklzVnpaMmp0c1YxTU9EYV9OdjZQMTVJaXJaeFpGVVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "ibuprofen",
+          "name": "Ibuprofen",
+          "slug": "ibuprofen",
+          "url": "/drugs/ibuprofen/"
+        }
+      ]
+    },
+    {
+      "id": "c2803fc3499a",
+      "title": "Tuscola County Health Department reports two chickenpox cases",
+      "published": "2026-12-07T19:51:14+00:00",
+      "sources": [
+        {
+          "name": "WSMH",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcGhJMVg0dzBXTW1zUDI3Qks0bzBVZTJVeXZ0ZWstTEtscVBaTWNJYWpTYlRjenZUeDdjNWFscXFmQ25LN09ROENUTGJUN0NhSnFGOElqdVBFamdSLVE1ZXptdWN4TVhtdWhLVU95REQxaEM4SXRwd1lLQTJZRC1ZQjZaME9yRkJQSUdHcVo4VFppamFOZU1uQjJTVDA1RHF6?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "75ed9079b5f9",
+      "title": "Higher Prevalence of Glaucoma in Adults with Sjögren’s Disease",
+      "published": "2026-12-07T17:38:09+00:00",
+      "sources": [
+        {
+          "name": "EMJ",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZVRlYnRYV0tLMmFONWl1MGRabXNhUHg2dEZ2ZlN0RGtFVWJIR2Zmc0ZiU1RFN3QzVVI2WVY4VWhkNmplRk9CcjVETXAtZjZzNEk0VjJ1amJJa2dDTk1xQUR1UW9RZG1VM1dSZzNpR2M2UEdUYURlQldHNVlFYzVVOVYydjRHY096d1NvQjduMVVBeFhmSnVSSlB0Yy1EbE84X0FOamxDRnRKQ2s?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "daa77e96d45f",
+      "title": "Girl, 13, with Tourette's 'put in isolation' at school over racist tic",
+      "published": "2026-12-07T08:01:08+00:00",
+      "sources": [
+        {
+          "name": "Metro.co.uk",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT0hjRUstdEpFMWxTbmNlWU84blZjWjRUV1hPTG53QUQwUWVHT29lRGRpNmhTaHgwcVhhRURBbVhteVdhVnhlWWFEOHFSeEFqV2x1V0NHVmtYbHVmZmFOckdteTNTYlNUMDhvcE5zeUJhbjk4dlBiekxhYmY4ZWVkREwzWUVWd3JJU040RjN0VHdPV2VX0gGaAUFVX3lxTE90M1Y0b2xFTURmaFh4Z0JvVmdkSE9VdDVpemQ3Y2Z1ejRQMFhhSlZHd3paQmtCamoySTdLVkhWcGFPU2tsOS05UGEtZWFMMHc0VmtqVVRGdFpKak5BeWR6NGNFS0VPZy0xa1pNVW9NTm5DcW1PMElDcktVNHRycWxvbDA2MWdKU3dtMThWYU1mYUlFUk9WNG1FOXc?oc=5"
+        },
+        {
+          "name": "Yahoo Life UK",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByOVRSaThkYkgwSTNKcGo0S3NrNkhYSmU2dmtpSWhzN0kwaktWaHBPRGtXUV9Vc0tOUG9rNm11MkpiZEVWaDZMU1E3WVJhQ0pyOVJiZi1JSGlIQVk4YlI2YnNRMEpZa3hmRzFORWtXUThpSkVYb055UVFJZGZ0Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette's",
+          "related_drugs": [
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "fentanyl",
+              "name": "Fentanyl",
+              "url": "/drugs/fentanyl/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2e097664e4b8",
+      "title": "Deep Brain Stimulation Reduces Tics in Severe Tourette Syndrome",
+      "published": "2026-12-07T10:39:21+00:00",
+      "sources": [
+        {
+          "name": "EMJ",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUGtNYm1tZ3UxZXUwOHlHckFuVGFZd2kxUHYzekdFek9xcjRwV3pLOTNTSWt3MnlZc1gycEI5eFh1MU0zVlVRR1NhTXBKdlRYSlE3bmVzQjhib2o3R1JwTGRnS0dWTEYtSUJwdW9fQ1lhX01pX00zZ2dWZVdUTHdCdmFuMFJYb2ROWWJiTUVJWHJGTTUyX19VbHR0MEdRMHQ1eFRHNTJGWldoQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "tourette syndrome",
+          "related_drugs": [
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "fentanyl",
+              "name": "Fentanyl",
+              "url": "/drugs/fentanyl/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cdb9bc885649",
+      "title": "Tuscola County warns of chickenpox exposure at 2 local events - WJRT ABC12",
+      "published": "2026-12-07T03:01:00+00:00",
+      "sources": [
+        {
+          "name": "WJRT ABC12",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaU8xTU1hNHpqc0ZvLUhJSnBReEczLTZHbUgtOThFMjJLZllhd05TNEZMY2lqaU5wOWdGcGczZEJxZ3VUZU1MUC12cFRILXMyUnBIN0dSN084d2VlaUNvZ1kzZ2dyTlByVldpVUJXb0UtX2tfUzJJY0RrRnJzX2NJTGtwSHhwQXFtbFE5dzdSSjRoZnZ0ejZPYXBhQzl5LU1reWtoQ3JxVTlqTmZjaDlUWUlNRC1pX2lzX0M3QWJpUUgtbEpROW91RDBYN2tETzRMVng0MlV6VHBmLWJDcWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a866fa1bf84a",
+      "title": "Study Links Lipids to Breast Malignancy and Vitamin D to Stage",
+      "published": "2026-12-06T18:20:00+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUXdjcy0wRUdYT3UxamRGOGg4NDBCYjJvN0g2X2owUlEwaXJhR3E5WU1KOHFFRkNWeHJVM1BsQnpwZDBHWFl5STdSTjh4YTNlRzctVHRpRnBrbjE1b1FmS3lpeV9oYU1QN3B2ZmRjQTJZNlBSaWFCN1JfTHN6cGt3X0ZSSnVXc1VnRUZMX0hCNnk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "malignancy",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f71b942f8cf6",
+      "title": "DoH logs recent dengue, typhoid fever cases’ uptick - Daily Tribune",
+      "published": "2026-12-06T14:50:52+00:00",
+      "sources": [
+        {
+          "name": "Daily Tribune",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT052SThvLXRzOEpfYWhwY3NoTlpQczFzRmtlV3NUa0lwMl95Uk1EdUMyT0tNOFNwWlVwMEd0dW5aZHY3MUpTZmpYUGFPV0lQdmhhT01XdVVlOGVhTktsdzUwYjVuc2tYbU5NNzRHbzdtLTlOUHFNQm1zWlpza2JIZjJhZEhWbktzRlNv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "typhoid fever",
+          "keyword": "typhoid fever",
+          "related_drugs": [
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "24b41c2b82c2",
+      "title": "Potential needle-free vaccine for typhoid fever - Gympie Today",
+      "published": "2026-12-05T18:15:17+00:00",
+      "sources": [
+        {
+          "name": "Gympie Today",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSE5xSVBoUFBxY1labDJYMmxZYzl6QmtqZnRzYzNaVEFYVFphOENwUDQ0MkozcHpXRTl1TWxKNndIUTZXT3dyZ3cwXzl6dVRYTS1ueWp3UlpUNXhHdUxndkMzYm9rbTM3RjJVYlkyR3BwUGpKNDkxYnB6RGo5UGhRNWt6SFR5UHhWRU1TeUZfV2w3WENWQ0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "typhoid fever",
+          "keyword": "typhoid fever",
+          "related_drugs": [
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "96165bf542a7",
+      "title": "Does the Newborn Vitamin K Shot Cause Childhood Cancer? No, the Old Link Was Not Confirmed - Fact Crescendo Sri Lanka",
+      "published": "2026-12-05T05:28:12+00:00",
+      "sources": [
+        {
+          "name": "Fact Crescendo Sri Lanka",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdm5GMXhKTURLcE9mc0lLVnlaZ3doTm9SUDh1M1BXOW1HRUxaUzNfM2k1bk80am9nRHpobEVqbWd4S3h1dU13NG50MExpaXBxX0E2ZUlIMXc5NmNaWEg5QjdPOFllSl9KeDdyUHFFeHZHMFBQZW1HaFpjRnZVekdpZ25qLWhJWjVuZGdFQlNEZVItNENSZzJPNGpQcXY0MXhRMmU3ZC13ZVk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e7f5048ed4fb",
+      "title": "Beyond triptans: Rethinking migraine rescue therapy in patients with vascular disease",
+      "published": "2026-12-04T16:15:17+00:00",
+      "sources": [
+        {
+          "name": "MDLinx",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraine",
+          "related_drugs": [
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "atropine",
+              "name": "Atropine",
+              "url": "/drugs/atropine/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dexmedetomidine",
+              "name": "Dexmedetomidine",
+              "url": "/drugs/dexmedetomidine/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "vascular disease",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cee61af73bdd",
+      "title": "FLORetina-ICOOR 2026: When inherited retinal dystrophies mimic uveitis - Ophthalmology Times",
+      "published": "2026-12-04T10:01:19+00:00",
+      "sources": [
+        {
+          "name": "Ophthalmology Times",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObFJZdHFmUXMyV2tGaFhJVHp6dHVRMWkzenJUNE5jNnMwNFZDZUxhcnh4ZUFraWtDeG96UlVhcEV2WjVGblJ4TnBvQVBDQnhPMS11cGlOd3ptYVVBUXlJdUUwSzNoSTVZejk1QThtQjhHT2dSN21RWHZmM0llamw3ZW5HSVUybFduS1J2REF4TnFzd3E5elpHOENyLUIxeXNOc180dzN1WXkySjU2U0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "uveitis",
+          "keyword": "uveitis",
+          "related_drugs": [
+            {
+              "slug": "amylmetacresol",
+              "name": "Amylmetacresol",
+              "url": "/drugs/amylmetacresol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c529a8cc8b84",
+      "title": "Mum with Tourette's battling to raise cash for life-changing watch after watching I Swear - Daily Record",
+      "published": "2026-12-04T08:05:00+00:00",
+      "sources": [
+        {
+          "name": "Daily Record",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTk8tdEVJRmdZd0lBbXdTa2FLekI0akNXNW1pMHBpSmgycDFvU1N4Z0JSUEFzTl9DY1JWbmVkOG1fazI5OXUzUTUtMHh1S2dDOEt6eW1qeWVjRjhDYkhZNGhvTkV2bElhTTlsWlNTZTcyanp2MTNWNmMwRTZ2d3RlV0VJQnpTdUloRWszeEg0aG9SMHhTc0HSAZsBQVVfeXFMT3IybHlKeDBmYmhESVJRdnBuVEFGSXNtQ25INEQwMVk0QTgzS2RwaDdHZE41RldrZXQ3eTctRG43LVhmajJGVUN6cVB1NmZnV0ZDZ3ZhMFp4c0ttdHRta0dDblBqSk1paVlDd2d4RzNURk80M09yNEpYRkZLWjZIcGJ5ZjltRGJuVllISlVHWm9DYkdtRGNMR0FsNjA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette's",
+          "related_drugs": [
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "fentanyl",
+              "name": "Fentanyl",
+              "url": "/drugs/fentanyl/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "91467226a894",
+      "title": "Trichotillomania Linked to Higher Hospital Use",
+      "published": "2026-12-03T19:20:27+00:00",
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZEdzU0STZIM2o5dHZfekhmQkxkOENoVTY3Ynp6MGZ6WVlqRmpkYVMzakFEQUpPZUhlSFN5a04tcVRYbzh4d0NsVG9fODZyb284VW03WmY2MjNYU3QtTEhZSXhpQXNuLUZEQjdPSTNRaWkwS2QxWFZRZ2JYdnZjRXowUkRVWW5aN3BCdXkzdlNRXzRBRnduaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "trichotillomania",
+          "keyword": "trichotillomania",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "aripiprazole",
+              "name": "Aripiprazole",
+              "url": "/drugs/aripiprazole/"
+            },
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "metoprolol",
+              "name": "Metoprolol",
+              "url": "/drugs/metoprolol/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "quetiapine",
+              "name": "Quetiapine",
+              "url": "/drugs/quetiapine/"
+            },
+            {
+              "slug": "risperidone",
+              "name": "Risperidone",
+              "url": "/drugs/risperidone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1006058736d9",
+      "title": "Study Ties Trichotillomania Hair-Pulling Diagnosis to 2.3 Times Likelier Hospital and ER Use - Tech Times",
+      "published": "2026-12-03T18:32:32+00:00",
+      "sources": [
+        {
+          "name": "Tech Times",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTGZuZ1lzUWN6Ukk0dUdFRnhMOWEzTnh5Um9hMjlxWFA0dEZlZk9MdXQ1RWxfUjZYX2YwR2xpS2N5dVdBLWZPWjRTY0J3VGl3MUxFWG5xdU1EOG54dU1OdV9xZDJCVmtxREFMTnFzMGhfZ1dFY0QzV1lPMHFWbGtlSVhpdDY0SGNrTkhJY0RNRGktYXVES3JjRUFyT3NGMnkzRE1IcVF1OXJKdFZKWEhibTNacXJOMU1GQ2VqUVAyTmtrY0k5blVXV2Zhem05UVRkMU13?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "trichotillomania",
+          "keyword": "trichotillomania",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "aripiprazole",
+              "name": "Aripiprazole",
+              "url": "/drugs/aripiprazole/"
+            },
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "metoprolol",
+              "name": "Metoprolol",
+              "url": "/drugs/metoprolol/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "quetiapine",
+              "name": "Quetiapine",
+              "url": "/drugs/quetiapine/"
+            },
+            {
+              "slug": "risperidone",
+              "name": "Risperidone",
+              "url": "/drugs/risperidone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "80608c8a380f",
+      "title": "Addressing Fear of Movement Paramount in Juvenile Fibromyalgia Care - Pain Medicine News",
+      "published": "2026-12-03T15:35:14+00:00",
+      "sources": [
+        {
+          "name": "Pain Medicine News",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUjdmWHZiY0hiUGNfYnNtQ3NiS3FVd1RJUUVwaUtHSWlFWWFTc2dvUU9vZXh4STZoMVppeEFHVDBtSDJaRGxUSlVfWG5RSEY2a2o1TTdwdEx1eXl4VUhLdjMweGczRzZVeHFIQktqUUNpQW1XYThPZUt3Y1ljdDVwRUlhY2FOVkowTERWYXlkeHFPTWNZT3pWMERhNmFWcHVvR3JvYWt5TXlxVFhjVEhaME51TEYxUFNfWGtfd3RKc2Q0ZWVwV2JIcmJzMGw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromyalgia",
+          "related_drugs": [
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2d673a5d1c83",
+      "title": "PXG Associated with Higher Hazard of Anterior Uveitis Than POAG - Review of Optometry",
+      "published": "2026-12-03T15:02:08+00:00",
+      "sources": [
+        {
+          "name": "Review of Optometry",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYUI1YnVsd2stNzdvQlVacy1YdmFrbEFvVnVBcnpPemV1aGJsbDNsRkRMelYwbUpub2p2azlkSDB6Z1ZIM0xXTXNiLWVBOVkzSlFKWFV0NFNKTmc2eTNGTzBZRVhTQUVIc2NpMGxDbDBFZHFObWZDUFpYQTdSc1k3Y0FWZE1UUWdzaXVVblBINTV6NmNmTGRXVnYwa2ppQkUxaEZVbFdXT05DQzkwQXZr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "uveitis",
+          "keyword": "uveitis",
+          "related_drugs": [
+            {
+              "slug": "amylmetacresol",
+              "name": "Amylmetacresol",
+              "url": "/drugs/amylmetacresol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1aecf16630ad",
+      "title": "FLORetina-ICOOR 2026: Brepocitinib and advanced imaging outcomes in noninfectious uveitis - Ophthalmology Times",
+      "published": "2026-12-03T14:04:18+00:00",
+      "sources": [
+        {
+          "name": "Ophthalmology Times",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYWtaUVg1U3pFZHo3MXk3TXZtRFpLMWN5bEZ1S0N4bmI1N1dPMVE1M1hPNXp2bkM1RlJFM0ZTZmdheHNpSnl3TVdqeVB5RnRpeFo1RVZPb2V2SWJ2YlZQZ2szb2NyM1Z6eW9EZnUwb01sU3JMNGZ3RzdHSk9abDhCMEYwcGtLLWF5LVBPZ280QjI3bHlhSTZXQTAzV3paZWxIclE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "uveitis",
+          "keyword": "uveitis",
+          "related_drugs": [
+            {
+              "slug": "amylmetacresol",
+              "name": "Amylmetacresol",
+              "url": "/drugs/amylmetacresol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2595da9e3801",
+      "title": "Two Months of Hiccups Signaled Fatal Brainstem Inflammation Tied to the Chickenpox Virus - Medical Daily",
+      "published": "2026-12-03T09:47:27+00:00",
+      "sources": [
+        {
+          "name": "Medical Daily",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZktSNGRKTzZydE9hMU9jQ0ZsSTJVY3k3TVVfZ3JmWHZjd2FkYWRlOXVaZ2VreVBhalpia2xhaV9DcHlxR0YxNzFPZ1Y3S3RUOTQ3TXNZNTNGM0NockFtNEtJcUs3OEFRSkhoWmFUODdpSnNQck92cmFxU3RreW14eWlKckpubW1KWHFESktVVWZ1YzZPZWlxSDhYOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bcc02a67d6c1",
+      "title": "Anxiety, Depression Understudied in Trigeminal Neuralgia - Pain Medicine News",
+      "published": "2026-12-02T15:54:46+00:00",
+      "sources": [
+        {
+          "name": "Pain Medicine News",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depression",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "neuralgia",
+          "keyword": "neuralgia",
+          "related_drugs": [
+            {
+              "slug": "caffeine",
+              "name": "Caffeine",
+              "url": "/drugs/caffeine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "trigeminal neuralgia",
+          "keyword": "trigeminal neuralgia",
+          "related_drugs": [
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "phenobarbital",
+              "name": "Phenobarbital",
+              "url": "/drugs/phenobarbital/"
+            },
+            {
+              "slug": "phenytoin",
+              "name": "Phenytoin",
+              "url": "/drugs/phenytoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9424ab3a9be3",
+      "title": "Athens medical office alerts patients of possible chickenpox exposure - Athens The News Courier",
+      "published": "2026-12-01T23:03:33+00:00",
+      "sources": [
+        {
+          "name": "Athens The News Courier",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOEZvNG5zR2tVSkw1R3I0M3hLTG5KN1BJdXdyamxvNmhrWk1YR2V2U0hRaXdkYms5NG53NmlWS0pPZXF4Y3NsQy02Y1JJaG5hSXdPOV9EM2RKbkhEcGpIN3ZRbTBGdkY0NkdBYWhOX3ROaGQ1RXpvYXNjaUJqUWJoSFkzUTR5RXBXRFVaR3R5YVZSSmtOX1BNNVNpV1ctMzJSVXFmcHJUWWZ3QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "7133b1804720",
       "title": "ALX Oncology Reports 42% Confirmed Response Rate for ALX2004 in Phase 1 Trial",
@@ -784,31 +1961,6 @@
       ]
     },
     {
-      "id": "2d673a5d1c83",
-      "title": "PXG Associated with Higher Hazard of Anterior Uveitis Than POAG - Review of Optometry",
-      "published": "2026-12-03T15:02:08+00:00",
-      "sources": [
-        {
-          "name": "Review of Optometry",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYUI1YnVsd2stNzdvQlVacy1YdmFrbEFvVnVBcnpPemV1aGJsbDNsRkRMelYwbUpub2p2azlkSDB6Z1ZIM0xXTXNiLWVBOVkzSlFKWFV0NFNKTmc2eTNGTzBZRVhTQUVIc2NpMGxDbDBFZHFObWZDUFpYQTdSc1k3Y0FWZE1UUWdzaXVVblBINTV6NmNmTGRXVnYwa2ppQkUxaEZVbFdXT05DQzkwQXZr?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "uveitis",
-          "keyword": "uveitis",
-          "related_drugs": [
-            {
-              "slug": "amylmetacresol",
-              "name": "Amylmetacresol",
-              "url": "/drugs/amylmetacresol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "ea990d975b40",
       "title": "People's Pharmacy: Can coconut oil help eliminate skin tags? - The Crescent",
       "published": "2026-12-02T14:00:00+00:00",
@@ -937,50 +2089,6 @@
               "slug": "tyrosine",
               "name": "Tyrosine",
               "url": "/drugs/tyrosine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "daa77e96d45f",
-      "title": "Girl, 13, with Tourette's 'put in isolation' at school over racist tic",
-      "published": "2026-12-07T08:01:08+00:00",
-      "sources": [
-        {
-          "name": "Metro.co.uk",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT0hjRUstdEpFMWxTbmNlWU84blZjWjRUV1hPTG53QUQwUWVHT29lRGRpNmhTaHgwcVhhRURBbVhteVdhVnhlWWFEOHFSeEFqV2x1V0NHVmtYbHVmZmFOckdteTNTYlNUMDhvcE5zeUJhbjk4dlBiekxhYmY4ZWVkREwzWUVWd3JJU040RjN0VHdPV2VX0gGaAUFVX3lxTE90M1Y0b2xFTURmaFh4Z0JvVmdkSE9VdDVpemQ3Y2Z1ejRQMFhhSlZHd3paQmtCamoySTdLVkhWcGFPU2tsOS05UGEtZWFMMHc0VmtqVVRGdFpKak5BeWR6NGNFS0VPZy0xa1pNVW9NTm5DcW1PMElDcktVNHRycWxvbDA2MWdKU3dtMThWYU1mYUlFUk9WNG1FOXc?oc=5"
-        },
-        {
-          "name": "Yahoo Life UK",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByOVRSaThkYkgwSTNKcGo0S3NrNkhYSmU2dmtpSWhzN0kwaktWaHBPRGtXUV9Vc0tOUG9rNm11MkpiZEVWaDZMU1E3WVJhQ0pyOVJiZi1JSGlIQVk4YlI2YnNRMEpZa3hmRzFORWtXUThpSkVYb055UVFJZGZ0Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette's",
-          "related_drugs": [
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "fentanyl",
-              "name": "Fentanyl",
-              "url": "/drugs/fentanyl/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
             }
           ]
         }
@@ -1527,46 +2635,6 @@
               "slug": "tamsulosin",
               "name": "Tamsulosin",
               "url": "/drugs/tamsulosin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c529a8cc8b84",
-      "title": "Mum with Tourette's battling to raise cash for life-changing watch after watching I Swear - Daily Record",
-      "published": "2026-12-04T08:05:00+00:00",
-      "sources": [
-        {
-          "name": "Daily Record",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTk8tdEVJRmdZd0lBbXdTa2FLekI0akNXNW1pMHBpSmgycDFvU1N4Z0JSUEFzTl9DY1JWbmVkOG1fazI5OXUzUTUtMHh1S2dDOEt6eW1qeWVjRjhDYkhZNGhvTkV2bElhTTlsWlNTZTcyanp2MTNWNmMwRTZ2d3RlV0VJQnpTdUloRWszeEg0aG9SMHhTc0HSAZsBQVVfeXFMT3IybHlKeDBmYmhESVJRdnBuVEFGSXNtQ25INEQwMVk0QTgzS2RwaDdHZE41RldrZXQ3eTctRG43LVhmajJGVUN6cVB1NmZnV0ZDZ3ZhMFp4c0ttdHRta0dDblBqSk1paVlDd2d4RzNURk80M09yNEpYRkZLWjZIcGJ5ZjltRGJuVllISlVHWm9DYkdtRGNMR0FsNjA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette's",
-          "related_drugs": [
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "fentanyl",
-              "name": "Fentanyl",
-              "url": "/drugs/fentanyl/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
             }
           ]
         }
@@ -3458,31 +4526,6 @@
       ]
     },
     {
-      "id": "cdb9bc885649",
-      "title": "Tuscola County warns of chickenpox exposure at 2 local events - WJRT ABC12",
-      "published": "2026-12-07T03:01:00+00:00",
-      "sources": [
-        {
-          "name": "WJRT ABC12",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaU8xTU1hNHpqc0ZvLUhJSnBReEczLTZHbUgtOThFMjJLZllhd05TNEZMY2lqaU5wOWdGcGczZEJxZ3VUZU1MUC12cFRILXMyUnBIN0dSN084d2VlaUNvZ1kzZ2dyTlByVldpVUJXb0UtX2tfUzJJY0RrRnJzX2NJTGtwSHhwQXFtbFE5dzdSSjRoZnZ0ejZPYXBhQzl5LU1reWtoQ3JxVTlqTmZjaDlUWUlNRC1pX2lzX0M3QWJpUUgtbEpROW91RDBYN2tETzRMVng0MlV6VHBmLWJDcWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chickenpox",
-          "keyword": "chickenpox",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "aaf6d01e18db",
       "title": "TRPM6 variant rs3750425 linked to pulmonary hypertension risk in exploratory study",
       "published": "2026-12-06T19:19:15+00:00",
@@ -3554,41 +4597,6 @@
       ]
     },
     {
-      "id": "96165bf542a7",
-      "title": "Does the Newborn Vitamin K Shot Cause Childhood Cancer? No, the Old Link Was Not Confirmed - Fact Crescendo Sri Lanka",
-      "published": "2026-12-05T05:28:12+00:00",
-      "sources": [
-        {
-          "name": "Fact Crescendo Sri Lanka",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdm5GMXhKTURLcE9mc0lLVnlaZ3doTm9SUDh1M1BXOW1HRUxaUzNfM2k1bk80am9nRHpobEVqbWd4S3h1dU13NG50MExpaXBxX0E2ZUlIMXc5NmNaWEg5QjdPOFllSl9KeDdyUHFFeHZHMFBQZW1HaFpjRnZVekdpZ25qLWhJWjVuZGdFQlNEZVItNENSZzJPNGpQcXY0MXhRMmU3ZC13ZVk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "80452a23b4cb",
       "title": "Trichomoniasis: how it spreads, symptoms, testing, treatment and prevention - Head Topics",
       "published": "2026-12-04T22:22:00+00:00",
@@ -3649,103 +4657,6 @@
       ]
     },
     {
-      "id": "e7f5048ed4fb",
-      "title": "Beyond triptans: Rethinking migraine rescue therapy in patients with vascular disease",
-      "published": "2026-12-04T16:15:17+00:00",
-      "sources": [
-        {
-          "name": "MDLinx",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "migraine",
-          "related_drugs": [
-            {
-              "slug": "apixaban",
-              "name": "Apixaban",
-              "url": "/drugs/apixaban/"
-            },
-            {
-              "slug": "atropine",
-              "name": "Atropine",
-              "url": "/drugs/atropine/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "dexmedetomidine",
-              "name": "Dexmedetomidine",
-              "url": "/drugs/dexmedetomidine/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "vascular disease",
-          "keyword": "vascular disease",
-          "related_drugs": [
-            {
-              "slug": "travoprost",
-              "name": "Travoprost",
-              "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cee61af73bdd",
-      "title": "FLORetina-ICOOR 2026: When inherited retinal dystrophies mimic uveitis - Ophthalmology Times",
-      "published": "2026-12-04T10:01:19+00:00",
-      "sources": [
-        {
-          "name": "Ophthalmology Times",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObFJZdHFmUXMyV2tGaFhJVHp6dHVRMWkzenJUNE5jNnMwNFZDZUxhcnh4ZUFraWtDeG96UlVhcEV2WjVGblJ4TnBvQVBDQnhPMS11cGlOd3ptYVVBUXlJdUUwSzNoSTVZejk1QThtQjhHT2dSN21RWHZmM0llamw3ZW5HSVUybFduS1J2REF4TnFzd3E5elpHOENyLUIxeXNOc180dzN1WXkySjU2U0E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "uveitis",
-          "keyword": "uveitis",
-          "related_drugs": [
-            {
-              "slug": "amylmetacresol",
-              "name": "Amylmetacresol",
-              "url": "/drugs/amylmetacresol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "fe05cba2a8af",
       "title": "PXG Associated with Higher Hazard of Anterior Uveitis Than POAG - Review of Optometry",
       "published": "2026-12-03T18:05:08+00:00",
@@ -3765,56 +4676,6 @@
               "slug": "amylmetacresol",
               "name": "Amylmetacresol",
               "url": "/drugs/amylmetacresol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1aecf16630ad",
-      "title": "FLORetina-ICOOR 2026: Brepocitinib and advanced imaging outcomes in noninfectious uveitis - Ophthalmology Times",
-      "published": "2026-12-03T14:04:18+00:00",
-      "sources": [
-        {
-          "name": "Ophthalmology Times",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYWtaUVg1U3pFZHo3MXk3TXZtRFpLMWN5bEZ1S0N4bmI1N1dPMVE1M1hPNXp2bkM1RlJFM0ZTZmdheHNpSnl3TVdqeVB5RnRpeFo1RVZPb2V2SWJ2YlZQZ2szb2NyM1Z6eW9EZnUwb01sU3JMNGZ3RzdHSk9abDhCMEYwcGtLLWF5LVBPZ280QjI3bHlhSTZXQTAzV3paZWxIclE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "uveitis",
-          "keyword": "uveitis",
-          "related_drugs": [
-            {
-              "slug": "amylmetacresol",
-              "name": "Amylmetacresol",
-              "url": "/drugs/amylmetacresol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9424ab3a9be3",
-      "title": "Athens medical office alerts patients of possible chickenpox exposure - Athens The News Courier",
-      "published": "2026-12-01T23:03:33+00:00",
-      "sources": [
-        {
-          "name": "Athens The News Courier",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOEZvNG5zR2tVSkw1R3I0M3hLTG5KN1BJdXdyamxvNmhrWk1YR2V2U0hRaXdkYms5NG53NmlWS0pPZXF4Y3NsQy02Y1JJaG5hSXdPOV9EM2RKbkhEcGpIN3ZRbTBGdkY0NkdBYWhOX3ROaGQ1RXpvYXNjaUJqUWJoSFkzUTR5RXBXRFVaR3R5YVZSSmtOX1BNNVNpV1ctMzJSVXFmcHJUWWZ3QQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chickenpox",
-          "keyword": "chickenpox",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
             }
           ]
         }
@@ -5630,41 +6491,6 @@
           "type": "indication",
           "name": "cancer",
           "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a866fa1bf84a",
-      "title": "Study Links Lipids to Breast Malignancy and Vitamin D to Stage",
-      "published": "2026-12-06T18:20:00+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUXdjcy0wRUdYT3UxamRGOGg4NDBCYjJvN0g2X2owUlEwaXJhR3E5WU1KOHFFRkNWeHJVM1BsQnpwZDBHWFl5STdSTjh4YTNlRzctVHRpRnBrbjE1b1FmS3lpeV9oYU1QN3B2ZmRjQTJZNlBSaWFCN1JfTHN6cGt3X0ZSSnVXc1VnRUZMX0hCNnk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "malignancy",
           "related_drugs": [
             {
               "slug": "carbamazepine",
@@ -7884,31 +8710,6 @@
       ]
     },
     {
-      "id": "24b41c2b82c2",
-      "title": "Potential needle-free vaccine for typhoid fever - Gympie Today",
-      "published": "2026-12-05T18:15:17+00:00",
-      "sources": [
-        {
-          "name": "Gympie Today",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSE5xSVBoUFBxY1labDJYMmxZYzl6QmtqZnRzYzNaVEFYVFphOENwUDQ0MkozcHpXRTl1TWxKNndIUTZXT3dyZ3cwXzl6dVRYTS1ueWp3UlpUNXhHdUxndkMzYm9rbTM3RjJVYlkyR3BwUGpKNDkxYnB6RGo5UGhRNWt6SFR5UHhWRU1TeUZfV2w3WENWQ0E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "typhoid fever",
-          "keyword": "typhoid fever",
-          "related_drugs": [
-            {
-              "slug": "vancomycin",
-              "name": "Vancomycin",
-              "url": "/drugs/vancomycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a48900587a8f",
       "title": "How can poorly managed landfills contribute to typhoid and cholera in India?",
       "published": "2026-12-05T16:37:10+00:00",
@@ -8089,141 +8890,6 @@
       ]
     },
     {
-      "id": "80608c8a380f",
-      "title": "Addressing Fear of Movement Paramount in Juvenile Fibromyalgia Care - Pain Medicine News",
-      "published": "2026-12-03T21:29:57+00:00",
-      "sources": [
-        {
-          "name": "Pain Medicine News",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUjdmWHZiY0hiUGNfYnNtQ3NiS3FVd1RJUUVwaUtHSWlFWWFTc2dvUU9vZXh4STZoMVppeEFHVDBtSDJaRGxUSlVfWG5RSEY2a2o1TTdwdEx1eXl4VUhLdjMweGczRzZVeHFIQktqUUNpQW1XYThPZUt3Y1ljdDVwRUlhY2FOVkowTERWYXlkeHFPTWNZT3pWMERhNmFWcHVvR3JvYWt5TXlxVFhjVEhaME51TEYxUFNfWGtfd3RKc2Q0ZWVwV2JIcmJzMGw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromyalgia",
-          "related_drugs": [
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "91467226a894",
-      "title": "Trichotillomania Linked to Higher Hospital Use",
-      "published": "2026-12-03T19:20:27+00:00",
-      "sources": [
-        {
-          "name": "Wisevoter",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZEdzU0STZIM2o5dHZfekhmQkxkOENoVTY3Ynp6MGZ6WVlqRmpkYVMzakFEQUpPZUhlSFN5a04tcVRYbzh4d0NsVG9fODZyb284VW03WmY2MjNYU3QtTEhZSXhpQXNuLUZEQjdPSTNRaWkwS2QxWFZRZ2JYdnZjRXowUkRVWW5aN3BCdXkzdlNRXzRBRnduaw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "trichotillomania",
-          "keyword": "trichotillomania",
-          "related_drugs": [
-            {
-              "slug": "amiodarone",
-              "name": "Amiodarone",
-              "url": "/drugs/amiodarone/"
-            },
-            {
-              "slug": "aripiprazole",
-              "name": "Aripiprazole",
-              "url": "/drugs/aripiprazole/"
-            },
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "metoprolol",
-              "name": "Metoprolol",
-              "url": "/drugs/metoprolol/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "quetiapine",
-              "name": "Quetiapine",
-              "url": "/drugs/quetiapine/"
-            },
-            {
-              "slug": "risperidone",
-              "name": "Risperidone",
-              "url": "/drugs/risperidone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1006058736d9",
-      "title": "Study Ties Trichotillomania Hair-Pulling Diagnosis to 2.3 Times Likelier Hospital and ER Use - Tech Times",
-      "published": "2026-12-03T18:32:32+00:00",
-      "sources": [
-        {
-          "name": "Tech Times",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTGZuZ1lzUWN6Ukk0dUdFRnhMOWEzTnh5Um9hMjlxWFA0dEZlZk9MdXQ1RWxfUjZYX2YwR2xpS2N5dVdBLWZPWjRTY0J3VGl3MUxFWG5xdU1EOG54dU1OdV9xZDJCVmtxREFMTnFzMGhfZ1dFY0QzV1lPMHFWbGtlSVhpdDY0SGNrTkhJY0RNRGktYXVES3JjRUFyT3NGMnkzRE1IcVF1OXJKdFZKWEhibTNacXJOMU1GQ2VqUVAyTmtrY0k5blVXV2Zhem05UVRkMU13?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "trichotillomania",
-          "keyword": "trichotillomania",
-          "related_drugs": [
-            {
-              "slug": "amiodarone",
-              "name": "Amiodarone",
-              "url": "/drugs/amiodarone/"
-            },
-            {
-              "slug": "aripiprazole",
-              "name": "Aripiprazole",
-              "url": "/drugs/aripiprazole/"
-            },
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "metoprolol",
-              "name": "Metoprolol",
-              "url": "/drugs/metoprolol/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "quetiapine",
-              "name": "Quetiapine",
-              "url": "/drugs/quetiapine/"
-            },
-            {
-              "slug": "risperidone",
-              "name": "Risperidone",
-              "url": "/drugs/risperidone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "e734f129fa43",
       "title": "Chickenpox in adults: Don't underestimate the risk of serious complications.",
       "published": "2026-12-03T15:32:59+00:00",
@@ -8243,96 +8909,6 @@
               "slug": "famciclovir",
               "name": "Famciclovir",
               "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2595da9e3801",
-      "title": "Two Months of Hiccups Signaled Fatal Brainstem Inflammation Tied to the Chickenpox Virus - Medical Daily",
-      "published": "2026-12-03T09:47:27+00:00",
-      "sources": [
-        {
-          "name": "Medical Daily",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZktSNGRKTzZydE9hMU9jQ0ZsSTJVY3k3TVVfZ3JmWHZjd2FkYWRlOXVaZ2VreVBhalpia2xhaV9DcHlxR0YxNzFPZ1Y3S3RUOTQ3TXNZNTNGM0NockFtNEtJcUs3OEFRSkhoWmFUODdpSnNQck92cmFxU3RreW14eWlKckpubW1KWHFESktVVWZ1YzZPZWlxSDhYOA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chickenpox",
-          "keyword": "chickenpox",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bcc02a67d6c1",
-      "title": "Anxiety, Depression Understudied in Trigeminal Neuralgia - Pain Medicine News",
-      "published": "2026-12-02T15:54:46+00:00",
-      "sources": [
-        {
-          "name": "Pain Medicine News",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depression",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "anxiety",
-          "related_drugs": [
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "neuralgia",
-          "keyword": "neuralgia",
-          "related_drugs": [
-            {
-              "slug": "caffeine",
-              "name": "Caffeine",
-              "url": "/drugs/caffeine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "trigeminal neuralgia",
-          "keyword": "trigeminal neuralgia",
-          "related_drugs": [
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "phenobarbital",
-              "name": "Phenobarbital",
-              "url": "/drugs/phenobarbital/"
-            },
-            {
-              "slug": "phenytoin",
-              "name": "Phenytoin",
-              "url": "/drugs/phenytoin/"
             }
           ]
         }

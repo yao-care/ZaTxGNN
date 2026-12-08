@@ -20,12 +20,12 @@
     {
       "url": "/news/acyclovir/",
       "title": "Acyclovir News",
-      "count": 18
+      "count": 20
     },
     {
       "url": "/news/chickenpox/",
       "title": "chickenpox News",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/common-wart/",
@@ -267,12 +267,12 @@
     {
       "url": "/news/azathioprine/",
       "title": "Azathioprine News",
-      "count": 38
+      "count": 40
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "arthritis (osteoarthritis) News",
-      "count": 38
+      "count": 40
     }
   ],
   "/drugs/azithromycin/": [
@@ -479,7 +479,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -528,12 +528,12 @@
     {
       "url": "/news/cefpodoxime/",
       "title": "Cefpodoxime News",
-      "count": 39
+      "count": 41
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "arthritis (osteoarthritis) News",
-      "count": 38
+      "count": 40
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -579,7 +579,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/migraine-disorder/",
@@ -590,6 +590,18 @@
       "url": "/news/trichotillomania/",
       "title": "trichotillomania News",
       "count": 2
+    }
+  ],
+  "/drugs/chloroquine/": [
+    {
+      "url": "/news/chloroquine/",
+      "title": "Chloroquine News",
+      "count": 1
+    },
+    {
+      "url": "/news/juvenile-idiopathic-arthritis/",
+      "title": "juvenile arthritis (juvenile idiopathic arthritis) News",
+      "count": 1
     }
   ],
   "/drugs/chlorthalidone/": [
@@ -672,7 +684,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     }
   ],
@@ -719,12 +731,12 @@
     {
       "url": "/news/clopidogrel/",
       "title": "Clopidogrel News",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "arthritis (osteoarthritis) News",
-      "count": 38
+      "count": 40
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -904,6 +916,18 @@
       "count": 5
     }
   ],
+  "/drugs/diclofenac/": [
+    {
+      "url": "/news/diclofenac/",
+      "title": "Diclofenac News",
+      "count": 1
+    },
+    {
+      "url": "/news/juvenile-idiopathic-arthritis/",
+      "title": "juvenile arthritis (juvenile idiopathic arthritis) News",
+      "count": 1
+    }
+  ],
   "/drugs/dienogest/": [
     {
       "url": "/news/dienogest/",
@@ -960,7 +984,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     }
   ],
@@ -1179,12 +1203,12 @@
     {
       "url": "/news/famciclovir/",
       "title": "Famciclovir News",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/chickenpox/",
       "title": "chickenpox News",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -1225,12 +1249,12 @@
     {
       "url": "/news/fentanyl/",
       "title": "Fentanyl News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/finasteride/": [
@@ -1337,6 +1361,13 @@
       "url": "/news/alopecia-areata/",
       "title": "alopecia areata News",
       "count": 3
+    }
+  ],
+  "/drugs/ibuprofen/": [
+    {
+      "url": "/news/ibuprofen/",
+      "title": "Ibuprofen News",
+      "count": 1
     }
   ],
   "/drugs/imatinib/": [
@@ -1654,12 +1685,12 @@
     {
       "url": "/news/morphine/",
       "title": "Morphine News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1766,12 +1797,12 @@
     {
       "url": "/news/norfloxacin/",
       "title": "Norfloxacin News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/typhoid-fever/",
       "title": "typhoid (typhoid fever) News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/monoclonal-gammopathy/",
@@ -1988,12 +2019,12 @@
     {
       "url": "/news/procaine/",
       "title": "Procaine News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/anaphylaxis/",
@@ -2001,13 +2032,13 @@
       "count": 5
     },
     {
-      "url": "/news/tendinitis/",
-      "title": "tendinitis News",
+      "url": "/news/fibromyalgia/",
+      "title": "fibromyalgia News",
       "count": 1
     },
     {
-      "url": "/news/fibromyalgia/",
-      "title": "fibromyalgia News",
+      "url": "/news/tendinitis/",
+      "title": "tendinitis News",
       "count": 1
     }
   ],
@@ -2442,6 +2473,18 @@
       "count": 8
     }
   ],
+  "/drugs/tramadol/": [
+    {
+      "url": "/news/tramadol/",
+      "title": "Tramadol News",
+      "count": 1
+    },
+    {
+      "url": "/news/juvenile-idiopathic-arthritis/",
+      "title": "juvenile arthritis (juvenile idiopathic arthritis) News",
+      "count": 1
+    }
+  ],
   "/drugs/trandolapril/": [
     {
       "url": "/news/trandolapril/",
@@ -2458,12 +2501,12 @@
     {
       "url": "/news/travoprost/",
       "title": "Travoprost News",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/hypertension/",
@@ -2471,13 +2514,13 @@
       "count": 4
     },
     {
-      "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
-      "title": "SCAD (idiopathic spontaneous coronary artery dissection) News",
+      "url": "/news/vascular-disease/",
+      "title": "vascular disease News",
       "count": 2
     },
     {
-      "url": "/news/vascular-disease/",
-      "title": "vascular disease News",
+      "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
+      "title": "SCAD (idiopathic spontaneous coronary artery dissection) News",
       "count": 2
     },
     {
@@ -2512,12 +2555,17 @@
     {
       "url": "/news/tretinoin/",
       "title": "Tretinoin News",
-      "count": 38
+      "count": 40
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "arthritis (osteoarthritis) News",
-      "count": 38
+      "count": 40
+    },
+    {
+      "url": "/news/juvenile-idiopathic-arthritis/",
+      "title": "juvenile arthritis (juvenile idiopathic arthritis) News",
+      "count": 1
     }
   ],
   "/drugs/triamterene/": [
@@ -2596,16 +2644,16 @@
     {
       "url": "/news/vancomycin/",
       "title": "Vancomycin News",
-      "count": 4
-    },
-    {
-      "url": "/news/salmonellosis/",
-      "title": "salmonella poisoning (salmonellosis) News",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/typhoid-fever/",
       "title": "typhoid (typhoid fever) News",
+      "count": 3
+    },
+    {
+      "url": "/news/salmonellosis/",
+      "title": "salmonella poisoning (salmonellosis) News",
       "count": 2
     }
   ],
