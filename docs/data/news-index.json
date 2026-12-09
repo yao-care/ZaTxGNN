@@ -1,82 +1,226 @@
 {
-  "generated": "2026-12-09T02:43:37.063420+00:00",
-  "count": 620,
+  "generated": "2026-12-09T15:31:38.674445+00:00",
+  "count": 629,
   "news": [
     {
-      "id": "2ee262c4ad3d",
-      "title": "Charlotte Jingle Bell Run to support Arthritis Foundation this weekend",
-      "published": "2026-12-08T20:08:00+00:00",
+      "id": "505fb18c1030",
+      "title": "Opinion: Judges buy into the state’s Krampus-phobia - The Gazette",
+      "published": "2026-12-09T13:00:00+00:00",
       "sources": [
         {
-          "name": "WBTV",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYTZLeVNsZmNfOTU3MF9fcWtTRFZNSVdnQWJmRE93d2lsTWhJaE9GaUdJQl94VEE1OXpoQ1dnU3cxd1J4TzIwUzBrbDg5cVF5dW85T2pab2Q2b0hZN2NJd1lVV0hmelk5RFBLc2hMRWNuTlFFcVZDd25BVW1UNnBER3dPUEFPODAtQ2oxZGFVd0lfUHBOM2g5aElzUS10aEY5aFE?oc=5"
+          "name": "The Gazette",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTS1LaVI4blhMT1pDVDBGblp1NmtkR0VCRVdscGJoc25HZUN4RWRSR29wRGJXZF9tYXkteDltSjlFbnM0b3hUTWFrUmdIc2FhMXYzeVVYb1JiSTVITlZ3elV1aGtSOHdwTjZrYWE5SUZseHE4ZUd5X2ZwOG5Qa2t4SFFNRzgtdzR4M3hfcU93eWNoZHJIbHZGazdmR2p0Q0xEZzU0OXhOTXVEc2ljeU9oM3pDakNueDFzTnJ3c2VEaklUdFVRSE9IdXVSYVpEUy16?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "osteoarthritis",
-          "keyword": "arthritis",
+          "name": "phobic disorder",
+          "keyword": "phobia",
           "related_drugs": [
             {
-              "slug": "azathioprine",
-              "name": "Azathioprine",
-              "url": "/drugs/azathioprine/"
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
             },
             {
-              "slug": "cefpodoxime",
-              "name": "Cefpodoxime",
-              "url": "/drugs/cefpodoxime/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "tretinoin",
-              "name": "Tretinoin",
-              "url": "/drugs/tretinoin/"
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
             }
           ]
         }
       ]
     },
     {
-      "id": "fc9a23bf6155",
-      "title": "Apollo Hospitals and JointGlow Launch RADIANT, Bringing Low-Dose Radiotherapy for Arthritis to India - Press Trust of India",
-      "published": "2026-12-08T15:05:33+00:00",
+      "id": "7f53b1f22faf",
+      "title": "Lily-Rose Depp Explains Her Cheese Phobia, Chopping Wood for WERWULF",
+      "published": "2026-12-09T12:49:55+00:00",
       "sources": [
         {
-          "name": "Press Trust of India",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWE9mYks2d0ozU1N5QzZXN25iU3BIMnZvUThzYnlhNzdBYzJVdDVzT1h5dGNwV3IwODgzN2RzTnFqSjNWWDRfakdIX0puWlMzT0lTa0M0bTRERXNRbnpCTHNvRVlhN1ZSay02QWpvVEpNT19oVnZYS09USjJJLVBfMnBNNEQtS3F2UHBVNnRqV0s1UlkyM1VNNHR2cmdSMVRxZDJXbUo3MHBjX1dSei1HY1h6LVN4OVFsYnFxVUNlUThxalM0OS1FYTRWQjRLM3B1Q3pjMTBXMkhDZHpLY3c?oc=5"
+          "name": "BroadwayWorld",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSGJfX2hBTk9TOVZhWEZoaGF4VjRfYnFLY0RlUVUyUEhUbmV0TE9IeHJ5WUsxckY4OXgzdms3cEthZUtrekZ2QTdKRUl5eEdiVi16dXZGd3FDeEhoRGhuVXFfYzhpNE0wVWt6bm9kdDhGYkphM1RxcG5DUEtxcUlCX0pNV0JvS25VWGltT25OTl9JTUpGeWY4T2Myd0h6YVFjMmM4YzZsODhDMjI1RXZfRXNtSnFnWTdNTnlXVQ?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "osteoarthritis",
-          "keyword": "arthritis",
+          "name": "phobic disorder",
+          "keyword": "phobia",
           "related_drugs": [
             {
-              "slug": "azathioprine",
-              "name": "Azathioprine",
-              "url": "/drugs/azathioprine/"
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
             },
             {
-              "slug": "cefpodoxime",
-              "name": "Cefpodoxime",
-              "url": "/drugs/cefpodoxime/"
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "409f78bf10d3",
+      "title": "Forecasts Indicate Osteoporosis Treatment Market Will Grow to $18.72 Billion by 2030",
+      "published": "2026-12-09T11:55:21+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbF9MeHhVZEtpMHAxMzloX2Zzd19kTW05Q256Rm5KMFVxOTFKa2ZEbl9DazFrWF9OcWZDcU5oamQ0WXQ2QzVVRFgtckNFMjZRaTg3WlByY0N1V21za2l6aU13aDRtV2plekhOcW5vcUJJX3NMSWlWSVdkOXZrRXpjdjZKcE1RSUJrSlF6SHFlUlFUS0JvMFZZTlNR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoporosis",
+          "keyword": "osteoporosis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e251ef616961",
+      "title": "Lily-Rose Depp sparks debate over unusual food phobia",
+      "published": "2026-12-09T11:48:01+00:00",
+      "sources": [
+        {
+          "name": "Tyla",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0xKVEk5dnNPSmhrSktGcGlQeFQxXzVMaG4ycVhUTzF3cmlkVlJqS0FXVlhWR0g5Z0NZVURVLWpVNG9oMF9FLUpPaVdod3hSbTh5ZWJTTTZYa21TcWhydkpsWlRDaHR0cHNKNmtCOVhxdmdMVzRIRElBbUc2enF3Y3VGOGlPQnlpd2JVWjRyVzJjVTVNZnZNUDJpQ1FteUkxTmpkdQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
             },
             {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b20e83c97b7f",
+      "title": "Bibliometric analysis of global research hotspots in pleural mesothelioma immunotherapy from 2015 to 2025",
+      "published": "2026-12-09T11:42:18+00:00",
+      "sources": [
+        {
+          "name": "springermedicine.com",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdkNfOFZUb2JIb1p1bjhMVnRQMlQyaUwwU19wUWxpeWx1T181QUlaSUxhYlhqX0wtUVlBMU4wS2QyRVZycEFQWjloZ29wWGxiX3d0N1dha1M0TVkyOTVqTDBNa2JLd1VHZ0t0Y0hpZmJMQTUxMlpqMy1TczBmcDB1SlZ4c013bFZ3NDluSUpXTmFEZ1RiYmpMYm5XTjJQTzhwWWpEZzYta0RBdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malignant pleural mesothelioma",
+          "keyword": "pleural mesothelioma",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd77d36b89ef",
+      "title": "Red lipstick phobia? Soft mauve is the sophisticated alternative trending this winter: 9 of the best to buy - Harper's BAZAAR",
+      "published": "2026-12-09T07:28:43+00:00",
+      "sources": [
+        {
+          "name": "Harper's BAZAAR",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUUZnN19iQ1JLUmwtUjBrQTg0aEphV2JnNEt2dS1uaDEteFVSVHhSbEtPVTBXWVBuU0wtYzNtcVZxeFNCNnRFZnhzWUxHVWRITl9iUmlvQkdwZVk0YUVVaUU2cjRKTkdNeFpfcm82TFM2YU1KZGxEa0NmQ0JLLXVYaF9Wek40aFhqUW5VR1o3c2c0OEVj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
             },
             {
-              "slug": "tretinoin",
-              "name": "Tretinoin",
-              "url": "/drugs/tretinoin/"
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da1a3a2cdcb9",
+      "title": "LETTER: Billionaire phobia - Las Vegas Review",
+      "published": "2026-12-09T05:01:00+00:00",
+      "sources": [
+        {
+          "name": "Las Vegas Review-Journal",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUDhiSUJkVTFwTGJyb2hoeWhKdkFzeS1oUzlqcWFyRDJQOUZrMWJQRDhucUJ1UDNiM1hrSXBYS1EzcmlYMHhJSDVxajQtMVBMbGFncXU3X1RwMGFid3Q3OFNGbmJsNDl6eUpreWU4d2l5aF9WeUVSMjBTTTA4NUU1MFNiazJjNkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cf87dfaf8329",
+      "title": "CT study finds higher epicardial fat in women with premature ovarian insufficiency",
+      "published": "2026-12-08T17:51:06+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOWkyUFpXb3Vua21nODA4OE9ZOGl3TlR3cWVhckkxYVZISEphbFBEUGxGLUVhZHFyUFYzWjliVnpUZ3lCV0hFbXRwRkxzdjVnRnV3OXk0elpyNW9UYmxoTFB5dHUwSEF1UVMtc1FzR2RRc2NMR0lZdlFxN3lOVGw3dl91WFlMYkZhOEsteUktV3hxeWlISmVEN3Y0SzRpRVdZOF9NOThDQkRoeXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "primary ovarian failure",
+          "keyword": "premature ovarian insufficiency",
+          "related_drugs": [
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "dienogest",
+              "name": "Dienogest",
+              "url": "/drugs/dienogest/"
             }
           ]
         }
@@ -123,65 +267,6 @@
               "url": "/drugs/famciclovir/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "21798159576a",
-      "title": "Study of Nearly 10,000 Patients Reveals Effective Treatments for Knee Arthritis Pain - Medical Dialogues",
-      "published": "2026-12-08T02:30:43+00:00",
-      "sources": [
-        {
-          "name": "Medical Dialogues",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOFZyZFJ3THhoVElmUjQ1TnVZOUNNV3RqWjhiYmlWTW5iaDBiLXdMUHdBTWRqSDRPRGJBZ3RXMHdWUW5lMEtHTVdlN0xiU2lJYndwWklmVmJDM083eDNHM2I0X3R5cm5kUFJFeXV3OVlOVTN4Mm9leGJxYk5hT3JRcjNCNDdDZlFQWlE1ZnhTTHJtdEFMNWRkcHkwTUZPR3ZKeUhMeHQ3Rnd3ZVdoNEV1bzZzd0g1YkN6NEEyc0o0cmtzYnRDandac01uNFpOTjhmZGVXNm9IUGxqSWvSAeABQVVfeXFMTWtjSUNvUGkxaU1tTl83UFE4R1EwMTVJVFFpZ0EwRWVza0s2YlBXY0tjdzN2RmxqWnVTb2h2dFl3SUtxWTRITnRuaVBLM1ZrV2x6RzFGYk16czdCeDM2ZVBnOHFRclVmUmxKMkUybjRYNUdrWExmTlJ6UTl0ZVdOb3NCVHd2ZFlNLXVrdW1SaUQ1TVdoQXVTdXQydXFrMW9GYUlRd1UxbFpESEpyTFg1Y1pyUVAzczlndTQwVGNmaXdNd1hrcUZJUXVYaDF1aWZUMXhaNXBZQmRoRE1XWEhTZmQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "osteoarthritis",
-          "keyword": "arthritis",
-          "related_drugs": [
-            {
-              "slug": "azathioprine",
-              "name": "Azathioprine",
-              "url": "/drugs/azathioprine/"
-            },
-            {
-              "slug": "cefpodoxime",
-              "name": "Cefpodoxime",
-              "url": "/drugs/cefpodoxime/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "tretinoin",
-              "name": "Tretinoin",
-              "url": "/drugs/tretinoin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "80f3d4642cc8",
-      "title": "Diabetes Complications: 3 Bathroom Items That Raise the Risks of Ear Infections, Burns and Foot Ulcers",
-      "published": "2026-12-08T02:00:00+00:00",
-      "sources": [
-        {
-          "name": "헬스조선",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX0tBRzB2TTdoNFJZdktCdlR2VkJUdzI4NS1Semd5V0lkTmpsNHpibHIxSy1lT0E3SFgyc25CX09pV3FVRmw3dWFqcWJ6bDB1cWpCc1lsdFl0OG5BelgxTW1uMlM4UXFvWTAtbzlqZW1SUnJ3bFhZcTRXSWVKUGFJLTdxMFRqcFJMTHc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
         }
       ]
     },
@@ -311,37 +396,22 @@
       ]
     },
     {
-      "id": "481e47eb3736",
-      "title": "Revolution Medicines Announces Availability of RASONQUE® (daraxonrasib) in Germany and Austria, the First European Union Countries to Commercialize the Broad RAS-Targeted Medicine for Metastatic Pancreatic Cancer - Business Upturn",
-      "published": "2026-12-04T22:52:30+00:00",
+      "id": "f9d59736a210",
+      "title": "Oral Magnesium Hydride Preserves Ovarian Function in Cisplatin-Treated Rats",
+      "published": "2026-12-06T00:06:09+00:00",
       "sources": [
         {
-          "name": "Business Upturn",
-          "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPZy1aREp1RXl5QWFCTVV2dmdRWWM2bW04ZDYzd2huTEVVRExkaFhGbXh5dnFxVTcyT0pSZFVQZDlya1pwclplUTBXMFQwSDVCZXVqeFg3Y1JFSVNlckVmM0FCQkVfV2RZQWhtYzlMbmRrVzFNYUh2SWp3YVlWbDY3UksxOW92cEE0d3ZZX1J4MmtMSmNuMnNTQ05LM1F5cmlfdDQzRkdiamNMSlY0S25Ga0oxeC16blZKX0xWNHVubEFwZ1ctLUxxRGg0bkQyU04yWWZXWVhjQ3JoRGZDMVhxZ1ZHWVhpbWxrb3NNWDdrQ01vM3FTUjFaR2VzbHFObmxhcTg1UVFGaEFSeDV1S0ZYLUFUYlRqM1JZTkJsX1NfR3gtT0VCckhzdWh0ZWRCV05ib3BNeVhMcEh4akFjd2Y1SGRQOTJ1UW1zRVZXNUVOUGNWYjFNdUlJTDQ4WQ?oc=5"
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWHlwR3h1RC04VFRiWVpWVWRhNWQzd1dNazdXUWs3dE5JY0JhZHNUai1qS1BtaGhFVVB6cjJKMjM3TmxYc3N2LWVJVU8zYTFfb1JQaGp5MHVWdXpmUmFCMWtTd2x6Ukc5b25Vb3dpaXVtZVdWblhrbGIyVVJJYWZ1REZZVjE5cFNxdGRIX1N0T3VSSzBYcms5aEt0dkxiV3l0bWc?oc=5"
         }
       ],
       "keywords": [
         {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
+          "type": "drug",
+          "keyword": "magnesium",
+          "name": "Magnesium",
+          "slug": "magnesium",
+          "url": "/drugs/magnesium/"
         }
       ]
     },
@@ -388,6 +458,199 @@
         {
           "name": "Palm Beach Daily News",
           "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOU1pacWptdmFHSkJMWDktSndnSG5kWEl5ZjBZdzZ2a2JpU0gzUkxGSFYtYm1SS3RNeHJGQ2s3ak5FOTg1YUxLeWhxeHRJVExfbUdhRnp5c1hDazJ5azF4bV9aOWVHNG9wV3BPeF9yVURGZG5nazVoQlRJbm5kbTJ2ZjduTU4tR1pjZWFXa1J5WmwwTnQ2YmRCS3VKZWVqbUVYSFRqSDkwb3ZNRFphM00tNkIya05XOHNmMDAwMVU0cF9HSkNiMk5TLTVjdHdyQmtqRVBkbGxaMzlwSG9vbGhrb08welJFLTlZSlI3OEUxb2Faa3ZQdkptWk5tcmJGN1RIcVNyeldrbTEwcE5qOHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ca5255a746c5",
+      "title": "Global Menopause and Osteoporosis Forum Opens in Amman With 150 Specialists - وكالة الانباء الاردنية",
+      "published": "2026-12-03T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "وكالة الانباء الاردنية",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeDVGc1JHcXFBMURXMXB2QmZIZW01N1lZNkhkV2ZNazhFVWV5b0I1WHpTeG9JX2hIRlB0a2RmT2tsOF82U1N1NGxaTm1UMjlJQnYwNTRKNU1nYnhmSTgyclo3N2NKMVN5cHJuM0FMSUtnQm5FaTB1Y2JCMzhIdVhXYWlXcWpzV214cTI4N09WN044R2xQLTd1NFJWcEVXUnprSEdBek9BOFBaQWhxUi1Kc08zNVkzaE4wNXRuNG5qbWVuOVRiMVg4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoporosis",
+          "keyword": "osteoporosis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2ee262c4ad3d",
+      "title": "Charlotte Jingle Bell Run to support Arthritis Foundation this weekend",
+      "published": "2026-12-08T20:08:00+00:00",
+      "sources": [
+        {
+          "name": "WBTV",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYTZLeVNsZmNfOTU3MF9fcWtTRFZNSVdnQWJmRE93d2lsTWhJaE9GaUdJQl94VEE1OXpoQ1dnU3cxd1J4TzIwUzBrbDg5cVF5dW85T2pab2Q2b0hZN2NJd1lVV0hmelk5RFBLc2hMRWNuTlFFcVZDd25BVW1UNnBER3dPUEFPODAtQ2oxZGFVd0lfUHBOM2g5aElzUS10aEY5aFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fc9a23bf6155",
+      "title": "Apollo Hospitals and JointGlow Launch RADIANT, Bringing Low-Dose Radiotherapy for Arthritis to India - Press Trust of India",
+      "published": "2026-12-08T15:05:33+00:00",
+      "sources": [
+        {
+          "name": "Press Trust of India",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWE9mYks2d0ozU1N5QzZXN25iU3BIMnZvUThzYnlhNzdBYzJVdDVzT1h5dGNwV3IwODgzN2RzTnFqSjNWWDRfakdIX0puWlMzT0lTa0M0bTRERXNRbnpCTHNvRVlhN1ZSay02QWpvVEpNT19oVnZYS09USjJJLVBfMnBNNEQtS3F2UHBVNnRqV0s1UlkyM1VNNHR2cmdSMVRxZDJXbUo3MHBjX1dSei1HY1h6LVN4OVFsYnFxVUNlUThxalM0OS1FYTRWQjRLM3B1Q3pjMTBXMkhDZHpLY3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "21798159576a",
+      "title": "Study of Nearly 10,000 Patients Reveals Effective Treatments for Knee Arthritis Pain - Medical Dialogues",
+      "published": "2026-12-08T02:30:43+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOFZyZFJ3THhoVElmUjQ1TnVZOUNNV3RqWjhiYmlWTW5iaDBiLXdMUHdBTWRqSDRPRGJBZ3RXMHdWUW5lMEtHTVdlN0xiU2lJYndwWklmVmJDM083eDNHM2I0X3R5cm5kUFJFeXV3OVlOVTN4Mm9leGJxYk5hT3JRcjNCNDdDZlFQWlE1ZnhTTHJtdEFMNWRkcHkwTUZPR3ZKeUhMeHQ3Rnd3ZVdoNEV1bzZzd0g1YkN6NEEyc0o0cmtzYnRDandac01uNFpOTjhmZGVXNm9IUGxqSWvSAeABQVVfeXFMTWtjSUNvUGkxaU1tTl83UFE4R1EwMTVJVFFpZ0EwRWVza0s2YlBXY0tjdzN2RmxqWnVTb2h2dFl3SUtxWTRITnRuaVBLM1ZrV2x6RzFGYk16czdCeDM2ZVBnOHFRclVmUmxKMkUybjRYNUdrWExmTlJ6UTl0ZVdOb3NCVHd2ZFlNLXVrdW1SaUQ1TVdoQXVTdXQydXFrMW9GYUlRd1UxbFpESEpyTFg1Y1pyUVAzczlndTQwVGNmaXdNd1hrcUZJUXVYaDF1aWZUMXhaNXBZQmRoRE1XWEhTZmQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "80f3d4642cc8",
+      "title": "Diabetes Complications: 3 Bathroom Items That Raise the Risks of Ear Infections, Burns and Foot Ulcers",
+      "published": "2026-12-08T02:00:00+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX0tBRzB2TTdoNFJZdktCdlR2VkJUdzI4NS1Semd5V0lkTmpsNHpibHIxSy1lT0E3SFgyc25CX09pV3FVRmw3dWFqcWJ6bDB1cWpCc1lsdFl0OG5BelgxTW1uMlM4UXFvWTAtbzlqZW1SUnJ3bFhZcTRXSWVKUGFJLTdxMFRqcFJMTHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "481e47eb3736",
+      "title": "Revolution Medicines Announces Availability of RASONQUE® (daraxonrasib) in Germany and Austria, the First European Union Countries to Commercialize the Broad RAS-Targeted Medicine for Metastatic Pancreatic Cancer - Business Upturn",
+      "published": "2026-12-04T22:52:30+00:00",
+      "sources": [
+        {
+          "name": "Business Upturn",
+          "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPZy1aREp1RXl5QWFCTVV2dmdRWWM2bW04ZDYzd2huTEVVRExkaFhGbXh5dnFxVTcyT0pSZFVQZDlya1pwclplUTBXMFQwSDVCZXVqeFg3Y1JFSVNlckVmM0FCQkVfV2RZQWhtYzlMbmRrVzFNYUh2SWp3YVlWbDY3UksxOW92cEE0d3ZZX1J4MmtMSmNuMnNTQ05LM1F5cmlfdDQzRkdiamNMSlY0S25Ga0oxeC16blZKX0xWNHVubEFwZ1ctLUxxRGg0bkQyU04yWWZXWVhjQ3JoRGZDMVhxZ1ZHWVhpbWxrb3NNWDdrQ01vM3FTUjFaR2VzbHFObmxhcTg1UVFGaEFSeDV1S0ZYLUFUYlRqM1JZTkJsX1NfR3gtT0VCckhzdWh0ZWRCV05ib3BNeVhMcEh4akFjd2Y1SGRQOTJ1UW1zRVZXNUVOUGNWYjFNdUlJTDQ4WQ?oc=5"
         }
       ],
       "keywords": [
@@ -7101,26 +7364,6 @@
               "url": "/drugs/docetaxel/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "f9d59736a210",
-      "title": "Oral Magnesium Hydride Preserves Ovarian Function in Cisplatin-Treated Rats",
-      "published": "2026-12-06T00:06:09+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWHlwR3h1RC04VFRiWVpWVWRhNWQzd1dNazdXUWs3dE5JY0JhZHNUai1qS1BtaGhFVVB6cjJKMjM3TmxYc3N2LWVJVU8zYTFfb1JQaGp5MHVWdXpmUmFCMWtTd2x6Ukc5b25Vb3dpaXVtZVdWblhrbGIyVVJJYWZ1REZZVjE5cFNxdGRIX1N0T3VSSzBYcms5aEt0dkxiV3l0bWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "magnesium",
-          "name": "Magnesium",
-          "slug": "magnesium",
-          "url": "/drugs/magnesium/"
         }
       ]
     },

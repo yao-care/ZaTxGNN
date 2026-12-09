@@ -851,6 +851,18 @@
       "count": 1
     }
   ],
+  "/drugs/desogestrel/": [
+    {
+      "url": "/news/desogestrel/",
+      "title": "Desogestrel News",
+      "count": 1
+    },
+    {
+      "url": "/news/primary-ovarian-failure/",
+      "title": "premature ovarian insufficiency (primary ovarian failure) News",
+      "count": 1
+    }
+  ],
   "/drugs/desvenlafaxine/": [
     {
       "url": "/news/desvenlafaxine/",
@@ -942,6 +954,11 @@
     {
       "url": "/news/dienogest/",
       "title": "Dienogest News",
+      "count": 2
+    },
+    {
+      "url": "/news/primary-ovarian-failure/",
+      "title": "premature ovarian insufficiency (primary ovarian failure) News",
       "count": 1
     },
     {
@@ -1191,12 +1208,12 @@
     {
       "url": "/news/ergocalciferol/",
       "title": "Ergocalciferol News",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/osteoporosis/",
       "title": "osteoporosis News",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/etoricoxib/": [
@@ -1225,7 +1242,7 @@
     {
       "url": "/news/famciclovir/",
       "title": "Famciclovir News",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/chickenpox/",
@@ -1239,8 +1256,8 @@
     },
     {
       "url": "/news/malignant-pleural-mesothelioma/",
-      "title": "malignant pleural mesothelioma News",
-      "count": 1
+      "title": "pleural mesothelioma (malignant pleural mesothelioma) News",
+      "count": 2
     }
   ],
   "/drugs/felodipine/": [
@@ -1317,12 +1334,12 @@
     {
       "url": "/news/fluoxetine/",
       "title": "Fluoxetine News",
-      "count": 8
+      "count": 13
     },
     {
       "url": "/news/phobic-disorder/",
-      "title": "phobias (phobic disorder) News",
-      "count": 7
+      "title": "phobia (phobic disorder) News",
+      "count": 12
     },
     {
       "url": "/news/schizoid-personality-disorder/",
@@ -2587,12 +2604,12 @@
     {
       "url": "/news/trazodone/",
       "title": "Trazodone News",
-      "count": 9
+      "count": 14
     },
     {
       "url": "/news/phobic-disorder/",
-      "title": "phobias (phobic disorder) News",
-      "count": 7
+      "title": "phobia (phobic disorder) News",
+      "count": 12
     },
     {
       "url": "/news/agoraphobia/",

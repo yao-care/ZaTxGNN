@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Famciclovir?">
-<strong>Famciclovir</strong> currently has <strong>16 news articles</strong>, with 9 predicted indications.
+<strong>Famciclovir</strong> currently has <strong>17 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [Bibliometric analysis of global research hotspots in pleural mesothelioma immunotherapy from 2015 to 2025](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdkNfOFZUb2JIb1p1bjhMVnRQMlQyaUwwU19wUWxpeWx1T181QUlaSUxhYlhqX0wtUVlBMU4wS2QyRVZycEFQWjloZ29wWGxiX3d0N1dha1M0TVkyOTVqTDBNa2JLd1VHZ0t0Y0hpZmJMQTUxMlpqMy1TczBmcDB1SlZ4c013bFZ3NDluSUpXTmFEZ1RiYmpMYm5XTjJQTzhwWWpEZzYta0RBdw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">pleural mesothelioma</span>
+
+<span class="news-basis">Link: “pleural mesothelioma” → predicted indication “malignant pleural mesothelioma” (L5)</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdkNfOFZUb2JIb1p1bjhMVnRQMlQyaUwwU19wUWxpeWx1T181QUlaSUxhYlhqX0wtUVlBMU4wS2QyRVZycEFQWjloZ29wWGxiX3d0N1dha1M0TVkyOTVqTDBNa2JLd1VHZ0t0Y0hpZmJMQTUxMlpqMy1TczBmcDB1SlZ4c013bFZ3NDluSUpXTmFEZ1RiYmpMYm5XTjJQTzhwWWpEZzYta0RBdw?oc=5)
+
+---
 
 ### [Single coronavirus protein triggers long COVID-like symptoms in female mice](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONEI5ZklJNFpsXzNnRjZIc042N2JFR19qT3JUOVFPMWp6V2ZKaE9KU1B2UUQwakpWZlNtVGxvazJBb1ctTEZRX3huWHlua1VTbVhlWmRUQ1p4VWFmTlZoQTFRZUxqT3FVM3BHU2YwV1BnbVE4NHlPVUwxM28zR1NHRzhHM19tckVrVy1NVHNiaTQ0V1I5ZVlXMTlacFhpcmlOS2luNFdwUGpYN2N1OVZsT2VfWVFvcHJYamhVc0Rpdkw?oc=5)
 
