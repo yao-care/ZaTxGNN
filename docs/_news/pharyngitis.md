@@ -3,9 +3,9 @@ layout: default
 title: "sore throat (pharyngitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sore throat (pharyngitis). 2 articles, 12 related drugs."
+description: "Health news about sore throat (pharyngitis). 3 articles, 12 related drugs."
 permalink: /news/pharyngitis/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # sore throat (pharyngitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about sore throat (pharyngitis)?">
-<strong>sore throat (pharyngitis)</strong> currently has <strong>2 news articles</strong> and 12 related drugs.
+<strong>sore throat (pharyngitis)</strong> currently has <strong>3 news articles</strong> and 12 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -45,13 +45,21 @@ This page brings together the latest health news about “sore throat” and lis
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
 
 ### [Sore Throat That Won't Go Away: Causes and When to Worry](https://news.google.com/rss/articles/CBMicEFVX3lxTE5oRlY4NlBYa25hc2pCNHZMNnNLTUtUcHEtMC1BcjNHd0ZUaDc4QUNEWmFmOGNOTTZSa2NGUkcxMTBGUnRrWlNDbEEwcXk2S0F4bkhyUmIwNDdNelY2LU5ZYThUdW9NdXZrQ2stZzAzSF8?oc=5)
 
 2026-12-07
 
 Source: [Reporteri.net](https://news.google.com/rss/articles/CBMicEFVX3lxTE5oRlY4NlBYa25hc2pCNHZMNnNLTUtUcHEtMC1BcjNHd0ZUaDc4QUNEWmFmOGNOTTZSa2NGUkcxMTBGUnRrWlNDbEEwcXk2S0F4bkhyUmIwNDdNelY2LU5ZYThUdW9NdXZrQ2stZzAzSF8?oc=5)
+
+---
+
+### [Severe Acute Disseminated Encephalomyelitis Temporally Associated With Group A Streptococcal Pharyngitis in a Young Adult: A Case Report](https://news.google.com/rss/articles/CBMingJBVV95cUxOa0dmeDVmb0tkMnNXS1FpTlVnR2w4bWpOT3VyZHdOdGJhRi1oc0sxS0JkVWJLUVRiZGlUT0ltYkExU0RUelYzRzBhYkFSeWFOOGtJSGJmZWtnVkM0ZmstbWRkSlVMQXhaSWhzNkpJbUxKUWZrT1BTcTJfYUU2a20tai1rODBpdDRyOUdKbVhtU2ktVlFucnlIcFRDWUVNREE0cWxSRk1DOWRVME53OVBpendyci1QS2RHU2QwVjlYeUhBWFFtYnFaOWhycG5TSXgtY09Qd1NRbi1TSjBrRFhQSUlHbjBXaERpYTBBUmlKaEZ3ZmxqQzF4TjFSc3gtYkhaNnlhaFYwMnltSEJEaVlFUmpCMnI5akhKWF9IbEl3?oc=5)
+
+2026-12-07
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxOa0dmeDVmb0tkMnNXS1FpTlVnR2w4bWpOT3VyZHdOdGJhRi1oc0sxS0JkVWJLUVRiZGlUT0ltYkExU0RUelYzRzBhYkFSeWFOOGtJSGJmZWtnVkM0ZmstbWRkSlVMQXhaSWhzNkpJbUxKUWZrT1BTcTJfYUU2a20tai1rODBpdDRyOUdKbVhtU2ktVlFucnlIcFRDWUVNREE0cWxSRk1DOWRVME53OVBpendyci1QS2RHU2QwVjlYeUhBWFFtYnFaOWhycG5TSXgtY09Qd1NRbi1TSjBrRFhQSUlHbjBXaERpYTBBUmlKaEZ3ZmxqQzF4TjFSc3gtYkhaNnlhaFYwMnltSEJEaVlFUmpCMnI5akhKWF9IbEl3?oc=5)
 
 ---
 

@@ -272,24 +272,24 @@
     {
       "url": "/news/azathioprine/",
       "title": "Azathioprine News",
-      "count": 42
+      "count": 45
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "arthritis (osteoarthritis) News",
-      "count": 42
+      "count": 45
     }
   ],
   "/drugs/azithromycin/": [
     {
       "url": "/news/azithromycin/",
       "title": "Azithromycin News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/pneumonia/",
       "title": "pneumonia News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/monoclonal-gammopathy/",
@@ -538,12 +538,12 @@
     {
       "url": "/news/cefpodoxime/",
       "title": "Cefpodoxime News",
-      "count": 43
+      "count": 46
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "arthritis (osteoarthritis) News",
-      "count": 42
+      "count": 45
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -746,7 +746,7 @@
     {
       "url": "/news/osteoarthritis/",
       "title": "arthritis (osteoarthritis) News",
-      "count": 42
+      "count": 45
     },
     {
       "url": "/news/migraine-disorder/",
@@ -768,7 +768,7 @@
     {
       "url": "/news/cocaine/",
       "title": "Cocaine News",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/rhinitis/",
@@ -783,7 +783,7 @@
     {
       "url": "/news/pharyngitis/",
       "title": "sore throat (pharyngitis) News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/codeine/": [
@@ -814,24 +814,24 @@
     {
       "url": "/news/cycloserine/",
       "title": "Cycloserine News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pharyngitis/",
       "title": "sore throat (pharyngitis) News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/cysteine/": [
     {
       "url": "/news/cysteine/",
       "title": "Cysteine News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pharyngitis/",
       "title": "sore throat (pharyngitis) News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/darunavir/": [
@@ -1435,7 +1435,7 @@
     {
       "url": "/news/ipratropium/",
       "title": "Ipratropium News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/anaphylaxis/",
@@ -1445,7 +1445,7 @@
     {
       "url": "/news/pharyngitis/",
       "title": "sore throat (pharyngitis) News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/irbesartan/": [
@@ -1969,7 +1969,7 @@
     {
       "url": "/news/phenylpropanolamine/",
       "title": "Phenylpropanolamine News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/rhinitis/",
@@ -1984,7 +1984,7 @@
     {
       "url": "/news/pharyngitis/",
       "title": "sore throat (pharyngitis) News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/phenytoin/": [
@@ -2275,7 +2275,7 @@
     {
       "url": "/news/salbutamol/",
       "title": "Salbutamol News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/anaphylaxis/",
@@ -2283,14 +2283,14 @@
       "count": 5
     },
     {
-      "url": "/news/common-cold/",
-      "title": "common cold News",
+      "url": "/news/pharyngitis/",
+      "title": "sore throat (pharyngitis) News",
       "count": 3
     },
     {
-      "url": "/news/pharyngitis/",
-      "title": "sore throat (pharyngitis) News",
-      "count": 2
+      "url": "/news/common-cold/",
+      "title": "common cold News",
+      "count": 3
     },
     {
       "url": "/news/anorectal-stricture/",
@@ -2302,7 +2302,12 @@
     {
       "url": "/news/salicylamide/",
       "title": "Salicylamide News",
-      "count": 8
+      "count": 9
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "sore throat (pharyngitis) News",
+      "count": 3
     },
     {
       "url": "/news/lung-disease/",
@@ -2313,11 +2318,6 @@
       "url": "/news/trigeminal-autonomic-cephalalgia/",
       "title": "cluster headache (trigeminal autonomic cephalalgia) News",
       "count": 3
-    },
-    {
-      "url": "/news/pharyngitis/",
-      "title": "sore throat (pharyngitis) News",
-      "count": 2
     }
   ],
   "/drugs/selenium/": [
@@ -2485,7 +2485,7 @@
     {
       "url": "/news/theophylline/",
       "title": "Theophylline News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -2495,7 +2495,7 @@
     {
       "url": "/news/pharyngitis/",
       "title": "sore throat (pharyngitis) News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/tobramycin/": [
@@ -2609,12 +2609,12 @@
     {
       "url": "/news/tretinoin/",
       "title": "Tretinoin News",
-      "count": 42
+      "count": 45
     },
     {
       "url": "/news/osteoarthritis/",
       "title": "arthritis (osteoarthritis) News",
-      "count": 42
+      "count": 45
     },
     {
       "url": "/news/juvenile-idiopathic-arthritis/",
@@ -2638,12 +2638,12 @@
     {
       "url": "/news/triprolidine/",
       "title": "Triprolidine News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pharyngitis/",
       "title": "sore throat (pharyngitis) News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/tryptophan/": [

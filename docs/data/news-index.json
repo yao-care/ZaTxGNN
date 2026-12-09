@@ -1,7 +1,515 @@
 {
-  "generated": "2026-12-09T00:59:24.303178+00:00",
-  "count": 612,
+  "generated": "2026-12-09T02:43:37.063420+00:00",
+  "count": 620,
   "news": [
+    {
+      "id": "2ee262c4ad3d",
+      "title": "Charlotte Jingle Bell Run to support Arthritis Foundation this weekend",
+      "published": "2026-12-08T20:08:00+00:00",
+      "sources": [
+        {
+          "name": "WBTV",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYTZLeVNsZmNfOTU3MF9fcWtTRFZNSVdnQWJmRE93d2lsTWhJaE9GaUdJQl94VEE1OXpoQ1dnU3cxd1J4TzIwUzBrbDg5cVF5dW85T2pab2Q2b0hZN2NJd1lVV0hmelk5RFBLc2hMRWNuTlFFcVZDd25BVW1UNnBER3dPUEFPODAtQ2oxZGFVd0lfUHBOM2g5aElzUS10aEY5aFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fc9a23bf6155",
+      "title": "Apollo Hospitals and JointGlow Launch RADIANT, Bringing Low-Dose Radiotherapy for Arthritis to India - Press Trust of India",
+      "published": "2026-12-08T15:05:33+00:00",
+      "sources": [
+        {
+          "name": "Press Trust of India",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWE9mYks2d0ozU1N5QzZXN25iU3BIMnZvUThzYnlhNzdBYzJVdDVzT1h5dGNwV3IwODgzN2RzTnFqSjNWWDRfakdIX0puWlMzT0lTa0M0bTRERXNRbnpCTHNvRVlhN1ZSay02QWpvVEpNT19oVnZYS09USjJJLVBfMnBNNEQtS3F2UHBVNnRqV0s1UlkyM1VNNHR2cmdSMVRxZDJXbUo3MHBjX1dSei1HY1h6LVN4OVFsYnFxVUNlUThxalM0OS1FYTRWQjRLM3B1Q3pjMTBXMkhDZHpLY3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acd91910d89b",
+      "title": "A $0 Pneumonia Shot Most Adults 50 to 64 Haven’t Gotten. 5 Things to Know - Money Talks News",
+      "published": "2026-12-08T10:00:28+00:00",
+      "sources": [
+        {
+          "name": "Money Talks News",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYlk1aGpCcmxpdExpd2p0cHFaaV9WNUdXdWlBRmtLOV9BZ3paZWNlTXVWaFF6QlB5ZEFpNHFnZGx0UHBKU0VERXJpUTdTMm5TN0pnc0NEZjduaDZQczg0VUxLRWZ1cm12N0dFYVlhV3RlbW5zWjFUb2ZiaFkzNzdQczdEcFZ6V21MUy0wRUFDT2h5dUxJUWtB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "25b371e2a30f",
+      "title": "Duration of First-Line Chemotherapy as a Critical Independent Prognostic Factor in Malignant Pleural Mesothelioma: Insights from a Resource-Challenged Setting",
+      "published": "2026-12-08T07:24:43+00:00",
+      "sources": [
+        {
+          "name": "EMJ",
+          "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPRzlScmNUNXFnUW1HbVBkd1N0OXZHaDdaQnVpdnl4d3JERHhXb0lMRmVuY1AtSVpWNE5MLWlLbmlESWI2MVVydDZ1WXNLcDVuVVY4clYwTUJCRlB0blNyakxTQ3ZSQmFNWGt6RTFkUXBzcl9XV0QtT1duajB0ZjNuZUFNSjR2REpSZ2RSc2JQSDBJVlFxT1h1bzcxVTF4NU1ERWVvOWdOQXBXZFk3czhpOHlVNmtfdkpIZ2FXTWJidlFVOWRHVXZuOGoyWkxycG5wdUlBeDVrM0VZMTZUNkVWZXFpRjdyLUk0S2QtUU9IR2hfMWs5Uk00cE9nbU1kNVhYQ1pjQ2NqRDVDX21Xbk9lUzE3VktoTHNsWXFHVnYtbHdmb2FyNFkxNUVRNFNGUWZvUkdtRw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malignant pleural mesothelioma",
+          "keyword": "malignant pleural mesothelioma",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "21798159576a",
+      "title": "Study of Nearly 10,000 Patients Reveals Effective Treatments for Knee Arthritis Pain - Medical Dialogues",
+      "published": "2026-12-08T02:30:43+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOFZyZFJ3THhoVElmUjQ1TnVZOUNNV3RqWjhiYmlWTW5iaDBiLXdMUHdBTWRqSDRPRGJBZ3RXMHdWUW5lMEtHTVdlN0xiU2lJYndwWklmVmJDM083eDNHM2I0X3R5cm5kUFJFeXV3OVlOVTN4Mm9leGJxYk5hT3JRcjNCNDdDZlFQWlE1ZnhTTHJtdEFMNWRkcHkwTUZPR3ZKeUhMeHQ3Rnd3ZVdoNEV1bzZzd0g1YkN6NEEyc0o0cmtzYnRDandac01uNFpOTjhmZGVXNm9IUGxqSWvSAeABQVVfeXFMTWtjSUNvUGkxaU1tTl83UFE4R1EwMTVJVFFpZ0EwRWVza0s2YlBXY0tjdzN2RmxqWnVTb2h2dFl3SUtxWTRITnRuaVBLM1ZrV2x6RzFGYk16czdCeDM2ZVBnOHFRclVmUmxKMkUybjRYNUdrWExmTlJ6UTl0ZVdOb3NCVHd2ZFlNLXVrdW1SaUQ1TVdoQXVTdXQydXFrMW9GYUlRd1UxbFpESEpyTFg1Y1pyUVAzczlndTQwVGNmaXdNd1hrcUZJUXVYaDF1aWZUMXhaNXBZQmRoRE1XWEhTZmQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "80f3d4642cc8",
+      "title": "Diabetes Complications: 3 Bathroom Items That Raise the Risks of Ear Infections, Burns and Foot Ulcers",
+      "published": "2026-12-08T02:00:00+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX0tBRzB2TTdoNFJZdktCdlR2VkJUdzI4NS1Semd5V0lkTmpsNHpibHIxSy1lT0E3SFgyc25CX09pV3FVRmw3dWFqcWJ6bDB1cWpCc1lsdFl0OG5BelgxTW1uMlM4UXFvWTAtbzlqZW1SUnJ3bFhZcTRXSWVKUGFJLTdxMFRqcFJMTHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "101ef3fd7334",
+      "title": "ASH 2026 Late-Breaking Abstracts: Phase 3 Trials Across Hematology - Targeted Oncology",
+      "published": "2026-12-07T17:01:54+00:00",
+      "sources": [
+        {
+          "name": "Targeted Oncology",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMk4ycDNmSVFfYXhUNE1fRjhMbF9YYXhGc2xnWV9pRFFHdldzUnRHSXpzZE5YNExyeVdDNFUwQUcyLXo5MTZHR1duREVLUDc3ZF9EUk8xbkdfcTVqTUlCTXJybjl5OW94OHo2eGRYYklqWjBKRUJtVHZVWVN1WGZza1NGQjRwbEk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncology",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ec6fdc3e4e00",
+      "title": "Severe Acute Disseminated Encephalomyelitis Temporally Associated With Group A Streptococcal Pharyngitis in a Young Adult: A Case Report",
+      "published": "2026-12-07T11:05:50+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOa0dmeDVmb0tkMnNXS1FpTlVnR2w4bWpOT3VyZHdOdGJhRi1oc0sxS0JkVWJLUVRiZGlUT0ltYkExU0RUelYzRzBhYkFSeWFOOGtJSGJmZWtnVkM0ZmstbWRkSlVMQXhaSWhzNkpJbUxKUWZrT1BTcTJfYUU2a20tai1rODBpdDRyOUdKbVhtU2ktVlFucnlIcFRDWUVNREE0cWxSRk1DOWRVME53OVBpendyci1QS2RHU2QwVjlYeUhBWFFtYnFaOWhycG5TSXgtY09Qd1NRbi1TSjBrRFhQSUlHbjBXaERpYTBBUmlKaEZ3ZmxqQzF4TjFSc3gtYkhaNnlhaFYwMnltSEJEaVlFUmpCMnI5akhKWF9IbEl3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pharyngitis",
+          "keyword": "pharyngitis",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "cycloserine",
+              "name": "Cycloserine",
+              "url": "/drugs/cycloserine/"
+            },
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "salicylamide",
+              "name": "Salicylamide",
+              "url": "/drugs/salicylamide/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            },
+            {
+              "slug": "triprolidine",
+              "name": "Triprolidine",
+              "url": "/drugs/triprolidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8eccd76502e3",
+      "title": "On losing two phobias ...",
+      "published": "2026-12-06T00:37:08+00:00",
+      "sources": [
+        {
+          "name": "JNS",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rMXJaTFFaQjUyR21sSXMybEtGTmF3SnN6emh3LWtBVEhNMXNQa2lORHhCbHgxNjFRdEUxdkhwNDJNWHcwWUEzUWZSYXQydDZORmdfTzNXQXlPTzlkcWp6QS0tMGxPZjlqUkdrdGFNa1VOUl9xY05z?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobias",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "481e47eb3736",
+      "title": "Revolution Medicines Announces Availability of RASONQUE® (daraxonrasib) in Germany and Austria, the First European Union Countries to Commercialize the Broad RAS-Targeted Medicine for Metastatic Pancreatic Cancer - Business Upturn",
+      "published": "2026-12-04T22:52:30+00:00",
+      "sources": [
+        {
+          "name": "Business Upturn",
+          "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPZy1aREp1RXl5QWFCTVV2dmdRWWM2bW04ZDYzd2huTEVVRExkaFhGbXh5dnFxVTcyT0pSZFVQZDlya1pwclplUTBXMFQwSDVCZXVqeFg3Y1JFSVNlckVmM0FCQkVfV2RZQWhtYzlMbmRrVzFNYUh2SWp3YVlWbDY3UksxOW92cEE0d3ZZX1J4MmtMSmNuMnNTQ05LM1F5cmlfdDQzRkdiamNMSlY0S25Ga0oxeC16blZKX0xWNHVubEFwZ1ctLUxxRGg0bkQyU04yWWZXWVhjQ3JoRGZDMVhxZ1ZHWVhpbWxrb3NNWDdrQ01vM3FTUjFaR2VzbHFObmxhcTg1UVFGaEFSeDV1S0ZYLUFUYlRqM1JZTkJsX1NfR3gtT0VCckhzdWh0ZWRCV05ib3BNeVhMcEh4akFjd2Y1SGRQOTJ1UW1zRVZXNUVOUGNWYjFNdUlJTDQ4WQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c7b19c361b24",
+      "title": "Las Vegas Raiders honor 4 young cancer patients - Yahoo Sports",
+      "published": "2026-12-04T21:41:54+00:00",
+      "sources": [
+        {
+          "name": "Yahoo Sports",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOT3ZuV3dKck5uSVpmRnAxc0RaTUJkcGFrZm5PSWpHVWIycjJxR0NoLXhDbmxQU1ZiM3hSVmgzQ3FhbTNtbkxweU83SnkyTTN2LXoyejJkalNwZWZpOVh1Zy1RczNkNUp0dXJ5WE94b010aXlXOGIxcjNWaS12UWl6ZDBMVHRrcnNmRkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e76f44cbab72",
+      "title": "End Brain Cancer Initiative Releases Caregiver Education Videos Featuring How to Support When Cognitive Changes Happen - Palm Beach Daily News",
+      "published": "2026-12-04T00:27:09+00:00",
+      "sources": [
+        {
+          "name": "Palm Beach Daily News",
+          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOU1pacWptdmFHSkJMWDktSndnSG5kWEl5ZjBZdzZ2a2JpU0gzUkxGSFYtYm1SS3RNeHJGQ2s3ak5FOTg1YUxLeWhxeHRJVExfbUdhRnp5c1hDazJ5azF4bV9aOWVHNG9wV3BPeF9yVURGZG5nazVoQlRJbm5kbTJ2ZjduTU4tR1pjZWFXa1J5WmwwTnQ2YmRCS3VKZWVqbUVYSFRqSDkwb3ZNRFphM00tNkIya05XOHNmMDAwMVU0cF9HSkNiMk5TLTVjdHdyQmtqRVBkbGxaMzlwSG9vbGhrb08welJFLTlZSlI3OEUxb2Faa3ZQdkptWk5tcmJGN1RIcVNyeldrbTEwcE5qOHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1e178cb110ba",
+      "title": "Merck and Kelun’s Sac-TMT Extends Survival by Nearly 7 Months in Pretreated Endometrial Cancer - BioPharm International",
+      "published": "2026-12-03T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "BioPharm International",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPS1MtbGtpeXhWdk1GSExQa1NZWV84NEdHTm00Mkd5SHpESDZ3U3lubHEtcDh0aEZ3TGxEOUhPMjVUOS1JV09XMWxieHRkdkRQeTAtdUtkY1hHSDNaR3B3MHY3MElXTjByRnZqcDVPTGc3WGNLM3BZRFNDX2xscXVGR0lnX3d1RnRqeFUtT2IyMTFOSUFHZDQ0R0U3bDl6aWdUVXo4bGN1TFJIYVpnR2JIczBXQm9BR1pfbG00bTNGX3J6VmNNUDNvZUtydlBQVmZ6SEkw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ea990d975b40",
+      "title": "People's Pharmacy: Can coconut oil help eliminate skin tags? - The Crescent",
+      "published": "2026-12-02T14:00:00+00:00",
+      "sources": [
+        {
+          "name": "The Crescent-News",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxON2tFUE84SmlXYi02RlF0ZVY1aEp2S21YbmtKNHRZNW5BbWZpcGFUZzh5ZFk4ZEtoYTdHYTlSVk5BZnZlZVFPUWMxMWVqSGh1NTlvRVlLR3ZKMVBWRkduTHp1UERFV1Y0MGI0bGp1N1Boam1OYXdoSjZNNmZxY2RpX1ZFVDZwRnZSLUxQUEw4azdjOEVCckdFbmVNLUZ4am03NmRaOUlvTTk3S0ZQQklDTi13QWFyRjVpTGJXZVZjUDBBYkY5RE9yQU9QTGRVdXQ0V0REdVdwbVNpbnZYS2JOM3JNT013LV9XNGQwLVF2bURoWUdXN09PLUZLMk1SRjg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibroepithelial polyp",
+          "keyword": "skin tags",
+          "related_drugs": [
+            {
+              "slug": "budesonide",
+              "name": "Budesonide",
+              "url": "/drugs/budesonide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "afae164b7060",
+      "title": "Systematic review documents nine cancer cases of antibody-drug conjugate oral toxicity",
+      "published": "2026-12-02T12:30:37+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd096TEUySlo4NEFWSFk1ME5uZGhjdm1zNGhvbU5KYmY0VV9QWlpiT3FfVG1iM3JwakttM0tZakdIOUxlcVR3T0VVVkhCbGczemF6TGF2NUhNVlYtZVdpZ2xObGlOVUNjWjB1OF9LTk1DQ1JGUjdTcmxGejZwZVZWMzNFRXNQYjhrczBqcVBobHQwaGZkN0ZFMndMRkNfNm00dFBRSzVLYmU3M2VZeC1scA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "4726d7c65537",
       "title": "Why the holidays trigger migraine attacks – and 5 ways to reduce your risk - The Medical University of South Carolina",
@@ -1022,31 +1530,6 @@
               "slug": "roxithromycin",
               "name": "Roxithromycin",
               "url": "/drugs/roxithromycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "25b371e2a30f",
-      "title": "Duration of First-Line Chemotherapy as a Critical Independent Prognostic Factor in Malignant Pleural Mesothelioma: Insights from a Resource-Challenged Setting",
-      "published": "2026-12-08T07:24:43+00:00",
-      "sources": [
-        {
-          "name": "EMJ",
-          "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPRzlScmNUNXFnUW1HbVBkd1N0OXZHaDdaQnVpdnl4d3JERHhXb0lMRmVuY1AtSVpWNE5MLWlLbmlESWI2MVVydDZ1WXNLcDVuVVY4clYwTUJCRlB0blNyakxTQ3ZSQmFNWGt6RTFkUXBzcl9XV0QtT1duajB0ZjNuZUFNSjR2REpSZ2RSc2JQSDBJVlFxT1h1bzcxVTF4NU1ERWVvOWdOQXBXZFk3czhpOHlVNmtfdkpIZ2FXTWJidlFVOWRHVXZuOGoyWkxycG5wdUlBeDVrM0VZMTZUNkVWZXFpRjdyLUk0S2QtUU9IR2hfMWs5Uk00cE9nbU1kNVhYQ1pjQ2NqRDVDX21Xbk9lUzE3VktoTHNsWXFHVnYtbHdmb2FyNFkxNUVRNFNGUWZvUkdtRw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "malignant pleural mesothelioma",
-          "keyword": "malignant pleural mesothelioma",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
             }
           ]
         }
@@ -3412,25 +3895,6 @@
       ]
     },
     {
-      "id": "80f3d4642cc8",
-      "title": "Diabetes Complications: 3 Bathroom Items That Raise the Risks of Ear Infections, Burns and Foot Ulcers",
-      "published": "2026-12-08T02:00:00+00:00",
-      "sources": [
-        {
-          "name": "헬스조선",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX0tBRzB2TTdoNFJZdktCdlR2VkJUdzI4NS1Semd5V0lkTmpsNHpibHIxSy1lT0E3SFgyc25CX09pV3FVRmw3dWFqcWJ6bDB1cWpCc1lsdFl0OG5BelgxTW1uMlM4UXFvWTAtbzlqZW1SUnJ3bFhZcTRXSWVKUGFJLTdxMFRqcFJMTHc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "a51924eea8cb",
       "title": "In topline phase 3 results, TG-C did not meet pain or function endpoints for knee osteoarthritis at Month 12 - 2 Minute Medicine",
       "published": "2026-12-08T00:28:37+00:00",
@@ -3638,41 +4102,6 @@
       ]
     },
     {
-      "id": "101ef3fd7334",
-      "title": "ASH 2026 Late-Breaking Abstracts: Phase 3 Trials Across Hematology - Targeted Oncology",
-      "published": "2026-12-07T17:01:54+00:00",
-      "sources": [
-        {
-          "name": "Targeted Oncology",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMk4ycDNmSVFfYXhUNE1fRjhMbF9YYXhGc2xnWV9pRFFHdldzUnRHSXpzZE5YNExyeVdDNFUwQUcyLXo5MTZHR1duREVLUDc3ZF9EUk8xbkdfcTVqTUlCTXJybjl5OW94OHo2eGRYYklqWjBKRUJtVHZVWVN1WGZza1NGQjRwbEk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "oncology",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "ef3e010b92f5",
       "title": "Severe Acute Disseminated Encephalomyelitis Temporally Associated With Group A Streptococcal Pharyngitis in a Young Adult: A Case Report",
       "published": "2026-12-07T11:05:50+00:00",
@@ -3758,36 +4187,6 @@
               "slug": "cocaine",
               "name": "Cocaine",
               "url": "/drugs/cocaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8eccd76502e3",
-      "title": "On losing two phobias ...",
-      "published": "2026-12-06T00:37:08+00:00",
-      "sources": [
-        {
-          "name": "JNS",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rMXJaTFFaQjUyR21sSXMybEtGTmF3SnN6emh3LWtBVEhNMXNQa2lORHhCbHgxNjFRdEUxdkhwNDJNWHcwWUEzUWZSYXQydDZORmdfTzNXQXlPTzlkcWp6QS0tMGxPZjlqUkdrdGFNa1VOUl9xY05z?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phobic disorder",
-          "keyword": "phobias",
-          "related_drugs": [
-            {
-              "slug": "fluoxetine",
-              "name": "Fluoxetine",
-              "url": "/drugs/fluoxetine/"
-            },
-            {
-              "slug": "trazodone",
-              "name": "Trazodone",
-              "url": "/drugs/trazodone/"
             }
           ]
         }
@@ -3900,31 +4299,6 @@
           "name": "glaucoma",
           "keyword": "glaucoma",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "ea990d975b40",
-      "title": "People's Pharmacy: Can coconut oil help eliminate skin tags? - The Crescent",
-      "published": "2026-12-02T14:00:00+00:00",
-      "sources": [
-        {
-          "name": "The Crescent-News",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxON2tFUE84SmlXYi02RlF0ZVY1aEp2S21YbmtKNHRZNW5BbWZpcGFUZzh5ZFk4ZEtoYTdHYTlSVk5BZnZlZVFPUWMxMWVqSGh1NTlvRVlLR3ZKMVBWRkduTHp1UERFV1Y0MGI0bGp1N1Boam1OYXdoSjZNNmZxY2RpX1ZFVDZwRnZSLUxQUEw4azdjOEVCckdFbmVNLUZ4am03NmRaOUlvTTk3S0ZQQklDTi13QWFyRjVpTGJXZVZjUDBBYkY5RE9yQU9QTGRVdXQ0V0REdVdwbVNpbnZYS2JOM3JNT013LV9XNGQwLVF2bURoWUdXN09PLUZLMk1SRjg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibroepithelial polyp",
-          "keyword": "skin tags",
-          "related_drugs": [
-            {
-              "slug": "budesonide",
-              "name": "Budesonide",
-              "url": "/drugs/budesonide/"
-            }
-          ]
         }
       ]
     },
@@ -6766,41 +7140,6 @@
           "name": "osteoporosis",
           "keyword": "osteoporosis",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "e76f44cbab72",
-      "title": "End Brain Cancer Initiative Releases Caregiver Education Videos Featuring How to Support When Cognitive Changes Happen - Palm Beach Daily News",
-      "published": "2026-12-04T00:27:09+00:00",
-      "sources": [
-        {
-          "name": "Palm Beach Daily News",
-          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOU1pacWptdmFHSkJMWDktSndnSG5kWEl5ZjBZdzZ2a2JpU0gzUkxGSFYtYm1SS3RNeHJGQ2s3ak5FOTg1YUxLeWhxeHRJVExfbUdhRnp5c1hDazJ5azF4bV9aOWVHNG9wV3BPeF9yVURGZG5nazVoQlRJbm5kbTJ2ZjduTU4tR1pjZWFXa1J5WmwwTnQ2YmRCS3VKZWVqbUVYSFRqSDkwb3ZNRFphM00tNkIya05XOHNmMDAwMVU0cF9HSkNiMk5TLTVjdHdyQmtqRVBkbGxaMzlwSG9vbGhrb08welJFLTlZSlI3OEUxb2Faa3ZQdkptWk5tcmJGN1RIcVNyeldrbTEwcE5qOHc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
         }
       ]
     },
@@ -13166,41 +13505,6 @@
               "slug": "travoprost",
               "name": "Travoprost",
               "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "afae164b7060",
-      "title": "Systematic review documents nine cancer cases of antibody-drug conjugate oral toxicity",
-      "published": "2026-12-02T12:30:37+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd096TEUySlo4NEFWSFk1ME5uZGhjdm1zNGhvbU5KYmY0VV9QWlpiT3FfVG1iM3JwakttM0tZakdIOUxlcVR3T0VVVkhCbGczemF6TGF2NUhNVlYtZVdpZ2xObGlOVUNjWjB1OF9LTk1DQ1JGUjdTcmxGejZwZVZWMzNFRXNQYjhrczBqcVBobHQwaGZkN0ZFMndMRkNfNm00dFBRSzVLYmU3M2VZeC1scA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
             }
           ]
         }

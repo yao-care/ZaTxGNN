@@ -61,6 +61,16 @@ Source: [NonStop Local KHQ](https://news.google.com/rss/articles/CBMigAJBVV95cUx
 
 ---
 
+### [Charlotte Jingle Bell Run to support Arthritis Foundation this weekend](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYTZLeVNsZmNfOTU3MF9fcWtTRFZNSVdnQWJmRE93d2lsTWhJaE9GaUdJQl94VEE1OXpoQ1dnU3cxd1J4TzIwUzBrbDg5cVF5dW85T2pab2Q2b0hZN2NJd1lVV0hmelk5RFBLc2hMRWNuTlFFcVZDd25BVW1UNnBER3dPUEFPODAtQ2oxZGFVd0lfUHBOM2g5aElzUS10aEY5aFE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [WBTV](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYTZLeVNsZmNfOTU3MF9fcWtTRFZNSVdnQWJmRE93d2lsTWhJaE9GaUdJQl94VEE1OXpoQ1dnU3cxd1J4TzIwUzBrbDg5cVF5dW85T2pab2Q2b0hZN2NJd1lVV0hmelk5RFBLc2hMRWNuTlFFcVZDd25BVW1UNnBER3dPUEFPODAtQ2oxZGFVd0lfUHBOM2g5aElzUS10aEY5aFE?oc=5)
+
+---
+
 ### [Lundbeck Projects $2.3 Billion Migraine Peak Sales](https://news.google.com/rss/articles/CBMikgFBVV95cUxNOVZKeHdTNElOR0pkcExVMWVNZi1uZjRiZVdiS0UyZjFOMWVMX2tCV1lUcjRuOFFpdVVJZkc1a3VuUTZmN2hhV2kyZUk0VmpkeGxQZ2NwcTllem9HOWRxaUxjNE5JdkMySUQyTXd6S3Z0TXZIb0h3dUVVTHM2OFRuQmZsS20wX09NV0l6TTRnWEk5QQ?oc=5)
 
 2026-12-08 <span class="news-indication-tag">migraine</span>
@@ -121,6 +131,16 @@ Source: [Contemporary OB/GYN](https://news.google.com/rss/articles/CBMiigFBVV95c
 
 ---
 
+### [Apollo Hospitals and JointGlow Launch RADIANT, Bringing Low-Dose Radiotherapy for Arthritis to India - Press Trust of India](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWE9mYks2d0ozU1N5QzZXN25iU3BIMnZvUThzYnlhNzdBYzJVdDVzT1h5dGNwV3IwODgzN2RzTnFqSjNWWDRfakdIX0puWlMzT0lTa0M0bTRERXNRbnpCTHNvRVlhN1ZSay02QWpvVEpNT19oVnZYS09USjJJLVBfMnBNNEQtS3F2UHBVNnRqV0s1UlkyM1VNNHR2cmdSMVRxZDJXbUo3MHBjX1dSei1HY1h6LVN4OVFsYnFxVUNlUThxalM0OS1FYTRWQjRLM3B1Q3pjMTBXMkhDZHpLY3c?oc=5)
+
+2026-12-08 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Press Trust of India](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWE9mYks2d0ozU1N5QzZXN25iU3BIMnZvUThzYnlhNzdBYzJVdDVzT1h5dGNwV3IwODgzN2RzTnFqSjNWWDRfakdIX0puWlMzT0lTa0M0bTRERXNRbnpCTHNvRVlhN1ZSay02QWpvVEpNT19oVnZYS09USjJJLVBfMnBNNEQtS3F2UHBVNnRqV0s1UlkyM1VNNHR2cmdSMVRxZDJXbUo3MHBjX1dSei1HY1h6LVN4OVFsYnFxVUNlUThxalM0OS1FYTRWQjRLM3B1Q3pjMTBXMkhDZHpLY3c?oc=5)
+
+---
+
 ### [Ipsen touts Dysport potential in migraine - The Pharma Letter](https://news.google.com/rss/articles/CBMijgFBVV95cUxPaUxXdkxacEZ0aHNsWUZEZDF2U0M4SVI5VC11aWhDMW04S0FxYmZPWEo3Q0RhcVExSEhNSGZGdEFhXzNQc1V0eThWTjFqa3hFejNuQWpTYzRCcVN3UGNuQXJyUmRhX3VXdTlISzJKQ3dEY3Z1dVR5Slo0XzBJTDJ2U29lVzBMSFdJQVZoNnB3?oc=5)
 
 2026-12-08 <span class="news-indication-tag">migraine</span>
@@ -158,6 +178,16 @@ Source: [Scrip](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOakZHbnJCNE1
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Royal Australian College of General Practitioners (RACGP)](https://news.google.com/rss/articles/CBMilwFBVV95cUxPS183WnZmcjFSQ2JBaGdnUWt4cTE5QlMzRXV0SnRQNkU4c0lmMlhndXpJd2JTVWREVjA5cFBSNDBmT25fMThzRjdzMVNkd2VqZEtuSlpvcTR6QkN0bDRFQUFma2EzTlJfdjNZRUZSQy1zREx2ajhtaklZOGU3RUpVNll5T0YyVlpUenpRSmhOZG9Kb0dzaHlB?oc=5)
+
+---
+
+### [Study of Nearly 10,000 Patients Reveals Effective Treatments for Knee Arthritis Pain - Medical Dialogues](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOFZyZFJ3THhoVElmUjQ1TnVZOUNNV3RqWjhiYmlWTW5iaDBiLXdMUHdBTWRqSDRPRGJBZ3RXMHdWUW5lMEtHTVdlN0xiU2lJYndwWklmVmJDM083eDNHM2I0X3R5cm5kUFJFeXV3OVlOVTN4Mm9leGJxYk5hT3JRcjNCNDdDZlFQWlE1ZnhTTHJtdEFMNWRkcHkwTUZPR3ZKeUhMeHQ3Rnd3ZVdoNEV1bzZzd0g1YkN6NEEyc0o0cmtzYnRDandac01uNFpOTjhmZGVXNm9IUGxqSWvSAeABQVVfeXFMTWtjSUNvUGkxaU1tTl83UFE4R1EwMTVJVFFpZ0EwRWVza0s2YlBXY0tjdzN2RmxqWnVTb2h2dFl3SUtxWTRITnRuaVBLM1ZrV2x6RzFGYk16czdCeDM2ZVBnOHFRclVmUmxKMkUybjRYNUdrWExmTlJ6UTl0ZVdOb3NCVHd2ZFlNLXVrdW1SaUQ1TVdoQXVTdXQydXFrMW9GYUlRd1UxbFpESEpyTFg1Y1pyUVAzczlndTQwVGNmaXdNd1hrcUZJUXVYaDF1aWZUMXhaNXBZQmRoRE1XWEhTZmQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOFZyZFJ3THhoVElmUjQ1TnVZOUNNV3RqWjhiYmlWTW5iaDBiLXdMUHdBTWRqSDRPRGJBZ3RXMHdWUW5lMEtHTVdlN0xiU2lJYndwWklmVmJDM083eDNHM2I0X3R5cm5kUFJFeXV3OVlOVTN4Mm9leGJxYk5hT3JRcjNCNDdDZlFQWlE1ZnhTTHJtdEFMNWRkcHkwTUZPR3ZKeUhMeHQ3Rnd3ZVdoNEV1bzZzd0g1YkN6NEEyc0o0cmtzYnRDandac01uNFpOTjhmZGVXNm9IUGxqSWvSAeABQVVfeXFMTWtjSUNvUGkxaU1tTl83UFE4R1EwMTVJVFFpZ0EwRWVza0s2YlBXY0tjdzN2RmxqWnVTb2h2dFl3SUtxWTRITnRuaVBLM1ZrV2x6RzFGYk16czdCeDM2ZVBnOHFRclVmUmxKMkUybjRYNUdrWExmTlJ6UTl0ZVdOb3NCVHd2ZFlNLXVrdW1SaUQ1TVdoQXVTdXQydXFrMW9GYUlRd1UxbFpESEpyTFg1Y1pyUVAzczlndTQwVGNmaXdNd1hrcUZJUXVYaDF1aWZUMXhaNXBZQmRoRE1XWEhTZmQ?oc=5)
 
 ---
 
@@ -508,36 +538,6 @@ Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [The Canberra Times](https://news.google.com/rss/articles/CBMiswFBVV95cUxPcVBnVzR2WVdWMEhSNmFjWXZZbUdKZlRCalczZUJXMmZNUDZQR2hiSkJTWk9mYkxSc1ExamEyd29uYVN2a3VjeHFnZkFHeS0taF81bzFtWkx1NHZHOUVCOEpoM0FqN0p2ZE1hWDFvQU04MC1EdnFmMkVJM3FpaW5tVUR1Q2RkOGNPdGZaR0I1alpkZVNzU2l5TEdpU20wdWFmWFNuMjdwOUNTNG5lOTlfRF9jRQ?oc=5)
-
----
-
-### [I’m a health and fitness editor with arthritis. Here are the products I rely on for pain relief](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaWlXeTBlSHJXTlEyNVBoWDZFVTZOc0dHb2lFbWt3NzB0SXZBVjlhUVYtejZRdjFGbEpOZXM5bGdOZEJCQVFJQ01kX1h0UkxKdmFlSzVBbURlRnNfSy1rTHB4blU4MUhVV3lKTVMtTnF1emU5TndkT0ZfRDFqVUpWQVRkWnk1a1Rl?oc=5)
-
-2026-12-02 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [CNN](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaWlXeTBlSHJXTlEyNVBoWDZFVTZOc0dHb2lFbWt3NzB0SXZBVjlhUVYtejZRdjFGbEpOZXM5bGdOZEJCQVFJQ01kX1h0UkxKdmFlSzVBbURlRnNfSy1rTHB4blU4MUhVV3lKTVMtTnF1emU5TndkT0ZfRDFqVUpWQVRkWnk1a1Rl?oc=5)
-
----
-
-### [Jingle Bell Run To Raise Funds & Arthritis Awareness In Holmdel](https://news.google.com/rss/articles/CBMioAFBVV95cUxPNEwzMHpzWTN2WVFZYWNFTkJaN0Y3MXl0QUsyNHBtTnd3TG5JYnY3VE1wVEloY0RyT0xwNHIwQlRVaWhWRHN1b0NqSmU4WEtMbzEyVVFvQzhFVVNoTjVoRDlpcGhiQnNNQm1zOFEydjNvZ0U0eTdpNmNSaHlNSHZVdU5RaE9XV093aThoMzh3S2NNRDczV2lDbzNUUHp6djlw0gG6AUFVX3lxTE5UblFmTU9QblplYm41U3pPYkxjeC1WZFBhbEV6SE55ZndCaU5feTBCMGV3bjFCZnlhdUZaRVNHOXljeDF1emU4cl9aSGFVc3JSblpfX0VFMEp4RkJjcHJJS1Byem00emt4Z3Z1NW1sY3FiTXgta24zMmMzQlBVVjBOYVoyMVZxWlVOM0dTdkZtbUtpU0c1XzFEN3QtU0NDWFlxOENOTERTWXRocjRPQ1lITlQ5Z3I3eUhxUQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Patch](https://news.google.com/rss/articles/CBMioAFBVV95cUxPNEwzMHpzWTN2WVFZYWNFTkJaN0Y3MXl0QUsyNHBtTnd3TG5JYnY3VE1wVEloY0RyT0xwNHIwQlRVaWhWRHN1b0NqSmU4WEtMbzEyVVFvQzhFVVNoTjVoRDlpcGhiQnNNQm1zOFEydjNvZ0U0eTdpNmNSaHlNSHZVdU5RaE9XV093aThoMzh3S2NNRDczV2lDbzNUUHp6djlw0gG6AUFVX3lxTE5UblFmTU9QblplYm41U3pPYkxjeC1WZFBhbEV6SE55ZndCaU5feTBCMGV3bjFCZnlhdUZaRVNHOXljeDF1emU4cl9aSGFVc3JSblpfX0VFMEp4RkJjcHJJS1Byem00emt4Z3Z1NW1sY3FiTXgta24zMmMzQlBVVjBOYVoyMVZxWlVOM0dTdkZtbUtpU0c1XzFEN3QtU0NDWFlxOENOTERTWXRocjRPQ1lITlQ5Z3I3eUhxUQ?oc=5)
-
----
-
-### [Researchers Map Rheumatoid Arthritis Origins for Prevention](https://news.google.com/rss/articles/CBMimAFBVV95cUxQa1pqWnkzdlBYaUo5V09CeW5WZnhRbk40S3J1T3FKc3A1anJSRFk2TURXNGI5VE1tb1pQOHpBbXhsaGMtRG1EdTVIZ1o2b2Noazd3cFF3REZpelNFWTkyNENLdHdMWjREN09pZHF4V1dtZExtTHpYRzI3c1pWcHlNbjlTUF9KV19aUHUzY1JBbUJZYm9NaW1Ldg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5); “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMimAFBVV95cUxQa1pqWnkzdlBYaUo5V09CeW5WZnhRbk40S3J1T3FKc3A1anJSRFk2TURXNGI5VE1tb1pQOHpBbXhsaGMtRG1EdTVIZ1o2b2Noazd3cFF3REZpelNFWTkyNENLdHdMWjREN09pZHF4V1dtZExtTHpYRzI3c1pWcHlNbjlTUF9KV19aUHUzY1JBbUJZYm9NaW1Ldg?oc=5)
 
 ---
 
