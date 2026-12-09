@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Ergocalciferol?">
-<strong>Ergocalciferol</strong> currently has <strong>3 news articles</strong>, with 5 predicted indications.
+<strong>Ergocalciferol</strong> currently has <strong>4 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Ergocalciferol with the late
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (5)</strong>:<ul>
 <li>acromesomelic dysplasia, Campailla Martinelli type</li>
-<li>renal tubular acidosis</li>
+<li class="indication-matched">renal tubular acidosis<span class="indication-tag">📰 renal tubular acidosis</span></li>
 <li>craniofacial conodysplasia</li>
 <li>renal osteodystrophy</li>
 <li>calcium-alkali syndrome</li>
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Ergocalciferol with the late
 <p><a href="{{ '/drugs/ergocalciferol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
 
 ### [Forecasts Indicate Osteoporosis Treatment Market Will Grow to $18.72 Billion by 2030](https://news.google.com/rss/articles/CBMimgFBVV95cUxPbF9MeHhVZEtpMHAxMzloX2Zzd19kTW05Q256Rm5KMFVxOTFKa2ZEbl9DazFrWF9OcWZDcU5oamQ0WXQ2QzVVRFgtckNFMjZRaTg3WlByY0N1V21za2l6aU13aDRtV2plekhOcW5vcUJJX3NMSWlWSVdkOXZrRXpjdjZKcE1RSUJrSlF6SHFlUlFUS0JvMFZZTlNR?oc=5)
 
@@ -46,6 +46,16 @@ This page combines the AI-predicted indications for Ergocalciferol with the late
 <span class="news-basis">Link: “osteoporosis” → original (approved) indication</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPbF9MeHhVZEtpMHAxMzloX2Zzd19kTW05Q256Rm5KMFVxOTFKa2ZEbl9DazFrWF9OcWZDcU5oamQ0WXQ2QzVVRFgtckNFMjZRaTg3WlByY0N1V21za2l6aU13aDRtV2plekhOcW5vcUJJX3NMSWlWSVdkOXZrRXpjdjZKcE1RSUJrSlF6SHFlUlFUS0JvMFZZTlNR?oc=5)
+
+---
+
+### [Distal Renal Tubular Acidosis Drugs Market to Grow at 5.8% CAGR](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVl9QVUdvTV9tZW5IXzh4M2FqdXFTS0REU2JwVUQyVDg0M1dZTm0tWXI1T1JHRmxpaS1sZ3RZVHhCWVUzY05Gc002UjZjSEhPZmpDRHhqczdmZVdrdDNYNFN6WjRKbk5DQXVabE1oem1RSWI2ZGRCa29iZXlvYndjYmh6b085ZWhvdGgxU1hZSHVCeVBwMXVoMHB0Ykl2SDQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">renal tubular acidosis</span>
+
+<span class="news-basis">Link: “renal tubular acidosis” → predicted indication “renal tubular acidosis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVl9QVUdvTV9tZW5IXzh4M2FqdXFTS0REU2JwVUQyVDg0M1dZTm0tWXI1T1JHRmxpaS1sZ3RZVHhCWVUzY05Gc002UjZjSEhPZmpDRHhqczdmZVdrdDNYNFN6WjRKbk5DQXVabE1oem1RSWI2ZGRCa29iZXlvYndjYmh6b085ZWhvdGgxU1hZSHVCeVBwMXVoMHB0Ykl2SDQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tenofovir Disoproxil. 4 predicted indications."
 permalink: /news/tenofovir-disoproxil/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Tenofovir Disoproxil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Tenofovir Disoproxil?">
-<strong>Tenofovir Disoproxil</strong> currently has <strong>1 news articles</strong>, with 4 predicted indications.
+<strong>Tenofovir Disoproxil</strong> currently has <strong>2 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Tenofovir Disoproxil with th
 
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Proximal Renal Tubulopathy Associated With Tenofovir Disoproxil Fumarate in Pregnancy: A Case of Fanconi Syndrome in a Woman Living With HIV](https://news.google.com/rss/articles/CBMiowJBVV95cUxNQzBsaWlJZXlJamh0RHQ3cnRYcHFfaFUxeTBOLWR2SXJIWnpLbTRnWjBKakRzZGtPOHlxV0Exa2xuOHdGVVVmLTh0UzB1LU5qQUI4ZmMxYnlmQm9Ib0l1Szh4QlhOTDBrWUdQaG5ZUGdsYUtYM2pPMWdRZzBCdWR2Q05WeGlMZGQ2ekJ2VnozcEhfOV9OZC1LS3c1WVR1M3hQRUpaMGQxczVJVlltYld1Q3NhSGdXUDZYRUZFemNUME9Senk1SXZYM2I0dGVUZDI2ZjI3ZjhfQmlFSWZNWDF0QUEyd0E5dGVkeFRsQkxZOEtMbDEwMjRXcUs1TldySW9KZGNxVU9YbkZMNWJjUnpuSFRiZzZfdEpfVTc2b09EaFZWWTQ?oc=5)
+
+2026-12-08 <span class="news-drug-tag">Tenofovir</span> <span class="news-drug-tag">Tenofovir Disoproxil</span>
+
+<span class="news-basis">Link: “tenofovir disoproxil” → the news mentions this drug</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiowJBVV95cUxNQzBsaWlJZXlJamh0RHQ3cnRYcHFfaFUxeTBOLWR2SXJIWnpLbTRnWjBKakRzZGtPOHlxV0Exa2xuOHdGVVVmLTh0UzB1LU5qQUI4ZmMxYnlmQm9Ib0l1Szh4QlhOTDBrWUdQaG5ZUGdsYUtYM2pPMWdRZzBCdWR2Q05WeGlMZGQ2ekJ2VnozcEhfOV9OZC1LS3c1WVR1M3hQRUpaMGQxczVJVlltYld1Q3NhSGdXUDZYRUZFemNUME9Senk1SXZYM2I0dGVUZDI2ZjI3ZjhfQmlFSWZNWDF0QUEyd0E5dGVkeFRsQkxZOEtMbDEwMjRXcUs1TldySW9KZGNxVU9YbkZMNWJjUnpuSFRiZzZfdEpfVTc2b09EaFZWWTQ?oc=5)
+
+---
 
 ### [Proximal Renal Tubulopathy Associated With Tenofovir Disoproxil Fumarate in Pregnancy: A Case of Fanconi Syndrome in a Woman Living With HIV](https://news.google.com/rss/articles/CBMiigJBVV95cUxOWnBDR08wZTl2d3BwOHdaVmg1M25panNjcGxsYTNZYzFxbHdSQVlJQmhkcTdoaXNaemhvVTdHRm1ob0kwTFFDRW5lR0xydW1naTJhY3liVTNob1I4ZDJ0WjRNSlBwMmVYeHNuZWltN09UMWY2Q2UzUWJuOEtCd0cwZHY2My12LWQwa014Z0IzaWNtemlCVXplSGotdHhJUTBENUlmaWpvZnQtemQ3N2Y4blFtd25QcFhYUW5ibHlFUHdRMmRlZ0x3V1hVeGx2OEVUNEN1eGhpZEdCN2pZelJjM25DeE8yR0l0REVvQnBxUkJoekxBQkYydzRkU25ubHF3Q3hPQmk0Ql91Zw?oc=5)
 

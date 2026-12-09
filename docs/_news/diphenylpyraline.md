@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Diphenylpyraline. 1 predicted indications."
 permalink: /news/diphenylpyraline/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Diphenylpyraline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Diphenylpyraline?">
-<strong>Diphenylpyraline</strong> currently has <strong>8 news articles</strong>, with 1 predicted indications.
+<strong>Diphenylpyraline</strong> currently has <strong>9 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Diphenylpyraline with the la
 <p><a href="{{ '/drugs/diphenylpyraline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Moderate-to-severe sleep apnea linked to weaker allergic rhinitis treatment response](https://news.google.com/rss/articles/CBMirgFBVV95cUxPYkltZElIQk1tank2M3JBdHFsYzUwNGdQWnplS0ROTXN5dGxiMTAyNWV4M2ZKSWdvOWNxaEhMYTluemJudmZNWXl3SEcyaWdRSEwyc1dSeEJWekYtSkstMWRKckE3cVJSSno4M0xBcHpsSUZNRjNPdzJEazEtSURkbXI3MUN0TEhNaGZhZEhYelczbkJ1Qnp1LVRiOXlCdjlaZlRlMzV1WGZOcmhyOVE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">allergic rhinitis</span> <span class="news-indication-tag">rhinitis</span>
+
+<span class="news-basis">Link: “allergic rhinitis” → original (approved) indication; “rhinitis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxPYkltZElIQk1tank2M3JBdHFsYzUwNGdQWnplS0ROTXN5dGxiMTAyNWV4M2ZKSWdvOWNxaEhMYTluemJudmZNWXl3SEcyaWdRSEwyc1dSeEJWekYtSkstMWRKckE3cVJSSno4M0xBcHpsSUZNRjNPdzJEazEtSURkbXI3MUN0TEhNaGZhZEhYelczbkJ1Qnp1LVRiOXlCdjlaZlRlMzV1WGZOcmhyOVE?oc=5)
+
+---
 
 ### [Vasomotor rhinitis](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1la1lyWHFUNGlERTB1RTlpQmplZFJtN3ZmbVQ1N0V3Zks5WVBTNkVQcDJuV2UwdXZBWEhxclpZUzFGbU44TWtwektJOUFMOGRnTmc?oc=5)
 

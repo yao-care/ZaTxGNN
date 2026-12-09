@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metoprolol. 6 predicted indications."
 permalink: /news/metoprolol/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Metoprolol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Metoprolol?">
-<strong>Metoprolol</strong> currently has <strong>11 news articles</strong>, with 6 predicted indications.
+<strong>Metoprolol</strong> currently has <strong>16 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,57 @@ This page combines the AI-predicted indications for Metoprolol with the latest h
 <p><a href="{{ '/drugs/metoprolol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (16)
+
+### [Why Is Pulmonary Arterial Hypertension so Hard to Diagnose?](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdFF4ZENiWDJyOUZVT1hnQmZXYTVNWTRlbGxpVm1RODFmQmFIZTJ2OXBOZHI3TnpFek1JWmp1SHJJYjA4ZlZvRUhCNVhkUTNBV1Z4QWczcFYxSm9KWDg4WXdhelM1MjNjeW84Vnhmd3RNZDRMdmk3YThPLWFhVHNXMXZIcUhuTUFWLXJQU2Rpa3EyTW5WSDgxblJldzhMMkVQUGs5MA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdFF4ZENiWDJyOUZVT1hnQmZXYTVNWTRlbGxpVm1RODFmQmFIZTJ2OXBOZHI3TnpFek1JWmp1SHJJYjA4ZlZvRUhCNVhkUTNBV1Z4QWczcFYxSm9KWDg4WXdhelM1MjNjeW84Vnhmd3RNZDRMdmk3YThPLWFhVHNXMXZIcUhuTUFWLXJQU2Rpa3EyTW5WSDgxblJldzhMMkVQUGs5MA?oc=5)
+
+---
+
+### [Holiday Cabaret Returns to Raise Funds for Pulmonary Hypertension](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM05qbjVxQU1RU1NuYUZjd3dtRDgyZHQwZndyU3ZJUk1DZG4yNFZwYlRjVmdNRl9DS3ppSUcxb2xKMWhxc3JQUkxuZkJhcU5pN3oyTVpnX1U1Nlp4VFkyLVdtRUloTFpQR1J4M1ZqMUFhanNYZTNIUXA3aUpOZXJJanlxZ0ZBczY5cUZsY2dFRngxdklVOFRoX1l4b1FDUEFLY1N4NzdVMEIxVUxlVFhOdWJGNHZMbTdISlZVRGdqVXdPUQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [StreetInsider](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM05qbjVxQU1RU1NuYUZjd3dtRDgyZHQwZndyU3ZJUk1DZG4yNFZwYlRjVmdNRl9DS3ppSUcxb2xKMWhxc3JQUkxuZkJhcU5pN3oyTVpnX1U1Nlp4VFkyLVdtRUloTFpQR1J4M1ZqMUFhanNYZTNIUXA3aUpOZXJJanlxZ0ZBczY5cUZsY2dFRngxdklVOFRoX1l4b1FDUEFLY1N4NzdVMEIxVUxlVFhOdWJGNHZMbTdISlZVRGdqVXdPUQ?oc=5)
+
+---
+
+### [A 15-year-old boy was found to have high blood pressure during a health check-up and is now in critical condition due to heart problems.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQNTljTkdJMzhzS1dVYU1pVGRrWUcxMDBsVWpRNVhoOXlEYWJDTC0yUjVOTGJSV1J4R0JtTm1OOS1ZQ0JsUkJCS1oxeW80ZkdpVFg0LW1JM3otOWlWNS0zeHhvWDVqUldTSjc2X21GX18tU09Zc2FEa3Jtdnhlb0dXYTlvWFBiU08tTjNBLVZhZVRkZ01LMFQxeEVPTUdHUUJDWG9r?oc=5)
+
+2026-12-08 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQNTljTkdJMzhzS1dVYU1pVGRrWUcxMDBsVWpRNVhoOXlEYWJDTC0yUjVOTGJSV1J4R0JtTm1OOS1ZQ0JsUkJCS1oxeW80ZkdpVFg0LW1JM3otOWlWNS0zeHhvWDVqUldTSjc2X21GX18tU09Zc2FEa3Jtdnhlb0dXYTlvWFBiU08tTjNBLVZhZVRkZ01LMFQxeEVPTUdHUUJDWG9r?oc=5)
+
+---
+
+### [A double-edged defect: Ventricular septal defect as a cause of severe pulmonary hypertension and a gate for left ventricular ablation | Skrzyńska-Kowalczyk | Polish Heart Journal (Kardiologia Polska) - Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxTE43b1ZibHVfRlIxSjl2UnBocnJOLWVBd21NS0xfYU96d2dvVk16aDdBb3pUTGQ2OXdlZk1uemdiWnd2NVJVN2w5NjVKaFNVSFliY1ZUSS1FenJraVVNNU5EOVBScHVXMGMxbExGMWtUNXVTMDB3bTM4OWlB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxTE43b1ZibHVfRlIxSjl2UnBocnJOLWVBd21NS0xfYU96d2dvVk16aDdBb3pUTGQ2OXdlZk1uemdiWnd2NVJVN2w5NjVKaFNVSFliY1ZUSS1FenJraVVNNU5EOVBScHVXMGMxbExGMWtUNXVTMDB3bTM4OWlB?oc=5)
+
+---
+
+### [Participants sought for Phase 2 trial of experimental oral PAH treatment - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzg0bHJ6TzRMenV0Q3BmVll3YXE3Q0dhcHdZTUVIenhoS21LSURIcm1xUTNDVzFrQUJCZXlUbEJuZURkOWU4Yk81UE92RGtGYW1hRkUxSHRmRDBaNmQ3dEhhbDhvUVBmb3MtUGFJRWFfcnZtT29BejNiYnJPRDFhSVk3d0FfMVBlS3NwLU1jaVBvaXBvREtmVG5KRF85bDRpYVBN?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzg0bHJ6TzRMenV0Q3BmVll3YXE3Q0dhcHdZTUVIenhoS21LSURIcm1xUTNDVzFrQUJCZXlUbEJuZURkOWU4Yk81UE92RGtGYW1hRkUxSHRmRDBaNmQ3dEhhbDhvUVBmb3MtUGFJRWFfcnZtT29BejNiYnJPRDFhSVk3d0FfMVBlS3NwLU1jaVBvaXBvREtmVG5KRF85bDRpYVBN?oc=5)
+
+---
 
 ### [Hidden Hormone Cause of High Blood Pressure Often Missed](https://news.google.com/rss/articles/CBMiekFVX3lxTE1PVHZkY05Kd2w1ZUVFNmM5eUxKdnNscTlPWENjUXR5WVpsR2Nzejl1RFluVEVwVy1fbDdObVpGRGh3bVBubjhCdFExVEJpT2ZmczVfUzNMeDh6dmtfRWJLSEFVR3lpcjU3OERjdk55RmN5QWJpV0x4OWtB?oc=5)
 

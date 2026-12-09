@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Budesonide. 10 predicted indications."
 permalink: /news/budesonide/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Budesonide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Budesonide?">
-<strong>Budesonide</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Budesonide</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Moderate-to-severe sleep apnea linked to weaker allergic rhinitis treatment response](https://news.google.com/rss/articles/CBMirgFBVV95cUxPYkltZElIQk1tank2M3JBdHFsYzUwNGdQWnplS0ROTXN5dGxiMTAyNWV4M2ZKSWdvOWNxaEhMYTluemJudmZNWXl3SEcyaWdRSEwyc1dSeEJWekYtSkstMWRKckE3cVJSSno4M0xBcHpsSUZNRjNPdzJEazEtSURkbXI3MUN0TEhNaGZhZEhYelczbkJ1Qnp1LVRiOXlCdjlaZlRlMzV1WGZOcmhyOVE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">allergic rhinitis</span> <span class="news-indication-tag">rhinitis</span>
+
+<span class="news-basis">Link: “allergic rhinitis” → original (approved) indication; “rhinitis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxPYkltZElIQk1tank2M3JBdHFsYzUwNGdQWnplS0ROTXN5dGxiMTAyNWV4M2ZKSWdvOWNxaEhMYTluemJudmZNWXl3SEcyaWdRSEwyc1dSeEJWekYtSkstMWRKckE3cVJSSno4M0xBcHpsSUZNRjNPdzJEazEtSURkbXI3MUN0TEhNaGZhZEhYelczbkJ1Qnp1LVRiOXlCdjlaZlRlMzV1WGZOcmhyOVE?oc=5)
+
+---
 
 ### [Vasomotor rhinitis](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1la1lyWHFUNGlERTB1RTlpQmplZFJtN3ZmbVQ1N0V3Zks5WVBTNkVQcDJuV2UwdXZBWEhxclpZUzFGbU44TWtwektJOUFMOGRnTmc?oc=5)
 

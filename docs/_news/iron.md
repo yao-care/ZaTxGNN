@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Iron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>5 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>6 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Hematologists Just Doubled the Ferritin Cutoff for Iron Deficiency. Is Your "Normal" Result Actually Low?](https://news.google.com/rss/articles/CBMiO0FVX3lxTFAzZlpiOHphajZFcUp0c0lzMDgzWG45anVpUlNXQ0hUMGQ2Skg3LTIyM3JRQTVqNmZ1TVVr?oc=5)
+
+2026-12-09 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFAzZlpiOHphajZFcUp0c0lzMDgzWG45anVpUlNXQ0hUMGQ2Skg3LTIyM3JRQTVqNmZ1TVVr?oc=5)
+
+---
 
 ### [Detecting iron the smart way - Chemistry World](https://news.google.com/rss/articles/CBMigwFBVV95cUxPU3A3SXh3M1o3Q1U3M2ZrQUdQcEZESjRMTk53M2s2SExSejNpQWs5SzRkclI0QkYzd0dXQnpLb0pDWHdOVFV3Y0NRU0hKQ2taUHJNWENZcFN1OUhmbE5wZlBxODVURTRaMUVCcGxNVi1wUGR1bXFKc1MybVhhcDlUeXpSUQ?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Dorzolamide?">
-<strong>Dorzolamide</strong> currently has <strong>30 news articles</strong>, with 7 predicted indications.
+<strong>Dorzolamide</strong> currently has <strong>33 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,37 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (33)
+
+### [Bruno Mars' father Peter Hernandez's cause of death revealed: Official record lists respiratory failure, - The Times of India](https://news.google.com/rss/articles/CBMizAJBVV95cUxPUFhmSTZiTUlfb0hlbmpaZm1LVlVGUG9VU2dIbkdCUHA1U3NzTlc2LUtEajZ2NnVsZ19NcG1kaVc3TUNqaER2Rk1CRVhTVEVYMHBFWVRLeFlsc20wX3YzMzY3ZTJzd2VRN1hfcWdhTkhyWjBOTHRsMmZ5WVNJcEVkNlJIRkppT3gyekRFQ2tHb3hjM0k1LUlEMHlQYWswa3lfcEViN25UUy1qX2NjNUhGb2FpeHptVlBVRkFFd1RhdFk1WnVXUEY5VDQxMDI4S1czZ0ZpWFN0OU05R2xiN2pDRVByWHhvc0RfTEM2c1hOQUFiNGFDS3FENERieXR2VHlTd29GZUU5TEpWdUdic3NBWnV6OVlvWGFCYUFZTkJNN1doNGFfZ0pJSmR1OFRHLXZKSzV5cTRKZDkzUDBZektjV0d2aWwzNUc4bFNnUdIBzAJBVV95cUxPUFhmSTZiTUlfb0hlbmpaZm1LVlVGUG9VU2dIbkdCUHA1U3NzTlc2LUtEajZ2NnVsZ19NcG1kaVc3TUNqaER2Rk1CRVhTVEVYMHBFWVRLeFlsc20wX3YzMzY3ZTJzd2VRN1hfcWdhTkhyWjBOTHRsMmZ5WVNJcEVkNlJIRkppT3gyekRFQ2tHb3hjM0k1LUlEMHlQYWswa3lfcEViN25UUy1qX2NjNUhGb2FpeHptVlBVRkFFd1RhdFk1WnVXUEY5VDQxMDI4S1czZ0ZpWFN0OU05R2xiN2pDRVByWHhvc0RfTEM2c1hOQUFiNGFDS3FENERieXR2VHlTd29GZUU5TEpWdUdic3NBWnV6OVlvWGFCYUFZTkJNN1doNGFfZ0pJSmR1OFRHLXZKSzV5cTRKZDkzUDBZektjV0d2aWwzNUc4bFNnUQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMizAJBVV95cUxPUFhmSTZiTUlfb0hlbmpaZm1LVlVGUG9VU2dIbkdCUHA1U3NzTlc2LUtEajZ2NnVsZ19NcG1kaVc3TUNqaER2Rk1CRVhTVEVYMHBFWVRLeFlsc20wX3YzMzY3ZTJzd2VRN1hfcWdhTkhyWjBOTHRsMmZ5WVNJcEVkNlJIRkppT3gyekRFQ2tHb3hjM0k1LUlEMHlQYWswa3lfcEViN25UUy1qX2NjNUhGb2FpeHptVlBVRkFFd1RhdFk1WnVXUEY5VDQxMDI4S1czZ0ZpWFN0OU05R2xiN2pDRVByWHhvc0RfTEM2c1hOQUFiNGFDS3FENERieXR2VHlTd29GZUU5TEpWdUdic3NBWnV6OVlvWGFCYUFZTkJNN1doNGFfZ0pJSmR1OFRHLXZKSzV5cTRKZDkzUDBZektjV0d2aWwzNUc4bFNnUdIBzAJBVV95cUxPUFhmSTZiTUlfb0hlbmpaZm1LVlVGUG9VU2dIbkdCUHA1U3NzTlc2LUtEajZ2NnVsZ19NcG1kaVc3TUNqaER2Rk1CRVhTVEVYMHBFWVRLeFlsc20wX3YzMzY3ZTJzd2VRN1hfcWdhTkhyWjBOTHRsMmZ5WVNJcEVkNlJIRkppT3gyekRFQ2tHb3hjM0k1LUlEMHlQYWswa3lfcEViN25UUy1qX2NjNUhGb2FpeHptVlBVRkFFd1RhdFk1WnVXUEY5VDQxMDI4S1czZ0ZpWFN0OU05R2xiN2pDRVByWHhvc0RfTEM2c1hOQUFiNGFDS3FENERieXR2VHlTd29GZUU5TEpWdUdic3NBWnV6OVlvWGFCYUFZTkJNN1doNGFfZ0pJSmR1OFRHLXZKSzV5cTRKZDkzUDBZektjV0d2aWwzNUc4bFNnUQ?oc=5)
+
+---
+
+### [Megan's Recovery From Acute Respiratory Failure and Seizure - Kindred Hospitals](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTUVIRzZROXZ1bVVlbGVKTVh6LW1TUFd3VGZBX0IySlduZW9rM2ZTLXQ0ZERkTmVMYmVMZFhJcXZpVVJEYnJjS0JhVFBJVG9wTjFBSE5nTXVNekpfWmt2Sjg2U3A2aE1oQ09DXzRCaU45RWRhTEdWTXBkU3pPZmZRVnJRTlpNTGhlNk1hNFVsY2xYWU1sUUIxYkdaeUxDbmhRX1VuTVpfNzI0TFhDVHc0?oc=5)
+
+2026-12-08 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [Kindred Hospitals](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTUVIRzZROXZ1bVVlbGVKTVh6LW1TUFd3VGZBX0IySlduZW9rM2ZTLXQ0ZERkTmVMYmVMZFhJcXZpVVJEYnJjS0JhVFBJVG9wTjFBSE5nTXVNekpfWmt2Sjg2U3A2aE1oQ09DXzRCaU45RWRhTEdWTXBkU3pPZmZRVnJRTlpNTGhlNk1hNFVsY2xYWU1sUUIxYkdaeUxDbmhRX1VuTVpfNzI0TFhDVHc0?oc=5)
+
+---
+
+### [Bruno Mars’ Father Peter Hernandez’s Cause of Death Revealed as Respiratory Failure, Stroke and Cancer (Exclusive)](https://news.google.com/rss/articles/CBMimwFBVV95cUxPcFFmaGdJMGExU1RJOFZyV3dMYi1fNG1ONWtZQXJwdEZrV1llQ2lnR0dVQUdMRklZRXlfeHhucHQ1ZGpGZm1xTFpCSTV0Vm5xMkRqT0hZYURqQUlRcWVsREZ6aTdlQlJKUlE5TzQyUW5BT2piYi1wRjJGZnNtZWRVY1Y3c2VUQXVQUUYxeXUxdWZpdlU3MFJ1aDdmQQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [People.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxPcFFmaGdJMGExU1RJOFZyV3dMYi1fNG1ONWtZQXJwdEZrV1llQ2lnR0dVQUdMRklZRXlfeHhucHQ1ZGpGZm1xTFpCSTV0Vm5xMkRqT0hZYURqQUlRcWVsREZ6aTdlQlJKUlE5TzQyUW5BT2piYi1wRjJGZnNtZWRVY1Y3c2VUQXVQUUYxeXUxdWZpdlU3MFJ1aDdmQQ?oc=5)
+
+---
 
 ### [Woman undergoes intensive treatment after developing respiratory failure - The Hindu](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPR081UGJYT1pkbTNBdjd2aWZZZkh5ZUFGSXA1dzQ0RHJnbHhjcll1OGVnLUl1SW5MS2ZjQzNFN1l2Vk90WVdRRzlSUkcxZjNwVy11WjJzZUl4NXp4cEVIMTNWQWVoU2lXbHAzR1h6QVVPWkZVY3o4c3kwN3poYUZpcGpzQ1lJeXpDYlNYaHpZN3hVY1BOQklxQk00M0s2Z3RFZi1heGRxSHlXSmJ3MUw0R0JFem5Jd2c0emlYQU1YTVJNelo0eFBqdi0yUmswNHBrR1lv0gHaAUFVX3lxTE5HYTk2NXZ6RWxwOUg5N1g2dm1JdmZROVNrRHg5bHNFV2gtaUkzOWFtRDZnd3RQbkxJZWo3RWljMkpRckIwVEdCWEgzQ1R6THZObC01NFJaSnFjVXZvRVExbGtNUHU0YnVxbXhJN1VFdlRGTWMycW9Jam42blJUUUdaQ0FMeHpzaGVoMHg0NmRYaUk4Zk9VRExRcnZUNG5oS1EycmxmaVF0QTNRcG5wUzhuRFljdU1fMTNmUzhCTHNvc2N4d2h5WnJ3X3MzcGJoZGo2ZjVQQUNHZGN3?oc=5)
 

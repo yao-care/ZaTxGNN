@@ -33,13 +33,53 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 <li class="indication-matched">tendinitis<span class="indication-tag">📰 tendinitis</span></li>
 <li>idiopathic granulomatous myositis</li>
 <li>myositis fibrosa</li>
-<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [Among early responders in the Immunovant (IMVT) arthritis trial, staying on the higher dose beat a switch to placebo. - Stock Titan](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQzh4X1FqSkd5cXB2VzNodVJxUk11VTlHdlBiWkFWOFJfblVOd2laV1dWRjUxMk04RjZ6NFhBZGN4TE05cDZoblR5QmhmS29MRnpCaHlBMWRfR3ZqV1Q4aXFKOVZxdFBOQy1FZG95bVVUSFZMdEhnSVFRcmRzVGc0QlJzT19XeE9TbFpndXBHYU0ycmRjZHRmSjd1SHZsMWhJV3N4Q3JR?oc=5)
+
+2026-12-09 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Stock Titan](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQzh4X1FqSkd5cXB2VzNodVJxUk11VTlHdlBiWkFWOFJfblVOd2laV1dWRjUxMk04RjZ6NFhBZGN4TE05cDZoblR5QmhmS29MRnpCaHlBMWRfR3ZqV1Q4aXFKOVZxdFBOQy1FZG95bVVUSFZMdEhnSVFRcmRzVGc0QlJzT19XeE9TbFpndXBHYU0ycmRjZHRmSjd1SHZsMWhJV3N4Q3JR?oc=5)
+
+---
+
+### [Monument Health neurosurgeon performs region’s first vagus nerve stimulation implant for rheumatoid arthritis - Black Hills Pioneer](https://news.google.com/rss/articles/CBMiogJBVV95cUxQQ2xNdVQ0MWoxVl9Ma3BOWUtkajVxTHpleTFVZGt4Y1pMNDdneWVuUkpTc3VMbzR6S0lwZVplOFhIUGFQWTN6M0M0OHFLbG5BLVpzNXJ5cHFqbUMybVZLY2FSU1VISF9DV292S0JjbjVmSWZlOG5Cc0lkVHBPdm9uTm5UaWk1OUw2djI3bGp6WnZlZFNIenFYSzJ4WUlwRHpJeEt4OU9zam5TbkEwbGxTZUtLMnFXUGNDVHg2RUlpV3hVbzhUU3EzU2FYVW8wU2RnV1RhWjltX01Ea3NoY0c1NjEyakdOM0h6V2FHQ0Y3V3NvdXdKMkk5bDRaYkhFU29hQmNMdFJteHR0U2JhR1lFdDFoZVUtTFhwTXJDQXdSLThIdw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5); “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Black Hills Pioneer](https://news.google.com/rss/articles/CBMiogJBVV95cUxQQ2xNdVQ0MWoxVl9Ma3BOWUtkajVxTHpleTFVZGt4Y1pMNDdneWVuUkpTc3VMbzR6S0lwZVplOFhIUGFQWTN6M0M0OHFLbG5BLVpzNXJ5cHFqbUMybVZLY2FSU1VISF9DV292S0JjbjVmSWZlOG5Cc0lkVHBPdm9uTm5UaWk1OUw2djI3bGp6WnZlZFNIenFYSzJ4WUlwRHpJeEt4OU9zam5TbkEwbGxTZUtLMnFXUGNDVHg2RUlpV3hVbzhUU3EzU2FYVW8wU2RnV1RhWjltX01Ea3NoY0c1NjEyakdOM0h6V2FHQ0Y3V3NvdXdKMkk5bDRaYkhFU29hQmNMdFJteHR0U2JhR1lFdDFoZVUtTFhwTXJDQXdSLThIdw?oc=5)
+
+---
+
+### [Rheumatoid Arthritis Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdERpT0pCZl9LY1Ztc2VPUmlnM0Q0SEJ6WGc0S2FVNmN1OUhmRFRUUEdmZkxtQ0VBX3g0czRVZEhqYjJyYmVWNENucG9QT1o4TGxaWlY2VWZaMW1GUHl6QjJTaFpFWFR3Yml6U2JZZVlrRGcxQ0MxVWVwUkc2eXFzYmtickdyVjZ1UUtSZEtBMXJZcW1W?oc=5)
+
+2026-12-09 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5); “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdERpT0pCZl9LY1Ztc2VPUmlnM0Q0SEJ6WGc0S2FVNmN1OUhmRFRUUEdmZkxtQ0VBX3g0czRVZEhqYjJyYmVWNENucG9QT1o4TGxaWlY2VWZaMW1GUHl6QjJTaFpFWFR3Yml6U2JZZVlrRGcxQ0MxVWVwUkc2eXFzYmtickdyVjZ1UUtSZEtBMXJZcW1W?oc=5)
+
+---
+
+### [Supreme Court Upholds War Injury Pension For Army Veteran With Arthritis](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYXZCR1g0cEQ1dmxGYkxkdFdFLXE2OW12eEIyLTdpWkZXR245dFBLWjVQTjhkNEFIRzdrU0NrQ1M5MUlTTVZBNVpNX2Rxei1GM0FtbXZ5NUQ5NDFabkl0eUc1d0dJbEh4Rm1iendmQ3BMSG5VZW1henJncWpjRW15WEpUVU1ySUxnVUNoaUZTSzgyNFVJRExHa1JsOXlqankxZTRuZlNZellFdW5QM0pwa3dBb3Jka0UyNVNtZEVnd0jSAcYBQVVfeXFMTm04aXFyLU1tbWZ6WS1JTTdua2kwaGZ3R2pNV08xSnlwakpralhEd2U1R1FFb09YdHdWVDJvamM3WnhTNHRrckFtclhDYzhtRHlkN2g3QzlMVVM0U3JkTWh2bk4wVlA0aVphUnB2NDFZdllaR2VCOHFOaG9neU9FeHFTMWtQT284RlJETmtQeER1ZEpGT1gyellnQUx3VGpqaE1zaWVfa3U0SzdSYkpKXzFTc0w1WkI2YzFiNW9DNUdxNHlfbFV3?oc=5)
+
+2026-12-09 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [LawBeat](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYXZCR1g0cEQ1dmxGYkxkdFdFLXE2OW12eEIyLTdpWkZXR245dFBLWjVQTjhkNEFIRzdrU0NrQ1M5MUlTTVZBNVpNX2Rxei1GM0FtbXZ5NUQ5NDFabkl0eUc1d0dJbEh4Rm1iendmQ3BMSG5VZW1henJncWpjRW15WEpUVU1ySUxnVUNoaUZTSzgyNFVJRExHa1JsOXlqankxZTRuZlNZellFdW5QM0pwa3dBb3Jka0UyNVNtZEVnd0jSAcYBQVVfeXFMTm04aXFyLU1tbWZ6WS1JTTdua2kwaGZ3R2pNV08xSnlwakpralhEd2U1R1FFb09YdHdWVDJvamM3WnhTNHRrckFtclhDYzhtRHlkN2g3QzlMVVM0U3JkTWh2bk4wVlA0aVphUnB2NDFZdllaR2VCOHFOaG9neU9FeHFTMWtQT284RlJETmtQeER1ZEpGT1gyellnQUx3VGpqaE1zaWVfa3U0SzdSYkpKXzFTc0w1WkI2YzFiNW9DNUdxNHlfbFV3?oc=5)
+
+---
 
 ### [Why the holidays trigger migraine attacks – and 5 ways to reduce your risk - The Medical University of South Carolina](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdW1vcWJjZHpiVGx6d3hUS3hMaXVELUdwRV9UT2dFeHNSSXBxdzlidFpHRVk0VldpZGc3QkhCVzlfSVhIc0dXVG5ua2FfSWJOdi1ycHpMWmo1RC1IQWc1YnhDdEtzX1huTDF6VFNVSmhCREswLTU2bExYLXd5UHpmVzVkUzVQMllPczdncDAwQ1hoT2w1c3dkVTRsbW16NF9DSGlTYlNfUjUxVDJCVjlhdU1vcDBUU1VnV2s3QzJJUVFWdw?oc=5)
 
@@ -58,6 +98,16 @@ Source: [The Medical University of South Carolina](https://news.google.com/rss/a
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [NonStop Local KHQ](https://news.google.com/rss/articles/CBMigAJBVV95cUxPZFlxLXZNMlRjaFlZaExSRm9aRG5QaGhHLVpqdGtLbDhOMWYtbjk1N2JxT1kzeDJvOFhtMkFqY29sYlh1cC1PQWk3ZVFxbkZSRWJINk0xX3RIZ1RzQnJUVnExYkYwZXk1UlpmVE4ta2F0cnh0TWJ4WkdVY29iM1dkSTJLMVM0Z2VOTVlNcC1WNEtwdHJRZGxHSmltUnljSDRiYTJvLU9GR2tvSG5hdkl2dTJSVS1RNExKYVp0M0xXcHBZWE8wWVVKTnBESU5GeFpMN3VvS0h3WXpZMFlOdGJYcVRNMnEwTlEzRmtYVGxVQTJ4TU0xY2prVUV1NXpNaktx?oc=5)
+
+---
+
+### [Arthritis isn't just for older adults: Warning signs younger people shouldn't ignore](https://news.google.com/rss/articles/CBMizgJBVV95cUxQR29TSElvSjlhQXVSM21xZFRkdW8wM0RtakhmS2piT0hJV25ENElkVnE4WjNyMjhNdDZpalVIMHF2cjBTSXhVc0dhS2ozVHVKdlIyaFMwd0F3VmxkbmNlOEV4OGQ1R21rdjJZWEVjbF9ZTzZ0b2pQcmFUdDdqQ3JqSURYUlh6cVRFa3VqZ1c5bzBCZTB2eWtIeWh2N1pFNDV6TFpDRFBiN3ViUHhQQ0RIRDdVMFZYczI0em85SHI4TUNPOVV5emtBSEIzSnpHQTdQOGFqdVQtRXdjWTJKNjczWExlS1JmQzZSZnVMQjg5a0FXNG5qalluVXN2OVhoMll2WFlSSjRDRTdsOUt1eVZuT2Rmd20tSUJtakhUb3pRM1I3LXpiMGZlTFRjOEQ3TGl4aG10WDBxaEZ2QkxUNnFDa0ZxeUhySnVMZ3hqbzBn?oc=5)
+
+2026-12-08 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [WKYC](https://news.google.com/rss/articles/CBMizgJBVV95cUxQR29TSElvSjlhQXVSM21xZFRkdW8wM0RtakhmS2piT0hJV25ENElkVnE4WjNyMjhNdDZpalVIMHF2cjBTSXhVc0dhS2ozVHVKdlIyaFMwd0F3VmxkbmNlOEV4OGQ1R21rdjJZWEVjbF9ZTzZ0b2pQcmFUdDdqQ3JqSURYUlh6cVRFa3VqZ1c5bzBCZTB2eWtIeWh2N1pFNDV6TFpDRFBiN3ViUHhQQ0RIRDdVMFZYczI0em85SHI4TUNPOVV5emtBSEIzSnpHQTdQOGFqdVQtRXdjWTJKNjczWExlS1JmQzZSZnVMQjg5a0FXNG5qalluVXN2OVhoMll2WFlSSjRDRTdsOUt1eVZuT2Rmd20tSUJtakhUb3pRM1I3LXpiMGZlTFRjOEQ3TGl4aG10WDBxaEZ2QkxUNnFDa0ZxeUhySnVMZ3hqbzBn?oc=5)
 
 ---
 
@@ -311,6 +361,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiggJBVV95cUxQVC14NGpVWE
 
 ---
 
+### [Methicillin-Resistant Staphylococcus aureus Bacteremia and Septic Arthritis Complicated by Eustachian Valve Endocarditis in a Neonate](https://news.google.com/rss/articles/CBMimwJBVV95cUxNSkhRXzVndzY0cW1Fem5QTlVNTHVLanQxTXRVUDF6YlUtX1M3S2JqeW9NUkpxVTM2b3lTYjJ5ZFdfOEJKMkZlLVJ4R2JMZHNib2tEZU5OVnJ1Q3NpSk9uTFRfVk93ZFFJR3A5UkcxRG5GOXpWSmZ6RWsza2hlVFpIMS1vd2Vwb0FyekJMbjg3eHdRY0ZlYUFsbTh2NGFRaWhtX3BUMnZ6akxSWWctTUdHREtsZFhsdzdldVNVQVZfMW1DSF9WRGJwWS13X1Rkd2hZcjI3MWpYQUFUMWZCb3RJNFpHTF9QV3dUREV3UEs3MXUxZTBTUHhlYVFCTy0xeURnM1dHM2hXTF9HQ2I0XzFPMEJoVC1WVFpIX1hr?oc=5)
+
+2026-12-06 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">septic arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMimwJBVV95cUxNSkhRXzVndzY0cW1Fem5QTlVNTHVLanQxTXRVUDF6YlUtX1M3S2JqeW9NUkpxVTM2b3lTYjJ5ZFdfOEJKMkZlLVJ4R2JMZHNib2tEZU5OVnJ1Q3NpSk9uTFRfVk93ZFFJR3A5UkcxRG5GOXpWSmZ6RWsza2hlVFpIMS1vd2Vwb0FyekJMbjg3eHdRY0ZlYUFsbTh2NGFRaWhtX3BUMnZ6akxSWWctTUdHREtsZFhsdzdldVNVQVZfMW1DSF9WRGJwWS13X1Rkd2hZcjI3MWpYQUFUMWZCb3RJNFpHTF9QV3dUREV3UEs3MXUxZTBTUHhlYVFCTy0xeURnM1dHM2hXTF9HQ2I0XzFPMEJoVC1WVFpIX1hr?oc=5)
+
+---
+
 ### [Arthritis Foundation hosts Jingle Bell Run for research and support](https://news.google.com/rss/articles/CBMiowFBVV95cUxOLXluZS0zTTRPQjNhZGpmc3QyUFF6Z19FWC1nNm5sTjlzdkhCOUVhdWZmd0liUC01SFI3T0xxUlJ3SUJpRXFIemdqZW9YbnRweUY2ZkVhNmdWZjBkTThqT3UtQlJ0ZUQ3MjhPdVdOSnVfdnplX21uUTc1eWdZQmZMUXlhRV9NT1M1MEd4emZndXNGQU84REgwdHBHeXRqUlh5bE5r?oc=5)
 
 2026-12-05 <span class="news-indication-tag">arthritis</span>
@@ -478,66 +538,6 @@ Source: [WBRZ](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDBoQ3JCZW9E
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Phys.org](https://news.google.com/rss/articles/CBMiekFVX3lxTE4zVVdaR2dFV3hGemRzNFBfZ25KQ0JLRUx1cGFvWmZYc29EZy1RUXdpZTF3NW5wTXlvVEJLaUxFazV4UzdBOWl3ZGtLTEFDYjQzR2NmR2gzdmlUOG9TUWIxMnFDb3VfcTMzOXZEMnNQOUFEcVV4LTlfTTlB?oc=5)
-
----
-
-### [Psoriatic Arthritis: Very Low Disease Activity Proves Elusive in the Real World - MedPage Today](https://news.google.com/rss/articles/CBMiakFVX3lxTE11aVJ1elI4UkpMN0pwWC1wTVdCeHZORFppeWRNTVlqQzd5M0U2dTl2TzR6OS1CSDVnenlxZ1F3YXJWLVJPX0QyemMwQlNHeWtER1FtSDdpY2pHOHFoem1Kc1R4ajI4WGdub2c?oc=5)
-
-2026-12-03 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMiakFVX3lxTE11aVJ1elI4UkpMN0pwWC1wTVdCeHZORFppeWRNTVlqQzd5M0U2dTl2TzR6OS1CSDVnenlxZ1F3YXJWLVJPX0QyemMwQlNHeWtER1FtSDdpY2pHOHFoem1Kc1R4ajI4WGdub2c?oc=5)
-
----
-
-### [Gilead and Eisai update on Jyseleca development in rheumatoid arthritis - The Pharma Letter](https://news.google.com/rss/articles/CBMitgFBVV95cUxPejVWeHYxMEVkRXRhZUFHVWZUektOYkxnejBxOTNreGktN1dnTnlpemdQaU9ocUx1eVAtcjZBSXg0U1lERXVIQmlQSFlYU0ZxNHE0TWk4djJ1OFJTakFTSjJVazhtRVVNb1A3dGtDOUs0NUhYTTdPWHNrMF9kMjBjU0lOa01TajEwNXA3Qmdxb0RuUUFaRUk2TXRVQnJ2QXdRekFzb0lUeFVzUnZmb1RyVENUODVMQQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5); “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMitgFBVV95cUxPejVWeHYxMEVkRXRhZUFHVWZUektOYkxnejBxOTNreGktN1dnTnlpemdQaU9ocUx1eVAtcjZBSXg0U1lERXVIQmlQSFlYU0ZxNHE0TWk4djJ1OFJTakFTSjJVazhtRVVNb1A3dGtDOUs0NUhYTTdPWHNrMF9kMjBjU0lOa01TajEwNXA3Qmdxb0RuUUFaRUk2TXRVQnJ2QXdRekFzb0lUeFVzUnZmb1RyVENUODVMQQ?oc=5)
-
----
-
-### [A new approach for psoriasis and psoriatic arthritis care - Open Access Government](https://news.google.com/rss/articles/CBMipAFBVV95cUxOMGdOeGtPWV9LT1Zrc3ViNFJ4dE9LQ01BVm1KUU14aTQycFFUZWh2ZmhTX0hwM1ByZm5BT095ZFladTc5c0pheG1wZ0IxQnJKcmJzaEVrWHVXY2xrUTJCWGJXelgyM3ZIYXBya1BkTi1Hd1Vad2YzemhXRlExOGNiUmxIYUgwVWh5TDdadXZ5dHhJQ3U3V0NwdFV3Uy1hZHpLNjFYbg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Open Access Government](https://news.google.com/rss/articles/CBMipAFBVV95cUxOMGdOeGtPWV9LT1Zrc3ViNFJ4dE9LQ01BVm1KUU14aTQycFFUZWh2ZmhTX0hwM1ByZm5BT095ZFladTc5c0pheG1wZ0IxQnJKcmJzaEVrWHVXY2xrUTJCWGJXelgyM3ZIYXBya1BkTi1Hd1Vad2YzemhXRlExOGNiUmxIYUgwVWh5TDdadXZ5dHhJQ3U3V0NwdFV3Uy1hZHpLNjFYbg?oc=5)
-
----
-
-### [New Research Questions Effectiveness of Turmeric Supplements in Managing Arthritis Pain - Medical Dialogues](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQY0ppbkFEemEzdDUzeXRuSkVmM2liaWxPRll1SVZJX0tJU0VoVWVVNnBtaWtfOTlWdnVuSnFfRjIwc2dNWEhQTTZ3N1hqWGgzZUV5MGVIV1NTaHplVDVzMjR5WWI5YURVRHFSWkZBckRvX3B5UlNMTVlyUFM4UnJEb3BKaWg2WjE1QXdWZzBFTTY2UndfM0lteThSYlNnYmNXM09xMzBwb241anFPN3RMdFZwVjZ4aG9sNnhncWFkWGFDTFNITnlIcW9DMl9PS3ZZOWhTTjA0SFdoUkJ2cWlwV1hGX2JTQdIB5gFBVV95cUxQY0ppbkFEemEzdDUzeXRuSkVmM2liaWxPRll1SVZJX0tJU0VoVWVVNnBtaWtfOTlWdnVuSnFfRjIwc2dNWEhQTTZ3N1hqWGgzZUV5MGVIV1NTaHplVDVzMjR5WWI5YURVRHFSWkZBckRvX3B5UlNMTVlyUFM4UnJEb3BKaWg2WjE1QXdWZzBFTTY2UndfM0lteThSYlNnYmNXM09xMzBwb241anFPN3RMdFZwVjZ4aG9sNnhncWFkWGFDTFNITnlIcW9DMl9PS3ZZOWhTTjA0SFdoUkJ2cWlwV1hGX2JTQQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQY0ppbkFEemEzdDUzeXRuSkVmM2liaWxPRll1SVZJX0tJU0VoVWVVNnBtaWtfOTlWdnVuSnFfRjIwc2dNWEhQTTZ3N1hqWGgzZUV5MGVIV1NTaHplVDVzMjR5WWI5YURVRHFSWkZBckRvX3B5UlNMTVlyUFM4UnJEb3BKaWg2WjE1QXdWZzBFTTY2UndfM0lteThSYlNnYmNXM09xMzBwb241anFPN3RMdFZwVjZ4aG9sNnhncWFkWGFDTFNITnlIcW9DMl9PS3ZZOWhTTjA0SFdoUkJ2cWlwV1hGX2JTQdIB5gFBVV95cUxQY0ppbkFEemEzdDUzeXRuSkVmM2liaWxPRll1SVZJX0tJU0VoVWVVNnBtaWtfOTlWdnVuSnFfRjIwc2dNWEhQTTZ3N1hqWGgzZUV5MGVIV1NTaHplVDVzMjR5WWI5YURVRHFSWkZBckRvX3B5UlNMTVlyUFM4UnJEb3BKaWg2WjE1QXdWZzBFTTY2UndfM0lteThSYlNnYmNXM09xMzBwb241anFPN3RMdFZwVjZ4aG9sNnhncWFkWGFDTFNITnlIcW9DMl9PS3ZZOWhTTjA0SFdoUkJ2cWlwV1hGX2JTQQ?oc=5)
-
----
-
-### [Korea expands coverage of UCB’s Bimzelx to treat psoriatic arthritis and ankylosing spondylitis - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16NDBoYWxnbU1LTDdHVnA2VzA2QXlSb1lmRWNkdmptMGVCdFpLelJneFV0X3FRSFFDbFB6NnBZSHoyNWVzUFBhTi1OWnNfSHhiZ0g4NEpoa1RXZ01kV2lmRURYYTRIdmpxMmdzX0ln0gFyQVVfeXFMTW1JSndBYkhEVExCMEpENHVEMVdZeEhHWmpPam0ycWc5elIwaTJOazd1RjVvYk5zUlQzYnk4Y3plSG9VdXJCbnJrUHpCZjZ2MHV3VE1BVUVRNUdLbVFKMzJnLUlqMko4Zi1BUEFIYU9penV3?oc=5)
-
-2026-12-03 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">ankylosing spondylitis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16NDBoYWxnbU1LTDdHVnA2VzA2QXlSb1lmRWNkdmptMGVCdFpLelJneFV0X3FRSFFDbFB6NnBZSHoyNWVzUFBhTi1OWnNfSHhiZ0g4NEpoa1RXZ01kV2lmRURYYTRIdmpxMmdzX0ln0gFyQVVfeXFMTW1JSndBYkhEVExCMEpENHVEMVdZeEhHWmpPam0ycWc5elIwaTJOazd1RjVvYk5zUlQzYnk4Y3plSG9VdXJCbnJrUHpCZjZ2MHV3VE1BVUVRNUdLbVFKMzJnLUlqMko4Zi1BUEFIYU9penV3?oc=5)
-
----
-
-### [Arthritis, Pain Support & Emerge ACT supports people with invisible disability - The Canberra Times](https://news.google.com/rss/articles/CBMiswFBVV95cUxPcVBnVzR2WVdWMEhSNmFjWXZZbUdKZlRCalczZUJXMmZNUDZQR2hiSkJTWk9mYkxSc1ExamEyd29uYVN2a3VjeHFnZkFHeS0taF81bzFtWkx1NHZHOUVCOEpoM0FqN0p2ZE1hWDFvQU04MC1EdnFmMkVJM3FpaW5tVUR1Q2RkOGNPdGZaR0I1alpkZVNzU2l5TEdpU20wdWFmWFNuMjdwOUNTNG5lOTlfRF9jRQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [The Canberra Times](https://news.google.com/rss/articles/CBMiswFBVV95cUxPcVBnVzR2WVdWMEhSNmFjWXZZbUdKZlRCalczZUJXMmZNUDZQR2hiSkJTWk9mYkxSc1ExamEyd29uYVN2a3VjeHFnZkFHeS0taF81bzFtWkx1NHZHOUVCOEpoM0FqN0p2ZE1hWDFvQU04MC1EdnFmMkVJM3FpaW5tVUR1Q2RkOGNPdGZaR0I1alpkZVNzU2l5TEdpU20wdWFmWFNuMjdwOUNTNG5lOTlfRF9jRQ?oc=5)
 
 ---
 

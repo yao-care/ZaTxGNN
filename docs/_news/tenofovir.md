@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Tenofovir?">
-<strong>Tenofovir</strong> currently has <strong>14 news articles</strong>, with 3 predicted indications.
+<strong>Tenofovir</strong> currently has <strong>15 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Tenofovir with the latest he
 <p><a href="{{ '/drugs/tenofovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
 
 ### [Scoping Review Finds TROP-2 Aids Papillary Thyroid Cancer Diagnosis Despite Variability](https://news.google.com/rss/articles/CBMisgFBVV95cUxNdGRxWGs4dkxHaV9JYnpLZklpMHZ6cWY1dzdxaldNbDF6VmJTWUlDOEdWX2ctelZycTI4Q1V3Q1U4MThETVlsQ01HMXBLSXNEVE55c2ZMMlotVzdyRFo0Rm4ycWo1OU03Q3lqMDVZZE9FRk1fMlNNMEYxazlRVEdBZUpBcDkxQ1VON3FGTV9ZYVhxNDBaUnBmbV9FMUNoaGhuSy1sMzVESWtmUUZYdWxDam53?oc=5)
 
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Tenofovir with the latest he
 <span class="news-basis">Link: “AIDS” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxNdGRxWGs4dkxHaV9JYnpLZklpMHZ6cWY1dzdxaldNbDF6VmJTWUlDOEdWX2ctelZycTI4Q1V3Q1U4MThETVlsQ01HMXBLSXNEVE55c2ZMMlotVzdyRFo0Rm4ycWo1OU03Q3lqMDVZZE9FRk1fMlNNMEYxazlRVEdBZUpBcDkxQ1VON3FGTV9ZYVhxNDBaUnBmbV9FMUNoaGhuSy1sMzVESWtmUUZYdWxDam53?oc=5)
+
+---
+
+### [Proximal Renal Tubulopathy Associated With Tenofovir Disoproxil Fumarate in Pregnancy: A Case of Fanconi Syndrome in a Woman Living With HIV](https://news.google.com/rss/articles/CBMiowJBVV95cUxNQzBsaWlJZXlJamh0RHQ3cnRYcHFfaFUxeTBOLWR2SXJIWnpLbTRnWjBKakRzZGtPOHlxV0Exa2xuOHdGVVVmLTh0UzB1LU5qQUI4ZmMxYnlmQm9Ib0l1Szh4QlhOTDBrWUdQaG5ZUGdsYUtYM2pPMWdRZzBCdWR2Q05WeGlMZGQ2ekJ2VnozcEhfOV9OZC1LS3c1WVR1M3hQRUpaMGQxczVJVlltYld1Q3NhSGdXUDZYRUZFemNUME9Senk1SXZYM2I0dGVUZDI2ZjI3ZjhfQmlFSWZNWDF0QUEyd0E5dGVkeFRsQkxZOEtMbDEwMjRXcUs1TldySW9KZGNxVU9YbkZMNWJjUnpuSFRiZzZfdEpfVTc2b09EaFZWWTQ?oc=5)
+
+2026-12-08 <span class="news-drug-tag">Tenofovir</span> <span class="news-drug-tag">Tenofovir Disoproxil</span>
+
+<span class="news-basis">Link: “tenofovir” → the news mentions this drug</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiowJBVV95cUxNQzBsaWlJZXlJamh0RHQ3cnRYcHFfaFUxeTBOLWR2SXJIWnpLbTRnWjBKakRzZGtPOHlxV0Exa2xuOHdGVVVmLTh0UzB1LU5qQUI4ZmMxYnlmQm9Ib0l1Szh4QlhOTDBrWUdQaG5ZUGdsYUtYM2pPMWdRZzBCdWR2Q05WeGlMZGQ2ekJ2VnozcEhfOV9OZC1LS3c1WVR1M3hQRUpaMGQxczVJVlltYld1Q3NhSGdXUDZYRUZFemNUME9Senk1SXZYM2I0dGVUZDI2ZjI3ZjhfQmlFSWZNWDF0QUEyd0E5dGVkeFRsQkxZOEtMbDEwMjRXcUs1TldySW9KZGNxVU9YbkZMNWJjUnpuSFRiZzZfdEpfVTc2b09EaFZWWTQ?oc=5)
 
 ---
 
