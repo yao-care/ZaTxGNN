@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tamsulosin. 10 predicted indications."
 permalink: /news/tamsulosin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Tamsulosin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Tamsulosin?">
-<strong>Tamsulosin</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
+<strong>Tamsulosin</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Tamsulosin with the latest h
 <p><a href="{{ '/drugs/tamsulosin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (27)
+
+### [South Africa makes global top 35 for male pattern baldness - Briefly News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPd3FabENlcV9FZzhjSDFLTlhwSEIxREt0aUt5X0QyOE1LWHB1YjByYlhkN3ZqRGlyeUZZaFVtOHpKOFR3Tnd5bmsyQ3JjM1NuUkVMQU1TZ0UteVFvRkZ0U09hV0xKcVkwc0xITHZQS1ZGdGlNWmpLQVJ3VnhyVjFsQzhmT0NDMmpzSUZySkVXVVliVlRVT0pIRzhZdXF1eVhCcUdScmxiSVVzVHF2?oc=5)
+
+2026-12-07 <span class="news-indication-tag">baldness</span> <span class="news-indication-tag">male pattern baldness</span>
+
+<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
+
+Source: [Briefly News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPd3FabENlcV9FZzhjSDFLTlhwSEIxREt0aUt5X0QyOE1LWHB1YjByYlhkN3ZqRGlyeUZZaFVtOHpKOFR3Tnd5bmsyQ3JjM1NuUkVMQU1TZ0UteVFvRkZ0U09hV0xKcVkwc0xITHZQS1ZGdGlNWmpLQVJ3VnhyVjFsQzhmT0NDMmpzSUZySkVXVVliVlRVT0pIRzhZdXF1eVhCcUdScmxiSVVzVHF2?oc=5)
+
+---
 
 ### [Rubedo Life Sciences Doses First Patient in Phase 2a Pattern Hair Loss Study Following Confirmatory Human Ex Vivo Results](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWXJvcXllVmtELXZHRlpvWWxTVzBtSkhjamp1Zm9EYldLV0xCTWk2RF9GYTVWUXYySFI3WXJvaGJqWjR3cjdWLTFaMTMxWXhhMnBEUFBSenhyUjdLQVROV2FncHo1dXRCZW1zZmJ3X0dwVVJrMUN6OWpPbW50ZmlCc05GYTRyc00wVXg5OEY0YVdKYWdITmNiX0pkRkdGNWo5TzMtSkdKaTBQUG9Vejd4RWhxV3VTNmR1ZG0wMU9GTEthTGgzSmNTalp4SkJsX0xhMDZNaHhHNEY2LXk3WmM4WEpITmthdUJIZTA2YTMtT0VsTEU?oc=5)
 

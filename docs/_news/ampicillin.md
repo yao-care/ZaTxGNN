@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ampicillin. 9 predicted indications."
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Ampicillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Ampicillin?">
-<strong>Ampicillin</strong> currently has <strong>4 news articles</strong>, with 9 predicted indications.
+<strong>Ampicillin</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Ampicillin with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li>laryngitis</li>
+<li class="indication-matched">laryngitis<span class="indication-tag">📰 laryngitis</span></li>
 <li>Ureaplasma urethritis</li>
 <li class="indication-matched">chronic rhinosinusitis<span class="indication-tag">📰 chronic sinusitis</span></li>
 <li>chronic ethmoidal sinusitis</li>
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ampicillin with the latest h
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Francesco Demuro suffers from laryngitis; the tenor's concert in Olbia has been postponed to a later date. - L'Unione Sarda](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNT210OW1pUklROXF1cW9NaWxsU2tOczlVVndGS0x3cnd1THc2QWVVUWhPVGVDUVRBUVAybnJncmlYZEtEQmxoSEM3UnJhRjg4cGFfNkhYOGJSQXRUS0F2QUJVVFV2enRXa1AyQTVWMFJuMk9ZOE1lZjdvS1lnTTVidGZ3VENfZVF4LWM2YmhlbURjT1F1WExzVjRHSUdLbGhoY0V0QnR5VGpnOTRPWUdTUjRUaFl5N1Q3T0RBcVBSZGg3ZWpWSVNORXVOZ3gzaklzbHg4T29jMG1SSVh5Yzk1RzNn0gHiAUFVX3lxTE1PbXQ5bWlSSVE5cXVxb01pbGxTa05zOVVWd0ZLTHdyd3VMdzZBZVVRaE9UZUNRVEFRUDJucmdyaVhkS0RCbGhIQzdScmFGODhwYV82SFg4YlJBdFRLQXZBQlVUVXZ6dFdrUDJBNVYwUm4yT1k4TWVmN29LWWdNNWJ0ZndUQ19lUXgtYzZiaGVtRGNPUXVYTHNWNEdJR0tsaGhjRXRCdHlUamc5NE9ZR1NSNFRoWXk3VDdPREFxUFJkaDdlalZJU05FdU5neDNqSXNseDhPb2MwbVJJWHljOTVHM2c?oc=5)
+
+2026-12-08 <span class="news-indication-tag">laryngitis</span>
+
+<span class="news-basis">Link: “laryngitis” → predicted indication “laryngitis” (L5)</span>
+
+Source: [L'Unione Sarda](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNT210OW1pUklROXF1cW9NaWxsU2tOczlVVndGS0x3cnd1THc2QWVVUWhPVGVDUVRBUVAybnJncmlYZEtEQmxoSEM3UnJhRjg4cGFfNkhYOGJSQXRUS0F2QUJVVFV2enRXa1AyQTVWMFJuMk9ZOE1lZjdvS1lnTTVidGZ3VENfZVF4LWM2YmhlbURjT1F1WExzVjRHSUdLbGhoY0V0QnR5VGpnOTRPWUdTUjRUaFl5N1Q3T0RBcVBSZGg3ZWpWSVNORXVOZ3gzaklzbHg4T29jMG1SSVh5Yzk1RzNn0gHiAUFVX3lxTE1PbXQ5bWlSSVE5cXVxb01pbGxTa05zOVVWd0ZLTHdyd3VMdzZBZVVRaE9UZUNRVEFRUDJucmdyaVhkS0RCbGhIQzdScmFGODhwYV82SFg4YlJBdFRLQXZBQlVUVXZ6dFdrUDJBNVYwUm4yT1k4TWVmN29LWWdNNWJ0ZndUQ19lUXgtYzZiaGVtRGNPUXVYTHNWNEdJR0tsaGhjRXRCdHlUamc5NE9ZR1NSNFRoWXk3VDdPREFxUFJkaDdlalZJU05FdU5neDNqSXNseDhPb2MwbVJJWHljOTVHM2c?oc=5)
+
+---
 
 ### [Methicillin-Resistant Staphylococcus aureus Bacteremia and Septic Arthritis Complicated by Eustachian Valve Endocarditis in a Neonate](https://news.google.com/rss/articles/CBMiggJBVV95cUxQVC14NGpVWEk0NU9WYk4wMks2NjI0OUlJYWFLQkk5YmJRQ0JhWmU1V0RoLWJYM1otbGY3TTlFWmpsZFdoOTV2T0xPM2pUZm5EQTJyWjBwdlM0d2dKa2liNjNFNzhlc3lyRnZaVjRNWm1LVzNHZ19vbTMwYmh4UHVZVC1NeXdyekNjZjFfeDFsX2Q1UkY5Tl9XUkdxNHFISFJGUFZpakFqSlRqZlZFdDVIQzNoXzNjcGZQVVRmcFJHTkFVNDMzRUtnVlF2MV9UMUNDaXNmRm1JMGNRekE0WS16R0F0RDhKaGRSVFhrYjZ4a0NER1BNTEhsSWVpLWtlMmxwY2c?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dorzolamide. 7 predicted indications."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Dorzolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Dorzolamide?">
-<strong>Dorzolamide</strong> currently has <strong>29 news articles</strong>, with 7 predicted indications.
+<strong>Dorzolamide</strong> currently has <strong>30 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (30)
 
 ### [Woman undergoes intensive treatment after developing respiratory failure - The Hindu](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPR081UGJYT1pkbTNBdjd2aWZZZkh5ZUFGSXA1dzQ0RHJnbHhjcll1OGVnLUl1SW5MS2ZjQzNFN1l2Vk90WVdRRzlSUkcxZjNwVy11WjJzZUl4NXp4cEVIMTNWQWVoU2lXbHAzR1h6QVVPWkZVY3o4c3kwN3poYUZpcGpzQ1lJeXpDYlNYaHpZN3hVY1BOQklxQk00M0s2Z3RFZi1heGRxSHlXSmJ3MUw0R0JFem5Jd2c0emlYQU1YTVJNelo0eFBqdi0yUmswNHBrR1lv0gHaAUFVX3lxTE5HYTk2NXZ6RWxwOUg5N1g2dm1JdmZROVNrRHg5bHNFV2gtaUkzOWFtRDZnd3RQbkxJZWo3RWljMkpRckIwVEdCWEgzQ1R6THZObC01NFJaSnFjVXZvRVExbGtNUHU0YnVxbXhJN1VFdlRGTWMycW9Jam42blJUUUdaQ0FMeHpzaGVoMHg0NmRYaUk4Zk9VRExRcnZUNG5oS1EycmxmaVF0QTNRcG5wUzhuRFljdU1fMTNmUzhCTHNvc2N4d2h5WnJ3X3MzcGJoZGo2ZjVQQUNHZGN3?oc=5)
 
@@ -48,6 +48,16 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
 
 Source: [The Hindu](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPR081UGJYT1pkbTNBdjd2aWZZZkh5ZUFGSXA1dzQ0RHJnbHhjcll1OGVnLUl1SW5MS2ZjQzNFN1l2Vk90WVdRRzlSUkcxZjNwVy11WjJzZUl4NXp4cEVIMTNWQWVoU2lXbHAzR1h6QVVPWkZVY3o4c3kwN3poYUZpcGpzQ1lJeXpDYlNYaHpZN3hVY1BOQklxQk00M0s2Z3RFZi1heGRxSHlXSmJ3MUw0R0JFem5Jd2c0emlYQU1YTVJNelo0eFBqdi0yUmswNHBrR1lv0gHaAUFVX3lxTE5HYTk2NXZ6RWxwOUg5N1g2dm1JdmZROVNrRHg5bHNFV2gtaUkzOWFtRDZnd3RQbkxJZWo3RWljMkpRckIwVEdCWEgzQ1R6THZObC01NFJaSnFjVXZvRVExbGtNUHU0YnVxbXhJN1VFdlRGTWMycW9Jam42blJUUUdaQ0FMeHpzaGVoMHg0NmRYaUk4Zk9VRExRcnZUNG5oS1EycmxmaVF0QTNRcG5wUzhuRFljdU1fMTNmUzhCTHNvc2N4d2h5WnJ3X3MzcGJoZGo2ZjVQQUNHZGN3?oc=5)
+
+---
+
+### [South Africa makes global top 35 for male pattern baldness - Briefly News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPd3FabENlcV9FZzhjSDFLTlhwSEIxREt0aUt5X0QyOE1LWHB1YjByYlhkN3ZqRGlyeUZZaFVtOHpKOFR3Tnd5bmsyQ3JjM1NuUkVMQU1TZ0UteVFvRkZ0U09hV0xKcVkwc0xITHZQS1ZGdGlNWmpLQVJ3VnhyVjFsQzhmT0NDMmpzSUZySkVXVVliVlRVT0pIRzhZdXF1eVhCcUdScmxiSVVzVHF2?oc=5)
+
+2026-12-07 <span class="news-indication-tag">baldness</span> <span class="news-indication-tag">male pattern baldness</span>
+
+<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
+
+Source: [Briefly News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPd3FabENlcV9FZzhjSDFLTlhwSEIxREt0aUt5X0QyOE1LWHB1YjByYlhkN3ZqRGlyeUZZaFVtOHpKOFR3Tnd5bmsyQ3JjM1NuUkVMQU1TZ0UteVFvRkZ0U09hV0xKcVkwc0xITHZQS1ZGdGlNWmpLQVJ3VnhyVjFsQzhmT0NDMmpzSUZySkVXVVliVlRVT0pIRzhZdXF1eVhCcUdScmxiSVVzVHF2?oc=5)
 
 ---
 

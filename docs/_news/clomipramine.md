@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clomipramine. 8 predicted indications."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Clomipramine News
@@ -49,6 +49,16 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZDY01NNUx4U1l5TTF0TUNLcnVPS0hzN29lbzRJM0dpODJnMHZGVGVBNjNfZURkV185Y3E5UkduYlprekh4UUQ3a1dtb0VobF9qenNhdnU5MEY0VU1seWpJNVJLcXV4VEF3T1dLeTlWSjV0ZFJOWnBpX0hMY3FrcnpTSERPcm1vZldCaFpKU0dpOEdkU1R3Ty1sNkZsQkJTYmR6bQ?oc=5)
+
+---
+
+### [GH’s Maurice Benard Stopped Mid-Sentence Over Two Words About Anxiety - General Hospital Tea](https://news.google.com/rss/articles/CBMiogFBVV95cUxQR2xTRHBieFJtcU82eTR6bnB2THFUT2drTjhmajMzYjNoOXgxX0VRMFBTWWRwZWJ4THV5OHRTZXZjTWQwN2RJUDBEYWRKeG56b1FhUV8zNW5rdWpSSnluOFJLdFhJXzc1MWRNV3M4V3ZOUmVwV1F3Z3pJYURhVGZRWVZnd29Zbm9aa05PbTA2QWtGS0JCWDdLRzdPQ2ZCSl9DRlE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
+
+Source: [General Hospital Tea](https://news.google.com/rss/articles/CBMiogFBVV95cUxQR2xTRHBieFJtcU82eTR6bnB2THFUT2drTjhmajMzYjNoOXgxX0VRMFBTWWRwZWJ4THV5OHRTZXZjTWQwN2RJUDBEYWRKeG56b1FhUV8zNW5rdWpSSnluOFJLdFhJXzc1MWRNV3M4V3ZOUmVwV1F3Z3pJYURhVGZRWVZnd29Zbm9aa05PbTA2QWtGS0JCWDdLRzdPQ2ZCSl9DRlE?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ Source: [Yahoo News Canada](https://news.google.com/rss/articles/CBMifEFVX3lxTE9
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
 
 Source: [KVIA](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQkU5VnZ4azhtUVVVeGNSMU00X3dreXN4alhzNWw3UDNqeTVLMWxqZzBoRkZPdHNPaTRZeWEwMThPLVAwZF82MnUtV1JwdkwyNUFQbGxEWDFmUWRwU1NwTUNvb3YyVGplN0FPcTlNdDliZjY4b2VOMktMV2NEcUNsU241TEV0R0NYY3JWSlVuYjhBTlMwMDFYeXNEdF8wTHA1bkZjSHhkLVJfN3Rqbnc3V2NWSjdONWlRdllSaTdsYnUzMTJSdGpGTGxlV3BuakhT?oc=5)
-
----
-
-### [The herb linked to better memory, lower anxiety and Alzheimer’s protection - The Independent](https://news.google.com/rss/articles/CBMivAFBVV95cUxPS2tvODJ5ZW44dXpwbmI4S3ZJaVl1OWg2WnRqd2xIU2dBX1QxTWJEdzZjeWtkWkVoTEtRT0xFcGZzX1p1QVZkaGJxTTZISURiQl9mSEYyR0lMVnZabzlCQjc1QnQ0aXFFSFZCNi1uTjFrSDFnOVI0TzlHSXdjTjNvR1Q5WG1QYzBJX1NGWUFxX3diWk0wNUZZRWtJN0pmeFU1Y0pKUjVrWkNhMERIcWl1RFZzS3VBakpJbjdocA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
-
-Source: [The Independent](https://news.google.com/rss/articles/CBMivAFBVV95cUxPS2tvODJ5ZW44dXpwbmI4S3ZJaVl1OWg2WnRqd2xIU2dBX1QxTWJEdzZjeWtkWkVoTEtRT0xFcGZzX1p1QVZkaGJxTTZISURiQl9mSEYyR0lMVnZabzlCQjc1QnQ0aXFFSFZCNi1uTjFrSDFnOVI0TzlHSXdjTjNvR1Q5WG1QYzBJX1NGWUFxX3diWk0wNUZZRWtJN0pmeFU1Y0pKUjVrWkNhMERIcWl1RFZzS3VBakpJbjdocA?oc=5)
 
 ---
 

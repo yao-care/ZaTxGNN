@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Duloxetine. 10 predicted indications."
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Duloxetine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 </div>
 
 ## Related News (50)
+
+### [GH’s Maurice Benard Stopped Mid-Sentence Over Two Words About Anxiety - General Hospital Tea](https://news.google.com/rss/articles/CBMiogFBVV95cUxQR2xTRHBieFJtcU82eTR6bnB2THFUT2drTjhmajMzYjNoOXgxX0VRMFBTWWRwZWJ4THV5OHRTZXZjTWQwN2RJUDBEYWRKeG56b1FhUV8zNW5rdWpSSnluOFJLdFhJXzc1MWRNV3M4V3ZOUmVwV1F3Z3pJYURhVGZRWVZnd29Zbm9aa05PbTA2QWtGS0JCWDdLRzdPQ2ZCSl9DRlE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [General Hospital Tea](https://news.google.com/rss/articles/CBMiogFBVV95cUxQR2xTRHBieFJtcU82eTR6bnB2THFUT2drTjhmajMzYjNoOXgxX0VRMFBTWWRwZWJ4THV5OHRTZXZjTWQwN2RJUDBEYWRKeG56b1FhUV8zNW5rdWpSSnluOFJLdFhJXzc1MWRNV3M4V3ZOUmVwV1F3Z3pJYURhVGZRWVZnd29Zbm9aa05PbTA2QWtGS0JCWDdLRzdPQ2ZCSl9DRlE?oc=5)
+
+---
 
 ### [Three Brain Biotypes May Help Explain ADHD and Anxiety Overlap - Technology Networks](https://news.google.com/rss/articles/CBMivwFBVV95cUxPZF8yR3BUZDNLMVJxTmdFWW5aLVVPeG94SGlGWFBvTExVay1pYndMd0xEMFdIUllQVURWT1ZiNE9yaEdIRGlkU0xIdDVnTkl4cEwxdjdYV3NjUVl5bWdHU1FDRXNNOE94ZklfZ20wSGZKYjJ2ZmwwaWZvWV9UUmhReHY3MkZuYnRvM3hjbHVFc0pvT002T0N4a0g5VmFscms5YlB5M1VyckRVeUpwVndWUTBnd1J2b01fZk1YRzJVYw?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPR
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQS3ZXa1pIci1lTHBibnpwUlE0YTFaQllxOENvZm9MUFY5VE5oX1FQQnZxNG9CSHRuUjduY2ZBVWZvUEppRS0xSk8zSnN6dGhmY3EtY3VpTlgxTUhaVmJ0OWxtNkJVblMwemJMQWEyOW10VzZXem9KZWdSVUdZTE1BZHc5bnBwZW5ldEhzeHpaNDJfTDhHaE1xTUl3aFFlMmN3YUNqSGZ3?oc=5)
-
----
-
-### [Is Fear of the Unknown Fueling Anxiety in Young Adults?](https://news.google.com/rss/articles/CBMilgFBVV95cUxNc3g1TTZKUWZIelZ6VEVpQUxwd09JR2xhM2dJcjJ6bXpuNzlBZ20zX2dEM2RLUkZKb0hqanNJbG1wTDZmU1BPeEp6d1BVSDE5SV9VZkJZYlNZOEl2U0oxS3FGR3JwdkFuZ0E1WkRSY3MzekIzd0VQazhiT3k5aVo4eWJqbWp1YkowTW1sZVZJQkJwaG56ZHc?oc=5)
-
-2026-12-01 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMilgFBVV95cUxNc3g1TTZKUWZIelZ6VEVpQUxwd09JR2xhM2dJcjJ6bXpuNzlBZ20zX2dEM2RLUkZKb0hqanNJbG1wTDZmU1BPeEp6d1BVSDE5SV9VZkJZYlNZOEl2U0oxS3FGR3JwdkFuZ0E1WkRSY3MzekIzd0VQazhiT3k5aVo4eWJqbWp1YkowTW1sZVZJQkJwaG56ZHc?oc=5)
 
 ---
 

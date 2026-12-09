@@ -3,9 +3,9 @@ layout: default
 title: "AIDS (HIV infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AIDS (HIV infection). 12 articles, 13 related drugs."
+description: "Health news about AIDS (HIV infection). 13 articles, 13 related drugs."
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # AIDS (HIV infection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about AIDS (HIV infection)?">
-<strong>AIDS (HIV infection)</strong> currently has <strong>12 news articles</strong> and 13 related drugs.
+<strong>AIDS (HIV infection)</strong> currently has <strong>13 news articles</strong> and 13 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Scoping Review Finds TROP-2 Aids Papillary Thyroid Cancer Diagnosis Despite Variability](https://news.google.com/rss/articles/CBMisgFBVV95cUxNdGRxWGs4dkxHaV9JYnpLZklpMHZ6cWY1dzdxaldNbDF6VmJTWUlDOEdWX2ctelZycTI4Q1V3Q1U4MThETVlsQ01HMXBLSXNEVE55c2ZMMlotVzdyRFo0Rm4ycWo1OU03Q3lqMDVZZE9FRk1fMlNNMEYxazlRVEdBZUpBcDkxQ1VON3FGTV9ZYVhxNDBaUnBmbV9FMUNoaGhuSy1sMzVESWtmUUZYdWxDam53?oc=5)
+
+2026-12-08
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxNdGRxWGs4dkxHaV9JYnpLZklpMHZ6cWY1dzdxaldNbDF6VmJTWUlDOEdWX2ctelZycTI4Q1V3Q1U4MThETVlsQ01HMXBLSXNEVE55c2ZMMlotVzdyRFo0Rm4ycWo1OU03Q3lqMDVZZE9FRk1fMlNNMEYxazlRVEdBZUpBcDkxQ1VON3FGTV9ZYVhxNDBaUnBmbV9FMUNoaGhuSy1sMzVESWtmUUZYdWxDam53?oc=5)
+
+---
 
 ### [AIDS healthcare foundation highlights overlap between GBV and HIV](https://news.google.com/rss/articles/CBMimAFBVV95cUxNckdsTENYeGhDTUtLVzFhai00bWJZZGtwdlk1X1Fvb095NGluX2hVLWZOR1JfcnBzMmNfZTFvMTRORTB2MnlzTzZNT1gybkxKaWJJZks1Z1hIdU9fTV9tcDRWbGJ1aENWWUVNaHNUUmNqSFdZbWxVdldmalAwbzJCUnU1NUlQbHdkd21iMnZxQXFEbDZqYTBxYg?oc=5)
 

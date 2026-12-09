@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cefpodoxime. 2 predicted indications."
 permalink: /news/cefpodoxime/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Cefpodoxime News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Cefpodoxime?">
-<strong>Cefpodoxime</strong> currently has <strong>41 news articles</strong>, with 2 predicted indications.
+<strong>Cefpodoxime</strong> currently has <strong>43 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Cefpodoxime with the latest 
 <p><a href="{{ '/drugs/cefpodoxime/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (43)
 
 ### [The inspiring teenager helping young arthritis patients through a tough winter](https://news.google.com/rss/articles/CBMisgFBVV95cUxOb09wSUxXQzhZeUpVVkFNbnloSkZhV3hXcWR2S1d3NVo0S294djlQNFg3TXlEVzZhMGJBQkh3azFGUjJJRnFQS0haMTd4Znd2UTM4T3BacUx2LUZUbC1kOGV4TnVTSzB0WlRxUEVhb2R5bldkTDE0UjZVV1BGb3VRQklwUEQtYXlQMWQxV2dlTlVCVGJ5bGVpdXlmeEZDNTRiakdZV3ZCMDQzU3ZrbElwVFJ3?oc=5)
 
@@ -103,6 +103,26 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMihgFBVV95cUxPbzRUaE0
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5); “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMie0FVX3lxTE1kYlQtMGN0TWdXWmFROFZzUW1jTjVseEtBaEV5NExZbVQ2OWhkb0VXdkpUa0VqalhlV1h0dmhxa3E4anZ1bHRuWW1TV24tVlhFWnV2MEFJWFZKNkotWmdoODJ3LXBnYnZnbTl0QzdNQTlNN0U3akJUYTZEOA?oc=5) · [HealthDay](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWmwwMWI3bkltbFJlWG5aNXg2OFVmTFZCS3hkaHRBUXB5MG45bGFQTWNpNHFsbncxM3U1cGRRcVBRV1VydTVjeTlFcUxJWlRIWjJoN1JzRjBzSkU5SENnZEhFUlZBeXJvWE9hcnltWXhBWU5xYzQ1cGRKZ1AzcGphSzY2LU5FVjhDMmt5Z2J1YkhxSW1aVktRRTNGR2x5VzUzZm92WXh3WnpVM2haSjBGVHptSlktYWVjb2JBWkRyQUN2R3hKdm9hYU53?oc=5)
+
+---
+
+### [Overview of the Juvenile Idiopathic Arthritis Diagnostic](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV204VFgyRExBN0lTZGdROU5XNjhSNzVTR3dqRHZtMnkwUWkyN29iVTZpaGs3dnFRRGJsYV9oRkJGcjBnY2dGRnZveWtWN0J2VDNzY2VtbFlZTklsWXBjcEUwWjFXeFJqRngtc1NpLUVURldQSFFpd1ZMNmpOalJXdTI0Ykd6alhtRGoxTUNGaHgydkdBMmJr?oc=5)
+
+2026-12-07 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">juvenile idiopathic arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV204VFgyRExBN0lTZGdROU5XNjhSNzVTR3dqRHZtMnkwUWkyN29iVTZpaGs3dnFRRGJsYV9oRkJGcjBnY2dGRnZveWtWN0J2VDNzY2VtbFlZTklsWXBjcEUwWjFXeFJqRngtc1NpLUVURldQSFFpd1ZMNmpOalJXdTI0Ykd6alhtRGoxTUNGaHgydkdBMmJr?oc=5)
+
+---
+
+### [Registration Opens for the 2027 JA Family Summit - Arthritis Foundation](https://news.google.com/rss/articles/CBMiogFBVV95cUxPdS1ETFpabnZGQ1d2NUxkTzdLUGpzTENuTWlfX1FMekdIZGUwYThJNWNVMTNJWTlIWnNTckVOdk54TmlLTWpfVUE1bVU0eTlIM3ZFYkN3SFdYTl9VMTZJQndXdGduaGtUdTkzN0FlWWFVS0g0OVJFZVlGd0JSRkhuR29pTVIzQi15UlZXSHlLYWJsYnRnMmNjWjhKZlZESGgwMGc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Arthritis Foundation](https://news.google.com/rss/articles/CBMiogFBVV95cUxPdS1ETFpabnZGQ1d2NUxkTzdLUGpzTENuTWlfX1FMekdIZGUwYThJNWNVMTNJWTlIWnNTckVOdk54TmlLTWpfVUE1bVU0eTlIM3ZFYkN3SFdYTl9VMTZJQndXdGduaGtUdTkzN0FlWWFVS0g0OVJFZVlGd0JSRkhuR29pTVIzQi15UlZXSHlLYWJsYnRnMmNjWjhKZlZESGgwMGc?oc=5)
 
 ---
 

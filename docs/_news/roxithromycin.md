@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Roxithromycin. 8 predicted indications."
 permalink: /news/roxithromycin/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # Roxithromycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Roxithromycin?">
-<strong>Roxithromycin</strong> currently has <strong>9 news articles</strong>, with 8 predicted indications.
+<strong>Roxithromycin</strong> currently has <strong>11 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Roxithromycin with the lates
 <p><a href="{{ '/drugs/roxithromycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (11)
+
+### ['See the person, not the disease': Leprosy surgeon wins HD Hyundai award - Korea JoongAng Daily](https://news.google.com/rss/articles/CBMivgFBVV95cUxQc3ZiVG9wZHphQm1ZbUlvZThCTUVILUoySmVla1Q1b0JxcUZmODBFVjRnQnBhOWFZSGdFdEFWZVJJazZDd2JYM2ZMNnVwNXdVQVRJbkY4TXpBS1pIQ0VUZVhwRlVQenliQnVIMG1uQ1V6U0NTem44U1FETXpINHNrRzZtdzRxVHJudENFTHFlcWV3N3JZcnozVG5LVURvWVhHaV93UTdxdUlISk5PenE1WHBwa3pYV0tJUVkxbEd3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Korea JoongAng Daily](https://news.google.com/rss/articles/CBMivgFBVV95cUxQc3ZiVG9wZHphQm1ZbUlvZThCTUVILUoySmVla1Q1b0JxcUZmODBFVjRnQnBhOWFZSGdFdEFWZVJJazZDd2JYM2ZMNnVwNXdVQVRJbkY4TXpBS1pIQ0VUZVhwRlVQenliQnVIMG1uQ1V6U0NTem44U1FETXpINHNrRzZtdzRxVHJudENFTHFlcWV3N3JZcnozVG5LVURvWVhHaV93UTdxdUlISk5PenE1WHBwa3pYV0tJUVkxbEd3?oc=5)
+
+---
+
+### [Khunti leprosy search campaign to cover every household - Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE13X0pnNGFWTXpOUTYtT0dhZGM3Z2s1RXhxWjVIcXMzamJuMTlOTElxWWxTYnlGa19keExFbThhX2VMNHJyRk5oZHlKTGtUbl8zRy1aSHM3Q2o4V21mQW1mVXZVYUwyd09PUjJiaVltY1JndDFIamtWWE1R?oc=5)
+
+2026-12-07 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE13X0pnNGFWTXpOUTYtT0dhZGM3Z2s1RXhxWjVIcXMzamJuMTlOTElxWWxTYnlGa19keExFbThhX2VMNHJyRk5oZHlKTGtUbl8zRy1aSHM3Q2o4V21mQW1mVXZVYUwyd09PUjJiaVltY1JndDFIamtWWE1R?oc=5)
+
+---
 
 ### [TRPM6 variant rs3750425 linked to pulmonary hypertension risk in exploratory study](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYkVYVGVZLUNTX21JeW1LRlRlWmJnb3haRE1lYjdBbU1OOVVCSHQ4WmduS3V3c0lWSm9memY2T2xKbVgxemlrYmtKTkVGdlZVaGlXSEFJY1VYaHNwTnEtNXpoYjJZNXcxNWxjMEZzbXlKLWIxV2FybVFEOTVhSHFGS3BYcWZXNjZxZW5xdldxMFk4QXFyemQ4dWduV3RGV2xCYzhlcDZ1WWdXdDQ?oc=5)
 

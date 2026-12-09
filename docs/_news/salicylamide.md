@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salicylamide. 9 predicted indications."
 permalink: /news/salicylamide/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Salicylamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Salicylamide?">
-<strong>Salicylamide</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
+<strong>Salicylamide</strong> currently has <strong>8 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Salicylamide with the latest
 <p><a href="{{ '/drugs/salicylamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (8)
+
+### [Unmet Needs in MAC Lung Disease Span Treatment to Prevention](https://news.google.com/rss/articles/CBMijwFBVV95cUxQSWZVWlgtSE9lR1JIek8xQzc2cnZtbmlOT0RrTFpYdzZVbVhsb0E5RXJQY2FKaER0ZWF6c0YwQlBSSGVJOEdZb002MGlZU3JPU1Y1LTZpbHowR1MwV3JIdTgta0dFVHdoVkl4cUxmRUtnTXh6WTNzaU9PLXRyTlZDSlRrZHhUVGpGY1Vrd0FHTQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [AJMC](https://news.google.com/rss/articles/CBMijwFBVV95cUxQSWZVWlgtSE9lR1JIek8xQzc2cnZtbmlOT0RrTFpYdzZVbVhsb0E5RXJQY2FKaER0ZWF6c0YwQlBSSGVJOEdZb002MGlZU3JPU1Y1LTZpbHowR1MwV3JIdTgta0dFVHdoVkl4cUxmRUtnTXh6WTNzaU9PLXRyTlZDSlRrZHhUVGpGY1Vrd0FHTQ?oc=5)
+
+---
+
+### [Ballymena family presents £5,210 to lung disease charity after 25 teams rally behind heartfelt fundraiser - Love Ballymena](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVndGWkNhdWp0eVQ0ejBaTEFDS3QwOV81ZFpyYk9GZ18wUGVNcGdtcXYtOXNlUjFEUnFqUlBYM1NGUHhfNmNtZ0lxYy1DZ0NhM0ZGVlJ4ZnkwT0lfZTh0TXNwR09fbm84UGdhYk9yazRXZHNTeEpsUlZqNTBOREtNRUd0TUNSMW5JQzZqWDRYMWdXcnRjeUJhbnhTZnZSMGlFYVRNT3FlcEwyejJ4Q2d2WHJrQlYwSmV3VWpR?oc=5)
+
+2026-12-08 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [Love Ballymena](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVndGWkNhdWp0eVQ0ejBaTEFDS3QwOV81ZFpyYk9GZ18wUGVNcGdtcXYtOXNlUjFEUnFqUlBYM1NGUHhfNmNtZ0lxYy1DZ0NhM0ZGVlJ4ZnkwT0lfZTh0TXNwR09fbm84UGdhYk9yazRXZHNTeEpsUlZqNTBOREtNRUd0TUNSMW5JQzZqWDRYMWdXcnRjeUJhbnhTZnZSMGlFYVRNT3FlcEwyejJ4Q2d2WHJrQlYwSmV3VWpR?oc=5)
+
+---
 
 ### [Sore Throat That Won't Go Away: Causes and When to Worry](https://news.google.com/rss/articles/CBMicEFVX3lxTE5oRlY4NlBYa25hc2pCNHZMNnNLTUtUcHEtMC1BcjNHd0ZUaDc4QUNEWmFmOGNOTTZSa2NGUkcxMTBGUnRrWlNDbEEwcXk2S0F4bkhyUmIwNDdNelY2LU5ZYThUdW9NdXZrQ2stZzAzSF8?oc=5)
 
