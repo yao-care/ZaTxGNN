@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lamotrigine. 2 predicted indications."
 permalink: /news/lamotrigine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Lamotrigine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about Lamotrigine?">
-<strong>Lamotrigine</strong> currently has <strong>2 news articles</strong>, with 2 predicted indications.
+<strong>Lamotrigine</strong> currently has <strong>3 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Lamotrigine with the latest 
 <p><a href="{{ '/drugs/lamotrigine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [When Toothache Is Not Dental: What a New Trigeminal Neuralgia Study Shows - Gilmore Health News](https://news.google.com/rss/articles/CBMihgFBVV95cUxOM0QzUnRPM241WnM0bldVdTBicUVucklGZFk1NmxPSWFLbzdQR0FnRXE2VXlLSEozZ3FzODhPSUJuT2NWc0dscEhQZzlQMTBQb0hYNVBRaDdKekxjNWtxaDVDVmtTRVBDMU0zVVMyZ1RSY2tDRXdNYUFRNTFLVUdNVmxTOXNKZw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">neuralgia</span> <span class="news-indication-tag">trigeminal neuralgia</span>
+
+<span class="news-basis">Link: “trigeminal neuralgia” → predicted indication “trigeminal neuralgia” (L5)</span>
+
+Source: [Gilmore Health News](https://news.google.com/rss/articles/CBMihgFBVV95cUxOM0QzUnRPM241WnM0bldVdTBicUVucklGZFk1NmxPSWFLbzdQR0FnRXE2VXlLSEozZ3FzODhPSUJuT2NWc0dscEhQZzlQMTBQb0hYNVBRaDdKekxjNWtxaDVDVmtTRVBDMU0zVVMyZ1RSY2tDRXdNYUFRNTFLVUdNVmxTOXNKZw?oc=5)
+
+---
 
 ### [NEURELIS TO PARTICIPATE IN AMERICAN EPILEPSY SOCIETY ANNUAL MEETING - PR Newswire](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONXd6THNPYmtpVWFSWXNjcC1SNWtQQmZ2dE1vTHBMZXRvajFzUFRmMkY2SXJIdmRVYzZRSzloVnROSWw2aGhtLXpjWjNCd0wxMHFKcUN5ZXBfa3hKTEplVGRsci1qa0RRM1VCbDlJZjFDZVBWWXhYNGotSHZCMUFhWElRd3RoQU1sRG9oUkpnVk1PVV9wTmRKVmlMaDhGbWRzalZoSGRzeGIyNHZwUUpVNllGYTVLWEphN1NUX3o4eEE?oc=5)
 

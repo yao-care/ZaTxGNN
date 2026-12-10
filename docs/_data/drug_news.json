@@ -161,12 +161,12 @@
     {
       "url": "/news/amylmetacresol/",
       "title": "Amylmetacresol News",
-      "count": 4
+      "count": 9
     },
     {
       "url": "/news/uveitis/",
       "title": "uveitis News",
-      "count": 4
+      "count": 9
     }
   ],
   "/drugs/apixaban/": [
@@ -415,7 +415,7 @@
     {
       "url": "/news/caffeine/",
       "title": "Caffeine News",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -423,14 +423,14 @@
       "count": 5
     },
     {
+      "url": "/news/neuralgia/",
+      "title": "nerve pain (neuralgia) News",
+      "count": 4
+    },
+    {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
       "title": "cluster headache (trigeminal autonomic cephalalgia) News",
       "count": 3
-    },
-    {
-      "url": "/news/neuralgia/",
-      "title": "nerve pain (neuralgia) News",
-      "count": 2
     }
   ],
   "/drugs/calcifediol/": [
@@ -1065,12 +1065,12 @@
     {
       "url": "/news/donepezil/",
       "title": "Donepezil News",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/lingual-facial-buccal-dyskinesia/",
       "title": "tardive dyskinesia (lingual-facial-buccal dyskinesia) News",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/doravirine/": [
@@ -1547,6 +1547,18 @@
       "count": 1
     }
   ],
+  "/drugs/l-lysine/": [
+    {
+      "url": "/news/l-lysine/",
+      "title": "L-Lysine News",
+      "count": 2
+    },
+    {
+      "url": "/news/obsolete-vitamin-d-deficiency/",
+      "title": "vitamin D deficiency (obsolete vitamin d deficiency) News",
+      "count": 2
+    }
+  ],
   "/drugs/labetalol/": [
     {
       "url": "/news/labetalol/",
@@ -1570,12 +1582,12 @@
     {
       "url": "/news/lamotrigine/",
       "title": "Lamotrigine News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/trigeminal-neuralgia/",
       "title": "trigeminal neuralgia News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/epilepsy/",
@@ -1776,13 +1788,13 @@
       "count": 9
     },
     {
-      "url": "/news/methemoglobinemia/",
-      "title": "methemoglobinemia News",
+      "url": "/news/trichotillomania/",
+      "title": "trichotillomania News",
       "count": 2
     },
     {
-      "url": "/news/trichotillomania/",
-      "title": "trichotillomania News",
+      "url": "/news/methemoglobinemia/",
+      "title": "methemoglobinemia News",
       "count": 2
     },
     {
@@ -1926,12 +1938,12 @@
     {
       "url": "/news/orphenadrine/",
       "title": "Orphenadrine News",
-      "count": 42
+      "count": 43
     },
     {
       "url": "/news/schizophrenia/",
       "title": "psychosis (schizophrenia) News",
-      "count": 42
+      "count": 43
     }
   ],
   "/drugs/oxytetracycline/": [
@@ -1972,12 +1984,12 @@
     {
       "url": "/news/phenobarbital/",
       "title": "Phenobarbital News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/trigeminal-neuralgia/",
       "title": "trigeminal neuralgia News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/phenoxymethylpenicillin/": [
@@ -2042,12 +2054,12 @@
     {
       "url": "/news/phenytoin/",
       "title": "Phenytoin News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/trigeminal-neuralgia/",
       "title": "trigeminal neuralgia News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/potassium/": [
@@ -2076,7 +2088,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "psychosis (schizophrenia) News",
-      "count": 42
+      "count": 43
     }
   ],
   "/drugs/pravastatin/": [
@@ -2268,7 +2280,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "psychosis (schizophrenia) News",
-      "count": 42
+      "count": 43
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -2606,12 +2618,12 @@
     {
       "url": "/news/travoprost/",
       "title": "Travoprost News",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hypertension/",

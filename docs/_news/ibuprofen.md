@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ibuprofen. 7 predicted indications."
 permalink: /news/ibuprofen/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Ibuprofen News
@@ -43,7 +43,7 @@ This page combines the AI-predicted indications for Ibuprofen with the latest he
 
 ### [Mumbai Doctors Warn: Dengue Risks Can Spike After Fever Breaks; Avoid Ibuprofen and Watch for Warning Signs - Mumbai Mirror](https://news.google.com/rss/articles/CBMicEFVX3lxTE9iQjduNFF6TU5JQ01lMVZhQTdaYW1xNkZaeGlQLXRqSkt3UUd2SWtqRVFCMGE3bk9CYU1uejI2TW50NDN5M2ZSLVlHOWN3UVlTcklzVnpaMmp0c1YxTU9EYV9OdjZQMTVJaXJaeFpGVVQ?oc=5)
 
-2026-12-07 <span class="news-drug-tag">Ibuprofen</span>
+2026-12-09 <span class="news-drug-tag">Ibuprofen</span>
 
 <span class="news-basis">Link: “ibuprofen” → the news mentions this drug</span>
 
