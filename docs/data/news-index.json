@@ -1,7 +1,608 @@
 {
-  "generated": "2026-12-10T06:57:11.471896+00:00",
-  "count": 685,
+  "generated": "2026-12-10T23:32:22.224910+00:00",
+  "count": 708,
   "news": [
+    {
+      "id": "e4dc04023056",
+      "title": "BIBB COUNTY, Ga. - Confirmed cases of chickenpox have been reported inside a Georgia law enforcement facility. The Bibb County Sheriff's Office says it's aware of confirmed cases of chickenpox within the Law Enforcement Center. Authorities say those affe",
+      "published": "2026-12-10T18:20:56+00:00",
+      "sources": [
+        {
+          "name": "Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Fa3JTaGdNU3V1bG52MFRESHZVdlpxNlktalJBV3N4N051amVpREFteTRZbXFfUkhqRGIyTWJjd2pqUm5TV21pTnM3eFpnMlI4MWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ad4a9e8cf767",
+      "title": "Chickenpox cases confirmed at Georgia jail",
+      "published": "2026-12-10T17:54:02+00:00",
+      "sources": [
+        {
+          "name": "WSB-TV",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGtSZzUzVFNKN05kU1pJREV1RDdQNWg2Yi1NRGs4SFFpeDQwN3NwMUFONGJhWkxlVHU5OWRxNjdRNUphS0U5d19XYWhQMDRLczNHcy1LZGFjeVZOV3VTeFI2RnloakZNNno2bXRSaG1xZWJYaUFWemhCOXJVOE1PUl9ObnowdHNaWGIyTkFHbXNGc1l1TDhiLVg5UjlTS24zdXVxM9IBuAFBVV95cUxPMG1rQXhYemRubDJkNmpfWXlnY1VrdE00M0djeFRpcmE0LWt0WGRqeGJsN2N5YV91Q0NaS0JtNVpsLWM1b2dHWkJmV3k5X01zUzVOck1XbFJDTTY2bWtsb1JhZWt5OE9mZUdpbllibWp6N0w0ZHRuODlhaXc4VmE3TkM1YlUzeWdOWUxPc0hpZ0dCWUtfWUdzZG9QN0MzRWRUa3dKR2tkYjlxQVpuUlpqRWY0bkdZLTRF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2932cc9b89d0",
+      "title": "Hepatitis B in New York: reported cases down by 16% - De Último Minuto",
+      "published": "2026-12-10T13:30:00+00:00",
+      "sources": [
+        {
+          "name": "De Último Minuto",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWnVsbGRBTnpEOXE3c3lCZ0NfMmd4VWd5T1VBdjRQUzl0NWhlRjJyTVdHZ2YyYUdHNzdwUGU5X05WWDg0c0lUZEpPaURNU0otYk91dlBLVXZkQTBQVmlSMVpCN3YzRV9OclFEdzFlZ0FBSG1nUHBXYi1JRjBXdE9zWkk0MEM0ZFNmR1NJRzNOZlZwcVBBZUhqVVJIVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis B",
+          "keyword": "hepatitis b",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4b479dc82273",
+      "title": "Abbott Introduces New Hepatitis C Test To Improve Early Detection In India - News Mobile",
+      "published": "2026-12-10T10:51:07+00:00",
+      "sources": [
+        {
+          "name": "News Mobile",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVEFGU21URzRkX0VTTTdtbWNEVDZqcXMzbGRBVVUwQUN6TXVWaEd6UU1YblVRbkNYX3lBSmQ1TkRRdVlVelNmVE5nbEtCdUluU2tHbmNlbHpmU1c5dmxxSVlNQTBua2xHY19OTVlNQWJvS2tmSFpDSVkwOVRzcTRzUU8zNFRjdlViTzdkUTR1eW9ZSjNfaXFIdGxERGVQWl9fTUFJelVGM2dhdGds?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis C",
+          "keyword": "hepatitis c",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "7da7c10c9d73",
+      "title": "Abbott Launches Next Generation Hepatitis C Test - BW Healthcare World",
+      "published": "2026-12-10T04:31:03+00:00",
+      "sources": [
+        {
+          "name": "BW Healthcare World",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeHFvYzExOGFMVVJhblFZU2dad0lUeEE3SDhWVnoybURVd3pDV01FSzFIeUNyY0d4YlY2T05BYmwyc3haSTByUGF1Tk1BdmgwWHFsVHhkalZNcFMxWFl6OXk5aVFjajhtcG5yejZBNHp4TERtenlZOFNzdXlUYXUzcGpVSW1seEJmaTFHRmlPeng0RnA5Z2JDcWxFMmVTUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis C",
+          "keyword": "hepatitis c",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1728725c7cc6",
+      "title": "Nobel laureate Michael Houghton joins HKBU to develop first preventive hepatitis C vaccine - China Labour Bulletin",
+      "published": "2026-12-09T22:00:00+00:00",
+      "sources": [
+        {
+          "name": "China Labour Bulletin",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMmFZa0g0YVRWTmhic3R1WWVvTk1nWkNXV3hfSHZiNVdXbHNURURuUTVkTThRS3ByNk16VGpRd0NQbXRRUDdleS13UGthQzRDWk1Dc19QRnN0dDBCSVNIcV9qWkdWc0dobzRpUGFZcEUxb3JYYzlSOGFmZVJZWkxMbVNyV2ZOaHZCWC1Idmx5NHJneTV6M0h4ejNBT1B4VVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis C",
+          "keyword": "hepatitis c",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "chronic hepatitis c virus infection",
+          "keyword": "hepatitis C",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b0e1d813b27a",
+      "title": "Bibb County Jail reports confirmed chickenpox cases at Law Enforcement Center - 41NBC News",
+      "published": "2026-12-09T19:53:18+00:00",
+      "sources": [
+        {
+          "name": "41NBC News",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NTmk3aDl3S0wybU14N3o1RVQwYTg4ZVFHajlWX2JPSFNyc2ViSXJ0eFlqNktjajlKUWZZWk5rZGJFVHo0cmJFQmRHcXdwZ1YzLXh6NUdsWXNuT2k2bHQ3WGZnd3JhajdJc1FZYzRBZkNBWlowZ1BMbV9CZWdXb2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6f47c1b5b9d6",
+      "title": "Abbott launches new hepatitis C screening test in India - ET HealthWorld",
+      "published": "2026-12-09T19:04:49+00:00",
+      "sources": [
+        {
+          "name": "ET HealthWorld",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWnkycmtldFFsM0Y1dWpoMG5QMlhtcGQydnlfXzFmU21tWmhUVWxJR3ZUWm9LUm0zV05rcUdYV082STliMURodGZVQ1hTYU0yRGZGVVFlYmhFaWZVY1lGNWlSbm9Rd19wTHdHOFJfV2IwcEc3V0VNMG52NldMNmdmQWhGUURjWERtbkZPdFB3ZlEyLW1Hckh3UFRPc2FpOTlBbThWWkxnTnQtT3hqTUF6SjdJUWRKTE9XdVQ4VVE1QlZsZjBFcGtEbk1B0gHPAUFVX3lxTE83dzJTT3ZheVZvdkl1azMteDBGVFp1Nlh0emRVdlZKN3FBLVl1M3RPS0dpY3dHRlNsU2lsU2FubG9tdlF1WUljUWNDVzYtR3l5aFFiZkJqbkhCODVlTmw5YlFhVnpVVF84Y2JGdTRwQ2ZQRmhuX2lGMWI5clJkSmFrNkZRSFN4S2VDNkJYSzFWSFBzbGgwZDFybktOZ2twSGE0US1iei02S2wwRGVyeFdTdHFodE9ZTDNBV2JKWWc1dmhqckh3UGEtT0JmVE93cw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis C",
+          "keyword": "hepatitis c",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "chronic hepatitis c virus infection",
+          "keyword": "hepatitis C",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b89a22b30d8a",
+      "title": "Oura heart failure AI: what ARPA-H's CONDUIT-HF project plans to build",
+      "published": "2026-12-09T17:48:34+00:00",
+      "sources": [
+        {
+          "name": "NeoTeo",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORFVXSHQ2MjdpN0tZZkZQZVduVmlKbXJySElPOXFMWTg3ZDdIZTRqaTJYOHVRMGtYU0lRckR3aHZnM2M4RUJsMWRkVW1BTm03OWR4SHJTQWU0cmwxbU83aFozNTdSSy1GSUJzckl6cktQZEViQmg0WGdkRzItYVpldmQzUHIwYWVtWFdmTnk2bzJpT2hnak9mZmZR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2b6dac37b6aa",
+      "title": "Chickenpox outbreak identified at the Bibb County Jail, sheriff's office says",
+      "published": "2026-12-09T13:55:00+00:00",
+      "sources": [
+        {
+          "name": "13WMAZ",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcGJHOHlLVHVkNWdLbXY0c2UwNkxabVNZcGlKVWZxRUZrazF4OWdJVld1S0NrX092a0l1MnlkLV9EMDhqRGxCbkhoV1YtY2dkTkE5ZWxFT3VabjB0dnpkd19IY0I1bjBPLTFsaUJpUl9zVXJvaGlBQ3FvX0xHcm9MRDc0WVJzVXM5MVVaVDN2ZHk0YmliVFFTZTZEZDYtYU15M3hNUEw4eVFpa2xmSXVxZ2x1LWxxU3A4b0Yxek0tZmRjSTVCWVFFdzlSTURLaEUtaFZSaHVmNjFsQzNMZXRQQkdTZU96QzBRbFNEag?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8504e8baa3a1",
+      "title": "Abbott launches Alinity Anti-HCV assay for Hepatitis C antibodies - Indian Pharma Post",
+      "published": "2026-12-09T08:34:56+00:00",
+      "sources": [
+        {
+          "name": "Indian Pharma Post",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeWtzcFFoTG9xTXNSVHktRTE4b0MxOHk4aVU4NV8xVlVlWkJ5aUhISzFiNmd5ekRndFFOeWpRS3A2X3ltbzQ1VThwX2VTUUY1UnpCN2R0SEdoeXowU1M4NUZXU2NJTTgwSE9zRk1vN2NsX2lqMVl3TmVuRl8zLWFhVHVobTljZk9zOHlzdnFHZDByZXIwTUtQMDdTSDhoeFowclV0cXlBNjJiZkRodWfSAbwBQVVfeXFMUE5lUXZlaExvakJaZ3pjNmZaTlNyM1Bxd2tKZWhtMmNvNGZXWUdNdjJnaE9MdkNWS01CM3ptclVnVU9lSzJhcHpwZm5UX2RrbFNFM1RnODd5Tm9faExsNXBPXy1WTDQwUkhxVFVoQzlHN2lUR2NKSnBMLWd5cVlxa25RbVQ2Y3hfZjlHc0d5OTZGdzBwa29FMFRRVEFyNURNMkIxVjBlb1lwWl8yd3labXBvSDctOXVYRFpyUTk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis C",
+          "keyword": "hepatitis c",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "72a16f3082d0",
+      "title": "BNP fell and frailty grades shifted in 100 older heart failure patients",
+      "published": "2026-12-09T07:08:40+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb05VZm4wOHVJNkx2RkNQVlJleXRiUkdmSnNhM2Q5dWJ5cEFYdUJRMm5WU0VBX0lwanQzS181ZHhsTngtQXFoX2N3SjVwS0pnWWpuQjhjRXBrUHNKR3JoMF84OUtaeEVnazlpSS1Yb1plc1ozZ2FSUlhLdUxEMlgzcmhKNVRwSWc5TXFwRm5naHdxQ0ZDZDlxVGp2SXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b4c7470a68d0",
+      "title": "The Whale 2022 ‧ Drama⧸Melodrama ‧ 1h 57m 📜 Storyline Confined to his modest apartment and living with severe congestive heart failure, reclusive En [Dfgh B5DcCb] - NewsBreak: Local News & Alerts",
+      "published": "2026-12-09T05:29:31+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOdUdVanRFVW5TNXoyWmhJY09NSnpwLVNjM2J2UnhEZjlxNVNIRnhZaHlxTHUzc1VoSnNaUGZjLVJDVjFCU0FRdlhXaHlQR3FMRkpMS0M4NERvVnhSQUtrLU1hWDlhSzh3RE0xTXFJY3ktUW5tVE9Hclc2SzdYcDBhTExTQXdNVUszOWl1eER0ZXNuYVdMU0QtOVR2NWxsSVRaVEIxeWliS3NWMUUzWjFyb29tdUd3bEd6MDVLMDBMSlZQNnJXSnR0TndFeVVMajZPeGd5aldTTThwcnl5QkhDbjlCX3h5OEQwSmh2RWx6RXpidnZZdm9jVzNYRWI5eGpSY1lTdzFIcGZaNUV3Qm1IVWNncE1UcUFnZ1dPZWJHLTNuYjg0OU9pdTJWeWxxNU5ZWWpoTXN6SVF2TUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "congestive heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6087e14bc036",
+      "title": "James Caan Cause of Death: Heart Attack at 82",
+      "published": "2026-12-09T04:23:32+00:00",
+      "sources": [
+        {
+          "name": "www.mcgoo.com.au",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Edlo0eTVYTTZGREs3MDZyWTR1d2Iya2JfWnlpTFZMaEozdE5CNXV1U1RlQzNpUHRfYjFyd2pkQUF1QzlPa0xUSGpRVXNBUUdUeDExR0VsMURlWWNicW5fbXY3TFJHaGsxaENOTHlVNUxqaE8zQkhHNElB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "heart attack",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "21f20aa35e63",
+      "title": "Bibb County Sheriff s Office reports chickenpox cases inside the Law Enforcement Center",
+      "published": "2026-12-09T02:55:43+00:00",
+      "sources": [
+        {
+          "name": "WGXA",
+          "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOZm1wN293UkZTLUNZckF4RmZWc2x2aVpoVFJUcGp0SGFPYU1McWhMN0Z4TkpQSHZrdUI5VldZR0toV0ttRWZpTHRUZ1pDZG1CMUVydDE4TzVDYzFjTUlRSXc3ZW5oOGNlQm9hS2VlVmd5cWxJbGYtYkNxeEJENVZ4aXdCRzB1S0RUa1B4djMtakJNaGMyM3poSnVXZXQ1VFE3MnlFOUFiUVpRQWtVSjM5YlVUeFI3RDlRWlRMQmVnWm9kcmNTYVJlX0s0MHJDc2pYUF9kMWgyNjJsREU2ZzRuNGVPVlBWR01qWkVaN2dsNmtEVlBKQnEtVWE4b1hZQWVsZmY2blhsNFJ0OEZMSmcxcl9jN3FTNGU1SjZraDhudTFTV1JkWC02TWk1M211MEJfeGJDSFVfU2JsdWlpdk42Nklmc1RMN3VpV3N0ZHczWHZTN3J2M3BvaU40TnBUTDluLTBPX09BM1poT0pXejRqVlZoR0w1OXp5NDZpVVoxdm5MbjhTWkhhV01Tdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aba88df97a29",
+      "title": "Children with common warts cleared them about 85 percent of the time under ordinary duct tape and only 60 percent of the time after liquid nitrogen freezing at a pediatric clinic in Washington state",
+      "published": "2026-12-08T18:50:00+00:00",
+      "sources": [
+        {
+          "name": "EcoPortal.net",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hbEVGZUtfNzhVMTNhaGU3NmlkTkNsUlpTcTRJcE1DN1UxZGk5ZUF0QWpNYUNsRFAtTFk0SldNcEdMeFFRbERwQ0FMaHMtMXROLUpvdzU0bHRaMHFmTG5DOHEwN1FzVDdYSHVhTFhPM01NbmhtN1VPYQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "nitrogen",
+          "name": "Nitrogen",
+          "slug": "nitrogen",
+          "url": "/drugs/nitrogen/"
+        },
+        {
+          "type": "indication",
+          "name": "common wart",
+          "keyword": "warts",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "315f7eccad05",
+      "title": "NYC Hepatitis B Cases Fall 16% in 2025",
+      "published": "2026-12-08T16:54:00+00:00",
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMk9iWG51RmdBWFJqb0RTRUJsdGxMbzhTVGNiX0JFUk9zbzZHazlFOUxiRjVXWHczODUxNS15SkdKOU03S0hGcXVfbnl2c1ZnVENWX3VEb252LTFlbHl6LW9Nd2lONjVySlpUd21mQkhxNk5nMmJydXZDeXd0R21NWXRJYWkxSGxteEZGcUtKc0dNbXVj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis B",
+          "keyword": "hepatitis b",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "cbf5da09a506",
+      "title": "NYC sees first decline in chronic hepatitis B cases in five years: report",
+      "published": "2026-12-08T16:44:56+00:00",
+      "sources": [
+        {
+          "name": "PIX11",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVdIcEwtdWU5aWtHOVFFR1c2cFBOWEtiMWxLUkY2cTI2bVN4dnVTOVBGc1p5X2p3OGpHenB2eWRMR2JVRE5kZjBjbC14cnlPd2paYXp4aUE2NHdla1BfbW9fOEF2QVdDdmVtLWJYNDJyRlhEZWxkTUlQQXdQRzlxNTNHc0RjOXBqUENZU0Zmc1dFSjB6ZGR1ZkNHQldaM2lPUi10UjZEVXlIMkHSAbABQVVfeXFMTXNwNGw0Y2dOcTQ1aXJFd0RZdWNja3R2SnNSNXk2ajhfQXBOTlJCYWFqUzI0Q1Jlb2x6SGJ6QnlKY05xUDloTmR0Nk05cjFJSGRRQUJ3RzRjaGpNQ2tlcVBBYkRfeWYxc1g2SFh4WjVCbE1WdUJyckp6RHJiZUdlVFNMLWh5REVVbFZIQWNvUEdjblBFUWd4LVhGZzVjWGVIaEREc2I1cXFObENWbmhLTFQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis B",
+          "keyword": "hepatitis b",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f1ed89572a5a",
+      "title": "Michigan health officials tracking chickenpox cases, exposure in Tuscola County - CBS News",
+      "published": "2026-12-08T16:29:00+00:00",
+      "sources": [
+        {
+          "name": "CBS News",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSmpnc3N5YkMzTktuNmtRcHJHMW1tdXJmSURJZndYaFdhZE1yZFpibHdNazhCYXlXWlVsM3Jqa2syakUwTHJSS3RteDVlRmtYd1JzY3loT2RUdlZzdFlnUXNyTjdSLWtISHU3NXZ4TVVlbHFOQzN4X1g2Y3B1RzFqZmswLWhJelIt?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a6ee4a0dba40",
+      "title": "Chronic hypertension and leptomeningeal collateral circulation in acute ischemic stroke",
+      "published": "2026-12-08T12:22:42+00:00",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b571eab13122",
+      "title": "Craig Mack Cause of Death: Bad Boy Rapper Died of HIV/AIDS at 47, Death Certificate Revealed",
+      "published": "2026-12-08T06:44:39+00:00",
+      "sources": [
+        {
+          "name": "www.mcgoo.com.au",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZlpVNTJqbmdwTHRLMFRnTW5CalNOVlk5ZGhTbjFGRnp5UWZwQU93Wk4zamViU054UW01UGQwQU01dXhxeFBJRVZncm9sN2hxOEl6elJNU2ZzeXY3eUxaR3ZEdXZhX1lCQURYOW82bXd3bWFsSkhXWUV5dGd2Z1ZQMFZXTXFsVDlzVncxdU01QWFWMWhMUHRCS1ZpUUpuYThrWExNR2YxVklVWlVndW9QaXBQdnJycUU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV infection",
+          "keyword": "AIDS",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "80f3d4642cc8",
+      "title": "Diabetes Complications: 3 Bathroom Items That Raise the Risks of Ear Infections, Burns and Foot Ulcers",
+      "published": "2026-12-08T02:00:00+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX0tBRzB2TTdoNFJZdktCdlR2VkJUdzI4NS1Semd5V0lkTmpsNHpibHIxSy1lT0E3SFgyc25CX09pV3FVRmw3dWFqcWJ6bDB1cWpCc1lsdFl0OG5BelgxTW1uMlM4UXFvWTAtbzlqZW1SUnJ3bFhZcTRXSWVKUGFJLTdxMFRqcFJMTHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "322b695ac917",
+      "title": "Free health screening uncovers silent heart attack, puts patient on road to recovery - American Hospital Association",
+      "published": "2026-12-07T22:06:45+00:00",
+      "sources": [
+        {
+          "name": "American Hospital Association",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTEs0OHdfcmx5cXdlbWdGM3g5QlNpSmk1TWNITXdOcjNmMnFNLWJYWVN2ZGFndnBST0NwbUR3T0k0UnluV0JQX2xYbFVzck9panFVSFlPUlJvY3dqVmFEa20tT0diMlI4b09lWVBNbHFYd0RtZDhOeGNZcjdscWUxYWVvZTlkWXl4eEo4eTRoZnk0dWhaS0V1TTZSOXhDc1Z5Z1BRWWVjc2Vhbmwwb2lydDFtdDBQM1pxZnllbl9KbFNtYXB1RXBGZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "heart attack",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "53f64dbe2d78",
+      "title": "Vasomotor rhinitis",
+      "published": "2026-12-07T12:46:50+00:00",
+      "sources": [
+        {
+          "name": "CMAJ.ca",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1la1lyWHFUNGlERTB1RTlpQmplZFJtN3ZmbVQ1N0V3Zks5WVBTNkVQcDJuV2UwdXZBWEhxclpZUzFGbU44TWtwektJOUFMOGRnTmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "rhinitis",
+          "keyword": "rhinitis",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "911f1e474196",
+      "title": "Medical news update December 7th: Skin cancer detected from small bruise around fingernail.",
+      "published": "2026-12-07T05:38:25+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ1hveTJZYUV1SFpmdDdUWmtMT1Raa3l0WHY5RUJPbUFpNHlDTnA0YlNhNVVnSHdMRC1lazBLd3VPRmk5LTFuT1labnRmb3dHYlUtMmRMV09VaTFieHlYR0tTMGRjQ2p5em9yWmxsVDRaUnItOXhqZVF4WXVmN0lkalU0czVJTjljTGp2cDJtbGo3SW5VbVN5bnZoMTJNYTZQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "64f1c65e0308",
+      "title": "Sleep apnea test signals flag heart failure without ECG in new study",
+      "published": "2026-12-06T19:19:15+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcHloX2FjUGdnNER2LVNsWjVIU3Nqc3JqOVdNYTE0MF9VN0lXWE9ocGZLVmtHeDFDRkxUWjVPNVo3SmUxQy10VTN0RXBRSlNqQkRNMmZycXl4Z25USVp6cGRuVkhJRnQ2M3VKVkJVZk5qWldOY1FzWGpqclE5RmJ5TmxSb0thZ0xpcno5SnJXSXl4MmUxYjJPMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "582862a364ca",
       "title": "A vascular mimic of a pineal tumor: pineal region cavernous malformation presenting with obstructive hydrocephalus",
@@ -540,31 +1141,6 @@
               "slug": "amylmetacresol",
               "name": "Amylmetacresol",
               "url": "/drugs/amylmetacresol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f1ed89572a5a",
-      "title": "Michigan health officials tracking chickenpox cases, exposure in Tuscola County - CBS News",
-      "published": "2026-12-08T16:29:00+00:00",
-      "sources": [
-        {
-          "name": "CBS News",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSmpnc3N5YkMzTktuNmtRcHJHMW1tdXJmSURJZndYaFdhZE1yZFpibHdNazhCYXlXWlVsM3Jqa2syakUwTHJSS3RteDVlRmtYd1JzY3loT2RUdlZzdFlnUXNyTjdSLWtISHU3NXZ4TVVlbHFOQzN4X1g2Y3B1RzFqZmswLWhJelIt?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chickenpox",
-          "keyword": "chickenpox",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
             }
           ]
         }
@@ -2390,31 +2966,6 @@
       ]
     },
     {
-      "id": "53f64dbe2d78",
-      "title": "Vasomotor rhinitis",
-      "published": "2026-12-07T12:46:50+00:00",
-      "sources": [
-        {
-          "name": "CMAJ.ca",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1la1lyWHFUNGlERTB1RTlpQmplZFJtN3ZmbVQ1N0V3Zks5WVBTNkVQcDJuV2UwdXZBWEhxclpZUzFGbU44TWtwektJOUFMOGRnTmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "rhinitis",
-          "keyword": "rhinitis",
-          "related_drugs": [
-            {
-              "slug": "cocaine",
-              "name": "Cocaine",
-              "url": "/drugs/cocaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f376b93fbd2f",
       "title": "Forecast for Histidine Tag (His-Tag) Antibody Market Indicates an 11.5% CAGR up to 2030",
       "published": "2026-12-07T12:02:38+00:00",
@@ -3359,25 +3910,6 @@
               "url": "/drugs/tretinoin/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "80f3d4642cc8",
-      "title": "Diabetes Complications: 3 Bathroom Items That Raise the Risks of Ear Infections, Burns and Foot Ulcers",
-      "published": "2026-12-08T02:00:00+00:00",
-      "sources": [
-        {
-          "name": "헬스조선",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX0tBRzB2TTdoNFJZdktCdlR2VkJUdzI4NS1Semd5V0lkTmpsNHpibHIxSy1lT0E3SFgyc25CX09pV3FVRmw3dWFqcWJ6bDB1cWpCc1lsdFl0OG5BelgxTW1uMlM4UXFvWTAtbzlqZW1SUnJ3bFhZcTRXSWVKUGFJLTdxMFRqcFJMTHc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
         }
       ]
     },

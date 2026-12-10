@@ -431,6 +431,16 @@ Source: [Stock Titan](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMTBve
 
 ---
 
+### [Medical news update December 7th: Skin cancer detected from small bruise around fingernail.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ1hveTJZYUV1SFpmdDdUWmtMT1Raa3l0WHY5RUJPbUFpNHlDTnA0YlNhNVVnSHdMRC1lazBLd3VPRmk5LTFuT1labnRmb3dHYlUtMmRMV09VaTFieHlYR0tTMGRjQ2p5em9yWmxsVDRaUnItOXhqZVF4WXVmN0lkalU0czVJTjljTGp2cDJtbGo3SW5VbVN5bnZoMTJNYTZQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ1hveTJZYUV1SFpmdDdUWmtMT1Raa3l0WHY5RUJPbUFpNHlDTnA0YlNhNVVnSHdMRC1lazBLd3VPRmk5LTFuT1labnRmb3dHYlUtMmRMV09VaTFieHlYR0tTMGRjQ2p5em9yWmxsVDRaUnItOXhqZVF4WXVmN0lkalU0czVJTjljTGp2cDJtbGo3SW5VbVN5bnZoMTJNYTZQ?oc=5)
+
+---
+
 ### [I found out I had incurable bowel cancer at 21 - you're never 'too young'](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzVWp5RUllMVBaS2JvRGxrTFpoQUtDNS1PR2dkY3JTMnBDMnhORWpUNERYQ3FMRjQ0Qi1XTDZkcjZocHFFaTRqbGJQV0ZQUEp2ckRhOFBJVC03VXc?oc=5)
 
 2026-12-06 <span class="news-indication-tag">cancer</span>
@@ -528,16 +538,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQXFFa2
 <span class="news-basis">Link: “carcinoma” → predicted indication “Ewing sarcoma” (L2)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdi13QTFOa2x1Nnl6X1k5OFMyWG53Mm5rZ244akxicHBEejRGTmVhTVFqZlNxamxfOXd3V25TaDg0bi1odlN0YnZJUHBsaFRDbGpYajdzM295Y3Z2eEJYclNTdjVXZUJUZkRwZXhaNFZYNW4tVFVCX09OYWltTm5SYWRNZmtsemNPQkxBcTFjYUJ0aFVhNjFaQl9NMFFya3A5N1I1YWVOTFpaQmVQUkREaERadm9MRGhkX2d2U3EzODlhRjQ?oc=5)
-
----
-
-### [Brazil's Lula has skin cancer surgery, Bolsonaro back to house arrest](https://news.google.com/rss/articles/CBMicEFVX3lxTE1sNVUxVmpzSWZkMUk0R3JlLU56TUZsa2t3YjRuVFNtdkJycmFmNFp1VHlfUmtfU09wVXEtQTJnYmlsN0VERmxYVVB4UXo3NnBMYzdJX2tmZElPbkFsdEhOM09QXy1DWGFOUXN3dklHeDM?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [RTE.ie](https://news.google.com/rss/articles/CBMicEFVX3lxTE1sNVUxVmpzSWZkMUk0R3JlLU56TUZsa2t3YjRuVFNtdkJycmFmNFp1VHlfUmtfU09wVXEtQTJnYmlsN0VERmxYVVB4UXo3NnBMYzdJX2tmZElPbkFsdEhOM09QXy1DWGFOUXN3dklHeDM?oc=5) · [Gulf News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQS2VpZ0cxNHRwN0pyUGlIcEFsNTRNbjdLbkRRdzRmSS1GcVBIM1JfdWdTV1gzaXR4NE9takJmUzlCNVJhQ2hkaktKTUxpeTRLYlpUYTA5M3pxYS1zQWFhQVNRZ1J2T1VubkRtMEtXV3dLcGdHdU9abEtfMUdHT2lLOHJIX2NrbDBwMHJkNThnZGdHeFlZSVQ2M2Z0OElWSGtVdjk0Q0tR0gG4AUFVX3lxTFAyQ0x1XzA3ZldyYkxtbGJDLS02c3RBUFVjcm1nVnI3OGhRTWR6cWEtUFdqdm9qdWhjUXFiOWljQlVHTHN4cDVxZkhHaF9LSmpiRjRwUW5URUEybDNJOER5Mko1Rl9JbjYxUkNtbkNYTU1JNHJSWWx2bVNUeDZ4Z2F4ZWp0RmNEUUo5Xzk0U3hhbWozbzJFM3VKeVVBS1NodTBhMUhQRHN0TmtwalgwZXB2YXRQQlA3MnA?oc=5)
 
 ---
 

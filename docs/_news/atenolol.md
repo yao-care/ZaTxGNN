@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atenolol. 5 predicted indications."
 permalink: /news/atenolol/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Atenolol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Atenolol?">
-<strong>Atenolol</strong> currently has <strong>14 news articles</strong>, with 5 predicted indications.
+<strong>Atenolol</strong> currently has <strong>17 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 <p><a href="{{ '/drugs/atenolol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (17)
 
 ### [Why Is Pulmonary Arterial Hypertension so Hard to Diagnose?](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdFF4ZENiWDJyOUZVT1hnQmZXYTVNWTRlbGxpVm1RODFmQmFIZTJ2OXBOZHI3TnpFek1JWmp1SHJJYjA4ZlZvRUhCNVhkUTNBV1Z4QWczcFYxSm9KWDg4WXdhelM1MjNjeW84Vnhmd3RNZDRMdmk3YThPLWFhVHNXMXZIcUhuTUFWLXJQU2Rpa3EyTW5WSDgxblJldzhMMkVQUGs5MA?oc=5)
 
@@ -46,6 +46,16 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdFF4ZENiWDJyOUZVT1hnQmZXYTVNWTRlbGxpVm1RODFmQmFIZTJ2OXBOZHI3TnpFek1JWmp1SHJJYjA4ZlZvRUhCNVhkUTNBV1Z4QWczcFYxSm9KWDg4WXdhelM1MjNjeW84Vnhmd3RNZDRMdmk3YThPLWFhVHNXMXZIcUhuTUFWLXJQU2Rpa3EyTW5WSDgxblJldzhMMkVQUGs5MA?oc=5)
+
+---
+
+### [James Caan Cause of Death: Heart Attack at 82](https://news.google.com/rss/articles/CBMiekFVX3lxTE5Edlo0eTVYTTZGREs3MDZyWTR1d2Iya2JfWnlpTFZMaEozdE5CNXV1U1RlQzNpUHRfYjFyd2pkQUF1QzlPa0xUSGpRVXNBUUdUeDExR0VsMURlWWNicW5fbXY3TFJHaGsxaENOTHlVNUxqaE8zQkhHNElB?oc=5)
+
+2026-12-09 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMiekFVX3lxTE5Edlo0eTVYTTZGREs3MDZyWTR1d2Iya2JfWnlpTFZMaEozdE5CNXV1U1RlQzNpUHRfYjFyd2pkQUF1QzlPa0xUSGpRVXNBUUdUeDExR0VsMURlWWNicW5fbXY3TFJHaGsxaENOTHlVNUxqaE8zQkhHNElB?oc=5)
 
 ---
 
@@ -69,6 +79,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQNTljTk
 
 ---
 
+### [Chronic hypertension and leptomeningeal collateral circulation in acute ischemic stroke](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5)
+
+2026-12-08 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5)
+
+---
+
 ### [A double-edged defect: Ventricular septal defect as a cause of severe pulmonary hypertension and a gate for left ventricular ablation | Skrzyńska-Kowalczyk | Polish Heart Journal (Kardiologia Polska) - Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxTE43b1ZibHVfRlIxSjl2UnBocnJOLWVBd21NS0xfYU96d2dvVk16aDdBb3pUTGQ2OXdlZk1uemdiWnd2NVJVN2w5NjVKaFNVSFliY1ZUSS1FenJraVVNNU5EOVBScHVXMGMxbExGMWtUNXVTMDB3bTM4OWlB?oc=5)
 
 2026-12-08 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
@@ -76,6 +96,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQNTljTk
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxTE43b1ZibHVfRlIxSjl2UnBocnJOLWVBd21NS0xfYU96d2dvVk16aDdBb3pUTGQ2OXdlZk1uemdiWnd2NVJVN2w5NjVKaFNVSFliY1ZUSS1FenJraVVNNU5EOVBScHVXMGMxbExGMWtUNXVTMDB3bTM4OWlB?oc=5)
+
+---
+
+### [Free health screening uncovers silent heart attack, puts patient on road to recovery - American Hospital Association](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTEs0OHdfcmx5cXdlbWdGM3g5QlNpSmk1TWNITXdOcjNmMnFNLWJYWVN2ZGFndnBST0NwbUR3T0k0UnluV0JQX2xYbFVzck9panFVSFlPUlJvY3dqVmFEa20tT0diMlI4b09lWVBNbHFYd0RtZDhOeGNZcjdscWUxYWVvZTlkWXl4eEo4eTRoZnk0dWhaS0V1TTZSOXhDc1Z5Z1BRWWVjc2Vhbmwwb2lydDFtdDBQM1pxZnllbl9KbFNtYXB1RXBGZw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [American Hospital Association](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTEs0OHdfcmx5cXdlbWdGM3g5QlNpSmk1TWNITXdOcjNmMnFNLWJYWVN2ZGFndnBST0NwbUR3T0k0UnluV0JQX2xYbFVzck9panFVSFlPUlJvY3dqVmFEa20tT0diMlI4b09lWVBNbHFYd0RtZDhOeGNZcjdscWUxYWVvZTlkWXl4eEo4eTRoZnk0dWhaS0V1TTZSOXhDc1Z5Z1BRWWVjc2Vhbmwwb2lydDFtdDBQM1pxZnllbl9KbFNtYXB1RXBGZw?oc=5)
 
 ---
 

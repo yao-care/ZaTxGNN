@@ -3,9 +3,9 @@ layout: default
 title: "warts (common wart) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about warts (common wart). 7 articles, 1 related drugs."
+description: "Health news about warts (common wart). 8 articles, 1 related drugs."
 permalink: /news/common-wart/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 ---
 
 # warts (common wart) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about warts (common wart)?">
-<strong>warts (common wart)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<strong>warts (common wart)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “warts” and lists the
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Children with common warts cleared them about 85 percent of the time under ordinary duct tape and only 60 percent of the time after liquid nitrogen freezing at a pediatric clinic in Washington state](https://news.google.com/rss/articles/CBMieEFVX3lxTE1hbEVGZUtfNzhVMTNhaGU3NmlkTkNsUlpTcTRJcE1DN1UxZGk5ZUF0QWpNYUNsRFAtTFk0SldNcEdMeFFRbERwQ0FMaHMtMXROLUpvdzU0bHRaMHFmTG5DOHEwN1FzVDdYSHVhTFhPM01NbmhtN1VPYQ?oc=5)
+
+2026-12-08
+
+Source: [EcoPortal.net](https://news.google.com/rss/articles/CBMieEFVX3lxTE1hbEVGZUtfNzhVMTNhaGU3NmlkTkNsUlpTcTRJcE1DN1UxZGk5ZUF0QWpNYUNsRFAtTFk0SldNcEdMeFFRbERwQ0FMaHMtMXROLUpvdzU0bHRaMHFmTG5DOHEwN1FzVDdYSHVhTFhPM01NbmhtN1VPYQ?oc=5)
+
+---
 
 ### [Boox Picco Review: This Is the Tiny E-Reader to Buy, Warts and All](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NYW5VQVNkTVp0ZXk1c3hDY1FTQzBMVEVzWXA2VEhYeFBka1dSdnhDRzFfRHhPNFg0MDM3ZjBWZUMxc2N4bFdBNVVrUDIyRzFsX1JoVTEwemphUlZZ?oc=5)
 

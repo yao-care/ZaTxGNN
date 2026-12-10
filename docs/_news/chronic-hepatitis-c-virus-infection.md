@@ -3,9 +3,9 @@ layout: default
 title: "hepatitis C (chronic hepatitis c virus infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis C (chronic hepatitis c virus infection). 3 articles, 2 related drugs."
+description: "Health news about hepatitis C (chronic hepatitis c virus infection). 5 articles, 2 related drugs."
 permalink: /news/chronic-hepatitis-c-virus-infection/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 ---
 
 # hepatitis C (chronic hepatitis c virus infection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis C (chronic hepatitis c virus infection)?">
-<strong>hepatitis C (chronic hepatitis c virus infection)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<strong>hepatitis C (chronic hepatitis c virus infection)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ This page brings together the latest health news about “hepatitis C” and lis
 </ul>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [Nobel laureate Michael Houghton joins HKBU to develop first preventive hepatitis C vaccine - China Labour Bulletin](https://news.google.com/rss/articles/CBMinwFBVV95cUxNMmFZa0g0YVRWTmhic3R1WWVvTk1nWkNXV3hfSHZiNVdXbHNURURuUTVkTThRS3ByNk16VGpRd0NQbXRRUDdleS13UGthQzRDWk1Dc19QRnN0dDBCSVNIcV9qWkdWc0dobzRpUGFZcEUxb3JYYzlSOGFmZVJZWkxMbVNyV2ZOaHZCWC1Idmx5NHJneTV6M0h4ejNBT1B4VVE?oc=5)
+
+2026-12-09
+
+Source: [China Labour Bulletin](https://news.google.com/rss/articles/CBMinwFBVV95cUxNMmFZa0g0YVRWTmhic3R1WWVvTk1nWkNXV3hfSHZiNVdXbHNURURuUTVkTThRS3ByNk16VGpRd0NQbXRRUDdleS13UGthQzRDWk1Dc19QRnN0dDBCSVNIcV9qWkdWc0dobzRpUGFZcEUxb3JYYzlSOGFmZVJZWkxMbVNyV2ZOaHZCWC1Idmx5NHJneTV6M0h4ejNBT1B4VVE?oc=5)
+
+---
+
+### [Abbott launches new hepatitis C screening test in India - ET HealthWorld](https://news.google.com/rss/articles/CBMiygFBVV95cUxPWnkycmtldFFsM0Y1dWpoMG5QMlhtcGQydnlfXzFmU21tWmhUVWxJR3ZUWm9LUm0zV05rcUdYV082STliMURodGZVQ1hTYU0yRGZGVVFlYmhFaWZVY1lGNWlSbm9Rd19wTHdHOFJfV2IwcEc3V0VNMG52NldMNmdmQWhGUURjWERtbkZPdFB3ZlEyLW1Hckh3UFRPc2FpOTlBbThWWkxnTnQtT3hqTUF6SjdJUWRKTE9XdVQ4VVE1QlZsZjBFcGtEbk1B0gHPAUFVX3lxTE83dzJTT3ZheVZvdkl1azMteDBGVFp1Nlh0emRVdlZKN3FBLVl1M3RPS0dpY3dHRlNsU2lsU2FubG9tdlF1WUljUWNDVzYtR3l5aFFiZkJqbkhCODVlTmw5YlFhVnpVVF84Y2JGdTRwQ2ZQRmhuX2lGMWI5clJkSmFrNkZRSFN4S2VDNkJYSzFWSFBzbGgwZDFybktOZ2twSGE0US1iei02S2wwRGVyeFdTdHFodE9ZTDNBV2JKWWc1dmhqckh3UGEtT0JmVE93cw?oc=5)
+
+2026-12-09
+
+Source: [ET HealthWorld](https://news.google.com/rss/articles/CBMiygFBVV95cUxPWnkycmtldFFsM0Y1dWpoMG5QMlhtcGQydnlfXzFmU21tWmhUVWxJR3ZUWm9LUm0zV05rcUdYV082STliMURodGZVQ1hTYU0yRGZGVVFlYmhFaWZVY1lGNWlSbm9Rd19wTHdHOFJfV2IwcEc3V0VNMG52NldMNmdmQWhGUURjWERtbkZPdFB3ZlEyLW1Hckh3UFRPc2FpOTlBbThWWkxnTnQtT3hqTUF6SjdJUWRKTE9XdVQ4VVE1QlZsZjBFcGtEbk1B0gHPAUFVX3lxTE83dzJTT3ZheVZvdkl1azMteDBGVFp1Nlh0emRVdlZKN3FBLVl1M3RPS0dpY3dHRlNsU2lsU2FubG9tdlF1WUljUWNDVzYtR3l5aFFiZkJqbkhCODVlTmw5YlFhVnpVVF84Y2JGdTRwQ2ZQRmhuX2lGMWI5clJkSmFrNkZRSFN4S2VDNkJYSzFWSFBzbGgwZDFybktOZ2twSGE0US1iei02S2wwRGVyeFdTdHFodE9ZTDNBV2JKWWc1dmhqckh3UGEtT0JmVE93cw?oc=5)
+
+---
 
 ### [More states nix barriers to hepatitis C cure — but many people still don’t get treated - The Miami Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxPR0d4OGRGVjI1U2NxUS13U2xFTmtBdWRjc20wd1Y0SHd1VVJRbmQ3T0w1dDYwcUFlanNEOV9DR2FGWmJuS3ZPUEI3dWRGbl9ONWxHY2JNcUYxbHFSWjlVX1Y2QTlTVWx5bEkxWVZwcm5mclg1Q1JOVjd2QUFydUhTWExvb1lqb1VXUDFCSkVhdmkwNTY4SElpTXZRUnBaOUVOTkYxdlNKS2YwZ0RqTURRRVp1bDUyaWtJOVNNWmZ1TC1ReXpCX3FPQ2ZhcWZoSWMwdzBmUjY2WVRqa0JudWhPYlMzLXZiaTVIQTF0QVZqQ0xfZlVJZE80WEhNXy1aR25HRG9PeDhlVjN0NlppZ2VaOURXeUPSAZoCQVVfeXFMT1VTaE5MMFRLdnVleFV0VkxCMHh6X1BiOXlXRC02T0F1N09lemQ5dFJ0NmNIdk9PV29Qa3VZaHZyYlloNWN2T3ctTkhPV3F5M2RZVEhmcnpSVURLSlM0Nm5SYUdaLVZwdFN1YTJrRUZmemxfM0pTVWo3NmZVODVvcU1rOEpDX0RLcGEyVTA0SVRhT0RveXhLUWJURkJRWFdxNllQTy1UVGlZQTJURUV3QnpDR0Z3RVhSQVhqdWVTWEhsc2lZTkRtd3M5V0QzblpnS2VSWDdOOUV2dEVUMHpUZjNUOVhiOVhVU0lQc3FjTUczV1YxeDBFREN6MUNsM2laVXNxU0pOQVRxOXRONWpwV1BtMG9WV05tNjNR?oc=5)
 

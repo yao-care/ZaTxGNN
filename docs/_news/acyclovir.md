@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,67 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (28)
+
+### [BIBB COUNTY, Ga. - Confirmed cases of chickenpox have been reported inside a Georgia law enforcement facility. The Bibb County Sheriff's Office says it's aware of confirmed cases of chickenpox within the Law Enforcement Center. Authorities say those affe](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Fa3JTaGdNU3V1bG52MFRESHZVdlpxNlktalJBV3N4N051amVpREFteTRZbXFfUkhqRGIyTWJjd2pqUm5TV21pTnM3eFpnMlI4MWc?oc=5)
+
+2026-12-10 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
+
+Source: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Fa3JTaGdNU3V1bG52MFRESHZVdlpxNlktalJBV3N4N051amVpREFteTRZbXFfUkhqRGIyTWJjd2pqUm5TV21pTnM3eFpnMlI4MWc?oc=5)
+
+---
+
+### [Chickenpox cases confirmed at Georgia jail](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGtSZzUzVFNKN05kU1pJREV1RDdQNWg2Yi1NRGs4SFFpeDQwN3NwMUFONGJhWkxlVHU5OWRxNjdRNUphS0U5d19XYWhQMDRLczNHcy1LZGFjeVZOV3VTeFI2RnloakZNNno2bXRSaG1xZWJYaUFWemhCOXJVOE1PUl9ObnowdHNaWGIyTkFHbXNGc1l1TDhiLVg5UjlTS24zdXVxM9IBuAFBVV95cUxPMG1rQXhYemRubDJkNmpfWXlnY1VrdE00M0djeFRpcmE0LWt0WGRqeGJsN2N5YV91Q0NaS0JtNVpsLWM1b2dHWkJmV3k5X01zUzVOck1XbFJDTTY2bWtsb1JhZWt5OE9mZUdpbllibWp6N0w0ZHRuODlhaXc4VmE3TkM1YlUzeWdOWUxPc0hpZ0dCWUtfWUdzZG9QN0MzRWRUa3dKR2tkYjlxQVpuUlpqRWY0bkdZLTRF?oc=5)
+
+2026-12-10 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
+
+Source: [WSB-TV](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGtSZzUzVFNKN05kU1pJREV1RDdQNWg2Yi1NRGs4SFFpeDQwN3NwMUFONGJhWkxlVHU5OWRxNjdRNUphS0U5d19XYWhQMDRLczNHcy1LZGFjeVZOV3VTeFI2RnloakZNNno2bXRSaG1xZWJYaUFWemhCOXJVOE1PUl9ObnowdHNaWGIyTkFHbXNGc1l1TDhiLVg5UjlTS24zdXVxM9IBuAFBVV95cUxPMG1rQXhYemRubDJkNmpfWXlnY1VrdE00M0djeFRpcmE0LWt0WGRqeGJsN2N5YV91Q0NaS0JtNVpsLWM1b2dHWkJmV3k5X01zUzVOck1XbFJDTTY2bWtsb1JhZWt5OE9mZUdpbllibWp6N0w0ZHRuODlhaXc4VmE3TkM1YlUzeWdOWUxPc0hpZ0dCWUtfWUdzZG9QN0MzRWRUa3dKR2tkYjlxQVpuUlpqRWY0bkdZLTRF?oc=5)
+
+---
+
+### [Bibb County Jail reports confirmed chickenpox cases at Law Enforcement Center - 41NBC News](https://news.google.com/rss/articles/CBMif0FVX3lxTE9NTmk3aDl3S0wybU14N3o1RVQwYTg4ZVFHajlWX2JPSFNyc2ViSXJ0eFlqNktjajlKUWZZWk5rZGJFVHo0cmJFQmRHcXdwZ1YzLXh6NUdsWXNuT2k2bHQ3WGZnd3JhajdJc1FZYzRBZkNBWlowZ1BMbV9CZWdXb2c?oc=5)
+
+2026-12-09 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
+
+Source: [41NBC News](https://news.google.com/rss/articles/CBMif0FVX3lxTE9NTmk3aDl3S0wybU14N3o1RVQwYTg4ZVFHajlWX2JPSFNyc2ViSXJ0eFlqNktjajlKUWZZWk5rZGJFVHo0cmJFQmRHcXdwZ1YzLXh6NUdsWXNuT2k2bHQ3WGZnd3JhajdJc1FZYzRBZkNBWlowZ1BMbV9CZWdXb2c?oc=5)
+
+---
+
+### [Chickenpox outbreak identified at the Bibb County Jail, sheriff's office says](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcGJHOHlLVHVkNWdLbXY0c2UwNkxabVNZcGlKVWZxRUZrazF4OWdJVld1S0NrX092a0l1MnlkLV9EMDhqRGxCbkhoV1YtY2dkTkE5ZWxFT3VabjB0dnpkd19IY0I1bjBPLTFsaUJpUl9zVXJvaGlBQ3FvX0xHcm9MRDc0WVJzVXM5MVVaVDN2ZHk0YmliVFFTZTZEZDYtYU15M3hNUEw4eVFpa2xmSXVxZ2x1LWxxU3A4b0Yxek0tZmRjSTVCWVFFdzlSTURLaEUtaFZSaHVmNjFsQzNMZXRQQkdTZU96QzBRbFNEag?oc=5)
+
+2026-12-09 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
+
+Source: [13WMAZ](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcGJHOHlLVHVkNWdLbXY0c2UwNkxabVNZcGlKVWZxRUZrazF4OWdJVld1S0NrX092a0l1MnlkLV9EMDhqRGxCbkhoV1YtY2dkTkE5ZWxFT3VabjB0dnpkd19IY0I1bjBPLTFsaUJpUl9zVXJvaGlBQ3FvX0xHcm9MRDc0WVJzVXM5MVVaVDN2ZHk0YmliVFFTZTZEZDYtYU15M3hNUEw4eVFpa2xmSXVxZ2x1LWxxU3A4b0Yxek0tZmRjSTVCWVFFdzlSTURLaEUtaFZSaHVmNjFsQzNMZXRQQkdTZU96QzBRbFNEag?oc=5)
+
+---
+
+### [Bibb County Sheriff s Office reports chickenpox cases inside the Law Enforcement Center](https://news.google.com/rss/articles/CBMiiwNBVV95cUxOZm1wN293UkZTLUNZckF4RmZWc2x2aVpoVFJUcGp0SGFPYU1McWhMN0Z4TkpQSHZrdUI5VldZR0toV0ttRWZpTHRUZ1pDZG1CMUVydDE4TzVDYzFjTUlRSXc3ZW5oOGNlQm9hS2VlVmd5cWxJbGYtYkNxeEJENVZ4aXdCRzB1S0RUa1B4djMtakJNaGMyM3poSnVXZXQ1VFE3MnlFOUFiUVpRQWtVSjM5YlVUeFI3RDlRWlRMQmVnWm9kcmNTYVJlX0s0MHJDc2pYUF9kMWgyNjJsREU2ZzRuNGVPVlBWR01qWkVaN2dsNmtEVlBKQnEtVWE4b1hZQWVsZmY2blhsNFJ0OEZMSmcxcl9jN3FTNGU1SjZraDhudTFTV1JkWC02TWk1M211MEJfeGJDSFVfU2JsdWlpdk42Nklmc1RMN3VpV3N0ZHczWHZTN3J2M3BvaU40TnBUTDluLTBPX09BM1poT0pXejRqVlZoR0w1OXp5NDZpVVoxdm5MbjhTWkhhV01Tdw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
+
+Source: [WGXA](https://news.google.com/rss/articles/CBMiiwNBVV95cUxOZm1wN293UkZTLUNZckF4RmZWc2x2aVpoVFJUcGp0SGFPYU1McWhMN0Z4TkpQSHZrdUI5VldZR0toV0ttRWZpTHRUZ1pDZG1CMUVydDE4TzVDYzFjTUlRSXc3ZW5oOGNlQm9hS2VlVmd5cWxJbGYtYkNxeEJENVZ4aXdCRzB1S0RUa1B4djMtakJNaGMyM3poSnVXZXQ1VFE3MnlFOUFiUVpRQWtVSjM5YlVUeFI3RDlRWlRMQmVnWm9kcmNTYVJlX0s0MHJDc2pYUF9kMWgyNjJsREU2ZzRuNGVPVlBWR01qWkVaN2dsNmtEVlBKQnEtVWE4b1hZQWVsZmY2blhsNFJ0OEZMSmcxcl9jN3FTNGU1SjZraDhudTFTV1JkWC02TWk1M211MEJfeGJDSFVfU2JsdWlpdk42Nklmc1RMN3VpV3N0ZHczWHZTN3J2M3BvaU40TnBUTDluLTBPX09BM1poT0pXejRqVlZoR0w1OXp5NDZpVVoxdm5MbjhTWkhhV01Tdw?oc=5)
+
+---
+
+### [Children with common warts cleared them about 85 percent of the time under ordinary duct tape and only 60 percent of the time after liquid nitrogen freezing at a pediatric clinic in Washington state](https://news.google.com/rss/articles/CBMieEFVX3lxTE1hbEVGZUtfNzhVMTNhaGU3NmlkTkNsUlpTcTRJcE1DN1UxZGk5ZUF0QWpNYUNsRFAtTFk0SldNcEdMeFFRbERwQ0FMaHMtMXROLUpvdzU0bHRaMHFmTG5DOHEwN1FzVDdYSHVhTFhPM01NbmhtN1VPYQ?oc=5)
+
+2026-12-08 <span class="news-drug-tag">Nitrogen</span> <span class="news-indication-tag">warts</span>
+
+<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
+
+Source: [EcoPortal.net](https://news.google.com/rss/articles/CBMieEFVX3lxTE1hbEVGZUtfNzhVMTNhaGU3NmlkTkNsUlpTcTRJcE1DN1UxZGk5ZUF0QWpNYUNsRFAtTFk0SldNcEdMeFFRbERwQ0FMaHMtMXROLUpvdzU0bHRaMHFmTG5DOHEwN1FzVDdYSHVhTFhPM01NbmhtN1VPYQ?oc=5)
+
+---
 
 ### [Single coronavirus protein triggers long COVID-like symptoms in female mice](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONEI5ZklJNFpsXzNnRjZIc042N2JFR19qT3JUOVFPMWp6V2ZKaE9KU1B2UUQwakpWZlNtVGxvazJBb1ctTEZRX3huWHlua1VTbVhlWmRUQ1p4VWFmTlZoQTFRZUxqT3FVM3BHU2YwV1BnbVE4NHlPVUwxM28zR1NHRzhHM19tckVrVy1NVHNiaTQ0V1I5ZVlXMTlacFhpcmlOS2luNFdwUGpYN2N1OVZsT2VfWVFvcHJYamhVc0Rpdkw?oc=5)
 

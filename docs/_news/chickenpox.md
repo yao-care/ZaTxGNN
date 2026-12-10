@@ -3,9 +3,9 @@ layout: default
 title: "chickenpox News"
 parent: Health News
 nav_exclude: true
-description: "Health news about chickenpox. 12 articles, 2 related drugs."
+description: "Health news about chickenpox. 17 articles, 2 related drugs."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # chickenpox News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about chickenpox?">
-<strong>chickenpox</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
+<strong>chickenpox</strong> currently has <strong>17 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,47 @@ This page brings together the latest health news about “chickenpox” and list
 </ul>
 </div>
 
-## Related News (12)
+## Related News (17)
+
+### [BIBB COUNTY, Ga. - Confirmed cases of chickenpox have been reported inside a Georgia law enforcement facility. The Bibb County Sheriff's Office says it's aware of confirmed cases of chickenpox within the Law Enforcement Center. Authorities say those affe](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Fa3JTaGdNU3V1bG52MFRESHZVdlpxNlktalJBV3N4N051amVpREFteTRZbXFfUkhqRGIyTWJjd2pqUm5TV21pTnM3eFpnMlI4MWc?oc=5)
+
+2026-12-10
+
+Source: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Fa3JTaGdNU3V1bG52MFRESHZVdlpxNlktalJBV3N4N051amVpREFteTRZbXFfUkhqRGIyTWJjd2pqUm5TV21pTnM3eFpnMlI4MWc?oc=5)
+
+---
+
+### [Chickenpox cases confirmed at Georgia jail](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGtSZzUzVFNKN05kU1pJREV1RDdQNWg2Yi1NRGs4SFFpeDQwN3NwMUFONGJhWkxlVHU5OWRxNjdRNUphS0U5d19XYWhQMDRLczNHcy1LZGFjeVZOV3VTeFI2RnloakZNNno2bXRSaG1xZWJYaUFWemhCOXJVOE1PUl9ObnowdHNaWGIyTkFHbXNGc1l1TDhiLVg5UjlTS24zdXVxM9IBuAFBVV95cUxPMG1rQXhYemRubDJkNmpfWXlnY1VrdE00M0djeFRpcmE0LWt0WGRqeGJsN2N5YV91Q0NaS0JtNVpsLWM1b2dHWkJmV3k5X01zUzVOck1XbFJDTTY2bWtsb1JhZWt5OE9mZUdpbllibWp6N0w0ZHRuODlhaXc4VmE3TkM1YlUzeWdOWUxPc0hpZ0dCWUtfWUdzZG9QN0MzRWRUa3dKR2tkYjlxQVpuUlpqRWY0bkdZLTRF?oc=5)
+
+2026-12-10
+
+Source: [WSB-TV](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGtSZzUzVFNKN05kU1pJREV1RDdQNWg2Yi1NRGs4SFFpeDQwN3NwMUFONGJhWkxlVHU5OWRxNjdRNUphS0U5d19XYWhQMDRLczNHcy1LZGFjeVZOV3VTeFI2RnloakZNNno2bXRSaG1xZWJYaUFWemhCOXJVOE1PUl9ObnowdHNaWGIyTkFHbXNGc1l1TDhiLVg5UjlTS24zdXVxM9IBuAFBVV95cUxPMG1rQXhYemRubDJkNmpfWXlnY1VrdE00M0djeFRpcmE0LWt0WGRqeGJsN2N5YV91Q0NaS0JtNVpsLWM1b2dHWkJmV3k5X01zUzVOck1XbFJDTTY2bWtsb1JhZWt5OE9mZUdpbllibWp6N0w0ZHRuODlhaXc4VmE3TkM1YlUzeWdOWUxPc0hpZ0dCWUtfWUdzZG9QN0MzRWRUa3dKR2tkYjlxQVpuUlpqRWY0bkdZLTRF?oc=5)
+
+---
+
+### [Bibb County Jail reports confirmed chickenpox cases at Law Enforcement Center - 41NBC News](https://news.google.com/rss/articles/CBMif0FVX3lxTE9NTmk3aDl3S0wybU14N3o1RVQwYTg4ZVFHajlWX2JPSFNyc2ViSXJ0eFlqNktjajlKUWZZWk5rZGJFVHo0cmJFQmRHcXdwZ1YzLXh6NUdsWXNuT2k2bHQ3WGZnd3JhajdJc1FZYzRBZkNBWlowZ1BMbV9CZWdXb2c?oc=5)
+
+2026-12-09
+
+Source: [41NBC News](https://news.google.com/rss/articles/CBMif0FVX3lxTE9NTmk3aDl3S0wybU14N3o1RVQwYTg4ZVFHajlWX2JPSFNyc2ViSXJ0eFlqNktjajlKUWZZWk5rZGJFVHo0cmJFQmRHcXdwZ1YzLXh6NUdsWXNuT2k2bHQ3WGZnd3JhajdJc1FZYzRBZkNBWlowZ1BMbV9CZWdXb2c?oc=5)
+
+---
+
+### [Chickenpox outbreak identified at the Bibb County Jail, sheriff's office says](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcGJHOHlLVHVkNWdLbXY0c2UwNkxabVNZcGlKVWZxRUZrazF4OWdJVld1S0NrX092a0l1MnlkLV9EMDhqRGxCbkhoV1YtY2dkTkE5ZWxFT3VabjB0dnpkd19IY0I1bjBPLTFsaUJpUl9zVXJvaGlBQ3FvX0xHcm9MRDc0WVJzVXM5MVVaVDN2ZHk0YmliVFFTZTZEZDYtYU15M3hNUEw4eVFpa2xmSXVxZ2x1LWxxU3A4b0Yxek0tZmRjSTVCWVFFdzlSTURLaEUtaFZSaHVmNjFsQzNMZXRQQkdTZU96QzBRbFNEag?oc=5)
+
+2026-12-09
+
+Source: [13WMAZ](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcGJHOHlLVHVkNWdLbXY0c2UwNkxabVNZcGlKVWZxRUZrazF4OWdJVld1S0NrX092a0l1MnlkLV9EMDhqRGxCbkhoV1YtY2dkTkE5ZWxFT3VabjB0dnpkd19IY0I1bjBPLTFsaUJpUl9zVXJvaGlBQ3FvX0xHcm9MRDc0WVJzVXM5MVVaVDN2ZHk0YmliVFFTZTZEZDYtYU15M3hNUEw4eVFpa2xmSXVxZ2x1LWxxU3A4b0Yxek0tZmRjSTVCWVFFdzlSTURLaEUtaFZSaHVmNjFsQzNMZXRQQkdTZU96QzBRbFNEag?oc=5)
+
+---
+
+### [Bibb County Sheriff s Office reports chickenpox cases inside the Law Enforcement Center](https://news.google.com/rss/articles/CBMiiwNBVV95cUxOZm1wN293UkZTLUNZckF4RmZWc2x2aVpoVFJUcGp0SGFPYU1McWhMN0Z4TkpQSHZrdUI5VldZR0toV0ttRWZpTHRUZ1pDZG1CMUVydDE4TzVDYzFjTUlRSXc3ZW5oOGNlQm9hS2VlVmd5cWxJbGYtYkNxeEJENVZ4aXdCRzB1S0RUa1B4djMtakJNaGMyM3poSnVXZXQ1VFE3MnlFOUFiUVpRQWtVSjM5YlVUeFI3RDlRWlRMQmVnWm9kcmNTYVJlX0s0MHJDc2pYUF9kMWgyNjJsREU2ZzRuNGVPVlBWR01qWkVaN2dsNmtEVlBKQnEtVWE4b1hZQWVsZmY2blhsNFJ0OEZMSmcxcl9jN3FTNGU1SjZraDhudTFTV1JkWC02TWk1M211MEJfeGJDSFVfU2JsdWlpdk42Nklmc1RMN3VpV3N0ZHczWHZTN3J2M3BvaU40TnBUTDluLTBPX09BM1poT0pXejRqVlZoR0w1OXp5NDZpVVoxdm5MbjhTWkhhV01Tdw?oc=5)
+
+2026-12-09
+
+Source: [WGXA](https://news.google.com/rss/articles/CBMiiwNBVV95cUxOZm1wN293UkZTLUNZckF4RmZWc2x2aVpoVFJUcGp0SGFPYU1McWhMN0Z4TkpQSHZrdUI5VldZR0toV0ttRWZpTHRUZ1pDZG1CMUVydDE4TzVDYzFjTUlRSXc3ZW5oOGNlQm9hS2VlVmd5cWxJbGYtYkNxeEJENVZ4aXdCRzB1S0RUa1B4djMtakJNaGMyM3poSnVXZXQ1VFE3MnlFOUFiUVpRQWtVSjM5YlVUeFI3RDlRWlRMQmVnWm9kcmNTYVJlX0s0MHJDc2pYUF9kMWgyNjJsREU2ZzRuNGVPVlBWR01qWkVaN2dsNmtEVlBKQnEtVWE4b1hZQWVsZmY2blhsNFJ0OEZMSmcxcl9jN3FTNGU1SjZraDhudTFTV1JkWC02TWk1M211MEJfeGJDSFVfU2JsdWlpdk42Nklmc1RMN3VpV3N0ZHczWHZTN3J2M3BvaU40TnBUTDluLTBPX09BM1poT0pXejRqVlZoR0w1OXp5NDZpVVoxdm5MbjhTWkhhV01Tdw?oc=5)
+
+---
 
 ### [Michigan health officials tracking chickenpox cases, exposure in Tuscola County - CBS News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSmpnc3N5YkMzTktuNmtRcHJHMW1tdXJmSURJZndYaFdhZE1yZFpibHdNazhCYXlXWlVsM3Jqa2syakUwTHJSS3RteDVlRmtYd1JzY3loT2RUdlZzdFlnUXNyTjdSLWtISHU3NXZ4TVVlbHFOQzN4X1g2Y3B1RzFqZmswLWhJelIt?oc=5)
 
