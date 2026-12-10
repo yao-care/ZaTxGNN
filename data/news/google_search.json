@@ -1,7 +1,7 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-10T06:26:48.426511+00:00",
-  "count": 172,
+  "fetched_at": "2026-12-10T06:55:34.244343+00:00",
+  "count": 160,
   "queries": [
     "tailbone pain",
     "tardive dyskinesia",
@@ -64,7 +64,7 @@
     "vitamin K deficiency bleeding",
     "vitamin deficiency"
   ],
-  "failed": 0,
+  "failed": 2,
   "news": [
     {
       "id": "7c19a0e721c5",
@@ -225,7 +225,7 @@
     {
       "id": "05d1ce92fa3c",
       "title": "Why your hair is thinning and how to fix it - RTE.ie",
-      "published": "2026-12-09T19:51:37+00:00",
+      "published": "2026-12-10T06:36:24+00:00",
       "summary": "Why your hair is thinning and how to fix it&nbsp;&nbsp;RTE.ie",
       "sources": [
         {
@@ -795,19 +795,6 @@
       "query": "transverse myelitis"
     },
     {
-      "id": "fe14dce95e44",
-      "title": "Paralysed from chest, Malayali doctor refuses to give up, drives to hospital daily - Onmanorama",
-      "published": "2026-12-03T06:34:04+00:00",
-      "summary": "Paralysed from chest, Malayali doctor refuses to give up, drives to hospital daily&nbsp;&nbsp;Onmanorama",
-      "sources": [
-        {
-          "name": "Onmanorama",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTUNoUWpfV3ZmZzBPbTFRWl9uaWliWE5iVkxDbXR6SEhJR05FaWlEdWQ4TXd1TVhYU2tRc1JPNjVudXZaQWg0Zm1MQUxxZ1lIazdnYlhYSlhWNkJGM29uQTVRQV95elRnZUhldmVwWVJvUTJGNTljTHZ4R1VpdE1NYVJXNi1NWk9URHJuVE1xbnI4WWxYdTU0N0tkT0dRR3pnTllWYV9wV05KakR4QnEySGhZR1lOXzJmbURaM3VrUW5UbzFaZElsZTNrRWcweUMwVTdLMHE0UXZnWmhfX0N6TkJQS3dXTlJpZmc2Mm82czZndw?oc=5"
-        }
-      ],
-      "query": "transverse myelitis"
-    },
-    {
       "id": "ba2b0e7f7ba1",
       "title": "Haunting pickleball injuries around the world. - Vietnam.vn",
       "published": "2026-12-10T05:37:47+00:00",
@@ -832,58 +819,6 @@
         }
       ],
       "query": "trench mouth"
-    },
-    {
-      "id": "7a84b137fe67",
-      "title": "US judge criticized for comforting suspect in murder of Chinese chef. - Vietnam.vn",
-      "published": "2026-12-08T13:29:54+00:00",
-      "summary": "US judge criticized for comforting suspect in murder of Chinese chef.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU3lNNlp2bkpqUk9sOWRZbWw0bVRuc3RFNFNRZHpseXlCcUMxZTZ6UzFxc0RtNjRpUHFuU0ttUWtxMHNBWjYwVVMyNDNYNzVnRk9GbmRfbF93RWZKVDNMbHVwTmFLSHVaRTd1WmUwNVZQUFpaUVlkQzBHZzBxVUI5ZXJ6U0ltMnFPcmVnOVk3ck9LTVljN2VNcjNqcmJYSWluU3c?oc=5"
-        }
-      ],
-      "query": "trich"
-    },
-    {
-      "id": "99f98dc64d5f",
-      "title": "Svitolina is once again facing criticism. - Vietnam.vn",
-      "published": "2026-12-07T10:49:32+00:00",
-      "summary": "Svitolina is once again facing criticism.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xLXkyeDBBRGVoNmFHWW5tM3ItdHduLUlQdGFJOVkwX1lqNm0yRHBRaW1NcV9hN3podXotVkhYRE5xYkdqRnhJeG5TeUlNTFdWOHJwZk5WQ3N5U3RpMlhndUd3?oc=5"
-        }
-      ],
-      "query": "trich"
-    },
-    {
-      "id": "541056bf8ed8",
-      "title": "Pochettino criticizes the Premier League after Yoro's injury. - Vietnam.vn",
-      "published": "2026-12-06T05:28:48+00:00",
-      "summary": "Pochettino criticizes the Premier League after Yoro's injury.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdjdOYnZMcHhwamlUU3JLd1hUNnpBUkx6ak5Vdjd5b0E3cDdIdF90QVFHWHRHMVJETXdkM0l5UFpWLXdDQVByenJPMF8wSUx5d0ROYXZFT3hWT3RrVXBqY0xuVjJjd0RUUm41aHkwZ2M5RU9IUlF4ZGZnbnNPdnBqeHBsamg1Zkl0V2xCMXdjbw?oc=5"
-        }
-      ],
-      "query": "trich"
-    },
-    {
-      "id": "8b45e5d1a871",
-      "title": "Who teaches vocational courses in Ea Kly? - Vietnam.vn",
-      "published": "2026-12-03T07:48:16+00:00",
-      "summary": "Who teaches vocational courses in Ea Kly?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtaGxLc19ZSzd1bXJxWi1VSThPSWpJMUZTSkFIVk1rVUtSSUNrdXJjUlJDY1E0YWFGR3I2SVdfS3A3bnlwQWpWcHVEYXp3NnNMLWU1YjMtWWZFSi1WZjRlZG9oRThIQQ?oc=5"
-        }
-      ],
-      "query": "trich"
     },
     {
       "id": "bc92cad3acd4",
@@ -933,19 +868,6 @@
         {
           "name": "openPR.com",
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPa0JsRjkteWNnbGJYUmUzWEZNeHZsNU5lUjRuRUNianM0VlVuT3NqdnVxZXpNZUdyTllJT3NSeXRGaHpPOWpGeU42Z2JaVU1zYlRWY010VUJ4dWJma2ZQNWtwQlJSajlrN0ZGNV9ZNTVzS1EwZnZOZkxKamgwb1VWNkdEenhCYndNaHhHNUpjb0o0dWZqOTNRZUF3?oc=5"
-        }
-      ],
-      "query": "trigeminal neuralgia"
-    },
-    {
-      "id": "6a143cefa594",
-      "title": "Brain treatment tech hailed for non-invasive options - Starts at 60",
-      "published": "2026-12-08T19:00:49+00:00",
-      "summary": "Brain treatment tech hailed for non-invasive options&nbsp;&nbsp;Starts at 60",
-      "sources": [
-        {
-          "name": "Starts at 60",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONjlMVHNEbXRLMk5qM1BPa2t0RmY1aUd6MUlkb2VrVTczaWJzX3QzM1FwdXhDT3l6SDJHbVlnc3NyVkc3MU9odHNCdWF1UTRDU2dKVTM5ZXpVUXdhaGUzeEc4eGJPMGdHTDZZTUF6VDhmUGR5UDc4YjllMmlYb2xHOVdNS2VYa0JYMEF2aVpvQi1UQQ?oc=5"
         }
       ],
       "query": "trigeminal neuralgia"
@@ -1016,14 +938,14 @@
       "query": "trigeminal neuralgia"
     },
     {
-      "id": "126539266f78",
-      "title": "Treating Acoustic Neuroma with Gamma Knife - Valley Health System",
-      "published": "2026-12-04T17:50:54+00:00",
-      "summary": "Treating Acoustic Neuroma with Gamma Knife&nbsp;&nbsp;Valley Health System",
+      "id": "da3202563d4d",
+      "title": "The Valley Gamma Knife Center - Valley Health System",
+      "published": "2026-12-04T17:14:23+00:00",
+      "summary": "The Valley Gamma Knife Center&nbsp;&nbsp;Valley Health System",
       "sources": [
         {
           "name": "Valley Health System",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNODdZU3d2LVFudlozMlRiUUlqbklPcU9uZHpiS3VFWlJQSUdBdjQ1WDV6UWhvbDl2UEZTMHdRTEx6Nk5rUEpuMmtHN3JyMUlsZENyempVOEZZV2J5S0Q5SnVrVXhmVzAtdGNFczQySlF1NWRIdEVvcEdVaGVCN1lLUA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nb2lmc3pJRmNNU1QzalpnbjQxMjM2NlNjODFpZGdKVTZHUGx1bHRFZDBXMGFCdlRHSGUzU3NnYVcyZVEyWmxlelNHU2lwaGtzLWJ5aUw1UnlxWkFYSm5ldzc4MWo2X1VjTXhsMzZ6eU0?oc=5"
         }
       ],
       "query": "trigeminal neuralgia"
@@ -1211,14 +1133,14 @@
       "query": "typhoid"
     },
     {
-      "id": "4ee7b460aa36",
-      "title": "Unsafe water killed more than a million people in one year, figures reveal - Yahoo",
+      "id": "bd8bd952bef3",
+      "title": "Unsafe water killed more than a million people in one year, figures reveal - AOL.com",
       "published": "2026-12-08T17:19:58+00:00",
-      "summary": "Unsafe water killed more than a million people in one year, figures reveal&nbsp;&nbsp;Yahoo",
+      "summary": "Unsafe water killed more than a million people in one year, figures reveal&nbsp;&nbsp;AOL.com",
       "sources": [
         {
-          "name": "Yahoo",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVnJqV0NTaHdoS2tVeWdYZ2pxMmNFZXZ5bmwwZzJFMXZPMDcxRUxkc3J4NG9iUlFnNDlpYXJVb3RLekllV1UyU2lveFUxN2dqdktKZHlNQzJJOGJMY0RmNHowQkd2TUhZdC1wZkVlQ05GNmxmcjU1SkFsQWYyak92MkJyemZWZ1RKdHVCekNtNnlWOFE?oc=5"
+          "name": "AOL.com",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY214M3JGSDJLUDFEWUg0eVE1MXVNSkw5SXVzZGY2eFM2ajNDWU1BYUM5ZWNTcTl2NVhOTjc2alhDNDZNUTdPUVJvdEYtS1ctb012aUtaY3J2SER3M0FVUWNuWHRKTjRFTnd3RWNMbWRTcTF1MENudWs1ODRGN2lRTzZR?oc=5"
         }
       ],
       "query": "typhoid"
@@ -1289,110 +1211,6 @@
       "query": "typhoid"
     },
     {
-      "id": "3b2f7a42cbf2",
-      "title": "Betty Jane McMahan Obituary (2026) - Sevierville, TN - Citizen Tribune - Legacy",
-      "published": "2026-12-07T22:26:35+00:00",
-      "summary": "Betty Jane McMahan Obituary (2026) - Sevierville, TN - Citizen Tribune&nbsp;&nbsp;Legacy",
-      "sources": [
-        {
-          "name": "Legacy",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNVdHNlNrbWhQcmRkck03eEo5Q3JMUXFzOTN2cjRtZ0xySWpOb2Yxb2lQXzdJQnl2SFBkY2ZTRkZVYnVibUhnV09VR0xheVNqQmVhOGNGM0lfcFhLbVgyRGhZWmExSUFNQkk2V1J0SjZ4N3hYc2l4LWtYcC04SEJvdzZXMy1HRWVZeF9iQU00dGduMm9KM3RubkxpOXM?oc=5"
-        }
-      ],
-      "query": "typhoid fever"
-    },
-    {
-      "id": "108a0afce393",
-      "title": "A man returning from the Democratic Republic of the Congo is being tested for Ebola in Australia / Authorities say the risk to the population remains low - Informat.ro",
-      "published": "2026-12-07T10:28:19+00:00",
-      "summary": "A man returning from the Democratic Republic of the Congo is being tested for Ebola in Australia / Authorities say the risk to the population remains low&nbsp;&nbsp;Informat.ro",
-      "sources": [
-        {
-          "name": "Informat.ro",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUm1oVFpKakVYc0J0djItRVBvMEU1SW1KellJX2EwREpSa3ItZTUzRUppSXY2VVBZYVE5LXJjUEdScFFwMXdmQ2pFcHZQaVE4QmpsaWUwRzRSZnJEOWtOUGpSSlNTcWhrNWNkM2FxeGNYRXIxTVpfdG42cGJfUEdfTlo4VUgyak1wcEZoRzZPUHNqQkg3eGNLdlRQNkRQdXF3QkkyTW5ncTBtMV9pSDcw?oc=5"
-        }
-      ],
-      "query": "typhoid fever"
-    },
-    {
-      "id": "8b95975bae9d",
-      "title": "What would Australia’s first Ebola case mean? Do we have a plan? - The Conversation",
-      "published": "2026-12-07T03:13:00+00:00",
-      "summary": "What would Australia’s first Ebola case mean? Do we have a plan?&nbsp;&nbsp;The Conversation",
-      "sources": [
-        {
-          "name": "The Conversation",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzVJSkJWN3ZqMThFMTZHcVZIbmRrUjZiYVFLUHVmT2VoOFFLVXJEN2lVNE16Tk9XVVdoVHpHVXptRHlwVG1menBaVDBYNW56NGYyTnFhamxzUGFqdndBVUFjZlVEbmJucHJORnItR2hOanM0cHhYbzQ2TlFuU2ZJSS11dWQ2Q3ZFb3E4NnUwX0gtSnl1YXY5enBmS00?oc=5"
-        }
-      ],
-      "query": "typhoid fever"
-    },
-    {
-      "id": "f71b942f8cf6",
-      "title": "DoH logs recent dengue, typhoid fever cases’ uptick - Daily Tribune",
-      "published": "2026-12-06T14:50:52+00:00",
-      "summary": "DoH logs recent dengue, typhoid fever cases’ uptick&nbsp;&nbsp;Daily Tribune",
-      "sources": [
-        {
-          "name": "Daily Tribune",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT052SThvLXRzOEpfYWhwY3NoTlpQczFzRmtlV3NUa0lwMl95Uk1EdUMyT0tNOFNwWlVwMEd0dW5aZHY3MUpTZmpYUGFPV0lQdmhhT01XdVVlOGVhTktsdzUwYjVuc2tYbU5NNzRHbzdtLTlOUHFNQm1zWlpza2JIZjJhZEhWbktzRlNv?oc=5"
-        }
-      ],
-      "query": "typhoid fever"
-    },
-    {
-      "id": "144e24d4bfb5",
-      "title": "Dengue cases rise by 3%, DOH flags 35 areas for heightened surveillance - Daily Tribune",
-      "published": "2026-12-06T02:17:21+00:00",
-      "summary": "Dengue cases rise by 3%, DOH flags 35 areas for heightened surveillance&nbsp;&nbsp;Daily Tribune",
-      "sources": [
-        {
-          "name": "Daily Tribune",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeEREY00wLW1ia3NWRXZ0Y1Y4bVl6YzZHLWpVQ051YURfancyZHVzYUFWTEZ3RU5JVWtIdzZhM3MzQ3JNOWVuRHVOeDBKaUlNcllrVXF2YVlEQm8wOHpkMmE5Q25FSEhKT3MtNWxvdjBMc3VWbXBBejRuNHpJNmNSOXlSNVBrMGxSanY4elRib3JLUGtGR1N2M2pyX2kxdHg1bmxMQm5R?oc=5"
-        }
-      ],
-      "query": "typhoid fever"
-    },
-    {
-      "id": "fc9238854ceb",
-      "title": "AICM hosting music industry sessions - Gympie Today",
-      "published": "2026-12-05T18:15:21+00:00",
-      "summary": "AICM hosting music industry sessions&nbsp;&nbsp;Gympie Today",
-      "sources": [
-        {
-          "name": "Gympie Today",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ08zOWhvV0ZZUGdLUDJlZ1lnMWhFOFpZdHdKRHVqTGo0UzJXMHJueGNHbF9FTGpUUXZJNVQ5Z3F3emo3YUJyUUotU3dReUhteEhCSnBmQ05WMFVyYThFTlpVeUU2ZjdCeHZ5MUxFLVdCc2oxMFU2Z3NrMEwxUG9vRzBkOFVlVkRkNVpOSnBaXzFwQnM?oc=5"
-        }
-      ],
-      "query": "typhoid fever"
-    },
-    {
-      "id": "0e02f02ac6b7",
-      "title": "Orta Christine Stelling LAZAR - The Press Democrat",
-      "published": "2026-12-03T22:19:04+00:00",
-      "summary": "Orta Christine Stelling LAZAR&nbsp;&nbsp;The Press Democrat",
-      "sources": [
-        {
-          "name": "The Press Democrat",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYnFkZkJ4Z0dHaW00b1N4ZFNpbWNKQlFZNlliMjZFTU0xcVI4VGEzeEpfeE1lSlpkeEJfWk95cUZUaDFrSTZJTTA2eXN2OEtuQ0JMVVMzajBwZU9LanBwNlRyVm1wclVHSHluQ1NwYzUzb0l0cTVXNW1PX0NoMVNoZVpiNlJmdUEzeWMxVlZR?oc=5"
-        }
-      ],
-      "query": "typhoid fever"
-    },
-    {
-      "id": "bfbfe24c2105",
-      "title": "Acute gastroenteritis cases hike logged - Daily Tribune",
-      "published": "2026-12-03T14:11:00+00:00",
-      "summary": "Acute gastroenteritis cases hike logged&nbsp;&nbsp;Daily Tribune",
-      "sources": [
-        {
-          "name": "Daily Tribune",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLWFljSXh1OUxDY2FWeE5MdWVXSDR5YmhTRUxYTGtWc1MxdERIN0Fqa2Z4NDJJT2RwblRwYXJVSy1DcXBtWWUtWlgyVFY5VGxwX3h0V0J0MThsenpIYi1MTkctOHlaU29QLWNpYlNIT0ZBWkpJczcyY0NQRDJtdw?oc=5"
-        }
-      ],
-      "query": "typhoid fever"
-    },
-    {
       "id": "f370da40d72c",
       "title": "Specialist urges health checks before and after pregnancy - Khmer Times",
       "published": "2026-12-06T17:24:48+00:00",
@@ -1414,19 +1232,6 @@
         {
           "name": "Bioengineer.org",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc0RSV29Gc2pTNjZJdTVMbEQ2dzEtUldPaHRXRUI1R0o2VENWS190N0JrQ2NZQk1JeWRyWVdyb0lkX2RZLUoxOV9JOGJUdjhyRkpVVUt1ZC1feTBkT0g4ZVFMLUM5ZEtSQXl4WU9GWHgzblVHb0hxMU5UakNDcmZ2MVBuQ0VFNThuYU1mU1pyb2NaX2pubzNGWkJSazhwWmtWN0U2YzU1SGdiTEhabGg0ZnB2dmRUXzJl?oc=5"
-        }
-      ],
-      "query": "uveitis"
-    },
-    {
-      "id": "35479d38f54c",
-      "title": "Q&A: Common feline eye conditions, medication risks, and glaucoma emergencies - DVM360",
-      "published": "2026-12-09T22:20:01+00:00",
-      "summary": "Q&amp;A: Common feline eye conditions, medication risks, and glaucoma emergencies&nbsp;&nbsp;DVM360",
-      "sources": [
-        {
-          "name": "DVM360",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZGpEY29NMEpDYVpLRzB4QVYxZHUzRFR5TmpLZkY4Z1RiRzhaSHBmNm1pMXYzUWhkZEE2bmpHeW5xV3B1V0llV0NaT25JM2hydlR2MTVxMVZHbUE4b2hNYVR6eWtFRVM5TjIwY1lCbTRPRUxZamd3UkFHejExZFZqX1hudkhtaU5QSWZ5WXNMemJES19JS3VOem01Z2pwMg?oc=5"
         }
       ],
       "query": "uveitis"
@@ -1536,6 +1341,19 @@
       "query": "uveitis"
     },
     {
+      "id": "333c828661e0",
+      "title": "Systemic Sarcoidosis Without Classical Biochemical or Thoracic Features: A Case of Renal, Cutaneous, and Ocular Involvement - Cureus",
+      "published": "2026-12-07T12:30:50+00:00",
+      "summary": "Systemic Sarcoidosis Without Classical Biochemical or Thoracic Features: A Case of Renal, Cutaneous, and Ocular Involvement&nbsp;&nbsp;Cureus",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNWXpJNGdJNFc4dlJOMXRabFRQWU1SdEpoYmNDSjhDV1pwNU5pWVZlT09scFJPTTMtUExxTmFLZ1ZMRFZZbUVSbzF3QXRJYmdVaUd4LUNEQkU5RXU3Vy05VFZTUHhwNXFtQ2o4UGZIWFZVb29VT3hNMWhJcnFBQVhZYnRwQW12cHl0dC1sRmhxRjM5TWJDWWR5OHR2cXI3Qlg4WnhpQVpWOFJqMC1YTmxMRDdlakUxaEFzQjFGTWVZbG1BdVdZMWMyV200OTdCdGJhUXNFMzRVTmhLbjV3ZFFGckNHVFZEbTdRb1FTek1QYU5xMjcya1NtNFhsRU9mTEtaUGxPelQ4SVM1dw?oc=5"
+        }
+      ],
+      "query": "uveitis"
+    },
+    {
       "id": "e41f07fc8898",
       "title": "11 Foods and Supplements That Can Improve Your Vaginal Health - Health.com",
       "published": "2026-12-07T08:00:00+00:00",
@@ -1557,6 +1375,19 @@
         {
           "name": "Medical Dialogues",
           "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTEFzZXZhUmtvelpRRUQ2ZXN1VnBqaXRLWmwyVWtSS1o4cDNLajQ4cFRyNm9vMEtkUnFqcHFnVEw4NS0xQWNxWGItYk9XQTdyYlBXRHFROFVZTF9ZcE4zZ3NkZGp4NFItak9hNnl3YTVFWERfb19WQmZEZ25oWFVnZXVwN1VibHdIdXd6amRLOEN0bEoyS00tRmRZZHVOamhRYllzSEo4amlHWGxsLXVlUXJjS2VMdnY1R1hmWGQ2RGswSkYzekRhWGVWWExHMHlVUWtBdmZ3N2Y2N0dva1NQckpuMmVEWHlwUy1PaGd5T3BvS2VGMzdz0gH8AUFVX3lxTFBEQmxnWlFxMTZuT0ZyZk1Oc2oxR1RyZ29tcVpIeHpiNXB1THJjY05Wd1ZVd0VncmNyYjcxU3E4cFA2MXJnUV9QU29sbloxb0JjT0cyMjR0Ul9hVkpvQkJ5djVxYVRVMlBkUTd5WFBoZ2RibE1GeW5SUlR2b2MyOFNvalV4MDJOM0t4QnFIQ2hudDJqeGVDLWx0LVlRcE1NT0JranVXM0R6dmw1ZjhQTnlNbG85OUNBMTZxZDZkNzRKZE53VFRRSnAwUkVhN3pLOXNpT3lLOXl2OVBfZlQ5M3NLQTRZNVdnNDJFQTlPek5jTnh0WWVQVlpVTVpsRw?oc=5"
+        }
+      ],
+      "query": "vaginal atrophy"
+    },
+    {
+      "id": "5e249ee4dbd2",
+      "title": "Intrarosa - Pharmacy Times",
+      "published": "2026-12-04T19:18:00+00:00",
+      "summary": "Intrarosa&nbsp;&nbsp;Pharmacy Times",
+      "sources": [
+        {
+          "name": "Pharmacy Times",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xczBFNWNtMGVUaThTdnBXZjR6LWprSF9zT0l1U1hRdXZtcjdYdGl5X1RQOE5KS2FxYzlmX29GbUROb3BnV1ZzTmhaaGYyMXlTc2pOY0RXVQ?oc=5"
         }
       ],
       "query": "vaginal atrophy"
@@ -1908,6 +1739,19 @@
         {
           "name": "Bioengineer.org",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM3kxMlQ0QlprTEdhVXRZazJRb0V3bExua1JnWWFWU2phbEwwc0NCWkxFNzVIeE1HSUVNVnhlWjBMNjNkMmNPMVR5TWUzZDY3bEY2a3dPUGV1d1V3ZnJyMkx6NG9VNS1mUlF5c1A3b3ZWbGFfSDJycWFEd3EzYzkwZWlKbVVwZ0x0MUltcGp2MGM3ZU94bm15b3preXphczRVZzR2el9wUW03YnhO?oc=5"
+        }
+      ],
+      "query": "vernal keratoconjunctivitis"
+    },
+    {
+      "id": "b34fc50469b6",
+      "title": "Slum children face worrying burden of eye conditions - Bangalore Mirror",
+      "published": "2026-12-06T00:30:00+00:00",
+      "summary": "Slum children face worrying burden of eye conditions&nbsp;&nbsp;Bangalore Mirror",
+      "sources": [
+        {
+          "name": "Bangalore Mirror",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOM25OcUl6Z1VjRndMSlZlNzBzdm0tSy1JQjRIYWhaODl5aXZ3YzRDMUwtZGhLb08yc01HcGVXWkxUTDhlOWdBWF9uaS1tMG1oMGhPTDN1MGpDM2x6cDB4cUF6YWpVRVhtUWhfZTRDRWdvMUQ0RU55QTVuNDRUem9VOC1GbDBHTDZ2ZFBtX1BpWUJfTUR3STVwTHlLZFFVTzBRR1hidnB0cUE2ak9HcmRKYnM3RW1Ob3o2bldEU2JTQ08xSkFOMWMxVVFYS2VMcjTSAdQBQVVfeXFMTm43bzhFSFdUWVpzNHEtVDFVOXhSd3hNRkM0eTU1Q2lwX012TWFtcnZ0TTA3WVd4Y3A3eVlnMHNSenRVenVjV09rZzZzMmx6V2Y5WnFlcGRUM2xzSEMxbWUxSkExajd3Ylk3UEtzR0NtNEhzMzNHdGFDc09uVG5MN3ktc2FOUGRtVVNjTHdaSERXOVNremgyV2hOdlQyd0xsaldQNER2Q0pFTE1SZUxOUWJ5d19vSXN4allFNHVSUzRIdnN4R3RGd0l6cXZzSEY2QVlxUkU?oc=5"
         }
       ],
       "query": "vernal keratoconjunctivitis"

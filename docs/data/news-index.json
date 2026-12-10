@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T06:28:21.287238+00:00",
+  "generated": "2026-12-10T06:57:11.471896+00:00",
   "count": 685,
   "news": [
     {
@@ -269,25 +269,6 @@
               "url": "/drugs/amylmetacresol/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "35479d38f54c",
-      "title": "Q&A: Common feline eye conditions, medication risks, and glaucoma emergencies",
-      "published": "2026-12-09T22:20:01+00:00",
-      "sources": [
-        {
-          "name": "DVM360",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZGpEY29NMEpDYVpLRzB4QVYxZHUzRFR5TmpLZkY4Z1RiRzhaSHBmNm1pMXYzUWhkZEE2bmpHeW5xV3B1V0llV0NaT25JM2hydlR2MTVxMVZHbUE4b2hNYVR6eWtFRVM5TjIwY1lCbTRPRUxZamd3UkFHejExZFZqX1hudkhtaU5QSWZ5WXNMemJES19JS3VOem01Z2pwMg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "glaucoma",
-          "related_drugs": []
         }
       ]
     },
@@ -835,31 +816,6 @@
       ]
     },
     {
-      "id": "f71b942f8cf6",
-      "title": "DoH logs recent dengue, typhoid fever cases’ uptick - Daily Tribune",
-      "published": "2026-12-06T14:50:52+00:00",
-      "sources": [
-        {
-          "name": "Daily Tribune",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT052SThvLXRzOEpfYWhwY3NoTlpQczFzRmtlV3NUa0lwMl95Uk1EdUMyT0tNOFNwWlVwMEd0dW5aZHY3MUpTZmpYUGFPV0lQdmhhT01XdVVlOGVhTktsdzUwYjVuc2tYbU5NNzRHbzdtLTlOUHFNQm1zWlpza2JIZjJhZEhWbktzRlNv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "typhoid fever",
-          "keyword": "typhoid fever",
-          "related_drugs": [
-            {
-              "slug": "vancomycin",
-              "name": "Vancomycin",
-              "url": "/drugs/vancomycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "786fad8e277b",
       "title": "Insomnia in Psychiatric Patients Starts With the Differential and the Medication List - Psychiatric Times",
       "published": "2026-12-06T00:11:24+00:00",
@@ -1044,6 +1000,50 @@
               "slug": "risperidone",
               "name": "Risperidone",
               "url": "/drugs/risperidone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "35479d38f54c",
+      "title": "Q&A: Common feline eye conditions, medication risks, and glaucoma emergencies",
+      "published": "2026-12-09T22:20:01+00:00",
+      "sources": [
+        {
+          "name": "DVM360",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZGpEY29NMEpDYVpLRzB4QVYxZHUzRFR5TmpLZkY4Z1RiRzhaSHBmNm1pMXYzUWhkZEE2bmpHeW5xV3B1V0llV0NaT25JM2hydlR2MTVxMVZHbUE4b2hNYVR6eWtFRVM5TjIwY1lCbTRPRUxZamd3UkFHejExZFZqX1hudkhtaU5QSWZ5WXNMemJES19JS3VOem01Z2pwMg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f71b942f8cf6",
+      "title": "DoH logs recent dengue, typhoid fever cases’ uptick - Daily Tribune",
+      "published": "2026-12-06T14:50:52+00:00",
+      "sources": [
+        {
+          "name": "Daily Tribune",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT052SThvLXRzOEpfYWhwY3NoTlpQczFzRmtlV3NUa0lwMl95Uk1EdUMyT0tNOFNwWlVwMEd0dW5aZHY3MUpTZmpYUGFPV0lQdmhhT01XdVVlOGVhTktsdzUwYjVuc2tYbU5NNzRHbzdtLTlOUHFNQm1zWlpza2JIZjJhZEhWbktzRlNv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "typhoid fever",
+          "keyword": "typhoid fever",
+          "related_drugs": [
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
             }
           ]
         }
