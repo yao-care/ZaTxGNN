@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Duloxetine. 10 predicted indications."
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Duloxetine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Carly Simon says she suffers from ‘depression, anxiety, and apathy’ amid Parkinson’s battle - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WZi1fcGxGT0p2Q3hicHYzOWxrREUtOHh0ZmtKSnoxcGFHZVBXazJDekhnV0M2dDY3QS1wbHhqVGZFanByOXFoc0xBOE00NElPQVJv?oc=5)
+
+2026-12-10 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication; “anxiety” → original (approved) indication</span>
+
+Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WZi1fcGxGT0p2Q3hicHYzOWxrREUtOHh0ZmtKSnoxcGFHZVBXazJDekhnV0M2dDY3QS1wbHhqVGZFanByOXFoc0xBOE00NElPQVJv?oc=5)
+
+---
 
 ### [GH’s Maurice Benard Stopped Mid-Sentence Over Two Words About Anxiety - General Hospital Tea](https://news.google.com/rss/articles/CBMiogFBVV95cUxQR2xTRHBieFJtcU82eTR6bnB2THFUT2drTjhmajMzYjNoOXgxX0VRMFBTWWRwZWJ4THV5OHRTZXZjTWQwN2RJUDBEYWRKeG56b1FhUV8zNW5rdWpSSnluOFJLdFhJXzc1MWRNV3M4V3ZOUmVwV1F3Z3pJYURhVGZRWVZnd29Zbm9aa05PbTA2QWtGS0JCWDdLRzdPQ2ZCSl9DRlE?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxQO
 <span class="news-basis">Link: “depression” → original (approved) indication; “anxiety” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRGtZTTNIN29JV0tQaXRKVlVZaXJONEk3Tnd1bk9YeHZPaG1PcHlTanhvQ0hxNUpVQ1NNY2NuZjJLOGhqY29aRWdNQXJLaEtlajNlQ2NMc0NyTDU3MGNHd3k0ejRIOGhXODhlRzI0aXlMNTd0WUp3Q21kbXlWanFoWm5DcmRVa2xDQ29iY2lsaUtZYmFYaHRNMHB3?oc=5)
-
----
-
-### [Sleep markers associated with cognitive decline in anxiety and insomnia cohort](https://news.google.com/rss/articles/CBMipgFBVV95cUxQS3ZXa1pIci1lTHBibnpwUlE0YTFaQllxOENvZm9MUFY5VE5oX1FQQnZxNG9CSHRuUjduY2ZBVWZvUEppRS0xSk8zSnN6dGhmY3EtY3VpTlgxTUhaVmJ0OWxtNkJVblMwemJMQWEyOW10VzZXem9KZWdSVUdZTE1BZHc5bnBwZW5ldEhzeHpaNDJfTDhHaE1xTUl3aFFlMmN3YUNqSGZ3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">insomnia</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQS3ZXa1pIci1lTHBibnpwUlE0YTFaQllxOENvZm9MUFY5VE5oX1FQQnZxNG9CSHRuUjduY2ZBVWZvUEppRS0xSk8zSnN6dGhmY3EtY3VpTlgxTUhaVmJ0OWxtNkJVblMwemJMQWEyOW10VzZXem9KZWdSVUdZTE1BZHc5bnBwZW5ldEhzeHpaNDJfTDhHaE1xTUl3aFFlMmN3YUNqSGZ3?oc=5)
 
 ---
 

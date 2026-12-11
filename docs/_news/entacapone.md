@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Entacapone?">
-<strong>Entacapone</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Entacapone</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Entacapone with the latest h
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>PLA2G6-associated neurodegeneration</li>
 <li>Rasmussen subacute encephalitis</li>
-<li>myelitis</li>
+<li class="indication-matched">myelitis<span class="indication-tag">📰 myelitis</span></li>
 <li>paralysis agitans, juvenile, of Hunt</li>
 <li>transaldolase deficiency</li>
 <li>lethal infantile mitochondrial myopathy</li>
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Entacapone with the latest h
 <p><a href="{{ '/drugs/entacapone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (8)
+
+### [Simultaneous Lung and Central Nervous System Involvement in Aquaporin-4-Positive Neuromyelitis Optica Spectrum Disorder (NMOSD): A Case of Organizing Pneumonia With Optic Neuritis and Myelitis](https://news.google.com/rss/articles/CBMizAJBVV95cUxOcUpWVXptNTBkM1lkMVl0RXppanRrbTYzMGxYLV9JT2diaTZkcGs5LVlOX2NGaDdib2VRSWRreEoyS0lpUzdxSEhaS0hLcnZOc0N1RS0xdTRLSF9TTm9HMF83b1J3WVJoNnJLR1hUUWNFRHB5T2J4TnQyUkY3VjNTbnlQUHhyeG5xNS1UZGhmQktnc2xWLS1jakFPc2p4bURTUUJqQVZ0SDhwV1hKbndXd2FBR0F1VU9HOVdLNDFIUkJsZWxxQXBsZkJGMnZVSS1sRGNqQXloUlNNQ2ZheXZBX3lDcUdTNlM3R0NHYlU3QVB4SVczOHFUQ2I1TmRlYlRjdE9NR0dTMXBVbzc1ZUxrMWNIVEZQbHZEaW9ab0J1d2t3SDJFRFNUZ1o5eWFDV2FxUmhqcjh4Wkk5YlZkS0RZeFlYNXF2TVFDc1Z2MA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">myelitis</span>
+
+<span class="news-basis">Link: “myelitis” → predicted indication “myelitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMizAJBVV95cUxOcUpWVXptNTBkM1lkMVl0RXppanRrbTYzMGxYLV9JT2diaTZkcGs5LVlOX2NGaDdib2VRSWRreEoyS0lpUzdxSEhaS0hLcnZOc0N1RS0xdTRLSF9TTm9HMF83b1J3WVJoNnJLR1hUUWNFRHB5T2J4TnQyUkY3VjNTbnlQUHhyeG5xNS1UZGhmQktnc2xWLS1jakFPc2p4bURTUUJqQVZ0SDhwV1hKbndXd2FBR0F1VU9HOVdLNDFIUkJsZWxxQXBsZkJGMnZVSS1sRGNqQXloUlNNQ2ZheXZBX3lDcUdTNlM3R0NHYlU3QVB4SVczOHFUQ2I1TmRlYlRjdE9NR0dTMXBVbzc1ZUxrMWNIVEZQbHZEaW9ab0J1d2t3SDJFRFNUZ1o5eWFDV2FxUmhqcjh4Wkk5YlZkS0RZeFlYNXF2TVFDc1Z2MA?oc=5)
+
+---
+
+### [Is multiple system atrophy the same as Parkinson's? No, but MSA is often mistaken for it at first](https://news.google.com/rss/articles/CBMitwFBVV95cUxQakNpck9xOUlIa1ZUWlBnazQ3WDQ0cjNOb25yS08tQVVadDI2d3VuR3ZZTklGaVhEa1dvYkI5QTlQX1ZOUHBKcEg0bGsxVkR2ckw0c094eVBFdlRSSkc5Tzl0ODRUVkFBZjd6QWtEYW04c1hDNnpPajVaQkx5RERub0thbENKVm9LOTd5aVFYNVdWM050NzloOEsxaDlPYTR4ZktmRTNILUwwSlZEeWZ1R0JNU0M3T3M?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Parkinson's</span> <span class="news-indication-tag">multiple system atrophy</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMitwFBVV95cUxQakNpck9xOUlIa1ZUWlBnazQ3WDQ0cjNOb25yS08tQVVadDI2d3VuR3ZZTklGaVhEa1dvYkI5QTlQX1ZOUHBKcEg0bGsxVkR2ckw0c094eVBFdlRSSkc5Tzl0ODRUVkFBZjd6QWtEYW04c1hDNnpPajVaQkx5RERub0thbENKVm9LOTd5aVFYNVdWM050NzloOEsxaDlPYTR4ZktmRTNILUwwSlZEeWZ1R0JNU0M3T3M?oc=5)
+
+---
+
+### [Carly Simon, 'You're So Vain' singer, opens up about Parkinson's diagnosis](https://news.google.com/rss/articles/CBMiigFBVV95cUxPS2FsTTdBMmwyaENydUFWVWgtVWZLZ2pOTnp0WEswRFFsSlpTOXhZWnE3VDl1SHZWTlgtcVpobDg1NWgta0ZLUkdYZW95MWhvcnBZM3diOXJNcjVkWTlweGlmSjZKZTlKOEhGR2loR2NIUHZ1MTFEWnpZV0QxTi1fVW5mOVlHcEMxZVE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [KMBC](https://news.google.com/rss/articles/CBMiigFBVV95cUxPS2FsTTdBMmwyaENydUFWVWgtVWZLZ2pOTnp0WEswRFFsSlpTOXhZWnE3VDl1SHZWTlgtcVpobDg1NWgta0ZLUkdYZW95MWhvcnBZM3diOXJNcjVkWTlweGlmSjZKZTlKOEhGR2loR2NIUHZ1MTFEWnpZV0QxTi1fVW5mOVlHcEMxZVE?oc=5)
+
+---
+
+### [Talking Sleep | Treating Sleep Disorders in Parkinson Disease - American Academy of Sleep Medicine | AASM](https://news.google.com/rss/articles/CBMigwFBVV95cUxPaTVGMklldkhJYTh6c1FMdnc1RGtoWHo5ZlN6b2hKVWFCTm1handlYVNYTmpweUM4Wm1WekhITk91UjVyOUZSVWtNTjVwOURXUkNNeFZBeUJ1UnpTU2xvQkZGLWl3dXQzbnpQdzVDRjk2eFJ3UjlXNTRxajdyeGJQeWhPVQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">parkinson disease</span>
+
+<span class="news-basis">Link: “parkinson disease” → original (approved) indication</span>
+
+Source: [American Academy of Sleep Medicine | AASM](https://news.google.com/rss/articles/CBMigwFBVV95cUxPaTVGMklldkhJYTh6c1FMdnc1RGtoWHo5ZlN6b2hKVWFCTm1handlYVNYTmpweUM4Wm1WekhITk91UjVyOUZSVWtNTjVwOURXUkNNeFZBeUJ1UnpTU2xvQkZGLWl3dXQzbnpQdzVDRjk2eFJ3UjlXNTRxajdyeGJQeWhPVQ?oc=5)
+
+---
 
 ### ['Star Trek,' 'X-Men' star Patrick Stewart dies at 86 after 'brief' battle with Alzheimer's, Lewy body dementia - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMikwFBVV95cUxQRzJLNHp6alVSZlVLOFkwSnJ2RHlzckk2cVkwTXF6S1ZVVF92WFdmSlFYUTY0eE82VTZjUDVNakRDT3BzX1BhaEI1QnZxNjI2MGFzODk5OTNXWlpMVDZDa3RHZmRnQVZSNEU0Z2pBRnFTRjVadWlScTd2WTdDdmRKRlNha21wN0tZbmV6YnhrMUpwUzDSAZgBQVVfeXFMT0xOem51Znpvd3JDUHhWQ1JrNlhsVFdRdlFlbUw5QTZwdG1PTEFRakpNdjJhYlZFN01aV2lpVDdOZ2JhYk5pWWFzeEtGaHRud3Q4OTBKUDhWUVdWa190d0NuNVlQUXFqSnhwNkVoZGptZlVSY29Wd2U4SlhYcmVyY002elA1bkFOcThQZVlhWElKRGJ3V3dhWU4?oc=5)
 
@@ -51,6 +91,16 @@ This page combines the AI-predicted indications for Entacapone with the latest h
 <span class="news-basis">Link: “lewy body dementia” → predicted indication “Lewy body dementia” (L5)</span>
 
 Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMikwFBVV95cUxQRzJLNHp6alVSZlVLOFkwSnJ2RHlzckk2cVkwTXF6S1ZVVF92WFdmSlFYUTY0eE82VTZjUDVNakRDT3BzX1BhaEI1QnZxNjI2MGFzODk5OTNXWlpMVDZDa3RHZmRnQVZSNEU0Z2pBRnFTRjVadWlScTd2WTdDdmRKRlNha21wN0tZbmV6YnhrMUpwUzDSAZgBQVVfeXFMT0xOem51Znpvd3JDUHhWQ1JrNlhsVFdRdlFlbUw5QTZwdG1PTEFRakpNdjJhYlZFN01aV2lpVDdOZ2JhYk5pWWFzeEtGaHRud3Q4OTBKUDhWUVdWa190d0NuNVlQUXFqSnhwNkVoZGptZlVSY29Wd2U4SlhYcmVyY002elA1bkFOcThQZVlhWElKRGJ3V3dhWU4?oc=5)
+
+---
+
+### [Lightheadedness May Affect Real-World Walking Activity in People With Parkinson's - Cleveland Clinic](https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFZqTkhIWE5WWHBBSGFMbjNMYlBaMF93ZTFyc09nU1VjZlFZdUVzcjg5M2xfdmM2eEo0X3BtWE4zb3B2QzAwSWpQRXlqWkI1V09QOF9YY3NMN2tBaFdjTkVGSUtRMFd2VDl2U0h4VldWb2VDeGt3eU9lRGp1Q0ZTN2ItU0FuZ0RvNnBvemtPT2g4YmhQakgxQ1gwazRTejdUV2JoYktwODVOV3B1QXRHQnlXSm51TWp0bVZjRA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [Cleveland Clinic](https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFZqTkhIWE5WWHBBSGFMbjNMYlBaMF93ZTFyc09nU1VjZlFZdUVzcjg5M2xfdmM2eEo0X3BtWE4zb3B2QzAwSWpQRXlqWkI1V09QOF9YY3NMN2tBaFdjTkVGSUtRMFd2VDl2U0h4VldWb2VDeGt3eU9lRGp1Q0ZTN2ItU0FuZ0RvNnBvemtPT2g4YmhQakgxQ1gwazRTejdUV2JoYktwODVOV3B1QXRHQnlXSm51TWp0bVZjRA?oc=5)
 
 ---
 

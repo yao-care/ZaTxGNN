@@ -84,6 +84,26 @@ Source: [www.marketscreener.com](https://news.google.com/rss/articles/CBMi5gFBVV
 
 ---
 
+### [FDA Approves Atomoxetine Oral Solution for ADHD - Drug Topics](https://news.google.com/rss/articles/CBMihgFBVV95cUxOanR0NXZIbk1XX2ZhdEdiWHVMY2tpbk93R2dQS2p4Q3J1TjlMOUU1d1M2UWlKaUQxNG9pelJ1d1Vsc0t0cVdPbkp2dndxVlV2VllnSnZuWHpCeWRZVGtkZEhuV1RVbm1xQ1FjS1dGajZlTEFOYm4xUGZqbFJFcVlTR0ZlVVZ3UQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Drug Topics](https://news.google.com/rss/articles/CBMihgFBVV95cUxOanR0NXZIbk1XX2ZhdEdiWHVMY2tpbk93R2dQS2p4Q3J1TjlMOUU1d1M2UWlKaUQxNG9pelJ1d1Vsc0t0cVdPbkp2dndxVlV2VllnSnZuWHpCeWRZVGtkZEhuV1RVbm1xQ1FjS1dGajZlTEFOYm4xUGZqbFJFcVlTR0ZlVVZ3UQ?oc=5)
+
+---
+
+### [FDA Approves Atomoxetine Oral Solution Arayhu for ADHD - Pharmacy Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMmVlWm8yODFDeXNIS3Z0UnZmNTJlMFUzUlhKaXlPcVV1TFZyWktwOFJTRkgwTHFTTFcxbDREQVpmLWlMcU5xRWxEcjNnWUlIazUzOE5xNldPQ3lzV3owNmlWbWZLSGs4U25yRnRIWVUxbkJ3a09SZlVCQXZTQ0ZCb055d1FyRUNoc01IUWQ4WW4zeGs?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMmVlWm8yODFDeXNIS3Z0UnZmNTJlMFUzUlhKaXlPcVV1TFZyWktwOFJTRkgwTHFTTFcxbDREQVpmLWlMcU5xRWxEcjNnWUlIazUzOE5xNldPQ3lzV3owNmlWbWZLSGs4U25yRnRIWVUxbkJ3a09SZlVCQXZTQ0ZCb055d1FyRUNoc01IUWQ4WW4zeGs?oc=5)
+
+---
+
 ### [Only ADHD Symptoms Consistently Predict Mind Wandering in Non-Clinical Sample](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZDY01NNUx4U1l5TTF0TUNLcnVPS0hzN29lbzRJM0dpODJnMHZGVGVBNjNfZURkV185Y3E5UkduYlprekh4UUQ3a1dtb0VobF9qenNhdnU5MEY0VU1seWpJNVJLcXV4VEF3T1dLeTlWSjV0ZFJOWnBpX0hMY3FrcnpTSERPcm1vZldCaFpKU0dpOEdkU1R3Ty1sNkZsQkJTYmR6bQ?oc=5)
 
 2026-12-07 <span class="news-indication-tag">ADHD</span>
@@ -521,26 +541,6 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMipwFBVV95cUx
 <span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQS3ZXa1pIci1lTHBibnpwUlE0YTFaQllxOENvZm9MUFY5VE5oX1FQQnZxNG9CSHRuUjduY2ZBVWZvUEppRS0xSk8zSnN6dGhmY3EtY3VpTlgxTUhaVmJ0OWxtNkJVblMwemJMQWEyOW10VzZXem9KZWdSVUdZTE1BZHc5bnBwZW5ldEhzeHpaNDJfTDhHaE1xTUl3aFFlMmN3YUNqSGZ3?oc=5)
-
----
-
-### [Tylenol During Pregnancy Autism/ADHD Lawsuit | Update 2026 - Sokolove Law](https://news.google.com/rss/articles/CBMiYkFVX3lxTE11dzNDdEdOcnN6Z1kycVZqS3lIS2J2MVdPbnNXSkIwdU5ZZnd0bW1kU1VjYWo3dWMwa3ZHb0lqYmk4SjNHVXY1ZjZMMm9ocXp5ZTdoNjI2UnBKemNURG1CODV3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Sokolove Law](https://news.google.com/rss/articles/CBMiYkFVX3lxTE11dzNDdEdOcnN6Z1kycVZqS3lIS2J2MVdPbnNXSkIwdU5ZZnd0bW1kU1VjYWo3dWMwa3ZHb0lqYmk4SjNHVXY1ZjZMMm9ocXp5ZTdoNjI2UnBKemNURG1CODV3?oc=5)
-
----
-
-### [Analysis of the Attention Deficit Hyperactivity Disorder (ADHD) Apps Market Reveals Major Growth Prospects](https://news.google.com/rss/articles/CBMilwFBVV95cUxOY0p2NHZJN0hXN1R0dEhSVFhpSjk0Rm0yNHhCVEVEcTUwYTdjTmg0SHlhclc2Z0pDLWNMbl9rUmlsc2xQc2ozSWhuY2piekZuLVVPWFhEYnNLTDFwbmVpSXJ3UDNvdk5CR3A2MTJhZGpXNkg1ZW5TNFlKUnd6cTN4cVlsc1BaM3lXRXdYd0JFVmpqWFlVR21j?oc=5)
-
-2026-12-01 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxOY0p2NHZJN0hXN1R0dEhSVFhpSjk0Rm0yNHhCVEVEcTUwYTdjTmg0SHlhclc2Z0pDLWNMbl9rUmlsc2xQc2ozSWhuY2piekZuLVVPWFhEYnNLTDFwbmVpSXJ3UDNvdk5CR3A2MTJhZGpXNkg1ZW5TNFlKUnd6cTN4cVlsc1BaM3lXRXdYd0JFVmpqWFlVR21j?oc=5)
 
 ---
 

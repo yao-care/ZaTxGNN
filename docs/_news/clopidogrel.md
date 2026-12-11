@@ -30,16 +30,68 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 <li>migraine with brainstem aura</li>
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
 <li class="indication-matched">osteoarthritis<span class="indication-tag">📰 arthritis</span></li>
-<li class="indication-matched">tendinitis<span class="indication-tag">📰 tendinitis</span></li>
+<li>tendinitis</li>
 <li>idiopathic granulomatous myositis</li>
 <li>myositis fibrosa</li>
-<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid</span></li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 inflammatory arthritis</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [Migraine and Smoking Each Raise Premature Stroke Risk, Danish Study Finds, With Highest Risk in Women With Both](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzY0ZmNfWVd3bE01VE81eXM1WmR0YVU2bl9qT3BaQ2taZjlaNW1jbTlNYk52eU5PWENMX3JnaUZ1OWNVVFg2OUZCVDZRZ2E4WmhWSHotVHFDN2RZaDVFWC1PcnVPT1AxajVFQzAzUjBfZ1VsX3Bkcm1zYUdwRjRKZ3lCS3FHRm9pOGxQdXJn?oc=5)
+
+2026-12-11 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzY0ZmNfWVd3bE01VE81eXM1WmR0YVU2bl9qT3BaQ2taZjlaNW1jbTlNYk52eU5PWENMX3JnaUZ1OWNVVFg2OUZCVDZRZ2E4WmhWSHotVHFDN2RZaDVFWC1PcnVPT1AxajVFQzAzUjBfZ1VsX3Bkcm1zYUdwRjRKZ3lCS3FHRm9pOGxQdXJn?oc=5)
+
+---
+
+### [University of Utah-born migraine lens technology receives FDA authorization](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMjNvdGdPNnNUQ2RDT20tSlRYUmtETEIwU3NOblQwWV9rZ01YY0lJV3U1VVFVQlNGOXJPSGU2cGxhSUpGLXhxeVJrSUZSMGdCVElrTmEtNmtkX3BwSHIwbkdoTkN3a2xUSjJjNXo1Q1BhSlo5eVhleUpPdktwQ1NjbFQ2aklmalJfOS1VU3ZTYy1BOWdLUTlYYWhLYkY3eWI2T2psakdVWEJTZS1xcDEzaUdR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [KSL](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMjNvdGdPNnNUQ2RDT20tSlRYUmtETEIwU3NOblQwWV9rZ01YY0lJV3U1VVFVQlNGOXJPSGU2cGxhSUpGLXhxeVJrSUZSMGdCVElrTmEtNmtkX3BwSHIwbkdoTkN3a2xUSjJjNXo1Q1BhSlo5eVhleUpPdktwQ1NjbFQ2aklmalJfOS1VU3ZTYy1BOWdLUTlYYWhLYkY3eWI2T2psakdVWEJTZS1xcDEzaUdR?oc=5)
+
+---
+
+### [Dr. Egilius Spierings Challenges New Migraine Recommendations: 'Migraine Care Has Already Outgrown These Guidelines' - Kitsap Sun](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMDdFZ3BkVUxrRXFnbWFXc1JlSVZaRExOY3V1ZjNlbHhkMEVuNXpaZlBFSG5Gcl9mUHlza0MyeGtjMWVhUDl4d0hJX2JENENGM2t2RnVPNThfeTdoZkllVHFCbDNXRmhfTFRFaVFGXzJpTEpJVHhObmJOYm9kNndhelNLS1VLMzV0ZURKVDlKZ1ZnMG15SHFGN1lEdzlBbmxLMWpwNC1nSjExSno2cGdzRTNqUlIweE5Pc1BaYlo1N0NoSW4wdi1ScWVZQ1hnTUVVejBPN1NwbUo1SVl2cGxNN3VOMFBxbU1ra0NNT0xnLWkycEMxcDhtSEhn?oc=5)
+
+2026-12-11 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Kitsap Sun](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMDdFZ3BkVUxrRXFnbWFXc1JlSVZaRExOY3V1ZjNlbHhkMEVuNXpaZlBFSG5Gcl9mUHlza0MyeGtjMWVhUDl4d0hJX2JENENGM2t2RnVPNThfeTdoZkllVHFCbDNXRmhfTFRFaVFGXzJpTEpJVHhObmJOYm9kNndhelNLS1VLMzV0ZURKVDlKZ1ZnMG15SHFGN1lEdzlBbmxLMWpwNC1nSjExSno2cGdzRTNqUlIweE5Pc1BaYlo1N0NoSW4wdi1ScWVZQ1hnTUVVejBPN1NwbUo1SVl2cGxNN3VOMFBxbU1ra0NNT0xnLWkycEMxcDhtSEhn?oc=5)
+
+---
+
+### [Injection Shows No Preventive Benefit for Treatment-Resistant Chronic Migraine in Trial](https://news.google.com/rss/articles/CBMijgFBVV95cUxPdENrbUNTeG1nOEhWb056Wmp5MWhDQjNpU3RoQzF4SEhWR3A2R1FjVE83bDdHXzdUTkoxQWZzOF95TzVoZDVxSVRkZGstdlhwVEF5blhGTEdISy1NWnJ1bjJkbm14NXI0bUJPQURJRFdqZjNCNDk1VHMySkJ6MFVRRUFvMnJhMTlyb19CT1d3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxPdENrbUNTeG1nOEhWb056Wmp5MWhDQjNpU3RoQzF4SEhWR3A2R1FjVE83bDdHXzdUTkoxQWZzOF95TzVoZDVxSVRkZGstdlhwVEF5blhGTEdISy1NWnJ1bjJkbm14NXI0bUJPQURJRFdqZjNCNDk1VHMySkJ6MFVRRUFvMnJhMTlyb19CT1d3?oc=5)
+
+---
+
+### [Migraine vs Headache: कैसे पहचानें दोनों में अंतर? जानें लक्षण और पहचान का आसान तरीका
+
+#migraine #headache #healthtips #migrainesymptoms #dynamitenews](https://news.google.com/rss/articles/CBMi1AVBVV95cUxOUjQ2ZUJxLWZkZk8zNlByMlJLVnhiMDc1WGlPWWhDcUM0eGZKc0lTekZEWHJNRVNaemFrdDNDM3RlT0lyYjM2T2RLU2k5d3FLT3R4MVRQODFGb1RFOVlWOEJjVXZaM21YXzhLRWJ0N2lkODlJSzhsV2ZxNkhsSEJuSTA2cFRLSEtjdFdNUFFKRnNkbTdNMXBkZE5GdVBaSXNfb211RDJSZ1ZHRWtFYTF1a04tOXlVZEh6WjV0MVptQ0tTWkpyeGhJVHR2VGRsQlVHNEp2aU05SDU2Ql9xUV9tQ3JMVDdRWXd2ampzWmtiRVhMRTlBeEhzOVA0TmJKdDhWVHdkT0FzQmJ6Um95REVnRVB4LUJKTlZDeTN0UURKNUxsVHBNWC0wRzk5c0xYWFlOckpHbjVVRjY5bVpmSFpuRVI4aTBBQUVlLXM3Q0NtSjZqS0NlOFlQU1RuZ2FFQ05NUDhtb1NQTi1fUmxQeUpZcm5LRGs5YWpFbkwwMU9qcWJKQTBTWTROT3hZZzBHQVVrZnJrMDVvbEdrMXRTYUxIMGZKbWxBR282alhiVEFSVVVpVEk2WG0tVUlCNC1pZzdZMFU5bmo2RXdkNUFVcE1EX2taYjE2UkdpRXk5UU1tOU4xQmd6VGlIbDNfSEpPajNJSnhSSUdiNWg2MTlCa0Z4alE3bEJCdmlnN0FQZy16clF1bXMzWFd5THdiNnR5TVd2SXpSbmtmTW1PWVZZWTVQUFJZcWdGeS1xdlZXZDhsU3RMb2ZROGFQNjdXcllLTzItSFc4MjBJbjAtWXFlN0RucTlnNnEybHNXQ1FoOE56b0d3NEQ5VHhRTWxZeXJBalNJSmZiZ0plTnRKSXU3OEprSG1zMEVfeHU3ZVA5Y0stTTJ1dDZ6WVp4eG5DVUpSdW10SDgyR0dXVV9VNGNYZHFWQXpycmFIalJaZEx4Ni0tNUIxaVBV?oc=5)
+
+2026-12-11 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi1AVBVV95cUxOUjQ2ZUJxLWZkZk8zNlByMlJLVnhiMDc1WGlPWWhDcUM0eGZKc0lTekZEWHJNRVNaemFrdDNDM3RlT0lyYjM2T2RLU2k5d3FLT3R4MVRQODFGb1RFOVlWOEJjVXZaM21YXzhLRWJ0N2lkODlJSzhsV2ZxNkhsSEJuSTA2cFRLSEtjdFdNUFFKRnNkbTdNMXBkZE5GdVBaSXNfb211RDJSZ1ZHRWtFYTF1a04tOXlVZEh6WjV0MVptQ0tTWkpyeGhJVHR2VGRsQlVHNEp2aU05SDU2Ql9xUV9tQ3JMVDdRWXd2ampzWmtiRVhMRTlBeEhzOVA0TmJKdDhWVHdkT0FzQmJ6Um95REVnRVB4LUJKTlZDeTN0UURKNUxsVHBNWC0wRzk5c0xYWFlOckpHbjVVRjY5bVpmSFpuRVI4aTBBQUVlLXM3Q0NtSjZqS0NlOFlQU1RuZ2FFQ05NUDhtb1NQTi1fUmxQeUpZcm5LRGs5YWpFbkwwMU9qcWJKQTBTWTROT3hZZzBHQVVrZnJrMDVvbEdrMXRTYUxIMGZKbWxBR282alhiVEFSVVVpVEk2WG0tVUlCNC1pZzdZMFU5bmo2RXdkNUFVcE1EX2taYjE2UkdpRXk5UU1tOU4xQmd6VGlIbDNfSEpPajNJSnhSSUdiNWg2MTlCa0Z4alE3bEJCdmlnN0FQZy16clF1bXMzWFd5THdiNnR5TVd2SXpSbmtmTW1PWVZZWTVQUFJZcWdGeS1xdlZXZDhsU3RMb2ZROGFQNjdXcllLTzItSFc4MjBJbjAtWXFlN0RucTlnNnEybHNXQ1FoOE56b0d3NEQ5VHhRTWxZeXJBalNJSmZiZ0plTnRKSXU3OEprSG1zMEVfeHU3ZVA5Y0stTTJ1dDZ6WVp4eG5DVUpSdW10SDgyR0dXVV9VNGNYZHFWQXpycmFIalJaZEx4Ni0tNUIxaVBV?oc=5)
+
+---
 
 ### [Growth in the Systemic Juvenile Idiopathic Arthritis Market Driven by Increased Investment and Innovation](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSndLbmExWkJ1NTV6dnhBT3FxSUU1cTFWeWlFRm1RSnlRY3dfS1g5dUtrZzF5UXV5eldsaFE0UDRRRnNHV3NWaXhFM3EwZGxIQWRYWm5IbWlTaWRxRUJ1Z0FUTDdnNnF2T0JFZm9lS0hoTjBVQW5nZVFFbW8zajJ2M04xME4yTml4X2g5X1k5bWRpY0FJQjZ0eGV4TQ?oc=5)
 
@@ -48,6 +100,86 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSndLbmExWkJ1NTV6dnhBT3FxSUU1cTFWeWlFRm1RSnlRY3dfS1g5dUtrZzF5UXV5eldsaFE0UDRRRnNHV3NWaXhFM3EwZGxIQWRYWm5IbWlTaWRxRUJ1Z0FUTDdnNnF2T0JFZm9lS0hoTjBVQW5nZVFFbW8zajJ2M04xME4yTml4X2g5X1k5bWRpY0FJQjZ0eGV4TQ?oc=5)
+
+---
+
+### [AbobotulinumtoxinA reduced monthly migraine days versus placebo in adults with episodic and chronic migraine - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUWh6YkpSeHlUMEV1aEttR0Q4OXhWbmxaNFdkVVgxdHYxd2otOW1pMEszaENncVp2Tjh2eWVRZlNyWURuYkJlendQNE9oTEozWHNPQk5NdU4talZMemxjTDFCNEpqSngwdnVmTzVDSTV0a2pBdXl5REJzTllJR0tyWjBsc1JkMFJ6MUp5NzU2TWVWakZscVh3eU9HbkNXaVBIV1I5Z3Q5RERfUTdjUkpoLXRtNUlCdm9SaW51djV2cW8xU01ER3pKY2NJSmU2dG5vM3ZYS2N2RXM?oc=5)
+
+2026-12-10 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUWh6YkpSeHlUMEV1aEttR0Q4OXhWbmxaNFdkVVgxdHYxd2otOW1pMEszaENncVp2Tjh2eWVRZlNyWURuYkJlendQNE9oTEozWHNPQk5NdU4talZMemxjTDFCNEpqSngwdnVmTzVDSTV0a2pBdXl5REJzTllJR0tyWjBsc1JkMFJ6MUp5NzU2TWVWakZscVh3eU9HbkNXaVBIV1I5Z3Q5RERfUTdjUkpoLXRtNUlCdm9SaW51djV2cW8xU01ER3pKY2NJSmU2dG5vM3ZYS2N2RXM?oc=5)
+
+---
+
+### [New Canadian Real-World Evidence at EHC 2026 Finds Approximately Half of Patients Reported Normal Functioning Four Hours After Acute Migraine Treatment with Ubrogepant - PR Newswire Canada](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOYzlTMm81QjllMWtsMV82a1NoaHVTOVI0eUJCdUVKNzhzbEhVZXFLVVZKMEdHcFFUUWlyVS1UdmNLOUM2RGRqQmRxcWhWVVY5RHRuOE94ZnFKX1VtdXBqY3dfdVUxQkhqeHd2TXJyckI2U3VMNkJGOWhlRXlmQ0tRME1vS0NZTTAxQ21mZ2NvQnZNZG0tLVcwVmRwNW9remFLdWttbHhkdVJxM0NVcGx4TjdwVEREXzA1WlhrcTdvR1pNRmUwWTRMUVRzOWJIcGc0SlNHOVV0bTBNSGxfS2drajNCUWpYSEhCdTIwbWNYSVVuUVNyOE9DZVd1amNhXzYxVmZRR0tjMXZwby1XZGhJVkF4THNHbFVULWhNOVo5YWgtTVhJdTZJM0V5UEp4YWRveFVCeF9US2hFQ0dTdUtrSDNn?oc=5)
+
+2026-12-10 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [PR Newswire Canada](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOYzlTMm81QjllMWtsMV82a1NoaHVTOVI0eUJCdUVKNzhzbEhVZXFLVVZKMEdHcFFUUWlyVS1UdmNLOUM2RGRqQmRxcWhWVVY5RHRuOE94ZnFKX1VtdXBqY3dfdVUxQkhqeHd2TXJyckI2U3VMNkJGOWhlRXlmQ0tRME1vS0NZTTAxQ21mZ2NvQnZNZG0tLVcwVmRwNW9remFLdWttbHhkdVJxM0NVcGx4TjdwVEREXzA1WlhrcTdvR1pNRmUwWTRMUVRzOWJIcGc0SlNHOVV0bTBNSGxfS2drajNCUWpYSEhCdTIwbWNYSVVuUVNyOE9DZVd1amNhXzYxVmZRR0tjMXZwby1XZGhJVkF4THNHbFVULWhNOVo5YWgtTVhJdTZJM0V5UEp4YWRveFVCeF9US2hFQ0dTdUtrSDNn?oc=5)
+
+---
+
+### [AbbVie (NYSE:ABBV) Puts Menstrual Migraine Relief In The Spotlight With New Data - Kalkine Media](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRFdidDJxQTZQdDJhV3VwS2VRQ092d1VtZ0RJb3ZtSDl2b3V2WTVYSFZFeEpEN0VCYVNRT2pmSDM3OGgwLXRvLTBNSW0yc3Z3VVc4Ty1JRENUVzUwTTd5cW1NN1RRc1g1amIzSlN4RGFfXzZoVVlrM1E3Y2VVZkZjNUU4ZDFqcTktdHVtaUlfa05MU0ppZ181M2tuVll5bmdPQnFmbDhEUm9kZk8tRjJBMzdxU1BzNUNMV1Z0LUtyRWc?oc=5)
+
+2026-12-10 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Kalkine Media](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRFdidDJxQTZQdDJhV3VwS2VRQ092d1VtZ0RJb3ZtSDl2b3V2WTVYSFZFeEpEN0VCYVNRT2pmSDM3OGgwLXRvLTBNSW0yc3Z3VVc4Ty1JRENUVzUwTTd5cW1NN1RRc1g1amIzSlN4RGFfXzZoVVlrM1E3Y2VVZkZjNUU4ZDFqcTktdHVtaUlfa05MU0ppZ181M2tuVll5bmdPQnFmbDhEUm9kZk8tRjJBMzdxU1BzNUNMV1Z0LUtyRWc?oc=5)
+
+---
+
+### [Anti-CGRP antibodies show strongest evidence for treating migraine with aura](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTWpPamdHZUIzeTJETGhKM3JwNkQzTXNrdzJfMGVZSFB4WHpxbEJQTkZ4MU54MWx2V01WSjlWYTIteFZ6SGpzeXEwN0dJVFc2cm1udDFyWUpQYWNpMlIwYUM3TTY3ZHdTRW5DUXpSeGY3S3V1NjhfdVhtU09MUzRENE53YmVEUmxLWGxab2NTaWQzaGZ0M2d5SUE3NnU1cXNHdWln?oc=5)
+
+2026-12-10 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTWpPamdHZUIzeTJETGhKM3JwNkQzTXNrdzJfMGVZSFB4WHpxbEJQTkZ4MU54MWx2V01WSjlWYTIteFZ6SGpzeXEwN0dJVFc2cm1udDFyWUpQYWNpMlIwYUM3TTY3ZHdTRW5DUXpSeGY3S3V1NjhfdVhtU09MUzRENE53YmVEUmxLWGxab2NTaWQzaGZ0M2d5SUE3NnU1cXNHdWln?oc=5)
+
+---
+
+### [AbbVie Updates Phase 3 Menstrual Migraine Study as Investors Await Results](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcXFLMUt0WGFwN1BPcE5JZl9pZUt2Zm54SzUtcmVFZXUyUmZ2UU1YNHVXbHEzSW4wSXRuclZvbmlUYklmckJYRVVoMmpIeEpUcFlwYjNoYjdFOVpsNXNSQmIxQzVCTV82emx6c0pyUlJ0NHE1MENjcVo0eVVDSm5CREszemZIT2x2RXJCMlFmXy03SFFJUlEwYTctNWdteEJCWGxSdXpoLW5oelZsdFhma3dpbktMTmhneHJyblQ1cGtEbERT?oc=5)
+
+2026-12-10 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [TipRanks](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcXFLMUt0WGFwN1BPcE5JZl9pZUt2Zm54SzUtcmVFZXUyUmZ2UU1YNHVXbHEzSW4wSXRuclZvbmlUYklmckJYRVVoMmpIeEpUcFlwYjNoYjdFOVpsNXNSQmIxQzVCTV82emx6c0pyUlJ0NHE1MENjcVo0eVVDSm5CREszemZIT2x2RXJCMlFmXy03SFFJUlEwYTctNWdteEJCWGxSdXpoLW5oelZsdFhma3dpbktMTmhneHJyblQ1cGtEbERT?oc=5)
+
+---
+
+### [Women Who Smoke and Have Migraines Face Highest Stroke Risk, Study Finds](https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXh1S3U1NEdPQ3hZZTg3Q1hyNW43dURYSy1MSFZuWUROaWxUajRwa3hoakQ2RkxQWWs3SWlLajNwc2JlaHZOLUpBTkoxSkJYS2tRQjlvVUllYzlxRkxJdzFMZU5zS0ExQ3otSkJheUlJbVRPZzZkTDNMOXQwbjdIeXJjYWRDeHM?oc=5)
+
+2026-12-10 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXh1S3U1NEdPQ3hZZTg3Q1hyNW43dURYSy1MSFZuWUROaWxUajRwa3hoakQ2RkxQWWs3SWlLajNwc2JlaHZOLUpBTkoxSkJYS2tRQjlvVUllYzlxRkxJdzFMZU5zS0ExQ3otSkJheUlJbVRPZzZkTDNMOXQwbjdIeXJjYWRDeHM?oc=5)
+
+---
+
+### [Smoking and migraine together raise stroke risk in women](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2emtma25pam1POVRKQ1dGdlJQMGhTaXJTaGRlMW9WbDJ1MmZXX214cHc2Z0M5eFBSakc2VjRfd2lKUnRNV1d4cERB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [سانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2emtma25pam1POVRKQ1dGdlJQMGhTaXJTaGRlMW9WbDJ1MmZXX214cHc2Z0M5eFBSakc2VjRfd2lKUnRNV1d4cERB?oc=5)
+
+---
+
+### [The Truth About Migraines](https://news.google.com/rss/articles/CBMickFVX3lxTE52LVgtZ1hkY0hDVkVFTERZcU51eTVBRjZzZzZxLTY5Tzg4ZUdDcFAwNkxMdzVTTWIxSms1T0lDT3FLNHlOT3E5MkpiNnhXcjJtZEpEY05lRXhRbW14LURUd2JhU3hVTG5lN0E1OEVYZlpkdw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMickFVX3lxTE52LVgtZ1hkY0hDVkVFTERZcU51eTVBRjZzZzZxLTY5Tzg4ZUdDcFAwNkxMdzVTTWIxSms1T0lDT3FLNHlOT3E5MkpiNnhXcjJtZEpEY05lRXhRbW14LURUd2JhU3hVTG5lN0E1OEVYZlpkdw?oc=5)
 
 ---
 
@@ -408,136 +540,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMimwJBVV95cUxNSkhRXzVndz
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [WRGB](https://news.google.com/rss/articles/CBMiowFBVV95cUxOLXluZS0zTTRPQjNhZGpmc3QyUFF6Z19FWC1nNm5sTjlzdkhCOUVhdWZmd0liUC01SFI3T0xxUlJ3SUJpRXFIemdqZW9YbnRweUY2ZkVhNmdWZjBkTThqT3UtQlJ0ZUQ3MjhPdVdOSnVfdnplX21uUTc1eWdZQmZMUXlhRV9NT1M1MEd4emZndXNGQU84REgwdHBHeXRqUlh5bE5r?oc=5)
-
----
-
-### [Conditional TERT Expression Reduces Cartilage Degradation in a Mouse Osteoarthritis Model](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVJySllIejZzQTRlR2MzYVlCZy1pb2owNjZPQ093NTI4eHR6ZnIwX3lrM0VUemR3a3g3RXJQRklHU2swYTVxN2xHRVZxa3BJdDFtVW94bDVkMGVGb0VSeXJ3SG5SMkJrbW9mTkdEMHo5VTVOLXJkUUhyQkFaR2h2akw0Ukw2S3dqck12WW95OW50QlZCUWh4NDdURGk1T3ZXbEJneXgwTUllMHRxVkcwM0c5Z3I?oc=5)
-
-2026-12-05 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVJySllIejZzQTRlR2MzYVlCZy1pb2owNjZPQ093NTI4eHR6ZnIwX3lrM0VUemR3a3g3RXJQRklHU2swYTVxN2xHRVZxa3BJdDFtVW94bDVkMGVGb0VSeXJ3SG5SMkJrbW9mTkdEMHo5VTVOLXJkUUhyQkFaR2h2akw0Ukw2S3dqck12WW95OW50QlZCUWh4NDdURGk1T3ZXbEJneXgwTUllMHRxVkcwM0c5Z3I?oc=5)
-
----
-
-### [Apollo Launches Low-Dose Radiation Therapy For Arthritis - Deccan Chronicle](https://news.google.com/rss/articles/CBMixAFBVV95cUxQSzBVT2hVUVZ4Qkc0X3lIbjhUelhMTHFSa1RnMzJMM1lOdGtLaVl3QU1Hbl9URVUyeW9Qc25WR1pIM01COGxaaWRYRkhZMFBYZUR1b004MW52QjJGRF9BN1hBeFJRT0xYZmRPWkVqbTcxWFRBZHlzYXMwTUdtclRPYWZxZGR6NmtJVTRQV1BTZklXRS1JdExQT3Rsd0F2LTdrWEJUdUZoT2psd2oweVIyZ1RZWFFnQzlTV1gtajJUaGp5R3Rf0gHEAUFVX3lxTFBLMFVPaFVRVnhCRzRfeUhuOFR6WExMcVJrVGczMkwzWU50a0tpWXdBTUduX1RFVTJ5b1BzblZHWkgzTUI4bFppZFhGSFkwUFhlRHVvTTgxbnZCMkZEX0E3WEF4UlFPTFhmZE9aRWptNzFYVEFkeXNhczBNR21yVE9hZnFkZHo2a0lVNFBXUFNmSVdFLUl0TFBPdGx3QXYtN2tYQlR1RmhPamx3ajB5UjJnVFlYUWdDOVNXWC1qMlRoanlHdF8?oc=5)
-
-2026-12-05 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Deccan Chronicle](https://news.google.com/rss/articles/CBMixAFBVV95cUxQSzBVT2hVUVZ4Qkc0X3lIbjhUelhMTHFSa1RnMzJMM1lOdGtLaVl3QU1Hbl9URVUyeW9Qc25WR1pIM01COGxaaWRYRkhZMFBYZUR1b004MW52QjJGRF9BN1hBeFJRT0xYZmRPWkVqbTcxWFRBZHlzYXMwTUdtclRPYWZxZGR6NmtJVTRQV1BTZklXRS1JdExQT3Rsd0F2LTdrWEJUdUZoT2psd2oweVIyZ1RZWFFnQzlTV1gtajJUaGp5R3Rf0gHEAUFVX3lxTFBLMFVPaFVRVnhCRzRfeUhuOFR6WExMcVJrVGczMkwzWU50a0tpWXdBTUduX1RFVTJ5b1BzblZHWkgzTUI4bFppZFhGSFkwUFhlRHVvTTgxbnZCMkZEX0E3WEF4UlFPTFhmZE9aRWptNzFYVEFkeXNhczBNR21yVE9hZnFkZHo2a0lVNFBXUFNmSVdFLUl0TFBPdGx3QXYtN2tYQlR1RmhPamx3ajB5UjJnVFlYUWdDOVNXWC1qMlRoanlHdF8?oc=5)
-
----
-
-### [Analysis names braces, hydrotherapy and exercise as most promising for knee osteoarthritis — ScienceDaily](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRm8tRG56VzBoQlJGTU5qOFpITDZpd25TYmZfbHZPOF9EZjNWODBxZGNaUUZTR0NjUTU4bU9NdlpIMlVsOWhYd2gzdUJwV1RVR1FqbmZYRnBpQk02UHZJa3lBWmFxWmR4WGVjazhrX0haUkNEOHdHTm9ienpPWHFMRVJxTUptZERjdm03cFZybmM5dzRnNlMzc2NBODFWU3hvN1NBeUR0T09US3E3Znc4RFNvZU9NRVdnZzlxQ0tVaWtaeWJIcFU2bQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRm8tRG56VzBoQlJGTU5qOFpITDZpd25TYmZfbHZPOF9EZjNWODBxZGNaUUZTR0NjUTU4bU9NdlpIMlVsOWhYd2gzdUJwV1RVR1FqbmZYRnBpQk02UHZJa3lBWmFxWmR4WGVjazhrX0haUkNEOHdHTm9ienpPWHFMRVJxTUptZERjdm03cFZybmM5dzRnNlMzc2NBODFWU3hvN1NBeUR0T09US3E3Znc4RFNvZU9NRVdnZzlxQ0tVaWtaeWJIcFU2bQ?oc=5)
-
----
-
-### [Nearly 10,000 patients reveal what really works for knee arthritis pain - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9xbklOQ1lYdDRrSmVKMmhpTFlrRnNTdXNRX0t5RVFoemI4a1Fad3h3TXcxRFBMbmJac0tVaktPeTRmRXRMOUdPLVhLTXhGd0stMF85UWo0YUpaSWxVMFVOb1k1aFMwekk5azNLYmFFYw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9xbklOQ1lYdDRrSmVKMmhpTFlrRnNTdXNRX0t5RVFoemI4a1Fad3h3TXcxRFBMbmJac0tVaktPeTRmRXRMOUdPLVhLTXhGd0stMF85UWo0YUpaSWxVMFVOb1k1aFMwekk5azNLYmFFYw?oc=5)
-
----
-
-### [Knee Braces, Hydrotherapy and Exercise Lead Drug-Free Treatments for Knee Osteoarthritis](https://news.google.com/rss/articles/CBMitAFBVV95cUxOeWpxZElZSVZTbk9XZTlhaGdjTEdZeGc5TjFjUUcxUjJhRHhyaG0ya0pCSjV3Q2NWamVaMC1kaEk3ajZZTU9ycDNEVTItWk9Gc254ZEtia1pqVmVVSEw5VDl0NXVGY0IzSjFSSjV6cEVKSDZncUE0OHhhMFdTd3hCbFJfY3djWVdGVGpRODM3TDVFbjRDdFpvVWlkY2s2ZUZCT2wxYjAwSmJJUklhbEpmOEtZUXU?oc=5)
-
-2026-12-05 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [SSBCrack](https://news.google.com/rss/articles/CBMitAFBVV95cUxOeWpxZElZSVZTbk9XZTlhaGdjTEdZeGc5TjFjUUcxUjJhRHhyaG0ya0pCSjV3Q2NWamVaMC1kaEk3ajZZTU9ycDNEVTItWk9Gc254ZEtia1pqVmVVSEw5VDl0NXVGY0IzSjFSSjV6cEVKSDZncUE0OHhhMFdTd3hCbFJfY3djWVdGVGpRODM3TDVFbjRDdFpvVWlkY2s2ZUZCT2wxYjAwSmJJUklhbEpmOEtZUXU?oc=5)
-
----
-
-### [This Coach Rested Tendinitis for Months and It Came Right Back. What Finally Fixed It Was the Opposite of Rest (5 Slow Movements) - BoxLife Magazine](https://news.google.com/rss/articles/CBMidkFVX3lxTE1jX3VoT0pOMDByc002aTZaVEpCWnZtNHVMQ05CUE1pb25vVmJoZ2F3TjNzOGhnbGhSanVDQlNXLUpBNHNfaDJ4Vmw0clRZRjEyXzhZb2VULU41czZ0ZHNCaXg0TlEwbE8wb3U1YmVwYlN4SGNOa2c?oc=5)
-
-2026-12-05 <span class="news-indication-tag">tendinitis</span>
-
-<span class="news-basis">Link: “tendinitis” → predicted indication “tendinitis” (L5)</span>
-
-Source: [BoxLife Magazine](https://news.google.com/rss/articles/CBMidkFVX3lxTE1jX3VoT0pOMDByc002aTZaVEpCWnZtNHVMQ05CUE1pb25vVmJoZ2F3TjNzOGhnbGhSanVDQlNXLUpBNHNfaDJ4Vmw0clRZRjEyXzhZb2VULU41czZ0ZHNCaXg0TlEwbE8wb3U1YmVwYlN4SGNOa2c?oc=5)
-
----
-
-### [Ohio State Wexner Debuts New Thumb Arthritis Implant](https://news.google.com/rss/articles/CBMipwFBVV95cUxQbGpuU0pLUFphY2pCazNlekVEQTdteWk0cUJEaHJkUUF5YkNKUFJCSDlRZmMtM0V3UjFUMGNmV0ZSVnBXNzdETEs0am1WY0pVaVI2MlRWdVVPOHJKcTJ4dDJDX1JGZk1jakNzcFBJbndvTUlVS2VZeU5FemJfeVpvWlMwb2pmWGcweE5hM1d3SmJ2alhiZUNhbUFYMktaemJPYzZaeEo5TQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Hoodline](https://news.google.com/rss/articles/CBMipwFBVV95cUxQbGpuU0pLUFphY2pCazNlekVEQTdteWk0cUJEaHJkUUF5YkNKUFJCSDlRZmMtM0V3UjFUMGNmV0ZSVnBXNzdETEs0am1WY0pVaVI2MlRWdVVPOHJKcTJ4dDJDX1JGZk1jakNzcFBJbndvTUlVS2VZeU5FemJfeVpvWlMwb2pmWGcweE5hM1d3SmJ2alhiZUNhbUFYMktaemJPYzZaeEo5TQ?oc=5)
-
----
-
-### [Ronnie Wood gives update on Keith Richards' arthritis battle - Daily Mail](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNajhsSVdvMnJXYjh4bUpRd3BzNHBMV0pla3VwYkFmZVQtdnZOMlFFSUpUc3I3S0VmRmdpSGNkdVlvRnNjOHBlOUpQbExRaWJXNlQ4VUp3eXoxUENOem1PM3dseVVjbHFiblptSjB1WlFmV292cms3bDhzdUUzaGxpTlpvVkVLSGhXcDQzb2ViX3NLaUhnUG9YNmJHRXoycllJTGZfSXhEV1dIYnpJLU96bjIzZHppUE1qSHJyZXh3VnNBcXZmeFRRbENVczBBendwVW1peUd5ay1odw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Daily Mail](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNajhsSVdvMnJXYjh4bUpRd3BzNHBMV0pla3VwYkFmZVQtdnZOMlFFSUpUc3I3S0VmRmdpSGNkdVlvRnNjOHBlOUpQbExRaWJXNlQ4VUp3eXoxUENOem1PM3dseVVjbHFiblptSjB1WlFmV292cms3bDhzdUUzaGxpTlpvVkVLSGhXcDQzb2ViX3NLaUhnUG9YNmJHRXoycllJTGZfSXhEV1dIYnpJLU96bjIzZHppUE1qSHJyZXh3VnNBcXZmeFRRbENVczBBendwVW1peUd5ay1odw?oc=5)
-
----
-
-### [Researchers identify ‘hugely exciting’ osteoarthritis treatment - Vet Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb3l3cWV0eFBwWHE4cTVlZWZvWG9VcXpBUDlzbTRXazRQcjNUMklyS2ZSN2QwalFPVmVyRmZDVkNfejZXQ3BPYy1rUnlIRmpTZUM1aTNZcGcyZms1dGlRbzhuTm1vSTgzX05Kc1kxdmlHU19SanpyanE1eWk1aDJRVzYzQ0Z2NFgxZEFVeWxzdU12VmN6ekJNdFlHS212T2U4OC1HVg?oc=5)
-
-2026-12-05 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Vet Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb3l3cWV0eFBwWHE4cTVlZWZvWG9VcXpBUDlzbTRXazRQcjNUMklyS2ZSN2QwalFPVmVyRmZDVkNfejZXQ3BPYy1rUnlIRmpTZUM1aTNZcGcyZms1dGlRbzhuTm1vSTgzX05Kc1kxdmlHU19SanpyanE1eWk1aDJRVzYzQ0Z2NFgxZEFVeWxzdU12VmN6ekJNdFlHS212T2U4OC1HVg?oc=5)
-
----
-
-### [Arthritis Foundation to Honor Hazel Ross at Nashville Run](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQng4WmZDYXNZQ3JlS05ld3hYbFdZTl9hQUZJeGkzYUJ2V09KclhoU0w2TnFzUEJwOHc5VlFqQzRVM1QtTWdTNjdZR21aY1Rwdmw4WmNHTGYzbi1oYzNZNEU1TnJvQXUwaGFaRzhBeTJuWjgzS3R0Q0NDWkV5TWVCeXR0WUl3VmstNGhSR0pIb0tSRXhlbGluT25yRXFhRXhS?oc=5)
-
-2026-12-04 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQng4WmZDYXNZQ3JlS05ld3hYbFdZTl9hQUZJeGkzYUJ2V09KclhoU0w2TnFzUEJwOHc5VlFqQzRVM1QtTWdTNjdZR21aY1Rwdmw4WmNHTGYzbi1oYzNZNEU1TnJvQXUwaGFaRzhBeTJuWjgzS3R0Q0NDWkV5TWVCeXR0WUl3VmstNGhSR0pIb0tSRXhlbGluT25yRXFhRXhS?oc=5)
-
----
-
-### [Joint Pain Is Not Always Rheumatoid, Rheumatology Professor Says - Seoul Economic Daily](https://news.google.com/rss/articles/CBMiowFBVV95cUxOS2JselZEMERhRUVqT2M1M0g3RTZUNEtPR1V3TWFaVGJta1U5djlDS2tWWWwtNmhRLVROajIxMWF0aXloV3c2TF8tT2FyY0ltY2U5OEZScUh3RUJlZFhOSnpDa0JMRzl1S1NLSjVpcVRXSlVTR1ZfelNDc2NpbzRTX1dlZFBfQm9EZ0pYODhBNFI4OS1PZmNoVms4N3JITGxKT1BZ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">rheumatoid</span>
-
-<span class="news-basis">Link: “rheumatoid” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMiowFBVV95cUxOS2JselZEMERhRUVqT2M1M0g3RTZUNEtPR1V3TWFaVGJta1U5djlDS2tWWWwtNmhRLVROajIxMWF0aXloV3c2TF8tT2FyY0ltY2U5OEZScUh3RUJlZFhOSnpDa0JMRzl1S1NLSjVpcVRXSlVTR1ZfelNDc2NpbzRTX1dlZFBfQm9EZ0pYODhBNFI4OS1PZmNoVms4N3JITGxKT1BZ?oc=5)
-
----
-
-### [New consensus establishes perioperative standards for gouty arthritis surgery](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNODVvMndTSFlpeE5UVmdsMEFiX1g2NzR4c25rTWllWVRrYzA5LS1RZElRWl9zMS1DaUE0OG03N3AzMmJiX0NIRWpCaFh4QkFlOV9uSDJHdVBIbWc0UlRnWXVmNjJkUkI0MU5abXlGR09Vc3RpSTYtU084dmFmWDhKVU0tWG4teVJZYVJUZmhWYW5GZnJGODlteGNfcVRhYU5VMXFldVJwX1BfOEVBaXVGeEtTRkFhY25Ga2pOeUFVaXJ0NEE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">gouty arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNODVvMndTSFlpeE5UVmdsMEFiX1g2NzR4c25rTWllWVRrYzA5LS1RZElRWl9zMS1DaUE0OG03N3AzMmJiX0NIRWpCaFh4QkFlOV9uSDJHdVBIbWc0UlRnWXVmNjJkUkI0MU5abXlGR09Vc3RpSTYtU084dmFmWDhKVU0tWG4teVJZYVJUZmhWYW5GZnJGODlteGNfcVRhYU5VMXFldVJwX1BfOEVBaXVGeEtTRkFhY25Ga2pOeUFVaXJ0NEE?oc=5)
-
----
-
-### [Beyond triptans: Rethinking migraine rescue therapy in patients with vascular disease](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span> <span class="news-indication-tag">vascular disease</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [MDLinx](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (32)
 
 ### [Half of long COVID patients improved within 3 years. What about full recovery? - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOamJQLUh4THROeE81UWRiSWdlTlRKakxQdWZmWW5KeUw3QjBJeElZQi1HQXlPdEdUNFYzYk84cmVnY1hUdkx5NFBBMVJFZUdwREViV2Fpb2RDQUlEc2lIOFlmWlV0cmpDTFBfNnhoMmVEVkRleEJPUDlaUnB2UnczS1VPWXFjTUJKX2ZYZ01HaENqNUdoWkk3bWhfMGpuT3J3MFI2ZXlqSHJBQlgwM1FTM0NTWjJyYjk1cHBxWXZidlJ1eGg4WnZFZg?oc=5)
 
@@ -71,6 +71,16 @@ Source: [Cleveland.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeGV
 <span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
 
 Source: [Cleveland.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxPenZSY1pIX2Z0TzM0VzlTTFFGb3JPS3NjOUVfMXpPcTFoR3VDN2lyRWtmdzZnUHJtRFB0US1DNDN1V2NwbXZRWG1hUWFYR0lPdUtyM3BKSWtfVUMzUXhpeU9QMXlZeGV1b0lCTDZiVHlXZFNhVk1CYjQ4UFBMYThzc0lYaFg5TVdpWmVtQ2FnWmRyYlR3SDR5YzZfcFBGMjloWnVsZHdjRHd4TmdaOHl2ZzVXMkpmeGJoR25SWGNn0gHSAUFVX3lxTFBMRFF5Z1UyNDJucWJUQVNaSzJBc3hlUnh4WUdOLTc0N1JDd3Y2REJ0WjNZSG91TFctRFJId001RTh4VmhpLTVDR0IyNUV5WWNJenhkeWliemVlczhJT29fUVROaHlVMzAta0luaGdGU21XWm9QU1pHcjVHRXhOcGlTMkNXc09kbGtwbzN4VFg0VGtwZzc4SXU3UGZaSXR1UnVaNHdWTmdVSWZQSjFzdHMyOW9pb2tPcG9NbU4yZDlBRDBtV0Nkc3hqNHNyZUIxOUNaZw?oc=5)
+
+---
+
+### [Can long COVID cause multiple system atrophy? What research shows after Sarah Chihaya's death](https://news.google.com/rss/articles/CBMiogFBVV95cUxQMGNaSkZKNkExSGNJVXF2WmJsWkN6SlEteEhuVmpqakp0QTdETUFmQ28xQmROR21McTBxMEcwTUcxMEJNVVBVSDF2TWEzWVZqZGNpUGI5MmpMRnZ3cEpEZTFlQzdxTG9EZ1NrYWJNN05nVmFqY1hDcFVIcVRvNm1EUWhZMERjSndENFBXWHZyUjJFaEM5aUFUUFhWUTdSa2xuN0E?oc=5)
+
+2026-12-10 <span class="news-indication-tag">long COVID</span> <span class="news-indication-tag">multiple system atrophy</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMiogFBVV95cUxQMGNaSkZKNkExSGNJVXF2WmJsWkN6SlEteEhuVmpqakp0QTdETUFmQ28xQmROR21McTBxMEcwTUcxMEJNVVBVSDF2TWEzWVZqZGNpUGI5MmpMRnZ3cEpEZTFlQzdxTG9EZ1NrYWJNN05nVmFqY1hDcFVIcVRvNm1EUWhZMERjSndENFBXWHZyUjJFaEM5aUFUUFhWUTdSa2xuN0E?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Citalopram. 5 predicted indications."
 permalink: /news/citalopram/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Citalopram News
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Citalopram with the latest h
 <li>obsessive-compulsive disorder</li>
 <li>paranoid personality disorder</li>
 <li>schizotypal personality disorder</li>
-<li class="indication-matched">schizoid personality disorder<span class="indication-tag">📰 schizoid personality disorder</span></li>
+<li>schizoid personality disorder</li>
 <li>histrionic personality disorder (disease)</li>
 </ul></li>
 </ul>
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Citalopram with the latest h
 </div>
 
 ## Related News (50)
+
+### [Carly Simon says she suffers from ‘depression, anxiety, and apathy’ amid Parkinson’s battle - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WZi1fcGxGT0p2Q3hicHYzOWxrREUtOHh0ZmtKSnoxcGFHZVBXazJDekhnV0M2dDY3QS1wbHhqVGZFanByOXFoc0xBOE00NElPQVJv?oc=5)
+
+2026-12-10 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WZi1fcGxGT0p2Q3hicHYzOWxrREUtOHh0ZmtKSnoxcGFHZVBXazJDekhnV0M2dDY3QS1wbHhqVGZFanByOXFoc0xBOE00NElPQVJv?oc=5)
+
+---
 
 ### [GH’s Maurice Benard Stopped Mid-Sentence Over Two Words About Anxiety - General Hospital Tea](https://news.google.com/rss/articles/CBMiogFBVV95cUxQR2xTRHBieFJtcU82eTR6bnB2THFUT2drTjhmajMzYjNoOXgxX0VRMFBTWWRwZWJ4THV5OHRTZXZjTWQwN2RJUDBEYWRKeG56b1FhUV8zNW5rdWpSSnluOFJLdFhJXzc1MWRNV3M4V3ZOUmVwV1F3Z3pJYURhVGZRWVZnd29Zbm9aa05PbTA2QWtGS0JCWDdLRzdPQ2ZCSl9DRlE?oc=5)
 
@@ -526,16 +536,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMilgFBVV95cUxNc3g1TTZK
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxPcTdCZHY5LXk5RUp4Z0JZYldXVHhSeDAySHRRdHNaWWh4S1UweVZHNF9xT1FyUy1mT2dxLVZPdC1sZ1c5Y2ZubVRIM0RrdV9qTlpaeUt5WHR0Ymg5QTdCMkUwMy1qX2ViWFc1dUc3T3kzak82R2s1djc3QWh1RVZ5dUN3U0pzcUc1NmFuc3NNUFdxcWFBamVtS2VFUnZjZ0RoZzAyWDZRT21Rdm1NbjgwZQ?oc=5)
-
----
-
-### [A soldier with schizoid personality disorder tried to prove the connection of the illness with defending the Homeland: why the court refused to intervene - Судово-юридична газета](https://news.google.com/rss/articles/CBMikwJBVV95cUxQOVdSakMtamR1UVlXQnZDYmhPYnZNMDBLTjhvTmR4a3Nod2FReGV6YVZqVHNKVExQVmU2YnI0MXl4U0dmaEFsMGRUb1FyV25DMFFWSlR2Q1VERUpHSktPWFhHNWVxWjFWRXZnNVpuUXBsalVkazJEc19iX2ZFbkJWWldZUUFKVDJQTjRRZDJSRjJDOFUtVUNlUUNXVVVzVGk0eGlwM0gwZy1iMkpDa01zZ1RDRDdWU01TYzNRQU81RTQtQlpXMGNoMDBYUnJFXy11cXAzdXhTakJOeHRMZlphM1ltbWk0ZlY1N2x2c3psSDN2WXlDUkFpbGlBTVUyQ3otLXQ1aURXV3RhMFprVkYxbmY2VQ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">schizoid personality disorder</span>
-
-<span class="news-basis">Link: “schizoid personality disorder” → predicted indication “schizoid personality disorder” (L5)</span>
-
-Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMikwJBVV95cUxQOVdSakMtamR1UVlXQnZDYmhPYnZNMDBLTjhvTmR4a3Nod2FReGV6YVZqVHNKVExQVmU2YnI0MXl4U0dmaEFsMGRUb1FyV25DMFFWSlR2Q1VERUpHSktPWFhHNWVxWjFWRXZnNVpuUXBsalVkazJEc19iX2ZFbkJWWldZUUFKVDJQTjRRZDJSRjJDOFUtVUNlUUNXVVVzVGk0eGlwM0gwZy1iMkpDa01zZ1RDRDdWU01TYzNRQU81RTQtQlpXMGNoMDBYUnJFXy11cXAzdXhTakJOeHRMZlphM1ltbWk0ZlY1N2x2c3psSDN2WXlDUkFpbGlBTVUyQ3otLXQ1aURXV3RhMFprVkYxbmY2VQ?oc=5)
 
 ---
 

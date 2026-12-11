@@ -144,6 +144,16 @@ Source: [Dawn](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1xVE5sb0dlbnVG
 
 ---
 
+### [FDA Approves Atomoxetine Oral Solution for ADHD - Drug Topics](https://news.google.com/rss/articles/CBMihgFBVV95cUxOanR0NXZIbk1XX2ZhdEdiWHVMY2tpbk93R2dQS2p4Q3J1TjlMOUU1d1M2UWlKaUQxNG9pelJ1d1Vsc0t0cVdPbkp2dndxVlV2VllnSnZuWHpCeWRZVGtkZEhuV1RVbm1xQ1FjS1dGajZlTEFOYm4xUGZqbFJFcVlTR0ZlVVZ3UQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
+
+Source: [Drug Topics](https://news.google.com/rss/articles/CBMihgFBVV95cUxOanR0NXZIbk1XX2ZhdEdiWHVMY2tpbk93R2dQS2p4Q3J1TjlMOUU1d1M2UWlKaUQxNG9pelJ1d1Vsc0t0cVdPbkp2dndxVlV2VllnSnZuWHpCeWRZVGtkZEhuV1RVbm1xQ1FjS1dGajZlTEFOYm4xUGZqbFJFcVlTR0ZlVVZ3UQ?oc=5)
+
+---
+
 ### [How Black Patients May Experience Schizophrenia Spectrum Disorders - Psychology Today](https://news.google.com/rss/articles/CBMizwFBVV95cUxOb0tSWjdKcHFKMndjNGhfTFdUV1pBLW5nUmU2b0JzbmhlWUhySFdRLTNzRF9mVm0xaXY2VzZqVF9NcDBJUFp4XzVkLWw2a3BJMzVudWg0dUVnRDhhZVJWOVFRNUNEZmVoVUM0TzIxNTVKQnpGSm9Tb2RrM25TbDM0bmhQQmxMRnFxcUpDOW5MRzdRVjVLbFpSVnpwdGVNUGFkR1pzZ1JHS200djdxR21MM2QyTUVmT3BTMTRmb01NQkdjSkZCMTU3Rjl4T29fZHc?oc=5)
 
 2026-12-08 <span class="news-indication-tag">schizophrenia</span>
@@ -211,6 +221,16 @@ Source: [Fox News](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HbHpVb1Uw
 <span class="news-basis">Link: “schizophrenic” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [Borneo Post](https://news.google.com/rss/articles/CBMivAFBVV95cUxPQjZ3bVktZHdPVDgzLWJhT0NCZE41clBRV2J4VnJwdk1BNTZmekxlQjlCWkZ4b0IzRVk3V0ktcGo2NllxdDhsY3RBNTRwUEM3NnB2ajU3QjRiUVBrbGVPZDJESkFLamNRYnFVRkt6Z2lBMWJLWllDdkJLNC0ycmNiX0FhRHRHb3ZraG81MldBYlVLaXpZSW1EaVRXbmNxQXN5NnhJMW9kNXh6bkFKeG55VEpQVmRCclFxXzNxTw?oc=5)
+
+---
+
+### [FDA Approves Atomoxetine Oral Solution Arayhu for ADHD - Pharmacy Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMmVlWm8yODFDeXNIS3Z0UnZmNTJlMFUzUlhKaXlPcVV1TFZyWktwOFJTRkgwTHFTTFcxbDREQVpmLWlMcU5xRWxEcjNnWUlIazUzOE5xNldPQ3lzV3owNmlWbWZLSGs4U25yRnRIWVUxbkJ3a09SZlVCQXZTQ0ZCb055d1FyRUNoc01IUWQ4WW4zeGs?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMmVlWm8yODFDeXNIS3Z0UnZmNTJlMFUzUlhKaXlPcVV1TFZyWktwOFJTRkgwTHFTTFcxbDREQVpmLWlMcU5xRWxEcjNnWUlIazUzOE5xNldPQ3lzV3owNmlWbWZLSGs4U25yRnRIWVUxbkJ3a09SZlVCQXZTQ0ZCb055d1FyRUNoc01IUWQ4WW4zeGs?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [The Sun](https://news.google.com/rss/articles/CBMigwFBVV95cUxPcFZqbHFKU
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
 
 Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE05azlXT0ZIRlhtbDdPMTVaYmdnQ1c0ckI4bkFGRFczN1kwWXNJWjk2bnFSUVVvZ0ZnbDBmRk85NmZYZWJqLXZjQmNoQkkwbHJBYTNr?oc=5) · [People.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNemJ0VDhrUzJ0cFNLSXQ4bUY3Qmx2eGZhM2VvMWx3ODctRXVKYmJJeXdXdUgwN29WTHZjVWlrb1RPVk5OeEZQZzJMREpKc1V3MmtNQUVqNVN4X09fTFh0WC0tRXlLU2gtaVBXeWhzQWJvVHhwTFdJRkdheUtEYzk4Y0ZNMFRNTS1zSnVfd01HZkRndkpRUkZfLVBZLVZYNzg4bGNMaVlna0d5VDg?oc=5)
-
----
-
-### [Live Webinar January 13: Female Hormones and ADHD: The Impact on Brain and Body](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uOVVPekZxYjF3Y2U3aTJaYWJEdzlWeEhpMU9wVEdJUnRGcXBBaERTTDQtMHdfUllPRlFCLW9xWEFCZXJDeTBIbFY4dDVIM2ZnRVNSbFhsRnYzQ3hrVHZfU2dYZjNuRkZm?oc=5)
-
-2026-12-04 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
-
-Source: [ADDitude](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uOVVPekZxYjF3Y2U3aTJaYWJEdzlWeEhpMU9wVEdJUnRGcXBBaERTTDQtMHdfUllPRlFCLW9xWEFCZXJDeTBIbFY4dDVIM2ZnRVNSbFhsRnYzQ3hrVHZfU2dYZjNuRkZm?oc=5)
-
----
-
-### [Undiagnosed ADHD may lead to illicit drug use - Experts - Sinar Daily](https://news.google.com/rss/articles/CBMisAFBVV95cUxPQW1oR01ySDdXYW1qY0ROQnpZZGYyZnF0OTdjbVViY0F5aWZpTUIxSHE5UXZUa1Rsc0FUa0pKT0VaYjBnd2VlMVJLb3A4LW9yWlBTMXZmQWEzMXZpaDZxajMwRU5LZExqQzRFZi1pckhhRGRYTmdoUV9uWGZDTTgtemk2bGNoWmp4UFZWM2hnY0xqTWRJOFhrbXktbXdPX0VjZDc4TEw1S1hLSlFUclI4ZQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
-
-Source: [Sinar Daily](https://news.google.com/rss/articles/CBMisAFBVV95cUxPQW1oR01ySDdXYW1qY0ROQnpZZGYyZnF0OTdjbVViY0F5aWZpTUIxSHE5UXZUa1Rsc0FUa0pKT0VaYjBnd2VlMVJLb3A4LW9yWlBTMXZmQWEzMXZpaDZxajMwRU5LZExqQzRFZi1pckhhRGRYTmdoUV9uWGZDTTgtemk2bGNoWmp4UFZWM2hnY0xqTWRJOFhrbXktbXdPX0VjZDc4TEw1S1hLSlFUclI4ZQ?oc=5)
 
 ---
 

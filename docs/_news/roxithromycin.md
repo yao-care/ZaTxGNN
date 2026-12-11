@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Roxithromycin?">
-<strong>Roxithromycin</strong> currently has <strong>22 news articles</strong>, with 8 predicted indications.
+<strong>Roxithromycin</strong> currently has <strong>23 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Roxithromycin with the lates
 <p><a href="{{ '/drugs/roxithromycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [Chinese Medical Journal article review explores tailored hemodynamic criteria for severe pulmonary hypertension in chronic lung disease](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mTmRTYjY3LTZnVC1xYnlLM2tWakpabncxS3k1ZEpISllPRWEwSkhLSlJoYi1nXzRSaXZQQUdydjl4UzFtRDFTYmtVa2lRQ29yRXhickFSZGQxX1pF?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span> <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mTmRTYjY3LTZnVC1xYnlLM2tWakpabncxS3k1ZEpISllPRWEwSkhLSlJoYi1nXzRSaXZQQUdydjl4UzFtRDFTYmtVa2lRQ29yRXhickFSZGQxX1pF?oc=5)
+
+---
 
 ### [NSIC Supports Leprosy Mission Trust India with Advanced Phacoemulsification Machine for Free Cataract Surgeries - PSU Connect](https://news.google.com/rss/articles/CBMihgJBVV95cUxPVUxqZlVLSjdMWk1BZ2tINGFDOFFBYUlsRGdpUzJwNHJ1WXlrWDFIR2ZkazJQczFKZjZsUF9YTjRaVmMzaXFUUl9FUnFwT1FPN2VobHBFR2VHT254clhKRDg3dDdTQldBQThHSVZBZWpsMVhrWjBSY3lfcGRjOWY2VjRXMW04bUExMEoyUjNmVC1BWlZfZWR4dk1rMnVuRWM1NnpBNTlPTnRwOWV0M1Bkc3JXR0wxanVheDYtOS1TM3dMQmVGU3Y3Sk5fakxrekVvanc4bnNnelFSTHFwY0Rhd1NuZkNmaThsWHVDYW44Y0VjTGh2MkpoMUpVQTd0dUNRZGdTbDd3?oc=5)
 

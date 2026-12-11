@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about anxiety (anxiety disorder). 50 articles, 4 related drugs."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # anxiety (anxiety disorder) News
@@ -41,6 +41,14 @@ This page brings together the latest health news about “anxiety” and lists t
 </div>
 
 ## Related News (50)
+
+### [Carly Simon says she suffers from ‘depression, anxiety, and apathy’ amid Parkinson’s battle - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WZi1fcGxGT0p2Q3hicHYzOWxrREUtOHh0ZmtKSnoxcGFHZVBXazJDekhnV0M2dDY3QS1wbHhqVGZFanByOXFoc0xBOE00NElPQVJv?oc=5)
+
+2026-12-10
+
+Source: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WZi1fcGxGT0p2Q3hicHYzOWxrREUtOHh0ZmtKSnoxcGFHZVBXazJDekhnV0M2dDY3QS1wbHhqVGZFanByOXFoc0xBOE00NElPQVJv?oc=5)
+
+---
 
 ### [GH’s Maurice Benard Stopped Mid-Sentence Over Two Words About Anxiety - General Hospital Tea](https://news.google.com/rss/articles/CBMiogFBVV95cUxQR2xTRHBieFJtcU82eTR6bnB2THFUT2drTjhmajMzYjNoOXgxX0VRMFBTWWRwZWJ4THV5OHRTZXZjTWQwN2RJUDBEYWRKeG56b1FhUV8zNW5rdWpSSnluOFJLdFhJXzc1MWRNV3M4V3ZOUmVwV1F3Z3pJYURhVGZRWVZnd29Zbm9aa05PbTA2QWtGS0JCWDdLRzdPQ2ZCSl9DRlE?oc=5)
 
@@ -431,14 +439,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMilgFBVV95cUxNc3g1TTZK
 2026-11-30
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxPcTdCZHY5LXk5RUp4Z0JZYldXVHhSeDAySHRRdHNaWWh4S1UweVZHNF9xT1FyUy1mT2dxLVZPdC1sZ1c5Y2ZubVRIM0RrdV9qTlpaeUt5WHR0Ymg5QTdCMkUwMy1qX2ViWFc1dUc3T3kzak82R2s1djc3QWh1RVZ5dUN3U0pzcUc1NmFuc3NNUFdxcWFBamVtS2VFUnZjZ0RoZzAyWDZRT21Rdm1NbjgwZQ?oc=5)
-
----
-
-### [Internet-Based Therapy Reduces Anxiety and Depression Symptoms in Children and Adolescents](https://news.google.com/rss/articles/CBMitgFBVV95cUxPWVZQUDljcTRfZEhMZ0hLNFhxbVlkMGNGZFNyQ09FelpkUEw1WnNQeW9JX1lMV04xdDJWS1ZTMWgwS1NkSUJndDBzY0NFbjhyMFAzMGMtdzg3cE5NTHNDRTZDX3VSVFJvZHE2SEN2UTBNaEc3MGdMemcxZ004enRZY3RJUGtmWE90a3dYLU9GSDRlMHBsRXlsRzdFUExGNW9iNjVNdDkwRWZLa0ZLaV9PcC14UWlrdw?oc=5)
-
-2026-11-27
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitgFBVV95cUxPWVZQUDljcTRfZEhMZ0hLNFhxbVlkMGNGZFNyQ09FelpkUEw1WnNQeW9JX1lMV04xdDJWS1ZTMWgwS1NkSUJndDBzY0NFbjhyMFAzMGMtdzg3cE5NTHNDRTZDX3VSVFJvZHE2SEN2UTBNaEc3MGdMemcxZ004enRZY3RJUGtmWE90a3dYLU9GSDRlMHBsRXlsRzdFUExGNW9iNjVNdDkwRWZLa0ZLaV9PcC14UWlrdw?oc=5)
 
 ---
 

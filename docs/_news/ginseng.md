@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Ginseng?">
-<strong>Ginseng</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Ginseng</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Ginseng with the latest heal
 <p><a href="{{ '/drugs/ginseng/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Asian ginseng shows promise in MS animal models, but not in people - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxOMjJQNVA5TUJRUG1DM3JNQkxlYWhfN3Jjc1RRS3RncEd4V3dlSWpSbWxfMDJNcFpRYkdzenBTbjE1b2lZRF84b3hnWjY2amo1aWJNNURNcE40Mmx2WklvWGlrcm5OVGw3eGNyV3VBcUpQRk9YSXc3YkNoQXVLMThST0lvWWlFdmxYRl9adVNjalJqVUhZSndIS3JxMDdHQ1lib1pPVnZ0ZnMydW9Ec1dCTXBZcw?oc=5)
+
+2026-12-10 <span class="news-drug-tag">Ginseng</span>
+
+<span class="news-basis">Link: “ginseng” → the news mentions this drug</span>
+
+Source: [Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxOMjJQNVA5TUJRUG1DM3JNQkxlYWhfN3Jjc1RRS3RncEd4V3dlSWpSbWxfMDJNcFpRYkdzenBTbjE1b2lZRF84b3hnWjY2amo1aWJNNURNcE40Mmx2WklvWGlrcm5OVGw3eGNyV3VBcUpQRk9YSXc3YkNoQXVLMThST0lvWWlFdmxYRl9adVNjalJqVUhZSndIS3JxMDdHQ1lib1pPVnZ0ZnMydW9Ec1dCTXBZcw?oc=5)
+
+---
 
 ### [The Proliferative Diabetic Retinopathy (PDR) Market](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSExRY0xidmlPX2ViVHRhdGxCNDhwcEwyNzlGT3RmamhPNk5oS3FVMl9XMllLT0VhTkZ0U25lR0puS2h0S3ItRENGck9tUGMtdmZRSTFnbVEyblMtUF9OSkxUMXQyQW5fUHZKVGVRaFdnTWQ1N0Z5bWUycElvZEdYLTJZcVAxWjZ3WVhJVG5B?oc=5)
 

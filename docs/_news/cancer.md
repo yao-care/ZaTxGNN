@@ -42,11 +42,75 @@ Source: [Nacionale](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFFTTzN
 
 ---
 
+### [“Oral Cancer Cases on the Rise in Karnataka” Dental Surgeons Play Key Role in Early Detection-Dr. Nadimul Hoda - City Today News](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNemJidWtZbmNIVHMteGJRMUlvTmhLVFVaNkxnNmRyNGxKYWxpSmtyc1BSZzRUR1c0N0tqUmZheERPbldqLWFMVTYtMUl5a0VhalY3cDZmRXRZeDEzMlQtd1cyMzZyY1d5eGZkSG50NHA1c2ktOF9RTTEyVEt2LUh4R3hWdTczSmZQLUs5UnBXRjE2bXpxRS14Rm5IVGpZOWYyQm1xY3NuMUx0R3N4RHo3OG5SdHhQQ0dNWTVJanZRTlBlT1p2WXR6blNOdklxWGFzaXEwT244Nm9NUnM?oc=5)
+
+2026-12-11
+
+Source: [City Today News](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNemJidWtZbmNIVHMteGJRMUlvTmhLVFVaNkxnNmRyNGxKYWxpSmtyc1BSZzRUR1c0N0tqUmZheERPbldqLWFMVTYtMUl5a0VhalY3cDZmRXRZeDEzMlQtd1cyMzZyY1d5eGZkSG50NHA1c2ktOF9RTTEyVEt2LUh4R3hWdTczSmZQLUs5UnBXRjE2bXpxRS14Rm5IVGpZOWYyQm1xY3NuMUx0R3N4RHo3OG5SdHhQQ0dNWTVJanZRTlBlT1p2WXR6blNOdklxWGFzaXEwT244Nm9NUnM?oc=5)
+
+---
+
+### [Taking on the challenge of developing oral cancer vaccines | Kobe University News site](https://news.google.com/rss/articles/CBMiO0FVX3lxTFB3Qi1IVHN6VmtBeDNQRUxqejItN3k0UFMzM1hHRGJfdU51V1JrUXBoQTZtOHJuUkF5dVRR?oc=5)
+
+2026-12-11
+
+Source: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFB3Qi1IVHN6VmtBeDNQRUxqejItN3k0UFMzM1hHRGJfdU51V1JrUXBoQTZtOHJuUkF5dVRR?oc=5)
+
+---
+
+### [Selective Drainage Clarified Bile Duct Tumor Extent in One Case](https://news.google.com/rss/articles/CBMikgFBVV95cUxOUVFscUJmcEhyM3ptNnZ3ZTU1a2tlelJ3aW1lX3kxVmxqaFA4djZKa1FodkhfMVgtRFh5d21qczVmMWVJeE54aEsyYUVIMEx0Sm13dWhrX2I1NzJMSVBLdVo0QlkzTHpfbDROc2tRZHhtMlBhMHctNVFtWnFxQzl1NlBpRFZucm1BOTdIazNjV3h1dw?oc=5)
+
+2026-12-11
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxOUVFscUJmcEhyM3ptNnZ3ZTU1a2tlelJ3aW1lX3kxVmxqaFA4djZKa1FodkhfMVgtRFh5d21qczVmMWVJeE54aEsyYUVIMEx0Sm13dWhrX2I1NzJMSVBLdVo0QlkzTHpfbDROc2tRZHhtMlBhMHctNVFtWnFxQzl1NlBpRFZucm1BOTdIazNjV3h1dw?oc=5)
+
+---
+
+### [GLP-1 Drugs Linked to 39% Lower Second Cancer Risk in Chronic Lymphocytic Leukemia Patients](https://news.google.com/rss/articles/CBMifEFVX3lxTE96S0ZPYWk2TkpZYk9LaGMtcW1ESG1pQ3hPNkc3bnFMUm1PQlA2aU1JVndQUVp0NGZLc1c4ckJEYjNBZ2d1RjZYQjFKYlg4ZHQ5dWxRdEFWeFJYRDNUS3ZUd242THdPRVlqOFRVRkdvcVRzWFVhRVhWeFR3SUE?oc=5)
+
+2026-12-10
+
+Source: [Wisevoter](https://news.google.com/rss/articles/CBMifEFVX3lxTE96S0ZPYWk2TkpZYk9LaGMtcW1ESG1pQ3hPNkc3bnFMUm1PQlA2aU1JVndQUVp0NGZLc1c4ckJEYjNBZ2d1RjZYQjFKYlg4ZHQ5dWxRdEFWeFJYRDNUS3ZUd242THdPRVlqOFRVRkdvcVRzWFVhRVhWeFR3SUE?oc=5)
+
+---
+
+### [Targeting Lung Inflammation May Prevent Lung Cancer - Respiratory Therapy](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMHIxLVpqNHplOGtUa0diemlzZlBoWGRaZmtvSGExNEx6WEVwaHNXNU1LQTNkU2x0ZzBfYmY0bTNxajhRSmN3WkNkbWdFVFE0Znpuc2ZBVUJraTF2QjNvV2ZIZlFmaDdObmVrWGY1SU8tenduWC1KTnR3bmN3R0lwazVMTWVNUnNKZnJhVHVueEhpZjFnakV0VTZaTnhXOHhIWGdma3llenF4WnpYZWUyXzVrZkNqOUk2dkFlNHVzcnVrdXlwQW9LcGM5cWl6YTRiQl9HdEtfNA?oc=5)
+
+2026-12-10
+
+Source: [Respiratory Therapy](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMHIxLVpqNHplOGtUa0diemlzZlBoWGRaZmtvSGExNEx6WEVwaHNXNU1LQTNkU2x0ZzBfYmY0bTNxajhRSmN3WkNkbWdFVFE0Znpuc2ZBVUJraTF2QjNvV2ZIZlFmaDdObmVrWGY1SU8tenduWC1KTnR3bmN3R0lwazVMTWVNUnNKZnJhVHVueEhpZjFnakV0VTZaTnhXOHhIWGdma3llenF4WnpYZWUyXzVrZkNqOUk2dkFlNHVzcnVrdXlwQW9LcGM5cWl6YTRiQl9HdEtfNA?oc=5)
+
+---
+
+### [ASH 2026: GLP-1 Therapies Linked to Lower Risk of Secondary Cancers in CLL - Cancer Nursing Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxPUEpwLXlyQnNYVTVQNWFWY1ZzQy1EOE5HaWdkSlBZMTdMX3d3Qm53SUdURFd0Y3BUTUZVRkt2Y2NrcmdnNWh6N3pVZ0VhWnBMRk9EUmtuUjQ0NmR4dFhBdThUSVZDdFlLbDVSY3Zpdm9mYk1IQlhsZnJRREEydmgtQ1Brb2hjemZMYldmM3RmMUdRM05QQi1OQWhBZEZwM0hRVmV1Wmo3Z1Z6ZnN6UDVNWEVKNA?oc=5)
+
+2026-12-10
+
+Source: [Cancer Nursing Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxPUEpwLXlyQnNYVTVQNWFWY1ZzQy1EOE5HaWdkSlBZMTdMX3d3Qm53SUdURFd0Y3BUTUZVRkt2Y2NrcmdnNWh6N3pVZ0VhWnBMRk9EUmtuUjQ0NmR4dFhBdThUSVZDdFlLbDVSY3Zpdm9mYk1IQlhsZnJRREEydmgtQ1Brb2hjemZMYldmM3RmMUdRM05QQi1OQWhBZEZwM0hRVmV1Wmo3Z1Z6ZnN6UDVNWEVKNA?oc=5)
+
+---
+
 ### [Woman, 39, dies two months after being diagnosed with bowel cancer which had spread all over her body](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRGE5UEdIbGxWM3NEanZ1NGtBMXVfb1NGSXBEcjVyeHh2dGtwaE4yOWdGSzU2WXJ4OUJDaENwbVVnMWVrUUF3ZWxsQllORlkzSGh6NWxCU1pVVTRNeGxjSGFWbDhvOVgyZG02RTh1Z0FBR3ZteEltZ3JwVXJvWkxPTW52VkFnZ3RaZ3dBY21PNjJTRzQ?oc=5)
 
 2026-12-10
 
 Source: [LADbible](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRGE5UEdIbGxWM3NEanZ1NGtBMXVfb1NGSXBEcjVyeHh2dGtwaE4yOWdGSzU2WXJ4OUJDaENwbVVnMWVrUUF3ZWxsQllORlkzSGh6NWxCU1pVVTRNeGxjSGFWbDhvOVgyZG02RTh1Z0FBR3ZteEltZ3JwVXJvWkxPTW52VkFnZ3RaZ3dBY21PNjJTRzQ?oc=5)
+
+---
+
+### [Researchers identify inflammatory pathway driving early lung cancer progression](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ2VUUlR1dGNPcTFRd3RucDEwZFREWEpHdjQ2b2JkOFo3SzkzMmg1Y3J4bzRmQTRQQTVxUHRQMTVEQkVPcTAwSFdQdXM5MUFnaFBXdU1VZ0prd3NHd1FkcF9WRUdsX1dLWEIzUm1DMElXSGFCQzdmYlh4WmtmU0RSQk5vVVh1R056ZkxmUk0xOVhXQ3VSb0ZIa3YtYXJ0a29mWGJITzJJVzBhOUhvMGprY2VRajhZekllZGN4RE5RTlpsejAzTXc?oc=5)
+
+2026-12-10
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ2VUUlR1dGNPcTFRd3RucDEwZFREWEpHdjQ2b2JkOFo3SzkzMmg1Y3J4bzRmQTRQQTVxUHRQMTVEQkVPcTAwSFdQdXM5MUFnaFBXdU1VZ0prd3NHd1FkcF9WRUdsX1dLWEIzUm1DMElXSGFCQzdmYlh4WmtmU0RSQk5vVVh1R056ZkxmUk0xOVhXQ3VSb0ZIa3YtYXJ0a29mWGJITzJJVzBhOUhvMGprY2VRajhZekllZGN4RE5RTlpsejAzTXc?oc=5)
+
+---
+
+### [NeoGenomics (NEO) to Present Four ASH 2026 Myeloid Malignancy Posters](https://news.google.com/rss/articles/CBMiqgFBVV95cUxORXJOYUcxa3NDTlBTZXBUb3lhb1VsQTA5bnlXZFZnblRaSUpZTmNGRk1OSnB5a0NyZ284M3lNN2NGMFl5bk8zQnk0Qkt6QklYX241V2lidnFyeWliNnpCZl9ESWxvek0yQTBadmxXNTNaMTVVRXdET0FLNl9uejR4YnpzYXplXzFDbWo2eG41M25IakVURWRGb0VETXc1ZlNadnItT1JGblpodw?oc=5)
+
+2026-12-10
+
+Source: [GuruFocus](https://news.google.com/rss/articles/CBMiqgFBVV95cUxORXJOYUcxa3NDTlBTZXBUb3lhb1VsQTA5bnlXZFZnblRaSUpZTmNGRk1OSnB5a0NyZ284M3lNN2NGMFl5bk8zQnk0Qkt6QklYX241V2lidnFyeWliNnpCZl9ESWxvek0yQTBadmxXNTNaMTVVRXdET0FLNl9uejR4YnpzYXplXzFDbWo2eG41M25IakVURWRGb0VETXc1ZlNadnItT1JGblpodw?oc=5)
 
 ---
 
@@ -87,6 +151,14 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ1J
 2026-12-10
 
 Source: [ASU News](https://news.google.com/rss/articles/CBMikgFBVV95cUxNN1JJNzVnRDBUUk1DNWFva3cxdVo0LUVJNDJING55V1gyd2V1cWY4czh0dm5qTzQ0TkFDeDhkTTB3SGxsd1BYajE3ZUFkeU1iSFNDV0IyODQ4c180b0dYVEltQlBiZHh3YmZ1dVA5MVQ2QkxIOG1sODdUMDFnUzRIU2dqcUVrUUlWNDJsc3BHMXFhdw?oc=5)
+
+---
+
+### [Cancer’s electrical signals may open new possibilities for detection and treatment](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Ld1hQOTV3a2RZcU9rcWNDRWNlUEc0RnBRc3paNHNYZFgzc3FqUXlsd2lXaGV5VzcxOS1OU05IOU56UlF1ei1YeFJRaEgxRVJOUlhGcC1SZ3VTWVc3?oc=5)
+
+2026-12-10
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Ld1hQOTV3a2RZcU9rcWNDRWNlUEc0RnBRc3paNHNYZFgzc3FqUXlsd2lXaGV5VzcxOS1OU05IOU56UlF1ei1YeFJRaEgxRVJOUlhGcC1SZ3VTWVc3?oc=5)
 
 ---
 
@@ -135,6 +207,14 @@ Source: [Labroots](https://news.google.com/rss/articles/CBMiswFBVV95cUxPUVhvM0lK
 2026-12-09
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTFB0dzBoZFl4OXJqM01oM25VOXRORFFjQ3pIRUJCYUhxcV85dEVCeTgtS3MzODB5OFF6MHJGS2tFUlJtNUtWTzRVSUxPaWtYNWxjVzQtal9jVzFVcVhyd1J4MnRPTEc3c3VUTDdyTzNuWFpaNDdHdmt2OEtOd2s4WG8?oc=5)
+
+---
+
+### [Expanding opportunities to prevent ovarian cancer - Medianet News Hub](https://news.google.com/rss/articles/CBMingFBVV95cUxNOXIweEdrNnYxeHNEMnBVcTFCR29FX3ZuQ1pNd3hTQ0I1LWI2T3JwS2diTkxSaWRWczFzd1hHZXFRdXoyZWdIT1l6VXIyY3lCMHlyMVN2VzhLTWZHWlRUZ3JubmdrdHlyNW9uWWhYSDRRV3psQmlvcFpxNnFtcjVDODZUWlNaYnhpZFl1aTVRUjVncjRIcnNTeGhvWFlVZw?oc=5)
+
+2026-12-09
+
+Source: [Medianet News Hub](https://news.google.com/rss/articles/CBMingFBVV95cUxNOXIweEdrNnYxeHNEMnBVcTFCR29FX3ZuQ1pNd3hTQ0I1LWI2T3JwS2diTkxSaWRWczFzd1hHZXFRdXoyZWdIT1l6VXIyY3lCMHlyMVN2VzhLTWZHWlRUZ3JubmdrdHlyNW9uWWhYSDRRV3psQmlvcFpxNnFtcjVDODZUWlNaYnhpZFl1aTVRUjVncjRIcnNTeGhvWFlVZw?oc=5)
 
 ---
 
@@ -346,91 +426,11 @@ Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMilwFBVV95cUx
 
 ---
 
-### [Champions Oncology to Announce Second Quarter Financial Results on Monday, December 14, 2026](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTzZSZjk1eHpYcDRmZFd3cU1aOTdNb1MwNnJPQ2daTWxJU2h1Z3d0YWJzZzNtZ0wweUd5ekxYbS0xWVl4UjNWZjRKd3VYZ0xWb2hzWC10VmZQamQxUXZnRDJvTnhOZ1JVV3Fqa0JseEpuMUItLWxxd1J0X1YwamFRd1VuRF9qRW1GeEpUdklKWWFmNnZpSlN2aGxMTEwyOEhvT2JOV19tX19JZmgzWGVkSjliSnlkb2pIbktjak92U0JsQmZ1SGROWUQ4cS1KaHMwY3UwQnQ4QkEwMmlYNmstNDdKOTlZdFg5aHQ1dA?oc=5)
+### [Unmet Needs and Future Directions in CTCL - Targeted Oncology](https://news.google.com/rss/articles/CBMif0FVX3lxTE1CRmNkc1k4Nk9TSm5rbUJ5R2FEVkYzbS1xTm9ZVmhSNVJMeW9ob0syNEVwUkhyU3E2ZldjYXlnWU00MENyVGJqRUdObkkyb3cxR2Z1Yl9IY2p5NkRZYllleXJSZUdoeklCU3l3NFBELWc0R3dlcm9iZ2hHWjVlVnc?oc=5)
 
 2026-12-07
 
-Source: [StreetInsider](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTzZSZjk1eHpYcDRmZFd3cU1aOTdNb1MwNnJPQ2daTWxJU2h1Z3d0YWJzZzNtZ0wweUd5ekxYbS0xWVl4UjNWZjRKd3VYZ0xWb2hzWC10VmZQamQxUXZnRDJvTnhOZ1JVV3Fqa0JseEpuMUItLWxxd1J0X1YwamFRd1VuRF9qRW1GeEpUdklKWWFmNnZpSlN2aGxMTEwyOEhvT2JOV19tX19JZmgzWGVkSjliSnlkb2pIbktjak92U0JsQmZ1SGROWUQ4cS1KaHMwY3UwQnQ4QkEwMmlYNmstNDdKOTlZdFg5aHQ1dA?oc=5)
-
----
-
-### [Toxicity, Restaging, and Transplant Planning in CTCL - Targeted Oncology](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeEpIVWI1YzJWOWV4Qjh6REpSMjM4TVlxV1pYYWprQU96XzIzQzhKTHFMSXZWaHAxWHp1QURVTFhYeXZiWlVfU0RGMElhUXRuY0tVaGtvb3dWYTVPUGEzOE5HT2thVFMtWkhTNE0tZEp3S3JUMFQ1aThzbWR5dWZ4ZTJkdTlfWjBzLTl3?oc=5)
-
-2026-12-07
-
-Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeEpIVWI1YzJWOWV4Qjh6REpSMjM4TVlxV1pYYWprQU96XzIzQzhKTHFMSXZWaHAxWHp1QURVTFhYeXZiWlVfU0RGMElhUXRuY0tVaGtvb3dWYTVPUGEzOE5HT2thVFMtWkhTNE0tZEp3S3JUMFQ1aThzbWR5dWZ4ZTJkdTlfWjBzLTl3?oc=5)
-
----
-
-### [Treatment Goals and Combining Therapies Across Compartments - Targeted Oncology](https://news.google.com/rss/articles/CBMilwFBVV95cUxPOTVVTnY4X1lDSi14ZHBCZVc1RUtGckdhNk1vMHh1REQxOEdkN3NKanZvMHlrWm9tNk1JSHZVaXpveVRSVzlSbUR3eWg1UG5jMkxTUWFPMVNGd29CTTZ2TUMzalFsVVFpS2FITFU4azAwNlB1WC05NnloTDliM2IzeXh1Z2FUUW81Q1gxZFdJMG5fc2NkUGJV?oc=5)
-
-2026-12-07
-
-Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMilwFBVV95cUxPOTVVTnY4X1lDSi14ZHBCZVc1RUtGckdhNk1vMHh1REQxOEdkN3NKanZvMHlrWm9tNk1JSHZVaXpveVRSVzlSbUR3eWg1UG5jMkxTUWFPMVNGd29CTTZ2TUMzalFsVVFpS2FITFU4azAwNlB1WC05NnloTDliM2IzeXh1Z2FUUW81Q1gxZFdJMG5fc2NkUGJV?oc=5)
-
----
-
-### [TroFuse-005: Sacituzumab Tirumotecan Improves Overall Survival in Previously Treated Endometrial Cancer - The ASCO Post](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWTlkY2EzSHBad1MzeFVOcnVoMGZrMHRjQndhVXpfV1BPZ1NvQVhURHA4TjZ0RHczZ1MybkZwZV9ZR0sxeTdnb0syRGlnSHp1bWFPSFRpZEI3MS15Sml3QW1mUEU2RlI5SjVVZE1SREptcWp0SFB6VEJSN05lYU1OWGtDZUFlUEF4NElIXzRiaVBmdHRvTXhtbGwwLWNZSmdmS1oyakdDQ1dQZXYxdW85ZWZFbWVBeDJHZ3VqcW5Tc0xMRHdxRlBPQTRSWFRWdW0zcmV2SVlLM0s2ZDNHX3lIcHpianQ?oc=5)
-
-2026-12-07
-
-Source: [The ASCO Post](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWTlkY2EzSHBad1MzeFVOcnVoMGZrMHRjQndhVXpfV1BPZ1NvQVhURHA4TjZ0RHczZ1MybkZwZV9ZR0sxeTdnb0syRGlnSHp1bWFPSFRpZEI3MS15Sml3QW1mUEU2RlI5SjVVZE1SREptcWp0SFB6VEJSN05lYU1OWGtDZUFlUEF4NElIXzRiaVBmdHRvTXhtbGwwLWNZSmdmS1oyakdDQ1dQZXYxdW85ZWZFbWVBeDJHZ3VqcW5Tc0xMRHdxRlBPQTRSWFRWdW0zcmV2SVlLM0s2ZDNHX3lIcHpianQ?oc=5)
-
----
-
-### [Pancreatic Cancer Basics - Cancer Health](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IZlhYaE5HNEhrQTN4RE1Dd0dWSVdadnJ4c2NkdGlyZTJ4SGIyU2h1M005a3loOURiZjhGb1VvMnFqZURvSnlpVmpLWHhlckpyU2lPU05Gek5Hem0tTUUwVlNUOEo?oc=5)
-
-2026-12-07
-
-Source: [Cancer Health](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IZlhYaE5HNEhrQTN4RE1Dd0dWSVdadnJ4c2NkdGlyZTJ4SGIyU2h1M005a3loOURiZjhGb1VvMnFqZURvSnlpVmpLWHhlckpyU2lPU05Gek5Hem0tTUUwVlNUOEo?oc=5)
-
----
-
-### [ASH 2026 Late-Breaking Abstracts: Phase 3 Trials Across Hematology - Targeted Oncology](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMk4ycDNmSVFfYXhUNE1fRjhMbF9YYXhGc2xnWV9pRFFHdldzUnRHSXpzZE5YNExyeVdDNFUwQUcyLXo5MTZHR1duREVLUDc3ZF9EUk8xbkdfcTVqTUlCTXJybjl5OW94OHo2eGRYYklqWjBKRUJtVHZVWVN1WGZza1NGQjRwbEk?oc=5)
-
-2026-12-07
-
-Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMk4ycDNmSVFfYXhUNE1fRjhMbF9YYXhGc2xnWV9pRFFHdldzUnRHSXpzZE5YNExyeVdDNFUwQUcyLXo5MTZHR1duREVLUDc3ZF9EUk8xbkdfcTVqTUlCTXJybjl5OW94OHo2eGRYYklqWjBKRUJtVHZVWVN1WGZza1NGQjRwbEk?oc=5)
-
----
-
-### [Bethesda Invites Cancer Patient to Play Elder Scrolls VI Early](https://news.google.com/rss/articles/CBMib0FVX3lxTFBXVTl2SV9tVzdZNVBHX1hpSktseUthUkFUaEdJRjhVLXZrUlFERmswQ0VRSmRaVzhzOFVselhhOVBhVG1wbWZKSE9henNpWHJGZ0ZhWGVZaTRLLWNoXzhacE1fVjdXTF91NkxsOFpuRQ?oc=5)
-
-2026-12-07
-
-Source: [SuaraGarut.ID](https://news.google.com/rss/articles/CBMib0FVX3lxTFBXVTl2SV9tVzdZNVBHX1hpSktseUthUkFUaEdJRjhVLXZrUlFERmswQ0VRSmRaVzhzOFVselhhOVBhVG1wbWZKSE9henNpWHJGZ0ZhWGVZaTRLLWNoXzhacE1fVjdXTF91NkxsOFpuRQ?oc=5)
-
----
-
-### [Bethesda Gives Cancer Patient Early Access to Elder Scrolls VI](https://news.google.com/rss/articles/CBMib0FVX3lxTFBYWGRENHQyNnVYTXNDNlhwRVc0RVk5WXZuM3BKaHEtRTkwcW01anhXaVFMNl9ic294YWZVaHBYTXZCRUdBUFRQa1V4UGlGQ1dubmdWN0JldHJXSDhLUzRqaU90LW45eTMzY1B4SmlqMA?oc=5)
-
-2026-12-07
-
-Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMib0FVX3lxTFBYWGRENHQyNnVYTXNDNlhwRVc0RVk5WXZuM3BKaHEtRTkwcW01anhXaVFMNl9ic294YWZVaHBYTXZCRUdBUFRQa1V4UGlGQ1dubmdWN0JldHJXSDhLUzRqaU90LW45eTMzY1B4SmlqMA?oc=5)
-
----
-
-### [Bethesda Gives Skyrim Fan With Terminal Cancer The Chance To Play The Elder Scrolls VI: Sentinel Early - PlayStation Universe](https://news.google.com/rss/articles/CBMixgFBVV95cUxQa1dxbXRRVTJVNUZSVjk3YmtyUWNHS2ozTXpYU2otZGhnUWZaUWFwZ215MU42b0VPNDFwQ0VKdDRQOWs3Z0E5ajVjR0IyekdXMnlZU01xUWdPRVBHa3lmUmY2X3NDN3dlaVVqRlA4Ny1GNllkcnpqblprbmlodXNOSkIwUW9UWWNFTUsxSVhHQXFlWTJQblZOYmhoTVJXZC1qSmNHeWJTXzhHWjhvLWpBeHQxMEJUVHlMTnNXNms5RVpoTTlfU1E?oc=5)
-
-2026-12-07
-
-Source: [PlayStation Universe](https://news.google.com/rss/articles/CBMixgFBVV95cUxQa1dxbXRRVTJVNUZSVjk3YmtyUWNHS2ozTXpYU2otZGhnUWZaUWFwZ215MU42b0VPNDFwQ0VKdDRQOWs3Z0E5ajVjR0IyekdXMnlZU01xUWdPRVBHa3lmUmY2X3NDN3dlaVVqRlA4Ny1GNllkcnpqblprbmlodXNOSkIwUW9UWWNFTUsxSVhHQXFlWTJQblZOYmhoTVJXZC1qSmNHeWJTXzhHWjhvLWpBeHQxMEJUVHlMTnNXNms5RVpoTTlfU1E?oc=5)
-
----
-
-### [Medical mistrust linked to lower quality of life in endometrial cancer survivors](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb0V6aXZ4aDNpX1hxOEtfc3Jmdk1ZVzA2ZjNBSTBSa2tLc0tlZU5LdTFlb2tick02WFduWUQ4ckJxUVZmU1pyRng1SVRrTGN2RzhIVUVLZkxLd195bFEyVUJDQTdTa2hqZHQxQ2ZXajNPY25Ec2RaenpkWDNrSDhCYklrTWJ2N2F4QkhraFJlZXBJVVdPYXhCYW90ZC11N1ZtalU1enFwQl8?oc=5)
-
-2026-12-07
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb0V6aXZ4aDNpX1hxOEtfc3Jmdk1ZVzA2ZjNBSTBSa2tLc0tlZU5LdTFlb2tick02WFduWUQ4ckJxUVZmU1pyRng1SVRrTGN2RzhIVUVLZkxLd195bFEyVUJDQTdTa2hqZHQxQ2ZXajNPY25Ec2RaenpkWDNrSDhCYklrTWJ2N2F4QkhraFJlZXBJVVdPYXhCYW90ZC11N1ZtalU1enFwQl8?oc=5)
-
----
-
-### [European Commission Approves Corcept’s Lifyorli® (Relacorilant) Plus Nab-Paclitaxel for Patients with Platinum-Resistant Ovarian Cancer - Stock Titan](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMTBvejRoU2FMaml1QUdiQUpiWXVzMmRyOC1ubTVmSFBxWUg4NWtzbkYtekRlVWp6clhkRjNSOU4yeTJEcnRxai1JTENrUFUxeTBXeTR5VjdMaE5VWHdrb3lEQ3lCdW5JX3Mwb0hMX2dtOGhuQmJibGV3ZHNQX2NlcGd4eEpDSVRZSFhtU3lPbTlVbmxxcmZmWXF6bVVaV2I2M3Z2TUxSWmRmc0k0RHdCUkVEaFpYdlpobEVJdg?oc=5)
-
-2026-12-07
-
-Source: [Stock Titan](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMTBvejRoU2FMaml1QUdiQUpiWXVzMmRyOC1ubTVmSFBxWUg4NWtzbkYtekRlVWp6clhkRjNSOU4yeTJEcnRxai1JTENrUFUxeTBXeTR5VjdMaE5VWHdrb3lEQ3lCdW5JX3Mwb0hMX2dtOGhuQmJibGV3ZHNQX2NlcGd4eEpDSVRZSFhtU3lPbTlVbmxxcmZmWXF6bVVaV2I2M3Z2TUxSWmRmc0k0RHdCUkVEaFpYdlpobEVJdg?oc=5)
+Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMif0FVX3lxTE1CRmNkc1k4Nk9TSm5rbUJ5R2FEVkYzbS1xTm9ZVmhSNVJMeW9ob0syNEVwUkhyU3E2ZldjYXlnWU00MENyVGJqRUdObkkyb3cxR2Z1Yl9IY2p5NkRZYllleXJSZUdoeklCU3l3NFBELWc0R3dlcm9iZ2hHWjVlVnc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Warfarin. 7 predicted indications."
 permalink: /news/warfarin/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Warfarin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Warfarin?">
-<strong>Warfarin</strong> currently has <strong>16 news articles</strong>, with 7 predicted indications.
+<strong>Warfarin</strong> currently has <strong>17 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Warfarin with the latest hea
 <p><a href="{{ '/drugs/warfarin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
 
 ### [Monument Health neurosurgeon performs region’s first vagus nerve stimulation implant for rheumatoid arthritis - Black Hills Pioneer](https://news.google.com/rss/articles/CBMiogJBVV95cUxQQ2xNdVQ0MWoxVl9Ma3BOWUtkajVxTHpleTFVZGt4Y1pMNDdneWVuUkpTc3VMbzR6S0lwZVplOFhIUGFQWTN6M0M0OHFLbG5BLVpzNXJ5cHFqbUMybVZLY2FSU1VISF9DV292S0JjbjVmSWZlOG5Cc0lkVHBPdm9uTm5UaWk1OUw2djI3bGp6WnZlZFNIenFYSzJ4WUlwRHpJeEt4OU9zam5TbkEwbGxTZUtLMnFXUGNDVHg2RUlpV3hVbzhUU3EzU2FYVW8wU2RnV1RhWjltX01Ea3NoY0c1NjEyakdOM0h6V2FHQ0Y3V3NvdXdKMkk5bDRaYkhFU29hQmNMdFJteHR0U2JhR1lFdDFoZVUtTFhwTXJDQXdSLThIdw?oc=5)
 
@@ -58,6 +58,16 @@ Source: [Black Hills Pioneer](https://news.google.com/rss/articles/CBMiogJBVV95c
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdERpT0pCZl9LY1Ztc2VPUmlnM0Q0SEJ6WGc0S2FVNmN1OUhmRFRUUEdmZkxtQ0VBX3g0czRVZEhqYjJyYmVWNENucG9QT1o4TGxaWlY2VWZaMW1GUHl6QjJTaFpFWFR3Yml6U2JZZVlrRGcxQ0MxVWVwUkc2eXFzYmtickdyVjZ1UUtSZEtBMXJZcW1W?oc=5)
+
+---
+
+### [Indeterminate Bone Marrow MRI Findings and Elevated Immunoglobulin A (IgA) Preceding Postoperative Pulmonary Embolism: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMiogJBVV95cUxORkN0b0cxYWtzeW9pU203ZWZ3eGtMaGJzV1dwTzhENGpiaDA0bTI3YkFkRWZKUGc1R0xUdlI5Vm5hbDZkQlpGQnZJWFRNU2xtWUlVVGR1bHZKWEFISUhFX3NmemRBUnRGRVZyMjBnQXFKdENKQVFVTk9va2VfMzNfb0U4aEFBdWtPNWZtZmdtVmZzOWt3MHZFSWZTN2FPTzJVMHdNczVEaWRXVFNBZXVfRVl0eHI2QmxGNExYeEpsMkQxZElIMHBLTzhtN3NvTTRrUmc5TV9UX0UzREZTUFBEc3c2TU5IcFhnaWl5OEo4UkxJTE9HbFpaYnhLXzNWY2pEOWswZldJbkNnYktzZVh1OVpwWnR1QnNkcHN1YWd6WUh0Zw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">pulmonary embolism</span>
+
+<span class="news-basis">Link: “pulmonary embolism” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiogJBVV95cUxORkN0b0cxYWtzeW9pU203ZWZ3eGtMaGJzV1dwTzhENGpiaDA0bTI3YkFkRWZKUGc1R0xUdlI5Vm5hbDZkQlpGQnZJWFRNU2xtWUlVVGR1bHZKWEFISUhFX3NmemRBUnRGRVZyMjBnQXFKdENKQVFVTk9va2VfMzNfb0U4aEFBdWtPNWZtZmdtVmZzOWt3MHZFSWZTN2FPTzJVMHdNczVEaWRXVFNBZXVfRVl0eHI2QmxGNExYeEpsMkQxZElIMHBLTzhtN3NvTTRrUmc5TV9UX0UzREZTUFBEc3c2TU5IcFhnaWl5OEo4UkxJTE9HbFpaYnhLXzNWY2pEOWswZldJbkNnYktzZVh1OVpwWnR1QnNkcHN1YWd6WUh0Zw?oc=5)
 
 ---
 

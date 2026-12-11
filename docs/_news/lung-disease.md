@@ -3,9 +3,9 @@ layout: default
 title: "lung disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lung disease. 3 articles, 1 related drugs."
+description: "Health news about lung disease. 4 articles, 1 related drugs."
 permalink: /news/lung-disease/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # lung disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about lung disease?">
-<strong>lung disease</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>lung disease</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “lung disease” and li
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Chinese Medical Journal article review explores tailored hemodynamic criteria for severe pulmonary hypertension in chronic lung disease](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mTmRTYjY3LTZnVC1xYnlLM2tWakpabncxS3k1ZEpISllPRWEwSkhLSlJoYi1nXzRSaXZQQUdydjl4UzFtRDFTYmtVa2lRQ29yRXhickFSZGQxX1pF?oc=5)
+
+2026-12-11
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mTmRTYjY3LTZnVC1xYnlLM2tWakpabncxS3k1ZEpISllPRWEwSkhLSlJoYi1nXzRSaXZQQUdydjl4UzFtRDFTYmtVa2lRQ29yRXhickFSZGQxX1pF?oc=5)
+
+---
 
 ### [Unmet Needs in MAC Lung Disease Span Treatment to Prevention](https://news.google.com/rss/articles/CBMijwFBVV95cUxQSWZVWlgtSE9lR1JIek8xQzc2cnZtbmlOT0RrTFpYdzZVbVhsb0E5RXJQY2FKaER0ZWF6c0YwQlBSSGVJOEdZb002MGlZU3JPU1Y1LTZpbHowR1MwV3JIdTgta0dFVHdoVkl4cUxmRUtnTXh6WTNzaU9PLXRyTlZDSlRrZHhUVGpGY1Vrd0FHTQ?oc=5)
 
