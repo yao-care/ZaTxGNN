@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Allopurinol. 10 predicted indications."
 permalink: /news/allopurinol/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-11
 ---
 
 # Allopurinol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="What news is there about Allopurinol?">
-<strong>Allopurinol</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
+<strong>Allopurinol</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Allopurinol with the latest 
 <p><a href="{{ '/drugs/allopurinol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (21)
+
+### [Hyperuricemia Drugs Market Revenue Expected to Exceed $7.64 Billion by 2030 Driven by Increasing Demand - EIN News](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNHNxOV93WHhHTlA3SGRtWE5CLWwxTTZPSmhoMG5BWFJ1cmx0WVBnQ2cwVlAwRW05aFZIazE5VF9tSW96MTllLTBlRFBYWFZQRm50dUtJaDFnaUtqd09zYVNKblJ0anNIMmNrcVRYRmp1NGplN2I4bEhRUHdJejhSdnJKdXNOeFhQMEs2Wm1nY3p6b1RXV19kSlFKSWJISnBsR1NKSXV5Q09aTzFPOHhwNlc5SlVLZGxScExpTEkyYXZ1eERPT2pRMC1wbVdSNFpwUnBqN1B5RGFTTThH?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hyperuricemia</span>
+
+<span class="news-basis">Link: “hyperuricemia” → original (approved) indication</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNHNxOV93WHhHTlA3SGRtWE5CLWwxTTZPSmhoMG5BWFJ1cmx0WVBnQ2cwVlAwRW05aFZIazE5VF9tSW96MTllLTBlRFBYWFZQRm50dUtJaDFnaUtqd09zYVNKblJ0anNIMmNrcVRYRmp1NGplN2I4bEhRUHdJejhSdnJKdXNOeFhQMEs2Wm1nY3p6b1RXV19kSlFKSWJISnBsR1NKSXV5Q09aTzFPOHhwNlc5SlVLZGxScExpTEkyYXZ1eERPT2pRMC1wbVdSNFpwUnBqN1B5RGFTTThH?oc=5)
+
+---
+
+### [The Gouty Arthritis Market Is Projected to Experience Robust Growth at a 6.4% CAGR Through 2030 - EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlWdi1rZS1XOTBoZmp6dXJlUllpOW1RUjBvQjBWWGlsY2NWUVBjeXQyVTZqdjc3d052QU9HNG1OMUxVWHRVc0pUT2s1anE4Z2Jrd1kxTW9URnVzbFNhS0tTdjU1LXZzNFI4LUtLVVpSQkJsMDRfdXBPMGk0aVBGazhzMy1laFViV0E5WC16YXNlS19YaVVXV29WRl9rcUlld1pzdnV1Z2dMQmFxMWpUdE1JdUlVMVoyeTJTblhqZ0xUdzdmQzBueWxqUGFOWVVBbXc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">gouty arthritis</span>
+
+<span class="news-basis">Link: “gouty arthritis” → original (approved) indication</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlWdi1rZS1XOTBoZmp6dXJlUllpOW1RUjBvQjBWWGlsY2NWUVBjeXQyVTZqdjc3d052QU9HNG1OMUxVWHRVc0pUT2s1anE4Z2Jrd1kxTW9URnVzbFNhS0tTdjU1LXZzNFI4LUtLVVpSQkJsMDRfdXBPMGk0aVBGazhzMy1laFViV0E5WC16YXNlS19YaVVXV29WRl9rcUlld1pzdnV1Z2dMQmFxMWpUdE1JdUlVMVoyeTJTblhqZ0xUdzdmQzBueWxqUGFOWVVBbXc?oc=5)
+
+---
 
 ### [IMNM270115P00017000 Interactive Stock Chart | IMNM Jan 2027 17.000 put Stock - Yahoo Finance](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBocE9sMnpiRmN6bldSQWswd3BiNml5Z0J0RXBBNkY5VnItMTUxdTlPTnBCWkl4OWJLWW5uNUJQamVZSEozbVEzNElTeDFQN1gzQ3pldW1yRG5wc1VReHIzWg?oc=5)
 

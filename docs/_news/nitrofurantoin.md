@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Nitrofurantoin?">
-<strong>Nitrofurantoin</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
+<strong>Nitrofurantoin</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Nitrofurantoin with the late
 <p><a href="{{ '/drugs/nitrofurantoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (20)
 
 ### [Proteinuric Versus Non-proteinuric Diabetic Kidney Disease in Type 2 Diabetes: Prevalence, Risk Stratification, and Treatments](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOblhkYnZ3aUl2bHJYWlZ5TzQ1d19MS3hYcFJ6cE5lR0k4a1piVVQ3WERscTZYM29YRndvMXVGNVFCZkl0c0M5ODEwLU13d2FoV3JLbWtrZ2NESDlOeUFtOXNHeVhUeWtlWUpPRUtETlhrcktmRzA0Sm1ETVpqYWozcFJQalo5OXdhVjZyc3dia1pDelhFUEFlVHRfNDFVWGxCUnN6M21hTFJmOG9uR2FoWk9TLXQ2UzMxQUh5bWl2OG5NcnA5dzJHblNTS09SdFZkOWhRcTNhRE5rSEFkUlZ4U1FEVzd0QlV3TGFmejVPOFhkMWJ0?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Nitrofurantoin with the late
 <span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOblhkYnZ3aUl2bHJYWlZ5TzQ1d19MS3hYcFJ6cE5lR0k4a1piVVQ3WERscTZYM29YRndvMXVGNVFCZkl0c0M5ODEwLU13d2FoV3JLbWtrZ2NESDlOeUFtOXNHeVhUeWtlWUpPRUtETlhrcktmRzA0Sm1ETVpqYWozcFJQalo5OXdhVjZyc3dia1pDelhFUEFlVHRfNDFVWGxCUnN6M21hTFJmOG9uR2FoWk9TLXQ2UzMxQUh5bWl2OG5NcnA5dzJHblNTS09SdFZkOWhRcTNhRE5rSEFkUlZ4U1FEVzd0QlV3TGFmejVPOFhkMWJ0?oc=5) · [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxOaVFnMjV2UWNUTzlYN3VmU0FPZVZ2dFNkcHgwV2QwVmFSSXE5b1M2Q1l0VllXZ1lnRDVDV3dYRGZDNWhmaXBxTEIwR0s2ZjYya3ZaZlJ2RzlCcFRDTnVtNl9RbWVjdDJ3elEtQTZjR3dsbVRIMU5QUnlkWEczdVN1Snh2Z3dqcTRKYzg1N1ctemNSVmdraG5GcXB5RmwyTFM1UjNXTENKTGJLN2xJRGdhbU01V3Q0Ni1yMnVHOW9SYmQzYzFKcm5YcW5IQnY4ak5XUnRaLTVLdFVVYWQ1eHUzcDkwUllXcmxTQ05ueVgxczFGTU13cERKbGEtSy1RbTVwdW9fY2VOYXlvNGJTS3c?oc=5)
+
+---
+
+### [Hyperuricemia Drugs Market Revenue Expected to Exceed $7.64 Billion by 2030 Driven by Increasing Demand - EIN News](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNHNxOV93WHhHTlA3SGRtWE5CLWwxTTZPSmhoMG5BWFJ1cmx0WVBnQ2cwVlAwRW05aFZIazE5VF9tSW96MTllLTBlRFBYWFZQRm50dUtJaDFnaUtqd09zYVNKblJ0anNIMmNrcVRYRmp1NGplN2I4bEhRUHdJejhSdnJKdXNOeFhQMEs2Wm1nY3p6b1RXV19kSlFKSWJISnBsR1NKSXV5Q09aTzFPOHhwNlc5SlVLZGxScExpTEkyYXZ1eERPT2pRMC1wbVdSNFpwUnBqN1B5RGFTTThH?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hyperuricemia</span>
+
+<span class="news-basis">Link: “hyperuricemia” → predicted indication “gout” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNHNxOV93WHhHTlA3SGRtWE5CLWwxTTZPSmhoMG5BWFJ1cmx0WVBnQ2cwVlAwRW05aFZIazE5VF9tSW96MTllLTBlRFBYWFZQRm50dUtJaDFnaUtqd09zYVNKblJ0anNIMmNrcVRYRmp1NGplN2I4bEhRUHdJejhSdnJKdXNOeFhQMEs2Wm1nY3p6b1RXV19kSlFKSWJISnBsR1NKSXV5Q09aTzFPOHhwNlc5SlVLZGxScExpTEkyYXZ1eERPT2pRMC1wbVdSNFpwUnBqN1B5RGFTTThH?oc=5)
 
 ---
 
@@ -81,6 +91,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdERpT0
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMie0FVX3lxTE1kYlQtMGN0TWdXWmFROFZzUW1jTjVseEtBaEV5NExZbVQ2OWhkb0VXdkpUa0VqalhlV1h0dmhxa3E4anZ1bHRuWW1TV24tVlhFWnV2MEFJWFZKNkotWmdoODJ3LXBnYnZnbTl0QzdNQTlNN0U3akJUYTZEOA?oc=5) · [HealthDay](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWmwwMWI3bkltbFJlWG5aNXg2OFVmTFZCS3hkaHRBUXB5MG45bGFQTWNpNHFsbncxM3U1cGRRcVBRV1VydTVjeTlFcUxJWlRIWjJoN1JzRjBzSkU5SENnZEhFUlZBeXJvWE9hcnltWXhBWU5xYzQ1cGRKZ1AzcGphSzY2LU5FVjhDMmt5Z2J1YkhxSW1aVktRRTNGR2x5VzUzZm92WXh3WnpVM2haSjBGVHptSlktYWVjb2JBWkRyQUN2R3hKdm9hYU53?oc=5)
+
+---
+
+### [The Gouty Arthritis Market Is Projected to Experience Robust Growth at a 6.4% CAGR Through 2030 - EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlWdi1rZS1XOTBoZmp6dXJlUllpOW1RUjBvQjBWWGlsY2NWUVBjeXQyVTZqdjc3d052QU9HNG1OMUxVWHRVc0pUT2s1anE4Z2Jrd1kxTW9URnVzbFNhS0tTdjU1LXZzNFI4LUtLVVpSQkJsMDRfdXBPMGk0aVBGazhzMy1laFViV0E5WC16YXNlS19YaVVXV29WRl9rcUlld1pzdnV1Z2dMQmFxMWpUdE1JdUlVMVoyeTJTblhqZ0xUdzdmQzBueWxqUGFOWVVBbXc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">gouty arthritis</span>
+
+<span class="news-basis">Link: “gouty arthritis” → predicted indication “gout” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlWdi1rZS1XOTBoZmp6dXJlUllpOW1RUjBvQjBWWGlsY2NWUVBjeXQyVTZqdjc3d052QU9HNG1OMUxVWHRVc0pUT2s1anE4Z2Jrd1kxTW9URnVzbFNhS0tTdjU1LXZzNFI4LUtLVVpSQkJsMDRfdXBPMGk0aVBGazhzMy1laFViV0E5WC16YXNlS19YaVVXV29WRl9rcUlld1pzdnV1Z2dMQmFxMWpUdE1JdUlVMVoyeTJTblhqZ0xUdzdmQzBueWxqUGFOWVVBbXc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metoprolol. 6 predicted indications."
 permalink: /news/metoprolol/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Metoprolol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Metoprolol?">
-<strong>Metoprolol</strong> currently has <strong>19 news articles</strong>, with 6 predicted indications.
+<strong>Metoprolol</strong> currently has <strong>21 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Metoprolol with the latest h
 <p><a href="{{ '/drugs/metoprolol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (21)
 
 ### [Why Is Pulmonary Arterial Hypertension so Hard to Diagnose?](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdFF4ZENiWDJyOUZVT1hnQmZXYTVNWTRlbGxpVm1RODFmQmFIZTJ2OXBOZHI3TnpFek1JWmp1SHJJYjA4ZlZvRUhCNVhkUTNBV1Z4QWczcFYxSm9KWDg4WXdhelM1MjNjeW84Vnhmd3RNZDRMdmk3YThPLWFhVHNXMXZIcUhuTUFWLXJQU2Rpa3EyTW5WSDgxblJldzhMMkVQUGs5MA?oc=5)
 
@@ -60,6 +60,16 @@ Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMiekFVX3lxTE5E
 
 ---
 
+### [Courtney Ajinca Reveals Pregnancy Loss After Heart Attack](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zOUVTZ3RwVDIwYlJ0T3VFZjluX01vUFJHSkhpQWRIRUp2aDgtYldtb3pWNjdsMWtsaTJiM1E2eWpvVi1KV3RpTEd3ZkdmVUVBTnFtMHdPZ1R1RFY0S2N2d09zMUI?oc=5)
+
+2026-12-09 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [Peradaban.id](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zOUVTZ3RwVDIwYlJ0T3VFZjluX01vUFJHSkhpQWRIRUp2aDgtYldtb3pWNjdsMWtsaTJiM1E2eWpvVi1KV3RpTEd3ZkdmVUVBTnFtMHdPZ1R1RFY0S2N2d09zMUI?oc=5)
+
+---
+
 ### [Holiday Cabaret Returns to Raise Funds for Pulmonary Hypertension](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM05qbjVxQU1RU1NuYUZjd3dtRDgyZHQwZndyU3ZJUk1DZG4yNFZwYlRjVmdNRl9DS3ppSUcxb2xKMWhxc3JQUkxuZkJhcU5pN3oyTVpnX1U1Nlp4VFkyLVdtRUloTFpQR1J4M1ZqMUFhanNYZTNIUXA3aUpOZXJJanlxZ0ZBczY5cUZsY2dFRngxdklVOFRoX1l4b1FDUEFLY1N4NzdVMEIxVUxlVFhOdWJGNHZMbTdISlZVRGdqVXdPUQ?oc=5)
 
 2026-12-08 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
@@ -77,6 +87,16 @@ Source: [StreetInsider](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM05
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQNTljTkdJMzhzS1dVYU1pVGRrWUcxMDBsVWpRNVhoOXlEYWJDTC0yUjVOTGJSV1J4R0JtTm1OOS1ZQ0JsUkJCS1oxeW80ZkdpVFg0LW1JM3otOWlWNS0zeHhvWDVqUldTSjc2X21GX18tU09Zc2FEa3Jtdnhlb0dXYTlvWFBiU08tTjNBLVZhZVRkZ01LMFQxeEVPTUdHUUJDWG9r?oc=5)
+
+---
+
+### ['RHOP' star Courtney Ajinça reveals pregnancy loss after heart attack - Detroit Free Press](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOc0JVNENvbF96MmV3ZFRmbFZSMXlXVUpqR0tEMl9GUUNxUmpJYnIxUjBwYXAxd2ZZWEd6aDBqVWlDbWFKYXhYMWNINUVpTzZuOEcxaUdnM1JCd2RWQVNUUU1pdDFuaWpfUU1wd29UdzZGTUM5aUdLeUFrOGFlSVRCeWFTSDgyTVo0ZTgyaWV5RmlXQXRINC1GVTVtczlrQVM4TjBWWWJFNmMwaHNkYVhpQzBfSXVCVzliNm13VGdNdzRvVTJ3T25fMlZvbWJCTGx1U21VY194bnBEX1F6?oc=5)
+
+2026-12-08 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [Detroit Free Press](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOc0JVNENvbF96MmV3ZFRmbFZSMXlXVUpqR0tEMl9GUUNxUmpJYnIxUjBwYXAxd2ZZWEd6aDBqVWlDbWFKYXhYMWNINUVpTzZuOEcxaUdnM1JCd2RWQVNUUU1pdDFuaWpfUU1wd29UdzZGTUM5aUdLeUFrOGFlSVRCeWFTSDgyTVo0ZTgyaWV5RmlXQXRINC1GVTVtczlrQVM4TjBWWWJFNmMwaHNkYVhpQzBfSXVCVzliNm13VGdNdzRvVTJ3T25fMlZvbWJCTGx1U21VY194bnBEX1F6?oc=5)
 
 ---
 

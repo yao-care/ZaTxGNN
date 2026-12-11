@@ -3,9 +3,9 @@ layout: default
 title: "insomnia (sleep disorder, initiating and maintaining sleep) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 5 articles, 1 related drugs."
+description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 9 articles, 1 related drugs."
 permalink: /news/sleep-disorder-initiating-and-maintaining-sleep/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-11
 ---
 
 # insomnia (sleep disorder, initiating and maintaining sleep) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about insomnia (sleep disorder, initiating and maintaining sleep)?">
-<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ This page brings together the latest health news about “insomnia” and lists 
 </ul>
 </div>
 
-## Related News (5)
+## Related News (9)
+
+### [Avecho Biotechnology (ASX:AVE): ASX Listed Biotech Progresses Its Insomnia Trial - Kalkine Media](https://news.google.com/rss/articles/CBMivwFBVV95cUxOZE1DWVF2TTZOeVBoYWd6UjRlNmpaVVZGWkJBMGRZMldhTnpJdjYxa0R6cVhvMUw5S2FQUkFwWXYxeWtjcENMVG5uR19YR2wzSUg5bEhDZUNaRXJ2VGo2TkZwdTBNbFdfel9CdXpYWE9nZ0NDSUhfb1d6Z1FWYnl1RWFmeHRpMU1rQUJJRFZaSy1mWUdkelFqMjc4bGE4X1c1QmxiNFZPOWZqb3VZVjFDOWlZV2dlb1NTVWV2QmNjdw?oc=5)
+
+2026-12-11
+
+Source: [Kalkine Media](https://news.google.com/rss/articles/CBMivwFBVV95cUxOZE1DWVF2TTZOeVBoYWd6UjRlNmpaVVZGWkJBMGRZMldhTnpJdjYxa0R6cVhvMUw5S2FQUkFwWXYxeWtjcENMVG5uR19YR2wzSUg5bEhDZUNaRXJ2VGo2TkZwdTBNbFdfel9CdXpYWE9nZ0NDSUhfb1d6Z1FWYnl1RWFmeHRpMU1rQUJJRFZaSy1mWUdkelFqMjc4bGE4X1c1QmxiNFZPOWZqb3VZVjFDOWlZV2dlb1NTVWV2QmNjdw?oc=5)
+
+---
+
+### [Review Finds Electroacupuncture Evidence for Post-Stroke Insomnia Remains Fragmented](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUUNKdWVSWmJmN1JKUkk5by1lTXkycG54WDJSZzFoV041cDZCcWZETmFaUnk4Z3lMbnp2M1NqMS1KSzdPa1UySGxTS2dodVh1d1hFc29aZURnekdMY2Qxc1AyaXlZWVZKRFNGYzltaUR2TmkwMjVFWmtSTTg4aXJyUG1IUzZOdzdZenk1MEZ5MENmZ3BON3BiQU9KUlVsYWxXYThqc0lzUTRjRGdWZXc?oc=5)
+
+2026-12-11
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUUNKdWVSWmJmN1JKUkk5by1lTXkycG54WDJSZzFoV041cDZCcWZETmFaUnk4Z3lMbnp2M1NqMS1KSzdPa1UySGxTS2dodVh1d1hFc29aZURnekdMY2Qxc1AyaXlZWVZKRFNGYzltaUR2TmkwMjVFWmtSTTg4aXJyUG1IUzZOdzdZenk1MEZ5MENmZ3BON3BiQU9KUlVsYWxXYThqc0lzUTRjRGdWZXc?oc=5)
+
+---
+
+### [Insomnia Cookies Dropped The Dessert Version Of Spotify Wrapped](https://news.google.com/rss/articles/CBMilwFBVV95cUxOR1lyNU9nOFFSZmU3WmZtQWRKVmZkMXF6Zm5yRllCdVpmdDFTV3BZd1Jwc18zQmkxZ3ZNS2JSZUlfNHYyNkVCRzJabm9UWnp1RzBlaWRMcmFwLUhlY0lqeWFnVHk2aHFPS3NLb2RFcU1DdUc4TkZUR0ZUQnNzd3RJQ21zc1NCbjI1Mzd0NkxIZkR6Q2VzLUFr?oc=5)
+
+2026-12-10
+
+Source: [Sporked](https://news.google.com/rss/articles/CBMilwFBVV95cUxOR1lyNU9nOFFSZmU3WmZtQWRKVmZkMXF6Zm5yRllCdVpmdDFTV3BZd1Jwc18zQmkxZ3ZNS2JSZUlfNHYyNkVCRzJabm9UWnp1RzBlaWRMcmFwLUhlY0lqeWFnVHk2aHFPS3NLb2RFcU1DdUc4TkZUR0ZUQnNzd3RJQ21zc1NCbjI1Mzd0NkxIZkR6Q2VzLUFr?oc=5)
+
+---
+
+### [Nexalin Technology, Inc. Expands Agreement With Curavit Clinical Research For Pivotal HALO Clarity Insomnia Trial](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWEhRQ21QQ0t1LXlyY3JpczhRZUQyTmxxSXVRWHp1UmtMUWdOcWJudWdCRnJlWVVHeFdyYkhZcGJfUnlUMkJVNlplS19fV2hIR1RxdlhjTERub3JvZDBFN0FkbXVtcEFfSnpmelNKWTM0X1VSdjBpQ0tNREpkNEhqM0hoQ3Q3S3lUM3N1Y3NlNEJPUkljUTdxSEJOb3pqRlprTWdoSnR5SGpkNllPcWFoTnFQMHpsZ2k3QjlXUkkxMlpudmUweGVlZ2ZuZHNrUDN4NTNEdEZyS3E0LUY5YU96cXhHZnI2Zw?oc=5)
+
+2026-12-10
+
+Source: [www.marketscreener.com](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWEhRQ21QQ0t1LXlyY3JpczhRZUQyTmxxSXVRWHp1UmtMUWdOcWJudWdCRnJlWVVHeFdyYkhZcGJfUnlUMkJVNlplS19fV2hIR1RxdlhjTERub3JvZDBFN0FkbXVtcEFfSnpmelNKWTM0X1VSdjBpQ0tNREpkNEhqM0hoQ3Q3S3lUM3N1Y3NlNEJPUkljUTdxSEJOb3pqRlprTWdoSnR5SGpkNllPcWFoTnFQMHpsZ2k3QjlXUkkxMlpudmUweGVlZ2ZuZHNrUDN4NTNEdEZyS3E0LUY5YU96cXhHZnI2Zw?oc=5)
+
+---
 
 ### [Screening for Insomnia Belongs in Every Psychiatric Evaluation - Psychiatric Times](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQW5vby1LcWhtRkx0RERlZTlkZHFkVVNWZG5lX1FlaG9IbGZ0Y29mcWxFbnNhVFBoQU1YQTJUQXgwSUEyV25uMmNHU1FlSG4xQXJCTkhheGV3WmV3MjNXczAzQXNiMUhvRGJOSjFpYzlEd2xWLThUdndacGxIRzN4enZFTWs5U3BfLVdKbURoeHhuUndmTVV1QUp5dnRNcHpPZEE?oc=5)
 

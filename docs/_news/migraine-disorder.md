@@ -3,9 +3,9 @@ layout: default
 title: "migraine (migraine disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about migraine (migraine disorder). 14 articles, 10 related drugs."
+description: "Health news about migraine (migraine disorder). 15 articles, 10 related drugs."
 permalink: /news/migraine-disorder/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # migraine (migraine disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about migraine (migraine disorder)?">
-<strong>migraine (migraine disorder)</strong> currently has <strong>14 news articles</strong> and 10 related drugs.
+<strong>migraine (migraine disorder)</strong> currently has <strong>15 news articles</strong> and 10 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page brings together the latest health news about “migraine” and lists 
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
 
 ### [Why the holidays trigger migraine attacks – and 5 ways to reduce your risk - The Medical University of South Carolina](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdW1vcWJjZHpiVGx6d3hUS3hMaXVELUdwRV9UT2dFeHNSSXBxdzlidFpHRVk0VldpZGc3QkhCVzlfSVhIc0dXVG5ua2FfSWJOdi1ycHpMWmo1RC1IQWc1YnhDdEtzX1huTDF6VFNVSmhCREswLTU2bExYLXd5UHpmVzVkUzVQMllPczdncDAwQ1hoT2w1c3dkVTRsbW16NF9DSGlTYlNfUjUxVDJCVjlhdU1vcDBUU1VnV2s3QzJJUVFWdw?oc=5)
 
@@ -116,6 +116,14 @@ Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMijgFBVV95cUx
 2026-12-08
 
 Source: [Scrip](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOakZHbnJCNE1vWUNoUndON0F1d2o1VkVMeGRVOEo2dVhZdEl4LWZuQzBmMzhUM0Z4Q0VyRmFmczZKc0ZPa09SVHIwdER2MzBNRERDTDVRb05hd3M4X3FGUkEwaFJyNGhKeEd0TThtcFBlN3JldEJWVmVpNG1CRm5Ya1doSmZQbjZ2QWRXYUk2cm9HX3FWZExMYUpWYmJRWHdkNlZhTzlUOEhCdmRqTTFJb29jWV84OEEwdHlpeXFYTktYOTdROXhWa202enQ0ekVLRy1PWVJjQU44bjNTTkVXU2FzM0ZvUGJLUzJkcHM5emNqc0ZTbFVZ?oc=5)
+
+---
+
+### [Late-breaking Phase III BEOND data at EHC demonstrate Dysport® potential to become the first and only botulinum toxin to prevent both episodic and chronic migraine in adults - Yahoo Finance UK](https://news.google.com/rss/articles/CBMihAFBVV95cUxNYkM4VUx0aDhuZUtOQ2VWVDNYMEpwZk9GR0V5cENzeHR0NFgwbUtHRW1reVgxOFJsOUEzSHl6LUhjQm85LW04M3Jhb19VLW84Z3h0NmFFbmtHdlJwUGNmMElXdVJXaXluN1VGTmdMNDFuOHpmQ0N6Nnp0cGlqUzVYWnNOTVI?oc=5)
+
+2026-12-08
+
+Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMihAFBVV95cUxNYkM4VUx0aDhuZUtOQ2VWVDNYMEpwZk9GR0V5cENzeHR0NFgwbUtHRW1reVgxOFJsOUEzSHl6LUhjQm85LW04M3Jhb19VLW84Z3h0NmFFbmtHdlJwUGNmMElXdVJXaXluN1VGTmdMNDFuOHpmQ0N6Nnp0cGlqUzVYWnNOTVI?oc=5)
 
 ---
 

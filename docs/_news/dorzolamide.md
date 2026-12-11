@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dorzolamide. 7 predicted indications."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Dorzolamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Dorzolamide?">
-<strong>Dorzolamide</strong> currently has <strong>37 news articles</strong>, with 7 predicted indications.
+<strong>Dorzolamide</strong> currently has <strong>38 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (38)
+
+### [What a 130,000-Person AHA Analysis Reveals About Long-Term Melatonin Use and Heart Failure Risk](https://news.google.com/rss/articles/CBMidkFVX3lxTFBFUmRHMUpoQjhfWTZ1SDU0cEFMaVpuaXQzc3pLUUtOUGxxcDBaMWc5aFlDOU9LcUd1MFpoSm10VWtRSnl1dzF6ak5iZ1Q4RlR5eFVpT09jSWdsOEpGZ2lYZFRxSGNoSmo1eFQyc3VFY0JsRjJ2TFE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [Engineerine](https://news.google.com/rss/articles/CBMidkFVX3lxTFBFUmRHMUpoQjhfWTZ1SDU0cEFMaVpuaXQzc3pLUUtOUGxxcDBaMWc5aFlDOU9LcUd1MFpoSm10VWtRSnl1dzF6ak5iZ1Q4RlR5eFVpT09jSWdsOEpGZ2lYZFRxSGNoSmo1eFQyc3VFY0JsRjJ2TFE?oc=5)
+
+---
 
 ### [Oura heart failure AI: what ARPA-H's CONDUIT-HF project plans to build](https://news.google.com/rss/articles/CBMimgFBVV95cUxORFVXSHQ2MjdpN0tZZkZQZVduVmlKbXJySElPOXFMWTg3ZDdIZTRqaTJYOHVRMGtYU0lRckR3aHZnM2M4RUJsMWRkVW1BTm03OWR4SHJTQWU0cmwxbU83aFozNTdSSy1GSUJzckl6cktQZEViQmg0WGdkRzItYVpldmQzUHIwYWVtWFdmTnk2bzJpT2hnak9mZmZR?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: "diabetic (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetic (diabetes mellitus). 22 articles, 5 related drugs."
+description: "Health news about diabetic (diabetes mellitus). 23 articles, 5 related drugs."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-11
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about diabetic (diabetes mellitus)?">
-<strong>diabetic (diabetes mellitus)</strong> currently has <strong>22 news articles</strong> and 5 related drugs.
+<strong>diabetic (diabetes mellitus)</strong> currently has <strong>23 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page brings together the latest health news about “diabetic” and lists 
 </ul>
 </div>
 
-## Related News (22)
+## Related News (23)
 
 ### [Going keto works well in diabetic mice—with a risk of kidney stones, however - Université de Montréal](https://news.google.com/rss/articles/CBMixwFBVV95cUxNNkE2em1pdzdwbXR5N2tzMlZpS3FKYjg2bmlZWGJlcEJsWUM1SldtaERyRmtjVzYtU2tZQzRES25IelpNa1N5QXZ0VlFnbXE5UTg4Nk1KdXdwNmxwelhyUUJ3NVRNWEl4SkRVOVhJM3V6eVh5NkJRNlNWVnRBeUF4b0d0S01hX1JaRzFSVFk3aHFJZlBvcnJydURtVDhwTFFmR0VzUVJXci1rekpqT3lvS2JGcGRUcmNHRVhhNGMyVnVxdVdkNkxn?oc=5)
 
@@ -48,6 +48,14 @@ Source: [Université de Montréal](https://news.google.com/rss/articles/CBMixwFB
 2026-12-10
 
 Source: [:: India News Calling ::](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTDRTdE1PQUpCWjJaUUFoOFhFVTBnenB5bm9UQ1JjdW05dTNQNWR4MS1yeU9rMlZRakRlbjRLaEk2Z3dTUWZSOG5ObUZoNlV6djhycFVTZzZXM3NLTEFXMUFudFVyOUVHRWVjR3F4dEdkQXMzbHpLZDFqZldkbjVINnk2Y2VpcTJlU0ctTkl1MEVyVmlKOXQtbHpxaTlhMGRlbDl1eEZ2YS1sMU82Nm1DSEw0UkxUamxLV003YXVJSmNmRzFEVVgxeWFHV2JfcUxsb2RSMGltYjZyTXZjTDNwSnQyNi1HcEc4ZURMU05samhnNFdoVFJCV1hR?oc=5)
+
+---
+
+### [Migratory Polyarthritis With Suspected Bilateral Pyelonephritis and Acute Kidney Injury in a Patient With Poorly Controlled Diabetes: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMinwJBVV95cUxQRnk2dkpfS081aVB0Zm9UWmV4Q2hnbDk1OUNGU2FpR2hzcnRERzFVbmQ1bXdnZVJzUDItQ3VBSXR0bkxVX3NmbTQ4cXBjdm5WRUJlQ2dSb3JoV0VKYTRORWJoSG0tcWRCOC02NU5MWW56ZzllbHR2M0RXVE9BTkhmTUE2T0d1a3hXRFJWLWhSVnVTeHhmanNBS2NYQUo3N0h0S3o5eVkxUUo5MWNBWWdPMTlnRTJ5V01RcUYwelhZT3huMXFnOUhYcTVrQ1VXUFM3OVFVeURJZlZxNWl3dUJ4Tlp5ZDJKNEVLQWlMWG9YMUtPeThJZ2IwS3FRdXJHZXNsQVl4S0hKdFoxVEcwRTFuZDNMc3RibnlqQ1lORHpVSQ?oc=5)
+
+2026-12-10
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxQRnk2dkpfS081aVB0Zm9UWmV4Q2hnbDk1OUNGU2FpR2hzcnRERzFVbmQ1bXdnZVJzUDItQ3VBSXR0bkxVX3NmbTQ4cXBjdm5WRUJlQ2dSb3JoV0VKYTRORWJoSG0tcWRCOC02NU5MWW56ZzllbHR2M0RXVE9BTkhmTUE2T0d1a3hXRFJWLWhSVnVTeHhmanNBS2NYQUo3N0h0S3o5eVkxUUo5MWNBWWdPMTlnRTJ5V01RcUYwelhZT3huMXFnOUhYcTVrQ1VXUFM3OVFVeURJZlZxNWl3dUJ4Tlp5ZDJKNEVLQWlMWG9YMUtPeThJZ2IwS3FRdXJHZXNsQVl4S0hKdFoxVEcwRTFuZDNMc3RibnlqQ1lORHpVSQ?oc=5)
 
 ---
 

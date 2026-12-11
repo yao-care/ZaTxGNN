@@ -44,6 +44,46 @@ This page combines the AI-predicted indications for Diazepam with the latest hea
 
 ## Related News (50)
 
+### [Avecho Biotechnology (ASX:AVE): ASX Listed Biotech Progresses Its Insomnia Trial - Kalkine Media](https://news.google.com/rss/articles/CBMivwFBVV95cUxOZE1DWVF2TTZOeVBoYWd6UjRlNmpaVVZGWkJBMGRZMldhTnpJdjYxa0R6cVhvMUw5S2FQUkFwWXYxeWtjcENMVG5uR19YR2wzSUg5bEhDZUNaRXJ2VGo2TkZwdTBNbFdfel9CdXpYWE9nZ0NDSUhfb1d6Z1FWYnl1RWFmeHRpMU1rQUJJRFZaSy1mWUdkelFqMjc4bGE4X1c1QmxiNFZPOWZqb3VZVjFDOWlZV2dlb1NTVWV2QmNjdw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [Kalkine Media](https://news.google.com/rss/articles/CBMivwFBVV95cUxOZE1DWVF2TTZOeVBoYWd6UjRlNmpaVVZGWkJBMGRZMldhTnpJdjYxa0R6cVhvMUw5S2FQUkFwWXYxeWtjcENMVG5uR19YR2wzSUg5bEhDZUNaRXJ2VGo2TkZwdTBNbFdfel9CdXpYWE9nZ0NDSUhfb1d6Z1FWYnl1RWFmeHRpMU1rQUJJRFZaSy1mWUdkelFqMjc4bGE4X1c1QmxiNFZPOWZqb3VZVjFDOWlZV2dlb1NTVWV2QmNjdw?oc=5)
+
+---
+
+### [Review Finds Electroacupuncture Evidence for Post-Stroke Insomnia Remains Fragmented](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUUNKdWVSWmJmN1JKUkk5by1lTXkycG54WDJSZzFoV041cDZCcWZETmFaUnk4Z3lMbnp2M1NqMS1KSzdPa1UySGxTS2dodVh1d1hFc29aZURnekdMY2Qxc1AyaXlZWVZKRFNGYzltaUR2TmkwMjVFWmtSTTg4aXJyUG1IUzZOdzdZenk1MEZ5MENmZ3BON3BiQU9KUlVsYWxXYThqc0lzUTRjRGdWZXc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUUNKdWVSWmJmN1JKUkk5by1lTXkycG54WDJSZzFoV041cDZCcWZETmFaUnk4Z3lMbnp2M1NqMS1KSzdPa1UySGxTS2dodVh1d1hFc29aZURnekdMY2Qxc1AyaXlZWVZKRFNGYzltaUR2TmkwMjVFWmtSTTg4aXJyUG1IUzZOdzdZenk1MEZ5MENmZ3BON3BiQU9KUlVsYWxXYThqc0lzUTRjRGdWZXc?oc=5)
+
+---
+
+### [Insomnia Cookies Dropped The Dessert Version Of Spotify Wrapped](https://news.google.com/rss/articles/CBMilwFBVV95cUxOR1lyNU9nOFFSZmU3WmZtQWRKVmZkMXF6Zm5yRllCdVpmdDFTV3BZd1Jwc18zQmkxZ3ZNS2JSZUlfNHYyNkVCRzJabm9UWnp1RzBlaWRMcmFwLUhlY0lqeWFnVHk2aHFPS3NLb2RFcU1DdUc4TkZUR0ZUQnNzd3RJQ21zc1NCbjI1Mzd0NkxIZkR6Q2VzLUFr?oc=5)
+
+2026-12-10 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [Sporked](https://news.google.com/rss/articles/CBMilwFBVV95cUxOR1lyNU9nOFFSZmU3WmZtQWRKVmZkMXF6Zm5yRllCdVpmdDFTV3BZd1Jwc18zQmkxZ3ZNS2JSZUlfNHYyNkVCRzJabm9UWnp1RzBlaWRMcmFwLUhlY0lqeWFnVHk2aHFPS3NLb2RFcU1DdUc4TkZUR0ZUQnNzd3RJQ21zc1NCbjI1Mzd0NkxIZkR6Q2VzLUFr?oc=5)
+
+---
+
+### [Nexalin Technology, Inc. Expands Agreement With Curavit Clinical Research For Pivotal HALO Clarity Insomnia Trial](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWEhRQ21QQ0t1LXlyY3JpczhRZUQyTmxxSXVRWHp1UmtMUWdOcWJudWdCRnJlWVVHeFdyYkhZcGJfUnlUMkJVNlplS19fV2hIR1RxdlhjTERub3JvZDBFN0FkbXVtcEFfSnpmelNKWTM0X1VSdjBpQ0tNREpkNEhqM0hoQ3Q3S3lUM3N1Y3NlNEJPUkljUTdxSEJOb3pqRlprTWdoSnR5SGpkNllPcWFoTnFQMHpsZ2k3QjlXUkkxMlpudmUweGVlZ2ZuZHNrUDN4NTNEdEZyS3E0LUY5YU96cXhHZnI2Zw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
+
+Source: [www.marketscreener.com](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWEhRQ21QQ0t1LXlyY3JpczhRZUQyTmxxSXVRWHp1UmtMUWdOcWJudWdCRnJlWVVHeFdyYkhZcGJfUnlUMkJVNlplS19fV2hIR1RxdlhjTERub3JvZDBFN0FkbXVtcEFfSnpmelNKWTM0X1VSdjBpQ0tNREpkNEhqM0hoQ3Q3S3lUM3N1Y3NlNEJPUkljUTdxSEJOb3pqRlprTWdoSnR5SGpkNllPcWFoTnFQMHpsZ2k3QjlXUkkxMlpudmUweGVlZ2ZuZHNrUDN4NTNEdEZyS3E0LUY5YU96cXhHZnI2Zw?oc=5)
+
+---
+
 ### [Only ADHD Symptoms Consistently Predict Mind Wandering in Non-Clinical Sample](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZDY01NNUx4U1l5TTF0TUNLcnVPS0hzN29lbzRJM0dpODJnMHZGVGVBNjNfZURkV185Y3E5UkduYlprekh4UUQ3a1dtb0VobF9qenNhdnU5MEY0VU1seWpJNVJLcXV4VEF3T1dLeTlWSjV0ZFJOWnBpX0hMY3FrcnpTSERPcm1vZldCaFpKU0dpOEdkU1R3Ty1sNkZsQkJTYmR6bQ?oc=5)
 
 2026-12-07 <span class="news-indication-tag">ADHD</span>
@@ -501,46 +541,6 @@ Source: [Sokolove Law](https://news.google.com/rss/articles/CBMiYkFVX3lxTE11dzND
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxOY0p2NHZJN0hXN1R0dEhSVFhpSjk0Rm0yNHhCVEVEcTUwYTdjTmg0SHlhclc2Z0pDLWNMbl9rUmlsc2xQc2ozSWhuY2piekZuLVVPWFhEYnNLTDFwbmVpSXJ3UDNvdk5CR3A2MTJhZGpXNkg1ZW5TNFlKUnd6cTN4cVlsc1BaM3lXRXdYd0JFVmpqWFlVR21j?oc=5)
-
----
-
-### [ADHD Meds in Pregnancy Won't Affect Baby Development](https://news.google.com/rss/articles/CBMivwFBVV95cUxQd1Mzam9jYk9nODZFYmVrRVhreWd0WGo1dlRKSF9JOENFVXRkZ0VPbXkteXlOdkVOUmtlT3lSTzBWTWNYZmdKR2tGQ0dkZU80cUl1Y0J6clcxLXVtS2pNVm1LUGtVcm1OSHVpSkVjT2pZd1B6V2VKNGxkVlRRZVpkYVlqYldtb3lBbTk2WEN5eG1vRGtsOVJSbVM3d2N3Xy1YVTNGODAybUl2cWc3V1VqLXFtUDdvY0dCSkwwRXk5SQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Newsmax](https://news.google.com/rss/articles/CBMivwFBVV95cUxQd1Mzam9jYk9nODZFYmVrRVhreWd0WGo1dlRKSF9JOENFVXRkZ0VPbXkteXlOdkVOUmtlT3lSTzBWTWNYZmdKR2tGQ0dkZU80cUl1Y0J6clcxLXVtS2pNVm1LUGtVcm1OSHVpSkVjT2pZd1B6V2VKNGxkVlRRZVpkYVlqYldtb3lBbTk2WEN5eG1vRGtsOVJSbVM3d2N3Xy1YVTNGODAybUl2cWc3V1VqLXFtUDdvY0dCSkwwRXk5SQ?oc=5)
-
----
-
-### [Late-Life ADHD Diagnosis: Lessons From an 82-Year-Old Patient - Psychiatric Times](https://news.google.com/rss/articles/CBMingFBVV95cUxQTFd2a0hzUlRJNGhnRXY1MGVmMkxVNEdhTVVNaUFZWG50dHA1U0t3dmZBSGV0TFI1ODR5bHpJY2ZkNkp6N2p1YzNhQm4zV3hqUVBGN0hXRGJOTWlMUUhfWmJ4aHZZSWsxOGl2Q0tBN0otbGZXRWdjNFRxRUlzaWJXRENQN2hRV0hVRmNRRHdzRkNLdm4tRXN6UXlzcnZ0dw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMingFBVV95cUxQTFd2a0hzUlRJNGhnRXY1MGVmMkxVNEdhTVVNaUFZWG50dHA1U0t3dmZBSGV0TFI1ODR5bHpJY2ZkNkp6N2p1YzNhQm4zV3hqUVBGN0hXRGJOTWlMUUhfWmJ4aHZZSWsxOGl2Q0tBN0otbGZXRWdjNFRxRUlzaWJXRENQN2hRV0hVRmNRRHdzRkNLdm4tRXN6UXlzcnZ0dw?oc=5)
-
----
-
-### [Obsessive-Compulsive Symptoms in Youth With ADHD Link Closely to Broader Emotional Difficulties](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUk1VX0V6T0lEX1NPb0V3dXktSXFxRlZNRFVJX2duLXRrUzdyOWdhdDRiQzN5VDBYaDNYNU95WFpTUkdRMmtyZmFoYklMMERHLThJQ0hLM3ZiRFVqbFVtSUR4QUJmdTVLa2ZlTTJKX0hCS2tBSW1NdHhRT052TURJX0xYX2FjbEFpMEtTSm9PeGtBQ1EzTi1jMllfa2tVUDJHOUtIX2N4LUh0b1laTl9wejBSMWZuNzR3U3hVRg?oc=5)
-
-2026-11-29 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUk1VX0V6T0lEX1NPb0V3dXktSXFxRlZNRFVJX2duLXRrUzdyOWdhdDRiQzN5VDBYaDNYNU95WFpTUkdRMmtyZmFoYklMMERHLThJQ0hLM3ZiRFVqbFVtSUR4QUJmdTVLa2ZlTTJKX0hCS2tBSW1NdHhRT052TURJX0xYX2FjbEFpMEtTSm9PeGtBQ1EzTi1jMllfa2tVUDJHOUtIX2N4LUh0b1laTl9wejBSMWZuNzR3U3hVRg?oc=5)
-
----
-
-### [Why Your ADHD Brain Won’t Switch Off At Bedtime – And What To Do About It - HuffPost UK](https://news.google.com/rss/articles/CBMimAFBVV95cUxPam81MnpfSExJWDVjNW1rcHFXZVBMdS0ydm5ZdnZQUmpFeVQ5Yk9odFBSa0xFWmw0dEhYTnlxXzZVSWVzMTNoT1ZBaW02a292WTZnY0hNb2hYUnJCYTdjR01lekMzd2xHeWJIYWR6WHNTNHJsTDVMQk82S2FtNlRrTm5XU2VzZ2VaaDI5TFRtbGJrTllJMTJnSw?oc=5)
-
-2026-11-28 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [HuffPost UK](https://news.google.com/rss/articles/CBMimAFBVV95cUxPam81MnpfSExJWDVjNW1rcHFXZVBMdS0ydm5ZdnZQUmpFeVQ5Yk9odFBSa0xFWmw0dEhYTnlxXzZVSWVzMTNoT1ZBaW02a292WTZnY0hNb2hYUnJCYTdjR01lekMzd2xHeWJIYWR6WHNTNHJsTDVMQk82S2FtNlRrTm5XU2VzZ2VaaDI5TFRtbGJrTllJMTJnSw?oc=5)
 
 ---
 

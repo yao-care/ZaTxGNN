@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Famciclovir. 9 predicted indications."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Famciclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Famciclovir?">
-<strong>Famciclovir</strong> currently has <strong>22 news articles</strong>, with 9 predicted indications.
+<strong>Famciclovir</strong> currently has <strong>25 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (25)
+
+### [Half of long COVID patients improved within 3 years. What about full recovery? - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOamJQLUh4THROeE81UWRiSWdlTlRKakxQdWZmWW5KeUw3QjBJeElZQi1HQXlPdEdUNFYzYk84cmVnY1hUdkx5NFBBMVJFZUdwREViV2Fpb2RDQUlEc2lIOFlmWlV0cmpDTFBfNnhoMmVEVkRleEJPUDlaUnB2UnczS1VPWXFjTUJKX2ZYZ01HaENqNUdoWkk3bWhfMGpuT3J3MFI2ZXlqSHJBQlgwM1FTM0NTWjJyYjk1cHBxWXZidlJ1eGg4WnZFZg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOamJQLUh4THROeE81UWRiSWdlTlRKakxQdWZmWW5KeUw3QjBJeElZQi1HQXlPdEdUNFYzYk84cmVnY1hUdkx5NFBBMVJFZUdwREViV2Fpb2RDQUlEc2lIOFlmWlV0cmpDTFBfNnhoMmVEVkRleEJPUDlaUnB2UnczS1VPWXFjTUJKX2ZYZ01HaENqNUdoWkk3bWhfMGpuT3J3MFI2ZXlqSHJBQlgwM1FTM0NTWjJyYjk1cHBxWXZidlJ1eGg4WnZFZg?oc=5)
+
+---
+
+### [Can long COVID symptoms finally disappear? New study offers hope and caution](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeGVzQlJMZjBJTmxwa0JScjRFbENDNmNYTVdTcFNXWnlFbVFfMUlzX0ZBeVZWd2s1cWZ4blp5M3lHLXhyZElZbVBWWnFLLVNRRnhGQ2JhMGgtV3dOVnA2QkVBTVNlby1JZDQ4ay1zLTRoSms4dl8yTUd1SzJVOG5CSVhva3hJOVRBYlZFblVJeUdGNjlrS3RQNGU3WDVLMHZpa0M1TFI3U0lMdEVuMjlZWmFKNFlnem52TnBr0gHPAUFVX3lxTE1sSmo5SnR2NUxLQUVReWVPSWtpZU1Temx4aFRlM29Hd1hQUVZCaHlaVlA0RTFSai01SjV5VTBHYjlkNUR4YVc1TE5ZWGNzQWxyMW1Ta3kySjY0SUJJMTdYTmlZNnVpc09kOUc3aHYxdm5EelBONHJKOWl0Y2lnVWx5OWQxck1iVWRDODh1aXM5VXVEclhuVkJTNldKMWIwaHJBQ2NRSDNsNG5NNTNHc0dOZGFNejJiSGtHZmp0cVAyc3VoNzhWaFJvanBMLWhDYw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Cleveland.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeGVzQlJMZjBJTmxwa0JScjRFbENDNmNYTVdTcFNXWnlFbVFfMUlzX0ZBeVZWd2s1cWZ4blp5M3lHLXhyZElZbVBWWnFLLVNRRnhGQ2JhMGgtV3dOVnA2QkVBTVNlby1JZDQ4ay1zLTRoSms4dl8yTUd1SzJVOG5CSVhva3hJOVRBYlZFblVJeUdGNjlrS3RQNGU3WDVLMHZpa0M1TFI3U0lMdEVuMjlZWmFKNFlnem52TnBr0gHPAUFVX3lxTE1sSmo5SnR2NUxLQUVReWVPSWtpZU1Temx4aFRlM29Hd1hQUVZCaHlaVlA0RTFSai01SjV5VTBHYjlkNUR4YVc1TE5ZWGNzQWxyMW1Ta3kySjY0SUJJMTdYTmlZNnVpc09kOUc3aHYxdm5EelBONHJKOWl0Y2lnVWx5OWQxck1iVWRDODh1aXM5VXVEclhuVkJTNldKMWIwaHJBQ2NRSDNsNG5NNTNHc0dOZGFNejJiSGtHZmp0cVAyc3VoNzhWaFJvanBMLWhDYw?oc=5)
+
+---
+
+### [Could Ozempic help treat long COVID? Scientists launch major study to find out](https://news.google.com/rss/articles/CBMivgFBVV95cUxPenZSY1pIX2Z0TzM0VzlTTFFGb3JPS3NjOUVfMXpPcTFoR3VDN2lyRWtmdzZnUHJtRFB0US1DNDN1V2NwbXZRWG1hUWFYR0lPdUtyM3BKSWtfVUMzUXhpeU9QMXlZeGV1b0lCTDZiVHlXZFNhVk1CYjQ4UFBMYThzc0lYaFg5TVdpWmVtQ2FnWmRyYlR3SDR5YzZfcFBGMjloWnVsZHdjRHd4TmdaOHl2ZzVXMkpmeGJoR25SWGNn0gHSAUFVX3lxTFBMRFF5Z1UyNDJucWJUQVNaSzJBc3hlUnh4WUdOLTc0N1JDd3Y2REJ0WjNZSG91TFctRFJId001RTh4VmhpLTVDR0IyNUV5WWNJenhkeWliemVlczhJT29fUVROaHlVMzAta0luaGdGU21XWm9QU1pHcjVHRXhOcGlTMkNXc09kbGtwbzN4VFg0VGtwZzc4SXU3UGZaSXR1UnVaNHdWTmdVSWZQSjFzdHMyOW9pb2tPcG9NbU4yZDlBRDBtV0Nkc3hqNHNyZUIxOUNaZw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Cleveland.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxPenZSY1pIX2Z0TzM0VzlTTFFGb3JPS3NjOUVfMXpPcTFoR3VDN2lyRWtmdzZnUHJtRFB0US1DNDN1V2NwbXZRWG1hUWFYR0lPdUtyM3BKSWtfVUMzUXhpeU9QMXlZeGV1b0lCTDZiVHlXZFNhVk1CYjQ4UFBMYThzc0lYaFg5TVdpWmVtQ2FnWmRyYlR3SDR5YzZfcFBGMjloWnVsZHdjRHd4TmdaOHl2ZzVXMkpmeGJoR25SWGNn0gHSAUFVX3lxTFBMRFF5Z1UyNDJucWJUQVNaSzJBc3hlUnh4WUdOLTc0N1JDd3Y2REJ0WjNZSG91TFctRFJId001RTh4VmhpLTVDR0IyNUV5WWNJenhkeWliemVlczhJT29fUVROaHlVMzAta0luaGdGU21XWm9QU1pHcjVHRXhOcGlTMkNXc09kbGtwbzN4VFg0VGtwZzc4SXU3UGZaSXR1UnVaNHdWTmdVSWZQSjFzdHMyOW9pb2tPcG9NbU4yZDlBRDBtV0Nkc3hqNHNyZUIxOUNaZw?oc=5)
+
+---
 
 ### [BIBB COUNTY, Ga. - Confirmed cases of chickenpox have been reported inside a Georgia law enforcement facility. The Bibb County Sheriff's Office says it's aware of confirmed cases of chickenpox within the Law Enforcement Center. Authorities say those affe](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Fa3JTaGdNU3V1bG52MFRESHZVdlpxNlktalJBV3N4N051amVpREFteTRZbXFfUkhqRGIyTWJjd2pqUm5TV21pTnM3eFpnMlI4MWc?oc=5)
 

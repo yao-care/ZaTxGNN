@@ -37,6 +37,46 @@ This page combines the AI-predicted indications for Carbamazepine with the lates
 
 ## Related News (50)
 
+### [What happened to Diane Rehm? The radio host, 90, has a rare cancer and plans to use medical aid in dying](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFFTTzNzMEwxOHRGaERWNU44ZnhhNUtxTl9EUkh3YkhEZG9QNmdhMWVTWEhVemNPSjV5ZlVRMy1oeHRaWUhweDQ3dkRpMWRZbU0wU0FoZkhURVl1NHlBaUE2WTBJNkoyOEFjN3U5Y0c4M19MM2JJWHZQR0p1T1ZiSGFOS2NseGRuWjBMZ2Rzdnh3NnRYRWx0VGdtOWxSRzJURno2cDVR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFFTTzNzMEwxOHRGaERWNU44ZnhhNUtxTl9EUkh3YkhEZG9QNmdhMWVTWEhVemNPSjV5ZlVRMy1oeHRaWUhweDQ3dkRpMWRZbU0wU0FoZkhURVl1NHlBaUE2WTBJNkoyOEFjN3U5Y0c4M19MM2JJWHZQR0p1T1ZiSGFOS2NseGRuWjBMZ2Rzdnh3NnRYRWx0VGdtOWxSRzJURno2cDVR?oc=5)
+
+---
+
+### [Woman, 39, dies two months after being diagnosed with bowel cancer which had spread all over her body](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRGE5UEdIbGxWM3NEanZ1NGtBMXVfb1NGSXBEcjVyeHh2dGtwaE4yOWdGSzU2WXJ4OUJDaENwbVVnMWVrUUF3ZWxsQllORlkzSGh6NWxCU1pVVTRNeGxjSGFWbDhvOVgyZG02RTh1Z0FBR3ZteEltZ3JwVXJvWkxPTW52VkFnZ3RaZ3dBY21PNjJTRzQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
+
+Source: [LADbible](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRGE5UEdIbGxWM3NEanZ1NGtBMXVfb1NGSXBEcjVyeHh2dGtwaE4yOWdGSzU2WXJ4OUJDaENwbVVnMWVrUUF3ZWxsQllORlkzSGh6NWxCU1pVVTRNeGxjSGFWbDhvOVgyZG02RTh1Z0FBR3ZteEltZ3JwVXJvWkxPTW52VkFnZ3RaZ3dBY21PNjJTRzQ?oc=5)
+
+---
+
+### [Caroline was exhausted - it was bowel cancer that killed her in weeks - Daily Mail](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUEg5VTBqQkwwWk9nQ1BWbGoySEVlTUlVcmlWdmJYX055NkVQNWZydnE2dHlXOTRCaThNSmVybXdBWmRzSVZmUXdzdFdoSnF2Xy1oY2QtMUpZQVhIZjlNUGp2S0hUOHZBc3cwLV9Dbnlsa2d4RXZETi1pMUNZSkFsbTdENkZ5Q0lFZ2toaWNTeDRBS3JOOG9vemI5WTlJQXVybS1ZUzQtRQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUEg5VTBqQkwwWk9nQ1BWbGoySEVlTUlVcmlWdmJYX055NkVQNWZydnE2dHlXOTRCaThNSmVybXdBWmRzSVZmUXdzdFdoSnF2Xy1oY2QtMUpZQVhIZjlNUGp2S0hUOHZBc3cwLV9Dbnlsa2d4RXZETi1pMUNZSkFsbTdENkZ5Q0lFZ2toaWNTeDRBS3JOOG9vemI5WTlJQXVybS1ZUzQtRQ?oc=5)
+
+---
+
+### [Woman, 39, dies from bowel cancer after symptoms were misdiagnosed for five years - The Independent](https://news.google.com/rss/articles/CBMikwFBVV95cUxObnRYajUtR2RQaUlVRWl2OUt1TGJMdGcxc21OT2NvZHgwNXZzY0EtRHRrMi1yNDV6aTVfaHEycDFMNXN4a3VidnozYWNwblNrM2phRWloSGpIaEFKUldNTEJERFBqQmxNVV9UVnItRXpDeXlaTEhnRUs0ZWRRb3VuWE5vcXptRFpmX2ZTdUVJaUk4eEE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
+
+Source: [The Independent](https://news.google.com/rss/articles/CBMikwFBVV95cUxObnRYajUtR2RQaUlVRWl2OUt1TGJMdGcxc21OT2NvZHgwNXZzY0EtRHRrMi1yNDV6aTVfaHEycDFMNXN4a3VidnozYWNwblNrM2phRWloSGpIaEFKUldNTEJERFBqQmxNVV9UVnItRXpDeXlaTEhnRUs0ZWRRb3VuWE5vcXptRFpmX2ZTdUVJaUk4eEE?oc=5)
+
+---
+
 ### [A vascular mimic of a pineal tumor: pineal region cavernous malformation presenting with obstructive hydrocephalus](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdGs5dk5hNl9ORWN3ajZ0QURrUEs3cXBWRXRUWVdNMWhwQkNWd0Z5YjNZYVNzeldld2RmZThFdGxyR1M1YUJSQWdQRGJsY001aGJiSXFteG40QkJUb2VuTm0zcm5ERFd0X1dyWVdPNU81ZlB4Q2ZpNGRwcHFCVEw4SGZSaGxNNEtsRm14Vnl3eUFtNkxvZUxJNVJJX3BzbmJPaEYwNTI2aXpRQQ?oc=5)
 
 2026-12-10 <span class="news-indication-tag">tumor</span>
@@ -494,46 +534,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb
 <span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
 
 Source: [Stock Titan](https://news.google.com/rss/articles/CBMivAFBVV95cUxQMTBvejRoU2FMaml1QUdiQUpiWXVzMmRyOC1ubTVmSFBxWUg4NWtzbkYtekRlVWp6clhkRjNSOU4yeTJEcnRxai1JTENrUFUxeTBXeTR5VjdMaE5VWHdrb3lEQ3lCdW5JX3Mwb0hMX2dtOGhuQmJibGV3ZHNQX2NlcGd4eEpDSVRZSFhtU3lPbTlVbmxxcmZmWXF6bVVaV2I2M3Z2TUxSWmRmc0k0RHdCUkVEaFpYdlpobEVJdg?oc=5)
-
----
-
-### [Medical news update December 7th: Skin cancer detected from small bruise around fingernail.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ1hveTJZYUV1SFpmdDdUWmtMT1Raa3l0WHY5RUJPbUFpNHlDTnA0YlNhNVVnSHdMRC1lazBLd3VPRmk5LTFuT1labnRmb3dHYlUtMmRMV09VaTFieHlYR0tTMGRjQ2p5em9yWmxsVDRaUnItOXhqZVF4WXVmN0lkalU0czVJTjljTGp2cDJtbGo3SW5VbVN5bnZoMTJNYTZQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ1hveTJZYUV1SFpmdDdUWmtMT1Raa3l0WHY5RUJPbUFpNHlDTnA0YlNhNVVnSHdMRC1lazBLd3VPRmk5LTFuT1labnRmb3dHYlUtMmRMV09VaTFieHlYR0tTMGRjQ2p5em9yWmxsVDRaUnItOXhqZVF4WXVmN0lkalU0czVJTjljTGp2cDJtbGo3SW5VbVN5bnZoMTJNYTZQ?oc=5)
-
----
-
-### [A Skyrim fan batteling cancer got invted to play The Elder Scrolls 6 early even as Bethesda is yet to reve - The Economic Times](https://news.google.com/rss/articles/CBMivwJBVV95cUxQNXhEcy0xVnhoRGg4UkRHcVZRWHdJc01pbm9vSGVCSDk0cVQ1VXdlTjVDMS1UdHhpMUNrUlRwRUZoMWN6elJVNFI0QWlmY1paZlBoem9pWnEyc0NnMlFiNWJhNTUwUVp4ald5TjgwN0VKRUQ5ZE1wUHoxU1M2ZE9sWUlFOFB0cEVEVU16MkQwODFQN2xzWGdRd25tODlLelN0bHQ4Y19LSjZld0czM1BUdHRTTl9qdHUzVXJydDVUTnIydkpmR1MydlQ1SDFBb2g0dUlVcnJMNU5DT1g0bmhUZ2xZTmx0RHJOTWFJc09mbHByRGtDRFFrYUY1REYtelpTbWk5ajJEQWxBZHZNTG1KTmJoWWg5T1BIN1hXSVZEY2U4RVFmQ3VrNENRRndNSzRLZW9QUTB4NktlVG5nWnY40gHEAkFVX3lxTE5pQ0FMVjJ2ekk4dTM1T01Sb0E5SUVULVRYMFNxLVRXd2hWVm51T2ktd0JfNkJlR1FEMVZDck0wcXMtWVhnZzhNaS1iQzliN044R3RNT21kcy1mN0NHNlprN1M1MkFZcldhUjl0eVk0MjZJTlFnM0FSa19ITFJSRE83SjF3SE02YWhPUVV5b0lMeHJZM2ZXYk1BN1RIaUFrUV9zVHlkMThpTmpnTnBoNUZtRFRMVXVnMGEzLUlXY0FzbUhKQThoR2RUdWRHcmkzWVMyWUw1WEVKZVpCVjQ5OGVWbjJGUk9HdXVBRC1sMlluakhZaktBS2ZUV0YyOXBiNDNpZ3lBQ2pjTzZwMmNBTHVzVU5nZV9qUl83OGdkaGFfZWpNUVdZSUx4WmRYR1pfNVZfMXZSWE5JMmp3UWVKQjA0TW9Bag?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
-
-Source: [The Economic Times](https://news.google.com/rss/articles/CBMivwJBVV95cUxQNXhEcy0xVnhoRGg4UkRHcVZRWHdJc01pbm9vSGVCSDk0cVQ1VXdlTjVDMS1UdHhpMUNrUlRwRUZoMWN6elJVNFI0QWlmY1paZlBoem9pWnEyc0NnMlFiNWJhNTUwUVp4ald5TjgwN0VKRUQ5ZE1wUHoxU1M2ZE9sWUlFOFB0cEVEVU16MkQwODFQN2xzWGdRd25tODlLelN0bHQ4Y19LSjZld0czM1BUdHRTTl9qdHUzVXJydDVUTnIydkpmR1MydlQ1SDFBb2g0dUlVcnJMNU5DT1g0bmhUZ2xZTmx0RHJOTWFJc09mbHByRGtDRFFrYUY1REYtelpTbWk5ajJEQWxBZHZNTG1KTmJoWWg5T1BIN1hXSVZEY2U4RVFmQ3VrNENRRndNSzRLZW9QUTB4NktlVG5nWnY40gHEAkFVX3lxTE5pQ0FMVjJ2ekk4dTM1T01Sb0E5SUVULVRYMFNxLVRXd2hWVm51T2ktd0JfNkJlR1FEMVZDck0wcXMtWVhnZzhNaS1iQzliN044R3RNT21kcy1mN0NHNlprN1M1MkFZcldhUjl0eVk0MjZJTlFnM0FSa19ITFJSRE83SjF3SE02YWhPUVV5b0lMeHJZM2ZXYk1BN1RIaUFrUV9zVHlkMThpTmpnTnBoNUZtRFRMVXVnMGEzLUlXY0FzbUhKQThoR2RUdWRHcmkzWVMyWUw1WEVKZVpCVjQ5OGVWbjJGUk9HdXVBRC1sMlluakhZaktBS2ZUV0YyOXBiNDNpZ3lBQ2pjTzZwMmNBTHVzVU5nZV9qUl83OGdkaGFfZWpNUVdZSUx4WmRYR1pfNVZfMXZSWE5JMmp3UWVKQjA0TW9Bag?oc=5)
-
----
-
-### [I found out I had incurable bowel cancer at 21 - you're never 'too young'](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzVWp5RUllMVBaS2JvRGxrTFpoQUtDNS1PR2dkY3JTMnBDMnhORWpUNERYQ3FMRjQ0Qi1XTDZkcjZocHFFaTRqbGJQV0ZQUEp2ckRhOFBJVC03VXc?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzVWp5RUllMVBaS2JvRGxrTFpoQUtDNS1PR2dkY3JTMnBDMnhORWpUNERYQ3FMRjQ0Qi1XTDZkcjZocHFFaTRqbGJQV0ZQUEp2ckRhOFBJVC03VXc?oc=5)
-
----
-
-### [Study Links Lipids to Breast Malignancy and Vitamin D to Stage](https://news.google.com/rss/articles/CBMikAFBVV95cUxQUXdjcy0wRUdYT3UxamRGOGg4NDBCYjJvN0g2X2owUlEwaXJhR3E5WU1KOHFFRkNWeHJVM1BsQnpwZDBHWFl5STdSTjh4YTNlRzctVHRpRnBrbjE1b1FmS3lpeV9oYU1QN3B2ZmRjQTJZNlBSaWFCN1JfTHN6cGt3X0ZSSnVXc1VnRUZMX0hCNnk?oc=5)
-
-2026-12-06 <span class="news-indication-tag">malignancy</span>
-
-<span class="news-basis">Link: “malignancy” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxQUXdjcy0wRUdYT3UxamRGOGg4NDBCYjJvN0g2X2owUlEwaXJhR3E5WU1KOHFFRkNWeHJVM1BsQnpwZDBHWFl5STdSTjh4YTNlRzctVHRpRnBrbjE1b1FmS3lpeV9oYU1QN3B2ZmRjQTJZNlBSaWFCN1JfTHN6cGt3X0ZSSnVXc1VnRUZMX0hCNnk?oc=5)
 
 ---
 

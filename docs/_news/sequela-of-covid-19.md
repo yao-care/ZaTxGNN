@@ -3,9 +3,9 @@ layout: default
 title: "long COVID (sequela of covid-19) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about long COVID (sequela of covid-19). 3 articles, 2 related drugs."
+description: "Health news about long COVID (sequela of covid-19). 6 articles, 2 related drugs."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # long COVID (sequela of covid-19) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about long COVID (sequela of covid-19)?">
-<strong>long COVID (sequela of covid-19)</strong> currently has <strong>3 news articles</strong> and 2 related drugs.
+<strong>long COVID (sequela of covid-19)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,31 @@ This page brings together the latest health news about “long COVID” and list
 </ul>
 </div>
 
-## Related News (3)
+## Related News (6)
+
+### [Half of long COVID patients improved within 3 years. What about full recovery? - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOamJQLUh4THROeE81UWRiSWdlTlRKakxQdWZmWW5KeUw3QjBJeElZQi1HQXlPdEdUNFYzYk84cmVnY1hUdkx5NFBBMVJFZUdwREViV2Fpb2RDQUlEc2lIOFlmWlV0cmpDTFBfNnhoMmVEVkRleEJPUDlaUnB2UnczS1VPWXFjTUJKX2ZYZ01HaENqNUdoWkk3bWhfMGpuT3J3MFI2ZXlqSHJBQlgwM1FTM0NTWjJyYjk1cHBxWXZidlJ1eGg4WnZFZg?oc=5)
+
+2026-12-11
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOamJQLUh4THROeE81UWRiSWdlTlRKakxQdWZmWW5KeUw3QjBJeElZQi1HQXlPdEdUNFYzYk84cmVnY1hUdkx5NFBBMVJFZUdwREViV2Fpb2RDQUlEc2lIOFlmWlV0cmpDTFBfNnhoMmVEVkRleEJPUDlaUnB2UnczS1VPWXFjTUJKX2ZYZ01HaENqNUdoWkk3bWhfMGpuT3J3MFI2ZXlqSHJBQlgwM1FTM0NTWjJyYjk1cHBxWXZidlJ1eGg4WnZFZg?oc=5)
+
+---
+
+### [Can long COVID symptoms finally disappear? New study offers hope and caution](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeGVzQlJMZjBJTmxwa0JScjRFbENDNmNYTVdTcFNXWnlFbVFfMUlzX0ZBeVZWd2s1cWZ4blp5M3lHLXhyZElZbVBWWnFLLVNRRnhGQ2JhMGgtV3dOVnA2QkVBTVNlby1JZDQ4ay1zLTRoSms4dl8yTUd1SzJVOG5CSVhva3hJOVRBYlZFblVJeUdGNjlrS3RQNGU3WDVLMHZpa0M1TFI3U0lMdEVuMjlZWmFKNFlnem52TnBr0gHPAUFVX3lxTE1sSmo5SnR2NUxLQUVReWVPSWtpZU1Temx4aFRlM29Hd1hQUVZCaHlaVlA0RTFSai01SjV5VTBHYjlkNUR4YVc1TE5ZWGNzQWxyMW1Ta3kySjY0SUJJMTdYTmlZNnVpc09kOUc3aHYxdm5EelBONHJKOWl0Y2lnVWx5OWQxck1iVWRDODh1aXM5VXVEclhuVkJTNldKMWIwaHJBQ2NRSDNsNG5NNTNHc0dOZGFNejJiSGtHZmp0cVAyc3VoNzhWaFJvanBMLWhDYw?oc=5)
+
+2026-12-11
+
+Source: [Cleveland.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeGVzQlJMZjBJTmxwa0JScjRFbENDNmNYTVdTcFNXWnlFbVFfMUlzX0ZBeVZWd2s1cWZ4blp5M3lHLXhyZElZbVBWWnFLLVNRRnhGQ2JhMGgtV3dOVnA2QkVBTVNlby1JZDQ4ay1zLTRoSms4dl8yTUd1SzJVOG5CSVhva3hJOVRBYlZFblVJeUdGNjlrS3RQNGU3WDVLMHZpa0M1TFI3U0lMdEVuMjlZWmFKNFlnem52TnBr0gHPAUFVX3lxTE1sSmo5SnR2NUxLQUVReWVPSWtpZU1Temx4aFRlM29Hd1hQUVZCaHlaVlA0RTFSai01SjV5VTBHYjlkNUR4YVc1TE5ZWGNzQWxyMW1Ta3kySjY0SUJJMTdYTmlZNnVpc09kOUc3aHYxdm5EelBONHJKOWl0Y2lnVWx5OWQxck1iVWRDODh1aXM5VXVEclhuVkJTNldKMWIwaHJBQ2NRSDNsNG5NNTNHc0dOZGFNejJiSGtHZmp0cVAyc3VoNzhWaFJvanBMLWhDYw?oc=5)
+
+---
+
+### [Could Ozempic help treat long COVID? Scientists launch major study to find out](https://news.google.com/rss/articles/CBMivgFBVV95cUxPenZSY1pIX2Z0TzM0VzlTTFFGb3JPS3NjOUVfMXpPcTFoR3VDN2lyRWtmdzZnUHJtRFB0US1DNDN1V2NwbXZRWG1hUWFYR0lPdUtyM3BKSWtfVUMzUXhpeU9QMXlZeGV1b0lCTDZiVHlXZFNhVk1CYjQ4UFBMYThzc0lYaFg5TVdpWmVtQ2FnWmRyYlR3SDR5YzZfcFBGMjloWnVsZHdjRHd4TmdaOHl2ZzVXMkpmeGJoR25SWGNn0gHSAUFVX3lxTFBMRFF5Z1UyNDJucWJUQVNaSzJBc3hlUnh4WUdOLTc0N1JDd3Y2REJ0WjNZSG91TFctRFJId001RTh4VmhpLTVDR0IyNUV5WWNJenhkeWliemVlczhJT29fUVROaHlVMzAta0luaGdGU21XWm9QU1pHcjVHRXhOcGlTMkNXc09kbGtwbzN4VFg0VGtwZzc4SXU3UGZaSXR1UnVaNHdWTmdVSWZQSjFzdHMyOW9pb2tPcG9NbU4yZDlBRDBtV0Nkc3hqNHNyZUIxOUNaZw?oc=5)
+
+2026-12-11
+
+Source: [Cleveland.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxPenZSY1pIX2Z0TzM0VzlTTFFGb3JPS3NjOUVfMXpPcTFoR3VDN2lyRWtmdzZnUHJtRFB0US1DNDN1V2NwbXZRWG1hUWFYR0lPdUtyM3BKSWtfVUMzUXhpeU9QMXlZeGV1b0lCTDZiVHlXZFNhVk1CYjQ4UFBMYThzc0lYaFg5TVdpWmVtQ2FnWmRyYlR3SDR5YzZfcFBGMjloWnVsZHdjRHd4TmdaOHl2ZzVXMkpmeGJoR25SWGNn0gHSAUFVX3lxTFBMRFF5Z1UyNDJucWJUQVNaSzJBc3hlUnh4WUdOLTc0N1JDd3Y2REJ0WjNZSG91TFctRFJId001RTh4VmhpLTVDR0IyNUV5WWNJenhkeWliemVlczhJT29fUVROaHlVMzAta0luaGdGU21XWm9QU1pHcjVHRXhOcGlTMkNXc09kbGtwbzN4VFg0VGtwZzc4SXU3UGZaSXR1UnVaNHdWTmdVSWZQSjFzdHMyOW9pb2tPcG9NbU4yZDlBRDBtV0Nkc3hqNHNyZUIxOUNaZw?oc=5)
+
+---
 
 ### [Single coronavirus protein triggers long COVID-like symptoms in female mice](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONEI5ZklJNFpsXzNnRjZIc042N2JFR19qT3JUOVFPMWp6V2ZKaE9KU1B2UUQwakpWZlNtVGxvazJBb1ctTEZRX3huWHlua1VTbVhlWmRUQ1p4VWFmTlZoQTFRZUxqT3FVM3BHU2YwV1BnbVE4NHlPVUwxM28zR1NHRzhHM19tckVrVy1NVHNiaTQ0V1I5ZVlXMTlacFhpcmlOS2luNFdwUGpYN2N1OVZsT2VfWVFvcHJYamhVc0Rpdkw?oc=5)
 

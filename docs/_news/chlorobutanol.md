@@ -143,6 +143,16 @@ Source: [Scrip](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOakZHbnJCNE1
 
 ---
 
+### [Late-breaking Phase III BEOND data at EHC demonstrate Dysport® potential to become the first and only botulinum toxin to prevent both episodic and chronic migraine in adults - Yahoo Finance UK](https://news.google.com/rss/articles/CBMihAFBVV95cUxNYkM4VUx0aDhuZUtOQ2VWVDNYMEpwZk9GR0V5cENzeHR0NFgwbUtHRW1reVgxOFJsOUEzSHl6LUhjQm85LW04M3Jhb19VLW84Z3h0NmFFbmtHdlJwUGNmMElXdVJXaXluN1VGTmdMNDFuOHpmQ0N6Nnp0cGlqUzVYWnNOTVI?oc=5)
+
+2026-12-08 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMihAFBVV95cUxNYkM4VUx0aDhuZUtOQ2VWVDNYMEpwZk9GR0V5cENzeHR0NFgwbUtHRW1reVgxOFJsOUEzSHl6LUhjQm85LW04M3Jhb19VLW84Z3h0NmFFbmtHdlJwUGNmMElXdVJXaXluN1VGTmdMNDFuOHpmQ0N6Nnp0cGlqUzVYWnNOTVI?oc=5)
+
+---
+
 ### [Only ADHD Symptoms Consistently Predict Mind Wandering in Non-Clinical Sample](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWVZDY01NNUx4U1l5TTF0TUNLcnVPS0hzN29lbzRJM0dpODJnMHZGVGVBNjNfZURkV185Y3E5UkduYlprekh4UUQ3a1dtb0VobF9qenNhdnU5MEY0VU1seWpJNVJLcXV4VEF3T1dLeTlWSjV0ZFJOWnBpX0hMY3FrcnpTSERPcm1vZldCaFpKU0dpOEdkU1R3Ty1sNkZsQkJTYmR6bQ?oc=5)
 
 2026-12-07 <span class="news-indication-tag">ADHD</span>
@@ -530,16 +540,6 @@ Source: [Black Doctor](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVVJZ
 <span class="news-basis">Link: “trichotillomania” → predicted indication “trichotillomania” (L5)</span>
 
 Source: [Tech Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTGZuZ1lzUWN6Ukk0dUdFRnhMOWEzTnh5Um9hMjlxWFA0dEZlZk9MdXQ1RWxfUjZYX2YwR2xpS2N5dVdBLWZPWjRTY0J3VGl3MUxFWG5xdU1EOG54dU1OdV9xZDJCVmtxREFMTnFzMGhfZ1dFY0QzV1lPMHFWbGtlSVhpdDY0SGNrTkhJY0RNRGktYXVES3JjRUFyT3NGMnkzRE1IcVF1OXJKdFZKWEhibTNacXJOMU1GQ2VqUVAyTmtrY0k5blVXV2Zhem05UVRkMU13?oc=5)
-
----
-
-### [Prenatal Exposure to ADHD Medications Not Tied to Neurodevelopmental Disorders](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUDNVclN3bTFudTlkazhURjNjMzZZOHV0WVFCa3h0OGc0NnpKVUI4WGdDdTdiUmRJOXVvSjBJZnB3YlVRZnRwNlh1OWlWa2twUVFSckRacHczbHZNZGkzZ2pZU3FvS3I0a2RRZmNxbWV3bEYyTll4cllBSEE0Q1NqVjUxRG5zWVZ5Nm1ZeGtlOWU1RXJIV2NyRkM1MUM1b2N5dlFZRDNYN012c2xLTEptbVFydVJ5LTVCRVRWZGJyMjByMkNYSWZtMg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [HealthDay](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUDNVclN3bTFudTlkazhURjNjMzZZOHV0WVFCa3h0OGc0NnpKVUI4WGdDdTdiUmRJOXVvSjBJZnB3YlVRZnRwNlh1OWlWa2twUVFSckRacHczbHZNZGkzZ2pZU3FvS3I0a2RRZmNxbWV3bEYyTll4cllBSEE0Q1NqVjUxRG5zWVZ5Nm1ZeGtlOWU1RXJIV2NyRkM1MUM1b2N5dlFZRDNYN012c2xLTEptbVFydVJ5LTVCRVRWZGJyMjByMkNYSWZtMg?oc=5)
 
 ---
 

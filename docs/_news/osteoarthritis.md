@@ -35,6 +35,14 @@ This page brings together the latest health news about “arthritis” and lists
 
 ## Related News (50)
 
+### [Growth in the Systemic Juvenile Idiopathic Arthritis Market Driven by Increased Investment and Innovation](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSndLbmExWkJ1NTV6dnhBT3FxSUU1cTFWeWlFRm1RSnlRY3dfS1g5dUtrZzF5UXV5eldsaFE0UDRRRnNHV3NWaXhFM3EwZGxIQWRYWm5IbWlTaWRxRUJ1Z0FUTDdnNnF2T0JFZm9lS0hoTjBVQW5nZVFFbW8zajJ2M04xME4yTml4X2g5X1k5bWRpY0FJQjZ0eGV4TQ?oc=5)
+
+2026-12-11
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSndLbmExWkJ1NTV6dnhBT3FxSUU1cTFWeWlFRm1RSnlRY3dfS1g5dUtrZzF5UXV5eldsaFE0UDRRRnNHV3NWaXhFM3EwZGxIQWRYWm5IbWlTaWRxRUJ1Z0FUTDdnNnF2T0JFZm9lS0hoTjBVQW5nZVFFbW8zajJ2M04xME4yTml4X2g5X1k5bWRpY0FJQjZ0eGV4TQ?oc=5)
+
+---
+
 ### [Among early responders in the Immunovant (IMVT) arthritis trial, staying on the higher dose beat a switch to placebo. - Stock Titan](https://news.google.com/rss/articles/CBMipgFBVV95cUxOQzh4X1FqSkd5cXB2VzNodVJxUk11VTlHdlBiWkFWOFJfblVOd2laV1dWRjUxMk04RjZ6NFhBZGN4TE05cDZoblR5QmhmS29MRnpCaHlBMWRfR3ZqV1Q4aXFKOVZxdFBOQy1FZG95bVVUSFZMdEhnSVFRcmRzVGc0QlJzT19XeE9TbFpndXBHYU0ycmRjZHRmSjd1SHZsMWhJV3N4Q3JR?oc=5)
 
 2026-12-09
@@ -152,6 +160,14 @@ Source: [Wisevoter](https://news.google.com/rss/articles/CBMihgFBVV95cUxPbzRUaE0
 2026-12-07
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMie0FVX3lxTE1kYlQtMGN0TWdXWmFROFZzUW1jTjVseEtBaEV5NExZbVQ2OWhkb0VXdkpUa0VqalhlV1h0dmhxa3E4anZ1bHRuWW1TV24tVlhFWnV2MEFJWFZKNkotWmdoODJ3LXBnYnZnbTl0QzdNQTlNN0U3akJUYTZEOA?oc=5) · [HealthDay](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWmwwMWI3bkltbFJlWG5aNXg2OFVmTFZCS3hkaHRBUXB5MG45bGFQTWNpNHFsbncxM3U1cGRRcVBRV1VydTVjeTlFcUxJWlRIWjJoN1JzRjBzSkU5SENnZEhFUlZBeXJvWE9hcnltWXhBWU5xYzQ1cGRKZ1AzcGphSzY2LU5FVjhDMmt5Z2J1YkhxSW1aVktRRTNGR2x5VzUzZm92WXh3WnpVM2haSjBGVHptSlktYWVjb2JBWkRyQUN2R3hKdm9hYU53?oc=5)
+
+---
+
+### [The Gouty Arthritis Market Is Projected to Experience Robust Growth at a 6.4% CAGR Through 2030 - EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlWdi1rZS1XOTBoZmp6dXJlUllpOW1RUjBvQjBWWGlsY2NWUVBjeXQyVTZqdjc3d052QU9HNG1OMUxVWHRVc0pUT2s1anE4Z2Jrd1kxTW9URnVzbFNhS0tTdjU1LXZzNFI4LUtLVVpSQkJsMDRfdXBPMGk0aVBGazhzMy1laFViV0E5WC16YXNlS19YaVVXV29WRl9rcUlld1pzdnV1Z2dMQmFxMWpUdE1JdUlVMVoyeTJTblhqZ0xUdzdmQzBueWxqUGFOWVVBbXc?oc=5)
+
+2026-12-07
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlWdi1rZS1XOTBoZmp6dXJlUllpOW1RUjBvQjBWWGlsY2NWUVBjeXQyVTZqdjc3d052QU9HNG1OMUxVWHRVc0pUT2s1anE4Z2Jrd1kxTW9URnVzbFNhS0tTdjU1LXZzNFI4LUtLVVpSQkJsMDRfdXBPMGk0aVBGazhzMy1laFViV0E5WC16YXNlS19YaVVXV29WRl9rcUlld1pzdnV1Z2dMQmFxMWpUdE1JdUlVMVoyeTJTblhqZ0xUdzdmQzBueWxqUGFOWVVBbXc?oc=5)
 
 ---
 
@@ -416,22 +432,6 @@ Source: [SciTechDaily](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTGZn
 2026-12-02
 
 Source: [NewBeauty](https://news.google.com/rss/articles/CBMihwFBVV95cUxPLURHdHlZa1RuT3o0cUlqMENkUzE3VExocHc4dFMtbUJTTnlyOV9fNTJsMDNEQkc3U2dyMHE2Z2JrNkM3bUtlT1lzQUpFUGRScFhIclFFYUU5RWdzZjdYZkhtU3ZWai1GaVVyZ01VU0hkSWk1bHVzWUVQbUZfVmx6WkNGLXYwTEk?oc=5)
-
----
-
-### [Turmeric Supplements May Not Ease Arthritis Pain](https://news.google.com/rss/articles/CBMimwFBVV95cUxOM2g1QmlfTWk5MG9HeFJiX3Y0RFU1VGl2TzduU2ZBUDg3T3R2MWlvYXdrTDRUaUFlb015Skkxd0l6WFFKUEhjTUQtdkNpblZfd1hhM1U2NC1qRGw1cGRRNmdmd2tMeTg2LXhoSHhDa3A4WkhHbzM5TEtsSUR6OVY3c1hZTUt1bEhFQTlUcFVPSzMxa3lDTWh0YjFzd9IBoAFBVV95cUxPUUFablZvX2FzZE4xMXpra2tOSHRTMDM4WWlXcVRJMm4wMVZiSlpJd0IySTVZSzNMeUF0cmc0RFJXSW5KdUh0OVRqZjFVdnRlaUtrYldVN3B4NURVYWtRSWlNVmNBcl9ocVVwbTYySUtZVm1mSnlvZ0ZFMWRNN2ZsNEI0VmJVdEpuMlBUWjRmNjZuSTVJM1lOWDZ5bzNjQ2pU?oc=5)
-
-2026-12-02
-
-Source: [Labroots](https://news.google.com/rss/articles/CBMimwFBVV95cUxOM2g1QmlfTWk5MG9HeFJiX3Y0RFU1VGl2TzduU2ZBUDg3T3R2MWlvYXdrTDRUaUFlb015Skkxd0l6WFFKUEhjTUQtdkNpblZfd1hhM1U2NC1qRGw1cGRRNmdmd2tMeTg2LXhoSHhDa3A4WkhHbzM5TEtsSUR6OVY3c1hZTUt1bEhFQTlUcFVPSzMxa3lDTWh0YjFzd9IBoAFBVV95cUxPUUFablZvX2FzZE4xMXpra2tOSHRTMDM4WWlXcVRJMm4wMVZiSlpJd0IySTVZSzNMeUF0cmc0RFJXSW5KdUh0OVRqZjFVdnRlaUtrYldVN3B4NURVYWtRSWlNVmNBcl9ocVVwbTYySUtZVm1mSnlvZ0ZFMWRNN2ZsNEI0VmJVdEpuMlBUWjRmNjZuSTVJM1lOWDZ5bzNjQ2pU?oc=5)
-
----
-
-### [Rheumatoid Arthritis Market Reaches USD 31,000 Million in 2025](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeDQxdzZ3UlVTRm41Q1pEYmZCNUZLOThHQzdJUkN1cHAwZ3ZHSEZRNTBCcTlNSmhYNXRNRm03TzRKVUZKVmJUay1RNFlmNDNGYTRDcVRWX1JkUzhURnkzbXBBemNIWFVuTXRSMGtTRFFKTjNUTE1JUlVob1VjM3E0TTROeTd4ZTZzaTMwcTZGOUtIcXdWblBhaFpGTWk2eFE?oc=5)
-
-2026-12-02
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeDQxdzZ3UlVTRm41Q1pEYmZCNUZLOThHQzdJUkN1cHAwZ3ZHSEZRNTBCcTlNSmhYNXRNRm03TzRKVUZKVmJUay1RNFlmNDNGYTRDcVRWX1JkUzhURnkzbXBBemNIWFVuTXRSMGtTRFFKTjNUTE1JUlVob1VjM3E0TTROeTd4ZTZzaTMwcTZGOUtIcXdWblBhaFpGTWk2eFE?oc=5)
 
 ---
 

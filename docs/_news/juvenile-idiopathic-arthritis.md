@@ -3,9 +3,9 @@ layout: default
 title: "juvenile arthritis (juvenile idiopathic arthritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about juvenile arthritis (juvenile idiopathic arthritis). 2 articles, 4 related drugs."
+description: "Health news about juvenile arthritis (juvenile idiopathic arthritis). 3 articles, 4 related drugs."
 permalink: /news/juvenile-idiopathic-arthritis/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # juvenile arthritis (juvenile idiopathic arthritis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about juvenile arthritis (juvenile idiopathic arthritis)?">
-<strong>juvenile arthritis (juvenile idiopathic arthritis)</strong> currently has <strong>2 news articles</strong> and 4 related drugs.
+<strong>juvenile arthritis (juvenile idiopathic arthritis)</strong> currently has <strong>3 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “juvenile arthritis” 
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Growth in the Systemic Juvenile Idiopathic Arthritis Market Driven by Increased Investment and Innovation](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSndLbmExWkJ1NTV6dnhBT3FxSUU1cTFWeWlFRm1RSnlRY3dfS1g5dUtrZzF5UXV5eldsaFE0UDRRRnNHV3NWaXhFM3EwZGxIQWRYWm5IbWlTaWRxRUJ1Z0FUTDdnNnF2T0JFZm9lS0hoTjBVQW5nZVFFbW8zajJ2M04xME4yTml4X2g5X1k5bWRpY0FJQjZ0eGV4TQ?oc=5)
+
+2026-12-11
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSndLbmExWkJ1NTV6dnhBT3FxSUU1cTFWeWlFRm1RSnlRY3dfS1g5dUtrZzF5UXV5eldsaFE0UDRRRnNHV3NWaXhFM3EwZGxIQWRYWm5IbWlTaWRxRUJ1Z0FUTDdnNnF2T0JFZm9lS0hoTjBVQW5nZVFFbW8zajJ2M04xME4yTml4X2g5X1k5bWRpY0FJQjZ0eGV4TQ?oc=5)
+
+---
 
 ### [newsGP - New resources support effort to cut juvenile arthritis delays - Royal Australian College of General Practitioners (RACGP)](https://news.google.com/rss/articles/CBMilwFBVV95cUxPS183WnZmcjFSQ2JBaGdnUWt4cTE5QlMzRXV0SnRQNkU4c0lmMlhndXpJd2JTVWREVjA5cFBSNDBmT25fMThzRjdzMVNkd2VqZEtuSlpvcTR6QkN0bDRFQUFma2EzTlJfdjNZRUZSQy1zREx2ajhtaklZOGU3RUpVNll5T0YyVlpUenpRSmhOZG9Kb0dzaHlB?oc=5)
 

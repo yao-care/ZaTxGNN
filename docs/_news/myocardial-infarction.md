@@ -3,9 +3,9 @@ layout: default
 title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 6 articles, 2 related drugs."
+description: "Health news about heart attack (myocardial infarction). 8 articles, 2 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # heart attack (myocardial infarction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,29 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (6)
+## Related News (8)
 
 ### [James Caan Cause of Death: Heart Attack at 82](https://news.google.com/rss/articles/CBMiekFVX3lxTE5Edlo0eTVYTTZGREs3MDZyWTR1d2Iya2JfWnlpTFZMaEozdE5CNXV1U1RlQzNpUHRfYjFyd2pkQUF1QzlPa0xUSGpRVXNBUUdUeDExR0VsMURlWWNicW5fbXY3TFJHaGsxaENOTHlVNUxqaE8zQkhHNElB?oc=5)
 
 2026-12-09
 
 Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMiekFVX3lxTE5Edlo0eTVYTTZGREs3MDZyWTR1d2Iya2JfWnlpTFZMaEozdE5CNXV1U1RlQzNpUHRfYjFyd2pkQUF1QzlPa0xUSGpRVXNBUUdUeDExR0VsMURlWWNicW5fbXY3TFJHaGsxaENOTHlVNUxqaE8zQkhHNElB?oc=5)
+
+---
+
+### [Courtney Ajinca Reveals Pregnancy Loss After Heart Attack](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zOUVTZ3RwVDIwYlJ0T3VFZjluX01vUFJHSkhpQWRIRUp2aDgtYldtb3pWNjdsMWtsaTJiM1E2eWpvVi1KV3RpTEd3ZkdmVUVBTnFtMHdPZ1R1RFY0S2N2d09zMUI?oc=5)
+
+2026-12-09
+
+Source: [Peradaban.id](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zOUVTZ3RwVDIwYlJ0T3VFZjluX01vUFJHSkhpQWRIRUp2aDgtYldtb3pWNjdsMWtsaTJiM1E2eWpvVi1KV3RpTEd3ZkdmVUVBTnFtMHdPZ1R1RFY0S2N2d09zMUI?oc=5)
+
+---
+
+### ['RHOP' star Courtney Ajinça reveals pregnancy loss after heart attack - Detroit Free Press](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOc0JVNENvbF96MmV3ZFRmbFZSMXlXVUpqR0tEMl9GUUNxUmpJYnIxUjBwYXAxd2ZZWEd6aDBqVWlDbWFKYXhYMWNINUVpTzZuOEcxaUdnM1JCd2RWQVNUUU1pdDFuaWpfUU1wd29UdzZGTUM5aUdLeUFrOGFlSVRCeWFTSDgyTVo0ZTgyaWV5RmlXQXRINC1GVTVtczlrQVM4TjBWWWJFNmMwaHNkYVhpQzBfSXVCVzliNm13VGdNdzRvVTJ3T25fMlZvbWJCTGx1U21VY194bnBEX1F6?oc=5)
+
+2026-12-08
+
+Source: [Detroit Free Press](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOc0JVNENvbF96MmV3ZFRmbFZSMXlXVUpqR0tEMl9GUUNxUmpJYnIxUjBwYXAxd2ZZWEd6aDBqVWlDbWFKYXhYMWNINUVpTzZuOEcxaUdnM1JCd2RWQVNUUU1pdDFuaWpfUU1wd29UdzZGTUM5aUdLeUFrOGFlSVRCeWFTSDgyTVo0ZTgyaWV5RmlXQXRINC1GVTVtczlrQVM4TjBWWWJFNmMwaHNkYVhpQzBfSXVCVzliNm13VGdNdzRvVTJ3T25fMlZvbWJCTGx1U21VY194bnBEX1F6?oc=5)
 
 ---
 

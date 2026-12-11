@@ -3,9 +3,9 @@ layout: default
 title: "heart failure (congestive heart failure) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure (congestive heart failure). 7 articles, 1 related drugs."
+description: "Health news about heart failure (congestive heart failure). 8 articles, 1 related drugs."
 permalink: /news/congestive-heart-failure/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # heart failure (congestive heart failure) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure (congestive heart failure)?">
-<strong>heart failure (congestive heart failure)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<strong>heart failure (congestive heart failure)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [What a 130,000-Person AHA Analysis Reveals About Long-Term Melatonin Use and Heart Failure Risk](https://news.google.com/rss/articles/CBMidkFVX3lxTFBFUmRHMUpoQjhfWTZ1SDU0cEFMaVpuaXQzc3pLUUtOUGxxcDBaMWc5aFlDOU9LcUd1MFpoSm10VWtRSnl1dzF6ak5iZ1Q4RlR5eFVpT09jSWdsOEpGZ2lYZFRxSGNoSmo1eFQyc3VFY0JsRjJ2TFE?oc=5)
+
+2026-12-11
+
+Source: [Engineerine](https://news.google.com/rss/articles/CBMidkFVX3lxTFBFUmRHMUpoQjhfWTZ1SDU0cEFMaVpuaXQzc3pLUUtOUGxxcDBaMWc5aFlDOU9LcUd1MFpoSm10VWtRSnl1dzF6ak5iZ1Q4RlR5eFVpT09jSWdsOEpGZ2lYZFRxSGNoSmo1eFQyc3VFY0JsRjJ2TFE?oc=5)
+
+---
 
 ### [Oura heart failure AI: what ARPA-H's CONDUIT-HF project plans to build](https://news.google.com/rss/articles/CBMimgFBVV95cUxORFVXSHQ2MjdpN0tZZkZQZVduVmlKbXJySElPOXFMWTg3ZDdIZTRqaTJYOHVRMGtYU0lRckR3aHZnM2M4RUJsMWRkVW1BTm03OWR4SHJTQWU0cmwxbU83aFozNTdSSy1GSUJzckl6cktQZEViQmg0WGdkRzItYVpldmQzUHIwYWVtWFdmTnk2bzJpT2hnak9mZmZR?oc=5)
 

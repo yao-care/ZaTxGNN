@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atorvastatin. 4 predicted indications."
 permalink: /news/atorvastatin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-11
 ---
 
 # Atorvastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Atorvastatin?">
-<strong>Atorvastatin</strong> currently has <strong>1 news articles</strong>, with 4 predicted indications.
+<strong>Atorvastatin</strong> currently has <strong>2 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Atorvastatin with the latest
 <p><a href="{{ '/drugs/atorvastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Atorvastatin users warned of 'severe problem' side effect some may have - Cambridge News](https://news.google.com/rss/articles/CBMimgFBVV95cUxNOG1jOXNYazFVa1hpeFNEVm9MclVCd3FSNExBdmRzQUdmYmpyOS1fMGZ5Yk0zMUtCTnJmU09pSEZQYTFRZ0VDaXdoTjFJNzFPdDdIeGI3N244NTMyXzc3eVJpZVY5alQ4MmQtSDJEWmVBcllWVWFaOGRFWUotUU9CSmRJTmZRZWhNcVpiZTFYNm9ld1F1YUNDTTdB?oc=5)
+
+2026-12-10 <span class="news-drug-tag">Atorvastatin</span>
+
+<span class="news-basis">Link: “atorvastatin” → the news mentions this drug</span>
+
+Source: [Cambridge News](https://news.google.com/rss/articles/CBMimgFBVV95cUxNOG1jOXNYazFVa1hpeFNEVm9MclVCd3FSNExBdmRzQUdmYmpyOS1fMGZ5Yk0zMUtCTnJmU09pSEZQYTFRZ0VDaXdoTjFJNzFPdDdIeGI3N244NTMyXzc3eVJpZVY5alQ4MmQtSDJEWmVBcllWVWFaOGRFWUotUU9CSmRJTmZRZWhNcVpiZTFYNm9ld1F1YUNDTTdB?oc=5)
+
+---
 
 ### [Vihiga County has recorded 175 new HIV infections as of November 2026, with adolescents and young people accounting for a significant proportion of the cases, the County HIV/AIDS and STIs Coordinator, John Shigali, has said.
 
