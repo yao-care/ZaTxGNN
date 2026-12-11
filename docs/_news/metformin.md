@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metformin. 5 predicted indications."
 permalink: /news/metformin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # Metformin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Metformin?">
-<strong>Metformin</strong> currently has <strong>5 news articles</strong>, with 5 predicted indications.
+<strong>Metformin</strong> currently has <strong>22 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,137 @@ This page combines the AI-predicted indications for Metformin with the latest he
 <p><a href="{{ '/drugs/metformin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (22)
+
+### [Going keto works well in diabetic mice—with a risk of kidney stones, however - Université de Montréal](https://news.google.com/rss/articles/CBMixwFBVV95cUxNNkE2em1pdzdwbXR5N2tzMlZpS3FKYjg2bmlZWGJlcEJsWUM1SldtaERyRmtjVzYtU2tZQzRES25IelpNa1N5QXZ0VlFnbXE5UTg4Nk1KdXdwNmxwelhyUUJ3NVRNWEl4SkRVOVhJM3V6eVh5NkJRNlNWVnRBeUF4b0d0S01hX1JaRzFSVFk3aHFJZlBvcnJydURtVDhwTFFmR0VzUVJXci1rekpqT3lvS2JGcGRUcmNHRVhhNGMyVnVxdVdkNkxn?oc=5)
+
+2026-12-10 <span class="news-indication-tag">diabetic</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [Université de Montréal](https://news.google.com/rss/articles/CBMixwFBVV95cUxNNkE2em1pdzdwbXR5N2tzMlZpS3FKYjg2bmlZWGJlcEJsWUM1SldtaERyRmtjVzYtU2tZQzRES25IelpNa1N5QXZ0VlFnbXE5UTg4Nk1KdXdwNmxwelhyUUJ3NVRNWEl4SkRVOVhJM3V6eVh5NkJRNlNWVnRBeUF4b0d0S01hX1JaRzFSVFk3aHFJZlBvcnJydURtVDhwTFFmR0VzUVJXci1rekpqT3lvS2JGcGRUcmNHRVhhNGMyVnVxdVdkNkxn?oc=5)
+
+---
+
+### [Young PGI Retina Specialist Wins First Prize for Innovative Indian Solution to Prevent Diabetic Blindness - :: India News Calling ::](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTDRTdE1PQUpCWjJaUUFoOFhFVTBnenB5bm9UQ1JjdW05dTNQNWR4MS1yeU9rMlZRakRlbjRLaEk2Z3dTUWZSOG5ObUZoNlV6djhycFVTZzZXM3NLTEFXMUFudFVyOUVHRWVjR3F4dEdkQXMzbHpLZDFqZldkbjVINnk2Y2VpcTJlU0ctTkl1MEVyVmlKOXQtbHpxaTlhMGRlbDl1eEZ2YS1sMU82Nm1DSEw0UkxUamxLV003YXVJSmNmRzFEVVgxeWFHV2JfcUxsb2RSMGltYjZyTXZjTDNwSnQyNi1HcEc4ZURMU05samhnNFdoVFJCV1hR?oc=5)
+
+2026-12-10 <span class="news-indication-tag">diabetic</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [:: India News Calling ::](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTDRTdE1PQUpCWjJaUUFoOFhFVTBnenB5bm9UQ1JjdW05dTNQNWR4MS1yeU9rMlZRakRlbjRLaEk2Z3dTUWZSOG5ObUZoNlV6djhycFVTZzZXM3NLTEFXMUFudFVyOUVHRWVjR3F4dEdkQXMzbHpLZDFqZldkbjVINnk2Y2VpcTJlU0ctTkl1MEVyVmlKOXQtbHpxaTlhMGRlbDl1eEZ2YS1sMU82Nm1DSEw0UkxUamxLV003YXVJSmNmRzFEVVgxeWFHV2JfcUxsb2RSMGltYjZyTXZjTDNwSnQyNi1HcEc4ZURMU05samhnNFdoVFJCV1hR?oc=5)
+
+---
+
+### [PGI retina specialist wins Rs 4 lakh for innovation to prevent diabetic blindness - The Tribune](https://news.google.com/rss/articles/CBMiygFBVV95cUxPbENCSFZLQ0RxanVzb0tpUm44bDloRVY1QVROOExESm1wMGZFWlZwcGxCaGlKQUROZ2FreTFaOUxuZzc1Q0ZWTnVHaTY1ajFfNkZMdVZQS2RFNzNRdnlmc2ZjNkoyZUUtMl95VUg3RVhDQ2JURlpNeEFfZHUtUjUtd0RXbzQ3bEFWZUxoMzRwSTRNUVJ4TGtuSk1qaXJ2d2ZCb3NNMnBvVjRVMXhEWE43YnJGRmhjRXhnYjFpZmstYmE4c1A2ZTBUOHVn0gHKAUFVX3lxTE9sQ0JIVktDRHFqdXNvS2lSbjhsOWhFVjVBVE44TERKbXAwZkVaVnBwbEJoaUpBRE5nYWt5MVo5TG5nNzVDRlZOdUdpNjVqMV82Rkx1VlBLZEU3M1F2eWZzZmM2SjJlRS0yX3lVSDdFWENDYlRGWk14QV9kdS1SNS13RFdvNDdsQVZlTGgzNHBJNE1RUnhMa25KTWppcnZ3ZkJvc00ycG9WNFUxeERYTjdickZGaGNFeGdiMWlmay1iYThzUDZlMFQ4dWc?oc=5)
+
+2026-12-10 <span class="news-indication-tag">diabetic</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [The Tribune](https://news.google.com/rss/articles/CBMiygFBVV95cUxPbENCSFZLQ0RxanVzb0tpUm44bDloRVY1QVROOExESm1wMGZFWlZwcGxCaGlKQUROZ2FreTFaOUxuZzc1Q0ZWTnVHaTY1ajFfNkZMdVZQS2RFNzNRdnlmc2ZjNkoyZUUtMl95VUg3RVhDQ2JURlpNeEFfZHUtUjUtd0RXbzQ3bEFWZUxoMzRwSTRNUVJ4TGtuSk1qaXJ2d2ZCb3NNMnBvVjRVMXhEWE43YnJGRmhjRXhnYjFpZmstYmE4c1A2ZTBUOHVn0gHKAUFVX3lxTE9sQ0JIVktDRHFqdXNvS2lSbjhsOWhFVjVBVE44TERKbXAwZkVaVnBwbEJoaUpBRE5nYWt5MVo5TG5nNzVDRlZOdUdpNjVqMV82Rkx1VlBLZEU3M1F2eWZzZmM2SjJlRS0yX3lVSDdFWENDYlRGWk14QV9kdS1SNS13RFdvNDdsQVZlTGgzNHBJNE1RUnhMa25KTWppcnZ3ZkJvc00ycG9WNFUxeERYTjdickZGaGNFeGdiMWlmay1iYThzUDZlMFQ4dWc?oc=5) · [The Tribune](https://news.google.com/rss/articles/CBMixgFBVV95cUxOYzBvSEtBb2xUT29zaE82cGtDWmtNVjBmcFpYOVUyVklHZGg2bnBaeFlFNUdzeWlDaVdDQmxVcFFfc1RlSWtIeUo4eGFWdDRsRFdvN3ViWGZoR2p6RjZTc0hGeTZSOGM0TVlJR015YThtWWdYLTN4dGNaRDNwblR3bEc4YVU2aVZIVHNjemhfYm56Mk1OWkZtampscGY5WUtLZmloOC1qQkF6TnNkeE8xNWNfUTdEcE5mcjZKRFFWbDlZZGlWcGfSAcoBQVVfeXFMT2xDQkhWS0NEcWp1c29LaVJuOGw5aEVWNUFUTjhMREptcDBmRVpWcHBsQmhpSkFETmdha3kxWjlMbmc3NUNGVk51R2k2NWoxXzZGTHVWUEtkRTczUXZ5ZnNmYzZKMmVFLTJfeVVIN0VYQ0NiVEZaTXhBX2R1LVI1LXdEV280N2xBVmVMaDM0cEk0TVFSeExrbkpNamlydndmQm9zTTJwb1Y0VTF4RFhON2JyRkZoY0V4Z2IxaWZrLWJhOHNQNmUwVDh1Zw?oc=5)
+
+---
+
+### [Ozempic vs. Jardiance for Type 2 Diabetes: 6 Key Differences You Should Know About](https://news.google.com/rss/articles/CBMiekFVX3lxTE9xbW5aMUpuX0x6aTJONm92WHhITTB0dnoxalVsM0NaZ2x3UkV3aDg0NWZNNXJOdWFiS1ZicC13RzhpVkpPRkZFeGJ4YlJrZFd2aHVBcDNaczVONXNQX0hZOFpmODBjWGV4Z1RvSC1IY3k2T1dTTzJTTEJn?oc=5)
+
+2026-12-10 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [GoodRx](https://news.google.com/rss/articles/CBMiekFVX3lxTE9xbW5aMUpuX0x6aTJONm92WHhITTB0dnoxalVsM0NaZ2x3UkV3aDg0NWZNNXJOdWFiS1ZicC13RzhpVkpPRkZFeGJ4YlJrZFd2aHVBcDNaczVONXNQX0hZOFpmODBjWGV4Z1RvSC1IY3k2T1dTTzJTTEJn?oc=5)
+
+---
+
+### [The Proliferative Diabetic Retinopathy (PDR) Market](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSExRY0xidmlPX2ViVHRhdGxCNDhwcEwyNzlGT3RmamhPNk5oS3FVMl9XMllLT0VhTkZ0U25lR0puS2h0S3ItRENGck9tUGMtdmZRSTFnbVEyblMtUF9OSkxUMXQyQW5fUHZKVGVRaFdnTWQ1N0Z5bWUycElvZEdYLTJZcVAxWjZ3WVhJVG5B?oc=5)
+
+2026-12-10 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic retinopathy</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSExRY0xidmlPX2ViVHRhdGxCNDhwcEwyNzlGT3RmamhPNk5oS3FVMl9XMllLT0VhTkZ0U25lR0puS2h0S3ItRENGck9tUGMtdmZRSTFnbVEyblMtUF9OSkxUMXQyQW5fUHZKVGVRaFdnTWQ1N0Z5bWUycElvZEdYLTJZcVAxWjZ3WVhJVG5B?oc=5)
+
+---
+
+### [Proteinuric Versus Non-proteinuric Diabetic Kidney Disease in Type 2 Diabetes: Prevalence, Risk Stratification, and Treatments](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOblhkYnZ3aUl2bHJYWlZ5TzQ1d19MS3hYcFJ6cE5lR0k4a1piVVQ3WERscTZYM29YRndvMXVGNVFCZkl0c0M5ODEwLU13d2FoV3JLbWtrZ2NESDlOeUFtOXNHeVhUeWtlWUpPRUtETlhrcktmRzA0Sm1ETVpqYWozcFJQalo5OXdhVjZyc3dia1pDelhFUEFlVHRfNDFVWGxCUnN6M21hTFJmOG9uR2FoWk9TLXQ2UzMxQUh5bWl2OG5NcnA5dzJHblNTS09SdFZkOWhRcTNhRE5rSEFkUlZ4U1FEVzd0QlV3TGFmejVPOFhkMWJ0?oc=5)
+
+2026-12-10 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">diabetic kidney disease</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOblhkYnZ3aUl2bHJYWlZ5TzQ1d19MS3hYcFJ6cE5lR0k4a1piVVQ3WERscTZYM29YRndvMXVGNVFCZkl0c0M5ODEwLU13d2FoV3JLbWtrZ2NESDlOeUFtOXNHeVhUeWtlWUpPRUtETlhrcktmRzA0Sm1ETVpqYWozcFJQalo5OXdhVjZyc3dia1pDelhFUEFlVHRfNDFVWGxCUnN6M21hTFJmOG9uR2FoWk9TLXQ2UzMxQUh5bWl2OG5NcnA5dzJHblNTS09SdFZkOWhRcTNhRE5rSEFkUlZ4U1FEVzd0QlV3TGFmejVPOFhkMWJ0?oc=5) · [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxOaVFnMjV2UWNUTzlYN3VmU0FPZVZ2dFNkcHgwV2QwVmFSSXE5b1M2Q1l0VllXZ1lnRDVDV3dYRGZDNWhmaXBxTEIwR0s2ZjYya3ZaZlJ2RzlCcFRDTnVtNl9RbWVjdDJ3elEtQTZjR3dsbVRIMU5QUnlkWEczdVN1Snh2Z3dqcTRKYzg1N1ctemNSVmdraG5GcXB5RmwyTFM1UjNXTENKTGJLN2xJRGdhbU01V3Q0Ni1yMnVHOW9SYmQzYzFKcm5YcW5IQnY4ak5XUnRaLTVLdFVVYWQ1eHUzcDkwUllXcmxTQ05ueVgxczFGTU13cERKbGEtSy1RbTVwdW9fY2VOYXlvNGJTS3c?oc=5)
+
+---
+
+### [CITE Study Finds 32 Percent of Indian Patients With Type 2 Diabetes Have Chronic Kidney Disease - Medical Dialogues](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNV0kyZ1FEZWEwblhuMmRYbFN2SVZ4d0U3Z2hqT1JqLVVEWEMzRUgxcGlELWdNQVdUWUQ2MFNfaGhoRU10UzNqZkFSOUJ1M0dDbmdiM1JjOUNLOExnQnpZS3gxSlBObkl0Y3NGcWlnN0hEb2V4QlZaVkRzTy03MUlCRXpwUXgtNjFHUVpSLUZ1SWtXTW1fZjZxazBvUlhqdHFXalBmVTZROEVIYUkwSnVpdk5hZFB3dHIxOE5tc2Q4TG1zTVFhd21DZ1ptT2JUQTBrOU1BRkpiMXgyOXAxWGM40gHkAUFVX3lxTFBxMk5ZZ1VNYUFIMEw4aVhabjdMRF9xeFVHbUJnV1lDZlR6NDZHV0FINEtyWVRQc1NBbERLMWRfZlZ6Nk1sTFdaZEFjYzdWR0NEd1JOSi04UU92Rjk3cDNfNkpCTThHd0lvM01oVjZTSEYyMWd1emlhUkxMYUpUc0s0MjBTU3NZOTd1Nm9RTmVrRFRPLVNOTFBYbHFiZnRqSVpvWXFNTThPR3pwVzlOSkRXTmY2Z1dQMVBzbEFjZWZncDg4dmZjTmhzRkUzZWt6TDVqTnhFaXF1V3hTUDBNZFRmS1RtQw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNV0kyZ1FEZWEwblhuMmRYbFN2SVZ4d0U3Z2hqT1JqLVVEWEMzRUgxcGlELWdNQVdUWUQ2MFNfaGhoRU10UzNqZkFSOUJ1M0dDbmdiM1JjOUNLOExnQnpZS3gxSlBObkl0Y3NGcWlnN0hEb2V4QlZaVkRzTy03MUlCRXpwUXgtNjFHUVpSLUZ1SWtXTW1fZjZxazBvUlhqdHFXalBmVTZROEVIYUkwSnVpdk5hZFB3dHIxOE5tc2Q4TG1zTVFhd21DZ1ptT2JUQTBrOU1BRkpiMXgyOXAxWGM40gHkAUFVX3lxTFBxMk5ZZ1VNYUFIMEw4aVhabjdMRF9xeFVHbUJnV1lDZlR6NDZHV0FINEtyWVRQc1NBbERLMWRfZlZ6Nk1sTFdaZEFjYzdWR0NEd1JOSi04UU92Rjk3cDNfNkpCTThHd0lvM01oVjZTSEYyMWd1emlhUkxMYUpUc0s0MjBTU3NZOTd1Nm9RTmVrRFRPLVNOTFBYbHFiZnRqSVpvWXFNTThPR3pwVzlOSkRXTmY2Z1dQMVBzbEFjZWZncDg4dmZjTmhzRkUzZWt6TDVqTnhFaXF1V3hTUDBNZFRmS1RtQw?oc=5)
+
+---
+
+### [Diabetic retinopathy is affecting younger people, with a risk of vision loss if detected late.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQamhBWTJXcFBfNGktVkdMazBoQTN1VFQ2bFY5MlJLald2SHFJbHotV1ZsRGZlWWUyaU02MXdNUG45Tm5iNkc3eVFFQ2dZMFNqUEI3S0V4RHgtN2UyOVJnVF9rWk13WHhONS1zcFV1OUQzNkpkeUJ6UTcxMWw5TzVSemstWXpGX2VNSVFoOFNJb05IWktCQnRyQ0M2YUY4LTdFWk4w?oc=5)
+
+2026-12-09 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic retinopathy</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQamhBWTJXcFBfNGktVkdMazBoQTN1VFQ2bFY5MlJLald2SHFJbHotV1ZsRGZlWWUyaU02MXdNUG45Tm5iNkc3eVFFQ2dZMFNqUEI3S0V4RHgtN2UyOVJnVF9rWk13WHhONS1zcFV1OUQzNkpkeUJ6UTcxMWw5TzVSemstWXpGX2VNSVFoOFNJb05IWktCQnRyQ0M2YUY4LTdFWk4w?oc=5)
+
+---
+
+### [Diabetes drug could hold promise for treating autoimmune disorder - Hugo News](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQUh4ZjBUWlBLQTZ5V2NuYU5yY0RVel9HcktSd1FMcV9WN3hZU0lZcWtlckhWeXdXck5uLXktMUJEY0ZRX0QxVXJiTHpKbWVQalUtbi1lbGpOaU0xQ1lTUEQ5U1Y2a1F3enNIc3pvU1ljcVZTZ0RMbmRGdEFwSVY5NlJCcmQ2TTRQMHJSR0YxMlJUOVFSM3c?oc=5)
+
+2026-12-09 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Hugo News](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQUh4ZjBUWlBLQTZ5V2NuYU5yY0RVel9HcktSd1FMcV9WN3hZU0lZcWtlckhWeXdXck5uLXktMUJEY0ZRX0QxVXJiTHpKbWVQalUtbi1lbGpOaU0xQ1lTUEQ5U1Y2a1F3enNIc3pvU1ljcVZTZ0RMbmRGdEFwSVY5NlJCcmQ2TTRQMHJSR0YxMlJUOVFSM3c?oc=5)
+
+---
+
+### [Dangerous complications can cause people with diabetes to lose their vision.](https://news.google.com/rss/articles/CBMinAFBVV95cUxQRUxIdkcwQ1N4dElTOXY4ZmZZS3Q1cUdVMHN2d2tRNGFuQXJ0RnVXTml4Ukl1eGhTeG8tVGxBZnBwelZmbGFWNlZfcWpVbFBEVnBTNDJzczVGdk90RndqZlpxZzRfQjlodXRrd3VySm9iNDhzQ29IeVpGQ082NXZScWVBZEhyZVVxd1VKWW5CZzZlMTFpQzJXbS1OeFY?oc=5)
+
+2026-12-09 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQRUxIdkcwQ1N4dElTOXY4ZmZZS3Q1cUdVMHN2d2tRNGFuQXJ0RnVXTml4Ukl1eGhTeG8tVGxBZnBwelZmbGFWNlZfcWpVbFBEVnBTNDJzczVGdk90RndqZlpxZzRfQjlodXRrd3VySm9iNDhzQ29IeVpGQ082NXZScWVBZEhyZVVxd1VKWW5CZzZlMTFpQzJXbS1OeFY?oc=5)
+
+---
+
+### [Review finds AI diabetes tools promising but rarely validated for clinics](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVmlNN2RaeDFES1VxY0JpaElzbEh3T1pTaHA3RFZuaDg2Y0FGR3RYeUN3R2ZSUkVVY0xUNTI3SWRIVlE4TzktOTlYdmVGd21WTlJvd3BEU0F4cVZqOEpyN3luN0o4Ui04bzd2ZVQyc2FkdXR5b3U0dENtelhubVk4MEwxc2M2YXloYzViWldPYWtSbjN6eC1TVDhvVUdVOXM?oc=5)
+
+2026-12-08 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVmlNN2RaeDFES1VxY0JpaElzbEh3T1pTaHA3RFZuaDg2Y0FGR3RYeUN3R2ZSUkVVY0xUNTI3SWRIVlE4TzktOTlYdmVGd21WTlJvd3BEU0F4cVZqOEpyN3luN0o4Ui04bzd2ZVQyc2FkdXR5b3U0dENtelhubVk4MEwxc2M2YXloYzViWldPYWtSbjN6eC1TVDhvVUdVOXM?oc=5)
+
+---
+
+### [Three insulin resistance formulae reveal contrasting risks in type 1 diabetes](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS1JHc2p1bFBzdmdkN3FqRVBnbTdXUVJsQjZZTTFZSGgxUVhTdVpETWg2Yy1obm4tS0IySFZoS2djZjRhbjFPenNENmtWVUI3aDBsUDZZdTRGZFpvTzdPT2p0aGRqeE9xcHFNVHB5Vl9JZk9GZU10NmpWSjJnd3JtV3RxbFA5ek5mcmF4NnNXaERoTzRHaUxaX3FJVldNRnZZZFpQTk1IZFA2ZVF4eVdGYzd5OXpKNl9ON2ZFZ05TdUN6Umc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS1JHc2p1bFBzdmdkN3FqRVBnbTdXUVJsQjZZTTFZSGgxUVhTdVpETWg2Yy1obm4tS0IySFZoS2djZjRhbjFPenNENmtWVUI3aDBsUDZZdTRGZFpvTzdPT2p0aGRqeE9xcHFNVHB5Vl9JZk9GZU10NmpWSjJnd3JtV3RxbFA5ek5mcmF4NnNXaERoTzRHaUxaX3FJVldNRnZZZFpQTk1IZFA2ZVF4eVdGYzd5OXpKNl9ON2ZFZ05TdUN6Umc?oc=5)
+
+---
+
+### [Can Physical Activity Affect Microvascular Complications? - Diabetes In Control](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRkNneTlsTDBja0JsaW5jN25Pb040OVBlSzY1TzI5bjhyU2NqV1lLQmRrU0JyM1FaYm44a05ZOGN3TktvcGEwU0xxZFJ1SmhvN291Uk5nLWFGR0hDaTZsT0I0YnhKclNOMnRxekVRVDFIcG1Iak1fN3JTa0lNaG9td2RPbks5NlBkdXVIMQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRkNneTlsTDBja0JsaW5jN25Pb040OVBlSzY1TzI5bjhyU2NqV1lLQmRrU0JyM1FaYm44a05ZOGN3TktvcGEwU0xxZFJ1SmhvN291Uk5nLWFGR0hDaTZsT0I0YnhKclNOMnRxekVRVDFIcG1Iak1fN3JTa0lNaG9td2RPbks5NlBkdXVIMQ?oc=5)
+
+---
 
 ### [Diabetes Complications: 3 Bathroom Items That Raise the Risks of Ear Infections, Burns and Foot Ulcers](https://news.google.com/rss/articles/CBMiigFBVV95cUxPX0tBRzB2TTdoNFJZdktCdlR2VkJUdzI4NS1Semd5V0lkTmpsNHpibHIxSy1lT0E3SFgyc25CX09pV3FVRmw3dWFqcWJ6bDB1cWpCc1lsdFl0OG5BelgxTW1uMlM4UXFvWTAtbzlqZW1SUnJ3bFhZcTRXSWVKUGFJLTdxMFRqcFJMTHc?oc=5)
 
@@ -59,6 +189,16 @@ Source: [The National Tribune](https://news.google.com/rss/articles/CBMixAFBVV95
 
 ---
 
+### [Longer Sleep Duration May Be Associated With Increased Risk of Diabetic Nephropathy in Type 2 Diabetes:... - Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSW1lTnRldHRadmpXdm9UcXV1clNHRUhzTGtoeTY2bDJMendrSUotakZPcEFDRklVM0lDWEdQYVJhd2M2SHZqSS1QZkJpa2YtTDhsaWdzdW5Jcm5KaVBtQU9qMHBtVG1SMDIwR2cyTEpjS2RmVVNRVFF4NUtpMnRqTFp1SF9zOUF3WVZGdjVybEFyT1ZEUElWZlptTVBlVTFSS0Vpcm45LXU1bkU1QjJOWm9tTF9tNTh5NWxXRmhfWXd5cmJ0ZkhDOWVOMDZTVWhWd05MUk9BV1JRaVFHcl9taDJxLUtXTWg5bDBjZWFSaHjSAfYBQVVfeXFMTlp2dWQzZnJIUFVNbFVJdEd2Skw0cTlxYnRuZDVvQmRyd1k3ZV9aRkd4QXV3M0tVanpzeVFoaFV0aF9ldW1NWkdLMUl1QXZTZzdXQXpCb0FfUkxmVUFuZlhRSFlRSElTOERFQVNjMTdlN3RCRXhIQlozaG03VWZWeEJWTHRVUjJYa2lCYjY1a3BDandJNDJwSDU5Y1Z4M2lQQXhaaTVFN0tURmhhcmFxMnl2bVotZGgzRmJVZFVWTUVXbzBBZFlXRFBTSWtBejZlX21NWHVXVktVQUg3Q3hsNGtRSUhtNmxjaUJrSUcxcDR4UXpRX3hn?oc=5)
+
+2026-12-07 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">diabetic nephropathy</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSW1lTnRldHRadmpXdm9UcXV1clNHRUhzTGtoeTY2bDJMendrSUotakZPcEFDRklVM0lDWEdQYVJhd2M2SHZqSS1QZkJpa2YtTDhsaWdzdW5Jcm5KaVBtQU9qMHBtVG1SMDIwR2cyTEpjS2RmVVNRVFF4NUtpMnRqTFp1SF9zOUF3WVZGdjVybEFyT1ZEUElWZlptTVBlVTFSS0Vpcm45LXU1bkU1QjJOWm9tTF9tNTh5NWxXRmhfWXd5cmJ0ZkhDOWVOMDZTVWhWd05MUk9BV1JRaVFHcl9taDJxLUtXTWg5bDBjZWFSaHjSAfYBQVVfeXFMTlp2dWQzZnJIUFVNbFVJdEd2Skw0cTlxYnRuZDVvQmRyd1k3ZV9aRkd4QXV3M0tVanpzeVFoaFV0aF9ldW1NWkdLMUl1QXZTZzdXQXpCb0FfUkxmVUFuZlhRSFlRSElTOERFQVNjMTdlN3RCRXhIQlozaG03VWZWeEJWTHRVUjJYa2lCYjY1a3BDandJNDJwSDU5Y1Z4M2lQQXhaaTVFN0tURmhhcmFxMnl2bVotZGgzRmJVZFVWTUVXbzBBZFlXRFBTSWtBejZlX21NWHVXVktVQUg3Q3hsNGtRSUhtNmxjaUJrSUcxcDR4UXpRX3hn?oc=5)
+
+---
+
 ### [Editorial reviewing 28 diabetic kidney disease articles finds no treatment trials](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMHlkYmRHM0hVdlRLUzBQSENZMUdiOGFDNU1maXRkU0I1QnZ1Z2pYZDlkT2FsS2J5MXdqRjlQenptZDlJX2pVbnE5X3E1QTNsT2F6djNsUUVfaE9ZQ2FOVGdTdVhtcGN2X3NjNTlGNUJUNU9iNzFuU0Vnenl0VzJGU3dsejROOThPTWp1MndHcHNvS1pJUS0wY2p6NVF0UEJ4LVZXZnBKV1VGdw?oc=5)
 
 2026-12-06 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic kidney disease</span>
@@ -66,6 +206,36 @@ Source: [The National Tribune](https://news.google.com/rss/articles/CBMixAFBVV95
 <span class="news-basis">Link: “diabetic” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMHlkYmRHM0hVdlRLUzBQSENZMUdiOGFDNU1maXRkU0I1QnZ1Z2pYZDlkT2FsS2J5MXdqRjlQenptZDlJX2pVbnE5X3E1QTNsT2F6djNsUUVfaE9ZQ2FOVGdTdVhtcGN2X3NjNTlGNUJUNU9iNzFuU0Vnenl0VzJGU3dsejROOThPTWp1MndHcHNvS1pJUS0wY2p6NVF0UEJ4LVZXZnBKV1VGdw?oc=5)
+
+---
+
+### [Diabetic kidney disease: Guidelines offer more ways to prevent progression - Canadian Healthcare Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZmhDRGNyUlhqdGVjWjU2cW9hRlJtSXNoanZERm1acGdpdjE4TkNkMUdRV3E2NDUwdHpWbVMzQ1BTVEdYLVdKS2lITVBUbXdoaXhTeXpTeEpla05lMEI1c3d3VzVHQ1BtSWFMeVRHMlVJOXZEZnR4TTY5MDF6YTZCM1p5UjZGV3l4Mk1qTVM5SnRMYlhyTkJ3bDgwbkNjWWFYc05KUzZfWGVpSk0?oc=5)
+
+2026-12-05 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic kidney disease</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [Canadian Healthcare Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZmhDRGNyUlhqdGVjWjU2cW9hRlJtSXNoanZERm1acGdpdjE4TkNkMUdRV3E2NDUwdHpWbVMzQ1BTVEdYLVdKS2lITVBUbXdoaXhTeXpTeEpla05lMEI1c3d3VzVHQ1BtSWFMeVRHMlVJOXZEZnR4TTY5MDF6YTZCM1p5UjZGV3l4Mk1qTVM5SnRMYlhyTkJ3bDgwbkNjWWFYc05KUzZfWGVpSk0?oc=5)
+
+---
+
+### [Diabetes-Related Vision Difficulty in US Adults Stalls After 2006 - India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ212UVVST0dDanh5NER6dDl1YXBIbEhaSlhTZnVEUF9LNXcwZnE1akw5QUpZQkFFUFc2eTNlVEk2T2dBcW9BOVNYRDVMc2xOZmpGSVhsYzdYeGxnWnVXSHJpdnF3TDlRLTZ5WnpzYVZ6ekV1RkpyRnpmd3NYVjVkNVVvSUZ5VW03bzdvcGlDM0VYZ3NHX3JFVVVqTTJfTkFWalFQY056YUJQRnc?oc=5)
+
+2026-12-05 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [India News Network](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ212UVVST0dDanh5NER6dDl1YXBIbEhaSlhTZnVEUF9LNXcwZnE1akw5QUpZQkFFUFc2eTNlVEk2T2dBcW9BOVNYRDVMc2xOZmpGSVhsYzdYeGxnWnVXSHJpdnF3TDlRLTZ5WnpzYVZ6ekV1RkpyRnpmd3NYVjVkNVVvSUZ5VW03bzdvcGlDM0VYZ3NHX3JFVVVqTTJfTkFWalFQY056YUJQRnc?oc=5)
+
+---
+
+### [Study explores vision health trends in diabetes over two decades - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNMnJGUUZCT0M5NkVhSEdjU2Q3a3NkU2ZFUFVyUzRMcUNuNV92VFJfYVpsRXllV0g3dUhTb21yTGRITkdxWUpOSHFfekRtRWgzdFAwYXZFVGhWWXVLaGNaSmlxSkEweUZYWFc0T1QwRjYxM3RPVlJpWC1Xa29sM3hhWmxRWWdrYkhpSHc?oc=5)
+
+2026-12-05 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNMnJGUUZCT0M5NkVhSEdjU2Q3a3NkU2ZFUFVyUzRMcUNuNV92VFJfYVpsRXllV0g3dUhTb21yTGRITkdxWUpOSHFfekRtRWgzdFAwYXZFVGhWWXVLaGNaSmlxSkEweUZYWFc0T1QwRjYxM3RPVlJpWC1Xa29sM3hhWmxRWWdrYkhpSHc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cysteine. 7 predicted indications."
 permalink: /news/cysteine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Cysteine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Cysteine?">
-<strong>Cysteine</strong> currently has <strong>3 news articles</strong>, with 7 predicted indications.
+<strong>Cysteine</strong> currently has <strong>7 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Cysteine with the latest hea
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (7)</strong>:<ul>
-<li>dry eye syndrome</li>
+<li class="indication-matched">dry eye syndrome<span class="indication-tag">📰 dry eye</span></li>
 <li>closed-angle glaucoma</li>
 <li>nasal cavity disease</li>
 <li>acute laryngopharyngitis</li>
@@ -39,7 +39,47 @@ This page combines the AI-predicted indications for Cysteine with the latest hea
 <p><a href="{{ '/drugs/cysteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (7)
+
+### [Reframing dry eye management: A Demodex-first approach - Optometry Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxNM3pNelFhMi1ueTBiSlNCQ2g2V2d3TDBicHRCNFo1d25SSUxuSzhlbnBkSE45TXlheE1DWUJwcHI1LWlLNjFNOHU4emxZRHhZcmQ2TFNHWFd3dEQ5RUszU1FaTEFNZ3lHcXhjaEhCVDNnWHM0d2ZyMzdpX09ldTNXMUtKTkJjZXBVZml6TV8yNHprUDg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Optometry Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxNM3pNelFhMi1ueTBiSlNCQ2g2V2d3TDBicHRCNFo1d25SSUxuSzhlbnBkSE45TXlheE1DWUJwcHI1LWlLNjFNOHU4emxZRHhZcmQ2TFNHWFd3dEQ5RUszU1FaTEFNZ3lHcXhjaEhCVDNnWHM0d2ZyMzdpX09ldTNXMUtKTkJjZXBVZml6TV8yNHprUDg?oc=5)
+
+---
+
+### [From dry eyes to myopia, eye surgeon lists 7 common vision problems of 2026 | Health - Hindustan Times](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRjFiR1FBSkU3NW1UOWtvSmQtRzJNVkNhVjJ1emhiQ0pMcjI0V3N3cnluOW1pOTF6WlJwQUVuRF85alhFSy1ubWtNekNaaDRZMGxyUGVwcDlfWWRhbkEyNXZuc2RjUzluLU83a2NqVVIxYTNlSENNN2VMeU1uLWQzQWJONFNiaGs3MGlXTzJUMGxsT0EycVN5MmtGNnNtNThTWkN2SXFPNVFvcVNmS2txYjdKUGlmckhkS2lNSXlBMk01bndUMXhsUW1pcUxKMW0zV2JWVFhxY2pjV0XSAeABQVVfeXFMTm1QdTg3VFhnME5nOHFxLUJOSmxuaUhTX3dscXl4akMycmRsX0lyV04xbWliUXR0UlRuOGtKaGtjNjQwUWp1cm9CV3c1amVnOEZFSHZ2dml3MlFvUjlUaUJ2U2N6QXJyMmk1WUJrQ1lHTnlaYXQ2bEdNdThuejdGelNyaVZGcTdjMlJpQktQM243SnB3ZXlxYUlqcEpkMlRfeEEyZUlVZEFzTV8xMFk1STVYYzVfRTRzeV9FaWNHVnZoQUU3b3l3alkzeGpZdk1vVHhRQzFGNUlyTjVnQ1dMYUk?oc=5)
+
+2026-12-10 <span class="news-indication-tag">dry eyes</span>
+
+<span class="news-basis">Link: “dry eyes” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRjFiR1FBSkU3NW1UOWtvSmQtRzJNVkNhVjJ1emhiQ0pMcjI0V3N3cnluOW1pOTF6WlJwQUVuRF85alhFSy1ubWtNekNaaDRZMGxyUGVwcDlfWWRhbkEyNXZuc2RjUzluLU83a2NqVVIxYTNlSENNN2VMeU1uLWQzQWJONFNiaGs3MGlXTzJUMGxsT0EycVN5MmtGNnNtNThTWkN2SXFPNVFvcVNmS2txYjdKUGlmckhkS2lNSXlBMk01bndUMXhsUW1pcUxKMW0zV2JWVFhxY2pjV0XSAeABQVVfeXFMTm1QdTg3VFhnME5nOHFxLUJOSmxuaUhTX3dscXl4akMycmRsX0lyV04xbWliUXR0UlRuOGtKaGtjNjQwUWp1cm9CV3c1amVnOEZFSHZ2dml3MlFvUjlUaUJ2U2N6QXJyMmk1WUJrQ1lHTnlaYXQ2bEdNdThuejdGelNyaVZGcTdjMlJpQktQM243SnB3ZXlxYUlqcEpkMlRfeEEyZUlVZEFzTV8xMFk1STVYYzVfRTRzeV9FaWNHVnZoQUU3b3l3alkzeGpZdk1vVHhRQzFGNUlyTjVnQ1dMYUk?oc=5)
+
+---
+
+### [From dads hands to my forever# no dry eye - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMipwFBVV95cUxPclFiQk50N0lOcjJ4YjhzYzhkWmU3M1BfWFp0c2c1bllqeVR0TmJvSS0tWUVwVjlyY2tWOUhiUk5vSDFmZEsxMkJ6MHQ2bGFRTkliVjdUTjdqbWVuQWZ0UzFRdEJqS2Q5ZGllYlhKcE1lOFZOWm5vQWJzN3RPcHNuTEZ6QzVTcGZpR0lubUNGd0Q3eC00c0JwbTBXbGZZZEdiRDBzcUs3VQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMipwFBVV95cUxPclFiQk50N0lOcjJ4YjhzYzhkWmU3M1BfWFp0c2c1bllqeVR0TmJvSS0tWUVwVjlyY2tWOUhiUk5vSDFmZEsxMkJ6MHQ2bGFRTkliVjdUTjdqbWVuQWZ0UzFRdEJqS2Q5ZGllYlhKcE1lOFZOWm5vQWJzN3RPcHNuTEZ6QzVTcGZpR0lubUNGd0Q3eC00c0JwbTBXbGZZZEdiRDBzcUs3VQ?oc=5)
+
+---
+
+### [What Oculis's Cash Pile and Year-End Dry Eye Readout Could Mean for Its Pipeline (NASDAQ:OCS)](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLVdfM3l4V1VtTTROdS1pQTZwTGk3MFlxWGRyQ3FNUlh0WU5KVllXVGVLT1EtZlAycFlFNlZyVVcxM3RVMHBlZEpnREhHTEVzTFZ2bjFIRF9hSTdiWTdRVkZMX1BsSW00blZUZ1cwX3NaNzFLNHJIVTVHMW8zaHJob0dpZE5qbHBFLWQ1aTY2N21OcE1zWGFoMTFnNVBxX3V2aXp4QW9lbHZOUTNGTTFLUXlPRlN2Umk0dGFrWVBhS2FEalU?oc=5)
+
+2026-12-09 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [kalkine.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLVdfM3l4V1VtTTROdS1pQTZwTGk3MFlxWGRyQ3FNUlh0WU5KVllXVGVLT1EtZlAycFlFNlZyVVcxM3RVMHBlZEpnREhHTEVzTFZ2bjFIRF9hSTdiWTdRVkZMX1BsSW00blZUZ1cwX3NaNzFLNHJIVTVHMW8zaHJob0dpZE5qbHBFLWQ1aTY2N21OcE1zWGFoMTFnNVBxX3V2aXp4QW9lbHZOUTNGTTFLUXlPRlN2Umk0dGFrWVBhS2FEalU?oc=5)
+
+---
 
 ### [Sore Throat That Won't Go Away: Causes and When to Worry](https://news.google.com/rss/articles/CBMicEFVX3lxTE5oRlY4NlBYa25hc2pCNHZMNnNLTUtUcHEtMC1BcjNHd0ZUaDc4QUNEWmFmOGNOTTZSa2NGUkcxMTBGUnRrWlNDbEEwcXk2S0F4bkhyUmIwNDdNelY2LU5ZYThUdW9NdXZrQ2stZzAzSF8?oc=5)
 

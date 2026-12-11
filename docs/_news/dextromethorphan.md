@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dextromethorphan. 5 predicted indications."
 permalink: /news/dextromethorphan/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-11
 ---
 
 # Dextromethorphan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Dextromethorphan?">
-<strong>Dextromethorphan</strong> currently has <strong>3 news articles</strong>, with 5 predicted indications.
+<strong>Dextromethorphan</strong> currently has <strong>4 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,14 +30,24 @@ This page combines the AI-predicted indications for Dextromethorphan with the la
 <li>nasal cavity disease</li>
 <li>faucial diphtheria</li>
 <li class="indication-matched">trigeminal autonomic cephalalgia<span class="indication-tag">📰 cluster headache</span></li>
-<li>cervical disc degenerative disorder</li>
+<li class="indication-matched">cervical disc degenerative disorder<span class="indication-tag">📰 degenerative disc disease</span></li>
 <li>allergic urticaria</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/dextromethorphan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Degenerative Disc Disease Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZHoycFFua3lObUVRTm1ULWxhNm5HQzREZlE2QmZhUWdkbFlCM1JFV1gzYnQ2TE1udW02blp6aVMyTXhxQVE4NHZTX0FlMTNSZC0zUTctVGlKeHlBVmE2TC13eVJPbmQtOFVhZlFTczJPQ3FXVFlCSzZBYWVEbkNxX0ZNWDBiNVJLcUVxODYxSnRJeTRHT1RmekdXQQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">degenerative disc disease</span>
+
+<span class="news-basis">Link: “degenerative disc disease” → predicted indication “cervical disc degenerative disorder” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZHoycFFua3lObUVRTm1ULWxhNm5HQzREZlE2QmZhUWdkbFlCM1JFV1gzYnQ2TE1udW02blp6aVMyTXhxQVE4NHZTX0FlMTNSZC0zUTctVGlKeHlBVmE2TC13eVJPbmQtOFVhZlFTczJPQ3FXVFlCSzZBYWVEbkNxX0ZNWDBiNVJLcUVxODYxSnRJeTRHT1RmekdXQQ?oc=5)
+
+---
 
 ### [Cluster Headache Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmVWZzE5Q3p6dVUxU0pzclBRaWp1WjBTY25FV09GMHl4RU5tSmt6ZFNkVkVONkhSdnE0MDNzd1hYZ2o2U3Nvb1JwOVdXdTdTTE5zTldlc3BIRGZ5SHJuMHRSM1ltOUE2THNpNkN0Y3BGUmtPTUZpNFByZGtsRHB0cmQ5WkVlekdZZkZCcTliYw?oc=5)
 

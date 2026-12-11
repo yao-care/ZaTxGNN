@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenylpropanolamine. 4 predicted indications."
 permalink: /news/phenylpropanolamine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Phenylpropanolamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Phenylpropanolamine?">
-<strong>Phenylpropanolamine</strong> currently has <strong>12 news articles</strong>, with 4 predicted indications.
+<strong>Phenylpropanolamine</strong> currently has <strong>13 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,23 @@ This page combines the AI-predicted indications for Phenylpropanolamine with the
 <li>nasal cavity disease</li>
 <li>rosacea conjunctivitis</li>
 <li>faucial diphtheria</li>
-<li>cervical disc degenerative disorder</li>
+<li class="indication-matched">cervical disc degenerative disorder<span class="indication-tag">📰 degenerative disc disease</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/phenylpropanolamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Degenerative Disc Disease Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZHoycFFua3lObUVRTm1ULWxhNm5HQzREZlE2QmZhUWdkbFlCM1JFV1gzYnQ2TE1udW02blp6aVMyTXhxQVE4NHZTX0FlMTNSZC0zUTctVGlKeHlBVmE2TC13eVJPbmQtOFVhZlFTczJPQ3FXVFlCSzZBYWVEbkNxX0ZNWDBiNVJLcUVxODYxSnRJeTRHT1RmekdXQQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">degenerative disc disease</span>
+
+<span class="news-basis">Link: “degenerative disc disease” → predicted indication “cervical disc degenerative disorder” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZHoycFFua3lObUVRTm1ULWxhNm5HQzREZlE2QmZhUWdkbFlCM1JFV1gzYnQ2TE1udW02blp6aVMyTXhxQVE4NHZTX0FlMTNSZC0zUTctVGlKeHlBVmE2TC13eVJPbmQtOFVhZlFTczJPQ3FXVFlCSzZBYWVEbkNxX0ZNWDBiNVJLcUVxODYxSnRJeTRHT1RmekdXQQ?oc=5)
+
+---
 
 ### [Moderate-to-severe sleep apnea linked to weaker allergic rhinitis treatment response](https://news.google.com/rss/articles/CBMirgFBVV95cUxPYkltZElIQk1tank2M3JBdHFsYzUwNGdQWnplS0ROTXN5dGxiMTAyNWV4M2ZKSWdvOWNxaEhMYTluemJudmZNWXl3SEcyaWdRSEwyc1dSeEJWekYtSkstMWRKckE3cVJSSno4M0xBcHpsSUZNRjNPdzJEazEtSURkbXI3MUN0TEhNaGZhZEhYelczbkJ1Qnp1LVRiOXlCdjlaZlRlMzV1WGZOcmhyOVE?oc=5)
 

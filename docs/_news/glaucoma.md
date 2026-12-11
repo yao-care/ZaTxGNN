@@ -3,9 +3,9 @@ layout: default
 title: "glaucoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about glaucoma. 12 articles, 2 related drugs."
+description: "Health news about glaucoma. 13 articles, 2 related drugs."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # glaucoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about glaucoma?">
-<strong>glaucoma</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
+<strong>glaucoma</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “glaucoma” and lists 
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
 
 ### [Q&A: Common feline eye conditions, medication risks, and glaucoma emergencies](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZGpEY29NMEpDYVpLRzB4QVYxZHUzRFR5TmpLZkY4Z1RiRzhaSHBmNm1pMXYzUWhkZEE2bmpHeW5xV3B1V0llV0NaT25JM2hydlR2MTVxMVZHbUE4b2hNYVR6eWtFRVM5TjIwY1lCbTRPRUxZamd3UkFHejExZFZqX1hudkhtaU5QSWZ5WXNMemJES19JS3VOem01Z2pwMg?oc=5)
 
@@ -45,6 +45,14 @@ Source: [DVM360](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZG
 2026-12-08
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdVdGNmg5NEJjblMxOFcwZkNCZDdUcVJndlloUms0TGRRN2xuSHpFZTNTSm83QkFQNUZOZ0VnMTQ2cjE4a3lFMU5QWWgtTUJWRC1nT2JQcldhdGc1a0dBQmFWR2hpRHJLUjAxX20wc0pFeWZXdDMwVVJYRkhvVGtkR3ZvZkpFeW9lYnprY2pYbnFZT2dCcXQtV2xVN3p4QWo5MmF6c2FDUlRWZw?oc=5)
+
+---
+
+### [AI Glaucoma Screening Shows High Accuracy in Labs, Weakens in Real World](https://news.google.com/rss/articles/CBMinAFBVV95cUxNT1V5VEJuM2dxZE0xSEtNRjdJcjBlVGd6UXgtRjZlb0NJNWUzVUlXVWVvMWNjQmJCM0ZlcTZ3S1h3UEtWbWNtQVZET2JCZ1MySURyak1WcGtiWWM4R1BSNEtNTnUtTDhIcWlWSDNIU3dVUkxtRlNSb0ZlMWNBdS1NTVRmM3RVZzBBNVpYX0FSWE5CTHZtN201c3J2U2o?oc=5)
+
+2026-12-08
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxNT1V5VEJuM2dxZE0xSEtNRjdJcjBlVGd6UXgtRjZlb0NJNWUzVUlXVWVvMWNjQmJCM0ZlcTZ3S1h3UEtWbWNtQVZET2JCZ1MySURyak1WcGtiWWM4R1BSNEtNTnUtTDhIcWlWSDNIU3dVUkxtRlNSb0ZlMWNBdS1NTVRmM3RVZzBBNVpYX0FSWE5CTHZtN201c3J2U2o?oc=5)
 
 ---
 

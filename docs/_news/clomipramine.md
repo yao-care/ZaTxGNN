@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clomipramine. 8 predicted indications."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Clomipramine News
@@ -272,6 +272,16 @@ Source: [ABC News & Headlines – Australian Broadcasting Corporation](https://n
 
 ---
 
+### [Beyond Stimulants for ADHD: Orexin Agonists - Psychiatric Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxPanlibV9LSTdkc2lqVHZ5WlFjNlFCMk9nclhsRnQ1dHpKd2JOTDhPalpYOWZRTDJPb1VyTW5LLUtzdEdrT1R3ZlVacXAwd0tKcFZlNmZLdnlJbVQwVzRwX29fdGd6bm52eWpoenhvYTRSVFJmZlFrdEx4QTVISHFEUGw4OGVNS0ltS2c?oc=5)
+
+2026-12-05 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMiigFBVV95cUxPanlibV9LSTdkc2lqVHZ5WlFjNlFCMk9nclhsRnQ1dHpKd2JOTDhPalpYOWZRTDJPb1VyTW5LLUtzdEdrT1R3ZlVacXAwd0tKcFZlNmZLdnlJbVQwVzRwX29fdGd6bm52eWpoenhvYTRSVFJmZlFrdEx4QTVISHFEUGw4OGVNS0ltS2c?oc=5)
+
+---
+
 ### [Chloe Kim Opens Up About Myles Garrett's Support As She Navigates ADHD Diagnosis - NDTV Sports](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS0hYV2g3VHphQjRqQmZWRlJuaWNsbXdBeTl0U1YzaEl0elZsTXJSMVRNbTlRQXNmdHI3cjllTE1KTUdBVFppNTUtMk1qdk5NUVkwVGNOaUtqU2RHYTlaOTV4bldZbHV1TWJFZ3BjSEdrajZTa2QycTM2dHBVZ05NQ3BuYnRpdi1jN3VqX0hvUklhN0J3NEpwcFhTY1c1NEhjU181aTBiMGFtbWRxTlNYNzBReDVtTWYyTXFJ?oc=5)
 
 2026-12-05 <span class="news-indication-tag">ADHD</span>
@@ -529,16 +539,6 @@ Source: [eKathimerini.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxO
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
 
 Source: [Yahoo News Canada](https://news.google.com/rss/articles/CBMifEFVX3lxTE91dXJHbm4wdTcyYUdCd0psV1BabjgzUXBKMVFBN1I1eWNpWWR1NGJmSndIdS02M2RFQTh3SkVoYW1OdUJJQTh1WmtyVkdSR1pDY0paaml3ZDRuNzhDNkRNcGdxQjhQWFdvcWc5THR4TVJ1eVV1bG92b3U2N28?oc=5)
-
----
-
-### [Treating anxiety and OCD in neurodivergent youth: What individualized care looks like](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQkU5VnZ4azhtUVVVeGNSMU00X3dreXN4alhzNWw3UDNqeTVLMWxqZzBoRkZPdHNPaTRZeWEwMThPLVAwZF82MnUtV1JwdkwyNUFQbGxEWDFmUWRwU1NwTUNvb3YyVGplN0FPcTlNdDliZjY4b2VOMktMV2NEcUNsU241TEV0R0NYY3JWSlVuYjhBTlMwMDFYeXNEdF8wTHA1bkZjSHhkLVJfN3Rqbnc3V2NWSjdONWlRdllSaTdsYnUzMTJSdGpGTGxlV3BuakhT?oc=5)
-
-2026-12-04 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
-
-Source: [KVIA](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQkU5VnZ4azhtUVVVeGNSMU00X3dreXN4alhzNWw3UDNqeTVLMWxqZzBoRkZPdHNPaTRZeWEwMThPLVAwZF82MnUtV1JwdkwyNUFQbGxEWDFmUWRwU1NwTUNvb3YyVGplN0FPcTlNdDliZjY4b2VOMktMV2NEcUNsU241TEV0R0NYY3JWSlVuYjhBTlMwMDFYeXNEdF8wTHA1bkZjSHhkLVJfN3Rqbnc3V2NWSjdONWlRdllSaTdsYnUzMTJSdGpGTGxlV3BuakhT?oc=5)
 
 ---
 

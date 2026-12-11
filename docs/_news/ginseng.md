@@ -1,16 +1,111 @@
 ---
-layout: id_redirect
-permalink: /news/ginseng/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Ginseng News"
+parent: Health News
 nav_exclude: true
+description: "Health news related to Ginseng. 10 predicted indications."
+permalink: /news/ginseng/
+last_modified_at: 2026-12-11
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/ginseng/">
-<meta http-equiv="refresh" content="0; url=/drugs/ginseng/">
-<script>location="/drugs/ginseng/"</script>
-<a href="/drugs/ginseng/">/drugs/ginseng/</a>
-</html>
+
+# Ginseng News
+
+[← Back to News Overview]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="What news is there about Ginseng?">
+<strong>Ginseng</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+</p>
+
+<div class="key-takeaway">
+This page combines the AI-predicted indications for Ginseng with the latest health news. Indications highlighted in orange have recent news coverage.
+</div>
+
+<div class="drug-info-card">
+<strong>Drug Information</strong>
+<ul>
+<li><strong>Evidence level</strong>: L5</li>
+<li><strong>Predicted indications (10)</strong>:<ul>
+<li>drug-induced osteoporosis</li>
+<li>acne (disease)</li>
+<li>severe nonproliferative diabetic retinopathy</li>
+<li>hemorrhagic disease of newborn</li>
+<li>cortical cataract</li>
+<li>nuclear senile cataract</li>
+<li class="indication-matched">diabetic retinopathy<span class="indication-tag">📰 diabetic retinopathy</span></li>
+<li>amenorrhea (disease)</li>
+<li>immature cataract</li>
+<li>diabetes mellitus type 2 associated cataract</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/ginseng/' | relative_url }}">View full drug report →</a></p>
+</div>
+
+## Related News (2)
+
+### [The Proliferative Diabetic Retinopathy (PDR) Market](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSExRY0xidmlPX2ViVHRhdGxCNDhwcEwyNzlGT3RmamhPNk5oS3FVMl9XMllLT0VhTkZ0U25lR0puS2h0S3ItRENGck9tUGMtdmZRSTFnbVEyblMtUF9OSkxUMXQyQW5fUHZKVGVRaFdnTWQ1N0Z5bWUycElvZEdYLTJZcVAxWjZ3WVhJVG5B?oc=5)
+
+2026-12-10 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic retinopathy</span>
+
+<span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSExRY0xidmlPX2ViVHRhdGxCNDhwcEwyNzlGT3RmamhPNk5oS3FVMl9XMllLT0VhTkZ0U25lR0puS2h0S3ItRENGck9tUGMtdmZRSTFnbVEyblMtUF9OSkxUMXQyQW5fUHZKVGVRaFdnTWQ1N0Z5bWUycElvZEdYLTJZcVAxWjZ3WVhJVG5B?oc=5)
+
+---
+
+### [Diabetic retinopathy is affecting younger people, with a risk of vision loss if detected late.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQamhBWTJXcFBfNGktVkdMazBoQTN1VFQ2bFY5MlJLald2SHFJbHotV1ZsRGZlWWUyaU02MXdNUG45Tm5iNkc3eVFFQ2dZMFNqUEI3S0V4RHgtN2UyOVJnVF9rWk13WHhONS1zcFV1OUQzNkpkeUJ6UTcxMWw5TzVSemstWXpGX2VNSVFoOFNJb05IWktCQnRyQ0M2YUY4LTdFWk4w?oc=5)
+
+2026-12-09 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic retinopathy</span>
+
+<span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQamhBWTJXcFBfNGktVkdMazBoQTN1VFQ2bFY5MlJLald2SHFJbHotV1ZsRGZlWWUyaU02MXdNUG45Tm5iNkc3eVFFQ2dZMFNqUEI3S0V4RHgtN2UyOVJnVF9rWk13WHhONS1zcFV1OUQzNkpkeUJ6UTcxMWw5TzVSemstWXpGX2VNSVFoOFNJb05IWktCQnRyQ0M2YUY4LTdFWk4w?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Disclaimer</strong>: The news on this page is collected automatically and is for research reference only; it does not constitute medical advice.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

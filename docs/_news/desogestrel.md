@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Desogestrel. 10 predicted indications."
 permalink: /news/desogestrel/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Desogestrel News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Desogestrel?">
-<strong>Desogestrel</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Desogestrel</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ This page combines the AI-predicted indications for Desogestrel with the latest 
 <li>breast abscess</li>
 <li>lactation disease</li>
 <li>breast adenosis</li>
-<li class="indication-matched">primary ovarian failure<span class="indication-tag">📰 premature ovarian insufficiency</span></li>
+<li class="indication-matched">primary ovarian failure<span class="indication-tag">📰 early menopause</span></li>
 <li>symptomatic form of fragile X syndrome in female carrier</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/desogestrel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (5)
+
+### [Early menopause symptoms may show up before cycle changes appear](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYkU4dHNnU0hDYWFQekQ5OGdEV2FLUDMxN2tsU3hpY2t0aDE4Z1Q5WWV2amZXeXNqYW9iLWZaN0ViWFZYLUw2VGJxUmJnNVl5bFktQWpsSUQ0amdzak8xcDFSYkE3YWNVQndobG80ZVJBRzNKMElGWW9yUExHTy1fN0YtMFdlUVI0TVFNYTB1S1B6N2dPMDJJbnBTTGRQTm1OUl9RMkxyWVBqd2syejZkWmR3?oc=5)
+
+2026-12-09 <span class="news-indication-tag">early menopause</span>
+
+<span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYkU4dHNnU0hDYWFQekQ5OGdEV2FLUDMxN2tsU3hpY2t0aDE4Z1Q5WWV2amZXeXNqYW9iLWZaN0ViWFZYLUw2VGJxUmJnNVl5bFktQWpsSUQ0amdzak8xcDFSYkE3YWNVQndobG80ZVJBRzNKMElGWW9yUExHTy1fN0YtMFdlUVI0TVFNYTB1S1B6N2dPMDJJbnBTTGRQTm1OUl9RMkxyWVBqd2syejZkWmR3?oc=5)
+
+---
 
 ### [CT study finds higher epicardial fat in women with premature ovarian insufficiency](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOWkyUFpXb3Vua21nODA4OE9ZOGl3TlR3cWVhckkxYVZISEphbFBEUGxGLUVhZHFyUFYzWjliVnpUZ3lCV0hFbXRwRkxzdjVnRnV3OXk0elpyNW9UYmxoTFB5dHUwSEF1UVMtc1FzR2RRc2NMR0lZdlFxN3lOVGw3dl91WFlMYkZhOEsteUktV3hxeWlISmVEN3Y0SzRpRVdZOF9NOThDQkRoeXc?oc=5)
 
@@ -51,6 +61,36 @@ This page combines the AI-predicted indications for Desogestrel with the latest 
 <span class="news-basis">Link: “premature ovarian insufficiency” → predicted indication “primary ovarian failure” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOWkyUFpXb3Vua21nODA4OE9ZOGl3TlR3cWVhckkxYVZISEphbFBEUGxGLUVhZHFyUFYzWjliVnpUZ3lCV0hFbXRwRkxzdjVnRnV3OXk0elpyNW9UYmxoTFB5dHUwSEF1UVMtc1FzR2RRc2NMR0lZdlFxN3lOVGw3dl91WFlMYkZhOEsteUktV3hxeWlISmVEN3Y0SzRpRVdZOF9NOThDQkRoeXc?oc=5)
+
+---
+
+### [Corrie's Catherine Tyldesley Announces Pregnancy After Fearing Early Menopause](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUU2UGRjRG1vel8zRGlfaTg1Q1BQS0l0eEdUWkVLMnVITWV1ejdQOUIxRVR2aE5pM0dGYlllZFp1anpqclZKOFpVVWZ0ZkRIUHQ0MnRGZ1NSMTRXZ0lPUWVWMHRmVEhvdUt3UGg2VXBiLXdjU3VXMDVCYjdtbGNtZ0dFX3BEVHV4Qkdj?oc=5)
+
+2026-12-08 <span class="news-indication-tag">early menopause</span>
+
+<span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
+
+Source: [rollercoaster.ie](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUU2UGRjRG1vel8zRGlfaTg1Q1BQS0l0eEdUWkVLMnVITWV1ejdQOUIxRVR2aE5pM0dGYlllZFp1anpqclZKOFpVVWZ0ZkRIUHQ0MnRGZ1NSMTRXZ0lPUWVWMHRmVEhvdUt3UGg2VXBiLXdjU3VXMDVCYjdtbGNtZ0dFX3BEVHV4Qkdj?oc=5)
+
+---
+
+### [Mum, 34, forced into early menopause after 14-year chronic pain battle - Belfast Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxPOC1zVnN1NnYzdEstNEVKUkFycDNOdUNzdnhLV0pUSFNHZFctTlJQOTJEWHk4T3Z6OXN4TGw3Yy11UE84aTFvcTFxRVBJUWFndDhrX2RBSUZwV3RNV2QwcTBuSlpOU21LZk5LMy1LQ3E1ZUZWczRQWjBwWlp5NGVOTGxsMDJfXzlpZVJ3cHpkU05NeF9T0gGaAUFVX3lxTE5Ka0NFWmdJTFJUMS04MzVaQWtOal9lMG5vNUxwS2U2YzR3dFowSXdMaWNyZjNWZ0xNalItUWVWQ1dwZmhUSEhyUE00UV9zcDh1ay04VEtCa3RycHZHT04wck5fUWZ1QzJ5d0N1dmRNOFd1Z1dkWVNDNXJfUk5IbE80R0Y4T2VKRXFERHh1VFgyamhsQjNSbEdJZUE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">early menopause</span>
+
+<span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
+
+Source: [Belfast Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxPOC1zVnN1NnYzdEstNEVKUkFycDNOdUNzdnhLV0pUSFNHZFctTlJQOTJEWHk4T3Z6OXN4TGw3Yy11UE84aTFvcTFxRVBJUWFndDhrX2RBSUZwV3RNV2QwcTBuSlpOU21LZk5LMy1LQ3E1ZUZWczRQWjBwWlp5NGVOTGxsMDJfXzlpZVJ3cHpkU05NeF9T0gGaAUFVX3lxTE5Ka0NFWmdJTFJUMS04MzVaQWtOal9lMG5vNUxwS2U2YzR3dFowSXdMaWNyZjNWZ0xNalItUWVWQ1dwZmhUSEhyUE00UV9zcDh1ay04VEtCa3RycHZHT04wck5fUWZ1QzJ5d0N1dmRNOFd1Z1dkWVNDNXJfUk5IbE80R0Y4T2VKRXFERHh1VFgyamhsQjNSbEdJZUE?oc=5)
+
+---
+
+### [Women veterans may face more than twice the odds of early menopause](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPa2UtcG11Qm9tb3BCOWhyQ0lnUzM0Q2JxVDVwaVRxWjJJS3JGWHhaakxvdUVEdWp4ZEN5UGU2X1dmcE4teTRWSlg5QUxyRjN3NUdfaU0xbWhFTmRuM2hmSTF6ZXg1T3pnRlRuVTRYa1pkSVVMbG02TEFVcWR2MnJKbktibTFXNU11ZklEbUJuTTFhQkpnS3U2d1hPWkV1anlUZTIxUFZrVzFnMWVLVzdRbjdoR1FGQWZpLTBjaVF3SFc4Mi0xdGhsRWZYbkZfNU9FNzZ1T2dyOEdiUXJXWkpSVE1veHhYYk4zSzZORDg0aw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">early menopause</span>
+
+<span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
+
+Source: [breezejmu.org](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPa2UtcG11Qm9tb3BCOWhyQ0lnUzM0Q2JxVDVwaVRxWjJJS3JGWHhaakxvdUVEdWp4ZEN5UGU2X1dmcE4teTRWSlg5QUxyRjN3NUdfaU0xbWhFTmRuM2hmSTF6ZXg1T3pnRlRuVTRYa1pkSVVMbG02TEFVcWR2MnJKbktibTFXNU11ZklEbUJuTTFhQkpnS3U2d1hPWkV1anlUZTIxUFZrVzFnMWVLVzdRbjdoR1FGQWZpLTBjaVF3SFc4Mi0xdGhsRWZYbkZfNU9FNzZ1T2dyOEdiUXJXWkpSVE1veHhYYk4zSzZORDg0aw?oc=5)
 
 ---
 

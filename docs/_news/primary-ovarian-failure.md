@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "premature ovarian insufficiency (primary ovarian failure) News"
+title: "early menopause (primary ovarian failure) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about premature ovarian insufficiency (primary ovarian failure). 1 articles, 3 related drugs."
+description: "Health news about early menopause (primary ovarian failure). 5 articles, 3 related drugs."
 permalink: /news/primary-ovarian-failure/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
-# premature ovarian insufficiency (primary ovarian failure) News
+# early menopause (primary ovarian failure) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about premature ovarian insufficiency (primary ovarian failure)?">
-<strong>premature ovarian insufficiency (primary ovarian failure)</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about early menopause (primary ovarian failure)?">
+<strong>early menopause (primary ovarian failure)</strong> currently has <strong>5 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “premature ovarian insufficiency” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “early menopause” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,13 +31,45 @@ This page brings together the latest health news about “premature ovarian insu
 </ul>
 </div>
 
-## Related News (1)
+## Related News (5)
+
+### [Early menopause symptoms may show up before cycle changes appear](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYkU4dHNnU0hDYWFQekQ5OGdEV2FLUDMxN2tsU3hpY2t0aDE4Z1Q5WWV2amZXeXNqYW9iLWZaN0ViWFZYLUw2VGJxUmJnNVl5bFktQWpsSUQ0amdzak8xcDFSYkE3YWNVQndobG80ZVJBRzNKMElGWW9yUExHTy1fN0YtMFdlUVI0TVFNYTB1S1B6N2dPMDJJbnBTTGRQTm1OUl9RMkxyWVBqd2syejZkWmR3?oc=5)
+
+2026-12-09
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYkU4dHNnU0hDYWFQekQ5OGdEV2FLUDMxN2tsU3hpY2t0aDE4Z1Q5WWV2amZXeXNqYW9iLWZaN0ViWFZYLUw2VGJxUmJnNVl5bFktQWpsSUQ0amdzak8xcDFSYkE3YWNVQndobG80ZVJBRzNKMElGWW9yUExHTy1fN0YtMFdlUVI0TVFNYTB1S1B6N2dPMDJJbnBTTGRQTm1OUl9RMkxyWVBqd2syejZkWmR3?oc=5)
+
+---
 
 ### [CT study finds higher epicardial fat in women with premature ovarian insufficiency](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOWkyUFpXb3Vua21nODA4OE9ZOGl3TlR3cWVhckkxYVZISEphbFBEUGxGLUVhZHFyUFYzWjliVnpUZ3lCV0hFbXRwRkxzdjVnRnV3OXk0elpyNW9UYmxoTFB5dHUwSEF1UVMtc1FzR2RRc2NMR0lZdlFxN3lOVGw3dl91WFlMYkZhOEsteUktV3hxeWlISmVEN3Y0SzRpRVdZOF9NOThDQkRoeXc?oc=5)
 
 2026-12-08
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOWkyUFpXb3Vua21nODA4OE9ZOGl3TlR3cWVhckkxYVZISEphbFBEUGxGLUVhZHFyUFYzWjliVnpUZ3lCV0hFbXRwRkxzdjVnRnV3OXk0elpyNW9UYmxoTFB5dHUwSEF1UVMtc1FzR2RRc2NMR0lZdlFxN3lOVGw3dl91WFlMYkZhOEsteUktV3hxeWlISmVEN3Y0SzRpRVdZOF9NOThDQkRoeXc?oc=5)
+
+---
+
+### [Corrie's Catherine Tyldesley Announces Pregnancy After Fearing Early Menopause](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUU2UGRjRG1vel8zRGlfaTg1Q1BQS0l0eEdUWkVLMnVITWV1ejdQOUIxRVR2aE5pM0dGYlllZFp1anpqclZKOFpVVWZ0ZkRIUHQ0MnRGZ1NSMTRXZ0lPUWVWMHRmVEhvdUt3UGg2VXBiLXdjU3VXMDVCYjdtbGNtZ0dFX3BEVHV4Qkdj?oc=5)
+
+2026-12-08
+
+Source: [rollercoaster.ie](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUU2UGRjRG1vel8zRGlfaTg1Q1BQS0l0eEdUWkVLMnVITWV1ejdQOUIxRVR2aE5pM0dGYlllZFp1anpqclZKOFpVVWZ0ZkRIUHQ0MnRGZ1NSMTRXZ0lPUWVWMHRmVEhvdUt3UGg2VXBiLXdjU3VXMDVCYjdtbGNtZ0dFX3BEVHV4Qkdj?oc=5)
+
+---
+
+### [Mum, 34, forced into early menopause after 14-year chronic pain battle - Belfast Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxPOC1zVnN1NnYzdEstNEVKUkFycDNOdUNzdnhLV0pUSFNHZFctTlJQOTJEWHk4T3Z6OXN4TGw3Yy11UE84aTFvcTFxRVBJUWFndDhrX2RBSUZwV3RNV2QwcTBuSlpOU21LZk5LMy1LQ3E1ZUZWczRQWjBwWlp5NGVOTGxsMDJfXzlpZVJ3cHpkU05NeF9T0gGaAUFVX3lxTE5Ka0NFWmdJTFJUMS04MzVaQWtOal9lMG5vNUxwS2U2YzR3dFowSXdMaWNyZjNWZ0xNalItUWVWQ1dwZmhUSEhyUE00UV9zcDh1ay04VEtCa3RycHZHT04wck5fUWZ1QzJ5d0N1dmRNOFd1Z1dkWVNDNXJfUk5IbE80R0Y4T2VKRXFERHh1VFgyamhsQjNSbEdJZUE?oc=5)
+
+2026-12-07
+
+Source: [Belfast Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxPOC1zVnN1NnYzdEstNEVKUkFycDNOdUNzdnhLV0pUSFNHZFctTlJQOTJEWHk4T3Z6OXN4TGw3Yy11UE84aTFvcTFxRVBJUWFndDhrX2RBSUZwV3RNV2QwcTBuSlpOU21LZk5LMy1LQ3E1ZUZWczRQWjBwWlp5NGVOTGxsMDJfXzlpZVJ3cHpkU05NeF9T0gGaAUFVX3lxTE5Ka0NFWmdJTFJUMS04MzVaQWtOal9lMG5vNUxwS2U2YzR3dFowSXdMaWNyZjNWZ0xNalItUWVWQ1dwZmhUSEhyUE00UV9zcDh1ay04VEtCa3RycHZHT04wck5fUWZ1QzJ5d0N1dmRNOFd1Z1dkWVNDNXJfUk5IbE80R0Y4T2VKRXFERHh1VFgyamhsQjNSbEdJZUE?oc=5)
+
+---
+
+### [Women veterans may face more than twice the odds of early menopause](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPa2UtcG11Qm9tb3BCOWhyQ0lnUzM0Q2JxVDVwaVRxWjJJS3JGWHhaakxvdUVEdWp4ZEN5UGU2X1dmcE4teTRWSlg5QUxyRjN3NUdfaU0xbWhFTmRuM2hmSTF6ZXg1T3pnRlRuVTRYa1pkSVVMbG02TEFVcWR2MnJKbktibTFXNU11ZklEbUJuTTFhQkpnS3U2d1hPWkV1anlUZTIxUFZrVzFnMWVLVzdRbjdoR1FGQWZpLTBjaVF3SFc4Mi0xdGhsRWZYbkZfNU9FNzZ1T2dyOEdiUXJXWkpSVE1veHhYYk4zSzZORDg0aw?oc=5)
+
+2026-12-05
+
+Source: [breezejmu.org](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPa2UtcG11Qm9tb3BCOWhyQ0lnUzM0Q2JxVDVwaVRxWjJJS3JGWHhaakxvdUVEdWp4ZEN5UGU2X1dmcE4teTRWSlg5QUxyRjN3NUdfaU0xbWhFTmRuM2hmSTF6ZXg1T3pnRlRuVTRYa1pkSVVMbG02TEFVcWR2MnJKbktibTFXNU11ZklEbUJuTTFhQkpnS3U2d1hPWkV1anlUZTIxUFZrVzFnMWVLVzdRbjdoR1FGQWZpLTBjaVF3SFc4Mi0xdGhsRWZYbkZfNU9FNzZ1T2dyOEdiUXJXWkpSVE1veHhYYk4zSzZORDg0aw?oc=5)
 
 ---
 

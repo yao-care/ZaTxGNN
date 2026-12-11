@@ -352,7 +352,12 @@
     {
       "url": "/news/biotin/",
       "title": "Biotin News",
-      "count": 1
+      "count": 3
+    },
+    {
+      "url": "/news/dyspepsia/",
+      "title": "indigestion (dyspepsia) News",
+      "count": 2
     }
   ],
   "/drugs/bisoprolol/": [
@@ -403,12 +408,12 @@
     {
       "url": "/news/bupropion/",
       "title": "Bupropion News",
-      "count": 48
+      "count": 49
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 48
+      "count": 49
     }
   ],
   "/drugs/caffeine/": [
@@ -601,7 +606,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 48
+      "count": 49
     },
     {
       "url": "/news/migraine-disorder/",
@@ -725,6 +730,11 @@
       "url": "/news/cancer/",
       "title": "tumor (cancer) News",
       "count": 50
+    },
+    {
+      "url": "/news/primary-cutaneous-t-cell-lymphoma/",
+      "title": "mycosis fungoides (primary cutaneous t-cell lymphoma) News",
+      "count": 1
     }
   ],
   "/drugs/clomipramine/": [
@@ -741,7 +751,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 48
+      "count": 49
     },
     {
       "url": "/news/agoraphobia/",
@@ -855,7 +865,12 @@
     {
       "url": "/news/cysteine/",
       "title": "Cysteine News",
-      "count": 3
+      "count": 7
+    },
+    {
+      "url": "/news/dry-eye-syndrome/",
+      "title": "dry eye (dry eye syndrome) News",
+      "count": 4
     },
     {
       "url": "/news/pharyngitis/",
@@ -884,12 +899,12 @@
     {
       "url": "/news/desogestrel/",
       "title": "Desogestrel News",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/primary-ovarian-failure/",
-      "title": "premature ovarian insufficiency (primary ovarian failure) News",
-      "count": 1
+      "title": "early menopause (primary ovarian failure) News",
+      "count": 5
     }
   ],
   "/drugs/desvenlafaxine/": [
@@ -942,12 +957,17 @@
     {
       "url": "/news/dextromethorphan/",
       "title": "Dextromethorphan News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
       "title": "cluster headache (trigeminal autonomic cephalalgia) News",
       "count": 3
+    },
+    {
+      "url": "/news/cervical-disc-degenerative-disorder/",
+      "title": "degenerative disc disease (cervical disc degenerative disorder) News",
+      "count": 1
     }
   ],
   "/drugs/diazepam/": [
@@ -959,7 +979,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 48
+      "count": 49
     },
     {
       "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
@@ -983,12 +1003,12 @@
     {
       "url": "/news/dienogest/",
       "title": "Dienogest News",
-      "count": 2
+      "count": 6
     },
     {
       "url": "/news/primary-ovarian-failure/",
-      "title": "premature ovarian insufficiency (primary ovarian failure) News",
-      "count": 1
+      "title": "early menopause (primary ovarian failure) News",
+      "count": 5
     },
     {
       "url": "/news/hypogonadotropic-hypogonadism-with-or-without-anosmia/",
@@ -1000,12 +1020,17 @@
     {
       "url": "/news/dihydrocodeine/",
       "title": "Dihydrocodeine News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
       "title": "cluster headache (trigeminal autonomic cephalalgia) News",
       "count": 3
+    },
+    {
+      "url": "/news/cervical-disc-degenerative-disorder/",
+      "title": "degenerative disc disease (cervical disc degenerative disorder) News",
+      "count": 1
     }
   ],
   "/drugs/diltiazem/": [
@@ -1184,12 +1209,12 @@
     {
       "url": "/news/empagliflozin/",
       "title": "Empagliflozin News",
-      "count": 5
+      "count": 22
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetes (diabetes mellitus) News",
-      "count": 5
+      "title": "diabetic (diabetes mellitus) News",
+      "count": 22
     }
   ],
   "/drugs/emtricitabine/": [
@@ -1405,16 +1430,40 @@
       "count": 1
     }
   ],
+  "/drugs/ginseng/": [
+    {
+      "url": "/news/ginseng/",
+      "title": "Ginseng News",
+      "count": 2
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "diabetic retinopathy News",
+      "count": 2
+    }
+  ],
   "/drugs/glimepiride/": [
     {
       "url": "/news/glimepiride/",
       "title": "Glimepiride News",
-      "count": 5
+      "count": 22
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetes (diabetes mellitus) News",
-      "count": 5
+      "title": "diabetic (diabetes mellitus) News",
+      "count": 22
+    }
+  ],
+  "/drugs/guaifenesin/": [
+    {
+      "url": "/news/guaifenesin/",
+      "title": "Guaifenesin News",
+      "count": 1
+    },
+    {
+      "url": "/news/cervical-disc-degenerative-disorder/",
+      "title": "degenerative disc disease (cervical disc degenerative disorder) News",
+      "count": 1
     }
   ],
   "/drugs/histidine/": [
@@ -1700,12 +1749,12 @@
     {
       "url": "/news/metformin/",
       "title": "Metformin News",
-      "count": 5
+      "count": 22
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetes (diabetes mellitus) News",
-      "count": 5
+      "title": "diabetic (diabetes mellitus) News",
+      "count": 22
     }
   ],
   "/drugs/metoprolol/": [
@@ -1756,6 +1805,18 @@
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
+      "count": 1
+    }
+  ],
+  "/drugs/mometasone/": [
+    {
+      "url": "/news/mometasone/",
+      "title": "Mometasone News",
+      "count": 1
+    },
+    {
+      "url": "/news/primary-cutaneous-t-cell-lymphoma/",
+      "title": "mycosis fungoides (primary cutaneous t-cell lymphoma) News",
       "count": 1
     }
   ],
@@ -1853,7 +1914,7 @@
     {
       "url": "/news/nitrofurantoin/",
       "title": "Nitrofurantoin News",
-      "count": 15
+      "count": 18
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1861,14 +1922,14 @@
       "count": 10
     },
     {
+      "url": "/news/diabetic-nephropathy/",
+      "title": "diabetic kidney disease (diabetic nephropathy) News",
+      "count": 4
+    },
+    {
       "url": "/news/methemoglobinemia/",
       "title": "methemoglobinemia News",
       "count": 2
-    },
-    {
-      "url": "/news/diabetic-nephropathy/",
-      "title": "diabetic kidney disease (diabetic nephropathy) News",
-      "count": 1
     },
     {
       "url": "/news/gout/",
@@ -1999,6 +2060,18 @@
       "count": 2
     }
   ],
+  "/drugs/phenol/": [
+    {
+      "url": "/news/phenol/",
+      "title": "Phenol News",
+      "count": 4
+    },
+    {
+      "url": "/news/dry-eye-syndrome/",
+      "title": "dry eye (dry eye syndrome) News",
+      "count": 4
+    }
+  ],
   "/drugs/phenoxymethylpenicillin/": [
     {
       "url": "/news/phenoxymethylpenicillin/",
@@ -2039,7 +2112,7 @@
     {
       "url": "/news/phenylpropanolamine/",
       "title": "Phenylpropanolamine News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/rhinitis/",
@@ -2055,6 +2128,11 @@
       "url": "/news/pharyngitis/",
       "title": "sore throat (pharyngitis) News",
       "count": 3
+    },
+    {
+      "url": "/news/cervical-disc-degenerative-disorder/",
+      "title": "degenerative disc disease (cervical disc degenerative disorder) News",
+      "count": 1
     }
   ],
   "/drugs/phenytoin/": [
@@ -2090,7 +2168,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 48
+      "count": 49
     },
     {
       "url": "/news/schizophrenia/",
@@ -2282,7 +2360,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "ADHD (attention deficit-hyperactivity disorder) News",
-      "count": 48
+      "count": 49
     },
     {
       "url": "/news/schizophrenia/",
@@ -2328,7 +2406,7 @@
     {
       "url": "/news/sacubitril/",
       "title": "Sacubitril News",
-      "count": 11
+      "count": 14
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2338,7 +2416,7 @@
     {
       "url": "/news/diabetic-nephropathy/",
       "title": "diabetic kidney disease (diabetic nephropathy) News",
-      "count": 1
+      "count": 4
     }
   ],
   "/drugs/salbutamol/": [
@@ -2630,12 +2708,12 @@
     {
       "url": "/news/travoprost/",
       "title": "Travoprost News",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/hypertension/",
@@ -2807,12 +2885,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Vildagliptin News",
-      "count": 5
+      "count": 22
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetes (diabetes mellitus) News",
-      "count": 5
+      "title": "diabetic (diabetes mellitus) News",
+      "count": 22
     }
   ],
   "/drugs/warfarin/": [
