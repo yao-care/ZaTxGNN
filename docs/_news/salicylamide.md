@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salicylamide. 9 predicted indications."
 permalink: /news/salicylamide/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Salicylamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Salicylamide?">
-<strong>Salicylamide</strong> currently has <strong>10 news articles</strong>, with 9 predicted indications.
+<strong>Salicylamide</strong> currently has <strong>12 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Salicylamide with the latest
 <p><a href="{{ '/drugs/salicylamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (12)
+
+### [‘Razor-Blade’ Sore Throat Cases Spike as Perijove COVID Variant Spreads, Experts Warn](https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ2M4Q3VMUlFPRVd4aTZxdWIyeUtoNFRBRlRoSzVXa05vOG9vY2FHaDdvX09ZXzRNVDRoWVFqOHRVVmx3NXN6MElITXZtcmRfMEhDQ1B0UGY3LUp1bmhPcWs3dzZadzEwMHNPWGJBaHpvb3BST0ZmLVhYZktrUS1sdzBHdDZNaUJTZ3B0eEE2Z1pFLUphMHRHbUJOdER0UGZvMWUwcFQ0RQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [People.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ2M4Q3VMUlFPRVd4aTZxdWIyeUtoNFRBRlRoSzVXa05vOG9vY2FHaDdvX09ZXzRNVDRoWVFqOHRVVmx3NXN6MElITXZtcmRfMEhDQ1B0UGY3LUp1bmhPcWs3dzZadzEwMHNPWGJBaHpvb3BST0ZmLVhYZktrUS1sdzBHdDZNaUJTZ3B0eEE2Z1pFLUphMHRHbUJOdER0UGZvMWUwcFQ0RQ?oc=5)
+
+---
+
+### [Expert says two-ingredient drink gets rid of blocked nose, sore throat and cough - The Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxQREsxLTBIR0Y0aVlJRkhYWnRPOWZnM08tYTJuem5IamtEMXB1V0NWaE9KSmVFRTZoaGRyUExTNUlrT25KVFpkNTAyZGVXTVFJRmhNbmtoXzYyc1h1LUdLejVLTGtlZ3NRZG9WQ25HZTZqd3p6c3FnbGpPUkl1WTE0MGk3emrSAYoBQVVfeXFMUDRQNGhMRHVuNnBpckhxZjg4TlBVVE85WVUxMGxBRkFWaTZDdlVUa1pHbmgxZzJ6NU9fdWZYTGREOW9iZ3Zvc3hJUHR1QVNoVEZsdERiTnhBdENZdE5UM1B4cmVrMm5kYnFXWUMyRDBCMnZSVnJXa2YzX0tOVURFbzI0Mk4zb3V4Q0Fn?oc=5)
+
+2026-12-11 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxQREsxLTBIR0Y0aVlJRkhYWnRPOWZnM08tYTJuem5IamtEMXB1V0NWaE9KSmVFRTZoaGRyUExTNUlrT25KVFpkNTAyZGVXTVFJRmhNbmtoXzYyc1h1LUdLejVLTGtlZ3NRZG9WQ25HZTZqd3p6c3FnbGpPUkl1WTE0MGk3emrSAYoBQVVfeXFMUDRQNGhMRHVuNnBpckhxZjg4TlBVVE85WVUxMGxBRkFWaTZDdlVUa1pHbmgxZzJ6NU9fdWZYTGREOW9iZ3Zvc3hJUHR1QVNoVEZsdERiTnhBdENZdE5UM1B4cmVrMm5kYnFXWUMyRDBCMnZSVnJXa2YzX0tOVURFbzI0Mk4zb3V4Q0Fn?oc=5)
+
+---
 
 ### [Chinese Medical Journal article review explores tailored hemodynamic criteria for severe pulmonary hypertension in chronic lung disease](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mTmRTYjY3LTZnVC1xYnlLM2tWakpabncxS3k1ZEpISllPRWEwSkhLSlJoYi1nXzRSaXZQQUdydjl4UzFtRDFTYmtVa2lRQ29yRXhickFSZGQxX1pF?oc=5)
 

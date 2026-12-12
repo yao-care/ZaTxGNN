@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Potassium. 5 predicted indications."
 permalink: /news/potassium/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-12
 ---
 
 # Potassium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about Potassium?">
-<strong>Potassium</strong> currently has <strong>1 news articles</strong>, with 5 predicted indications.
+<strong>Potassium</strong> currently has <strong>2 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Potassium with the latest he
 <p><a href="{{ '/drugs/potassium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Toxic Multinodular Goiter Complicated by Atrial Fibrillation and Acute Heart Failure: Preoperative Management With Thiamazole and Potassium Iodide](https://news.google.com/rss/articles/CBMikgJBVV95cUxQZ1NmZVF2RTlPcXhEcFBZQ2FXY3hOdUZKX2lvdjhFRV9IZlhsM2g4WFhyQk5leWlPRnRyLVVMZWVuY09lTXRmTHV6WmppbW1YUnlNVE1kejMxSjBIdTIzTEY1OVlCdVExd3VmWnFFMkY3cmwyQVp0S1VVQWIyMzA3dGR0UWNfMHJwYVhUTHZvcGFfR3lFVzFBZTloUWI4VDVhdGtSQXI0TG9uSzl2dlhlQURFclIwTXFjZEhSaHdRdTFzYUR3bWxNT1BDNHNxMlozVGYwcElIR0MxVDhFQUxYWC1oTFFQLVNRR180aFl5cGlscWdDOTgxMXZkb2d2bFEtcFRkY0FxOVl0OUhsaHZWbm53?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Potassium</span> <span class="news-drug-tag">Potassium Iodide</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “potassium” → the news mentions this drug</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMikgJBVV95cUxQZ1NmZVF2RTlPcXhEcFBZQ2FXY3hOdUZKX2lvdjhFRV9IZlhsM2g4WFhyQk5leWlPRnRyLVVMZWVuY09lTXRmTHV6WmppbW1YUnlNVE1kejMxSjBIdTIzTEY1OVlCdVExd3VmWnFFMkY3cmwyQVp0S1VVQWIyMzA3dGR0UWNfMHJwYVhUTHZvcGFfR3lFVzFBZTloUWI4VDVhdGtSQXI0TG9uSzl2dlhlQURFclIwTXFjZEhSaHdRdTFzYUR3bWxNT1BDNHNxMlozVGYwcElIR0MxVDhFQUxYWC1oTFFQLVNRR180aFl5cGlscWdDOTgxMXZkb2d2bFEtcFRkY0FxOVl0OUhsaHZWbm53?oc=5)
+
+---
 
 ### [IRLA: Q1 2027 BOS data will guide pivotal planning, while PH-ILD development advances on PVR results](https://news.google.com/rss/articles/CBMikwJBVV95cUxPb1Z0dWxuY1EzcHF0dllFU3FnWmhzWm5fWTl5YXZVcmdSNTNVYi02TWRodXFqenN6eTNEVF9tSWM0NjVVNUk2MC1HTFFTVkYzN2pnYlVJN1V4bEpLM1hTQXhhRnVVM2pOb1ZhVzFkUTZnLXdtaWRZcTFudmZFNFdkUHNfaWY3ZmdLdEhWRW40ZVVXektvWVNzOHF5VktJcXlnQWxCX1I4LWU0NkNBSkRjYjB6U01uUVctUDlCYmdaYllxckNtSXpxZ1RFWExobU4tQWNmSkJ5bzlYSzVOeUttSmo2R3FySDhWaXhFTW1oVUREVDNKejBRM1Y3Zy1Id2VjdUFEQVcwSVBjelAyM1dydko3OA?oc=5)
 

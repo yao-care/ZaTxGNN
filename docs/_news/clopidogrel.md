@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clopidogrel. 7 predicted indications."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Clopidogrel News
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 <li>migraine with brainstem aura</li>
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
 <li class="indication-matched">osteoarthritis<span class="indication-tag">📰 arthritis</span></li>
-<li>tendinitis</li>
+<li class="indication-matched">tendinitis<span class="indication-tag">📰 tendinitis</span></li>
 <li>idiopathic granulomatous myositis</li>
 <li>myositis fibrosa</li>
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 inflammatory arthritis</span></li>
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 </div>
 
 ## Related News (50)
+
+### [Mike Evans May Skip Rest of Season's Practices With Achilles Tendinitis](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yM1JJbWhwSTVJWXE4QXVUOFh1QWVYT3gtUTJVZ0RZNzFrZlVOaGZUTlA4T2FGRC02RXpEeVB5Q3MtaFhmYVVmYzN3bVB0SWM?oc=5)
+
+2026-12-11 <span class="news-indication-tag">tendinitis</span>
+
+<span class="news-basis">Link: “tendinitis” → predicted indication “tendinitis” (L5)</span>
+
+Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yM1JJbWhwSTVJWXE4QXVUOFh1QWVYT3gtUTJVZ0RZNzFrZlVOaGZUTlA4T2FGRC02RXpEeVB5Q3MtaFhmYVVmYzN3bVB0SWM?oc=5)
+
+---
 
 ### [Migraine and Smoking Each Raise Premature Stroke Risk, Danish Study Finds, With Highest Risk in Women With Both](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzY0ZmNfWVd3bE01VE81eXM1WmR0YVU2bl9qT3BaQ2taZjlaNW1jbTlNYk52eU5PWENMX3JnaUZ1OWNVVFg2OUZCVDZRZ2E4WmhWSHotVHFDN2RZaDVFWC1PcnVPT1AxajVFQzAzUjBfZ1VsX3Bkcm1zYUdwRjRKZ3lCS3FHRm9pOGxQdXJn?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiggJBVV95cUxQVC14NGpVWE
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMimwJBVV95cUxNSkhRXzVndzY0cW1Fem5QTlVNTHVLanQxTXRVUDF6YlUtX1M3S2JqeW9NUkpxVTM2b3lTYjJ5ZFdfOEJKMkZlLVJ4R2JMZHNib2tEZU5OVnJ1Q3NpSk9uTFRfVk93ZFFJR3A5UkcxRG5GOXpWSmZ6RWsza2hlVFpIMS1vd2Vwb0FyekJMbjg3eHdRY0ZlYUFsbTh2NGFRaWhtX3BUMnZ6akxSWWctTUdHREtsZFhsdzdldVNVQVZfMW1DSF9WRGJwWS13X1Rkd2hZcjI3MWpYQUFUMWZCb3RJNFpHTF9QV3dUREV3UEs3MXUxZTBTUHhlYVFCTy0xeURnM1dHM2hXTF9HQ2I0XzFPMEJoVC1WVFpIX1hr?oc=5)
-
----
-
-### [Arthritis Foundation hosts Jingle Bell Run for research and support](https://news.google.com/rss/articles/CBMiowFBVV95cUxOLXluZS0zTTRPQjNhZGpmc3QyUFF6Z19FWC1nNm5sTjlzdkhCOUVhdWZmd0liUC01SFI3T0xxUlJ3SUJpRXFIemdqZW9YbnRweUY2ZkVhNmdWZjBkTThqT3UtQlJ0ZUQ3MjhPdVdOSnVfdnplX21uUTc1eWdZQmZMUXlhRV9NT1M1MEd4emZndXNGQU84REgwdHBHeXRqUlh5bE5r?oc=5)
-
-2026-12-05 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [WRGB](https://news.google.com/rss/articles/CBMiowFBVV95cUxOLXluZS0zTTRPQjNhZGpmc3QyUFF6Z19FWC1nNm5sTjlzdkhCOUVhdWZmd0liUC01SFI3T0xxUlJ3SUJpRXFIemdqZW9YbnRweUY2ZkVhNmdWZjBkTThqT3UtQlJ0ZUQ3MjhPdVdOSnVfdnplX21uUTc1eWdZQmZMUXlhRV9NT1M1MEd4emZndXNGQU84REgwdHBHeXRqUlh5bE5r?oc=5)
 
 ---
 

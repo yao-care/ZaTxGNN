@@ -3,9 +3,9 @@ layout: default
 title: "tendinitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tendinitis. 1 articles, 3 related drugs."
+description: "Health news about tendinitis. 2 articles, 3 related drugs."
 permalink: /news/tendinitis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-12
 ---
 
 # tendinitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="What news is there about tendinitis?">
-<strong>tendinitis</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
+<strong>tendinitis</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “tendinitis” and list
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Mike Evans May Skip Rest of Season's Practices With Achilles Tendinitis](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yM1JJbWhwSTVJWXE4QXVUOFh1QWVYT3gtUTJVZ0RZNzFrZlVOaGZUTlA4T2FGRC02RXpEeVB5Q3MtaFhmYVVmYzN3bVB0SWM?oc=5)
+
+2026-12-11
+
+Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yM1JJbWhwSTVJWXE4QXVUOFh1QWVYT3gtUTJVZ0RZNzFrZlVOaGZUTlA4T2FGRC02RXpEeVB5Q3MtaFhmYVVmYzN3bVB0SWM?oc=5)
+
+---
 
 ### [This Coach Rested Tendinitis for Months and It Came Right Back. What Finally Fixed It Was the Opposite of Rest (5 Slow Movements) - BoxLife Magazine](https://news.google.com/rss/articles/CBMidkFVX3lxTE1jX3VoT0pOMDByc002aTZaVEpCWnZtNHVMQ05CUE1pb25vVmJoZ2F3TjNzOGhnbGhSanVDQlNXLUpBNHNfaDJ4Vmw0clRZRjEyXzhZb2VULU41czZ0ZHNCaXg0TlEwbE8wb3U1YmVwYlN4SGNOa2c?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carbamazepine. 3 predicted indications."
 permalink: /news/carbamazepine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Carbamazepine News
@@ -137,6 +137,16 @@ Source: [GuruFocus](https://news.google.com/rss/articles/CBMiqgFBVV95cUxORXJOYUc
 
 ---
 
+### [Greg Dickerson’s Health: About the Late Celtics Reporter’s Epilepsy & Medical History - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYVk2bjhxdjQtQ3FHQl9kMTdvMHYzQ2Ewak43VXh6TDRoNkZUZEw5bzEwSjE4Y01OMnQzZUUxOUhUNUQ2UkRta1lYclZWTjJ0Q3BtbGJvZnMwWWJJeGZuZGk0X2F1TGFXUXpqR0NlSzNWSWhOM1g2bzdjS2lmUEdmRnA1QnZaSm1oZklXSFFPTkNaMlVaTkZIdDdPeVFzNUt0d0pERTBTLXoyeFN5a3Z1TFNXMlNVUHRmbTRaY1c0REdxd0s4RHpWNlBVcHFZWlg0ay13WGpVZGJMSnM?oc=5)
+
+2026-12-10 <span class="news-indication-tag">epilepsy</span>
+
+<span class="news-basis">Link: “epilepsy” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYVk2bjhxdjQtQ3FHQl9kMTdvMHYzQ2Ewak43VXh6TDRoNkZUZEw5bzEwSjE4Y01OMnQzZUUxOUhUNUQ2UkRta1lYclZWTjJ0Q3BtbGJvZnMwWWJJeGZuZGk0X2F1TGFXUXpqR0NlSzNWSWhOM1g2bzdjS2lmUEdmRnA1QnZaSm1oZklXSFFPTkNaMlVaTkZIdDdPeVFzNUt0d0pERTBTLXoyeFN5a3Z1TFNXMlNVUHRmbTRaY1c0REdxd0s4RHpWNlBVcHFZWlg0ay13WGpVZGJMSnM?oc=5)
+
+---
+
 ### [Caroline was exhausted - it was bowel cancer that killed her in weeks - Daily Mail](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUEg5VTBqQkwwWk9nQ1BWbGoySEVlTUlVcmlWdmJYX055NkVQNWZydnE2dHlXOTRCaThNSmVybXdBWmRzSVZmUXdzdFdoSnF2Xy1oY2QtMUpZQVhIZjlNUGp2S0hUOHZBc3cwLV9Dbnlsa2d4RXZETi1pMUNZSkFsbTdENkZ5Q0lFZ2toaWNTeDRBS3JOOG9vemI5WTlJQXVybS1ZUzQtRQ?oc=5)
 
 2026-12-10 <span class="news-indication-tag">cancer</span>
@@ -154,6 +164,16 @@ Source: [Daily Mail](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUEg5VT
 <span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
 
 Source: [The Independent](https://news.google.com/rss/articles/CBMikwFBVV95cUxObnRYajUtR2RQaUlVRWl2OUt1TGJMdGcxc21OT2NvZHgwNXZzY0EtRHRrMi1yNDV6aTVfaHEycDFMNXN4a3VidnozYWNwblNrM2phRWloSGpIaEFKUldNTEJERFBqQmxNVV9UVnItRXpDeXlaTEhnRUs0ZWRRb3VuWE5vcXptRFpmX2ZTdUVJaUk4eEE?oc=5)
+
+---
+
+### [Did Greg Dickerson have epilepsy? What he said about his seizures and Tourette syndrome](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NkY2hrNWJ0SHNxWExkdDB1ekZPWEJFcjFnRnp0V3R5NjlrdGdTUm9iS0hCc0ZOenR3NXpEcXllTlRRMm9uYUF1a0lKS3d2bUV1ektEVEdyVldrM0dDeXRWSFRXNXRqSXhTTk9XalFpN2R5b05pZzA0ZmhzNm9nZW1kM3M3c2pNTENsWV9JUENkeHRCb3JHNTM0eU1QRlBuYjFhMFJnblljQzFS?oc=5)
+
+2026-12-10 <span class="news-indication-tag">epilepsy</span> <span class="news-indication-tag">tourette syndrome</span>
+
+<span class="news-basis">Link: “epilepsy” → original (approved) indication</span>
+
+Source: [Nacionale](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NkY2hrNWJ0SHNxWExkdDB1ekZPWEJFcjFnRnp0V3R5NjlrdGdTUm9iS0hCc0ZOenR3NXpEcXllTlRRMm9uYUF1a0lKS3d2bUV1ektEVEdyVldrM0dDeXRWSFRXNXRqSXhTTk9XalFpN2R5b05pZzA0ZmhzNm9nZW1kM3M3c2pNTENsWV9JUENkeHRCb3JHNTM0eU1QRlBuYjFhMFJnblljQzFS?oc=5)
 
 ---
 
@@ -514,26 +534,6 @@ Source: [The Standard (HK)](https://news.google.com/rss/articles/CBMizgFBVV95cUx
 <span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
 
 Source: [Cure Today](https://news.google.com/rss/articles/CBMioAFBVV95cUxPdVNETnJwVWxqM2NpVFE3anFMM1ZqY1V2bUxkMi1xajFHNkFfZmxUaU41eF9vWjVOZjlYcEU4ME14b19SM0ZXN3RKTkszcWlCN3FUbnEwdnpDRm9UY3BzajVtLVpKbmtQRGJOWjM1eWRCYUFTaGRUbjFFeWxDaFdWb3NMbkhzcTUyeXFPcjlZV19jTS1fbFIyZFltMC1ldHgz?oc=5)
-
----
-
-### [Managing Mogamulizumab-Associated Rash and Time to Response - Targeted Oncology](https://news.google.com/rss/articles/CBMilwFBVV95cUxNcXZuVkVXWFhNSmFMSGZkMENnMnVLZ3NGTTZ6azR3azkxOWVmVG54QXF5YmlFOUtDeVlfNkI2VXRweW4wTFFfb1ZrSnBXaEpQZHFURkczNW14QjIwcF9WZjFFNTBZY1lCUEV3dUJCaUpsOFhQcDYtamhCWHVaOTZFWngyMVp6RXpXUzRjcUprNGNldWF5alBV?oc=5)
-
-2026-12-07 <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
-
-Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMilwFBVV95cUxNcXZuVkVXWFhNSmFMSGZkMENnMnVLZ3NGTTZ6azR3azkxOWVmVG54QXF5YmlFOUtDeVlfNkI2VXRweW4wTFFfb1ZrSnBXaEpQZHFURkczNW14QjIwcF9WZjFFNTBZY1lCUEV3dUJCaUpsOFhQcDYtamhCWHVaOTZFWngyMVp6RXpXUzRjcUprNGNldWF5alBV?oc=5)
-
----
-
-### [Unmet Needs and Future Directions in CTCL - Targeted Oncology](https://news.google.com/rss/articles/CBMif0FVX3lxTE1CRmNkc1k4Nk9TSm5rbUJ5R2FEVkYzbS1xTm9ZVmhSNVJMeW9ob0syNEVwUkhyU3E2ZldjYXlnWU00MENyVGJqRUdObkkyb3cxR2Z1Yl9IY2p5NkRZYllleXJSZUdoeklCU3l3NFBELWc0R3dlcm9iZ2hHWjVlVnc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
-
-Source: [Targeted Oncology](https://news.google.com/rss/articles/CBMif0FVX3lxTE1CRmNkc1k4Nk9TSm5rbUJ5R2FEVkYzbS1xTm9ZVmhSNVJMeW9ob0syNEVwUkhyU3E2ZldjYXlnWU00MENyVGJqRUdObkkyb3cxR2Z1Yl9IY2p5NkRZYllleXJSZUdoeklCU3l3NFBELWc0R3dlcm9iZ2hHWjVlVnc?oc=5)
 
 ---
 

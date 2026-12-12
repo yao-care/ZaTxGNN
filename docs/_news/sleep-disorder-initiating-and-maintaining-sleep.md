@@ -3,9 +3,9 @@ layout: default
 title: "insomnia (sleep disorder, initiating and maintaining sleep) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 9 articles, 1 related drugs."
+description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 11 articles, 1 related drugs."
 permalink: /news/sleep-disorder-initiating-and-maintaining-sleep/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # insomnia (sleep disorder, initiating and maintaining sleep) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about insomnia (sleep disorder, initiating and maintaining sleep)?">
-<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “insomnia” and lists 
 </ul>
 </div>
 
-## Related News (9)
+## Related News (11)
 
 ### [Avecho Biotechnology (ASX:AVE): ASX Listed Biotech Progresses Its Insomnia Trial - Kalkine Media](https://news.google.com/rss/articles/CBMivwFBVV95cUxOZE1DWVF2TTZOeVBoYWd6UjRlNmpaVVZGWkJBMGRZMldhTnpJdjYxa0R6cVhvMUw5S2FQUkFwWXYxeWtjcENMVG5uR19YR2wzSUg5bEhDZUNaRXJ2VGo2TkZwdTBNbFdfel9CdXpYWE9nZ0NDSUhfb1d6Z1FWYnl1RWFmeHRpMU1rQUJJRFZaSy1mWUdkelFqMjc4bGE4X1c1QmxiNFZPOWZqb3VZVjFDOWlZV2dlb1NTVWV2QmNjdw?oc=5)
 
@@ -61,6 +61,22 @@ Source: [Sporked](https://news.google.com/rss/articles/CBMilwFBVV95cUxOR1lyNU9nO
 2026-12-10
 
 Source: [www.marketscreener.com](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWEhRQ21QQ0t1LXlyY3JpczhRZUQyTmxxSXVRWHp1UmtMUWdOcWJudWdCRnJlWVVHeFdyYkhZcGJfUnlUMkJVNlplS19fV2hIR1RxdlhjTERub3JvZDBFN0FkbXVtcEFfSnpmelNKWTM0X1VSdjBpQ0tNREpkNEhqM0hoQ3Q3S3lUM3N1Y3NlNEJPUkljUTdxSEJOb3pqRlprTWdoSnR5SGpkNllPcWFoTnFQMHpsZ2k3QjlXUkkxMlpudmUweGVlZ2ZuZHNrUDN4NTNEdEZyS3E0LUY5YU96cXhHZnI2Zw?oc=5)
+
+---
+
+### [A 3,000-Year History of Sleep Shows Humans Have Always Struggled With Insomnia](https://news.google.com/rss/articles/CBMipwFBVV95cUxPc2hfYzMxSHN2R0VCUkYwNmpGU3FYc3NId1l5TTE4RUVtYmFLYk0tRUlaTG9vbHhJZlJzUDVzVkQ5QzNYT2JqYmJzZWx4UERFWUk3WGtKa20xeVU3WWprdG5GVnlZTTU0eXJBWDFoNGtjdVpYbTAzQ0prOF96SC1zdmdONjdYQ0FsWVU2aE8tMWV6YU1rV1VyZU82T1BMYkFrMDJpY0RvTQ?oc=5)
+
+2026-12-10
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMipwFBVV95cUxPc2hfYzMxSHN2R0VCUkYwNmpGU3FYc3NId1l5TTE4RUVtYmFLYk0tRUlaTG9vbHhJZlJzUDVzVkQ5QzNYT2JqYmJzZWx4UERFWUk3WGtKa20xeVU3WWprdG5GVnlZTTU0eXJBWDFoNGtjdVpYbTAzQ0prOF96SC1zdmdONjdYQ0FsWVU2aE8tMWV6YU1rV1VyZU82T1BMYkFrMDJpY0RvTQ?oc=5)
+
+---
+
+### [The Molecular Night Shift: Cloud-Clone Maps the Biology Behind Sleeplessness - EIN News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONkh6U2d3ZE1jZkQ0MnZBWVZubENGVGZTU1o0bUgwMnNzOXktTEhDelgzQWNEd3E5dE5jajd5Qlc2LWdXU0U4dDFMZnBTZWhnY1pGbEg5WkJZbGNuV1JjdUtzWXBNUVlFdWtsNVltV2NZMWZUaDF2eHZVWVFETFVicE9sOTRxM2htaW8xc3pzdmJPWlgzdGxZVHJoMlVTOHlmRnBFUTdsRWRkTnVnUG1iMEFLOFUzMDFY?oc=5)
+
+2026-12-09
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONkh6U2d3ZE1jZkQ0MnZBWVZubENGVGZTU1o0bUgwMnNzOXktTEhDelgzQWNEd3E5dE5jajd5Qlc2LWdXU0U4dDFMZnBTZWhnY1pGbEg5WkJZbGNuV1JjdUtzWXBNUVlFdWtsNVltV2NZMWZUaDF2eHZVWVFETFVicE9sOTRxM2htaW8xc3pzdmJPWlgzdGxZVHJoMlVTOHlmRnBFUTdsRWRkTnVnUG1iMEFLOFUzMDFY?oc=5)
 
 ---
 

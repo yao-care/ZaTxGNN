@@ -3,9 +3,9 @@ layout: default
 title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 8 articles, 2 related drugs."
+description: "Health news about heart attack (myocardial infarction). 10 articles, 2 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # heart attack (myocardial infarction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (8)
+## Related News (10)
+
+### [Redefining myocardial infarction: what the new definition means for women - FemTech World](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTmU4cFdTUnRncWJaRkNhMTF2OTNwRGp5S01jX291X2hNVTJORldEWmZ5V0k0aWxXMFEyUW1xRUxJYUlEcFBMTGZJa1VPVEFYZGZneVBLeXd4LXpUcXNjd3hJWTZscTN3TkpfYmc0OGJ4bW5zcGVMRmFOYV8zMzZ5cjI1N1VpcTI2QUFSdWQwN2FQMjBaQ1JpcEZLa1J2QVFmWUY2a05LdG13dTNoV3JxZlk3Q0hmRkdNRXk1UVZocEMzV3BXbmFQLXBnV2hBc2VvNHFrRGVfTQ?oc=5)
+
+2026-12-11
+
+Source: [FemTech World](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTmU4cFdTUnRncWJaRkNhMTF2OTNwRGp5S01jX291X2hNVTJORldEWmZ5V0k0aWxXMFEyUW1xRUxJYUlEcFBMTGZJa1VPVEFYZGZneVBLeXd4LXpUcXNjd3hJWTZscTN3TkpfYmc0OGJ4bW5zcGVMRmFOYV8zMzZ5cjI1N1VpcTI2QUFSdWQwN2FQMjBaQ1JpcEZLa1J2QVFmWUY2a05LdG13dTNoV3JxZlk3Q0hmRkdNRXk1UVZocEMzV3BXbmFQLXBnV2hBc2VvNHFrRGVfTQ?oc=5)
+
+---
 
 ### [James Caan Cause of Death: Heart Attack at 82](https://news.google.com/rss/articles/CBMiekFVX3lxTE5Edlo0eTVYTTZGREs3MDZyWTR1d2Iya2JfWnlpTFZMaEozdE5CNXV1U1RlQzNpUHRfYjFyd2pkQUF1QzlPa0xUSGpRVXNBUUdUeDExR0VsMURlWWNicW5fbXY3TFJHaGsxaENOTHlVNUxqaE8zQkhHNElB?oc=5)
 
@@ -62,6 +70,14 @@ Source: [Detroit Free Press](https://news.google.com/rss/articles/CBMi3AFBVV95cU
 2026-12-07
 
 Source: [American Hospital Association](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTEs0OHdfcmx5cXdlbWdGM3g5QlNpSmk1TWNITXdOcjNmMnFNLWJYWVN2ZGFndnBST0NwbUR3T0k0UnluV0JQX2xYbFVzck9panFVSFlPUlJvY3dqVmFEa20tT0diMlI4b09lWVBNbHFYd0RtZDhOeGNZcjdscWUxYWVvZTlkWXl4eEo4eTRoZnk0dWhaS0V1TTZSOXhDc1Z5Z1BRWWVjc2Vhbmwwb2lydDFtdDBQM1pxZnllbl9KbFNtYXB1RXBGZw?oc=5)
+
+---
+
+### [Can You Have a Heart Attack Without Clogged Coronary Arteries? - The People's Pharmacy](https://news.google.com/rss/articles/CBMilwFBVV95cUxORWxBV3A5ZHRSbVdrTXMxWEg5WEZnLUJIWVlvR21rZkNKT2ZHREVpb3MtTUozd1ZFSzZIT0sxeWszN3JDdDU3Y2JrbFhYTXpLSkRuRUtUU2c0T0RoeTRYTnNQcVJKaDhPUTdQZkRJaFdUM1MxSEd2QjlmM3VCdlhILXRCeXhSNkU1QkNwcnhRTnZVYkVhYk9v?oc=5)
+
+2026-12-07
+
+Source: [The People's Pharmacy](https://news.google.com/rss/articles/CBMilwFBVV95cUxORWxBV3A5ZHRSbVdrTXMxWEg5WEZnLUJIWVlvR21rZkNKT2ZHREVpb3MtTUozd1ZFSzZIT0sxeWszN3JDdDU3Y2JrbFhYTXpLSkRuRUtUU2c0T0RoeTRYTnNQcVJKaDhPUTdQZkRJaFdUM1MxSEd2QjlmM3VCdlhILXRCeXhSNkU1QkNwcnhRTnZVYkVhYk9v?oc=5)
 
 ---
 
