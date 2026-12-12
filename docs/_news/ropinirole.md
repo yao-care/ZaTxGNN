@@ -64,6 +64,16 @@ Source: [Trending on Weibo](https://news.google.com/rss/articles/CBMijgFBVV95cUx
 
 ---
 
+### [Patient with schizophrenia transported to hospital, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxPRkt6YUdzenZ0blp6amZXaUhBaXZ4bnVid1FWTTdocmY3RnhrNXRfRFp5TXFOVVdqT2dtWDhlcDZUcjV5WDAxTkNRZGd2OW1HTTJTem1tcUV3MjR0YXRMY19LQmhGSVp6QkwxYnk0MmdsY0hGVjUzMGdtMXhjZ2VfRmZ2TjBEWlEzeTJpeTQ1aDZmZjc3OFN4SW4wcmFVRnFUQ0lURXpFR2VSeWhiSEdreWpKNWYzbjNNcnk3TmJZaUVaS1hBb3c?oc=5)
+
+2026-12-11 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxPRkt6YUdzenZ0blp6amZXaUhBaXZ4bnVid1FWTTdocmY3RnhrNXRfRFp5TXFOVVdqT2dtWDhlcDZUcjV5WDAxTkNRZGd2OW1HTTJTem1tcUV3MjR0YXRMY19LQmhGSVp6QkwxYnk0MmdsY0hGVjUzMGdtMXhjZ2VfRmZ2TjBEWlEzeTJpeTQ1aDZmZjc3OFN4SW4wcmFVRnFUQ0lURXpFR2VSeWhiSEdreWpKNWYzbjNNcnk3TmJZaUVaS1hBb3c?oc=5)
+
+---
+
 ### ['You Smell, But Won't Wash': Daughter With Schizophrenia Forces Mother in Her 70s Out Naked in Midwinter](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TSVFGZHQ1TGR5ODZBM1FzdWhFMDd1SVFMY1pOdWU4SjJHU3o0QUNqbk1xTXJCbXQ0MFVKNUYtY3FkdW9tOThLZlAxZWk4T0NqSVViU1JB?oc=5)
 
 2026-12-11 <span class="news-indication-tag">schizophrenia</span>
@@ -531,16 +541,6 @@ Source: [HuffPost UK](https://news.google.com/rss/articles/CBMilgFBVV95cUxPbkxYT
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [Infectious Disease Advisor](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSl90Q3pUekNhdG9iMjJvYTRCSHFPc2ZTSWM2VE5QUGx5RzdOWWlUcFNIRGJmY0FudUUxYU1nZHl1RGYtM2tCbVVPUDV6cmZoeWFNZVAtS29pbmthZ0VsdXFtOGlzMmh5bldyNXpRS2JkN0lYRTVYZWlUek1YWG5IaEJlaUJUdXNqWGdEdVptaFlLcnVuTmdTdUxDbnZjUDRsZks4M2E2VFR3NXd1bnpGZDYwYWFBUXQydVl2VDNObWtVYnc?oc=5)
-
----
-
-### [Prescription Trends Point To Overlooked ADHD - The National Tribune](https://news.google.com/rss/articles/CBMihwFBVV95cUxORDdlc1JDYV9NVFpkcmFONFJ0Rzh6ZkNyS0tfSzhGanluY2hRSkRmZGFZT2labVNXRkU4clNrdXNhV0VHcU4tNnl5SkVqaWFJTm9fcmFjTm11Snk5X292Vm9hd3NrNDQ5RlREMzFGY0s1Nl9QRC00Q2xzUDFCLV9zN0N4Q2RDR3c?oc=5)
-
-2026-12-07 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [The National Tribune](https://news.google.com/rss/articles/CBMihwFBVV95cUxORDdlc1JDYV9NVFpkcmFONFJ0Rzh6ZkNyS0tfSzhGanluY2hRSkRmZGFZT2labVNXRkU4clNrdXNhV0VHcU4tNnl5SkVqaWFJTm9fcmFjTm11Snk5X292Vm9hd3NrNDQ5RlREMzFGY0s1Nl9QRC00Q2xzUDFCLV9zN0N4Q2RDR3c?oc=5)
 
 ---
 

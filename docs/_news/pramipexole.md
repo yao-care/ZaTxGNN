@@ -64,6 +64,16 @@ Source: [Trending on Weibo](https://news.google.com/rss/articles/CBMijgFBVV95cUx
 
 ---
 
+### [Patient with schizophrenia transported to hospital, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxPRkt6YUdzenZ0blp6amZXaUhBaXZ4bnVid1FWTTdocmY3RnhrNXRfRFp5TXFOVVdqT2dtWDhlcDZUcjV5WDAxTkNRZGd2OW1HTTJTem1tcUV3MjR0YXRMY19LQmhGSVp6QkwxYnk0MmdsY0hGVjUzMGdtMXhjZ2VfRmZ2TjBEWlEzeTJpeTQ1aDZmZjc3OFN4SW4wcmFVRnFUQ0lURXpFR2VSeWhiSEdreWpKNWYzbjNNcnk3TmJZaUVaS1hBb3c?oc=5)
+
+2026-12-11 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxPRkt6YUdzenZ0blp6amZXaUhBaXZ4bnVid1FWTTdocmY3RnhrNXRfRFp5TXFOVVdqT2dtWDhlcDZUcjV5WDAxTkNRZGd2OW1HTTJTem1tcUV3MjR0YXRMY19LQmhGSVp6QkwxYnk0MmdsY0hGVjUzMGdtMXhjZ2VfRmZ2TjBEWlEzeTJpeTQ1aDZmZjc3OFN4SW4wcmFVRnFUQ0lURXpFR2VSeWhiSEdreWpKNWYzbjNNcnk3TmJZaUVaS1hBb3c?oc=5)
+
+---
+
 ### ['You Smell, But Won't Wash': Daughter With Schizophrenia Forces Mother in Her 70s Out Naked in Midwinter](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TSVFGZHQ1TGR5ODZBM1FzdWhFMDd1SVFMY1pOdWU4SjJHU3o0QUNqbk1xTXJCbXQ0MFVKNUYtY3FkdW9tOThLZlAxZWk4T0NqSVViU1JB?oc=5)
 
 2026-12-11 <span class="news-indication-tag">schizophrenia</span>
@@ -531,16 +541,6 @@ Source: [Men's Fitness](https://news.google.com/rss/articles/CBMilwFBVV95cUxNWll
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitAFBVV95cUxQQkVRbGNJcmZZS243d3JfWks1cnd3V2F2QU00bGVBOWtZUUtwanREZ1N2OWxaQ2djeVBKclpMbWh5TmtCVlVwdWptQjFmZTJiRUt1cERER1ptRGI1ejdWMlE1TGdOcUExMy1aZnNLZUxrVFh3eDVHRnlPaG1lSC04bC1Zc25qWlZRbTluUGFKU3lyMVVmcUNabG1yaUNfOUxtTGZua2tLaDRsS0hyem9hb29MSEQ?oc=5)
-
----
-
-### [Insomnia and Appetite Loss Dominate Admission Records in Retrospective Schizophrenia Study](https://news.google.com/rss/articles/CBMitgFBVV95cUxPbFhXU011OGpEcVl4d1c3d2NvQW0xbm9QSGRIT3lqS0RuTHhFNDBObGVIakJSSDh4REpwQnktZ21BaDZfeHFPSHI1cldKQVdyNXRpRUNzcWtZSGhFWFFzZHU1dVZXVXA5d2FnNkI1ZWRxbGVNZm1HNlRzSng1cFUxN2RmRm9nTHg1ZUJ0Y3NsV3FZXzQ3UGp1dUJpZ2VsbURRSjJONGtGVUp2dk13SEFwbmduY0d2UQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">schizophrenia</span> <span class="news-indication-tag">insomnia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitgFBVV95cUxPbFhXU011OGpEcVl4d1c3d2NvQW0xbm9QSGRIT3lqS0RuTHhFNDBObGVIakJSSDh4REpwQnktZ21BaDZfeHFPSHI1cldKQVdyNXRpRUNzcWtZSGhFWFFzZHU1dVZXVXA5d2FnNkI1ZWRxbGVNZm1HNlRzSng1cFUxN2RmRm9nTHg1ZUJ0Y3NsV3FZXzQ3UGp1dUJpZ2VsbURRSjJONGtGVUp2dk13SEFwbmduY0d2UQ?oc=5)
 
 ---
 

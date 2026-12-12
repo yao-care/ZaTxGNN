@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T08:29:33.112844+00:00",
-  "count": 870,
+  "generated": "2026-12-12T08:49:48.079710+00:00",
+  "count": 871,
   "news": [
     {
       "id": "60c82ffced17",
@@ -85,6 +85,41 @@
         {
           "name": "Trending on Weibo",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSk5SUmZicnJQWXI4YkpVZkw5Z1l5aDV2Y3ZUckU5WG8yZFVnWTM0TGtjcWxoQ1RrZGVEYm1tVllOVGVLTGs3YUYzcXN6czJQSUE4a3VYaDZHbmFPM19ZWVBzYkNiWERCMy1CbHhwaG00eTloNlF4YjdYMzNhUXMxSHBzdFN0cXRldjBpQ1Rn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3298de0dc58",
+      "title": "Patient with schizophrenia transported to hospital, Minneapolis MN - NewsBreak: Local News & Alerts",
+      "published": "2026-12-11T22:34:18+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRkt6YUdzenZ0blp6amZXaUhBaXZ4bnVid1FWTTdocmY3RnhrNXRfRFp5TXFOVVdqT2dtWDhlcDZUcjV5WDAxTkNRZGd2OW1HTTJTem1tcUV3MjR0YXRMY19LQmhGSVp6QkwxYnk0MmdsY0hGVjUzMGdtMXhjZ2VfRmZ2TjBEWlEzeTJpeTQ1aDZmZjc3OFN4SW4wcmFVRnFUQ0lURXpFR2VSeWhiSEdreWpKNWYzbjNNcnk3TmJZaUVaS1hBb3c?oc=5"
         }
       ],
       "keywords": [
@@ -404,41 +439,6 @@
               "slug": "procaine",
               "name": "Procaine",
               "url": "/drugs/procaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "708fd4e83453",
-      "title": "Otsuka’s Urotaront Misses Phase 3 Endpoints in Schizophrenia Trial - International Business Times",
-      "published": "2026-12-11T16:17:57+00:00",
-      "sources": [
-        {
-          "name": "International Business Times",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZzZ3U2cxZFpYVmNiMV82SlhCeV9FZUM3dEdTM3ZNdFZEWVR6RGNhZWxzamw2YWNNQjZ2T0FTZ0Q5aUpTQ1RGSlNTRGxJX0g5em5pX0dpdWZNYlhnSDFiOWhBclcwN1RRVmtqRHBQWmJ2MmxjX3N3YUF5MTNnWXd1MHo0SzJGUEVseHRueldRbmNHQk9uRW1j?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "schizophrenia",
-          "related_drugs": [
-            {
-              "slug": "orphenadrine",
-              "name": "Orphenadrine",
-              "url": "/drugs/orphenadrine/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
             }
           ]
         }
@@ -876,41 +876,6 @@
       ]
     },
     {
-      "id": "9cadc66b8c78",
-      "title": "Male with schizophrenia reports stomach parasite in Las Cruces, Las Cruces NM - NewsBreak: Local News & Alerts",
-      "published": "2026-12-10T15:07:09+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQ1dHWVJkVG5mb2l4cmpoa2RaV2xHdTU1Uy1fUmRiR0ZrSmVHaDlRaWg4M2xxNUgxT0thRUI5U0phY3M4VTRuSVNWQ1JIcnAzbFdzd3UxYjNNVEg0QkdUOTBjYXBlT3lMSnFRcDM0bFpHV1l4Mmg0SmlRSW42OG5SbWx6WEN1bEdhMU83MFE2a0IwdnZaZXU2bHNMM2pDNzZDSGQyb2hmOFFEZjFLVnREczRDUko3UU9TMmFVbUMtNHBPRU5nTnpKZU1fTHVsdWlJUEFvM0lIVQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "schizophrenia",
-          "related_drugs": [
-            {
-              "slug": "orphenadrine",
-              "name": "Orphenadrine",
-              "url": "/drugs/orphenadrine/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "e8a02cebd95d",
       "title": "A 3,000-Year History of Sleep Shows Humans Have Always Struggled With Insomnia",
       "published": "2026-12-10T14:19:20+00:00",
@@ -1136,6 +1101,41 @@
       ]
     },
     {
+      "id": "94aa9cc62518",
+      "title": "Court jails schizophrenic man 15 years for rape, robbery - Free Malaysia Today",
+      "published": "2026-12-08T08:21:00+00:00",
+      "sources": [
+        {
+          "name": "Free Malaysia Today",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeTZsdktSclpnQlNTb3g4bjRsc3lySHAtMm9BN3Q1a0FnNmpRZW1DaTRlbHlmLUJleXZNMlNodXhRRDlqSGN3ZUVpZXBoQ0tWQXJSNVJwVHIzSWhLSUJhMWp1a0xRdTdIbkhhSnZ1VXI5aUExXzd5aVZUb29tN0VsdS0wWWFZRDVLdHAyalFKRnBPS2NiN2c3ZmwtZlk3aDEwYkRPaURtVlh3Z1pzTW9nZ3VCSEItSU0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenic",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "e5bdb94c8cac",
       "title": "Only ADHD Symptoms Consistently Predict Mind Wandering in Non-Clinical Sample",
       "published": "2026-12-07T17:17:31+00:00",
@@ -1234,6 +1234,76 @@
               "slug": "docetaxel",
               "name": "Docetaxel",
               "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "708fd4e83453",
+      "title": "Otsuka’s Urotaront Misses Phase 3 Endpoints in Schizophrenia Trial - International Business Times",
+      "published": "2026-12-11T16:17:57+00:00",
+      "sources": [
+        {
+          "name": "International Business Times",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZzZ3U2cxZFpYVmNiMV82SlhCeV9FZUM3dEdTM3ZNdFZEWVR6RGNhZWxzamw2YWNNQjZ2T0FTZ0Q5aUpTQ1RGSlNTRGxJX0g5em5pX0dpdWZNYlhnSDFiOWhBclcwN1RRVmtqRHBQWmJ2MmxjX3N3YUF5MTNnWXd1MHo0SzJGUEVseHRueldRbmNHQk9uRW1j?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9cadc66b8c78",
+      "title": "Male with schizophrenia reports stomach parasite in Las Cruces, Las Cruces NM - NewsBreak: Local News & Alerts",
+      "published": "2026-12-10T15:07:09+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQ1dHWVJkVG5mb2l4cmpoa2RaV2xHdTU1Uy1fUmRiR0ZrSmVHaDlRaWg4M2xxNUgxT0thRUI5U0phY3M4VTRuSVNWQ1JIcnAzbFdzd3UxYjNNVEg0QkdUOTBjYXBlT3lMSnFRcDM0bFpHV1l4Mmg0SmlRSW42OG5SbWx6WEN1bEdhMU83MFE2a0IwdnZaZXU2bHNMM2pDNzZDSGQyb2hmOFFEZjFLVnREczRDUko3UU9TMmFVbUMtNHBPRU5nTnpKZU1fTHVsdWlJUEFvM0lIVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
             }
           ]
         }
@@ -9128,41 +9198,6 @@
               "slug": "ergocalciferol",
               "name": "Ergocalciferol",
               "url": "/drugs/ergocalciferol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "94aa9cc62518",
-      "title": "Court jails schizophrenic man 15 years for rape, robbery - Free Malaysia Today",
-      "published": "2026-12-08T08:21:00+00:00",
-      "sources": [
-        {
-          "name": "Free Malaysia Today",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeTZsdktSclpnQlNTb3g4bjRsc3lySHAtMm9BN3Q1a0FnNmpRZW1DaTRlbHlmLUJleXZNMlNodXhRRDlqSGN3ZUVpZXBoQ0tWQXJSNVJwVHIzSWhLSUJhMWp1a0xRdTdIbkhhSnZ1VXI5aUExXzd5aVZUb29tN0VsdS0wWWFZRDVLdHAyalFKRnBPS2NiN2c3ZmwtZlk3aDEwYkRPaURtVlh3Z1pzTW9nZ3VCSEItSU0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "schizophrenic",
-          "related_drugs": [
-            {
-              "slug": "orphenadrine",
-              "name": "Orphenadrine",
-              "url": "/drugs/orphenadrine/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
             }
           ]
         }

@@ -1,7 +1,7 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-12T08:27:06.759275+00:00",
-  "count": 183,
+  "fetched_at": "2026-12-12T08:47:56.719623+00:00",
+  "count": 185,
   "queries": [
     "salmonella",
     "salmonella poisoning",
@@ -64,7 +64,7 @@
     "tinea corporis",
     "tourette syndrome"
   ],
-  "failed": 1,
+  "failed": 0,
   "news": [
     {
       "id": "8448c356d26f",
@@ -210,6 +210,32 @@
       "query": "salmonella poisoning"
     },
     {
+      "id": "fb5ebb505fc9",
+      "title": "EU: Salmonella in Eggs and Egg Products Accounted for Most Foodborne Outbreaks and Hospitalisations in 2025 - PoultryMed",
+      "published": "2026-12-11T11:20:58+00:00",
+      "summary": "EU: Salmonella in Eggs and Egg Products Accounted for Most Foodborne Outbreaks and Hospitalisations in 2025&nbsp;&nbsp;PoultryMed",
+      "sources": [
+        {
+          "name": "PoultryMed",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93V0NjSWI1aUZQSktMcmxrVzR1Z2hZWlU5Rzl6eHJhUzFnbXlPcEhLb2c1Q09fS2JRcFVKTFlnSklmT0IwLTN6XzhJdFliMW93bzNybldGZU0?oc=5"
+        }
+      ],
+      "query": "salmonellosis"
+    },
+    {
+      "id": "9356374b6cea",
+      "title": "Eggs and ovoproducts caused 83 outbreaks of salmonella in the EU during 2025 - Demócrata",
+      "published": "2026-12-10T11:48:39+00:00",
+      "summary": "Eggs and ovoproducts caused 83 outbreaks of salmonella in the EU during 2025&nbsp;&nbsp;Demócrata",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNelJ5UDZndGtaMG9qSTQyWHBGNEdzbEh3R0hkSlo2N1BrLUxlS0sydW5BUW9ReHRxbl9IaG8tdG1uOE9rSC1MV2RxbDJGOFpvcDJVMzhOTEJKMERoenNqTGk3WTdmbGtYVTkyLTBpZExwY1VCRmdlZXdQTE5vdEQ5aHFEMTY0TmVpOVAwbDRVYThwRFhwUkpZampVc3pPYWRUM2xvMFJXbGtiY1ZXLTVPb285QUxGYmPSAbcBQVVfeXFMTXpSeVA2Z3RrWjBvakk0MlhwRjRHc2xId0dIZEpaNjdQay1MZUtLMnVuQVFvUXh0cW5fSGhvLXRtbjhPa0gtTFdkcWwyRjhab3AyVTM4TkxCSjBEaHpzakxpN1k3ZmxrWFU5Mi0waWRMcGNVQkZnZWV3UExOb3REOWhxRDE2NE5laTlQMGw0VWE4cERYcFJKWWpqVXN6T2FkVDNsbzBSV2xrYmNWVy01T29vOUFMRmJj?oc=5"
+        }
+      ],
+      "query": "salmonellosis"
+    },
+    {
       "id": "cdd6e23e448a",
       "title": "Remote questionnaires track functional decline in three sarcoglycanopathies - Bioengineer.org",
       "published": "2026-12-11T13:40:21+00:00",
@@ -340,6 +366,19 @@
       "query": "schizophrenia"
     },
     {
+      "id": "d3298de0dc58",
+      "title": "Patient with schizophrenia transported to hospital, Minneapolis MN - NewsBreak: Local News & Alerts",
+      "published": "2026-12-11T22:34:18+00:00",
+      "summary": "Patient with schizophrenia transported to hospital, Minneapolis MN&nbsp;&nbsp;NewsBreak: Local News & Alerts",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRkt6YUdzenZ0blp6amZXaUhBaXZ4bnVid1FWTTdocmY3RnhrNXRfRFp5TXFOVVdqT2dtWDhlcDZUcjV5WDAxTkNRZGd2OW1HTTJTem1tcUV3MjR0YXRMY19LQmhGSVp6QkwxYnk0MmdsY0hGVjUzMGdtMXhjZ2VfRmZ2TjBEWlEzeTJpeTQ1aDZmZjc3OFN4SW4wcmFVRnFUQ0lURXpFR2VSeWhiSEdreWpKNWYzbjNNcnk3TmJZaUVaS1hBb3c?oc=5"
+        }
+      ],
+      "query": "schizophrenia"
+    },
+    {
       "id": "8105a6fb39e5",
       "title": "'You Smell, But Won't Wash': Daughter With Schizophrenia Forces Mother in Her 70s Out Naked in Midwinter - 뉴스1",
       "published": "2026-12-11T21:46:07+00:00",
@@ -418,19 +457,6 @@
       "query": "schizophrenia"
     },
     {
-      "id": "708fd4e83453",
-      "title": "Otsuka’s Urotaront Misses Phase 3 Endpoints in Schizophrenia Trial - International Business Times",
-      "published": "2026-12-11T16:17:57+00:00",
-      "summary": "Otsuka’s Urotaront Misses Phase 3 Endpoints in Schizophrenia Trial&nbsp;&nbsp;International Business Times",
-      "sources": [
-        {
-          "name": "International Business Times",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZzZ3U2cxZFpYVmNiMV82SlhCeV9FZUM3dEdTM3ZNdFZEWVR6RGNhZWxzamw2YWNNQjZ2T0FTZ0Q5aUpTQ1RGSlNTRGxJX0g5em5pX0dpdWZNYlhnSDFiOWhBclcwN1RRVmtqRHBQWmJ2MmxjX3N3YUF5MTNnWXd1MHo0SzJGUEVseHRueldRbmNHQk9uRW1j?oc=5"
-        }
-      ],
-      "query": "schizophrenia"
-    },
-    {
       "id": "1e7f7a46ced3",
       "title": "Anthony Joshua Beats Tyson Fury in 12-Round Heavyweight Bout at Cardiff's Principality Stadium - Wisevoter",
       "published": "2026-12-12T08:07:00+00:00",
@@ -439,6 +465,19 @@
         {
           "name": "Wisevoter",
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOem0wQUZBSWh3X28zUGRCR19zVHBwRWUzNURIZXlZaXBLdTR4WmVfdzhfQ2FpSmdxcVNzNW5BRl9URmJGQWFOZjNSMktZMUpKMUU2RWotSnUwMmM0OWJIVmJISnpLcFozUGZ5Y2hySWhLbS1ueFZaOXVJU2lIZGpvUXFHZmx0TGw1UTNfTzhiYw?oc=5"
+        }
+      ],
+      "query": "schizophrenic"
+    },
+    {
+      "id": "035c03a64358",
+      "title": "Baby by Ann Rower - The Paris Review",
+      "published": "2026-12-12T03:51:35+00:00",
+      "summary": "Baby by Ann Rower&nbsp;&nbsp;The Paris Review",
+      "sources": [
+        {
+          "name": "The Paris Review",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OVTFXSGZWczYzTUdUVmhGengyLVVCc0JvZlhxTEl5Y3RQdEltbno4c19CVGJKaGhRcnd2d21kc1dvS3FCaTVKRUswX2JJZ0RMZTJZUDVOWVQyVno1YUJpbThJZG51b0hRZGJZ?oc=5"
         }
       ],
       "query": "schizophrenic"
@@ -483,19 +522,6 @@
       "query": "schizophrenic"
     },
     {
-      "id": "9cadc66b8c78",
-      "title": "Male with schizophrenia reports stomach parasite in Las Cruces, Las Cruces NM - NewsBreak: Local News & Alerts",
-      "published": "2026-12-10T15:07:09+00:00",
-      "summary": "Male with schizophrenia reports stomach parasite in Las Cruces, Las Cruces NM&nbsp;&nbsp;NewsBreak: Local News & Alerts",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQ1dHWVJkVG5mb2l4cmpoa2RaV2xHdTU1Uy1fUmRiR0ZrSmVHaDlRaWg4M2xxNUgxT0thRUI5U0phY3M4VTRuSVNWQ1JIcnAzbFdzd3UxYjNNVEg0QkdUOTBjYXBlT3lMSnFRcDM0bFpHV1l4Mmg0SmlRSW42OG5SbWx6WEN1bEdhMU83MFE2a0IwdnZaZXU2bHNMM2pDNzZDSGQyb2hmOFFEZjFLVnREczRDUko3UU9TMmFVbUMtNHBPRU5nTnpKZU1fTHVsdWlJUEFvM0lIVQ?oc=5"
-        }
-      ],
-      "query": "schizophrenic"
-    },
-    {
       "id": "0df802e6e0d7",
       "title": "As Al Kono's killer is released, here's how his family is reacting - Kitsap Sun",
       "published": "2026-12-10T11:10:11+00:00",
@@ -522,19 +548,6 @@
       "query": "schizophrenic"
     },
     {
-      "id": "035c03a64358",
-      "title": "Baby by Ann Rower - The Paris Review",
-      "published": "2026-12-08T11:39:20+00:00",
-      "summary": "Baby by Ann Rower&nbsp;&nbsp;The Paris Review",
-      "sources": [
-        {
-          "name": "The Paris Review",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OVTFXSGZWczYzTUdUVmhGengyLVVCc0JvZlhxTEl5Y3RQdEltbno4c19CVGJKaGhRcnd2d21kc1dvS3FCaTVKRUswX2JJZ0RMZTJZUDVOWVQyVno1YUJpbThJZG51b0hRZGJZ?oc=5"
-        }
-      ],
-      "query": "schizophrenic"
-    },
-    {
       "id": "beba3eb7fdcb",
       "title": "How was Huntingdon train attacker Anthony Williams allowed to go free? - Daily Mail",
       "published": "2026-12-08T09:35:14+00:00",
@@ -543,6 +556,19 @@
         {
           "name": "Daily Mail",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLVpIcDlnX2xtdmVDZ0VUY1VyTUNmblNiNGxiZC1ua1N4UzRDaWVGcHp5Rk00ZDJ6Ny1HNlpDT1hRZDYtYUJBQ0loTmhJQTktQndYbUUyNGpPV3ZadDU3VFpBSXMzZHVoZlNURHEyY3dwVW1kX2ZpSHJFdWVzbXRZTzhybExZbzNZT3hzZlVsMmxIeU9UTllQSkdmMl9fRE05azJ4QUNKd3RPNjZZYUFsWkc5NGhfR2lRRGZORHkySQ?oc=5"
+        }
+      ],
+      "query": "schizophrenic"
+    },
+    {
+      "id": "94aa9cc62518",
+      "title": "Court jails schizophrenic man 15 years for rape, robbery - Free Malaysia Today",
+      "published": "2026-12-08T08:21:00+00:00",
+      "summary": "Court jails schizophrenic man 15 years for rape, robbery&nbsp;&nbsp;Free Malaysia Today",
+      "sources": [
+        {
+          "name": "Free Malaysia Today",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeTZsdktSclpnQlNTb3g4bjRsc3lySHAtMm9BN3Q1a0FnNmpRZW1DaTRlbHlmLUJleXZNMlNodXhRRDlqSGN3ZUVpZXBoQ0tWQXJSNVJwVHIzSWhLSUJhMWp1a0xRdTdIbkhhSnZ1VXI5aUExXzd5aVZUb29tN0VsdS0wWWFZRDVLdHAyalFKRnBPS2NiN2c3ZmwtZlk3aDEwYkRPaURtVlh3Z1pzTW9nZ3VCSEItSU0?oc=5"
         }
       ],
       "query": "schizophrenic"
@@ -1053,6 +1079,19 @@
         }
       ],
       "query": "sick sinus syndrome"
+    },
+    {
+      "id": "eb27531b171c",
+      "title": "Targeting healthy life extension, ‘not simply longer life’ - eKathimerini.com",
+      "published": "2026-12-11T23:42:23+00:00",
+      "summary": "Targeting healthy life extension, ‘not simply longer life’&nbsp;&nbsp;eKathimerini.com",
+      "sources": [
+        {
+          "name": "eKathimerini.com",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdGQzbzJDQ3FqRUladU83Sm1vTW92QW9aNXFNdXdrYkRCVWx1VnZfai11SkRCTDBvWVRFbHA2YzM0TXZfUnRnMFpSNDBRWWhmUFhXc2Jmek1ObHA5STNFeGpaMzZlRERSUHdLa3NjZ1lZNi1saTd2MTVEOEp4bXhHNXdoakNzQ0pRek5TaFBxTzNfdkl5MDlfUVI4QUdlN2p1QVhaZENHMzRGT0tIS0t5LWs1TEl3eVYxZnRaemNNWQ?oc=5"
+        }
+      ],
+      "query": "silent stroke"
     },
     {
       "id": "8dbdbef2bfb3",
@@ -2277,19 +2316,6 @@
       "query": "tendonitis"
     },
     {
-      "id": "8a4de632fc92",
-      "title": "Seattle Seahawks Get Major Backup QB News Before Cowboys Game - NewsBreak: Local News & Alerts",
-      "published": "2026-12-05T16:17:18+00:00",
-      "summary": "Seattle Seahawks Get Major Backup QB News Before Cowboys Game&nbsp;&nbsp;NewsBreak: Local News & Alerts",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdzBXWHpkLVliVFExZ2xMN2JvdkxTdXpfUmdJZDNWUE1EVUtnZTR5Y0xtclhmeXJKNW1FSGQ2Yl9WLVFoREJzT3VXNHVmMDJPQTZrQlhadnZVZXJMemxiQjU4RTl6UHBxZEdRMEktRTFVQ3VMZ0xXRlIzb3ZvOEVqazZDRTZiYWZGLUJCNjN2dS1zbkhIQVFfOGpDSXVybGhfeldsS2JqNl9NVFA4N3FJMlowUzF1elZUR2RteEJ6X3R0TXVYaU1qMDlmSmY?oc=5"
-        }
-      ],
-      "query": "tendonitis"
-    },
-    {
       "id": "f1ab73bd2c29",
       "title": "Toxic Multinodular Goiter Complicated by Atrial Fibrillation and Acute Heart Failure: Preoperative Management With Thiamazole and Potassium Iodide - Cureus",
       "published": "2026-12-11T12:52:41+00:00",
@@ -2420,19 +2446,6 @@
       "query": "tourette syndrome"
     },
     {
-      "id": "258bf39331d0",
-      "title": "What are people saying about Greg Dickerson? Colleagues remember the former Celtics sideline reporter - Nacionale",
-      "published": "2026-12-10T09:36:01+00:00",
-      "summary": "What are people saying about Greg Dickerson? Colleagues remember the former Celtics sideline reporter&nbsp;&nbsp;Nacionale",
-      "sources": [
-        {
-          "name": "Nacionale",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV2E2QnlRZllVMFhzWkdfZmp3anFwcW5fNnpwM21Xdk1maHlrM2RqS2FLYU5pdlB5R21ZQS1xNTRxTEtoWUphcjd2Vkh5amhoeXdhbXdIa0trZnk4bzJiSFJfNUlKU0xJV2MwdjlTUWhNdzBvUm15LTlXMDVkd0FYaE81NGJpWkNlSGdjb2tlWUFwT0tpODJPNWl5Rld5RlBqQ0ZIMFRTWTk2cVdhVzJ4cWVFMjZMQQ?oc=5"
-        }
-      ],
-      "query": "tourette syndrome"
-    },
-    {
       "id": "42043142c10b",
       "title": "From bullying to a million followers: Vietnam's Dinh Viet Tuong - Báo VietNamNet",
       "published": "2026-12-10T04:33:45+00:00",
@@ -2441,6 +2454,19 @@
         {
           "name": "Báo VietNamNet",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaE0yOFc5TVBQWVlnV2RCMUp5TnZMNnpRaHE2MUFaOGJoUExYa1ZpODJMLXNGNFVQRjdHV2s1emFmQzVXUlVIWWhjUS1IMi1ZdGhILTZEaXl4ZTJLUTFxeWQ1ZTR0YjZMYVRKMUR5TG51Tnk4ZDVXV1RzZlpHVUNMRTBraXduOEpEeHFUZ2ZxSndkVEJzLVJsMXRxSkx2Z1ZZYlE?oc=5"
+        }
+      ],
+      "query": "tourette syndrome"
+    },
+    {
+      "id": "92bf64b236e4",
+      "title": "Why did Greg Dickerson leave the Celtics sideline? A 2013 network shake-up replaced him - Nacionale",
+      "published": "2026-12-10T03:28:00+00:00",
+      "summary": "Why did Greg Dickerson leave the Celtics sideline? A 2013 network shake-up replaced him&nbsp;&nbsp;Nacionale",
+      "sources": [
+        {
+          "name": "Nacionale",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUzRGVVRZSkt3Z2RoTTF0U3k5UlIwNFo1SU0xRnVoeXp2Qkt4WmpERzNtMk5iek5EVllJcWRtZnlwVmtMWmhWZUY0eklWTG9HMS0xNEJXWDA4aGZBYkl4T241RThzOVVlLXRTWkxpV1hLQWdUVEZpRGRrdTVhTld4UVFhdnJ4YVBlMWR6OUdNZWN0RV9EQXlKekxzTQ?oc=5"
         }
       ],
       "query": "tourette syndrome"
