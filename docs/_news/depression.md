@@ -3,7 +3,7 @@ layout: default
 title: "depression News"
 parent: Health News
 nav_exclude: true
-description: "Health news about depression. 14 articles, 1 related drugs."
+description: "Health news about depression. 15 articles, 1 related drugs."
 permalink: /news/depression/
 last_modified_at: 2026-12-13
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about depression?">
-<strong>depression</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<strong>depression</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “depression” and list
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
 
 ### [Wildfire Exposure Linked to Depression, PTSD and Anxiety Across 85 Studies](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcTJtUlZPbVhxaDNMX0VxUXpScHR1ZlhDaXhXWHpiS296bWFjcHZZZy1Na3hvbnVjVTduLUFCbjZBeE0zYXg2d29PcUV1RVlqMUFBbS1MSTl6Z3RmQWpUSXlHVzZZQlVDd3lPWnRQSEFWT3ZIOXBiU3JlajN0dmhWTlJhRXZuN054WTgydzBBMnBuT0ZjcE1SWVpHbEQ1bGs?oc=5)
 
@@ -45,6 +45,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQc
 2026-12-11
 
 Source: [NewsNation](https://news.google.com/rss/articles/CBMikgFBVV95cUxPU01TcXhzdHE2djRLcWlDTkdabE5rUzJrUmRDeVBpamlhRjEtaUVrUE5KcWlLdHVnZ19CdHFzdDNqc0VpR2tRb2pSVmxQRmw1RkRrS1lYNGZFb1JqUzNHbUNEaHA0NWVrclVPZV9DcnJZbGZhbUtUeF9XeVc5MXNfX256aVZueE5XYUU1RHV4alFZd9IBlwFBVV95cUxQMWVOeVBPd0pObFlaQkV3bGl3MC1fU243ajlKeTNLN3pzSnF5dXU2VVUyeV9BRi1aQkhEdmRjdS1FMllLTHhqWDVzY0VMMUtubWIzV0tLbV80SzlzRFBubkx4ZTE0Q2NtMjdGMWpuckIzX1NWWG9PMWx5OEQ3ZUZWaERoWEdIZTc0WnVVc0RyWHhKRWdmejZr?oc=5)
+
+---
+
+### [Samuel Neuhut, MD, on Bipolar Depression, Lithium, and First-Episode Psychosis - Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
+
+2026-12-10
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
 
 ---
 

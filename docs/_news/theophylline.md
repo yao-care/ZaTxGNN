@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>10 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>17 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (17)
+
+### [Serena Williams Addresses Life-Threatening Blood Clots, Rivalry With Venus in 'Intimate' New Documentary - Parade Magazine](https://news.google.com/rss/articles/CBMihgFBVV95cUxPNS1HWE9iaVRNTWw4dHpUVmJjU0RhZE41dmZReFlqeWtiNTlJeFI0U2wtdEJCVWJfbURSZ1BVeGR5ekUxVEdIVmFucExaLTNSUnhPeGNFZ1JsQ052eXBodnlLMHFaRG1CeTIwQzZ6dHpreXZFVFNUcDBsdWtRRU8tN1BTOUE0QQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [Parade Magazine](https://news.google.com/rss/articles/CBMihgFBVV95cUxPNS1HWE9iaVRNTWw4dHpUVmJjU0RhZE41dmZReFlqeWtiNTlJeFI0U2wtdEJCVWJfbURSZ1BVeGR5ekUxVEdIVmFucExaLTNSUnhPeGNFZ1JsQ052eXBodnlLMHFaRG1CeTIwQzZ6dHpreXZFVFNUcDBsdWtRRU8tN1BTOUE0QQ?oc=5)
+
+---
 
 ### [‘Razor-Blade’ Sore Throat Cases Spike as Perijove COVID Variant Spreads, Experts Warn](https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ2M4Q3VMUlFPRVd4aTZxdWIyeUtoNFRBRlRoSzVXa05vOG9vY2FHaDdvX09ZXzRNVDRoWVFqOHRVVmx3NXN6MElITXZtcmRfMEhDQ1B0UGY3LUp1bmhPcWs3dzZadzEwMHNPWGJBaHpvb3BST0ZmLVhYZktrUS1sdzBHdDZNaUJTZ3B0eEE2Z1pFLUphMHRHbUJOdER0UGZvMWUwcFQ0RQ?oc=5)
 
@@ -57,6 +67,66 @@ Source: [People.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ2M4Q3
 <span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxQREsxLTBIR0Y0aVlJRkhYWnRPOWZnM08tYTJuem5IamtEMXB1V0NWaE9KSmVFRTZoaGRyUExTNUlrT25KVFpkNTAyZGVXTVFJRmhNbmtoXzYyc1h1LUdLejVLTGtlZ3NRZG9WQ25HZTZqd3p6c3FnbGpPUkl1WTE0MGk3emrSAYoBQVVfeXFMUDRQNGhMRHVuNnBpckhxZjg4TlBVVE85WVUxMGxBRkFWaTZDdlVUa1pHbmgxZzJ6NU9fdWZYTGREOW9iZ3Zvc3hJUHR1QVNoVEZsdERiTnhBdENZdE5UM1B4cmVrMm5kYnFXWUMyRDBCMnZSVnJXa2YzX0tOVURFbzI0Mk4zb3V4Q0Fn?oc=5)
+
+---
+
+### [Jalen Hurts’ Blood Clots Are Under Review, and Every Man Should Be Paying Attention - The Quintessential Gentleman](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQalBtVnhQSVJ4ZnZHVndSbzdCRHc5QUVpV3JiaDlFNUlnTmNxZzhnTnhsVUNvZlNRUTlmVkpGVDlVMGtzeWlkQXBTR1pIZ2ZoVzIyWmlqWmt0Ykg0ZFRFWVo5d24yeW1kbHFYQkxzRDJQRExpWThIRUlybGxQZ2tyNEVGY1NvaTNMUlhHQVVURURjV3N0RjNfOEszVDFvb01qVTNOOFN2eVRsVkNxUUlEREk1RGVibzQycXRtR3pET0duZGM?oc=5)
+
+2026-12-11 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [The Quintessential Gentleman](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQalBtVnhQSVJ4ZnZHVndSbzdCRHc5QUVpV3JiaDlFNUlnTmNxZzhnTnhsVUNvZlNRUTlmVkpGVDlVMGtzeWlkQXBTR1pIZ2ZoVzIyWmlqWmt0Ykg0ZFRFWVo5d24yeW1kbHFYQkxzRDJQRExpWThIRUlybGxQZ2tyNEVGY1NvaTNMUlhHQVVURURjV3N0RjNfOEszVDFvb01qVTNOOFN2eVRsVkNxUUlEREk1RGVibzQycXRtR3pET0duZGM?oc=5)
+
+---
+
+### [Study looks at coffee and blood clots](https://news.google.com/rss/articles/CBMilAFBVV95cUxNZjg4bW95VWhqd09LRUx6bnNjWmEyMTIxVlI5UDFEUkJVdGJzMXNaNkIzcEZvUVpVT0VWYWo5VEptNTE3bGhtMUhTTEdyUlFVV0N0TEZWZGxzUzQtOG45MU10ZWE0b1VZZ0JNNGpVVExIcUtaX2sxRjUyODBUZ01uNERnc1V2UmcwakdRWm1kNENFd1Rw0gGoAUFVX3lxTE12dzMwc0FjYVhBYmxrSHBtcUZmZ0V2ZzkyeGVxU05SRENFZGY1T2NzU2tEYnpZYjV6REljb3VxQWtjalJldWJVOUZyb3AtNWhVRG1LMHh1YXp1RzIwNm5peXJSRmR4SGQzWDB3YnlmQ2pUeU5uMjBZWXN2d01lWEJ5YnBsZ0YySEpaZFZ0NVFNQWZRWWs2Y1dITWJPZ1Z2SU5KQndUakpndg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [WDBO](https://news.google.com/rss/articles/CBMilAFBVV95cUxNZjg4bW95VWhqd09LRUx6bnNjWmEyMTIxVlI5UDFEUkJVdGJzMXNaNkIzcEZvUVpVT0VWYWo5VEptNTE3bGhtMUhTTEdyUlFVV0N0TEZWZGxzUzQtOG45MU10ZWE0b1VZZ0JNNGpVVExIcUtaX2sxRjUyODBUZ01uNERnc1V2UmcwakdRWm1kNENFd1Rw0gGoAUFVX3lxTE12dzMwc0FjYVhBYmxrSHBtcUZmZ0V2ZzkyeGVxU05SRENFZGY1T2NzU2tEYnpZYjV6REljb3VxQWtjalJldWJVOUZyb3AtNWhVRG1LMHh1YXp1RzIwNm5peXJSRmR4SGQzWDB3YnlmQ2pUeU5uMjBZWXN2d01lWEJ5YnBsZ0YySEpaZFZ0NVFNQWZRWWs2Y1dITWJPZ1Z2SU5KQndUakpndg?oc=5)
+
+---
+
+### [Jalen Hurts reportedly is receiving legal consultation while recovering from blood clots - Touchdown Alabama](https://news.google.com/rss/articles/CBMivwFBVV95cUxObTlBa1ZjanFyRXBTZkpFMzV5TlZGcTFHaDFfcjVTam1nejZJdmM0S2gtWnFRdlktTUtIMWZjR01qeU9hME00eHlHVzl5cXBlemFGMFBnOUdVLUZXVldETGJJRmNBYzNEOXpla0RPNGdZVnp2SUt0T08tM3BKdnUwVGtsTnh4bjAyRjNiRnZ6R1pQTzRibjFBeThvakRwancyMmpFZ2FWYXBWQko0ZWFZTlNNaFNBQ2ZNc1hTWWF5UQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [Touchdown Alabama](https://news.google.com/rss/articles/CBMivwFBVV95cUxObTlBa1ZjanFyRXBTZkpFMzV5TlZGcTFHaDFfcjVTam1nejZJdmM0S2gtWnFRdlktTUtIMWZjR01qeU9hME00eHlHVzl5cXBlemFGMFBnOUdVLUZXVldETGJJRmNBYzNEOXpla0RPNGdZVnp2SUt0T08tM3BKdnUwVGtsTnh4bjAyRjNiRnZ6R1pQTzRibjFBeThvakRwancyMmpFZ2FWYXBWQko0ZWFZTlNNaFNBQ2ZNc1hTWWF5UQ?oc=5)
+
+---
+
+### [Jalen Hurts makes visit to Eagles facility amid recovery from blood clots](https://news.google.com/rss/articles/CBMiywFBVV95cUxNemo4dkJ5Z2V2Z2UyTzMtOENPcG9CWXR3bTFIcXNBb1dkSlE0amM0dUlKN0Y3aUxRcTMxekpFb2w0RXZkY3NDY2NDN3RrTm1BR1djQkRuNHpDdEQ5ZUMtWlBKb1o4N0Vpak9makkwcDdWU1dvVWIxdFRTdy1tLTFNWDlzaUJCbXowbVFtVHdpOEwtQ0JYWEpQenktbVI2dXFENU5TTXlLUGttWTJVRk0tNnZJXzJLaGUzWlJsQWxMTGRDYm1WMTM4cmFLcw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [Yardbarker](https://news.google.com/rss/articles/CBMiywFBVV95cUxNemo4dkJ5Z2V2Z2UyTzMtOENPcG9CWXR3bTFIcXNBb1dkSlE0amM0dUlKN0Y3aUxRcTMxekpFb2w0RXZkY3NDY2NDN3RrTm1BR1djQkRuNHpDdEQ5ZUMtWlBKb1o4N0Vpak9makkwcDdWU1dvVWIxdFRTdy1tLTFNWDlzaUJCbXowbVFtVHdpOEwtQ0JYWEpQenktbVI2dXFENU5TTXlLUGttWTJVRk0tNnZJXzJLaGUzWlJsQWxMTGRDYm1WMTM4cmFLcw?oc=5)
+
+---
+
+### [Preventing blood clots amid holiday travel](https://news.google.com/rss/articles/CBMigwFBVV95cUxNQjh4U1pQSFBRQTh4TEVoZWdHd1pfbEFVOEtIUWM3dXdQa3hGTkRUdmdCaXNNVVNBbW1RY3FHOVpLcVpocGh5WUFfenQ5WDhUcVg3bmI0ZU1qZGQ2Z0J5UVNuVDhOWXhwRmpzMTQycUJRWmdHU0o3NF9NbXg2cjdTUEJsb9IBiAFBVV95cUxOQXliajJWYjlfNWE1aEhXS0pVLVlUYmdOTzFXVVdySndidW1DMWJwUTBva25zMnB0NG5hNGJ0bVB1WlFNc3I3bnNkZmtyS29UNUpyLXh1RWwyNDg4ZWEwaFNSaXR6dy1UNXBSTE91TGE4TEdMSmhZTHZmVUJzN2VYTkxFQjJLeVFX?oc=5)
+
+2026-12-10 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [PIX11](https://news.google.com/rss/articles/CBMigwFBVV95cUxNQjh4U1pQSFBRQTh4TEVoZWdHd1pfbEFVOEtIUWM3dXdQa3hGTkRUdmdCaXNNVVNBbW1RY3FHOVpLcVpocGh5WUFfenQ5WDhUcVg3bmI0ZU1qZGQ2Z0J5UVNuVDhOWXhwRmpzMTQycUJRWmdHU0o3NF9NbXg2cjdTUEJsb9IBiAFBVV95cUxOQXliajJWYjlfNWE1aEhXS0pVLVlUYmdOTzFXVVdySndidW1DMWJwUTBva25zMnB0NG5hNGJ0bVB1WlFNc3I3bnNkZmtyS29UNUpyLXh1RWwyNDg4ZWEwaFNSaXR6dy1UNXBSTE91TGE4TEdMSmhZTHZmVUJzN2VYTkxFQjJLeVFX?oc=5)
+
+---
+
+### [Deaths involving diabetes and blood clots in the lungs have nearly tripled in 25 years in the US](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG9ra1VEWTV0d182cGF3NElYZzE4LVZxRURKOUpZaFVmNTJQeTNwSGp5OEd3TmZjVHNKMTBPZHZOREtacHYyY2J6cmUtM2JacGE5MEczR21XdWROY0FST0JGT0cwd3VtbXV2VHhXRHRaRmsxWmtEWVY1SGJNUGpMaWgxRXRlbkpNX0JDUlI1TGpqV29RWHlfank3RkY1Skk4QVU1RXh6elRtYlZXN3Ywa3VZbjZfeVh1M19CX29QaVd5emR1Q0xUcGJ2amFnb21wblc5N1laZWlOUQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [Diabetes.co.uk](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG9ra1VEWTV0d182cGF3NElYZzE4LVZxRURKOUpZaFVmNTJQeTNwSGp5OEd3TmZjVHNKMTBPZHZOREtacHYyY2J6cmUtM2JacGE5MEczR21XdWROY0FST0JGT0cwd3VtbXV2VHhXRHRaRmsxWmtEWVY1SGJNUGpMaWgxRXRlbkpNX0JDUlI1TGpqV29RWHlfank3RkY1Skk4QVU1RXh6elRtYlZXN3Ywa3VZbjZfeVh1M19CX29QaVd5emR1Q0xUcGJ2amFnb21wblc5N1laZWlOUQ?oc=5)
 
 ---
 

@@ -194,6 +194,16 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUx
 
 ---
 
+### [Samuel Neuhut, MD, on Bipolar Depression, Lithium, and First-Episode Psychosis - Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
+
+2026-12-10 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
+
+---
+
 ### [Female with schizophrenic episode threatens roommate, Howell MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQalRwU2oya21RRlVwaG9jMFA2czRjbWttaGtGNDZuR0NZQW5kRy1nTDNlZllsYmZzMkNOV0FKcXJZb3JWeUFLUXk3U043aGdfa3ZIa1pLVFJ4MXZScUp3UnRxQ2RUNTdZMzZ2cUlZOTU1TXlRR0FPRi1LMDRNLTM2UWd5aFVtQjltUVplZzV0TW5yaExJM2tWZVFuN3J4bktUT0s5OTBJMnU1RldhU1I1YWVqQjQ5ZkpPeUl4WjM2Skk?oc=5)
 
 2026-12-10 <span class="news-indication-tag">schizophrenic</span>
@@ -531,16 +541,6 @@ Source: [TradingView](https://news.google.com/rss/articles/CBMixAFBVV95cUxNdlloM
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
 
 Source: [KQED](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPY25ZckxTQUp6aFpxMVdLZGh5c3BwdjBIV3BNc3k2NlF4U1RZMG5tSURqaFY2eTZ0Smg1b2RuX084V29OUFFVMXhtd3RqSGxDeFg0Vmw3SXEza3ptUGQ0YkNETmxLTzRaSEhYS0RZYV9sQ2FVekt5VndKdndaTDRTQmxlNGh0QWtTUW95a3JFRktWTlRpcmZYY2dDQzlvV2liZXNhRllKT1g5QkwzVUpJdWE0U3EzQzB6dDlMZTNyWW5MdHp0Z0o0dGZVZXZSdVp2bVlxLXVJRVF2Z1VnalBEZm5XTmJrUDZfNjh1ay13?oc=5)
-
----
-
-### [Three Brain Biotypes May Help Explain ADHD and Anxiety Overlap - Technology Networks](https://news.google.com/rss/articles/CBMivwFBVV95cUxPZF8yR3BUZDNLMVJxTmdFWW5aLVVPeG94SGlGWFBvTExVay1pYndMd0xEMFdIUllQVURWT1ZiNE9yaEdIRGlkU0xIdDVnTkl4cEwxdjdYV3NjUVl5bWdHU1FDRXNNOE94ZklfZ20wSGZKYjJ2ZmwwaWZvWV9UUmhReHY3MkZuYnRvM3hjbHVFc0pvT002T0N4a0g5VmFscms5YlB5M1VyckRVeUpwVndWUTBnd1J2b01fZk1YRzJVYw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
-
-Source: [Technology Networks](https://news.google.com/rss/articles/CBMivwFBVV95cUxPZF8yR3BUZDNLMVJxTmdFWW5aLVVPeG94SGlGWFBvTExVay1pYndMd0xEMFdIUllQVURWT1ZiNE9yaEdIRGlkU0xIdDVnTkl4cEwxdjdYV3NjUVl5bWdHU1FDRXNNOE94ZklfZ20wSGZKYjJ2ZmwwaWZvWV9UUmhReHY3MkZuYnRvM3hjbHVFc0pvT002T0N4a0g5VmFscms5YlB5M1VyckRVeUpwVndWUTBnd1J2b01fZk1YRzJVYw?oc=5)
 
 ---
 

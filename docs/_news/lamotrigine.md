@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lamotrigine. 2 predicted indications."
 permalink: /news/lamotrigine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Lamotrigine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Lamotrigine?">
-<strong>Lamotrigine</strong> currently has <strong>5 news articles</strong>, with 2 predicted indications.
+<strong>Lamotrigine</strong> currently has <strong>6 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Lamotrigine with the latest 
 <p><a href="{{ '/drugs/lamotrigine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [Greg Dickerson’s Health: About the Late Celtics Reporter’s Epilepsy & Medical History - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYVk2bjhxdjQtQ3FHQl9kMTdvMHYzQ2Ewak43VXh6TDRoNkZUZEw5bzEwSjE4Y01OMnQzZUUxOUhUNUQ2UkRta1lYclZWTjJ0Q3BtbGJvZnMwWWJJeGZuZGk0X2F1TGFXUXpqR0NlSzNWSWhOM1g2bzdjS2lmUEdmRnA1QnZaSm1oZklXSFFPTkNaMlVaTkZIdDdPeVFzNUt0d0pERTBTLXoyeFN5a3Z1TFNXMlNVUHRmbTRaY1c0REdxd0s4RHpWNlBVcHFZWlg0ay13WGpVZGJMSnM?oc=5)
 
@@ -63,6 +63,16 @@ Source: [Nacionale](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NkY2h
 <span class="news-basis">Link: “trigeminal neuralgia” → predicted indication “trigeminal neuralgia” (L5)</span>
 
 Source: [Gilmore Health News](https://news.google.com/rss/articles/CBMihgFBVV95cUxOM0QzUnRPM241WnM0bldVdTBicUVucklGZFk1NmxPSWFLbzdQR0FnRXE2VXlLSEozZ3FzODhPSUJuT2NWc0dscEhQZzlQMTBQb0hYNVBRaDdKekxjNWtxaDVDVmtTRVBDMU0zVVMyZ1RSY2tDRXdNYUFRNTFLVUdNVmxTOXNKZw?oc=5)
+
+---
+
+### [Rapport Therapeutics (NDQ:RAPP): The Market Is Waiting For Phase 3, But RAP-219 Is Already Much Bigger Than An Epilepsy Drug - Stocks Down Under](https://news.google.com/rss/articles/CBMib0FVX3lxTE1XMk1rMGVZSTY0MXRNTGVvVV9GTmhydEFxVmYwZDNTT0p3MVhmWFNsemljVmh2WENwMEtSZ1k4TTA3X3VvTmNtZGNGcW51SGVKV1dWdnlHWmtaSld2OXBlbFBHbG9Tdll5OTdjaHc4bw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">epilepsy</span>
+
+<span class="news-basis">Link: “epilepsy” → original (approved) indication</span>
+
+Source: [Stocks Down Under](https://news.google.com/rss/articles/CBMib0FVX3lxTE1XMk1rMGVZSTY0MXRNTGVvVV9GTmhydEFxVmYwZDNTT0p3MVhmWFNsemljVmh2WENwMEtSZ1k4TTA3X3VvTmNtZGNGcW51SGVKV1dWdnlHWmtaSld2OXBlbFBHbG9Tdll5OTdjaHc4bw?oc=5)
 
 ---
 

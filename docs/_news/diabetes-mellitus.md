@@ -3,9 +3,9 @@ layout: default
 title: "diabetic (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetic (diabetes mellitus). 23 articles, 5 related drugs."
+description: "Health news about diabetic (diabetes mellitus). 24 articles, 5 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # diabetic (diabetes mellitus) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about diabetic (diabetes mellitus)?">
-<strong>diabetic (diabetes mellitus)</strong> currently has <strong>23 news articles</strong> and 5 related drugs.
+<strong>diabetic (diabetes mellitus)</strong> currently has <strong>24 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page brings together the latest health news about “diabetic” and lists 
 </ul>
 </div>
 
-## Related News (23)
+## Related News (24)
 
 ### [Going keto works well in diabetic mice—with a risk of kidney stones, however - Université de Montréal](https://news.google.com/rss/articles/CBMixwFBVV95cUxNNkE2em1pdzdwbXR5N2tzMlZpS3FKYjg2bmlZWGJlcEJsWUM1SldtaERyRmtjVzYtU2tZQzRES25IelpNa1N5QXZ0VlFnbXE5UTg4Nk1KdXdwNmxwelhyUUJ3NVRNWEl4SkRVOVhJM3V6eVh5NkJRNlNWVnRBeUF4b0d0S01hX1JaRzFSVFk3aHFJZlBvcnJydURtVDhwTFFmR0VzUVJXci1rekpqT3lvS2JGcGRUcmNHRVhhNGMyVnVxdVdkNkxn?oc=5)
 
@@ -88,6 +88,14 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSExRY0
 2026-12-10
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOblhkYnZ3aUl2bHJYWlZ5TzQ1d19MS3hYcFJ6cE5lR0k4a1piVVQ3WERscTZYM29YRndvMXVGNVFCZkl0c0M5ODEwLU13d2FoV3JLbWtrZ2NESDlOeUFtOXNHeVhUeWtlWUpPRUtETlhrcktmRzA0Sm1ETVpqYWozcFJQalo5OXdhVjZyc3dia1pDelhFUEFlVHRfNDFVWGxCUnN6M21hTFJmOG9uR2FoWk9TLXQ2UzMxQUh5bWl2OG5NcnA5dzJHblNTS09SdFZkOWhRcTNhRE5rSEFkUlZ4U1FEVzd0QlV3TGFmejVPOFhkMWJ0?oc=5) · [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxOaVFnMjV2UWNUTzlYN3VmU0FPZVZ2dFNkcHgwV2QwVmFSSXE5b1M2Q1l0VllXZ1lnRDVDV3dYRGZDNWhmaXBxTEIwR0s2ZjYya3ZaZlJ2RzlCcFRDTnVtNl9RbWVjdDJ3elEtQTZjR3dsbVRIMU5QUnlkWEczdVN1Snh2Z3dqcTRKYzg1N1ctemNSVmdraG5GcXB5RmwyTFM1UjNXTENKTGJLN2xJRGdhbU01V3Q0Ni1yMnVHOW9SYmQzYzFKcm5YcW5IQnY4ak5XUnRaLTVLdFVVYWQ1eHUzcDkwUllXcmxTQ05ueVgxczFGTU13cERKbGEtSy1RbTVwdW9fY2VOYXlvNGJTS3c?oc=5)
+
+---
+
+### [Deaths involving diabetes and blood clots in the lungs have nearly tripled in 25 years in the US](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG9ra1VEWTV0d182cGF3NElYZzE4LVZxRURKOUpZaFVmNTJQeTNwSGp5OEd3TmZjVHNKMTBPZHZOREtacHYyY2J6cmUtM2JacGE5MEczR21XdWROY0FST0JGT0cwd3VtbXV2VHhXRHRaRmsxWmtEWVY1SGJNUGpMaWgxRXRlbkpNX0JDUlI1TGpqV29RWHlfank3RkY1Skk4QVU1RXh6elRtYlZXN3Ywa3VZbjZfeVh1M19CX29QaVd5emR1Q0xUcGJ2amFnb21wblc5N1laZWlOUQ?oc=5)
+
+2026-12-10
+
+Source: [Diabetes.co.uk](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG9ra1VEWTV0d182cGF3NElYZzE4LVZxRURKOUpZaFVmNTJQeTNwSGp5OEd3TmZjVHNKMTBPZHZOREtacHYyY2J6cmUtM2JacGE5MEczR21XdWROY0FST0JGT0cwd3VtbXV2VHhXRHRaRmsxWmtEWVY1SGJNUGpMaWgxRXRlbkpNX0JDUlI1TGpqV29RWHlfank3RkY1Skk4QVU1RXh6elRtYlZXN3Ywa3VZbjZfeVh1M19CX29QaVd5emR1Q0xUcGJ2amFnb21wblc5N1laZWlOUQ?oc=5)
 
 ---
 

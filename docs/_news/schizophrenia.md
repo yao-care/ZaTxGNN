@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about schizophrenic (schizophrenia). 50 articles, 3 related drugs."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # schizophrenic (schizophrenia) News
@@ -103,6 +103,14 @@ Source: [International Business Times](https://news.google.com/rss/articles/CBMi
 2026-12-10
 
 Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbTYzUGpyc0VwRmtUVW9udmFFNTZqRUVnLWw4WHN4TzREeFVpRjJfbFR0clcxeE9obEZzNlJaanRwd3pkZ3lQcDFXVURYN290bWdWWjlIM3FXSFV2NWp4MENENlFfaWpzVWpyei16XzA3THZpMDh3UldOQktZVWp4MG5HWWd5MFhuQTRhTU9vUGRxc2l2dktDS0dYRTY?oc=5)
+
+---
+
+### [Samuel Neuhut, MD, on Bipolar Depression, Lithium, and First-Episode Psychosis - Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
+
+2026-12-10
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWxhbDV5bEE1MkhxeXR4dFc0c1hHaDRzS1RxTE5jR2VSNjVFM01SUEdNZENQdEZpaVhfNS1tbXg2c19wcmQ2N1JGNUxJNHY2RjNZNmJ4bHI0UzRPVUtkQWpLVWx0XzFLVFRiY3FxWVFZMEZxVXhyZXRfYXNqeHpvWWFNQnBkZVBpSHZNUjZvRGd0cnBXV3BYNFhmQXlCcEJCVWYzWUtnRzhGM2hmWjJueDdR?oc=5)
 
 ---
 
@@ -423,14 +431,6 @@ Source: [The Guardian](https://news.google.com/rss/articles/CBMinAFBVV95cUxPbk1I
 2026-11-30
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiqwJBVV95cUxOemt4bF80TWNKemRRVDBkODFyaTNmN2R0N253QmhwV05LNlNxZWZ6cDRNYWFRWThfTnhyYnRwRGZQRlVCc2paQ0NVazFMbS1RME1WUzBnVjdaM1NKM2xONEU1WG56dXlYRG5lLWJXVmRnc19BRVBCdkZUMGRSYmpoYzNqWC1qczhXZldrVl9UT19rei1FZGRmcGVOTVBNaWlKSGVCNXZ0VDItTnV2MWt2ajJUdlYxajZTaE8tbWJwY1dVYzhobVRuUzlzdlF1QVRjU0c2dUhnRmtXRVZNcEVHVk1HS0pnWlY5SFpnRGhpbVk2TEE5Yjk5LUROTXN5VUVVTHh2Ukg5b3hHbFZhb296VTlNcW5RMHplZ0E4RkFVbElLdVJ5dWJjbmhSUQ?oc=5)
-
----
-
-### [Complex Psychiatric and Behavioral Management in a Patient With Schizophrenia, Intellectual Delay, Attention-Deficit/Hyperactivity Disorder, Trauma, and Cultural Factors](https://news.google.com/rss/articles/CBMixAJBVV95cUxOd19VRU5OOEJ2b2UtTE0zZ0JFYmh1bThUVFU2eXU1Y1ZHVF9oUVZxR3RhWmRPS1h4TWpBYTgxYXI1Q21XcHpGZHkxTVlBX0dKZzh2eWhla211NFk1REE3U2pTbjBKQnd2ZjlNbFNkTGtFdUJFeERJMklnb0ZjQURLdXYxYlRYQVlvMDhYam9JUGlJanlSbWFJTnhkTXNERy1XTkNtcFdLS3Fjc3VGT0xodzhnUDNDWTFKQ1JjLWRZQ3ZGRnh2Q25zX01vZnRIVVhRSExUTHlnR0lMc29kVE4tdGNyZ2w4Y19lOU0tYjhlUmcwTEhrNWxUNGFOaXJfb0RESDduMnBpNy1IU0NPTG5HSV9FRHBUZEdocC0xajRNRnZEakNuN19oc2VCR1pfR05hdS1qems4ejJHdlZrVGVKUWtKRTI?oc=5)
-
-2026-11-30
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMixAJBVV95cUxOd19VRU5OOEJ2b2UtTE0zZ0JFYmh1bThUVFU2eXU1Y1ZHVF9oUVZxR3RhWmRPS1h4TWpBYTgxYXI1Q21XcHpGZHkxTVlBX0dKZzh2eWhla211NFk1REE3U2pTbjBKQnd2ZjlNbFNkTGtFdUJFeERJMklnb0ZjQURLdXYxYlRYQVlvMDhYam9JUGlJanlSbWFJTnhkTXNERy1XTkNtcFdLS3Fjc3VGT0xodzhnUDNDWTFKQ1JjLWRZQ3ZGRnh2Q25zX01vZnRIVVhRSExUTHlnR0lMc29kVE4tdGNyZ2w4Y19lOU0tYjhlUmcwTEhrNWxUNGFOaXJfb0RESDduMnBpNy1IU0NPTG5HSV9FRHBUZEdocC0xajRNRnZEakNuN19oc2VCR1pfR05hdS1qems4ejJHdlZrVGVKUWtKRTI?oc=5)
 
 ---
 

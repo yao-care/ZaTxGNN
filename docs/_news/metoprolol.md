@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metoprolol. 6 predicted indications."
 permalink: /news/metoprolol/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Metoprolol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Metoprolol?">
-<strong>Metoprolol</strong> currently has <strong>24 news articles</strong>, with 6 predicted indications.
+<strong>Metoprolol</strong> currently has <strong>26 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Metoprolol with the latest h
 <p><a href="{{ '/drugs/metoprolol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (26)
 
 ### [Chinese Medical Journal article review explores tailored hemodynamic criteria for severe pulmonary hypertension in chronic lung disease](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mTmRTYjY3LTZnVC1xYnlLM2tWakpabncxS3k1ZEpISllPRWEwSkhLSlJoYi1nXzRSaXZQQUdydjl4UzFtRDFTYmtVa2lRQ29yRXhickFSZGQxX1pF?oc=5)
 
@@ -57,6 +57,26 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mTmRTY
 <span class="news-basis">Link: “myocardial infarction” → original (approved) indication</span>
 
 Source: [FemTech World](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTmU4cFdTUnRncWJaRkNhMTF2OTNwRGp5S01jX291X2hNVTJORldEWmZ5V0k0aWxXMFEyUW1xRUxJYUlEcFBMTGZJa1VPVEFYZGZneVBLeXd4LXpUcXNjd3hJWTZscTN3TkpfYmc0OGJ4bW5zcGVMRmFOYV8zMzZ5cjI1N1VpcTI2QUFSdWQwN2FQMjBaQ1JpcEZLa1J2QVFmWUY2a05LdG13dTNoV3JxZlk3Q0hmRkdNRXk1UVZocEMzV3BXbmFQLXBnV2hBc2VvNHFrRGVfTQ?oc=5)
+
+---
+
+### [Myocardial Infarction Diagnosed With Point-of-Care Ultrasound (POCUS) in a Patient Presenting With Acute Pulmonary Embolus](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQlEyWExDUlV2NGZQVDdFWk5DaERvYzNIMTZlLVlnNkdQZ2EzTkU3Y3ZDcVVEa1BlS1NNSHYwb2ZDNWY3WkZ3YWNaRzI4dW80anRVUjVOX2twNENReThiNlZWVmlzSzY0dHA2THIzQXlaWTB4Rk9SQWhzTnRCY2haOFUtaGpISDh5cHBnOWxTWUJRU05FanotNFBPZVNZaEpGaGYzV0t3NVJGcWJ0QjBYRzhiakk1a05fUy1vMElmTE81YUUxZ2VMbmgxc1h2eDkxWG1aUXNVZllJSE9CdHNXTk5IZTZpZzc5LVBTNTA2YlM?oc=5)
+
+2026-12-10 <span class="news-indication-tag">myocardial infarction</span>
+
+<span class="news-basis">Link: “myocardial infarction” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQlEyWExDUlV2NGZQVDdFWk5DaERvYzNIMTZlLVlnNkdQZ2EzTkU3Y3ZDcVVEa1BlS1NNSHYwb2ZDNWY3WkZ3YWNaRzI4dW80anRVUjVOX2twNENReThiNlZWVmlzSzY0dHA2THIzQXlaWTB4Rk9SQWhzTnRCY2haOFUtaGpISDh5cHBnOWxTWUJRU05FanotNFBPZVNZaEpGaGYzV0t3NVJGcWJ0QjBYRzhiakk1a05fUy1vMElmTE81YUUxZ2VMbmgxc1h2eDkxWG1aUXNVZllJSE9CdHNXTk5IZTZpZzc5LVBTNTA2YlM?oc=5)
+
+---
+
+### [Left Coronary Cusp Thrombus With Non-ST-Segment Elevation Myocardial Infarction and Fatal Pericardial Effusion in a HeartMate 3 Recipient](https://news.google.com/rss/articles/CBMihwJBVV95cUxPZlBkYXl3RUhDSEJVOE8zZUlVN3JwUGRnQzRZa0FRZkxJMm80Q1BCZGJVb3VWSUZ3dzVfTE4td1I0MnBEbnpON3lVMXdlTjRjTU5rMjFkY25ldUlVMEtZeVRSb2pMemU0YUFQMFdtMjNOdmRPWlR2cnVHQ0lJNGN0SWx0MDA3SzBOYW95V1IyVHF1VUoxX1hVVFRldVE0Y0YyY1p2U0VjZnJURWJUSkctWVZEdVdFSk9acWlkeXFRNTVfTDN4bFQtcl9IdTR3OExLR2c1WXRlajVnTTlSeGlMQTJDYWMzVmVtNWZXQVhxVGRSYmRQc19lLUNGVDFzR1VCUWQtTVpJZw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">myocardial infarction</span>
+
+<span class="news-basis">Link: “myocardial infarction” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMihwJBVV95cUxPZlBkYXl3RUhDSEJVOE8zZUlVN3JwUGRnQzRZa0FRZkxJMm80Q1BCZGJVb3VWSUZ3dzVfTE4td1I0MnBEbnpON3lVMXdlTjRjTU5rMjFkY25ldUlVMEtZeVRSb2pMemU0YUFQMFdtMjNOdmRPWlR2cnVHQ0lJNGN0SWx0MDA3SzBOYW95V1IyVHF1VUoxX1hVVFRldVE0Y0YyY1p2U0VjZnJURWJUSkctWVZEdVdFSk9acWlkeXFRNTVfTDN4bFQtcl9IdTR3OExLR2c1WXRlajVnTTlSeGlMQTJDYWMzVmVtNWZXQVhxVGRSYmRQc19lLUNGVDFzR1VCUWQtTVpJZw?oc=5)
 
 ---
 
