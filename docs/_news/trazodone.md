@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trazodone. 9 predicted indications."
 permalink: /news/trazodone/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # Trazodone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Trazodone?">
-<strong>Trazodone</strong> currently has <strong>14 news articles</strong>, with 9 predicted indications.
+<strong>Trazodone</strong> currently has <strong>18 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ This page combines the AI-predicted indications for Trazodone with the latest he
 <p><a href="{{ '/drugs/trazodone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (18)
+
+### [IN THE MOUTH Review: Quirky, Surreal Portrait Of Agoraphobia](https://news.google.com/rss/articles/CBMingFBVV95cUxNeHJzbVdCT1p0eDZtbU9HWDlwdVQxWUFpeTluMzZUc0NKcnJoT2Y2T2dtcl9fUmFpaVplNmRjenFobWc3X1psNkZEWXRNSkNvazBid2tHLVBzNXdvYXNGeDF3THVFQmJDM0QtR09aQjVMTjBhcGN3dmNTZ3gtVWMtNUhsTENybjJRWHFaN0Q4ZHo5aVJiUF9hT29MV1ZTd9IBowFBVV95cUxPVVFpNURvejdPU3FpSmVwYm10aXZZclZkRlRLS2tKbFhiOFgwNkpOMEF0MWdOam5CU3RqUlFTRVpyMFdKY0p5eHlVM2k4VFJveFVYLTN4MHJkX1ZPbnpQNnVFbDlJRzRZVFdQcnBHMXVYc0xzVkdoOG9Ga0RfQzA2XzRKaFUwRXFIZ2xnaEFxakNySVN4NnowZW5Xb200RHBQLWNR?oc=5)
+
+2026-12-11 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [ScreenAnarchy](https://news.google.com/rss/articles/CBMingFBVV95cUxNeHJzbVdCT1p0eDZtbU9HWDlwdVQxWUFpeTluMzZUc0NKcnJoT2Y2T2dtcl9fUmFpaVplNmRjenFobWc3X1psNkZEWXRNSkNvazBid2tHLVBzNXdvYXNGeDF3THVFQmJDM0QtR09aQjVMTjBhcGN3dmNTZ3gtVWMtNUhsTENybjJRWHFaN0Q4ZHo5aVJiUF9hT29MV1ZTd9IBowFBVV95cUxPVVFpNURvejdPU3FpSmVwYm10aXZZclZkRlRLS2tKbFhiOFgwNkpOMEF0MWdOam5CU3RqUlFTRVpyMFdKY0p5eHlVM2k4VFJveFVYLTN4MHJkX1ZPbnpQNnVFbDlJRzRZVFdQcnBHMXVYc0xzVkdoOG9Ga0RfQzA2XzRKaFUwRXFIZ2xnaEFxakNySVN4NnowZW5Xb200RHBQLWNR?oc=5)
+
+---
+
+### [Eerie Agoraphobia Oddity "In the Mouth" Hits Digital - RUE MORGUE](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNFFsclloSnpfQUhuY080S19MTjc0b2N1RExheURHVTJyNkRhT241QjRCTXNOcXlNRW1nTzR1QWdBSDRUdjdUaHZGZk04Z2U2VGgtYVdFVTZJZGZ2NzNjNWRic0dLMW9QdXpnLUxaZENYNUZpMnhQeEpmQW8wMVk?oc=5)
+
+2026-12-10 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [RUE MORGUE](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNFFsclloSnpfQUhuY080S19MTjc0b2N1RExheURHVTJyNkRhT241QjRCTXNOcXlNRW1nTzR1QWdBSDRUdjdUaHZGZk04Z2U2VGgtYVdFVTZJZGZ2NzNjNWRic0dLMW9QdXpnLUxaZENYNUZpMnhQeEpmQW8wMVk?oc=5)
+
+---
+
+### [‘In the Mouth’ Review: A Charming Black-and-White Oddity Makes a Respectable Case for Agoraphobia](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SXzdOMXJRMnN4b2ZlQmhVWUNBUjBfV0I3Mm9vMzVGWnFOVjQ3VUJIaGQyMTQ4bDlPVnFJTHl1ZXdnMm13cXNZcmJKWGRTb3c1Mk5IRmtTNmNHdk5jVkp1Z2JkaWM2UQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SXzdOMXJRMnN4b2ZlQmhVWUNBUjBfV0I3Mm9vMzVGWnFOVjQ3VUJIaGQyMTQ4bDlPVnFJTHl1ZXdnMm13cXNZcmJKWGRTb3c1Mk5IRmtTNmNHdk5jVkp1Z2JkaWM2UQ?oc=5) · [IndieWire](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmVibFVCc2VYZ2l0SFFndEROa3J0R3RETVZWWUl4OXF1Z0NIZjlMSXdKV2xZZUFHRVJiSHZGd0JhcmlmZHJrU2Jtd245dmJJRXNsTEFXZjVjTUM2aFdScGJaSGozT2p4UzdZOHg5QmhYdlAzcTlmUGJ5eGY5NUU2enBiYWVSSDQ?oc=5)
+
+---
+
+### [Colin Burgess Stars in IN THE MOUTH, Cory Santilli's Black-and-White Agoraphobia Horror Film Now Available Digitally](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUTFvVUExUDY4VEozS0MxNDJ6bXFUNG5XZ1dNUUdYUkFsMXM5VTRaZjdad3RrYi1ObE01M3dzODlBSE1SaDRwOG5VbjJ5ZkViV29SQlNIRG1uSnRRZkQtckphTXZ1Y0VwRmk4a3AtU1k3MUN3QnRyNGRIVTQyYXNPTWhvRmJrOVNNbHZrWFlZeWxkQzJrRHdjQjZ3X01IVHlwYnJKY3NGdktzTHBoTV9qdS14X1pLZUJLYzJHNXg1bUxpMmRYTGdNblZxMVN3TGoxa1lWeVZ2dmFIdVBkdTdoak50RWZSeDdVR0ZlR05tc1JSV2tBN2J5WVByNA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [BroadwayWorld](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUTFvVUExUDY4VEozS0MxNDJ6bXFUNG5XZ1dNUUdYUkFsMXM5VTRaZjdad3RrYi1ObE01M3dzODlBSE1SaDRwOG5VbjJ5ZkViV29SQlNIRG1uSnRRZkQtckphTXZ1Y0VwRmk4a3AtU1k3MUN3QnRyNGRIVTQyYXNPTWhvRmJrOVNNbHZrWFlZeWxkQzJrRHdjQjZ3X01IVHlwYnJKY3NGdktzTHBoTV9qdS14X1pLZUJLYzJHNXg1bUxpMmRYTGdNblZxMVN3TGoxa1lWeVZ2dmFIdVBkdTdoak50RWZSeDdVR0ZlR05tc1JSV2tBN2J5WVByNA?oc=5)
+
+---
 
 ### [Opinion: Judges buy into the state’s Krampus-phobia - The Gazette](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTS1LaVI4blhMT1pDVDBGblp1NmtkR0VCRVdscGJoc25HZUN4RWRSR29wRGJXZF9tYXkteDltSjlFbnM0b3hUTWFrUmdIc2FhMXYzeVVYb1JiSTVITlZ3elV1aGtSOHdwTjZrYWE5SUZseHE4ZUd5X2ZwOG5Qa2t4SFFNRzgtdzR4M3hfcU93eWNoZHJIbHZGazdmR2p0Q0xEZzU0OXhOTXVEc2ljeU9oM3pDakNueDFzTnJ3c2VEaklUdFVRSE9IdXVSYVpEUy16?oc=5)
 
