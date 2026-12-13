@@ -53,16 +53,6 @@ Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMihwFBVV95cUxNS2RG
 
 ---
 
-### [New Oral Pill for Hair Loss From Veradermics](https://news.google.com/rss/articles/CBMibEFVX3lxTE51Yk9fS1htNl83Ti1PSjZiVDF2Yms1NG5jTTdGTUJ3QldEZ1JwZWhNMWFRdEVYQTFtci05QjFmVVQxbHdteUZzNXZ0NGFrdEdBZmJDZFJGYnhSVjhGNHpGZW9wSFl1endMM0xNSw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Reporteri.net](https://news.google.com/rss/articles/CBMibEFVX3lxTE51Yk9fS1htNl83Ti1PSjZiVDF2Yms1NG5jTTdGTUJ3QldEZ1JwZWhNMWFRdEVYQTFtci05QjFmVVQxbHdteUZzNXZ0NGFrdEdBZmJDZFJGYnhSVjhGNHpGZW9wSFl1endMM0xNSw?oc=5)
-
----
-
 ### [Strabane woman raises £1,000 for alopecia awareness - We Are Tyrone](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMTBfTFRHS3JWYWc1SHctSUt1TktZS2dNeW5uSHhEaDBibklMTklTdTktQ1RIcndmc0NFX0xrX0NYUFlycEs5WnlGcXRpd01KUlctM2JUOGY1eW9sRkxMNDV1cndPSUZMTVRZTGppaEM1cGxGMHc1M1ZhM0E4TVVZZGJhWlpueDFoMmUySmhlVkZRLUE?oc=5)
 
 2026-12-12 <span class="news-indication-tag">alopecia</span>
@@ -70,6 +60,16 @@ Source: [Reporteri.net](https://news.google.com/rss/articles/CBMibEFVX3lxTE51Yk9
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [We Are Tyrone](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMTBfTFRHS3JWYWc1SHctSUt1TktZS2dNeW5uSHhEaDBibklMTklTdTktQ1RIcndmc0NFX0xrX0NYUFlycEs5WnlGcXRpd01KUlctM2JUOGY1eW9sRkxMNDV1cndPSUZMTVRZTGppaEM1cGxGMHc1M1ZhM0E4TVVZZGJhWlpueDFoMmUySmhlVkZRLUE?oc=5)
+
+---
+
+### [New Oral Pill for Hair Loss From Veradermics](https://news.google.com/rss/articles/CBMibEFVX3lxTE51Yk9fS1htNl83Ti1PSjZiVDF2Yms1NG5jTTdGTUJ3QldEZ1JwZWhNMWFRdEVYQTFtci05QjFmVVQxbHdteUZzNXZ0NGFrdEdBZmJDZFJGYnhSVjhGNHpGZW9wSFl1endMM0xNSw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Reporteri.net](https://news.google.com/rss/articles/CBMibEFVX3lxTE51Yk9fS1htNl83Ti1PSjZiVDF2Yms1NG5jTTdGTUJ3QldEZ1JwZWhNMWFRdEVYQTFtci05QjFmVVQxbHdteUZzNXZ0NGFrdEdBZmJDZFJGYnhSVjhGNHpGZW9wSFl1endMM0xNSw?oc=5)
 
 ---
 

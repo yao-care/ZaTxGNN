@@ -74,6 +74,16 @@ Source: [Minnesota Sports Fan](https://news.google.com/rss/articles/CBMinwFBVV95
 
 ---
 
+### [JJ McCarthy Blames ADHD for Insane Behavior, Maturity Issues with Vikings - Yahoo Sports](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaUlBUTliY0VGenZRZkZOVno4ZVRfelpVb1ZJbXZ1NXB5dWw3X1k2c0gxU09iUm9vLWd2XzNCcmFiUzhWZ2ktbm02bEpPem5rMC1BT1Y2aE1RbVNWeTZVMzhfdVRzVVRSSEZTcEU5cTZjakRLTEI3RnZDWE5MeHphZnNVM0hQZGFRemZZ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaUlBUTliY0VGenZRZkZOVno4ZVRfelpVb1ZJbXZ1NXB5dWw3X1k2c0gxU09iUm9vLWd2XzNCcmFiUzhWZ2ktbm02bEpPem5rMC1BT1Y2aE1RbVNWeTZVMzhfdVRzVVRSSEZTcEU5cTZjakRLTEI3RnZDWE5MeHphZnNVM0hQZGFRemZZ?oc=5)
+
+---
+
 ### [Journal Club: Noninvasive brain stimulation might be useful for treating ADHD - Contemporary Pediatrics](https://news.google.com/rss/articles/CBMivAFBVV95cUxNSGJnb2JJYkJRTDk3YlZHY3ZsWkJYbUs4QkpmSXB5eHBDR2dIRmV6blAzUnNyeFZ3ektEZko1azF1dTdlU0RiWEU4amlpeDV2ZVd6cUxuMjVUTFJWdG5PcThwcEJRcnFtNmZqRkVRX3lzR0thVWREZlZ6ODA2RWc4YWNGUGFQYno4VW4waW1ydUtaRkJ3c19zRnhGdW55UWNUM2dTSXprTTMwMUJhMzhERk9qN1RLUnJPdm9hWg?oc=5)
 
 2026-12-11 <span class="news-indication-tag">ADHD</span>
@@ -151,6 +161,16 @@ Source: [www.marketscreener.com](https://news.google.com/rss/articles/CBMi5gFBVV
 <span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
 
 Source: [SSBCrack](https://news.google.com/rss/articles/CBMipwFBVV95cUxPc2hfYzMxSHN2R0VCUkYwNmpGU3FYc3NId1l5TTE4RUVtYmFLYk0tRUlaTG9vbHhJZlJzUDVzVkQ5QzNYT2JqYmJzZWx4UERFWUk3WGtKa20xeVU3WWprdG5GVnlZTTU0eXJBWDFoNGtjdVpYbTAzQ0prOF96SC1zdmdONjdYQ0FsWVU2aE8tMWV6YU1rV1VyZU82T1BMYkFrMDJpY0RvTQ?oc=5)
+
+---
+
+### [EEG spectral decoupling alters ADHD findings; individual classification stays weak](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdXQwb1NLUjlHZzhNcXVGaDFRakZ0Sl9pTndfZjN1NTlfbDNjV2hxY0xRR1BmRUhRU1hRdVVtTDY2YmZtR2lWdHd3dy1OLTVHdWdxYWthbWc2MjZRZzRwVS1ac0RLR096amFPYTJaTWhiQ3IzS1lLcTlSY0VuU1dQbExrU2lldTZ4U3pIc2FSa2VnMlRCUG9mM1B3R01faWg1cGMyX1dfclhXQQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdXQwb1NLUjlHZzhNcXVGaDFRakZ0Sl9pTndfZjN1NTlfbDNjV2hxY0xRR1BmRUhRU1hRdVVtTDY2YmZtR2lWdHd3dy1OLTVHdWdxYWthbWc2MjZRZzRwVS1ac0RLR096amFPYTJaTWhiQ3IzS1lLcTlSY0VuU1dQbExrU2lldTZ4U3pIc2FSa2VnMlRCUG9mM1B3R01faWg1cGMyX1dfclhXQQ?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [inkl](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjF2R0QxLWhN
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [NPR](https://news.google.com/rss/articles/CBMisgFBVV95cUxNZEVmRVhPOV9UdDNOU3hETWJNckluUE90VjFZQWp1aDB6OURJalhNOFNWb3hENGZrTjZ0cDJicDJFUXMzajZLQ0UybEFma2o5bVRWcEZVbktHX0lWVTYxbkd3djdsdUVWNlYySWJFTms0UUktYzIycmktVWZFZ2g2cGNHN1R0ZGFrTXFva3hjaEhGZXpEeE45NXZoWU5jbXpvek5sMW5yTGhDWVdFLWJkRGl3?oc=5) · [Central Florida Public Media](https://news.google.com/rss/articles/CBMipgFBVV95cUxNV0tWR2R4c0FtQ1ZsRGsxWDZHd2lidzRRc0czLWNqYlJOb053NnpJUDlmd1JXdC1HQUhUdlJHc2lpMTRXUGZKb3ZGWUxQc1diTExXWkRiaTlUelRHdlF4SEhNWi0zNG1rODJKZG05WTd6ci1mOWp1M2xUVkFVNG1mdEJkLTJ6RW1uazJRVlBtVzdDcl9fSHNNTmZBQ2RZZU9rOWh2LVB3?oc=5)
-
----
-
-### [ADHD signs women overlook for years and what actually helps - Rolling Out](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGZIM1JzX3dxMGp2VUNsclZ5Wnlodkk4SnpBYWVwdklGSnc5NS1qbUdvY1dxd1BCYmU3anp6Rk0teEdZdW9FbWhXTTdrZGtjQjdza3RqVTE1S3NtSW5hcHJMenVOMjM4bkpJRmZ1bU1VMzl0cHpIQWtDcFN5YXZyVw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Rolling Out](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGZIM1JzX3dxMGp2VUNsclZ5Wnlodkk4SnpBYWVwdklGSnc5NS1qbUdvY1dxd1BCYmU3anp6Rk0teEdZdW9FbWhXTTdrZGtjQjdza3RqVTE1S3NtSW5hcHJMenVOMjM4bkpJRmZ1bU1VMzl0cHpIQWtDcFN5YXZyVw?oc=5)
-
----
-
-### [Questlove Felt Like the “Black Sheep” Before Autism and ADHD Testing - Black Doctor](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVVJZUEc0Q1gyZTdRdEVaRnRSZzFDQnc2aHJ1QVl6Ni12YU1UdUFtNTBvM3NMMWNULXpUNXNXVDBSd25nUTY0Ui1QTDBLY050eFJRMFM4OXZCaTMxb2gxa0RfNW50ODd4SFNobFVNNGdhT3JnVl9OcHItWGlVRzlWd29HamVVU0tzd1FUalo0RWRqZmUxeGc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Black Doctor](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVVJZUEc0Q1gyZTdRdEVaRnRSZzFDQnc2aHJ1QVl6Ni12YU1UdUFtNTBvM3NMMWNULXpUNXNXVDBSd25nUTY0Ui1QTDBLY050eFJRMFM4OXZCaTMxb2gxa0RfNW50ODd4SFNobFVNNGdhT3JnVl9OcHItWGlVRzlWd29HamVVU0tzd1FUalo0RWRqZmUxeGc?oc=5)
 
 ---
 

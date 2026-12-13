@@ -3,7 +3,7 @@ layout: default
 title: "blood cancer (hematopoietic and lymphoid system neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 21 articles, 1 related drugs."
+description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 23 articles, 1 related drugs."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
 last_modified_at: 2026-12-13
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (hematopoietic and lymphoid system neoplasm)?">
-<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
+<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (21)
+## Related News (23)
+
+### [Fecal microbiota capsules may cut risk of complications in blood cancer treatment](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZGRaVzFNWXM5dG9yX29HZ0g3VklranJxZjdvRG5TdkRTZUpVcnA2azE0MnFpdTdET0w4TmQySGdNV2d5ZUNYOU5YcC1ZVGFNNFpBcTgtRVotbDdOaDY3VWJCZTZaQ2pUdDZweVdpVnRTWWREaS1Bc0lHWVlYX1RvWXJRWXU2NGRDOExUemV4eFN6dmdfTUVJUXdtYW5JV0JTNGc?oc=5)
+
+2026-12-13
+
+Source: [STAT](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZGRaVzFNWXM5dG9yX29HZ0g3VklranJxZjdvRG5TdkRTZUpVcnA2azE0MnFpdTdET0w4TmQySGdNV2d5ZUNYOU5YcC1ZVGFNNFpBcTgtRVotbDdOaDY3VWJCZTZaQ2pUdDZweVdpVnRTWWREaS1Bc0lHWVlYX1RvWXJRWXU2NGRDOExUemV4eFN6dmdfTUVJUXdtYW5JV0JTNGc?oc=5)
+
+---
+
+### [Glenmark's IGI, AbbVie eye Phase III trials after blood cancer drug success - Business Standard](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaTdESFJadUtoRjJySmVjY0dPZFYxeE05cHdUeE1RdmlLelh6NFBUdDNvdk55ZzBpVUdJLTFUSEQ4Ym9FRkxlREF4LU1CNlc5QVlBeE5zcEU1V2FVOGE0RlVtWERSaTZRUm91WUhZdWdlQ3lHdk5NTU9ocENWMlhxUXM4SXFySDN1blRsNE4tNWhZaWlkNDNaWHFEMmZmWEh5U0JIVFI4Wk0yNzJvaHZnajkxakJZdzhER3B5ODhqbmVlYVRqbGZ5WjlzOUx4UmYwRE1j0gHYAUFVX3lxTE5pMWRidkN6SGhYRm1OQ19tWXFiMldkY3BMQkNORGNRbmplWUh0dUxGVmlHaWk3NEY2SDROYURuNWRGRU53bUJ3Rnk4WFotUmxZWjlyR2ZKby10S21xUTFMNjhMb3BFSnQ4RVBnazBnVVNtUFRxQTRCUmtoT0ZVajFkX25qV1llWjhsenQ2cDZvclN0bjRLOWxCdDhYUTFzWkh0TElVRFJKb2xxTTZSUFBEM1RwRDZJRHZkaXppSG1CTW9UZHVmdWJTNHhib1pGZ3VseUJ1S24zbg?oc=5)
+
+2026-12-13
+
+Source: [Business Standard](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaTdESFJadUtoRjJySmVjY0dPZFYxeE05cHdUeE1RdmlLelh6NFBUdDNvdk55ZzBpVUdJLTFUSEQ4Ym9FRkxlREF4LU1CNlc5QVlBeE5zcEU1V2FVOGE0RlVtWERSaTZRUm91WUhZdWdlQ3lHdk5NTU9ocENWMlhxUXM4SXFySDN1blRsNE4tNWhZaWlkNDNaWHFEMmZmWEh5U0JIVFI4Wk0yNzJvaHZnajkxakJZdzhER3B5ODhqbmVlYVRqbGZ5WjlzOUx4UmYwRE1j0gHYAUFVX3lxTE5pMWRidkN6SGhYRm1OQ19tWXFiMldkY3BMQkNORGNRbmplWUh0dUxGVmlHaWk3NEY2SDROYURuNWRGRU53bUJ3Rnk4WFotUmxZWjlyR2ZKby10S21xUTFMNjhMb3BFSnQ4RVBnazBnVVNtUFRxQTRCUmtoT0ZVajFkX25qV1llWjhsenQ2cDZvclN0bjRLOWxCdDhYUTFzWkh0TElVRFJKb2xxTTZSUFBEM1RwRDZJRHZkaXppSG1CTW9UZHVmdWJTNHhib1pGZ3VseUJ1S24zbg?oc=5)
+
+---
 
 ### [Agent Orange exposure linked to 30% higher odds of blood cancer in Vietnam veterans - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxPckE0VWRTakdTa21CMjBfYk5ISmlULVNlTkpFa2tHb3BQcE4yWlZwVk1qb0tTRWFic0FVMDU0NTlfZVVYM2FIenBFenJCSkNFTzFDajJWZm5yck9zOExWOGtRcE1TakRGZTA3Wm45OXhwT2RNeXkzc3RCVHM3cUNWYUpMMFBqQQ?oc=5)
 
@@ -64,11 +80,11 @@ Source: [Cure Today](https://news.google.com/rss/articles/CBMingFBVV95cUxOTEpqVS
 
 ---
 
-### [J&J blood cancer drug combo shrank cancer in all patients in small study](https://news.google.com/rss/articles/CBMiogFBVV95cUxQWThXOW04Ml9ybEhhYWVHcDVKdHpIWmdHNXlZVXVhcDRuLVY4X2tidkljVnZlcTV4d1ZwU3RNNFNsVElNanl1Smx0czlyQ2RZeExpcUZiZ0NrVVZwREl2UldqLVpRT0ZhTjRCVVlXS2JkOXFycU5VcUViSkRJeGZZRGZoUTJGTmJDSGZwcW5rdV9KR1FFWHJjZENCT1BDMGVsSWc?oc=5)
+### [J&J blood cancer drug combo shrank cancer in all patients in small study - SRN News](https://news.google.com/rss/articles/CBMilwFBVV95cUxNR2FSYXY0Y0I3NktlNE9YSmxRU2lmb2tOd3VRSmtRUi1VUXdaQWFoT3daeE51TXBxVFRKdFZmeHd0N0piUXlRQVpSSjlXTGRCd2RXSXZINmYyd1BFdDFvT0hzWEtVUmlZb2RJcTRnc0pIcG9GSHBqY29yaWhBU1NtRFp1WmJRclJfeWRoZlZCdHJwVEhBSTU4?oc=5)
 
 2026-12-12
 
-Source: [WHTC](https://news.google.com/rss/articles/CBMiogFBVV95cUxQWThXOW04Ml9ybEhhYWVHcDVKdHpIWmdHNXlZVXVhcDRuLVY4X2tidkljVnZlcTV4d1ZwU3RNNFNsVElNanl1Smx0czlyQ2RZeExpcUZiZ0NrVVZwREl2UldqLVpRT0ZhTjRCVVlXS2JkOXFycU5VcUViSkRJeGZZRGZoUTJGTmJDSGZwcW5rdV9KR1FFWHJjZENCT1BDMGVsSWc?oc=5) · [Reuters](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTWItaE1nWFNLMkt4NENwWlZIdkJXUGxicjZxTElLajdjZElYVDZHTm5aZkRuSHVhenpTTUtCcEF5cFR6QjFsT25yVGQwWkhBSDRBWEZTbmxSNmZEQ2lrM3AyYzdDLW1QZ0RNemFUVmlldmdudzZYZS01ZEZvTnZTSWdJYlRMMTVvUDFtQ0Q5RUxzcmw4SGFRRmxFUEdFOVBQanVwQTVidnhrXy1USEt3cXZwdUZ3OW12Z3MzNlg3b1Fkc253TGstZWYydWtudTExaVU4?oc=5)
+Source: [SRN News](https://news.google.com/rss/articles/CBMilwFBVV95cUxNR2FSYXY0Y0I3NktlNE9YSmxRU2lmb2tOd3VRSmtRUi1VUXdaQWFoT3daeE51TXBxVFRKdFZmeHd0N0piUXlRQVpSSjlXTGRCd2RXSXZINmYyd1BFdDFvT0hzWEtVUmlZb2RJcTRnc0pIcG9GSHBqY29yaWhBU1NtRFp1WmJRclJfeWRoZlZCdHJwVEhBSTU4?oc=5) · [Reuters](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTWItaE1nWFNLMkt4NENwWlZIdkJXUGxicjZxTElLajdjZElYVDZHTm5aZkRuSHVhenpTTUtCcEF5cFR6QjFsT25yVGQwWkhBSDRBWEZTbmxSNmZEQ2lrM3AyYzdDLW1QZ0RNemFUVmlldmdudzZYZS01ZEZvTnZTSWdJYlRMMTVvUDFtQ0Q5RUxzcmw4SGFRRmxFUEdFOVBQanVwQTVidnhrXy1USEt3cXZwdUZ3OW12Z3MzNlg3b1Fkc253TGstZWYydWtudTExaVU4?oc=5)
 
 ---
 

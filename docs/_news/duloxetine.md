@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 
 ## Related News (50)
 
+### [1 In 4 Young Americans Have Been Diagnosed With Anxiety - SRN News](https://news.google.com/rss/articles/CBMiggFBVV95cUxQejl3U0JIV2VqYzdSUXJ6ZktZbmhXY3lQamhEZHRIaFhXYTdlQ0l2enByNjJqZmllMUlqQndzQVlTNjJCNGxfRm8xSXl2QlQyOTE2ZE5hd20wVDVDZHhxekppZHZ0ZVQ1NHpMREhCLTVna2Q0UUNWOG0tQ2xrVjVtMXVn?oc=5)
+
+2026-12-12 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [SRN News](https://news.google.com/rss/articles/CBMiggFBVV95cUxQejl3U0JIV2VqYzdSUXJ6ZktZbmhXY3lQamhEZHRIaFhXYTdlQ0l2enByNjJqZmllMUlqQndzQVlTNjJCNGxfRm8xSXl2QlQyOTE2ZE5hd20wVDVDZHhxekppZHZ0ZVQ1NHpMREhCLTVna2Q0UUNWOG0tQ2xrVjVtMXVn?oc=5)
+
+---
+
+### [Gotye Sues Doechii Over Anxiety Sample And Unpaid Royalties](https://news.google.com/rss/articles/CBMie0FVX3lxTFBFY0NYVHkyUnpOWm02c1FybmFGSVNDVG8tc1hDUlNSdks3TXl1eEh6SkE4QlVUbk9hZzZObnU2RWxaa1JJYmg5Nko2dmZCNEdaLVVRclMtc05UZDBaTGJDWkc5LTdsQ3lQWHo3N01qckVERVVCZUREQVBjTQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Noise11](https://news.google.com/rss/articles/CBMie0FVX3lxTFBFY0NYVHkyUnpOWm02c1FybmFGSVNDVG8tc1hDUlNSdks3TXl1eEh6SkE4QlVUbk9hZzZObnU2RWxaa1JJYmg5Nko2dmZCNEdaLVVRclMtc05UZDBaTGJDWkc5LTdsQ3lQWHo3N01qckVERVVCZUREQVBjTQ?oc=5)
+
+---
+
 ### [Gotye Hits Doechii With A $10 Million Lawsuit Over “Anxiety” - Capital FM Africa](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLXNvXzhTVWVfOW1iWnFGVTA0LV9ORVgwVDVST2VHbWduMGVDOVpzdUJ6RXgyd0daZzZJUnhFdTY3T0JWYjNWUnBKQm8tbFJTWEhXM1VGeHBVM2Y4RktYU1NON2xOUUZyRDFiUHROOFNUMVZpVXZ2NGJVN2VWbEg2V2VhaW1EUmdTYlA0?oc=5)
 
 2026-12-12 <span class="news-indication-tag">anxiety</span>
@@ -51,6 +71,16 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Capital FM Africa](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLXNvXzhTVWVfOW1iWnFGVTA0LV9ORVgwVDVST2VHbWduMGVDOVpzdUJ6RXgyd0daZzZJUnhFdTY3T0JWYjNWUnBKQm8tbFJTWEhXM1VGeHBVM2Y4RktYU1NON2xOUUZyRDFiUHROOFNUMVZpVXZ2NGJVN2VWbEg2V2VhaW1EUmdTYlA0?oc=5)
+
+---
+
+### [Magnesium supplements promise better sleep and less anxiety, but the evidence doesn't match the hype](https://news.google.com/rss/articles/CBMihwFBVV95cUxQWWIxLUxsRmlCbTJnRFhuS0V6Z0gyV0p0WFlLN0tYM1l6Q3YyQVNLMXp1UTRaSE03eXQ0aGxBTnlvUEtCR3pQd1BRN19FUm8tN1k3RWpONlVjeTlGMEZnVjNGRlYzRHpPaERPMFBoLUFzZ2Jtay1JajhxdTc1NjAzQXUwc2tLMzA?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Magnesium</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [WBAL-TV](https://news.google.com/rss/articles/CBMihwFBVV95cUxQWWIxLUxsRmlCbTJnRFhuS0V6Z0gyV0p0WFlLN0tYM1l6Q3YyQVNLMXp1UTRaSE03eXQ0aGxBTnlvUEtCR3pQd1BRN19FUm8tN1k3RWpONlVjeTlGMEZnVjNGRlYzRHpPaERPMFBoLUFzZ2Jtay1JajhxdTc1NjAzQXUwc2tLMzA?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [Anadolu Ajansı](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Passionate In Marketing](https://news.google.com/rss/articles/CBMiywFBVV95cUxQUWlwbUlDcW50ZnFTLXJjWkhTSVZ0Ym5ISEhUUVhRanpPdHFaU2lHV1pzU2xmeHNpR25Hamlzb0xKMTloYnpiZUFaUU9MUlRUOTNweFB5YmFfbVBUS3NNdUFRZFpTNUY2V1diSlZYZS1sV2tBal9na210ODM4LTZSazF2Q3A1ZlJtdGg0VUVraWlKLWxLOFdOVmRMUVBkZU1LTnVjSzU4ODFJelRlaUtnSm00YmdtN010OHdBSEdEa0VGWVRyRmxhdHlQWQ?oc=5)
-
----
-
-### [Crisis anxiety fuels supermarket boom](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSTZrMWdrakpTNWRuYURzem9relotV0IxLVBaQ2J1dHE1NWNNSS0tQ3FTOGJkdDZQODkxNWZ1cmE5WGItWERLcm1YRWhPdGd4S3lXd0pQM3RwclBqcG5tZ0dremdVMmdJTWpqWGNScjQycnA5OWNUUG5lZ3dmU0p6Q3BEMkp6cjQwQWRv?oc=5)
-
-2026-12-04 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [eKathimerini.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSTZrMWdrakpTNWRuYURzem9relotV0IxLVBaQ2J1dHE1NWNNSS0tQ3FTOGJkdDZQODkxNWZ1cmE5WGItWERLcm1YRWhPdGd4S3lXd0pQM3RwclBqcG5tZ0dremdVMmdJTWpqWGNScjQycnA5OWNUUG5lZ3dmU0p6Q3BEMkp6cjQwQWRv?oc=5)
-
----
-
-### [Prince Harry uses it for anxiety, Miley Cyrus said it saved her life. What is EMDR? - Yahoo News Canada](https://news.google.com/rss/articles/CBMifEFVX3lxTE91dXJHbm4wdTcyYUdCd0psV1BabjgzUXBKMVFBN1I1eWNpWWR1NGJmSndIdS02M2RFQTh3SkVoYW1OdUJJQTh1WmtyVkdSR1pDY0paaml3ZDRuNzhDNkRNcGdxQjhQWFdvcWc5THR4TVJ1eVV1bG92b3U2N28?oc=5)
-
-2026-12-04 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Yahoo News Canada](https://news.google.com/rss/articles/CBMifEFVX3lxTE91dXJHbm4wdTcyYUdCd0psV1BabjgzUXBKMVFBN1I1eWNpWWR1NGJmSndIdS02M2RFQTh3SkVoYW1OdUJJQTh1WmtyVkdSR1pDY0paaml3ZDRuNzhDNkRNcGdxQjhQWFdvcWc5THR4TVJ1eVV1bG92b3U2N28?oc=5)
-
----
-
-### [Treating anxiety and OCD in neurodivergent youth: What individualized care looks like](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQkU5VnZ4azhtUVVVeGNSMU00X3dreXN4alhzNWw3UDNqeTVLMWxqZzBoRkZPdHNPaTRZeWEwMThPLVAwZF82MnUtV1JwdkwyNUFQbGxEWDFmUWRwU1NwTUNvb3YyVGplN0FPcTlNdDliZjY4b2VOMktMV2NEcUNsU241TEV0R0NYY3JWSlVuYjhBTlMwMDFYeXNEdF8wTHA1bkZjSHhkLVJfN3Rqbnc3V2NWSjdONWlRdllSaTdsYnUzMTJSdGpGTGxlV3BuakhT?oc=5)
-
-2026-12-04 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [KVIA](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQkU5VnZ4azhtUVVVeGNSMU00X3dreXN4alhzNWw3UDNqeTVLMWxqZzBoRkZPdHNPaTRZeWEwMThPLVAwZF82MnUtV1JwdkwyNUFQbGxEWDFmUWRwU1NwTUNvb3YyVGplN0FPcTlNdDliZjY4b2VOMktMV2NEcUNsU241TEV0R0NYY3JWSlVuYjhBTlMwMDFYeXNEdF8wTHA1bkZjSHhkLVJfN3Rqbnc3V2NWSjdONWlRdllSaTdsYnUzMTJSdGpGTGxlV3BuakhT?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "angioedema News"
 parent: Health News
 nav_exclude: true
-description: "Health news about angioedema. 14 articles, 1 related drugs."
+description: "Health news about angioedema. 15 articles, 1 related drugs."
 permalink: /news/angioedema/
 last_modified_at: 2026-12-13
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about angioedema?">
-<strong>angioedema</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<strong>angioedema</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “angioedema” and list
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
 
 ### [Hereditary Angioedema Market Analysis Report Providing Insights on Growth, Segmentation, and Key Players - EIN Presswire](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVGVINUxzTDN6Z1V3UVdkX0RyYmhQbzRPTTlNMlRnVzN4VEVpM2tYUUxpRlhXR0lYVTd0VFBjY0ZQbkwwcDVEZVRLdWE3bE8xR2tKckNfU1ZvRy1FZzhfYjFNS1cyaXp0RDBjU1pQend0RTFhOTZIOGJBUkkydktaUUtkVkRGTC1uODFQYUxxWC10NWFMb1pVeHA4dmdlc1daekNCSm11SWhBMVkxZnlfYm9OYlpidzY1RGtQdnYwYURqeVlsVUVfS3VnOUJXWW5wSVk0RW9iMGNDZnlDZGd1ZHhHbw?oc=5)
 
@@ -61,6 +61,14 @@ Source: [EIN News](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOHFzTTB5
 2026-12-08
 
 Source: [Angioedema News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVzhmd25tOENBbG8zM2ZDQmZ0NWNXU0tna2JDTG82OVBXS1dYUGJYNWlQSEVPTmxaMEFqeUF3aU1vTEJVdjhZa1g3c0dmXzNETjNVTlFwbkQ4WVFFQlMyS0ZWUElYbEtnNW1uOVgxaE1zYVlkVUJpc1NCNHpuZFE3cnpiUU5TVXBGU2RhUlYyRGdVWjhycWlOMmpTOC04SGM?oc=5)
+
+---
+
+### [COVID-19 vaccine safe for adults with HAE, study shows - Angioedema News](https://news.google.com/rss/articles/CBMigwFBVV95cUxNeUZSdmpFUlE3UWhTY294NVlPOS1UTzdpcDdDdklXNWlqNkdfV2JvZ3FpQTBBZzVJazVrSTFYVWdVM3NadGtxXzl5TzVrd3lYVWVGd3ZkSzFuMFJuZngtQUF3dlZTY1loaVlXbFV0ZFdDUnBPUC1MdW5YbGxWRmYwMS1OMA?oc=5)
+
+2026-12-07
+
+Source: [Angioedema News](https://news.google.com/rss/articles/CBMigwFBVV95cUxNeUZSdmpFUlE3UWhTY294NVlPOS1UTzdpcDdDdklXNWlqNkdfV2JvZ3FpQTBBZzVJazVrSTFYVWdVM3NadGtxXzl5TzVrd3lYVWVGd3ZkSzFuMFJuZngtQUF3dlZTY1loaVlXbFV0ZFdDUnBPUC1MdW5YbGxWRmYwMS1OMA?oc=5)
 
 ---
 
