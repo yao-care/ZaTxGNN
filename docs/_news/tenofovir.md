@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Tenofovir?">
-<strong>Tenofovir</strong> currently has <strong>20 news articles</strong>, with 3 predicted indications.
+<strong>Tenofovir</strong> currently has <strong>21 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Tenofovir with the latest he
 <p><a href="{{ '/drugs/tenofovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
 
 ### [Hepatitis B in New York: reported cases down by 16% - De Último Minuto](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWnVsbGRBTnpEOXE3c3lCZ0NfMmd4VWd5T1VBdjRQUzl0NWhlRjJyTVdHZ2YyYUdHNzdwUGU5X05WWDg0c0lUZEpPaURNU0otYk91dlBLVXZkQTBQVmlSMVpCN3YzRV9OclFEdzFlZ0FBSG1nUHBXYi1JRjBXdE9zWkk0MEM0ZFNmR1NJRzNOZlZwcVBBZUhqVVJIVQ?oc=5)
 
@@ -64,6 +64,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxNd
 <span class="news-basis">Link: “hepatitis b” → original (approved) indication</span>
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMilAFBVV95cUxQMk9iWG51RmdBWFJqb0RTRUJsdGxMbzhTVGNiX0JFUk9zbzZHazlFOUxiRjVXWHczODUxNS15SkdKOU03S0hGcXVfbnl2c1ZnVENWX3VEb252LTFlbHl6LW9Nd2lONjVySlpUd21mQkhxNk5nMmJydXZDeXd0R21NWXRJYWkxSGxteEZGcUtKc0dNbXVj?oc=5)
+
+---
+
+### [NYC sees first decline in chronic hepatitis B cases in five years: report](https://news.google.com/rss/articles/CBMijAFBVV95cUxQOHR5LVpPX2QxUm9jSkRDRUJ5YVJtdzhoZkk3TXA1cDRmeWNIaHZJN3JxX0dpZnlLcFdJaGxFU0U1eTB1bTFKQjIzMnV5Yk04NG5sUXQ0ZWRCTTY3R0dQN0pYWVVaR042V1dUV1J2M0hJbUtpR25xdzNBbGtxaThnM3dvZVlpcnBRWUdRdg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">hepatitis b</span>
+
+<span class="news-basis">Link: “hepatitis b” → original (approved) indication</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMijAFBVV95cUxQOHR5LVpPX2QxUm9jSkRDRUJ5YVJtdzhoZkk3TXA1cDRmeWNIaHZJN3JxX0dpZnlLcFdJaGxFU0U1eTB1bTFKQjIzMnV5Yk04NG5sUXQ0ZWRCTTY3R0dQN0pYWVVaR042V1dUV1J2M0hJbUtpR25xdzNBbGtxaThnM3dvZVlpcnBRWUdRdg?oc=5)
 
 ---
 

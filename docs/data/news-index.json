@@ -1,7 +1,1403 @@
 {
-  "generated": "2026-12-13T13:55:14.065806+00:00",
-  "count": 995,
+  "generated": "2026-12-13T14:35:03.772228+00:00",
+  "count": 1017,
   "news": [
+    {
+      "id": "8f1c6cf1b02f",
+      "title": "Late Pulmonary Recurrence of Endometrial Cancer Mimicking Septic Pulmonary Emboli: A Case Report",
+      "published": "2026-12-13T13:23:07+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSDZjU2R4SDRZaTRXNnVKcE5RMDlUWlFXaTBMSXR3QnZCVUxQcC1SSTFnN282eWhGcDVCZ0ZabDIxNkUtMzkwSjJwN012VzIwMmJqeWNvakp3QkV0WEpjWmxmWWt4NDJNZFcwdXpJdW15LVFmU1BocGJrVjRsOEVlWERvMHdqQnpSWktELXJTdVMtSUVIMUtzak5aMXhPT2ZNNDY0QllVcXFvclBrcmRXdFFWbU1GT0hBQ2ZjQWVyNXFaaG5reFlIc2x3YUJBS0k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abf71ca5f1ff",
+      "title": "Establishing and operating cancer registries: Resource-adapted guidelines for the context of WHO South-East Asia Region - World Health Organization (WHO)",
+      "published": "2026-12-13T12:20:49+00:00",
+      "sources": [
+        {
+          "name": "World Health Organization (WHO)",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPWUR6ckctbVBDUkVpZUozbV90WlNjR3Q1VkhTMUduWWRIeGJvZFpCNDlRRWtnejljRjVvcll6ZzlMR25ITmxrSFYtVmtrZ0IxRmxMZkxWNUp4M01NN0VGMEduSUE4dENxcDJDYk4zQWRYdnJoVFNkeFFvbzlFRmlnQWVYRHcxMkdmdkdVOEs4eGVYYmtTX0oxaE9MT0E5LU01MWhENUlSRVdKMTBWSkZrRGpWRmZDQ1BiUzZJTTlidjhRNjJ0NGFRdnZ2UDZWb3g2NHc4TTJLWDJGOVN4cS1JWWE2YVZ4dnJ5VFJVTTRiWUNTeEgwVFhOR1hYdnRHZi1uOFNoWHNIRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "23cce4810b17",
+      "title": "Veteran journalist-turned-priest Jo Mangaliso Mdhlela dies after cancer battle - Johannesburg Sunday World",
+      "published": "2026-12-13T12:20:27+00:00",
+      "sources": [
+        {
+          "name": "Johannesburg Sunday World",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZDlia0loUHI4X25mbUE1elFPUzl3X2s5dzVvY0Y5cExEV21oN1dDT0xKSWNTN2VZTzdDdWEwa2Y0UXJ2WDNMUVVTVk9MT0c0UnJnZTNNVmluUmVEUHFYMUs4ZFBibW5YWTRIUjRtaHpOSVlDY2V0WndmUmxrQU5vXzdSc1B4UVpubDNVY01VeTgwS09nLURZVnphUUVobDNyTVZvRms2TFdkeG42bDNN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2da110c4f955",
+      "title": "When Cortisol Signals Cancer: Cushing's Syndrome Due to Adrenocortical Carcinoma",
+      "published": "2026-12-13T10:31:37+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWEprRm1qSmJucXFhZUFtaVFJYktUSzZpa3d2SHdoWE83MXJlVWhwSnRyR01ramtvaUFVMGkwcWduQ3hlWWU5RnkzSTNQVGJTbGhsdmpkMkJDcmVIdE5XMGxtUnp5OVY4V1RLeWJteVV2SjZqbURfZDFyTFE1T25hcndIZ1RGWWl2akd2d0hEaDBqUGZFc2xmUjVCQmZqUWh6N19kWGZOQUQ0RjZGTlNNbW9ReWQ0TDZs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ea831b457c23",
+      "title": "Metachronous Occurrence of Invasive Ductal Breast Carcinoma Followed by Papillary Thyroid Carcinoma: A Case Report",
+      "published": "2026-12-13T09:12:58+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZXFWN1ZPOUJybzVicHNGNThSYnpaZVJSOUUwTHpjcDJQTUx4cnUwVjB4SDlHQldqOEZkTXE0NWRQT0VtZmdVOExleVZBRkt1SlNVcndidFZ1UUVvZG9iYS1qdDhuNF9md2ZkazNpYU1qR3A4MXptS3Y4ejdiVUhfTVpmc0tKeEx4bTIxVlBLNmlJLUtBaUo4MS0wQXMzSjZfN1c2ODBOZmNPMWFMeW9ILWlvVl9lTkkwbDNfYm8wb2pqYTVvbFhWWjM4NEF1eGdpUDZyWWJtUWNNNDBpV0tCOUZWUUxwQXFuT2dTXzZSV3hnU3JSYVM5M3l0MHowaEwx?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "carcinoma",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "47c4140333fb",
+      "title": "Breast cancer: MRI shows which patients can skip radiotherapy after surgery",
+      "published": "2026-12-13T07:07:55+00:00",
+      "sources": [
+        {
+          "name": "healthcare-in-europe.com",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR0JmanhVTEpqR2FvdmVVeF9WTC1mMjVmbFY2NThIdWh6UnBnTzBQQmtOaFBHZzlPNmVDaHRkeFM0ZnNuTzRVVElJZ1UydjFmVnBENEVPdUxFQ1pWTXVyVExsQjc4TERiR2MxaVNhRFZKMzhBaFl0WS1iSEFrVFJHcWFYRjJDb01EbTh0YmI4TGJBY1BTN3V6a2dLVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03d64ed283fe",
+      "title": "As the Guardian’s advice columnist I know words can heal – and harm. Why didn’t the doctor who told me I had breast cancer? - The Guardian",
+      "published": "2026-12-13T06:00:00+00:00",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQmwzMkk1U3NsSEc2MVVua0IwTFJfb25yTE5JYzJ1djdiOHJYWWxHSE1oeFh3LU04bmRWOHVxdVB2WGJmOEFpOUpiM2w0Y3E1S1JDeGxNOWsyOHpqLV9mQWlTby1sUjBWTzJXc0FOcldMNUhiWmFaQXpNa1RhVmJTVFExNEo0cF9DTVMyZWdwZHJwc3h6RWdLUGFXWkJqYkh0ZW02bXY2eWFNaW5vOWV0OEFWQnR3UnNIS0E2aE11YUVSRWFSakZyTXVmM25WSlJKZEI0Vm5wWmk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e4c903ba1b52",
+      "title": "In One Case, Dermatomyositis Screening Found Cancer Most Consistent With Tubal Origin",
+      "published": "2026-12-13T04:38:45+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSlpNVWJ4NDM0SGtWSGtMbXM0NDg1X0Q3WDVYZlJZaEx3U1RrbWs1YjB1X3p1M1Q0UXVwVzJkckpKMDc4SXd5U2VSWlM2TE1FWEF0M2pnMWRmNmFqTlYtcTZ3d0pVc0pBa3V4S1BuNXFWeVBkNzR5QmlOMmprbmxVYVZfSktCVXlveVVhbXZGd1d0RndGdy0xdXBHQlNQaHIxSUw4Y2QtczlaMHF4MEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "56fa7f32af15",
+      "title": "A multicenter longitudinal study on development and validation of the lung cancer scale under the system of quality of life instruments for cancer patients (QLICP-LU V2.0)",
+      "published": "2026-12-13T02:57:10+00:00",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lRDBrWXdRRUtJQXM3bGFtakpKZFd2NFZFclc3bHQ5X01ubVpPek9ZOFBYNWZkTzc2Y3FIYmRfVHhKLWNRZ2c1bzlkWDJZZUpzUEc1eFQ2d1ZfLUpoMkdB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e8201d90ea6f",
+      "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug - Science Daily",
+      "published": "2026-12-13T02:01:12+00:00",
+      "sources": [
+        {
+          "name": "Science Daily",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5SUk1TWJPT0pqaEpaNmdsTTZXZUVNekQ4UjZIMFlEMXZQV25jZHljVGVyYk4yQkhVc3lJT2MwNk5jV0Rhc0xPa29mODlRTTk0YXRjbzJWdjd4c0s4aFk5VzdsVEtIR0pMbDdGYWE2VQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c4ada8a3fc8a",
+      "title": "New Blood Test Detects Ovarian Cancer Precursor in Laboratory",
+      "published": "2026-12-13T01:54:55+00:00",
+      "sources": [
+        {
+          "name": "Denkstrom",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMFN1NmxrZWY0V21aZENJeTRaNEJTY0c4SV9tLW9tLUNndmpScTVLMXVmVXBnUXlnVnpLY1d6bkxTMmxkODhfWl8wMjNra2N5ZHpoeWxhMlNta3g4RV9VTTVLNE8xMFFGVWY2NHRSNlJtQXplWUxIdUNZdEpvbHZLYXRoQXk3OVo2Mi16SWVRZ1ZrUTJBckQ1SGRzN2s?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc3107641974",
+      "title": "Comparative efficacy of lenvatinib-based combination therapies in patients with BCLC stage C hepatocellular carcinoma: a network meta-analysis",
+      "published": "2026-12-13T01:38:42+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMmdoZ2dpZ3BzOGpXZlFUSzhzTkUzeFdEemJ2MGZpeGxIV1dObzNDU0cxQUwxUU1FdkxYcDdYeXBfQ2g0TEYwUXpHOE1LVEJDSXZuTVYtcExsdGJlOWRIOGxqT1JQWFZQM1pDLWdVTmU0UFVjcDdoX0ZKMkRsR3Z5SGlJNGs3RmYxQ0ItWlB0UTgzaGtXTkp4TUdqVFVpMXBkNHJzNEhvbDRoaXBzT0dlR0hzdDI4Vk0tNDdyUFRPb3RMQnlYdHNGLUYxZ2s4VFNUVUxmRFdRU2h5TDAzZ29TdGk2ano4RklRSG5pWTVHUnlLUXlnOTRNVF93?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "carcinoma",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "081e1e40551a",
+      "title": "Springfield man accused of stomping on victim, causing brain bleed, broken nose",
+      "published": "2026-12-13T01:17:00+00:00",
+      "sources": [
+        {
+          "name": "KY3",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbWhFaTA5Y0h6UVpVTUhVUl9Ib3pTUVhTV0t5ajI3eExMUzZuS3JYY1NkTVo4YkliSWhZVkFyY0VGMVBEQzJLWWpjb2g3VEdHbjl6TVVpaDhEUDNxaTJZdnBuc1c3d3k5Y2lTak9ZYUNqOVNBQmxvc1FOeVd5VExCV1JLclJuQklMVmg1UGJRWGpBR2tneHJWUTd4Q3Zlb0g5RUtKT3pB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "brain bleed",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6f40cc9f9dd4",
+      "title": "A forgotten part of the female body may hold clues to infertility and cancer - Science Daily",
+      "published": "2026-12-13T00:56:12+00:00",
+      "sources": [
+        {
+          "name": "Science Daily",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BVXBBeWRTa2h4WHRpREFGcTVkZ01nNjVyclRnU2h6TUNHazA0UE45Rl9xZktPNm5zeVFFT2NQVkNVdmtMRk1GZm1XRWQ1dGZaM2lMMlltaU4wMFhQZ0NYeWpiNk1BMjkyS0xnXzVMcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ebe41942be65",
+      "title": "Western Warns Saugeen-Maitland Hall Residents of Recent Chickenpox Exposure",
+      "published": "2026-12-12T22:44:00+00:00",
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ1dzbGFjcVpOakV3RFhpdGUtTmJYZlRhMm5ycWVCbzYxMk5RbmEwcEZaM0prZWdEa0t2NXl4TEU4d0JRMXAyNnpmOHRlMmtrMVBCQTYxdEV0YWx2Zm91RWpSUHJZWjJTUFVMRUNVTldDR1RnLU5VZG1FbnhudTZYbXdZSUJIanplTWxlMjBwbHE5MUVnaUhESlFSZGJ0SGdORTRN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41f3f65364ec",
+      "title": "Comparative analysis of female breast cancer burden in China along the global sociodemographic gradient: risk attribution, decomposition, and age-period-cohort evidence from GBD 2021",
+      "published": "2026-12-12T21:51:48+00:00",
+      "sources": [
+        {
+          "name": "www.elsevier.com",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSFhtenBuWWYxU3NmOXhtXzVqcHdCT1JRQmthY1gwUm5EaXRMbWVjYlJrcTdfSmFuY2ZNVjZ6MlNBaVJEem50Y1VYRXFmTkFsRm9Fd0pwRUtHdHl5Z3loblZrNDFQTVYyQWVSOWU0aHJZOVExYkpMcV9RdEJyQ3FIQktoMElPOERSWTlUTUpJaVJJcW5jZ1ZRX3lGOW9CaWxJckVUc20yMTA2eE5pU1JSdEFLT2o?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ec70a022db6",
+      "title": "Chickenpox exposure in Saugeen-Maitland Hall - The Gazette • Western University's Newspaper",
+      "published": "2026-12-12T19:09:00+00:00",
+      "sources": [
+        {
+          "name": "The Gazette • Western University's Newspaper",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVURGZEZ2d0tqMFVNbFZDWXhCb0ZtZUI5b3BVOHJCXzNVVV9feG91VjYyMmxvN1ZoQmxzY2hETjEwa2ZFMzN3dFN3eE9FTTAwYkQ1M3FkNWZsWjdMLUthVmpOUGM5cF9SX25CamdYM19VVkkwaDFUeGNMZk5MeVNaNDd6VF9OWmhBLWRpdGRXb3Z5RVV3Qm9YLWJ5SDZIbmNvSmdLX25NczhMeUowZU9RcFpEaVVycWViMFFqRE9nbEs4NlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "67acea84cb89",
+      "title": "Tarlatamab-dlle for Extensive-Stage Small Cell Lung Cancer - Oncology Nursing News",
+      "published": "2026-12-12T17:05:02+00:00",
+      "sources": [
+        {
+          "name": "Oncology Nursing News",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2R2aEQtUU8wWkNiVDY1Z28wRUZlcXByUzlNR2hQU1ZUZGpXRjI1R3lIaVdwaXdKT2R6R3ZDR2lfTzdnQ3Z4cVJ0NFRRWi05a2ZYWkVuSk1NazZjeHpaNXc3ZTJaTDF3bzFrb2JzUmt3NGZJVFhBLW5ETFdWektTalZ4T0JPUXJXRlRwVHpGZFVLcllqcUV4d3dR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02909513aa24",
+      "title": "Clear Cell Basal Cell Carcinoma of the Nasal Root: A Histopathologic Diagnostic Challenge",
+      "published": "2026-12-12T17:02:56+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdkZKVkVOVkxHVlZ3NExuWGlDcmtDR3V5RU5PNWRQMjB1RGVzdU1DRzFLazFYUnp4Vm9RMEhzN2FTVjBzbE9OX3dfRTlsZzZvcVlmamZJTlE2RGl1WTNTV1JlLU9DM3JjTFBOLUFzVkhfdm1MRWxjWjlieHFnR1RqMDNucWpQN0N2YUhyU3VQQnRrSDJwM2ZGNEZCZDE0N1duVlAyVGh5dXJlOXoyTTMxWURLZXZYd1QzVnh1SHlySjU1ZGRKdVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "carcinoma",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d9dfe89f1789",
+      "title": "Carcinoma Cells Occupy Flexible States That Complicate EMT-Targeted Therapy",
+      "published": "2026-12-12T15:43:14+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa05hQ2Yta1h3dFBHY19VbEZSOXk1UjVWaVZpV2dQOFZxSGRVZld6bE5IdGJidTJwUWV6QXQyaGxJUTlrZHMxaDBHU3ctVUJEd0RpLVpRMW85bmxRbjFUaDVBMF9pMU1IRXd2TzA2bC1fNWF4Y2dwRWh1d1l1RmRteXdWYTdsakZrNzZ4VjQ0MElzc1hhMkxvYmlkYm5iQmc1bFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "carcinoma",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ec01a71b5f40",
+      "title": "Review Finds No Biomarker Reliably Selects First-Line Kidney Cancer Immunotherapy",
+      "published": "2026-12-12T15:03:42+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbnpwbER0dFp1bDQwc2ktWWJndEVWUFJtb0R5LVNSUEdIclFZd3JFU2dLdnRwcXZwRzlnalRrTFFtb190SEdwS0MxM0dCV0hJeUdqY01CUFZjSXdmXzA3Y25jTUE1Nk56dVBWNC1Mb1A2d00wZzF2bldwY3gzcjB5WXNpb0lZQkk2QzhhTF93YTFSYk1qSUhoRUhrY1FSTFVOUnhwRU5SVHVmdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "65f45bc69748",
+      "title": "Optimizing Single-Dose RT for Unfavorable Intermediate-Risk Prostate Cancer",
+      "published": "2026-12-12T14:05:53+00:00",
+      "sources": [
+        {
+          "name": "CancerNetwork",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb041WU5aVFVtMXhRWVMzbjFicFZZNUNRX29zRWttZFltV25zazA4bE9TTDVHV3NDUTJNdmY1THNWV1VKLXlVWnJDZjZxT3N4TVJvNkV0VUtLOTBXdWRxdldfSTczVXNnNjlIdkZaQ0lDQXZ5M0ZXTTY4SkdONzlvUEE0NXhPalJ5OGxEcERCcGx2TzhUX0lXdjU3dHZnamVfOGZ0SzdKUXFPMXBtMlg4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e70f7e21d1e0",
+      "title": "Boxer undergoes surgery after collapsing and suffering brain bleed in defeat - The Sun",
+      "published": "2026-12-12T09:32:00+00:00",
+      "sources": [
+        {
+          "name": "The Sun",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTV9LX2RiWk1WcTNaRGFHTExPLU04cVV6T1FCdU4zc19tanVNTjV4Ty1xLU9HZVZZLWhWUVVsSVBjMWhKd2RCeWFaMGtFcndXNG5yNWdWclJLV01ZSFVEcmlJbUd2NkZSTnNwTk4yOXEwMU1GdVpldEdVV3gyUHF5TDR3SUkxVk1OX3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "brain bleed",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2223a47b2f59",
+      "title": "Kansas City performer suffers brain bleed after local Christmas performance",
+      "published": "2026-12-12T02:52:57+00:00",
+      "sources": [
+        {
+          "name": "KCTV",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMm8weWxyYndNci1VUnZDa0k0Rzc4dnptNUNiRHo2RjBqODdfWG1wYm1paDNrV3NNdFZuRVZiYWlqNzhVREszb3F3V0hEVjZ6VFZ6M1hyX2JQR3otVVVLSURUcEZPVl81NHBlbnVXMHpRb0tlRktwTDZPMnprU0FxcXlnZnNrUWplSU9kRWFFQ2NLLTRLanR5eThZZUl2WmY5N2FxSEU2eGQyR3JvMGfSAcIBQVVfeXFMUEZ3bWZPNllHSHZLcmVJX0lRUDkyWmZSNGpWc3ZBWjF3a2ZmLUFIeWVKcWdBODgyelBnN2RHMzFDbFpGZHNzY0NFWlc2WDBNanc2RFhlaGdkQVFrbUd1WUZiaEIxci1PY2w4Z0p5dWFhWDF3N1NmOUNJTEZnM253M2FXRGNEdk9jekUwZUE5czd5LVE4dEVQQlRfQUctOEVPMU1pWTB3S2FEWWp2RTVBdGFoMllPYVlSRXhOWHc3ang2M3c?oc=5"
+        },
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOTJ5SElvaDZ4emY2dDRFdDUwdWxyYXZobmRnT0pkRzdiMkpDUTRRNm82M2Z0WVdtWW5VV3N4V1JYN3BGTlJya2dIMmlkZVRJT3ZINGpSWENoZk50RFdxT0dJeU92VUJndG1obmFjdTRTbVhUVGlaUmdPS0hLRXNOb2xzbjNGWlBseU80aDVIT3REWlZJSklGQlpaYmFsNGMyTGM0dG9BV1lxOXl6TS1RREgwcE9MTlktcE1Zd3NscU5vbkFVQjJj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "brain bleed",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cddb214b5f7e",
+      "title": "Lisa Marie Presley Cause of Death: Small Bowel Obstruction at 54 - The Union Star",
+      "published": "2026-12-11T14:20:39+00:00",
+      "sources": [
+        {
+          "name": "The Union Star",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTnpUeTVwWnY1bGtwNVZvNzg2NDJOem1ja2NSYkdINEhoNkppT25rMWltbTZzcmcySW8wdTlqRkg1ZXNQcGF4LVotMVB2N2g1ZmRweGZNbE5pNC1XUnFnVlp2TVdfa3pac3ZNck05SW04djdmejJKT3ZRd1lpV0t1NlRtR2pMTnpndG5zLUdiTTdiRDBmQjQ0cg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "bowel obstruction",
+          "related_drugs": [
+            {
+              "slug": "serine",
+              "name": "Serine",
+              "url": "/drugs/serine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "383c6522fd42",
+      "title": "Smoking cannabis 'weed' can cause cancer, WHO warns - Pulse Ghana",
+      "published": "2026-12-11T13:55:21+00:00",
+      "sources": [
+        {
+          "name": "Pulse Ghana",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVF8xZTlWcVkyMmdiMzlpOGxBZHU4Nl95SmcyWjhPaWdSdHpjVGVISGt3U1F2Nlp4ZC1CSWVicktxVEY1RExGem5DaFVhY1BKdW5KclVOZmJGTDd1MXpac3JURkxLMG93czFsOU1uaFhfcHd4a1RNcndPdGEzUTdHb0Q2WHlEdWN6WnBqRE44UHZUWlgx?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2343dcffe903",
+      "title": "England fan left in coma with brain bleed after Madrid hotel fall - Yorkshire Live",
+      "published": "2026-12-11T11:59:00+00:00",
+      "sources": [
+        {
+          "name": "Yorkshire Live",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNWhVNmVfcVJqUTZaemVzcW5VQ3NTcVc0a1o0YVN0RnhNbEp6OGxJTXByQXU5VkJuVTE3dVR5eUNscDh5dmpaMVVLTGhIdmZNVFdnU0hrbVFYODZEMld5RzhSd3hvTXdGeFpLVlV6Um1jQ01DV0ZLSkR1Y1RmZ2RXQV9aNURES3ZXdWJv0gGQAUFVX3lxTE9yQUVuYnFDRW1OWi1GTGY0Vm1QYXNoNU1rVUV3RGxLUTJlVThhTlV3djBUWHFDaE8wSGM1SHlVLXNGUVJPTUx4R0YzZlAtTGJvUWx5XzBNNFZIN0dlWG03RkhhOV9NeURMVllvenpMZURJcUc5QlpzWVRBNlNzTllRN0lSR0FRak5aeE1Jb3hQVA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "brain bleed",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c770ba9b57e7",
+      "title": "Medical imaging utilization in preterm and term infants and associated cancer risk",
+      "published": "2026-12-11T11:56:46+00:00",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FSWp5YU5lempuRDYyVEJ6LUNKSHdfM0tleUJ4Vk9JUzBEMjAtc1N4bm9TVDZXUUNrUlVwZ04zUWR2dkZTcXdMQ0xraWdjR0k3aEpRdGJybGlDXzRBaXE4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ead76272d90b",
+      "title": "British scientist aims to develop first vaccine for hepatitis C in Hong Kong - South China Morning Post",
+      "published": "2026-12-10T22:00:00+00:00",
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSkhORUl2QU9xRzJSaC16c1dGTHAwYnNkeW5obVhvYzZJRjdYTlRVTm9rTW1WQ1RsZzNlOTNiZE1zb29LTV9RTE1ZLWFzYllReGlwcUVNTHh3cUhWeHdDd3I3SXMxcS1rSHNUV2F3S0tFOWVQYncxNEVuekJ2MHcyek9lUDJ5alU0VkdwaTN3MW1Kd25FYk9Ob1JFZ2p5TXhveF9tNFM3UnN0TlJxTXh0Q3E5WTN6Yk1MamFvRnZKaWphZkVTajJOQ1U1ZEsxakE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis C",
+          "keyword": "hepatitis c",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "chronic hepatitis c virus infection",
+          "keyword": "hepatitis C",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e4dc04023056",
+      "title": "BIBB COUNTY, Ga. - Confirmed cases of chickenpox have been reported inside a Georgia law enforcement facility. The Bibb County Sheriff's Office says it's aware of confirmed cases of chickenpox within the Law Enforcement Center. Authorities say those affe",
+      "published": "2026-12-10T18:20:56+00:00",
+      "sources": [
+        {
+          "name": "Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Fa3JTaGdNU3V1bG52MFRESHZVdlpxNlktalJBV3N4N051amVpREFteTRZbXFfUkhqRGIyTWJjd2pqUm5TV21pTnM3eFpnMlI4MWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "834e86dbc52a",
+      "title": "British Nobel winner launches hepatitis C vaccine research in Hong Kong - South China Morning Post",
+      "published": "2026-12-10T18:00:00+00:00",
+      "sources": [
+        {
+          "name": "South China Morning Post",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZEg2VFhCVkJIRFU4ZDZmQzc3bjgyaV9jUTl5Q2d6YnVvMU5ZZ1g1eEVGdGI4YUdubGU1T3Y2SWRPbjB5MFkzVV9XSU9XSmtLQmU2M3NIZkxJSm83ZTJ1Uk44UDBaYzR6X1o5WDNpREM5ajQ0VkNiSk5CMFQxMTF0SVZEU1pIVmRKdk13S0xNeEtFc2tmb204YlNnZ0s4X1pqRjJMZVVkQzFfYkJsRlVQckZZNUJsUjZZS3JZSF90Rkg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis C",
+          "keyword": "hepatitis c",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "chronic hepatitis c virus infection",
+          "keyword": "hepatitis C",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ad4a9e8cf767",
+      "title": "Chickenpox cases confirmed at Georgia jail",
+      "published": "2026-12-10T17:54:02+00:00",
+      "sources": [
+        {
+          "name": "WSB-TV",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGtSZzUzVFNKN05kU1pJREV1RDdQNWg2Yi1NRGs4SFFpeDQwN3NwMUFONGJhWkxlVHU5OWRxNjdRNUphS0U5d19XYWhQMDRLczNHcy1LZGFjeVZOV3VTeFI2RnloakZNNno2bXRSaG1xZWJYaUFWemhCOXJVOE1PUl9ObnowdHNaWGIyTkFHbXNGc1l1TDhiLVg5UjlTS24zdXVxM9IBuAFBVV95cUxPMG1rQXhYemRubDJkNmpfWXlnY1VrdE00M0djeFRpcmE0LWt0WGRqeGJsN2N5YV91Q0NaS0JtNVpsLWM1b2dHWkJmV3k5X01zUzVOck1XbFJDTTY2bWtsb1JhZWt5OE9mZUdpbllibWp6N0w0ZHRuODlhaXc4VmE3TkM1YlUzeWdOWUxPc0hpZ0dCWUtfWUdzZG9QN0MzRWRUa3dKR2tkYjlxQVpuUlpqRWY0bkdZLTRF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09cce53da8f6",
+      "title": "Myocardial Infarction Diagnosed With Point-of-Care Ultrasound (POCUS) in a Patient Presenting With Acute Pulmonary Embolus",
+      "published": "2026-12-10T17:09:01+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQlEyWExDUlV2NGZQVDdFWk5DaERvYzNIMTZlLVlnNkdQZ2EzTkU3Y3ZDcVVEa1BlS1NNSHYwb2ZDNWY3WkZ3YWNaRzI4dW80anRVUjVOX2twNENReThiNlZWVmlzSzY0dHA2THIzQXlaWTB4Rk9SQWhzTnRCY2haOFUtaGpISDh5cHBnOWxTWUJRU05FanotNFBPZVNZaEpGaGYzV0t3NVJGcWJ0QjBYRzhiakk1a05fUy1vMElmTE81YUUxZ2VMbmgxc1h2eDkxWG1aUXNVZllJSE9CdHNXTk5IZTZpZzc5LVBTNTA2YlM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "myocardial infarction",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2932cc9b89d0",
+      "title": "Hepatitis B in New York: reported cases down by 16% - De Último Minuto",
+      "published": "2026-12-10T13:30:00+00:00",
+      "sources": [
+        {
+          "name": "De Último Minuto",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWnVsbGRBTnpEOXE3c3lCZ0NfMmd4VWd5T1VBdjRQUzl0NWhlRjJyTVdHZ2YyYUdHNzdwUGU5X05WWDg0c0lUZEpPaURNU0otYk91dlBLVXZkQTBQVmlSMVpCN3YzRV9OclFEdzFlZ0FBSG1nUHBXYi1JRjBXdE9zWkk0MEM0ZFNmR1NJRzNOZlZwcVBBZUhqVVJIVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis B",
+          "keyword": "hepatitis b",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e4317619af77",
+      "title": "Caroline was exhausted - it was bowel cancer that killed her in weeks - Daily Mail",
+      "published": "2026-12-10T11:41:37+00:00",
+      "sources": [
+        {
+          "name": "Daily Mail",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUEg5VTBqQkwwWk9nQ1BWbGoySEVlTUlVcmlWdmJYX055NkVQNWZydnE2dHlXOTRCaThNSmVybXdBWmRzSVZmUXdzdFdoSnF2Xy1oY2QtMUpZQVhIZjlNUGp2S0hUOHZBc3cwLV9Dbnlsa2d4RXZETi1pMUNZSkFsbTdENkZ5Q0lFZ2toaWNTeDRBS3JOOG9vemI5WTlJQXVybS1ZUzQtRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4b479dc82273",
+      "title": "Abbott Introduces New Hepatitis C Test To Improve Early Detection In India - News Mobile",
+      "published": "2026-12-10T10:51:07+00:00",
+      "sources": [
+        {
+          "name": "News Mobile",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVEFGU21URzRkX0VTTTdtbWNEVDZqcXMzbGRBVVUwQUN6TXVWaEd6UU1YblVRbkNYX3lBSmQ1TkRRdVlVelNmVE5nbEtCdUluU2tHbmNlbHpmU1c5dmxxSVlNQTBua2xHY19OTVlNQWJvS2tmSFpDSVkwOVRzcTRzUU8zNFRjdlViTzdkUTR1eW9ZSjNfaXFIdGxERGVQWl9fTUFJelVGM2dhdGds?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis C",
+          "keyword": "hepatitis c",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "13502d8081ac",
+      "title": "Swara Bhasker’s father-in-law Zirar Ahmad dies in Bareilly, a year after suffering brain haemorrhage - The Statesman",
+      "published": "2026-12-10T09:26:00+00:00",
+      "sources": [
+        {
+          "name": "The Statesman",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdktHMXVtMnI5Y2FERDJuYXppS2lyYkszYUJldGVBWHk4U1pOSW9vZGUzcXV1VjNZa01TOEtFeXNSZ3UtZFctb3F4aEVoamM2R0lBdFVab0x5dFlzZXNLakh3QU54UUNUa2NuT3R4Z1RQSWFFWlVXRm5qYXE2aEYtb0xKbnpuYTkxaUg4RlBTNlQtRjJnOFAxbjBxdlNIOENkdTdSb0JoRlFzQ1RxaW1LNmY1WmJWYUtvR3R3dFVMWnExUnVuWG1sdlo4OHRhc09jOGZ1dmFFX2MyX1pRYklnZF85LWoxdXRhaWt3dGE0RlFQaDJXNFdOQ1d30gH_AUFVX3lxTFBkVGRjY05vbExOOHF0aU53c0hUbGZiUktnQlpqV1FRZ1FmWHlWSUVSZ0pBTXZacngyUkxycVJkRmtHRHl0WHVZM0FjejQ2VFBhMG11NW42THlnRkg1YnBCMVFMUG5aYUg4UlJXUm1ZeE9VcGFXMGdwR3c0RzZ0Yjg1SXBFNml4eExTYXFxRHlxbFZqYlhHZUptZFpSeVVwSm42RVlYUGRlNmo3OVVrRlh2eWFqZEg2QXBhU0dueGNhVGotNlYyeWlQeGhjX1BRRElWZnd1QlBXbHRiMlkzQ0FIdkxmc1ZiYkdrZl9lcjd5ei1SQ1JNZ1FQeEV3VVRHNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "brain haemorrhage",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7da7c10c9d73",
+      "title": "Abbott Launches Next Generation Hepatitis C Test - BW Healthcare World",
+      "published": "2026-12-10T04:31:03+00:00",
+      "sources": [
+        {
+          "name": "BW Healthcare World",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeHFvYzExOGFMVVJhblFZU2dad0lUeEE3SDhWVnoybURVd3pDV01FSzFIeUNyY0d4YlY2T05BYmwyc3haSTByUGF1Tk1BdmgwWHFsVHhkalZNcFMxWFl6OXk5aVFjajhtcG5yejZBNHp4TERtenlZOFNzdXlUYXUzcGpVSW1seEJmaTFHRmlPeng0RnA5Z2JDcWxFMmVTUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis C",
+          "keyword": "hepatitis c",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f77132db6bbb",
+      "title": "Nobel Prize laureate joins HKBU in fight against Hepatitis C - The Standard (HK)",
+      "published": "2026-12-09T22:00:00+00:00",
+      "sources": [
+        {
+          "name": "The Standard (HK)",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa29LVWM4LWx2WFRDQWR6Ty1FYzY1NXJtQVh3WTBrdDhUTzZpYnY0SGNTY0NnVTlYaFF5bXN2RU5OTGJ1M3d1ZEUwbUJLMDRUZGRta2MxeXdOSjZxNWpNSzktd1pDVkVZUU5GWVh2NXJaeGRWVGdfNFJjMGVibnRDbnVvbG5HNFhWbTNLNko1aGcydERoT3hXWWpld2Y1WktpX3dQcmdZamFjb3Y5N0tYcFZmMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis C",
+          "keyword": "hepatitis c",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "eb957d49cdf8",
+      "title": "Abbott launches new hepatitis C screening test in India - ET HealthWorld",
+      "published": "2026-12-09T13:43:28+00:00",
+      "sources": [
+        {
+          "name": "ET HealthWorld",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPN3cyU092YXlWb3ZJdWszLXgwRlRadTZYdHpkVXZWSjdxQS1ZdTN0T0tHaWN3R0ZTbFNpbFNhbmxvbXZRdVlJY1FjQ1c2LUd5eWhRYmZCam5IQjg1ZU5sOWJRYVZ6VVRfOGNiRnU0cENmUEZobl9pRjFiOXJSZEphazZGUUhTeEtlQzZCWEsxVkhQc2xoMGQxcm5LTmdrcEhhNFEtYnotNktsMERlcnhXU3RxaHRPWUwzQVdiSllnNXZoanJId1BhLU9CZlRPd3PSAc8BQVVfeXFMTzd3MlNPdmF5Vm92SXVrMy14MEZUWnU2WHR6ZFV2Vko3cUEtWXUzdE9LR2ljd0dGU2xTaWxTYW5sb212UXVZSWNRY0NXNi1HeXloUWJmQmpuSEI4NWVObDliUWFWelVUXzhjYkZ1NHBDZlBGaG5faUYxYjlyUmRKYWs2RlFIU3hLZUM2QlhLMVZIUHNsaDBkMXJuS05na3BIYTRRLWJ6LTZLbDBEZXJ4V1N0cWh0T1lMM0FXYkpZZzV2aGpySHdQYS1PQmZUT3dz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis C",
+          "keyword": "hepatitis c",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "chronic hepatitis c virus infection",
+          "keyword": "hepatitis C",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "8504e8baa3a1",
+      "title": "Abbott launches Alinity Anti-HCV assay for Hepatitis C antibodies - Indian Pharma Post",
+      "published": "2026-12-09T08:34:56+00:00",
+      "sources": [
+        {
+          "name": "Indian Pharma Post",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeWtzcFFoTG9xTXNSVHktRTE4b0MxOHk4aVU4NV8xVlVlWkJ5aUhISzFiNmd5ekRndFFOeWpRS3A2X3ltbzQ1VThwX2VTUUY1UnpCN2R0SEdoeXowU1M4NUZXU2NJTTgwSE9zRk1vN2NsX2lqMVl3TmVuRl8zLWFhVHVobTljZk9zOHlzdnFHZDByZXIwTUtQMDdTSDhoeFowclV0cXlBNjJiZkRodWfSAbwBQVVfeXFMUE5lUXZlaExvakJaZ3pjNmZaTlNyM1Bxd2tKZWhtMmNvNGZXWUdNdjJnaE9MdkNWS01CM3ptclVnVU9lSzJhcHpwZm5UX2RrbFNFM1RnODd5Tm9faExsNXBPXy1WTDQwUkhxVFVoQzlHN2lUR2NKSnBMLWd5cVlxa25RbVQ2Y3hfZjlHc0d5OTZGdzBwa29FMFRRVEFyNURNMkIxVjBlb1lwWl8yd3labXBvSDctOXVYRFpyUTk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis C",
+          "keyword": "hepatitis c",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "6a796f2e764c",
+      "title": "Person with bowel obstruction and right abdominal pain, Mashpee MA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-09T05:59:28+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNko2VXo4YXlmVHVwbGM1YWp2Z2FlX0JRbmhKQ0EyTnZuSURqd05Xc1Fwb2dBQkt2cHhLaHNob3VYdlBnTGNydUM3RGN5SVlXbTFZdlN2eUJSNHdhTWUyQ3lrY245VU1LR3BlTXJ5SDdLd1A2ZTFtUUJIbGNuQmtIcjJHODNZelRKa0VNclVIbnk3QTUzVHZXUzFERVlBeFplYU1pZldJRDY0dERzWGNzQ3FxNnptWEJubDJVdDhZQzRXOWthYXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intestinal obstruction",
+          "keyword": "bowel obstruction",
+          "related_drugs": [
+            {
+              "slug": "serine",
+              "name": "Serine",
+              "url": "/drugs/serine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08ef088e7307",
+      "title": "NYC sees first decline in chronic hepatitis B cases in five years: report",
+      "published": "2026-12-08T16:44:56+00:00",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOHR5LVpPX2QxUm9jSkRDRUJ5YVJtdzhoZkk3TXA1cDRmeWNIaHZJN3JxX0dpZnlLcFdJaGxFU0U1eTB1bTFKQjIzMnV5Yk04NG5sUXQ0ZWRCTTY3R0dQN0pYWVVaR042V1dUV1J2M0hJbUtpR25xdzNBbGtxaThnM3dvZVlpcnBRWUdRdg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis B",
+          "keyword": "hepatitis b",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a6ee4a0dba40",
+      "title": "Chronic hypertension and leptomeningeal collateral circulation in acute ischemic stroke",
+      "published": "2026-12-08T12:22:42+00:00",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "be6d2b79f329",
+      "title": "chronic rhinosinusitis with nasal polyps (CRSwNP) treatment",
+      "published": "2026-12-07T13:03:12+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWWFnQkRwU0hPVGhMamFsMVVwWmRPa2RqRnJ6M2YzY3piRlFrMDRJVHpFbFdjRXlxbmVJUW5Vbl9DOERMdVEzblluWFQwNzFabzdpbm1SMVJ6a2E3Um10WkdXVko2dEJkdUVDNjFPQjNrazVSdFVOb3BqTG93TnF1VldRSkdrRmxMU0xQSHYzYl8tNk1ybksyOQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic rhinosinusitis",
+          "keyword": "chronic rhinosinusitis",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            },
+            {
+              "slug": "oxytetracycline",
+              "name": "Oxytetracycline",
+              "url": "/drugs/oxytetracycline/"
+            },
+            {
+              "slug": "tetracycline",
+              "name": "Tetracycline",
+              "url": "/drugs/tetracycline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "978ce898df42",
+      "title": "Bowel cancer can strike even with normal habits, Thai doctor highlights six warning signs - Pattaya Mail",
+      "published": "2026-12-06T19:59:59+00:00",
+      "sources": [
+        {
+          "name": "Pattaya Mail",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNlFlNXFESWk4MUFHUzRibm5KZ043QmV6dkNta3pfMFVHYVNNME9wNENHeGFfb0dBeTBMaFdlTnlpcFdQd2JiWkxzUVNYcHpKZnQ0YVpZaG9mSXl3V3RvU3NhRk1XdkRTX0VXS0dHM2NvcjI2c0pyckRVWlFRenlrcjhmbG81Vk9kZUQybzZlVC1SNHVHUDVRSXVBbFFXTV9YTmw1WkpyekphS3laMFFJallzZ2JxUHlkQ2htblN1RzRISmVWd1MwZ2FRN3R2YUFibXFQcG53?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "98e0c2015678",
       "title": "Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
@@ -1737,41 +3133,6 @@
       ]
     },
     {
-      "id": "2343dcffe903",
-      "title": "England fan left in coma with brain bleed after Madrid hotel fall - Yorkshire Live",
-      "published": "2026-12-11T11:59:00+00:00",
-      "sources": [
-        {
-          "name": "Yorkshire Live",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNWhVNmVfcVJqUTZaemVzcW5VQ3NTcVc0a1o0YVN0RnhNbEp6OGxJTXByQXU5VkJuVTE3dVR5eUNscDh5dmpaMVVLTGhIdmZNVFdnU0hrbVFYODZEMld5RzhSd3hvTXdGeFpLVlV6Um1jQ01DV0ZLSkR1Y1RmZ2RXQV9aNURES3ZXdWJv0gGQAUFVX3lxTE9yQUVuYnFDRW1OWi1GTGY0Vm1QYXNoNU1rVUV3RGxLUTJlVThhTlV3djBUWHFDaE8wSGM1SHlVLXNGUVJPTUx4R0YzZlAtTGJvUWx5XzBNNFZIN0dlWG03RkhhOV9NeURMVllvenpMZURJcUc5QlpzWVRBNlNzTllRN0lSR0FRak5aeE1Jb3hQVA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "brain bleed",
-          "related_drugs": [
-            {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "bcf0cd102b2b",
       "title": "Obesity: it’s not just about medication – ‘magnets’ for weight loss are on the way - Il Sole 24 ORE",
       "published": "2026-12-11T11:05:56+00:00",
@@ -2744,31 +4105,6 @@
       ]
     },
     {
-      "id": "ebe41942be65",
-      "title": "Western Warns Saugeen-Maitland Hall Residents of Recent Chickenpox Exposure",
-      "published": "2026-12-12T22:44:00+00:00",
-      "sources": [
-        {
-          "name": "Wisevoter",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ1dzbGFjcVpOakV3RFhpdGUtTmJYZlRhMm5ycWVCbzYxMk5RbmEwcEZaM0prZWdEa0t2NXl4TEU4d0JRMXAyNnpmOHRlMmtrMVBCQTYxdEV0YWx2Zm91RWpSUHJZWjJTUFVMRUNVTldDR1RnLU5VZG1FbnhudTZYbXdZSUJIanplTWxlMjBwbHE5MUVnaUhESlFSZGJ0SGdORTRN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chickenpox",
-          "keyword": "chickenpox",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6924dee4272f",
       "title": "CURE and Blood Cancer United Name Four 2026 Blood Cancer Honorees in New Orleans",
       "published": "2026-12-12T19:16:00+00:00",
@@ -2816,31 +4152,6 @@
       ]
     },
     {
-      "id": "1ec70a022db6",
-      "title": "Chickenpox exposure in Saugeen-Maitland Hall - The Gazette • Western University's Newspaper",
-      "published": "2026-12-12T19:09:00+00:00",
-      "sources": [
-        {
-          "name": "The Gazette • Western University's Newspaper",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVURGZEZ2d0tqMFVNbFZDWXhCb0ZtZUI5b3BVOHJCXzNVVV9feG91VjYyMmxvN1ZoQmxzY2hETjEwa2ZFMzN3dFN3eE9FTTAwYkQ1M3FkNWZsWjdMLUthVmpOUGM5cF9SX25CamdYM19VVkkwaDFUeGNMZk5MeVNaNDd6VF9OWmhBLWRpdGRXb3Z5RVV3Qm9YLWJ5SDZIbmNvSmdLX25NczhMeUowZU9RcFpEaVVycWViMFFqRE9nbEs4NlE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chickenpox",
-          "keyword": "chickenpox",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c5feed9f1027",
       "title": "Olubukola Ayodele: Are We Ready to Rethink Breast Cancer Treatment Strategies?",
       "published": "2026-12-12T18:29:56+00:00",
@@ -2876,146 +4187,6 @@
       ]
     },
     {
-      "id": "67acea84cb89",
-      "title": "Tarlatamab-dlle for Extensive-Stage Small Cell Lung Cancer - Oncology Nursing News",
-      "published": "2026-12-12T17:05:02+00:00",
-      "sources": [
-        {
-          "name": "Oncology Nursing News",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2R2aEQtUU8wWkNiVDY1Z28wRUZlcXByUzlNR2hQU1ZUZGpXRjI1R3lIaVdwaXdKT2R6R3ZDR2lfTzdnQ3Z4cVJ0NFRRWi05a2ZYWkVuSk1NazZjeHpaNXc3ZTJaTDF3bzFrb2JzUmt3NGZJVFhBLW5ETFdWektTalZ4T0JPUXJXRlRwVHpGZFVLcllqcUV4d3dR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "02909513aa24",
-      "title": "Clear Cell Basal Cell Carcinoma of the Nasal Root: A Histopathologic Diagnostic Challenge",
-      "published": "2026-12-12T17:02:56+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdkZKVkVOVkxHVlZ3NExuWGlDcmtDR3V5RU5PNWRQMjB1RGVzdU1DRzFLazFYUnp4Vm9RMEhzN2FTVjBzbE9OX3dfRTlsZzZvcVlmamZJTlE2RGl1WTNTV1JlLU9DM3JjTFBOLUFzVkhfdm1MRWxjWjlieHFnR1RqMDNucWpQN0N2YUhyU3VQQnRrSDJwM2ZGNEZCZDE0N1duVlAyVGh5dXJlOXoyTTMxWURLZXZYd1QzVnh1SHlySjU1ZGRKdVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "carcinoma",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d9dfe89f1789",
-      "title": "Carcinoma Cells Occupy Flexible States That Complicate EMT-Targeted Therapy",
-      "published": "2026-12-12T15:43:14+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa05hQ2Yta1h3dFBHY19VbEZSOXk1UjVWaVZpV2dQOFZxSGRVZld6bE5IdGJidTJwUWV6QXQyaGxJUTlrZHMxaDBHU3ctVUJEd0RpLVpRMW85bmxRbjFUaDVBMF9pMU1IRXd2TzA2bC1fNWF4Y2dwRWh1d1l1RmRteXdWYTdsakZrNzZ4VjQ0MElzc1hhMkxvYmlkYm5iQmc1bFE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "carcinoma",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ec01a71b5f40",
-      "title": "Review Finds No Biomarker Reliably Selects First-Line Kidney Cancer Immunotherapy",
-      "published": "2026-12-12T15:03:42+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbnpwbER0dFp1bDQwc2ktWWJndEVWUFJtb0R5LVNSUEdIclFZd3JFU2dLdnRwcXZwRzlnalRrTFFtb190SEdwS0MxM0dCV0hJeUdqY01CUFZjSXdmXzA3Y25jTUE1Nk56dVBWNC1Mb1A2d00wZzF2bldwY3gzcjB5WXNpb0lZQkk2QzhhTF93YTFSYk1qSUhoRUhrY1FSTFVOUnhwRU5SVHVmdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "48612f0a13c2",
       "title": "Sustained GLP-1 Use, Weight Loss Tied to Lower Breast Cancer Incidence",
       "published": "2026-12-12T15:02:44+00:00",
@@ -3023,41 +4194,6 @@
         {
           "name": "CancerNetwork",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjVPZmo4WjkweXV4dDN4c0d0M2RhaDQxNHhaWU44dkdtd1lFTkJzSE9KTmlnSXA0S1ZnTnJSSXp6RS1CNXFBNEhOdmVqMnlTU2RaYkI3UkNYMVZGSDRKMnlhYzF6MXZEa1RTYTBYeWw5c2VKZ3BwZE1tdllFcjFEY05CVVdmWkdvdkdBUUJ2UXVpTWRCdEFuTDlxcTdDckhDR0dMb3dOZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "65f45bc69748",
-      "title": "Optimizing Single-Dose RT for Unfavorable Intermediate-Risk Prostate Cancer",
-      "published": "2026-12-12T14:05:53+00:00",
-      "sources": [
-        {
-          "name": "CancerNetwork",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb041WU5aVFVtMXhRWVMzbjFicFZZNUNRX29zRWttZFltV25zazA4bE9TTDVHV3NDUTJNdmY1THNWV1VKLXlVWnJDZjZxT3N4TVJvNkV0VUtLOTBXdWRxdldfSTczVXNnNjlIdkZaQ0lDQXZ5M0ZXTTY4SkdONzlvUEE0NXhPalJ5OGxEcERCcGx2TzhUX0lXdjU3dHZnamVfOGZ0SzdKUXFPMXBtMlg4?oc=5"
         }
       ],
       "keywords": [
@@ -3220,41 +4356,6 @@
               "slug": "docetaxel",
               "name": "Docetaxel",
               "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e70f7e21d1e0",
-      "title": "Boxer undergoes surgery after collapsing and suffering brain bleed in defeat - The Sun",
-      "published": "2026-12-12T09:32:00+00:00",
-      "sources": [
-        {
-          "name": "The Sun",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTV9LX2RiWk1WcTNaRGFHTExPLU04cVV6T1FCdU4zc19tanVNTjV4Ty1xLU9HZVZZLWhWUVVsSVBjMWhKd2RCeWFaMGtFcndXNG5yNWdWclJLV01ZSFVEcmlJbUd2NkZSTnNwTk4yOXEwMU1GdVpldEdVV3gyUHF5TDR3SUkxVk1OX3c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "brain bleed",
-          "related_drugs": [
-            {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
             }
           ]
         }
@@ -3530,174 +4631,6 @@
       ]
     },
     {
-      "id": "2223a47b2f59",
-      "title": "Kansas City performer suffers brain bleed after local Christmas performance",
-      "published": "2026-12-12T02:52:00+00:00",
-      "sources": [
-        {
-          "name": "KCTV",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMm8weWxyYndNci1VUnZDa0k0Rzc4dnptNUNiRHo2RjBqODdfWG1wYm1paDNrV3NNdFZuRVZiYWlqNzhVREszb3F3V0hEVjZ6VFZ6M1hyX2JQR3otVVVLSURUcEZPVl81NHBlbnVXMHpRb0tlRktwTDZPMnprU0FxcXlnZnNrUWplSU9kRWFFQ2NLLTRLanR5eThZZUl2WmY5N2FxSEU2eGQyR3JvMGfSAcIBQVVfeXFMUEZ3bWZPNllHSHZLcmVJX0lRUDkyWmZSNGpWc3ZBWjF3a2ZmLUFIeWVKcWdBODgyelBnN2RHMzFDbFpGZHNzY0NFWlc2WDBNanc2RFhlaGdkQVFrbUd1WUZiaEIxci1PY2w4Z0p5dWFhWDF3N1NmOUNJTEZnM253M2FXRGNEdk9jekUwZUE5czd5LVE4dEVQQlRfQUctOEVPMU1pWTB3S2FEWWp2RTVBdGFoMllPYVlSRXhOWHc3ang2M3c?oc=5"
-        },
-        {
-          "name": "KCTV",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd3RwRnpSUTlyWXpwSFFXN0NHNXhkRGlNTWotX09pYnlOdjR0bVI5OWF6VFFReXBVMzM5SW1SOS1TLUZPWG9vaFBEdkM4X1lXZVY2SnhfUzh6ZWZUQkttaUVmbUxWYXpVTTZrVENTX2Q2UTB0b0R6NUI3eXdzaGkyajg4YkxwSl85UFVWcnIzb05TVkM5dG1CV0l1MTVnNC1uOVAyazA5S3NEUUdJcExIb0g0c3V5Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "brain bleed",
-          "related_drugs": [
-            {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cddb214b5f7e",
-      "title": "Lisa Marie Presley Cause of Death: Small Bowel Obstruction at 54 - The Union Star",
-      "published": "2026-12-11T14:20:39+00:00",
-      "sources": [
-        {
-          "name": "The Union Star",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTnpUeTVwWnY1bGtwNVZvNzg2NDJOem1ja2NSYkdINEhoNkppT25rMWltbTZzcmcySW8wdTlqRkg1ZXNQcGF4LVotMVB2N2g1ZmRweGZNbE5pNC1XUnFnVlp2TVdfa3pac3ZNck05SW04djdmejJKT3ZRd1lpV0t1NlRtR2pMTnpndG5zLUdiTTdiRDBmQjQ0cg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intestinal obstruction",
-          "keyword": "bowel obstruction",
-          "related_drugs": [
-            {
-              "slug": "serine",
-              "name": "Serine",
-              "url": "/drugs/serine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "383c6522fd42",
-      "title": "Smoking cannabis 'weed' can cause cancer, WHO warns - Pulse Ghana",
-      "published": "2026-12-11T13:55:21+00:00",
-      "sources": [
-        {
-          "name": "Pulse Ghana",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVF8xZTlWcVkyMmdiMzlpOGxBZHU4Nl95SmcyWjhPaWdSdHpjVGVISGt3U1F2Nlp4ZC1CSWVicktxVEY1RExGem5DaFVhY1BKdW5KclVOZmJGTDd1MXpac3JURkxLMG93czFsOU1uaFhfcHd4a1RNcndPdGEzUTdHb0Q2WHlEdWN6WnBqRE44UHZUWlgx?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e4dc04023056",
-      "title": "BIBB COUNTY, Ga. - Confirmed cases of chickenpox have been reported inside a Georgia law enforcement facility. The Bibb County Sheriff's Office says it's aware of confirmed cases of chickenpox within the Law Enforcement Center. Authorities say those affe",
-      "published": "2026-12-10T18:20:56+00:00",
-      "sources": [
-        {
-          "name": "Instagram",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Fa3JTaGdNU3V1bG52MFRESHZVdlpxNlktalJBV3N4N051amVpREFteTRZbXFfUkhqRGIyTWJjd2pqUm5TV21pTnM3eFpnMlI4MWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chickenpox",
-          "keyword": "chickenpox",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ad4a9e8cf767",
-      "title": "Chickenpox cases confirmed at Georgia jail",
-      "published": "2026-12-10T17:54:02+00:00",
-      "sources": [
-        {
-          "name": "WSB-TV",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGtSZzUzVFNKN05kU1pJREV1RDdQNWg2Yi1NRGs4SFFpeDQwN3NwMUFONGJhWkxlVHU5OWRxNjdRNUphS0U5d19XYWhQMDRLczNHcy1LZGFjeVZOV3VTeFI2RnloakZNNno2bXRSaG1xZWJYaUFWemhCOXJVOE1PUl9ObnowdHNaWGIyTkFHbXNGc1l1TDhiLVg5UjlTS24zdXVxM9IBuAFBVV95cUxPMG1rQXhYemRubDJkNmpfWXlnY1VrdE00M0djeFRpcmE0LWt0WGRqeGJsN2N5YV91Q0NaS0JtNVpsLWM1b2dHWkJmV3k5X01zUzVOck1XbFJDTTY2bWtsb1JhZWt5OE9mZUdpbllibWp6N0w0ZHRuODlhaXc4VmE3TkM1YlUzeWdOWUxPc0hpZ0dCWUtfWUdzZG9QN0MzRWRUa3dKR2tkYjlxQVpuUlpqRWY0bkdZLTRF?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chickenpox",
-          "keyword": "chickenpox",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "09cce53da8f6",
-      "title": "Myocardial Infarction Diagnosed With Point-of-Care Ultrasound (POCUS) in a Patient Presenting With Acute Pulmonary Embolus",
-      "published": "2026-12-10T17:09:01+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQlEyWExDUlV2NGZQVDdFWk5DaERvYzNIMTZlLVlnNkdQZ2EzTkU3Y3ZDcVVEa1BlS1NNSHYwb2ZDNWY3WkZ3YWNaRzI4dW80anRVUjVOX2twNENReThiNlZWVmlzSzY0dHA2THIzQXlaWTB4Rk9SQWhzTnRCY2haOFUtaGpISDh5cHBnOWxTWUJRU05FanotNFBPZVNZaEpGaGYzV0t3NVJGcWJ0QjBYRzhiakk1a05fUy1vMElmTE81YUUxZ2VMbmgxc1h2eDkxWG1aUXNVZllJSE9CdHNXTk5IZTZpZzc5LVBTNTA2YlM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myocardial infarction",
-          "keyword": "myocardial infarction",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "d5cb9600e055",
       "title": "Jalen Hurts makes visit to Eagles facility amid recovery from blood clots",
       "published": "2026-12-10T13:45:50+00:00",
@@ -3733,76 +4666,6 @@
       ]
     },
     {
-      "id": "e4317619af77",
-      "title": "Caroline was exhausted - it was bowel cancer that killed her in weeks - Daily Mail",
-      "published": "2026-12-10T11:41:37+00:00",
-      "sources": [
-        {
-          "name": "Daily Mail",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUEg5VTBqQkwwWk9nQ1BWbGoySEVlTUlVcmlWdmJYX055NkVQNWZydnE2dHlXOTRCaThNSmVybXdBWmRzSVZmUXdzdFdoSnF2Xy1oY2QtMUpZQVhIZjlNUGp2S0hUOHZBc3cwLV9Dbnlsa2d4RXZETi1pMUNZSkFsbTdENkZ5Q0lFZ2toaWNTeDRBS3JOOG9vemI5WTlJQXVybS1ZUzQtRQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "13502d8081ac",
-      "title": "Swara Bhasker’s father-in-law Zirar Ahmad dies in Bareilly, a year after suffering brain haemorrhage - The Statesman",
-      "published": "2026-12-10T09:26:00+00:00",
-      "sources": [
-        {
-          "name": "The Statesman",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdktHMXVtMnI5Y2FERDJuYXppS2lyYkszYUJldGVBWHk4U1pOSW9vZGUzcXV1VjNZa01TOEtFeXNSZ3UtZFctb3F4aEVoamM2R0lBdFVab0x5dFlzZXNLakh3QU54UUNUa2NuT3R4Z1RQSWFFWlVXRm5qYXE2aEYtb0xKbnpuYTkxaUg4RlBTNlQtRjJnOFAxbjBxdlNIOENkdTdSb0JoRlFzQ1RxaW1LNmY1WmJWYUtvR3R3dFVMWnExUnVuWG1sdlo4OHRhc09jOGZ1dmFFX2MyX1pRYklnZF85LWoxdXRhaWt3dGE0RlFQaDJXNFdOQ1d30gH_AUFVX3lxTFBkVGRjY05vbExOOHF0aU53c0hUbGZiUktnQlpqV1FRZ1FmWHlWSUVSZ0pBTXZacngyUkxycVJkRmtHRHl0WHVZM0FjejQ2VFBhMG11NW42THlnRkg1YnBCMVFMUG5aYUg4UlJXUm1ZeE9VcGFXMGdwR3c0RzZ0Yjg1SXBFNml4eExTYXFxRHlxbFZqYlhHZUptZFpSeVVwSm42RVlYUGRlNmo3OVVrRlh2eWFqZEg2QXBhU0dueGNhVGotNlYyeWlQeGhjX1BRRElWZnd1QlBXbHRiMlkzQ0FIdkxmc1ZiYkdrZl9lcjd5ei1SQ1JNZ1FQeEV3VVRHNA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "brain haemorrhage",
-          "related_drugs": [
-            {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "b30b3c984f00",
       "title": "Left Coronary Cusp Thrombus With Non-ST-Segment Elevation Myocardial Infarction and Fatal Pericardial Effusion in a HeartMate 3 Recipient",
       "published": "2026-12-09T16:46:47+00:00",
@@ -3818,85 +4681,6 @@
           "name": "myocardial infarction",
           "keyword": "myocardial infarction",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "6a796f2e764c",
-      "title": "Person with bowel obstruction and right abdominal pain, Mashpee MA - NewsBreak: Local News & Alerts",
-      "published": "2026-12-09T05:59:28+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNko2VXo4YXlmVHVwbGM1YWp2Z2FlX0JRbmhKQ0EyTnZuSURqd05Xc1Fwb2dBQkt2cHhLaHNob3VYdlBnTGNydUM3RGN5SVlXbTFZdlN2eUJSNHdhTWUyQ3lrY245VU1LR3BlTXJ5SDdLd1A2ZTFtUUJIbGNuQmtIcjJHODNZelRKa0VNclVIbnk3QTUzVHZXUzFERVlBeFplYU1pZldJRDY0dERzWGNzQ3FxNnptWEJubDJVdDhZQzRXOWthYXc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intestinal obstruction",
-          "keyword": "bowel obstruction",
-          "related_drugs": [
-            {
-              "slug": "serine",
-              "name": "Serine",
-              "url": "/drugs/serine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a6ee4a0dba40",
-      "title": "Chronic hypertension and leptomeningeal collateral circulation in acute ischemic stroke",
-      "published": "2026-12-08T12:22:42+00:00",
-      "sources": [
-        {
-          "name": "Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hypertension",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "978ce898df42",
-      "title": "Bowel cancer can strike even with normal habits, Thai doctor highlights six warning signs - Pattaya Mail",
-      "published": "2026-12-06T19:59:59+00:00",
-      "sources": [
-        {
-          "name": "Pattaya Mail",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNlFlNXFESWk4MUFHUzRibm5KZ043QmV6dkNta3pfMFVHYVNNME9wNENHeGFfb0dBeTBMaFdlTnlpcFdQd2JiWkxzUVNYcHpKZnQ0YVpZaG9mSXl3V3RvU3NhRk1XdkRTX0VXS0dHM2NvcjI2c0pyckRVWlFRenlrcjhmbG81Vk9kZUQybzZlVC1SNHVHUDVRSXVBbFFXTV9YTmw1WkpyekphS3laMFFJallzZ2JxUHlkQ2htblN1RzRISmVWd1MwZ2FRN3R2YUFibXFQcG53?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
         }
       ]
     },
@@ -11481,63 +12265,6 @@
       ]
     },
     {
-      "id": "2932cc9b89d0",
-      "title": "Hepatitis B in New York: reported cases down by 16% - De Último Minuto",
-      "published": "2026-12-10T13:30:00+00:00",
-      "sources": [
-        {
-          "name": "De Último Minuto",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWnVsbGRBTnpEOXE3c3lCZ0NfMmd4VWd5T1VBdjRQUzl0NWhlRjJyTVdHZ2YyYUdHNzdwUGU5X05WWDg0c0lUZEpPaURNU0otYk91dlBLVXZkQTBQVmlSMVpCN3YzRV9OclFEdzFlZ0FBSG1nUHBXYi1JRjBXdE9zWkk0MEM0ZFNmR1NJRzNOZlZwcVBBZUhqVVJIVQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis B",
-          "keyword": "hepatitis b",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "4b479dc82273",
-      "title": "Abbott Introduces New Hepatitis C Test To Improve Early Detection In India - News Mobile",
-      "published": "2026-12-10T10:51:07+00:00",
-      "sources": [
-        {
-          "name": "News Mobile",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVEFGU21URzRkX0VTTTdtbWNEVDZqcXMzbGRBVVUwQUN6TXVWaEd6UU1YblVRbkNYX3lBSmQ1TkRRdVlVelNmVE5nbEtCdUluU2tHbmNlbHpmU1c5dmxxSVlNQTBua2xHY19OTVlNQWJvS2tmSFpDSVkwOVRzcTRzUU8zNFRjdlViTzdkUTR1eW9ZSjNfaXFIdGxERGVQWl9fTUFJelVGM2dhdGds?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis C",
-          "keyword": "hepatitis c",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "7da7c10c9d73",
-      "title": "Abbott Launches Next Generation Hepatitis C Test - BW Healthcare World",
-      "published": "2026-12-10T04:31:03+00:00",
-      "sources": [
-        {
-          "name": "BW Healthcare World",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeHFvYzExOGFMVVJhblFZU2dad0lUeEE3SDhWVnoybURVd3pDV01FSzFIeUNyY0d4YlY2T05BYmwyc3haSTByUGF1Tk1BdmgwWHFsVHhkalZNcFMxWFl6OXk5aVFjajhtcG5yejZBNHp4TERtenlZOFNzdXlUYXUzcGpVSW1seEJmaTFHRmlPeng0RnA5Z2JDcWxFMmVTUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis C",
-          "keyword": "hepatitis c",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "1728725c7cc6",
       "title": "Nobel laureate Michael Houghton joins HKBU to develop first preventive hepatitis C vaccine - China Labour Bulletin",
       "published": "2026-12-09T22:00:00+00:00",
@@ -11659,25 +12386,6 @@
               "url": "/drugs/famciclovir/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "8504e8baa3a1",
-      "title": "Abbott launches Alinity Anti-HCV assay for Hepatitis C antibodies - Indian Pharma Post",
-      "published": "2026-12-09T08:34:56+00:00",
-      "sources": [
-        {
-          "name": "Indian Pharma Post",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeWtzcFFoTG9xTXNSVHktRTE4b0MxOHk4aVU4NV8xVlVlWkJ5aUhISzFiNmd5ekRndFFOeWpRS3A2X3ltbzQ1VThwX2VTUUY1UnpCN2R0SEdoeXowU1M4NUZXU2NJTTgwSE9zRk1vN2NsX2lqMVl3TmVuRl8zLWFhVHVobTljZk9zOHlzdnFHZDByZXIwTUtQMDdTSDhoeFowclV0cXlBNjJiZkRodWfSAbwBQVVfeXFMUE5lUXZlaExvakJaZ3pjNmZaTlNyM1Bxd2tKZWhtMmNvNGZXWUdNdjJnaE9MdkNWS01CM3ptclVnVU9lSzJhcHpwZm5UX2RrbFNFM1RnODd5Tm9faExsNXBPXy1WTDQwUkhxVFVoQzlHN2lUR2NKSnBMLWd5cVlxa25RbVQ2Y3hfZjlHc0d5OTZGdzBwa29FMFRRVEFyNURNMkIxVjBlb1lwWl8yd3labXBvSDctOXVYRFpyUTk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis C",
-          "keyword": "hepatitis c",
-          "related_drugs": []
         }
       ]
     },

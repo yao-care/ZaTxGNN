@@ -3,9 +3,9 @@ layout: default
 title: "hepatitis b (hepatitis B) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis b (hepatitis B). 3 articles, 1 related drugs."
+description: "Health news about hepatitis b (hepatitis B). 4 articles, 1 related drugs."
 permalink: /news/hepatitis-b/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # hepatitis b (hepatitis B) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis b (hepatitis B)?">
-<strong>hepatitis b (hepatitis B)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>hepatitis b (hepatitis B)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “hepatitis b” and lis
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
 
 ### [Hepatitis B in New York: reported cases down by 16% - De Último Minuto](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWnVsbGRBTnpEOXE3c3lCZ0NfMmd4VWd5T1VBdjRQUzl0NWhlRjJyTVdHZ2YyYUdHNzdwUGU5X05WWDg0c0lUZEpPaURNU0otYk91dlBLVXZkQTBQVmlSMVpCN3YzRV9OclFEdzFlZ0FBSG1nUHBXYi1JRjBXdE9zWkk0MEM0ZFNmR1NJRzNOZlZwcVBBZUhqVVJIVQ?oc=5)
 
@@ -45,6 +45,14 @@ Source: [De Último Minuto](https://news.google.com/rss/articles/CBMimwFBVV95cUx
 2026-12-08
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMilAFBVV95cUxQMk9iWG51RmdBWFJqb0RTRUJsdGxMbzhTVGNiX0JFUk9zbzZHazlFOUxiRjVXWHczODUxNS15SkdKOU03S0hGcXVfbnl2c1ZnVENWX3VEb252LTFlbHl6LW9Nd2lONjVySlpUd21mQkhxNk5nMmJydXZDeXd0R21NWXRJYWkxSGxteEZGcUtKc0dNbXVj?oc=5)
+
+---
+
+### [NYC sees first decline in chronic hepatitis B cases in five years: report](https://news.google.com/rss/articles/CBMijAFBVV95cUxQOHR5LVpPX2QxUm9jSkRDRUJ5YVJtdzhoZkk3TXA1cDRmeWNIaHZJN3JxX0dpZnlLcFdJaGxFU0U1eTB1bTFKQjIzMnV5Yk04NG5sUXQ0ZWRCTTY3R0dQN0pYWVVaR042V1dUV1J2M0hJbUtpR25xdzNBbGtxaThnM3dvZVlpcnBRWUdRdg?oc=5)
+
+2026-12-08
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMijAFBVV95cUxQOHR5LVpPX2QxUm9jSkRDRUJ5YVJtdzhoZkk3TXA1cDRmeWNIaHZJN3JxX0dpZnlLcFdJaGxFU0U1eTB1bTFKQjIzMnV5Yk04NG5sUXQ0ZWRCTTY3R0dQN0pYWVVaR042V1dUV1J2M0hJbUtpR25xdzNBbGtxaThnM3dvZVlpcnBRWUdRdg?oc=5)
 
 ---
 

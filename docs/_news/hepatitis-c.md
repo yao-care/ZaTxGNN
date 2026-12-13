@@ -3,9 +3,9 @@ layout: default
 title: "hepatitis c (hepatitis C) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis c (hepatitis C). 10 articles, 1 related drugs."
+description: "Health news about hepatitis c (hepatitis C). 14 articles, 1 related drugs."
 permalink: /news/hepatitis-c/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # hepatitis c (hepatitis C) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis c (hepatitis C)?">
-<strong>hepatitis c (hepatitis C)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<strong>hepatitis c (hepatitis C)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “hepatitis c” and lis
 </ul>
 </div>
 
-## Related News (10)
+## Related News (14)
+
+### [British scientist aims to develop first vaccine for hepatitis C in Hong Kong - South China Morning Post](https://news.google.com/rss/articles/CBMizwFBVV95cUxQSkhORUl2QU9xRzJSaC16c1dGTHAwYnNkeW5obVhvYzZJRjdYTlRVTm9rTW1WQ1RsZzNlOTNiZE1zb29LTV9RTE1ZLWFzYllReGlwcUVNTHh3cUhWeHdDd3I3SXMxcS1rSHNUV2F3S0tFOWVQYncxNEVuekJ2MHcyek9lUDJ5alU0VkdwaTN3MW1Kd25FYk9Ob1JFZ2p5TXhveF9tNFM3UnN0TlJxTXh0Q3E5WTN6Yk1MamFvRnZKaWphZkVTajJOQ1U1ZEsxakE?oc=5)
+
+2026-12-10
+
+Source: [South China Morning Post](https://news.google.com/rss/articles/CBMizwFBVV95cUxQSkhORUl2QU9xRzJSaC16c1dGTHAwYnNkeW5obVhvYzZJRjdYTlRVTm9rTW1WQ1RsZzNlOTNiZE1zb29LTV9RTE1ZLWFzYllReGlwcUVNTHh3cUhWeHdDd3I3SXMxcS1rSHNUV2F3S0tFOWVQYncxNEVuekJ2MHcyek9lUDJ5alU0VkdwaTN3MW1Kd25FYk9Ob1JFZ2p5TXhveF9tNFM3UnN0TlJxTXh0Q3E5WTN6Yk1MamFvRnZKaWphZkVTajJOQ1U1ZEsxakE?oc=5)
+
+---
+
+### [British Nobel winner launches hepatitis C vaccine research in Hong Kong - South China Morning Post](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZEg2VFhCVkJIRFU4ZDZmQzc3bjgyaV9jUTl5Q2d6YnVvMU5ZZ1g1eEVGdGI4YUdubGU1T3Y2SWRPbjB5MFkzVV9XSU9XSmtLQmU2M3NIZkxJSm83ZTJ1Uk44UDBaYzR6X1o5WDNpREM5ajQ0VkNiSk5CMFQxMTF0SVZEU1pIVmRKdk13S0xNeEtFc2tmb204YlNnZ0s4X1pqRjJMZVVkQzFfYkJsRlVQckZZNUJsUjZZS3JZSF90Rkg?oc=5)
+
+2026-12-10
+
+Source: [South China Morning Post](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZEg2VFhCVkJIRFU4ZDZmQzc3bjgyaV9jUTl5Q2d6YnVvMU5ZZ1g1eEVGdGI4YUdubGU1T3Y2SWRPbjB5MFkzVV9XSU9XSmtLQmU2M3NIZkxJSm83ZTJ1Uk44UDBaYzR6X1o5WDNpREM5ajQ0VkNiSk5CMFQxMTF0SVZEU1pIVmRKdk13S0xNeEtFc2tmb204YlNnZ0s4X1pqRjJMZVVkQzFfYkJsRlVQckZZNUJsUjZZS3JZSF90Rkg?oc=5)
+
+---
 
 ### [Abbott Introduces New Hepatitis C Test To Improve Early Detection In India - News Mobile](https://news.google.com/rss/articles/CBMirAFBVV95cUxQVEFGU21URzRkX0VTTTdtbWNEVDZqcXMzbGRBVVUwQUN6TXVWaEd6UU1YblVRbkNYX3lBSmQ1TkRRdVlVelNmVE5nbEtCdUluU2tHbmNlbHpmU1c5dmxxSVlNQTBua2xHY19OTVlNQWJvS2tmSFpDSVkwOVRzcTRzUU8zNFRjdlViTzdkUTR1eW9ZSjNfaXFIdGxERGVQWl9fTUFJelVGM2dhdGds?oc=5)
 
@@ -48,6 +64,14 @@ Source: [BW Healthcare World](https://news.google.com/rss/articles/CBMingFBVV95c
 
 ---
 
+### [Nobel Prize laureate joins HKBU in fight against Hepatitis C - The Standard (HK)](https://news.google.com/rss/articles/CBMiswFBVV95cUxOa29LVWM4LWx2WFRDQWR6Ty1FYzY1NXJtQVh3WTBrdDhUTzZpYnY0SGNTY0NnVTlYaFF5bXN2RU5OTGJ1M3d1ZEUwbUJLMDRUZGRta2MxeXdOSjZxNWpNSzktd1pDVkVZUU5GWVh2NXJaeGRWVGdfNFJjMGVibnRDbnVvbG5HNFhWbTNLNko1aGcydERoT3hXWWpld2Y1WktpX3dQcmdZamFjb3Y5N0tYcFZmMA?oc=5)
+
+2026-12-09
+
+Source: [The Standard (HK)](https://news.google.com/rss/articles/CBMiswFBVV95cUxOa29LVWM4LWx2WFRDQWR6Ty1FYzY1NXJtQVh3WTBrdDhUTzZpYnY0SGNTY0NnVTlYaFF5bXN2RU5OTGJ1M3d1ZEUwbUJLMDRUZGRta2MxeXdOSjZxNWpNSzktd1pDVkVZUU5GWVh2NXJaeGRWVGdfNFJjMGVibnRDbnVvbG5HNFhWbTNLNko1aGcydERoT3hXWWpld2Y1WktpX3dQcmdZamFjb3Y5N0tYcFZmMA?oc=5)
+
+---
+
 ### [Nobel laureate Michael Houghton joins HKBU to develop first preventive hepatitis C vaccine - China Labour Bulletin](https://news.google.com/rss/articles/CBMinwFBVV95cUxNMmFZa0g0YVRWTmhic3R1WWVvTk1nWkNXV3hfSHZiNVdXbHNURURuUTVkTThRS3ByNk16VGpRd0NQbXRRUDdleS13UGthQzRDWk1Dc19QRnN0dDBCSVNIcV9qWkdWc0dobzRpUGFZcEUxb3JYYzlSOGFmZVJZWkxMbVNyV2ZOaHZCWC1Idmx5NHJneTV6M0h4ejNBT1B4VVE?oc=5)
 
 2026-12-09
@@ -61,6 +85,14 @@ Source: [China Labour Bulletin](https://news.google.com/rss/articles/CBMinwFBVV9
 2026-12-09
 
 Source: [ET HealthWorld](https://news.google.com/rss/articles/CBMiygFBVV95cUxPWnkycmtldFFsM0Y1dWpoMG5QMlhtcGQydnlfXzFmU21tWmhUVWxJR3ZUWm9LUm0zV05rcUdYV082STliMURodGZVQ1hTYU0yRGZGVVFlYmhFaWZVY1lGNWlSbm9Rd19wTHdHOFJfV2IwcEc3V0VNMG52NldMNmdmQWhGUURjWERtbkZPdFB3ZlEyLW1Hckh3UFRPc2FpOTlBbThWWkxnTnQtT3hqTUF6SjdJUWRKTE9XdVQ4VVE1QlZsZjBFcGtEbk1B0gHPAUFVX3lxTE83dzJTT3ZheVZvdkl1azMteDBGVFp1Nlh0emRVdlZKN3FBLVl1M3RPS0dpY3dHRlNsU2lsU2FubG9tdlF1WUljUWNDVzYtR3l5aFFiZkJqbkhCODVlTmw5YlFhVnpVVF84Y2JGdTRwQ2ZQRmhuX2lGMWI5clJkSmFrNkZRSFN4S2VDNkJYSzFWSFBzbGgwZDFybktOZ2twSGE0US1iei02S2wwRGVyeFdTdHFodE9ZTDNBV2JKWWc1dmhqckh3UGEtT0JmVE93cw?oc=5)
+
+---
+
+### [Abbott launches new hepatitis C screening test in India - ET HealthWorld](https://news.google.com/rss/articles/CBMizwFBVV95cUxPN3cyU092YXlWb3ZJdWszLXgwRlRadTZYdHpkVXZWSjdxQS1ZdTN0T0tHaWN3R0ZTbFNpbFNhbmxvbXZRdVlJY1FjQ1c2LUd5eWhRYmZCam5IQjg1ZU5sOWJRYVZ6VVRfOGNiRnU0cENmUEZobl9pRjFiOXJSZEphazZGUUhTeEtlQzZCWEsxVkhQc2xoMGQxcm5LTmdrcEhhNFEtYnotNktsMERlcnhXU3RxaHRPWUwzQVdiSllnNXZoanJId1BhLU9CZlRPd3PSAc8BQVVfeXFMTzd3MlNPdmF5Vm92SXVrMy14MEZUWnU2WHR6ZFV2Vko3cUEtWXUzdE9LR2ljd0dGU2xTaWxTYW5sb212UXVZSWNRY0NXNi1HeXloUWJmQmpuSEI4NWVObDliUWFWelVUXzhjYkZ1NHBDZlBGaG5faUYxYjlyUmRKYWs2RlFIU3hLZUM2QlhLMVZIUHNsaDBkMXJuS05na3BIYTRRLWJ6LTZLbDBEZXJ4V1N0cWh0T1lMM0FXYkpZZzV2aGpySHdQYS1PQmZUT3dz?oc=5)
+
+2026-12-09
+
+Source: [ET HealthWorld](https://news.google.com/rss/articles/CBMizwFBVV95cUxPN3cyU092YXlWb3ZJdWszLXgwRlRadTZYdHpkVXZWSjdxQS1ZdTN0T0tHaWN3R0ZTbFNpbFNhbmxvbXZRdVlJY1FjQ1c2LUd5eWhRYmZCam5IQjg1ZU5sOWJRYVZ6VVRfOGNiRnU0cENmUEZobl9pRjFiOXJSZEphazZGUUhTeEtlQzZCWEsxVkhQc2xoMGQxcm5LTmdrcEhhNFEtYnotNktsMERlcnhXU3RxaHRPWUwzQVdiSllnNXZoanJId1BhLU9CZlRPd3PSAc8BQVVfeXFMTzd3MlNPdmF5Vm92SXVrMy14MEZUWnU2WHR6ZFV2Vko3cUEtWXUzdE9LR2ljd0dGU2xTaWxTYW5sb212UXVZSWNRY0NXNi1HeXloUWJmQmpuSEI4NWVObDliUWFWelVUXzhjYkZ1NHBDZlBGaG5faUYxYjlyUmRKYWs2RlFIU3hLZUM2QlhLMVZIUHNsaDBkMXJuS05na3BIYTRRLWJ6LTZLbDBEZXJ4V1N0cWh0T1lMM0FXYkpZZzV2aGpySHdQYS1PQmZUT3dz?oc=5)
 
 ---
 

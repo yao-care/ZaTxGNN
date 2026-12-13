@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxytetracycline. 10 predicted indications."
 permalink: /news/oxytetracycline/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-13
 ---
 
 # Oxytetracycline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Oxytetracycline?">
-<strong>Oxytetracycline</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Oxytetracycline</strong> currently has <strong>8 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Oxytetracycline with the lat
 <p><a href="{{ '/drugs/oxytetracycline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [chronic rhinosinusitis with nasal polyps (CRSwNP) treatment](https://news.google.com/rss/articles/CBMimAFBVV95cUxPWWFnQkRwU0hPVGhMamFsMVVwWmRPa2RqRnJ6M2YzY3piRlFrMDRJVHpFbFdjRXlxbmVJUW5Vbl9DOERMdVEzblluWFQwNzFabzdpbm1SMVJ6a2E3Um10WkdXVko2dEJkdUVDNjFPQjNrazVSdFVOb3BqTG93TnF1VldRSkdrRmxMU0xQSHYzYl8tNk1ybksyOQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">chronic rhinosinusitis</span>
+
+<span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPWWFnQkRwU0hPVGhMamFsMVVwWmRPa2RqRnJ6M2YzY3piRlFrMDRJVHpFbFdjRXlxbmVJUW5Vbl9DOERMdVEzblluWFQwNzFabzdpbm1SMVJ6a2E3Um10WkdXVko2dEJkdUVDNjFPQjNrazVSdFVOb3BqTG93TnF1VldRSkdrRmxMU0xQSHYzYl8tNk1ybksyOQ?oc=5)
+
+---
 
 ### [Antigenic sugars identified for Chagas disease - Chemistry World](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ2xySDRpZUVCc2RyOGtoZW5XMjFRLXR0d2JuLUhxbXJzMjVmUnJEMXFEbjZKMVo0RmpHVWVaRFdzb21lODdtTWlZQWxrdmtndWp4MHM3bnFjQ0h1ZGFxZjNOX295LVF2VWRVRERPbC03dGVHYi0zQ1JvNjdwNmVPREJPS0ZUV1IwWFF3TmNKQkI3UnB5ZXdaVWRRZw?oc=5)
 

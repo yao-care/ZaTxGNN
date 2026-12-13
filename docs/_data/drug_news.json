@@ -105,12 +105,12 @@
     {
       "url": "/news/amlodipine/",
       "title": "Amlodipine News",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/mri-defined-brain-infarct/",
@@ -139,12 +139,12 @@
     {
       "url": "/news/ampicillin/",
       "title": "Ampicillin News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
       "title": "chronic sinusitis (chronic rhinosinusitis) News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/bacterial-arthritis/",
@@ -1666,7 +1666,7 @@
     {
       "url": "/news/chronic-hepatitis-c-virus-infection/",
       "title": "hepatitis C (chronic hepatitis c virus infection) News",
-      "count": 5
+      "count": 8
     }
   ],
   "/drugs/lamotrigine/": [
@@ -2065,12 +2065,12 @@
     {
       "url": "/news/oxytetracycline/",
       "title": "Oxytetracycline News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
       "title": "chronic sinusitis (chronic rhinosinusitis) News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/otitis-externa/",
@@ -2326,12 +2326,12 @@
     {
       "url": "/news/ramipril/",
       "title": "Ramipril News",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hypertension/",
@@ -2360,7 +2360,7 @@
     {
       "url": "/news/ritonavir/",
       "title": "Ritonavir News",
-      "count": 25
+      "count": 29
     },
     {
       "url": "/news/hiv-infection/",
@@ -2370,12 +2370,12 @@
     {
       "url": "/news/hepatitis-c/",
       "title": "hepatitis c (hepatitis C) News",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/chronic-hepatitis-c-virus-infection/",
       "title": "hepatitis C (chronic hepatitis c virus infection) News",
-      "count": 5
+      "count": 8
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -2651,12 +2651,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Telmisartan News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
@@ -2668,7 +2668,7 @@
     {
       "url": "/news/tenofovir/",
       "title": "Tenofovir News",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/hiv-infection/",
@@ -2678,7 +2678,7 @@
     {
       "url": "/news/hepatitis-b/",
       "title": "hepatitis b (hepatitis B) News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -2690,12 +2690,12 @@
     {
       "url": "/news/tetracycline/",
       "title": "Tetracycline News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
       "title": "chronic sinusitis (chronic rhinosinusitis) News",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/theophylline/": [
