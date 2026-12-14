@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-14T05:21:54.387131+00:00",
-  "count": 1046,
+  "generated": "2026-12-14T05:44:26.643744+00:00",
+  "count": 1047,
   "news": [
     {
       "id": "024159f1f13d",
@@ -952,13 +952,13 @@
       ]
     },
     {
-      "id": "2c8cdd429e4a",
-      "title": "The Gouty Arthritis Market Is Projected to Experience Robust Growth at a 6.4% CAGR Through 2030 - EIN News",
+      "id": "43a3b11d29af",
+      "title": "The Gouty Arthritis Market Is Projected to Experience Robust Growth at a 6.4% CAGR Through 2030 - EIN Presswire",
       "published": "2026-12-07T14:30:00+00:00",
       "sources": [
         {
-          "name": "EIN News",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlWdi1rZS1XOTBoZmp6dXJlUllpOW1RUjBvQjBWWGlsY2NWUVBjeXQyVTZqdjc3d052QU9HNG1OMUxVWHRVc0pUT2s1anE4Z2Jrd1kxTW9URnVzbFNhS0tTdjU1LXZzNFI4LUtLVVpSQkJsMDRfdXBPMGk0aVBGazhzMy1laFViV0E5WC16YXNlS19YaVVXV29WRl9rcUlld1pzdnV1Z2dMQmFxMWpUdE1JdUlVMVoyeTJTblhqZ0xUdzdmQzBueWxqUGFOWVVBbXc?oc=5"
+          "name": "EIN Presswire",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPazFaSTBBX2dNOHBwcE56U3BuLWt0QW8ySTU5VlktVjkxOHVkWC1DV1oxNWU1SnRuSW8zNTVKRVRrX1BTcnBUN2Q0UHJIU2UzWEkwQTM4QUVYMl95SG1xSUFvSXN3N3RXSUFqck5ONEFuMlVMRjVyYVFPUGpuOWdZX0NMeE9ibl84azdWVzdFZ0V3NXhTOVR6VVVESEpkTFVlNFZOZUItUVdWaUpyVXpRZ0d0ZFl2ajBNMjVIT2EyU3lGc0hOWFh2bHpzT2VqVGNpQVFaajA1YWI?oc=5"
         }
       ],
       "keywords": [
@@ -1038,6 +1038,78 @@
           "type": "indication",
           "name": "gout",
           "keyword": "gout",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "carbocisteine",
+              "name": "Carbocisteine",
+              "url": "/drugs/carbocisteine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            },
+            {
+              "slug": "sulfadoxine",
+              "name": "Sulfadoxine",
+              "url": "/drugs/sulfadoxine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2c8cdd429e4a",
+      "title": "The Gouty Arthritis Market Is Projected to Experience Robust Growth at a 6.4% CAGR Through 2030 - EIN News",
+      "published": "2026-12-07T14:30:00+00:00",
+      "sources": [
+        {
+          "name": "EIN News",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlWdi1rZS1XOTBoZmp6dXJlUllpOW1RUjBvQjBWWGlsY2NWUVBjeXQyVTZqdjc3d052QU9HNG1OMUxVWHRVc0pUT2s1anE4Z2Jrd1kxTW9URnVzbFNhS0tTdjU1LXZzNFI4LUtLVVpSQkJsMDRfdXBPMGk0aVBGazhzMy1laFViV0E5WC16YXNlS19YaVVXV29WRl9rcUlld1pzdnV1Z2dMQmFxMWpUdE1JdUlVMVoyeTJTblhqZ0xUdzdmQzBueWxqUGFOWVVBbXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gouty arthritis",
           "related_drugs": [
             {
               "slug": "amiodarone",

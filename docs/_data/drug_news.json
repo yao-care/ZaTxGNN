@@ -54,7 +54,7 @@
     {
       "url": "/news/allopurinol/",
       "title": "Allopurinol News",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/immune-mediated-necrotizing-myopathy/",
@@ -64,7 +64,7 @@
     {
       "url": "/news/gout/",
       "title": "hyperuricemia (gout) News",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/amiloride/": [
@@ -83,7 +83,7 @@
     {
       "url": "/news/amiodarone/",
       "title": "Amiodarone News",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -93,7 +93,7 @@
     {
       "url": "/news/gout/",
       "title": "hyperuricemia (gout) News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/trichotillomania/",
@@ -546,12 +546,12 @@
     {
       "url": "/news/carbocisteine/",
       "title": "Carbocisteine News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/gout/",
       "title": "hyperuricemia (gout) News",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/carvedilol/": [
@@ -1993,7 +1993,7 @@
     {
       "url": "/news/nitrofurantoin/",
       "title": "Nitrofurantoin News",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2003,7 +2003,7 @@
     {
       "url": "/news/gout/",
       "title": "hyperuricemia (gout) News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/diabetic-nephropathy/",
@@ -2419,7 +2419,7 @@
     {
       "url": "/news/rivaroxaban/",
       "title": "Rivaroxaban News",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2429,7 +2429,7 @@
     {
       "url": "/news/gout/",
       "title": "hyperuricemia (gout) News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -2635,12 +2635,12 @@
     {
       "url": "/news/sulfadoxine/",
       "title": "Sulfadoxine News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/gout/",
       "title": "hyperuricemia (gout) News",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/sulfanilamide/": [
