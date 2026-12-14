@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clomipramine. 8 predicted indications."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Clomipramine News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 </div>
 
 ## Related News (50)
+
+### [Your Child May Seem Fine but Still Struggle With Anxiety—Here Are 10 Signs Experts Say to Look For](https://news.google.com/rss/articles/CBMikwFBVV95cUxQR2U4WFdEQ2NGTW9aUl9BQkJCT2tHZmFRNVNEdXdBbEo0YXBfQ1FXY2FQQV9hYUxwbUhDbnJ6UGR0REYzSkpxZ0JZQ2d0MnFFdHlTdENxTFNmTS1oM1JadE9CTF95SmdjRUloZVpieXJPS0gwWU5uay1EX3FmblpVRWpYQXlhT2t3ZkxPekRndkVVQlk?oc=5)
+
+2026-12-13 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
+
+Source: [Parents](https://news.google.com/rss/articles/CBMikwFBVV95cUxQR2U4WFdEQ2NGTW9aUl9BQkJCT2tHZmFRNVNEdXdBbEo0YXBfQ1FXY2FQQV9hYUxwbUhDbnJ6UGR0REYzSkpxZ0JZQ2d0MnFFdHlTdENxTFNmTS1oM1JadE9CTF95SmdjRUloZVpieXJPS0gwWU5uay1EX3FmblpVRWpYQXlhT2t3ZkxPekRndkVVQlk?oc=5)
+
+---
 
 ### [1 In 4 Young Americans Have Been Diagnosed With Anxiety - SRN News](https://news.google.com/rss/articles/CBMiggFBVV95cUxQejl3U0JIV2VqYzdSUXJ6ZktZbmhXY3lQamhEZHRIaFhXYTdlQ0l2enByNjJqZmllMUlqQndzQVlTNjJCNGxfRm8xSXl2QlQyOTE2ZE5hd20wVDVDZHhxekppZHZ0ZVQ1NHpMREhCLTVna2Q0UUNWOG0tQ2xrVjVtMXVn?oc=5)
 
@@ -529,16 +539,6 @@ Source: [HuffPost UK](https://news.google.com/rss/articles/CBMilgFBVV95cUxPbkxYT
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [Infectious Disease Advisor](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSl90Q3pUekNhdG9iMjJvYTRCSHFPc2ZTSWM2VE5QUGx5RzdOWWlUcFNIRGJmY0FudUUxYU1nZHl1RGYtM2tCbVVPUDV6cmZoeWFNZVAtS29pbmthZ0VsdXFtOGlzMmh5bldyNXpRS2JkN0lYRTVYZWlUek1YWG5IaEJlaUJUdXNqWGdEdVptaFlLcnVuTmdTdUxDbnZjUDRsZks4M2E2VFR3NXd1bnpGZDYwYWFBUXQydVl2VDNObWtVYnc?oc=5)
-
----
-
-### [Prescription Trends Point To Overlooked ADHD - The National Tribune](https://news.google.com/rss/articles/CBMihwFBVV95cUxORDdlc1JDYV9NVFpkcmFONFJ0Rzh6ZkNyS0tfSzhGanluY2hRSkRmZGFZT2labVNXRkU4clNrdXNhV0VHcU4tNnl5SkVqaWFJTm9fcmFjTm11Snk5X292Vm9hd3NrNDQ5RlREMzFGY0s1Nl9QRC00Q2xzUDFCLV9zN0N4Q2RDR3c?oc=5)
-
-2026-12-07 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [The National Tribune](https://news.google.com/rss/articles/CBMihwFBVV95cUxORDdlc1JDYV9NVFpkcmFONFJ0Rzh6ZkNyS0tfSzhGanluY2hRSkRmZGFZT2labVNXRkU4clNrdXNhV0VHcU4tNnl5SkVqaWFJTm9fcmFjTm11Snk5X292Vm9hd3NrNDQ5RlREMzFGY0s1Nl9QRC00Q2xzUDFCLV9zN0N4Q2RDR3c?oc=5)
 
 ---
 

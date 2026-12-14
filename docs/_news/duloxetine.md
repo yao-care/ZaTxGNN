@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Duloxetine. 10 predicted indications."
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Duloxetine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Your Child May Seem Fine but Still Struggle With Anxiety—Here Are 10 Signs Experts Say to Look For](https://news.google.com/rss/articles/CBMikwFBVV95cUxQR2U4WFdEQ2NGTW9aUl9BQkJCT2tHZmFRNVNEdXdBbEo0YXBfQ1FXY2FQQV9hYUxwbUhDbnJ6UGR0REYzSkpxZ0JZQ2d0MnFFdHlTdENxTFNmTS1oM1JadE9CTF95SmdjRUloZVpieXJPS0gwWU5uay1EX3FmblpVRWpYQXlhT2t3ZkxPekRndkVVQlk?oc=5)
+
+2026-12-13 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Parents](https://news.google.com/rss/articles/CBMikwFBVV95cUxQR2U4WFdEQ2NGTW9aUl9BQkJCT2tHZmFRNVNEdXdBbEo0YXBfQ1FXY2FQQV9hYUxwbUhDbnJ6UGR0REYzSkpxZ0JZQ2d0MnFFdHlTdENxTFNmTS1oM1JadE9CTF95SmdjRUloZVpieXJPS0gwWU5uay1EX3FmblpVRWpYQXlhT2t3ZkxPekRndkVVQlk?oc=5)
+
+---
 
 ### [1 In 4 Young Americans Have Been Diagnosed With Anxiety - SRN News](https://news.google.com/rss/articles/CBMiggFBVV95cUxQejl3U0JIV2VqYzdSUXJ6ZktZbmhXY3lQamhEZHRIaFhXYTdlQ0l2enByNjJqZmllMUlqQndzQVlTNjJCNGxfRm8xSXl2QlQyOTE2ZE5hd20wVDVDZHhxekppZHZ0ZVQ1NHpMREhCLTVna2Q0UUNWOG0tQ2xrVjVtMXVn?oc=5)
 
@@ -171,6 +181,16 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMikAFBVV95cUxNbHR
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihwFBVV95cUxPczVpaWg4LXI3aERhTzk0N1JXOUh0RWlQZ1lDNktlMGJTQVVmajVRTnJSa2ZXbVd0N1lZR1BkMUpqbHh4QmFIUC1aOGU3WGwzTnpsc0RuRTM1MUNyN3JFOVB5VldRWER3SzJRZWgxSlpObmlRRWVmNWRza1I5ZUU0TzBtMU42ZWs?oc=5)
+
+---
+
+### [Structured Interviews Map Perceived Symptom Links in Fibromyalgia and Depression](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEdqS0R6NzFBWTEwRVp2NFgtRHZ4VkZ4OEJSX182Z1RselBLaFcwblZITWtUNWgxNlZXV0ZiNFkxM0ZrXzFaSzFMbkRSRzYxWE1uM0tEbFc0d29pcmgwaUFQdjQ0Sm5RN3ZmQlAyMjEwMko3cVd5TE1sYVZRSEhCVHQzZ0Yzd2g5VWhVdFl4N3V5RFRkUzRfZlJzZWY3QmtvbC05MTdMYjI?oc=5)
+
+2026-12-12 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEdqS0R6NzFBWTEwRVp2NFgtRHZ4VkZ4OEJSX182Z1RselBLaFcwblZITWtUNWgxNlZXV0ZiNFkxM0ZrXzFaSzFMbkRSRzYxWE1uM0tEbFc0d29pcmgwaUFQdjQ0Sm5RN3ZmQlAyMjEwMko3cVd5TE1sYVZRSEhCVHQzZ0Yzd2g5VWhVdFl4N3V5RFRkUzRfZlJzZWY3QmtvbC05MTdMYjI?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Cinema Express](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUE
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [www.heart.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
-
----
-
-### [More than 1 in 3 young adults in Italy report anxiety or depression - Anadolu Ajansı](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUGlwUWtiSnZaYUlvdVEyZGtLS1ZpTTEyUGV2dzREeVNoMGhRYlpwOXRvS2hyTXdLb1c0aXhQLWM3emdPUzQ3cnJvWFo5WUdHOE92eU5ETHFUUkZIdnNRLUJfX0tNMHQ2bVNkNV9vMGdTWDFWZEc0MW5lbE1vdk5fbW5MUWk4OEFyVEhEQWVCZ2U5NUhYYjRyakw4Uy1OZUN1bl90V2tfWTljQlU?oc=5)
-
-2026-12-04 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication; “anxiety” → original (approved) indication</span>
-
-Source: [Anadolu Ajansı](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUGlwUWtiSnZaYUlvdVEyZGtLS1ZpTTEyUGV2dzREeVNoMGhRYlpwOXRvS2hyTXdLb1c0aXhQLWM3emdPUzQ3cnJvWFo5WUdHOE92eU5ETHFUUkZIdnNRLUJfX0tNMHQ2bVNkNV9vMGdTWDFWZEc0MW5lbE1vdk5fbW5MUWk4OEFyVEhEQWVCZ2U5NUhYYjRyakw4Uy1OZUN1bl90V2tfWTljQlU?oc=5)
-
----
-
-### [The Hyderabad Public School Ramanthapur and ICTRC Organised Summit on Childhood Depression - Passionate In Marketing](https://news.google.com/rss/articles/CBMiywFBVV95cUxQUWlwbUlDcW50ZnFTLXJjWkhTSVZ0Ym5ISEhUUVhRanpPdHFaU2lHV1pzU2xmeHNpR25Hamlzb0xKMTloYnpiZUFaUU9MUlRUOTNweFB5YmFfbVBUS3NNdUFRZFpTNUY2V1diSlZYZS1sV2tBal9na210ODM4LTZSazF2Q3A1ZlJtdGg0VUVraWlKLWxLOFdOVmRMUVBkZU1LTnVjSzU4ODFJelRlaUtnSm00YmdtN010OHdBSEdEa0VGWVRyRmxhdHlQWQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Passionate In Marketing](https://news.google.com/rss/articles/CBMiywFBVV95cUxQUWlwbUlDcW50ZnFTLXJjWkhTSVZ0Ym5ISEhUUVhRanpPdHFaU2lHV1pzU2xmeHNpR25Hamlzb0xKMTloYnpiZUFaUU9MUlRUOTNweFB5YmFfbVBUS3NNdUFRZFpTNUY2V1diSlZYZS1sV2tBal9na210ODM4LTZSazF2Q3A1ZlJtdGg0VUVraWlKLWxLOFdOVmRMUVBkZU1LTnVjSzU4ODFJelRlaUtnSm00YmdtN010OHdBSEdEa0VGWVRyRmxhdHlQWQ?oc=5)
 
 ---
 

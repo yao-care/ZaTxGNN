@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sulfadoxine. 1 predicted indications."
 permalink: /news/sulfadoxine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-14
 ---
 
 # Sulfadoxine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Sulfadoxine?">
-<strong>Sulfadoxine</strong> currently has <strong>3 news articles</strong>, with 1 predicted indications.
+<strong>Sulfadoxine</strong> currently has <strong>5 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Sulfadoxine with the latest 
 <p><a href="{{ '/drugs/sulfadoxine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [Uric Acid Measurement Assay Kits Market Forecast to 2035, Driven by Gout and Metabolic Syndrome Prevalence](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaWpyeTh0UjJpbHQwak1mcFl6YWtUNWZFbmRWOTI0UHlWVUVPdExPYVE5ZXRkYTJMR1FGQXpPTlJTclNpbWw1RVRHaGZkalZGNU1aMnA4WDN5eURmR2FaUUFzbnY4amptN1A0YUt1dm9WdFF2VUdKdXh5ZHdxVjJFbG9ZNUFCMUdHQldybkNSRU9pemlJeUJ6eVZ2dG9rWWlISmswb3dfWkt6UjF0ZDg4TXd1eVU5Sm5qVXVjWVNRdXJkaEtYMFpibWZMNmY1SDFH?oc=5)
+
+2026-12-12 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [IndexBox](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaWpyeTh0UjJpbHQwak1mcFl6YWtUNWZFbmRWOTI0UHlWVUVPdExPYVE5ZXRkYTJMR1FGQXpPTlJTclNpbWw1RVRHaGZkalZGNU1aMnA4WDN5eURmR2FaUUFzbnY4amptN1A0YUt1dm9WdFF2VUdKdXh5ZHdxVjJFbG9ZNUFCMUdHQldybkNSRU9pemlJeUJ6eVZ2dG9rWWlISmswb3dfWkt6UjF0ZDg4TXd1eVU5Sm5qVXVjWVNRdXJkaEtYMFpibWZMNmY1SDFH?oc=5)
+
+---
 
 ### [Hyperuricemia Drugs Market Revenue Expected to Exceed $7.64 Billion by 2030 Driven by Increasing Demand - EIN News](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNHNxOV93WHhHTlA3SGRtWE5CLWwxTTZPSmhoMG5BWFJ1cmx0WVBnQ2cwVlAwRW05aFZIazE5VF9tSW96MTllLTBlRFBYWFZQRm50dUtJaDFnaUtqd09zYVNKblJ0anNIMmNrcVRYRmp1NGplN2I4bEhRUHdJejhSdnJKdXNOeFhQMEs2Wm1nY3p6b1RXV19kSlFKSWJISnBsR1NKSXV5Q09aTzFPOHhwNlc5SlVLZGxScExpTEkyYXZ1eERPT2pRMC1wbVdSNFpwUnBqN1B5RGFTTThH?oc=5)
 
@@ -52,6 +62,16 @@ Source: [EIN News](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNHNxOV93
 <span class="news-basis">Link: “gouty arthritis” → predicted indication “gout” (L5)</span>
 
 Source: [EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlWdi1rZS1XOTBoZmp6dXJlUllpOW1RUjBvQjBWWGlsY2NWUVBjeXQyVTZqdjc3d052QU9HNG1OMUxVWHRVc0pUT2s1anE4Z2Jrd1kxTW9URnVzbFNhS0tTdjU1LXZzNFI4LUtLVVpSQkJsMDRfdXBPMGk0aVBGazhzMy1laFViV0E5WC16YXNlS19YaVVXV29WRl9rcUlld1pzdnV1Z2dMQmFxMWpUdE1JdUlVMVoyeTJTblhqZ0xUdzdmQzBueWxqUGFOWVVBbXc?oc=5)
+
+---
+
+### [Monte Rosa enrolls first patients in gout Phase 2 trial of MRT-8102 - Investing.com Canada](https://news.google.com/rss/articles/CBMixgFBVV95cUxPUWtXSzFYekkzc2lXZ2FmWDU4MU00dTgyYUNub2g2RVdST0ZDWXFVcGV4Q3ROc1gzRzV2bkQ4dEwzcGNwS3gyb3ZzNVc0OEFPcEF1Z1A0YmFLMU5CQmliaUFScWZ5NEp1TTVxWjVBczVEeksybjVER19pMTJJT01xaG9qTlZfemoxTXM0QXNwcHpCSWk4LXhkLS1qc25Tb3BiNEx2dzlDcXp0cDZCaVZSODJ0c2ZWZlczWEFJYW9oNkd5dEl6MFE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Investing.com Canada](https://news.google.com/rss/articles/CBMixgFBVV95cUxPUWtXSzFYekkzc2lXZ2FmWDU4MU00dTgyYUNub2g2RVdST0ZDWXFVcGV4Q3ROc1gzRzV2bkQ4dEwzcGNwS3gyb3ZzNVc0OEFPcEF1Z1A0YmFLMU5CQmliaUFScWZ5NEp1TTVxWjVBczVEeksybjVER19pMTJJT01xaG9qTlZfemoxTXM0QXNwcHpCSWk4LXhkLS1qc25Tb3BiNEx2dzlDcXp0cDZCaVZSODJ0c2ZWZlczWEFJYW9oNkd5dEl6MFE?oc=5)
 
 ---
 

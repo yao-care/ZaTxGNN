@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Framycetin. 7 predicted indications."
 permalink: /news/framycetin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Framycetin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Framycetin?">
-<strong>Framycetin</strong> currently has <strong>2 news articles</strong>, with 7 predicted indications.
+<strong>Framycetin</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Framycetin with the latest h
 <li>urinary tract infection (disease)</li>
 <li>congenital prothrombin deficiency</li>
 <li>Ureaplasma urethritis</li>
-<li>gonococcal urethritis</li>
+<li class="indication-matched">gonococcal urethritis<span class="indication-tag">📰 gonorrhea</span></li>
 <li>uterine inflammatory disease</li>
 <li>xanthogranulomatous pyelonephritis</li>
 </ul></li>
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Framycetin with the latest h
 <p><a href="{{ '/drugs/framycetin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (4)
 
 ### [EMA Recommends Conditional Approval of Yorlivi for Primary Sclerosing Cholangitis](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXZoN3RFZXd2X3BrMHMtLUVBUXRzQjdlZ1k4TC1KX2hFSG82bWwtRjZJclU1SFdTc3NZTmkwdFY3cTRaMXYtc0Y2Q0QtM0VyeE5XOWlrTS1YR1hQR3dpSjl3X2FfcHlEZzBoMTFJUTBwdV85TDZxWnE2cmI5S2VPZzc3eTJoSmk4MV9SMnNsTUQ4eVpDc001TjJFZ0k?oc=5)
 
@@ -48,6 +48,26 @@ This page combines the AI-predicted indications for Framycetin with the latest h
 <span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
 
 Source: [CASRAI](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXZoN3RFZXd2X3BrMHMtLUVBUXRzQjdlZ1k4TC1KX2hFSG82bWwtRjZJclU1SFdTc3NZTmkwdFY3cTRaMXYtc0Y2Q0QtM0VyeE5XOWlrTS1YR1hQR3dpSjl3X2FfcHlEZzBoMTFJUTBwdV85TDZxWnE2cmI5S2VPZzc3eTJoSmk4MV9SMnNsTUQ4eVpDc001TjJFZ0k?oc=5) · [Wisevoter](https://news.google.com/rss/articles/CBMilgFBVV95cUxNVzZIRWJieGZTU1VCUGpldENTLW16UnhocDE1TkRFTnZJbVA5OHNBOU05YmpSeEdTR3F2QjNrSzRwMkIteGliMlhWRE1NcmtfVHJ1OTRGNnY4LW9lNVZROGxNb3JuX1gxNndPUWdyS0k2VW5WSFY1R1dFdE1FM01IUmdKVktqcEJZcHoycHBsU1pUa0lHR3c?oc=5)
+
+---
+
+### [Post-Pandemic Gonorrhea Positivity Rates More Than Double, Suggests Study - Medical Dialogues](https://news.google.com/rss/articles/CBMivgFBVV95cUxNd2hZRXVabGVHWHJXakV4VEs1NjlaTFAzcUNTeUJhdkJhVlY5RVExQ1Q4dWZ6Tk5NMzFjSW9Ga05YMWh3LWNRRlNKdUV1MHFGV2hIZGhPY1JPb3hyblk3bkJfM0FHUXdtQ2I2Q3ExMHNLSEI4eDNzelA2Q1IzaHIyUmdqM2l4cUROQjduTXd6YnFYMWtyTWU0ZjMyTllVYWlkTFdnUHFKREc5bnUybUhQZUZHS2dzZWY0d21tcHVn0gHDAUFVX3lxTE1tTC1LWkczTkltMjk2dUJvMzA3cDVEUi0tNW1TaEVBcUNDV1QwbFlpVHMta3BHYnBXQU1halNGNE1qUmM4WU5QUVZZOURGR1lqb2lVTUFXakhWNkdVdlZHSEdGeTJMaXZ6S2tRWnNpbm9zWE5oeGc0WkVTSkNYZmJtcVV0VEx6emswTHphSkpST1Z2VEtPVVN3WEJLYmhxNmRmSnAzMWVZV1R0YUc1aG9aaVltU1I5WTd5LUtqNmVQRkR5bw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">gonorrhea</span>
+
+<span class="news-basis">Link: “gonorrhea” → predicted indication “gonococcal urethritis” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMivgFBVV95cUxNd2hZRXVabGVHWHJXakV4VEs1NjlaTFAzcUNTeUJhdkJhVlY5RVExQ1Q4dWZ6Tk5NMzFjSW9Ga05YMWh3LWNRRlNKdUV1MHFGV2hIZGhPY1JPb3hyblk3bkJfM0FHUXdtQ2I2Q3ExMHNLSEI4eDNzelA2Q1IzaHIyUmdqM2l4cUROQjduTXd6YnFYMWtyTWU0ZjMyTllVYWlkTFdnUHFKREc5bnUybUhQZUZHS2dzZWY0d21tcHVn0gHDAUFVX3lxTE1tTC1LWkczTkltMjk2dUJvMzA3cDVEUi0tNW1TaEVBcUNDV1QwbFlpVHMta3BHYnBXQU1halNGNE1qUmM4WU5QUVZZOURGR1lqb2lVTUFXakhWNkdVdlZHSEdGeTJMaXZ6S2tRWnNpbm9zWE5oeGc0WkVTSkNYZmJtcVV0VEx6emswTHphSkpST1Z2VEtPVVN3WEJLYmhxNmRmSnAzMWVZV1R0YUc1aG9aaVltU1I5WTd5LUtqNmVQRkR5bw?oc=5)
+
+---
+
+### [Uncomplicated Gonorrhea Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVR6V19zSE8zM0VyWEtHemdjaVFZM3BLcDhTT2hiQlhLcTh6cllaWHBwQVpNZUJuX3Bzb29lX3g2b2o2bFBqLVRiUUstWmlfd3ZNb190ZC16RFAtY1lGWWliQUdCRVJzblpjbjdJb240MFZ4WUY4aVNKWVVwUWlXSEhtUEZYRERCV2pwQ3VNeDNIUHUtQlJNMg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">gonorrhea</span>
+
+<span class="news-basis">Link: “gonorrhea” → predicted indication “gonococcal urethritis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVR6V19zSE8zM0VyWEtHemdjaVFZM3BLcDhTT2hiQlhLcTh6cllaWHBwQVpNZUJuX3Bzb29lX3g2b2o2bFBqLVRiUUstWmlfd3ZNb190ZC16RFAtY1lGWWliQUdCRVJzblpjbjdJb240MFZ4WUY4aVNKWVVwUWlXSEhtUEZYRERCV2pwQ3VNeDNIUHUtQlJNMg?oc=5)
 
 ---
 

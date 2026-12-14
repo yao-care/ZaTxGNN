@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Procaine. 10 predicted indications."
 permalink: /news/procaine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Procaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Procaine?">
-<strong>Procaine</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
+<strong>Procaine</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Procaine with the latest hea
 <p><a href="{{ '/drugs/procaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
 
 ### [Person with anaphylactic shock near Lampwick Place, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSlhOWFFyYUswRkJYUGNnaTBQY3dBVVBscHpIejBlYU15RnQwUkxUb0dSamhZYUNMLURrRHQzc2paMkNBdlBSczdleWVwUENmVjNEU2dyYTFyY29xZVZ5Vy1rdHJ0Zmt5OERzeWNzZXZ2RFMzUE9DMlhMbFc4Mm14R094Q1VHbUNpOU8tc1FEbjlpWFJ4bkVJVDIyLXJON3M2Y3dmaXhQQmk3WlZvQW1YaGlMQVZPVnMzeGZyeks0RVI?oc=5)
 
@@ -61,6 +61,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
 
 Source: [WFMZ.com](https://news.google.com/rss/articles/CBMiggJBVV95cUxQNXp6ZkYyaWlxZ0JJWUQyYjRDVmhfS1pnM3dpSWxnbjZOUmptNlYtb1ZySVZTMHhHTEFGa2pfRHhIeXdxZHhoRDY4Um9BZ3J2QTZqWXZwMXVnYlZpbjJBbFNhaE14VFctV3ktYUt1aFJYdG5ZdF9VQTUxbHdWNVBvT2tEMUxpWHZvMHNtT2taRHp6a1NQVHY0amxzcktxOWs0ZDZ4OFlqOV9waW9PVWphWmF1WmFxRXpRdzZJbUNwREliSmR4YWZydkhua3ZKd1RDcXM5dGdnUDJvS3NWNGY0N3E2NmZzbHZkcmN0by02VjZNSm5veWxmb1E1dFBOWk85SXc?oc=5)
+
+---
+
+### [Structured Interviews Map Perceived Symptom Links in Fibromyalgia and Depression](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEdqS0R6NzFBWTEwRVp2NFgtRHZ4VkZ4OEJSX182Z1RselBLaFcwblZITWtUNWgxNlZXV0ZiNFkxM0ZrXzFaSzFMbkRSRzYxWE1uM0tEbFc0d29pcmgwaUFQdjQ0Sm5RN3ZmQlAyMjEwMko3cVd5TE1sYVZRSEhCVHQzZ0Yzd2g5VWhVdFl4N3V5RFRkUzRfZlJzZWY3QmtvbC05MTdMYjI?oc=5)
+
+2026-12-12 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEdqS0R6NzFBWTEwRVp2NFgtRHZ4VkZ4OEJSX182Z1RselBLaFcwblZITWtUNWgxNlZXV0ZiNFkxM0ZrXzFaSzFMbkRSRzYxWE1uM0tEbFc0d29pcmgwaUFQdjQ0Sm5RN3ZmQlAyMjEwMko3cVd5TE1sYVZRSEhCVHQzZ0Yzd2g5VWhVdFl4N3V5RFRkUzRfZlJzZWY3QmtvbC05MTdMYjI?oc=5)
 
 ---
 

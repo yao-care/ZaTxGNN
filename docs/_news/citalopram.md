@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Citalopram. 5 predicted indications."
 permalink: /news/citalopram/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Citalopram News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Citalopram with the latest h
 </div>
 
 ## Related News (50)
+
+### [Your Child May Seem Fine but Still Struggle With Anxiety—Here Are 10 Signs Experts Say to Look For](https://news.google.com/rss/articles/CBMikwFBVV95cUxQR2U4WFdEQ2NGTW9aUl9BQkJCT2tHZmFRNVNEdXdBbEo0YXBfQ1FXY2FQQV9hYUxwbUhDbnJ6UGR0REYzSkpxZ0JZQ2d0MnFFdHlTdENxTFNmTS1oM1JadE9CTF95SmdjRUloZVpieXJPS0gwWU5uay1EX3FmblpVRWpYQXlhT2t3ZkxPekRndkVVQlk?oc=5)
+
+2026-12-13 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Parents](https://news.google.com/rss/articles/CBMikwFBVV95cUxQR2U4WFdEQ2NGTW9aUl9BQkJCT2tHZmFRNVNEdXdBbEo0YXBfQ1FXY2FQQV9hYUxwbUhDbnJ6UGR0REYzSkpxZ0JZQ2d0MnFFdHlTdENxTFNmTS1oM1JadE9CTF95SmdjRUloZVpieXJPS0gwWU5uay1EX3FmblpVRWpYQXlhT2t3ZkxPekRndkVVQlk?oc=5)
+
+---
 
 ### [1 In 4 Young Americans Have Been Diagnosed With Anxiety - SRN News](https://news.google.com/rss/articles/CBMiggFBVV95cUxQejl3U0JIV2VqYzdSUXJ6ZktZbmhXY3lQamhEZHRIaFhXYTdlQ0l2enByNjJqZmllMUlqQndzQVlTNjJCNGxfRm8xSXl2QlQyOTE2ZE5hd20wVDVDZHhxekppZHZ0ZVQ1NHpMREhCLTVna2Q0UUNWOG0tQ2xrVjVtMXVn?oc=5)
 
@@ -526,16 +536,6 @@ Source: [The Business Journals](https://news.google.com/rss/articles/CBMipAFBVV9
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Middle East Online](https://news.google.com/rss/articles/CBMilgFBVV95cUxQMzB3UEo3amQ3Nmh1ZlNSLXI1aWdsTG54eHJ5TFprZk96dTFFOWp3dllMSVpSb1BnSnp6Q1lpUzAwVnJraURQN20zOGU0SHNVSEd2R2Zub01OZ0ZBbXdYTHlqWHFOQ3puOHFxMl82RVlBWEdyX3REal9Rd1Z2cUIwNnI4T2ZPbERqYVl4NW5ERDM0QkRFZXc?oc=5)
-
----
-
-### [Beware of the vicious cycle of cardiovascular disease and anxiety.](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
-
-2026-12-04 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJhMGVMM1ZCRjU2c2UxdldhUURhZG15bVo5ZnBtNWdZdWtic1BWdm1fR2Jhb2lkSnBMWjliOEZTbjdaT2hReC01cndwejhPQW1JdFRheE5aSWVwRzRWS0RUUF9haHF6Zl9CeHhpdVNKLVFRbDZvdmJRYmhXYUlVRg?oc=5)
 
 ---
 

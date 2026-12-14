@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about schizophrenic (schizophrenia). 50 articles, 3 related drugs."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # schizophrenic (schizophrenia) News
@@ -33,6 +33,14 @@ This page brings together the latest health news about “schizophrenic” and l
 </div>
 
 ## Related News (50)
+
+### [Otsuka’s Phase III trial for ulotaront in adults with schizophrenia disappoints - The Pharma Letter](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVzN6aGg1MG5lamRPSkVWYUNWQzBlX2tkUzlKZ2o2TmhsS2ZhTlZsb1gyMVpZVzZWV3lYWXMyT19NQmJhWkpzVGRCbmdmTFJWMkx6Ujl6WVRkazZNNzFxMTZIck5ubHpid21kVU55UEpDN2NGUzY2UFM5cWdYTjFOZjJzLTlQeDI3cHJYVEVtWjFRdUFYVUlvVGNibFU5SVRka0tWd1hOQ3NLb0w4MGNVWGNBeUFvUGI3QTVzX0pKcw?oc=5)
+
+2026-12-12
+
+Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVzN6aGg1MG5lamRPSkVWYUNWQzBlX2tkUzlKZ2o2TmhsS2ZhTlZsb1gyMVpZVzZWV3lYWXMyT19NQmJhWkpzVGRCbmdmTFJWMkx6Ujl6WVRkazZNNzFxMTZIck5ubHpid21kVU55UEpDN2NGUzY2UFM5cWdYTjFOZjJzLTlQeDI3cHJYVEVtWjFRdUFYVUlvVGNibFU5SVRka0tWd1hOQ3NLb0w4MGNVWGNBeUFvUGI3QTVzX0pKcw?oc=5)
+
+---
 
 ### [Schizophrenia Linked to Higher Heart Disease Death Rates in Systematic Review of 33 Studies](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPREQxLTNPRW9sRlp1UDVDQlRjTGd5RzRoOGwzdkZ3aFdHbUNVN0dJVTllTGRBSlItbkg1dEtpUGhsSzNiajh0TzBrRFM0SmtwanpQVC1qc3k5WFdTdmMtNkcyT1dJZmRBdU9YYjE4b2tkTDA0cnVWcXRFSDQzQk1HTzM0dnJMSjhheUVj?oc=5)
 
@@ -423,14 +431,6 @@ Source: [The Irish Sun](https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ3V
 2026-11-30
 
 Source: [The Guardian](https://news.google.com/rss/articles/CBMinAFBVV95cUxPbk1IbGh1b2pCUTRkNGxncTVuZGN0aVp2akJHdHEtT3RGZ2xDd05zXzd4aThwVVhta3lqNUZqTXcyNFcyWTFycUhnWmxYeWVtTHgzNl9WWG55SEdJWmxySi15U1g2dkZ5Nm9iWTF1eG05UUwtVTMxX2c0T2ladzhKbnpDcEZHSDZmZHBGdG5JcDlWV2VGVjQ3MlFGbjY?oc=5)
-
----
-
-### [Complex Psychiatric and Behavioral Management in a Patient With Schizophrenia, Intellectual Delay, Attention-Deficit/Hyperactivity Disorder, Trauma, and Cultural Factors](https://news.google.com/rss/articles/CBMiqwJBVV95cUxOemt4bF80TWNKemRRVDBkODFyaTNmN2R0N253QmhwV05LNlNxZWZ6cDRNYWFRWThfTnhyYnRwRGZQRlVCc2paQ0NVazFMbS1RME1WUzBnVjdaM1NKM2xONEU1WG56dXlYRG5lLWJXVmRnc19BRVBCdkZUMGRSYmpoYzNqWC1qczhXZldrVl9UT19rei1FZGRmcGVOTVBNaWlKSGVCNXZ0VDItTnV2MWt2ajJUdlYxajZTaE8tbWJwY1dVYzhobVRuUzlzdlF1QVRjU0c2dUhnRmtXRVZNcEVHVk1HS0pnWlY5SFpnRGhpbVk2TEE5Yjk5LUROTXN5VUVVTHh2Ukg5b3hHbFZhb296VTlNcW5RMHplZ0E4RkFVbElLdVJ5dWJjbmhSUQ?oc=5)
-
-2026-11-30
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiqwJBVV95cUxOemt4bF80TWNKemRRVDBkODFyaTNmN2R0N253QmhwV05LNlNxZWZ6cDRNYWFRWThfTnhyYnRwRGZQRlVCc2paQ0NVazFMbS1RME1WUzBnVjdaM1NKM2xONEU1WG56dXlYRG5lLWJXVmRnc19BRVBCdkZUMGRSYmpoYzNqWC1qczhXZldrVl9UT19rei1FZGRmcGVOTVBNaWlKSGVCNXZ0VDItTnV2MWt2ajJUdlYxajZTaE8tbWJwY1dVYzhobVRuUzlzdlF1QVRjU0c2dUhnRmtXRVZNcEVHVk1HS0pnWlY5SFpnRGhpbVk2TEE5Yjk5LUROTXN5VUVVTHh2Ukg5b3hHbFZhb296VTlNcW5RMHplZ0E4RkFVbElLdVJ5dWJjbmhSUQ?oc=5)
 
 ---
 

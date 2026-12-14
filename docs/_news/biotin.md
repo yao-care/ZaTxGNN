@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Biotin. 2 predicted indications."
 permalink: /news/biotin/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-14
 ---
 
 # Biotin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Biotin?">
-<strong>Biotin</strong> currently has <strong>3 news articles</strong>, with 2 predicted indications.
+<strong>Biotin</strong> currently has <strong>4 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Biotin with the latest healt
 <p><a href="{{ '/drugs/biotin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Shoppers With “Dry, Thinning” Hair Say This $15 Biotin Growth Shampoo Made Their Hair “Twice as Thick”](https://news.google.com/rss/articles/CBMigwFBVV95cUxNeWpqUktOYXJLQmxIREwydU1EdmpXRmwtMjBiVDJ1WjBFOTFGNEhkQVV2emoyS3hMMHQxR2tQYUt0eHhVWjlTSmt0UUQ1TDVPWEo5TTNlSWJCdUlBS3VDZ0E0aGhsMGM5YlBZaWlNbjVLWHpUYzNidm5sMDlIWHYzVUhRaw?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Biotin</span>
+
+<span class="news-basis">Link: “biotin” → the news mentions this drug</span>
+
+Source: [InStyle](https://news.google.com/rss/articles/CBMigwFBVV95cUxNeWpqUktOYXJLQmxIREwydU1EdmpXRmwtMjBiVDJ1WjBFOTFGNEhkQVV2emoyS3hMMHQxR2tQYUt0eHhVWjlTSmt0UUQ1TDVPWEo5TTNlSWJCdUlBS3VDZ0E0aGhsMGM5YlBZaWlNbjVLWHpUYzNidm5sMDlIWHYzVUhRaw?oc=5)
+
+---
 
 ### [The Roma V guideline places certain phytotherapy treatments among the first options for functional dyspepsia](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNX01JYWRpd1NGdkdkZTlkM0ZkOGJQSDhKU1JEbGZaTFE0ZDZ1YVFMWWR5N0d0X3JSWU5QT19ob0dseFFPYXlpVWloSTNLcmw2elBwaldHQS1yQUYwT3hwMmRMNDRXeElLYmNoZmYzcFM1TW1aNi1za3NJNHg0Ry16R0ZCeVRzMTF6MlRMc0JYY0NsV3Y5SGR1dWRoU2hlbklJb1huMk5JbHFjcE00dHNyNDlKTjE0QmVQS3YxNDY3Q3lkX1J1NlJJUVZKaDcyb1VObDNYbkYzcFlLTktf0gHiAUFVX3lxTFBCZ1owTEFkY296WXVXcjQzZy15RjNLcVo2ZVZBS2ZYY3YyczgwR2VLalVhZ245UXpDbE1oNy1jWnF4Qzc3V0RVOVNMV1FGcUVrYVBVeklCQmh6aGNMeXVXN1BRWGM0eDFKVXlpY0pyRXZiZldsZGttMWl5UVJOMkIyb3VJTUd6amFmSDZtV2ozLVhXYVFLSE95RWtvN0Q5X2hTSFZ1OFJhZ2Z3R29Pc2NxVEo1VHJSUHpxS3AxNk80QlRTUXJiY203MjQ0cWkyblpaUEFfWUZ6U1o3Rm43RmZIdkE?oc=5)
 

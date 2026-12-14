@@ -1,7 +1,1073 @@
 {
-  "generated": "2026-12-13T14:35:03.772228+00:00",
-  "count": 1017,
+  "generated": "2026-12-14T05:21:54.387131+00:00",
+  "count": 1046,
   "news": [
+    {
+      "id": "024159f1f13d",
+      "title": "Rectovesical and Rectourethral Fistula With Genitourinary Tuberculosis Secondary to Disseminated Tuberculosis in a Patient With Advanced HIV Infection",
+      "published": "2026-12-14T03:13:19+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV infection",
+          "keyword": "hiv infection",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b39f7ca7397c",
+      "title": "Teddi Mellencamp shows her dramatic hair growth cancer journey",
+      "published": "2026-12-14T03:03:19+00:00",
+      "sources": [
+        {
+          "name": "LADbible",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLWNpRGJmM2RXWXRIeEdYMlUtaTBEQkFydG1wWENmYVhvMmxOYnVnTXRkVTJoTWJWeE1fYnlIY0hHUUs1YXM1ZXVabU9MZ2p5cTdncVVTTDB6NnJJa3NTYVJMMjdtb1ZHUmlsRVJNem85NXE2dFdBV3pnUXFSRC1qS09FZmtWTGxEVFFrVEFhMEREU1V1SVJubEk2M2hPdDNOaUpBX1NBTnVtWGo0LWJiREgxaEV1blhZNXE2c1Fjc3Jad2JQa3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cf9a88a5b1de",
+      "title": "my Functional Neurological Disorder starterpack | /r/starterpacks - Know Your Meme",
+      "published": "2026-12-14T02:22:18+00:00",
+      "sources": [
+        {
+          "name": "Know Your Meme",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UT1F4ZVo3ZFpQRFZybDR4a0JtczdiNTZwX3A4c2d5U0FfQ2s5ZDlGZE05MHo2R3FWQThOY0wyQVVEdlk0MkJvSlQwU3pGVVdPNHNfbHhVNVUycW9qb2VkVFVNMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psychogenic movement disorders",
+          "keyword": "functional neurological disorder",
+          "related_drugs": [
+            {
+              "slug": "donepezil",
+              "name": "Donepezil",
+              "url": "/drugs/donepezil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4fb56907140f",
+      "title": "Your Child May Seem Fine but Still Struggle With Anxiety—Here Are 10 Signs Experts Say to Look For",
+      "published": "2026-12-13T16:33:00+00:00",
+      "sources": [
+        {
+          "name": "Parents",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR2U4WFdEQ2NGTW9aUl9BQkJCT2tHZmFRNVNEdXdBbEo0YXBfQ1FXY2FQQV9hYUxwbUhDbnJ6UGR0REYzSkpxZ0JZQ2d0MnFFdHlTdENxTFNmTS1oM1JadE9CTF95SmdjRUloZVpieXJPS0gwWU5uay1EX3FmblpVRWpYQXlhT2t3ZkxPekRndkVVQlk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5b8746bc96ee",
+      "title": "Concomitant Use of Colchicine and Statin Linked to Small Increase in Adverse Events: Study - Medical Dialogues",
+      "published": "2026-12-13T15:00:38+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcVBWZXJia092SUhsdTBzS0JQb1lUQWY4M0tEY3FEV1NzYkhpZzVtd29RdXpGZFpseVJXZjZ2Uno4ajZLaXFoOG12UDM2QnczUlV6UXNtbTZUMGtTUjhoSHJsMjhlekJIR2YtbGxlaWZTZzhXVHMtcEo0QTFEOTNfenp6bWxCRWdMWEZaREFxT3ZNbVdndGFxLWtfQzRxR0tsUXlRbXJqUUdGVjY1cGxfMVRRV0lqTDlJaGVVR0U1XzRLRXNISWRPTDJJSzdpb0tDWTc1ZA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "colchicine",
+          "name": "Colchicine",
+          "slug": "colchicine",
+          "url": "/drugs/colchicine/"
+        }
+      ]
+    },
+    {
+      "id": "3d2f7b72de10",
+      "title": "PRP Hair Treatment vs GFC for Hair Loss (HX-YVRV) | Cost, Results & Exosomes Explained",
+      "published": "2026-12-13T11:59:53+00:00",
+      "sources": [
+        {
+          "name": "YouTube",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KZE1DT3FVQU1PTmxOMlAzbkdxbW9MTU91UWNiMnFCVTY1SXNDYWh3RExKUWJnUzZDYVptRjJzMkhNdGNXUVBHN3daZXROTm5BYU5fa3RLQWt6VFZM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a0d5df32ed83",
+      "title": "Long a taboo, female hair loss has become a major beauty concern - Le Temps",
+      "published": "2026-12-13T09:37:27+00:00",
+      "sources": [
+        {
+          "name": "Le Temps",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTlZIcTgzc0Vxc0E0VXlBWXJWc0NfaTBpTGJvWlNVSlBiUHJPbGx5WmRpSXNhaTB5eTVvN1FXZll0ck1aci1fM2NBZ2RkTnA0bWh4NTFhV2xzWlBtb2pNcTBKNzREaGp5eE9sLTVDNGE3SGpHWC02eGt3X3pIcE03TEJVT2Z3aGV4ZXhOa0xIRmlRYUNXNjlBYVFQZG1rdTQ1a3VvTElhVFk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f7db2c7376b5",
+      "title": "The Link Between Toothbrushing Habits and Gingivitis Risk",
+      "published": "2026-12-13T08:58:39+00:00",
+      "sources": [
+        {
+          "name": "JurnalPost",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeExXU05BeXZwOUdoaHVWTU9GMDJ6WFY2U0NsQmN4Yktkalg3RmdRNnRVV0VTaTRRRXdIRTZ1aUcteGRHZDZkeE9Yc01LRnJMVldqV2hCWEJrM1ZLZlJZV1BDbTdzYTA5UG96QlF2MmVNWU52blpoVFh3WXpYQTI3YnN2QjA3dzZDdGZYd0hLUWhUeFp0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gingivitis",
+          "keyword": "gingivitis",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9ffc41a65054",
+      "title": "Focal Hand Dystonia of Spinal Origin Misdiagnosed as Functional Neurological Disorder: A Case Report",
+      "published": "2026-12-12T22:38:10+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYzBva1NNVm90Z1NxZTI3M29nOFVmVGtlb3VPSnhvOTZzcmVaVDh0N3R6Tnh4VVJQVFNEX29XQlRka0NJeTNubmJxaWM2ZVFuVmUxR09JMnpNMkotb05uMVN2TjhpT2xibjQ0dmg2YUwzMk5qWkYwTmwzSEdYdmVjYXdEQ1NjMnloeWhDbEtuWTJHdDNCcFRNX3FNNXVEOXRKMmhEUXk1RkpwVHhsRjc2QjVrLUl6WGJKcVFhSjJLeXpkQWZ0LXJKVjJweVNvZmZ6UHp0ag?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psychogenic movement disorders",
+          "keyword": "functional neurological disorder",
+          "related_drugs": [
+            {
+              "slug": "donepezil",
+              "name": "Donepezil",
+              "url": "/drugs/donepezil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3a5e2ce66688",
+      "title": "Shoppers With “Dry, Thinning” Hair Say This $15 Biotin Growth Shampoo Made Their Hair “Twice as Thick”",
+      "published": "2026-12-12T22:30:00+00:00",
+      "sources": [
+        {
+          "name": "InStyle",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeWpqUktOYXJLQmxIREwydU1EdmpXRmwtMjBiVDJ1WjBFOTFGNEhkQVV2emoyS3hMMHQxR2tQYUt0eHhVWjlTSmt0UUQ1TDVPWEo5TTNlSWJCdUlBS3VDZ0E0aGhsMGM5YlBZaWlNbjVLWHpUYzNidm5sMDlIWHYzVUhRaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "biotin",
+          "name": "Biotin",
+          "slug": "biotin",
+          "url": "/drugs/biotin/"
+        }
+      ]
+    },
+    {
+      "id": "21bb35bba791",
+      "title": "Jelly Roll Donates $500,000 to St. Jude After Being Inspired by a Teen With Cancer",
+      "published": "2026-12-12T20:46:55+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE45aFlaTzdaU2o0VUFldWh2VUNHZWE4aEoyWEw1aWVMT3B0QjFZNlhyVjFqT24xSDBzajY4WGVvbHNYZTZGeThsdmlXVDNYaGE3aUlpb3FrRHpEMFdtMHRRakxSRGxjNTFTREszc0NVeGZic0xpakcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9f897d82d84c",
+      "title": "Otsuka’s Phase III trial for ulotaront in adults with schizophrenia disappoints - The Pharma Letter",
+      "published": "2026-12-12T17:02:53+00:00",
+      "sources": [
+        {
+          "name": "The Pharma Letter",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVzN6aGg1MG5lamRPSkVWYUNWQzBlX2tkUzlKZ2o2TmhsS2ZhTlZsb1gyMVpZVzZWV3lYWXMyT19NQmJhWkpzVGRCbmdmTFJWMkx6Ujl6WVRkazZNNzFxMTZIck5ubHpid21kVU55UEpDN2NGUzY2UFM5cWdYTjFOZjJzLTlQeDI3cHJYVEVtWjFRdUFYVUlvVGNibFU5SVRka0tWd1hOQ3NLb0w4MGNVWGNBeUFvUGI3QTVzX0pKcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c15d0a4dfe23",
+      "title": "Uric Acid Measurement Assay Kits Market Forecast to 2035, Driven by Gout and Metabolic Syndrome Prevalence",
+      "published": "2026-12-12T13:41:05+00:00",
+      "sources": [
+        {
+          "name": "IndexBox",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaWpyeTh0UjJpbHQwak1mcFl6YWtUNWZFbmRWOTI0UHlWVUVPdExPYVE5ZXRkYTJMR1FGQXpPTlJTclNpbWw1RVRHaGZkalZGNU1aMnA4WDN5eURmR2FaUUFzbnY4amptN1A0YUt1dm9WdFF2VUdKdXh5ZHdxVjJFbG9ZNUFCMUdHQldybkNSRU9pemlJeUJ6eVZ2dG9rWWlISmswb3dfWkt6UjF0ZDg4TXd1eVU5Sm5qVXVjWVNRdXJkaEtYMFpibWZMNmY1SDFH?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gout",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "carbocisteine",
+              "name": "Carbocisteine",
+              "url": "/drugs/carbocisteine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            },
+            {
+              "slug": "sulfadoxine",
+              "name": "Sulfadoxine",
+              "url": "/drugs/sulfadoxine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a18b97781ae7",
+      "title": "Small Case Series Links Sinecatechins Regimens With Wart Clearance",
+      "published": "2026-12-12T09:43:42+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYjJKdGx3RnM1VzVDSk4yZ2Y0SnBpX1FHZjdiVWI1ckxGZS1tNzN4TWlZOUgyekZqMUdvZUJodm9hSGJuSkxyWDAyVlRPUllNM3REZHc4UWJ3c3pkdkw3NVk5eDM2Vi0xdmJFd201RV9EalFlV3lBYWd3WklxN0FQalRYNzU3ZnpQSnZOUkpoelpBeGNEWnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common wart",
+          "keyword": "wart",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05683c29431b",
+      "title": "Review Finds No Overall Link Between Chronic Pain and Cancer Risk",
+      "published": "2026-12-12T09:33:42+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTGVlS0Z5d215bnA4Zy1rZDE0ZUJ4ajFrOXRwbVFoZEY5YVhueDZidnk4VFNIWmcyWktNVWdfNVFGa2RPeEhKdkxCdTBmSkkwN0h4QnNHN2hGenBxSUlPR0hHdFlZY2t5aklrcm9kaFJrbnUzOXBmczhkejR4d1FVT0M5S20zZ1lZSUdqWU9LVXh1SHpJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f9cfcf2e86b2",
+      "title": "Structured Interviews Map Perceived Symptom Links in Fibromyalgia and Depression",
+      "published": "2026-12-12T09:08:42+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEdqS0R6NzFBWTEwRVp2NFgtRHZ4VkZ4OEJSX182Z1RselBLaFcwblZITWtUNWgxNlZXV0ZiNFkxM0ZrXzFaSzFMbkRSRzYxWE1uM0tEbFc0d29pcmgwaUFQdjQ0Sm5RN3ZmQlAyMjEwMko3cVd5TE1sYVZRSEhCVHQzZ0Yzd2g5VWhVdFl4N3V5RFRkUzRfZlJzZWY3QmtvbC05MTdMYjI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depression",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromyalgia",
+          "related_drugs": [
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "479169458be0",
+      "title": "No Health Without Oral Health: Dentist Shares Warning Signs, Brushing Tips and Cancer Risks - Dynamite News",
+      "published": "2026-12-12T08:56:26+00:00",
+      "sources": [
+        {
+          "name": "Dynamite News",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMGE5Q3NQNG9scTdIaEtfblcyRUIyU2RzVy0tVFhFaTZYV2NzU09yRDJDUXpZblJHakFBaHAxMU5pUmF4QjkyUDdheDVNRjdLa0x1QXJQalBGTGZZS1NpR0EyVnFMQ082Mi1wMXlUUEdtVUtVLWNPb2p2MHBELU1fY0F5aGVHc2Z2bElCRnJ6R2EyeE85VjVCX3o0WE96dGZmU3J2VVRRbFHSAagBQVVfeXFMTTBhOUNzUDRvbHE3SGhLX25XMkVCMlNkc1ctLVRYRWk2WFdjc1NPckQyQ1F6WW5SR2pBQWhwMTFOaVJheEI5MlA3YXg1TUY3S2tMdUFyUGpQRkxmWUtTaUdBMlZxTENPNjItcDF5VFBHbVVLVS1jT29qdjBwRC1NX2NBeWhlR3NmdmxJQkZyekdhMnhPOVY1Ql96NFhPenRmZlNydlVUUWxR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "190bef1d3989",
+      "title": "About One-Third of Umlazi HIV-Care Workers Screened Positive for Anxiety",
+      "published": "2026-12-12T03:28:42+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR1gtc0Vyb3lPSl9NS2hVUEctRFlYM184d3N0V1paVFFTOEFFalZnS0hYVHg2TFl2ZDAzNDJXRU1MSWNVWVl3TEhsX0c0Qml6MldsWGVQSEw0WndURW5NNENMTjhTTldsR2dOMjNEak1NX21zQzhndDJDeGlXOWFqY3AweUJqSlV1V21DbW9yUnFQbm1rcXZTMExpSHppZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "30cbb0c3ca61",
+      "title": "One Patient Had Confirmed SFTSV and Falciparum Malaria Co-infection",
+      "published": "2026-12-12T02:28:42+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUdQZmpsVUJlYi1iTFNxbHdqYlluMHpjVVJSZFd2ZFhEQ0Fkc1paQ0pVYjhrMHhGSmZ0S18xQzY4OVNGd1VCSVliaEJIeFhTM0tMeHVRazJ2dFJreFdpMmExX1dZcnRtVnQ5TnUzQ2sxVW5CZHdVbkJGaFZvZ0gtWUZqaDBlY3RYZlFqWmhqYXJpeWN3cG1R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "plasmodium falciparum malaria",
+          "keyword": "falciparum malaria",
+          "related_drugs": [
+            {
+              "slug": "colchicine",
+              "name": "Colchicine",
+              "url": "/drugs/colchicine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "323d380084c8",
+      "title": "Callosal MRI Measures Associated With Anxiety Symptoms in IBS-D",
+      "published": "2026-12-11T23:44:15+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTkFlVVVVLXRfdUJ4OEJ1ZDBQR20wZEl4VFVzREkzT01QM2ljbnk5bzRpdUo2YXBDSWEwbHhiVzlwMGFSOTBzVjR6c0poWkRXdFNwTk9aZW5ETkUta0VpbndibFV0UFZpbXpGam95SlozdTZ6STA5WXI4eGV1M25ZZFpmTW9XSzhNWUJRZjBOUjRkUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8cb8c1980717",
+      "title": "Limping and weight loss were the first symptoms of a malignant tumor. 7-year-old Borys needs our help - Cancer Fighters",
+      "published": "2026-12-11T22:41:07+00:00",
+      "sources": [
+        {
+          "name": "Cancer Fighters",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LOUFraUJWWlpMWHJLQ1Z0akxRdEpVNlJHQ0RvaUpUcGNYbjRIV1lCN0JMaUNkMHQwMmhWUVVNMzg5cWxrcDhNUHh4VmwtV2xrblBQWFVEU1J6cDA0ckg1YnpETFZqZ2JsS3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e227ae307d61",
+      "title": "The Impact of Vaping on Gum Recession and Preventive Measures",
+      "published": "2026-12-11T12:36:12+00:00",
+      "sources": [
+        {
+          "name": "JurnalPost",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMUlyLVhyMjZuUXZaVVdZZ2NBVC1uZjdwZFYzNFVhVGJNZnBsdEFyY05TR25CeXVtZU9GelpmbHlGUGUwREZqYThfYlNYdDRZZEUyWm9OVFBUTXdySTR6MDBxWmpmZ1pSdFZsZ1J5WVdjVlloZHVJckx1SGMxVmNaUzBJcUZmU2JOQmVYR3dna1VSdkp4S291OTRZejVqdHprVXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gingival recession",
+          "keyword": "gum recession",
+          "related_drugs": [
+            {
+              "slug": "benzylpenicillin",
+              "name": "Benzylpenicillin",
+              "url": "/drugs/benzylpenicillin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1e881c72c6d6",
+      "title": "Live Chat: Minoxidil for Hair Loss: Top Doctors Explain Who Needs It, What to Expect and the Side Effects - Times Now",
+      "published": "2026-12-11T01:31:00+00:00",
+      "sources": [
+        {
+          "name": "Times Now",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcC16MkpjMFZlZTFKWHZ5VDBmZm1reU1GWUVqalZWcEZtV19ZYkEwUjFCcU90RGRaQ19FSVFfa2Q4QVlRSFRIYkt4R3ZRZzU2UjVTUm9ndUJOT1NlSUJHb0NxeS1pdnVfeHphdDA2Mzl2X0VadVZJZmx2Ri1mam11QklVR0RHOEpXZnNHblhQWTVBcm9uQS1rck40TWhxTkFPS3A4UzQxYVMwcWtCNGY5aUthOURoWGlZVW5hOHRmaG5sbFFMRVhfSnZXcnBkSEtfU0JZYjk5aXo2dmVncm52QjQ3aE5QRFJXeVF3SQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0ac18a86f82b",
+      "title": "Post-Pandemic Gonorrhea Positivity Rates More Than Double, Suggests Study - Medical Dialogues",
+      "published": "2026-12-11T01:15:17+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd2hZRXVabGVHWHJXakV4VEs1NjlaTFAzcUNTeUJhdkJhVlY5RVExQ1Q4dWZ6Tk5NMzFjSW9Ga05YMWh3LWNRRlNKdUV1MHFGV2hIZGhPY1JPb3hyblk3bkJfM0FHUXdtQ2I2Q3ExMHNLSEI4eDNzelA2Q1IzaHIyUmdqM2l4cUROQjduTXd6YnFYMWtyTWU0ZjMyTllVYWlkTFdnUHFKREc5bnUybUhQZUZHS2dzZWY0d21tcHVn0gHDAUFVX3lxTE1tTC1LWkczTkltMjk2dUJvMzA3cDVEUi0tNW1TaEVBcUNDV1QwbFlpVHMta3BHYnBXQU1halNGNE1qUmM4WU5QUVZZOURGR1lqb2lVTUFXakhWNkdVdlZHSEdGeTJMaXZ6S2tRWnNpbm9zWE5oeGc0WkVTSkNYZmJtcVV0VEx6emswTHphSkpST1Z2VEtPVVN3WEJLYmhxNmRmSnAzMWVZV1R0YUc1aG9aaVltU1I5WTd5LUtqNmVQRkR5bw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gonococcal urethritis",
+          "keyword": "gonorrhea",
+          "related_drugs": [
+            {
+              "slug": "framycetin",
+              "name": "Framycetin",
+              "url": "/drugs/framycetin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c3a1150cc7f4",
+      "title": "My hair started thinning in my 20s. I asked an expert how to prevent hair loss in women, plus 13 dermatologist-approved hair loss treatments for women that actually work - Yahoo Lifestyle Canada",
+      "published": "2026-12-10T18:07:36+00:00",
+      "sources": [
+        {
+          "name": "Yahoo Lifestyle Canada",
+          "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNaS1RYU1QV3REaEhuWkRyWndVNXRHMmU4cEZIZVRwLXdLYXhCNWs0akxNQ0kyMGxWdnFmUlJCUHhTUWhDQjNMVHhpMlowUWlqZ1kxU3NTczFwMXduYmRMUmNNRXRETHJmemNPbkEwejJlSmdVekJSdi16TlJrRzdvUjc4Xy00WGUxWnhtckw4dGVYblJMN3FBY3VvWDJtUzhxTVc3ZFZuRklaaVhDLUtBZXhDQ1RuUFQyc3hOV3UwNXVuWGxBUzlmVzU1Sk9vMXRLcVl3cEhWNG1ab3p2Ykk2WHZHaF9GbThRaDkyWG0wT3VZOUFjNnBoaWl3Rm9Qa24tbFc4QWxzVWRuN0tYVUR6Q1JFOXhWR2ZJR0ktd2xHYjdWQnhJb2M2QVlhaUt1X1VnNTg0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f4dbda01392e",
+      "title": "Stroke awareness and prevention - Diabetes Australia",
+      "published": "2026-12-10T14:10:17+00:00",
+      "sources": [
+        {
+          "name": "Diabetes Australia",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hYU8wSjltZnJzbnVIX1pyTUpkQk85RDFucWc1MlpGQWFBX2t6ajliSmN6Nzl2Yk90MTFTT1NrUUw2MzQ2V2JyV1liUmdsTnJ4TjFyN1ZhYlN3cFZ2Xy1NdnRfZkQ5eUVFU01iSlhzZU1lME1CbEdHMm14dklYb3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "03dfc918302b",
+      "title": "Apprentice star raked in ‘millions’ peddling bogus ‘cure’ for cancer & Alzheimer’s that left woman ‘waking up screaming’ - The Sun",
+      "published": "2026-12-10T11:15:00+00:00",
+      "sources": [
+        {
+          "name": "The Sun",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRGVCYXkyMkFadlZXTmFOd1ljUWJNZjFoLTNobFlPbmtvNHdWR3BrQUthdmczN3ItZUgtdno0a282MExrNjdWZmhJVy05dnJacm5sRElyWXNhNjZ5S0x4RFV2dEY5c0dwdEhUQ29wZFBBQ3BGX0lvU21RNDI5TUhBMzZXU3ozUHlPM25FOQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1411c2545ac6",
+      "title": "Uncomplicated Gonorrhea Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight",
+      "published": "2026-12-10T10:11:08+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVR6V19zSE8zM0VyWEtHemdjaVFZM3BLcDhTT2hiQlhLcTh6cllaWHBwQVpNZUJuX3Bzb29lX3g2b2o2bFBqLVRiUUstWmlfd3ZNb190ZC16RFAtY1lGWWliQUdCRVJzblpjbjdJb240MFZ4WUY4aVNKWVVwUWlXSEhtUEZYRERCV2pwQ3VNeDNIUHUtQlJNMg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gonococcal urethritis",
+          "keyword": "gonorrhea",
+          "related_drugs": [
+            {
+              "slug": "framycetin",
+              "name": "Framycetin",
+              "url": "/drugs/framycetin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c58945c45ef1",
+      "title": "Adults over 30 who have never married face higher cancer rates – Study finds - Pulse Ghana",
+      "published": "2026-12-10T08:10:14+00:00",
+      "sources": [
+        {
+          "name": "Pulse Ghana",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORGZSaGEtM04wMzdBVWJpeUFtODVpSU9oZUJDc0Qta2JlWGtVbEZQWHNiQW9XYVdneUd4c1lBR0FmcUVFTTNSb2d3YXNfdG1TeHlzM2U3YWJQUlJKRTFWR2ZmWGVNN19GTGlTLWE5NXl3a3lhajBFZXlTZkctQWFpUkFPRFVkM04tUDREb0NYUXJiUVpMZUJfeEpmOTV0QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1b9a2eb0b081",
+      "title": "The Gingivitis Market Is Projected to Grow at a 4.5% CAGR Through 2030 - EIN News",
+      "published": "2026-12-07T18:15:00+00:00",
+      "sources": [
+        {
+          "name": "EIN News",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVnA5c0tEUnZZWWZBNlhaNm1WQ2x5VHdWVVMwaGxva0R6Q0JGNHhWWGxvZmJTazBKNGd4SmlrZXVhbWFnWFdCYURXSUJrUkx0a3R6cUswM3B5N0VZYlVRMjhYZGFnNUJYYkI5dkhHTnFrWlRfVkhXeE9qNmZtdmhnNWtuNHFCNi1wNWhVZG9nVUd6eWVIM2pZMGNRdURaNDVyN0tGU29fNklndmlCbWJQZg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gingivitis",
+          "keyword": "gingivitis",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6cb1f39e1dad",
+      "title": "Bethesda Gives Skyrim Fan With Terminal Cancer The Chance To Play The Elder Scrolls VI: Sentinel Early - PlayStation Universe",
+      "published": "2026-12-07T15:38:21+00:00",
+      "sources": [
+        {
+          "name": "PlayStation Universe",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa1dxbXRRVTJVNUZSVjk3YmtyUWNHS2ozTXpYU2otZGhnUWZaUWFwZ215MU42b0VPNDFwQ0VKdDRQOWs3Z0E5ajVjR0IyekdXMnlZU01xUWdPRVBHa3lmUmY2X3NDN3dlaVVqRlA4Ny1GNllkcnpqblprbmlodXNOSkIwUW9UWWNFTUsxSVhHQXFlWTJQblZOYmhoTVJXZC1qSmNHeWJTXzhHWjhvLWpBeHQxMEJUVHlMTnNXNms5RVpoTTlfU1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2c8cdd429e4a",
+      "title": "The Gouty Arthritis Market Is Projected to Experience Robust Growth at a 6.4% CAGR Through 2030 - EIN News",
+      "published": "2026-12-07T14:30:00+00:00",
+      "sources": [
+        {
+          "name": "EIN News",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlWdi1rZS1XOTBoZmp6dXJlUllpOW1RUjBvQjBWWGlsY2NWUVBjeXQyVTZqdjc3d052QU9HNG1OMUxVWHRVc0pUT2s1anE4Z2Jrd1kxTW9URnVzbFNhS0tTdjU1LXZzNFI4LUtLVVpSQkJsMDRfdXBPMGk0aVBGazhzMy1laFViV0E5WC16YXNlS19YaVVXV29WRl9rcUlld1pzdnV1Z2dMQmFxMWpUdE1JdUlVMVoyeTJTblhqZ0xUdzdmQzBueWxqUGFOWVVBbXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gouty arthritis",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "carbocisteine",
+              "name": "Carbocisteine",
+              "url": "/drugs/carbocisteine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            },
+            {
+              "slug": "sulfadoxine",
+              "name": "Sulfadoxine",
+              "url": "/drugs/sulfadoxine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "954573ae0ad8",
+      "title": "Monte Rosa enrolls first patients in gout Phase 2 trial of MRT-8102 - Investing.com Canada",
+      "published": "2026-12-07T12:20:17+00:00",
+      "sources": [
+        {
+          "name": "Investing.com Canada",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUWtXSzFYekkzc2lXZ2FmWDU4MU00dTgyYUNub2g2RVdST0ZDWXFVcGV4Q3ROc1gzRzV2bkQ4dEwzcGNwS3gyb3ZzNVc0OEFPcEF1Z1A0YmFLMU5CQmliaUFScWZ5NEp1TTVxWjVBczVEeksybjVER19pMTJJT01xaG9qTlZfemoxTXM0QXNwcHpCSWk4LXhkLS1qc25Tb3BiNEx2dzlDcXp0cDZCaVZSODJ0c2ZWZlczWEFJYW9oNkd5dEl6MFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "gout",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "carbocisteine",
+              "name": "Carbocisteine",
+              "url": "/drugs/carbocisteine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            },
+            {
+              "slug": "sulfadoxine",
+              "name": "Sulfadoxine",
+              "url": "/drugs/sulfadoxine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "8f1c6cf1b02f",
       "title": "Late Pulmonary Recurrence of Endometrial Cancer Mimicking Septic Pulmonary Emboli: A Case Report",
@@ -2544,31 +3610,6 @@
       ]
     },
     {
-      "id": "190bef1d3989",
-      "title": "About One-Third of Umlazi HIV-Care Workers Screened Positive for Anxiety",
-      "published": "2026-12-12T03:28:42+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR1gtc0Vyb3lPSl9NS2hVUEctRFlYM184d3N0V1paVFFTOEFFalZnS0hYVHg2TFl2ZDAzNDJXRU1MSWNVWVl3TEhsX0c0Qml6MldsWGVQSEw0WndURW5NNENMTjhTTldsR2dOMjNEak1NX21zQzhndDJDeGlXOWFqY3AweUJqSlV1V21DbW9yUnFQbm1rcXZTMExpSHppZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "anxiety",
-          "related_drugs": [
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "3d9393f9552b",
       "title": "Game-Based Anxiety Intervention Linked to Fewer Flashforwards in Early Study",
       "published": "2026-12-12T02:23:42+00:00",
@@ -2683,31 +3724,6 @@
               "slug": "ropinirole",
               "name": "Ropinirole",
               "url": "/drugs/ropinirole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "323d380084c8",
-      "title": "Callosal MRI Measures Associated With Anxiety Symptoms in IBS-D",
-      "published": "2026-12-11T23:44:15+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTkFlVVVVLXRfdUJ4OEJ1ZDBQR20wZEl4VFVzREkzT01QM2ljbnk5bzRpdUo2YXBDSWEwbHhiVzlwMGFSOTBzVjR6c0poWkRXdFNwTk9aZW5ETkUta0VpbndibFV0UFZpbXpGam95SlozdTZ6STA5WXI4eGV1M25ZZFpmTW9XSzhNWUJRZjBOUjRkUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "anxiety",
-          "related_drugs": [
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
             }
           ]
         }
@@ -10538,78 +11554,6 @@
       ]
     },
     {
-      "id": "2c8cdd429e4a",
-      "title": "The Gouty Arthritis Market Is Projected to Experience Robust Growth at a 6.4% CAGR Through 2030 - EIN News",
-      "published": "2026-12-07T14:30:00+00:00",
-      "sources": [
-        {
-          "name": "EIN News",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlWdi1rZS1XOTBoZmp6dXJlUllpOW1RUjBvQjBWWGlsY2NWUVBjeXQyVTZqdjc3d052QU9HNG1OMUxVWHRVc0pUT2s1anE4Z2Jrd1kxTW9URnVzbFNhS0tTdjU1LXZzNFI4LUtLVVpSQkJsMDRfdXBPMGk0aVBGazhzMy1laFViV0E5WC16YXNlS19YaVVXV29WRl9rcUlld1pzdnV1Z2dMQmFxMWpUdE1JdUlVMVoyeTJTblhqZ0xUdzdmQzBueWxqUGFOWVVBbXc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "osteoarthritis",
-          "keyword": "arthritis",
-          "related_drugs": [
-            {
-              "slug": "azathioprine",
-              "name": "Azathioprine",
-              "url": "/drugs/azathioprine/"
-            },
-            {
-              "slug": "cefpodoxime",
-              "name": "Cefpodoxime",
-              "url": "/drugs/cefpodoxime/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "tretinoin",
-              "name": "Tretinoin",
-              "url": "/drugs/tretinoin/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "gout",
-          "keyword": "gouty arthritis",
-          "related_drugs": [
-            {
-              "slug": "amiodarone",
-              "name": "Amiodarone",
-              "url": "/drugs/amiodarone/"
-            },
-            {
-              "slug": "carbocisteine",
-              "name": "Carbocisteine",
-              "url": "/drugs/carbocisteine/"
-            },
-            {
-              "slug": "nitrofurantoin",
-              "name": "Nitrofurantoin",
-              "url": "/drugs/nitrofurantoin/"
-            },
-            {
-              "slug": "rivaroxaban",
-              "name": "Rivaroxaban",
-              "url": "/drugs/rivaroxaban/"
-            },
-            {
-              "slug": "sulfadoxine",
-              "name": "Sulfadoxine",
-              "url": "/drugs/sulfadoxine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "797470c910d1",
       "title": "Technological Advancements Drive Growth in the Iron Chelation Therapy Market",
       "published": "2026-12-07T13:41:13+00:00",
@@ -11899,41 +12843,6 @@
               "slug": "dienogest",
               "name": "Dienogest",
               "url": "/drugs/dienogest/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6cb1f39e1dad",
-      "title": "Bethesda Gives Skyrim Fan With Terminal Cancer The Chance To Play The Elder Scrolls VI: Sentinel Early - PlayStation Universe",
-      "published": "2026-12-07T15:38:21+00:00",
-      "sources": [
-        {
-          "name": "PlayStation Universe",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa1dxbXRRVTJVNUZSVjk3YmtyUWNHS2ozTXpYU2otZGhnUWZaUWFwZ215MU42b0VPNDFwQ0VKdDRQOWs3Z0E5ajVjR0IyekdXMnlZU01xUWdPRVBHa3lmUmY2X3NDN3dlaVVqRlA4Ny1GNllkcnpqblprbmlodXNOSkIwUW9UWWNFTUsxSVhHQXFlWTJQblZOYmhoTVJXZC1qSmNHeWJTXzhHWjhvLWpBeHQxMEJUVHlMTnNXNms5RVpoTTlfU1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
             }
           ]
         }
