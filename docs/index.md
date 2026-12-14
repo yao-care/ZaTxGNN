@@ -144,102 +144,38 @@ Enter a **drug name** or **disease name** to find repurposing predictions. Suppo
 </script>
 <script src="{{ '/assets/js/drug-lookup.js' | relative_url }}"></script>
 
----
+<!-- home-lists:start（母目錄 .claude/gen_home_lists_20261214.py 產生，勿手改；清單內容由 docs/_data/local_facts.json 經 Liquid 帶入，資料檔重算後自動更新）-->
+### Medicines with the most SAHPRA registrations in these data
 
-## Key Features
+| Medicine | Valid registrations | Evidence level |
+|---|---|---|
+{% for d in site.data.local_facts.top_licensed %}| [{{ d.t }}]({{ d.u | relative_url }}) | {{ d.lv }} of {{ d.lt }} | {{ d.l }} |
+{% endfor %}
+{% if site.data.local_facts.no_current.size > 0 %}
+### Medicines with no current SAHPRA registration
 
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; margin: 1.5rem 0;">
-  <div style="padding: 1.5rem; background: #f8f9fa; border-radius: 8px; border-left: 4px solid #2E7D32;">
-    <strong style="font-size: 1.1rem;">From Prediction to Evidence</strong><br>
-    <span style="color: #666;">Each report integrates clinical trial IDs (NCT), literature references (PMID), and SAHPRA approval information for complete traceability.</span>
-  </div>
-  <div style="padding: 1.5rem; background: #f8f9fa; border-radius: 8px; border-left: 4px solid #1976D2;">
-    <strong style="font-size: 1.1rem;">Five-Level Evidence Classification</strong><br>
-    <span style="color: #666;">L1 (Multiple Phase 3 RCTs) to L5 (AI prediction only) classification helps prioritize candidates for validation.</span>
-  </div>
-  <div style="padding: 1.5rem; background: #f8f9fa; border-radius: 8px; border-left: 4px solid #FB8C00;">
-    <strong style="font-size: 1.1rem;">South African Drug Coverage</strong><br>
-    <span style="color: #666;">Focused on {{ site.data.drug_stats.total_drugs }} SAHPRA-approved medicines with repurposing predictions ready for research.</span>
-  </div>
-  <div style="padding: 1.5rem; background: #f8f9fa; border-radius: 8px; border-left: 4px solid #9B59B6;">
-    <strong style="font-size: 1.1rem;">FHIR Integration</strong><br>
-    <span style="color: #666;">FHIR R4 compliant API and SMART on FHIR app for seamless EHR integration.</span>
-  </div>
-</div>
+These medicines appear in these data, but none of their registrations is current: each was cancelled by SAHPRA, or is not on the SAHPRA register and is discontinued in or absent from the Medicine Price Registry.
 
----
+| Medicine | Registrations in these data | Evidence level |
+|---|---|---|
+{% for d in site.data.local_facts.no_current %}| [{{ d.t }}]({{ d.u | relative_url }}) | {{ d.lt }} | {{ d.l }} |
+{% endfor %}{% if site.data.local_facts.no_current_more > 0 %}
+…and {{ site.data.local_facts.no_current_more }} more.
+{% endif %}{% endif %}
+{% if site.data.local_facts.recent_licence_reviews.size > 0 %}
+### Latest corrections in the review logs
 
-## Quick Navigation
+Facts on a report page that were checked against the SAHPRA register and corrected; each page lists its corrections in its Review Log.
 
-| Category | Description | Link |
-|----------|-------------|------|
-| **High Evidence** | L1-L2, priority for clinical evaluation | [View drugs](/evidence-high/) |
-| **Medium Evidence** | L3-L4, requires additional validation | [View drugs](/evidence-medium/) |
-| **AI Predictions** | L5, research direction reference | [View drugs](/evidence-low/) |
-| **Full Drug List** | All {{ site.data.drug_stats.total_drugs }} drugs (searchable) | [Drug List](/drugs/) |
-| **Health News** | Automated health news monitoring | [View News](/news/) |
-| **FHIR API** | Integration endpoints | [FHIR Metadata](/fhir/metadata) |
+| Medicine | Corrected on |
+|---|---|
+{% for d in site.data.local_facts.recent_licence_reviews limit: 8 %}| [{{ d.t }}]({{ d.u | relative_url }}) | {{ d.d }} |
+{% endfor %}{% endif %}
+<!-- home-lists:end -->
 
----
+## More about this site
 
-## About This Project
-
-ZaTxGNN uses the **TxGNN** deep learning model published by Harvard's Zitnik Lab in *Nature Medicine* to predict potential new therapeutic uses for SAHPRA-approved medications.
-
-> "TxGNN is the first foundation model designed for clinician-centered drug repurposing, integrating knowledge graphs with deep learning to predict drug efficacy for rare diseases."
-> <cite>— Huang et al., Nature Medicine (2024)</cite>
-
-### Statistics
-
-| Item | Count |
-|------|-------|
-| Drug Reports | {{ site.data.drug_stats.total_drugs }} |
-| Regulatory Agency | South African Health Products Regulatory Authority (SAHPRA) |
-
-[Learn More](/about/) | [Methodology](/methodology/) | [Data Sources](/sources/)
-
----
-
-## Data Sources
-
-<style>
-.data-source-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 1rem; margin: 2rem 0; padding: 1.5rem; background: #f8f9fa; border-radius: 12px; }
-.data-source-card { display: flex; flex-direction: column; align-items: center; padding: 1.25rem 1rem; background: white; border-radius: 10px; text-decoration: none; color: #333; box-shadow: 0 2px 8px rgba(0,0,0,0.08); transition: transform 0.2s, box-shadow 0.2s; }
-.data-source-card:hover { transform: translateY(-4px); box-shadow: 0 6px 20px rgba(0,0,0,0.12); }
-.data-source-icon { width: 48px; height: 48px; margin-bottom: 0.75rem; display: flex; align-items: center; justify-content: center; border-radius: 12px; font-size: 24px; }
-.data-source-card strong { font-size: 0.95rem; margin-bottom: 0.25rem; }
-.data-source-card small { font-size: 0.75rem; color: #666; text-align: center; }
-</style>
-
-<div class="data-source-grid">
-  <a href="https://zitniklab.hms.harvard.edu/projects/TxGNN/" target="_blank" rel="noopener" class="data-source-card">
-    <div class="data-source-icon" style="background: #FDE8E8;">🧬</div>
-    <strong style="color: #A51C30;">TxGNN</strong>
-    <small>Harvard Zitnik Lab</small>
-  </a>
-  <a href="https://clinicaltrials.gov/" target="_blank" rel="noopener" class="data-source-card">
-    <div class="data-source-icon" style="background: #E8F0F8;">🏥</div>
-    <strong style="color: #205493;">ClinicalTrials.gov</strong>
-    <small>NIH Clinical Trials</small>
-  </a>
-  <a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener" class="data-source-card">
-    <div class="data-source-icon" style="background: #E8F0F5;">📚</div>
-    <strong style="color: #326599;">PubMed</strong>
-    <small>Biomedical Literature</small>
-  </a>
-  <a href="https://go.drugbank.com/" target="_blank" rel="noopener" class="data-source-card">
-    <div class="data-source-icon" style="background: #FDEDEC;">💊</div>
-    <strong style="color: #E74C3C;">DrugBank</strong>
-    <small>Drug Database</small>
-  </a>
-  <a href="https://www.sahpra.org.za/" target="_blank" rel="noopener" class="data-source-card">
-    <div class="data-source-icon" style="background: #E8F8EE;">🇿🇦</div>
-    <strong style="color: #007A4D;">SAHPRA</strong>
-    <small>SA Health Products Authority</small>
-  </a>
-</div>
-
----
+How the predictions are made is on [Methodology]({{ '/methodology/' | relative_url }}); the data behind them on [Data Sources]({{ '/sources/' | relative_url }}); the FHIR R4 API and open data files on [Downloads]({{ '/downloads/' | relative_url }}); the developer and contact details on [About]({{ '/about/' | relative_url }}).
 
 <div style="background: #fff3cd; padding: 1rem; border-left: 4px solid #ffc107; border-radius: 4px; margin: 1rem 0;">
 <strong>Disclaimer</strong><br>
@@ -247,10 +183,3 @@ This report is for <strong>research purposes only</strong> and does not constitu
 <br><br>
 <small>Last updated: {{ page.last_modified_at | date: "%Y-%m-%d" }} | Maintainer: 藥提醒科技有限公司 (yao.care)</small>
 </div>
-
----
-
-## About the Developer
-
-This platform is developed and operated by **藥提醒科技有限公司** (yao.care). See the
-<a href="{{ '/about/' | relative_url }}">About</a> page for the full company and methodology background.
