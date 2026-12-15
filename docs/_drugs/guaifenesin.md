@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "Guaifenesin"
 predicted_indications: ["nasal cavity disease", "faucial diphtheria", "cervical disc degenerative disorder", "papillary conjunctivitis"]
-last_modified_at: 2026-11-24
-description: "Guaifenesin: predicted new indication nasal cavity disease (evidence level L5). In South Africa: 80 SAHPRA registrations (48 valid)"
+last_modified_at: 2026-12-15
+description: "Guaifenesin: predicted new indication nasal cavity disease (evidence level L5). In South Africa: 80 SAHPRA registrations (47 valid)"
 ---
 
 # Guaifenesin
@@ -49,8 +49,8 @@ The TxGNN model predicts it may be useful for **nasal cavity disease**, but the 
 | Predicted New Indication | nasal cavity disease |
 | TxGNN Prediction Score | 0.9998 |
 | Evidence Level | L5 |
-| South Africa Market Status | Marketed (valid licences: 48 of 80) |
-| Number of SAHPRA Registrations | 80 (valid: 48) |
+| South Africa Market Status | Marketed (valid licences: 47 of 80) |
+| Number of SAHPRA Registrations | 80 (valid: 47) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

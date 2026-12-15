@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "Clindamycin"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "exposure keratitis", "non-human animal disease", "neurotrophic keratopathy", "epidemic keratoconjunctivitis", "postmenopausal atrophic vaginitis"]
-last_modified_at: 2026-11-24
-description: "Clindamycin: predicted new indication punctate epithelial keratoconjunctivitis (evidence level L5). In South Africa: 25 SAHPRA registrations (22 valid)"
+last_modified_at: 2026-12-15
+description: "Clindamycin: predicted new indication punctate epithelial keratoconjunctivitis (evidence level L5). In South Africa: 25 SAHPRA registrations (20 valid)"
 ---
 
 # Clindamycin
@@ -49,8 +49,8 @@ The TxGNN model predicts it may be effective for **punctate epithelial keratocon
 | Predicted New Indication | punctate epithelial keratoconjunctivitis |
 | TxGNN Prediction Score | 0.9997 |
 | Evidence Level | L5 |
-| South Africa Market Status | Marketed (valid licences: 22 of 25) |
-| Number of SAHPRA Registrations | 25 (valid: 22) |
+| South Africa Market Status | Marketed (valid licences: 20 of 25) |
+| Number of SAHPRA Registrations | 25 (valid: 20) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

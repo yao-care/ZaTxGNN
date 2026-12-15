@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Carbocisteine"
 predicted_indications: ["gout"]
-last_modified_at: 2026-11-24
-description: "Carbocisteine: predicted new indication gout (evidence level L5). In South Africa: 36 SAHPRA registrations (22 valid)"
+last_modified_at: 2026-12-15
+description: "Carbocisteine: predicted new indication gout (evidence level L5). In South Africa: 36 SAHPRA registrations (21 valid)"
 ---
 
 # Carbocisteine
@@ -56,8 +56,8 @@ The TxGNN model predicts it may be relevant to **gout**, with a score of 0.9967.
 | Predicted New Indication | gout |
 | TxGNN Prediction Score | 0.9967 |
 | Evidence Level | L5 |
-| South Africa Market Status | Marketed (valid licences: 22 of 36) |
-| Number of SAHPRA Registrations | 36 (valid: 22) |
+| South Africa Market Status | Marketed (valid licences: 21 of 36) |
+| Number of SAHPRA Registrations | 36 (valid: 21) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -76,7 +76,7 @@ The prediction therefore has no identifiable mechanistic support. The high score
 | W/10.1/57 | Mucosolv | capsule | Valid |
 | 27/10.2.2/0010 | Acuphlem | syrup | Valid |
 | 27/10.2.2/0230 | Mucoflem | syrup | Valid |
-| 29/10.2.2/0156 | Flutex Mucous Cough | syrup | Valid |
+| S/10.2.2/146 | Betaphlem | syrup | Valid |
 
 Showing 5 of 36 registrations (valid registrations first).
 
