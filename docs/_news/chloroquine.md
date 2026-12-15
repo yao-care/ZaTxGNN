@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chloroquine. 4 predicted indications."
 permalink: /news/chloroquine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-15
 ---
 
 # Chloroquine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Chloroquine?">
-<strong>Chloroquine</strong> currently has <strong>3 news articles</strong>, with 4 predicted indications.
+<strong>Chloroquine</strong> currently has <strong>4 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Chloroquine with the latest 
 <p><a href="{{ '/drugs/chloroquine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Exercise Therapy for Juvenile Arthritis Shows Promising Evidence](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQTI0RkFoZDJRekVZa182c1VLMzNlUXF4dUxrWFd1QnJlY0hQZG9PXzBHelExbkpfV3ZGWlZjdGZ0bl9fbEExTUQ5QU11UEh5eGdFbm53cW1uV0RhOGUwX2lVanpTVFhWR0VOTVpSZV9KLVN5ekM2MFZJdkk0Q19ESm1XMjR2OHVGa0V2UHpTQmJQd2VUSnZxWVpBOEtCWjBaRnNGSF9SRWEzblBOT3Bn?oc=5)
+
+2026-12-14 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">juvenile arthritis</span>
+
+<span class="news-basis">Link: “juvenile arthritis” → predicted indication “juvenile idiopathic arthritis” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQTI0RkFoZDJRekVZa182c1VLMzNlUXF4dUxrWFd1QnJlY0hQZG9PXzBHelExbkpfV3ZGWlZjdGZ0bl9fbEExTUQ5QU11UEh5eGdFbm53cW1uV0RhOGUwX2lVanpTVFhWR0VOTVpSZV9KLVN5ekM2MFZJdkk0Q19ESm1XMjR2OHVGa0V2UHpTQmJQd2VUSnZxWVpBOEtCWjBaRnNGSF9SRWEzblBOT3Bn?oc=5)
+
+---
 
 ### [Growth in the Systemic Juvenile Idiopathic Arthritis Market Driven by Increased Investment and Innovation](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSndLbmExWkJ1NTV6dnhBT3FxSUU1cTFWeWlFRm1RSnlRY3dfS1g5dUtrZzF5UXV5eldsaFE0UDRRRnNHV3NWaXhFM3EwZGxIQWRYWm5IbWlTaWRxRUJ1Z0FUTDdnNnF2T0JFZm9lS0hoTjBVQW5nZVFFbW8zajJ2M04xME4yTml4X2g5X1k5bWRpY0FJQjZ0eGV4TQ?oc=5)
 

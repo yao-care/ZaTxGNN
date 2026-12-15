@@ -3,7 +3,7 @@ layout: default
 title: "high blood pressure (hypertension) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about high blood pressure (hypertension). 12 articles, 6 related drugs."
+description: "Health news about high blood pressure (hypertension). 13 articles, 6 related drugs."
 permalink: /news/hypertension/
 last_modified_at: 2026-12-15
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about high blood pressure (hypertension)?">
-<strong>high blood pressure (hypertension)</strong> currently has <strong>12 news articles</strong> and 6 related drugs.
+<strong>high blood pressure (hypertension)</strong> currently has <strong>13 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “high blood pressure”
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Atybry Approved for Pulmonary Hypertension Linked to Lung Disease - Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxOT2UtQURUSkI0ZlBPMHFZLUtheEJucl8tYk1VSFlLLWpOam1tTVRqUkVHaGtDc3ZUeGE3cmVxd1ItRTExU1lFNUR3SEp5eGQ5ck80NFE4c013OHBDZ0IxNG5jeVU4S2VERDBnOTRSVV96ZUplZ1hUcXdSd3YxX2lNTG1pa0I?oc=5)
+
+2026-12-15
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxOT2UtQURUSkI0ZlBPMHFZLUtheEJucl8tYk1VSFlLLWpOam1tTVRqUkVHaGtDc3ZUeGE3cmVxd1ItRTExU1lFNUR3SEp5eGQ5ck80NFE4c013OHBDZ0IxNG5jeVU4S2VERDBnOTRSVV96ZUplZ1hUcXdSd3YxX2lNTG1pa0I?oc=5)
+
+---
 
 ### [Researchers identify vascular mechanism linking osteoarthritis and hypertension](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
 

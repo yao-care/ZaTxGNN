@@ -3,9 +3,9 @@ layout: default
 title: "long COVID (sequela of covid-19) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about long COVID (sequela of covid-19). 7 articles, 2 related drugs."
+description: "Health news about long COVID (sequela of covid-19). 9 articles, 2 related drugs."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-15
 ---
 
 # long COVID (sequela of covid-19) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about long COVID (sequela of covid-19)?">
-<strong>long COVID (sequela of covid-19)</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
+<strong>long COVID (sequela of covid-19)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “long COVID” and list
 </ul>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [PHAC links "long COVID" to severe infection, but can't tell it from anything else - Rebel News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTC1mYnVxbjI0dTNjQUtkMmQ0Z3luU215Znk5R1JINDI1VFhaVjlaSU1wdXpGN1dDMW05bzlCRjM3VkxYR1R6RkVJcXpvYmNVLWdZUUtzdXppd3dGTkg0cWlXSDAyenRId2RGbEkybWJNVDNjcWQwSTNnbFNHTHNqbXdLOWJ4bm54OVhTRk1qbWV6XzFPX09ndGJmRWtpNm1ITHNHeERR?oc=5)
+
+2026-12-15
+
+Source: [Rebel News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTC1mYnVxbjI0dTNjQUtkMmQ0Z3luU215Znk5R1JINDI1VFhaVjlaSU1wdXpGN1dDMW05bzlCRjM3VkxYR1R6RkVJcXpvYmNVLWdZUUtzdXppd3dGTkg0cWlXSDAyenRId2RGbEkybWJNVDNjcWQwSTNnbFNHTHNqbXdLOWJ4bm54OVhTRk1qbWV6XzFPX09ndGJmRWtpNm1ITHNHeERR?oc=5)
+
+---
+
+### [Sanofi cuts R&D pipeline; Amatica raised $3.7M for long COVID; PulseSight secures €2.04M - European Biotechnology Magazine](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ3E2UTQxa3dJUlZ6U2MzeEhGUG40THBDSVROMVpQRUJTRHdTM0Y3YlVTT05nbXZqcVROanIzenJUZG5kZ2haWGdwUENad2tnY2JGdHViLS00QWd4ZlBxNktnTGJPVDUyWlNUazI3S3cwMDI2TkpONlgtVThfLW9IYU9GWHpDbkltcDVOWXJqSzdKNk9qWnYydlBWTkFCLTFZbXhQZ0o3VDJFWGxsUG5UeVZyZlhtQnBWcVpWa3ZWQQ?oc=5)
+
+2026-12-15
+
+Source: [European Biotechnology Magazine](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ3E2UTQxa3dJUlZ6U2MzeEhGUG40THBDSVROMVpQRUJTRHdTM0Y3YlVTT05nbXZqcVROanIzenJUZG5kZ2haWGdwUENad2tnY2JGdHViLS00QWd4ZlBxNktnTGJPVDUyWlNUazI3S3cwMDI2TkpONlgtVThfLW9IYU9GWHpDbkltcDVOWXJqSzdKNk9qWnYydlBWTkFCLTFZbXhQZ0o3VDJFWGxsUG5UeVZyZlhtQnBWcVpWa3ZWQQ?oc=5)
+
+---
 
 ### [Half of long COVID patients improved within 3 years. What about full recovery? - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOamJQLUh4THROeE81UWRiSWdlTlRKakxQdWZmWW5KeUw3QjBJeElZQi1HQXlPdEdUNFYzYk84cmVnY1hUdkx5NFBBMVJFZUdwREViV2Fpb2RDQUlEc2lIOFlmWlV0cmpDTFBfNnhoMmVEVkRleEJPUDlaUnB2UnczS1VPWXFjTUJKX2ZYZ01HaENqNUdoWkk3bWhfMGpuT3J3MFI2ZXlqSHJBQlgwM1FTM0NTWjJyYjk1cHBxWXZidlJ1eGg4WnZFZg?oc=5)
 

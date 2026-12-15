@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Ramipril?">
-<strong>Ramipril</strong> currently has <strong>25 news articles</strong>, with 9 predicted indications.
+<strong>Ramipril</strong> currently has <strong>27 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ramipril with the latest hea
 <p><a href="{{ '/drugs/ramipril/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (27)
+
+### [Atybry Approved for Pulmonary Hypertension Linked to Lung Disease - Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxOT2UtQURUSkI0ZlBPMHFZLUtheEJucl8tYk1VSFlLLWpOam1tTVRqUkVHaGtDc3ZUeGE3cmVxd1ItRTExU1lFNUR3SEp5eGQ5ck80NFE4c013OHBDZ0IxNG5jeVU4S2VERDBnOTRSVV96ZUplZ1hUcXdSd3YxX2lNTG1pa0I?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span> <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxOT2UtQURUSkI0ZlBPMHFZLUtheEJucl8tYk1VSFlLLWpOam1tTVRqUkVHaGtDc3ZUeGE3cmVxd1ItRTExU1lFNUR3SEp5eGQ5ck80NFE4c013OHBDZ0IxNG5jeVU4S2VERDBnOTRSVV96ZUplZ1hUcXdSd3YxX2lNTG1pa0I?oc=5)
+
+---
 
 ### [Springfield man accused of stomping on victim, causing brain bleed, broken nose](https://news.google.com/rss/articles/CBMipgFBVV95cUxNbWhFaTA5Y0h6UVpVTUhVUl9Ib3pTUVhTV0t5ajI3eExMUzZuS3JYY1NkTVo4YkliSWhZVkFyY0VGMVBEQzJLWWpjb2g3VEdHbjl6TVVpaDhEUDNxaTJZdnBuc1c3d3k5Y2lTak9ZYUNqOVNBQmxvc1FOeVd5VExCV1JLclJuQklMVmg1UGJRWGpBR2tneHJWUTd4Q3Zlb0g5RUtKT3pB?oc=5)
 
@@ -80,6 +90,16 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pi
 <span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [KCTV](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMm8weWxyYndNci1VUnZDa0k0Rzc4dnptNUNiRHo2RjBqODdfWG1wYm1paDNrV3NNdFZuRVZiYWlqNzhVREszb3F3V0hEVjZ6VFZ6M1hyX2JQR3otVVVLSURUcEZPVl81NHBlbnVXMHpRb0tlRktwTDZPMnprU0FxcXlnZnNrUWplSU9kRWFFQ2NLLTRLanR5eThZZUl2WmY5N2FxSEU2eGQyR3JvMGfSAcIBQVVfeXFMUEZ3bWZPNllHSHZLcmVJX0lRUDkyWmZSNGpWc3ZBWjF3a2ZmLUFIeWVKcWdBODgyelBnN2RHMzFDbFpGZHNzY0NFWlc2WDBNanc2RFhlaGdkQVFrbUd1WUZiaEIxci1PY2w4Z0p5dWFhWDF3N1NmOUNJTEZnM253M2FXRGNEdk9jekUwZUE5czd5LVE4dEVQQlRfQUctOEVPMU1pWTB3S2FEWWp2RTVBdGFoMllPYVlSRXhOWHc3ang2M3c?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxOOTJ5SElvaDZ4emY2dDRFdDUwdWxyYXZobmRnT0pkRzdiMkpDUTRRNm82M2Z0WVdtWW5VV3N4V1JYN3BGTlJya2dIMmlkZVRJT3ZINGpSWENoZk50RFdxT0dJeU92VUJndG1obmFjdTRTbVhUVGlaUmdPS0hLRXNOb2xzbjNGWlBseU80aDVIT3REWlZJSklGQlpaYmFsNGMyTGM0dG9BV1lxOXl6TS1RREgwcE9MTlktcE1Zd3NscU5vbkFVQjJj?oc=5)
+
+---
+
+### [Genome-wide association study identifies risk loci for intracerebral hemorrhage in 2,024,474 individuals primarily of European and East Asian ancestry](https://news.google.com/rss/articles/CBMiX0FVX3lxTE15N0xXNmFHZW1WWTY5TWE3dFdoaXV2Wm40N29PZVRySmJUcTBBeUoyWHg3NUE5dTdCVVptYV94ei1jVEZ5OFEwYll0ZFJDZ2VLd1NOaFRqOFUtRXBRYlVJ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">intracerebral hemorrhage</span>
+
+<span class="news-basis">Link: “intracerebral hemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE15N0xXNmFHZW1WWTY5TWE3dFdoaXV2Wm40N29PZVRySmJUcTBBeUoyWHg3NUE5dTdCVVptYV94ei1jVEZ5OFEwYll0ZFJDZ2VLd1NOaFRqOFUtRXBRYlVJ?oc=5)
 
 ---
 

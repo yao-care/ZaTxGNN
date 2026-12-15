@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "carcinoma (cancer) News"
+title: "tumor (cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about carcinoma (cancer). 50 articles, 3 related drugs."
+description: "Health news about tumor (cancer). 50 articles, 3 related drugs."
 permalink: /news/cancer/
 last_modified_at: 2026-12-15
 ---
 
-# carcinoma (cancer) News
+# tumor (cancer) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about carcinoma (cancer)?">
-<strong>carcinoma (cancer)</strong> currently has <strong>50 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about tumor (cancer)?">
+<strong>tumor (cancer)</strong> currently has <strong>50 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “carcinoma” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “tumor” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -34,11 +34,35 @@ This page brings together the latest health news about “carcinoma” and lists
 
 ## Related News (50)
 
+### ['My daughter died two months after bowel cancer diagnosis - we missed the signs' - The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVVV6b3hMcnhTTjdEdklJR0w4WnMzVHVuVWV5UWhWdktnMjJGOTg1cGZ5NHk2a3NXbnZkN3pjY2lMTkF0MHBoSHNSQmZVVHVLMmpVb0ExUHlKVTFwNFM1SC1aenhCNFcwa2g3TEtLMG5UcG90ck9DUFlYcHdHMWpibWZSM2kzOHpFNmo0?oc=5)
+
+2026-12-15
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVVV6b3hMcnhTTjdEdklJR0w4WnMzVHVuVWV5UWhWdktnMjJGOTg1cGZ5NHk2a3NXbnZkN3pjY2lMTkF0MHBoSHNSQmZVVHVLMmpVb0ExUHlKVTFwNFM1SC1aenhCNFcwa2g3TEtLMG5UcG90ck9DUFlYcHdHMWpibWZSM2kzOHpFNmo0?oc=5)
+
+---
+
+### [Why was a 39-year-old woman's bowel cancer missed? - Attack of the Fanboy](https://news.google.com/rss/articles/CBMihAJBVV95cUxPVEtBblFhYTliN1I1dVMzYmdHYjRsN05ueGhBUmNULUhwalh0dFQ2bVhaUFAtRy0wODEyaV9mQkNvQnNidFE4MXRicmJ6RTRFbE5qYmZkcVhFVWk2U3laTml6SXA5aG41QzlFRWVMY1dXR0F1X2ZyVU4wMERTOTM2cHF3RVJ1SkRKem12WF9rT09ZUkxfNWtQLUdwSG9mbU9aTVk4N2o4WXYtUElreF9oWm5VU3BHYzVuRVN1cXd0cVk2a3phYllBbFYyOV9TV2hDYUFPZkxMV3JzZlg2WlJrTjRLOWRsMlVQb2ozdU5oREx1bnV4d1g2RC11dG41dVdydzNKNA?oc=5)
+
+2026-12-14
+
+Source: [Attack of the Fanboy](https://news.google.com/rss/articles/CBMihAJBVV95cUxPVEtBblFhYTliN1I1dVMzYmdHYjRsN05ueGhBUmNULUhwalh0dFQ2bVhaUFAtRy0wODEyaV9mQkNvQnNidFE4MXRicmJ6RTRFbE5qYmZkcVhFVWk2U3laTml6SXA5aG41QzlFRWVMY1dXR0F1X2ZyVU4wMERTOTM2cHF3RVJ1SkRKem12WF9rT09ZUkxfNWtQLUdwSG9mbU9aTVk4N2o4WXYtUElreF9oWm5VU3BHYzVuRVN1cXd0cVk2a3phYllBbFYyOV9TV2hDYUFPZkxMV3JzZlg2WlJrTjRLOWRsMlVQb2ozdU5oREx1bnV4d1g2RC11dG41dVdydzNKNA?oc=5)
+
+---
+
 ### [Vitamin D Could Help Reduce Cancer Deaths, but Only for Certain People](https://news.google.com/rss/articles/CBMimwFBVV95cUxQOU5Md1JnXzY0QXRsUDdFaUN1RGVuMHBabjFESHNBbUJLbDc5VGFFN0xlRDdRc25rT2laWE96b05ZVmNXSEtkR3pVSEhnVzVmNW90ZEt5WE0yUllsa3pZTzc5eXdGenhsZ3lGVG0zVmdWX3VYWXB3c2FndUFiM1dnb0JoZ0VQbkIzcEg4ODRlc2VzVEQwMzJqUzJ4NA?oc=5)
 
 2026-12-14
 
 Source: [SciTechDaily](https://news.google.com/rss/articles/CBMimwFBVV95cUxQOU5Md1JnXzY0QXRsUDdFaUN1RGVuMHBabjFESHNBbUJLbDc5VGFFN0xlRDdRc25rT2laWE96b05ZVmNXSEtkR3pVSEhnVzVmNW90ZEt5WE0yUllsa3pZTzc5eXdGenhsZ3lGVG0zVmdWX3VYWXB3c2FndUFiM1dnb0JoZ0VQbkIzcEg4ODRlc2VzVEQwMzJqUzJ4NA?oc=5)
+
+---
+
+### [Study links CD44 and iron accumulation to desmoid tumor features](https://news.google.com/rss/articles/CBMikwFBVV95cUxPWjdIbFlTc2lHQjVFQ2FkaE5vNy1ncVdFT2RSd3VnOXNQTmQ2NzF4Q1pOQTFqQU5CblRTa1pTWm0tbFZ5RVBZTUVvUUt0YVA1eE1KdHN1VFIzUkpMUldVWG5UX1VTSDFpRGV1d05pRlBnWDg4azIwUDd3SUl4bTVRY21JX1lTTGwxTHRyY3BTdU5UeHM?oc=5)
+
+2026-12-14
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxPWjdIbFlTc2lHQjVFQ2FkaE5vNy1ncVdFT2RSd3VnOXNQTmQ2NzF4Q1pOQTFqQU5CblRTa1pTWm0tbFZ5RVBZTUVvUUt0YVA1eE1KdHN1VFIzUkpMUldVWG5UX1VTSDFpRGV1d05pRlBnWDg4azIwUDd3SUl4bTVRY21JX1lTTGwxTHRyY3BTdU5UeHM?oc=5)
 
 ---
 
@@ -407,30 +431,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT
 2026-12-12
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaDFIZ2Y3X2RodWJ1VkZTU2VQTHZxRVd1R2VMMVZlaV9JRzQtVkFuMi1Dc0dEcndYWFFuRGRwcUFtUXJtN1VpT3hZYzAxZTZVSXRuQkRJSlN6eG4wMGZsM2FFMUt1bFZQUDVKbHZZN0xERTlnczhsQ2FSVGJ5TTZ2Wkl2bXhEcVNhNUhQQmo3SQ?oc=5)
-
----
-
-### [T-DXd shows encouraging results as a chemotherapy-sparing breast cancer treatment](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRURUUlltaGw1N1RTZ0hvdFNSUXhQYUZSSlByREpaNlNpTkxmX3k5V09UeUl2a2pxS1p6WTFRTGNjdHdETVJ4SVhwU2tWWG5MRVpBNllkeWE5cTN1dXBsZ0hMUTVGU0J6dEFMenYxamEtdDF0SVdoZjMteURkbjIwRjNrTTJYU3RzeUJhZEVVeW9TUXRCZ0FYbzR0LTgyM0M1Vm05YXBYLUMta0tCLTNFbHB4bmJRV1NNOXlLMjVQQ1Y4SnFtLWtLdQ?oc=5)
-
-2026-12-12
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRURUUlltaGw1N1RTZ0hvdFNSUXhQYUZSSlByREpaNlNpTkxmX3k5V09UeUl2a2pxS1p6WTFRTGNjdHdETVJ4SVhwU2tWWG5MRVpBNllkeWE5cTN1dXBsZ0hMUTVGU0J6dEFMenYxamEtdDF0SVdoZjMteURkbjIwRjNrTTJYU3RzeUJhZEVVeW9TUXRCZ0FYbzR0LTgyM0M1Vm05YXBYLUMta0tCLTNFbHB4bmJRV1NNOXlLMjVQQ1Y4SnFtLWtLdQ?oc=5)
-
----
-
-### [Limping and weight loss were the first symptoms of a malignant tumor. 7-year-old Borys needs our help - Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE5LOUFraUJWWlpMWHJLQ1Z0akxRdEpVNlJHQ0RvaUpUcGNYbjRIV1lCN0JMaUNkMHQwMmhWUVVNMzg5cWxrcDhNUHh4VmwtV2xrblBQWFVEU1J6cDA0ckg1YnpETFZqZ2JsS3c?oc=5)
-
-2026-12-11
-
-Source: [Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE5LOUFraUJWWlpMWHJLQ1Z0akxRdEpVNlJHQ0RvaUpUcGNYbjRIV1lCN0JMaUNkMHQwMmhWUVVNMzg5cWxrcDhNUHh4VmwtV2xrblBQWFVEU1J6cDA0ckg1YnpETFZqZ2JsS3c?oc=5)
-
----
-
-### [What happened to Diane Rehm? The radio host, 90, has a rare cancer and plans to use medical aid in dying](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFFTTzNzMEwxOHRGaERWNU44ZnhhNUtxTl9EUkh3YkhEZG9QNmdhMWVTWEhVemNPSjV5ZlVRMy1oeHRaWUhweDQ3dkRpMWRZbU0wU0FoZkhURVl1NHlBaUE2WTBJNkoyOEFjN3U5Y0c4M19MM2JJWHZQR0p1T1ZiSGFOS2NseGRuWjBMZ2Rzdnh3NnRYRWx0VGdtOWxSRzJURno2cDVR?oc=5)
-
-2026-12-11
-
-Source: [Nacionale](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFFTTzNzMEwxOHRGaERWNU44ZnhhNUtxTl9EUkh3YkhEZG9QNmdhMWVTWEhVemNPSjV5ZlVRMy1oeHRaWUhweDQ3dkRpMWRZbU0wU0FoZkhURVl1NHlBaUE2WTBJNkoyOEFjN3U5Y0c4M19MM2JJWHZQR0p1T1ZiSGFOS2NseGRuWjBMZ2Rzdnh3NnRYRWx0VGdtOWxSRzJURno2cDVR?oc=5)
 
 ---
 

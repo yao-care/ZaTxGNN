@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-15
 ---
 
 # Iron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>9 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>12 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,37 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (12)
+
+### [Study links CD44 and iron accumulation to desmoid tumor features](https://news.google.com/rss/articles/CBMikwFBVV95cUxPWjdIbFlTc2lHQjVFQ2FkaE5vNy1ncVdFT2RSd3VnOXNQTmQ2NzF4Q1pOQTFqQU5CblRTa1pTWm0tbFZ5RVBZTUVvUUt0YVA1eE1KdHN1VFIzUkpMUldVWG5UX1VTSDFpRGV1d05pRlBnWDg4azIwUDd3SUl4bTVRY21JX1lTTGwxTHRyY3BTdU5UeHM?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxPWjdIbFlTc2lHQjVFQ2FkaE5vNy1ncVdFT2RSd3VnOXNQTmQ2NzF4Q1pOQTFqQU5CblRTa1pTWm0tbFZ5RVBZTUVvUUt0YVA1eE1KdHN1VFIzUkpMUldVWG5UX1VTSDFpRGV1d05pRlBnWDg4azIwUDd3SUl4bTVRY21JX1lTTGwxTHRyY3BTdU5UeHM?oc=5)
+
+---
+
+### [Review Links Iron Metabolism to Sex Differences Across Cancers](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMzlXckc4WUJHM2lLQVZUdm03RnAwOUZrdlZpNXkyaEFTamFPMFJteC1NTHVhVFk5VEkyUlRDU3J2SlItREwwVXhTVUl6NTY5bS0yT3NhbDVSQndHb2RpT2dhd3RhUzk2Ym1kcUdaUFhsQ1NES1B3UFhnNWdEM0pPRVJFdzRVX3dpcTljdS1IOE0?oc=5)
+
+2026-12-12 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMzlXckc4WUJHM2lLQVZUdm03RnAwOUZrdlZpNXkyaEFTamFPMFJteC1NTHVhVFk5VEkyUlRDU3J2SlItREwwVXhTVUl6NTY5bS0yT3NhbDVSQndHb2RpT2dhd3RhUzk2Ym1kcUdaUFhsQ1NES1B3UFhnNWdEM0pPRVJFdzRVX3dpcTljdS1IOE0?oc=5)
+
+---
+
+### [Comprehensive Report on Hemochromatosis (Iron Overload) Disease Treatment Market Including Forecasts & Industry Outlook - EIN News](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSkVCVWZtdjQwWmxfVGo2Y3pTS0ZlMTJDcEdaWkw3dWNUMy1FM1VqamJlYlBNMU04MWNsbnZOeXU4TmpHMzB1Wk9sanpRWkhzaXZDeWJxdWs3ZWVrTDVhSDNkTGxiWU5FOThqcXptNm41M19OQi1sMHNLUDFzMW5kZC15aVR1ZWdEX3drV2VUT2RTNmtELWY0aHdQQ3dJZ2xUaW5jM1pYM1lMdG5JVmJPanZBakxXNWVldkhxTGh6Qm56Y1BCTjdDSDJVODYzVWxoUVBsUFN2MENZdEUzVk1pN1gzLVEyU2xqczFveFVB?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSkVCVWZtdjQwWmxfVGo2Y3pTS0ZlMTJDcEdaWkw3dWNUMy1FM1VqamJlYlBNMU04MWNsbnZOeXU4TmpHMzB1Wk9sanpRWkhzaXZDeWJxdWs3ZWVrTDVhSDNkTGxiWU5FOThqcXptNm41M19OQi1sMHNLUDFzMW5kZC15aVR1ZWdEX3drV2VUT2RTNmtELWY0aHdQQ3dJZ2xUaW5jM1pYM1lMdG5JVmJPanZBakxXNWVldkhxTGh6Qm56Y1BCTjdDSDJVODYzVWxoUVBsUFN2MENZdEUzVk1pN1gzLVEyU2xqczFveFVB?oc=5)
+
+---
 
 ### [Hematologists Just Doubled the Ferritin Cutoff for Iron Deficiency. Is Your "Normal" Result Actually Low?](https://news.google.com/rss/articles/CBMiO0FVX3lxTFAzZlpiOHphajZFcUp0c0lzMDgzWG45anVpUlNXQ0hUMGQ2Skg3LTIyM3JRQTVqNmZ1TVVr?oc=5)
 

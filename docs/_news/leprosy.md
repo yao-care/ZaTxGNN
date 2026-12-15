@@ -3,9 +3,9 @@ layout: default
 title: "leprosy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about leprosy. 18 articles, 2 related drugs."
+description: "Health news about leprosy. 21 articles, 2 related drugs."
 permalink: /news/leprosy/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-15
 ---
 
 # leprosy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about leprosy?">
-<strong>leprosy</strong> currently has <strong>18 news articles</strong> and 2 related drugs.
+<strong>leprosy</strong> currently has <strong>21 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,31 @@ This page brings together the latest health news about “leprosy” and lists t
 </ul>
 </div>
 
-## Related News (18)
+## Related News (21)
+
+### [Chuadanga marked as ‘yellow zone’ with 267 leprosy patients registered - New Age BD](https://news.google.com/rss/articles/CBMisgFBVV95cUxPd21qVHZtQ2syRFBCM2g2VXZLWlFWZ0VkT3ZramZ1ZW5FelFIaHRQOHk0MFh6Q0lVSGNvTTg5ZjR5c3hreWNlV3lpV3FtYnRiZ2h0ZDl3enV6dEdSSUJCMGZyaGR0eXgyWFhNTzF6OEZQaU02c3RWc0wzTEtVU1l3OUhJV04yWGszUkI1ZVhVSFNpUC1KR29LLXR1ODNnWXF6LVQxZ3dYcnRWZWJmTVBWTm5R?oc=5)
+
+2026-12-15
+
+Source: [New Age BD](https://news.google.com/rss/articles/CBMisgFBVV95cUxPd21qVHZtQ2syRFBCM2g2VXZLWlFWZ0VkT3ZramZ1ZW5FelFIaHRQOHk0MFh6Q0lVSGNvTTg5ZjR5c3hreWNlV3lpV3FtYnRiZ2h0ZDl3enV6dEdSSUJCMGZyaGR0eXgyWFhNTzF6OEZQaU02c3RWc0wzTEtVU1l3OUhJV04yWGszUkI1ZVhVSFNpUC1KR29LLXR1ODNnWXF6LVQxZ3dYcnRWZWJmTVBWTm5R?oc=5)
+
+---
+
+### [Leprosy GWAS Analysis Finds Enrichment of NOD1/2 Immune Signaling](https://news.google.com/rss/articles/CBMilAFBVV95cUxNOFotWGxTR3VsMWJ4eVo3RldLZDhGTk9kUzExZ1NGVDIzZ2tNTkVTVkowZFA2TGEtdHJLd0pNQkd1SWRNVDRLeTctZHdBUjJjeEttNHV4azAxRnhPTVlpYVJDN09MTzZjUTFvclZkbEI0bWdjdFBid280SlkxUXJ0X2s5cWFGOXBac1ZYMm1pWW55SlFk?oc=5)
+
+2026-12-12
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxNOFotWGxTR3VsMWJ4eVo3RldLZDhGTk9kUzExZ1NGVDIzZ2tNTkVTVkowZFA2TGEtdHJLd0pNQkd1SWRNVDRLeTctZHdBUjJjeEttNHV4azAxRnhPTVlpYVJDN09MTzZjUTFvclZkbEI0bWdjdFBid280SlkxUXJ0X2s5cWFGOXBac1ZYMm1pWW55SlFk?oc=5)
+
+---
+
+### [‘Together with Dignity’ Leprosy Symposium held in Galle - Daily Mirror - Sri Lanka](https://news.google.com/rss/articles/CBMisAFBVV95cUxQQlMwVWZHSkRvZXJGbnBlZ3JrbEZpcnZvZ2VRRWtEZ1ZVb3V4bTVXd3JON2U3OGJ6X1cwOS1vTmVic0dOMkFWdkFhMmYyVmVtNENLVl82VHk1UzFkMDI4bHQtR1phWWhyVGlkTmFqOVhpNWVld042X2hKd09TSlBJTmk5czB2SmdmaXRkYkQtWFMzVjNKYW5yRW9Ma054blhsMGdJLTBIVlIzakdwaHBteA?oc=5)
+
+2026-12-12
+
+Source: [Daily Mirror - Sri Lanka](https://news.google.com/rss/articles/CBMisAFBVV95cUxQQlMwVWZHSkRvZXJGbnBlZ3JrbEZpcnZvZ2VRRWtEZ1ZVb3V4bTVXd3JON2U3OGJ6X1cwOS1vTmVic0dOMkFWdkFhMmYyVmVtNENLVl82VHk1UzFkMDI4bHQtR1phWWhyVGlkTmFqOVhpNWVld042X2hKd09TSlBJTmk5czB2SmdmaXRkYkQtWFMzVjNKYW5yRW9Ma054blhsMGdJLTBIVlIzakdwaHBteA?oc=5)
+
+---
 
 ### [NSIC Supports Leprosy Mission Trust India with Advanced Phacoemulsification Machine for Free Cataract Surgeries - PSU Connect](https://news.google.com/rss/articles/CBMihgJBVV95cUxPVUxqZlVLSjdMWk1BZ2tINGFDOFFBYUlsRGdpUzJwNHJ1WXlrWDFIR2ZkazJQczFKZjZsUF9YTjRaVmMzaXFUUl9FUnFwT1FPN2VobHBFR2VHT254clhKRDg3dDdTQldBQThHSVZBZWpsMVhrWjBSY3lfcGRjOWY2VjRXMW04bUExMEoyUjNmVC1BWlZfZWR4dk1rMnVuRWM1NnpBNTlPTnRwOWV0M1Bkc3JXR0wxanVheDYtOS1TM3dMQmVGU3Y3Sk5fakxrekVvanc4bnNnelFSTHFwY0Rhd1NuZkNmaThsWHVDYW44Y0VjTGh2MkpoMUpVQTd0dUNRZGdTbDd3?oc=5)
 

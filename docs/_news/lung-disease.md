@@ -3,9 +3,9 @@ layout: default
 title: "lung disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lung disease. 4 articles, 1 related drugs."
+description: "Health news about lung disease. 10 articles, 1 related drugs."
 permalink: /news/lung-disease/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-15
 ---
 
 # lung disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about lung disease?">
-<strong>lung disease</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>lung disease</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,55 @@ This page brings together the latest health news about “lung disease” and li
 </ul>
 </div>
 
-## Related News (4)
+## Related News (10)
+
+### [He's waiting for a kidney and she's battling lung disease. A Secret Santa has a surprise for them. - East Idaho News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPeks4QVNTZ2luWjBLTWppUDRNZE9iSkg5Q0lYcWNSZVEzSEkydk5vWEhHeE5YdlpNakxCNUdLNDNHNGxwNkl4UzJSRWVoVGZKclhZLUk0TnFZcGxJVGpPM0RsQkxmMmhvNFI2MnVob1V1dWJYc19yWmpvYkFsY2FwWWUzdTlfQktmV1RrZ0lyNExUcDlZZWxWMFlzb2lSdmlLQ2lvZTBkSGNxR3piX1F6c1ZQUVM4eTNNUXlWbHV6emtPa3hLUm1TWVAxcS1EUQ?oc=5)
+
+2026-12-15
+
+Source: [East Idaho News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPeks4QVNTZ2luWjBLTWppUDRNZE9iSkg5Q0lYcWNSZVEzSEkydk5vWEhHeE5YdlpNakxCNUdLNDNHNGxwNkl4UzJSRWVoVGZKclhZLUk0TnFZcGxJVGpPM0RsQkxmMmhvNFI2MnVob1V1dWJYc19yWmpvYkFsY2FwWWUzdTlfQktmV1RrZ0lyNExUcDlZZWxWMFlzb2lSdmlLQ2lvZTBkSGNxR3piX1F6c1ZQUVM4eTNNUXlWbHV6emtPa3hLUm1TWVAxcS1EUQ?oc=5)
+
+---
+
+### [Amy Price Obituary: Katie Price’s Mother Dies Aged 74 After Lung Disease Battle](https://news.google.com/rss/articles/CBMipgFBVV95cUxPbFRiMndGNWI5NWp1NjEyWmRQVHFseTNRcUlSRmhRN2J1enRwZVlHRl9wM1VPSXZPZzNpM2JLeFFZVm0zQndZSGUtNngtQ0JwSVoyRE1vdHZhWGJCbFNDQ1NYNWpKZHlTbE0zZlYxRUc0M3BISlQyYkRZX0NhbG0tSWk0MWhHd0ttaWkwaHdEMTF3VVBtV0pZNFdwcDlPTmpYbVQ5RlVR?oc=5)
+
+2026-12-15
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMipgFBVV95cUxPbFRiMndGNWI5NWp1NjEyWmRQVHFseTNRcUlSRmhRN2J1enRwZVlHRl9wM1VPSXZPZzNpM2JLeFFZVm0zQndZSGUtNngtQ0JwSVoyRE1vdHZhWGJCbFNDQ1NYNWpKZHlTbE0zZlYxRUc0M3BISlQyYkRZX0NhbG0tSWk0MWhHd0ttaWkwaHdEMTF3VVBtV0pZNFdwcDlPTmpYbVQ5RlVR?oc=5)
+
+---
+
+### [Katie Price's mother Amy Price dies at 74 after years with terminal lung disease](https://news.google.com/rss/articles/CBMibEFVX3lxTFBRN2lrakczYjB1RGF4OXFnVjZpTXZUWWJISGVEeUItbHJhbFRQXy1KRTN0Z1Nfcmp1cldWZDNQLWtlWFlzYTlqUkpDQ2RuY1BKN3BTNTBEbkJFNEdwbVFpMWQ1Tkg2ZlhNZXJGaQ?oc=5)
+
+2026-12-15
+
+Source: [Inquisitr](https://news.google.com/rss/articles/CBMibEFVX3lxTFBRN2lrakczYjB1RGF4OXFnVjZpTXZUWWJISGVEeUItbHJhbFRQXy1KRTN0Z1Nfcmp1cldWZDNQLWtlWFlzYTlqUkpDQ2RuY1BKN3BTNTBEbkJFNEdwbVFpMWQ1Tkg2ZlhNZXJGaQ?oc=5)
+
+---
+
+### [Atybry Approved for Pulmonary Hypertension Linked to Lung Disease - Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxOT2UtQURUSkI0ZlBPMHFZLUtheEJucl8tYk1VSFlLLWpOam1tTVRqUkVHaGtDc3ZUeGE3cmVxd1ItRTExU1lFNUR3SEp5eGQ5ck80NFE4c013OHBDZ0IxNG5jeVU4S2VERDBnOTRSVV96ZUplZ1hUcXdSd3YxX2lNTG1pa0I?oc=5)
+
+2026-12-15
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxOT2UtQURUSkI0ZlBPMHFZLUtheEJucl8tYk1VSFlLLWpOam1tTVRqUkVHaGtDc3ZUeGE3cmVxd1ItRTExU1lFNUR3SEp5eGQ5ck80NFE4c013OHBDZ0IxNG5jeVU4S2VERDBnOTRSVV96ZUplZ1hUcXdSd3YxX2lNTG1pa0I?oc=5)
+
+---
+
+### [According to the Latest Research by The Business Research Company, the Global Interstitial Lung Disease Market - EIN Presswire](https://news.google.com/rss/articles/CBMi7AFBVV95cUxONzUwUVpNRXM2MmxCZldVaXhkUUFTbXV2SjZhNzJDSTlyVU1iT1Y3VWlUa2RuQWpaa2FFU0NqdEdfNFM4WUNFbUJYSTJRT2w5cDZHRVBEMHZtaUFEV0t3MVUyU2JwaGJMZHV1VUlPWUdnak41U2JiWXFENmVIdFJwUWpxVHdCWWhsLVZVRzVPX0w1dFNhcTh2Qm9EWlN2Qmc3Q0pmZFQzeC1xcTU1SkMyUThTNS1Qay1ieno4eDk5Wng3QzBwTzBtbi1kcWlmbEI1RmpFREpaSE1VTGxiYkp0czlXNk5hOFNrazFaZA?oc=5)
+
+2026-12-15
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi7AFBVV95cUxONzUwUVpNRXM2MmxCZldVaXhkUUFTbXV2SjZhNzJDSTlyVU1iT1Y3VWlUa2RuQWpaa2FFU0NqdEdfNFM4WUNFbUJYSTJRT2w5cDZHRVBEMHZtaUFEV0t3MVUyU2JwaGJMZHV1VUlPWUdnak41U2JiWXFENmVIdFJwUWpxVHdCWWhsLVZVRzVPX0w1dFNhcTh2Qm9EWlN2Qmc3Q0pmZFQzeC1xcTU1SkMyUThTNS1Qay1ieno4eDk5Wng3QzBwTzBtbi1kcWlmbEI1RmpFREpaSE1VTGxiYkp0czlXNk5hOFNrazFaZA?oc=5)
+
+---
+
+### [Katie Price’s mother Amy dies aged 74 after terminal lung disease battle - Reading Chronicle](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWVdZRG4wSl9FZnV6N2tXb0lwLThaa2U5ZWZoWmRGdUhUb0hSNTFnV0tFRGFObEtRd3dyV3BVeEFscnRLbWJKTmtJMTBNTWM2dW40aU01WGUyTVhSMFdhaXEzdVRsOHpVUzN6WmJYcXF4aEl6YWlTTmN2UWVGUmlDOXU0Q3Vqam1CRWcycVhjYzJBZTBpVXFZRjBhRDF0SVJDNmhadzktVFVNSWh6d19SdXBNTjBvYnM4eEQzU3N2bFh3Zw?oc=5)
+
+2026-12-15
+
+Source: [Reading Chronicle](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWVdZRG4wSl9FZnV6N2tXb0lwLThaa2U5ZWZoWmRGdUhUb0hSNTFnV0tFRGFObEtRd3dyV3BVeEFscnRLbWJKTmtJMTBNTWM2dW40aU01WGUyTVhSMFdhaXEzdVRsOHpVUzN6WmJYcXF4aEl6YWlTTmN2UWVGUmlDOXU0Q3Vqam1CRWcycVhjYzJBZTBpVXFZRjBhRDF0SVJDNmhadzktVFVNSWh6d19SdXBNTjBvYnM4eEQzU3N2bFh3Zw?oc=5) · [Radio News Hub](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT2R4UTRPUGJJOVVwTl9MM3RYa2NVMExMUHo1YVVPRVNCUWh1UXpKSS05VFRxUk91VGRBMWhOb2xLTXNUR09DbWwzcEpaWVZBd3F6VEZzMVdEaWZub0RKTzZLaVBEZ1ZKSWt6RVN4Z1dyR0laOEZPZEpGLUdKX2xYajdycGZjMzJzOENwR2p0REt1b3dtM1ZRMVVJOVQwaTlHeHFCU3NIeV9WWDBmMjdNZlpnaU1Ob0RW?oc=5)
+
+---
 
 ### [Chinese Medical Journal article review explores tailored hemodynamic criteria for severe pulmonary hypertension in chronic lung disease](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mTmRTYjY3LTZnVC1xYnlLM2tWakpabncxS3k1ZEpISllPRWEwSkhLSlJoYi1nXzRSaXZQQUdydjl4UzFtRDFTYmtVa2lRQ29yRXhickFSZGQxX1pF?oc=5)
 

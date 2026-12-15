@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>41 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (41)
+
+### [PHAC links "long COVID" to severe infection, but can't tell it from anything else - Rebel News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTC1mYnVxbjI0dTNjQUtkMmQ0Z3luU215Znk5R1JINDI1VFhaVjlaSU1wdXpGN1dDMW05bzlCRjM3VkxYR1R6RkVJcXpvYmNVLWdZUUtzdXppd3dGTkg0cWlXSDAyenRId2RGbEkybWJNVDNjcWQwSTNnbFNHTHNqbXdLOWJ4bm54OVhTRk1qbWV6XzFPX09ndGJmRWtpNm1ITHNHeERR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Rebel News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTC1mYnVxbjI0dTNjQUtkMmQ0Z3luU215Znk5R1JINDI1VFhaVjlaSU1wdXpGN1dDMW05bzlCRjM3VkxYR1R6RkVJcXpvYmNVLWdZUUtzdXppd3dGTkg0cWlXSDAyenRId2RGbEkybWJNVDNjcWQwSTNnbFNHTHNqbXdLOWJ4bm54OVhTRk1qbWV6XzFPX09ndGJmRWtpNm1ITHNHeERR?oc=5)
+
+---
+
+### [Sanofi cuts R&D pipeline; Amatica raised $3.7M for long COVID; PulseSight secures €2.04M - European Biotechnology Magazine](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ3E2UTQxa3dJUlZ6U2MzeEhGUG40THBDSVROMVpQRUJTRHdTM0Y3YlVTT05nbXZqcVROanIzenJUZG5kZ2haWGdwUENad2tnY2JGdHViLS00QWd4ZlBxNktnTGJPVDUyWlNUazI3S3cwMDI2TkpONlgtVThfLW9IYU9GWHpDbkltcDVOWXJqSzdKNk9qWnYydlBWTkFCLTFZbXhQZ0o3VDJFWGxsUG5UeVZyZlhtQnBWcVpWa3ZWQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [European Biotechnology Magazine](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ3E2UTQxa3dJUlZ6U2MzeEhGUG40THBDSVROMVpQRUJTRHdTM0Y3YlVTT05nbXZqcVROanIzenJUZG5kZ2haWGdwUENad2tnY2JGdHViLS00QWd4ZlBxNktnTGJPVDUyWlNUazI3S3cwMDI2TkpONlgtVThfLW9IYU9GWHpDbkltcDVOWXJqSzdKNk9qWnYydlBWTkFCLTFZbXhQZ0o3VDJFWGxsUG5UeVZyZlhtQnBWcVpWa3ZWQQ?oc=5)
+
+---
 
 ### [Vulvovaginal Candidiasis Treatment Market Outlook Reveals Major Growth Opportunities up to 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaGFUNEpvNmhxT3VVZk9wMkJPbDdJSU1zWW9XZTVndlFuaXVMMlc4UTg0SXlueHpJWWRUMEgtZ0xpeWJoTzQwSlRNU2I5VVpjdWxXZzJHOGNVT0VxRm16aFdOOWU3cldhUndiVzdxT2t6bkxSZzVYa2RmUkloeXBMNGVHRGdUY05fUjJXSGRld3BQUm5vLU44Tg?oc=5)
 

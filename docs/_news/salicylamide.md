@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salicylamide. 9 predicted indications."
 permalink: /news/salicylamide/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # Salicylamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Salicylamide?">
-<strong>Salicylamide</strong> currently has <strong>12 news articles</strong>, with 9 predicted indications.
+<strong>Salicylamide</strong> currently has <strong>18 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,67 @@ This page combines the AI-predicted indications for Salicylamide with the latest
 <p><a href="{{ '/drugs/salicylamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (18)
+
+### [He's waiting for a kidney and she's battling lung disease. A Secret Santa has a surprise for them. - East Idaho News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPeks4QVNTZ2luWjBLTWppUDRNZE9iSkg5Q0lYcWNSZVEzSEkydk5vWEhHeE5YdlpNakxCNUdLNDNHNGxwNkl4UzJSRWVoVGZKclhZLUk0TnFZcGxJVGpPM0RsQkxmMmhvNFI2MnVob1V1dWJYc19yWmpvYkFsY2FwWWUzdTlfQktmV1RrZ0lyNExUcDlZZWxWMFlzb2lSdmlLQ2lvZTBkSGNxR3piX1F6c1ZQUVM4eTNNUXlWbHV6emtPa3hLUm1TWVAxcS1EUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [East Idaho News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPeks4QVNTZ2luWjBLTWppUDRNZE9iSkg5Q0lYcWNSZVEzSEkydk5vWEhHeE5YdlpNakxCNUdLNDNHNGxwNkl4UzJSRWVoVGZKclhZLUk0TnFZcGxJVGpPM0RsQkxmMmhvNFI2MnVob1V1dWJYc19yWmpvYkFsY2FwWWUzdTlfQktmV1RrZ0lyNExUcDlZZWxWMFlzb2lSdmlLQ2lvZTBkSGNxR3piX1F6c1ZQUVM4eTNNUXlWbHV6emtPa3hLUm1TWVAxcS1EUQ?oc=5)
+
+---
+
+### [Amy Price Obituary: Katie Price’s Mother Dies Aged 74 After Lung Disease Battle](https://news.google.com/rss/articles/CBMipgFBVV95cUxPbFRiMndGNWI5NWp1NjEyWmRQVHFseTNRcUlSRmhRN2J1enRwZVlHRl9wM1VPSXZPZzNpM2JLeFFZVm0zQndZSGUtNngtQ0JwSVoyRE1vdHZhWGJCbFNDQ1NYNWpKZHlTbE0zZlYxRUc0M3BISlQyYkRZX0NhbG0tSWk0MWhHd0ttaWkwaHdEMTF3VVBtV0pZNFdwcDlPTmpYbVQ5RlVR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMipgFBVV95cUxPbFRiMndGNWI5NWp1NjEyWmRQVHFseTNRcUlSRmhRN2J1enRwZVlHRl9wM1VPSXZPZzNpM2JLeFFZVm0zQndZSGUtNngtQ0JwSVoyRE1vdHZhWGJCbFNDQ1NYNWpKZHlTbE0zZlYxRUc0M3BISlQyYkRZX0NhbG0tSWk0MWhHd0ttaWkwaHdEMTF3VVBtV0pZNFdwcDlPTmpYbVQ5RlVR?oc=5)
+
+---
+
+### [Katie Price's mother Amy Price dies at 74 after years with terminal lung disease](https://news.google.com/rss/articles/CBMibEFVX3lxTFBRN2lrakczYjB1RGF4OXFnVjZpTXZUWWJISGVEeUItbHJhbFRQXy1KRTN0Z1Nfcmp1cldWZDNQLWtlWFlzYTlqUkpDQ2RuY1BKN3BTNTBEbkJFNEdwbVFpMWQ1Tkg2ZlhNZXJGaQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [Inquisitr](https://news.google.com/rss/articles/CBMibEFVX3lxTFBRN2lrakczYjB1RGF4OXFnVjZpTXZUWWJISGVEeUItbHJhbFRQXy1KRTN0Z1Nfcmp1cldWZDNQLWtlWFlzYTlqUkpDQ2RuY1BKN3BTNTBEbkJFNEdwbVFpMWQ1Tkg2ZlhNZXJGaQ?oc=5)
+
+---
+
+### [Atybry Approved for Pulmonary Hypertension Linked to Lung Disease - Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxOT2UtQURUSkI0ZlBPMHFZLUtheEJucl8tYk1VSFlLLWpOam1tTVRqUkVHaGtDc3ZUeGE3cmVxd1ItRTExU1lFNUR3SEp5eGQ5ck80NFE4c013OHBDZ0IxNG5jeVU4S2VERDBnOTRSVV96ZUplZ1hUcXdSd3YxX2lNTG1pa0I?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span> <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxOT2UtQURUSkI0ZlBPMHFZLUtheEJucl8tYk1VSFlLLWpOam1tTVRqUkVHaGtDc3ZUeGE3cmVxd1ItRTExU1lFNUR3SEp5eGQ5ck80NFE4c013OHBDZ0IxNG5jeVU4S2VERDBnOTRSVV96ZUplZ1hUcXdSd3YxX2lNTG1pa0I?oc=5)
+
+---
+
+### [According to the Latest Research by The Business Research Company, the Global Interstitial Lung Disease Market - EIN Presswire](https://news.google.com/rss/articles/CBMi7AFBVV95cUxONzUwUVpNRXM2MmxCZldVaXhkUUFTbXV2SjZhNzJDSTlyVU1iT1Y3VWlUa2RuQWpaa2FFU0NqdEdfNFM4WUNFbUJYSTJRT2w5cDZHRVBEMHZtaUFEV0t3MVUyU2JwaGJMZHV1VUlPWUdnak41U2JiWXFENmVIdFJwUWpxVHdCWWhsLVZVRzVPX0w1dFNhcTh2Qm9EWlN2Qmc3Q0pmZFQzeC1xcTU1SkMyUThTNS1Qay1ieno4eDk5Wng3QzBwTzBtbi1kcWlmbEI1RmpFREpaSE1VTGxiYkp0czlXNk5hOFNrazFaZA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi7AFBVV95cUxONzUwUVpNRXM2MmxCZldVaXhkUUFTbXV2SjZhNzJDSTlyVU1iT1Y3VWlUa2RuQWpaa2FFU0NqdEdfNFM4WUNFbUJYSTJRT2w5cDZHRVBEMHZtaUFEV0t3MVUyU2JwaGJMZHV1VUlPWUdnak41U2JiWXFENmVIdFJwUWpxVHdCWWhsLVZVRzVPX0w1dFNhcTh2Qm9EWlN2Qmc3Q0pmZFQzeC1xcTU1SkMyUThTNS1Qay1ieno4eDk5Wng3QzBwTzBtbi1kcWlmbEI1RmpFREpaSE1VTGxiYkp0czlXNk5hOFNrazFaZA?oc=5)
+
+---
+
+### [Katie Price’s mother Amy dies aged 74 after terminal lung disease battle - Reading Chronicle](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWVdZRG4wSl9FZnV6N2tXb0lwLThaa2U5ZWZoWmRGdUhUb0hSNTFnV0tFRGFObEtRd3dyV3BVeEFscnRLbWJKTmtJMTBNTWM2dW40aU01WGUyTVhSMFdhaXEzdVRsOHpVUzN6WmJYcXF4aEl6YWlTTmN2UWVGUmlDOXU0Q3Vqam1CRWcycVhjYzJBZTBpVXFZRjBhRDF0SVJDNmhadzktVFVNSWh6d19SdXBNTjBvYnM4eEQzU3N2bFh3Zw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [Reading Chronicle](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWVdZRG4wSl9FZnV6N2tXb0lwLThaa2U5ZWZoWmRGdUhUb0hSNTFnV0tFRGFObEtRd3dyV3BVeEFscnRLbWJKTmtJMTBNTWM2dW40aU01WGUyTVhSMFdhaXEzdVRsOHpVUzN6WmJYcXF4aEl6YWlTTmN2UWVGUmlDOXU0Q3Vqam1CRWcycVhjYzJBZTBpVXFZRjBhRDF0SVJDNmhadzktVFVNSWh6d19SdXBNTjBvYnM4eEQzU3N2bFh3Zw?oc=5) · [Radio News Hub](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT2R4UTRPUGJJOVVwTl9MM3RYa2NVMExMUHo1YVVPRVNCUWh1UXpKSS05VFRxUk91VGRBMWhOb2xLTXNUR09DbWwzcEpaWVZBd3F6VEZzMVdEaWZub0RKTzZLaVBEZ1ZKSWt6RVN4Z1dyR0laOEZPZEpGLUdKX2xYajdycGZjMzJzOENwR2p0REt1b3dtM1ZRMVVJOVQwaTlHeHFCU3NIeV9WWDBmMjdNZlpnaU1Ob0RW?oc=5)
+
+---
 
 ### [‘Razor-Blade’ Sore Throat Cases Spike as Perijove COVID Variant Spreads, Experts Warn](https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ2M4Q3VMUlFPRVd4aTZxdWIyeUtoNFRBRlRoSzVXa05vOG9vY2FHaDdvX09ZXzRNVDRoWVFqOHRVVmx3NXN6MElITXZtcmRfMEhDQ1B0UGY3LUp1bmhPcWs3dzZadzEwMHNPWGJBaHpvb3BST0ZmLVhYZktrUS1sdzBHdDZNaUJTZ3B0eEE2Z1pFLUphMHRHbUJOdER0UGZvMWUwcFQ0RQ?oc=5)
 
