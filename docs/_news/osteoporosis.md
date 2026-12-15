@@ -3,9 +3,9 @@ layout: default
 title: "osteoporosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about osteoporosis. 3 articles, 1 related drugs."
+description: "Health news about osteoporosis. 4 articles, 1 related drugs."
 permalink: /news/osteoporosis/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-15
 ---
 
 # osteoporosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about osteoporosis?">
-<strong>osteoporosis</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>osteoporosis</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “osteoporosis” and li
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Growth of the Postmenopausal Osteoporosis Treatment Market](https://news.google.com/rss/articles/CBMimgFBVV95cUxPYjJzZk9aYnJGYkFSRGpkdmpJUElqd3VQcnE3bTM3anU2ZmlDV1hMZWU4djZmZExGWjBzOEtJYm9ocE5xal9JZVZDSEg0dDB2VlZ5NF9KUE5ITTZyVmpGbW9xT0o3QWViUmJpaUJZV0JzSUVGUlBDaWt4TTEyYWFoMGRhbV9Vd0xNTUVvYlpSSk16cHkweWtPZXVR?oc=5)
+
+2026-12-10
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPYjJzZk9aYnJGYkFSRGpkdmpJUElqd3VQcnE3bTM3anU2ZmlDV1hMZWU4djZmZExGWjBzOEtJYm9ocE5xal9JZVZDSEg0dDB2VlZ5NF9KUE5ITTZyVmpGbW9xT0o3QWViUmJpaUJZV0JzSUVGUlBDaWt4TTEyYWFoMGRhbV9Vd0xNTUVvYlpSSk16cHkweWtPZXVR?oc=5)
+
+---
 
 ### [Forecasts Indicate Osteoporosis Treatment Market Will Grow to $18.72 Billion by 2030](https://news.google.com/rss/articles/CBMimgFBVV95cUxPbF9MeHhVZEtpMHAxMzloX2Zzd19kTW05Q256Rm5KMFVxOTFKa2ZEbl9DazFrWF9OcWZDcU5oamQ0WXQ2QzVVRFgtckNFMjZRaTg3WlByY0N1V21za2l6aU13aDRtV2plekhOcW5vcUJJX3NMSWlWSVdkOXZrRXpjdjZKcE1RSUJrSlF6SHFlUlFUS0JvMFZZTlNR?oc=5)
 

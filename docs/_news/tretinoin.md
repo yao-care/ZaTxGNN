@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tretinoin. 9 predicted indications."
 permalink: /news/tretinoin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Tretinoin News
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Tretinoin with the latest he
 <li class="indication-matched">juvenile idiopathic arthritis<span class="indication-tag">📰 juvenile idiopathic arthritis</span></li>
 <li>juvenile chronic polyarthritis</li>
 <li>juvenile arthritis due to defect in LACC1</li>
-<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 arthritis</span></li>
+<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 osteoarthritis</span></li>
 <li>pseudoachondroplasia</li>
 <li>acromesomelic dysplasia, Hunter-Thompson type</li>
 <li>Quinquaud's folliculitis decalvans</li>
@@ -80,6 +80,16 @@ Source: [Times Now](https://news.google.com/rss/articles/CBMiigJBVV95cUxQZ3Y2akR
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Wales Online](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUEUxYnN5OWI1YzJ1TUI3cklLaERlQUh2enFUa3ROQjVuWXF3M2M5aFlBUnFKMjZZZE91ZzVGQWxhLXkxMmZGTFpmVUFRYkpiTVhGa2h6TlVHd2JKd0FiU2U0S1YzRllxdDFTZ201NUlYZnphSHZQb3FJclZ3TEpIQ1NCOGhRak5OMk1CNdIBkgFBVV95cUxNWUlXM3JnWVF6bHVIS2U0dl9GcXRxVG8waHpwdGVmbHd1NWJpNGttOG1MV1oxV1oyUGFsbU5vME9YLTBPdFliUmo1Zm9LbTh0amYwWWNpbmhVeFBNUXFmUC1fYUw2XzZRT3pCYWt1bUVVUjF2bnp3ZjdOWmJuUFVDYlE4MW4tTHdRM2ZZcDY4MGU3dw?oc=5)
+
+---
+
+### [Researchers identify vascular mechanism linking osteoarthritis and hypertension](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Applied Radiology](https://news.google.com/rss/articles/CBMizgFBVV95cUx
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxOLV9sYm01TzkyclVkNk9PT3dmamRZV0gtcmI0b0Rpd05wZlY1Y0w1TV80cmEwSTF3Uzhzal9nZlNpek9PT0kyTWJiRGpqQUJLM3lkSzBQVDRvbFNxelVyemJmZFNuQllzTUh4bXZPTEsya1dhaFpDZVpCclNMZVlYZkFFVGdtNDZFODdfUWx6NVFCbUJwaWhqZFpfQVRkQ2NwY0tZZlIyOUE3NWhM?oc=5)
-
----
-
-### [2une In Previews: WBRZ anchor emceeing Arthritis Foundation's Jingle Bell Run](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDBoQ3JCZW9EOWxteVhPOW4waEFVbzl1X2I0N3h6SXNDY2ZaeXBZcGd0M2swUE1xTHN5UWNKMlBTMGkwZHNwZEUxd3lIdkt4RGtBanJNMXZyc3hiS3J1RHQ3alNUSVpHc2pxTFpjdjBYckVyVHhkT1FCZHpOQ0VRSTg0SGxiRnp5WWlObFhWb214VTllTjhFUHU3QlBQMVR0am1HUDJn?oc=5)
-
-2026-12-04 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [WBRZ](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDBoQ3JCZW9EOWxteVhPOW4waEFVbzl1X2I0N3h6SXNDY2ZaeXBZcGd0M2swUE1xTHN5UWNKMlBTMGkwZHNwZEUxd3lIdkt4RGtBanJNMXZyc3hiS3J1RHQ3alNUSVpHc2pxTFpjdjBYckVyVHhkT1FCZHpOQ0VRSTg0SGxiRnp5WWlObFhWb214VTllTjhFUHU3QlBQMVR0am1HUDJn?oc=5)
 
 ---
 

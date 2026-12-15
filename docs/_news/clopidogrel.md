@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clopidogrel. 7 predicted indications."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Clopidogrel News
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 <li><strong>Predicted indications (7)</strong>:<ul>
 <li>migraine with brainstem aura</li>
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
-<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 arthritis</span></li>
+<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 osteoarthritis</span></li>
 <li class="indication-matched">tendinitis<span class="indication-tag">📰 tendinitis</span></li>
 <li>idiopathic granulomatous myositis</li>
 <li>myositis fibrosa</li>
@@ -78,6 +78,16 @@ Source: [Times Now](https://news.google.com/rss/articles/CBMiigJBVV95cUxQZ3Y2akR
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Wales Online](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUEUxYnN5OWI1YzJ1TUI3cklLaERlQUh2enFUa3ROQjVuWXF3M2M5aFlBUnFKMjZZZE91ZzVGQWxhLXkxMmZGTFpmVUFRYkpiTVhGa2h6TlVHd2JKd0FiU2U0S1YzRllxdDFTZ201NUlYZnphSHZQb3FJclZ3TEpIQ1NCOGhRak5OMk1CNdIBkgFBVV95cUxNWUlXM3JnWVF6bHVIS2U0dl9GcXRxVG8waHpwdGVmbHd1NWJpNGttOG1MV1oxV1oyUGFsbU5vME9YLTBPdFliUmo1Zm9LbTh0amYwWWNpbmhVeFBNUXFmUC1fYUw2XzZRT3pCYWt1bUVVUjF2bnp3ZjdOWmJuUFVDYlE4MW4tTHdRM2ZZcDY4MGU3dw?oc=5)
+
+---
+
+### [Researchers identify vascular mechanism linking osteoarthritis and hypertension](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pidV84eUZEa2dhZk5TenJxamYwa0hFWHNCa09jeUZMcUNwTURJV3U1bGVzZVA5SUlhR2NIU1hHNll5em5fczBObm5XMTdIRDR5dld0c3ZselhzdTNIMXoydDFMWTFZUnd1anhQVHFXX053aVFzenU5ZnhjUUhfZUduTWxCRU9WUEdIQnhCZFFlVzRkR0xQM2VQOC1KN3lXWDNWbGVjU3U2TTAzOVc0R25XS1pYeEEwYVNrSXZvTDl2QVZIVVE?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi2wFBVV95cUx
 <span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNERyMlNveTBxSHJoUHVfYzZTT1ViZTBzWnNFUHBFQkpiOVV5bXEtV1lVaWF5UklNQ0hxQTdsZDhtZHIxZVNvNFNjNkJvRGtUMnhtNFN6UzFtYVhHWUJTeFZaZTF3cmJNb3ZTZkpSdFJWcVZneFFtM3JoODdJc2kwRjVqRWtqTDg1Rk1DbmdYZWp5UHNrQ01DWnpZNVFkUUtzSlMxeXMzeTY2MXRoNmM4X1pWLVlYQlpUeXlCUi10ZnFvWGp2bnhIclNoY1hnc2licVR1Y2hGOA?oc=5)
-
----
-
-### [A Telomere-Focused Approach to Arthritis - Lifespan Research Institute](https://news.google.com/rss/articles/CBMibkFVX3lxTE9kNTNxQmF6MmktSWNOV2Nvc1hFQ3Q3N2JxVmRWYWN4cFlTSF8xdDJsZjRQaHhoTTBsTmtOSUE2Uy0ySXVsVzFkS0xPaWVKME5kR0hZcUozY3pxNl9CbTY3ZlVOT25vUEFaVUFUWVFn?oc=5)
-
-2026-12-07 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Lifespan Research Institute](https://news.google.com/rss/articles/CBMibkFVX3lxTE9kNTNxQmF6MmktSWNOV2Nvc1hFQ3Q3N2JxVmRWYWN4cFlTSF8xdDJsZjRQaHhoTTBsTmtOSUE2Uy0ySXVsVzFkS0xPaWVKME5kR0hZcUozY3pxNl9CbTY3ZlVOT25vUEFaVUFUWVFn?oc=5)
 
 ---
 

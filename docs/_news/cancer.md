@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about carcinoma (cancer). 50 articles, 3 related drugs."
 permalink: /news/cancer/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # carcinoma (cancer) News
@@ -33,6 +33,14 @@ This page brings together the latest health news about “carcinoma” and lists
 </div>
 
 ## Related News (50)
+
+### [Vitamin D Could Help Reduce Cancer Deaths, but Only for Certain People](https://news.google.com/rss/articles/CBMimwFBVV95cUxQOU5Md1JnXzY0QXRsUDdFaUN1RGVuMHBabjFESHNBbUJLbDc5VGFFN0xlRDdRc25rT2laWE96b05ZVmNXSEtkR3pVSEhnVzVmNW90ZEt5WE0yUllsa3pZTzc5eXdGenhsZ3lGVG0zVmdWX3VYWXB3c2FndUFiM1dnb0JoZ0VQbkIzcEg4ODRlc2VzVEQwMzJqUzJ4NA?oc=5)
+
+2026-12-14
+
+Source: [SciTechDaily](https://news.google.com/rss/articles/CBMimwFBVV95cUxQOU5Md1JnXzY0QXRsUDdFaUN1RGVuMHBabjFESHNBbUJLbDc5VGFFN0xlRDdRc25rT2laWE96b05ZVmNXSEtkR3pVSEhnVzVmNW90ZEt5WE0yUllsa3pZTzc5eXdGenhsZ3lGVG0zVmdWX3VYWXB3c2FndUFiM1dnb0JoZ0VQbkIzcEg4ODRlc2VzVEQwMzJqUzJ4NA?oc=5)
+
+---
 
 ### [Teddi Mellencamp shows her dramatic hair growth cancer journey](https://news.google.com/rss/articles/CBMixgFBVV95cUxPLWNpRGJmM2RXWXRIeEdYMlUtaTBEQkFydG1wWENmYVhvMmxOYnVnTXRkVTJoTWJWeE1fYnlIY0hHUUs1YXM1ZXVabU9MZ2p5cTdncVVTTDB6NnJJa3NTYVJMMjdtb1ZHUmlsRVJNem85NXE2dFdBV3pnUXFSRC1qS09FZmtWTGxEVFFrVEFhMEREU1V1SVJubEk2M2hPdDNOaUpBX1NBTnVtWGo0LWJiREgxaEV1blhZNXE2c1Fjc3Jad2JQa3c?oc=5)
 
@@ -234,6 +242,14 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMixgFBVV95cUxQdkZKVkVOVk
 
 ---
 
+### [Adequate vitamin D levels may reduce cancer mortality](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSldRZldvaHY2LU5wcERGWnlMWS1XWG16Y25peXpJcUxnejJ6dVVmbno2X3VKTmM2T3B5cVAxSklUYUNQdlpqWjJ1NDRJd1puQUR6RWR0blpmbkdja2llZ2pLQWNsZVhxVU41b3lkZVZreUxsVEJUbGp6TGczaXFBYmMxYkhkNWZu?oc=5)
+
+2026-12-12
+
+Source: [BGNES](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSldRZldvaHY2LU5wcERGWnlMWS1XWG16Y25peXpJcUxnejJ6dVVmbno2X3VKTmM2T3B5cVAxSklUYUNQdlpqWjJ1NDRJd1puQUR6RWR0blpmbkdja2llZ2pLQWNsZVhxVU41b3lkZVZreUxsVEJUbGp6TGczaXFBYmMxYkhkNWZu?oc=5)
+
+---
+
 ### [Carcinoma Cells Occupy Flexible States That Complicate EMT-Targeted Therapy](https://news.google.com/rss/articles/CBMiogFBVV95cUxPa05hQ2Yta1h3dFBHY19VbEZSOXk1UjVWaVZpV2dQOFZxSGRVZld6bE5IdGJidTJwUWV6QXQyaGxJUTlrZHMxaDBHU3ctVUJEd0RpLVpRMW85bmxRbjFUaDVBMF9pMU1IRXd2TzA2bC1fNWF4Y2dwRWh1d1l1RmRteXdWYTdsakZrNzZ4VjQ0MElzc1hhMkxvYmlkYm5iQmc1bFE?oc=5)
 
 2026-12-12
@@ -415,22 +431,6 @@ Source: [Cancer Fighters](https://news.google.com/rss/articles/CBMiakFVX3lxTE5LO
 2026-12-11
 
 Source: [Nacionale](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFFTTzNzMEwxOHRGaERWNU44ZnhhNUtxTl9EUkh3YkhEZG9QNmdhMWVTWEhVemNPSjV5ZlVRMy1oeHRaWUhweDQ3dkRpMWRZbU0wU0FoZkhURVl1NHlBaUE2WTBJNkoyOEFjN3U5Y0c4M19MM2JJWHZQR0p1T1ZiSGFOS2NseGRuWjBMZ2Rzdnh3NnRYRWx0VGdtOWxSRzJURno2cDVR?oc=5)
-
----
-
-### [Smoking cannabis 'weed' can cause cancer, WHO warns - Pulse Ghana](https://news.google.com/rss/articles/CBMilAFBVV95cUxQVF8xZTlWcVkyMmdiMzlpOGxBZHU4Nl95SmcyWjhPaWdSdHpjVGVISGt3U1F2Nlp4ZC1CSWVicktxVEY1RExGem5DaFVhY1BKdW5KclVOZmJGTDd1MXpac3JURkxLMG93czFsOU1uaFhfcHd4a1RNcndPdGEzUTdHb0Q2WHlEdWN6WnBqRE44UHZUWlgx?oc=5)
-
-2026-12-11
-
-Source: [Pulse Ghana](https://news.google.com/rss/articles/CBMilAFBVV95cUxQVF8xZTlWcVkyMmdiMzlpOGxBZHU4Nl95SmcyWjhPaWdSdHpjVGVISGt3U1F2Nlp4ZC1CSWVicktxVEY1RExGem5DaFVhY1BKdW5KclVOZmJGTDd1MXpac3JURkxLMG93czFsOU1uaFhfcHd4a1RNcndPdGEzUTdHb0Q2WHlEdWN6WnBqRE44UHZUWlgx?oc=5)
-
----
-
-### [Medical imaging utilization in preterm and term infants and associated cancer risk](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FSWp5YU5lempuRDYyVEJ6LUNKSHdfM0tleUJ4Vk9JUzBEMjAtc1N4bm9TVDZXUUNrUlVwZ04zUWR2dkZTcXdMQ0xraWdjR0k3aEpRdGJybGlDXzRBaXE4?oc=5)
-
-2026-12-11
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FSWp5YU5lempuRDYyVEJ6LUNKSHdfM0tleUJ4Vk9JUzBEMjAtc1N4bm9TVDZXUUNrUlVwZ04zUWR2dkZTcXdMQ0xraWdjR0k3aEpRdGJybGlDXzRBaXE4?oc=5)
 
 ---
 

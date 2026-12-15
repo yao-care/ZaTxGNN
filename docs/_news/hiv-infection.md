@@ -3,9 +3,9 @@ layout: default
 title: "hiv infection (HIV infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hiv infection (HIV infection). 16 articles, 13 related drugs."
+description: "Health news about hiv infection (HIV infection). 17 articles, 13 related drugs."
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # hiv infection (HIV infection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about hiv infection (HIV infection)?">
-<strong>hiv infection (HIV infection)</strong> currently has <strong>16 news articles</strong> and 13 related drugs.
+<strong>hiv infection (HIV infection)</strong> currently has <strong>17 news articles</strong> and 13 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,13 +41,21 @@ This page brings together the latest health news about “hiv infection” and l
 </ul>
 </div>
 
-## Related News (16)
+## Related News (17)
 
 ### [Rectovesical and Rectourethral Fistula With Genitourinary Tuberculosis Secondary to Disseminated Tuberculosis in a Patient With Advanced HIV Infection](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
 
 2026-12-14
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxPX1pIUm5vVXRkY0NqU0N1d3VFMjZrVEZORk9TaHYwNzRCSFlVcFNaTXA2R1JlNUg0X1kwZFNLS2w0WkNQbENEMmRSSFd3MHl5SlJrc3hfNnY3eldFLVloazA1eFR6UzNwQk04OGdlUHloUFNjaWlpOW95Vk43VTFmTFI2YVdUYWotczJtdjVYSVdLVEl4NUJsVHBaV1hQWVExSkk3QnRWS0gycnFLWkpRZ3VsYmVVT1NmWTZhU1BuLWV5RzUzdDMwc0ZsTEZ5SHd0aGRHRGROOFlMSlFfaVhjOTZodHRJaWxfeVU4SEJ5ZGp2YnVLVkd5RXNpMG95czBPSTkyaWpQZzdVNS1oRGRrWHhMblFab3RS?oc=5)
+
+---
+
+### [“Hid an HIV Infection, Had Sex and Even Donated Blood” ... The Twist in the Case of a Man in His 20s Who Turned Himself In](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sbVNnVDhvWGdoU2lmdWFwYkdCWkNHbURCMUZFV3AzZXh4cndueFpacE9CbWVJWEtWM1NiOTZhQXhGZTNzUkxNaVNpbk1vTXM?oc=5)
+
+2026-12-14
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sbVNnVDhvWGdoU2lmdWFwYkdCWkNHbURCMUZFV3AzZXh4cndueFpacE9CbWVJWEtWM1NiOTZhQXhGZTNzUkxNaVNpbk1vTXM?oc=5)
 
 ---
 

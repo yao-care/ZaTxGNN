@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fentanyl. 2 predicted indications."
 permalink: /news/fentanyl/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # Fentanyl News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Fentanyl?">
-<strong>Fentanyl</strong> currently has <strong>13 news articles</strong>, with 2 predicted indications.
+<strong>Fentanyl</strong> currently has <strong>14 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Fentanyl with the latest hea
 <p><a href="{{ '/drugs/fentanyl/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
 
 ### ['I feel so alone'- Bolton girl, 13, with Tourette's speaks out - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
 
@@ -63,6 +63,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNTg0UUVnMGRfcjVCX3JiZ0ZpaHhzYURtNDlwR2VDdXQ4RGVTR2hWVHNiUjZlSll2UWprMjNIWGdLYVFTNXJnQ1JRUk9JSEZDUnNLclBPMWdyem5PNFdsOVVmeV9zQm9ZdXNkdXZJa0FLdmliZHZ5SHRNZUdwTXpvR3luT2V2eUxyRU9mWDl1YkQzemd3bXdzbzlRZGU?oc=5)
+
+---
+
+### [Tackling Mental Health, Hep C, and Fentanyl: Sen Bill Cassidy, MD - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMGltaUw0YzMwTkI1dlY0Z1JLdWxfRTREazYtb0lNZmJBVnYxVVByVFZ3dk5UM3V3Y1JoX2UtNV9oSDBObHg4QXdKTTRMemZuSExvUml3cmt6MHJXSlRWNHdwLS1zQ0VycXRTNVkwUl9LR2xVeWlsTDd2aV9uY3pjR1o4UUlPZ2trX0NlZk41SkI?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Fentanyl</span> <span class="news-indication-tag">Hep C</span>
+
+<span class="news-basis">Link: “fentanyl” → the news mentions this drug</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMGltaUw0YzMwTkI1dlY0Z1JLdWxfRTREazYtb0lNZmJBVnYxVVByVFZ3dk5UM3V3Y1JoX2UtNV9oSDBObHg4QXdKTTRMemZuSExvUml3cmt6MHJXSlRWNHdwLS1zQ0VycXRTNVkwUl9LR2xVeWlsTDd2aV9uY3pjR1o4UUlPZ2trX0NlZk41SkI?oc=5)
 
 ---
 

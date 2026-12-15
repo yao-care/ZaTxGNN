@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dienogest. 10 predicted indications."
 permalink: /news/dienogest/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-15
 ---
 
 # Dienogest News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Dienogest?">
-<strong>Dienogest</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Dienogest</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Dienogest with the latest he
 <li>breast fibrocystic disease</li>
 <li>isolated growth hormone deficiency</li>
 <li>symptomatic form of fragile X syndrome in female carrier</li>
-<li>blepharophimosis-epicanthus inversus-ptosis</li>
+<li class="indication-matched">blepharophimosis-epicanthus inversus-ptosis<span class="indication-tag">📰 BPES</span></li>
 <li class="indication-matched">hypogonadotropic hypogonadism with or without anosmia<span class="indication-tag">📰 Kallmann syndrome</span></li>
 <li>partial trisomy/tetrasomy of the short arm of chromosome 5</li>
 <li>blepharophimosis-epicanthus inversus-ptosis due to 3q23 rearrangement syndrome</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Dienogest with the latest he
 <p><a href="{{ '/drugs/dienogest/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Punjab rejects BPEd, BPES as equivalent qualifications for primary PTI posts - The Times of India](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUHRwZDZqWmFOdm92WWE3dGZCRlZiTHVWd19mUHdoaU1yWF9uWFJEMGdUU2xDT0cyZnhCY3h1UWhfc3JwVm0tU1JIZjdLaE5waU9MZjROZ0NRQ0FWaTBMS2hGYWppTUpCSnVqTXZnOU5jV3R3V3pOUE1ubWZYREw0VUhBcm1QQjQtbHdPRTZLeXRfdXdfUEZWUU14Y1JHUGgtallwUjhDWmJBVUZjSkV4UjZRX1hpUnJUMjdLLXFmYUJMZUd1a2V6bzg3bGI3QnIzRmZ1Rkx6aFRLVGVfNmtqdFdUQ29naUVy0gHuAUFVX3lxTFBUTjR4N251THNadTNLWWZLTGhIOTlLemNQand1WUJ2S3hWQlFMWUgwcF9JS0lfbzA3dkNBeEtORERFOGtmeWtVYXI4SDZVU0x5QWRHOFpCazFSRlh4Nng5M0Y1Q3MwbHRmNVpELWdYTXhSakRrVjhJRkFaZTE3V3pJQ3ZVYmpvT3R3QTNEaTdydm11cjVhMWpDTEJUc252RS1vRGE2T210bzA5ZDlYLVZCQ01kUHdEOVJfRkJxWnBwZG1LZFhOX0FRRjJMZ1BmbU93UjhCeVdVQlh4ZGd4STJyY2hRWjBLc2FELXFsSXc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">BPES</span>
+
+<span class="news-basis">Link: “BPES” → predicted indication “blepharophimosis-epicanthus inversus-ptosis” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUHRwZDZqWmFOdm92WWE3dGZCRlZiTHVWd19mUHdoaU1yWF9uWFJEMGdUU2xDT0cyZnhCY3h1UWhfc3JwVm0tU1JIZjdLaE5waU9MZjROZ0NRQ0FWaTBMS2hGYWppTUpCSnVqTXZnOU5jV3R3V3pOUE1ubWZYREw0VUhBcm1QQjQtbHdPRTZLeXRfdXdfUEZWUU14Y1JHUGgtallwUjhDWmJBVUZjSkV4UjZRX1hpUnJUMjdLLXFmYUJMZUd1a2V6bzg3bGI3QnIzRmZ1Rkx6aFRLVGVfNmtqdFdUQ29naUVy0gHuAUFVX3lxTFBUTjR4N251THNadTNLWWZLTGhIOTlLemNQand1WUJ2S3hWQlFMWUgwcF9JS0lfbzA3dkNBeEtORERFOGtmeWtVYXI4SDZVU0x5QWRHOFpCazFSRlh4Nng5M0Y1Q3MwbHRmNVpELWdYTXhSakRrVjhJRkFaZTE3V3pJQ3ZVYmpvT3R3QTNEaTdydm11cjVhMWpDTEJUc252RS1vRGE2T210bzA5ZDlYLVZCQ01kUHdEOVJfRkJxWnBwZG1LZFhOX0FRRjJMZ1BmbU93UjhCeVdVQlh4ZGd4STJyY2hRWjBLc2FELXFsSXc?oc=5)
+
+---
 
 ### [Early menopause symptoms may show up before cycle changes appear](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYkU4dHNnU0hDYWFQekQ5OGdEV2FLUDMxN2tsU3hpY2t0aDE4Z1Q5WWV2amZXeXNqYW9iLWZaN0ViWFZYLUw2VGJxUmJnNVl5bFktQWpsSUQ0amdzak8xcDFSYkE3YWNVQndobG80ZVJBRzNKMElGWW9yUExHTy1fN0YtMFdlUVI0TVFNYTB1S1B6N2dPMDJJbnBTTGRQTm1OUl9RMkxyWVBqd2syejZkWmR3?oc=5)
 

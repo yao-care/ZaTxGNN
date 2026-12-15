@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dorzolamide. 7 predicted indications."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Dorzolamide News
@@ -68,6 +68,16 @@ Source: [Le Temps](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTlZIcTgz
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMihwFBVV95cUxNS2RGeFVSd3Q3MGVzRl9iamQtU2Z4TnZfdVJYa3M4YkZrNWNXZTQ4YUtSY0QwSTNBNW1adzVZQmw2WW5FcmNpMnZHci1STTBSY0lLWDQyZzR3MkhpblplYmVnMWVHaDdORFBEc2p2ZVFiM2lUVVVWdVc2bXAzNFBEaHVkVU9jUUk?oc=5)
+
+---
+
+### [Vitamin D Levels Track Cognitive Scores in Heart Failure Study](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaWM3cnBHV1RKekZqbnhzM242Y2hsakJ2YVRGLUtESHgySklvbnJONWhpa1dPQ3BXcWVGNkwyUzBUamxobVQxTV9BR3NBc1NOQzJYQUpjMlhKLUYyS1FkOUFBRjdJTVRNZU92eTFBcjlyYXN5VktrbTQzcXB0U0FOT2ZfemxXZ05YckpHYkNLdzc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaWM3cnBHV1RKekZqbnhzM242Y2hsakJ2YVRGLUtESHgySklvbnJONWhpa1dPQ3BXcWVGNkwyUzBUamxobVQxTV9BR3NBc1NOQzJYQUpjMlhKLUYyS1FkOUFBRjdJTVRNZU92eTFBcjlyYXN5VktrbTQzcXB0U0FOT2ZfemxXZ05YckpHYkNLdzc?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ Source: [Bol News](https://news.google.com/rss/articles/CBMieEFVX3lxTE1GS2M2WURz
 <span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
 
 Source: [Australian Journal of Pharmacy](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNW1kZGZuRzVkWklOX0RWV2NVTl9UdnBjQmhhOUNQdmZDTHk2a1N0dVVDZ29UUGswYTZQYndyLVFFc05wTnVhcFh3eXJ5RjJRcDV4U0hSZ2NzV1NScXNKVWgxLWFjMS1oZDluNFFnRVZ3M1BfS1dvdVU3dzBTQWNZZjhsR0RZZWJo?oc=5)
-
----
-
-### [US researchers find how a hormone linked to heart failure promotes blood clots — ScienceDaily](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT2VocjgzcDR6YzdxUV9fY0oyazBfQ2pZd2RySWNnZmhiTU11eWNrbTB1NWZYdjRUUUNJbDZ4Z0cxX3RNbnVqX3JnOHdHOVZRbVRMSUR2TkJTekVYa0NGd3BQX0J4c0MzbTlJT1otSWlINnNsT3NDV2lMRV9ZTXNjcW5mSGgxTXZMSXExUzM3N2x6ZlRFbzZBNktjaGNSWmhNWTJ1c3ZmVW9IREMyNTljSGVtaUZ4V095dVhxckw4azVuWnB4MGczZA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">blood clots</span> <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
-
-Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT2VocjgzcDR6YzdxUV9fY0oyazBfQ2pZd2RySWNnZmhiTU11eWNrbTB1NWZYdjRUUUNJbDZ4Z0cxX3RNbnVqX3JnOHdHOVZRbVRMSUR2TkJTekVYa0NGd3BQX0J4c0MzbTlJT1otSWlINnNsT3NDV2lMRV9ZTXNjcW5mSGgxTXZMSXExUzM3N2x6ZlRFbzZBNktjaGNSWmhNWTJ1c3ZmVW9IREMyNTljSGVtaUZ4V095dVhxckw4azVuWnB4MGczZA?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "heart failure (congestive heart failure) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure (congestive heart failure). 9 articles, 1 related drugs."
+description: "Health news about heart failure (congestive heart failure). 10 articles, 1 related drugs."
 permalink: /news/congestive-heart-failure/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # heart failure (congestive heart failure) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure (congestive heart failure)?">
-<strong>heart failure (congestive heart failure)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>heart failure (congestive heart failure)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Vitamin D Levels Track Cognitive Scores in Heart Failure Study](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaWM3cnBHV1RKekZqbnhzM242Y2hsakJ2YVRGLUtESHgySklvbnJONWhpa1dPQ3BXcWVGNkwyUzBUamxobVQxTV9BR3NBc1NOQzJYQUpjMlhKLUYyS1FkOUFBRjdJTVRNZU92eTFBcjlyYXN5VktrbTQzcXB0U0FOT2ZfemxXZ05YckpHYkNLdzc?oc=5)
+
+2026-12-12
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaWM3cnBHV1RKekZqbnhzM242Y2hsakJ2YVRGLUtESHgySklvbnJONWhpa1dPQ3BXcWVGNkwyUzBUamxobVQxTV9BR3NBc1NOQzJYQUpjMlhKLUYyS1FkOUFBRjdJTVRNZU92eTFBcjlyYXN5VktrbTQzcXB0U0FOT2ZfemxXZ05YckpHYkNLdzc?oc=5)
+
+---
 
 ### [Toxic Multinodular Goiter Complicated by Atrial Fibrillation and Acute Heart Failure: Preoperative Management With Thiamazole and Potassium Iodide](https://news.google.com/rss/articles/CBMikgJBVV95cUxQZ1NmZVF2RTlPcXhEcFBZQ2FXY3hOdUZKX2lvdjhFRV9IZlhsM2g4WFhyQk5leWlPRnRyLVVMZWVuY09lTXRmTHV6WmppbW1YUnlNVE1kejMxSjBIdTIzTEY1OVlCdVExd3VmWnFFMkY3cmwyQVp0S1VVQWIyMzA3dGR0UWNfMHJwYVhUTHZvcGFfR3lFVzFBZTloUWI4VDVhdGtSQXI0TG9uSzl2dlhlQURFclIwTXFjZEhSaHdRdTFzYUR3bWxNT1BDNHNxMlozVGYwcElIR0MxVDhFQUxYWC1oTFFQLVNRR180aFl5cGlscWdDOTgxMXZkb2d2bFEtcFRkY0FxOVl0OUhsaHZWbm53?oc=5)
 

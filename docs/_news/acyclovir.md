@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>35 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>39 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <li>hepatitis C induced liver cirrhosis</li>
 <li>eosinophilic pustular folliculitis</li>
 <li>sequela of COVID-19</li>
-<li>vulvovaginal candidiasis</li>
+<li class="indication-matched">vulvovaginal candidiasis<span class="indication-tag">📰 vulvovaginal candidiasis</span></li>
 <li>papular urticaria</li>
 <li>disease of orbital region</li>
 <li>epidemic keratoconjunctivitis</li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (39)
+
+### [Vulvovaginal Candidiasis Treatment Market Outlook Reveals Major Growth Opportunities up to 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaGFUNEpvNmhxT3VVZk9wMkJPbDdJSU1zWW9XZTVndlFuaXVMMlc4UTg0SXlueHpJWWRUMEgtZ0xpeWJoTzQwSlRNU2I5VVpjdWxXZzJHOGNVT0VxRm16aFdOOWU3cldhUndiVzdxT2t6bkxSZzVYa2RmUkloeXBMNGVHRGdUY05fUjJXSGRld3BQUm5vLU44Tg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">vulvovaginal candidiasis</span>
+
+<span class="news-basis">Link: “vulvovaginal candidiasis” → predicted indication “vulvovaginal candidiasis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaGFUNEpvNmhxT3VVZk9wMkJPbDdJSU1zWW9XZTVndlFuaXVMMlc4UTg0SXlueHpJWWRUMEgtZ0xpeWJoTzQwSlRNU2I5VVpjdWxXZzJHOGNVT0VxRm16aFdOOWU3cldhUndiVzdxT2t6bkxSZzVYa2RmUkloeXBMNGVHRGdUY05fUjJXSGRld3BQUm5vLU44Tg?oc=5)
+
+---
 
 ### [Western Warns Saugeen-Maitland Hall Residents of Recent Chickenpox Exposure](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ1dzbGFjcVpOakV3RFhpdGUtTmJYZlRhMm5ycWVCbzYxMk5RbmEwcEZaM0prZWdEa0t2NXl4TEU4d0JRMXAyNnpmOHRlMmtrMVBCQTYxdEV0YWx2Zm91RWpSUHJZWjJTUFVMRUNVTldDR1RnLU5VZG1FbnhudTZYbXdZSUJIanplTWxlMjBwbHE5MUVnaUhESlFSZGJ0SGdORTRN?oc=5)
 
@@ -71,6 +81,16 @@ Source: [The Gazette • Western University's Newspaper](https://news.google.com
 <span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYjJKdGx3RnM1VzVDSk4yZ2Y0SnBpX1FHZjdiVWI1ckxGZS1tNzN4TWlZOUgyekZqMUdvZUJodm9hSGJuSkxyWDAyVlRPUllNM3REZHc4UWJ3c3pkdkw3NVk5eDM2Vi0xdmJFd201RV9EalFlV3lBYWd3WklxN0FQalRYNzU3ZnpQSnZOUkpoelpBeGNEWnc?oc=5)
+
+---
+
+### [Tiny Soil Microbes Offer Hope for Potato Wart Control](https://news.google.com/rss/articles/CBMioAFBVV95cUxOYlZLSElIdkJfVm92clVNN2t2NnFfUVFIRU9mZFkyVVJQZ016dk5lTnFMaEtUYjJxczNPWUlsLTRiTHZ0Q2tqeGk4SEl5LWZTVFpVQlFWSHN1WlQ3blI5bEF0ZVVqYTRVdmZaOENHRFR4cTZJWi0yOXpYMGI0dWxVaDdpUHI3bFdZSHNERl9lRlhER0ZoaXlaUDgxeXp5YzBL?oc=5)
+
+2026-12-11 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [Farms.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxOYlZLSElIdkJfVm92clVNN2t2NnFfUVFIRU9mZFkyVVJQZ016dk5lTnFMaEtUYjJxczNPWUlsLTRiTHZ0Q2tqeGk4SEl5LWZTVFpVQlFWSHN1WlQ3blI5bEF0ZVVqYTRVdmZaOENHRFR4cTZJWi0yOXpYMGI0dWxVaDdpUHI3bFdZSHNERl9lRlhER0ZoaXlaUDgxeXp5YzBL?oc=5)
 
 ---
 
@@ -151,6 +171,26 @@ Source: [41NBC News](https://news.google.com/rss/articles/CBMif0FVX3lxTE9NTmk3aD
 <span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
 
 Source: [13WMAZ](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcGJHOHlLVHVkNWdLbXY0c2UwNkxabVNZcGlKVWZxRUZrazF4OWdJVld1S0NrX092a0l1MnlkLV9EMDhqRGxCbkhoV1YtY2dkTkE5ZWxFT3VabjB0dnpkd19IY0I1bjBPLTFsaUJpUl9zVXJvaGlBQ3FvX0xHcm9MRDc0WVJzVXM5MVVaVDN2ZHk0YmliVFFTZTZEZDYtYU15M3hNUEw4eVFpa2xmSXVxZ2x1LWxxU3A4b0Yxek0tZmRjSTVCWVFFdzlSTURLaEUtaFZSaHVmNjFsQzNMZXRQQkdTZU96QzBRbFNEag?oc=5)
+
+---
+
+### [Potato wart findings bring 20-year growing bans to five Dutch plots - Potato News Today](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSzVscGJ2Y19paUY5a3REc0x0bUhNR3dYeGZDY3pHSnYzVmV3M0hsX2ZROGdMSjdMMmpET1RjZ05WeDQ3TlRySVVkcGZ3RS10NEdMT1Q1UFZWUU5HWjIzOWhPdDhfOEN1cnhTcldxdzN1MmgzVXhaVE4xOHBGOXFSUHRvY3F6V01YbTE2SDdXdko2STFfZVpDR0RGbW83LWJyVFJrWVVoeUhaY05meWpzbA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [Potato News Today](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSzVscGJ2Y19paUY5a3REc0x0bUhNR3dYeGZDY3pHSnYzVmV3M0hsX2ZROGdMSjdMMmpET1RjZ05WeDQ3TlRySVVkcGZ3RS10NEdMT1Q1UFZWUU5HWjIzOWhPdDhfOEN1cnhTcldxdzN1MmgzVXhaVE4xOHBGOXFSUHRvY3F6V01YbTE2SDdXdko2STFfZVpDR0RGbW83LWJyVFJrWVVoeUhaY05meWpzbA?oc=5)
+
+---
+
+### [Potato wart fungus found on five farms in northern provinces](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcEJoSm5YaU05T1luSGFmNmdBVUV3OVFycE5uaDZ2LU5yMWdsZWc5MjRPTmhWaFRJRzBZU2c3NWdoWlpPZ0FHN1NGVlRoQlpESHRPMWdFWEl1NExEbWh2by0ydmRNamJ6Ry1xbjdOQlpLUkRLa1MwRkFtV2NkR2ZxeTRvdDdySzliTFVSWU9kUzVPOG56MHFHS0Fn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [DutchNews.nl](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcEJoSm5YaU05T1luSGFmNmdBVUV3OVFycE5uaDZ2LU5yMWdsZWc5MjRPTmhWaFRJRzBZU2c3NWdoWlpPZ0FHN1NGVlRoQlpESHRPMWdFWEl1NExEbWh2by0ydmRNamJ6Ry1xbjdOQlpLUkRLa1MwRkFtV2NkR2ZxeTRvdDdySzliTFVSWU9kUzVPOG56MHFHS0Fn?oc=5)
 
 ---
 

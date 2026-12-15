@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ergocalciferol. 5 predicted indications."
 permalink: /news/ergocalciferol/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-15
 ---
 
 # Ergocalciferol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Ergocalciferol?">
-<strong>Ergocalciferol</strong> currently has <strong>4 news articles</strong>, with 5 predicted indications.
+<strong>Ergocalciferol</strong> currently has <strong>5 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Ergocalciferol with the late
 <p><a href="{{ '/drugs/ergocalciferol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Growth of the Postmenopausal Osteoporosis Treatment Market](https://news.google.com/rss/articles/CBMimgFBVV95cUxPYjJzZk9aYnJGYkFSRGpkdmpJUElqd3VQcnE3bTM3anU2ZmlDV1hMZWU4djZmZExGWjBzOEtJYm9ocE5xal9JZVZDSEg0dDB2VlZ5NF9KUE5ITTZyVmpGbW9xT0o3QWViUmJpaUJZV0JzSUVGUlBDaWt4TTEyYWFoMGRhbV9Vd0xNTUVvYlpSSk16cHkweWtPZXVR?oc=5)
+
+2026-12-10 <span class="news-indication-tag">osteoporosis</span>
+
+<span class="news-basis">Link: “osteoporosis” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPYjJzZk9aYnJGYkFSRGpkdmpJUElqd3VQcnE3bTM3anU2ZmlDV1hMZWU4djZmZExGWjBzOEtJYm9ocE5xal9JZVZDSEg0dDB2VlZ5NF9KUE5ITTZyVmpGbW9xT0o3QWViUmJpaUJZV0JzSUVGUlBDaWt4TTEyYWFoMGRhbV9Vd0xNTUVvYlpSSk16cHkweWtPZXVR?oc=5)
+
+---
 
 ### [Forecasts Indicate Osteoporosis Treatment Market Will Grow to $18.72 Billion by 2030](https://news.google.com/rss/articles/CBMimgFBVV95cUxPbF9MeHhVZEtpMHAxMzloX2Zzd19kTW05Q256Rm5KMFVxOTFKa2ZEbl9DazFrWF9OcWZDcU5oamQ0WXQ2QzVVRFgtckNFMjZRaTg3WlByY0N1V21za2l6aU13aDRtV2plekhOcW5vcUJJX3NMSWlWSVdkOXZrRXpjdjZKcE1RSUJrSlF6SHFlUlFUS0JvMFZZTlNR?oc=5)
 

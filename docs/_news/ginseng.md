@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ginseng. 10 predicted indications."
 permalink: /news/ginseng/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-15
 ---
 
 # Ginseng News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Ginseng?">
-<strong>Ginseng</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
+<strong>Ginseng</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Ginseng with the latest heal
 <li>drug-induced osteoporosis</li>
 <li>acne (disease)</li>
 <li>severe nonproliferative diabetic retinopathy</li>
-<li>hemorrhagic disease of newborn</li>
+<li class="indication-matched">hemorrhagic disease of newborn<span class="indication-tag">📰 vitamin K deficiency bleeding</span></li>
 <li>cortical cataract</li>
 <li>nuclear senile cataract</li>
 <li class="indication-matched">diabetic retinopathy<span class="indication-tag">📰 diabetic retinopathy</span></li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Ginseng with the latest heal
 <p><a href="{{ '/drugs/ginseng/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [What is vitamin K deficiency bleeding in newborns? - Attack of the Fanboy](https://news.google.com/rss/articles/CBMihgJBVV95cUxQMlFpdjRxUV9mb3BRT2Fydk1zcElKSXlfRXRvUjc1RHN2NFJmTHBoekJQMlhFMXFRTmZsbGJmVDA4VkxrS2s5UVlxaF96X19uZkZFc0lSSXBvTG1QbndFSHZkcUktV1ZLSGpXby1xemZ1R1NvUnpkTTZvZWVUQnp6X1lKV1V5U2FDYnZ3anVPNURLOUE1aUZBcUwxWVFFWU9jWE1WZ1Z6MXBVYWtEZUtZeHQzd29DczdxUXB5QVBtZHhHOHlJM0tnR2Nob1ExeS1DS0dHbmNOZktBZS1DdUxGLXN3MEJyUFRIUkRyRTNBRi1tcFBXLV9OWFZjcndUZndfYXN3dFJB?oc=5)
+
+2026-12-13 <span class="news-indication-tag">vitamin K deficiency bleeding</span>
+
+<span class="news-basis">Link: “vitamin K deficiency bleeding” → predicted indication “hemorrhagic disease of newborn” (L5)</span>
+
+Source: [Attack of the Fanboy](https://news.google.com/rss/articles/CBMihgJBVV95cUxQMlFpdjRxUV9mb3BRT2Fydk1zcElKSXlfRXRvUjc1RHN2NFJmTHBoekJQMlhFMXFRTmZsbGJmVDA4VkxrS2s5UVlxaF96X19uZkZFc0lSSXBvTG1QbndFSHZkcUktV1ZLSGpXby1xemZ1R1NvUnpkTTZvZWVUQnp6X1lKV1V5U2FDYnZ3anVPNURLOUE1aUZBcUwxWVFFWU9jWE1WZ1Z6MXBVYWtEZUtZeHQzd29DczdxUXB5QVBtZHhHOHlJM0tnR2Nob1ExeS1DS0dHbmNOZktBZS1DdUxGLXN3MEJyUFRIUkRyRTNBRi1tcFBXLV9OWFZjcndUZndfYXN3dFJB?oc=5)
+
+---
 
 ### [Asian ginseng shows promise in MS animal models, but not in people - Multiple Sclerosis News Today](https://news.google.com/rss/articles/CBMiswFBVV95cUxOMjJQNVA5TUJRUG1DM3JNQkxlYWhfN3Jjc1RRS3RncEd4V3dlSWpSbWxfMDJNcFpRYkdzenBTbjE1b2lZRF84b3hnWjY2amo1aWJNNURNcE40Mmx2WklvWGlrcm5OVGw3eGNyV3VBcUpQRk9YSXc3YkNoQXVLMThST0lvWWlFdmxYRl9adVNjalJqVUhZSndIS3JxMDdHQ1lib1pPVnZ0ZnMydW9Ec1dCTXBZcw?oc=5)
 
