@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenylpropanolamine. 4 predicted indications."
 permalink: /news/phenylpropanolamine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-16
 ---
 
 # Phenylpropanolamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Phenylpropanolamine?">
-<strong>Phenylpropanolamine</strong> currently has <strong>15 news articles</strong>, with 4 predicted indications.
+<strong>Phenylpropanolamine</strong> currently has <strong>16 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Phenylpropanolamine with the
 <p><a href="{{ '/drugs/phenylpropanolamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [Dr. Jordan Burns Tested 40+ Mattresses to Find the 10 Best Mattresses for Degenerative Disc Disease of 2026](https://news.google.com/rss/articles/CBMiigFBVV95cUxOMmxpeVFNSXpvYTZtdVowa2dJN3VrbHVlX3ktQVN1Sklxby1iWjJTdlZvNWV0WEdtY0RsaklCWHdmQmM5WlR1c2pVZTRkS3hJblByQVFTb3BvQnRTbzJvVjBaTmRlbHFaVzI5Vm9lUUk4cDRmSmtqczF1OGloUGZZQXFRNmdJbGhmOHc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">degenerative disc disease</span>
+
+<span class="news-basis">Link: “degenerative disc disease” → predicted indication “cervical disc degenerative disorder” (L5)</span>
+
+Source: [eachnight](https://news.google.com/rss/articles/CBMiigFBVV95cUxOMmxpeVFNSXpvYTZtdVowa2dJN3VrbHVlX3ktQVN1Sklxby1iWjJTdlZvNWV0WEdtY0RsaklCWHdmQmM5WlR1c2pVZTRkS3hJblByQVFTb3BvQnRTbzJvVjBaTmRlbHFaVzI5Vm9lUUk4cDRmSmtqczF1OGloUGZZQXFRNmdJbGhmOHc?oc=5)
+
+---
 
 ### [‘Razor-Blade’ Sore Throat Cases Spike as Perijove COVID Variant Spreads, Experts Warn](https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ2M4Q3VMUlFPRVd4aTZxdWIyeUtoNFRBRlRoSzVXa05vOG9vY2FHaDdvX09ZXzRNVDRoWVFqOHRVVmx3NXN6MElITXZtcmRfMEhDQ1B0UGY3LUp1bmhPcWs3dzZadzEwMHNPWGJBaHpvb3BST0ZmLVhYZktrUS1sdzBHdDZNaUJTZ3B0eEE2Z1pFLUphMHRHbUJOdER0UGZvMWUwcFQ0RQ?oc=5)
 

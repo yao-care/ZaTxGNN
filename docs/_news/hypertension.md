@@ -3,7 +3,7 @@ layout: default
 title: "high blood pressure (hypertension) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about high blood pressure (hypertension). 19 articles, 6 related drugs."
+description: "Health news about high blood pressure (hypertension). 20 articles, 6 related drugs."
 permalink: /news/hypertension/
 last_modified_at: 2026-12-16
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about high blood pressure (hypertension)?">
-<strong>high blood pressure (hypertension)</strong> currently has <strong>19 news articles</strong> and 6 related drugs.
+<strong>high blood pressure (hypertension)</strong> currently has <strong>20 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “high blood pressure”
 </ul>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [Anti-VEGF Injections for Retinal Disease Linked to Hypertension Risk - MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBrYTBHbTk3VXdHRHR6X2h1OFQ1X1dEYWNyUjd1MUwxdnUxbjM0WmNtWUNjOUhXbFlwV0lHUU15TXh1aE5hc0lTb1ZuakV4VnVLLWNzaXFlRGhtVEhoM2pOQnB1RWpkdi0tOWZRLXZOVGpLSnp0cFdKb1FR?oc=5)
+
+2026-12-16
+
+Source: [MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBrYTBHbTk3VXdHRHR6X2h1OFQ1X1dEYWNyUjd1MUwxdnUxbjM0WmNtWUNjOUhXbFlwV0lHUU15TXh1aE5hc0lTb1ZuakV4VnVLLWNzaXFlRGhtVEhoM2pOQnB1RWpkdi0tOWZRLXZOVGpLSnp0cFdKb1FR?oc=5)
+
+---
 
 ### [Pregnancy-related hypertension threatens maternal lives – Dr Boafor - Ghana Business News](https://news.google.com/rss/articles/CBMisAFBVV95cUxPaFoyd2lYcWszTjY4VFdIM095Ul92VEFtX0djemgwVGxfRWZkVFBPLTNlMkJLY2N3bldqakl2QXl5NmFUckRoZU9qanJzd3pmM1JybVgwZU9PTFNvbnNQODVRY3ZFd1Z4VEN2LUtvUlpsWjB6dXBZbGc3STlsZkZZVXlKdm9IRlpwd0NUWDFHYkMzUno3ckhIWk96eEFXTmV2NmhWM1ZtQ1VJM1hmS0VTLQ?oc=5)
 

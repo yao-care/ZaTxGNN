@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sibutramine. 4 predicted indications."
 permalink: /news/sibutramine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # Sibutramine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Sibutramine?">
-<strong>Sibutramine</strong> currently has <strong>2 news articles</strong>, with 4 predicted indications.
+<strong>Sibutramine</strong> currently has <strong>3 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Sibutramine with the latest 
 <p><a href="{{ '/drugs/sibutramine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Simultaneous LVAD & Sleeve Gastrectomy Feasible in HF With Obesity - Physicians Weekly](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVXdOZlB2UzY0WjUyLTlsQnNfQ1M5aGFrRVpRTlRVbTBHdEZOZ2doVVd2d0dxUDQ1TGYyb2VvWjBNSkJmcUZtZVVMRUtJZWplbGo2WVZ2T0J2MHM4WjZSSVU3dkFjLTRfc2VLMkVKV0pqdG1IQUhTRlRoWTVEVjRFd2hYeEN5V2xjeHRJanRSTDl4cXFjS0JDRTZ5WTI4S0FEMkhuZg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVXdOZlB2UzY0WjUyLTlsQnNfQ1M5aGFrRVpRTlRVbTBHdEZOZ2doVVd2d0dxUDQ1TGYyb2VvWjBNSkJmcUZtZVVMRUtJZWplbGo2WVZ2T0J2MHM4WjZSSVU3dkFjLTRfc2VLMkVKV0pqdG1IQUhTRlRoWTVEVjRFd2hYeEN5V2xjeHRJanRSTDl4cXFjS0JDRTZ5WTI4S0FEMkhuZg?oc=5)
+
+---
 
 ### [Obesity: it’s not just about medication – ‘magnets’ for weight loss are on the way - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZXh3VDl2VjJEVmFDZWVRYkhqcDJZTW1aSzg1cXJLX1d4S1dPM0lyUEFpSUJLLVBpZjNfTFZDRTgwVk43ZXo3VUtGMGZYMk5MclVVaGxBUkl3RE5Ld2xfWTdDTDRDb0FiQkNGMUJEcVVqSklMa2I4azFMWVdHR3FIdnRFenYzLXNUaHZNWThRS2htMmE5cTJQOGxPOEhScGVxYXBndmk1R01Pc2xwbHRJLWh3?oc=5)
 

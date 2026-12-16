@@ -45,6 +45,16 @@ Source: [Cancer Health](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUVd
 
 ---
 
+### [From cancer screening to eye care, AIIMS pushes AI use in healthcare - ET HealthWorld](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdUIyZ05mRFJydFQ2UV9qa0RJTEUwcUxacG5vYnZRd2cyeFlFTWtjUmItSWdsU09NcTFRRUlYNWZrUHkzZVZJODE4M3pvaFJkMG1UdGJQUDFSVUlXYzdKVEx5VGxuZDBFZzNaOC1MQmZwQ2M4SWpmQUs0OVBWdl9DZDhEdHJwQ2syaWlvaUtzLTJUbl9SN2tIS1ZLYVJyRGRnVkZUY1RLamRTZnprZ0hWczVoZExYQldodG80OUxKOXEyLU5Rd2dpZ0VOcDh2UGcwRFHSAdcBQVVfeXFMUHFVRW5GRHBxQzFFX2dRaUxoNkV1eEtaeTIyemszakhkQWpmeHhibGdSZXloX0hhNzVhN20xSkVsOVlCR2ZwWk9lUzFJUm9sRzhDX2dBb0tGd0FlX183T1ctQ20wSVd3QlBNOWJXVWJxMDRQcmpuUmpWY2Z4Rm8zTE5mVzFqd0xxOVZfdzZmd0Q3T1NkdV8yQ2xneTlfQVYwVjBudkRSQzRhQlhROUVORXdnTkZYUTZ0TGhDY3p3QXdmZVlVZmNRTElTLWpvamJoOURZRHdxdzA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [ET HealthWorld](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdUIyZ05mRFJydFQ2UV9qa0RJTEUwcUxacG5vYnZRd2cyeFlFTWtjUmItSWdsU09NcTFRRUlYNWZrUHkzZVZJODE4M3pvaFJkMG1UdGJQUDFSVUlXYzdKVEx5VGxuZDBFZzNaOC1MQmZwQ2M4SWpmQUs0OVBWdl9DZDhEdHJwQ2syaWlvaUtzLTJUbl9SN2tIS1ZLYVJyRGRnVkZUY1RLamRTZnprZ0hWczVoZExYQldodG80OUxKOXEyLU5Rd2dpZ0VOcDh2UGcwRFHSAdcBQVVfeXFMUHFVRW5GRHBxQzFFX2dRaUxoNkV1eEtaeTIyemszakhkQWpmeHhibGdSZXloX0hhNzVhN20xSkVsOVlCR2ZwWk9lUzFJUm9sRzhDX2dBb0tGd0FlX183T1ctQ20wSVd3QlBNOWJXVWJxMDRQcmpuUmpWY2Z4Rm8zTE5mVzFqd0xxOVZfdzZmd0Q3T1NkdV8yQ2xneTlfQVYwVjBudkRSQzRhQlhROUVORXdnTkZYUTZ0TGhDY3p3QXdmZVlVZmNRTElTLWpvamJoOURZRHdxdzA?oc=5) · [The Times of India](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSkc4VXVMZFNyNGI4cnlrWDlybmpBODNUY1FaclJwRndzTW5UNHJYbnJGT0hsczh3QWw1U3p6QzY4NndoLVFfWEpyZEpfdnhPbG90TWZYVk9BYmE2SDNVRjhOLXA0N1Nueld1SGxBeDZiNFladURBdlN4TnRmRzBDa2ZGME53VDNMWDU3T3plREMtWDU0UXJIZ25WS3FaSWhEUGRuLXVuQ2hkRW1iYW9KRXhMbWVPeGdkSFBIaUFvMEJSd0w4TVBPRkZKSFZ2WWQ0UUHSAdcBQVVfeXFMTjZtdWxEbjBFWlpkYzlCM2RwMkJkdTY4bTd6UExhM21taHBRSk1VOTNpbl8zVW91SlFFSG9za1JCdW5HN1hTNVVqV3piYjNfc3MxVUpySlY0dndHQk5jZ29pS1VXMVhVa0kzcW1SYmtWSFJGQXJVZThlT251Q0hpbl9WWnJ4ZGdfZTA2SlhQZko3ZnBjaVRnWHhjV2tYdU91NzlUcndvS3l2NTA4OFR6ajR0bGZiMER0b1RaeWZsMTRUNHJhc0FBTHp1MjRLb3dZMVprSHZoak0?oc=5)
+
+---
+
 ### ['My daughter died two months after bowel cancer diagnosis - we missed the signs' - The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVVV6b3hMcnhTTjdEdklJR0w4WnMzVHVuVWV5UWhWdktnMjJGOTg1cGZ5NHk2a3NXbnZkN3pjY2lMTkF0MHBoSHNSQmZVVHVLMmpVb0ExUHlKVTFwNFM1SC1aenhCNFcwa2g3TEtLMG5UcG90ck9DUFlYcHdHMWpibWZSM2kzOHpFNmo0?oc=5)
 
 2026-12-15 <span class="news-indication-tag">cancer</span>
@@ -92,6 +102,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxPW
 <span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
 
 Source: [LADbible](https://news.google.com/rss/articles/CBMixgFBVV95cUxPLWNpRGJmM2RXWXRIeEdYMlUtaTBEQkFydG1wWENmYVhvMmxOYnVnTXRkVTJoTWJWeE1fYnlIY0hHUUs1YXM1ZXVabU9MZ2p5cTdncVVTTDB6NnJJa3NTYVJMMjdtb1ZHUmlsRVJNem85NXE2dFdBV3pnUXFSRC1qS09FZmtWTGxEVFFrVEFhMEREU1V1SVJubEk2M2hPdDNOaUpBX1NBTnVtWGo0LWJiREgxaEV1blhZNXE2c1Fjc3Jad2JQa3c?oc=5)
+
+---
+
+### [Secura Bio Initiates Phase 1 Trial of Topical Duvelisib in Early-stage Mycosis Fungoides - The Manila Times](https://news.google.com/rss/articles/CBMi9AFBVV95cUxObjItUVhkU01qanNSM1J6Y3U5ZzI3UDNnazhVal9SMzRrbFRQQXFiNF9JSTJ3YXF4eU5PNXEyWXRDcHFIM3F4a2Zkc0RkTThWOC1XOFVGXzFIekNFT0szdElSQ2ZCa0ludkFiMjJKa3lOZjZ4Rk9uc3ZjZng2QlZPNHdqVzBqMFNiTW5Mb2NkYTlxZjQ2blZZMVlRa1JMdjd4OENHS0M5Ylk0SHFzLXdpOG9sN1lvWlJQUUxUQXBhVjhJNUVVX1RGMjBIR2Z1OHJRTG1GWUtpTGpyTGt2MDdncG5KV1hwcnZ0SlVZUUNKbjh6SDU40gH6AUFVX3lxTE1BeWJqZkd1NU90ckxnMlhobllJaGZBc1VOVWVGY192QWx5aVA3WFlUVzBjbXhlQlh3SHI2WUpmWXRrS2s2aWE5QTBjVFloZFdpSDVVX0dLcDRVRklmTElCNzFHdzZWcVh5V0lYaFVQdVRkbVpTM3Y0Q0ltWU9kSFU2aWpZdnBxWUdwR0gtcHctS2h5TmRaZUxJSHhRQlJrVXhfems5bTZYZTVfSW4xNGFEdk9uSlNHR0Z3N3lwT1NxMDBqb1NEdXlhMjRMVEVPYWF2MGhMNk9jUEtMNXlNNUxjSGVBRkZqa3Q0QWdoOHN5R3dZdE5lcnZGTVE?oc=5)
+
+2026-12-13 <span class="news-indication-tag">mycosis fungoides</span>
+
+<span class="news-basis">Link: “mycosis fungoides” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMi9AFBVV95cUxObjItUVhkU01qanNSM1J6Y3U5ZzI3UDNnazhVal9SMzRrbFRQQXFiNF9JSTJ3YXF4eU5PNXEyWXRDcHFIM3F4a2Zkc0RkTThWOC1XOFVGXzFIekNFT0szdElSQ2ZCa0ludkFiMjJKa3lOZjZ4Rk9uc3ZjZng2QlZPNHdqVzBqMFNiTW5Mb2NkYTlxZjQ2blZZMVlRa1JMdjd4OENHS0M5Ylk0SHFzLXdpOG9sN1lvWlJQUUxUQXBhVjhJNUVVX1RGMjBIR2Z1OHJRTG1GWUtpTGpyTGt2MDdncG5KV1hwcnZ0SlVZUUNKbjh6SDU40gH6AUFVX3lxTE1BeWJqZkd1NU90ckxnMlhobllJaGZBc1VOVWVGY192QWx5aVA3WFlUVzBjbXhlQlh3SHI2WUpmWXRrS2s2aWE5QTBjVFloZFdpSDVVX0dLcDRVRklmTElCNzFHdzZWcVh5V0lYaFVQdVRkbVpTM3Y0Q0ltWU9kSFU2aWpZdnBxWUdwR0gtcHctS2h5TmRaZUxJSHhRQlJrVXhfems5bTZYZTVfSW4xNGFEdk9uSlNHR0Z3N3lwT1NxMDBqb1NEdXlhMjRMVEVPYWF2MGhMNk9jUEtMNXlNNUxjSGVBRkZqa3Q0QWdoOHN5R3dZdE5lcnZGTVE?oc=5)
 
 ---
 
@@ -512,26 +532,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxOW
 <span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
 
 Source: [Dynamite News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMGE5Q3NQNG9scTdIaEtfblcyRUIyU2RzVy0tVFhFaTZYV2NzU09yRDJDUXpZblJHakFBaHAxMU5pUmF4QjkyUDdheDVNRjdLa0x1QXJQalBGTGZZS1NpR0EyVnFMQ082Mi1wMXlUUEdtVUtVLWNPb2p2MHBELU1fY0F5aGVHc2Z2bElCRnJ6R2EyeE85VjVCX3o0WE96dGZmU3J2VVRRbFHSAagBQVVfeXFMTTBhOUNzUDRvbHE3SGhLX25XMkVCMlNkc1ctLVRYRWk2WFdjc1NPckQyQ1F6WW5SR2pBQWhwMTFOaVJheEI5MlA3YXg1TUY3S2tMdUFyUGpQRkxmWUtTaUdBMlZxTENPNjItcDF5VFBHbVVLVS1jT29qdjBwRC1NX2NBeWhlR3NmdmxJQkZyekdhMnhPOVY1Ql96NFhPenRmZlNydlVUUWxR?oc=5)
-
----
-
-### [Biopsies Found Occult Gastric Cancer in Tunisian CDH1 Carrier](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZVh6V1RPWmRzSFotRlJ0ZUg0MUV0d1JzNEhJOUhVSHd3WWVfcS1lWVVvaDNPME5VUTlYWEZvalRnaXU4VG5jdVlKSUNhQ3BNMTY0eGZJZW5iTUJ6aWtRUjhmYW1MXzdVOEVvT0FBMFdBY29SR1YtUmpSWEFGZDQ5SlpGenZSOFJrMHppQkNVUQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZVh6V1RPWmRzSFotRlJ0ZUg0MUV0d1JzNEhJOUhVSHd3WWVfcS1lWVVvaDNPME5VUTlYWEZvalRnaXU4VG5jdVlKSUNhQ3BNMTY0eGZJZW5iTUJ6aWtRUjhmYW1MXzdVOEVvT0FBMFdBY29SR1YtUmpSWEFGZDQ5SlpGenZSOFJrMHppQkNVUQ?oc=5)
-
----
-
-### [Review Links Pancreatic Kidney Cancer Metastases to Indolent Biology](https://news.google.com/rss/articles/CBMimAFBVV95cUxPS0twMTMzMnN1aWl5elZRMTFfdmdUeUZDR3Q4VE1OaUlCdmJteWxJQllTQ19fMXc4RW1pSHF6cmY3aWYzOWF0bHdHYVNZWWNBTlVWdmxDcTc1VFdIYUFTNHdjUTFpSmw0ck9UZHd6MFJZaDBZTGM2U2lvcUp1V0dXVldGM3dQNTJ3Y1FoMFRYdXNjcFZoa2VvNQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxPS0twMTMzMnN1aWl5elZRMTFfdmdUeUZDR3Q4VE1OaUlCdmJteWxJQllTQ19fMXc4RW1pSHF6cmY3aWYzOWF0bHdHYVNZWWNBTlVWdmxDcTc1VFdIYUFTNHdjUTFpSmw0ck9UZHd6MFJZaDBZTGM2U2lvcUp1V0dXVldGM3dQNTJ3Y1FoMFRYdXNjcFZoa2VvNQ?oc=5)
 
 ---
 

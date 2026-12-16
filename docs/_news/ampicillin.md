@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ampicillin. 9 predicted indications."
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Ampicillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Ampicillin?">
-<strong>Ampicillin</strong> currently has <strong>9 news articles</strong>, with 9 predicted indications.
+<strong>Ampicillin</strong> currently has <strong>10 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,14 +34,14 @@ This page combines the AI-predicted indications for Ampicillin with the latest h
 <li class="indication-matched">gingivitis<span class="indication-tag">📰 gingivitis</span></li>
 <li>paranasal sinus neoplasm (disease)</li>
 <li class="indication-matched">bacterial arthritis<span class="indication-tag">📰 septic arthritis</span></li>
-<li>conjunctivitis</li>
+<li class="indication-matched">conjunctivitis<span class="indication-tag">📰 conjunctivitis</span></li>
 <li>pericoronitis</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [The Link Between Toothbrushing Habits and Gingivitis Risk](https://news.google.com/rss/articles/CBMilAFBVV95cUxNeExXU05BeXZwOUdoaHVWTU9GMDJ6WFY2U0NsQmN4Yktkalg3RmdRNnRVV0VTaTRRRXdIRTZ1aUcteGRHZDZkeE9Yc01LRnJMVldqV2hCWEJrM1ZLZlJZV1BDbTdzYTA5UG96QlF2MmVNWU52blpoVFh3WXpYQTI3YnN2QjA3dzZDdGZYd0hLUWhUeFp0?oc=5)
 
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Ampicillin with the latest h
 <span class="news-basis">Link: “gingivitis” → predicted indication “gingivitis” (L5)</span>
 
 Source: [JurnalPost](https://news.google.com/rss/articles/CBMilAFBVV95cUxNeExXU05BeXZwOUdoaHVWTU9GMDJ6WFY2U0NsQmN4Yktkalg3RmdRNnRVV0VTaTRRRXdIRTZ1aUcteGRHZDZkeE9Yc01LRnJMVldqV2hCWEJrM1ZLZlJZV1BDbTdzYTA5UG96QlF2MmVNWU52blpoVFh3WXpYQTI3YnN2QjA3dzZDdGZYd0hLUWhUeFp0?oc=5)
+
+---
+
+### [Simona Ventura takes a dig at D'Urso on *La volta buona*. And on her "bruised" eye: "I had conjunctivitis" - jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaHItMUh4em90WjMyOWFvMnpTXzFCSHVILXh0Mjg0MmJyTHFpYkZ2dTdpSWJnQWFvWW80SmlWWHFjZlFTSHBlZ05OczdRdi1VZ04xVk5EV3RsYXlyVlRPTVJxVUJoejgzb3RvVXVwaC10TXNMbUNFWDRBYzhUcGcxWXo?oc=5)
+
+2026-12-11 <span class="news-indication-tag">conjunctivitis</span>
+
+<span class="news-basis">Link: “conjunctivitis” → predicted indication “conjunctivitis” (L5)</span>
+
+Source: [jiji press](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkRQaHItMUh4em90WjMyOWFvMnpTXzFCSHVILXh0Mjg0MmJyTHFpYkZ2dTdpSWJnQWFvWW80SmlWWHFjZlFTSHBlZ05OczdRdi1VZ04xVk5EV3RsYXlyVlRPTVJxVUJoejgzb3RvVXVwaC10TXNMbUNFWDRBYzhUcGcxWXo?oc=5)
 
 ---
 

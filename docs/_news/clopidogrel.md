@@ -71,6 +71,16 @@ Source: [Everyday Health](https://news.google.com/rss/articles/CBMirgFBVV95cUxPc
 
 ---
 
+### [Senior living: Staying mobile with degenerative joint disease as you age - San Bernardino Sun](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUm5ucWNPSmNRZjluaFZKYi15YmRBNHh5b2p6R2JXVW5HbEdzQjlUeF96UTlZUXduSFdFRVBrYm5IYmlZUVRIWXdHbXR5RkVTUFdLdXlwOUhkSWZicjZFSWEyd29vaUtwOGYwVmZyRHdJczdFd0NQQmt2NWVKd2ltTzAzeVlKWks0ajk3WEM4d3FlTU9mNGd6QnV6MWVXMENPb0ZqNTNKMVM?oc=5)
+
+2026-12-14 <span class="news-indication-tag">degenerative joint disease</span>
+
+<span class="news-basis">Link: “degenerative joint disease” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [San Bernardino Sun](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUm5ucWNPSmNRZjluaFZKYi15YmRBNHh5b2p6R2JXVW5HbEdzQjlUeF96UTlZUXduSFdFRVBrYm5IYmlZUVRIWXdHbXR5RkVTUFdLdXlwOUhkSWZicjZFSWEyd29vaUtwOGYwVmZyRHdJczdFd0NQQmt2NWVKd2ltTzAzeVlKWks0ajk3WEM4d3FlTU9mNGd6QnV6MWVXMENPb0ZqNTNKMVM?oc=5)
+
+---
+
 ### [Drivers of the Arthritis Monoclonal Antibodies Market:](https://news.google.com/rss/articles/CBMikwFBVV95cUxPbWg4UVNCYUpRYjk1V1lfOHFNcXVzUWZJWTU0Q3hWX3loeG1IM0F4b3BpYzRJaTlfYk0tLTZDYnJyYkg5TXFtdi0xMzlmRmlaSWt6aDJHOS0xU0V5MXlPVV9Od0RNOXdVbE1VbmFiUTVXNFNUMVJpbGZzMU04YlhWR2s2NzVqVHU3TnB4enFWcHhBcHM?oc=5)
 
 2026-12-14 <span class="news-indication-tag">arthritis</span>
@@ -530,16 +540,6 @@ Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMijgFBVV95cUx
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [InYourArea](https://news.google.com/rss/articles/CBMisgFBVV95cUxOb09wSUxXQzhZeUpVVkFNbnloSkZhV3hXcWR2S1d3NVo0S294djlQNFg3TXlEVzZhMGJBQkh3azFGUjJJRnFQS0haMTd4Znd2UTM4T3BacUx2LUZUbC1kOGV4TnVTSzB0WlRxUEVhb2R5bldkTDE0UjZVV1BGb3VRQklwUEQtYXlQMWQxV2dlTlVCVGJ5bGVpdXlmeEZDNTRiakdZV3ZCMDQzU3ZrbElwVFJ3?oc=5)
-
----
-
-### [Ipsen Looks To Close Gap On Botox With Dysport Double Migraine Win](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOakZHbnJCNE1vWUNoUndON0F1d2o1VkVMeGRVOEo2dVhZdEl4LWZuQzBmMzhUM0Z4Q0VyRmFmczZKc0ZPa09SVHIwdER2MzBNRERDTDVRb05hd3M4X3FGUkEwaFJyNGhKeEd0TThtcFBlN3JldEJWVmVpNG1CRm5Ya1doSmZQbjZ2QWRXYUk2cm9HX3FWZExMYUpWYmJRWHdkNlZhTzlUOEhCdmRqTTFJb29jWV84OEEwdHlpeXFYTktYOTdROXhWa202enQ0ekVLRy1PWVJjQU44bjNTTkVXU2FzM0ZvUGJLUzJkcHM5emNqc0ZTbFVZ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Scrip](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOakZHbnJCNE1vWUNoUndON0F1d2o1VkVMeGRVOEo2dVhZdEl4LWZuQzBmMzhUM0Z4Q0VyRmFmczZKc0ZPa09SVHIwdER2MzBNRERDTDVRb05hd3M4X3FGUkEwaFJyNGhKeEd0TThtcFBlN3JldEJWVmVpNG1CRm5Ya1doSmZQbjZ2QWRXYUk2cm9HX3FWZExMYUpWYmJRWHdkNlZhTzlUOEhCdmRqTTFJb29jWV84OEEwdHlpeXFYTktYOTdROXhWa202enQ0ekVLRy1PWVJjQU44bjNTTkVXU2FzM0ZvUGJLUzJkcHM5emNqc0ZTbFVZ?oc=5)
 
 ---
 

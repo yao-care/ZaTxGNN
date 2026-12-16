@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dextromethorphan. 5 predicted indications."
 permalink: /news/dextromethorphan/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-16
 ---
 
 # Dextromethorphan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Dextromethorphan?">
-<strong>Dextromethorphan</strong> currently has <strong>4 news articles</strong>, with 5 predicted indications.
+<strong>Dextromethorphan</strong> currently has <strong>5 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Dextromethorphan with the la
 <p><a href="{{ '/drugs/dextromethorphan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Dr. Jordan Burns Tested 40+ Mattresses to Find the 10 Best Mattresses for Degenerative Disc Disease of 2026](https://news.google.com/rss/articles/CBMiigFBVV95cUxOMmxpeVFNSXpvYTZtdVowa2dJN3VrbHVlX3ktQVN1Sklxby1iWjJTdlZvNWV0WEdtY0RsaklCWHdmQmM5WlR1c2pVZTRkS3hJblByQVFTb3BvQnRTbzJvVjBaTmRlbHFaVzI5Vm9lUUk4cDRmSmtqczF1OGloUGZZQXFRNmdJbGhmOHc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">degenerative disc disease</span>
+
+<span class="news-basis">Link: “degenerative disc disease” → predicted indication “cervical disc degenerative disorder” (L5)</span>
+
+Source: [eachnight](https://news.google.com/rss/articles/CBMiigFBVV95cUxOMmxpeVFNSXpvYTZtdVowa2dJN3VrbHVlX3ktQVN1Sklxby1iWjJTdlZvNWV0WEdtY0RsaklCWHdmQmM5WlR1c2pVZTRkS3hJblByQVFTb3BvQnRTbzJvVjBaTmRlbHFaVzI5Vm9lUUk4cDRmSmtqczF1OGloUGZZQXFRNmdJbGhmOHc?oc=5)
+
+---
 
 ### [Degenerative Disc Disease Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZHoycFFua3lObUVRTm1ULWxhNm5HQzREZlE2QmZhUWdkbFlCM1JFV1gzYnQ2TE1udW02blp6aVMyTXhxQVE4NHZTX0FlMTNSZC0zUTctVGlKeHlBVmE2TC13eVJPbmQtOFVhZlFTczJPQ3FXVFlCSzZBYWVEbkNxX0ZNWDBiNVJLcUVxODYxSnRJeTRHT1RmekdXQQ?oc=5)
 

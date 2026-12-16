@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Ritonavir?">
-<strong>Ritonavir</strong> currently has <strong>36 news articles</strong>, with 3 predicted indications.
+<strong>Ritonavir</strong> currently has <strong>37 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Ritonavir with the latest he
 <p><a href="{{ '/drugs/ritonavir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (37)
 
 ### [Mothers and Infants Face Gaps in Hepatitis C Screening and Care in San Francisco - Cancer Health](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUVdHUnJ0eXhvSDFRd05MNjlxbURrVnhCX1d4eWk3b09oMXkyUE1PZlJabnE2N3luY1p1WWlOUk45T1p0M19DSXd5M1RoU08xckctMVlsbWN1cGNNTHV5amJ6MGV3TVlFMER6cEd3NHJGYnVqbUdxMHRTNFg5MWR4ZDJUeUc4MUVwUHY2WDF2bHhybUo2UHdPNW1TMzUyUTZFVWd4TXFn?oc=5)
 
@@ -124,6 +124,16 @@ Source: [South China Morning Post](https://news.google.com/rss/articles/CBMizwFB
 <span class="news-basis">Link: “hepatitis c” → original (approved) indication; “hepatitis C” → original (approved) indication</span>
 
 Source: [South China Morning Post](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZEg2VFhCVkJIRFU4ZDZmQzc3bjgyaV9jUTl5Q2d6YnVvMU5ZZ1g1eEVGdGI4YUdubGU1T3Y2SWRPbjB5MFkzVV9XSU9XSmtLQmU2M3NIZkxJSm83ZTJ1Uk44UDBaYzR6X1o5WDNpREM5ajQ0VkNiSk5CMFQxMTF0SVZEU1pIVmRKdk13S0xNeEtFc2tmb204YlNnZ0s4X1pqRjJMZVVkQzFfYkJsRlVQckZZNUJsUjZZS3JZSF90Rkg?oc=5)
+
+---
+
+### [Abbott Launches Next-Generation Alinity Anti-HCV Assay for Hepatitis C Screening in India - Medical Dialogues](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSlpPNVMxaXV1cjBiZU5Yc01TZFh1QjIxVUVmcEpuemFrdENqQ2k0Qi10dVBqWE5nMWVtVTEwYVUwa1RnZ1ExLXMycnVYbmZVaElKaVdNb2FBNWRxZVJBWDlwbzFzUW9uRDlsLWhxbF81RFNoU2FueXRMWVdJZEx5V1ZBcGFPSE1mcEVwWDRXaFE4VC1SanMzQ2dHTVc0NGRzcmVzRG5CaVowNnRtU3NRMkFvYWE0Qkp4RjhjbDI4MlZXRkRLYWRZaFpNcXNKeHpqRzlET3JpcEFUdVNyNWfSAeMBQVVfeXFMTzFEQ280S0ZoT0JEZk1zUzJoaGlWdnMtRXlYNFFtLWpYYklXVS1IdXRpRFpWa3M5T25FRHRuMENMREw5d3ZwWl9TNGlOU0RvMUFBcVlkcFVRZjBGZ1AxWktmeFR5MWQzbDF2WXFkb2lVWEV3cGVERWVocmNJcW1pOVY2NzFlWTNKbWhRY2JpZmwzZVFLQWVDTjhqVEwycWtDbnNCbTQtSmZBd2lUYmxYM29GNWxjRU5UbkI0c1pHajBtR0ZBVlJJTkhyVl8yVXB6U2JaUlUyTEdYQUlXOFZxQVhfUVE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hepatitis c</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSlpPNVMxaXV1cjBiZU5Yc01TZFh1QjIxVUVmcEpuemFrdENqQ2k0Qi10dVBqWE5nMWVtVTEwYVUwa1RnZ1ExLXMycnVYbmZVaElKaVdNb2FBNWRxZVJBWDlwbzFzUW9uRDlsLWhxbF81RFNoU2FueXRMWVdJZEx5V1ZBcGFPSE1mcEVwWDRXaFE4VC1SanMzQ2dHTVc0NGRzcmVzRG5CaVowNnRtU3NRMkFvYWE0Qkp4RjhjbDI4MlZXRkRLYWRZaFpNcXNKeHpqRzlET3JpcEFUdVNyNWfSAeMBQVVfeXFMTzFEQ280S0ZoT0JEZk1zUzJoaGlWdnMtRXlYNFFtLWpYYklXVS1IdXRpRFpWa3M5T25FRHRuMENMREw5d3ZwWl9TNGlOU0RvMUFBcVlkcFVRZjBGZ1AxWktmeFR5MWQzbDF2WXFkb2lVWEV3cGVERWVocmNJcW1pOVY2NzFlWTNKbWhRY2JpZmwzZVFLQWVDTjhqVEwycWtDbnNCbTQtSmZBd2lUYmxYM29GNWxjRU5UbkI0c1pHajBtR0ZBVlJJTkhyVl8yVXB6U2JaUlUyTEdYQUlXOFZxQVhfUVE?oc=5)
 
 ---
 
