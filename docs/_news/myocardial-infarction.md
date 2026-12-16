@@ -3,9 +3,9 @@ layout: default
 title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 12 articles, 2 related drugs."
+description: "Health news about heart attack (myocardial infarction). 13 articles, 2 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # heart attack (myocardial infarction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Cardiologist says you could mistake heart attack sign for indigestion this month - Belfast Live](https://news.google.com/rss/articles/CBMijwFBVV95cUxPOW5qSW1jeDNXR1Q2RFlTTE43eWkyRDJDWmhBbjRNS2VxRnZWcm8zYkxvWkRtR0pJRGRkZmxOQklqWWhoa0RFWEpLMTl5ckFCUVlsSmhIWTByQW1DT0xHWWM2WEdpRWRmUDB5dlBHWTk2cTBQZlUzdTRrSnc4ZTlZTTlLZlo3M3dqa2tTU1hXUQ?oc=5)
+
+2026-12-16
+
+Source: [Belfast Live](https://news.google.com/rss/articles/CBMijwFBVV95cUxPOW5qSW1jeDNXR1Q2RFlTTE43eWkyRDJDWmhBbjRNS2VxRnZWcm8zYkxvWkRtR0pJRGRkZmxOQklqWWhoa0RFWEpLMTl5ckFCUVlsSmhIWTByQW1DT0xHWWM2WEdpRWRmUDB5dlBHWTk2cTBQZlUzdTRrSnc4ZTlZTTlLZlo3M3dqa2tTU1hXUQ?oc=5)
+
+---
 
 ### [Redefining myocardial infarction: what the new definition means for women - FemTech World](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTmU4cFdTUnRncWJaRkNhMTF2OTNwRGp5S01jX291X2hNVTJORldEWmZ5V0k0aWxXMFEyUW1xRUxJYUlEcFBMTGZJa1VPVEFYZGZneVBLeXd4LXpUcXNjd3hJWTZscTN3TkpfYmc0OGJ4bW5zcGVMRmFOYV8zMzZ5cjI1N1VpcTI2QUFSdWQwN2FQMjBaQ1JpcEZLa1J2QVFmWUY2a05LdG13dTNoV3JxZlk3Q0hmRkdNRXk1UVZocEMzV3BXbmFQLXBnV2hBc2VvNHFrRGVfTQ?oc=5)
 

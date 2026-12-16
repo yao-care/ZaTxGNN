@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cocaine. 10 predicted indications."
 permalink: /news/cocaine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Cocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Cocaine?">
-<strong>Cocaine</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
+<strong>Cocaine</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Cocaine with the latest heal
 <p><a href="{{ '/drugs/cocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
 
 ### [Colon Archaea Help Protect Against Irritable Bowel Disease](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdnUyRVNuSVlkRHkyLTF0MmpHR3FjWE1sM2lLM2haVHMyOUJlTkFGbGZac3pKZVlKc0hwTkRFZU9Cd1FmSGpqeTV2dXhWN29aejF6a2dxVHZjRlVQTldYZzZIaF9na1paYVpEYTE5V0xQRXZmd3NvMGlUeXQ4NDFfVGNHUUdXdXpVUThQNGRKaVBqejByODZ4WlFyanJKanZyZl93QWIzNUhTMWPSAbABQVVfeXFMUF9HRE1GU1p2N0JqRkpDSGgybWw1YkpGVlpqb0ljOE9taVU4cXNGdnVVUklsVG51X2JCbHZ4SVRKOVpYUGQyVGhLX3BpMjZRMnc5RGdkX3ZkWVBSUzdwcFFiVmQwM2xEajZGWWxXQTNhZU4tckVJakp4OXcwTFh5Q1dnRUhLaVkxRUVDaTVvSzJiUHE4MkpNZVFzNEtiUV9wWl96dUJ0blpvelZoeTFZUWg?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Cocaine with the latest heal
 <span class="news-basis">Link: “irritable bowel” → predicted indication “irritable bowel syndrome” (L5)</span>
 
 Source: [Labroots](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdnUyRVNuSVlkRHkyLTF0MmpHR3FjWE1sM2lLM2haVHMyOUJlTkFGbGZac3pKZVlKc0hwTkRFZU9Cd1FmSGpqeTV2dXhWN29aejF6a2dxVHZjRlVQTldYZzZIaF9na1paYVpEYTE5V0xQRXZmd3NvMGlUeXQ4NDFfVGNHUUdXdXpVUThQNGRKaVBqejByODZ4WlFyanJKanZyZl93QWIzNUhTMWPSAbABQVVfeXFMUF9HRE1GU1p2N0JqRkpDSGgybWw1YkpGVlpqb0ljOE9taVU4cXNGdnVVUklsVG51X2JCbHZ4SVRKOVpYUGQyVGhLX3BpMjZRMnc5RGdkX3ZkWVBSUzdwcFFiVmQwM2xEajZGWWxXQTNhZU4tckVJakp4OXcwTFh5Q1dnRUhLaVkxRUVDaTVvSzJiUHE4MkpNZVFzNEtiUV9wWl96dUJ0blpvelZoeTFZUWg?oc=5)
+
+---
+
+### [Top 10 Allergy Videos of 2026: HAE, Anaphylaxis, Urticaria](https://news.google.com/rss/articles/CBMidEFVX3lxTE1tRWpQR3JkaktrRGFEWTREQ3VJU0t5SU53WHkyRFhQMWMxSUg5R091OUdYaU9yU2d5MFJocG5UZUdNcVVmNmtSYkFhZDJnRFdyWlBOOTc0dnFqT2VjWnRBYTYxOExlVkNnMFBndEpNdmFaanNV?oc=5)
+
+2026-12-14 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L4)</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMidEFVX3lxTE1tRWpQR3JkaktrRGFEWTREQ3VJU0t5SU53WHkyRFhQMWMxSUg5R091OUdYaU9yU2d5MFJocG5UZUdNcVVmNmtSYkFhZDJnRFdyWlBOOTc0dnFqT2VjWnRBYTYxOExlVkNnMFBndEpNdmFaanNV?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flucloxacillin. 10 predicted indications."
 permalink: /news/flucloxacillin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Flucloxacillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Flucloxacillin?">
-<strong>Flucloxacillin</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
+<strong>Flucloxacillin</strong> currently has <strong>46 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Flucloxacillin with the late
 <p><a href="{{ '/drugs/flucloxacillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (46)
+
+### [Productivity Loss Tied to Poor QOL in Inflammatory Arthritis](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTU5jZWthNVJZTUw1UjZfcXNxS2ZyaklXZmYtd0QzUzVqSTdkWDlJeXUySllCV1p3UEN6dWQzUG5JbkxZRC1SRnRna0RpcGJXNGp0dmlFQ3owZElscnVlVS1MVktPbURLWmVWZV83dHhoZm5oeDlxVHIweDcyY3JlNjMwelEyWkVwSVQtX2kzcl9NX1dPd25qQnA0R0lDODlRQkdhcktBc0pNNFJsN1hPd2xDcw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">inflammatory arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “inflammatory arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTU5jZWthNVJZTUw1UjZfcXNxS2ZyaklXZmYtd0QzUzVqSTdkWDlJeXUySllCV1p3UEN6dWQzUG5JbkxZRC1SRnRna0RpcGJXNGp0dmlFQ3owZElscnVlVS1MVktPbURLWmVWZV83dHhoZm5oeDlxVHIweDcyY3JlNjMwelEyWkVwSVQtX2kzcl9NX1dPd25qQnA0R0lDODlRQkdhcktBc0pNNFJsN1hPd2xDcw?oc=5)
+
+---
 
 ### [Chuadanga marked as ‘yellow zone’ with 267 leprosy patients registered - New Age BD](https://news.google.com/rss/articles/CBMisgFBVV95cUxPd21qVHZtQ2syRFBCM2g2VXZLWlFWZ0VkT3ZramZ1ZW5FelFIaHRQOHk0MFh6Q0lVSGNvTTg5ZjR5c3hreWNlV3lpV3FtYnRiZ2h0ZDl3enV6dEdSSUJCMGZyaGR0eXgyWFhNTzF6OEZQaU02c3RWc0wzTEtVU1l3OUhJV04yWGszUkI1ZVhVSFNpUC1KR29LLXR1ODNnWXF6LVQxZ3dYcnRWZWJmTVBWTm5R?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Flucloxacillin with the late
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [New Age BD](https://news.google.com/rss/articles/CBMisgFBVV95cUxPd21qVHZtQ2syRFBCM2g2VXZLWlFWZ0VkT3ZramZ1ZW5FelFIaHRQOHk0MFh6Q0lVSGNvTTg5ZjR5c3hreWNlV3lpV3FtYnRiZ2h0ZDl3enV6dEdSSUJCMGZyaGR0eXgyWFhNTzF6OEZQaU02c3RWc0wzTEtVU1l3OUhJV04yWGszUkI1ZVhVSFNpUC1KR29LLXR1ODNnWXF6LVQxZ3dYcnRWZWJmTVBWTm5R?oc=5)
+
+---
+
+### [EULAR 2026: Redefining Inflammatory Arthritis Care](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVFtV3VBOG9wMWp2NF9RdDRXS0VxWFowckV1TkRBeXZ6ZXJiVG5BcUxCbXFqMUNFeHpQbVIyb2kwSzZNWUlrUFBCZlR1X1RVNmd2UU9YZ2dwWkNxdzhkVzlwazR6Y3pxUlYzbFRZaE1HcWk3ZXQ5dTlobkJfWm1jMjlTcGVTUWFTRzhRdXktY0hWVXYxV0tCd3lHaV8xQ3VyQkRvNkJIbU5KOUtiRXo0TW9YS0YzM05J?oc=5)
+
+2026-12-15 <span class="news-indication-tag">inflammatory arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “inflammatory arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVFtV3VBOG9wMWp2NF9RdDRXS0VxWFowckV1TkRBeXZ6ZXJiVG5BcUxCbXFqMUNFeHpQbVIyb2kwSzZNWUlrUFBCZlR1X1RVNmd2UU9YZ2dwWkNxdzhkVzlwazR6Y3pxUlYzbFRZaE1HcWk3ZXQ5dTlobkJfWm1jMjlTcGVTUWFTRzhRdXktY0hWVXYxV0tCd3lHaV8xQ3VyQkRvNkJIbU5KOUtiRXo0TW9YS0YzM05J?oc=5)
 
 ---
 

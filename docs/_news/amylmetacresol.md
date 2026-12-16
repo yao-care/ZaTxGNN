@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amylmetacresol. 10 predicted indications."
 permalink: /news/amylmetacresol/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Amylmetacresol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Amylmetacresol?">
-<strong>Amylmetacresol</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Amylmetacresol</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Amylmetacresol with the late
 <p><a href="{{ '/drugs/amylmetacresol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Uveitis Disease: Market Set for a Shift as Oral and Steroid-Free Therapies Near Approval | Thelansis](https://news.google.com/rss/articles/CBMioAFBVV95cUxNY2xPN25Zc2Zaano5QWo3MmdGZkNoNUhxNXhjUlpZbUY0bXJWaHdtc1hLOWFWT2k3ZC11UzdjY29BRjlRM0tPdWhpR0NId2thTVEwdUYwcnpjLTJld0ctY0ktMlp0U2NJR29SSjdJenRHdHRSU0NCZWdOSGJtX1ZLeXZnS19jc3MzaFdhZEZ4R3U1c2dlT1lNd0pvbXlCY2Zo?oc=5)
+
+2026-12-16 <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxNY2xPN25Zc2Zaano5QWo3MmdGZkNoNUhxNXhjUlpZbUY0bXJWaHdtc1hLOWFWT2k3ZC11UzdjY29BRjlRM0tPdWhpR0NId2thTVEwdUYwcnpjLTJld0ctY0ktMlp0U2NJR29SSjdJenRHdHRSU0NCZWdOSGJtX1ZLeXZnS19jc3MzaFdhZEZ4R3U1c2dlT1lNd0pvbXlCY2Zo?oc=5)
+
+---
 
 ### [Colon Archaea Help Protect Against Irritable Bowel Disease](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdnUyRVNuSVlkRHkyLTF0MmpHR3FjWE1sM2lLM2haVHMyOUJlTkFGbGZac3pKZVlKc0hwTkRFZU9Cd1FmSGpqeTV2dXhWN29aejF6a2dxVHZjRlVQTldYZzZIaF9na1paYVpEYTE5V0xQRXZmd3NvMGlUeXQ4NDFfVGNHUUdXdXpVUThQNGRKaVBqejByODZ4WlFyanJKanZyZl93QWIzNUhTMWPSAbABQVVfeXFMUF9HRE1GU1p2N0JqRkpDSGgybWw1YkpGVlpqb0ljOE9taVU4cXNGdnVVUklsVG51X2JCbHZ4SVRKOVpYUGQyVGhLX3BpMjZRMnc5RGdkX3ZkWVBSUzdwcFFiVmQwM2xEajZGWWxXQTNhZU4tckVJakp4OXcwTFh5Q1dnRUhLaVkxRUVDaTVvSzJiUHE4MkpNZVFzNEtiUV9wWl96dUJ0blpvelZoeTFZUWg?oc=5)
 

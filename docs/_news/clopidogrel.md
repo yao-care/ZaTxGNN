@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clopidogrel. 7 predicted indications."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Clopidogrel News
@@ -41,6 +41,26 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 
 ## Related News (50)
 
+### [Productivity Loss Tied to Poor QOL in Inflammatory Arthritis](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTU5jZWthNVJZTUw1UjZfcXNxS2ZyaklXZmYtd0QzUzVqSTdkWDlJeXUySllCV1p3UEN6dWQzUG5JbkxZRC1SRnRna0RpcGJXNGp0dmlFQ3owZElscnVlVS1MVktPbURLWmVWZV83dHhoZm5oeDlxVHIweDcyY3JlNjMwelEyWkVwSVQtX2kzcl9NX1dPd25qQnA0R0lDODlRQkdhcktBc0pNNFJsN1hPd2xDcw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">inflammatory arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “inflammatory arthritis” → predicted indication “rheumatoid arthritis” (L5); “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTU5jZWthNVJZTUw1UjZfcXNxS2ZyaklXZmYtd0QzUzVqSTdkWDlJeXUySllCV1p3UEN6dWQzUG5JbkxZRC1SRnRna0RpcGJXNGp0dmlFQ3owZElscnVlVS1MVktPbURLWmVWZV83dHhoZm5oeDlxVHIweDcyY3JlNjMwelEyWkVwSVQtX2kzcl9NX1dPd25qQnA0R0lDODlRQkdhcktBc0pNNFJsN1hPd2xDcw?oc=5)
+
+---
+
+### [EULAR 2026: Redefining Inflammatory Arthritis Care](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVFtV3VBOG9wMWp2NF9RdDRXS0VxWFowckV1TkRBeXZ6ZXJiVG5BcUxCbXFqMUNFeHpQbVIyb2kwSzZNWUlrUFBCZlR1X1RVNmd2UU9YZ2dwWkNxdzhkVzlwazR6Y3pxUlYzbFRZaE1HcWk3ZXQ5dTlobkJfWm1jMjlTcGVTUWFTRzhRdXktY0hWVXYxV0tCd3lHaV8xQ3VyQkRvNkJIbU5KOUtiRXo0TW9YS0YzM05J?oc=5)
+
+2026-12-15 <span class="news-indication-tag">inflammatory arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “inflammatory arthritis” → predicted indication “rheumatoid arthritis” (L5); “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVFtV3VBOG9wMWp2NF9RdDRXS0VxWFowckV1TkRBeXZ6ZXJiVG5BcUxCbXFqMUNFeHpQbVIyb2kwSzZNWUlrUFBCZlR1X1RVNmd2UU9YZ2dwWkNxdzhkVzlwazR6Y3pxUlYzbFRZaE1HcWk3ZXQ5dTlobkJfWm1jMjlTcGVTUWFTRzhRdXktY0hWVXYxV0tCd3lHaV8xQ3VyQkRvNkJIbU5KOUtiRXo0TW9YS0YzM05J?oc=5)
+
+---
+
 ### [Molded Arch Inserts May Do Little to Ease Foot Arthritis - Everyday Health](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcE5oTW5pREFqYTJzSnZrelhEUWsydklrQUhRN1dZakgyZkNNTkNSTEpNSFR4WEw0VG1ydHlnM0hiQ050MDZCOVNETmtqVDJXTTZSTUJLM3I3ZDRsVUxXQXZmWE4yN3BfTG1nY2ROYS1Ya1JZd212X1h0SDRRbkVrRTF6c1hBaXRaaFBaZXZ2UXpTV3lvZURjTEp1ZTNTWnppWGNwNk5qRE52c3lpM1E?oc=5)
 
 2026-12-14 <span class="news-indication-tag">arthritis</span>
@@ -48,6 +68,16 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Everyday Health](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcE5oTW5pREFqYTJzSnZrelhEUWsydklrQUhRN1dZakgyZkNNTkNSTEpNSFR4WEw0VG1ydHlnM0hiQ050MDZCOVNETmtqVDJXTTZSTUJLM3I3ZDRsVUxXQXZmWE4yN3BfTG1nY2ROYS1Ya1JZd212X1h0SDRRbkVrRTF6c1hBaXRaaFBaZXZ2UXpTV3lvZURjTEp1ZTNTWnppWGNwNk5qRE52c3lpM1E?oc=5)
+
+---
+
+### [Drivers of the Arthritis Monoclonal Antibodies Market:](https://news.google.com/rss/articles/CBMikwFBVV95cUxPbWg4UVNCYUpRYjk1V1lfOHFNcXVzUWZJWTU0Q3hWX3loeG1IM0F4b3BpYzRJaTlfYk0tLTZDYnJyYkg5TXFtdi0xMzlmRmlaSWt6aDJHOS0xU0V5MXlPVV9Od0RNOXdVbE1VbmFiUTVXNFNUMVJpbGZzMU04YlhWR2s2NzVqVHU3TnB4enFWcHhBcHM?oc=5)
+
+2026-12-14 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxPbWg4UVNCYUpRYjk1V1lfOHFNcXVzUWZJWTU0Q3hWX3loeG1IM0F4b3BpYzRJaTlfYk0tLTZDYnJyYkg5TXFtdi0xMzlmRmlaSWt6aDJHOS0xU0V5MXlPVV9Od0RNOXdVbE1VbmFiUTVXNFNUMVJpbGZzMU04YlhWR2s2NzVqVHU3TnB4enFWcHhBcHM?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Source: [InYourArea](https://news.google.com/rss/articles/CBMisgFBVV95cUxOb09wSU
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Scrip](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOakZHbnJCNE1vWUNoUndON0F1d2o1VkVMeGRVOEo2dVhZdEl4LWZuQzBmMzhUM0Z4Q0VyRmFmczZKc0ZPa09SVHIwdER2MzBNRERDTDVRb05hd3M4X3FGUkEwaFJyNGhKeEd0TThtcFBlN3JldEJWVmVpNG1CRm5Ya1doSmZQbjZ2QWRXYUk2cm9HX3FWZExMYUpWYmJRWHdkNlZhTzlUOEhCdmRqTTFJb29jWV84OEEwdHlpeXFYTktYOTdROXhWa202enQ0ekVLRy1PWVJjQU44bjNTTkVXU2FzM0ZvUGJLUzJkcHM5emNqc0ZTbFVZ?oc=5)
-
----
-
-### [Late-breaking Phase III BEOND data at EHC demonstrate Dysport® potential to become the first and only botulinum toxin to prevent both episodic and chronic migraine in adults - Yahoo Finance UK](https://news.google.com/rss/articles/CBMihAFBVV95cUxNYkM4VUx0aDhuZUtOQ2VWVDNYMEpwZk9GR0V5cENzeHR0NFgwbUtHRW1reVgxOFJsOUEzSHl6LUhjQm85LW04M3Jhb19VLW84Z3h0NmFFbmtHdlJwUGNmMElXdVJXaXluN1VGTmdMNDFuOHpmQ0N6Nnp0cGlqUzVYWnNOTVI?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMihAFBVV95cUxNYkM4VUx0aDhuZUtOQ2VWVDNYMEpwZk9GR0V5cENzeHR0NFgwbUtHRW1reVgxOFJsOUEzSHl6LUhjQm85LW04M3Jhb19VLW84Z3h0NmFFbmtHdlJwUGNmMElXdVJXaXluN1VGTmdMNDFuOHpmQ0N6Nnp0cGlqUzVYWnNOTVI?oc=5)
-
----
-
-### [newsGP - New resources support effort to cut juvenile arthritis delays - Royal Australian College of General Practitioners (RACGP)](https://news.google.com/rss/articles/CBMilwFBVV95cUxPS183WnZmcjFSQ2JBaGdnUWt4cTE5QlMzRXV0SnRQNkU4c0lmMlhndXpJd2JTVWREVjA5cFBSNDBmT25fMThzRjdzMVNkd2VqZEtuSlpvcTR6QkN0bDRFQUFma2EzTlJfdjNZRUZSQy1zREx2ajhtaklZOGU3RUpVNll5T0YyVlpUenpRSmhOZG9Kb0dzaHlB?oc=5)
-
-2026-12-08 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">juvenile arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Royal Australian College of General Practitioners (RACGP)](https://news.google.com/rss/articles/CBMilwFBVV95cUxPS183WnZmcjFSQ2JBaGdnUWt4cTE5QlMzRXV0SnRQNkU4c0lmMlhndXpJd2JTVWREVjA5cFBSNDBmT25fMThzRjdzMVNkd2VqZEtuSlpvcTR6QkN0bDRFQUFma2EzTlJfdjNZRUZSQy1zREx2ajhtaklZOGU3RUpVNll5T0YyVlpUenpRSmhOZG9Kb0dzaHlB?oc=5)
-
----
-
-### [Study of Nearly 10,000 Patients Reveals Effective Treatments for Knee Arthritis Pain - Medical Dialogues](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOFZyZFJ3THhoVElmUjQ1TnVZOUNNV3RqWjhiYmlWTW5iaDBiLXdMUHdBTWRqSDRPRGJBZ3RXMHdWUW5lMEtHTVdlN0xiU2lJYndwWklmVmJDM083eDNHM2I0X3R5cm5kUFJFeXV3OVlOVTN4Mm9leGJxYk5hT3JRcjNCNDdDZlFQWlE1ZnhTTHJtdEFMNWRkcHkwTUZPR3ZKeUhMeHQ3Rnd3ZVdoNEV1bzZzd0g1YkN6NEEyc0o0cmtzYnRDandac01uNFpOTjhmZGVXNm9IUGxqSWvSAeABQVVfeXFMTWtjSUNvUGkxaU1tTl83UFE4R1EwMTVJVFFpZ0EwRWVza0s2YlBXY0tjdzN2RmxqWnVTb2h2dFl3SUtxWTRITnRuaVBLM1ZrV2x6RzFGYk16czdCeDM2ZVBnOHFRclVmUmxKMkUybjRYNUdrWExmTlJ6UTl0ZVdOb3NCVHd2ZFlNLXVrdW1SaUQ1TVdoQXVTdXQydXFrMW9GYUlRd1UxbFpESEpyTFg1Y1pyUVAzczlndTQwVGNmaXdNd1hrcUZJUXVYaDF1aWZUMXhaNXBZQmRoRE1XWEhTZmQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOFZyZFJ3THhoVElmUjQ1TnVZOUNNV3RqWjhiYmlWTW5iaDBiLXdMUHdBTWRqSDRPRGJBZ3RXMHdWUW5lMEtHTVdlN0xiU2lJYndwWklmVmJDM083eDNHM2I0X3R5cm5kUFJFeXV3OVlOVTN4Mm9leGJxYk5hT3JRcjNCNDdDZlFQWlE1ZnhTTHJtdEFMNWRkcHkwTUZPR3ZKeUhMeHQ3Rnd3ZVdoNEV1bzZzd0g1YkN6NEEyc0o0cmtzYnRDandac01uNFpOTjhmZGVXNm9IUGxqSWvSAeABQVVfeXFMTWtjSUNvUGkxaU1tTl83UFE4R1EwMTVJVFFpZ0EwRWVza0s2YlBXY0tjdzN2RmxqWnVTb2h2dFl3SUtxWTRITnRuaVBLM1ZrV2x6RzFGYk16czdCeDM2ZVBnOHFRclVmUmxKMkUybjRYNUdrWExmTlJ6UTl0ZVdOb3NCVHd2ZFlNLXVrdW1SaUQ1TVdoQXVTdXQydXFrMW9GYUlRd1UxbFpESEpyTFg1Y1pyUVAzczlndTQwVGNmaXdNd1hrcUZJUXVYaDF1aWZUMXhaNXBZQmRoRE1XWEhTZmQ?oc=5)
 
 ---
 

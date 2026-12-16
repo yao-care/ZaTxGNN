@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Procaine. 10 predicted indications."
 permalink: /news/procaine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Procaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Procaine?">
-<strong>Procaine</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
+<strong>Procaine</strong> currently has <strong>32 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Procaine with the latest hea
 <p><a href="{{ '/drugs/procaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [Top 10 Allergy Videos of 2026: HAE, Anaphylaxis, Urticaria](https://news.google.com/rss/articles/CBMidEFVX3lxTE1tRWpQR3JkaktrRGFEWTREQ3VJU0t5SU53WHkyRFhQMWMxSUg5R091OUdYaU9yU2d5MFJocG5UZUdNcVVmNmtSYkFhZDJnRFdyWlBOOTc0dnFqT2VjWnRBYTYxOExlVkNnMFBndEpNdmFaanNV?oc=5)
+
+2026-12-14 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMidEFVX3lxTE1tRWpQR3JkaktrRGFEWTREQ3VJU0t5SU53WHkyRFhQMWMxSUg5R091OUdYaU9yU2d5MFJocG5UZUdNcVVmNmtSYkFhZDJnRFdyWlBOOTc0dnFqT2VjWnRBYTYxOExlVkNnMFBndEpNdmFaanNV?oc=5)
+
+---
 
 ### [Person with anaphylactic shock near Lampwick Place, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSlhOWFFyYUswRkJYUGNnaTBQY3dBVVBscHpIejBlYU15RnQwUkxUb0dSamhZYUNMLURrRHQzc2paMkNBdlBSczdleWVwUENmVjNEU2dyYTFyY29xZVZ5Vy1rdHJ0Zmt5OERzeWNzZXZ2RFMzUE9DMlhMbFc4Mm14R094Q1VHbUNpOU8tc1FEbjlpWFJ4bkVJVDIyLXJON3M2Y3dmaXhQQmk3WlZvQW1YaGlMQVZPVnMzeGZyeks0RVI?oc=5)
 

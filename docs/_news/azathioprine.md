@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Azathioprine. 7 predicted indications."
 permalink: /news/azathioprine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Azathioprine News
@@ -41,6 +41,26 @@ This page combines the AI-predicted indications for Azathioprine with the latest
 
 ## Related News (50)
 
+### [Productivity Loss Tied to Poor QOL in Inflammatory Arthritis](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTU5jZWthNVJZTUw1UjZfcXNxS2ZyaklXZmYtd0QzUzVqSTdkWDlJeXUySllCV1p3UEN6dWQzUG5JbkxZRC1SRnRna0RpcGJXNGp0dmlFQ3owZElscnVlVS1MVktPbURLWmVWZV83dHhoZm5oeDlxVHIweDcyY3JlNjMwelEyWkVwSVQtX2kzcl9NX1dPd25qQnA0R0lDODlRQkdhcktBc0pNNFJsN1hPd2xDcw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">inflammatory arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTU5jZWthNVJZTUw1UjZfcXNxS2ZyaklXZmYtd0QzUzVqSTdkWDlJeXUySllCV1p3UEN6dWQzUG5JbkxZRC1SRnRna0RpcGJXNGp0dmlFQ3owZElscnVlVS1MVktPbURLWmVWZV83dHhoZm5oeDlxVHIweDcyY3JlNjMwelEyWkVwSVQtX2kzcl9NX1dPd25qQnA0R0lDODlRQkdhcktBc0pNNFJsN1hPd2xDcw?oc=5)
+
+---
+
+### [EULAR 2026: Redefining Inflammatory Arthritis Care](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVFtV3VBOG9wMWp2NF9RdDRXS0VxWFowckV1TkRBeXZ6ZXJiVG5BcUxCbXFqMUNFeHpQbVIyb2kwSzZNWUlrUFBCZlR1X1RVNmd2UU9YZ2dwWkNxdzhkVzlwazR6Y3pxUlYzbFRZaE1HcWk3ZXQ5dTlobkJfWm1jMjlTcGVTUWFTRzhRdXktY0hWVXYxV0tCd3lHaV8xQ3VyQkRvNkJIbU5KOUtiRXo0TW9YS0YzM05J?oc=5)
+
+2026-12-15 <span class="news-indication-tag">inflammatory arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVFtV3VBOG9wMWp2NF9RdDRXS0VxWFowckV1TkRBeXZ6ZXJiVG5BcUxCbXFqMUNFeHpQbVIyb2kwSzZNWUlrUFBCZlR1X1RVNmd2UU9YZ2dwWkNxdzhkVzlwazR6Y3pxUlYzbFRZaE1HcWk3ZXQ5dTlobkJfWm1jMjlTcGVTUWFTRzhRdXktY0hWVXYxV0tCd3lHaV8xQ3VyQkRvNkJIbU5KOUtiRXo0TW9YS0YzM05J?oc=5)
+
+---
+
 ### [Molded Arch Inserts May Do Little to Ease Foot Arthritis - Everyday Health](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcE5oTW5pREFqYTJzSnZrelhEUWsydklrQUhRN1dZakgyZkNNTkNSTEpNSFR4WEw0VG1ydHlnM0hiQ050MDZCOVNETmtqVDJXTTZSTUJLM3I3ZDRsVUxXQXZmWE4yN3BfTG1nY2ROYS1Ya1JZd212X1h0SDRRbkVrRTF6c1hBaXRaaFBaZXZ2UXpTV3lvZURjTEp1ZTNTWnppWGNwNk5qRE52c3lpM1E?oc=5)
 
 2026-12-14 <span class="news-indication-tag">arthritis</span>
@@ -48,6 +68,16 @@ This page combines the AI-predicted indications for Azathioprine with the latest
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Everyday Health](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcE5oTW5pREFqYTJzSnZrelhEUWsydklrQUhRN1dZakgyZkNNTkNSTEpNSFR4WEw0VG1ydHlnM0hiQ050MDZCOVNETmtqVDJXTTZSTUJLM3I3ZDRsVUxXQXZmWE4yN3BfTG1nY2ROYS1Ya1JZd212X1h0SDRRbkVrRTF6c1hBaXRaaFBaZXZ2UXpTV3lvZURjTEp1ZTNTWnppWGNwNk5qRE52c3lpM1E?oc=5)
+
+---
+
+### [Drivers of the Arthritis Monoclonal Antibodies Market:](https://news.google.com/rss/articles/CBMikwFBVV95cUxPbWg4UVNCYUpRYjk1V1lfOHFNcXVzUWZJWTU0Q3hWX3loeG1IM0F4b3BpYzRJaTlfYk0tLTZDYnJyYkg5TXFtdi0xMzlmRmlaSWt6aDJHOS0xU0V5MXlPVV9Od0RNOXdVbE1VbmFiUTVXNFNUMVJpbGZzMU04YlhWR2s2NzVqVHU3TnB4enFWcHhBcHM?oc=5)
+
+2026-12-14 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxPbWg4UVNCYUpRYjk1V1lfOHFNcXVzUWZJWTU0Q3hWX3loeG1IM0F4b3BpYzRJaTlfYk0tLTZDYnJyYkg5TXFtdi0xMzlmRmlaSWt6aDJHOS0xU0V5MXlPVV9Od0RNOXdVbE1VbmFiUTVXNFNUMVJpbGZzMU04YlhWR2s2NzVqVHU3TnB4enFWcHhBcHM?oc=5)
 
 ---
 
@@ -508,36 +538,6 @@ Source: [Hoodline](https://news.google.com/rss/articles/CBMipwFBVV95cUxQbGpuU0pL
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Daily Mail](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNajhsSVdvMnJXYjh4bUpRd3BzNHBMV0pla3VwYkFmZVQtdnZOMlFFSUpUc3I3S0VmRmdpSGNkdVlvRnNjOHBlOUpQbExRaWJXNlQ4VUp3eXoxUENOem1PM3dseVVjbHFiblptSjB1WlFmV292cms3bDhzdUUzaGxpTlpvVkVLSGhXcDQzb2ViX3NLaUhnUG9YNmJHRXoycllJTGZfSXhEV1dIYnpJLU96bjIzZHppUE1qSHJyZXh3VnNBcXZmeFRRbENVczBBendwVW1peUd5ay1odw?oc=5)
-
----
-
-### [Researchers identify ‘hugely exciting’ osteoarthritis treatment - Vet Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb3l3cWV0eFBwWHE4cTVlZWZvWG9VcXpBUDlzbTRXazRQcjNUMklyS2ZSN2QwalFPVmVyRmZDVkNfejZXQ3BPYy1rUnlIRmpTZUM1aTNZcGcyZms1dGlRbzhuTm1vSTgzX05Kc1kxdmlHU19SanpyanE1eWk1aDJRVzYzQ0Z2NFgxZEFVeWxzdU12VmN6ekJNdFlHS212T2U4OC1HVg?oc=5)
-
-2026-12-05 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Vet Times](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb3l3cWV0eFBwWHE4cTVlZWZvWG9VcXpBUDlzbTRXazRQcjNUMklyS2ZSN2QwalFPVmVyRmZDVkNfejZXQ3BPYy1rUnlIRmpTZUM1aTNZcGcyZms1dGlRbzhuTm1vSTgzX05Kc1kxdmlHU19SanpyanE1eWk1aDJRVzYzQ0Z2NFgxZEFVeWxzdU12VmN6ekJNdFlHS212T2U4OC1HVg?oc=5)
-
----
-
-### [Arthritis Foundation to Honor Hazel Ross at Nashville Run](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQng4WmZDYXNZQ3JlS05ld3hYbFdZTl9hQUZJeGkzYUJ2V09KclhoU0w2TnFzUEJwOHc5VlFqQzRVM1QtTWdTNjdZR21aY1Rwdmw4WmNHTGYzbi1oYzNZNEU1TnJvQXUwaGFaRzhBeTJuWjgzS3R0Q0NDWkV5TWVCeXR0WUl3VmstNGhSR0pIb0tSRXhlbGluT25yRXFhRXhS?oc=5)
-
-2026-12-04 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQng4WmZDYXNZQ3JlS05ld3hYbFdZTl9hQUZJeGkzYUJ2V09KclhoU0w2TnFzUEJwOHc5VlFqQzRVM1QtTWdTNjdZR21aY1Rwdmw4WmNHTGYzbi1oYzNZNEU1TnJvQXUwaGFaRzhBeTJuWjgzS3R0Q0NDWkV5TWVCeXR0WUl3VmstNGhSR0pIb0tSRXhlbGluT25yRXFhRXhS?oc=5)
-
----
-
-### [New consensus establishes perioperative standards for gouty arthritis surgery](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNODVvMndTSFlpeE5UVmdsMEFiX1g2NzR4c25rTWllWVRrYzA5LS1RZElRWl9zMS1DaUE0OG03N3AzMmJiX0NIRWpCaFh4QkFlOV9uSDJHdVBIbWc0UlRnWXVmNjJkUkI0MU5abXlGR09Vc3RpSTYtU084dmFmWDhKVU0tWG4teVJZYVJUZmhWYW5GZnJGODlteGNfcVRhYU5VMXFldVJwX1BfOEVBaXVGeEtTRkFhY25Ga2pOeUFVaXJ0NEE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">gouty arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNODVvMndTSFlpeE5UVmdsMEFiX1g2NzR4c25rTWllWVRrYzA5LS1RZElRWl9zMS1DaUE0OG03N3AzMmJiX0NIRWpCaFh4QkFlOV9uSDJHdVBIbWc0UlRnWXVmNjJkUkI0MU5abXlGR09Vc3RpSTYtU084dmFmWDhKVU0tWG4teVJZYVJUZmhWYW5GZnJGODlteGNfcVRhYU5VMXFldVJwX1BfOEVBaXVGeEtTRkFhY25Ga2pOeUFVaXJ0NEE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sulfadoxine. 1 predicted indications."
 permalink: /news/sulfadoxine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Sulfadoxine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Sulfadoxine?">
-<strong>Sulfadoxine</strong> currently has <strong>6 news articles</strong>, with 1 predicted indications.
+<strong>Sulfadoxine</strong> currently has <strong>7 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Sulfadoxine with the latest 
 <p><a href="{{ '/drugs/sulfadoxine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Growth in the Hyperuricemia Drugs Market Driven by Innovation and Broader Applications](https://news.google.com/rss/articles/CBMingFBVV95cUxONUxqY1BfblNlV1hWdGY1N19DNDJDLWItbWViRTRGampTSXRyLURNYWYtR1p0blRnRnVKN3RTeWdMOWtxWGVNWTdxbFRCR0hVSGFwWXJYYnFzWV9RNF9aUm5MVDVwNXgzbXZKYjJ6a2NvM25ITjFLQXNERW9NN3ZUUjVYY1ctT2t4cTNBWC01TnRBVjRTOWVzS2VvNFpYdw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hyperuricemia</span>
+
+<span class="news-basis">Link: “hyperuricemia” → predicted indication “gout” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxONUxqY1BfblNlV1hWdGY1N19DNDJDLWItbWViRTRGampTSXRyLURNYWYtR1p0blRnRnVKN3RTeWdMOWtxWGVNWTdxbFRCR0hVSGFwWXJYYnFzWV9RNF9aUm5MVDVwNXgzbXZKYjJ6a2NvM25ITjFLQXNERW9NN3ZUUjVYY1ctT2t4cTNBWC01TnRBVjRTOWVzS2VvNFpYdw?oc=5)
+
+---
 
 ### [Uric Acid Measurement Assay Kits Market Forecast to 2035, Driven by Gout and Metabolic Syndrome Prevalence](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaWpyeTh0UjJpbHQwak1mcFl6YWtUNWZFbmRWOTI0UHlWVUVPdExPYVE5ZXRkYTJMR1FGQXpPTlJTclNpbWw1RVRHaGZkalZGNU1aMnA4WDN5eURmR2FaUUFzbnY4amptN1A0YUt1dm9WdFF2VUdKdXh5ZHdxVjJFbG9ZNUFCMUdHQldybkNSRU9pemlJeUJ6eVZ2dG9rWWlISmswb3dfWkt6UjF0ZDg4TXd1eVU5Sm5qVXVjWVNRdXJkaEtYMFpibWZMNmY1SDFH?oc=5)
 

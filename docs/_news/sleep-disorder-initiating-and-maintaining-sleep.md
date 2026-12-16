@@ -3,9 +3,9 @@ layout: default
 title: "insomnia (sleep disorder, initiating and maintaining sleep) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 11 articles, 1 related drugs."
+description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 16 articles, 1 related drugs."
 permalink: /news/sleep-disorder-initiating-and-maintaining-sleep/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-16
 ---
 
 # insomnia (sleep disorder, initiating and maintaining sleep) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about insomnia (sleep disorder, initiating and maintaining sleep)?">
-<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ This page brings together the latest health news about “insomnia” and lists 
 </ul>
 </div>
 
-## Related News (11)
+## Related News (16)
+
+### [Sheffield insomnia treatment firm targeting £2.5m seed round - will support move into commercial sales - Insider Media Ltd](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUUV5WElyQ21oLUkwOUlLemFOOHBkR0hPYVFIb3VEQk1vdG5CMlNmd0RjcTNxa2VqNXFvcUwwNlNBeS1QeUVfdG8tRXB6X1QzTFBJTVVsNEo1bTRBVkhjbGpBV2VqclFueXFPcTVfeFJGV1hNZER0b2tQamxmQlc3b25HeC1uMER1bnMxdFdPMzVVTXNaU0ROaWdHWEk1SmxHdm5reXlUZGh3MURacEdpWkRwRXdPX193Z0NNSVhJczZjM3pMZXJ4RWU1MkRHVGlzTmQ1NnFDVDZwVEk?oc=5)
+
+2026-12-16
+
+Source: [Insider Media Ltd](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUUV5WElyQ21oLUkwOUlLemFOOHBkR0hPYVFIb3VEQk1vdG5CMlNmd0RjcTNxa2VqNXFvcUwwNlNBeS1QeUVfdG8tRXB6X1QzTFBJTVVsNEo1bTRBVkhjbGpBV2VqclFueXFPcTVfeFJGV1hNZER0b2tQamxmQlc3b25HeC1uMER1bnMxdFdPMzVVTXNaU0ROaWdHWEk1SmxHdm5reXlUZGh3MURacEdpWkRwRXdPX193Z0NNSVhJczZjM3pMZXJ4RWU1MkRHVGlzTmQ1NnFDVDZwVEk?oc=5)
+
+---
+
+### [Insomnia Therapeutics Market Drivers: Rising Stress Levels](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdU51RXJHakJwRmlYWjFCdXF6aHdVbkhXTHRsQ0VNRXp6Z2Jqbjk1VWloQ0ZpLUVYWnRhdFJlV1hvcTNNUGZwNWREY2g1TTVXbXhPdzBMOVktWVUxUDBRNk5LMlpmazJmNncxcWEyZWRvSlFqNFI1VDExVGtDY25fYlJPS0N0Y29LaHVmaUdGN2ZtdEs1bGFFUA?oc=5)
+
+2026-12-16
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdU51RXJHakJwRmlYWjFCdXF6aHdVbkhXTHRsQ0VNRXp6Z2Jqbjk1VWloQ0ZpLUVYWnRhdFJlV1hvcTNNUGZwNWREY2g1TTVXbXhPdzBMOVktWVUxUDBRNk5LMlpmazJmNncxcWEyZWRvSlFqNFI1VDExVGtDY25fYlJPS0N0Y29LaHVmaUdGN2ZtdEs1bGFFUA?oc=5)
+
+---
+
+### [Genetic predisposition to depression and insomnia linked to more reported COVID-19 symptoms - Medical Xpress](https://news.google.com/rss/articles/CBMimAFBVV95cUxNMlpkTjZZanpBMXpYYmFJdUlUaTREQ0VoaVZkUmxLSm82eDRQYzdNZHVzTVozWjNEZXRHWC1aMmE2Nm1RTXNPTkV0bVpoV0xNQmxxSWdQTnEzM0FnTHpESERnUzczbG1ZaC1hbm1DNXZzOFllMFowbll5b0Fsbl9kdXZYZGplN0ZkT0ZWOEJyV21EeDNBdGk1OA?oc=5)
+
+2026-12-16
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMimAFBVV95cUxNMlpkTjZZanpBMXpYYmFJdUlUaTREQ0VoaVZkUmxLSm82eDRQYzdNZHVzTVozWjNEZXRHWC1aMmE2Nm1RTXNPTkV0bVpoV0xNQmxxSWdQTnEzM0FnTHpESERnUzczbG1ZaC1hbm1DNXZzOFllMFowbll5b0Fsbl9kdXZYZGplN0ZkT0ZWOEJyV21EeDNBdGk1OA?oc=5)
+
+---
+
+### [Avecho (ASX:AVE): ASX Listed Biotech Advances Its CBD Insomnia Trial - Kalkine Media](https://news.google.com/rss/articles/CBMirAFBVV95cUxOcC1CVUJZTHhWLXpXRDlpVTN0UEJIaUhPV3l1akFvcW5JMWxkS1djODFvd2pkU2xkb2ZBcE1WUnpfbU5JLV9nZkdEQmptblNpSWJ1V0hRcGtHQVlJR1JTbld4cjU3S3Q5Umh6YUV4MG0zZzFqMGRmWTdEaFdtRW5ibGNFR1BOSXdQQ09hQmNSM1BUN3AtYUF1MzBiQWRxSldmRWRUaG5hSkFQWUdm?oc=5)
+
+2026-12-16
+
+Source: [Kalkine Media](https://news.google.com/rss/articles/CBMirAFBVV95cUxOcC1CVUJZTHhWLXpXRDlpVTN0UEJIaUhPV3l1akFvcW5JMWxkS1djODFvd2pkU2xkb2ZBcE1WUnpfbU5JLV9nZkdEQmptblNpSWJ1V0hRcGtHQVlJR1JTbld4cjU3S3Q5Umh6YUV4MG0zZzFqMGRmWTdEaFdtRW5ibGNFR1BOSXdQQ09hQmNSM1BUN3AtYUF1MzBiQWRxSldmRWRUaG5hSkFQWUdm?oc=5)
+
+---
+
+### [Doc Talk | Magnesium For Insomnia: Does It Really Help You Fall Asleep Faster? - ABP Live English](https://news.google.com/rss/articles/CBMisgFBVV95cUxQYXNzVlJiWkRtemZqVWJWN1VDa0tDUTNwX2FnYUJTaG45VFZRUmFXX3VhWE9NbUpScm4wcXViYnZFaG5nTGxjVTZPRWl1b0NObXEzVFlPMkdULTFqbDl2cjM5UDJaZkFiMFRKUzRTbjlDMmM3VjJhZWQyX1VmVGJhMXhpSGdTMURrQ2Y0SVAtWnpQQlFBdTMtUFhaYmdzdTRLbTd6T1dLOWlxRWNmdVF4SnJ30gG3AUFVX3lxTE1ROEVtWllGS2ZQSFVGNjFxVFZwSDVMRFcwMWVTYzVtWHpScVoxblJFWms2cTVyNlJJS2JOQm1vY1lRRVNpOUhaNzA4Qjd5NWhBS0JDbGpiTllVS2tCNkp5UWtyTm84TkZ1UFdvZllrY3gxZ3I2ZjMwSDFtQkhfSkNSVXdoaDIzWkpxbW5jazlkdHpybGk5MDZ6cUpVeXdvaHdBdUltNHc3T0RWeFJ5NWdvR1hSbDhNdw?oc=5)
+
+2026-12-15
+
+Source: [ABP Live English](https://news.google.com/rss/articles/CBMisgFBVV95cUxQYXNzVlJiWkRtemZqVWJWN1VDa0tDUTNwX2FnYUJTaG45VFZRUmFXX3VhWE9NbUpScm4wcXViYnZFaG5nTGxjVTZPRWl1b0NObXEzVFlPMkdULTFqbDl2cjM5UDJaZkFiMFRKUzRTbjlDMmM3VjJhZWQyX1VmVGJhMXhpSGdTMURrQ2Y0SVAtWnpQQlFBdTMtUFhaYmdzdTRLbTd6T1dLOWlxRWNmdVF4SnJ30gG3AUFVX3lxTE1ROEVtWllGS2ZQSFVGNjFxVFZwSDVMRFcwMWVTYzVtWHpScVoxblJFWms2cTVyNlJJS2JOQm1vY1lRRVNpOUhaNzA4Qjd5NWhBS0JDbGpiTllVS2tCNkp5UWtyTm84TkZ1UFdvZllrY3gxZ3I2ZjMwSDFtQkhfSkNSVXdoaDIzWkpxbW5jazlkdHpybGk5MDZ6cUpVeXdvaHdBdUltNHc3T0RWeFJ5NWdvR1hSbDhNdw?oc=5)
+
+---
 
 ### [Avecho Biotechnology (ASX:AVE): ASX Listed Biotech Progresses Its Insomnia Trial - Kalkine Media](https://news.google.com/rss/articles/CBMivwFBVV95cUxOZE1DWVF2TTZOeVBoYWd6UjRlNmpaVVZGWkJBMGRZMldhTnpJdjYxa0R6cVhvMUw5S2FQUkFwWXYxeWtjcENMVG5uR19YR2wzSUg5bEhDZUNaRXJ2VGo2TkZwdTBNbFdfel9CdXpYWE9nZ0NDSUhfb1d6Z1FWYnl1RWFmeHRpMU1rQUJJRFZaSy1mWUdkelFqMjc4bGE4X1c1QmxiNFZPOWZqb3VZVjFDOWlZV2dlb1NTVWV2QmNjdw?oc=5)
 

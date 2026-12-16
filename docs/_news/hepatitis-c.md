@@ -3,9 +3,9 @@ layout: default
 title: "hepatitis c (hepatitis C) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis c (hepatitis C). 14 articles, 1 related drugs."
+description: "Health news about hepatitis c (hepatitis C). 18 articles, 1 related drugs."
 permalink: /news/hepatitis-c/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # hepatitis c (hepatitis C) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis c (hepatitis C)?">
-<strong>hepatitis c (hepatitis C)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<strong>hepatitis c (hepatitis C)</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ This page brings together the latest health news about “hepatitis c” and lis
 </ul>
 </div>
 
-## Related News (14)
+## Related News (18)
+
+### [Mothers and Infants Face Gaps in Hepatitis C Screening and Care in San Francisco - Cancer Health](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUVdHUnJ0eXhvSDFRd05MNjlxbURrVnhCX1d4eWk3b09oMXkyUE1PZlJabnE2N3luY1p1WWlOUk45T1p0M19DSXd5M1RoU08xckctMVlsbWN1cGNNTHV5amJ6MGV3TVlFMER6cEd3NHJGYnVqbUdxMHRTNFg5MWR4ZDJUeUc4MUVwUHY2WDF2bHhybUo2UHdPNW1TMzUyUTZFVWd4TXFn?oc=5)
+
+2026-12-16
+
+Source: [Cancer Health](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUVdHUnJ0eXhvSDFRd05MNjlxbURrVnhCX1d4eWk3b09oMXkyUE1PZlJabnE2N3luY1p1WWlOUk45T1p0M19DSXd5M1RoU08xckctMVlsbWN1cGNNTHV5amJ6MGV3TVlFMER6cEd3NHJGYnVqbUdxMHRTNFg5MWR4ZDJUeUc4MUVwUHY2WDF2bHhybUo2UHdPNW1TMzUyUTZFVWd4TXFn?oc=5)
+
+---
+
+### [Minister for health services orders intensified hepatitis C screening](https://news.google.com/rss/articles/CBMikgFBVV95cUxObVlJWDFHWmFkV1VXT0lRdzdYLWRqekxKWE5fX2xRRzJxdWVOaTM4YmF1dE9ta1JKMEZEakxQMGN5cmFEX3R0cUpHYkJxaDBnUDZqREE5QWNkLTZBQ1Y3LVpuVGtjUmVRcndiSFJPZDRpR3JSRXJ5dDNqVnZxNnQ0UUlNbmt6T2o1bEZDLXduQUNOZw?oc=5)
+
+2026-12-15
+
+Source: [ARYnews.tv](https://news.google.com/rss/articles/CBMikgFBVV95cUxObVlJWDFHWmFkV1VXT0lRdzdYLWRqekxKWE5fX2xRRzJxdWVOaTM4YmF1dE9ta1JKMEZEakxQMGN5cmFEX3R0cUpHYkJxaDBnUDZqREE5QWNkLTZBQ1Y3LVpuVGtjUmVRcndiSFJPZDRpR3JSRXJ5dDNqVnZxNnQ0UUlNbmt6T2o1bEZDLXduQUNOZw?oc=5)
+
+---
+
+### [Islamabad Hepatitis C Screening to Be Intensified After High Infection Rates Reported](https://news.google.com/rss/articles/CBMimgFBVV95cUxQVnNlblZRWF9GOHM1bjFoU2RWTDJXNnV6WDk5M3VVdDA4RVNhLXpsN3JOeW5KalMwd2R0X0V4cnpVaC02WmNwcFhQVm4xa0t1UWQ5by1aeG9xUXJ0YklNMkgyMi1pT0Y5dTIwbTNQbW5nM0VhdGh0VlAxZTFmaURZWGFEcm5BRnVfWW5oSEdXUElPcGh6UW5VWHBn?oc=5)
+
+2026-12-15
+
+Source: [UrduPoint](https://news.google.com/rss/articles/CBMimgFBVV95cUxQVnNlblZRWF9GOHM1bjFoU2RWTDJXNnV6WDk5M3VVdDA4RVNhLXpsN3JOeW5KalMwd2R0X0V4cnpVaC02WmNwcFhQVm4xa0t1UWQ5by1aeG9xUXJ0YklNMkgyMi1pT0Y5dTIwbTNQbW5nM0VhdGh0VlAxZTFmaURZWGFEcm5BRnVfWW5oSEdXUElPcGh6UW5VWHBn?oc=5)
+
+---
+
+### [PM’s focal person joins hepatitis C screening drive - | Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVzNtT3c0ekY4bVJ4ZHFFUmdnam5xdnVCSFdGY0tJeWxnMGRuejg1ZE9OcHFnOHQ3VjJKWHFqLTdDRlZsOWtibXlneTNXYWNxQ2JTOEFYc0lxRTlHNnBPNkRQQmhVME4wRnJhRGxOZEdrSGU2OGNKRGpZWS1IVUgtV2RBZ3B3aXVTck1V?oc=5)
+
+2026-12-15
+
+Source: [| Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVzNtT3c0ekY4bVJ4ZHFFUmdnam5xdnVCSFdGY0tJeWxnMGRuejg1ZE9OcHFnOHQ3VjJKWHFqLTdDRlZsOWtibXlneTNXYWNxQ2JTOEFYc0lxRTlHNnBPNkRQQmhVME4wRnJhRGxOZEdrSGU2OGNKRGpZWS1IVUgtV2RBZ3B3aXVTck1V?oc=5)
+
+---
 
 ### [British scientist aims to develop first vaccine for hepatitis C in Hong Kong - South China Morning Post](https://news.google.com/rss/articles/CBMizwFBVV95cUxQSkhORUl2QU9xRzJSaC16c1dGTHAwYnNkeW5obVhvYzZJRjdYTlRVTm9rTW1WQ1RsZzNlOTNiZE1zb29LTV9RTE1ZLWFzYllReGlwcUVNTHh3cUhWeHdDd3I3SXMxcS1rSHNUV2F3S0tFOWVQYncxNEVuekJ2MHcyek9lUDJ5alU0VkdwaTN3MW1Kd25FYk9Ob1JFZ2p5TXhveF9tNFM3UnN0TlJxTXh0Q3E5WTN6Yk1MamFvRnZKaWphZkVTajJOQ1U1ZEsxakE?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Hep C (chronic hepatitis c virus infection) News"
+title: "hepatitis C (chronic hepatitis c virus infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Hep C (chronic hepatitis c virus infection). 9 articles, 2 related drugs."
+description: "Health news about hepatitis C (chronic hepatitis c virus infection). 11 articles, 2 related drugs."
 permalink: /news/chronic-hepatitis-c-virus-infection/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
-# Hep C (chronic hepatitis c virus infection) News
+# hepatitis C (chronic hepatitis c virus infection) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about Hep C (chronic hepatitis c virus infection)?">
-<strong>Hep C (chronic hepatitis c virus infection)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about hepatitis C (chronic hepatitis c virus infection)?">
+<strong>hepatitis C (chronic hepatitis c virus infection)</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “Hep C” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “hepatitis C” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -38,7 +38,23 @@ This page brings together the latest health news about “Hep C” and lists the
 </ul>
 </div>
 
-## Related News (9)
+## Related News (11)
+
+### [Minister for health services orders intensified hepatitis C screening](https://news.google.com/rss/articles/CBMikgFBVV95cUxObVlJWDFHWmFkV1VXT0lRdzdYLWRqekxKWE5fX2xRRzJxdWVOaTM4YmF1dE9ta1JKMEZEakxQMGN5cmFEX3R0cUpHYkJxaDBnUDZqREE5QWNkLTZBQ1Y3LVpuVGtjUmVRcndiSFJPZDRpR3JSRXJ5dDNqVnZxNnQ0UUlNbmt6T2o1bEZDLXduQUNOZw?oc=5)
+
+2026-12-15
+
+Source: [ARYnews.tv](https://news.google.com/rss/articles/CBMikgFBVV95cUxObVlJWDFHWmFkV1VXT0lRdzdYLWRqekxKWE5fX2xRRzJxdWVOaTM4YmF1dE9ta1JKMEZEakxQMGN5cmFEX3R0cUpHYkJxaDBnUDZqREE5QWNkLTZBQ1Y3LVpuVGtjUmVRcndiSFJPZDRpR3JSRXJ5dDNqVnZxNnQ0UUlNbmt6T2o1bEZDLXduQUNOZw?oc=5)
+
+---
+
+### [PM’s focal person joins hepatitis C screening drive - | Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVzNtT3c0ekY4bVJ4ZHFFUmdnam5xdnVCSFdGY0tJeWxnMGRuejg1ZE9OcHFnOHQ3VjJKWHFqLTdDRlZsOWtibXlneTNXYWNxQ2JTOEFYc0lxRTlHNnBPNkRQQmhVME4wRnJhRGxOZEdrSGU2OGNKRGpZWS1IVUgtV2RBZ3B3aXVTck1V?oc=5)
+
+2026-12-15
+
+Source: [| Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVzNtT3c0ekY4bVJ4ZHFFUmdnam5xdnVCSFdGY0tJeWxnMGRuejg1ZE9OcHFnOHQ3VjJKWHFqLTdDRlZsOWtibXlneTNXYWNxQ2JTOEFYc0lxRTlHNnBPNkRQQmhVME4wRnJhRGxOZEdrSGU2OGNKRGpZWS1IVUgtV2RBZ3B3aXVTck1V?oc=5)
+
+---
 
 ### [Tackling Mental Health, Hep C, and Fentanyl: Sen Bill Cassidy, MD - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMGltaUw0YzMwTkI1dlY0Z1JLdWxfRTREazYtb0lNZmJBVnYxVVByVFZ3dk5UM3V3Y1JoX2UtNV9oSDBObHg4QXdKTTRMemZuSExvUml3cmt6MHJXSlRWNHdwLS1zQ0VycXRTNVkwUl9LR2xVeWlsTDd2aV9uY3pjR1o4UUlPZ2trX0NlZk41SkI?oc=5)
 
