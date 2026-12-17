@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clopidogrel. 7 predicted indications."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Clopidogrel News
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 </div>
 
 ## Related News (50)
+
+### [Mum dies from brain tumour after migraines mistaken for ear infection - Northampton Chronicle and Echo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGNRSGJGTEZ0Y1R0VWI1VGZ4YWhBZ2huV2hJb0tYWm55ZWlsODdVU1dRaURkMDREbndBa0lwNTgxMHFBUV9kOGR2R2lfbGxqaV96cEFvZXdhM2l6cHNKcml5djIyZEhnNEtLQkxGQ0hlZmtBR3RteVRCT2pjQ3RMbndTdjA0MXVQbEIyV19JV2FkTkJka01xeEJmb3d2Sy03Y0NMSl9GekdfTHlna2FkMy1Xa2VrbzZ4TEt3NU1KZHZMdHRXS1FrYXF0bUdQRXFYRGxXT3N6bWM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Northampton Chronicle and Echo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGNRSGJGTEZ0Y1R0VWI1VGZ4YWhBZ2huV2hJb0tYWm55ZWlsODdVU1dRaURkMDREbndBa0lwNTgxMHFBUV9kOGR2R2lfbGxqaV96cEFvZXdhM2l6cHNKcml5djIyZEhnNEtLQkxGQ0hlZmtBR3RteVRCT2pjQ3RMbndTdjA0MXVQbEIyV19JV2FkTkJka01xeEJmb3d2Sy03Y0NMSl9GekdfTHlna2FkMy1Xa2VrbzZ4TEt3NU1KZHZMdHRXS1FrYXF0bUdQRXFYRGxXT3N6bWM?oc=5)
+
+---
 
 ### [Productivity Loss Tied to Poor QOL in Inflammatory Arthritis](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTU5jZWthNVJZTUw1UjZfcXNxS2ZyaklXZmYtd0QzUzVqSTdkWDlJeXUySllCV1p3UEN6dWQzUG5JbkxZRC1SRnRna0RpcGJXNGp0dmlFQ3owZElscnVlVS1MVktPbURLWmVWZV83dHhoZm5oeDlxVHIweDcyY3JlNjMwelEyWkVwSVQtX2kzcl9NX1dPd25qQnA0R0lDODlRQkdhcktBc0pNNFJsN1hPd2xDcw?oc=5)
 
@@ -78,6 +88,16 @@ Source: [Everyday Health](https://news.google.com/rss/articles/CBMirgFBVV95cUxPc
 <span class="news-basis">Link: “degenerative joint disease” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [San Bernardino Sun](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUm5ucWNPSmNRZjluaFZKYi15YmRBNHh5b2p6R2JXVW5HbEdzQjlUeF96UTlZUXduSFdFRVBrYm5IYmlZUVRIWXdHbXR5RkVTUFdLdXlwOUhkSWZicjZFSWEyd29vaUtwOGYwVmZyRHdJczdFd0NQQmt2NWVKd2ltTzAzeVlKWks0ajk3WEM4d3FlTU9mNGd6QnV6MWVXMENPb0ZqNTNKMVM?oc=5)
+
+---
+
+### [Senior living: Staying mobile with degenerative joint disease as you age - Daily Breeze](https://news.google.com/rss/articles/CBMisAFBVV95cUxOYzE4MG02aUN4RERsY1FxaTg3TUNaMW9xeWlEcS1UdTNFX3RMOUV6X3pLRk9PVnNiM1JKQjBKRU9ENzdFcUNiMkc1YVlaTjlqM01HeXM4dzNHRHRvcVo1UGl5RjkyTlRmX1ZRSHRqdjNRTWhGTDVaRGktb0lEUkFrZGdVaTdzcnN1a0t1bkR4UWxOT2l2Qmhkb3hrUkJvbnZLcHlkSkgwTTV6NnQwOWJEQQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">degenerative joint disease</span>
+
+<span class="news-basis">Link: “degenerative joint disease” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Daily Breeze](https://news.google.com/rss/articles/CBMisAFBVV95cUxOYzE4MG02aUN4RERsY1FxaTg3TUNaMW9xeWlEcS1UdTNFX3RMOUV6X3pLRk9PVnNiM1JKQjBKRU9ENzdFcUNiMkc1YVlaTjlqM01HeXM4dzNHRHRvcVo1UGl5RjkyTlRmX1ZRSHRqdjNRTWhGTDVaRGktb0lEUkFrZGdVaTdzcnN1a0t1bkR4UWxOT2l2Qmhkb3hrUkJvbnZLcHlkSkgwTTV6NnQwOWJEQQ?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [Contemporary OB/GYN](https://news.google.com/rss/articles/CBMiigFBVV95c
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Press Trust of India](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWE9mYks2d0ozU1N5QzZXN25iU3BIMnZvUThzYnlhNzdBYzJVdDVzT1h5dGNwV3IwODgzN2RzTnFqSjNWWDRfakdIX0puWlMzT0lTa0M0bTRERXNRbnpCTHNvRVlhN1ZSay02QWpvVEpNT19oVnZYS09USjJJLVBfMnBNNEQtS3F2UHBVNnRqV0s1UlkyM1VNNHR2cmdSMVRxZDJXbUo3MHBjX1dSei1HY1h6LVN4OVFsYnFxVUNlUThxalM0OS1FYTRWQjRLM3B1Q3pjMTBXMkhDZHpLY3c?oc=5)
-
----
-
-### [Ipsen touts Dysport potential in migraine - The Pharma Letter](https://news.google.com/rss/articles/CBMijgFBVV95cUxPaUxXdkxacEZ0aHNsWUZEZDF2U0M4SVI5VC11aWhDMW04S0FxYmZPWEo3Q0RhcVExSEhNSGZGdEFhXzNQc1V0eThWTjFqa3hFejNuQWpTYzRCcVN3UGNuQXJyUmRhX3VXdTlISzJKQ3dEY3Z1dVR5Slo0XzBJTDJ2U29lVzBMSFdJQVZoNnB3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMijgFBVV95cUxPaUxXdkxacEZ0aHNsWUZEZDF2U0M4SVI5VC11aWhDMW04S0FxYmZPWEo3Q0RhcVExSEhNSGZGdEFhXzNQc1V0eThWTjFqa3hFejNuQWpTYzRCcVN3UGNuQXJyUmRhX3VXdTlISzJKQ3dEY3Z1dVR5Slo0XzBJTDJ2U29lVzBMSFdJQVZoNnB3?oc=5)
-
----
-
-### [The inspiring teenager helping young arthritis patients through a tough winter](https://news.google.com/rss/articles/CBMisgFBVV95cUxOb09wSUxXQzhZeUpVVkFNbnloSkZhV3hXcWR2S1d3NVo0S294djlQNFg3TXlEVzZhMGJBQkh3azFGUjJJRnFQS0haMTd4Znd2UTM4T3BacUx2LUZUbC1kOGV4TnVTSzB0WlRxUEVhb2R5bldkTDE0UjZVV1BGb3VRQklwUEQtYXlQMWQxV2dlTlVCVGJ5bGVpdXlmeEZDNTRiakdZV3ZCMDQzU3ZrbElwVFJ3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [InYourArea](https://news.google.com/rss/articles/CBMisgFBVV95cUxOb09wSUxXQzhZeUpVVkFNbnloSkZhV3hXcWR2S1d3NVo0S294djlQNFg3TXlEVzZhMGJBQkh3azFGUjJJRnFQS0haMTd4Znd2UTM4T3BacUx2LUZUbC1kOGV4TnVTSzB0WlRxUEVhb2R5bldkTDE0UjZVV1BGb3VRQklwUEQtYXlQMWQxV2dlTlVCVGJ5bGVpdXlmeEZDNTRiakdZV3ZCMDQzU3ZrbElwVFJ3?oc=5)
 
 ---
 

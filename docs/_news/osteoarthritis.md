@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about arthritis (osteoarthritis). 50 articles, 4 related drugs."
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # arthritis (osteoarthritis) News
@@ -64,6 +64,14 @@ Source: [Everyday Health](https://news.google.com/rss/articles/CBMirgFBVV95cUxPc
 2026-12-14
 
 Source: [San Bernardino Sun](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUm5ucWNPSmNRZjluaFZKYi15YmRBNHh5b2p6R2JXVW5HbEdzQjlUeF96UTlZUXduSFdFRVBrYm5IYmlZUVRIWXdHbXR5RkVTUFdLdXlwOUhkSWZicjZFSWEyd29vaUtwOGYwVmZyRHdJczdFd0NQQmt2NWVKd2ltTzAzeVlKWks0ajk3WEM4d3FlTU9mNGd6QnV6MWVXMENPb0ZqNTNKMVM?oc=5)
+
+---
+
+### [Senior living: Staying mobile with degenerative joint disease as you age - Daily Breeze](https://news.google.com/rss/articles/CBMisAFBVV95cUxOYzE4MG02aUN4RERsY1FxaTg3TUNaMW9xeWlEcS1UdTNFX3RMOUV6X3pLRk9PVnNiM1JKQjBKRU9ENzdFcUNiMkc1YVlaTjlqM01HeXM4dzNHRHRvcVo1UGl5RjkyTlRmX1ZRSHRqdjNRTWhGTDVaRGktb0lEUkFrZGdVaTdzcnN1a0t1bkR4UWxOT2l2Qmhkb3hrUkJvbnZLcHlkSkgwTTV6NnQwOWJEQQ?oc=5)
+
+2026-12-14
+
+Source: [Daily Breeze](https://news.google.com/rss/articles/CBMisAFBVV95cUxOYzE4MG02aUN4RERsY1FxaTg3TUNaMW9xeWlEcS1UdTNFX3RMOUV6X3pLRk9PVnNiM1JKQjBKRU9ENzdFcUNiMkc1YVlaTjlqM01HeXM4dzNHRHRvcVo1UGl5RjkyTlRmX1ZRSHRqdjNRTWhGTDVaRGktb0lEUkFrZGdVaTdzcnN1a0t1bkR4UWxOT2l2Qmhkb3hrUkJvbnZLcHlkSkgwTTV6NnQwOWJEQQ?oc=5)
 
 ---
 
@@ -424,14 +432,6 @@ Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9xbkl
 2026-12-05
 
 Source: [SSBCrack](https://news.google.com/rss/articles/CBMitAFBVV95cUxOeWpxZElZSVZTbk9XZTlhaGdjTEdZeGc5TjFjUUcxUjJhRHhyaG0ya0pCSjV3Q2NWamVaMC1kaEk3ajZZTU9ycDNEVTItWk9Gc254ZEtia1pqVmVVSEw5VDl0NXVGY0IzSjFSSjV6cEVKSDZncUE0OHhhMFdTd3hCbFJfY3djWVdGVGpRODM3TDVFbjRDdFpvVWlkY2s2ZUZCT2wxYjAwSmJJUklhbEpmOEtZUXU?oc=5)
-
----
-
-### [Ohio State Wexner Debuts New Thumb Arthritis Implant](https://news.google.com/rss/articles/CBMipwFBVV95cUxQbGpuU0pLUFphY2pCazNlekVEQTdteWk0cUJEaHJkUUF5YkNKUFJCSDlRZmMtM0V3UjFUMGNmV0ZSVnBXNzdETEs0am1WY0pVaVI2MlRWdVVPOHJKcTJ4dDJDX1JGZk1jakNzcFBJbndvTUlVS2VZeU5FemJfeVpvWlMwb2pmWGcweE5hM1d3SmJ2alhiZUNhbUFYMktaemJPYzZaeEo5TQ?oc=5)
-
-2026-12-05
-
-Source: [Hoodline](https://news.google.com/rss/articles/CBMipwFBVV95cUxQbGpuU0pLUFphY2pCazNlekVEQTdteWk0cUJEaHJkUUF5YkNKUFJCSDlRZmMtM0V3UjFUMGNmV0ZSVnBXNzdETEs0am1WY0pVaVI2MlRWdVVPOHJKcTJ4dDJDX1JGZk1jakNzcFBJbndvTUlVS2VZeU5FemJfeVpvWlMwb2pmWGcweE5hM1d3SmJ2alhiZUNhbUFYMktaemJPYzZaeEo5TQ?oc=5)
 
 ---
 

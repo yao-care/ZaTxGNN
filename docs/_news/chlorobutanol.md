@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chlorobutanol. 9 predicted indications."
 permalink: /news/chlorobutanol/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Chlorobutanol News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Chlorobutanol with the lates
 </div>
 
 ## Related News (50)
+
+### [Mum dies from brain tumour after migraines mistaken for ear infection - Northampton Chronicle and Echo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGNRSGJGTEZ0Y1R0VWI1VGZ4YWhBZ2huV2hJb0tYWm55ZWlsODdVU1dRaURkMDREbndBa0lwNTgxMHFBUV9kOGR2R2lfbGxqaV96cEFvZXdhM2l6cHNKcml5djIyZEhnNEtLQkxGQ0hlZmtBR3RteVRCT2pjQ3RMbndTdjA0MXVQbEIyV19JV2FkTkJka01xeEJmb3d2Sy03Y0NMSl9GekdfTHlna2FkMy1Xa2VrbzZ4TEt3NU1KZHZMdHRXS1FrYXF0bUdQRXFYRGxXT3N6bWM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Northampton Chronicle and Echo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGNRSGJGTEZ0Y1R0VWI1VGZ4YWhBZ2huV2hJb0tYWm55ZWlsODdVU1dRaURkMDREbndBa0lwNTgxMHFBUV9kOGR2R2lfbGxqaV96cEFvZXdhM2l6cHNKcml5djIyZEhnNEtLQkxGQ0hlZmtBR3RteVRCT2pjQ3RMbndTdjA0MXVQbEIyV19JV2FkTkJka01xeEJmb3d2Sy03Y0NMSl9GekdfTHlna2FkMy1Xa2VrbzZ4TEt3NU1KZHZMdHRXS1FrYXF0bUdQRXFYRGxXT3N6bWM?oc=5)
+
+---
 
 ### [More Americans being diagnosed with ADHD in adulthood - CBS News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPR3k1bzBxYWdKeEVLZW5vV01tcWd2cGhIZ3VNRFNlVlFSTFp2T0FEQWgtcE9sVUxabFVKZ2Z1TWFfVC1WNUxGbEtYZkdVMU9aYno2c0dULWhUbENHUWwzOHpZQ3VyV3dLVWtkcU5XSUVsSzVlZzdvOGhfZE1VaVJTNEM5d0djZHExWnl1azI5UjdGeG96MFhR?oc=5)
 
@@ -532,16 +542,6 @@ Source: [MDLinx](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUEJxVFhsR3
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [PharmExec.com](https://news.google.com/rss/articles/CBMiekFVX3lxTFBnbWhfM2lOTTR5Ylc3OUtRV2x3VkxFaGdCTEZDaDJWZWxjTXV6YXVFV3MxaUVqb0JtbFd1UHA1VTFjTjlWNHN5WGlQZ01TVjhCZElMcGxEMVBhUlltT2V1d3g1eHdPQ25fTEdMSnpjR21KUS1lMnNHc2F3?oc=5)
-
----
-
-### [Thesis provides new insights into the role of ADHD and ADHD medications in type 2 diabetes - The National Tribune](https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ29yTHZSZnFLTjBweUo0RTNnb3BQME5VN3pKZnh4TThiRUJ1TWdHOGw5VFFDbjlrNGxmZXNlQ21PM0NXNDh3SUZxbDhhMklMLV9MUHpPaXVXLVptSFdzQmswT2N3Q0trNXBhSk1PVENUUnI4Z29adUFVSFJNbzg4bS1zT1RkT0hvN3ljOXZHMnNlclphYnY1OFhSTlk0UDdzekhqSGI4djBuV1JoQnM0d0NsUkJ1dXVDcWlWX3hkZVNZQ3BF?oc=5)
-
-2026-12-07 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [The National Tribune](https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ29yTHZSZnFLTjBweUo0RTNnb3BQME5VN3pKZnh4TThiRUJ1TWdHOGw5VFFDbjlrNGxmZXNlQ21PM0NXNDh3SUZxbDhhMklMLV9MUHpPaXVXLVptSFdzQmswT2N3Q0trNXBhSk1PVENUUnI4Z29adUFVSFJNbzg4bS1zT1RkT0hvN3ljOXZHMnNlclphYnY1OFhSTlk0UDdzekhqSGI4djBuV1JoQnM0d0NsUkJ1dXVDcWlWX3hkZVNZQ3BF?oc=5)
 
 ---
 

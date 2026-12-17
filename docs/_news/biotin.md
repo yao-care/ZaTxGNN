@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Biotin. 2 predicted indications."
 permalink: /news/biotin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Biotin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Biotin?">
-<strong>Biotin</strong> currently has <strong>8 news articles</strong>, with 2 predicted indications.
+<strong>Biotin</strong> currently has <strong>10 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page combines the AI-predicted indications for Biotin with the latest healt
 <p><a href="{{ '/drugs/biotin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (10)
 
 ### [Cardiologist says 'never ignore' key symptoms as 'it's not indigestion' - The Mirror](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGpDaXBWUDBnX0VtNWJjRlhaVzNBeWFUampleVpSYVJaRHFuVGVDRTYtYWQ1dXo2dldVZ0ZLVEhnSmkwZDA4LThwaHFUQzdBRS02bTF4OUYxdVhESldfUnhIdkxnOF9ieEhlYW9pSUM2Ny1IRXd2dEV5dzdzMXJ1UjJ4MHEwY2JO0gGOAUFVX3lxTE1jTUotOFlFdlRaLU1oRlNQTUtmSWVJUzZVcXE4RENjbnRIY19pcUE2V3d0ZF9ydjhnc0V1SjBMREpjbThYZ3lPYmt6MTFFcnVnckcyZTRoSmNUX2J1ZEw0ZE80cVlncUc2YmVtajFyN0JxVzYyTHdfbXFtWXZITDNOQlk2eHdNWXFub3FTeWc?oc=5)
 
@@ -53,6 +53,16 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGpDaX
 <span class="news-basis">Link: “indigestion” → predicted indication “dyspepsia” (L5)</span>
 
 Source: [Belfast Live](https://news.google.com/rss/articles/CBMijwFBVV95cUxPOW5qSW1jeDNXR1Q2RFlTTE43eWkyRDJDWmhBbjRNS2VxRnZWcm8zYkxvWkRtR0pJRGRkZmxOQklqWWhoa0RFWEpLMTl5ckFCUVlsSmhIWTByQW1DT0xHWWM2WEdpRWRmUDB5dlBHWTk2cTBQZlUzdTRrSnc4ZTlZTTlLZlo3M3dqa2tTU1hXUQ?oc=5)
+
+---
+
+### [Analysis of Functional Dyspepsia Drug Market Size Forecasts Growth to $12.24 Billion by 2030](https://news.google.com/rss/articles/CBMimwFBVV95cUxPSV9OYVZuUHFpaG9CLUlwS0h4azJrYVpDakN2MDY3MVpna3hTUHkzbFpsWnRKa0JSRDR2MTFOZHV0NmhlbHNNeW1wYUxzVi1ZZGFWSWdnVG1kUTQ5bHY2T2wwZDlSZS1qTFRFbFM3QmNsSkIxcE1fOGx4d2xNSEQ5YlozSUV3aDVicWM2M0ZzTTh1RW5tQlNtUklISQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">dyspepsia</span>
+
+<span class="news-basis">Link: “dyspepsia” → predicted indication “dyspepsia” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxPSV9OYVZuUHFpaG9CLUlwS0h4azJrYVpDakN2MDY3MVpna3hTUHkzbFpsWnRKa0JSRDR2MTFOZHV0NmhlbHNNeW1wYUxzVi1ZZGFWSWdnVG1kUTQ5bHY2T2wwZDlSZS1qTFRFbFM3QmNsSkIxcE1fOGx4d2xNSEQ5YlozSUV3aDVicWM2M0ZzTTh1RW5tQlNtUklISQ?oc=5)
 
 ---
 
@@ -83,6 +93,16 @@ Source: [investingLive](https://news.google.com/rss/articles/CBMiugFBVV95cUxPeHV
 <span class="news-basis">Link: “biotin” → the news mentions this drug</span>
 
 Source: [InStyle](https://news.google.com/rss/articles/CBMigwFBVV95cUxNeWpqUktOYXJLQmxIREwydU1EdmpXRmwtMjBiVDJ1WjBFOTFGNEhkQVV2emoyS3hMMHQxR2tQYUt0eHhVWjlTSmt0UUQ1TDVPWEo5TTNlSWJCdUlBS3VDZ0E0aGhsMGM5YlBZaWlNbjVLWHpUYzNidm5sMDlIWHYzVUhRaw?oc=5)
+
+---
+
+### [Postmeal Stomach Signals Differ Across Scales in Dyspepsia Study](https://news.google.com/rss/articles/CBMikwFBVV95cUxObnVtX2dxRzlIRy1LS01yT2gzNWdvWGlWTGlaTXZLcERwQUo5RFhJd2tKX0lJa3BEVGtQUHRVYVJUU0d2QVlyZ3p5SVdxRnNiSXRMMXJINW9LS0JENjZnbF9LaEJVY1h3eWVJdlZlWkc5U0pneDVZZXM0WWVXUXlxeVhqVmNmeWlUN0laTmxXWkxUYTQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">dyspepsia</span>
+
+<span class="news-basis">Link: “dyspepsia” → predicted indication “dyspepsia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxObnVtX2dxRzlIRy1LS01yT2gzNWdvWGlWTGlaTXZLcERwQUo5RFhJd2tKX0lJa3BEVGtQUHRVYVJUU0d2QVlyZ3p5SVdxRnNiSXRMMXJINW9LS0JENjZnbF9LaEJVY1h3eWVJdlZlWkc5U0pneDVZZXM0WWVXUXlxeVhqVmNmeWlUN0laTmxXWkxUYTQ?oc=5)
 
 ---
 

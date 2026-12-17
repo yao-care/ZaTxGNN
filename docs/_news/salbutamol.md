@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salbutamol. 8 predicted indications."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Salbutamol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Salbutamol?">
-<strong>Salbutamol</strong> currently has <strong>23 news articles</strong>, with 8 predicted indications.
+<strong>Salbutamol</strong> currently has <strong>24 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [NHS lists 3 symptoms that tell you difference between common cold and flu - Wales Online](https://news.google.com/rss/articles/CBMiggFBVV95cUxOeFNlVjRnNjFvWHVvTGRxYXNaVkR6bmlOZGFDSXJlZ3U4b3loTGhIWWU5dkJLdDRab1Bzdk1mXzhydF95VlJRSmdBNmlWd1E2LUQyYXh1ZjBRbEVVTm11SE4xRklYNTctc2xZaTVXbm0zLUV5Z0RNTXFzYnRsZUtTM0RB0gGHAUFVX3lxTFA5aXhOZHVTcU9JbUZ6cExLQm5JbXVuZDl4T3gyZVhvODJXZm9YYU5QcjVzaGY2M1N6a09jMF9UUHFubjZmS2hCV0R0SkdIZmdJRlFUVHlnbkxSN3J1bnlzbk5MbVlxQldJZDNSbHM0V1RQRWVWRUVwNTRhc3RXajhSakJEUk0xaw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [Wales Online](https://news.google.com/rss/articles/CBMiggFBVV95cUxOeFNlVjRnNjFvWHVvTGRxYXNaVkR6bmlOZGFDSXJlZ3U4b3loTGhIWWU5dkJLdDRab1Bzdk1mXzhydF95VlJRSmdBNmlWd1E2LUQyYXh1ZjBRbEVVTm11SE4xRklYNTctc2xZaTVXbm0zLUV5Z0RNTXFzYnRsZUtTM0RB0gGHAUFVX3lxTFA5aXhOZHVTcU9JbUZ6cExLQm5JbXVuZDl4T3gyZVhvODJXZm9YYU5QcjVzaGY2M1N6a09jMF9UUHFubjZmS2hCV0R0SkdIZmdJRlFUVHlnbkxSN3J1bnlzbk5MbVlxQldJZDNSbHM0V1RQRWVWRUVwNTRhc3RXajhSakJEUk0xaw?oc=5) · [Cheshire Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxNNXhzaEZhNjFGR2FIYlJxdmVqUGxIVnc5Z3B5SDl6Z3pIZlc3a0ZtdE9MMmdQU25YSHEtSi1GWE15MlhZc2dfZkw3N0NoaUtSNU9wLVlQSUtHWVlIcGJxNXMwNnlEOGJnNWRQWktxRmY4RjBtY3VDbkI3blNuM3NSM2NNRjR3MzVLY1ZRR0VSak9xZ3lM?oc=5) · [Surrey Live](https://news.google.com/rss/articles/CBMif0FVX3lxTE15N204WVltb04yOGdIN09uX2o3NkdwRUlVN0ppZkp4YTFyRkJxMHJ4aS1KS2UzN1BaUFNCbHVUWklpa29oeXBvaDZwYW9vaVBnNDhiLWVwWldXb0tsdmZZbEJBMTRXLWtFcWRodUo4N1RzcllNd0dQUUx6WFh5c3M?oc=5)
+
+---
 
 ### [Top 10 Allergy Videos of 2026: HAE, Anaphylaxis, Urticaria](https://news.google.com/rss/articles/CBMidEFVX3lxTE1tRWpQR3JkaktrRGFEWTREQ3VJU0t5SU53WHkyRFhQMWMxSUg5R091OUdYaU9yU2d5MFJocG5UZUdNcVVmNmtSYkFhZDJnRFdyWlBOOTc0dnFqT2VjWnRBYTYxOExlVkNnMFBndEpNdmFaanNV?oc=5)
 

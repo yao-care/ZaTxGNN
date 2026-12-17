@@ -3,9 +3,9 @@ layout: default
 title: "common cold News"
 parent: Health News
 nav_exclude: true
-description: "Health news about common cold. 4 articles, 2 related drugs."
+description: "Health news about common cold. 5 articles, 2 related drugs."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # common cold News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about common cold?">
-<strong>common cold</strong> currently has <strong>4 news articles</strong> and 2 related drugs.
+<strong>common cold</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “common cold” and lis
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [NHS lists 3 symptoms that tell you difference between common cold and flu - Wales Online](https://news.google.com/rss/articles/CBMiggFBVV95cUxOeFNlVjRnNjFvWHVvTGRxYXNaVkR6bmlOZGFDSXJlZ3U4b3loTGhIWWU5dkJLdDRab1Bzdk1mXzhydF95VlJRSmdBNmlWd1E2LUQyYXh1ZjBRbEVVTm11SE4xRklYNTctc2xZaTVXbm0zLUV5Z0RNTXFzYnRsZUtTM0RB0gGHAUFVX3lxTFA5aXhOZHVTcU9JbUZ6cExLQm5JbXVuZDl4T3gyZVhvODJXZm9YYU5QcjVzaGY2M1N6a09jMF9UUHFubjZmS2hCV0R0SkdIZmdJRlFUVHlnbkxSN3J1bnlzbk5MbVlxQldJZDNSbHM0V1RQRWVWRUVwNTRhc3RXajhSakJEUk0xaw?oc=5)
+
+2026-12-17
+
+Source: [Wales Online](https://news.google.com/rss/articles/CBMiggFBVV95cUxOeFNlVjRnNjFvWHVvTGRxYXNaVkR6bmlOZGFDSXJlZ3U4b3loTGhIWWU5dkJLdDRab1Bzdk1mXzhydF95VlJRSmdBNmlWd1E2LUQyYXh1ZjBRbEVVTm11SE4xRklYNTctc2xZaTVXbm0zLUV5Z0RNTXFzYnRsZUtTM0RB0gGHAUFVX3lxTFA5aXhOZHVTcU9JbUZ6cExLQm5JbXVuZDl4T3gyZVhvODJXZm9YYU5QcjVzaGY2M1N6a09jMF9UUHFubjZmS2hCV0R0SkdIZmdJRlFUVHlnbkxSN3J1bnlzbk5MbVlxQldJZDNSbHM0V1RQRWVWRUVwNTRhc3RXajhSakJEUk0xaw?oc=5) · [Cheshire Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxNNXhzaEZhNjFGR2FIYlJxdmVqUGxIVnc5Z3B5SDl6Z3pIZlc3a0ZtdE9MMmdQU25YSHEtSi1GWE15MlhZc2dfZkw3N0NoaUtSNU9wLVlQSUtHWVlIcGJxNXMwNnlEOGJnNWRQWktxRmY4RjBtY3VDbkI3blNuM3NSM2NNRjR3MzVLY1ZRR0VSak9xZ3lM?oc=5) · [Surrey Live](https://news.google.com/rss/articles/CBMif0FVX3lxTE15N204WVltb04yOGdIN09uX2o3NkdwRUlVN0ppZkp4YTFyRkJxMHJ4aS1KS2UzN1BaUFNCbHVUWklpa29oeXBvaDZwYW9vaVBnNDhiLWVwWldXb0tsdmZZbEJBMTRXLWtFcWRodUo4N1RzcllNd0dQUUx6WFh5c3M?oc=5)
+
+---
 
 ### [How you can tell the difference between 'Perijove' Covid and common cold or flu as cases surge](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZHhOeFBfR2xuQm9kc3RMdmtPdmpiUzh0a0ZrY3AyMzB1dV9nN3NXUVZnT08tOV96emRNYVUtTGRWNE4xV1RBUGx1OUhrc1ZPTWh6UnhmZ2trZHY1S0Y0S0Q0N2RtVFlsaV9yX1U2RmtRVndXXzNENVZ6eDlTUFI5b1J5V21qSjRnMTQ3UlpJbEFPQQ?oc=5)
 

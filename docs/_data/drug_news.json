@@ -193,12 +193,12 @@
     {
       "url": "/news/apixaban/",
       "title": "Apixaban News",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/migraine-disorder/",
-      "title": "migraine (migraine disorder) News",
-      "count": 28
+      "title": "migraines (migraine disorder) News",
+      "count": 29
     }
   ],
   "/drugs/aripiprazole/": [
@@ -290,12 +290,12 @@
     {
       "url": "/news/atropine/",
       "title": "Atropine News",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/migraine-disorder/",
-      "title": "migraine (migraine disorder) News",
-      "count": 28
+      "title": "migraines (migraine disorder) News",
+      "count": 29
     }
   ],
   "/drugs/azathioprine/": [
@@ -394,12 +394,12 @@
     {
       "url": "/news/biotin/",
       "title": "Biotin News",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/dyspepsia/",
       "title": "indigestion (dyspepsia) News",
-      "count": 6
+      "count": 8
     }
   ],
   "/drugs/bisoprolol/": [
@@ -534,8 +534,8 @@
     },
     {
       "url": "/news/migraine-disorder/",
-      "title": "migraine (migraine disorder) News",
-      "count": 28
+      "title": "migraines (migraine disorder) News",
+      "count": 29
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -679,8 +679,8 @@
     },
     {
       "url": "/news/migraine-disorder/",
-      "title": "migraine (migraine disorder) News",
-      "count": 28
+      "title": "migraines (migraine disorder) News",
+      "count": 29
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -858,8 +858,8 @@
     },
     {
       "url": "/news/migraine-disorder/",
-      "title": "migraine (migraine disorder) News",
-      "count": 28
+      "title": "migraines (migraine disorder) News",
+      "count": 29
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -966,17 +966,17 @@
     {
       "url": "/news/cysteine/",
       "title": "Cysteine News",
-      "count": 9
+      "count": 12
+    },
+    {
+      "url": "/news/dry-eye-syndrome/",
+      "title": "dry eyes (dry eye syndrome) News",
+      "count": 7
     },
     {
       "url": "/news/pharyngitis/",
       "title": "sore throat (pharyngitis) News",
       "count": 5
-    },
-    {
-      "url": "/news/dry-eye-syndrome/",
-      "title": "dry eye (dry eye syndrome) News",
-      "count": 4
     }
   ],
   "/drugs/darunavir/": [
@@ -1000,12 +1000,12 @@
     {
       "url": "/news/desogestrel/",
       "title": "Desogestrel News",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/primary-ovarian-failure/",
       "title": "early menopause (primary ovarian failure) News",
-      "count": 9
+      "count": 11
     }
   ],
   "/drugs/desvenlafaxine/": [
@@ -1029,12 +1029,12 @@
     {
       "url": "/news/dexmedetomidine/",
       "title": "Dexmedetomidine News",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/migraine-disorder/",
-      "title": "migraine (migraine disorder) News",
-      "count": 28
+      "title": "migraines (migraine disorder) News",
+      "count": 29
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
@@ -1104,12 +1104,12 @@
     {
       "url": "/news/dienogest/",
       "title": "Dienogest News",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/primary-ovarian-failure/",
       "title": "early menopause (primary ovarian failure) News",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/blepharophimosis-epicanthus-inversus-ptosis/",
@@ -1325,12 +1325,12 @@
     {
       "url": "/news/empagliflozin/",
       "title": "Empagliflozin News",
-      "count": 44
+      "count": 46
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetes (diabetes mellitus) News",
-      "count": 44
+      "title": "diabetic (diabetes mellitus) News",
+      "count": 46
     }
   ],
   "/drugs/emtricitabine/": [
@@ -1410,12 +1410,12 @@
     {
       "url": "/news/etoricoxib/",
       "title": "Etoricoxib News",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/migraine-disorder/",
-      "title": "migraine (migraine disorder) News",
-      "count": 28
+      "title": "migraines (migraine disorder) News",
+      "count": 29
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1602,12 +1602,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "Glimepiride News",
-      "count": 44
+      "count": 46
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetes (diabetes mellitus) News",
-      "count": 44
+      "title": "diabetic (diabetes mellitus) News",
+      "count": 46
     }
   ],
   "/drugs/griseofulvin/": [
@@ -1956,12 +1956,12 @@
     {
       "url": "/news/metformin/",
       "title": "Metformin News",
-      "count": 45
+      "count": 47
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetes (diabetes mellitus) News",
-      "count": 44
+      "title": "diabetic (diabetes mellitus) News",
+      "count": 46
     }
   ],
   "/drugs/metoprolol/": [
@@ -2052,8 +2052,8 @@
     },
     {
       "url": "/news/migraine-disorder/",
-      "title": "migraine (migraine disorder) News",
-      "count": 28
+      "title": "migraines (migraine disorder) News",
+      "count": 29
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -2131,7 +2131,7 @@
     {
       "url": "/news/nitrofurantoin/",
       "title": "Nitrofurantoin News",
-      "count": 35
+      "count": 36
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2141,7 +2141,7 @@
     {
       "url": "/news/diabetic-nephropathy/",
       "title": "diabetic kidney disease (diabetic nephropathy) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/gout/",
@@ -2281,12 +2281,12 @@
     {
       "url": "/news/phenol/",
       "title": "Phenol News",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/dry-eye-syndrome/",
-      "title": "dry eye (dry eye syndrome) News",
-      "count": 4
+      "title": "dry eyes (dry eye syndrome) News",
+      "count": 7
     }
   ],
   "/drugs/phenoxymethylpenicillin/": [
@@ -2635,7 +2635,7 @@
     {
       "url": "/news/sacubitril/",
       "title": "Sacubitril News",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2645,14 +2645,14 @@
     {
       "url": "/news/diabetic-nephropathy/",
       "title": "diabetic kidney disease (diabetic nephropathy) News",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/salbutamol/": [
     {
       "url": "/news/salbutamol/",
       "title": "Salbutamol News",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/anaphylaxis/",
@@ -2660,14 +2660,14 @@
       "count": 13
     },
     {
-      "url": "/news/pharyngitis/",
-      "title": "sore throat (pharyngitis) News",
+      "url": "/news/common-cold/",
+      "title": "common cold News",
       "count": 5
     },
     {
-      "url": "/news/common-cold/",
-      "title": "common cold News",
-      "count": 4
+      "url": "/news/pharyngitis/",
+      "title": "sore throat (pharyngitis) News",
+      "count": 5
     },
     {
       "url": "/news/anorectal-stricture/",
@@ -3129,12 +3129,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Vildagliptin News",
-      "count": 44
+      "count": 46
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetes (diabetes mellitus) News",
-      "count": 44
+      "title": "diabetic (diabetes mellitus) News",
+      "count": 46
     }
   ],
   "/drugs/warfarin/": [
