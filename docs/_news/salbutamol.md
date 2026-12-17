@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Salbutamol?">
-<strong>Salbutamol</strong> currently has <strong>30 news articles</strong>, with 8 predicted indications.
+<strong>Salbutamol</strong> currently has <strong>32 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (32)
+
+### [‘Chemotherapy not for common cold’: Alld HC quashes Badaun man’s detention - The Times of India](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNd0pBMUtuLUNnUkZVWS1pdjA1Q0RFUjBsQklkbnp2amVuMDR5RmNVdDlSNTJWR3loR0ZTQm5KNE9aUDRTOUJxc2drdFBoU3VnT29LaE5ZMVlSNUVaTE9iRTJINDRTbTlFSE9TU2tLVGJWOGhFWHFObTZYcHRrd2VINGMybzVCck5tMGFCem8xRW1tVnZiOEd1Vmt0WWJDblJNbGtxaXdHZFg1b0tmNGtKOVRvM2pIaU4ySVRvZm9QekwxRzUxcWxBdnRWdTAwTUozQWgzbEhLaFdGTXZrS3ZsX9IB5gFBVV95cUxPOEtLdjV0TTd6eThOYjB5aTdvVFpjRDNmTHFnZ0Y4R3RjcVZQdzZHR3FFTGFPQ05CNnc5T0h5RV9Wb1ZveVhBT2VNOVAwc09JY01USHJJTFl0c2RTaFhKYy16U1dHVGlqMFE4cUltVUJLS3piWFZ4UHpTUXdGYklVbG1vWEYybGdsaW44STRDMGFIWTNnbjJuNHg1TEZXZGJiOVpDWUVzYWYwWldYT21OdndjSTBGeURqcU1POHpzZE9qRklUWlZVLXFzWDlNOUxDT3MtZ2hmYnBZbTBKenJyWkJ4bEdGQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNd0pBMUtuLUNnUkZVWS1pdjA1Q0RFUjBsQklkbnp2amVuMDR5RmNVdDlSNTJWR3loR0ZTQm5KNE9aUDRTOUJxc2drdFBoU3VnT29LaE5ZMVlSNUVaTE9iRTJINDRTbTlFSE9TU2tLVGJWOGhFWHFObTZYcHRrd2VINGMybzVCck5tMGFCem8xRW1tVnZiOEd1Vmt0WWJDblJNbGtxaXdHZFg1b0tmNGtKOVRvM2pIaU4ySVRvZm9QekwxRzUxcWxBdnRWdTAwTUozQWgzbEhLaFdGTXZrS3ZsX9IB5gFBVV95cUxPOEtLdjV0TTd6eThOYjB5aTdvVFpjRDNmTHFnZ0Y4R3RjcVZQdzZHR3FFTGFPQ05CNnc5T0h5RV9Wb1ZveVhBT2VNOVAwc09JY01USHJJTFl0c2RTaFhKYy16U1dHVGlqMFE4cUltVUJLS3piWFZ4UHpTUXdGYklVbG1vWEYybGdsaW44STRDMGFIWTNnbjJuNHg1TEZXZGJiOVpDWUVzYWYwWldYT21OdndjSTBGeURqcU1POHpzZE9qRklUWlZVLXFzWDlNOUxDT3MtZ2hmYnBZbTBKenJyWkJ4bEdGQQ?oc=5)
+
+---
+
+### ['Chemotherapy Isn't Administered For Common Cold': Allahabad High Court Says NSA Should Be Invoked Only... - Live Law](https://news.google.com/rss/articles/CBMivgFBVV95cUxPdVBxSzY5RGE0ZkpjdjhCT2RVS0xKY0JKNFpwejRqWXV3RnZITFlaNEhqRGN2MG5SeXByaVhaODdfU1ZFYnhYQW0wV21HTXNpUUMzOFlVRWpxNlBoVUg1TGt2aGt4SFZTaUhBOWNZMWpGSF9OYm43cVJjeEhDUDJ0MzgtdW1MZ0N2RWh6UlhJVmtuSHVlNzltX0lEOW9oT1FKQ29aWFlnRGNlRWZlZDFFV2w4dGFxMUd1OXlSVWFB0gHDAUFVX3lxTFBlYm1IWUJieHlWenN2QS1yMWlXcGloWXhUMUpJOTBTejc0WHpfdWFyNDBDbnJ6a2NfR21Ka28zYklXT09VdDhfYUhFZm1CRTlzYkdaWHUtWG9RaHRMRWVqWHVoY1l5eF9yZE9pQnBab3gwVk13aGt1WFR6N0xnVXlmNnNiT2VTODJzTWdWUktqLWdQc1lSckxSZVFYQi01aE15R3p4c3ZWbDFhVENGWm5iYXJNcWdLTlVEbE1zNDBUNTZPZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [Live Law](https://news.google.com/rss/articles/CBMivgFBVV95cUxPdVBxSzY5RGE0ZkpjdjhCT2RVS0xKY0JKNFpwejRqWXV3RnZITFlaNEhqRGN2MG5SeXByaVhaODdfU1ZFYnhYQW0wV21HTXNpUUMzOFlVRWpxNlBoVUg1TGt2aGt4SFZTaUhBOWNZMWpGSF9OYm43cVJjeEhDUDJ0MzgtdW1MZ0N2RWh6UlhJVmtuSHVlNzltX0lEOW9oT1FKQ29aWFlnRGNlRWZlZDFFV2w4dGFxMUd1OXlSVWFB0gHDAUFVX3lxTFBlYm1IWUJieHlWenN2QS1yMWlXcGloWXhUMUpJOTBTejc0WHpfdWFyNDBDbnJ6a2NfR21Ka28zYklXT09VdDhfYUhFZm1CRTlzYkdaWHUtWG9RaHRMRWVqWHVoY1l5eF9yZE9pQnBab3gwVk13aGt1WFR6N0xnVXlmNnNiT2VTODJzTWdWUktqLWdQc1lSckxSZVFYQi01aE15R3p4c3ZWbDFhVENGWm5iYXJNcWdLTlVEbE1zNDBUNTZPZw?oc=5)
+
+---
 
 ### [Mum, 53, told she has six months to live after complaining of sore throat - Manchester Evening News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcWlZTEg0NFN5bS1CWjJzWnF3NC1nM3dKSURYWWpkVkxJZkNLYWNsUWcwN3dXQWdyMjdTaWh6a1duVE93bmdLajNtd1FsbkRhd0NYYXQ2Vjg1bDZETTNoajZhWnczTUk2NEhrUVlhSjVoRHdJOE5qN1RqN3ZSVkFxLTRWa2E4dGY4UmRZ0gGQAUFVX3lxTE5hcGdDV3lDQ1p1MXA1YlVLNEh4MS1PVk9PSW0ybWprMnM1ZlFabmJBQU9BUWd1dXRoZy0yVDBkNXN2cXBBYTd6aWdQc2RQVmpVQ01BME1lVVVmTlB4SVJvNjluOGR5VW1rM0VudjdPSS1YSHc0aXljdW41MDJ4N1dadnBJUDJGNFN5eWpGbzF5Rg?oc=5)
 

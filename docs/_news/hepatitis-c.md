@@ -3,9 +3,9 @@ layout: default
 title: "hepatitis c (hepatitis C) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis c (hepatitis C). 19 articles, 1 related drugs."
+description: "Health news about hepatitis c (hepatitis C). 20 articles, 1 related drugs."
 permalink: /news/hepatitis-c/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # hepatitis c (hepatitis C) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis c (hepatitis C)?">
-<strong>hepatitis c (hepatitis C)</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
+<strong>hepatitis c (hepatitis C)</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “hepatitis c” and lis
 </ul>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [Abbott Launches Next-Generation Alinity Anti-HCV Assay to Enable Early Detection of Hepatitis C Antibodies](https://news.google.com/rss/articles/CBMi3gFBVV95cUxONUxtd2dRMlNSc1pRNGVDM0Y2a2g5OE5OR1REZUFGQ3FZT2JrWFZaM0Ruc2lTa1UwQ0dqT3JKYk9oZDlmQ2JBT1RIYm9LUzRqT3J1OGk5R0FGblNNOUhldFdmTi1DLTM2a3VXNjBaQVF2ejgwQjlxRlNOMG1uUVA1THhsdEd4NzVUdk9vNlhySC00ZnBYS0VQZ2xOcnhZX1V5UmJ0czN1aHRnNDRWLUZFbmM5N1Zac3RrWHRSS2RjOHFVNVBrc0diX1duNzdDRmtqdmNFeFRrRkZ1elhqWWfSAeMBQVVfeXFMUG9nQ3VBWWtYQTVUaE5KazFHdlVuVS1HYWhaSExMN25lbjRMNFpwZEpOSDd4ZmI3NWoxV2RVQm9CYXhJeVpiQmdsMnRPaWhneWc3QWpyaW95aEMwWDQ4V0c2c1o0MG1ZOXlNYk5USnQ3YlU0Zk9kNS1DeGFnVFg5elJ5N3dQXzBOem1VaFVKUlRPMkYzcXR4U2dXdFNWNEVIbkxELTYyRnVpaVpHWDBORkJaM21fWEtvdVEtUVpMRXdSRTRCVkJaNnVYazNtNDFlVi12UW1vSXliV0dQWHljUnBqVjQ?oc=5)
+
+2026-12-17
+
+Source: [TheWire.in](https://news.google.com/rss/articles/CBMi3gFBVV95cUxONUxtd2dRMlNSc1pRNGVDM0Y2a2g5OE5OR1REZUFGQ3FZT2JrWFZaM0Ruc2lTa1UwQ0dqT3JKYk9oZDlmQ2JBT1RIYm9LUzRqT3J1OGk5R0FGblNNOUhldFdmTi1DLTM2a3VXNjBaQVF2ejgwQjlxRlNOMG1uUVA1THhsdEd4NzVUdk9vNlhySC00ZnBYS0VQZ2xOcnhZX1V5UmJ0czN1aHRnNDRWLUZFbmM5N1Zac3RrWHRSS2RjOHFVNVBrc0diX1duNzdDRmtqdmNFeFRrRkZ1elhqWWfSAeMBQVVfeXFMUG9nQ3VBWWtYQTVUaE5KazFHdlVuVS1HYWhaSExMN25lbjRMNFpwZEpOSDd4ZmI3NWoxV2RVQm9CYXhJeVpiQmdsMnRPaWhneWc3QWpyaW95aEMwWDQ4V0c2c1o0MG1ZOXlNYk5USnQ3YlU0Zk9kNS1DeGFnVFg5elJ5N3dQXzBOem1VaFVKUlRPMkYzcXR4U2dXdFNWNEVIbkxELTYyRnVpaVpHWDBORkJaM21fWEtvdVEtUVpMRXdSRTRCVkJaNnVYazNtNDFlVi12UW1vSXliV0dQWHljUnBqVjQ?oc=5)
+
+---
 
 ### [Mothers and Infants Face Gaps in Hepatitis C Screening and Care in San Francisco - Cancer Health](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUVdHUnJ0eXhvSDFRd05MNjlxbURrVnhCX1d4eWk3b09oMXkyUE1PZlJabnE2N3luY1p1WWlOUk45T1p0M19DSXd5M1RoU08xckctMVlsbWN1cGNNTHV5amJ6MGV3TVlFMER6cEd3NHJGYnVqbUdxMHRTNFg5MWR4ZDJUeUc4MUVwUHY2WDF2bHhybUo2UHdPNW1TMzUyUTZFVWd4TXFn?oc=5)
 

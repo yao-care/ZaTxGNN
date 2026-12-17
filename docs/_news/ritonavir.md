@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Ritonavir?">
-<strong>Ritonavir</strong> currently has <strong>39 news articles</strong>, with 3 predicted indications.
+<strong>Ritonavir</strong> currently has <strong>40 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Ritonavir with the latest he
 <p><a href="{{ '/drugs/ritonavir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (40)
+
+### [Abbott Launches Next-Generation Alinity Anti-HCV Assay to Enable Early Detection of Hepatitis C Antibodies](https://news.google.com/rss/articles/CBMi3gFBVV95cUxONUxtd2dRMlNSc1pRNGVDM0Y2a2g5OE5OR1REZUFGQ3FZT2JrWFZaM0Ruc2lTa1UwQ0dqT3JKYk9oZDlmQ2JBT1RIYm9LUzRqT3J1OGk5R0FGblNNOUhldFdmTi1DLTM2a3VXNjBaQVF2ejgwQjlxRlNOMG1uUVA1THhsdEd4NzVUdk9vNlhySC00ZnBYS0VQZ2xOcnhZX1V5UmJ0czN1aHRnNDRWLUZFbmM5N1Zac3RrWHRSS2RjOHFVNVBrc0diX1duNzdDRmtqdmNFeFRrRkZ1elhqWWfSAeMBQVVfeXFMUG9nQ3VBWWtYQTVUaE5KazFHdlVuVS1HYWhaSExMN25lbjRMNFpwZEpOSDd4ZmI3NWoxV2RVQm9CYXhJeVpiQmdsMnRPaWhneWc3QWpyaW95aEMwWDQ4V0c2c1o0MG1ZOXlNYk5USnQ3YlU0Zk9kNS1DeGFnVFg5elJ5N3dQXzBOem1VaFVKUlRPMkYzcXR4U2dXdFNWNEVIbkxELTYyRnVpaVpHWDBORkJaM21fWEtvdVEtUVpMRXdSRTRCVkJaNnVYazNtNDFlVi12UW1vSXliV0dQWHljUnBqVjQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hepatitis c</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
+
+Source: [TheWire.in](https://news.google.com/rss/articles/CBMi3gFBVV95cUxONUxtd2dRMlNSc1pRNGVDM0Y2a2g5OE5OR1REZUFGQ3FZT2JrWFZaM0Ruc2lTa1UwQ0dqT3JKYk9oZDlmQ2JBT1RIYm9LUzRqT3J1OGk5R0FGblNNOUhldFdmTi1DLTM2a3VXNjBaQVF2ejgwQjlxRlNOMG1uUVA1THhsdEd4NzVUdk9vNlhySC00ZnBYS0VQZ2xOcnhZX1V5UmJ0czN1aHRnNDRWLUZFbmM5N1Zac3RrWHRSS2RjOHFVNVBrc0diX1duNzdDRmtqdmNFeFRrRkZ1elhqWWfSAeMBQVVfeXFMUG9nQ3VBWWtYQTVUaE5KazFHdlVuVS1HYWhaSExMN25lbjRMNFpwZEpOSDd4ZmI3NWoxV2RVQm9CYXhJeVpiQmdsMnRPaWhneWc3QWpyaW95aEMwWDQ4V0c2c1o0MG1ZOXlNYk5USnQ3YlU0Zk9kNS1DeGFnVFg5elJ5N3dQXzBOem1VaFVKUlRPMkYzcXR4U2dXdFNWNEVIbkxELTYyRnVpaVpHWDBORkJaM21fWEtvdVEtUVpMRXdSRTRCVkJaNnVYazNtNDFlVi12UW1vSXliV0dQWHljUnBqVjQ?oc=5)
+
+---
 
 ### [People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5)
 

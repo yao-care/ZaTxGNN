@@ -3,7 +3,7 @@ layout: default
 title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 14 articles, 2 related drugs."
+description: "Health news about heart attack (myocardial infarction). 15 articles, 2 related drugs."
 permalink: /news/myocardial-infarction/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>14 news articles</strong> and 2 related drugs.
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>15 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (14)
+## Related News (15)
 
 ### [Cardiologist says you could mistake heart attack sign for indigestion this month - Belfast Live](https://news.google.com/rss/articles/CBMijwFBVV95cUxPOW5qSW1jeDNXR1Q2RFlTTE43eWkyRDJDWmhBbjRNS2VxRnZWcm8zYkxvWkRtR0pJRGRkZmxOQklqWWhoa0RFWEpLMTl5ckFCUVlsSmhIWTByQW1DT0xHWWM2WEdpRWRmUDB5dlBHWTk2cTBQZlUzdTRrSnc4ZTlZTTlLZlo3M3dqa2tTU1hXUQ?oc=5)
 
 2026-12-16
 
 Source: [Belfast Live](https://news.google.com/rss/articles/CBMijwFBVV95cUxPOW5qSW1jeDNXR1Q2RFlTTE43eWkyRDJDWmhBbjRNS2VxRnZWcm8zYkxvWkRtR0pJRGRkZmxOQklqWWhoa0RFWEpLMTl5ckFCUVlsSmhIWTByQW1DT0xHWWM2WEdpRWRmUDB5dlBHWTk2cTBQZlUzdTRrSnc4ZTlZTTlLZlo3M3dqa2tTU1hXUQ?oc=5)
+
+---
+
+### [Shingles: increased risk of heart attack and stroke; new studies on vaccines - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcWNyU0taQkRqM0x5R1dJdXhoR0pQLTl3cVF3NnJ6ODVibU80Z21vQUpSMUtVaWtpUC1qZG8tTjFXaUx6SnQwc3ZlbWR0OGhRNkRJeFN4Nm9RZnlqUzdMYVRMa2VvcjZNOTJ4MVJYTTF3ZVU4WTYxT3RrVUlhWHZmQ0J6RjVidG1BT0tEUElQVktic1QwZGNsMXdNcFpJeEtrNUdLV295RlcxcWwyS1RKc3dNTlk?oc=5)
+
+2026-12-15
+
+Source: [Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcWNyU0taQkRqM0x5R1dJdXhoR0pQLTl3cVF3NnJ6ODVibU80Z21vQUpSMUtVaWtpUC1qZG8tTjFXaUx6SnQwc3ZlbWR0OGhRNkRJeFN4Nm9RZnlqUzdMYVRMa2VvcjZNOTJ4MVJYTTF3ZVU4WTYxT3RrVUlhWHZmQ0J6RjVidG1BT0tEUElQVktic1QwZGNsMXdNcFpJeEtrNUdLV295RlcxcWwyS1RKc3dNTlk?oc=5)
 
 ---
 

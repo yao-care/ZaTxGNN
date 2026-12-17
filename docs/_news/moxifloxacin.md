@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Moxifloxacin. 9 predicted indications."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Moxifloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Moxifloxacin?">
-<strong>Moxifloxacin</strong> currently has <strong>25 news articles</strong>, with 9 predicted indications.
+<strong>Moxifloxacin</strong> currently has <strong>27 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Moxifloxacin with the latest
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (27)
+
+### ['My four-year-old daughter developed a rash - it was a sign of blood cancer' - The Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxNT2hxNzN4RlBDV3E2UXZmZFZnR3RHdDF1YVdkUXF0c1ZfMXdlVTdkSDU2cTAyUXBGYjJUVTFLUnNIaXc4eDdTZHUyV0pSY0F3Tl9wSUtEMGxKek51WGFwNFdhSUlET3BQNnZ5Z0JsZEZkWDBNNXFNNy1RcFJxemZqWFd1Z1VCMW9sWnRibXN3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxNT2hxNzN4RlBDV3E2UXZmZFZnR3RHdDF1YVdkUXF0c1ZfMXdlVTdkSDU2cTAyUXBGYjJUVTFLUnNIaXc4eDdTZHUyV0pSY0F3Tl9wSUtEMGxKek51WGFwNFdhSUlET3BQNnZ5Z0JsZEZkWDBNNXFNNy1RcFJxemZqWFd1Z1VCMW9sWnRibXN3?oc=5)
+
+---
+
+### [Mum's plea to parents after three doctors failed to spot daughter's blood cancer](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcWo1dEJ5ejAwbE9IbWV4bW1NTnM0ZDRCT2FXcG5CRVBJbWIydGhEZjg5SFl3SERvMlRoVGdJRTlMeHdFMDI4Y09FU01pY3JpYUZ6cHhUQXoxc0hwNjJuUlVwNDlmV0FUNkhmWU5DQ2lBVS1CQXNUeUFCYVBydG40Mk9QOTRrckRoTDIxMUFGTS1DTmsyN3U4WUd4cw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [LADbible](https://news.google.com/rss/articles/CBMimwFBVV95cUxNcWo1dEJ5ejAwbE9IbWV4bW1NTnM0ZDRCT2FXcG5CRVBJbWIydGhEZjg5SFl3SERvMlRoVGdJRTlMeHdFMDI4Y09FU01pY3JpYUZ6cHhUQXoxc0hwNjJuUlVwNDlmV0FUNkhmWU5DQ2lBVS1CQXNUeUFCYVBydG40Mk9QOTRrckRoTDIxMUFGTS1DTmsyN3U4WUd4cw?oc=5)
+
+---
 
 ### [Fecal microbiota capsules may cut risk of complications in blood cancer treatment](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZGRaVzFNWXM5dG9yX29HZ0g3VklranJxZjdvRG5TdkRTZUpVcnA2azE0MnFpdTdET0w4TmQySGdNV2d5ZUNYOU5YcC1ZVGFNNFpBcTgtRVotbDdOaDY3VWJCZTZaQ2pUdDZweVdpVnRTWWREaS1Bc0lHWVlYX1RvWXJRWXU2NGRDOExUemV4eFN6dmdfTUVJUXdtYW5JV0JTNGc?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Benzylpenicillin?">
-<strong>Benzylpenicillin</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
+<strong>Benzylpenicillin</strong> currently has <strong>6 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,14 +32,34 @@ This page combines the AI-predicted indications for Benzylpenicillin with the la
 <li>canker sore</li>
 <li class="indication-matched">ulcerative stomatitis<span class="indication-tag">📰 mouth ulcers</span></li>
 <li>denture stomatitis</li>
-<li>chemotherapy-induced oral mucositis</li>
+<li class="indication-matched">chemotherapy-induced oral mucositis<span class="indication-tag">📰 oral mucositis</span></li>
 <li>leukoplakia of gingiva</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/benzylpenicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Factors Driving the Growth of Oral Mucositis Treatment:](https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0xiQUFvMi12cjUtU0t2N2tOT1d6WkI0dVU0bllxdExfcFRmUDAzekstd3MzcEduaGlHOV9qb3dQT3BzcUNYRzRzM1lneG5SWFdMYXJWb2pzSU5ldzdhdHlSY0oxSVFQVFhpYjFJYTQ2aE1UdXpBd2pHcFRGQkdCYnhQN3dueWlSTENuaWVlNHZ3MDhm?oc=5)
+
+2026-12-17 <span class="news-indication-tag">oral mucositis</span>
+
+<span class="news-basis">Link: “oral mucositis” → predicted indication “chemotherapy-induced oral mucositis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0xiQUFvMi12cjUtU0t2N2tOT1d6WkI0dVU0bllxdExfcFRmUDAzekstd3MzcEduaGlHOV9qb3dQT3BzcUNYRzRzM1lneG5SWFdMYXJWb2pzSU5ldzdhdHlSY0oxSVFQVFhpYjFJYTQ2aE1UdXpBd2pHcFRGQkdCYnhQN3dueWlSTENuaWVlNHZ3MDhm?oc=5)
+
+---
+
+### [Recurrent mouth ulcers: what causes repeated episodes and how to manage them? - The Hindu](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWmJjRm9wRVlaaWxicnVDcVpHMnFscXRaSG1tdDVTcFYxRnVkNHRsUi0zY25pdEFEamxEcUg0YVZaVXR2ODRiSE05Mkl1cENwU1I2V3BjaUJuZG1LUnE4U091UjE4ZmQzVzc2V2FIMUZodFZFeFp5alpISUluZDZ6NGZnd0JaeGp0Um11SXNTeHRBSmp1NEI0Z19kNGxwb0t1d2RRV19wUXRMaEhGNEh4MzdiYzlkMFV2QjY2blNneDQyX245ZF9DdHB4cTFDWWo3UkHSAdgBQVVfeXFMTlp1a0loVlFzNUlPNDlZOW4tUVBvZ3BkUk1SVkQ3YW1oSmcyNXR2ZWVOb1pSQ291SmtTaEFLYlk5YmtQZlBNQVBoT19nai1rVnhkdnk0Mk51U1RJMkM0QU50WmNiZkx2V2sxSW0zMldKLXZKNUJ3eW44c182S1F5V201LTlyZEZBcU1LdUthR0tLdG0xZVNMNHE1enZHUXRUVmxCSlpZTi1jLThiMmxEcms0Vk4teGdLSGxnT0FDTWNJQU9iTzZ1NFoxclNrZ1Zodjg1WGVrSUxQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">mouth ulcers</span>
+
+<span class="news-basis">Link: “mouth ulcers” → predicted indication “ulcerative stomatitis” (L5)</span>
+
+Source: [The Hindu](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWmJjRm9wRVlaaWxicnVDcVpHMnFscXRaSG1tdDVTcFYxRnVkNHRsUi0zY25pdEFEamxEcUg0YVZaVXR2ODRiSE05Mkl1cENwU1I2V3BjaUJuZG1LUnE4U091UjE4ZmQzVzc2V2FIMUZodFZFeFp5alpISUluZDZ6NGZnd0JaeGp0Um11SXNTeHRBSmp1NEI0Z19kNGxwb0t1d2RRV19wUXRMaEhGNEh4MzdiYzlkMFV2QjY2blNneDQyX245ZF9DdHB4cTFDWWo3UkHSAdgBQVVfeXFMTlp1a0loVlFzNUlPNDlZOW4tUVBvZ3BkUk1SVkQ3YW1oSmcyNXR2ZWVOb1pSQ291SmtTaEFLYlk5YmtQZlBNQVBoT19nai1rVnhkdnk0Mk51U1RJMkM0QU50WmNiZkx2V2sxSW0zMldKLXZKNUJ3eW44c182S1F5V201LTlyZEZBcU1LdUthR0tLdG0xZVNMNHE1enZHUXRUVmxCSlpZTi1jLThiMmxEcms0Vk4teGdLSGxnT0FDTWNJQU9iTzZ1NFoxclNrZ1Zodjg1WGVrSUxQ?oc=5)
+
+---
 
 ### [People Who 'Tried EVERYTHING’ For Receding Gums Say This Toothpaste Showed ‘Amazing Results’ In 4 Days](https://news.google.com/rss/articles/CBMikwFBVV95cUxOeElnQmFNMzZiWW82MmY1Z2NDVWJlWUVlS3hWd1ZYb3c3bWRva2pCMUUtM3dicjl0RDc1SjdtX2JMSzhBYWk5eXZiN0JmX0VXWDA0NmZxNDVrazVUOUdGSFdMZ3Z5M3RIRlc4SGs4S1lkNDdzWE9GcVdLc0p4MWFkSTdBM0MwcGFlaDdnVWVqRjNBTTDSAZgBQVVfeXFMTW44WkliQ1dDQXVMZXNlNVBkRUxaaXpYRHVZVFFxZ1lzd3lBQVpGZXNxRmNNakNRTnRpTUtKZ21WRG5fN19pck16cERTRUItaDI3ZjN4d05nNzJsTG1hRVI5cXJ1VUxXTU1yblEwaG55cE8tcnpIcWtqQTlRVmhBdGJJWHJPYWVyZkdYMXQtdEdnaTdabGUtdlM?oc=5)
 
