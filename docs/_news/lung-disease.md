@@ -3,9 +3,9 @@ layout: default
 title: "lung disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lung disease. 10 articles, 1 related drugs."
+description: "Health news about lung disease. 12 articles, 1 related drugs."
 permalink: /news/lung-disease/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # lung disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about lung disease?">
-<strong>lung disease</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<strong>lung disease</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “lung disease” and li
 </ul>
 </div>
 
-## Related News (10)
+## Related News (12)
+
+### [Treprostinil approved for pulmonary hypertension linked to lung disease - Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
+
+2026-12-16
+
+Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
+
+---
+
+### [New treatment approved for people with pulmonary hypertension linked to lung disease - Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
+
+2026-12-16
+
+Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
+
+---
 
 ### [He's waiting for a kidney and she's battling lung disease. A Secret Santa has a surprise for them. - East Idaho News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPeks4QVNTZ2luWjBLTWppUDRNZE9iSkg5Q0lYcWNSZVEzSEkydk5vWEhHeE5YdlpNakxCNUdLNDNHNGxwNkl4UzJSRWVoVGZKclhZLUk0TnFZcGxJVGpPM0RsQkxmMmhvNFI2MnVob1V1dWJYc19yWmpvYkFsY2FwWWUzdTlfQktmV1RrZ0lyNExUcDlZZWxWMFlzb2lSdmlLQ2lvZTBkSGNxR3piX1F6c1ZQUVM4eTNNUXlWbHV6emtPa3hLUm1TWVAxcS1EUQ?oc=5)
 

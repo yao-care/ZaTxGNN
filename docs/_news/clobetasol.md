@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clobetasol. 1 predicted indications."
 permalink: /news/clobetasol/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Clobetasol News
@@ -82,6 +82,16 @@ Source: [Attack of the Fanboy](https://news.google.com/rss/articles/CBMihAJBVV95
 <span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
 
 Source: [SciTechDaily](https://news.google.com/rss/articles/CBMimwFBVV95cUxQOU5Md1JnXzY0QXRsUDdFaUN1RGVuMHBabjFESHNBbUJLbDc5VGFFN0xlRDdRc25rT2laWE96b05ZVmNXSEtkR3pVSEhnVzVmNW90ZEt5WE0yUllsa3pZTzc5eXdGenhsZ3lGVG0zVmdWX3VYWXB3c2FndUFiM1dnb0JoZ0VQbkIzcEg4ODRlc2VzVEQwMzJqUzJ4NA?oc=5)
+
+---
+
+### [School of Medicine to study early menopause in rural Georgia cancer survivors](https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVJNSmFkY0o1cDJfclpob0tTdmhQckdNUHN6MWRGejcxOF8xLUl3T0JsOE41bkZyNjVpclY2Y0dsXzZqRzQ3a1pOa3RacXJ6QmNaYVRuR0hSajRJWFVqOGktUWxNSkswbzYyVjJzYjJpWlY4RENwZjI0cWJ6OTZKaU8zS25NaVlSQ3ZjXzR6UjVZb1Y5Mjhv?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">early menopause</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [cedarnews.net](https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVJNSmFkY0o1cDJfclpob0tTdmhQckdNUHN6MWRGejcxOF8xLUl3T0JsOE41bkZyNjVpclY2Y0dsXzZqRzQ3a1pOa3RacXJ6QmNaYVRuR0hSajRJWFVqOGktUWxNSkswbzYyVjJzYjJpWlY4RENwZjI0cWJ6OTZKaU8zS25NaVlSQ3ZjXzR6UjVZb1Y5Mjhv?oc=5) · [Mercer University](https://news.google.com/rss/articles/CBMiowFBVV95cUxQSnRBX3NHN0lEQ2MyRzJxa29QaVFEVVNJenVvbXg0TlMzdlB5dEhmN1FiRFpaTE9YeWgzbVdfcjVCOWZTTUpqcUh0TGt2ckd4UklEWmNXckcwb1RnRlhNNFNoS2Q1NTNuV3lYVGJLa2J5bGU2cGNFcWdwNzR6RVhyYWdieDc1TjF4ZXFtQ2d4d0JuWHJwOFJISWlkLTgxSzg0S3BJ?oc=5)
 
 ---
 
@@ -522,16 +532,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXo2
 <span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxOWGd2SHdWVWJVNlRVVzVRVk9mamFYWDN6OEZ4Z1JydS00YW1XN0s2YVFRUTFBS0xsM25xbmxnN0piTnItM0JBdHpxNEtpS255Q09lU1JaRUY4U0pBWXJHZUpnNEVkc0V2a2JFamo2Mjh5NEhLaGM5MFFTOS02YkRRUUtua21vOTB5UmJKdUFLU1U4a2JycklSdFU0T0ZiMzlaQVZF?oc=5)
-
----
-
-### [No Health Without Oral Health: Dentist Shares Warning Signs, Brushing Tips and Cancer Risks - Dynamite News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMGE5Q3NQNG9scTdIaEtfblcyRUIyU2RzVy0tVFhFaTZYV2NzU09yRDJDUXpZblJHakFBaHAxMU5pUmF4QjkyUDdheDVNRjdLa0x1QXJQalBGTGZZS1NpR0EyVnFMQ082Mi1wMXlUUEdtVUtVLWNPb2p2MHBELU1fY0F5aGVHc2Z2bElCRnJ6R2EyeE85VjVCX3o0WE96dGZmU3J2VVRRbFHSAagBQVVfeXFMTTBhOUNzUDRvbHE3SGhLX25XMkVCMlNkc1ctLVRYRWk2WFdjc1NPckQyQ1F6WW5SR2pBQWhwMTFOaVJheEI5MlA3YXg1TUY3S2tMdUFyUGpQRkxmWUtTaUdBMlZxTENPNjItcDF5VFBHbVVLVS1jT29qdjBwRC1NX2NBeWhlR3NmdmxJQkZyekdhMnhPOVY1Ql96NFhPenRmZlNydlVUUWxR?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Dynamite News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMGE5Q3NQNG9scTdIaEtfblcyRUIyU2RzVy0tVFhFaTZYV2NzU09yRDJDUXpZblJHakFBaHAxMU5pUmF4QjkyUDdheDVNRjdLa0x1QXJQalBGTGZZS1NpR0EyVnFMQ082Mi1wMXlUUEdtVUtVLWNPb2p2MHBELU1fY0F5aGVHc2Z2bElCRnJ6R2EyeE85VjVCX3o0WE96dGZmU3J2VVRRbFHSAagBQVVfeXFMTTBhOUNzUDRvbHE3SGhLX25XMkVCMlNkc1ctLVRYRWk2WFdjc1NPckQyQ1F6WW5SR2pBQWhwMTFOaVJheEI5MlA3YXg1TUY3S2tMdUFyUGpQRkxmWUtTaUdBMlZxTENPNjItcDF5VFBHbVVLVS1jT29qdjBwRC1NX2NBeWhlR3NmdmxJQkZyekdhMnhPOVY1Ql96NFhPenRmZlNydlVUUWxR?oc=5)
 
 ---
 

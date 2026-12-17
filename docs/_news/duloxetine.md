@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Duloxetine. 10 predicted indications."
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Duloxetine News
@@ -74,6 +74,16 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUx
 
 ---
 
+### [Study finds brain differences in autistic children with specific phobia, a common form of anxiety - UC Davis Health](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUWFlYk1YS3dIUXZoQ2Y0Xy1qVDVqa2JITkdNbDQtSm16eHZMTldnNVprOXZ6aXJRb09NejNKWWhibVd3RnJnZTZsV01CR29VcDlicGkzLUZ4b29RaFRPZlRvQ29MOWpQQUNVOGVadU8wUWViVk1SOWUzcVdiZkdhNjI4eXphTGl0NURVd1dpZ1Q0bHR4NjRvY2JSQlBCQkxMZGxPbzB6S0UyOGR1WHNIdnFWaUxPZnRNMjdsdEd0MzRQbGktTFhMdXVRNUtoWXdIWGtRWnhtN3BQck1SMW1n?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [UC Davis Health](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUWFlYk1YS3dIUXZoQ2Y0Xy1qVDVqa2JITkdNbDQtSm16eHZMTldnNVprOXZ6aXJRb09NejNKWWhibVd3RnJnZTZsV01CR29VcDlicGkzLUZ4b29RaFRPZlRvQ29MOWpQQUNVOGVadU8wUWViVk1SOWUzcVdiZkdhNjI4eXphTGl0NURVd1dpZ1Q0bHR4NjRvY2JSQlBCQkxMZGxPbzB6S0UyOGR1WHNIdnFWaUxPZnRNMjdsdEd0MzRQbGktTFhMdXVRNUtoWXdIWGtRWnhtN3BQck1SMW1n?oc=5)
+
+---
+
 ### [“Circadian Depression” May Affect 1 in 4 People with Depressive Symptoms](https://news.google.com/rss/articles/CBMic0FVX3lxTE1mQmxrRElKZ0tNUy1Ed01nYWZxb0l3bFI3amNfbXRsRGRlZE1mcXNIYy1jR0pzN3NkS3U5QWphLVVjUTNBeUVieWxEMVBIM1NrYkdyTHlZQlEtbFhnTmdCLXZGd2kydFl5VHotc1VMellkdHM?oc=5)
 
 2026-12-14 <span class="news-indication-tag">depression</span>
@@ -91,6 +101,16 @@ Source: [ADDitude](https://news.google.com/rss/articles/CBMic0FVX3lxTE1mQmxrRElK
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Parents](https://news.google.com/rss/articles/CBMikwFBVV95cUxQR2U4WFdEQ2NGTW9aUl9BQkJCT2tHZmFRNVNEdXdBbEo0YXBfQ1FXY2FQQV9hYUxwbUhDbnJ6UGR0REYzSkpxZ0JZQ2d0MnFFdHlTdENxTFNmTS1oM1JadE9CTF95SmdjRUloZVpieXJPS0gwWU5uay1EX3FmblpVRWpYQXlhT2t3ZkxPekRndkVVQlk?oc=5)
+
+---
+
+### [Fear of needles? You’re not alone. Here’s how therapists can help with shot anxiety.](https://news.google.com/rss/articles/CBMirAFBVV95cUxPUGJ1Tms2RVJfZEpPWTFLSEV3c2pUWHNlZ1lTMGtKWGNHQ0E4Vk1LXzNnMjZKRUs3cEdneWtYX196NFJ0MHhBWElyeHpBMkMzUjhuVUpqeGVjaGtHYVFkUllUcWozMEJvMVEtbi03cmNNRzFYVHZ6bV9ON3diODJRNVZzYUdIVGhfR1lUdmdGT1Y2bkp5dWYyNFFpU0VfS3dDZzZQOWJvUVM0WUtE0gGyAUFVX3lxTFA3cFdtNHZ6ellocUNKMWVzUTBFbFBhTmQ1emRtVVVpb2pfLVJ5T3hTdy1Sc1pSbk5LSFNvRW1fdDJxTWFCN2ZYdDZaN3RpTEFVSkJoTGQ3N0cyMXd0MFA4bW5WWkttcHNyR1dPZjJDVmVKSXJTaktyVWhSR2dDaGR6eXMzZ3pCNFZFTHo5VzFHVVVhb0pDYzA4SDVMNlVsTm1BdnRYWnd1VlVsVmV3UmpLZnc?oc=5)
+
+2026-12-13 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [NOLA.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxPUGJ1Tms2RVJfZEpPWTFLSEV3c2pUWHNlZ1lTMGtKWGNHQ0E4Vk1LXzNnMjZKRUs3cEdneWtYX196NFJ0MHhBWElyeHpBMkMzUjhuVUpqeGVjaGtHYVFkUllUcWozMEJvMVEtbi03cmNNRzFYVHZ6bV9ON3diODJRNVZzYUdIVGhfR1lUdmdGT1Y2bkp5dWYyNFFpU0VfS3dDZzZQOWJvUVM0WUtE0gGyAUFVX3lxTFA3cFdtNHZ6ellocUNKMWVzUTBFbFBhTmQ1emRtVVVpb2pfLVJ5T3hTdy1Sc1pSbk5LSFNvRW1fdDJxTWFCN2ZYdDZaN3RpTEFVSkJoTGQ3N0cyMXd0MFA4bW5WWkttcHNyR1dPZjJDVmVKSXJTaktyVWhSR2dDaGR6eXMzZ3pCNFZFTHo5VzFHVVVhb0pDYzA4SDVMNlVsTm1BdnRYWnd1VlVsVmV3UmpLZnc?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [매일경제](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jcU1E
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [InsideEVs](https://news.google.com/rss/articles/CBMigAFBVV95cUxNeEN2MlM5OFBxdDdXck5fVFJDS013YktJMXJpbXpJMl9FcHJaamp0YTg1QnMwOW5idFFDbHpHRDByZEhrdUxKMjQ3U3htOWNHQ1BZMzhPdXdBamdCeGpTdHhGcG5uUDhyN0VobUNCSkphUzdPTmlLRElGVTdkYnk3Rw?oc=5)
-
----
-
-### [Anxiety Rings Are Gen Z’s Everyday Stress Tool: Here's Why - Trend Hunter](https://news.google.com/rss/articles/CBMinwFBVV95cUxOc1dqSDVxa2pXbHhBS3RmSjFuSlQ5emZycDEycFdhcUx0c2l2Q2RIc2Vvc2xHQWZ2cl9FeUZ6OVJhSGxwd0M0NEFKVXVnTlhqT3E0c3lWa2x6VkxubDEtWE1lMGVJNThzejN2Wmd3eHBLTGFJZHZ5ZlFIYi01SlBxQ3pJUmozS3Q5WTZsUEpvNXQ1TWRvbzJDMUFvMFhYU00?oc=5)
-
-2026-12-05 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Trend Hunter](https://news.google.com/rss/articles/CBMinwFBVV95cUxOc1dqSDVxa2pXbHhBS3RmSjFuSlQ5emZycDEycFdhcUx0c2l2Q2RIc2Vvc2xHQWZ2cl9FeUZ6OVJhSGxwd0M0NEFKVXVnTlhqT3E0c3lWa2x6VkxubDEtWE1lMGVJNThzejN2Wmd3eHBLTGFJZHZ5ZlFIYi01SlBxQ3pJUmozS3Q5WTZsUEpvNXQ1TWRvbzJDMUFvMFhYU00?oc=5)
-
----
-
-### [Jung Hyung-don Cites Anxiety for Exit, Says Ahn Jung-hwan Had Role First](https://news.google.com/rss/articles/CBMigwFBVV95cUxQMVNSMGhYdW9UbDRENExlTXg3aTJmdTlXTmlJWS0tZGlySno2WHpkWnpmWGVEd0NrcEdBMk9QaEp2WEsxci1IUm1WTEhid1VheG1jWkJKU1hrelVYNDNVQnY2ZTNMWDRLcExNcWcycE9lWnRaSEx3OVJPcmR3bEpmTk82MA?oc=5)
-
-2026-12-05 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxQMVNSMGhYdW9UbDRENExlTXg3aTJmdTlXTmlJWS0tZGlySno2WHpkWnpmWGVEd0NrcEdBMk9QaEp2WEsxci1IUm1WTEhid1VheG1jWkJKU1hrelVYNDNVQnY2ZTNMWDRLcExNcWcycE9lWnRaSEx3OVJPcmR3bEpmTk82MA?oc=5)
 
 ---
 

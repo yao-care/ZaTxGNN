@@ -3,9 +3,9 @@ layout: default
 title: "pleural mesothelioma (malignant pleural mesothelioma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pleural mesothelioma (malignant pleural mesothelioma). 2 articles, 1 related drugs."
+description: "Health news about pleural mesothelioma (malignant pleural mesothelioma). 3 articles, 1 related drugs."
 permalink: /news/malignant-pleural-mesothelioma/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-17
 ---
 
 # pleural mesothelioma (malignant pleural mesothelioma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about pleural mesothelioma (malignant pleural mesothelioma)?">
-<strong>pleural mesothelioma (malignant pleural mesothelioma)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>pleural mesothelioma (malignant pleural mesothelioma)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about â€œpleural mesotheliomaâ€
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Pleural Mesothelioma Treatment Varies Between China and the USA](https://news.google.com/rss/articles/CBMirAFBVV95cUxNQkQ4WVVvT0RIY1F5Q00wcUtIalpJMFdqbXlVZS1DNlFaRTFob2s1TnJFaUppNDg1cUtnUE80dHV5X1diN0JxNkgwemJWUzRLYWRCNm9aV0hiOGxnT2ZuV05hdnRCTkZzUHJBaEd3Xzctd0d1V2NtaERHV0dHYUhVUHo2QmFVbkllUmhVb2RIclNVUUxGTU9kSE03R3hqRjVqZUxpcG9XSW9kT2Zw?oc=5)
+
+2026-12-10
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxNQkQ4WVVvT0RIY1F5Q00wcUtIalpJMFdqbXlVZS1DNlFaRTFob2s1TnJFaUppNDg1cUtnUE80dHV5X1diN0JxNkgwemJWUzRLYWRCNm9aV0hiOGxnT2ZuV05hdnRCTkZzUHJBaEd3Xzctd0d1V2NtaERHV0dHYUhVUHo2QmFVbkllUmhVb2RIclNVUUxGTU9kSE03R3hqRjVqZUxpcG9XSW9kT2Zw?oc=5)
+
+---
 
 ### [Bibliometric analysis of global research hotspots in pleural mesothelioma immunotherapy from 2015 to 2025](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdkNfOFZUb2JIb1p1bjhMVnRQMlQyaUwwU19wUWxpeWx1T181QUlaSUxhYlhqX0wtUVlBMU4wS2QyRVZycEFQWjloZ29wWGxiX3d0N1dha1M0TVkyOTVqTDBNa2JLd1VHZ0t0Y0hpZmJMQTUxMlpqMy1TczBmcDB1SlZ4c013bFZ3NDluSUpXTmFEZ1RiYmpMYm5XTjJQTzhwWWpEZzYta0RBdw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Desogestrel. 10 predicted indications."
 permalink: /news/desogestrel/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-17
 ---
 
 # Desogestrel News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Desogestrel?">
-<strong>Desogestrel</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Desogestrel</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Desogestrel with the latest 
 <p><a href="{{ '/drugs/desogestrel/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (9)
+
+### [Early Menopause May Leave Its Mark on the Brain, Review Finds](https://news.google.com/rss/articles/CBMidEFVX3lxTE9RTUlaeGdoaFVyWW5feVQybU94VFhVQTV3Y3cyb0ZUZkFMVjNGSlBzMm9RS0ItMUU2MHZIX2RMdEdMaXlSeVdaMmF0OENnTFRwZS1sekFUWlZjbGRHamRBMlZYZ3ROT3dNRnhVMFNsTi0zaWlm?oc=5)
+
+2026-12-16 <span class="news-indication-tag">early menopause</span>
+
+<span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
+
+Source: [NewBeauty](https://news.google.com/rss/articles/CBMidEFVX3lxTE9RTUlaeGdoaFVyWW5feVQybU94VFhVQTV3Y3cyb0ZUZkFMVjNGSlBzMm9RS0ItMUU2MHZIX2RMdEdMaXlSeVdaMmF0OENnTFRwZS1sekFUWlZjbGRHamRBMlZYZ3ROT3dNRnhVMFNsTi0zaWlm?oc=5)
+
+---
+
+### [Early menopause linked to poorer brain health - Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxPZnRsNy1lelJCdk9ScTlRNElzVE5zVmZqcmZSYzJpZHZXQTU1cWVwTkNpZ3k4SWh3WmtGaUJQa2RpOG1XX1VQakV3V1ZTUWhZcEQ2WWIyZzRQaFc3Z0xuTnF3YzRxbHliZE9ucUlzRkM0TGdOZGlnRWVHdEpEeEpLNFBmWTlwZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">early menopause</span>
+
+<span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihgFBVV95cUxPZnRsNy1lelJCdk9ScTlRNElzVE5zVmZqcmZSYzJpZHZXQTU1cWVwTkNpZ3k4SWh3WmtGaUJQa2RpOG1XX1VQakV3V1ZTUWhZcEQ2WWIyZzRQaFc3Z0xuTnF3YzRxbHliZE9ucUlzRkM0TGdOZGlnRWVHdEpEeEpLNFBmWTlwZw?oc=5)
+
+---
+
+### [A Homozygous Nonsense Variant in the RESF1 Gene in an Adolescent With Primary Ovarian Failure](https://news.google.com/rss/articles/CBMizAFBVV95cUxNdXZLQW13a2luSS1ROXJjVkVLY0pqM1ZuVmQ0aHFqam5VcHprYmNXOENsMTQxaWo1MThTVWs4T0pKTDh4c2hlMXQtcHZSaXNLSkNDZmF3Q0RSYXVsQldUQVpUOHpyS3l1MHBEYUJYcmtuekdBV1RrSldfZlZtUGdSWTBOc3dhZVhGTnlPcV9KRFlZNXNRc09JYlRTdkZEZm9kRm9yMVpscmlIVnBHWWdCRVhyVnFJdzdEMnR6SzA0OVdTX1ozakEwZjdEUjg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">primary ovarian failure</span>
+
+<span class="news-basis">Link: “primary ovarian failure” → predicted indication “primary ovarian failure” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMizAFBVV95cUxNdXZLQW13a2luSS1ROXJjVkVLY0pqM1ZuVmQ0aHFqam5VcHprYmNXOENsMTQxaWo1MThTVWs4T0pKTDh4c2hlMXQtcHZSaXNLSkNDZmF3Q0RSYXVsQldUQVpUOHpyS3l1MHBEYUJYcmtuekdBV1RrSldfZlZtUGdSWTBOc3dhZVhGTnlPcV9KRFlZNXNRc09JYlRTdkZEZm9kRm9yMVpscmlIVnBHWWdCRVhyVnFJdzdEMnR6SzA0OVdTX1ozakEwZjdEUjg?oc=5)
+
+---
+
+### [School of Medicine to study early menopause in rural Georgia cancer survivors](https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVJNSmFkY0o1cDJfclpob0tTdmhQckdNUHN6MWRGejcxOF8xLUl3T0JsOE41bkZyNjVpclY2Y0dsXzZqRzQ3a1pOa3RacXJ6QmNaYVRuR0hSajRJWFVqOGktUWxNSkswbzYyVjJzYjJpWlY4RENwZjI0cWJ6OTZKaU8zS25NaVlSQ3ZjXzR6UjVZb1Y5Mjhv?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">early menopause</span>
+
+<span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
+
+Source: [cedarnews.net](https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVJNSmFkY0o1cDJfclpob0tTdmhQckdNUHN6MWRGejcxOF8xLUl3T0JsOE41bkZyNjVpclY2Y0dsXzZqRzQ3a1pOa3RacXJ6QmNaYVRuR0hSajRJWFVqOGktUWxNSkswbzYyVjJzYjJpWlY4RENwZjI0cWJ6OTZKaU8zS25NaVlSQ3ZjXzR6UjVZb1Y5Mjhv?oc=5) · [Mercer University](https://news.google.com/rss/articles/CBMiowFBVV95cUxQSnRBX3NHN0lEQ2MyRzJxa29QaVFEVVNJenVvbXg0TlMzdlB5dEhmN1FiRFpaTE9YeWgzbVdfcjVCOWZTTUpqcUh0TGt2ckd4UklEWmNXckcwb1RnRlhNNFNoS2Q1NTNuV3lYVGJLa2J5bGU2cGNFcWdwNzR6RVhyYWdieDc1TjF4ZXFtQ2d4d0JuWHJwOFJISWlkLTgxSzg0S3BJ?oc=5)
+
+---
 
 ### [Early menopause symptoms may show up before cycle changes appear](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYkU4dHNnU0hDYWFQekQ5OGdEV2FLUDMxN2tsU3hpY2t0aDE4Z1Q5WWV2amZXeXNqYW9iLWZaN0ViWFZYLUw2VGJxUmJnNVl5bFktQWpsSUQ0amdzak8xcDFSYkE3YWNVQndobG80ZVJBRzNKMElGWW9yUExHTy1fN0YtMFdlUVI0TVFNYTB1S1B6N2dPMDJJbnBTTGRQTm1OUl9RMkxyWVBqd2syejZkWmR3?oc=5)
 

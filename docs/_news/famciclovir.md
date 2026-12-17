@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Famciclovir. 9 predicted indications."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Famciclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Famciclovir?">
-<strong>Famciclovir</strong> currently has <strong>30 news articles</strong>, with 9 predicted indications.
+<strong>Famciclovir</strong> currently has <strong>31 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
 
 ### [PHAC links "long COVID" to severe infection, but can't tell it from anything else - Rebel News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTC1mYnVxbjI0dTNjQUtkMmQ0Z3luU215Znk5R1JINDI1VFhaVjlaSU1wdXpGN1dDMW05bzlCRjM3VkxYR1R6RkVJcXpvYmNVLWdZUUtzdXppd3dGTkg0cWlXSDAyenRId2RGbEkybWJNVDNjcWQwSTNnbFNHTHNqbXdLOWJ4bm54OVhTRk1qbWV6XzFPX09ndGJmRWtpNm1ITHNHeERR?oc=5)
 
@@ -140,6 +140,16 @@ Source: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Fa3JTaGd
 <span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
 
 Source: [WSB-TV](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGtSZzUzVFNKN05kU1pJREV1RDdQNWg2Yi1NRGs4SFFpeDQwN3NwMUFONGJhWkxlVHU5OWRxNjdRNUphS0U5d19XYWhQMDRLczNHcy1LZGFjeVZOV3VTeFI2RnloakZNNno2bXRSaG1xZWJYaUFWemhCOXJVOE1PUl9ObnowdHNaWGIyTkFHbXNGc1l1TDhiLVg5UjlTS24zdXVxM9IBuAFBVV95cUxPMG1rQXhYemRubDJkNmpfWXlnY1VrdE00M0djeFRpcmE0LWt0WGRqeGJsN2N5YV91Q0NaS0JtNVpsLWM1b2dHWkJmV3k5X01zUzVOck1XbFJDTTY2bWtsb1JhZWt5OE9mZUdpbllibWp6N0w0ZHRuODlhaXc4VmE3TkM1YlUzeWdOWUxPc0hpZ0dCWUtfWUdzZG9QN0MzRWRUa3dKR2tkYjlxQVpuUlpqRWY0bkdZLTRF?oc=5)
+
+---
+
+### [Pleural Mesothelioma Treatment Varies Between China and the USA](https://news.google.com/rss/articles/CBMirAFBVV95cUxNQkQ4WVVvT0RIY1F5Q00wcUtIalpJMFdqbXlVZS1DNlFaRTFob2s1TnJFaUppNDg1cUtnUE80dHV5X1diN0JxNkgwemJWUzRLYWRCNm9aV0hiOGxnT2ZuV05hdnRCTkZzUHJBaEd3Xzctd0d1V2NtaERHV0dHYUhVUHo2QmFVbkllUmhVb2RIclNVUUxGTU9kSE03R3hqRjVqZUxpcG9XSW9kT2Zw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">pleural mesothelioma</span>
+
+<span class="news-basis">Link: “pleural mesothelioma” → predicted indication “malignant pleural mesothelioma” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMirAFBVV95cUxNQkQ4WVVvT0RIY1F5Q00wcUtIalpJMFdqbXlVZS1DNlFaRTFob2s1TnJFaUppNDg1cUtnUE80dHV5X1diN0JxNkgwemJWUzRLYWRCNm9aV0hiOGxnT2ZuV05hdnRCTkZzUHJBaEd3Xzctd0d1V2NtaERHV0dHYUhVUHo2QmFVbkllUmhVb2RIclNVUUxGTU9kSE03R3hqRjVqZUxpcG9XSW9kT2Zw?oc=5)
 
 ---
 

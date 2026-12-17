@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lorazepam. 1 predicted indications."
 permalink: /news/lorazepam/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Lorazepam News
@@ -45,6 +45,16 @@ Source: [GreenevilleSun.com](https://news.google.com/rss/articles/CBMilAJBVV95cU
 
 ---
 
+### [Study finds brain differences in autistic children with specific phobia, a common form of anxiety - UC Davis Health](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUWFlYk1YS3dIUXZoQ2Y0Xy1qVDVqa2JITkdNbDQtSm16eHZMTldnNVprOXZ6aXJRb09NejNKWWhibVd3RnJnZTZsV01CR29VcDlicGkzLUZ4b29RaFRPZlRvQ29MOWpQQUNVOGVadU8wUWViVk1SOWUzcVdiZkdhNjI4eXphTGl0NURVd1dpZ1Q0bHR4NjRvY2JSQlBCQkxMZGxPbzB6S0UyOGR1WHNIdnFWaUxPZnRNMjdsdEd0MzRQbGktTFhMdXVRNUtoWXdIWGtRWnhtN3BQck1SMW1n?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [UC Davis Health](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUWFlYk1YS3dIUXZoQ2Y0Xy1qVDVqa2JITkdNbDQtSm16eHZMTldnNVprOXZ6aXJRb09NejNKWWhibVd3RnJnZTZsV01CR29VcDlicGkzLUZ4b29RaFRPZlRvQ29MOWpQQUNVOGVadU8wUWViVk1SOWUzcVdiZkdhNjI4eXphTGl0NURVd1dpZ1Q0bHR4NjRvY2JSQlBCQkxMZGxPbzB6S0UyOGR1WHNIdnFWaUxPZnRNMjdsdEd0MzRQbGktTFhMdXVRNUtoWXdIWGtRWnhtN3BQck1SMW1n?oc=5)
+
+---
+
 ### [Your Child May Seem Fine but Still Struggle With Anxiety—Here Are 10 Signs Experts Say to Look For](https://news.google.com/rss/articles/CBMikwFBVV95cUxQR2U4WFdEQ2NGTW9aUl9BQkJCT2tHZmFRNVNEdXdBbEo0YXBfQ1FXY2FQQV9hYUxwbUhDbnJ6UGR0REYzSkpxZ0JZQ2d0MnFFdHlTdENxTFNmTS1oM1JadE9CTF95SmdjRUloZVpieXJPS0gwWU5uay1EX3FmblpVRWpYQXlhT2t3ZkxPekRndkVVQlk?oc=5)
 
 2026-12-13 <span class="news-indication-tag">anxiety</span>
@@ -52,6 +62,16 @@ Source: [GreenevilleSun.com](https://news.google.com/rss/articles/CBMilAJBVV95cU
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Parents](https://news.google.com/rss/articles/CBMikwFBVV95cUxQR2U4WFdEQ2NGTW9aUl9BQkJCT2tHZmFRNVNEdXdBbEo0YXBfQ1FXY2FQQV9hYUxwbUhDbnJ6UGR0REYzSkpxZ0JZQ2d0MnFFdHlTdENxTFNmTS1oM1JadE9CTF95SmdjRUloZVpieXJPS0gwWU5uay1EX3FmblpVRWpYQXlhT2t3ZkxPekRndkVVQlk?oc=5)
+
+---
+
+### [Fear of needles? You’re not alone. Here’s how therapists can help with shot anxiety.](https://news.google.com/rss/articles/CBMirAFBVV95cUxPUGJ1Tms2RVJfZEpPWTFLSEV3c2pUWHNlZ1lTMGtKWGNHQ0E4Vk1LXzNnMjZKRUs3cEdneWtYX196NFJ0MHhBWElyeHpBMkMzUjhuVUpqeGVjaGtHYVFkUllUcWozMEJvMVEtbi03cmNNRzFYVHZ6bV9ON3diODJRNVZzYUdIVGhfR1lUdmdGT1Y2bkp5dWYyNFFpU0VfS3dDZzZQOWJvUVM0WUtE0gGyAUFVX3lxTFA3cFdtNHZ6ellocUNKMWVzUTBFbFBhTmQ1emRtVVVpb2pfLVJ5T3hTdy1Sc1pSbk5LSFNvRW1fdDJxTWFCN2ZYdDZaN3RpTEFVSkJoTGQ3N0cyMXd0MFA4bW5WWkttcHNyR1dPZjJDVmVKSXJTaktyVWhSR2dDaGR6eXMzZ3pCNFZFTHo5VzFHVVVhb0pDYzA4SDVMNlVsTm1BdnRYWnd1VlVsVmV3UmpLZnc?oc=5)
+
+2026-12-13 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [NOLA.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxPUGJ1Tms2RVJfZEpPWTFLSEV3c2pUWHNlZ1lTMGtKWGNHQ0E4Vk1LXzNnMjZKRUs3cEdneWtYX196NFJ0MHhBWElyeHpBMkMzUjhuVUpqeGVjaGtHYVFkUllUcWozMEJvMVEtbi03cmNNRzFYVHZ6bV9ON3diODJRNVZzYUdIVGhfR1lUdmdGT1Y2bkp5dWYyNFFpU0VfS3dDZzZQOWJvUVM0WUtE0gGyAUFVX3lxTFA3cFdtNHZ6ellocUNKMWVzUTBFbFBhTmQ1emRtVVVpb2pfLVJ5T3hTdy1Sc1pSbk5LSFNvRW1fdDJxTWFCN2ZYdDZaN3RpTEFVSkJoTGQ3N0cyMXd0MFA4bW5WWkttcHNyR1dPZjJDVmVKSXJTaktyVWhSR2dDaGR6eXMzZ3pCNFZFTHo5VzFHVVVhb0pDYzA4SDVMNlVsTm1BdnRYWnd1VlVsVmV3UmpLZnc?oc=5)
 
 ---
 
@@ -512,26 +532,6 @@ Source: [KVIA](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQkU5VnZ4azht
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [The Independent](https://news.google.com/rss/articles/CBMivAFBVV95cUxPS2tvODJ5ZW44dXpwbmI4S3ZJaVl1OWg2WnRqd2xIU2dBX1QxTWJEdzZjeWtkWkVoTEtRT0xFcGZzX1p1QVZkaGJxTTZISURiQl9mSEYyR0lMVnZabzlCQjc1QnQ0aXFFSFZCNi1uTjFrSDFnOVI0TzlHSXdjTjNvR1Q5WG1QYzBJX1NGWUFxX3diWk0wNUZZRWtJN0pmeFU1Y0pKUjVrWkNhMERIcWl1RFZzS3VBakpJbjdocA?oc=5)
-
----
-
-### [Load shedding causes frustration, anxiety for local businesses](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZk5JUVRsM0xlUGlCdE1fRFBvR0xZQ2NsUjVYQlJ1dUJMc0kycVFwdmVIV1F0ZGprNUdOVGdpWl9iWVFxNl9tZmk3bEVOa25aODVOQkhsb0VtRXJHdHhqSFRMc1hmRmw1aVE0VENWWDdrWDRRdmVzRHhsc3BaRlZraWd1TlNGMTNnMnFNSjdjQ1NRUDRXYXFZMFNBbG9FVFU?oc=5)
-
-2026-12-04 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [KUAM](https://news.google.com/rss/articles/CBMinwFBVV95cUxPZk5JUVRsM0xlUGlCdE1fRFBvR0xZQ2NsUjVYQlJ1dUJMc0kycVFwdmVIV1F0ZGprNUdOVGdpWl9iWVFxNl9tZmk3bEVOa25aODVOQkhsb0VtRXJHdHhqSFRMc1hmRmw1aVE0VENWWDdrWDRRdmVzRHhsc3BaRlZraWd1TlNGMTNnMnFNSjdjQ1NRUDRXYXFZMFNBbG9FVFU?oc=5)
-
----
-
-### [Supportive employment helps Charlotte woman with anxiety rebuild confidence and find work - The Business Journals](https://news.google.com/rss/articles/CBMipAFBVV95cUxORXU2N0dIS1pvU1Y4Vy15ZUVpNVJTeHAtbm40QXdPdWRzLUxFam85enVhWmhUdUtyZ2szeXZEWXhFT2hZWk1RTS1kTzJkWDZiOWU5RmpTdVRqc3puYjEtMDVfczJNTXZIWHBqWWEwdVVLMEM1QUNqQW5ZVHVTamxPakFkZ0VFUl9KaC02T1dJXzd1Y0ZRWlA1TXVYQ0ZUazJ3emc5Uw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [The Business Journals](https://news.google.com/rss/articles/CBMipAFBVV95cUxORXU2N0dIS1pvU1Y4Vy15ZUVpNVJTeHAtbm40QXdPdWRzLUxFam85enVhWmhUdUtyZ2szeXZEWXhFT2hZWk1RTS1kTzJkWDZiOWU5RmpTdVRqc3puYjEtMDVfczJNTXZIWHBqWWEwdVVLMEM1QUNqQW5ZVHVTamxPakFkZ0VFUl9KaC02T1dJXzd1Y0ZRWlA1TXVYQ0ZUazJ3emc5Uw?oc=5)
 
 ---
 

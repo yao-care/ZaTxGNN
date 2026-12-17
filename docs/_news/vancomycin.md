@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vancomycin. 10 predicted indications."
 permalink: /news/vancomycin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-17
 ---
 
 # Vancomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Vancomycin?">
-<strong>Vancomycin</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Vancomycin</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ This page combines the AI-predicted indications for Vancomycin with the latest h
 <li>hyperamylasemia</li>
 <li class="indication-matched">typhoid fever<span class="indication-tag">📰 typhoid</span></li>
 <li>blood group incompatibility</li>
-<li>streptococcal pneumonia</li>
+<li class="indication-matched">streptococcal pneumonia<span class="indication-tag">📰 pneumococcal pneumonia</span></li>
 <li>premalignant hematological system disease</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/vancomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [What Health Experts Want You to Know About Pneumococcal Pneumonia - Fulton Neighbor](https://news.google.com/rss/articles/CBMiZkFVX3lxTE44ZThIZjhISVVmbEc2OUQxV2dWREJZbW12QXNQRi1XWGN1amRIaUhXS25HS2tDMDd3aEdtUDZwSHJNaVNRUUVHRWRmZUJ5TTRseVp5dHhHLU56UG9QUS1zY3dwcVZfQQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">pneumococcal pneumonia</span>
+
+<span class="news-basis">Link: “pneumococcal pneumonia” → predicted indication “streptococcal pneumonia” (L4)</span>
+
+Source: [Fulton Neighbor](https://news.google.com/rss/articles/CBMiZkFVX3lxTE44ZThIZjhISVVmbEc2OUQxV2dWREJZbW12QXNQRi1XWGN1amRIaUhXS25HS2tDMDd3aEdtUDZwSHJNaVNRUUVHRWRmZUJ5TTRseVp5dHhHLU56UG9QUS1zY3dwcVZfQQ?oc=5)
+
+---
 
 ### [DoH logs recent dengue, typhoid fever cases’ uptick - Daily Tribune](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT052SThvLXRzOEpfYWhwY3NoTlpQczFzRmtlV3NUa0lwMl95Uk1EdUMyT0tNOFNwWlVwMEd0dW5aZHY3MUpTZmpYUGFPV0lQdmhhT01XdVVlOGVhTktsdzUwYjVuc2tYbU5NNzRHbzdtLTlOUHFNQm1zWlpza2JIZjJhZEhWbktzRlNv?oc=5)
 

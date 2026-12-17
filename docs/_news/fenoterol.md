@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fenoterol. 8 predicted indications."
 permalink: /news/fenoterol/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-17
 ---
 
 # Fenoterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Fenoterol?">
-<strong>Fenoterol</strong> currently has <strong>35 news articles</strong>, with 8 predicted indications.
+<strong>Fenoterol</strong> currently has <strong>36 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Fenoterol with the latest he
 <p><a href="{{ '/drugs/fenoterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (36)
+
+### [POTS Abdominal Pain Study Finds No Biochemical Evidence of AHP](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVHFJbmJDZ3VXOUpKVEp6RTZkR3BZSFpwclc4c25RUGZMOG1oQ1VGVVBmRGxKWFBuay1EbnhqN0w5RlJWSTBTNUtKU1IxU1lDQUg5NHZDYTNIcE5hMFJyZXliN1U3MC1OM0R6MXNkSGkxS210bFdMQTBHVUJpbnhvZ2hLMWEwbWVWNURMeXFPYWk?oc=5)
+
+2026-12-12 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVHFJbmJDZ3VXOUpKVEp6RTZkR3BZSFpwclc4c25RUGZMOG1oQ1VGVVBmRGxKWFBuay1EbnhqN0w5RlJWSTBTNUtKU1IxU1lDQUg5NHZDYTNIcE5hMFJyZXliN1U3MC1OM0R6MXNkSGkxS210bFdMQTBHVUJpbnhvZ2hLMWEwbWVWNURMeXFPYWk?oc=5)
+
+---
 
 ### [Sarah Chihaya Dies At 44 After Medically Assisted Death; What Is Multiple System Atrophy? - Health and Me](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN2RBQzBlUXF5MGt5eGVmUExlUzU3eG03MEtJczZKNTVKSHJqV3BPajQyODFsZzlPSm0tUW5EUXV4a09VRUdkWjdsME1fUk9wN0NVZGEwVGRnNG9yN0VZdmU0RXVwTEJEclJkd0VzM0pMckZxWnRibFZTM3JLYmpNc3JjbkRYTmRRNEtkcXN1alp3bVZyMHVNN0VJbjJyNXJiUGRCamtHQWZDZjVsV1MxNEJadlBrODdMb0FBZDZncXBVRk44ZnpSRHIyU1NuNnhpWUxvcWtxU055Z3VmTFE?oc=5)
 

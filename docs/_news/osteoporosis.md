@@ -3,9 +3,9 @@ layout: default
 title: "osteoporosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about osteoporosis. 4 articles, 1 related drugs."
+description: "Health news about osteoporosis. 7 articles, 1 related drugs."
 permalink: /news/osteoporosis/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # osteoporosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about osteoporosis?">
-<strong>osteoporosis</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>osteoporosis</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “osteoporosis” and li
 </ul>
 </div>
 
-## Related News (4)
+## Related News (7)
+
+### [Entera Bio's Osteoporosis Pill Could Expand The Market For Teriparatide (NASDAQ:ENTX) - Seeking Alpha](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMFNaeU16b3BfT2RacXhwaDUxaVJkenoxbTdiTnhxSk12d0FjVl9SdjJqNndXYUtRcDRsOXpFNV9CR3hfbkJhcHZIeXYtal9ETkk4clV2ekxQMjZFcUk5SWU1V09wTWVncWpJTC1tbHZzd2JsNm12MHk4d2x1M0Q5dG9GN1B0RTR0S083SlBieFd5ai1hNHhtQVZMXzBfWXZBTE9XR0JpRlhzVTE0a2hqcw?oc=5)
+
+2026-12-16
+
+Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMFNaeU16b3BfT2RacXhwaDUxaVJkenoxbTdiTnhxSk12d0FjVl9SdjJqNndXYUtRcDRsOXpFNV9CR3hfbkJhcHZIeXYtal9ETkk4clV2ekxQMjZFcUk5SWU1V09wTWVncWpJTC1tbHZzd2JsNm12MHk4d2x1M0Q5dG9GN1B0RTR0S083SlBieFd5ai1hNHhtQVZMXzBfWXZBTE9XR0JpRlhzVTE0a2hqcw?oc=5)
+
+---
+
+### [New Perspectives on Osteoporosis Care](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMlR2QjNkMzFtU0ZHc1NBWXhjQmNkdnRrU2FYUFJQWkoyVzc1QlNTNU9RUXh4NHc4aTMtYnNfeGxSQ0hGMXEteTgwZUxLMlhLZmVkM2oxUTdpR0wxM3NGWkItMVNOV3pqSWgwS3BHSVFFTGJ4ZnBUN21PZ1o4UWdENWwwbHFabzkzUXZxNUFhTTRNQ3BwOFhOU1lIbGt5QVB1U2NiN2FpWGQ?oc=5)
+
+2026-12-15
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMlR2QjNkMzFtU0ZHc1NBWXhjQmNkdnRrU2FYUFJQWkoyVzc1QlNTNU9RUXh4NHc4aTMtYnNfeGxSQ0hGMXEteTgwZUxLMlhLZmVkM2oxUTdpR0wxM3NGWkItMVNOV3pqSWgwS3BHSVFFTGJ4ZnBUN21PZ1o4UWdENWwwbHFabzkzUXZxNUFhTTRNQ3BwOFhOU1lIbGt5QVB1U2NiN2FpWGQ?oc=5)
+
+---
+
+### [Single-cell study links macrophage complement signals with postmenopausal osteoporosis](https://news.google.com/rss/articles/CBMisAFBVV95cUxNczdzdFNPaXNheDVfZTBsVDZHa29Tb0l4UktDZzFJbmNyVEIycUQ5TW8wSzJkTF9zOHVMVXRPNllkTUM1dGN1R2E1cDhpYjNSeXU0Nm9VZUg0U3pORXRYMVFydXdxd3ppckx2M1h1UE03M01UYUtqMjFQTVNLS2hTa204Z3VtUnBnR09peE9NZDRickJ0N3NtTE5WSDUteEFJdGZMWkhCdVlqbUNJMHhoUQ?oc=5)
+
+2026-12-14
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxNczdzdFNPaXNheDVfZTBsVDZHa29Tb0l4UktDZzFJbmNyVEIycUQ5TW8wSzJkTF9zOHVMVXRPNllkTUM1dGN1R2E1cDhpYjNSeXU0Nm9VZUg0U3pORXRYMVFydXdxd3ppckx2M1h1UE03M01UYUtqMjFQTVNLS2hTa204Z3VtUnBnR09peE9NZDRickJ0N3NtTE5WSDUteEFJdGZMWkhCdVlqbUNJMHhoUQ?oc=5)
+
+---
 
 ### [Growth of the Postmenopausal Osteoporosis Treatment Market](https://news.google.com/rss/articles/CBMimgFBVV95cUxPYjJzZk9aYnJGYkFSRGpkdmpJUElqd3VQcnE3bTM3anU2ZmlDV1hMZWU4djZmZExGWjBzOEtJYm9ocE5xal9JZVZDSEg0dDB2VlZ5NF9KUE5ITTZyVmpGbW9xT0o3QWViUmJpaUJZV0JzSUVGUlBDaWt4TTEyYWFoMGRhbV9Vd0xNTUVvYlpSSk16cHkweWtPZXVR?oc=5)
 
