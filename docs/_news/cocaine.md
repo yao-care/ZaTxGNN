@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cocaine. 10 predicted indications."
 permalink: /news/cocaine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Cocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Cocaine?">
-<strong>Cocaine</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
+<strong>Cocaine</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Cocaine with the latest heal
 <p><a href="{{ '/drugs/cocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (37)
+
+### [Mum, 53, told she has six months to live after complaining of sore throat - Manchester Evening News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcWlZTEg0NFN5bS1CWjJzWnF3NC1nM3dKSURYWWpkVkxJZkNLYWNsUWcwN3dXQWdyMjdTaWh6a1duVE93bmdLajNtd1FsbkRhd0NYYXQ2Vjg1bDZETTNoajZhWnczTUk2NEhrUVlhSjVoRHdJOE5qN1RqN3ZSVkFxLTRWa2E4dGY4UmRZ0gGQAUFVX3lxTE5hcGdDV3lDQ1p1MXA1YlVLNEh4MS1PVk9PSW0ybWprMnM1ZlFabmJBQU9BUWd1dXRoZy0yVDBkNXN2cXBBYTd6aWdQc2RQVmpVQ01BME1lVVVmTlB4SVJvNjluOGR5VW1rM0VudjdPSS1YSHc0aXljdW41MDJ4N1dadnBJUDJGNFN5eWpGbzF5Rg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Manchester Evening News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcWlZTEg0NFN5bS1CWjJzWnF3NC1nM3dKSURYWWpkVkxJZkNLYWNsUWcwN3dXQWdyMjdTaWh6a1duVE93bmdLajNtd1FsbkRhd0NYYXQ2Vjg1bDZETTNoajZhWnczTUk2NEhrUVlhSjVoRHdJOE5qN1RqN3ZSVkFxLTRWa2E4dGY4UmRZ0gGQAUFVX3lxTE5hcGdDV3lDQ1p1MXA1YlVLNEh4MS1PVk9PSW0ybWprMnM1ZlFabmJBQU9BUWd1dXRoZy0yVDBkNXN2cXBBYTd6aWdQc2RQVmpVQ01BME1lVVVmTlB4SVJvNjluOGR5VW1rM0VudjdPSS1YSHc0aXljdW41MDJ4N1dadnBJUDJGNFN5eWpGbzF5Rg?oc=5)
+
+---
+
+### [Common household item may help 'soothe and clear' sore throat - The Mirror](https://news.google.com/rss/articles/CBMihgFBVV95cUxOWXlBUXczTmYyeWNfc2NhTnRMWTE3bFJmcllXUlhPM0FLVnktNG9yaGdCNXVZaExVVEdTSTM5QjBna1ZmVGZSVlJ2dkdsS3ByTU1YaUxjdEJleUlJcW0wM0dyZWNyS1Nxb19UTndwWm9YdjFDSjdRZHJybUt5LTJyb3BfNElrd9IBiwFBVV95cUxNSGo5RmFkb0QxUmZYUXZzSHhPX1ZoTTNJR0p5NU9MQnNiTm9OaWdYM1BrZnVTMFpCY2hhdnVqUXEyeWJzcXo0RlU4RVV0LWNRWmdyMEZXS1JzdWptdzR3ZmhQR3JYeWpnQ2NGcEV4R2ZEdHo0eEdLTnVYZ1dtMkhuSUliZVk4b2Jtby1v?oc=5)
+
+2026-12-17 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMihgFBVV95cUxOWXlBUXczTmYyeWNfc2NhTnRMWTE3bFJmcllXUlhPM0FLVnktNG9yaGdCNXVZaExVVEdTSTM5QjBna1ZmVGZSVlJ2dkdsS3ByTU1YaUxjdEJleUlJcW0wM0dyZWNyS1Nxb19UTndwWm9YdjFDSjdRZHJybUt5LTJyb3BfNElrd9IBiwFBVV95cUxNSGo5RmFkb0QxUmZYUXZzSHhPX1ZoTTNJR0p5NU9MQnNiTm9OaWdYM1BrZnVTMFpCY2hhdnVqUXEyeWJzcXo0RlU4RVV0LWNRWmdyMEZXS1JzdWptdzR3ZmhQR3JYeWpnQ2NGcEV4R2ZEdHo0eEdLTnVYZ1dtMkhuSUliZVk4b2Jtby1v?oc=5)
+
+---
+
+### [Beekeeper's Naturals Throat Relief Menthol Cough Drops, Lemon Mint, 18Ct | Propolis & Honey Cough Drops with Menthol, Throat Lozenges for Cough Soothing, Sore Throat Relief & Cooling, Organic lozenges - Whole Foods Market](https://news.google.com/rss/articles/CBMiekFVX3lxTE9XbUVmOVBwUE5KNzA0VFh5a1dwQnBKemdsb1I0U0RRZGd3LWZ3NGFFbzNjT1l2V0lyUjJrMGZQMmdEbG5TMUF1ellxREVfVEJuX1FUTThCY3BWcTktSzVkYWRONUR2ekViMGNVSmZEd0dINGEzWmhIMGpB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Whole Foods Market](https://news.google.com/rss/articles/CBMiekFVX3lxTE9XbUVmOVBwUE5KNzA0VFh5a1dwQnBKemdsb1I0U0RRZGd3LWZ3NGFFbzNjT1l2V0lyUjJrMGZQMmdEbG5TMUF1ellxREVfVEJuX1FUTThCY3BWcTktSzVkYWRONUR2ekViMGNVSmZEd0dINGEzWmhIMGpB?oc=5)
+
+---
+
+### [Acharya Balkrishna shares simple sore throat remedy: Salt and turmeric gargle explained - The Statesman](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcGRaWU5PQTZTZ1ZxOXFJOFJaTzJyX292SG1sR3hRT1pvWVhUbXJGclBzT2w0VFh4YTE1dEtUZVZQSkN6bzJMa0xpSEQwV0h3NHVybkwzYmNzM1M3N3Z1bHdzZHJEcmtrRmVZX3JqTjlJbTg5Nzhibi1td0Fta29WdEJaVlhqSlA3bjJ0Z3Q5SnB1UDFYUHBTN1Z2T1oxVlppT2FfME00TVp3bjQyVWtiRnJPWHlEZEgzdG9ZX3E5dGhOUTBRUzIyeHh4dmFRNE81VURKVG9zWXlzSGxrR29fUzhn0gHnAUFVX3lxTFBxZDhNNEtaQTJBUjNiZW5WNWlPeXZhbm9xcW1uVjBRdzdRbEgxZVpFU1ZpMjE0ZEtPWS1jNXFTY01ueFhJWmxMbXlQbEs4cWsyMm4xQkJMRk4xMm9ndFEweWppNjJYdXF3UjNUbTlTSXRiU20tcnhyT0huSzZMQTJUaUlqcVZSZnZlVm5YeElOcmxXclcxdUdvY0lhUktCQzVMX0FzM1lZdUdibnROdVI3LTM3YUJoY2ljTjc4bkZJbE5CQ3pCWWc0WDRZeU9jcGU1TE1yQkFXWTR4NVQtTUtMYVctbkplYw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [The Statesman](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcGRaWU5PQTZTZ1ZxOXFJOFJaTzJyX292SG1sR3hRT1pvWVhUbXJGclBzT2w0VFh4YTE1dEtUZVZQSkN6bzJMa0xpSEQwV0h3NHVybkwzYmNzM1M3N3Z1bHdzZHJEcmtrRmVZX3JqTjlJbTg5Nzhibi1td0Fta29WdEJaVlhqSlA3bjJ0Z3Q5SnB1UDFYUHBTN1Z2T1oxVlppT2FfME00TVp3bjQyVWtiRnJPWHlEZEgzdG9ZX3E5dGhOUTBRUzIyeHh4dmFRNE81VURKVG9zWXlzSGxrR29fUzhn0gHnAUFVX3lxTFBxZDhNNEtaQTJBUjNiZW5WNWlPeXZhbm9xcW1uVjBRdzdRbEgxZVpFU1ZpMjE0ZEtPWS1jNXFTY01ueFhJWmxMbXlQbEs4cWsyMm4xQkJMRk4xMm9ndFEweWppNjJYdXF3UjNUbTlTSXRiU20tcnhyT0huSzZMQTJUaUlqcVZSZnZlVm5YeElOcmxXclcxdUdvY0lhUktCQzVMX0FzM1lZdUdibnROdVI3LTM3YUJoY2ljTjc4bkZJbE5CQ3pCWWc0WDRZeU9jcGU1TE1yQkFXWTR4NVQtTUtMYVctbkplYw?oc=5)
+
+---
 
 ### [Colon Archaea Help Protect Against Irritable Bowel Disease](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdnUyRVNuSVlkRHkyLTF0MmpHR3FjWE1sM2lLM2haVHMyOUJlTkFGbGZac3pKZVlKc0hwTkRFZU9Cd1FmSGpqeTV2dXhWN29aejF6a2dxVHZjRlVQTldYZzZIaF9na1paYVpEYTE5V0xQRXZmd3NvMGlUeXQ4NDFfVGNHUUdXdXpVUThQNGRKaVBqejByODZ4WlFyanJKanZyZl93QWIzNUhTMWPSAbABQVVfeXFMUF9HRE1GU1p2N0JqRkpDSGgybWw1YkpGVlpqb0ljOE9taVU4cXNGdnVVUklsVG51X2JCbHZ4SVRKOVpYUGQyVGhLX3BpMjZRMnc5RGdkX3ZkWVBSUzdwcFFiVmQwM2xEajZGWWxXQTNhZU4tckVJakp4OXcwTFh5Q1dnRUhLaVkxRUVDaTVvSzJiUHE4MkpNZVFzNEtiUV9wWl96dUJ0blpvelZoeTFZUWg?oc=5)
 
@@ -51,6 +91,26 @@ This page combines the AI-predicted indications for Cocaine with the latest heal
 <span class="news-basis">Link: “irritable bowel” → predicted indication “irritable bowel syndrome” (L5)</span>
 
 Source: [Labroots](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdnUyRVNuSVlkRHkyLTF0MmpHR3FjWE1sM2lLM2haVHMyOUJlTkFGbGZac3pKZVlKc0hwTkRFZU9Cd1FmSGpqeTV2dXhWN29aejF6a2dxVHZjRlVQTldYZzZIaF9na1paYVpEYTE5V0xQRXZmd3NvMGlUeXQ4NDFfVGNHUUdXdXpVUThQNGRKaVBqejByODZ4WlFyanJKanZyZl93QWIzNUhTMWPSAbABQVVfeXFMUF9HRE1GU1p2N0JqRkpDSGgybWw1YkpGVlpqb0ljOE9taVU4cXNGdnVVUklsVG51X2JCbHZ4SVRKOVpYUGQyVGhLX3BpMjZRMnc5RGdkX3ZkWVBSUzdwcFFiVmQwM2xEajZGWWxXQTNhZU4tckVJakp4OXcwTFh5Q1dnRUhLaVkxRUVDaTVvSzJiUHE4MkpNZVFzNEtiUV9wWl96dUJ0blpvelZoeTFZUWg?oc=5)
+
+---
+
+### [Elderly man suffers severe anaphylactic shock after being stung by a bee.](https://news.google.com/rss/articles/CBMid0FVX3lxTE05Y2JyVE5OYnZFRndZQTdYaXF4NTljVENLcXg0Smxpc29LRWZUX3BSZFFNTDlYOWFvLXJ3cTEyYllGUmZaUk5YM2Zndm9rS193MTRKODlvbDhKUndFRUhFbHFBaGhrM3lxSklFS0pVY3hfZmpzWC1z?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE05Y2JyVE5OYnZFRndZQTdYaXF4NTljVENLcXg0Smxpc29LRWZUX3BSZFFNTDlYOWFvLXJ3cTEyYllGUmZaUk5YM2Zndm9rS193MTRKODlvbDhKUndFRUhFbHFBaGhrM3lxSklFS0pVY3hfZmpzWC1z?oc=5)
+
+---
+
+### [Pregnant Lumberton Mom, 40, Dies After Severe Allergic Reaction, Baby Girl Survives: Family](https://news.google.com/rss/articles/CBMifEFVX3lxTE5EZmRFWkR3TUl5anhGMDAzWHNZVU1mOEtaLU1aOTFQdy1ZcHdEb09Ob1FMSTh5Sm8xUWROOUFxczRqQ21YSGRKdWNBeEtVU3pGQmNVX3BBLVpGV19PQ0ZlUlJwdnk1OUJueWk1WVhxYWlkVzVBbEpXRkFIelk?oc=5)
+
+2026-12-14 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L4)</span>
+
+Source: [DailyVoice.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE5EZmRFWkR3TUl5anhGMDAzWHNZVU1mOEtaLU1aOTFQdy1ZcHdEb09Ob1FMSTh5Sm8xUWROOUFxczRqQ21YSGRKdWNBeEtVU3pGQmNVX3BBLVpGV19PQ0ZlUlJwdnk1OUJueWk1WVhxYWlkVzVBbEpXRkFIelk?oc=5)
 
 ---
 

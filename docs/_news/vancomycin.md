@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Vancomycin?">
-<strong>Vancomycin</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Vancomycin</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Vancomycin with the latest h
 <p><a href="{{ '/drugs/vancomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [New Zealand Sets 2030 Campylobacter Target as 2025 Salmonellosis Cases Surge](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GRHZ0VG5GbElYenI2NlItZ0xvN25nM2hvRFA1SGFMNGFIU2oxZU9xcndib2ljSHlfVVB5RE04WE1GUC1fTjEtei01VGpEMnFhU0VFSA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">salmonellosis</span>
+
+<span class="news-basis">Link: “salmonellosis” → predicted indication “salmonellosis” (L5)</span>
+
+Source: [PoultryMed](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GRHZ0VG5GbElYenI2NlItZ0xvN25nM2hvRFA1SGFMNGFIU2oxZU9xcndib2ljSHlfVVB5RE04WE1GUC1fTjEtei01VGpEMnFhU0VFSA?oc=5)
+
+---
 
 ### [What Health Experts Want You to Know About Pneumococcal Pneumonia - Fulton Neighbor](https://news.google.com/rss/articles/CBMiZkFVX3lxTE44ZThIZjhISVVmbEc2OUQxV2dWREJZbW12QXNQRi1XWGN1amRIaUhXS25HS2tDMDd3aEdtUDZwSHJNaVNRUUVHRWRmZUJ5TTRseVp5dHhHLU56UG9QUS1zY3dwcVZfQQ?oc=5)
 

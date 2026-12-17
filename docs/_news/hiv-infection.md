@@ -3,7 +3,7 @@ layout: default
 title: "AIDS (HIV infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AIDS (HIV infection). 18 articles, 13 related drugs."
+description: "Health news about AIDS (HIV infection). 19 articles, 13 related drugs."
 permalink: /news/hiv-infection/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about AIDS (HIV infection)?">
-<strong>AIDS (HIV infection)</strong> currently has <strong>18 news articles</strong> and 13 related drugs.
+<strong>AIDS (HIV infection)</strong> currently has <strong>19 news articles</strong> and 13 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5)
+
+2026-12-16
+
+Source: [The Crescent-News](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5)
+
+---
 
 ### [History of the AIDS Crisis: A Timeline | Emergence, AZT, World AIDS Day, PrEP, PEPFAR, UNAIDS, HAART, Prevention, & Facts](https://news.google.com/rss/articles/CBMifEFVX3lxTE4yVG9TSGJ2VVJGbmpEd09rSUtaOUQ3eGY1NTM5Y3BKcmgzc2JQcXlET2NSV25MWmprb0hGMjJkcFRiTVlQMDNlaDlpX1p4MER3Vjl0UXJIU0J4MUJBd2VJSW1IRDlXMi1GdGtkUkhjcTk5UXdBYkxTcTJ6QS0?oc=5)
 

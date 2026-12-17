@@ -3,9 +3,9 @@ layout: default
 title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 13 articles, 2 related drugs."
+description: "Health news about heart attack (myocardial infarction). 14 articles, 2 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # heart attack (myocardial infarction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>14 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (13)
+## Related News (14)
 
 ### [Cardiologist says you could mistake heart attack sign for indigestion this month - Belfast Live](https://news.google.com/rss/articles/CBMijwFBVV95cUxPOW5qSW1jeDNXR1Q2RFlTTE43eWkyRDJDWmhBbjRNS2VxRnZWcm8zYkxvWkRtR0pJRGRkZmxOQklqWWhoa0RFWEpLMTl5ckFCUVlsSmhIWTByQW1DT0xHWWM2WEdpRWRmUDB5dlBHWTk2cTBQZlUzdTRrSnc4ZTlZTTlLZlo3M3dqa2tTU1hXUQ?oc=5)
 
 2026-12-16
 
 Source: [Belfast Live](https://news.google.com/rss/articles/CBMijwFBVV95cUxPOW5qSW1jeDNXR1Q2RFlTTE43eWkyRDJDWmhBbjRNS2VxRnZWcm8zYkxvWkRtR0pJRGRkZmxOQklqWWhoa0RFWEpLMTl5ckFCUVlsSmhIWTByQW1DT0xHWWM2WEdpRWRmUDB5dlBHWTk2cTBQZlUzdTRrSnc4ZTlZTTlLZlo3M3dqa2tTU1hXUQ?oc=5)
+
+---
+
+### [Rethinking Myocardial Infarction Diagnosis and Classification - Cleveland Clinic](https://news.google.com/rss/articles/CBMioAFBVV95cUxPbzBSaVY2UGhIa013UFRKNzVYNTM5d2hsanVLdHAwYnFpemZxTTJUZ2RBOWZ0SzhpekYwSXhFY2x2eEJwYVFWNTlrUWhjNGFKeHNrWjBIRElQX0FfVWJGR1ItZUtqNDhxSUdwVWNIMEY1Y2g1WVVCa1lZSHRjMFN1blRYRDN1MGVFWGVuTXdHRjU1blpLdTBKY1ZaMlZCcW1v?oc=5)
+
+2026-12-14
+
+Source: [Cleveland Clinic](https://news.google.com/rss/articles/CBMioAFBVV95cUxPbzBSaVY2UGhIa013UFRKNzVYNTM5d2hsanVLdHAwYnFpemZxTTJUZ2RBOWZ0SzhpekYwSXhFY2x2eEJwYVFWNTlrUWhjNGFKeHNrWjBIRElQX0FfVWJGR1ItZUtqNDhxSUdwVWNIMEY1Y2g1WVVCa1lZSHRjMFN1blRYRDN1MGVFWGVuTXdHRjU1blpLdTBKY1ZaMlZCcW1v?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "overweight (obesity) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about overweight (obesity). 3 articles, 1 related drugs."
+description: "Health news about overweight (obesity). 4 articles, 1 related drugs."
 permalink: /news/obesity/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # overweight (obesity) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about overweight (obesity)?">
-<strong>overweight (obesity)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>overweight (obesity)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “overweight” and list
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [The Military Medical Commission Recognized a Man with Grade II Obesity and Schizotypal Disorder as Fit for Service: Why He Lost the Court Case - Судово-юридична газета](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSVp0MHVWZ20tVU1veFlkZTRkTDZMRG80d1dGdWhSeHB6dFN1RTFYMkVHdFlPMXJzVkowMThxS2p2X1dua1pnMjJKUWFzbVZSeUpOTEVRZ1ZtZ05ZOUZTU0VCRkdCV2VYVmJ5amJpY2p6LXJEc1dRa2xYdGZuTVlySzVBSHlZMEZfWGd6bXNZYzhrVWhsWl9WMUpCaVVpNW1WcTE0cmhsX1IyT1o3a2E5azJuTGFqWERwSDhOQ1RLSVRBdGtYaDRUbU1yVk82bGdIXzlVNzVYQkVmQV9fRWE3Um1Hek5ucFZYMzdtOV9DQkRQOWc?oc=5)
+
+2026-12-14
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSVp0MHVWZ20tVU1veFlkZTRkTDZMRG80d1dGdWhSeHB6dFN1RTFYMkVHdFlPMXJzVkowMThxS2p2X1dua1pnMjJKUWFzbVZSeUpOTEVRZ1ZtZ05ZOUZTU0VCRkdCV2VYVmJ5amJpY2p6LXJEc1dRa2xYdGZuTVlySzVBSHlZMEZfWGd6bXNZYzhrVWhsWl9WMUpCaVVpNW1WcTE0cmhsX1IyT1o3a2E5azJuTGFqWERwSDhOQ1RLSVRBdGtYaDRUbU1yVk82bGdIXzlVNzVYQkVmQV9fRWE3Um1Hek5ucFZYMzdtOV9DQkRQOWc?oc=5)
+
+---
 
 ### [Simultaneous LVAD & Sleeve Gastrectomy Feasible in HF With Obesity - Physicians Weekly](https://news.google.com/rss/articles/CBMipAFBVV95cUxNVXdOZlB2UzY0WjUyLTlsQnNfQ1M5aGFrRVpRTlRVbTBHdEZOZ2doVVd2d0dxUDQ1TGYyb2VvWjBNSkJmcUZtZVVMRUtJZWplbGo2WVZ2T0J2MHM4WjZSSVU3dkFjLTRfc2VLMkVKV0pqdG1IQUhTRlRoWTVEVjRFd2hYeEN5V2xjeHRJanRSTDl4cXFjS0JDRTZ5WTI4S0FEMkhuZg?oc=5)
 

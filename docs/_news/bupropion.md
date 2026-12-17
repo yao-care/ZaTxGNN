@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Bupropion. 10 predicted indications."
 permalink: /news/bupropion/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Bupropion News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Bupropion with the latest he
 </div>
 
 ## Related News (50)
+
+### [The popular idea of ‘masked’ autism and ADHD doesn’t add up](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
+
+Source: [Psyche](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
+
+---
 
 ### [A Chronic One-Eye Glaucoma Case Involved Bupropion and Topiramate](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ25fVHRqakFVclFMVm9naThwWXpLN0pidklYd2pHWWhEQzlSeEtPNEl6eXFjSzVSVXd4Mmc2TmVmNk5VX2loR1A3R3N6a3BpUlVYcGk0WGY0TDhSenM4OVJKc2JZc1RlYWJsZHlJS250X3VTaks5OWViZkdLSXd6aHlFTkhaSWlhOEdDa2xudFBtUThy?oc=5)
 
@@ -531,16 +541,6 @@ Source: [inkl](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjF2R0QxLWhN
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
 
 Source: [NPR](https://news.google.com/rss/articles/CBMisgFBVV95cUxNZEVmRVhPOV9UdDNOU3hETWJNckluUE90VjFZQWp1aDB6OURJalhNOFNWb3hENGZrTjZ0cDJicDJFUXMzajZLQ0UybEFma2o5bVRWcEZVbktHX0lWVTYxbkd3djdsdUVWNlYySWJFTms0UUktYzIycmktVWZFZ2g2cGNHN1R0ZGFrTXFva3hjaEhGZXpEeE45NXZoWU5jbXpvek5sMW5yTGhDWVdFLWJkRGl3?oc=5) · [Central Florida Public Media](https://news.google.com/rss/articles/CBMipgFBVV95cUxNV0tWR2R4c0FtQ1ZsRGsxWDZHd2lidzRRc0czLWNqYlJOb053NnpJUDlmd1JXdC1HQUhUdlJHc2lpMTRXUGZKb3ZGWUxQc1diTExXWkRiaTlUelRHdlF4SEhNWi0zNG1rODJKZG05WTd6ci1mOWp1M2xUVkFVNG1mdEJkLTJ6RW1uazJRVlBtVzdDcl9fSHNNTmZBQ2RZZU9rOWh2LVB3?oc=5)
-
----
-
-### [ADHD signs women overlook for years and what actually helps - Rolling Out](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGZIM1JzX3dxMGp2VUNsclZ5Wnlodkk4SnpBYWVwdklGSnc5NS1qbUdvY1dxd1BCYmU3anp6Rk0teEdZdW9FbWhXTTdrZGtjQjdza3RqVTE1S3NtSW5hcHJMenVOMjM4bkpJRmZ1bU1VMzl0cHpIQWtDcFN5YXZyVw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L2)</span>
-
-Source: [Rolling Out](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGZIM1JzX3dxMGp2VUNsclZ5Wnlodkk4SnpBYWVwdklGSnc5NS1qbUdvY1dxd1BCYmU3anp6Rk0teEdZdW9FbWhXTTdrZGtjQjdza3RqVTE1S3NtSW5hcHJMenVOMjM4bkpJRmZ1bU1VMzl0cHpIQWtDcFN5YXZyVw?oc=5)
 
 ---
 

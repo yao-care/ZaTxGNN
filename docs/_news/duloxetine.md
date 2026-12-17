@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 <li>obsessive-compulsive disorder</li>
 <li>paranoid personality disorder</li>
 <li>histrionic personality disorder (disease)</li>
-<li>schizotypal personality disorder</li>
+<li class="indication-matched">schizotypal personality disorder<span class="indication-tag">📰 schizotypal</span></li>
 <li>schizoid personality disorder</li>
 <li>Ohdo syndrome and variants</li>
 <li>ligneous conjunctivitis</li>
@@ -91,6 +91,16 @@ Source: [UC Davis Health](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPU
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [ADDitude](https://news.google.com/rss/articles/CBMic0FVX3lxTE1mQmxrRElKZ0tNUy1Ed01nYWZxb0l3bFI3amNfbXRsRGRlZE1mcXNIYy1jR0pzN3NkS3U5QWphLVVjUTNBeUVieWxEMVBIM1NrYkdyTHlZQlEtbFhnTmdCLXZGd2kydFl5VHotc1VMellkdHM?oc=5)
+
+---
+
+### [The Military Medical Commission Recognized a Man with Grade II Obesity and Schizotypal Disorder as Fit for Service: Why He Lost the Court Case - Судово-юридична газета](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSVp0MHVWZ20tVU1veFlkZTRkTDZMRG80d1dGdWhSeHB6dFN1RTFYMkVHdFlPMXJzVkowMThxS2p2X1dua1pnMjJKUWFzbVZSeUpOTEVRZ1ZtZ05ZOUZTU0VCRkdCV2VYVmJ5amJpY2p6LXJEc1dRa2xYdGZuTVlySzVBSHlZMEZfWGd6bXNZYzhrVWhsWl9WMUpCaVVpNW1WcTE0cmhsX1IyT1o3a2E5azJuTGFqWERwSDhOQ1RLSVRBdGtYaDRUbU1yVk82bGdIXzlVNzVYQkVmQV9fRWE3Um1Hek5ucFZYMzdtOV9DQkRQOWc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">schizotypal</span>
+
+<span class="news-basis">Link: “schizotypal” → predicted indication “schizotypal personality disorder” (L5)</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSVp0MHVWZ20tVU1veFlkZTRkTDZMRG80d1dGdWhSeHB6dFN1RTFYMkVHdFlPMXJzVkowMThxS2p2X1dua1pnMjJKUWFzbVZSeUpOTEVRZ1ZtZ05ZOUZTU0VCRkdCV2VYVmJ5amJpY2p6LXJEc1dRa2xYdGZuTVlySzVBSHlZMEZfWGd6bXNZYzhrVWhsWl9WMUpCaVVpNW1WcTE0cmhsX1IyT1o3a2E5azJuTGFqWERwSDhOQ1RLSVRBdGtYaDRUbU1yVk82bGdIXzlVNzVYQkVmQV9fRWE3Um1Hek5ucFZYMzdtOV9DQkRQOWc?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [The New York Times](https://news.google.com/rss/articles/CBMilAFBVV95cU
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Trend Hunter](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZFN4ektuOENNajIwTkVuOFBiZGNZRjE4b2psaGNnU2xYVVhHY1Q2amk5U3V6SmI1NlJhQlZPdUYwUHFZN054a0N4TU1raTZsdm5rMXFFZlJKZE0wdk1hVzJ6RFNvNmlJTng5bHFOZ0o4WVNPb0JlYkctX3g2bmpaRnBMdkhKbWZuR1JlVTV4a05WQVhZS2pnV2ZXTktLQkk?oc=5)
-
----
-
-### [Jung Hyung-don Leaves ‘Please Take Care of My Refrigerator’ Due to Anxiety Disorder... ‘It Was Originally Ahn Jung-hwan’s’](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jcU1EUFNIQzJNUWN3UWpZNmZPTEtTUGp3UDBURTZpek9Fa1lwQXdSYklGbGZXMlFfRThZVW1NNnBkVEdDSWhCd2lPbnFCaUZ2a3BHNGtRY2dnUFJHLXhtTDZsTQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">anxiety disorder</span>
-
-<span class="news-basis">Link: “anxiety disorder” → original (approved) indication</span>
-
-Source: [매일경제](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jcU1EUFNIQzJNUWN3UWpZNmZPTEtTUGp3UDBURTZpek9Fa1lwQXdSYklGbGZXMlFfRThZVW1NNnBkVEdDSWhCd2lPbnFCaUZ2a3BHNGtRY2dnUFJHLXhtTDZsTQ?oc=5)
 
 ---
 

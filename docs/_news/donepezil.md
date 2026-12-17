@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Donepezil. 8 predicted indications."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Donepezil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Donepezil?">
-<strong>Donepezil</strong> currently has <strong>8 news articles</strong>, with 8 predicted indications.
+<strong>Donepezil</strong> currently has <strong>12 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,47 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <p><a href="{{ '/drugs/donepezil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (12)
+
+### [Addressing Stigma and Daily Function in Tardive Dyskinesia - Pharmacy Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVkZVcGdmZEJVZE5HT3p2QVp1eUUyUlVxRzdNMzNZTEw0SzJxNjZCTy1SR2duak8wM24wVlVqa3g2eWZlZjhyZGRWRzhqNHdNckEwOXlkMW14OW9CUG9LYWJtNlhvX0o4c2E1WkJxSFlnV1dFUDU4SkM0cDc4VG8wSk1KQmc1ZFZhS3B4RmhPTG9jbjBZQTh5SQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">tardive dyskinesia</span>
+
+<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVkZVcGdmZEJVZE5HT3p2QVp1eUUyUlVxRzdNMzNZTEw0SzJxNjZCTy1SR2duak8wM24wVlVqa3g2eWZlZjhyZGRWRzhqNHdNckEwOXlkMW14OW9CUG9LYWJtNlhvX0o4c2E1WkJxSFlnV1dFUDU4SkM0cDc4VG8wSk1KQmc1ZFZhS3B4RmhPTG9jbjBZQTh5SQ?oc=5)
+
+---
+
+### [Closing Gaps in Tardive Dyskinesia Screening and Risk Assessment - Pharmacy Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxOQW5keFFaSEw2MkFFZ2E3V1BRZmtuSnhpSl9OVTZySUxKRlFRcWd5bE5vclhid1pmVVpGdWhqWEswLWZIWlNUTVc4emVmUG1pQkVYOThHcFF1LXhzRDJ0Q3M0aWdyNUpQbUJHOXlrXzg4Z2M4V25CU05EQndreUZteFhwNnlvTTcycW9JZDN1TlVSRFRuQXoxNWloTU1fVGVh?oc=5)
+
+2026-12-16 <span class="news-indication-tag">tardive dyskinesia</span>
+
+<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMioAFBVV95cUxOQW5keFFaSEw2MkFFZ2E3V1BRZmtuSnhpSl9OVTZySUxKRlFRcWd5bE5vclhid1pmVVpGdWhqWEswLWZIWlNUTVc4emVmUG1pQkVYOThHcFF1LXhzRDJ0Q3M0aWdyNUpQbUJHOXlrXzg4Z2M4V25CU05EQndreUZteFhwNnlvTTcycW9JZDN1TlVSRFRuQXoxNWloTU1fVGVh?oc=5)
+
+---
+
+### [Distinguishing Tardive Dyskinesia From Parkinsonism and Deprescribing Anticholinergics - Pharmacy Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxPd0JtZFNISlU2dXg1cmNzOUhBNEdiWjFWeDNueHE4bDc5NV8zSUdoS1pMT0pZb1VNd1drZXFUMWJpOGlZR3JtX1VXdEg1WVJWUHgwcUdCeUJqcEw3RjlENUpxR1JndU9GTTc0cEkxN3NlVHBrdUhCcjZjWmJCOFEtYi1aci1OWjhVTmVaal9CQldUMEZoeGk2Q01ZbU0tS1IxX3FrUWhVakMtWkJSeXFZSFozNzVyaUhDbjQ4bEdR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">tardive dyskinesia</span>
+
+<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMivgFBVV95cUxPd0JtZFNISlU2dXg1cmNzOUhBNEdiWjFWeDNueHE4bDc5NV8zSUdoS1pMT0pZb1VNd1drZXFUMWJpOGlZR3JtX1VXdEg1WVJWUHgwcUdCeUJqcEw3RjlENUpxR1JndU9GTTc0cEkxN3NlVHBrdUhCcjZjWmJCOFEtYi1aci1OWjhVTmVaal9CQldUMEZoeGk2Q01ZbU0tS1IxX3FrUWhVakMtWkJSeXFZSFozNzVyaUhDbjQ4bEdR?oc=5)
+
+---
+
+### [Choosing and Accessing VMAT2 Inhibitors for Tardive Dyskinesia - Pharmacy Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOaDdCNHIwR1FDOFVBN0JGWHBCU21xR0xkOWRDaUp3ZVpRY2ZoVHM1QWIzQVcxNHh5SFA5VnRYZWRLQUx5Uk5BVUUySUEyR2s2czN6aHlGdGo4TS1KWXl2VlBmMjFwX0dKYTFiMWwzYXdwNzlDek1uLU5BSlp4ZERLamNnRHppZXI5NHJZSDVUak5BdU0zWGQtV3Qya0JBdw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">tardive dyskinesia</span>
+
+<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMingFBVV95cUxOaDdCNHIwR1FDOFVBN0JGWHBCU21xR0xkOWRDaUp3ZVpRY2ZoVHM1QWIzQVcxNHh5SFA5VnRYZWRLQUx5Uk5BVUUySUEyR2s2czN6aHlGdGo4TS1KWXl2VlBmMjFwX0dKYTFiMWwzYXdwNzlDek1uLU5BSlp4ZERLamNnRHppZXI5NHJZSDVUak5BdU0zWGQtV3Qya0JBdw?oc=5)
+
+---
 
 ### [my Functional Neurological Disorder starterpack | /r/starterpacks - Know Your Meme](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UT1F4ZVo3ZFpQRFZybDR4a0JtczdiNTZwX3A4c2d5U0FfQ2s5ZDlGZE05MHo2R3FWQThOY0wyQVVEdlk0MkJvSlQwU3pGVVdPNHNfbHhVNVUycW9qb2VkVFVNMA?oc=5)
 

@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Citalopram with the latest h
 <li><strong>Predicted indications (5)</strong>:<ul>
 <li>obsessive-compulsive disorder</li>
 <li>paranoid personality disorder</li>
-<li>schizotypal personality disorder</li>
+<li class="indication-matched">schizotypal personality disorder<span class="indication-tag">📰 schizotypal</span></li>
 <li>schizoid personality disorder</li>
 <li>histrionic personality disorder (disease)</li>
 </ul></li>
@@ -56,6 +56,16 @@ Source: [GreenevilleSun.com](https://news.google.com/rss/articles/CBMilAJBVV95cU
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [UC Davis Health](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUWFlYk1YS3dIUXZoQ2Y0Xy1qVDVqa2JITkdNbDQtSm16eHZMTldnNVprOXZ6aXJRb09NejNKWWhibVd3RnJnZTZsV01CR29VcDlicGkzLUZ4b29RaFRPZlRvQ29MOWpQQUNVOGVadU8wUWViVk1SOWUzcVdiZkdhNjI4eXphTGl0NURVd1dpZ1Q0bHR4NjRvY2JSQlBCQkxMZGxPbzB6S0UyOGR1WHNIdnFWaUxPZnRNMjdsdEd0MzRQbGktTFhMdXVRNUtoWXdIWGtRWnhtN3BQck1SMW1n?oc=5)
+
+---
+
+### [The Military Medical Commission Recognized a Man with Grade II Obesity and Schizotypal Disorder as Fit for Service: Why He Lost the Court Case - Судово-юридична газета](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSVp0MHVWZ20tVU1veFlkZTRkTDZMRG80d1dGdWhSeHB6dFN1RTFYMkVHdFlPMXJzVkowMThxS2p2X1dua1pnMjJKUWFzbVZSeUpOTEVRZ1ZtZ05ZOUZTU0VCRkdCV2VYVmJ5amJpY2p6LXJEc1dRa2xYdGZuTVlySzVBSHlZMEZfWGd6bXNZYzhrVWhsWl9WMUpCaVVpNW1WcTE0cmhsX1IyT1o3a2E5azJuTGFqWERwSDhOQ1RLSVRBdGtYaDRUbU1yVk82bGdIXzlVNzVYQkVmQV9fRWE3Um1Hek5ucFZYMzdtOV9DQkRQOWc?oc=5)
+
+2026-12-14 <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">schizotypal</span>
+
+<span class="news-basis">Link: “schizotypal” → predicted indication “schizotypal personality disorder” (L5)</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSVp0MHVWZ20tVU1veFlkZTRkTDZMRG80d1dGdWhSeHB6dFN1RTFYMkVHdFlPMXJzVkowMThxS2p2X1dua1pnMjJKUWFzbVZSeUpOTEVRZ1ZtZ05ZOUZTU0VCRkdCV2VYVmJ5amJpY2p6LXJEc1dRa2xYdGZuTVlySzVBSHlZMEZfWGd6bXNZYzhrVWhsWl9WMUpCaVVpNW1WcTE0cmhsX1IyT1o3a2E5azJuTGFqWERwSDhOQ1RLSVRBdGtYaDRUbU1yVk82bGdIXzlVNzVYQkVmQV9fRWE3Um1Hek5ucFZYMzdtOV9DQkRQOWc?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ Source: [eKathimerini.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxO
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Yahoo News Canada](https://news.google.com/rss/articles/CBMifEFVX3lxTE91dXJHbm4wdTcyYUdCd0psV1BabjgzUXBKMVFBN1I1eWNpWWR1NGJmSndIdS02M2RFQTh3SkVoYW1OdUJJQTh1WmtyVkdSR1pDY0paaml3ZDRuNzhDNkRNcGdxQjhQWFdvcWc5THR4TVJ1eVV1bG92b3U2N28?oc=5)
-
----
-
-### [Treating anxiety and OCD in neurodivergent youth: What individualized care looks like](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQkU5VnZ4azhtUVVVeGNSMU00X3dreXN4alhzNWw3UDNqeTVLMWxqZzBoRkZPdHNPaTRZeWEwMThPLVAwZF82MnUtV1JwdkwyNUFQbGxEWDFmUWRwU1NwTUNvb3YyVGplN0FPcTlNdDliZjY4b2VOMktMV2NEcUNsU241TEV0R0NYY3JWSlVuYjhBTlMwMDFYeXNEdF8wTHA1bkZjSHhkLVJfN3Rqbnc3V2NWSjdONWlRdllSaTdsYnUzMTJSdGpGTGxlV3BuakhT?oc=5)
-
-2026-12-04 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [KVIA](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQkU5VnZ4azhtUVVVeGNSMU00X3dreXN4alhzNWw3UDNqeTVLMWxqZzBoRkZPdHNPaTRZeWEwMThPLVAwZF82MnUtV1JwdkwyNUFQbGxEWDFmUWRwU1NwTUNvb3YyVGplN0FPcTlNdDliZjY4b2VOMktMV2NEcUNsU241TEV0R0NYY3JWSlVuYjhBTlMwMDFYeXNEdF8wTHA1bkZjSHhkLVJfN3Rqbnc3V2NWSjdONWlRdllSaTdsYnUzMTJSdGpGTGxlV3BuakhT?oc=5)
 
 ---
 

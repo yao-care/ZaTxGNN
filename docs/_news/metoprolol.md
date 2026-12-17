@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Metoprolol?">
-<strong>Metoprolol</strong> currently has <strong>41 news articles</strong>, with 6 predicted indications.
+<strong>Metoprolol</strong> currently has <strong>42 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Metoprolol with the latest h
 <p><a href="{{ '/drugs/metoprolol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (42)
 
 ### [Alaunos Therapeutics gets UBS Buy rating on big pulmonary hypertension opportunity - Proactive financial news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbEs4bFktNGpxMGFac3E3aHpLVE1seHdteGVzWGVIZGlwd0JOTkF6eDBya0F6aTlqYll1RGtBNWtXSENRVzdteEdXMmtfX25fVjFuWGllRmFvLTRfSFdpQkdVZ295Wk4yVXBoS3ZQSjBqbm8xelRQNHdDYjhXQlV5RlJ2VHhNY09FaVZoSTZjbjRLNm16a0RrTlhvLU9uaGJEdEs4VUxWZE9NUlZNS1ZsbVgyajlHQzRQd1JKWEF1N0l1Z0k0UkFvN05fNzkzZDdlbHhhdmJVTm1pSms3Yms1VkViWl9kTlND?oc=5)
 
@@ -177,6 +177,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0el80OEdkVT
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxOT2UtQURUSkI0ZlBPMHFZLUtheEJucl8tYk1VSFlLLWpOam1tTVRqUkVHaGtDc3ZUeGE3cmVxd1ItRTExU1lFNUR3SEp5eGQ5ck80NFE4c013OHBDZ0IxNG5jeVU4S2VERDBnOTRSVV96ZUplZ1hUcXdSd3YxX2lNTG1pa0I?oc=5)
+
+---
+
+### [Rethinking Myocardial Infarction Diagnosis and Classification - Cleveland Clinic](https://news.google.com/rss/articles/CBMioAFBVV95cUxPbzBSaVY2UGhIa013UFRKNzVYNTM5d2hsanVLdHAwYnFpemZxTTJUZ2RBOWZ0SzhpekYwSXhFY2x2eEJwYVFWNTlrUWhjNGFKeHNrWjBIRElQX0FfVWJGR1ItZUtqNDhxSUdwVWNIMEY1Y2g1WVVCa1lZSHRjMFN1blRYRDN1MGVFWGVuTXdHRjU1blpLdTBKY1ZaMlZCcW1v?oc=5)
+
+2026-12-14 <span class="news-indication-tag">myocardial infarction</span>
+
+<span class="news-basis">Link: “myocardial infarction” → original (approved) indication</span>
+
+Source: [Cleveland Clinic](https://news.google.com/rss/articles/CBMioAFBVV95cUxPbzBSaVY2UGhIa013UFRKNzVYNTM5d2hsanVLdHAwYnFpemZxTTJUZ2RBOWZ0SzhpekYwSXhFY2x2eEJwYVFWNTlrUWhjNGFKeHNrWjBIRElQX0FfVWJGR1ItZUtqNDhxSUdwVWNIMEY1Y2g1WVVCa1lZSHRjMFN1blRYRDN1MGVFWGVuTXdHRjU1blpLdTBKY1ZaMlZCcW1v?oc=5)
 
 ---
 

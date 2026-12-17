@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Metformin?">
-<strong>Metformin</strong> currently has <strong>47 news articles</strong>, with 5 predicted indications.
+<strong>Metformin</strong> currently has <strong>49 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Metformin with the latest he
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (5)</strong>:<ul>
 <li>focal stiff limb syndrome</li>
-<li>classic stiff person syndrome</li>
+<li class="indication-matched">classic stiff person syndrome<span class="indication-tag">📰 stiff person syndrome</span></li>
 <li>opsismodysplasia</li>
 <li>thiamine-responsive dysfunction syndrome</li>
 <li>drug-induced localized lipodystrophy</li>
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Metformin with the latest he
 <p><a href="{{ '/drugs/metformin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (49)
+
+### [CAR T-cell Therapy Results in Mobility Improvement for Patients With Stiff Person Syndrome - Neurology Today](https://news.google.com/rss/articles/CBMieEFVX3lxTE1LZGFFWFR5ZmlBeGlaT0s2ZTBvMnhxZ0Y4dkNSNWlMN01aTkQzTl9OdERPYk5tUUg2dzhKdl9fajhwUUlzVUtycW9POXBQQjh4aml3dUVHQzdQY2xvYjFLZWFTejFDV1NwdG5zNXEwcVpPcXgxVGhIeA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">stiff person syndrome</span>
+
+<span class="news-basis">Link: “stiff person syndrome” → predicted indication “classic stiff person syndrome” (L5)</span>
+
+Source: [Neurology Today](https://news.google.com/rss/articles/CBMieEFVX3lxTE1LZGFFWFR5ZmlBeGlaT0s2ZTBvMnhxZ0Y4dkNSNWlMN01aTkQzTl9OdERPYk5tUUg2dzhKdl9fajhwUUlzVUtycW9POXBQQjh4aml3dUVHQzdQY2xvYjFLZWFTejFDV1NwdG5zNXEwcVpPcXgxVGhIeA?oc=5)
+
+---
 
 ### [Impact of Coexisting Diabetic Kidney Disease on Non-diabetic Kidney Disease: Kidney Failure and Mortality Outcomes From Saudi Arabia](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMXQxU3ViMUlRQmpwZVlUR1ZobUFaUDZjQzdLVzZYQTlkSDhBbDBOR29fNlhUYjhVaWJVWThwaERUckM1MUFCSjBiQWF2MDFBVFNENDVVaW96XzRFMjMtd01Kd1EtZ19JTk5DY1lpcmlOMGV0QVJuMzZlUGR1cHhaUUxkdEdDN2hkWnZCZnRXclZKbkd5eFltcFNnYmk3SE1zSXpvUVFETTZlZ3Fnel9VMzgyRU5GVEMtRk1tWjlISHQwdnBaa1JKMDJYVmNTV2FhVGFVcVM3cjk3cG1OUk5ZU1hLZmQtQ3lSY2ZaalFTMVBfX0cxYWhuejFXX2laZmM?oc=5)
 
@@ -46,6 +56,16 @@ This page combines the AI-predicted indications for Metformin with the latest he
 <span class="news-basis">Link: “diabetic” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMXQxU3ViMUlRQmpwZVlUR1ZobUFaUDZjQzdLVzZYQTlkSDhBbDBOR29fNlhUYjhVaWJVWThwaERUckM1MUFCSjBiQWF2MDFBVFNENDVVaW96XzRFMjMtd01Kd1EtZ19JTk5DY1lpcmlOMGV0QVJuMzZlUGR1cHhaUUxkdEdDN2hkWnZCZnRXclZKbkd5eFltcFNnYmk3SE1zSXpvUVFETTZlZ3Fnel9VMzgyRU5GVEMtRk1tWjlISHQwdnBaa1JKMDJYVmNTV2FhVGFVcVM3cjk3cG1OUk5ZU1hLZmQtQ3lSY2ZaalFTMVBfX0cxYWhuejFXX2laZmM?oc=5) · [Cureus](https://news.google.com/rss/articles/CBMimAJBVV95cUxNUkZkTEJmSHd0bGVmTDlHMGxzWXdRaHBEWlVSTHdxMGtqaGRlTHJjVlZaVDFOWWlJeVI4d3BhMmhiVmNzV2h4eEtOTmJPRlZ4TFpIaE5UNGZpcEdCMWpoUHhLYjlBZVhJZTR4eHRkRFJ4Qjl5MlozSUlJM00zOWtFTXFGcmZVZV9hYVEzS1ZXdEdhVENjVjZKNjhfU0VGZ29KLTZRY2dKYXZ2NVdoUENlcFFYRXlJMzk5T1hIQjF5NjlsU2NrU2pXYjhrRlF4eXdjWVQwYXBzMEJQUTljbnJRWmdIdWlQWFNHTDNWa19mNzlJaThIcU0tX1NiOXRQaHA4WXB5T01BekNRUG1QV0hnbVBNaU9HMkVN?oc=5)
+
+---
+
+### [New Celine Dion Doc to Chronicle Pop Icon’s Return to the Stage Following Stiff Person Syndrome Diagnosis - The Hollywood Reporter](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbWc1clVVaE9wX0YtSnRyaF9zWE42elVlSVlqcDYwMFBzQWNZOEpUWnVPdk9XZnFFLVhnZmFrczQ2OU96b1l4T0J3VHljMDBOWm5VWVRpWVFvV256aF8wd1hGRjg3eXVvSFFweHNYRktHM3JDbk5oeG5nNUlIQ3JLWjBlU2R0aDI5MEVzb0NKLWxfNDZNX0NLRjF6NmV0Q1JfeG03RU55RDRQUVBhSFVuelRhaw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">stiff person syndrome</span>
+
+<span class="news-basis">Link: “stiff person syndrome” → predicted indication “classic stiff person syndrome” (L5)</span>
+
+Source: [The Hollywood Reporter](https://news.google.com/rss/articles/CBMiswFBVV95cUxQbWc1clVVaE9wX0YtSnRyaF9zWE42elVlSVlqcDYwMFBzQWNZOEpUWnVPdk9XZnFFLVhnZmFrczQ2OU96b1l4T0J3VHljMDBOWm5VWVRpWVFvV256aF8wd1hGRjg3eXVvSFFweHNYRktHM3JDbk5oeG5nNUlIQ3JLWjBlU2R0aDI5MEVzb0NKLWxfNDZNX0NLRjF6NmV0Q1JfeG03RU55RDRQUVBhSFVuelRhaw?oc=5)
 
 ---
 

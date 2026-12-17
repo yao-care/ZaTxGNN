@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Diazepam. 10 predicted indications."
 permalink: /news/diazepam/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Diazepam News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Diazepam with the latest hea
 </div>
 
 ## Related News (50)
+
+### [The popular idea of ‘masked’ autism and ADHD doesn’t add up](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [Psyche](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
+
+---
 
 ### [Sheffield insomnia treatment firm targeting £2.5m seed round - will support move into commercial sales - Insider Media Ltd](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUUV5WElyQ21oLUkwOUlLemFOOHBkR0hPYVFIb3VEQk1vdG5CMlNmd0RjcTNxa2VqNXFvcUwwNlNBeS1QeUVfdG8tRXB6X1QzTFBJTVVsNEo1bTRBVkhjbGpBV2VqclFueXFPcTVfeFJGV1hNZER0b2tQamxmQlc3b25HeC1uMER1bnMxdFdPMzVVTXNaU0ROaWdHWEk1SmxHdm5reXlUZGh3MURacEdpWkRwRXdPX193Z0NNSVhJczZjM3pMZXJ4RWU1MkRHVGlzTmQ1NnFDVDZwVEk?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMiwAFBVV95cUx
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [Oz Arab Media](https://news.google.com/rss/articles/CBMiakFVX3lxTE5HZWc5bS0tMndJRzA0empTVFZPdm50cGdoSUdUQkMyRUh5UDBMcWxrcFR1YUJTdXRPbV9KeF85cEdUbzNkY3pJT3ZLTFhOQUpoamlQU0pXeUFVYmJJQ3ZwVDJjZmtCU3lYSmc?oc=5)
-
----
-
-### [Four hours’ sleep leaves you like someone who has drunk six beers: a Spanish sleep expert on the three kinds of insomnia - El Constitucional](https://news.google.com/rss/articles/CBMisgFBVV95cUxNdEJGUmc0bzQ1bHVfbS1vdEN5bFQ5VjBmQ0I1SmIzeW83eUZBc2VkcGg1NlNuOXJyOUw0ODhLbU5fRGxLc1Q1ZXVNY25jRlpESWNPUEM4TEwycUVvaHU0LWdiVnU0VnpPQl9nYWJHWnJObXFXQ3FqMDkxYTRUZnBVWXR1WGc2RDJORkxqMzlHZUxiTHFTY3h1bmY2cC1CbFBFTGlUQnpzNTBmMXNNcEVaVUpn?oc=5)
-
-2026-12-05 <span class="news-indication-tag">insomnia</span>
-
-<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
-
-Source: [El Constitucional](https://news.google.com/rss/articles/CBMisgFBVV95cUxNdEJGUmc0bzQ1bHVfbS1vdEN5bFQ5VjBmQ0I1SmIzeW83eUZBc2VkcGg1NlNuOXJyOUw0ODhLbU5fRGxLc1Q1ZXVNY25jRlpESWNPUEM4TEwycUVvaHU0LWdiVnU0VnpPQl9nYWJHWnJObXFXQ3FqMDkxYTRUZnBVWXR1WGc2RDJORkxqMzlHZUxiTHFTY3h1bmY2cC1CbFBFTGlUQnpzNTBmMXNNcEVaVUpn?oc=5)
 
 ---
 

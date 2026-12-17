@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about ADHD (attention deficit-hyperactivity disorder). 50 articles, 6 related drugs."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # ADHD (attention deficit-hyperactivity disorder) News
@@ -36,6 +36,14 @@ This page brings together the latest health news about “ADHD” and lists the 
 </div>
 
 ## Related News (50)
+
+### [The popular idea of ‘masked’ autism and ADHD doesn’t add up](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
+
+2026-12-17
+
+Source: [Psyche](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5)
+
+---
 
 ### [More Americans being diagnosed with ADHD in adulthood - CBS News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPR3k1bzBxYWdKeEVLZW5vV01tcWd2cGhIZ3VNRFNlVlFSTFp2T0FEQWgtcE9sVUxabFVKZ2Z1TWFfVC1WNUxGbEtYZkdVMU9aYno2c0dULWhUbENHUWwzOHpZQ3VyV3dLVWtkcU5XSUVsSzVlZzdvOGhfZE1VaVJTNEM5d0djZHExWnl1azI5UjdGeG96MFhR?oc=5)
 
@@ -426,14 +434,6 @@ Source: [NPR](https://news.google.com/rss/articles/CBMisgFBVV95cUxNZEVmRVhPOV9Ud
 2026-12-03
 
 Source: [Rolling Out](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGZIM1JzX3dxMGp2VUNsclZ5Wnlodkk4SnpBYWVwdklGSnc5NS1qbUdvY1dxd1BCYmU3anp6Rk0teEdZdW9FbWhXTTdrZGtjQjdza3RqVTE1S3NtSW5hcHJMenVOMjM4bkpJRmZ1bU1VMzl0cHpIQWtDcFN5YXZyVw?oc=5)
-
----
-
-### [Questlove Felt Like the “Black Sheep” Before Autism and ADHD Testing - Black Doctor](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVVJZUEc0Q1gyZTdRdEVaRnRSZzFDQnc2aHJ1QVl6Ni12YU1UdUFtNTBvM3NMMWNULXpUNXNXVDBSd25nUTY0Ui1QTDBLY050eFJRMFM4OXZCaTMxb2gxa0RfNW50ODd4SFNobFVNNGdhT3JnVl9OcHItWGlVRzlWd29HamVVU0tzd1FUalo0RWRqZmUxeGc?oc=5)
-
-2026-12-03
-
-Source: [Black Doctor](https://news.google.com/rss/articles/CBMilgFBVV95cUxPVVJZUEc0Q1gyZTdRdEVaRnRSZzFDQnc2aHJ1QVl6Ni12YU1UdUFtNTBvM3NMMWNULXpUNXNXVDBSd25nUTY0Ui1QTDBLY050eFJRMFM4OXZCaTMxb2gxa0RfNW50ODd4SFNobFVNNGdhT3JnVl9OcHItWGlVRzlWd29HamVVU0tzd1FUalo0RWRqZmUxeGc?oc=5)
 
 ---
 

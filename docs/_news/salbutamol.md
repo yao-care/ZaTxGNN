@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Salbutamol?">
-<strong>Salbutamol</strong> currently has <strong>24 news articles</strong>, with 8 predicted indications.
+<strong>Salbutamol</strong> currently has <strong>30 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (30)
+
+### [Mum, 53, told she has six months to live after complaining of sore throat - Manchester Evening News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcWlZTEg0NFN5bS1CWjJzWnF3NC1nM3dKSURYWWpkVkxJZkNLYWNsUWcwN3dXQWdyMjdTaWh6a1duVE93bmdLajNtd1FsbkRhd0NYYXQ2Vjg1bDZETTNoajZhWnczTUk2NEhrUVlhSjVoRHdJOE5qN1RqN3ZSVkFxLTRWa2E4dGY4UmRZ0gGQAUFVX3lxTE5hcGdDV3lDQ1p1MXA1YlVLNEh4MS1PVk9PSW0ybWprMnM1ZlFabmJBQU9BUWd1dXRoZy0yVDBkNXN2cXBBYTd6aWdQc2RQVmpVQ01BME1lVVVmTlB4SVJvNjluOGR5VW1rM0VudjdPSS1YSHc0aXljdW41MDJ4N1dadnBJUDJGNFN5eWpGbzF5Rg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Manchester Evening News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcWlZTEg0NFN5bS1CWjJzWnF3NC1nM3dKSURYWWpkVkxJZkNLYWNsUWcwN3dXQWdyMjdTaWh6a1duVE93bmdLajNtd1FsbkRhd0NYYXQ2Vjg1bDZETTNoajZhWnczTUk2NEhrUVlhSjVoRHdJOE5qN1RqN3ZSVkFxLTRWa2E4dGY4UmRZ0gGQAUFVX3lxTE5hcGdDV3lDQ1p1MXA1YlVLNEh4MS1PVk9PSW0ybWprMnM1ZlFabmJBQU9BUWd1dXRoZy0yVDBkNXN2cXBBYTd6aWdQc2RQVmpVQ01BME1lVVVmTlB4SVJvNjluOGR5VW1rM0VudjdPSS1YSHc0aXljdW41MDJ4N1dadnBJUDJGNFN5eWpGbzF5Rg?oc=5)
+
+---
+
+### [Common household item may help 'soothe and clear' sore throat - The Mirror](https://news.google.com/rss/articles/CBMihgFBVV95cUxOWXlBUXczTmYyeWNfc2NhTnRMWTE3bFJmcllXUlhPM0FLVnktNG9yaGdCNXVZaExVVEdTSTM5QjBna1ZmVGZSVlJ2dkdsS3ByTU1YaUxjdEJleUlJcW0wM0dyZWNyS1Nxb19UTndwWm9YdjFDSjdRZHJybUt5LTJyb3BfNElrd9IBiwFBVV95cUxNSGo5RmFkb0QxUmZYUXZzSHhPX1ZoTTNJR0p5NU9MQnNiTm9OaWdYM1BrZnVTMFpCY2hhdnVqUXEyeWJzcXo0RlU4RVV0LWNRWmdyMEZXS1JzdWptdzR3ZmhQR3JYeWpnQ2NGcEV4R2ZEdHo0eEdLTnVYZ1dtMkhuSUliZVk4b2Jtby1v?oc=5)
+
+2026-12-17 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMihgFBVV95cUxOWXlBUXczTmYyeWNfc2NhTnRMWTE3bFJmcllXUlhPM0FLVnktNG9yaGdCNXVZaExVVEdTSTM5QjBna1ZmVGZSVlJ2dkdsS3ByTU1YaUxjdEJleUlJcW0wM0dyZWNyS1Nxb19UTndwWm9YdjFDSjdRZHJybUt5LTJyb3BfNElrd9IBiwFBVV95cUxNSGo5RmFkb0QxUmZYUXZzSHhPX1ZoTTNJR0p5NU9MQnNiTm9OaWdYM1BrZnVTMFpCY2hhdnVqUXEyeWJzcXo0RlU4RVV0LWNRWmdyMEZXS1JzdWptdzR3ZmhQR3JYeWpnQ2NGcEV4R2ZEdHo0eEdLTnVYZ1dtMkhuSUliZVk4b2Jtby1v?oc=5)
+
+---
+
+### [Beekeeper's Naturals Throat Relief Menthol Cough Drops, Lemon Mint, 18Ct | Propolis & Honey Cough Drops with Menthol, Throat Lozenges for Cough Soothing, Sore Throat Relief & Cooling, Organic lozenges - Whole Foods Market](https://news.google.com/rss/articles/CBMiekFVX3lxTE9XbUVmOVBwUE5KNzA0VFh5a1dwQnBKemdsb1I0U0RRZGd3LWZ3NGFFbzNjT1l2V0lyUjJrMGZQMmdEbG5TMUF1ellxREVfVEJuX1FUTThCY3BWcTktSzVkYWRONUR2ekViMGNVSmZEd0dINGEzWmhIMGpB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Whole Foods Market](https://news.google.com/rss/articles/CBMiekFVX3lxTE9XbUVmOVBwUE5KNzA0VFh5a1dwQnBKemdsb1I0U0RRZGd3LWZ3NGFFbzNjT1l2V0lyUjJrMGZQMmdEbG5TMUF1ellxREVfVEJuX1FUTThCY3BWcTktSzVkYWRONUR2ekViMGNVSmZEd0dINGEzWmhIMGpB?oc=5)
+
+---
 
 ### [NHS lists 3 symptoms that tell you difference between common cold and flu - Wales Online](https://news.google.com/rss/articles/CBMiggFBVV95cUxOeFNlVjRnNjFvWHVvTGRxYXNaVkR6bmlOZGFDSXJlZ3U4b3loTGhIWWU5dkJLdDRab1Bzdk1mXzhydF95VlJRSmdBNmlWd1E2LUQyYXh1ZjBRbEVVTm11SE4xRklYNTctc2xZaTVXbm0zLUV5Z0RNTXFzYnRsZUtTM0RB0gGHAUFVX3lxTFA5aXhOZHVTcU9JbUZ6cExLQm5JbXVuZDl4T3gyZVhvODJXZm9YYU5QcjVzaGY2M1N6a09jMF9UUHFubjZmS2hCV0R0SkdIZmdJRlFUVHlnbkxSN3J1bnlzbk5MbVlxQldJZDNSbHM0V1RQRWVWRUVwNTRhc3RXajhSakJEUk0xaw?oc=5)
 
@@ -49,6 +79,36 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
 
 Source: [Wales Online](https://news.google.com/rss/articles/CBMiggFBVV95cUxOeFNlVjRnNjFvWHVvTGRxYXNaVkR6bmlOZGFDSXJlZ3U4b3loTGhIWWU5dkJLdDRab1Bzdk1mXzhydF95VlJRSmdBNmlWd1E2LUQyYXh1ZjBRbEVVTm11SE4xRklYNTctc2xZaTVXbm0zLUV5Z0RNTXFzYnRsZUtTM0RB0gGHAUFVX3lxTFA5aXhOZHVTcU9JbUZ6cExLQm5JbXVuZDl4T3gyZVhvODJXZm9YYU5QcjVzaGY2M1N6a09jMF9UUHFubjZmS2hCV0R0SkdIZmdJRlFUVHlnbkxSN3J1bnlzbk5MbVlxQldJZDNSbHM0V1RQRWVWRUVwNTRhc3RXajhSakJEUk0xaw?oc=5) · [Cheshire Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxNNXhzaEZhNjFGR2FIYlJxdmVqUGxIVnc5Z3B5SDl6Z3pIZlc3a0ZtdE9MMmdQU25YSHEtSi1GWE15MlhZc2dfZkw3N0NoaUtSNU9wLVlQSUtHWVlIcGJxNXMwNnlEOGJnNWRQWktxRmY4RjBtY3VDbkI3blNuM3NSM2NNRjR3MzVLY1ZRR0VSak9xZ3lM?oc=5) · [Surrey Live](https://news.google.com/rss/articles/CBMif0FVX3lxTE15N204WVltb04yOGdIN09uX2o3NkdwRUlVN0ppZkp4YTFyRkJxMHJ4aS1KS2UzN1BaUFNCbHVUWklpa29oeXBvaDZwYW9vaVBnNDhiLWVwWldXb0tsdmZZbEJBMTRXLWtFcWRodUo4N1RzcllNd0dQUUx6WFh5c3M?oc=5)
+
+---
+
+### [Acharya Balkrishna shares simple sore throat remedy: Salt and turmeric gargle explained - The Statesman](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcGRaWU5PQTZTZ1ZxOXFJOFJaTzJyX292SG1sR3hRT1pvWVhUbXJGclBzT2w0VFh4YTE1dEtUZVZQSkN6bzJMa0xpSEQwV0h3NHVybkwzYmNzM1M3N3Z1bHdzZHJEcmtrRmVZX3JqTjlJbTg5Nzhibi1td0Fta29WdEJaVlhqSlA3bjJ0Z3Q5SnB1UDFYUHBTN1Z2T1oxVlppT2FfME00TVp3bjQyVWtiRnJPWHlEZEgzdG9ZX3E5dGhOUTBRUzIyeHh4dmFRNE81VURKVG9zWXlzSGxrR29fUzhn0gHnAUFVX3lxTFBxZDhNNEtaQTJBUjNiZW5WNWlPeXZhbm9xcW1uVjBRdzdRbEgxZVpFU1ZpMjE0ZEtPWS1jNXFTY01ueFhJWmxMbXlQbEs4cWsyMm4xQkJMRk4xMm9ndFEweWppNjJYdXF3UjNUbTlTSXRiU20tcnhyT0huSzZMQTJUaUlqcVZSZnZlVm5YeElOcmxXclcxdUdvY0lhUktCQzVMX0FzM1lZdUdibnROdVI3LTM3YUJoY2ljTjc4bkZJbE5CQ3pCWWc0WDRZeU9jcGU1TE1yQkFXWTR4NVQtTUtMYVctbkplYw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [The Statesman](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcGRaWU5PQTZTZ1ZxOXFJOFJaTzJyX292SG1sR3hRT1pvWVhUbXJGclBzT2w0VFh4YTE1dEtUZVZQSkN6bzJMa0xpSEQwV0h3NHVybkwzYmNzM1M3N3Z1bHdzZHJEcmtrRmVZX3JqTjlJbTg5Nzhibi1td0Fta29WdEJaVlhqSlA3bjJ0Z3Q5SnB1UDFYUHBTN1Z2T1oxVlppT2FfME00TVp3bjQyVWtiRnJPWHlEZEgzdG9ZX3E5dGhOUTBRUzIyeHh4dmFRNE81VURKVG9zWXlzSGxrR29fUzhn0gHnAUFVX3lxTFBxZDhNNEtaQTJBUjNiZW5WNWlPeXZhbm9xcW1uVjBRdzdRbEgxZVpFU1ZpMjE0ZEtPWS1jNXFTY01ueFhJWmxMbXlQbEs4cWsyMm4xQkJMRk4xMm9ndFEweWppNjJYdXF3UjNUbTlTSXRiU20tcnhyT0huSzZMQTJUaUlqcVZSZnZlVm5YeElOcmxXclcxdUdvY0lhUktCQzVMX0FzM1lZdUdibnROdVI3LTM3YUJoY2ljTjc4bkZJbE5CQ3pCWWc0WDRZeU9jcGU1TE1yQkFXWTR4NVQtTUtMYVctbkplYw?oc=5)
+
+---
+
+### [Elderly man suffers severe anaphylactic shock after being stung by a bee.](https://news.google.com/rss/articles/CBMid0FVX3lxTE05Y2JyVE5OYnZFRndZQTdYaXF4NTljVENLcXg0Smxpc29LRWZUX3BSZFFNTDlYOWFvLXJ3cTEyYllGUmZaUk5YM2Zndm9rS193MTRKODlvbDhKUndFRUhFbHFBaGhrM3lxSklFS0pVY3hfZmpzWC1z?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE05Y2JyVE5OYnZFRndZQTdYaXF4NTljVENLcXg0Smxpc29LRWZUX3BSZFFNTDlYOWFvLXJ3cTEyYllGUmZaUk5YM2Zndm9rS193MTRKODlvbDhKUndFRUhFbHFBaGhrM3lxSklFS0pVY3hfZmpzWC1z?oc=5)
+
+---
+
+### [Pregnant Lumberton Mom, 40, Dies After Severe Allergic Reaction, Baby Girl Survives: Family](https://news.google.com/rss/articles/CBMifEFVX3lxTE5EZmRFWkR3TUl5anhGMDAzWHNZVU1mOEtaLU1aOTFQdy1ZcHdEb09Ob1FMSTh5Sm8xUWROOUFxczRqQ21YSGRKdWNBeEtVU3pGQmNVX3BBLVpGV19PQ0ZlUlJwdnk1OUJueWk1WVhxYWlkVzVBbEpXRkFIelk?oc=5)
+
+2026-12-14 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [DailyVoice.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE5EZmRFWkR3TUl5anhGMDAzWHNZVU1mOEtaLU1aOTFQdy1ZcHdEb09Ob1FMSTh5Sm8xUWROOUFxczRqQ21YSGRKdWNBeEtVU3pGQmNVX3BBLVpGV19PQ0ZlUlJwdnk1OUJueWk1WVhxYWlkVzVBbEpXRkFIelk?oc=5)
 
 ---
 
