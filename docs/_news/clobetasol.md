@@ -35,6 +35,16 @@ This page combines the AI-predicted indications for Clobetasol with the latest h
 
 ## Related News (50)
 
+### [Prostate Cancer Therapeutics Market Outlook Analyzes Industry Opportunities and Growth Trends](https://news.google.com/rss/articles/CBMingFBVV95cUxNZGJIV1E1ZDF3dFNxQkREYm05dk0tSTFQUUdXWE43Zm5rQldPOERPaGJwTGQ3LURhMHFEQ3RmdVdnRU9ldVc5ZUEzUTdFTC02eUloNzRvX0pmMUc3UktsNW1aM01Zd3RZdjNiS1VSVVVPd3cyQmpNYjRkNlJDQnRqaFg1RHV4cnNyM3c3bVRWdUxWTlBiU0dXYmR0dDNBdw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxNZGJIV1E1ZDF3dFNxQkREYm05dk0tSTFQUUdXWE43Zm5rQldPOERPaGJwTGQ3LURhMHFEQ3RmdVdnRU9ldVc5ZUEzUTdFTC02eUloNzRvX0pmMUc3UktsNW1aM01Zd3RZdjNiS1VSVVVPd3cyQmpNYjRkNlJDQnRqaFg1RHV4cnNyM3c3bVRWdUxWTlBiU0dXYmR0dDNBdw?oc=5)
+
+---
+
 ### [Moderna retreats as analysts curb expectations for cancer shot in bladder cancer - Seeking Alpha](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTDh3ZHdmSURqbUNfOE4yVmEybG5hT3pPaUI3Q2p5UnlpTU9adUl0N2hfZVRDSVFsR19mLUtRTUI0dEd5UktYZHdZRjBrUnRsWkJEaTd2amxQNDN1R2JrNm9jaVNsd3hEd2tYcDFlNVE3c1hmRTNxSjFoWm1MUGNvWGh1bkM0X1NHSW1yNnJB?oc=5)
 
 2026-12-17 <span class="news-indication-tag">cancer</span>
@@ -42,6 +52,16 @@ This page combines the AI-predicted indications for Clobetasol with the latest h
 <span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
 
 Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMijgFBVV95cUxQTDh3ZHdmSURqbUNfOE4yVmEybG5hT3pPaUI3Q2p5UnlpTU9adUl0N2hfZVRDSVFsR19mLUtRTUI0dEd5UktYZHdZRjBrUnRsWkJEaTd2amxQNDN1R2JrNm9jaVNsd3hEd2tYcDFlNVE3c1hmRTNxSjFoWm1MUGNvWGh1bkM0X1NHSW1yNnJB?oc=5)
+
+---
+
+### [Top 5 Cancer and Immunology Shares Up Thursday: Kura Oncology (NASDAQ:KURA), Immunome (NASDAQ:IMNM), Generate Biomedicines (NASDAQ:GENB), Indaptus Therapeutics (NASDAQ:INDP) and Novavax (NASDAQ:NVAX): What Lifted Them?](https://news.google.com/rss/articles/CBMi0gJBVV95cUxPYjVaTkhrc0tqRFZVZUR0d1l6VG4yemcyZU5KQmJLLXZhRVowWTNfUmVXWkNJcU1CVTNpUkIxZTJCVEhJaGpxNmtlU3JWdzJzMk4zbXVlcDBRb1hCSWxCMDdqMXgxOF8wcDBibWVXTmVaSjJGVWkzYzBBdFptWDg3M2JBb1JHWUNEbmdiNHIyZzN0bmplSFFpRHV2RmZLMFVzNmpuY0xtWE95czZvUG14THRDQTBCVjB6TDNjUnZJQ2FjYTZLbVdnVnVHeHlvMnhoWXJFeEdMOURBN1VyMzQ5MzZKUXZTaldmTDJQYm5ETnJnZzVJc1FNOVAwdEJRU1VHd01rRm9tV1BTRHFxd2lHcENQVFJWbUxGYUdYdkpmVUpwOFVGdy1PZGhqaDRyTnVxWE4zSV80SGRNb1BZOXBfZHNtSDZYRnFlSERrSlctUDVIdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [kalkine.ca](https://news.google.com/rss/articles/CBMi0gJBVV95cUxPYjVaTkhrc0tqRFZVZUR0d1l6VG4yemcyZU5KQmJLLXZhRVowWTNfUmVXWkNJcU1CVTNpUkIxZTJCVEhJaGpxNmtlU3JWdzJzMk4zbXVlcDBRb1hCSWxCMDdqMXgxOF8wcDBibWVXTmVaSjJGVWkzYzBBdFptWDg3M2JBb1JHWUNEbmdiNHIyZzN0bmplSFFpRHV2RmZLMFVzNmpuY0xtWE95czZvUG14THRDQTBCVjB6TDNjUnZJQ2FjYTZLbVdnVnVHeHlvMnhoWXJFeEdMOURBN1VyMzQ5MzZKUXZTaldmTDJQYm5ETnJnZzVJc1FNOVAwdEJRU1VHd01rRm9tV1BTRHFxd2lHcENQVFJWbUxGYUdYdkpmVUpwOFVGdy1PZGhqaDRyTnVxWE4zSV80SGRNb1BZOXBfZHNtSDZYRnFlSERrSlctUDVIdw?oc=5) · [Kalkine](https://news.google.com/rss/articles/CBMi6AJBVV95cUxQczh4UGZTVjZvRnNISm5UOGphM2RkLWpKRmxUR2lSRmFKTXlwNzFydjJNaHhXS0RQQktXLUZ2aGdpS0RvaXNuSGp2bWhKTTVLbnR2OG5hTGJqRHEwTWFTRkM0VUNDMlcwTHotTnNBWExSUUpudVc5Mzc1WHk0ejhpMkJjMXA2dWt3MmtBVG5WUVdST1M1S2xUbDFSLXJMVExKMTNFXzQwRmhpSTdha01jdUwtbmNqdVdEcGYybDNRNGxXN3JCbGpoVnZRbGs5b2NxanBwMTNBbXlLMEhjdkdyeXN3NkVjNDdtQmx5YTdnX3R0bUNDSk5TcXAxZ3FoNXRiMVBVREc4bTRfcGFPVFF0VVdEc2RsLUFYTjYwUlNzUk5FWHRnWER4cTZQYVVJcV93el9xZzJCNXZOc3JVcEg4M1dJc2NDZUlVWUpfN0FDU3BwWVZOQ0paZmJBem92b0ZUdlh0ekQ5NjU?oc=5)
 
 ---
 
@@ -512,26 +532,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxPS
 <span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lRDBrWXdRRUtJQXM3bGFtakpKZFd2NFZFclc3bHQ5X01ubVpPek9ZOFBYNWZkTzc2Y3FIYmRfVHhKLWNRZ2c1bzlkWDJZZUpzUEc1eFQ2d1ZfLUpoMkdB?oc=5)
-
----
-
-### [Scientists crack nature’s secret recipe for a lifesaving cancer drug - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFB5SUk1TWJPT0pqaEpaNmdsTTZXZUVNekQ4UjZIMFlEMXZQV25jZHljVGVyYk4yQkhVc3lJT2MwNk5jV0Rhc0xPa29mODlRTTk0YXRjbzJWdjd4c0s4aFk5VzdsVEtIR0pMbDdGYWE2VQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTFB5SUk1TWJPT0pqaEpaNmdsTTZXZUVNekQ4UjZIMFlEMXZQV25jZHljVGVyYk4yQkhVc3lJT2MwNk5jV0Rhc0xPa29mODlRTTk0YXRjbzJWdjd4c0s4aFk5VzdsVEtIR0pMbDdGYWE2VQ?oc=5)
-
----
-
-### [New Blood Test Detects Ovarian Cancer Precursor in Laboratory](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMFN1NmxrZWY0V21aZENJeTRaNEJTY0c4SV9tLW9tLUNndmpScTVLMXVmVXBnUXlnVnpLY1d6bkxTMmxkODhfWl8wMjNra2N5ZHpoeWxhMlNta3g4RV9VTTVLNE8xMFFGVWY2NHRSNlJtQXplWUxIdUNZdEpvbHZLYXRoQXk3OVo2Mi16SWVRZ1ZrUTJBckQ1SGRzN2s?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Denkstrom](https://news.google.com/rss/articles/CBMinAFBVV95cUxQMFN1NmxrZWY0V21aZENJeTRaNEJTY0c4SV9tLW9tLUNndmpScTVLMXVmVXBnUXlnVnpLY1d6bkxTMmxkODhfWl8wMjNra2N5ZHpoeWxhMlNta3g4RV9VTTVLNE8xMFFGVWY2NHRSNlJtQXplWUxIdUNZdEpvbHZLYXRoQXk3OVo2Mi16SWVRZ1ZrUTJBckQ1SGRzN2s?oc=5)
 
 ---
 

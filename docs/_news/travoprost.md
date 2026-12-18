@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Travoprost News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Travoprost?">
-<strong>Travoprost</strong> currently has <strong>45 news articles</strong>, with 10 predicted indications.
+<strong>Travoprost</strong> currently has <strong>48 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (48)
 
 ### [Prognostic Significance of Early Blood Pressure Variability Patterns Following Mechanical Thrombectomy for Acute Ischemic Stroke: A Systematic Review and Meta-Analysis With Time-Window and Hypertension-Related Analyses](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMGJ3ZzNaWXpDNTFlaUxzVWRkQXo2X0U1WEw2cTJCUU9JZzlYcUxZbWdHSUVIZkxKZzVmSkswalFmT3c2SU1SdUNlMnBzUGZ4dWdEVDRUWW5RbWVYbk9lVW5jR3NCZUIxNEE0OTFfd2VkaWlkSHdvdlFjUEtDU0pvZTZKN1RQRERLX2NQOW8ycWRRNk5ZVGNOOV9ZYkZhdDNHSEM2ejJfOGhzeHB3V2JLZXBPR01nQ1FZaW9ZMWJZbTFhY0NBX1pHb1U1Um15V2xWblFkbXRGQmlSWW04NnVPYW5nNU1jWGU2V01qeWFpRmhMbEszUlo3QVFsYnZiYUNPdVpmMS1BTkN1a0d3R1FSTldEaEZLNElDRUlnRkZTdUtXV2ZiN3JRckkwNnVFZjE0aTJzeFU3bDh0YVlHSVRRaDBwekF4OUE0RW9iMURpcEYwdFlxcVVLMnZmSlptTmR4b3E2TjVQcmloMll3?oc=5)
 
@@ -91,6 +91,16 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUtzU2
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBrYTBHbTk3VXdHRHR6X2h1OFQ1X1dEYWNyUjd1MUwxdnUxbjM0WmNtWUNjOUhXbFlwV0lHUU15TXh1aE5hc0lTb1ZuakV4VnVLLWNzaXFlRGhtVEhoM2pOQnB1RWpkdi0tOWZRLXZOVGpLSnp0cFdKb1FR?oc=5)
+
+---
+
+### [SCAD Celebrates 32 Years of Spreading Holiday Joy at Union Mission - The Savannah Tribune](https://news.google.com/rss/articles/CBMirAFBVV95cUxNRVlid0pkRmY1ci1vb1YtZ2thWm1YaFlyd1dhOEptVl83R0RTLTBMTjZzaklvclk4OXpYaC0zMDh0c2RqR1VyYWpsWEFCeVl1Z3NISHFCVlhUaFpUQk1DSVQ2bjA3N2VOdEpab1I5VzJQbjM4aW14dTNmTmREd3daYWhPY2pCbWhxWE5icjZvaHI3TGVTZFF1RmFZNjVxWllaajdmbU5xbHRjNmp2?oc=5)
+
+2026-12-16 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [The Savannah Tribune](https://news.google.com/rss/articles/CBMirAFBVV95cUxNRVlid0pkRmY1ci1vb1YtZ2thWm1YaFlyd1dhOEptVl83R0RTLTBMTjZzaklvclk4OXpYaC0zMDh0c2RqR1VyYWpsWEFCeVl1Z3NISHFCVlhUaFpUQk1DSVQ2bjA3N2VOdEpab1I5VzJQbjM4aW14dTNmTmREd3daYWhPY2pCbWhxWE5icjZvaHI3TGVTZFF1RmFZNjVxWllaajdmbU5xbHRjNmp2?oc=5)
 
 ---
 
@@ -184,6 +194,16 @@ Source: [Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxOT2UtQ
 
 ---
 
+### [Treprostinil (Atybry) approved to treat pulmonary hypertension associated with interstitial lung disease](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVJQWjNlNHp6ZVJ3R2RXNVNHdXNxaUktTWVHcTVHMy1oWkdiZXNHaFZaNDkyUkpJUm9yc1B1ZjVBaHhfYUFuY2VTa2RZZnVYeXhpTlQ4dVhrQnNydU9xUXdIQ3gyVlZybEZCc3ZIcU9tQ24tV0h5LTN6b1VSS1NoMXZEc1hHS2txZ1M3enVOTzlOUGlKUGRwNWxuNVY4U0FQcE1PRUlEcFVnVjRUVHlBSHgzM3kwUU56SWtwdlNfRE9PdEFjenRtQ1ppT2dtb21FSUIw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span> <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [GOV.UK](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVJQWjNlNHp6ZVJ3R2RXNVNHdXNxaUktTWVHcTVHMy1oWkdiZXNHaFZaNDkyUkpJUm9yc1B1ZjVBaHhfYUFuY2VTa2RZZnVYeXhpTlQ4dVhrQnNydU9xUXdIQ3gyVlZybEZCc3ZIcU9tQ24tV0h5LTN6b1VSS1NoMXZEc1hHS2txZ1M3enVOTzlOUGlKUGRwNWxuNVY4U0FQcE1PRUlEcFVnVjRUVHlBSHgzM3kwUU56SWtwdlNfRE9PdEFjenRtQ1ppT2dtb21FSUIw?oc=5)
+
+---
+
 ### [A Chronic One-Eye Glaucoma Case Involved Bupropion and Topiramate](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ25fVHRqakFVclFMVm9naThwWXpLN0pidklYd2pHWWhEQzlSeEtPNEl6eXFjSzVSVXd4Mmc2TmVmNk5VX2loR1A3R3N6a3BpUlVYcGk0WGY0TDhSenM4OVJKc2JZc1RlYWJsZHlJS250X3VTaks5OWViZkdLSXd6aHlFTkhaSWlhOEdDa2xudFBtUThy?oc=5)
 
 2026-12-15 <span class="news-drug-tag">Bupropion</span> <span class="news-indication-tag">glaucoma</span>
@@ -191,6 +211,16 @@ Source: [Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxOT2UtQ
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ25fVHRqakFVclFMVm9naThwWXpLN0pidklYd2pHWWhEQzlSeEtPNEl6eXFjSzVSVXd4Mmc2TmVmNk5VX2loR1A3R3N6a3BpUlVYcGk0WGY0TDhSenM4OVJKc2JZc1RlYWJsZHlJS250X3VTaks5OWViZkdLSXd6aHlFTkhaSWlhOEdDa2xudFBtUThy?oc=5)
+
+---
+
+### [SCAD SERVE celebrates 32 Years of holiday giving](https://news.google.com/rss/articles/CBMif0FVX3lxTFBhMnI4b0lYaEk1Tk1ERVotWHFQZkN2WWtYR0dhT2ZuRVB4MEJlZ1lPNUV4aXRZSU92S2FQNVBMbjMzbWtiTDAwRG5ydGltVnlFb3BRZWZHQ25ZQ3VFSmtUWFdEcS1iSGFxMC1iSnNEaklQQllYdDVJUlNhQ0lVWVk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMif0FVX3lxTFBhMnI4b0lYaEk1Tk1ERVotWHFQZkN2WWtYR0dhT2ZuRVB4MEJlZ1lPNUV4aXRZSU92S2FQNVBMbjMzbWtiTDAwRG5ydGltVnlFb3BRZWZHQ25ZQ3VFSmtUWFdEcS1iSGFxMC1iSnNEaklQQllYdDVJUlNhQ0lVWVk?oc=5)
 
 ---
 

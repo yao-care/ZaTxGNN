@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Allopurinol. 10 predicted indications."
 permalink: /news/allopurinol/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Allopurinol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Allopurinol?">
-<strong>Allopurinol</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
+<strong>Allopurinol</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,67 @@ This page combines the AI-predicted indications for Allopurinol with the latest 
 <p><a href="{{ '/drugs/allopurinol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (31)
+
+### [IMNM,CABA,PFX,FFIN,ELUT,HYPD,ZBIO,AVBC,ALT,BLCO,TSLX,FRST,ENTX,BLIN,GRNT,SSP,PCF,GAIA,GEF-B,SPMC,IRIX,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcldNc0VMMC1wVnAzMElkaXEyS293b3lPdGltZmVqWUdSTTdSREJsaU1vVEtoeUgzVTNCYVE1dUpEaUFsM3o0S1BTb0gyRkFmVmNjSHBZWXM2OFN4WnNrZkRYeEJCZUN1TGxGWjIxRUJXc0ZUNFdaUzJKdzJEZE9oYm5vNkE0RDdTaUdwMUdDTHdoWmlXUlpfRGhfYWFONF9YR2ZxcXE5WHMxUEJzR2ZoTjA3VzZyUkZ0b3h1VEIyNUczYU5pYW1VR2NPbXItUFVQVWx2b2tvVGw3WDhfc3NaZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcldNc0VMMC1wVnAzMElkaXEyS293b3lPdGltZmVqWUdSTTdSREJsaU1vVEtoeUgzVTNCYVE1dUpEaUFsM3o0S1BTb0gyRkFmVmNjSHBZWXM2OFN4WnNrZkRYeEJCZUN1TGxGWjIxRUJXc0ZUNFdaUzJKdzJEZE9oYm5vNkE0RDdTaUdwMUdDTHdoWmlXUlpfRGhfYWFONF9YR2ZxcXE5WHMxUEJzR2ZoTjA3VzZyUkZ0b3h1VEIyNUczYU5pYW1VR2NPbXItUFVQVWx2b2tvVGw3WDhfc3NaZw?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVm5qU3lmY192OXlKSXFFMVJZTGgwNU5HUDY3ZkNnTnlVTjZaMk9rdWRFcnNtTF9RZlVmbGpJWVlPMTlLTy16RnZrUENlbWYzRVlxRWwtbnpQd0x2WlJNZXN2RWNzZmtoV2FoTHA5Q0N4VDRfZ2FGYi1IZF9Ob1dIODg4T1JMdFN0enI4NnI3Y1VwRUFjUnBfdWJoRmxqLVdNRmdVRWllX2tiMnlOenZrNF83SV92QjJIU2pmUGt1Z0RpUnRYOTB3ODl2a2VNX0p6YTBtMTltUnhON00?oc=5)
+
+---
+
+### [Why Has Immunome (NASDAQ:IMNM) Gained 8.66% in Thursday Trading After Its ASH Data Week?](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYmpCSllvZFprWlZGY3RyZGN2RkNyWGNFN1lQM005WW1oeVJERzNfS1BBMlZQSC10ZExORXZwZXNJeWItU0RXb19RNEhVMENfTG9jNE5rLVJBQmN2YWFLOGRfei0tM3A4ODR4b211UzhjZzFPMDdQZHBSS0dENmdaT3RPUk1WdjdHR2hqOEExMTd4SllkelJTUS1XVTB5UXpWNmNZdzBPd3NsSHJGaklycXRwSGpOSDJf?oc=5)
+
+2026-12-17 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [kalkine.ca](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYmpCSllvZFprWlZGY3RyZGN2RkNyWGNFN1lQM005WW1oeVJERzNfS1BBMlZQSC10ZExORXZwZXNJeWItU0RXb19RNEhVMENfTG9jNE5rLVJBQmN2YWFLOGRfei0tM3A4ODR4b211UzhjZzFPMDdQZHBSS0dENmdaT3RPUk1WdjdHR2hqOEExMTd4SllkelJTUS1XVTB5UXpWNmNZdzBPd3NsSHJGaklycXRwSGpOSDJf?oc=5)
+
+---
+
+### [Top 5 Cancer and Immunology Shares Up Thursday: Kura Oncology (NASDAQ:KURA), Immunome (NASDAQ:IMNM), Generate Biomedicines (NASDAQ:GENB), Indaptus Therapeutics (NASDAQ:INDP) and Novavax (NASDAQ:NVAX): What Lifted Them?](https://news.google.com/rss/articles/CBMi0gJBVV95cUxPYjVaTkhrc0tqRFZVZUR0d1l6VG4yemcyZU5KQmJLLXZhRVowWTNfUmVXWkNJcU1CVTNpUkIxZTJCVEhJaGpxNmtlU3JWdzJzMk4zbXVlcDBRb1hCSWxCMDdqMXgxOF8wcDBibWVXTmVaSjJGVWkzYzBBdFptWDg3M2JBb1JHWUNEbmdiNHIyZzN0bmplSFFpRHV2RmZLMFVzNmpuY0xtWE95czZvUG14THRDQTBCVjB6TDNjUnZJQ2FjYTZLbVdnVnVHeHlvMnhoWXJFeEdMOURBN1VyMzQ5MzZKUXZTaldmTDJQYm5ETnJnZzVJc1FNOVAwdEJRU1VHd01rRm9tV1BTRHFxd2lHcENQVFJWbUxGYUdYdkpmVUpwOFVGdy1PZGhqaDRyTnVxWE4zSV80SGRNb1BZOXBfZHNtSDZYRnFlSERrSlctUDVIdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [kalkine.ca](https://news.google.com/rss/articles/CBMi0gJBVV95cUxPYjVaTkhrc0tqRFZVZUR0d1l6VG4yemcyZU5KQmJLLXZhRVowWTNfUmVXWkNJcU1CVTNpUkIxZTJCVEhJaGpxNmtlU3JWdzJzMk4zbXVlcDBRb1hCSWxCMDdqMXgxOF8wcDBibWVXTmVaSjJGVWkzYzBBdFptWDg3M2JBb1JHWUNEbmdiNHIyZzN0bmplSFFpRHV2RmZLMFVzNmpuY0xtWE95czZvUG14THRDQTBCVjB6TDNjUnZJQ2FjYTZLbVdnVnVHeHlvMnhoWXJFeEdMOURBN1VyMzQ5MzZKUXZTaldmTDJQYm5ETnJnZzVJc1FNOVAwdEJRU1VHd01rRm9tV1BTRHFxd2lHcENQVFJWbUxGYUdYdkpmVUpwOFVGdy1PZGhqaDRyTnVxWE4zSV80SGRNb1BZOXBfZHNtSDZYRnFlSERrSlctUDVIdw?oc=5) · [Kalkine](https://news.google.com/rss/articles/CBMi6AJBVV95cUxQczh4UGZTVjZvRnNISm5UOGphM2RkLWpKRmxUR2lSRmFKTXlwNzFydjJNaHhXS0RQQktXLUZ2aGdpS0RvaXNuSGp2bWhKTTVLbnR2OG5hTGJqRHEwTWFTRkM0VUNDMlcwTHotTnNBWExSUUpudVc5Mzc1WHk0ejhpMkJjMXA2dWt3MmtBVG5WUVdST1M1S2xUbDFSLXJMVExKMTNFXzQwRmhpSTdha01jdUwtbmNqdVdEcGYybDNRNGxXN3JCbGpoVnZRbGs5b2NxanBwMTNBbXlLMEhjdkdyeXN3NkVjNDdtQmx5YTdnX3R0bUNDSk5TcXAxZ3FoNXRiMVBVREc4bTRfcGFPVFF0VVdEc2RsLUFYTjYwUlNzUk5FWHRnWER4cTZQYVVJcV93el9xZzJCNXZOc3JVcEg4M1dJc2NDZUlVWUpfN0FDU3BwWVZOQ0paZmJBem92b0ZUdlh0ekQ5NjU?oc=5)
+
+---
+
+### [Could Immunome (NASDAQ:IMNM) Hold an 8.66% Thursday Advance After Its ASH Week?](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUm5RNTB2Nm9ZallIV2I4eDY2TE1LZVJ0azF4dG5GZUhCWjJkb3k3cUlGRDQyRWh5aFRYUVJpS0N4bUl0Y1laN0pOYWlNOU44X3M3d05PdjdBYmdzeVh0OXpHcVZZTlZlc1BBUmI5OHpoRWVGZGJrMGgxRUM3MldtekR4YS1nanhoRXRqTGVUVnZtOHVtcnB2RW85R1BFZnN2QmV0ekY1X3pqNmRibnRaVU13?oc=5)
+
+2026-12-17 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUm5RNTB2Nm9ZallIV2I4eDY2TE1LZVJ0azF4dG5GZUhCWjJkb3k3cUlGRDQyRWh5aFRYUVJpS0N4bUl0Y1laN0pOYWlNOU44X3M3d05PdjdBYmdzeVh0OXpHcVZZTlZlc1BBUmI5OHpoRWVGZGJrMGgxRUM3MldtekR4YS1nanhoRXRqTGVUVnZtOHVtcnB2RW85R1BFZnN2QmV0ekY1X3pqNmRibnRaVU13?oc=5)
+
+---
+
+### [IMNM Dec 2026 27.000 put (IMNM261218P00027000) interactive stock chart - Yahoo Finance UK](https://news.google.com/rss/articles/CBMibkFVX3lxTE9qcXVwLVVaVDJveG1VbnI4bVIzTnpNaHZPMFhTTDNpTmcyTnhmR2ZZUzV1ZnVnV0NIRHM4OXZPYTcycVJIUVB6QUxDMklIYU5lT2ZKZl82dlhqNi1uLTFOS2ItSGMtRDkxT1VrRmJ3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMibkFVX3lxTE9qcXVwLVVaVDJveG1VbnI4bVIzTnpNaHZPMFhTTDNpTmcyTnhmR2ZZUzV1ZnVnV0NIRHM4OXZPYTcycVJIUVB6QUxDMklIYU5lT2ZKZl82dlhqNi1uLTFOS2ItSGMtRDkxT1VrRmJ3?oc=5)
+
+---
+
+### [IMNM,CABA,PFX,FFIN,ELUT,ZBIO,HYPD,AVBC,ALT,BLCO,VSNT,TSLX,FRST,LAKE,ENTX,BLIN,GRNT,SSP,GAIA,GEF-B,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQV2JmZUNUNGdQVGFlR05Lenc1V09udXBLeEdBOGFONS0zdHFvM2VQaEd6TG9EazZzZEhsVXFweGIxY0dxVGZsaGFKbTZZLUJZTzRjZmRqeHdGdVJHQ1ZETHRvb21KSVo3aVk3OV9TLUVaZWdaSno1djZLM2hzMUxLUHJfRTdjUm1FOGtrQnk4QUdEenp4YlFyS211Zzl4Z3lGLThjYzlraGExSmtuMnM5cFNCS01ESXpWdGNnaElXZ0JGMTFCbXI1dmwxSldOTzBTN2FNY1pUMm9EdFU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQV2JmZUNUNGdQVGFlR05Lenc1V09udXBLeEdBOGFONS0zdHFvM2VQaEd6TG9EazZzZEhsVXFweGIxY0dxVGZsaGFKbTZZLUJZTzRjZmRqeHdGdVJHQ1ZETHRvb21KSVo3aVk3OV9TLUVaZWdaSno1djZLM2hzMUxLUHJfRTdjUm1FOGtrQnk4QUdEenp4YlFyS211Zzl4Z3lGLThjYzlraGExSmtuMnM5cFNCS01ESXpWdGNnaElXZ0JGMTFCbXI1dmwxSldOTzBTN2FNY1pUMm9EdFU?oc=5)
+
+---
 
 ### [Growth in the Hyperuricemia Drugs Market Driven by Innovation and Broader Applications](https://news.google.com/rss/articles/CBMingFBVV95cUxONUxqY1BfblNlV1hWdGY1N19DNDJDLWItbWViRTRGampTSXRyLURNYWYtR1p0blRnRnVKN3RTeWdMOWtxWGVNWTdxbFRCR0hVSGFwWXJYYnFzWV9RNF9aUm5MVDVwNXgzbXZKYjJ6a2NvM25ITjFLQXNERW9NN3ZUUjVYY1ctT2t4cTNBWC01TnRBVjRTOWVzS2VvNFpYdw?oc=5)
 

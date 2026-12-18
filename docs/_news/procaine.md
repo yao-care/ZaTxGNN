@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Procaine. 10 predicted indications."
 permalink: /news/procaine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Procaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Procaine?">
-<strong>Procaine</strong> currently has <strong>35 news articles</strong>, with 10 predicted indications.
+<strong>Procaine</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Procaine with the latest hea
 <p><a href="{{ '/drugs/procaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (37)
 
 ### [Gio Manu Wrongly Hid Achilles Tendinitis From Detroit Lions - Yahoo Sports](https://news.google.com/rss/articles/CBMijAFBVV95cUxPNEd0MEh5RF9fa19XTmFjRm5sVFdUc2p2ZnNkbVA5UW1Fc1ZZajFGLXNBTEs2VnBoV3hHQ0RSRTFVRmhack9aYl9hLXFuTnVEVXhmT1BxQjNLTWpmTkw5aS1CUHZycE1pcUNwZ0pTaUc4RjRtWUlIMENDZjZ5MjgtNTRFbzVjemVwMVBXTA?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Procaine with the latest hea
 <span class="news-basis">Link: “tendinitis” → predicted indication “tendinitis” (L5)</span>
 
 Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMijAFBVV95cUxPNEd0MEh5RF9fa19XTmFjRm5sVFdUc2p2ZnNkbVA5UW1Fc1ZZajFGLXNBTEs2VnBoV3hHQ0RSRTFVRmhack9aYl9hLXFuTnVEVXhmT1BxQjNLTWpmTkw5aS1CUHZycE1pcUNwZ0pTaUc4RjRtWUlIMENDZjZ5MjgtNTRFbzVjemVwMVBXTA?oc=5)
+
+---
+
+### [Ann Khoo Tourettes TedxKL](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVpMdlAySG1zRXotQTVrT2Z2VGVoZzc5aU4wZERkYUNrdFBzNlYzZmZaSElvNnpsODhSeXo2QnFSeGRUVFNHc2NwbTlGVHdnbG5idFktckk2X3R0Y0pSVkNJTVlRVjBHS2F3UDBpTlNxSlRVV1Z5WWZqUlRZd3lNUU1qWmFndjM5VDFrSFg4LU1HdW5pejlXVDZ4N21ibmNLX3VCSGRjN1lSdFpQMWfSAbMBQVVfeXFMTWxtVkU2MzJqd3lLYU93NXJjdVBUOWgyb0ZoSzBxTlV4N2tkOGU1VVFDZzVMNkRUZHAtNmpTQUpqZ0VLYWUwNGxfVVZucU1mOHM3NWNCeHFfVHZpd3NCbEd3Wno5SlFEQWJVNGc5N2ZNXzBBMGVHMWczanJVU2ZNSWpMS2hRU3VoMC1td2lpaG1IeTE2cV9hYXMwX29kVHJKM2F1dTNEUGZTQ2ZvMmpLYnE4Vk0?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Tourettes</span>
+
+<span class="news-basis">Link: “Tourettes” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [CILISOS](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVpMdlAySG1zRXotQTVrT2Z2VGVoZzc5aU4wZERkYUNrdFBzNlYzZmZaSElvNnpsODhSeXo2QnFSeGRUVFNHc2NwbTlGVHdnbG5idFktckk2X3R0Y0pSVkNJTVlRVjBHS2F3UDBpTlNxSlRVV1Z5WWZqUlRZd3lNUU1qWmFndjM5VDFrSFg4LU1HdW5pejlXVDZ4N21ibmNLX3VCSGRjN1lSdFpQMWfSAbMBQVVfeXFMTWxtVkU2MzJqd3lLYU93NXJjdVBUOWgyb0ZoSzBxTlV4N2tkOGU1VVFDZzVMNkRUZHAtNmpTQUpqZ0VLYWUwNGxfVVZucU1mOHM3NWNCeHFfVHZpd3NCbEd3Wno5SlFEQWJVNGc5N2ZNXzBBMGVHMWczanJVU2ZNSWpMS2hRU3VoMC1td2lpaG1IeTE2cV9hYXMwX29kVHJKM2F1dTNEUGZTQ2ZvMmpLYnE4Vk0?oc=5)
 
 ---
 
@@ -111,6 +121,16 @@ Source: [WFMZ.com](https://news.google.com/rss/articles/CBMiggJBVV95cUxQNXp6ZkYy
 <span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEdqS0R6NzFBWTEwRVp2NFgtRHZ4VkZ4OEJSX182Z1RselBLaFcwblZITWtUNWgxNlZXV0ZiNFkxM0ZrXzFaSzFMbkRSRzYxWE1uM0tEbFc0d29pcmgwaUFQdjQ0Sm5RN3ZmQlAyMjEwMko3cVd5TE1sYVZRSEhCVHQzZ0Yzd2g5VWhVdFl4N3V5RFRkUzRfZlJzZWY3QmtvbC05MTdMYjI?oc=5)
+
+---
+
+### [Will Bianca's Tourette's ever be cured?](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3RHSnpSY3hSRnhDYk1FTTd4UXhuMHJZdVhHbFliLWlyVi0yWU12QWtyVjJQaVVZWnYxRlNoekdXNFBYUjQwV1BRLXYzQTRtS0JqOGR2UXF0STVCYmpoZ1pUc05WOEZqaU1feTNROFQyRjVvZElXVUIzbUlDSUZsMXkxSFdoTzVWd1RKbjJ2NlNmNHNDMFN5LWJKdUtsUHg1azNGWHF0VFphV0dDT2p5aTItdTZwRjhXa05V?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Tourette's</span>
+
+<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
+
+Source: [Nine.com.au](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3RHSnpSY3hSRnhDYk1FTTd4UXhuMHJZdVhHbFliLWlyVi0yWU12QWtyVjJQaVVZWnYxRlNoekdXNFBYUjQwV1BRLXYzQTRtS0JqOGR2UXF0STVCYmpoZ1pUc05WOEZqaU1feTNROFQyRjVvZElXVUIzbUlDSUZsMXkxSFdoTzVWd1RKbjJ2NlNmNHNDMFN5LWJKdUtsUHg1azNGWHF0VFphV0dDT2p5aTItdTZwRjhXa05V?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "HIV infection (hiv infectious disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about HIV infection (hiv infectious disease). 1 articles, 19 related drugs."
+description: "Health news about HIV infection (hiv infectious disease). 2 articles, 19 related drugs."
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-18
 ---
 
 # HIV infection (hiv infectious disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about HIV infection (hiv infectious disease)?">
-<strong>HIV infection (hiv infectious disease)</strong> currently has <strong>1 news articles</strong> and 19 related drugs.
+<strong>HIV infection (hiv infectious disease)</strong> currently has <strong>2 news articles</strong> and 19 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -53,7 +53,15 @@ This page brings together the latest health news about “HIV infection” and l
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Galamsey menace stoking new HIV infection rate — Dr Atuahene](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWFJiblpKYXJ1R2otcE50d0xQeDExN0NTNk03bkdFQnczbmF0Q3B4akpKa3l0U0FZT1R6RmZqbEdKd3RQaFdOMkRxb3dRZUJlRTBvTzFIRFNzVXhnbG1JOFB3dV9IUFZaVzFTMWxqYkpyck5laDZsMEVVZjdHU2liWG4tSWZackFPLV9NR1FNbmw5dU5GaFo0a2x3cEpzODhEVW5Kby1lb19DaUNCUWJsTkliNko5WlpMUThDOFJGWVVqLXViek9n?oc=5)
+
+2026-12-17
+
+Source: [GhanaWeb](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWFJiblpKYXJ1R2otcE50d0xQeDExN0NTNk03bkdFQnczbmF0Q3B4akpKa3l0U0FZT1R6RmZqbEdKd3RQaFdOMkRxb3dRZUJlRTBvTzFIRFNzVXhnbG1JOFB3dV9IUFZaVzFTMWxqYkpyck5laDZsMEVVZjdHU2liWG4tSWZackFPLV9NR1FNbmw5dU5GaFo0a2x3cEpzODhEVW5Kby1lb19DaUNCUWJsTkliNko5WlpMUThDOFJGWVVqLXViek9n?oc=5)
+
+---
 
 ### [Vihiga County has recorded 175 new HIV infections as of November 2026, with adolescents and young people accounting for a significant proportion of the cases, the County HIV/AIDS and STIs Coordinator, John Shigali, has said.
 

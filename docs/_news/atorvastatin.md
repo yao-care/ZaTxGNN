@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atorvastatin. 4 predicted indications."
 permalink: /news/atorvastatin/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-18
 ---
 
 # Atorvastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Atorvastatin?">
-<strong>Atorvastatin</strong> currently has <strong>2 news articles</strong>, with 4 predicted indications.
+<strong>Atorvastatin</strong> currently has <strong>3 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Atorvastatin with the latest
 <p><a href="{{ '/drugs/atorvastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Galamsey menace stoking new HIV infection rate — Dr Atuahene](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWFJiblpKYXJ1R2otcE50d0xQeDExN0NTNk03bkdFQnczbmF0Q3B4akpKa3l0U0FZT1R6RmZqbEdKd3RQaFdOMkRxb3dRZUJlRTBvTzFIRFNzVXhnbG1JOFB3dV9IUFZaVzFTMWxqYkpyck5laDZsMEVVZjdHU2liWG4tSWZackFPLV9NR1FNbmw5dU5GaFo0a2x3cEpzODhEVW5Kby1lb19DaUNCUWJsTkliNko5WlpMUThDOFJGWVVqLXViek9n?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L2)</span>
+
+Source: [GhanaWeb](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWFJiblpKYXJ1R2otcE50d0xQeDExN0NTNk03bkdFQnczbmF0Q3B4akpKa3l0U0FZT1R6RmZqbEdKd3RQaFdOMkRxb3dRZUJlRTBvTzFIRFNzVXhnbG1JOFB3dV9IUFZaVzFTMWxqYkpyck5laDZsMEVVZjdHU2liWG4tSWZackFPLV9NR1FNbmw5dU5GaFo0a2x3cEpzODhEVW5Kby1lb19DaUNCUWJsTkliNko5WlpMUThDOFJGWVVqLXViek9n?oc=5)
+
+---
 
 ### [Atorvastatin users warned of 'severe problem' side effect some may have - Cambridge News](https://news.google.com/rss/articles/CBMimgFBVV95cUxNOG1jOXNYazFVa1hpeFNEVm9MclVCd3FSNExBdmRzQUdmYmpyOS1fMGZ5Yk0zMUtCTnJmU09pSEZQYTFRZ0VDaXdoTjFJNzFPdDdIeGI3N244NTMyXzc3eVJpZVY5alQ4MmQtSDJEWmVBcllWVWFaOGRFWUotUU9CSmRJTmZRZWhNcVpiZTFYNm9ld1F1YUNDTTdB?oc=5)
 

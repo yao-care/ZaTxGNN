@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Roxithromycin?">
-<strong>Roxithromycin</strong> currently has <strong>38 news articles</strong>, with 8 predicted indications.
+<strong>Roxithromycin</strong> currently has <strong>40 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Roxithromycin with the lates
 <p><a href="{{ '/drugs/roxithromycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (40)
 
 ### [Ethiopian Scoping Review Finds Longer Patient Delays in Leprosy Diagnosis](https://news.google.com/rss/articles/CBMinwFBVV95cUxQWEZPZEt6SFczV1hFaHdldGVpOVdnak9pbnJ3R1liN0hPVm52OWpzZ1RkaDluNWlvRVNtdjhJdWU1Mi10Ml9rUkpwUjJXZ1hjMmhDN3hCeGZOQWtGdDFmd2o5eExJYmdZbG43aWI5UUR0ZFd4Wkxpem1FZU5Sb2t6VENrWUZGV3E5RDQzM0pLVGlGUlJjXzB5UTBUUk1ZdTg?oc=5)
 
@@ -162,6 +162,16 @@ Source: [Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxOT2UtQ
 
 ---
 
+### [Treprostinil (Atybry) approved to treat pulmonary hypertension associated with interstitial lung disease](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVJQWjNlNHp6ZVJ3R2RXNVNHdXNxaUktTWVHcTVHMy1oWkdiZXNHaFZaNDkyUkpJUm9yc1B1ZjVBaHhfYUFuY2VTa2RZZnVYeXhpTlQ4dVhrQnNydU9xUXdIQ3gyVlZybEZCc3ZIcU9tQ24tV0h5LTN6b1VSS1NoMXZEc1hHS2txZ1M3enVOTzlOUGlKUGRwNWxuNVY4U0FQcE1PRUlEcFVnVjRUVHlBSHgzM3kwUU56SWtwdlNfRE9PdEFjenRtQ1ppT2dtb21FSUIw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span> <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [GOV.UK](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVJQWjNlNHp6ZVJ3R2RXNVNHdXNxaUktTWVHcTVHMy1oWkdiZXNHaFZaNDkyUkpJUm9yc1B1ZjVBaHhfYUFuY2VTa2RZZnVYeXhpTlQ4dVhrQnNydU9xUXdIQ3gyVlZybEZCc3ZIcU9tQ24tV0h5LTN6b1VSS1NoMXZEc1hHS2txZ1M3enVOTzlOUGlKUGRwNWxuNVY4U0FQcE1PRUlEcFVnVjRUVHlBSHgzM3kwUU56SWtwdlNfRE9PdEFjenRtQ1ppT2dtb21FSUIw?oc=5)
+
+---
+
 ### [Chuadanga marked as ‘yellow zone’ with 267 leprosy patients registered - New Age BD](https://news.google.com/rss/articles/CBMisgFBVV95cUxPd21qVHZtQ2syRFBCM2g2VXZLWlFWZ0VkT3ZramZ1ZW5FelFIaHRQOHk0MFh6Q0lVSGNvTTg5ZjR5c3hreWNlV3lpV3FtYnRiZ2h0ZDl3enV6dEdSSUJCMGZyaGR0eXgyWFhNTzF6OEZQaU02c3RWc0wzTEtVU1l3OUhJV04yWGszUkI1ZVhVSFNpUC1KR29LLXR1ODNnWXF6LVQxZ3dYcnRWZWJmTVBWTm5R?oc=5)
 
 2026-12-15 <span class="news-indication-tag">leprosy</span>
@@ -169,6 +179,16 @@ Source: [Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxOT2UtQ
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [New Age BD](https://news.google.com/rss/articles/CBMisgFBVV95cUxPd21qVHZtQ2syRFBCM2g2VXZLWlFWZ0VkT3ZramZ1ZW5FelFIaHRQOHk0MFh6Q0lVSGNvTTg5ZjR5c3hreWNlV3lpV3FtYnRiZ2h0ZDl3enV6dEdSSUJCMGZyaGR0eXgyWFhNTzF6OEZQaU02c3RWc0wzTEtVU1l3OUhJV04yWGszUkI1ZVhVSFNpUC1KR29LLXR1ODNnWXF6LVQxZ3dYcnRWZWJmTVBWTm5R?oc=5)
+
+---
+
+### [Leprosy - Transmission, Bacteria, Treatment](https://news.google.com/rss/articles/CBMiZkFVX3lxTE90bGVkVjF2ZG1Wd19zaTE0ZkN6OWhwdHRZazdCY1VnaFBvVW9OeTdXbnRudXFEak5UaUxVNEg1TXFlUklGQzJRaTAyd0MzS0tOTk0weW81Z0Nna19WTlBUbUxIQzM5dw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMiZkFVX3lxTE90bGVkVjF2ZG1Wd19zaTE0ZkN6OWhwdHRZazdCY1VnaFBvVW9OeTdXbnRudXFEak5UaUxVNEg1TXFlUklGQzJRaTAyd0MzS0tOTk0weW81Z0Nna19WTlBUbUxIQzM5dw?oc=5)
 
 ---
 

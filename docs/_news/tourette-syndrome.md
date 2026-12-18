@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Tourette's (tourette syndrome) News"
+title: "Tourettes (tourette syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Tourette's (tourette syndrome). 13 articles, 4 related drugs."
+description: "Health news about Tourettes (tourette syndrome). 15 articles, 4 related drugs."
 permalink: /news/tourette-syndrome/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
-# Tourette's (tourette syndrome) News
+# Tourettes (tourette syndrome) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about Tourette's (tourette syndrome)?">
-<strong>Tourette's (tourette syndrome)</strong> currently has <strong>13 news articles</strong> and 4 related drugs.
+<p class="key-answer" data-question="What news is there about Tourettes (tourette syndrome)?">
+<strong>Tourettes (tourette syndrome)</strong> currently has <strong>15 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “Tourette's” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “Tourettes” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -33,7 +33,23 @@ This page brings together the latest health news about “Tourette's” and list
 </ul>
 </div>
 
-## Related News (13)
+## Related News (15)
+
+### [Ann Khoo Tourettes TedxKL](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVpMdlAySG1zRXotQTVrT2Z2VGVoZzc5aU4wZERkYUNrdFBzNlYzZmZaSElvNnpsODhSeXo2QnFSeGRUVFNHc2NwbTlGVHdnbG5idFktckk2X3R0Y0pSVkNJTVlRVjBHS2F3UDBpTlNxSlRVV1Z5WWZqUlRZd3lNUU1qWmFndjM5VDFrSFg4LU1HdW5pejlXVDZ4N21ibmNLX3VCSGRjN1lSdFpQMWfSAbMBQVVfeXFMTWxtVkU2MzJqd3lLYU93NXJjdVBUOWgyb0ZoSzBxTlV4N2tkOGU1VVFDZzVMNkRUZHAtNmpTQUpqZ0VLYWUwNGxfVVZucU1mOHM3NWNCeHFfVHZpd3NCbEd3Wno5SlFEQWJVNGc5N2ZNXzBBMGVHMWczanJVU2ZNSWpMS2hRU3VoMC1td2lpaG1IeTE2cV9hYXMwX29kVHJKM2F1dTNEUGZTQ2ZvMmpLYnE4Vk0?oc=5)
+
+2026-12-16
+
+Source: [CILISOS](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVpMdlAySG1zRXotQTVrT2Z2VGVoZzc5aU4wZERkYUNrdFBzNlYzZmZaSElvNnpsODhSeXo2QnFSeGRUVFNHc2NwbTlGVHdnbG5idFktckk2X3R0Y0pSVkNJTVlRVjBHS2F3UDBpTlNxSlRVV1Z5WWZqUlRZd3lNUU1qWmFndjM5VDFrSFg4LU1HdW5pejlXVDZ4N21ibmNLX3VCSGRjN1lSdFpQMWfSAbMBQVVfeXFMTWxtVkU2MzJqd3lLYU93NXJjdVBUOWgyb0ZoSzBxTlV4N2tkOGU1VVFDZzVMNkRUZHAtNmpTQUpqZ0VLYWUwNGxfVVZucU1mOHM3NWNCeHFfVHZpd3NCbEd3Wno5SlFEQWJVNGc5N2ZNXzBBMGVHMWczanJVU2ZNSWpMS2hRU3VoMC1td2lpaG1IeTE2cV9hYXMwX29kVHJKM2F1dTNEUGZTQ2ZvMmpLYnE4Vk0?oc=5)
+
+---
+
+### [Will Bianca's Tourette's ever be cured?](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3RHSnpSY3hSRnhDYk1FTTd4UXhuMHJZdVhHbFliLWlyVi0yWU12QWtyVjJQaVVZWnYxRlNoekdXNFBYUjQwV1BRLXYzQTRtS0JqOGR2UXF0STVCYmpoZ1pUc05WOEZqaU1feTNROFQyRjVvZElXVUIzbUlDSUZsMXkxSFdoTzVWd1RKbjJ2NlNmNHNDMFN5LWJKdUtsUHg1azNGWHF0VFphV0dDT2p5aTItdTZwRjhXa05V?oc=5)
+
+2026-12-12
+
+Source: [Nine.com.au](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3RHSnpSY3hSRnhDYk1FTTd4UXhuMHJZdVhHbFliLWlyVi0yWU12QWtyVjJQaVVZWnYxRlNoekdXNFBYUjQwV1BRLXYzQTRtS0JqOGR2UXF0STVCYmpoZ1pUc05WOEZqaU1feTNROFQyRjVvZElXVUIzbUlDSUZsMXkxSFdoTzVWd1RKbjJ2NlNmNHNDMFN5LWJKdUtsUHg1azNGWHF0VFphV0dDT2p5aTItdTZwRjhXa05V?oc=5)
+
+---
 
 ### ['I feel so alone'- Bolton girl, 13, with Tourette's speaks out - The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVkNLU1RQVUV3Q3FCVDhFSWIxSWZSZ01EdVZScU9QbjJiVUczYnlvV3prakNfTWYyd0RSVFJuR0FRT1hjOVlIVGNCbWgxNVM1d201eFpkNUlyb0dfREtoRUJEV0gxVGdJME1XUjY0NlJjNzk3SExKa3E5Vk9RaEhfcmlDMkM5WU16akhJekxJLWdQYlBkdmdZaGtNb044UEU?oc=5)
 

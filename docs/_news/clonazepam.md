@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clonazepam. 3 predicted indications."
 permalink: /news/clonazepam/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-18
 ---
 
 # Clonazepam News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="What news is there about Clonazepam?">
-<strong>Clonazepam</strong> currently has <strong>2 news articles</strong>, with 3 predicted indications.
+<strong>Clonazepam</strong> currently has <strong>3 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Clonazepam with the latest h
 <p><a href="{{ '/drugs/clonazepam/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome - Porterville Recorder](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNT2NwQXc3aFZMVE5qYUJkWnhPMWpBTHkwMFJCamY2TkwyM29UVzN2YWVHZVgtMFgxOVZTdUpybmZmWXBSVzdFekRTc1lHeXpaV3NVZENrRVRPSXZoR3hrMmtqaVFiS2lLb2t0cUVmM2FfRWY5dmRMd0RkZ19sT3dYRGpoUFpWY3ZIVGlkSkFCZURWa2ExZC11a0o5OHFNRnZteHJHbmJsSDZBeDhGcEpEb2NuV3pIWlRoZGFtOFVIblVRcm4tY3ZvX1Z3YnhtaURhTW9odnNxQzBsYkk4Z2xYS3FoaC00S21kbjgwZ2s2SGJpd05Zc0tHaXdEWnB2ZUJFYmYxV1ZObUdxRzhqSlNHeElobHpGalo4c3J6QUJTMTlVX3BoWWNtbkZwSQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">restless legs syndrome</span>
+
+<span class="news-basis">Link: “restless legs syndrome” → predicted indication “restless legs syndrome” (L2)</span>
+
+Source: [Porterville Recorder](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNT2NwQXc3aFZMVE5qYUJkWnhPMWpBTHkwMFJCamY2TkwyM29UVzN2YWVHZVgtMFgxOVZTdUpybmZmWXBSVzdFekRTc1lHeXpaV3NVZENrRVRPSXZoR3hrMmtqaVFiS2lLb2t0cUVmM2FfRWY5dmRMd0RkZ19sT3dYRGpoUFpWY3ZIVGlkSkFCZURWa2ExZC11a0o5OHFNRnZteHJHbmJsSDZBeDhGcEpEb2NuV3pIWlRoZGFtOFVIblVRcm4tY3ZvX1Z3YnhtaURhTW9odnNxQzBsYkk4Z2xYS3FoaC00S21kbjgwZ2s2SGJpd05Zc0tHaXdEWnB2ZUJFYmYxV1ZObUdxRzhqSlNHeElobHpGalo4c3J6QUJTMTlVX3BoWWNtbkZwSQ?oc=5)
+
+---
 
 ### [RLStop, founded by a man who has lived with restless legs since 16, opens its website to Spanish speaking customers - WBOC TV](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQVlEybjNkbm9vOXI1Rk5BVUVFNHAweVdNamdfMDJ1Y3RrQVdpcVBFMUJ6ckhhMVRfUlkzWGExM0p1XzV4WmRadWpiRWN2Q0hSQVhGbkE4VVEyXzlVOHR2WDBRMzBlUjhoTFNERkczSlB4ZmNrX1piZ3NrUWMxM1lDdTZhQTlqYkZyMEdJOFBFbTZ0Q19CUUtGWjNnLW9WT1FnOVNkVUIxRlo4RFlkSk5lLVg3U2JoWGhiaElZUEtscC10QzBMSGRjSm9MNGNSNlp1bVNDbjhCUmpiWlZVamc0N3hnT1pZNERKVEhBVXpiang5enpMcm9WNmFVSDhfUmlBZnFBekFjZzg?oc=5)
 

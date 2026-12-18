@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tryptophan. 8 predicted indications."
 permalink: /news/tryptophan/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-18
 ---
 
 # Tryptophan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about Tryptophan?">
-<strong>Tryptophan</strong> currently has <strong>4 news articles</strong>, with 8 predicted indications.
+<strong>Tryptophan</strong> currently has <strong>5 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Tryptophan with the latest h
 <p><a href="{{ '/drugs/tryptophan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome - Porterville Recorder](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNT2NwQXc3aFZMVE5qYUJkWnhPMWpBTHkwMFJCamY2TkwyM29UVzN2YWVHZVgtMFgxOVZTdUpybmZmWXBSVzdFekRTc1lHeXpaV3NVZENrRVRPSXZoR3hrMmtqaVFiS2lLb2t0cUVmM2FfRWY5dmRMd0RkZ19sT3dYRGpoUFpWY3ZIVGlkSkFCZURWa2ExZC11a0o5OHFNRnZteHJHbmJsSDZBeDhGcEpEb2NuV3pIWlRoZGFtOFVIblVRcm4tY3ZvX1Z3YnhtaURhTW9odnNxQzBsYkk4Z2xYS3FoaC00S21kbjgwZ2s2SGJpd05Zc0tHaXdEWnB2ZUJFYmYxV1ZObUdxRzhqSlNHeElobHpGalo4c3J6QUJTMTlVX3BoWWNtbkZwSQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">restless legs syndrome</span>
+
+<span class="news-basis">Link: “restless legs syndrome” → predicted indication “restless legs syndrome” (L3)</span>
+
+Source: [Porterville Recorder](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNT2NwQXc3aFZMVE5qYUJkWnhPMWpBTHkwMFJCamY2TkwyM29UVzN2YWVHZVgtMFgxOVZTdUpybmZmWXBSVzdFekRTc1lHeXpaV3NVZENrRVRPSXZoR3hrMmtqaVFiS2lLb2t0cUVmM2FfRWY5dmRMd0RkZ19sT3dYRGpoUFpWY3ZIVGlkSkFCZURWa2ExZC11a0o5OHFNRnZteHJHbmJsSDZBeDhGcEpEb2NuV3pIWlRoZGFtOFVIblVRcm4tY3ZvX1Z3YnhtaURhTW9odnNxQzBsYkk4Z2xYS3FoaC00S21kbjgwZ2s2SGJpd05Zc0tHaXdEWnB2ZUJFYmYxV1ZObUdxRzhqSlNHeElobHpGalo4c3J6QUJTMTlVX3BoWWNtbkZwSQ?oc=5)
+
+---
 
 ### [A Pediatric Case Series of Favism-Induced Methemoglobinemia and Acute Hemolysis Highlighting Emergency Department Recognition and Management Challenges](https://news.google.com/rss/articles/CBMimgJBVV95cUxOeFdlejRqUVRaeEh6SzZiRjUxYnVXQm9remRpOTdjeUF4R1ZwcDlqZjBrdXR6RWhkNlp1Mkk1UXdZZUxJazJmMW1WSHE3b01tdjBObHJFeXV6c1VkQjg3c0l5bl94R2VvYWxpY3BydVd1dE9hY1dKR1VwT2IyaXgxd0JkaVpXRXBLeWIyeC1GSkNwQUoxR0F2TzFQS29BdE5RNGptWGxTNmJxczBUc210UnlpQ2RtNEJaLUZkVTFzblVjQmlzazJDZi0xTTMzZnFNUTdZYW0xUS1DcG9LV1RHeU5RMTJjMUt3eEpjN0d5bXdpOWVoUUlLZ0V3YzZTMTlxWTJDUzQtaEhpOHhXM2Z2YkdEWmZqMXY3V0E?oc=5)
 

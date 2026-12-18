@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "AIDS (HIV infection) News"
+title: "hiv infection (HIV infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AIDS (HIV infection). 19 articles, 13 related drugs."
+description: "Health news about hiv infection (HIV infection). 21 articles, 13 related drugs."
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
-# AIDS (HIV infection) News
+# hiv infection (HIV infection) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about AIDS (HIV infection)?">
-<strong>AIDS (HIV infection)</strong> currently has <strong>19 news articles</strong> and 13 related drugs.
+<p class="key-answer" data-question="What news is there about hiv infection (HIV infection)?">
+<strong>hiv infection (HIV infection)</strong> currently has <strong>21 news articles</strong> and 13 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “AIDS” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “hiv infection” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -41,7 +41,23 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (19)
+## Related News (21)
+
+### [Galamsey menace stoking new HIV infection rate — Dr Atuahene](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWFJiblpKYXJ1R2otcE50d0xQeDExN0NTNk03bkdFQnczbmF0Q3B4akpKa3l0U0FZT1R6RmZqbEdKd3RQaFdOMkRxb3dRZUJlRTBvTzFIRFNzVXhnbG1JOFB3dV9IUFZaVzFTMWxqYkpyck5laDZsMEVVZjdHU2liWG4tSWZackFPLV9NR1FNbmw5dU5GaFo0a2x3cEpzODhEVW5Kby1lb19DaUNCUWJsTkliNko5WlpMUThDOFJGWVVqLXViek9n?oc=5)
+
+2026-12-17
+
+Source: [GhanaWeb](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWFJiblpKYXJ1R2otcE50d0xQeDExN0NTNk03bkdFQnczbmF0Q3B4akpKa3l0U0FZT1R6RmZqbEdKd3RQaFdOMkRxb3dRZUJlRTBvTzFIRFNzVXhnbG1JOFB3dV9IUFZaVzFTMWxqYkpyck5laDZsMEVVZjdHU2liWG4tSWZackFPLV9NR1FNbmw5dU5GaFo0a2x3cEpzODhEVW5Kby1lb19DaUNCUWJsTkliNko5WlpMUThDOFJGWVVqLXViek9n?oc=5)
+
+---
+
+### [Airway-Threatening Multifocal Kaposi Sarcoma of the Tonsil, Epiglottis, and Supraglottis as the First Presentation of Undiagnosed HIV Infection: A Case Report](https://news.google.com/rss/articles/CBMinwJBVV95cUxQeW16dmJIMzBzME9obTl6WVNaVFBFWTkzemNZYjh1YjdPRDZNX3FzSTdVYWpQUWwxX1kxdFppUmVnbDV0MThDZjljVnk3bU1WdFNaMms1ampsUG13SjVzY0E5X0RINW1nVXlSUWM2Wm5JVmZEYWprdjlxdnhEdWs2dGYybmZOY3hGZlJ6dDd5RUx4VTdmdjlCMklzczlGNEEtUDgtNkRRRHkzNlpaNnhJQnphckRCdTBuNHZFeFk2T21acnRibUlvUTE3WUFJVF96X04tZm50NXEyWTlscTZyR0tHdi14czdSeUt2b09qSlRISUE0MklpWEg3aGJlcXl4TmNxR3U1QXVWMUJBaGRucmtqTWVCb3NaaFNsMG1zOA?oc=5)
+
+2026-12-16
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxQeW16dmJIMzBzME9obTl6WVNaVFBFWTkzemNZYjh1YjdPRDZNX3FzSTdVYWpQUWwxX1kxdFppUmVnbDV0MThDZjljVnk3bU1WdFNaMms1ampsUG13SjVzY0E5X0RINW1nVXlSUWM2Wm5JVmZEYWprdjlxdnhEdWs2dGYybmZOY3hGZlJ6dDd5RUx4VTdmdjlCMklzczlGNEEtUDgtNkRRRHkzNlpaNnhJQnphckRCdTBuNHZFeFk2T21acnRibUlvUTE3WUFJVF96X04tZm50NXEyWTlscTZyR0tHdi14czdSeUt2b09qSlRISUE0MklpWEg3aGJlcXl4TmNxR3U1QXVWMUJBaGRucmtqTWVCb3NaaFNsMG1zOA?oc=5)
+
+---
 
 ### [People's Pharmacy: Reader recommends barnyard beauty aids - The Crescent](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQ0pza01UbUhMSFY0a2gwMHBWOVVYVE5JTlRhMVZ4QVZnSGxZOHJ4bGNxVGVsVFFOM2txeVVFRGxaVEFOa0h0R09qQXlnQ0xLZzZad0YwWDQycVhOdlBGaVdfTmFCdlV2YWxXQXRzS090emYxU2NXNUtzWEhINlhLTm5TUHU4T19VQ3dvbmJxMUFubFNHMDRkSEdfU2Y2b0JjeENFVGZRUGVHSWZNUWZDRkFKUTZvcFB5UVlSZE9VS2R5SVFzUm5zekE1VGxldHdVbGF2YU9sUmtSYVhnc0o0VjU3NXJxdnJBNHlXR3VRS2c3c1d0Qi1lU1BzM0Y?oc=5)
 
