@@ -3,9 +3,9 @@ layout: default
 title: "inflammatory arthritis (rheumatoid arthritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about inflammatory arthritis (rheumatoid arthritis). 13 articles, 9 related drugs."
+description: "Health news about inflammatory arthritis (rheumatoid arthritis). 14 articles, 9 related drugs."
 permalink: /news/rheumatoid-arthritis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # inflammatory arthritis (rheumatoid arthritis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about inflammatory arthritis (rheumatoid arthritis)?">
-<strong>inflammatory arthritis (rheumatoid arthritis)</strong> currently has <strong>13 news articles</strong> and 9 related drugs.
+<strong>inflammatory arthritis (rheumatoid arthritis)</strong> currently has <strong>14 news articles</strong> and 9 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,15 @@ This page brings together the latest health news about “inflammatory arthritis
 </ul>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [COVID Patients Might Have Doubled Risk Of Rheumatoid Arthritis, Other Rheumatic Diseases - U.S. News & World Report](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaVZ2MWp0d3BXVm9aTnFpUHRTbkllR2dVUkFCeGNIZGhTb1g3aTFzT0pyZ21XMHUyd0l4WWJveE9UeGQxa0pNTm1fRW1Ba0RENGprdGdSWEl1VDNLWXNXMWFnRVZGSzluSkFyVFBFQmJsU1hHZWdORTVHZkNjMU1fREN4RnpHRGZ1UXl0RG9CNkppUVV3aEtmM1dVdkdJTUNyNVNReWRxeDFBNkV0MHNCTFlGaTdqLUNmNjBWVzM0RTRiU0c2Rkowd2hyM05ibjFTQWtTZkc2bXZGOVpJM2Zraw?oc=5)
+
+2026-12-17
+
+Source: [U.S. News & World Report](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaVZ2MWp0d3BXVm9aTnFpUHRTbkllR2dVUkFCeGNIZGhTb1g3aTFzT0pyZ21XMHUyd0l4WWJveE9UeGQxa0pNTm1fRW1Ba0RENGprdGdSWEl1VDNLWXNXMWFnRVZGSzluSkFyVFBFQmJsU1hHZWdORTVHZkNjMU1fREN4RnpHRGZ1UXl0RG9CNkppUVV3aEtmM1dVdkdJTUNyNVNReWRxeDFBNkV0MHNCTFlGaTdqLUNmNjBWVzM0RTRiU0c2Rkowd2hyM05ibjFTQWtTZkc2bXZGOVpJM2Zraw?oc=5)
+
+---
 
 ### [Productivity Loss Tied to Poor QOL in Inflammatory Arthritis](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTU5jZWthNVJZTUw1UjZfcXNxS2ZyaklXZmYtd0QzUzVqSTdkWDlJeXUySllCV1p3UEN6dWQzUG5JbkxZRC1SRnRna0RpcGJXNGp0dmlFQ3owZElscnVlVS1MVktPbURLWmVWZV83dHhoZm5oeDlxVHIweDcyY3JlNjMwelEyWkVwSVQtX2kzcl9NX1dPd25qQnA0R0lDODlRQkdhcktBc0pNNFJsN1hPd2xDcw?oc=5)
 

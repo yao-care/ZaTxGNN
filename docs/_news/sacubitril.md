@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sacubitril. 5 predicted indications."
 permalink: /news/sacubitril/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Sacubitril News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Sacubitril?">
-<strong>Sacubitril</strong> currently has <strong>25 news articles</strong>, with 5 predicted indications.
+<strong>Sacubitril</strong> currently has <strong>26 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Sacubitril with the latest h
 <p><a href="{{ '/drugs/sacubitril/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (26)
+
+### [COVID Patients Might Have Doubled Risk Of Rheumatoid Arthritis, Other Rheumatic Diseases - U.S. News & World Report](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaVZ2MWp0d3BXVm9aTnFpUHRTbkllR2dVUkFCeGNIZGhTb1g3aTFzT0pyZ21XMHUyd0l4WWJveE9UeGQxa0pNTm1fRW1Ba0RENGprdGdSWEl1VDNLWXNXMWFnRVZGSzluSkFyVFBFQmJsU1hHZWdORTVHZkNjMU1fREN4RnpHRGZ1UXl0RG9CNkppUVV3aEtmM1dVdkdJTUNyNVNReWRxeDFBNkV0MHNCTFlGaTdqLUNmNjBWVzM0RTRiU0c2Rkowd2hyM05ibjFTQWtTZkc2bXZGOVpJM2Zraw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [U.S. News & World Report](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaVZ2MWp0d3BXVm9aTnFpUHRTbkllR2dVUkFCeGNIZGhTb1g3aTFzT0pyZ21XMHUyd0l4WWJveE9UeGQxa0pNTm1fRW1Ba0RENGprdGdSWEl1VDNLWXNXMWFnRVZGSzluSkFyVFBFQmJsU1hHZWdORTVHZkNjMU1fREN4RnpHRGZ1UXl0RG9CNkppUVV3aEtmM1dVdkdJTUNyNVNReWRxeDFBNkV0MHNCTFlGaTdqLUNmNjBWVzM0RTRiU0c2Rkowd2hyM05ibjFTQWtTZkc2bXZGOVpJM2Zraw?oc=5)
+
+---
 
 ### [Impact of Coexisting Diabetic Kidney Disease on Non-diabetic Kidney Disease: Kidney Failure and Mortality Outcomes From Saudi Arabia](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMXQxU3ViMUlRQmpwZVlUR1ZobUFaUDZjQzdLVzZYQTlkSDhBbDBOR29fNlhUYjhVaWJVWThwaERUckM1MUFCSjBiQWF2MDFBVFNENDVVaW96XzRFMjMtd01Kd1EtZ19JTk5DY1lpcmlOMGV0QVJuMzZlUGR1cHhaUUxkdEdDN2hkWnZCZnRXclZKbkd5eFltcFNnYmk3SE1zSXpvUVFETTZlZ3Fnel9VMzgyRU5GVEMtRk1tWjlISHQwdnBaa1JKMDJYVmNTV2FhVGFVcVM3cjk3cG1OUk5ZU1hLZmQtQ3lSY2ZaalFTMVBfX0cxYWhuejFXX2laZmM?oc=5)
 

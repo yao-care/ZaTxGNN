@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salicylamide. 9 predicted indications."
 permalink: /news/salicylamide/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Salicylamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Salicylamide?">
-<strong>Salicylamide</strong> currently has <strong>24 news articles</strong>, with 9 predicted indications.
+<strong>Salicylamide</strong> currently has <strong>29 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Salicylamide with the latest
 <p><a href="{{ '/drugs/salicylamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (29)
+
+### [GSK, RA Capital’s China ‘NewCo’ bet on competing lung disease molecules](https://news.google.com/rss/articles/CBMitwFBVV95cUxQOGxPX1Q1akV0NlZyZHJpOTFDOGpxV1VYQ1lxQ0hGbHJpMlI5dWlsSmtpaHM1OTh4amdzOGxzRHE4XzM2MTVPMG83LTFOSjhVMDF4d2NpRVN1STJOUTQyaTRydjE2WlZISkhDQkEwQUZ6Q0Z3TGUxUUtpVXllc1hrWUl2RExDNmp2aXVyQ085SzBXVmZMMHlTRlNkcUNjaDNLVUVwdnRnSXVDekM1Y1dRalRQSFh3TTQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [STAT](https://news.google.com/rss/articles/CBMitwFBVV95cUxQOGxPX1Q1akV0NlZyZHJpOTFDOGpxV1VYQ1lxQ0hGbHJpMlI5dWlsSmtpaHM1OTh4amdzOGxzRHE4XzM2MTVPMG83LTFOSjhVMDF4d2NpRVN1STJOUTQyaTRydjE2WlZISkhDQkEwQUZ6Q0Z3TGUxUUtpVXllc1hrWUl2RExDNmp2aXVyQ085SzBXVmZMMHlTRlNkcUNjaDNLVUVwdnRnSXVDekM1Y1dRalRQSFh3TTQ?oc=5)
+
+---
+
+### [U.S. Death-Certificate Study Finds Decline in Co-Listed Cancer and Lung Disease](https://news.google.com/rss/articles/CBMipgFBVV95cUxOR2djRzJGaWFzdmlwU1gxTGdvcENUNWV3cmRPb0ZTUHJIWHM1VXhmRVItSURQRFctWnlhdjROTEtEM1NmdkhfWWFYZDFXNDlxYnVfZ0djWjVXMTdkcDBpLVFjM21mVHE5MlBab1ZUa3lOOHcwWVBMbWJSQmozeDA0c1N4MFVGTk5ZQnZyWWh3d3h4Si1PN3dtQ0VRam9va2p4LUhFdzB3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxOR2djRzJGaWFzdmlwU1gxTGdvcENUNWV3cmRPb0ZTUHJIWHM1VXhmRVItSURQRFctWnlhdjROTEtEM1NmdkhfWWFYZDFXNDlxYnVfZ0djWjVXMTdkcDBpLVFjM21mVHE5MlBab1ZUa3lOOHcwWVBMbWJSQmozeDA0c1N4MFVGTk5ZQnZyWWh3d3h4Si1PN3dtQ0VRam9va2p4LUhFdzB3?oc=5)
+
+---
 
 ### [Mum, 53, told she has six months to live after complaining of sore throat - Manchester Evening News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcWlZTEg0NFN5bS1CWjJzWnF3NC1nM3dKSURYWWpkVkxJZkNLYWNsUWcwN3dXQWdyMjdTaWh6a1duVE93bmdLajNtd1FsbkRhd0NYYXQ2Vjg1bDZETTNoajZhWnczTUk2NEhrUVlhSjVoRHdJOE5qN1RqN3ZSVkFxLTRWa2E4dGY4UmRZ0gGQAUFVX3lxTE5hcGdDV3lDQ1p1MXA1YlVLNEh4MS1PVk9PSW0ybWprMnM1ZlFabmJBQU9BUWd1dXRoZy0yVDBkNXN2cXBBYTd6aWdQc2RQVmpVQ01BME1lVVVmTlB4SVJvNjluOGR5VW1rM0VudjdPSS1YSHc0aXljdW41MDJ4N1dadnBJUDJGNFN5eWpGbzF5Rg?oc=5)
 
@@ -50,6 +70,16 @@ This page combines the AI-predicted indications for Salicylamide with the latest
 <span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
 
 Source: [Manchester Evening News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcWlZTEg0NFN5bS1CWjJzWnF3NC1nM3dKSURYWWpkVkxJZkNLYWNsUWcwN3dXQWdyMjdTaWh6a1duVE93bmdLajNtd1FsbkRhd0NYYXQ2Vjg1bDZETTNoajZhWnczTUk2NEhrUVlhSjVoRHdJOE5qN1RqN3ZSVkFxLTRWa2E4dGY4UmRZ0gGQAUFVX3lxTE5hcGdDV3lDQ1p1MXA1YlVLNEh4MS1PVk9PSW0ybWprMnM1ZlFabmJBQU9BUWd1dXRoZy0yVDBkNXN2cXBBYTd6aWdQc2RQVmpVQ01BME1lVVVmTlB4SVJvNjluOGR5VW1rM0VudjdPSS1YSHc0aXljdW41MDJ4N1dadnBJUDJGNFN5eWpGbzF5Rg?oc=5)
+
+---
+
+### [New Simple Test May Predict COPD Risk Years Before Lung Disease Develops: Study - The Indian Awaaz](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdjhzWW0xMy0weVB5VFhxXzJTeWNNTVFmZjU0TG04X2hjOVpldmo1N3lXWUhjXzFsaXJmVVVqcGFseUFtclhsbFBneHNwTGtESVFPYnFIdHdoc19BenJBaUljQUtUeVU3SWRXVzE2OVExT3ZTWUNOUlBEZGVSZHhJa3RlWmJaVGZkcmJvMV9jNGI4UE0xdlNPdGpCWk5aZlNZcC1vbEp3eWlGZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [The Indian Awaaz](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdjhzWW0xMy0weVB5VFhxXzJTeWNNTVFmZjU0TG04X2hjOVpldmo1N3lXWUhjXzFsaXJmVVVqcGFseUFtclhsbFBneHNwTGtESVFPYnFIdHdoc19BenJBaUljQUtUeVU3SWRXVzE2OVExT3ZTWUNOUlBEZGVSZHhJa3RlWmJaVGZkcmJvMV9jNGI4UE0xdlNPdGpCWk5aZlNZcC1vbEp3eWlGZw?oc=5)
 
 ---
 
@@ -80,6 +110,26 @@ Source: [Whole Foods Market](https://news.google.com/rss/articles/CBMiekFVX3lxTE
 <span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
 
 Source: [The Statesman](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcGRaWU5PQTZTZ1ZxOXFJOFJaTzJyX292SG1sR3hRT1pvWVhUbXJGclBzT2w0VFh4YTE1dEtUZVZQSkN6bzJMa0xpSEQwV0h3NHVybkwzYmNzM1M3N3Z1bHdzZHJEcmtrRmVZX3JqTjlJbTg5Nzhibi1td0Fta29WdEJaVlhqSlA3bjJ0Z3Q5SnB1UDFYUHBTN1Z2T1oxVlppT2FfME00TVp3bjQyVWtiRnJPWHlEZEgzdG9ZX3E5dGhOUTBRUzIyeHh4dmFRNE81VURKVG9zWXlzSGxrR29fUzhn0gHnAUFVX3lxTFBxZDhNNEtaQTJBUjNiZW5WNWlPeXZhbm9xcW1uVjBRdzdRbEgxZVpFU1ZpMjE0ZEtPWS1jNXFTY01ueFhJWmxMbXlQbEs4cWsyMm4xQkJMRk4xMm9ndFEweWppNjJYdXF3UjNUbTlTSXRiU20tcnhyT0huSzZMQTJUaUlqcVZSZnZlVm5YeElOcmxXclcxdUdvY0lhUktCQzVMX0FzM1lZdUdibnROdVI3LTM3YUJoY2ljTjc4bkZJbE5CQ3pCWWc0WDRZeU9jcGU1TE1yQkFXWTR4NVQtTUtMYVctbkplYw?oc=5)
+
+---
+
+### [GSK Buys Clement Therapeutics for $1.4B to Expand Its Lung Disease Pipeline (GSK)](https://news.google.com/rss/articles/CBMitwFBVV95cUxNanBTSnVjU2pmV2t3ZUxyU1ZDRHZqZjVaNUo2VE9WOU9qRFAxcHI2NjBLOXdHclJveUZPVlhvc0JrV0ZVbklZRkhPdGFyaHNjWVlRakdkSjBNd05WZ2xaOFJpQUtmNG5SMzVpbXlSZmNIWjJHclZGbkNTbUFOOFR4UU9NT0prUzJ3YjlxNUp4UzFCYmFqWjk1QWNaX0JOT1FWNU0wYkhXQVdfM2lPVGxuT3FXS1pFMUE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [GuruFocus](https://news.google.com/rss/articles/CBMitwFBVV95cUxNanBTSnVjU2pmV2t3ZUxyU1ZDRHZqZjVaNUo2VE9WOU9qRFAxcHI2NjBLOXdHclJveUZPVlhvc0JrV0ZVbklZRkhPdGFyaHNjWVlRakdkSjBNd05WZ2xaOFJpQUtmNG5SMzVpbXlSZmNIWjJHclZGbkNTbUFOOFR4UU9NT0prUzJ3YjlxNUp4UzFCYmFqWjk1QWNaX0JOT1FWNU0wYkhXQVdfM2lPVGxuT3FXS1pFMUE?oc=5)
+
+---
+
+### [GSK agrees to buy lung disease biotech Clement in $1.4B deal (GSK) - Seeking Alpha](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZVJmbXJwdGE2OE1uYVVwWHdCZEdqLWFnR1RvaWRIdzNxVmp2MmZDdnhuTlVFSmFpdTBfQnluMmQ5TUF5WmdZWEhIVDQwRExmR2N2U2lHTmRpbzNneW5KeWhJMlNYQWVmNVhQWmhaSDZzREU2UThzTEQtX2ZuaTQ5dzBWZ1p3QW5KVFdscHpLbDhhQVN6TloxTm43Mnc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZVJmbXJwdGE2OE1uYVVwWHdCZEdqLWFnR1RvaWRIdzNxVmp2MmZDdnhuTlVFSmFpdTBfQnluMmQ5TUF5WmdZWEhIVDQwRExmR2N2U2lHTmRpbzNneW5KeWhJMlNYQWVmNVhQWmhaSDZzREU2UThzTEQtX2ZuaTQ5dzBWZ1p3QW5KVFdscHpLbDhhQVN6TloxTm43Mnc?oc=5)
 
 ---
 

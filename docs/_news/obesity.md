@@ -3,9 +3,9 @@ layout: default
 title: "overweight (obesity) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about overweight (obesity). 4 articles, 1 related drugs."
+description: "Health news about overweight (obesity). 5 articles, 1 related drugs."
 permalink: /news/obesity/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # overweight (obesity) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about overweight (obesity)?">
-<strong>overweight (obesity)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>overweight (obesity)</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “overweight” and list
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Study Links Obesity to Risk of Common Stomach Cancer - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmdTN01jS1Y5cmFWT1FTbkpGVHFvcmJNOC05V2F4QW1nbGxrTFFWMDNKVUo1dUJXVVNxVUpiWi1DNkdyc182bkNmUUc1Uldidk1ZejFZSnFudUlKd2lfSlFqRHZVWUlMYVBFNGpIVWdFbkdkX1NZbzRKQVQ2bkg5YzZwNTZFYU5NRjhYdnhQWGNUUk41ekpIUFZ4U1BQSHdGN0VMNW5zU2l0clU3QTV3TFFaZmxSVXlWTk5Edg?oc=5)
+
+2026-12-17
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmdTN01jS1Y5cmFWT1FTbkpGVHFvcmJNOC05V2F4QW1nbGxrTFFWMDNKVUo1dUJXVVNxVUpiWi1DNkdyc182bkNmUUc1Uldidk1ZejFZSnFudUlKd2lfSlFqRHZVWUlMYVBFNGpIVWdFbkdkX1NZbzRKQVQ2bkg5YzZwNTZFYU5NRjhYdnhQWGNUUk41ekpIUFZ4U1BQSHdGN0VMNW5zU2l0clU3QTV3TFFaZmxSVXlWTk5Edg?oc=5)
+
+---
 
 ### [The Military Medical Commission Recognized a Man with Grade II Obesity and Schizotypal Disorder as Fit for Service: Why He Lost the Court Case - Судово-юридична газета](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSVp0MHVWZ20tVU1veFlkZTRkTDZMRG80d1dGdWhSeHB6dFN1RTFYMkVHdFlPMXJzVkowMThxS2p2X1dua1pnMjJKUWFzbVZSeUpOTEVRZ1ZtZ05ZOUZTU0VCRkdCV2VYVmJ5amJpY2p6LXJEc1dRa2xYdGZuTVlySzVBSHlZMEZfWGd6bXNZYzhrVWhsWl9WMUpCaVVpNW1WcTE0cmhsX1IyT1o3a2E5azJuTGFqWERwSDhOQ1RLSVRBdGtYaDRUbU1yVk82bGdIXzlVNzVYQkVmQV9fRWE3Um1Hek5ucFZYMzdtOV9DQkRQOWc?oc=5)
 

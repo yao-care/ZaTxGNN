@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chloroquine. 4 predicted indications."
 permalink: /news/chloroquine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Chloroquine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about Chloroquine?">
-<strong>Chloroquine</strong> currently has <strong>4 news articles</strong>, with 4 predicted indications.
+<strong>Chloroquine</strong> currently has <strong>5 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Chloroquine with the latest 
 <p><a href="{{ '/drugs/chloroquine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Juvenile Idiopathic Arthritis Diagnostic Market is projected to grow to $6.6 billion by 2030,expanding at a CAGR of 5.6% - EIN Presswire](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMW5mcGFHVkFrWnFKZVNBRzUwaFFmWnZSLUNjYktta2JRUnB5UXFsczEyM3I1NEtObE9wX2tFY0JXeWRPZVBXU0FjY2xicDRuTkF3QmhNcUJrdDlZOWc5Z204aWMwWjlnMUswTTBnUS03QUtFZ0lFdkc4V3FxYVVfbzRZYUd0UHhHMUlDZTJFbW9yblQ5TUtfUzhVdHJCZzBKdzFRVWRfaXAwTUJ3VnFMQWVQdlhfLW9DbGRjOGhlZEZWYTM5Wm5rRXVFeVNUZTBIVXZfMjdzSUFoVl93MDBDM0dnYTk4SzVOUFI3SGRnSjJ6a01XUTdqYw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">juvenile idiopathic arthritis</span>
+
+<span class="news-basis">Link: “juvenile idiopathic arthritis” → predicted indication “juvenile idiopathic arthritis” (L5)</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMW5mcGFHVkFrWnFKZVNBRzUwaFFmWnZSLUNjYktta2JRUnB5UXFsczEyM3I1NEtObE9wX2tFY0JXeWRPZVBXU0FjY2xicDRuTkF3QmhNcUJrdDlZOWc5Z204aWMwWjlnMUswTTBnUS03QUtFZ0lFdkc4V3FxYVVfbzRZYUd0UHhHMUlDZTJFbW9yblQ5TUtfUzhVdHJCZzBKdzFRVWRfaXAwTUJ3VnFMQWVQdlhfLW9DbGRjOGhlZEZWYTM5Wm5rRXVFeVNUZTBIVXZfMjdzSUFoVl93MDBDM0dnYTk4SzVOUFI3SGRnSjJ6a01XUTdqYw?oc=5)
+
+---
 
 ### [Exercise Therapy for Juvenile Arthritis Shows Promising Evidence](https://news.google.com/rss/articles/CBMirwFBVV95cUxQQTI0RkFoZDJRekVZa182c1VLMzNlUXF4dUxrWFd1QnJlY0hQZG9PXzBHelExbkpfV3ZGWlZjdGZ0bl9fbEExTUQ5QU11UEh5eGdFbm53cW1uV0RhOGUwX2lVanpTVFhWR0VOTVpSZV9KLVN5ekM2MFZJdkk0Q19ESm1XMjR2OHVGa0V2UHpTQmJQd2VUSnZxWVpBOEtCWjBaRnNGSF9SRWEzblBOT3Bn?oc=5)
 

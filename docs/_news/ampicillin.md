@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ampicillin. 9 predicted indications."
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Ampicillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Ampicillin?">
-<strong>Ampicillin</strong> currently has <strong>11 news articles</strong>, with 9 predicted indications.
+<strong>Ampicillin</strong> currently has <strong>14 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Ampicillin with the latest h
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (14)
 
 ### [Upstream Bio Inc Announces Positive Results From Phase 2 VIBRANT Trial Evaluating Verekitug In Chronic Rhinosinusitis With Nasal Polyps](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNYUZodE1ycC1LVkFfQjlkeDNsTl9EcnVTYzU4dnJ5OEo0cVlaUFhJTVpPNTFWOVRqRm50QnZhdE1SSktvWUNYUE52b1BRRDhDcC1hSXNGTVhVQVBkdlRvLS1BVGlWUDNGT3FZLUNuenV4XzhqUGZLaUJRNmJHMm1QT2Q2dFBxbnA3RWEtZjlwbkRaMV80NC14X2NVSDFIZWRvRHRvNkNFaE5RT3FjYkNGckN3eWNLRUdwT2hzelRoNHpfQUJ3dWxVUGZPMThZWi1hRHBnTUFRQTJwV2RTbUxQeXJ0OHBGci1TM1Foei1RWDBPLWNQVzBSMUcxTGlBQzFRemJsNndteDdKczRweUVVSTA3SHZBOWpkdFZJd0RZMHM1X2gwbnJZTkVZalRDRHl0WkN5djY0eW14X0NkYTRiemo3VHA5M3Q0SVpfTWc1TDNudG5wM3dqV3E5Wmd1VFhm?oc=5)
 
@@ -50,6 +50,36 @@ This page combines the AI-predicted indications for Ampicillin with the latest h
 <span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
 
 Source: [www.marketscreener.com](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNYUZodE1ycC1LVkFfQjlkeDNsTl9EcnVTYzU4dnJ5OEo0cVlaUFhJTVpPNTFWOVRqRm50QnZhdE1SSktvWUNYUE52b1BRRDhDcC1hSXNGTVhVQVBkdlRvLS1BVGlWUDNGT3FZLUNuenV4XzhqUGZLaUJRNmJHMm1QT2Q2dFBxbnA3RWEtZjlwbkRaMV80NC14X2NVSDFIZWRvRHRvNkNFaE5RT3FjYkNGckN3eWNLRUdwT2hzelRoNHpfQUJ3dWxVUGZPMThZWi1hRHBnTUFRQTJwV2RTbUxQeXJ0OHBGci1TM1Foei1RWDBPLWNQVzBSMUcxTGlBQzFRemJsNndteDdKczRweUVVSTA3SHZBOWpkdFZJd0RZMHM1X2gwbnJZTkVZalRDRHl0WkN5djY0eW14X0NkYTRiemo3VHA5M3Q0SVpfTWc1TDNudG5wM3dqV3E5Wmd1VFhm?oc=5)
+
+---
+
+### [Losing My Voice: How Laryngitis Mirrors Chronic Pain - Pain News Network](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQjBWd1hCOUI4RlJwQUZ3aEFVXzB1cGpPUEt3SW1HdFhmYy16VVJLRXg3SzMyTGpGRWFPOGN5NjVFWUpNazJQMTVaRE03b3dBemFoVkxBcktjUW82MWlyaHBobGFFSHBabnZQd1B3aVA1ZldXUWdhUG93Y3FyYzNhUl9XMU43eEF1SUh6cnR3cXVuTXZhcHlvS2NiZ3V0NDBZRE1udg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">laryngitis</span>
+
+<span class="news-basis">Link: “laryngitis” → predicted indication “laryngitis” (L5)</span>
+
+Source: [Pain News Network](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQjBWd1hCOUI4RlJwQUZ3aEFVXzB1cGpPUEt3SW1HdFhmYy16VVJLRXg3SzMyTGpGRWFPOGN5NjVFWUpNazJQMTVaRE03b3dBemFoVkxBcktjUW82MWlyaHBobGFFSHBabnZQd1B3aVA1ZldXUWdhUG93Y3FyYzNhUl9XMU43eEF1SUh6cnR3cXVuTXZhcHlvS2NiZ3V0NDBZRE1udg?oc=5)
+
+---
+
+### [Patrice Roy Extends Leave Until January 11 After Laryngitis Damages Vocal Cords](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRmYzQU9ZaS1HSjFiM1owVC10Umk4aUNyTlRGYkdUQUF1RnllS3JiRUtVdVA0bjFWd1RZbVhzaG5vbWhNSlVXZ0pkc3lkMlJpWGJLZ3VqOWplT19rMGM1NWpvRFBZaERmX29zaWR5cXo5YXhRSlVaV2dSV28zSUdtYkNVRlA4LTNSd3ZmQw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">laryngitis</span>
+
+<span class="news-basis">Link: “laryngitis” → predicted indication “laryngitis” (L5)</span>
+
+Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRmYzQU9ZaS1HSjFiM1owVC10Umk4aUNyTlRGYkdUQUF1RnllS3JiRUtVdVA0bjFWd1RZbVhzaG5vbWhNSlVXZ0pkc3lkMlJpWGJLZ3VqOWplT19rMGM1NWpvRFBZaERmX29zaWR5cXo5YXhRSlVaV2dSV28zSUdtYkNVRlA4LTNSd3ZmQw?oc=5)
+
+---
+
+### [Patrice Roy Extends Medical Leave After Laryngitis Diagnosis](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yMkVOOW9hQWN6bjJXSmh4VGM0YVV3WlZfajlfaGY2cEpzUUZyREJSRmdud3RqR3lHZVE0d1dGclhxR3JpNkpOWUlZMmxjQnlkdGhpZUpsblMxV3AtMm9FZkdxQWlGQzg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">laryngitis</span>
+
+<span class="news-basis">Link: “laryngitis” → predicted indication “laryngitis” (L5)</span>
+
+Source: [cwibc.co.id](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yMkVOOW9hQWN6bjJXSmh4VGM0YVV3WlZfajlfaGY2cEpzUUZyREJSRmdud3RqR3lHZVE0d1dGclhxR3JpNkpOWUlZMmxjQnlkdGhpZUpsblMxV3AtMm9FZkdxQWlGQzg?oc=5)
 
 ---
 

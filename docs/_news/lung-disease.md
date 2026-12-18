@@ -3,9 +3,9 @@ layout: default
 title: "lung disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lung disease. 12 articles, 1 related drugs."
+description: "Health news about lung disease. 17 articles, 1 related drugs."
 permalink: /news/lung-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # lung disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about lung disease?">
-<strong>lung disease</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<strong>lung disease</strong> currently has <strong>17 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ This page brings together the latest health news about “lung disease” and li
 </ul>
 </div>
 
-## Related News (12)
+## Related News (17)
+
+### [GSK, RA Capital’s China ‘NewCo’ bet on competing lung disease molecules](https://news.google.com/rss/articles/CBMitwFBVV95cUxQOGxPX1Q1akV0NlZyZHJpOTFDOGpxV1VYQ1lxQ0hGbHJpMlI5dWlsSmtpaHM1OTh4amdzOGxzRHE4XzM2MTVPMG83LTFOSjhVMDF4d2NpRVN1STJOUTQyaTRydjE2WlZISkhDQkEwQUZ6Q0Z3TGUxUUtpVXllc1hrWUl2RExDNmp2aXVyQ085SzBXVmZMMHlTRlNkcUNjaDNLVUVwdnRnSXVDekM1Y1dRalRQSFh3TTQ?oc=5)
+
+2026-12-17
+
+Source: [STAT](https://news.google.com/rss/articles/CBMitwFBVV95cUxQOGxPX1Q1akV0NlZyZHJpOTFDOGpxV1VYQ1lxQ0hGbHJpMlI5dWlsSmtpaHM1OTh4amdzOGxzRHE4XzM2MTVPMG83LTFOSjhVMDF4d2NpRVN1STJOUTQyaTRydjE2WlZISkhDQkEwQUZ6Q0Z3TGUxUUtpVXllc1hrWUl2RExDNmp2aXVyQ085SzBXVmZMMHlTRlNkcUNjaDNLVUVwdnRnSXVDekM1Y1dRalRQSFh3TTQ?oc=5)
+
+---
+
+### [U.S. Death-Certificate Study Finds Decline in Co-Listed Cancer and Lung Disease](https://news.google.com/rss/articles/CBMipgFBVV95cUxOR2djRzJGaWFzdmlwU1gxTGdvcENUNWV3cmRPb0ZTUHJIWHM1VXhmRVItSURQRFctWnlhdjROTEtEM1NmdkhfWWFYZDFXNDlxYnVfZ0djWjVXMTdkcDBpLVFjM21mVHE5MlBab1ZUa3lOOHcwWVBMbWJSQmozeDA0c1N4MFVGTk5ZQnZyWWh3d3h4Si1PN3dtQ0VRam9va2p4LUhFdzB3?oc=5)
+
+2026-12-17
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxOR2djRzJGaWFzdmlwU1gxTGdvcENUNWV3cmRPb0ZTUHJIWHM1VXhmRVItSURQRFctWnlhdjROTEtEM1NmdkhfWWFYZDFXNDlxYnVfZ0djWjVXMTdkcDBpLVFjM21mVHE5MlBab1ZUa3lOOHcwWVBMbWJSQmozeDA0c1N4MFVGTk5ZQnZyWWh3d3h4Si1PN3dtQ0VRam9va2p4LUhFdzB3?oc=5)
+
+---
+
+### [New Simple Test May Predict COPD Risk Years Before Lung Disease Develops: Study - The Indian Awaaz](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdjhzWW0xMy0weVB5VFhxXzJTeWNNTVFmZjU0TG04X2hjOVpldmo1N3lXWUhjXzFsaXJmVVVqcGFseUFtclhsbFBneHNwTGtESVFPYnFIdHdoc19BenJBaUljQUtUeVU3SWRXVzE2OVExT3ZTWUNOUlBEZGVSZHhJa3RlWmJaVGZkcmJvMV9jNGI4UE0xdlNPdGpCWk5aZlNZcC1vbEp3eWlGZw?oc=5)
+
+2026-12-17
+
+Source: [The Indian Awaaz](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdjhzWW0xMy0weVB5VFhxXzJTeWNNTVFmZjU0TG04X2hjOVpldmo1N3lXWUhjXzFsaXJmVVVqcGFseUFtclhsbFBneHNwTGtESVFPYnFIdHdoc19BenJBaUljQUtUeVU3SWRXVzE2OVExT3ZTWUNOUlBEZGVSZHhJa3RlWmJaVGZkcmJvMV9jNGI4UE0xdlNPdGpCWk5aZlNZcC1vbEp3eWlGZw?oc=5)
+
+---
+
+### [GSK Buys Clement Therapeutics for $1.4B to Expand Its Lung Disease Pipeline (GSK)](https://news.google.com/rss/articles/CBMitwFBVV95cUxNanBTSnVjU2pmV2t3ZUxyU1ZDRHZqZjVaNUo2VE9WOU9qRFAxcHI2NjBLOXdHclJveUZPVlhvc0JrV0ZVbklZRkhPdGFyaHNjWVlRakdkSjBNd05WZ2xaOFJpQUtmNG5SMzVpbXlSZmNIWjJHclZGbkNTbUFOOFR4UU9NT0prUzJ3YjlxNUp4UzFCYmFqWjk1QWNaX0JOT1FWNU0wYkhXQVdfM2lPVGxuT3FXS1pFMUE?oc=5)
+
+2026-12-16
+
+Source: [GuruFocus](https://news.google.com/rss/articles/CBMitwFBVV95cUxNanBTSnVjU2pmV2t3ZUxyU1ZDRHZqZjVaNUo2VE9WOU9qRFAxcHI2NjBLOXdHclJveUZPVlhvc0JrV0ZVbklZRkhPdGFyaHNjWVlRakdkSjBNd05WZ2xaOFJpQUtmNG5SMzVpbXlSZmNIWjJHclZGbkNTbUFOOFR4UU9NT0prUzJ3YjlxNUp4UzFCYmFqWjk1QWNaX0JOT1FWNU0wYkhXQVdfM2lPVGxuT3FXS1pFMUE?oc=5)
+
+---
+
+### [GSK agrees to buy lung disease biotech Clement in $1.4B deal (GSK) - Seeking Alpha](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZVJmbXJwdGE2OE1uYVVwWHdCZEdqLWFnR1RvaWRIdzNxVmp2MmZDdnhuTlVFSmFpdTBfQnluMmQ5TUF5WmdZWEhIVDQwRExmR2N2U2lHTmRpbzNneW5KeWhJMlNYQWVmNVhQWmhaSDZzREU2UThzTEQtX2ZuaTQ5dzBWZ1p3QW5KVFdscHpLbDhhQVN6TloxTm43Mnc?oc=5)
+
+2026-12-16
+
+Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZVJmbXJwdGE2OE1uYVVwWHdCZEdqLWFnR1RvaWRIdzNxVmp2MmZDdnhuTlVFSmFpdTBfQnluMmQ5TUF5WmdZWEhIVDQwRExmR2N2U2lHTmRpbzNneW5KeWhJMlNYQWVmNVhQWmhaSDZzREU2UThzTEQtX2ZuaTQ5dzBWZ1p3QW5KVFdscHpLbDhhQVN6TloxTm43Mnc?oc=5)
+
+---
 
 ### [Treprostinil approved for pulmonary hypertension linked to lung disease - Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
 

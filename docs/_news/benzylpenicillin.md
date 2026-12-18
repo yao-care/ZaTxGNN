@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Benzylpenicillin. 7 predicted indications."
 permalink: /news/benzylpenicillin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Benzylpenicillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Benzylpenicillin?">
-<strong>Benzylpenicillin</strong> currently has <strong>6 news articles</strong>, with 7 predicted indications.
+<strong>Benzylpenicillin</strong> currently has <strong>7 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Benzylpenicillin with the la
 <li><strong>Predicted indications (7)</strong>:<ul>
 <li>pericoronitis</li>
 <li class="indication-matched">gingival recession<span class="indication-tag">📰 gum recession</span></li>
-<li>canker sore</li>
+<li class="indication-matched">canker sore<span class="indication-tag">📰 mouth ulcer</span></li>
 <li class="indication-matched">ulcerative stomatitis<span class="indication-tag">📰 mouth ulcers</span></li>
 <li>denture stomatitis</li>
 <li class="indication-matched">chemotherapy-induced oral mucositis<span class="indication-tag">📰 oral mucositis</span></li>
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Benzylpenicillin with the la
 <p><a href="{{ '/drugs/benzylpenicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Mouth Ulcer Treatment Market to Reach USD 2.41 Billion by 2036,](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZVo4a3lqWXV3c2pjSUdQMm5qclVWV09rQ3h0bURSYWQ4eWowUGFxYUVsdUlJUkJsUEtNNXUyazZwUjdkYXpETDNrdS1CbFBzcEp5M2N5UF83UjJfLTBZbmk5TUktZkh5NTRJclN4U1lCaXNPT2pTa0l5SnpKbzBJZ1VsbXl3bTd3RWlyVnNmcm93SnVZbG1OUHBVMmNDSDg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">mouth ulcer</span>
+
+<span class="news-basis">Link: “mouth ulcer” → predicted indication “canker sore” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQZVo4a3lqWXV3c2pjSUdQMm5qclVWV09rQ3h0bURSYWQ4eWowUGFxYUVsdUlJUkJsUEtNNXUyazZwUjdkYXpETDNrdS1CbFBzcEp5M2N5UF83UjJfLTBZbmk5TUktZkh5NTRJclN4U1lCaXNPT2pTa0l5SnpKbzBJZ1VsbXl3bTd3RWlyVnNmcm93SnVZbG1OUHBVMmNDSDg?oc=5)
+
+---
 
 ### [Factors Driving the Growth of Oral Mucositis Treatment:](https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0xiQUFvMi12cjUtU0t2N2tOT1d6WkI0dVU0bllxdExfcFRmUDAzekstd3MzcEduaGlHOV9qb3dQT3BzcUNYRzRzM1lneG5SWFdMYXJWb2pzSU5ldzdhdHlSY0oxSVFQVFhpYjFJYTQ2aE1UdXpBd2pHcFRGQkdCYnhQN3dueWlSTENuaWVlNHZ3MDhm?oc=5)
 

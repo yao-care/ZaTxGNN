@@ -3,9 +3,9 @@ layout: default
 title: "blood cancer (hematopoietic and lymphoid system neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 25 articles, 1 related drugs."
+description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 26 articles, 1 related drugs."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # blood cancer (hematopoietic and lymphoid system neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (hematopoietic and lymphoid system neoplasm)?">
-<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>25 news articles</strong> and 1 related drugs.
+<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (25)
+## Related News (26)
 
 ### ['My four-year-old daughter developed a rash - it was a sign of blood cancer' - The Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxNT2hxNzN4RlBDV3E2UXZmZFZnR3RHdDF1YVdkUXF0c1ZfMXdlVTdkSDU2cTAyUXBGYjJUVTFLUnNIaXc4eDdTZHUyV0pSY0F3Tl9wSUtEMGxKek51WGFwNFdhSUlET3BQNnZ5Z0JsZEZkWDBNNXFNNy1RcFJxemZqWFd1Z1VCMW9sWnRibXN3?oc=5)
 
 2026-12-16
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMijgFBVV95cUxNT2hxNzN4RlBDV3E2UXZmZFZnR3RHdDF1YVdkUXF0c1ZfMXdlVTdkSDU2cTAyUXBGYjJUVTFLUnNIaXc4eDdTZHUyV0pSY0F3Tl9wSUtEMGxKek51WGFwNFdhSUlET3BQNnZ5Z0JsZEZkWDBNNXFNNy1RcFJxemZqWFd1Z1VCMW9sWnRibXN3?oc=5)
+
+---
+
+### [Johnson & Johnson (JNJ) Reveals New Blood Cancer Trial Results With Breakthrough Tags](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBENGk4allTS29rRFBQaWxQb2ZhRjJQc0pMejN6bFl0SFZXT0IzQndneFFLVUFsX0VMUVYxRHQ5R05fS2NDcENCMi1yTWdMME9yd2VGM1hOaWY?oc=5)
+
+2026-12-16
+
+Source: [Webull](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBENGk4allTS29rRFBQaWxQb2ZhRjJQc0pMejN6bFl0SFZXT0IzQndneFFLVUFsX0VMUVYxRHQ5R05fS2NDcENCMi1yTWdMME9yd2VGM1hOaWY?oc=5)
 
 ---
 

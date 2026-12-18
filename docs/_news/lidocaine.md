@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lidocaine. 10 predicted indications."
 permalink: /news/lidocaine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-18
 ---
 
 # Lidocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Lidocaine?">
-<strong>Lidocaine</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Lidocaine</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Lidocaine with the latest he
 <p><a href="{{ '/drugs/lidocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Lidocaine-loaded microspheres show early promise for SAH-related headache management - NeuroNews International](https://news.google.com/rss/articles/CBMingFBVV95cUxQOG5xOWVSM0V1VWdoRVdKMy1qdlZGWmlXRlNSVHBHbjRqUmNYYk9sd3F5MFIzNTctZ2xpSkowTUcwdXRVOHp6S0NkVDlMYjRFRUtCekVlYkFmZGJkMXVVNGxYTk5MRU9GRlhKR2hGYmQ0OVMwWDhybWF4cHl1d0lCTUNHc2xMZ3I5d1k0bWpaWUZsY2VYc2RkT1g1dFFqZw?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Lidocaine</span>
+
+<span class="news-basis">Link: “lidocaine” → the news mentions this drug</span>
+
+Source: [NeuroNews International](https://news.google.com/rss/articles/CBMingFBVV95cUxQOG5xOWVSM0V1VWdoRVdKMy1qdlZGWmlXRlNSVHBHbjRqUmNYYk9sd3F5MFIzNTctZ2xpSkowTUcwdXRVOHp6S0NkVDlMYjRFRUtCekVlYkFmZGJkMXVVNGxYTk5MRU9GRlhKR2hGYmQ0OVMwWDhybWF4cHl1d0lCTUNHc2xMZ3I5d1k0bWpaWUZsY2VYc2RkT1g1dFFqZw?oc=5)
+
+---
 
 ### [From Jalen Hurts to 'Ringworm', here are the most memorable 'Abbott Elementary' guest stars and episodes](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnpRZVdLMUhLenhTaDJUbHBtYUdsVnpIZjJ4VnpWYUZqSWlBTzc1QXY2MFdQTDZ3Nm96NWNpdk1YYlJuYnNLaVhOc2JMa2xQQVN5SWVzMFNSYl8wRlEtYXVYQ2FRaXZTLTBBZFN0Wl9OM0ZTYm03VmhMZzJkdnhWMzdKejlJUkVrX2NwMUFn?oc=5)
 

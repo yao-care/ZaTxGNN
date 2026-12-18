@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Entacapone. 10 predicted indications."
 permalink: /news/entacapone/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Entacapone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Entacapone?">
-<strong>Entacapone</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Entacapone</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,67 @@ This page combines the AI-predicted indications for Entacapone with the latest h
 <p><a href="{{ '/drugs/entacapone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (17)
+
+### [Lewy Body Dementia Market Report Analyzes Market Trends, Segment Details, and Business Strategies - EIN News](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNek04T3lXSVdtTlhPMWVLVUpydmNqUGVpLWk0cFBEUnE1OHVIblh6UmV6TGZlMDItQ0xsa3ZLTUUzcE1JaGdrRWdTLU5QY0lBOVhPcVpIV2NGWF9VbXRhdzNyRS1xWkE3N005UTVrMDVLLTlVbDcxMk9YU25uZ2dCMTVwWnpVWlltZ25QVVhZbTZCRW9LRGJxYnZpaG1id2xpQVA5dEVBZmoycmFQZ0xCc0Y1dmJxcVBHWk40d2lWamE4UUpXVzFiTTd3ODF1Z0E0YWg0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">lewy body dementia</span>
+
+<span class="news-basis">Link: “lewy body dementia” → predicted indication “Lewy body dementia” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNek04T3lXSVdtTlhPMWVLVUpydmNqUGVpLWk0cFBEUnE1OHVIblh6UmV6TGZlMDItQ0xsa3ZLTUUzcE1JaGdrRWdTLU5QY0lBOVhPcVpIV2NGWF9VbXRhdzNyRS1xWkE3N005UTVrMDVLLTlVbDcxMk9YU25uZ2dCMTVwWnpVWlltZ25QVVhZbTZCRW9LRGJxYnZpaG1id2xpQVA5dEVBZmoycmFQZ0xCc0Y1dmJxcVBHWk40d2lWamE4UUpXVzFiTTd3ODF1Z0E0YWg0?oc=5)
+
+---
+
+### [Lao Cai Provincial Traditional Medicine Hospital updates its knowledge on the diagnosis and treatment of Parkinson's disease.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaDdjYzhDSzB5OXNsRjIta3FjbWdzSno2ODZpYmFEY2puc0V4eWJScXJSMWVOYVR4VmRkaTZMQ0R2OHg4YnFyT1ZoWkdBck5LQzJERVgyREpTeDFTSmtwYUFXb1p3aE1RT0VibEd0SExPTFZfYjlDNUwxSHQzaTl3aFdES0NjZmVfTzJZNFViTjJ0VmVzVjQ5dTJaMEFrOTdPU0hTYVVva3dpd0ZfZm95YWxRN1Q4RThk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaDdjYzhDSzB5OXNsRjIta3FjbWdzSno2ODZpYmFEY2puc0V4eWJScXJSMWVOYVR4VmRkaTZMQ0R2OHg4YnFyT1ZoWkdBck5LQzJERVgyREpTeDFTSmtwYUFXb1p3aE1RT0VibEd0SExPTFZfYjlDNUwxSHQzaTl3aFdES0NjZmVfTzJZNFViTjJ0VmVzVjQ5dTJaMEFrOTdPU0hTYVVva3dpd0ZfZm95YWxRN1Q4RThk?oc=5)
+
+---
+
+### [TBRC Latest Lewy Body Dementia Treatment Market Analysis Highlights Upcoming Industry Trends and Projections - EIN News](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMnYzM0NBZzJ6YlBtVnRENVhRLS00VlRuYWYzbExuSGNRbW04YUIwZDJPYURhd0ZjWWd1d3gwQWoyLXQ0QmNqUFNvVmxFaEUwa2pwdTdLZHFHVDUzMXdYRWpzQkktY0VweEFPWW9pZTlFRUhUMXRaTE1oc28xQ1NPeUhCQ1JiRGQyaHdaUjJ5Y013TUVzSXpNendOLV9CVXNibkl3azVJaFVSVFRUNUUzUnZRRjZTUlduS3MxSFJ4WEpCWVdwODBIMEE2clladENmV2JESVdNbXk4VDBkMG9LNW5BOW8?oc=5)
+
+2026-12-18 <span class="news-indication-tag">lewy body dementia</span>
+
+<span class="news-basis">Link: “lewy body dementia” → predicted indication “Lewy body dementia” (L5)</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMnYzM0NBZzJ6YlBtVnRENVhRLS00VlRuYWYzbExuSGNRbW04YUIwZDJPYURhd0ZjWWd1d3gwQWoyLXQ0QmNqUFNvVmxFaEUwa2pwdTdLZHFHVDUzMXdYRWpzQkktY0VweEFPWW9pZTlFRUhUMXRaTE1oc28xQ1NPeUhCQ1JiRGQyaHdaUjJ5Y013TUVzSXpNendOLV9CVXNibkl3azVJaFVSVFRUNUUzUnZRRjZTUlduS3MxSFJ4WEpCWVdwODBIMEE2clladENmV2JESVdNbXk4VDBkMG9LNW5BOW8?oc=5)
+
+---
+
+### [Peter LeWitt, MD, on 5-Year InfusON Data for Continuous Subcutaneous Apomorphine Infusion in Parkinson Disease](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZFAzZTJUUjJEa3M3eHNyNlBHTVVtbkdTaHdmeHRxUVJybTFkWVBDb0pXUzJGS015UVZIdFlBMWdLZ3praTZ4amM5a2dleFlOcFh6SWZBenZkSEZTYUVaMGFNcnA3RTk5dWhxMFNxZkwza1hqbC1zRFkxNHR4akZ0aFFXdWEwRXJBc2lqMFl4dzJJVDdR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">parkinson disease</span>
+
+<span class="news-basis">Link: “parkinson disease” → original (approved) indication</span>
+
+Source: [NeurologyLive](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZFAzZTJUUjJEa3M3eHNyNlBHTVVtbkdTaHdmeHRxUVJybTFkWVBDb0pXUzJGS015UVZIdFlBMWdLZ3praTZ4amM5a2dleFlOcFh6SWZBenZkSEZTYUVaMGFNcnA3RTk5dWhxMFNxZkwza1hqbC1zRFkxNHR4akZ0aFFXdWEwRXJBc2lqMFl4dzJJVDdR?oc=5)
+
+---
+
+### [Foothills is first in Western Canada to offer a new Parkinson's therapy - Calgary Citizen](https://news.google.com/rss/articles/CBMifEFVX3lxTE93b2hnWWpGR0hmcURPQ2s3Vi1nX0pVWmFvQlVhMnlPbF9WOFFtTklORE9pWVRFdE5jWnY5Z2oxVFlLZERycjFZZ2VhbXZuRmt3NVFxNkJTRGk2RUdvVnRqcGcwVXpMeUZVUFdVT2ZCMDkzT1JjdmVTaVdYdGo?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [Calgary Citizen](https://news.google.com/rss/articles/CBMifEFVX3lxTE93b2hnWWpGR0hmcURPQ2s3Vi1nX0pVWmFvQlVhMnlPbF9WOFFtTklORE9pWVRFdE5jWnY5Z2oxVFlLZERycjFZZ2VhbXZuRmt3NVFxNkJTRGk2RUdvVnRqcGcwVXpMeUZVUFdVT2ZCMDkzT1JjdmVTaVdYdGo?oc=5)
+
+---
+
+### [Psychologist Cites Parkinson's Study While Discussing Apparent 'Motor Overflow' in Donald Trump G20 Video - International Business Times UK](https://news.google.com/rss/articles/CBMinAFBVV95cUxOY3ZWZFFhazRCUFAtREMtbVc3cm1YcFBIdHpmd19XZFpJT25nQmFjYmZZYS1fZ1piTFE3eW9lN2E3MTNWcTRZUEhzMmdud2tTcDUtdVBSY05mQUJ6RTFGSUJyS3g0OXkyT1lhMjFla0JvRUpQVk9KX19raVVGUFpObjJPZ0h4UHBtUWNMeFU2RUdFclcyQlJrTThQN0s?oc=5)
+
+2026-12-16 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [International Business Times UK](https://news.google.com/rss/articles/CBMinAFBVV95cUxOY3ZWZFFhazRCUFAtREMtbVc3cm1YcFBIdHpmd19XZFpJT25nQmFjYmZZYS1fZ1piTFE3eW9lN2E3MTNWcTRZUEhzMmdud2tTcDUtdVBSY05mQUJ6RTFGSUJyS3g0OXkyT1lhMjFla0JvRUpQVk9KX19raVVGUFpObjJPZ0h4UHBtUWNMeFU2RUdFclcyQlJrTThQN0s?oc=5)
+
+---
 
 ### [New Brain Models Reveal Clues to Rare Juvenile Parkinsonism, Point to Potential Treatment - Mount Sinai](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVHJ0N0tWVmhlTDA1WVJaNjE0Zk44REpxUENuRXBtRkpmMnZ6bU44cmViUWpIOURMMHlNb3lXZWdUSVhZM0dZa2lPMkhFQVdIM3ZsVm8tRjh5eHNtTlhjQkw3cGhYa01vMEF1WVhTbGRBeXpBc1picTZlTDhxSm1qMkt6elhzdjc2SG53S1ZEQTBKeVk1WGNjRE9PY0RHTUlaRy1HYVliUWFCejNCMENZUE93dk9MQ3hzRjhCM1EtYTV6RnBvNDc2UmwyWHBnTXI0?oc=5)
 
