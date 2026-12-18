@@ -3,7 +3,7 @@ layout: default
 title: "long COVID (sequela of covid-19) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about long COVID (sequela of covid-19). 11 articles, 2 related drugs."
+description: "Health news about long COVID (sequela of covid-19). 12 articles, 2 related drugs."
 permalink: /news/sequela-of-covid-19/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about long COVID (sequela of covid-19)?">
-<strong>long COVID (sequela of covid-19)</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
+<strong>long COVID (sequela of covid-19)</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “long COVID” and list
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [The key to understanding long COVID may be the viral spike protein](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sLVFKR1gyQ2lEeHhZS1BwVmRJdTc1Smk3Uk41ZXFlRUhRMDVoZWpGenFKT2pEeU93eHJhaldaUzRwR1I4S0RHN1pVdUtoYmpvTVFuZ3pIeFRWcXgy?oc=5)
+
+2026-12-18
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sLVFKR1gyQ2lEeHhZS1BwVmRJdTc1Smk3Uk41ZXFlRUhRMDVoZWpGenFKT2pEeU93eHJhaldaUzRwR1I4S0RHN1pVdUtoYmpvTVFuZ3pIeFRWcXgy?oc=5)
+
+---
 
 ### [Could Ozempic treat long COVID? NIH launches a new study to test semaglutide for the condition.](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUVJxcGE0ZkxfZTkzUlo0MVd3ZlJ5WkJBYUFsSGdrM3dIUXBtbTY1cTJ0VDEzX1hsVFJieF9rTHJCeTA2Y0dGUmF5LWM1UDZMN2s3UFhISzRkUTA0c1l1amRVUW9IUDdmNklScnZoQ3RvaWdMT2h2ZnMyR2NIQWJJRVJ6bGhwc1k2UmN4ZDdneXdvSjNqNm1DVTlyTmQtYWh3QjN2Zjg3VVRhTjR5ck9qRVpiYzNiMWZzVWZnUGlOSU9acUdNRXlkWHZrYUQzbzdmWjJVOV9QbE1Gdw?oc=5)
 

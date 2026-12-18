@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dorzolamide. 7 predicted indications."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Dorzolamide News
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 </div>
 
 ## Related News (50)
+
+### [5 natural supplements people are trying instead of Dutasteride to treat hair loss - The Times of India](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWk9Yc3VXMFgwMjV1VjBldjdaWExIM1c4eWVXbVk5OV9QQXRKcmFnUlVJbS1hRlprbHFYd2EwcUF4S2VRV3RqOF9oN1JtQWNtZy1uMGVwTEpUNU5DbEd0QWFqYU1mM2lPcW5xUG03MldVbHltNWlxdEJOelZoX2pLX0RxeE1seVRud3AyUW4yWFFGSXRhR2kzSXNUWW55VVlwejcwYmU5bU4yX0JXSE1uN2ZITGZqcnNWUGUxdnJmWjlTbkl6WWZRaUhXMWhXbjI0RUNvR29EYVpIenF0WnNVcTc5TkpOeXprTVZreDdETnVEZ9IB-gFBVV95cUxNMkV1d19pNVdWSEpWNkZLMzBjM0hrc2pBTE04RlhFMnh0djdTR3NtckFqMlkwbnljREFJQUdUd3B5a1lUUkpwYVUxRnlPTTVKNVBMNU9qNXg4Nnp2Z3hyY1ptLUgtWHZjWHFQcmtHS1BlQlVTLVpKc09VMm5iR1ZIaFBwUnI5Nlo2cWU4UW9GNFA2ZGtmamUtZWFQMy1FdEF5NXd4M0pldXpWaGhPSGtsVEptdTlWWHFDUjkzbEZBZC1EWldSWTRrNnhvTW4tdU85Ulk4dUQ0aHdGeUFnSThCeWtwZXZJWEk4TVIzUmlhWkdleW15RUpGaGJn?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Dutasteride</span> <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWk9Yc3VXMFgwMjV1VjBldjdaWExIM1c4eWVXbVk5OV9QQXRKcmFnUlVJbS1hRlprbHFYd2EwcUF4S2VRV3RqOF9oN1JtQWNtZy1uMGVwTEpUNU5DbEd0QWFqYU1mM2lPcW5xUG03MldVbHltNWlxdEJOelZoX2pLX0RxeE1seVRud3AyUW4yWFFGSXRhR2kzSXNUWW55VVlwejcwYmU5bU4yX0JXSE1uN2ZITGZqcnNWUGUxdnJmWjlTbkl6WWZRaUhXMWhXbjI0RUNvR29EYVpIenF0WnNVcTc5TkpOeXprTVZreDdETnVEZ9IB-gFBVV95cUxNMkV1d19pNVdWSEpWNkZLMzBjM0hrc2pBTE04RlhFMnh0djdTR3NtckFqMlkwbnljREFJQUdUd3B5a1lUUkpwYVUxRnlPTTVKNVBMNU9qNXg4Nnp2Z3hyY1ptLUgtWHZjWHFQcmtHS1BlQlVTLVpKc09VMm5iR1ZIaFBwUnI5Nlo2cWU4UW9GNFA2ZGtmamUtZWFQMy1FdEF5NXd4M0pldXpWaGhPSGtsVEptdTlWWHFDUjkzbEZBZC1EWldSWTRrNnhvTW4tdU85Ulk4dUQ0aHdGeUFnSThCeWtwZXZJWEk4TVIzUmlhWkdleW15RUpGaGJn?oc=5)
+
+---
 
 ### [65-year-old female with COPD and heart failure breathes hard, Streator IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
 
@@ -528,16 +538,6 @@ Source: [411Mania.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWFRIWjF
 <span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
 
 Source: [Kindred Hospitals](https://news.google.com/rss/articles/CBMipAFBVV95cUxPSUxmWjBnUENNamFaZ3E0Tm5uOUpqMHBWd3FxZTU3SjhRb3pGRm12UHlfWDVPdjQ0NFB1U1FodjRwY1NmUkNUd2Z6T0cxOHA5TGZaSE1MQ2ptX2V6aWs4bG1jREpzd3l4MU5PVE4wbmJVbGRoWnRrNjhmQnhGblk1X09jWGlRUUxxRDA1QUZGUXZ5UWJqVEFOMlpzbktZZWl3ZEtJMg?oc=5)
-
----
-
-### [Thea Hail Explains Why She Turned Down Alopecia Treatment Despite Potential Hair Regrowth - Ringside News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeHFHdy1GWktGYnY4bWpzekJZalU0ZUtuZkt0bFUwR0Q0RWloejIyckRTc1h2ck5GY2hZTzdYQzhxdUd3b0phOUZfZWVsck5ENVd0OFVJSk9oLVFkU3hlSGRZZWxjWXlSUjF4ZGpOclNJMjg4THhXSEJJdDg4YkZrbm43Zi04MUVYenBtZng2bTFyS3NGTC03aEdCa3FTUnhwdktpc0lIWHhwdmpiX1RkbTM0V1JNRE1tdjZ3?oc=5)
-
-2026-12-04 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Ringside News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeHFHdy1GWktGYnY4bWpzekJZalU0ZUtuZkt0bFUwR0Q0RWloejIyckRTc1h2ck5GY2hZTzdYQzhxdUd3b0phOUZfZWVsck5ENVd0OFVJSk9oLVFkU3hlSGRZZWxjWXlSUjF4ZGpOclNJMjg4THhXSEJJdDg4YkZrbm43Zi04MUVYenBtZng2bTFyS3NGTC03aEdCa3FTUnhwdktpc0lIWHhwdmpiX1RkbTM0V1JNRE1tdjZ3?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about liposarcoma. 5 articles, 1 related drugs."
 permalink: /news/liposarcoma/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # liposarcoma News
@@ -32,19 +32,19 @@ This page brings together the latest health news about “liposarcoma” and lis
 
 ## Related News (5)
 
+### [Lifileucel Shows 50% Response Rate in Refractory UPS and Liposarcoma - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+2026-12-16
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+---
+
 ### [One Patient’s Two Retroperitoneal Tumors Had Different Liposarcoma Subtypes](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUXhhN0t5R195WXZRU3prTU9fdWlPRnUtNjMxWkQ5VTEyZUxTOEx4cEstdDBhWC1IMnA1R0ZFSU5oc0VVYVdfT0VUOU1CZE5iOE94dVN0UFp5WUtVSUdEa2VBYmx1aXFOWS1kc180ejI4SnF2akVKaGtQMTZ0NjkyYUJfbDVUQnBEX2QxUDk2SHpDT1F0M193MkRWMHRVVkwy?oc=5)
 
 2026-12-14
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUXhhN0t5R195WXZRU3prTU9fdWlPRnUtNjMxWkQ5VTEyZUxTOEx4cEstdDBhWC1IMnA1R0ZFSU5oc0VVYVdfT0VUOU1CZE5iOE94dVN0UFp5WUtVSUdEa2VBYmx1aXFOWS1kc180ejI4SnF2akVKaGtQMTZ0NjkyYUJfbDVUQnBEX2QxUDk2SHpDT1F0M193MkRWMHRVVkwy?oc=5)
-
----
-
-### [Lifileucel Shows 50% Response Rate in Refractory UPS and Liposarcoma - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
-
-2026-12-10
-
-Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
 
 ---
 

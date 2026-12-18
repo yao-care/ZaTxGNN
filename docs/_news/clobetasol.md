@@ -35,6 +35,16 @@ This page combines the AI-predicted indications for Clobetasol with the latest h
 
 ## Related News (50)
 
+### [A Colon Cancer Diagnosis Followed Amebic Treatment in One Case](https://news.google.com/rss/articles/CBMikAFBVV95cUxORnF4blpoZmxad0dWUTVWZXZkWkZZcFcyUXYtbkZ5QThfWjVscl9hN2owMVVGN0p0M0tVbHNwZUVuWDY2NUd5azU0elFnT1RhaU1RbFhKcVpGd0p1RktwSXJKemRtTWQzSjVKUkxFVHU4Q1NFcXBsYWlmblNRaUMyS2dzaDNsY1ZyWDdydllSSUo?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxORnF4blpoZmxad0dWUTVWZXZkWkZZcFcyUXYtbkZ5QThfWjVscl9hN2owMVVGN0p0M0tVbHNwZUVuWDY2NUd5azU0elFnT1RhaU1RbFhKcVpGd0p1RktwSXJKemRtTWQzSjVKUkxFVHU4Q1NFcXBsYWlmblNRaUMyS2dzaDNsY1ZyWDdydllSSUo?oc=5)
+
+---
+
 ### [Prostate Cancer Therapeutics Market Outlook Analyzes Industry Opportunities and Growth Trends](https://news.google.com/rss/articles/CBMingFBVV95cUxNZGJIV1E1ZDF3dFNxQkREYm05dk0tSTFQUUdXWE43Zm5rQldPOERPaGJwTGQ3LURhMHFEQ3RmdVdnRU9ldVc5ZUEzUTdFTC02eUloNzRvX0pmMUc3UktsNW1aM01Zd3RZdjNiS1VSVVVPd3cyQmpNYjRkNlJDQnRqaFg1RHV4cnNyM3c3bVRWdUxWTlBiU0dXYmR0dDNBdw?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cancer</span>
@@ -522,16 +532,6 @@ Source: [The Guardian](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQmwz
 <span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSlpNVWJ4NDM0SGtWSGtMbXM0NDg1X0Q3WDVYZlJZaEx3U1RrbWs1YjB1X3p1M1Q0UXVwVzJkckpKMDc4SXd5U2VSWlM2TE1FWEF0M2pnMWRmNmFqTlYtcTZ3d0pVc0pBa3V4S1BuNXFWeVBkNzR5QmlOMmprbmxVYVZfSktCVXlveVVhbXZGd1d0RndGdy0xdXBHQlNQaHIxSUw4Y2QtczlaMHF4MEE?oc=5)
-
----
-
-### [A multicenter longitudinal study on development and validation of the lung cancer scale under the system of quality of life instruments for cancer patients (QLICP-LU V2.0)](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lRDBrWXdRRUtJQXM3bGFtakpKZFd2NFZFclc3bHQ5X01ubVpPek9ZOFBYNWZkTzc2Y3FIYmRfVHhKLWNRZ2c1bzlkWDJZZUpzUEc1eFQ2d1ZfLUpoMkdB?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lRDBrWXdRRUtJQXM3bGFtakpKZFd2NFZFclc3bHQ5X01ubVpPek9ZOFBYNWZkTzc2Y3FIYmRfVHhKLWNRZ2c1bzlkWDJZZUpzUEc1eFQ2d1ZfLUpoMkdB?oc=5)
 
 ---
 

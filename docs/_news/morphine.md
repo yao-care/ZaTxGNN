@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Morphine with the latest hea
 
 ## Related News (50)
 
+### [Nerve Cluster Botox Injections Fail to Ease Chronic Migraine](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSTg3b1BRb3FnTWpFY0twNk5adlRmUUEyMEV0U2g2aGp0QUJWWWpsYUlaWmlqNld1LU0tSHBhcTJMTDU4c1FhcUFndjJ2dmRFOG45aGY4MWRnMVhtUTlRZ0VoWHUyYWl5bGN4NEZhRlJ4MW5JMTFMdmU2LUVtREJmYmkwY21UcGpQd2FpQ0lZYnBmS2xFZ0poeXpadDZlejdwbjZWR1B3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSTg3b1BRb3FnTWpFY0twNk5adlRmUUEyMEV0U2g2aGp0QUJWWWpsYUlaWmlqNld1LU0tSHBhcTJMTDU4c1FhcUFndjJ2dmRFOG45aGY4MWRnMVhtUTlRZ0VoWHUyYWl5bGN4NEZhRlJ4MW5JMTFMdmU2LUVtREJmYmkwY21UcGpQd2FpQ0lZYnBmS2xFZ0poeXpadDZlejdwbjZWR1B3?oc=5)
+
+---
+
+### [Raw roadkill for migraine relief? Inside the risks of ‘dark nutrition’](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHBTbWN5Zzg2VHpJdWU5N3AwQmlZVG1wRlUtV0tUQkJyeURlOGlzVFM2aVhoT0Q1RWI5SVNjZk10cEZRZktfUEpXSDFPeWhCMm9pcUdZTS1SX1FUREwydmdZYUxsMUtkOW8yc1dpOERURlNVdm1wbDgzbFVNVVBkbmlnZnFyM043X01nbTZYbEtJci1LOUZNMWk4T1dDVTdiMHFWQUthNXR2M3BPRDF3ZTVZMkU4d25Pakw5NjN3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [MDLinx](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHBTbWN5Zzg2VHpJdWU5N3AwQmlZVG1wRlUtV0tUQkJyeURlOGlzVFM2aVhoT0Q1RWI5SVNjZk10cEZRZktfUEpXSDFPeWhCMm9pcUdZTS1SX1FUREwydmdZYUxsMUtkOW8yc1dpOERURlNVdm1wbDgzbFVNVVBkbmlnZnFyM043X01nbTZYbEtJci1LOUZNMWk4T1dDVTdiMHFWQUthNXR2M3BPRDF3ZTVZMkU4d25Pakw5NjN3?oc=5)
+
+---
+
 ### [Slate Medicines: Passing On The VIP Pass In Migraine Prevention (NASDAQ:SLTE) - Seeking Alpha](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYzhSUk1xNVF4dWtkcWo0NXV2Q1NfOWRkc1MwYkVoaExtOFZoZTViNmVlM3ZmLXdsVkRXeURyeTlKdURzY3d5b2ZZUWtRblh2cE9NblFSLUZaVVFWVTNwZE95T1hHcGxMSUptc0FHbVNfX2xTb1ExOVlxcU1jM1JJS3poMFpLZHdYV0JucG5TcVJCWFBLRjAtam9ocHU4OWVQVlk0WUxR?oc=5)
 
 2026-12-17 <span class="news-indication-tag">migraine</span>
@@ -523,26 +543,6 @@ Source: [Metro.co.uk](https://news.google.com/rss/articles/CBMilAFBVV95cUxQT0hjR
 <span class="news-basis">Link: “methemoglobinemia” → predicted indication “methemoglobinemia” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMimgJBVV95cUxOeFdlejRqUVRaeEh6SzZiRjUxYnVXQm9remRpOTdjeUF4R1ZwcDlqZjBrdXR6RWhkNlp1Mkk1UXdZZUxJazJmMW1WSHE3b01tdjBObHJFeXV6c1VkQjg3c0l5bl94R2VvYWxpY3BydVd1dE9hY1dKR1VwT2IyaXgxd0JkaVpXRXBLeWIyeC1GSkNwQUoxR0F2TzFQS29BdE5RNGptWGxTNmJxczBUc210UnlpQ2RtNEJaLUZkVTFzblVjQmlzazJDZi0xTTMzZnFNUTdZYW0xUS1DcG9LV1RHeU5RMTJjMUt3eEpjN0d5bXdpOWVoUUlLZ0V3YzZTMTlxWTJDUzQtaEhpOHhXM2Z2YkdEWmZqMXY3V0E?oc=5)
-
----
-
-### [Beyond triptans: Rethinking migraine rescue therapy in patients with vascular disease](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraine</span> <span class="news-indication-tag">vascular disease</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [MDLinx](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
-
----
-
-### [Mum with Tourette's battling to raise cash for life-changing watch after watching I Swear - Daily Record](https://news.google.com/rss/articles/CBMilgFBVV95cUxOTk8tdEVJRmdZd0lBbXdTa2FLekI0akNXNW1pMHBpSmgycDFvU1N4Z0JSUEFzTl9DY1JWbmVkOG1fazI5OXUzUTUtMHh1S2dDOEt6eW1qeWVjRjhDYkhZNGhvTkV2bElhTTlsWlNTZTcyanp2MTNWNmMwRTZ2d3RlV0VJQnpTdUloRWszeEg0aG9SMHhTc0HSAZsBQVVfeXFMT3IybHlKeDBmYmhESVJRdnBuVEFGSXNtQ25INEQwMVk0QTgzS2RwaDdHZE41RldrZXQ3eTctRG43LVhmajJGVUN6cVB1NmZnV0ZDZ3ZhMFp4c0ttdHRta0dDblBqSk1paVlDd2d4RzNURk80M09yNEpYRkZLWjZIcGJ5ZjltRGJuVllISlVHWm9DYkdtRGNMR0FsNjA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [Daily Record](https://news.google.com/rss/articles/CBMilgFBVV95cUxOTk8tdEVJRmdZd0lBbXdTa2FLekI0akNXNW1pMHBpSmgycDFvU1N4Z0JSUEFzTl9DY1JWbmVkOG1fazI5OXUzUTUtMHh1S2dDOEt6eW1qeWVjRjhDYkhZNGhvTkV2bElhTTlsWlNTZTcyanp2MTNWNmMwRTZ2d3RlV0VJQnpTdUloRWszeEg0aG9SMHhTc0HSAZsBQVVfeXFMT3IybHlKeDBmYmhESVJRdnBuVEFGSXNtQ25INEQwMVk0QTgzS2RwaDdHZE41RldrZXQ3eTctRG43LVhmajJGVUN6cVB1NmZnV0ZDZ3ZhMFp4c0ttdHRta0dDblBqSk1paVlDd2d4RzNURk80M09yNEpYRkZLWjZIcGJ5ZjltRGJuVllISlVHWm9DYkdtRGNMR0FsNjA?oc=5)
 
 ---
 

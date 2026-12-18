@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Salicylamide?">
-<strong>Salicylamide</strong> currently has <strong>30 news articles</strong>, with 9 predicted indications.
+<strong>Salicylamide</strong> currently has <strong>31 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Salicylamide with the latest
 <p><a href="{{ '/drugs/salicylamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
+
+### [California passes historic ban on some artificial stone products amid lung disease crisis - The Guardian](https://news.google.com/rss/articles/CBMiowFBVV95cUxPYXpiTldIMFAyaFpaWlo1SjQ5RGQwdUVFc3J4Y1RzbnhsMzRud3pxRnVWWHhXZDAwM3ZnZ0prSjRiVkNzb2hMMnk1V1pseW5zc0I4eWVHdGV1blhpMzV2eEh0MVhMOUI3Yl9HMEhOU3Z3aE4zSEtnVVUxU0I1ZmFaTXQ0ZWhOTC1LNHRob3NBMWFZanNnOEo5VkkwOW9nZGt2MWM0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMiowFBVV95cUxPYXpiTldIMFAyaFpaWlo1SjQ5RGQwdUVFc3J4Y1RzbnhsMzRud3pxRnVWWHhXZDAwM3ZnZ0prSjRiVkNzb2hMMnk1V1pseW5zc0I4eWVHdGV1blhpMzV2eEh0MVhMOUI3Yl9HMEhOU3Z3aE4zSEtnVVUxU0I1ZmFaTXQ0ZWhOTC1LNHRob3NBMWFZanNnOEo5VkkwOW9nZGt2MWM0?oc=5)
+
+---
 
 ### [GSK, RA Capital’s China ‘NewCo’ bet on competing lung disease molecules](https://news.google.com/rss/articles/CBMitwFBVV95cUxQOGxPX1Q1akV0NlZyZHJpOTFDOGpxV1VYQ1lxQ0hGbHJpMlI5dWlsSmtpaHM1OTh4amdzOGxzRHE4XzM2MTVPMG83LTFOSjhVMDF4d2NpRVN1STJOUTQyaTRydjE2WlZISkhDQkEwQUZ6Q0Z3TGUxUUtpVXllc1hrWUl2RExDNmp2aXVyQ085SzBXVmZMMHlTRlNkcUNjaDNLVUVwdnRnSXVDekM1Y1dRalRQSFh3TTQ?oc=5)
 

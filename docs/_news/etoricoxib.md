@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Etoricoxib?">
-<strong>Etoricoxib</strong> currently has <strong>49 news articles</strong>, with 9 predicted indications.
+<strong>Etoricoxib</strong> currently has <strong>50 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Etoricoxib with the latest h
 <p><a href="{{ '/drugs/etoricoxib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [Nerve Cluster Botox Injections Fail to Ease Chronic Migraine](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSTg3b1BRb3FnTWpFY0twNk5adlRmUUEyMEV0U2g2aGp0QUJWWWpsYUlaWmlqNld1LU0tSHBhcTJMTDU4c1FhcUFndjJ2dmRFOG45aGY4MWRnMVhtUTlRZ0VoWHUyYWl5bGN4NEZhRlJ4MW5JMTFMdmU2LUVtREJmYmkwY21UcGpQd2FpQ0lZYnBmS2xFZ0poeXpadDZlejdwbjZWR1B3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSTg3b1BRb3FnTWpFY0twNk5adlRmUUEyMEV0U2g2aGp0QUJWWWpsYUlaWmlqNld1LU0tSHBhcTJMTDU4c1FhcUFndjJ2dmRFOG45aGY4MWRnMVhtUTlRZ0VoWHUyYWl5bGN4NEZhRlJ4MW5JMTFMdmU2LUVtREJmYmkwY21UcGpQd2FpQ0lZYnBmS2xFZ0poeXpadDZlejdwbjZWR1B3?oc=5)
+
+---
+
+### [Raw roadkill for migraine relief? Inside the risks of ‘dark nutrition’](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHBTbWN5Zzg2VHpJdWU5N3AwQmlZVG1wRlUtV0tUQkJyeURlOGlzVFM2aVhoT0Q1RWI5SVNjZk10cEZRZktfUEpXSDFPeWhCMm9pcUdZTS1SX1FUREwydmdZYUxsMUtkOW8yc1dpOERURlNVdm1wbDgzbFVNVVBkbmlnZnFyM043X01nbTZYbEtJci1LOUZNMWk4T1dDVTdiMHFWQUthNXR2M3BPRDF3ZTVZMkU4d25Pakw5NjN3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [MDLinx](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHBTbWN5Zzg2VHpJdWU5N3AwQmlZVG1wRlUtV0tUQkJyeURlOGlzVFM2aVhoT0Q1RWI5SVNjZk10cEZRZktfUEpXSDFPeWhCMm9pcUdZTS1SX1FUREwydmdZYUxsMUtkOW8yc1dpOERURlNVdm1wbDgzbFVNVVBkbmlnZnFyM043X01nbTZYbEtJci1LOUZNMWk4T1dDVTdiMHFWQUthNXR2M3BPRDF3ZTVZMkU4d25Pakw5NjN3?oc=5)
+
+---
 
 ### [Slate Medicines: Passing On The VIP Pass In Migraine Prevention (NASDAQ:SLTE) - Seeking Alpha](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYzhSUk1xNVF4dWtkcWo0NXV2Q1NfOWRkc1MwYkVoaExtOFZoZTViNmVlM3ZmLXdsVkRXeURyeTlKdURzY3d5b2ZZUWtRblh2cE9NblFSLUZaVVFWVTNwZE95T1hHcGxMSUptc0FHbVNfX2xTb1ExOVlxcU1jM1JJS3poMFpLZHdYV0JucG5TcVJCWFBLRjAtam9ocHU4OWVQVlk0WUxR?oc=5)
 
@@ -522,16 +542,6 @@ Source: [DocWireNews](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE9zY
 <span class="news-basis">Link: “cluster headache” → predicted indication “trigeminal autonomic cephalalgia” (L5); “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [YouTube](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iRHM1M01uX08zZ0d6amg4WUFGM05oX2JzM2RhT0tJSDhnVmhWcFV6eldnRklkREhuNGI2T0dPUE1COVpYTm1xWHdTLU5pTnlKMkhSeU5sWm9uTno2?oc=5)
-
----
-
-### [63-year-old went to the ER with a severe headache after a movie — doctors suspected a migraine until her eye revealed a medical emergency - Amplify Upworthy](https://news.google.com/rss/articles/CBMi9wFBVV95cUxONjhRbnZISGVYNEhWX0hsVGpOTUktb3NWWmFySEdqTkctQzhjQVdtMmVCMnB2T0tIb3hBcTBxMUZheHhPbUxuTWhneDVSc1ZndzlaemVzbDRUWUM5WF9aR2d3YWhwQUxvT0NqNE44blV4VWI4NWg2NVVscHhJNkJLaHNYZVF1aUphTWJOVUMzdkNPVzFmMzlvVlp4RlpmUVRIMjJPVm9aMDBGam84RzBiMVFGVGd0b3gyc3FQUmZmaldCbHc5QXNHNGRwbnNBVUpkV1RFbFFfZFhkV2F0a0swcThNaFNGSXJOS3A3X1AzSVhBV3Rac2xB?oc=5)
-
-2026-11-26 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Amplify Upworthy](https://news.google.com/rss/articles/CBMi9wFBVV95cUxONjhRbnZISGVYNEhWX0hsVGpOTUktb3NWWmFySEdqTkctQzhjQVdtMmVCMnB2T0tIb3hBcTBxMUZheHhPbUxuTWhneDVSc1ZndzlaemVzbDRUWUM5WF9aR2d3YWhwQUxvT0NqNE44blV4VWI4NWg2NVVscHhJNkJLaHNYZVF1aUphTWJOVUMzdkNPVzFmMzlvVlp4RlpmUVRIMjJPVm9aMDBGam84RzBiMVFGVGd0b3gyc3FQUmZmaldCbHc5QXNHNGRwbnNBVUpkV1RFbFFfZFhkV2F0a0swcThNaFNGSXJOS3A3X1AzSVhBV3Rac2xB?oc=5)
 
 ---
 

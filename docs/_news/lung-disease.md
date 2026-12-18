@@ -3,7 +3,7 @@ layout: default
 title: "lung disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lung disease. 18 articles, 1 related drugs."
+description: "Health news about lung disease. 19 articles, 1 related drugs."
 permalink: /news/lung-disease/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about lung disease?">
-<strong>lung disease</strong> currently has <strong>18 news articles</strong> and 1 related drugs.
+<strong>lung disease</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “lung disease” and li
 </ul>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [California passes historic ban on some artificial stone products amid lung disease crisis - The Guardian](https://news.google.com/rss/articles/CBMiowFBVV95cUxPYXpiTldIMFAyaFpaWlo1SjQ5RGQwdUVFc3J4Y1RzbnhsMzRud3pxRnVWWHhXZDAwM3ZnZ0prSjRiVkNzb2hMMnk1V1pseW5zc0I4eWVHdGV1blhpMzV2eEh0MVhMOUI3Yl9HMEhOU3Z3aE4zSEtnVVUxU0I1ZmFaTXQ0ZWhOTC1LNHRob3NBMWFZanNnOEo5VkkwOW9nZGt2MWM0?oc=5)
+
+2026-12-18
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMiowFBVV95cUxPYXpiTldIMFAyaFpaWlo1SjQ5RGQwdUVFc3J4Y1RzbnhsMzRud3pxRnVWWHhXZDAwM3ZnZ0prSjRiVkNzb2hMMnk1V1pseW5zc0I4eWVHdGV1blhpMzV2eEh0MVhMOUI3Yl9HMEhOU3Z3aE4zSEtnVVUxU0I1ZmFaTXQ0ZWhOTC1LNHRob3NBMWFZanNnOEo5VkkwOW9nZGt2MWM0?oc=5)
+
+---
 
 ### [GSK, RA Capital’s China ‘NewCo’ bet on competing lung disease molecules](https://news.google.com/rss/articles/CBMitwFBVV95cUxQOGxPX1Q1akV0NlZyZHJpOTFDOGpxV1VYQ1lxQ0hGbHJpMlI5dWlsSmtpaHM1OTh4amdzOGxzRHE4XzM2MTVPMG83LTFOSjhVMDF4d2NpRVN1STJOUTQyaTRydjE2WlZISkhDQkEwQUZ6Q0Z3TGUxUUtpVXllc1hrWUl2RExDNmp2aXVyQ085SzBXVmZMMHlTRlNkcUNjaDNLVUVwdnRnSXVDekM1Y1dRalRQSFh3TTQ?oc=5)
 

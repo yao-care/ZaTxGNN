@@ -3,9 +3,9 @@ layout: default
 title: "multiple system atrophy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about multiple system atrophy. 4 articles, 1 related drugs."
+description: "Health news about multiple system atrophy. 5 articles, 1 related drugs."
 permalink: /news/multiple-system-atrophy/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-18
 ---
 
 # multiple system atrophy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about multiple system atrophy?">
-<strong>multiple system atrophy</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>multiple system atrophy</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “multiple system atroph
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [What Does Alterity's FDA Alignment Mean for Its Multiple System Atrophy Program (ASX:ATH)?](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaWduVlRUalhlWmpQckdGeURJMW50ZVJKU0FSWEFTdzRfNmhMb2lCbnd6eTRfS0tWS1hhSFJuc1JRdk0wVGpkbVNsb1NBc0U0b3J4WFpMbVZMLUo4NkJJVnRBSlJma0IyVmJseUpvdHRlaGN6T3RYOG5meEtPWGY5OUpWRHdtckVQWHg3TlFlOTg1RmNldkFvMDBfNEw2aS1BVXA2cllaTmFqLTlrQWpsbnEycmpadDNHdE5DSjQzNUxYQQ?oc=5)
+
+2026-12-16
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaWduVlRUalhlWmpQckdGeURJMW50ZVJKU0FSWEFTdzRfNmhMb2lCbnd6eTRfS0tWS1hhSFJuc1JRdk0wVGpkbVNsb1NBc0U0b3J4WFpMbVZMLUo4NkJJVnRBSlJma0IyVmJseUpvdHRlaGN6T3RYOG5meEtPWGY5OUpWRHdtckVQWHg3TlFlOTg1RmNldkFvMDBfNEw2aS1BVXA2cllaTmFqLTlrQWpsbnEycmpadDNHdE5DSjQzNUxYQQ?oc=5)
+
+---
 
 ### [Sarah Chihaya Dies At 44 After Medically Assisted Death; What Is Multiple System Atrophy? - Health and Me](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN2RBQzBlUXF5MGt5eGVmUExlUzU3eG03MEtJczZKNTVKSHJqV3BPajQyODFsZzlPSm0tUW5EUXV4a09VRUdkWjdsME1fUk9wN0NVZGEwVGRnNG9yN0VZdmU0RXVwTEJEclJkd0VzM0pMckZxWnRibFZTM3JLYmpNc3JjbkRYTmRRNEtkcXN1alp3bVZyMHVNN0VJbjJyNXJiUGRCamtHQWZDZjVsV1MxNEJadlBrODdMb0FBZDZncXBVRk44ZnpSRHIyU1NuNnhpWUxvcWtxU055Z3VmTFE?oc=5)
 

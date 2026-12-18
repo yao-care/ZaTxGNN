@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Fenoterol?">
-<strong>Fenoterol</strong> currently has <strong>43 news articles</strong>, with 8 predicted indications.
+<strong>Fenoterol</strong> currently has <strong>44 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Fenoterol with the latest he
 <p><a href="{{ '/drugs/fenoterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (44)
 
 ### [Flipkart charged extra fees on customer’s Rs 112 flower pots purchase; Odisha consumer commission calls i - The Times of India](https://news.google.com/rss/articles/CBMiuwNBVV95cUxOS1AyVU5yeXBmdXc2UVZwc0tpVW5tVGExVkhySEM2NDFDYkFRdHlsRTc4d1g4MVZuWVhDQzBEeVZtdjlzS3hHaDFyQnV0NWF4QnZtdkl1cndjdFlpbmFuRFJTYjBYS0FiRXpBdEZPWHY2cVpVeWEtU2lJcTV6bmp1bnRqOWRqLUNDNWtlVi01RGx4cHZsNWpzSURaQjdoaHRBdy1kMVl5ZkUtVjVsWkdjWlQ2TWRwWkVVNThHWmVyajVOQllsTUhqZ0hoMnZac3llSGwyVWtoVFNJc3UzajRCdzg2YTBoNEFVczNJNDZhRHBHdlhoWmFJVHVRd0E5S0VJeWU2TnNWM3RPOEpJa0tfQlo2RTJQUWNwQS1JRjkzb3ZPa2NHT005ejc3OVlEdEgyV0U5dm9zbUtIaFVsd2FwSkI5RFZ0OUdRem5KVGFnTFBVdkRqS2k4WDFJeHZTd0VWLTQwQkVRTVdKTUdsWHJZc0tVT3REa3JpN1RKbGlMV0hMUEstOFhkcFJqUVE2YU9JN3hsdzRkel84NDM2M2hMRHJLNEx5bHVxZ1JGYXJBUGJydFkzbDJsc1ZPY9IBwANBVV95cUxQNksyclphRXN0eWVRRVF0T2Q1V0lTYWVzZU1DSC1TbHNaQndEdXA4VkVjcS04bjVIT2FZS3lCaWxXT2I0bFAtdTJEb25Ub0dhekJCdW4ybG51SmZneG4tdklBY3czQzYyenRzV3RGaXk0cktUWW93ckIweGNFSmVlV3IxTGc0NFFtWW9fS3AzakwwVG8tVDliN05WaEtPbW01NC1Cdk5zZzdhYnlnajRfb1ZaR3NoeFJHMHAxQVlMTzM3RjVkQ1dQTFZlRDhvc2dVZzNNN2VfdldqOTFKU2xlSGVRMkk5anp5cThyaUdrNTc1MEFleG9XWG11ellsVWd2TmtjaGNfNXhnbjNvUUpIM3ZEMS1TbVNiMWo4Szhsa1htcWRhbUE5bFcxVnlwcHRCNUVQUzNBVlhsamhBRXRrVEV5YUFNYzJDazBiTU9nVzU1bjhPYUt4XzFUWGltQXBhY0gwbENJVC1GSVptQ1FaQjlMZkNneDV5S2E2NUVzeE1HLThVaUd1UnRNY3MySmJDdVJkWWd5ckEteHZSbnVNeFk3TGQwRW5iNkI3d0tydGNtaUNEeU5vSWkwY2lqbUxz?oc=5)
 
@@ -109,6 +109,16 @@ Source: [OneFootball](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTFlYN
 <span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
 
 Source: [Detroit Free Press](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUlE5WDZmcjRHc0Q4OU1ibWdrNFlUcmdVOUdKb3F1M3RtUnlLaWhmUlVQei1XY1p0Y2Y2bmVQM2FyS1FnczFoNm9jMXFKSFhJZnlmTUotclpSdnprWkM3dGNoU0tOSE96ejdLTjdTOERwaFA2ci1BSlV0a29MSzZSaV9JbDNxRzV6cDVjc1gzamxBWkdpV0lPUkxiMGI5bWlEWXpxR0RoMWs2R2NGNU5mekVoUGQwM0x4UVVGRHNXZXJQZjlkZnlKVi1aQ1premd4RkQ5Y3pMREp3b3BRZkQzc081bGNaVmUydi1J?oc=5)
+
+---
+
+### [What Does Alterity's FDA Alignment Mean for Its Multiple System Atrophy Program (ASX:ATH)?](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaWduVlRUalhlWmpQckdGeURJMW50ZVJKU0FSWEFTdzRfNmhMb2lCbnd6eTRfS0tWS1hhSFJuc1JRdk0wVGpkbVNsb1NBc0U0b3J4WFpMbVZMLUo4NkJJVnRBSlJma0IyVmJseUpvdHRlaGN6T3RYOG5meEtPWGY5OUpWRHdtckVQWHg3TlFlOTg1RmNldkFvMDBfNEw2aS1BVXA2cllaTmFqLTlrQWpsbnEycmpadDNHdE5DSjQzNUxYQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">multiple system atrophy</span>
+
+<span class="news-basis">Link: “multiple system atrophy” → predicted indication “multiple system atrophy” (L5)</span>
+
+Source: [Kalkine](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaWduVlRUalhlWmpQckdGeURJMW50ZVJKU0FSWEFTdzRfNmhMb2lCbnd6eTRfS0tWS1hhSFJuc1JRdk0wVGpkbVNsb1NBc0U0b3J4WFpMbVZMLUo4NkJJVnRBSlJma0IyVmJseUpvdHRlaGN6T3RYOG5meEtPWGY5OUpWRHdtckVQWHg3TlFlOTg1RmNldkFvMDBfNEw2aS1BVXA2cllaTmFqLTlrQWpsbnEycmpadDNHdE5DSjQzNUxYQQ?oc=5)
 
 ---
 
