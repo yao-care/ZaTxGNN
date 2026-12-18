@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Dexmedetomidine?">
-<strong>Dexmedetomidine</strong> currently has <strong>40 news articles</strong>, with 5 predicted indications.
+<strong>Dexmedetomidine</strong> currently has <strong>41 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Dexmedetomidine with the lat
 <p><a href="{{ '/drugs/dexmedetomidine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (41)
 
 ### [Nerve Cluster Botox Injections Fail to Ease Chronic Migraine](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSTg3b1BRb3FnTWpFY0twNk5adlRmUUEyMEV0U2g2aGp0QUJWWWpsYUlaWmlqNld1LU0tSHBhcTJMTDU4c1FhcUFndjJ2dmRFOG45aGY4MWRnMVhtUTlRZ0VoWHUyYWl5bGN4NEZhRlJ4MW5JMTFMdmU2LUVtREJmYmkwY21UcGpQd2FpQ0lZYnBmS2xFZ0poeXpadDZlejdwbjZWR1B3?oc=5)
 
@@ -116,6 +116,16 @@ Source: [Benefits and Pensions Monitor](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbGF3MHNfS3Rkc3M5ZjR0RGtBLWJYLU1TVDFodkxkVXdFdUZEYWRVbW9ISmZZYWR0Xy1mRU1uZGdIUnJVSzBEZW93VGE3eTRzSmdOQlp4Y0sxUUtqMGpHUHdkMmZEbVhLOXJVR0JJalpjTXpIQkZDM3BndGhSYUQ2S29uY0N5c0pMT0MzdW5mUDNtc2o5UENadjF0UFBOdUhYanJoNUttTkd3Y0hFUUEyanhRR3B0cHJLTE9wWXpNdEM3TjhXNk9KTjBzZVdnVXdBajExb0FqdHM?oc=5)
+
+---
+
+### [Cluster headache sufferer screams from the agonising pain - Daily Mail](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxVV2sxQWtaZEZCSlB5bURTOGhlUnBUWjJEZ2NtZXU5V01XMUNKLXl3T3ZlR3JGZmhuSDZxWUtXcFpNM3REYXZDYkFSTVRnUjJZdHVqTWRBUGRQakpYSEN5RXBvR25sQ2xBWURhVHoya1Vta3dYMU5ITnp2bl8zSURRM0RSUVRPSXhHUFJvTFFDZDMxaTkwcVhpV3FiN1M0TEU5UWVhaEpWa1pOekE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cluster headache</span>
+
+<span class="news-basis">Link: “cluster headache” → predicted indication “trigeminal autonomic cephalalgia” (L5)</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxVV2sxQWtaZEZCSlB5bURTOGhlUnBUWjJEZ2NtZXU5V01XMUNKLXl3T3ZlR3JGZmhuSDZxWUtXcFpNM3REYXZDYkFSTVRnUjJZdHVqTWRBUGRQakpYSEN5RXBvR25sQ2xBWURhVHoya1Vta3dYMU5ITnp2bl8zSURRM0RSUVRPSXhHUFJvTFFDZDMxaTkwcVhpV3FiN1M0TEU5UWVhaEpWa1pOekE?oc=5)
 
 ---
 

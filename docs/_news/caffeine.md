@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Caffeine. 8 predicted indications."
 permalink: /news/caffeine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Caffeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Caffeine?">
-<strong>Caffeine</strong> currently has <strong>19 news articles</strong>, with 8 predicted indications.
+<strong>Caffeine</strong> currently has <strong>20 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [Cluster headache sufferer screams from the agonising pain - Daily Mail](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxVV2sxQWtaZEZCSlB5bURTOGhlUnBUWjJEZ2NtZXU5V01XMUNKLXl3T3ZlR3JGZmhuSDZxWUtXcFpNM3REYXZDYkFSTVRnUjJZdHVqTWRBUGRQakpYSEN5RXBvR25sQ2xBWURhVHoya1Vta3dYMU5ITnp2bl8zSURRM0RSUVRPSXhHUFJvTFFDZDMxaTkwcVhpV3FiN1M0TEU5UWVhaEpWa1pOekE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cluster headache</span>
+
+<span class="news-basis">Link: “cluster headache” → predicted indication “trigeminal autonomic cephalalgia” (L5)</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxVV2sxQWtaZEZCSlB5bURTOGhlUnBUWjJEZ2NtZXU5V01XMUNKLXl3T3ZlR3JGZmhuSDZxWUtXcFpNM3REYXZDYkFSTVRnUjJZdHVqTWRBUGRQakpYSEN5RXBvR25sQ2xBWURhVHoya1Vta3dYMU5ITnp2bl8zSURRM0RSUVRPSXhHUFJvTFFDZDMxaTkwcVhpV3FiN1M0TEU5UWVhaEpWa1pOekE?oc=5)
+
+---
 
 ### [Serena Williams Addresses Life-Threatening Blood Clots, Rivalry With Venus in 'Intimate' New Documentary - Parade Magazine](https://news.google.com/rss/articles/CBMihgFBVV95cUxPNS1HWE9iaVRNTWw4dHpUVmJjU0RhZE41dmZReFlqeWtiNTlJeFI0U2wtdEJCVWJfbURSZ1BVeGR5ekUxVEdIVmFucExaLTNSUnhPeGNFZ1JsQ052eXBodnlLMHFaRG1CeTIwQzZ6dHpreXZFVFNUcDBsdWtRRU8tN1BTOUE0QQ?oc=5)
 

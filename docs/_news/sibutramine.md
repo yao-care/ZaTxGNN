@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Sibutramine?">
-<strong>Sibutramine</strong> currently has <strong>5 news articles</strong>, with 4 predicted indications.
+<strong>Sibutramine</strong> currently has <strong>6 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Sibutramine with the latest 
 <p><a href="{{ '/drugs/sibutramine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Heart Failure Societies from the U.S., Europe and Japan Release Joint Position Statement on Obesity and Heart Failure](https://news.google.com/rss/articles/CBMi6wFBVV95cUxONUc1MWRtdER6ZEROM2xFV05aeTlwM3o5c00xZldRZkNLaXM5MnFtcDJBaFpub1diNEQ2dVEzQWs1MGU3R3QwSDBPYkFFdXpEVHd0UnhtdUxlOVBpQ1RqQ2YwYmVOTTI4LUVaM2p4X3NPbDFHN1ZnY3d3alVvS3NBT3ljcW8wWi1OV2pYMTNFYm1TajlZR3ZMMU8tSkl4UWRTaWxvdHpRZmxIcWcxUDhFcnRMZ29KVW5fdzZONjNvUTZLRHU4ME1KNTZtTGp4N3FLOXNRTFZCMTZibzVLdGRZWlBQYm9ISlFiVTZB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMi6wFBVV95cUxONUc1MWRtdER6ZEROM2xFV05aeTlwM3o5c00xZldRZkNLaXM5MnFtcDJBaFpub1diNEQ2dVEzQWs1MGU3R3QwSDBPYkFFdXpEVHd0UnhtdUxlOVBpQ1RqQ2YwYmVOTTI4LUVaM2p4X3NPbDFHN1ZnY3d3alVvS3NBT3ljcW8wWi1OV2pYMTNFYm1TajlZR3ZMMU8tSkl4UWRTaWxvdHpRZmxIcWcxUDhFcnRMZ29KVW5fdzZONjNvUTZLRHU4ME1KNTZtTGp4N3FLOXNRTFZCMTZibzVLdGRZWlBQYm9ISlFiVTZB?oc=5)
+
+---
 
 ### [Study Links Obesity to Risk of Common Stomach Cancer - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmdTN01jS1Y5cmFWT1FTbkpGVHFvcmJNOC05V2F4QW1nbGxrTFFWMDNKVUo1dUJXVVNxVUpiWi1DNkdyc182bkNmUUc1Uldidk1ZejFZSnFudUlKd2lfSlFqRHZVWUlMYVBFNGpIVWdFbkdkX1NZbzRKQVQ2bkg5YzZwNTZFYU5NRjhYdnhQWGNUUk41ekpIUFZ4U1BQSHdGN0VMNW5zU2l0clU3QTV3TFFaZmxSVXlWTk5Edg?oc=5)
 

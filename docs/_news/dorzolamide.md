@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <li><strong>Predicted indications (7)</strong>:<ul>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
 <li>diffuse alopecia areata</li>
 <li class="indication-matched">congestive heart failure<span class="indication-tag">📰 heart failure</span></li>
 <li>acute pulmonary heart disease</li>
@@ -58,6 +58,16 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMi8gFBVV95cU
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYTVxWC1QSjhGLXlnckJjRFMtMzYzYmFlakMzSDFNZjNsWGhBS2pNV2E5NjM3TEVFRm9tNjFLamxMNHhBd1o3TG0wQnF0Z2lyOEZGUnZUMjlGX3VnWnpvYmlkUGFxZi16OVJMMTduMHlXaFItcWQwMjJMNFhmc1M4cVlnYkwyRlBaZEkxRjc2bzZFUQ?oc=5)
+
+---
+
+### [Heart Failure Societies from the U.S., Europe and Japan Release Joint Position Statement on Obesity and Heart Failure](https://news.google.com/rss/articles/CBMi6wFBVV95cUxONUc1MWRtdER6ZEROM2xFV05aeTlwM3o5c00xZldRZkNLaXM5MnFtcDJBaFpub1diNEQ2dVEzQWs1MGU3R3QwSDBPYkFFdXpEVHd0UnhtdUxlOVBpQ1RqQ2YwYmVOTTI4LUVaM2p4X3NPbDFHN1ZnY3d3alVvS3NBT3ljcW8wWi1OV2pYMTNFYm1TajlZR3ZMMU8tSkl4UWRTaWxvdHpRZmxIcWcxUDhFcnRMZ29KVW5fdzZONjNvUTZLRHU4ME1KNTZtTGp4N3FLOXNRTFZCMTZibzVLdGRZWlBQYm9ISlFiVTZB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMi6wFBVV95cUxONUc1MWRtdER6ZEROM2xFV05aeTlwM3o5c00xZldRZkNLaXM5MnFtcDJBaFpub1diNEQ2dVEzQWs1MGU3R3QwSDBPYkFFdXpEVHd0UnhtdUxlOVBpQ1RqQ2YwYmVOTTI4LUVaM2p4X3NPbDFHN1ZnY3d3alVvS3NBT3ljcW8wWi1OV2pYMTNFYm1TajlZR3ZMMU8tSkl4UWRTaWxvdHpRZmxIcWcxUDhFcnRMZ29KVW5fdzZONjNvUTZLRHU4ME1KNTZtTGp4N3FLOXNRTFZCMTZibzVLdGRZWlBQYm9ISlFiVTZB?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ Source: [Sportskeeda](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSFdaT
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Wrestling Headlines](https://news.google.com/rss/articles/CBMivgFBVV95cUxNVzA0aUFDTXpuUGl3d1FKTkQ4TW80eC1oaE1fUWdJWjVpNjdTRkJaUERmbGJMd2llZS10NGVUbmNfdEUyNmwwenhiTWZNY0hLSl96dzF3N3VXMzlsYWJBZnBoQ2RBY2JJTDdiUFhLRlgtMm93X1RzeGZIRzlFNkw5U1R0Wk9LQm5CX0dJY1RRb0I2Wkd0UmZ1SU4ycGlQZi1GcmdhU1c1X0VmenJLY05oUFotYzFqcVZIZUptMWRB0gG-AUFVX3lxTE1XMDRpQUNNem5QaXd3UUpORDhNbzR4LWhoTV9RZ0laNWk2N1NGQlpQRGZsYkx3aWVlLXQ0ZVRuY190RTI2bDB6eGJNZk1jSEtKX3p3MXc3dVczOWxhYkFmcGhDZEFjYklMN2JQWEtGWC0yb3dfVHN4ZkhHOUU2TDlTVHRaT0tCbkJfR0ljVFFvQjZaR3RSZnVJTjJwaVBmLUZyZ2FTVzVfRWZ6cktjTmhQWi1jMWpxVkhlSm0xZEE?oc=5)
-
----
-
-### [Paige Got Emotional Over Thea Hail’s Alopecia Promo In NXT, Comments On Match With Kelani Jordan](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWFRIWjFzSzkwOC1aYTFRRlFFemFzNzFrTWNUV0dvSldhcFpPVjFxd1B2Rmd5dEZZMG5LMWxFenZpc3VqbXpaOGFzaWRERjdDMmpYRU5kYVc1SzZfMHd1SVZNNEZpeGF1UE1tNkZQZGxnMkYtelY0WGl3d3huWnNYOW5TcG53SGpfcnA5cmtpbFV1dDNtLXFz?oc=5)
-
-2026-12-04 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [411Mania.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWFRIWjFzSzkwOC1aYTFRRlFFemFzNzFrTWNUV0dvSldhcFpPVjFxd1B2Rmd5dEZZMG5LMWxFenZpc3VqbXpaOGFzaWRERjdDMmpYRU5kYVc1SzZfMHd1SVZNNEZpeGF1UE1tNkZQZGxnMkYtelY0WGl3d3huWnNYOW5TcG53SGpfcnA5cmtpbFV1dDNtLXFz?oc=5)
 
 ---
 

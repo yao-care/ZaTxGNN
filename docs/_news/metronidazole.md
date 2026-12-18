@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metronidazole. 10 predicted indications."
 permalink: /news/metronidazole/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Metronidazole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Metronidazole?">
-<strong>Metronidazole</strong> currently has <strong>2 news articles</strong>, with 10 predicted indications.
+<strong>Metronidazole</strong> currently has <strong>3 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Metronidazole with the lates
 <p><a href="{{ '/drugs/metronidazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Elion Therapeutics Reports Positive Phase 2b Results in HIV-associated Cryptococcal Meningitis and Completes Enrollment in Phase 2 Early Antifungal Therapy Clinical Trial - Yahoo Finance](https://news.google.com/rss/articles/CBMipAFBVV95cUxPeXRSa2NEaTNXNVZwc1VKbjNkbG9aalA3aTN4TURFTTJ2Zm4zRWJjaUF4QzhjVWdoaGVYVU5sU1N2aHhNaW5kNkQtUHFrRXVkaXFPSzlZZE5vTXRHNVhsZk1ZdHh2Rms1Q2YxYURXLWthdWJWNnllQWNfZVh2Znh1RUszX0g5X3JsMFB0N3ptQjM2SXVmMDQxaThMUHZ0SFpaQ1U1Zg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cryptococcal meningitis</span>
+
+<span class="news-basis">Link: “cryptococcal meningitis” → predicted indication “Cryptococcal meningitis” (L5)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMipAFBVV95cUxPeXRSa2NEaTNXNVZwc1VKbjNkbG9aalA3aTN4TURFTTJ2Zm4zRWJjaUF4QzhjVWdoaGVYVU5sU1N2aHhNaW5kNkQtUHFrRXVkaXFPSzlZZE5vTXRHNVhsZk1ZdHh2Rms1Q2YxYURXLWthdWJWNnllQWNfZVh2Znh1RUszX0g5X3JsMFB0N3ptQjM2SXVmMDQxaThMUHZ0SFpaQ1U1Zg?oc=5)
+
+---
 
 ### [Improving Treatment Regimens for Cryptococcal Meningitis in Africa - NEJM Clinician](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRHg5SjNwaHdIOU1WU0NDakI3Vm45TnhHTnBwVlZnTU5GWENjYlVYUTdqaThhRnBWeDJaSElzWjhaZUJYMGJpM1NHU21PMk02X3BhNkxUZGd1NkZ3cWxwX0RTU2RsU3lON25kVHduZ2dXWjIzT2tDMU9YWThJV3BiOQ?oc=5)
 

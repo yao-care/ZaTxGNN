@@ -1,7 +1,1263 @@
 {
-  "generated": "2026-12-18T19:01:14.610674+00:00",
-  "count": 1401,
+  "generated": "2026-12-18T22:53:10.809323+00:00",
+  "count": 1423,
   "news": [
+    {
+      "id": "9b11a2400419",
+      "title": "CoQ10 Improved Kidney Injury Measures in Diabetic Rats",
+      "published": "2026-12-18T14:42:02+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZ0R5TC1vb25oU1pQZDJyX1p0dVVwcWJuUTJ2SWcyS3VEdTdseUUzbjgxMDBmVmMwa3Q4TUgxbTBmaUpwRy1meEZQcEI2Uzk0QjZhUldpSmJXU05oYkdaeEJYLTN5dGFZbjUxRmNGM2xyVWwxRkJNU2tHVWVseWlEZUhWUW11dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetic",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c4d9391bae62",
+      "title": "SGLT2 Inhibitors or GLP-1 Drugs: Which Is Safer for Diabetic Retinopathy in CKD? - Medical Dialogues",
+      "published": "2026-12-18T14:30:45+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ3RCWE9DdjR2ekRmSlhNTnctVlRHQ3p2VjZaQnd2UFBxV2FfbUwxQ29zNFBaZGdRZEJfN2l0RUw0bHcxOTJ1QzdRS09XdTZHMGowcnQtY2JSX2RBaUZpdzMzX3JtUDZ1aUlwWEw2SFJFR0JJeFZSaGVFeEpUU0Vienp6bFM3MHVreXdHeHpLdEhVM0VNQWVyVGtURlFESU1lUVZCOUFwM1g0UHVQbmVFa0FVamhiZ05ZanlENkNTbDR6RGlKYWZ1dtIBzgFBVV95cUxPOWhhZnlWRTdnc0kxaC1HVm04OEN2ZHdFM3ZsTW5KREVnS2ZaRGZLUnJoRW5EVThuUHJ3aWY2bmkwTS1BaWlYUktzcGx3VTBRd2t6a1lKNGVLLXgxeGozMzFQa0lLaHR2M1IxSzUxQ0h3TDRjVnpCSW0xdmt1M2duSUlxWmxzV0dsNzl3Z19ZdXlwVzhHS1NGOFFKanRhaEZPNUVrLWIwd2N3X2ZRQl9UYXlHOUtidVZDQ0JCVkxfWWMtZENrRWJrM1ViQXRTdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetic",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "diabetic retinopathy",
+          "related_drugs": [
+            {
+              "slug": "ginseng",
+              "name": "Ginseng",
+              "url": "/drugs/ginseng/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1f081028f356",
+      "title": "Doctors warn of worrying risks from symptoms resembling the common cold.",
+      "published": "2026-12-18T14:21:11+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMjBaSFVpVEFzQ0t4N29SU0VxWGdyVUxkdXk0al9fR1B5eDloRjFSVVFRNnQ1dy14aWJadWk0a09GY0t0SXhDVC1zYUJ0T0Rqal9EQU05MmQxYUg2eFNEZk1CTXBXcHBkQVNCWWJMN0diZDRZZ2NuSnVSRjRubWEyS0FfaDhlc2R4TGFENW1rQXVIZlRqanAzVU9xS0ZnLTgzYVhkQ1Bn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "common cold",
+          "related_drugs": [
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4c3fd42b5b13",
+      "title": "Two Blood Indices Were Associated With Aqueous-Deficient Dry Eye",
+      "published": "2026-12-18T12:11:31+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRk9RV3piUDBUWmtFX0dtSHFfOW10U0NKSUNuMS13MS1CVHBuc2p1bVZIN1N0enBpNnBPQWdzUXhFaW1YYTNKaERKUGd4MW9pSU16X0ZPVW40b2Ixdko3bWkyYTE1d3JPQmhjcWZkeXBHRi1uVDU3MGt2bGFaVVRMdVRKLVFfRUtMQ0hwMmFHNHBXeWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14bfc0bcc275",
+      "title": "Heart Failure Societies from the U.S., Europe and Japan Release Joint Position Statement on Obesity and Heart Failure",
+      "published": "2026-12-18T06:09:31+00:00",
+      "sources": [
+        {
+          "name": "BioSpace",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONUc1MWRtdER6ZEROM2xFV05aeTlwM3o5c00xZldRZkNLaXM5MnFtcDJBaFpub1diNEQ2dVEzQWs1MGU3R3QwSDBPYkFFdXpEVHd0UnhtdUxlOVBpQ1RqQ2YwYmVOTTI4LUVaM2p4X3NPbDFHN1ZnY3d3alVvS3NBT3ljcW8wWi1OV2pYMTNFYm1TajlZR3ZMMU8tSkl4UWRTaWxvdHpRZmxIcWcxUDhFcnRMZ29KVW5fdzZONjNvUTZLRHU4ME1KNTZtTGp4N3FLOXNRTFZCMTZibzVLdGRZWlBQYm9ISlFiVTZB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesity",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "39ec1c1a41d1",
+      "title": "Case survey launches amid dry eye food link fear - Vet Times",
+      "published": "2026-12-18T05:28:27+00:00",
+      "sources": [
+        {
+          "name": "Vet Times",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZXlWZnVTUUdFWVQwMGZaeUhfYnVqZlJDMFRSdUN1OTU3UTBGMHJXbk9DZzNCdW1pTTVCaTRBQWRUV3pHVWtIUHl0ZDVyLXg2V1lWVVFPYnBwRllhaDFiUEtWc3NVd3dkczNGY1o5SHVKN1pKM184M1JSeUJnVG1fcVNGUWdsSUE5ZkxPREYtUHl1azZHSjZQY3JUQ2pjZDdjdHFJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1739dcc4ac6",
+      "title": "Long-Term Smoking Cessation Linked to Reduced Risk of Diabetic Microvascular Complications: JAMA - Medical Dialogues",
+      "published": "2026-12-18T02:15:04+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYi13c3NESzNwMXNOUDZ6Zi00eEJHZUdGR0xMZVNROXdQRGtjSm1WSU1ZZmFzWXFlQjhZWWhrWXpMaTQ4TTZIb1N2ZDRJNGRIdmp2Z2FGbHVCN2VrSnp6VmJqa25ja3JyWTZURm84SEduRTc1eUp0Q2NfaldZRFJuaGxGYVF4dUdELV9IYlIyelN3b1Y2UDgzQWVwUjB5bmRWMkZjcGhjU3gyYXJyaWc0a2p1TVJWNkpZLWxLRE1GUTRXM2ZHckFGSU03TGdOR2RjaEJMR29xMnh3ZG5OM1pyVkZQRnRjRmNhczlKMHBrVdIB9AFBVV95cUxORXh1bk5JWGtscUZZdzVQanlNSTFVR1BFZkZUOGl4cjRtR0ZTTEdacjVoRlRCOXZrWjE0aG9hUXBHbmpYSEYyZ2VjbV9KZy1zRU1NZDBmRFl5TzFvSnNna3N2blV3X3pWS2QyYTk4aTc3X21Fa0lGUGktbC14MEx0ZU9zMWJxZklwYUVtYjlULVpRWkZPX0wyR0c2X0J3c25wX1Byc2l3Q0FYM0cwTzQwOEFsT0lwLTFUYl9RQW9KVXg1bXVQaENqRnF4YUoyeE9OaTlRY0JQUWFsTHlmam1XVTFVRXJBcDhMbTZJckdHMEQxVm9L?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetic",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "906e6b13aaed",
+      "title": "Suspected Thymus Tumor Was Rogue Lung Tissue, and Surgeons Found Half Her Heart Sac Missing - Medical Daily",
+      "published": "2026-12-18T02:09:10+00:00",
+      "sources": [
+        {
+          "name": "Medical Daily",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWEN5eWpXeEs5YXZidXVTUkRvSmdXLXRDc1VnY2tQRjVJY0FRQ2Q2NHRNUGU1Ry1PTDZpbGxhQm9kUzFPaGlLY1NpdjVTUlY5eXd3aWNJbkdVS3pYcXExTE9aT2IzWExYN0ZEQk9POERKa2Iwd0Q0Z0gwLW5OdUpiN09ZcjczUmV2U0VLeGVIelU0UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6ab4e5cfe61a",
+      "title": "Finerenone’s Strongest Cardiorenal Evidence Remains in Diabetic Kidney Disease",
+      "published": "2026-12-17T23:32:13+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkg2OUM1cnRJMFl3a0VGbmhqR3FEYUdKdEduS1F6Q0RYU1UzS3RIeUVoTXY4Q2ZQMTVPdFlhcW5vbkdORmpIR0lLU1drZHBrVUY4ODRyQjJCbXI2aExxd0Z3a0JxQjlfcEtzMlMtbWVIbEExQ2JxUEI0TTZzWG5sSElOaUtJa2lGXzgwajRra0hGd0hmNU5EUW5JQkVsY1dBSlFRZg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetic",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "diabetic nephropathy",
+          "keyword": "diabetic kidney disease",
+          "related_drugs": [
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "sacubitril",
+              "name": "Sacubitril",
+              "url": "/drugs/sacubitril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a0969aaae432",
+      "title": "Immune response modulation by podocyte-specific expression of regulated in development and DNA damage 1 in diabetic kidney disease",
+      "published": "2026-12-17T23:29:26+00:00",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XX2dRUHNTQ1BNWEc3MkJmdVFmXzBGWm5HbXpKeDNLTDhlMFdLS1FWYy1BTWh1aUZHMExYbVBQWEc3NlB5SC1ydW5vUEd4bHNJSmN5eWhzd0R5R1ZUbnRF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetic",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "diabetic nephropathy",
+          "keyword": "diabetic kidney disease",
+          "related_drugs": [
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "sacubitril",
+              "name": "Sacubitril",
+              "url": "/drugs/sacubitril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "177494f4e63b",
+      "title": "Nonprofit awards Dr. Renu Kowluru 27th grant for diabetic retinopathy research",
+      "published": "2026-12-17T17:41:10+00:00",
+      "sources": [
+        {
+          "name": "Today@Wayne",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNy1ReDhOYjdXdkc3UnRvZC0tMUl2QXFVQ2g5TFVPZVQwdWprWm56RzJsVGc0bmVHLWU0NVRPTDNkYzk5U2FJRDNISnRIeF9KSkZaaE5OUEhPLTBWM0l4QXRLd1o3M3VFUGZEWEttNTVKUkllQ0p2RHdKTEYza0lFc245S3ZYTGRDenB1dnBNMmxCRm5yaXR4Y3FkbWpUSzRUU0dHZkhCeF9KWE9zemRoNVVUZldKNkFEb19SMFYycU9NeG14V2lWcDdJbUc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetic",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "diabetic retinopathy",
+          "related_drugs": [
+            {
+              "slug": "ginseng",
+              "name": "Ginseng",
+              "url": "/drugs/ginseng/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0d1c1ea532c7",
+      "title": "Miracell’s SMART M-CELL System Demonstrates Clinical Efficacy in Treating End-Stage Knee Osteoarthritis - Detroit Free Press",
+      "published": "2026-12-17T16:58:08+00:00",
+      "sources": [
+        {
+          "name": "Detroit Free Press",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQTB3WkJ1UWdLOXNkQUYwM25SaXFlMkgycXUwWDJvekxrM2xJUmV2YWtlZ0FhcEl2cGVTX2tuS2dhc0xfQWUyVDlBeXpMVnlXX0V0NnpROWhPTFNWTHFtMTNQaHlDeXotWTNscjVjcDh6UDcwR2FDNWk1VHQwam5QMVF0OTJkbnVJRnE2b0JwRlZVR0RpaDZGcUlpQXVFNkM0TDZPMVpLaXZKcXl1akpCeWNEWFhRdlU1SEEwNXBFVnlDZjJ2enlWZjUyZHBya1RNWVVSeENTMWh3bkx0Zkk0dTRjaGs4aXM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "888f14192d17",
+      "title": "Cluster headache sufferer screams from the agonising pain - Daily Mail",
+      "published": "2026-12-17T13:15:07+00:00",
+      "sources": [
+        {
+          "name": "Daily Mail",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxVV2sxQWtaZEZCSlB5bURTOGhlUnBUWjJEZ2NtZXU5V01XMUNKLXl3T3ZlR3JGZmhuSDZxWUtXcFpNM3REYXZDYkFSTVRnUjJZdHVqTWRBUGRQakpYSEN5RXBvR25sQ2xBWURhVHoya1Vta3dYMU5ITnp2bl8zSURRM0RSUVRPSXhHUFJvTFFDZDMxaTkwcVhpV3FiN1M0TEU5UWVhaEpWa1pOekE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "trigeminal autonomic cephalalgia",
+          "keyword": "cluster headache",
+          "related_drugs": [
+            {
+              "slug": "caffeine",
+              "name": "Caffeine",
+              "url": "/drugs/caffeine/"
+            },
+            {
+              "slug": "codeine",
+              "name": "Codeine",
+              "url": "/drugs/codeine/"
+            },
+            {
+              "slug": "cyclizine",
+              "name": "Cyclizine",
+              "url": "/drugs/cyclizine/"
+            },
+            {
+              "slug": "dexmedetomidine",
+              "name": "Dexmedetomidine",
+              "url": "/drugs/dexmedetomidine/"
+            },
+            {
+              "slug": "dextromethorphan",
+              "name": "Dextromethorphan",
+              "url": "/drugs/dextromethorphan/"
+            },
+            {
+              "slug": "dihydrocodeine",
+              "name": "Dihydrocodeine",
+              "url": "/drugs/dihydrocodeine/"
+            },
+            {
+              "slug": "ephedrine",
+              "name": "Ephedrine",
+              "url": "/drugs/ephedrine/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "phenylephrine",
+              "name": "Phenylephrine",
+              "url": "/drugs/phenylephrine/"
+            },
+            {
+              "slug": "salicylamide",
+              "name": "Salicylamide",
+              "url": "/drugs/salicylamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8228bf9235f1",
+      "title": "65-year-old female with COPD and heart failure breathes hard, Streator IL - NewsBreak: Local News & Alerts",
+      "published": "2026-12-17T13:06:27+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d5434db0a8bd",
+      "title": "Routine Lipids Fail Tests as Diabetic Retinopathy Risk Predictors",
+      "published": "2026-12-17T12:07:15+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQR2Y5ZUhkQTBnODdhdVFhaU42X3hPNURFMzY1akhPbkxDSExwNHZsVkFWUlhDaU9FZ25mWFZYa0tPR29iNHJoUzRjdGlFeFBVU3ZmczBSMWU1bjBSZU0yOG0yckNsa1diQ2hsUTdlZnM5UURYc3BEVTJfWFd5dlVsbm52R0h6U3BsUWVHLUlWZFBBTVpY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetic",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "diabetic retinopathy",
+          "related_drugs": [
+            {
+              "slug": "ginseng",
+              "name": "Ginseng",
+              "url": "/drugs/ginseng/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e72e94b71912",
+      "title": "Elion Therapeutics Reports Positive Phase 2b Results in HIV-associated Cryptococcal Meningitis and Completes Enrollment in Phase 2 Early Antifungal Therapy Clinical Trial - Yahoo Finance",
+      "published": "2026-12-17T12:00:00+00:00",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeXRSa2NEaTNXNVZwc1VKbjNkbG9aalA3aTN4TURFTTJ2Zm4zRWJjaUF4QzhjVWdoaGVYVU5sU1N2aHhNaW5kNkQtUHFrRXVkaXFPSzlZZE5vTXRHNVhsZk1ZdHh2Rms1Q2YxYURXLWthdWJWNnllQWNfZVh2Znh1RUszX0g5X3JsMFB0N3ptQjM2SXVmMDQxaThMUHZ0SFpaQ1U1Zg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cryptococcal meningitis",
+          "keyword": "cryptococcal meningitis",
+          "related_drugs": [
+            {
+              "slug": "metronidazole",
+              "name": "Metronidazole",
+              "url": "/drugs/metronidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "35e52f2476f9",
+      "title": "Impact of Coexisting Diabetic Kidney Disease on Non-diabetic Kidney Disease: Kidney Failure and Mortality Outcomes From Saudi Arabia",
+      "published": "2026-12-17T07:44:58+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNUkZkTEJmSHd0bGVmTDlHMGxzWXdRaHBEWlVSTHdxMGtqaGRlTHJjVlZaVDFOWWlJeVI4d3BhMmhiVmNzV2h4eEtOTmJPRlZ4TFpIaE5UNGZpcEdCMWpoUHhLYjlBZVhJZTR4eHRkRFJ4Qjl5MlozSUlJM00zOWtFTXFGcmZVZV9hYVEzS1ZXdEdhVENjVjZKNjhfU0VGZ29KLTZRY2dKYXZ2NVdoUENlcFFYRXlJMzk5T1hIQjF5NjlsU2NrU2pXYjhrRlF4eXdjWVQwYXBzMEJQUTljbnJRWmdIdWlQWFNHTDNWa19mNzlJaThIcU0tX1NiOXRQaHA4WXB5T01BekNRUG1QV0hnbVBNaU9HMkVN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetic",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "diabetic nephropathy",
+          "keyword": "diabetic kidney disease",
+          "related_drugs": [
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "sacubitril",
+              "name": "Sacubitril",
+              "url": "/drugs/sacubitril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6be78d5ae4f1",
+      "title": "'Elsinore' leaves few dry eyes in the house",
+      "published": "2026-12-17T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "keysnews.com",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZXlPVVpMZUN1eklYbGpnZEMyQmZkQWZFZ09sbk54alBjRm1Wa2xyX2FKdjBpYzJSSnNPRnl4cXlsY1AxUERfUTNvVnVtS1dxTE5sdmNlZHpOVkpfU3pTWktGelU5R3ZfUE5zWVhpR09paHh3ZVNwQlgzM1hHd3JQbEpYZ3F0c1BMOXF1aER5SHMwLXlnRFpoLXZ4a0tCQlMyZ21OQXF3Ui1Jc1JJUUdtQ3B6X0FhZGxUN0JfSU43WmRwODVvZjkxYVRtdFY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eyes",
+          "related_drugs": [
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5dbafada5328",
+      "title": "OTC Dry Eye Drops Market Analysis Report Examining Demand Patterns and Competitive Landscape - EIN News",
+      "published": "2026-12-17T00:00:00+00:00",
+      "sources": [
+        {
+          "name": "EIN News",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQamZhdXNvWkZ1NDc1WkRyc1AwX3ZiSklKR3pjM3RDaGFKWmxDLVcyR2tOcmxQc0NGTElxQUtqS190Y1ZXU3hFQVphcUEtaXJtZG5XUVFNRVV6OEp5cHROQS1lT1N5cWdZSDBXNTdQTTJWcmpVWFRnS1lBbUhheDdhZ3JZLTlpTTc1ZS1CaG9UV05KNktrUkN6cVN0WUYwQ0J2dm5WMDhWWEFOWEVoU1hkYXRSRllfOUo0RXJyZGNIRVp6MUFmbXM4cFhhbkg3VlU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11ad4fcf2025",
+      "title": "63-year-old woman with heart failure needs EMS, Williamstown NY - NewsBreak: Local News & Alerts",
+      "published": "2026-12-16T21:31:10+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUENaOWpibWU1bEswbE9SZ2gyQXc0RUdNeFdEdHJKS1FPejd6T2xBS1pnMWZKVWNIWnh0OGl2Zm1uM3pGT3VaODctZXZZcktSbUltNzNDWWhGLUV1b0I1UEdLQ0k5SGVtWF92MjRuLXMtZk9CSjBOVkgwVnktdFBCaVN2U3JwczRKVkJCbE5jWExjb0NrMXhmNmY3YWkwQlktaTJuY3ZRcjA3UVJRZWRKemtNNW5DOHZ6R1lpcFZlT191Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8ef1ddc3e357",
+      "title": "Nearly Half of Baghdad’s Type 2 Diabetes Cohort Met Kidney Disease Criteria",
+      "published": "2026-12-16T17:46:23+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEtIWTdMVjZ0V1RGWkt1X1NOQTlrQ3ZqdFhkX1VNNXZteTJQYUZGX3ROY01mTDBfZUpQNkhpcVZ0aEQ5Zk5KbFZGdW5GbVUzUE9tZWhkOHZJQ3ExRGx1QmFBQ0I5dEpkRDdQWUx1RnN6VnZVMEszUXk3NWYya19fazRkV05CT2p0UHVwSjRxdlhkUkJoMWVMeE10YkdoNW9a?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4992af174fc3",
+      "title": "Inflammation Markers Track Mortality in Diabetic Kidney Disease, but Evidence Is Weak",
+      "published": "2026-12-16T17:36:23+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdnNhdFU2aGpIR1ZzSzRMaFZSWGRkOExwaG9HQUd2Znc1blFIRWVVSkg5a0g2cGh0ZmNpUXRmMUEzaFR1S0hrNkJLRnpSNmRwWElVWHNmVTY0OWdWa1hESTAtQkNGa2c3eDhuaktWMkZmejA1UmpqcWZ6QUEtbjk1NE1nR2ZiamI0UG15Z3ByUjVqbzhTQ1VXMnBjM1QyekFZOHU1SmU0RHFuYi1WZlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetic",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "diabetic nephropathy",
+          "keyword": "diabetic kidney disease",
+          "related_drugs": [
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "sacubitril",
+              "name": "Sacubitril",
+              "url": "/drugs/sacubitril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c9dc72d70efd",
+      "title": "Anti-VEGF Injections for Retinal Disease Linked to Hypertension Risk - MedPage Today",
+      "published": "2026-12-16T17:01:00+00:00",
+      "sources": [
+        {
+          "name": "MedPage Today",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrYTBHbTk3VXdHRHR6X2h1OFQ1X1dEYWNyUjd1MUwxdnUxbjM0WmNtWUNjOUhXbFlwV0lHUU15TXh1aE5hc0lTb1ZuakV4VnVLLWNzaXFlRGhtVEhoM2pOQnB1RWpkdi0tOWZRLXZOVGpLSnp0cFdKb1FR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ad9ca7b230ed",
+      "title": "EyePoint Pharmaceuticals restructures to sharpen focus on pivotal diabetic eye-disease programme",
+      "published": "2026-12-16T16:46:00+00:00",
+      "sources": [
+        {
+          "name": "kalkine.ca",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUHNvd0dLVkNpaHdWOVZCNWhHVUtvdlVDVHhvYXhMM1p0UVI1WEdEVi1NSTFiT3pueEFxS19oWTRJSlFtb3RfRU9acHY3aFlPSmpXLU84NE5ldDd2RmxPMFoxSmI3MUVwTXNaT250OXFwdmp2eGpGT3NudUVubW9YOEVZblRSZFJBeGNjTlpoV1ZrbUotQUZ6aEd0NEVtcEQtdEpadm9zNWowbUFNaW9qaVU3My1jOEpsazRWeXJIVHFnaTVRdTRzSnNROVJpdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetic",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2c3b0d4fe968",
+      "title": "Renin lineage cells show no glomerular recruitment but pancreatic enrichment in experimental diabetic kidney disease",
+      "published": "2026-12-16T16:07:24+00:00",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wX2hXWmtiVFJQc1FXWTg3LXcwYmtRRjY5S0p0Wm82RUJTWHVDWkdGeEg2a0dQQWhPeW5Cai1SR1pzUllGWlJHWTZSN204R0Z4RGVyekhVeFRJejdjLTBB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetic",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "diabetic nephropathy",
+          "keyword": "diabetic kidney disease",
+          "related_drugs": [
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "sacubitril",
+              "name": "Sacubitril",
+              "url": "/drugs/sacubitril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9bda4d853ef2",
+      "title": "A Hypothesis Links Repeated Nutrient Exposure to Diabetic Kidney Disease",
+      "published": "2026-12-16T14:42:45+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOazNFYW8wZDJneFBTMFVOVUwwaTc1UzRCVXBwempjRWtzZGJJM1h5WFJLV1lVbGJtZUpDcUtPTUhLdy1IbWo2a1ZleFFsVXJSNUZEWmFpUzVsNEQtS1JjeTEwSWwwOVFCbDd0bF9kVHBCN2o5cWRlNm1YcjUxUHpiUHVYMXMydmpFaDdDN3B5V3R0aFdVRVNlY3JzV0NKQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetic",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "diabetic nephropathy",
+          "keyword": "diabetic kidney disease",
+          "related_drugs": [
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "sacubitril",
+              "name": "Sacubitril",
+              "url": "/drugs/sacubitril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0f31f3ecff6c",
+      "title": "From cancer screening to eye care, AIIMS pushes AI use in healthcare - ET HealthWorld",
+      "published": "2026-12-15T17:27:00+00:00",
+      "sources": [
+        {
+          "name": "ET HealthWorld",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdUIyZ05mRFJydFQ2UV9qa0RJTEUwcUxacG5vYnZRd2cyeFlFTWtjUmItSWdsU09NcTFRRUlYNWZrUHkzZVZJODE4M3pvaFJkMG1UdGJQUDFSVUlXYzdKVEx5VGxuZDBFZzNaOC1MQmZwQ2M4SWpmQUs0OVBWdl9DZDhEdHJwQ2syaWlvaUtzLTJUbl9SN2tIS1ZLYVJyRGRnVkZUY1RLamRTZnprZ0hWczVoZExYQldodG80OUxKOXEyLU5Rd2dpZ0VOcDh2UGcwRFHSAdcBQVVfeXFMUHFVRW5GRHBxQzFFX2dRaUxoNkV1eEtaeTIyemszakhkQWpmeHhibGdSZXloX0hhNzVhN20xSkVsOVlCR2ZwWk9lUzFJUm9sRzhDX2dBb0tGd0FlX183T1ctQ20wSVd3QlBNOWJXVWJxMDRQcmpuUmpWY2Z4Rm8zTE5mVzFqd0xxOVZfdzZmd0Q3T1NkdV8yQ2xneTlfQVYwVjBudkRSQzRhQlhROUVORXdnTkZYUTZ0TGhDY3p3QXdmZVlVZmNRTElTLWpvamJoOURZRHdxdzA?oc=5"
+        },
+        {
+          "name": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSkc4VXVMZFNyNGI4cnlrWDlybmpBODNUY1FaclJwRndzTW5UNHJYbnJGT0hsczh3QWw1U3p6QzY4NndoLVFfWEpyZEpfdnhPbG90TWZYVk9BYmE2SDNVRjhOLXA0N1Nueld1SGxBeDZiNFladURBdlN4TnRmRzBDa2ZGME53VDNMWDU3T3plREMtWDU0UXJIZ25WS3FaSWhEUGRuLXVuQ2hkRW1iYW9KRXhMbWVPeGdkSFBIaUFvMEJSd0w4TVBPRkZKSFZ2WWQ0UUHSAdcBQVVfeXFMTjZtdWxEbjBFWlpkYzlCM2RwMkJkdTY4bTd6UExhM21taHBRSk1VOTNpbl8zVW91SlFFSG9za1JCdW5HN1hTNVVqV3piYjNfc3MxVUpySlY0dndHQk5jZ29pS1VXMVhVa0kzcW1SYmtWSFJGQXJVZThlT251Q0hpbl9WWnJ4ZGdfZTA2SlhQZko3ZnBjaVRnWHhjV2tYdU91NzlUcndvS3l2NTA4OFR6ajR0bGZiMER0b1RaeWZsMTRUNHJhc0FBTHp1MjRLb3dZMVprSHZoak0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cca1f25154f0",
+      "title": "【Senhwa Biosciences FY2026 Q4 Earnings Call】Late-Line Pancreatic Cancer Patient Survives Over 1,000 Days, DCR Reaches 57%; Acting President Huang Pin-Yen Says 2027 Will Mark a \"Brand-New Takeoff Phase\"",
+      "published": "2026-12-16T12:44:00+00:00",
+      "sources": [
+        {
+          "name": "finance.biggo.com",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03SlRvUTIweXMxTHV5ZzlTZ0JRWU5oN19qWTVVcDgyX29TNVlwZ3RuWnJ6NXB2cG16Y19ESDJzR1hNUlo1V1h6ZEtQdUo0eUR2TEtnQWJLcVFTUUNuUnlleFFn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fab8315e4f55",
+      "title": "Cow-Calf Corner Mark Johnson: Bovine Congestive Heart Failure in Feedlot Cattle - Oklahoma Farm Report",
+      "published": "2026-12-16T04:47:15+00:00",
+      "sources": [
+        {
+          "name": "Oklahoma Farm Report",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "congestive heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "77856f3a49ed",
+      "title": "Improving Treatment Regimens for Cryptococcal Meningitis in Africa - NEJM Clinician",
+      "published": "2026-12-15T19:37:38+00:00",
+      "sources": [
+        {
+          "name": "NEJM Clinician",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRHg5SjNwaHdIOU1WU0NDakI3Vm45TnhHTnBwVlZnTU5GWENjYlVYUTdqaThhRnBWeDJaSElzWjhaZUJYMGJpM1NHU21PMk02X3BhNkxUZGd1NkZ3cWxwX0RTU2RsU3lON25kVHduZ2dXWjIzT2tDMU9YWThJV3BiOQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cryptococcal meningitis",
+          "keyword": "cryptococcal meningitis",
+          "related_drugs": [
+            {
+              "slug": "metronidazole",
+              "name": "Metronidazole",
+              "url": "/drugs/metronidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4a594a5fa889",
+      "title": "How Early Trauma Predicts Treatment-Resistant Depression - Psychiatric Times",
+      "published": "2026-12-15T19:06:58+00:00",
+      "sources": [
+        {
+          "name": "Psychiatric Times",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcHBRcDZCcG9JUjZmZGpHZ1hfeVdkdU8wVnREYS1IOFVybG5rNU4yYUtYdjhkNXdRaGt4SkY1eFdCYUhMak1xVm9nTFIweWZFQ19rczM4Zl9WNVJtc0FQZHlQX2dSdllBWFFfT1F5ZmkwNWdYMzRkcWtYVko2S3RTV0lLbzgySy1wMTNMQjRITF9Sc3VRZWdJZmFBZGI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depression",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "8ca0f8bfb226",
+      "title": "New global policy roadmap calls for earlier detection of kidney and liver disease - The Diabetes Times",
+      "published": "2026-12-15T13:24:34+00:00",
+      "sources": [
+        {
+          "name": "The Diabetes Times",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVEFhdjRZMUJtbHlqMjFQSWpTVkYxVGIwTUVUVXJpTzlyQklfSFRoZ2NhM0NaNE9wQThaVmRmVlYzR2lIaDFmTU9lMnNTanI0c0wtM1gtbjdvVlBJSDhZVGE0V3NNQUR2eHJSYXZHcUtNNzJIYVl0SnkwSHZ4SnNsU3VSbG9hc3ZreDBMdjZ2N05ERmhWb083cmhmSzFvd0JKRjJXemhsRE9TVDV3ZWVj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d8a78cad2f2d",
+      "title": "Targeting IL-31 to Relieve Itch in Patients With Cancer - The Dermatology Digest",
+      "published": "2026-12-14T20:21:50+00:00",
+      "sources": [
+        {
+          "name": "The Dermatology Digest",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNFM3ZWlxRC11UlhiT1BNYjQ5UjZMYzJCaFNqSWVycTRhZDJ1Uzl5RmhWUnVLejJMN1lnc2tSZzdWbXl2SUEzRWZwYlJnY21Pd2FaemxxcG5rczRqaVl6VzFXVTk4SHpBaWN2NXhSZU1yX3h4enFFdy1Gdks2RHlMcENXSlp3d3laWEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fb2adf25534",
+      "title": "Sepsis Mimic: Aquaporin-4-Positive Neuromyelitis Optica With Longitudinally Extensive Transverse Myelitis (LETM)",
+      "published": "2026-12-14T17:37:36+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUS1DcXJHdlNoWFJIR054NWpUM3RSUXBMZXQ3ZTNRQ3V3SmtteUdGWjgzRHdaN1ByWkwtazBlNThkd3BsQnljTWlZdnRNQkFjdTktd2RJVGNTRTBaMFBQV0pVYXBmaVdnSDdIU3EzclNjbk1FektOMjdNazFaOW9uanRhbFowdlhPblZacUpmdDdoenV1dDFkZzJzaUxOMXJOQjB2Q1Ryd2VRR2hfYjVGUkFZZkt1VXd0TWZJRWZIajFGdkd2bVAweUVSOEVsSVUtSks0ZGotaHJQVmo0bzB4UENkQmdpUGJUUTVDZHJ6WGlBT3VJcVR1VWpzTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myelitis",
+          "keyword": "myelitis",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bac257868175",
+      "title": "Senior living: Staying mobile with degenerative joint disease as you age - Orange County Register",
+      "published": "2026-12-14T14:00:59+00:00",
+      "sources": [
+        {
+          "name": "Orange County Register",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWRSeFBVQ0ZvWHZwcmdGbGNkRGtaZTNWeURuN0FyOUptT1pkbVJHNFlVdEJKU2I5aVpjZWRrMXcxdDZDNHU3d255Y1lzRHUzUFlMRVZSRkpfOVlTNWJucjMxbXpCRFhtelpXR1c4LWI0anNmUHRBRC1NQmE4NzVhNXR2SkNCa3Atc0pRZ3ZKLWN5ejc4Nm5FUjFvYWtzYi13V0dzZ0VId2Fkb0c5Q0Qw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "degenerative joint disease",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5f016ea8e1dc",
+      "title": "Chennai walkathon spotlights diabetes-related eye disease",
+      "published": "2026-12-14T07:28:34+00:00",
+      "sources": [
+        {
+          "name": "NYOOOZ",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVdqU3B6VzJiaGVldjNZTWFsZ1RxLVVDZEJhSzZVMEZZdjc2V0xqcklvYVF1RnJYcXJxdUR4MU9yWmNiX2dHUkQzVU81TnN0X0QyZE54c2N4U1RSR0R5VTlhZ1RmWFZ1T3lYSDhKS2RXd1VjQ0RqakJYbk1Td011bEI0YWQxbmV1WHFWWkd2OHQybXoyTHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "437deb2066bb",
+      "title": "Mental Disorders Linked to Higher Mortality and Hospitalization Risk in People With Diabetes: Study - Medical Dialogues",
+      "published": "2026-12-14T04:00:38+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbThtSFZUX0hfMl9hTER5Tmx3R29Kb1o4UFFpclZaVEhCSTZwWlJZTTJzZ2M5Xy1sMnN0QjBmWXFzaHdBUTZWc1RrOENiUDVlTEtCemt3QTdWVVZGM1BTUG5QVHR1NGJBc1B1cTlYVEoyc0xSUFBKVUxWM2wyZnl3Ul9xb2FhbmlhUVk5cGtaYlFxaXMwdmxzbTdmUGRGV2M5Q1k1UVBVTlR1NkhTMzVHWWhUeThPakFtRXAwT1p4YTlSb2ZHeHpxcS1qR1VCSUtMeFk2dkhqbFMxb3IwZGJjOURHZjZxNWp2RjJ5cmYzNDJaeG_SAfgBQVVfeXFMTVF4MXRHcDRRdDIzakRzV1VaUlRtTjdkSVAxQk4ydDNDRmpZOGlKcjc5eTI4bjNFSnJTcWdTLUM0SFlUT0NNWjVrSldnbkpncDRtQ0xhY0tNck1HdjEyQnRGOW5NNHZKQ2dvVW5kX3VZcmFoZ3owWlg0d0hHTzhORkVyU0JxSjZoUkpWOHI5NzRvVFNOYXdYSFNFclFIbEZMUHY5dDRqMHNWN3R4OERxVXN4TUk0ME9WVHJqS0szWVc1MjNqdG1yRFNodHdKUU9qcV94c3A0TXkya0JJUVBxSzlYTTRnMHJEX3VLVVdUSG8xT2JaNnJjS3E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "aa1f9838adfd",
+      "title": "Secura Bio Initiates Phase 1 Trial of Topical Duvelisib in Early-stage Mycosis Fungoides - The Manila Times",
+      "published": "2026-12-13T14:19:11+00:00",
+      "sources": [
+        {
+          "name": "The Manila Times",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxObjItUVhkU01qanNSM1J6Y3U5ZzI3UDNnazhVal9SMzRrbFRQQXFiNF9JSTJ3YXF4eU5PNXEyWXRDcHFIM3F4a2Zkc0RkTThWOC1XOFVGXzFIekNFT0szdElSQ2ZCa0ludkFiMjJKa3lOZjZ4Rk9uc3ZjZng2QlZPNHdqVzBqMFNiTW5Mb2NkYTlxZjQ2blZZMVlRa1JMdjd4OENHS0M5Ylk0SHFzLXdpOG9sN1lvWlJQUUxUQXBhVjhJNUVVX1RGMjBIR2Z1OHJRTG1GWUtpTGpyTGt2MDdncG5KV1hwcnZ0SlVZUUNKbjh6SDU40gH6AUFVX3lxTE1BeWJqZkd1NU90ckxnMlhobllJaGZBc1VOVWVGY192QWx5aVA3WFlUVzBjbXhlQlh3SHI2WUpmWXRrS2s2aWE5QTBjVFloZFdpSDVVX0dLcDRVRklmTElCNzFHdzZWcVh5V0lYaFVQdVRkbVpTM3Y0Q0ltWU9kSFU2aWpZdnBxWUdwR0gtcHctS2h5TmRaZUxJSHhRQlJrVXhfems5bTZYZTVfSW4xNGFEdk9uSlNHR0Z3N3lwT1NxMDBqb1NEdXlhMjRMVEVPYWF2MGhMNk9jUEtMNXlNNUxjSGVBRkZqa3Q0QWdoOHN5R3dZdE5lcnZGTVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "primary cutaneous t-cell lymphoma",
+          "keyword": "mycosis fungoides",
+          "related_drugs": [
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "mometasone",
+              "name": "Mometasone",
+              "url": "/drugs/mometasone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2ae4957432c1",
+      "title": "Walkathon held in Chennai to raise awareness on diabetic retinopathy - The Hindu",
+      "published": "2026-12-13T10:09:10+00:00",
+      "sources": [
+        {
+          "name": "The Hindu",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGJiQ2JZUk9TeEQ4UFNsYnhDRGFJQnlJV05UeG16Yl9LSjFwMzNnd2Y3RXQwdDRwWHREX1dJaVUyVDcwM2lTbklMeXFFMEs4eVJfSnFzWHdGV29jOVZxc0ctY2lfbDZIejFZeEVYa3JwZEdQSXVNRjUyMk5tckN0V3JyZFZvenJ0TE9mR0NyQ0NiZTVPODNiOUJwRmFxZVE0YkhRVGNSbFRISFpPWHVYZ0s1dnp1NlNVaU1sanliMkFrYTVvd05GSUhHVEw3UdIB1AFBVV95cUxOV2ZreHZ3NU5lb3h5UVFUcks5RU1iT3Z2a2ZtNE5JQ0tIcjhxQlQxampaMWIyVVp1S3VCTWcxdzlPX0d6QTJ6SmdFV1BjcDc0d1lnaTlEc0x5WW0tOXhxa3pXRi1DWFN6d2ZWUGtGTnhLcVh2SmNJZjQ1MnNQa2pxbVNIcjhDekNzbWNneDIxSS1oeFB6b3BFaDVYNzJfZ2Nwa3NSRHNCMGVOZXNiYWtEek5qNzYtazNVZVJzVFA5YU0tZDhiZ090SlRZUVlUR3ZiVU1MVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetic",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "diabetic retinopathy",
+          "related_drugs": [
+            {
+              "slug": "ginseng",
+              "name": "Ginseng",
+              "url": "/drugs/ginseng/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2af4fcb12d40",
+      "title": "Does Smoking Make Diabetic Eye Disease Worse? - Health and Me",
+      "published": "2026-12-13T03:30:00+00:00",
+      "sources": [
+        {
+          "name": "Health and Me",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHNCWW14aW0wR0pxY3lDNlY5SmxZTXE3Z0Z0UDVvd2V1aXdxeWRDaU5jdmdwc2NUdXhfZ0ZjUG9EZHdLc05MYmJQd3VIN1NtQURVUEoyZGlsSTBaME5RY3p6cm5nbnd6Vi1HdERzRVRvQnlvYnNWTFpTOWNWOTY0d0lMa2JSNHBDMGQ0YW5yYW9pZ2JsZ3ZrYWlLUmJBOUxTdlJSZy05TkxtZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetic",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "diabetic eye disease",
+          "related_drugs": [
+            {
+              "slug": "ginseng",
+              "name": "Ginseng",
+              "url": "/drugs/ginseng/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "173008c7c2a0",
+      "title": "Review Maps Redox Pathways Linking Cell Death to Diabetic Kidney Injury",
+      "published": "2026-12-12T08:28:42+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNHN3dndXbjJxdXJLX1p4VjQ3cUN1bFNFclpMWFdINkgtU1BrNEJsM3BCU1AwUTVLd3NIS3lYajRWOGpkOUljdTB3TEdzRWQ3OTVsbmdMMkphS2ZkSURWM2JxMVY5LVBmZ2xBYUhWd19ERUhoaUlxZ3NTVWg1OF8zaUg3RDk0YU9ORUFWMXdJZjRCWF80c3B4SVlEVjA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetic",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "095e3030316d",
+      "title": "Dr. Jordan Burns Tested 40+ Mattresses to Find the 10 Best Mattresses for Degenerative Disc Disease of 2026",
+      "published": "2026-12-11T22:55:00+00:00",
+      "sources": [
+        {
+          "name": "eachnight",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMmxpeVFNSXpvYTZtdVowa2dJN3VrbHVlX3ktQVN1Sklxby1iWjJTdlZvNWV0WEdtY0RsaklCWHdmQmM5WlR1c2pVZTRkS3hJblByQVFTb3BvQnRTbzJvVjBaTmRlbHFaVzI5Vm9lUUk4cDRmSmtqczF1OGloUGZZQXFRNmdJbGhmOHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cervical disc degenerative disorder",
+          "keyword": "degenerative disc disease",
+          "related_drugs": [
+            {
+              "slug": "dextromethorphan",
+              "name": "Dextromethorphan",
+              "url": "/drugs/dextromethorphan/"
+            },
+            {
+              "slug": "dihydrocodeine",
+              "name": "Dihydrocodeine",
+              "url": "/drugs/dihydrocodeine/"
+            },
+            {
+              "slug": "guaifenesin",
+              "name": "Guaifenesin",
+              "url": "/drugs/guaifenesin/"
+            },
+            {
+              "slug": "phenylpropanolamine",
+              "name": "Phenylpropanolamine",
+              "url": "/drugs/phenylpropanolamine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "3a1897885cc0",
       "title": "'No 20-year-old should have to face this journey': Family's fight after devastating cancer diagnosis - Belfast Live",
@@ -3137,31 +4393,6 @@
       ]
     },
     {
-      "id": "2fb2adf25534",
-      "title": "Sepsis Mimic: Aquaporin-4-Positive Neuromyelitis Optica With Longitudinally Extensive Transverse Myelitis (LETM)",
-      "published": "2026-12-14T17:37:36+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUS1DcXJHdlNoWFJIR054NWpUM3RSUXBMZXQ3ZTNRQ3V3SmtteUdGWjgzRHdaN1ByWkwtazBlNThkd3BsQnljTWlZdnRNQkFjdTktd2RJVGNTRTBaMFBQV0pVYXBmaVdnSDdIU3EzclNjbk1FektOMjdNazFaOW9uanRhbFowdlhPblZacUpmdDdoenV1dDFkZzJzaUxOMXJOQjB2Q1Ryd2VRR2hfYjVGUkFZZkt1VXd0TWZJRWZIajFGdkd2bVAweUVSOEVsSVUtSks0ZGotaHJQVmo0bzB4UENkQmdpUGJUUTVDZHJ6WGlBT3VJcVR1VWpzTQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myelitis",
-          "keyword": "myelitis",
-          "related_drugs": [
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "34977cab8ed1",
       "title": "Cabaletta Bio Pauses All RESET Trials After Myositis Patient Dies Following CAR-T Infusion - BigGo Finance",
       "published": "2026-12-14T14:25:00+00:00",
@@ -3211,36 +4442,6 @@
               "slug": "morphine",
               "name": "Morphine",
               "url": "/drugs/morphine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "aa1f9838adfd",
-      "title": "Secura Bio Initiates Phase 1 Trial of Topical Duvelisib in Early-stage Mycosis Fungoides - The Manila Times",
-      "published": "2026-12-13T14:19:11+00:00",
-      "sources": [
-        {
-          "name": "The Manila Times",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxObjItUVhkU01qanNSM1J6Y3U5ZzI3UDNnazhVal9SMzRrbFRQQXFiNF9JSTJ3YXF4eU5PNXEyWXRDcHFIM3F4a2Zkc0RkTThWOC1XOFVGXzFIekNFT0szdElSQ2ZCa0ludkFiMjJKa3lOZjZ4Rk9uc3ZjZng2QlZPNHdqVzBqMFNiTW5Mb2NkYTlxZjQ2blZZMVlRa1JMdjd4OENHS0M5Ylk0SHFzLXdpOG9sN1lvWlJQUUxUQXBhVjhJNUVVX1RGMjBIR2Z1OHJRTG1GWUtpTGpyTGt2MDdncG5KV1hwcnZ0SlVZUUNKbjh6SDU40gH6AUFVX3lxTE1BeWJqZkd1NU90ckxnMlhobllJaGZBc1VOVWVGY192QWx5aVA3WFlUVzBjbXhlQlh3SHI2WUpmWXRrS2s2aWE5QTBjVFloZFdpSDVVX0dLcDRVRklmTElCNzFHdzZWcVh5V0lYaFVQdVRkbVpTM3Y0Q0ltWU9kSFU2aWpZdnBxWUdwR0gtcHctS2h5TmRaZUxJSHhRQlJrVXhfems5bTZYZTVfSW4xNGFEdk9uSlNHR0Z3N3lwT1NxMDBqb1NEdXlhMjRMVEVPYWF2MGhMNk9jUEtMNXlNNUxjSGVBRkZqa3Q0QWdoOHN5R3dZdE5lcnZGTVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "primary cutaneous t-cell lymphoma",
-          "keyword": "mycosis fungoides",
-          "related_drugs": [
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "mometasone",
-              "name": "Mometasone",
-              "url": "/drugs/mometasone/"
             }
           ]
         }
@@ -5489,31 +6690,6 @@
       ]
     },
     {
-      "id": "8228bf9235f1",
-      "title": "65-year-old female with COPD and heart failure breathes hard, Streator IL - NewsBreak: Local News & Alerts",
-      "published": "2026-12-17T13:06:27+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "congestive heart failure",
-          "keyword": "heart failure",
-          "related_drugs": [
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "84e713833862",
       "title": "Upstream Bio Inc Announces Positive Results From Phase 2 VIBRANT Trial Evaluating Verekitug In Chronic Rhinosinusitis With Nasal Polyps",
       "published": "2026-12-17T12:50:32+00:00",
@@ -5612,31 +6788,6 @@
       ]
     },
     {
-      "id": "11ad4fcf2025",
-      "title": "63-year-old woman with heart failure needs EMS, Williamstown NY - NewsBreak: Local News & Alerts",
-      "published": "2026-12-16T21:31:10+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUENaOWpibWU1bEswbE9SZ2gyQXc0RUdNeFdEdHJKS1FPejd6T2xBS1pnMWZKVWNIWnh0OGl2Zm1uM3pGT3VaODctZXZZcktSbUltNzNDWWhGLUV1b0I1UEdLQ0k5SGVtWF92MjRuLXMtZk9CSjBOVkgwVnktdFBCaVN2U3JwczRKVkJCbE5jWExjb0NrMXhmNmY3YWkwQlktaTJuY3ZRcjA3UVJRZWRKemtNNW5DOHZ6R1lpcFZlT191Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "congestive heart failure",
-          "keyword": "heart failure",
-          "related_drugs": [
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "4881355969b2",
       "title": "'My four-year-old daughter developed a rash - it was a sign of blood cancer' - The Mirror",
       "published": "2026-12-16T15:48:48+00:00",
@@ -5708,31 +6859,6 @@
               "slug": "ceftriaxone",
               "name": "Ceftriaxone",
               "url": "/drugs/ceftriaxone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fab8315e4f55",
-      "title": "Cow-Calf Corner Mark Johnson: Bovine Congestive Heart Failure in Feedlot Cattle - Oklahoma Farm Report",
-      "published": "2026-12-16T04:47:15+00:00",
-      "sources": [
-        {
-          "name": "Oklahoma Farm Report",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "congestive heart failure",
-          "keyword": "congestive heart failure",
-          "related_drugs": [
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
             }
           ]
         }
@@ -7465,46 +8591,6 @@
       ]
     },
     {
-      "id": "77209d83b3fc",
-      "title": "Impact of Coexisting Diabetic Kidney Disease on Non-diabetic Kidney Disease: Kidney Failure and Mortality Outcomes From Saudi Arabia",
-      "published": "2026-12-17T07:44:58+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMXQxU3ViMUlRQmpwZVlUR1ZobUFaUDZjQzdLVzZYQTlkSDhBbDBOR29fNlhUYjhVaWJVWThwaERUckM1MUFCSjBiQWF2MDFBVFNENDVVaW96XzRFMjMtd01Kd1EtZ19JTk5DY1lpcmlOMGV0QVJuMzZlUGR1cHhaUUxkdEdDN2hkWnZCZnRXclZKbkd5eFltcFNnYmk3SE1zSXpvUVFETTZlZ3Fnel9VMzgyRU5GVEMtRk1tWjlISHQwdnBaa1JKMDJYVmNTV2FhVGFVcVM3cjk3cG1OUk5ZU1hLZmQtQ3lSY2ZaalFTMVBfX0cxYWhuejFXX2laZmM?oc=5"
-        },
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNUkZkTEJmSHd0bGVmTDlHMGxzWXdRaHBEWlVSTHdxMGtqaGRlTHJjVlZaVDFOWWlJeVI4d3BhMmhiVmNzV2h4eEtOTmJPRlZ4TFpIaE5UNGZpcEdCMWpoUHhLYjlBZVhJZTR4eHRkRFJ4Qjl5MlozSUlJM00zOWtFTXFGcmZVZV9hYVEzS1ZXdEdhVENjVjZKNjhfU0VGZ29KLTZRY2dKYXZ2NVdoUENlcFFYRXlJMzk5T1hIQjF5NjlsU2NrU2pXYjhrRlF4eXdjWVQwYXBzMEJQUTljbnJRWmdIdWlQWFNHTDNWa19mNzlJaThIcU0tX1NiOXRQaHA4WXB5T01BekNRUG1QV0hnbVBNaU9HMkVN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetic",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "diabetic nephropathy",
-          "keyword": "diabetic kidney disease",
-          "related_drugs": [
-            {
-              "slug": "nitrofurantoin",
-              "name": "Nitrofurantoin",
-              "url": "/drugs/nitrofurantoin/"
-            },
-            {
-              "slug": "sacubitril",
-              "name": "Sacubitril",
-              "url": "/drugs/sacubitril/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "341081766c9e",
       "title": "NHS lists 3 symptoms that tell you difference between common cold and flu - Wales Online",
       "published": "2026-12-17T05:07:00+00:00",
@@ -7564,110 +8650,6 @@
               "url": "/drugs/phenol/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "5dbafada5328",
-      "title": "OTC Dry Eye Drops Market Analysis Report Examining Demand Patterns and Competitive Landscape - EIN News",
-      "published": "2026-12-17T00:00:00+00:00",
-      "sources": [
-        {
-          "name": "EIN News",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQamZhdXNvWkZ1NDc1WkRyc1AwX3ZiSklKR3pjM3RDaGFKWmxDLVcyR2tOcmxQc0NGTElxQUtqS190Y1ZXU3hFQVphcUEtaXJtZG5XUVFNRVV6OEp5cHROQS1lT1N5cWdZSDBXNTdQTTJWcmpVWFRnS1lBbUhheDdhZ3JZLTlpTTc1ZS1CaG9UV05KNktrUkN6cVN0WUYwQ0J2dm5WMDhWWEFOWEVoU1hkYXRSRllfOUo0RXJyZGNIRVp6MUFmbXM4cFhhbkg3VlU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "dry eye",
-          "related_drugs": [
-            {
-              "slug": "cysteine",
-              "name": "Cysteine",
-              "url": "/drugs/cysteine/"
-            },
-            {
-              "slug": "phenol",
-              "name": "Phenol",
-              "url": "/drugs/phenol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8ef1ddc3e357",
-      "title": "Nearly Half of Baghdad’s Type 2 Diabetes Cohort Met Kidney Disease Criteria",
-      "published": "2026-12-16T17:46:23+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEtIWTdMVjZ0V1RGWkt1X1NOQTlrQ3ZqdFhkX1VNNXZteTJQYUZGX3ROY01mTDBfZUpQNkhpcVZ0aEQ5Zk5KbFZGdW5GbVUzUE9tZWhkOHZJQ3ExRGx1QmFBQ0I5dEpkRDdQWUx1RnN6VnZVMEszUXk3NWYya19fazRkV05CT2p0UHVwSjRxdlhkUkJoMWVMeE10YkdoNW9a?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "4992af174fc3",
-      "title": "Inflammation Markers Track Mortality in Diabetic Kidney Disease, but Evidence Is Weak",
-      "published": "2026-12-16T17:36:23+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdnNhdFU2aGpIR1ZzSzRMaFZSWGRkOExwaG9HQUd2Znc1blFIRWVVSkg5a0g2cGh0ZmNpUXRmMUEzaFR1S0hrNkJLRnpSNmRwWElVWHNmVTY0OWdWa1hESTAtQkNGa2c3eDhuaktWMkZmejA1UmpqcWZ6QUEtbjk1NE1nR2ZiamI0UG15Z3ByUjVqbzhTQ1VXMnBjM1QyekFZOHU1SmU0RHFuYi1WZlE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetic",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "diabetic nephropathy",
-          "keyword": "diabetic kidney disease",
-          "related_drugs": [
-            {
-              "slug": "nitrofurantoin",
-              "name": "Nitrofurantoin",
-              "url": "/drugs/nitrofurantoin/"
-            },
-            {
-              "slug": "sacubitril",
-              "name": "Sacubitril",
-              "url": "/drugs/sacubitril/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c9dc72d70efd",
-      "title": "Anti-VEGF Injections for Retinal Disease Linked to Hypertension Risk - MedPage Today",
-      "published": "2026-12-16T17:01:00+00:00",
-      "sources": [
-        {
-          "name": "MedPage Today",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrYTBHbTk3VXdHRHR6X2h1OFQ1X1dEYWNyUjd1MUwxdnUxbjM0WmNtWUNjOUhXbFlwV0lHUU15TXh1aE5hc0lTb1ZuakV4VnVLLWNzaXFlRGhtVEhoM2pOQnB1RWpkdi0tOWZRLXZOVGpLSnp0cFdKb1FR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hypertension",
-          "related_drugs": []
         }
       ]
     },
@@ -7732,42 +8714,6 @@
       ]
     },
     {
-      "id": "2c3b0d4fe968",
-      "title": "Renin lineage cells show no glomerular recruitment but pancreatic enrichment in experimental diabetic kidney disease",
-      "published": "2026-12-16T16:07:24+00:00",
-      "sources": [
-        {
-          "name": "Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wX2hXWmtiVFJQc1FXWTg3LXcwYmtRRjY5S0p0Wm82RUJTWHVDWkdGeEg2a0dQQWhPeW5Cai1SR1pzUllGWlJHWTZSN204R0Z4RGVyekhVeFRJejdjLTBB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetic",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "diabetic nephropathy",
-          "keyword": "diabetic kidney disease",
-          "related_drugs": [
-            {
-              "slug": "nitrofurantoin",
-              "name": "Nitrofurantoin",
-              "url": "/drugs/nitrofurantoin/"
-            },
-            {
-              "slug": "sacubitril",
-              "name": "Sacubitril",
-              "url": "/drugs/sacubitril/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "ccb16ec78783",
       "title": "Forecasts Predict Dry Eye Syndrome Market Will Reach $5.96 Billion by 2030",
       "published": "2026-12-16T15:14:05+00:00",
@@ -7792,81 +8738,6 @@
               "slug": "phenol",
               "name": "Phenol",
               "url": "/drugs/phenol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9bda4d853ef2",
-      "title": "A Hypothesis Links Repeated Nutrient Exposure to Diabetic Kidney Disease",
-      "published": "2026-12-16T14:42:45+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOazNFYW8wZDJneFBTMFVOVUwwaTc1UzRCVXBwempjRWtzZGJJM1h5WFJLV1lVbGJtZUpDcUtPTUhLdy1IbWo2a1ZleFFsVXJSNUZEWmFpUzVsNEQtS1JjeTEwSWwwOVFCbDd0bF9kVHBCN2o5cWRlNm1YcjUxUHpiUHVYMXMydmpFaDdDN3B5V3R0aFdVRVNlY3JzV0NKQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetic",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "diabetic nephropathy",
-          "keyword": "diabetic kidney disease",
-          "related_drugs": [
-            {
-              "slug": "nitrofurantoin",
-              "name": "Nitrofurantoin",
-              "url": "/drugs/nitrofurantoin/"
-            },
-            {
-              "slug": "sacubitril",
-              "name": "Sacubitril",
-              "url": "/drugs/sacubitril/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0f31f3ecff6c",
-      "title": "From cancer screening to eye care, AIIMS pushes AI use in healthcare - ET HealthWorld",
-      "published": "2026-12-15T17:27:00+00:00",
-      "sources": [
-        {
-          "name": "ET HealthWorld",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdUIyZ05mRFJydFQ2UV9qa0RJTEUwcUxacG5vYnZRd2cyeFlFTWtjUmItSWdsU09NcTFRRUlYNWZrUHkzZVZJODE4M3pvaFJkMG1UdGJQUDFSVUlXYzdKVEx5VGxuZDBFZzNaOC1MQmZwQ2M4SWpmQUs0OVBWdl9DZDhEdHJwQ2syaWlvaUtzLTJUbl9SN2tIS1ZLYVJyRGRnVkZUY1RLamRTZnprZ0hWczVoZExYQldodG80OUxKOXEyLU5Rd2dpZ0VOcDh2UGcwRFHSAdcBQVVfeXFMUHFVRW5GRHBxQzFFX2dRaUxoNkV1eEtaeTIyemszakhkQWpmeHhibGdSZXloX0hhNzVhN20xSkVsOVlCR2ZwWk9lUzFJUm9sRzhDX2dBb0tGd0FlX183T1ctQ20wSVd3QlBNOWJXVWJxMDRQcmpuUmpWY2Z4Rm8zTE5mVzFqd0xxOVZfdzZmd0Q3T1NkdV8yQ2xneTlfQVYwVjBudkRSQzRhQlhROUVORXdnTkZYUTZ0TGhDY3p3QXdmZVlVZmNRTElTLWpvamJoOURZRHdxdzA?oc=5"
-        },
-        {
-          "name": "The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSkc4VXVMZFNyNGI4cnlrWDlybmpBODNUY1FaclJwRndzTW5UNHJYbnJGT0hsczh3QWw1U3p6QzY4NndoLVFfWEpyZEpfdnhPbG90TWZYVk9BYmE2SDNVRjhOLXA0N1Nueld1SGxBeDZiNFladURBdlN4TnRmRzBDa2ZGME53VDNMWDU3T3plREMtWDU0UXJIZ25WS3FaSWhEUGRuLXVuQ2hkRW1iYW9KRXhMbWVPeGdkSFBIaUFvMEJSd0w4TVBPRkZKSFZ2WWQ0UUHSAdcBQVVfeXFMTjZtdWxEbjBFWlpkYzlCM2RwMkJkdTY4bTd6UExhM21taHBRSk1VOTNpbl8zVW91SlFFSG9za1JCdW5HN1hTNVVqV3piYjNfc3MxVUpySlY0dndHQk5jZ29pS1VXMVhVa0kzcW1SYmtWSFJGQXJVZThlT251Q0hpbl9WWnJ4ZGdfZTA2SlhQZko3ZnBjaVRnWHhjV2tYdU91NzlUcndvS3l2NTA4OFR6ajR0bGZiMER0b1RaeWZsMTRUNHJhc0FBTHp1MjRLb3dZMVprSHZoak0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
             }
           ]
         }
@@ -7954,25 +8825,6 @@
               "url": "/drugs/dienogest/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "8ca0f8bfb226",
-      "title": "New global policy roadmap calls for earlier detection of kidney and liver disease - The Diabetes Times",
-      "published": "2026-12-15T13:24:34+00:00",
-      "sources": [
-        {
-          "name": "The Diabetes Times",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVEFhdjRZMUJtbHlqMjFQSWpTVkYxVGIwTUVUVXJpTzlyQklfSFRoZ2NhM0NaNE9wQThaVmRmVlYzR2lIaDFmTU9lMnNTanI0c0wtM1gtbjdvVlBJSDhZVGE0V3NNQUR2eHJSYXZHcUtNNzJIYVl0SnkwSHZ4SnNsU3VSbG9hc3ZreDBMdjZ2N05ERmhWb083cmhmSzFvd0JKRjJXemhsRE9TVDV3ZWVj?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
         }
       ]
     },
@@ -8144,25 +8996,6 @@
       ]
     },
     {
-      "id": "5f016ea8e1dc",
-      "title": "Chennai walkathon spotlights diabetes-related eye disease",
-      "published": "2026-12-14T07:28:34+00:00",
-      "sources": [
-        {
-          "name": "NYOOOZ",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVdqU3B6VzJiaGVldjNZTWFsZ1RxLVVDZEJhSzZVMEZZdjc2V0xqcklvYVF1RnJYcXJxdUR4MU9yWmNiX2dHUkQzVU81TnN0X0QyZE54c2N4U1RSR0R5VTlhZ1RmWFZ1T3lYSDhKS2RXd1VjQ0RqakJYbk1Td011bEI0YWQxbmV1WHFWWkd2OHQybXoyTHc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "7c1e4a932dbf",
       "title": "Vivoryon Therapeutics Raises EUR 7.0 Million Private Placement to Fund Varoglutamstat Phase 2b Study in Diabetic Kidney Disease",
       "published": "2026-12-14T06:33:00+00:00",
@@ -8235,37 +9068,6 @@
       ]
     },
     {
-      "id": "2ae4957432c1",
-      "title": "Walkathon held in Chennai to raise awareness on diabetic retinopathy - The Hindu",
-      "published": "2026-12-13T10:09:10+00:00",
-      "sources": [
-        {
-          "name": "The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGJiQ2JZUk9TeEQ4UFNsYnhDRGFJQnlJV05UeG16Yl9LSjFwMzNnd2Y3RXQwdDRwWHREX1dJaVUyVDcwM2lTbklMeXFFMEs4eVJfSnFzWHdGV29jOVZxc0ctY2lfbDZIejFZeEVYa3JwZEdQSXVNRjUyMk5tckN0V3JyZFZvenJ0TE9mR0NyQ0NiZTVPODNiOUJwRmFxZVE0YkhRVGNSbFRISFpPWHVYZ0s1dnp1NlNVaU1sanliMkFrYTVvd05GSUhHVEw3UdIB1AFBVV95cUxOV2ZreHZ3NU5lb3h5UVFUcks5RU1iT3Z2a2ZtNE5JQ0tIcjhxQlQxampaMWIyVVp1S3VCTWcxdzlPX0d6QTJ6SmdFV1BjcDc0d1lnaTlEc0x5WW0tOXhxa3pXRi1DWFN6d2ZWUGtGTnhLcVh2SmNJZjQ1MnNQa2pxbVNIcjhDekNzbWNneDIxSS1oeFB6b3BFaDVYNzJfZ2Nwa3NSRHNCMGVOZXNiYWtEek5qNzYtazNVZVJzVFA5YU0tZDhiZ090SlRZUVlUR3ZiVU1MVQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetic",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "diabetic retinopathy",
-          "keyword": "diabetic retinopathy",
-          "related_drugs": [
-            {
-              "slug": "ginseng",
-              "name": "Ginseng",
-              "url": "/drugs/ginseng/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "b9cc8cace201",
       "title": "Erectile Dysfunction and Early Menopause May Signal Cardiovascular Disease Risk",
       "published": "2026-12-13T07:00:00+00:00",
@@ -8290,37 +9092,6 @@
               "slug": "dienogest",
               "name": "Dienogest",
               "url": "/drugs/dienogest/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2af4fcb12d40",
-      "title": "Does Smoking Make Diabetic Eye Disease Worse? - Health and Me",
-      "published": "2026-12-13T03:30:00+00:00",
-      "sources": [
-        {
-          "name": "Health and Me",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHNCWW14aW0wR0pxY3lDNlY5SmxZTXE3Z0Z0UDVvd2V1aXdxeWRDaU5jdmdwc2NUdXhfZ0ZjUG9EZHdLc05MYmJQd3VIN1NtQURVUEoyZGlsSTBaME5RY3p6cm5nbnd6Vi1HdERzRVRvQnlvYnNWTFpTOWNWOTY0d0lMa2JSNHBDMGQ0YW5yYW9pZ2JsZ3ZrYWlLUmJBOUxTdlJSZy05TkxtZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetic",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "diabetic retinopathy",
-          "keyword": "diabetic eye disease",
-          "related_drugs": [
-            {
-              "slug": "ginseng",
-              "name": "Ginseng",
-              "url": "/drugs/ginseng/"
             }
           ]
         }
@@ -8396,46 +9167,6 @@
               "slug": "dorzolamide",
               "name": "Dorzolamide",
               "url": "/drugs/dorzolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "095e3030316d",
-      "title": "Dr. Jordan Burns Tested 40+ Mattresses to Find the 10 Best Mattresses for Degenerative Disc Disease of 2026",
-      "published": "2026-12-11T22:55:00+00:00",
-      "sources": [
-        {
-          "name": "eachnight",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMmxpeVFNSXpvYTZtdVowa2dJN3VrbHVlX3ktQVN1Sklxby1iWjJTdlZvNWV0WEdtY0RsaklCWHdmQmM5WlR1c2pVZTRkS3hJblByQVFTb3BvQnRTbzJvVjBaTmRlbHFaVzI5Vm9lUUk4cDRmSmtqczF1OGloUGZZQXFRNmdJbGhmOHc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cervical disc degenerative disorder",
-          "keyword": "degenerative disc disease",
-          "related_drugs": [
-            {
-              "slug": "dextromethorphan",
-              "name": "Dextromethorphan",
-              "url": "/drugs/dextromethorphan/"
-            },
-            {
-              "slug": "dihydrocodeine",
-              "name": "Dihydrocodeine",
-              "url": "/drugs/dihydrocodeine/"
-            },
-            {
-              "slug": "guaifenesin",
-              "name": "Guaifenesin",
-              "url": "/drugs/guaifenesin/"
-            },
-            {
-              "slug": "phenylpropanolamine",
-              "name": "Phenylpropanolamine",
-              "url": "/drugs/phenylpropanolamine/"
             }
           ]
         }
@@ -9307,50 +10038,6 @@
           "type": "indication",
           "name": "osteoporosis",
           "keyword": "osteoporosis",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "77856f3a49ed",
-      "title": "Improving Treatment Regimens for Cryptococcal Meningitis in Africa - NEJM Clinician",
-      "published": "2026-12-15T19:37:38+00:00",
-      "sources": [
-        {
-          "name": "NEJM Clinician",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRHg5SjNwaHdIOU1WU0NDakI3Vm45TnhHTnBwVlZnTU5GWENjYlVYUTdqaThhRnBWeDJaSElzWjhaZUJYMGJpM1NHU21PMk02X3BhNkxUZGd1NkZ3cWxwX0RTU2RsU3lON25kVHduZ2dXWjIzT2tDMU9YWThJV3BiOQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cryptococcal meningitis",
-          "keyword": "cryptococcal meningitis",
-          "related_drugs": [
-            {
-              "slug": "metronidazole",
-              "name": "Metronidazole",
-              "url": "/drugs/metronidazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4a594a5fa889",
-      "title": "How Early Trauma Predicts Treatment-Resistant Depression - Psychiatric Times",
-      "published": "2026-12-15T19:06:58+00:00",
-      "sources": [
-        {
-          "name": "Psychiatric Times",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcHBRcDZCcG9JUjZmZGpHZ1hfeVdkdU8wVnREYS1IOFVybG5rNU4yYUtYdjhkNXdRaGt4SkY1eFdCYUhMak1xVm9nTFIweWZFQ19rczM4Zl9WNVJtc0FQZHlQX2dSdllBWFFfT1F5ZmkwNWdYMzRkcWtYVko2S3RTV0lLbzgySy1wMTNMQjRITF9Sc3VRZWdJZmFBZGI?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depression",
           "related_drugs": []
         }
       ]

@@ -3,9 +3,9 @@ layout: default
 title: "diabetic eye disease (diabetic retinopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetic eye disease (diabetic retinopathy). 6 articles, 2 related drugs."
+description: "Health news about diabetic eye disease (diabetic retinopathy). 9 articles, 2 related drugs."
 permalink: /news/diabetic-retinopathy/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # diabetic eye disease (diabetic retinopathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about diabetic eye disease (diabetic retinopathy)?">
-<strong>diabetic eye disease (diabetic retinopathy)</strong> currently has <strong>6 news articles</strong> and 2 related drugs.
+<strong>diabetic eye disease (diabetic retinopathy)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about â€œdiabetic eye diseaseâ€
 </ul>
 </div>
 
-## Related News (6)
+## Related News (9)
+
+### [SGLT2 Inhibitors or GLP-1 Drugs: Which Is Safer for Diabetic Retinopathy in CKD? - Medical Dialogues](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ3RCWE9DdjR2ekRmSlhNTnctVlRHQ3p2VjZaQnd2UFBxV2FfbUwxQ29zNFBaZGdRZEJfN2l0RUw0bHcxOTJ1QzdRS09XdTZHMGowcnQtY2JSX2RBaUZpdzMzX3JtUDZ1aUlwWEw2SFJFR0JJeFZSaGVFeEpUU0Vienp6bFM3MHVreXdHeHpLdEhVM0VNQWVyVGtURlFESU1lUVZCOUFwM1g0UHVQbmVFa0FVamhiZ05ZanlENkNTbDR6RGlKYWZ1dtIBzgFBVV95cUxPOWhhZnlWRTdnc0kxaC1HVm04OEN2ZHdFM3ZsTW5KREVnS2ZaRGZLUnJoRW5EVThuUHJ3aWY2bmkwTS1BaWlYUktzcGx3VTBRd2t6a1lKNGVLLXgxeGozMzFQa0lLaHR2M1IxSzUxQ0h3TDRjVnpCSW0xdmt1M2duSUlxWmxzV0dsNzl3Z19ZdXlwVzhHS1NGOFFKanRhaEZPNUVrLWIwd2N3X2ZRQl9UYXlHOUtidVZDQ0JCVkxfWWMtZENrRWJrM1ViQXRTdw?oc=5)
+
+2026-12-18
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ3RCWE9DdjR2ekRmSlhNTnctVlRHQ3p2VjZaQnd2UFBxV2FfbUwxQ29zNFBaZGdRZEJfN2l0RUw0bHcxOTJ1QzdRS09XdTZHMGowcnQtY2JSX2RBaUZpdzMzX3JtUDZ1aUlwWEw2SFJFR0JJeFZSaGVFeEpUU0Vienp6bFM3MHVreXdHeHpLdEhVM0VNQWVyVGtURlFESU1lUVZCOUFwM1g0UHVQbmVFa0FVamhiZ05ZanlENkNTbDR6RGlKYWZ1dtIBzgFBVV95cUxPOWhhZnlWRTdnc0kxaC1HVm04OEN2ZHdFM3ZsTW5KREVnS2ZaRGZLUnJoRW5EVThuUHJ3aWY2bmkwTS1BaWlYUktzcGx3VTBRd2t6a1lKNGVLLXgxeGozMzFQa0lLaHR2M1IxSzUxQ0h3TDRjVnpCSW0xdmt1M2duSUlxWmxzV0dsNzl3Z19ZdXlwVzhHS1NGOFFKanRhaEZPNUVrLWIwd2N3X2ZRQl9UYXlHOUtidVZDQ0JCVkxfWWMtZENrRWJrM1ViQXRTdw?oc=5)
+
+---
+
+### [Nonprofit awards Dr. Renu Kowluru 27th grant for diabetic retinopathy research](https://news.google.com/rss/articles/CBMizAFBVV95cUxQNy1ReDhOYjdXdkc3UnRvZC0tMUl2QXFVQ2g5TFVPZVQwdWprWm56RzJsVGc0bmVHLWU0NVRPTDNkYzk5U2FJRDNISnRIeF9KSkZaaE5OUEhPLTBWM0l4QXRLd1o3M3VFUGZEWEttNTVKUkllQ0p2RHdKTEYza0lFc245S3ZYTGRDenB1dnBNMmxCRm5yaXR4Y3FkbWpUSzRUU0dHZkhCeF9KWE9zemRoNVVUZldKNkFEb19SMFYycU9NeG14V2lWcDdJbUc?oc=5)
+
+2026-12-17
+
+Source: [Today@Wayne](https://news.google.com/rss/articles/CBMizAFBVV95cUxQNy1ReDhOYjdXdkc3UnRvZC0tMUl2QXFVQ2g5TFVPZVQwdWprWm56RzJsVGc0bmVHLWU0NVRPTDNkYzk5U2FJRDNISnRIeF9KSkZaaE5OUEhPLTBWM0l4QXRLd1o3M3VFUGZEWEttNTVKUkllQ0p2RHdKTEYza0lFc245S3ZYTGRDenB1dnBNMmxCRm5yaXR4Y3FkbWpUSzRUU0dHZkhCeF9KWE9zemRoNVVUZldKNkFEb19SMFYycU9NeG14V2lWcDdJbUc?oc=5)
+
+---
+
+### [Routine Lipids Fail Tests as Diabetic Retinopathy Risk Predictors](https://news.google.com/rss/articles/CBMilAFBVV95cUxQR2Y5ZUhkQTBnODdhdVFhaU42X3hPNURFMzY1akhPbkxDSExwNHZsVkFWUlhDaU9FZ25mWFZYa0tPR29iNHJoUzRjdGlFeFBVU3ZmczBSMWU1bjBSZU0yOG0yckNsa1diQ2hsUTdlZnM5UURYc3BEVTJfWFd5dlVsbm52R0h6U3BsUWVHLUlWZFBBTVpY?oc=5)
+
+2026-12-17
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxQR2Y5ZUhkQTBnODdhdVFhaU42X3hPNURFMzY1akhPbkxDSExwNHZsVkFWUlhDaU9FZ25mWFZYa0tPR29iNHJoUzRjdGlFeFBVU3ZmczBSMWU1bjBSZU0yOG0yckNsa1diQ2hsUTdlZnM5UURYc3BEVTJfWFd5dlVsbm52R0h6U3BsUWVHLUlWZFBBTVpY?oc=5)
+
+---
 
 ### [Study looks at prevalence of diabetic retinopathy assessment - Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcmw5YXgtNW95aWQwUXVXVVMyeFRvZmQ5NXBGYjNfWVhhalNPRDdfdGVqczRvMW9ETXpQVzdCZ1ozdzB3REVDR0lDeWdLRUxBdm9vSGk4SlN3bnRrajhWQW9GU3pmeFFBekZiR3VtNTFRTnljZktDYkptRllqSEpBeg?oc=5)
 

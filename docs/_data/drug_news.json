@@ -472,7 +472,7 @@
     {
       "url": "/news/caffeine/",
       "title": "Caffeine News",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -480,14 +480,14 @@
       "count": 12
     },
     {
-      "url": "/news/neuralgia/",
-      "title": "nerve pain (neuralgia) News",
+      "url": "/news/trigeminal-autonomic-cephalalgia/",
+      "title": "cluster headache (trigeminal autonomic cephalalgia) News",
       "count": 4
     },
     {
-      "url": "/news/trigeminal-autonomic-cephalalgia/",
-      "title": "cluster headache (trigeminal autonomic cephalalgia) News",
-      "count": 3
+      "url": "/news/neuralgia/",
+      "title": "nerve pain (neuralgia) News",
+      "count": 4
     }
   ],
   "/drugs/calcifediol/": [
@@ -573,7 +573,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "carcinoma (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -812,7 +812,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "carcinoma (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -928,12 +928,12 @@
     {
       "url": "/news/codeine/",
       "title": "Codeine News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
       "title": "cluster headache (trigeminal autonomic cephalalgia) News",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/colchicine/": [
@@ -959,12 +959,12 @@
     {
       "url": "/news/cyclizine/",
       "title": "Cyclizine News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
       "title": "cluster headache (trigeminal autonomic cephalalgia) News",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/cycloserine/": [
@@ -993,17 +993,17 @@
     {
       "url": "/news/cysteine/",
       "title": "Cysteine News",
-      "count": 16
+      "count": 19
+    },
+    {
+      "url": "/news/dry-eye-syndrome/",
+      "title": "dry eye (dry eye syndrome) News",
+      "count": 10
     },
     {
       "url": "/news/pharyngitis/",
       "title": "sore throat (pharyngitis) News",
       "count": 9
-    },
-    {
-      "url": "/news/dry-eye-syndrome/",
-      "title": "dry eyes (dry eye syndrome) News",
-      "count": 7
     }
   ],
   "/drugs/darunavir/": [
@@ -1061,7 +1061,7 @@
     {
       "url": "/news/dexmedetomidine/",
       "title": "Dexmedetomidine News",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1071,7 +1071,7 @@
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
       "title": "cluster headache (trigeminal autonomic cephalalgia) News",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/dexpanthenol/": [
@@ -1090,12 +1090,12 @@
     {
       "url": "/news/dextromethorphan/",
       "title": "Dextromethorphan News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
       "title": "cluster headache (trigeminal autonomic cephalalgia) News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/cervical-disc-degenerative-disorder/",
@@ -1158,12 +1158,12 @@
     {
       "url": "/news/dihydrocodeine/",
       "title": "Dihydrocodeine News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
       "title": "cluster headache (trigeminal autonomic cephalalgia) News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/cervical-disc-degenerative-disorder/",
@@ -1203,7 +1203,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "carcinoma (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -1282,7 +1282,7 @@
     {
       "url": "/news/congestive-heart-failure/",
       "title": "heart failure (congestive heart failure) News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/respiratory-failure/",
@@ -1367,12 +1367,12 @@
     {
       "url": "/news/empagliflozin/",
       "title": "Empagliflozin News",
-      "count": 48
+      "count": 50
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "diabetic (diabetes mellitus) News",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/classic-stiff-person-syndrome/",
@@ -1428,12 +1428,12 @@
     {
       "url": "/news/ephedrine/",
       "title": "Ephedrine News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
       "title": "cluster headache (trigeminal autonomic cephalalgia) News",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/ergocalciferol/": [
@@ -1472,7 +1472,7 @@
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
       "title": "cluster headache (trigeminal autonomic cephalalgia) News",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/famciclovir/": [
@@ -1637,12 +1637,12 @@
     {
       "url": "/news/ginseng/",
       "title": "Ginseng News",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "diabetic eye disease (diabetic retinopathy) News",
-      "count": 6
+      "count": 9
     },
     {
       "url": "/news/hemorrhagic-disease-of-newborn/",
@@ -1654,12 +1654,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "Glimepiride News",
-      "count": 48
+      "count": 50
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "diabetic (diabetes mellitus) News",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/classic-stiff-person-syndrome/",
@@ -1738,7 +1738,7 @@
     {
       "url": "/news/indacaterol/",
       "title": "Indacaterol News",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/anaphylaxis/",
@@ -1753,7 +1753,7 @@
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
       "title": "cluster headache (trigeminal autonomic cephalalgia) News",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/ipratropium/": [
@@ -2018,12 +2018,12 @@
     {
       "url": "/news/metformin/",
       "title": "Metformin News",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "diabetic (diabetes mellitus) News",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/classic-stiff-person-syndrome/",
@@ -2062,12 +2062,12 @@
     {
       "url": "/news/metronidazole/",
       "title": "Metronidazole News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/cryptococcal-meningitis/",
       "title": "cryptococcal meningitis News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/pneumocystosis/",
@@ -2198,17 +2198,17 @@
     {
       "url": "/news/nitrofurantoin/",
       "title": "Nitrofurantoin News",
-      "count": 38
+      "count": 40
+    },
+    {
+      "url": "/news/diabetic-nephropathy/",
+      "title": "diabetic kidney disease (diabetic nephropathy) News",
+      "count": 14
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "inflammatory arthritis (rheumatoid arthritis) News",
       "count": 14
-    },
-    {
-      "url": "/news/diabetic-nephropathy/",
-      "title": "diabetic kidney disease (diabetic nephropathy) News",
-      "count": 12
     },
     {
       "url": "/news/gout/",
@@ -2348,12 +2348,12 @@
     {
       "url": "/news/phenol/",
       "title": "Phenol News",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/dry-eye-syndrome/",
-      "title": "dry eyes (dry eye syndrome) News",
-      "count": 7
+      "title": "dry eye (dry eye syndrome) News",
+      "count": 10
     }
   ],
   "/drugs/phenoxymethylpenicillin/": [
@@ -2384,12 +2384,12 @@
     {
       "url": "/news/phenylephrine/",
       "title": "Phenylephrine News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
       "title": "cluster headache (trigeminal autonomic cephalalgia) News",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/phenylpropanolamine/": [
@@ -2714,24 +2714,24 @@
     {
       "url": "/news/sacubitril/",
       "title": "Sacubitril News",
-      "count": 26
+      "count": 28
+    },
+    {
+      "url": "/news/diabetic-nephropathy/",
+      "title": "diabetic kidney disease (diabetic nephropathy) News",
+      "count": 14
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "inflammatory arthritis (rheumatoid arthritis) News",
       "count": 14
-    },
-    {
-      "url": "/news/diabetic-nephropathy/",
-      "title": "diabetic kidney disease (diabetic nephropathy) News",
-      "count": 12
     }
   ],
   "/drugs/salbutamol/": [
     {
       "url": "/news/salbutamol/",
       "title": "Salbutamol News",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/anaphylaxis/",
@@ -2746,7 +2746,7 @@
     {
       "url": "/news/common-cold/",
       "title": "common cold News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/anorectal-stricture/",
@@ -2758,7 +2758,7 @@
     {
       "url": "/news/salicylamide/",
       "title": "Salicylamide News",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/lung-disease/",
@@ -2773,7 +2773,7 @@
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
       "title": "cluster headache (trigeminal autonomic cephalalgia) News",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/selenium/": [
@@ -2826,12 +2826,12 @@
     {
       "url": "/news/sibutramine/",
       "title": "Sibutramine News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/obesity/",
       "title": "overweight (obesity) News",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/sildenafil/": [
@@ -3218,12 +3218,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Vildagliptin News",
-      "count": 48
+      "count": 50
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "diabetic (diabetes mellitus) News",
-      "count": 46
+      "count": 50
     },
     {
       "url": "/news/classic-stiff-person-syndrome/",

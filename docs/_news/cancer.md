@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "carcinoma (cancer) News"
+title: "tumor (cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about carcinoma (cancer). 50 articles, 3 related drugs."
+description: "Health news about tumor (cancer). 50 articles, 3 related drugs."
 permalink: /news/cancer/
 last_modified_at: 2026-12-18
 ---
 
-# carcinoma (cancer) News
+# tumor (cancer) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about carcinoma (cancer)?">
-<strong>carcinoma (cancer)</strong> currently has <strong>50 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about tumor (cancer)?">
+<strong>tumor (cancer)</strong> currently has <strong>50 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “carcinoma” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “tumor” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -55,6 +55,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxOR
 2026-12-18
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxNZGJIV1E1ZDF3dFNxQkREYm05dk0tSTFQUUdXWE43Zm5rQldPOERPaGJwTGQ3LURhMHFEQ3RmdVdnRU9ldVc5ZUEzUTdFTC02eUloNzRvX0pmMUc3UktsNW1aM01Zd3RZdjNiS1VSVVVPd3cyQmpNYjRkNlJDQnRqaFg1RHV4cnNyM3c3bVRWdUxWTlBiU0dXYmR0dDNBdw?oc=5)
+
+---
+
+### [Suspected Thymus Tumor Was Rogue Lung Tissue, and Surgeons Found Half Her Heart Sac Missing - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPWEN5eWpXeEs5YXZidXVTUkRvSmdXLXRDc1VnY2tQRjVJY0FRQ2Q2NHRNUGU1Ry1PTDZpbGxhQm9kUzFPaGlLY1NpdjVTUlY5eXd3aWNJbkdVS3pYcXExTE9aT2IzWExYN0ZEQk9POERKa2Iwd0Q0Z0gwLW5OdUpiN09ZcjczUmV2U0VLeGVIelU0UQ?oc=5)
+
+2026-12-18
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPWEN5eWpXeEs5YXZidXVTUkRvSmdXLXRDc1VnY2tQRjVJY0FRQ2Q2NHRNUGU1Ry1PTDZpbGxhQm9kUzFPaGlLY1NpdjVTUlY5eXd3aWNJbkdVS3pYcXExTE9aT2IzWExYN0ZEQk9POERKa2Iwd0Q0Z0gwLW5OdUpiN09ZcjczUmV2U0VLeGVIelU0UQ?oc=5)
 
 ---
 
@@ -226,6 +234,14 @@ Source: [Webull](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBENGk4allTS2
 
 ---
 
+### [【Senhwa Biosciences FY2026 Q4 Earnings Call】Late-Line Pancreatic Cancer Patient Survives Over 1,000 Days, DCR Reaches 57%; Acting President Huang Pin-Yen Says 2027 Will Mark a "Brand-New Takeoff Phase"](https://news.google.com/rss/articles/CBMiYkFVX3lxTE03SlRvUTIweXMxTHV5ZzlTZ0JRWU5oN19qWTVVcDgyX29TNVlwZ3RuWnJ6NXB2cG16Y19ESDJzR1hNUlo1V1h6ZEtQdUo0eUR2TEtnQWJLcVFTUUNuUnlleFFn?oc=5)
+
+2026-12-16
+
+Source: [finance.biggo.com](https://news.google.com/rss/articles/CBMiYkFVX3lxTE03SlRvUTIweXMxTHV5ZzlTZ0JRWU5oN19qWTVVcDgyX29TNVlwZ3RuWnJ6NXB2cG16Y19ESDJzR1hNUlo1V1h6ZEtQdUo0eUR2TEtnQWJLcVFTUUNuUnlleFFn?oc=5)
+
+---
+
 ### [Cleveland Diagnostics gains CE mark for IsoPSA cancer test - Medical Device Network](https://news.google.com/rss/articles/CBMijgFBVV95cUxOeE1sRU1mRkJTaHVfZmxBMXB1eGZIenkwekY1eUJ5ZVhfdVdnWUl0NkpjTmlCZjFJZFYyeWZQdXlxR0pmNHlpd1RHQmt3VzNERzBvZDRzdjZVSVAzWWZCaGhqRUxGTmJNNzJYUldwWndxdXVNc2RKYk10Um94ZkFfaG1mVkNlSkZ3dDJFYTVR?oc=5)
 
 2026-12-16
@@ -295,6 +311,14 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcTNl
 2026-12-15
 
 Source: [Coventry Telegraph](https://news.google.com/rss/articles/CBMimAFBVV95cUxNLTRGWXVNU2FWUE1IeExIUVNTUHNGMWhKUEQ2SERYTGxXUHFkMndzeDJCUkxCSndxUHlzWFJqd0FORzZrVndLeUE5WEEwV3lzWE12YkltRERPRlJqenY3N1B6YzhveU1tQnVxTFkyU0dOcUFCcjlQMUROZFFPUGFKVjQzMWV1YUFuYUhyZFB1ZUJXTmtqZmJSXw?oc=5) · [Wales Online](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNHV0d2NJbnB1cGZoWkpHT3FvOS1TTk05UGMwZDk3ZGdjclF4ZHZieVo1SksydFBlUllRU3RQVDIzS291ZDFTTlUzLU4zbTM5VjJqbFZCQWhmR2xPcUc2d3g1WGc1YzFreTVkR1NHQXRoVUtKVVZ1TC1GM1RHd2lpaFNod2xLZW9hYUZn?oc=5)
+
+---
+
+### [Targeting IL-31 to Relieve Itch in Patients With Cancer - The Dermatology Digest](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNFM3ZWlxRC11UlhiT1BNYjQ5UjZMYzJCaFNqSWVycTRhZDJ1Uzl5RmhWUnVLejJMN1lnc2tSZzdWbXl2SUEzRWZwYlJnY21Pd2FaemxxcG5rczRqaVl6VzFXVTk4SHpBaWN2NXhSZU1yX3h4enFFdy1Gdks2RHlMcENXSlp3d3laWEE?oc=5)
+
+2026-12-14
+
+Source: [The Dermatology Digest](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNFM3ZWlxRC11UlhiT1BNYjQ5UjZMYzJCaFNqSWVycTRhZDJ1Uzl5RmhWUnVLejJMN1lnc2tSZzdWbXl2SUEzRWZwYlJnY21Pd2FaemxxcG5rczRqaVl6VzFXVTk4SHpBaWN2NXhSZU1yX3h4enFFdy1Gdks2RHlMcENXSlp3d3laWEE?oc=5)
 
 ---
 
@@ -407,30 +431,6 @@ Source: [STAT](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZGRaVzFNWXM5
 2026-12-13
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWEprRm1qSmJucXFhZUFtaVFJYktUSzZpa3d2SHdoWE83MXJlVWhwSnRyR01ramtvaUFVMGkwcWduQ3hlWWU5RnkzSTNQVGJTbGhsdmpkMkJDcmVIdE5XMGxtUnp5OVY4V1RLeWJteVV2SjZqbURfZDFyTFE1T25hcndIZ1RGWWl2akd2d0hEaDBqUGZFc2xmUjVCQmZqUWh6N19kWGZOQUQ0RjZGTlNNbW9ReWQ0TDZs?oc=5)
-
----
-
-### [Metachronous Occurrence of Invasive Ductal Breast Carcinoma Followed by Papillary Thyroid Carcinoma: A Case Report](https://news.google.com/rss/articles/CBMigAJBVV95cUxPZXFWN1ZPOUJybzVicHNGNThSYnpaZVJSOUUwTHpjcDJQTUx4cnUwVjB4SDlHQldqOEZkTXE0NWRQT0VtZmdVOExleVZBRkt1SlNVcndidFZ1UUVvZG9iYS1qdDhuNF9md2ZkazNpYU1qR3A4MXptS3Y4ejdiVUhfTVpmc0tKeEx4bTIxVlBLNmlJLUtBaUo4MS0wQXMzSjZfN1c2ODBOZmNPMWFMeW9ILWlvVl9lTkkwbDNfYm8wb2pqYTVvbFhWWjM4NEF1eGdpUDZyWWJtUWNNNDBpV0tCOUZWUUxwQXFuT2dTXzZSV3hnU3JSYVM5M3l0MHowaEwx?oc=5)
-
-2026-12-13
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMigAJBVV95cUxPZXFWN1ZPOUJybzVicHNGNThSYnpaZVJSOUUwTHpjcDJQTUx4cnUwVjB4SDlHQldqOEZkTXE0NWRQT0VtZmdVOExleVZBRkt1SlNVcndidFZ1UUVvZG9iYS1qdDhuNF9md2ZkazNpYU1qR3A4MXptS3Y4ejdiVUhfTVpmc0tKeEx4bTIxVlBLNmlJLUtBaUo4MS0wQXMzSjZfN1c2ODBOZmNPMWFMeW9ILWlvVl9lTkkwbDNfYm8wb2pqYTVvbFhWWjM4NEF1eGdpUDZyWWJtUWNNNDBpV0tCOUZWUUxwQXFuT2dTXzZSV3hnU3JSYVM5M3l0MHowaEwx?oc=5)
-
----
-
-### [Glenmark's IGI, AbbVie eye Phase III trials after blood cancer drug success - Business Standard](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaTdESFJadUtoRjJySmVjY0dPZFYxeE05cHdUeE1RdmlLelh6NFBUdDNvdk55ZzBpVUdJLTFUSEQ4Ym9FRkxlREF4LU1CNlc5QVlBeE5zcEU1V2FVOGE0RlVtWERSaTZRUm91WUhZdWdlQ3lHdk5NTU9ocENWMlhxUXM4SXFySDN1blRsNE4tNWhZaWlkNDNaWHFEMmZmWEh5U0JIVFI4Wk0yNzJvaHZnajkxakJZdzhER3B5ODhqbmVlYVRqbGZ5WjlzOUx4UmYwRE1j0gHYAUFVX3lxTE5pMWRidkN6SGhYRm1OQ19tWXFiMldkY3BMQkNORGNRbmplWUh0dUxGVmlHaWk3NEY2SDROYURuNWRGRU53bUJ3Rnk4WFotUmxZWjlyR2ZKby10S21xUTFMNjhMb3BFSnQ4RVBnazBnVVNtUFRxQTRCUmtoT0ZVajFkX25qV1llWjhsenQ2cDZvclN0bjRLOWxCdDhYUTFzWkh0TElVRFJKb2xxTTZSUFBEM1RwRDZJRHZkaXppSG1CTW9UZHVmdWJTNHhib1pGZ3VseUJ1S24zbg?oc=5)
-
-2026-12-13
-
-Source: [Business Standard](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaTdESFJadUtoRjJySmVjY0dPZFYxeE05cHdUeE1RdmlLelh6NFBUdDNvdk55ZzBpVUdJLTFUSEQ4Ym9FRkxlREF4LU1CNlc5QVlBeE5zcEU1V2FVOGE0RlVtWERSaTZRUm91WUhZdWdlQ3lHdk5NTU9ocENWMlhxUXM4SXFySDN1blRsNE4tNWhZaWlkNDNaWHFEMmZmWEh5U0JIVFI4Wk0yNzJvaHZnajkxakJZdzhER3B5ODhqbmVlYVRqbGZ5WjlzOUx4UmYwRE1j0gHYAUFVX3lxTE5pMWRidkN6SGhYRm1OQ19tWXFiMldkY3BMQkNORGNRbmplWUh0dUxGVmlHaWk3NEY2SDROYURuNWRGRU53bUJ3Rnk4WFotUmxZWjlyR2ZKby10S21xUTFMNjhMb3BFSnQ4RVBnazBnVVNtUFRxQTRCUmtoT0ZVajFkX25qV1llWjhsenQ2cDZvclN0bjRLOWxCdDhYUTFzWkh0TElVRFJKb2xxTTZSUFBEM1RwRDZJRHZkaXppSG1CTW9UZHVmdWJTNHhib1pGZ3VseUJ1S24zbg?oc=5)
-
----
-
-### [Breast cancer: MRI shows which patients can skip radiotherapy after surgery](https://news.google.com/rss/articles/CBMimwFBVV95cUxOR0JmanhVTEpqR2FvdmVVeF9WTC1mMjVmbFY2NThIdWh6UnBnTzBQQmtOaFBHZzlPNmVDaHRkeFM0ZnNuTzRVVElJZ1UydjFmVnBENEVPdUxFQ1pWTXVyVExsQjc4TERiR2MxaVNhRFZKMzhBaFl0WS1iSEFrVFJHcWFYRjJDb01EbTh0YmI4TGJBY1BTN3V6a2dLVQ?oc=5)
-
-2026-12-13
-
-Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxOR0JmanhVTEpqR2FvdmVVeF9WTC1mMjVmbFY2NThIdWh6UnBnTzBQQmtOaFBHZzlPNmVDaHRkeFM0ZnNuTzRVVElJZ1UydjFmVnBENEVPdUxFQ1pWTXVyVExsQjc4TERiR2MxaVNhRFZKMzhBaFl0WS1iSEFrVFJHcWFYRjJDb01EbTh0YmI4TGJBY1BTN3V6a2dLVQ?oc=5)
 
 ---
 
