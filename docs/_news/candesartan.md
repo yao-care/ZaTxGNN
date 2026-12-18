@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Candesartan with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L2</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
+<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
 <li>migraine with brainstem aura</li>
 <li class="indication-matched">pulmonary hypertension<span class="indication-tag">📰 pulmonary hypertension</span></li>
 <li>Prinzmetal angina</li>
@@ -60,6 +60,16 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMi8gFBVV95cU
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSTg3b1BRb3FnTWpFY0twNk5adlRmUUEyMEV0U2g2aGp0QUJWWWpsYUlaWmlqNld1LU0tSHBhcTJMTDU4c1FhcUFndjJ2dmRFOG45aGY4MWRnMVhtUTlRZ0VoWHUyYWl5bGN4NEZhRlJ4MW5JMTFMdmU2LUVtREJmYmkwY21UcGpQd2FpQ0lZYnBmS2xFZ0poeXpadDZlejdwbjZWR1B3?oc=5)
+
+---
+
+### [Can Microbiome Treatment Help Alopecia?](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYTVxWC1QSjhGLXlnckJjRFMtMzYzYmFlakMzSDFNZjNsWGhBS2pNV2E5NjM3TEVFRm9tNjFLamxMNHhBd1o3TG0wQnF0Z2lyOEZGUnZUMjlGX3VnWnpvYmlkUGFxZi16OVJMMTduMHlXaFItcWQwMjJMNFhmc1M4cVlnYkwyRlBaZEkxRjc2bzZFUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYTVxWC1QSjhGLXlnckJjRFMtMzYzYmFlakMzSDFNZjNsWGhBS2pNV2E5NjM3TEVFRm9tNjFLamxMNHhBd1o3TG0wQnF0Z2lyOEZGUnZUMjlGX3VnWnpvYmlkUGFxZi16OVJMMTduMHlXaFItcWQwMjJMNFhmc1M4cVlnYkwyRlBaZEkxRjc2bzZFUQ?oc=5)
 
 ---
 
@@ -532,16 +542,6 @@ Source: [Yahoo](https://news.google.com/rss/articles/CBMickFVX3lxTE52LVgtZ1hkY0h
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMm84aDU2UTZhbmhhVTF5cGVTY0NXWFFVYmZpS3kxWlllaHBlczluUjdpTlpPTWpJU0RrVnp3Yjd5Y1FKLVNaQ2VZMG45a0NIN0dmYWZ0ZGIwbkVQLUZwdW9URlJ2b0JtUGlLOGtUV1pHVkxvQTFqekFSaVpnUG1OX0N5QnVfdHRUaDlwMWk2ZzVfZXB2OVFqQWNidkVkYUdtNThnQllIY1hSR0lPV0NaalROTQ?oc=5)
-
----
-
-### [Why the holidays trigger migraine attacks – and 5 ways to reduce your risk - The Medical University of South Carolina](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdW1vcWJjZHpiVGx6d3hUS3hMaXVELUdwRV9UT2dFeHNSSXBxdzlidFpHRVk0VldpZGc3QkhCVzlfSVhIc0dXVG5ua2FfSWJOdi1ycHpMWmo1RC1IQWc1YnhDdEtzX1huTDF6VFNVSmhCREswLTU2bExYLXd5UHpmVzVkUzVQMllPczdncDAwQ1hoT2w1c3dkVTRsbW16NF9DSGlTYlNfUjUxVDJCVjlhdU1vcDBUU1VnV2s3QzJJUVFWdw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [The Medical University of South Carolina](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdW1vcWJjZHpiVGx6d3hUS3hMaXVELUdwRV9UT2dFeHNSSXBxdzlidFpHRVk0VldpZGc3QkhCVzlfSVhIc0dXVG5ua2FfSWJOdi1ycHpMWmo1RC1IQWc1YnhDdEtzX1huTDF6VFNVSmhCREswLTU2bExYLXd5UHpmVzVkUzVQMllPczdncDAwQ1hoT2w1c3dkVTRsbW16NF9DSGlTYlNfUjUxVDJCVjlhdU1vcDBUU1VnV2s3QzJJUVFWdw?oc=5)
 
 ---
 

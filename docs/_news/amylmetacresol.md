@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amylmetacresol. 10 predicted indications."
 permalink: /news/amylmetacresol/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Amylmetacresol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Amylmetacresol?">
-<strong>Amylmetacresol</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
+<strong>Amylmetacresol</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Amylmetacresol with the late
 <p><a href="{{ '/drugs/amylmetacresol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Breakthrough Uveitis Recurrences Persisted During Long-Term Antiviral Prophylaxis](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSlZZSTc5dC1ub3FXQXNQYkFlVXcydDk0SEJFWURBVV9jWmRpa3hfRjJNQXdWcGtqMUN4dF9QZUhJaGFjRVJlVU5oV3FzLVY5RmJZeFBOSlh6ajYwLUFIN3hOOWhKNGRyWjc4S3Y0QktJY1lSLTJGa3NBOXA4SmhUZ185S002amZiNy1EVnVPSEdudk96LWRDb0VJVHdrWVdEbXZhTEJ6bXU1Zw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSlZZSTc5dC1ub3FXQXNQYkFlVXcydDk0SEJFWURBVV9jWmRpa3hfRjJNQXdWcGtqMUN4dF9QZUhJaGFjRVJlVU5oV3FzLVY5RmJZeFBOSlh6ajYwLUFIN3hOOWhKNGRyWjc4S3Y0QktJY1lSLTJGa3NBOXA4SmhUZ185S002amZiNy1EVnVPSEdudk96LWRDb0VJVHdrWVdEbXZhTEJ6bXU1Zw?oc=5)
+
+---
 
 ### [Uveitis Disease: Market Set for a Shift as Oral and Steroid-Free Therapies Near Approval | Thelansis](https://news.google.com/rss/articles/CBMioAFBVV95cUxNY2xPN25Zc2Zaano5QWo3MmdGZkNoNUhxNXhjUlpZbUY0bXJWaHdtc1hLOWFWT2k3ZC11UzdjY29BRjlRM0tPdWhpR0NId2thTVEwdUYwcnpjLTJld0ctY0ktMlp0U2NJR29SSjdJenRHdHRSU0NCZWdOSGJtX1ZLeXZnS19jc3MzaFdhZEZ4R3U1c2dlT1lNd0pvbXlCY2Zo?oc=5)
 

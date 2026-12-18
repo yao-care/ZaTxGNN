@@ -51,6 +51,16 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMi8gFBVV95cU
 
 ---
 
+### [Can Microbiome Treatment Help Alopecia?](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYTVxWC1QSjhGLXlnckJjRFMtMzYzYmFlakMzSDFNZjNsWGhBS2pNV2E5NjM3TEVFRm9tNjFLamxMNHhBd1o3TG0wQnF0Z2lyOEZGUnZUMjlGX3VnWnpvYmlkUGFxZi16OVJMMTduMHlXaFItcWQwMjJMNFhmc1M4cVlnYkwyRlBaZEkxRjc2bzZFUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYTVxWC1QSjhGLXlnckJjRFMtMzYzYmFlakMzSDFNZjNsWGhBS2pNV2E5NjM3TEVFRm9tNjFLamxMNHhBd1o3TG0wQnF0Z2lyOEZGUnZUMjlGX3VnWnpvYmlkUGFxZi16OVJMMTduMHlXaFItcWQwMjJMNFhmc1M4cVlnYkwyRlBaZEkxRjc2bzZFUQ?oc=5)
+
+---
+
 ### [65-year-old female with COPD and heart failure breathes hard, Streator IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
 
 2026-12-17 <span class="news-indication-tag">heart failure</span>
@@ -528,16 +538,6 @@ Source: [Wrestling Headlines](https://news.google.com/rss/articles/CBMivgFBVV95c
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [411Mania.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWFRIWjFzSzkwOC1aYTFRRlFFemFzNzFrTWNUV0dvSldhcFpPVjFxd1B2Rmd5dEZZMG5LMWxFenZpc3VqbXpaOGFzaWRERjdDMmpYRU5kYVc1SzZfMHd1SVZNNEZpeGF1UE1tNkZQZGxnMkYtelY0WGl3d3huWnNYOW5TcG53SGpfcnA5cmtpbFV1dDNtLXFz?oc=5)
-
----
-
-### [Jerry's Recovery From Respiratory Failure and Severe Infection - Kindred Hospitals](https://news.google.com/rss/articles/CBMipAFBVV95cUxPSUxmWjBnUENNamFaZ3E0Tm5uOUpqMHBWd3FxZTU3SjhRb3pGRm12UHlfWDVPdjQ0NFB1U1FodjRwY1NmUkNUd2Z6T0cxOHA5TGZaSE1MQ2ptX2V6aWs4bG1jREpzd3l4MU5PVE4wbmJVbGRoWnRrNjhmQnhGblk1X09jWGlRUUxxRDA1QUZGUXZ5UWJqVEFOMlpzbktZZWl3ZEtJMg?oc=5)
-
-2026-12-04 <span class="news-indication-tag">respiratory failure</span>
-
-<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
-
-Source: [Kindred Hospitals](https://news.google.com/rss/articles/CBMipAFBVV95cUxPSUxmWjBnUENNamFaZ3E0Tm5uOUpqMHBWd3FxZTU3SjhRb3pGRm12UHlfWDVPdjQ0NFB1U1FodjRwY1NmUkNUd2Z6T0cxOHA5TGZaSE1MQ2ptX2V6aWs4bG1jREpzd3l4MU5PVE4wbmJVbGRoWnRrNjhmQnhGblk1X09jWGlRUUxxRDA1QUZGUXZ5UWJqVEFOMlpzbktZZWl3ZEtJMg?oc=5)
 
 ---
 

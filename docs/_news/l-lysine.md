@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to L-Lysine. 3 predicted indications."
 permalink: /news/l-lysine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-18
 ---
 
 # L-Lysine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about L-Lysine?">
-<strong>L-Lysine</strong> currently has <strong>2 news articles</strong>, with 3 predicted indications.
+<strong>L-Lysine</strong> currently has <strong>3 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for L-Lysine with the latest hea
 <p><a href="{{ '/drugs/l-lysine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [PHCC expert highlights link between vitamin D deficiency and oral health - Qatar Tribune](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSnJpVS1qSGI2X2NDODh2QWYyemt2S1Rmd0MzY0xMNmRlWVFJdko3cl95S1p1V1VsRUJjeTRPMzJhWVg0RS15UHRzRzJEeG1zaVBab0N3V2ZIcGVlaU81LUhfbDJNTHd2SXZoVjJQeWJYdDJoNXhMRGFMQkhqbVFobEZkcmN3Nkk5RmVnTl9kN0tUU1J2bG1hd3dmbDl3QUtoWnVSLUVrU0VkZ1FJc2lEdEo5eEw3M0JtcUVvUGNEdHJUQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">vitamin D deficiency</span>
+
+<span class="news-basis">Link: “vitamin D deficiency” → predicted indication “obsolete vitamin D deficiency” (L5)</span>
+
+Source: [Qatar Tribune](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSnJpVS1qSGI2X2NDODh2QWYyemt2S1Rmd0MzY0xMNmRlWVFJdko3cl95S1p1V1VsRUJjeTRPMzJhWVg0RS15UHRzRzJEeG1zaVBab0N3V2ZIcGVlaU81LUhfbDJNTHd2SXZoVjJQeWJYdDJoNXhMRGFMQkhqbVFobEZkcmN3Nkk5RmVnTl9kN0tUU1J2bG1hd3dmbDl3QUtoWnVSLUVrU0VkZ1FJc2lEdEo5eEw3M0JtcUVvUGNEdHJUQQ?oc=5)
+
+---
 
 ### [Fresh herring is healthier than sardines: Scientists have identified the fish that is best at addressing vitamin D deficiency](https://news.google.com/rss/articles/CBMinwFBVV95cUxPYkl6ZDd1cGVJbi1KR3NyZDdSMzhzU254UjZtVUhSaFB5NXRNTElRUHRlV015dmpDTUFhWV90MHNFRnNwWG1SZVZ3cFZwSzFnTW96aFBhaThBeHNid2NKSjNrMG5NaEZ2QzhGc2hIR3ZJZmEzSHlpbUV5bTBmWGNZWG5jbWFDU2pKSUpmcG1MQV9vbnBkdTNhVXBMSktQVWc?oc=5)
 

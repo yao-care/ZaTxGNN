@@ -35,6 +35,16 @@ This page combines the AI-predicted indications for Clobetasol with the latest h
 
 ## Related News (50)
 
+### ['No 20-year-old should have to face this journey': Family's fight after devastating cancer diagnosis - Belfast Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxPOTRBeGo1cDdaLWxEUThhSFgyVURqbmtzODhwN0N2Mi1uREpRaWxTdmxVVHVFeV9uaG9OdW9saDVYM3doOXFfcFk4RlZZMVFpaWk4bGJqR0RwZXZzcDJYRUEyZ1ZMYkcyelJYc3RWdkRwdVBiZzFoVWtFOU56djBZeXZRMl8zU3RkWGfSAY8BQVVfeXFMTW9NZEtnV184OERiWHZ6V19zaUhJX0M1bWFhS3NhaExmZnNXTFlhUzB2b2pjZm9rcC1WNXZrSnEzX2dzQ1lCSV9SekNMSzB5QWNDUExWYmhsLW5qUFlIWmFhM1lncVhHcFZUTVFpck94RFN5cUVUM2M4c01qRW9uYzQ3Szl0UFJSb2FWUW9jZWc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [Belfast Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxPOTRBeGo1cDdaLWxEUThhSFgyVURqbmtzODhwN0N2Mi1uREpRaWxTdmxVVHVFeV9uaG9OdW9saDVYM3doOXFfcFk4RlZZMVFpaWk4bGJqR0RwZXZzcDJYRUEyZ1ZMYkcyelJYc3RWdkRwdVBiZzFoVWtFOU56djBZeXZRMl8zU3RkWGfSAY8BQVVfeXFMTW9NZEtnV184OERiWHZ6V19zaUhJX0M1bWFhS3NhaExmZnNXTFlhUzB2b2pjZm9rcC1WNXZrSnEzX2dzQ1lCSV9SekNMSzB5QWNDUExWYmhsLW5qUFlIWmFhM1lncVhHcFZUTVFpck94RFN5cUVUM2M4c01qRW9uYzQ3Szl0UFJSb2FWUW9jZWc?oc=5)
+
+---
+
 ### [A Colon Cancer Diagnosis Followed Amebic Treatment in One Case](https://news.google.com/rss/articles/CBMikAFBVV95cUxORnF4blpoZmxad0dWUTVWZXZkWkZZcFcyUXYtbkZ5QThfWjVscl9hN2owMVVGN0p0M0tVbHNwZUVuWDY2NUd5azU0elFnT1RhaU1RbFhKcVpGd0p1RktwSXJKemRtTWQzSjVKUkxFVHU4Q1NFcXBsYWlmblNRaUMyS2dzaDNsY1ZyWDdydllSSUo?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cancer</span>
@@ -142,6 +152,16 @@ Source: [SciTechDaily](https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3hv
 <span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
 
 Source: [BioSpace](https://news.google.com/rss/articles/CBMizgFBVV95cUxNSnNxTDFHYVBBUFU5REZHWmItT2hkSzJTZkVRT0ZKRmJNWVJMenEyRFV4eHlFUVJpWk9EalhPYTRyZlNGUkdrcjZrUmRxaHByaG9lcGJVa0s4eEtJM05ZZV9KaUFWbFdyTEEwT2szdHNBd255aWFhUXo0b0FKVUNjUkN2cnBZLTlNek00TVNwS3QzSUVlSFRyYVZ1QXJRUEpQSTUtSVlKMklHSk1URU50bW9aOWcyUUVSbjJCaVR4aGtGWWt3VHlBeExhbnBpQQ?oc=5)
+
+---
+
+### [Can Herpes Cause Cancer? Herpes Viruses and Their Links to Cancer](https://news.google.com/rss/articles/CBMiaEFVX3lxTE94NWtCZGNTRjR1NnpkODlJMEkza2VBSjg3T1l0NzJaOHgxQ0RmR1ZHcTEtd3Fuc3ZLYWtBNjdqWmZ1eWNiQ0FvYVk5V2ZGT3hZRDdBemQzZ1VZSjJORC0yeEtSMFdlU1hN?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiaEFVX3lxTE94NWtCZGNTRjR1NnpkODlJMEkza2VBSjg3T1l0NzJaOHgxQ0RmR1ZHcTEtd3Fuc3ZLYWtBNjdqWmZ1eWNiQ0FvYVk5V2ZGT3hZRDdBemQzZ1VZSjJORC0yeEtSMFdlU1hN?oc=5)
 
 ---
 
@@ -312,6 +332,16 @@ Source: [ET HealthWorld](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdU
 <span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVVV6b3hMcnhTTjdEdklJR0w4WnMzVHVuVWV5UWhWdktnMjJGOTg1cGZ5NHk2a3NXbnZkN3pjY2lMTkF0MHBoSHNSQmZVVHVLMmpVb0ExUHlKVTFwNFM1SC1aenhCNFcwa2g3TEtLMG5UcG90ck9DUFlYcHdHMWpibWZSM2kzOHpFNmo0?oc=5)
+
+---
+
+### [China's AIM Vaccine Wins Clinical Trial Approval for Bivalent HPV Therapeutic mRNA Cancer Vaccine Targeting HPV16/18-Related Advanced Solid Tumors - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE5UbEExYWE4NF9qb3lGNHZER043MnRSWE8yZDJ5YXNGZjJKNGpFMVpYTmFfNHYySnRkTnVYQzlyVldPSUFSSHpiWnBzR0x4WWswTHR3SDh6MF9sRW01cS1OZk5UVUdBRDdYblVWazFRWjRORXM2c2c?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE5UbEExYWE4NF9qb3lGNHZER043MnRSWE8yZDJ5YXNGZjJKNGpFMVpYTmFfNHYySnRkTnVYQzlyVldPSUFSSHpiWnBzR0x4WWswTHR3SDh6MF9sRW01cS1OZk5UVUdBRDdYblVWazFRWjRORXM2c2c?oc=5)
 
 ---
 
@@ -502,36 +532,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMigAJBVV95cUxPZXFWN1ZPOU
 <span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
 
 Source: [Business Standard](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaTdESFJadUtoRjJySmVjY0dPZFYxeE05cHdUeE1RdmlLelh6NFBUdDNvdk55ZzBpVUdJLTFUSEQ4Ym9FRkxlREF4LU1CNlc5QVlBeE5zcEU1V2FVOGE0RlVtWERSaTZRUm91WUhZdWdlQ3lHdk5NTU9ocENWMlhxUXM4SXFySDN1blRsNE4tNWhZaWlkNDNaWHFEMmZmWEh5U0JIVFI4Wk0yNzJvaHZnajkxakJZdzhER3B5ODhqbmVlYVRqbGZ5WjlzOUx4UmYwRE1j0gHYAUFVX3lxTE5pMWRidkN6SGhYRm1OQ19tWXFiMldkY3BMQkNORGNRbmplWUh0dUxGVmlHaWk3NEY2SDROYURuNWRGRU53bUJ3Rnk4WFotUmxZWjlyR2ZKby10S21xUTFMNjhMb3BFSnQ4RVBnazBnVVNtUFRxQTRCUmtoT0ZVajFkX25qV1llWjhsenQ2cDZvclN0bjRLOWxCdDhYUTFzWkh0TElVRFJKb2xxTTZSUFBEM1RwRDZJRHZkaXppSG1CTW9UZHVmdWJTNHhib1pGZ3VseUJ1S24zbg?oc=5)
-
----
-
-### [Breast cancer: MRI shows which patients can skip radiotherapy after surgery](https://news.google.com/rss/articles/CBMimwFBVV95cUxOR0JmanhVTEpqR2FvdmVVeF9WTC1mMjVmbFY2NThIdWh6UnBnTzBQQmtOaFBHZzlPNmVDaHRkeFM0ZnNuTzRVVElJZ1UydjFmVnBENEVPdUxFQ1pWTXVyVExsQjc4TERiR2MxaVNhRFZKMzhBaFl0WS1iSEFrVFJHcWFYRjJDb01EbTh0YmI4TGJBY1BTN3V6a2dLVQ?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [healthcare-in-europe.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxOR0JmanhVTEpqR2FvdmVVeF9WTC1mMjVmbFY2NThIdWh6UnBnTzBQQmtOaFBHZzlPNmVDaHRkeFM0ZnNuTzRVVElJZ1UydjFmVnBENEVPdUxFQ1pWTXVyVExsQjc4TERiR2MxaVNhRFZKMzhBaFl0WS1iSEFrVFJHcWFYRjJDb01EbTh0YmI4TGJBY1BTN3V6a2dLVQ?oc=5)
-
----
-
-### [As the Guardian’s advice columnist I know words can heal – and harm. Why didn’t the doctor who told me I had breast cancer? - The Guardian](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQmwzMkk1U3NsSEc2MVVua0IwTFJfb25yTE5JYzJ1djdiOHJYWWxHSE1oeFh3LU04bmRWOHVxdVB2WGJmOEFpOUpiM2w0Y3E1S1JDeGxNOWsyOHpqLV9mQWlTby1sUjBWTzJXc0FOcldMNUhiWmFaQXpNa1RhVmJTVFExNEo0cF9DTVMyZWdwZHJwc3h6RWdLUGFXWkJqYkh0ZW02bXY2eWFNaW5vOWV0OEFWQnR3UnNIS0E2aE11YUVSRWFSakZyTXVmM25WSlJKZEI0Vm5wWmk?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [The Guardian](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQmwzMkk1U3NsSEc2MVVua0IwTFJfb25yTE5JYzJ1djdiOHJYWWxHSE1oeFh3LU04bmRWOHVxdVB2WGJmOEFpOUpiM2w0Y3E1S1JDeGxNOWsyOHpqLV9mQWlTby1sUjBWTzJXc0FOcldMNUhiWmFaQXpNa1RhVmJTVFExNEo0cF9DTVMyZWdwZHJwc3h6RWdLUGFXWkJqYkh0ZW02bXY2eWFNaW5vOWV0OEFWQnR3UnNIS0E2aE11YUVSRWFSakZyTXVmM25WSlJKZEI0Vm5wWmk?oc=5)
-
----
-
-### [In One Case, Dermatomyositis Screening Found Cancer Most Consistent With Tubal Origin](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSlpNVWJ4NDM0SGtWSGtMbXM0NDg1X0Q3WDVYZlJZaEx3U1RrbWs1YjB1X3p1M1Q0UXVwVzJkckpKMDc4SXd5U2VSWlM2TE1FWEF0M2pnMWRmNmFqTlYtcTZ3d0pVc0pBa3V4S1BuNXFWeVBkNzR5QmlOMmprbmxVYVZfSktCVXlveVVhbXZGd1d0RndGdy0xdXBHQlNQaHIxSUw4Y2QtczlaMHF4MEE?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSlpNVWJ4NDM0SGtWSGtMbXM0NDg1X0Q3WDVYZlJZaEx3U1RrbWs1YjB1X3p1M1Q0UXVwVzJkckpKMDc4SXd5U2VSWlM2TE1FWEF0M2pnMWRmNmFqTlYtcTZ3d0pVc0pBa3V4S1BuNXFWeVBkNzR5QmlOMmprbmxVYVZfSktCVXlveVVhbXZGd1d0RndGdy0xdXBHQlNQaHIxSUw4Y2QtczlaMHF4MEE?oc=5)
 
 ---
 

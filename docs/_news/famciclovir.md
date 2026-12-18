@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Famciclovir?">
-<strong>Famciclovir</strong> currently has <strong>36 news articles</strong>, with 9 predicted indications.
+<strong>Famciclovir</strong> currently has <strong>37 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (37)
 
 ### [The key to understanding long COVID may be the viral spike protein](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sLVFKR1gyQ2lEeHhZS1BwVmRJdTc1Smk3Uk41ZXFlRUhRMDVoZWpGenFKT2pEeU93eHJhaldaUzRwR1I4S0RHN1pVdUtoYmpvTVFuZ3pIeFRWcXgy?oc=5)
 
@@ -110,6 +110,16 @@ Source: [European Biotechnology Magazine](https://news.google.com/rss/articles/C
 <span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
 
 Source: [Jersey Evening Post](https://news.google.com/rss/articles/CBMiugFBVV95cUxQY0kzVlJMOGVscXY0RW1KV1lyQXc4ZjZHa2kxQl92TXlsaWFEY2Y1OG9vWHhBM05yaUh2NGpkS0F5bGtJSGtHTjd2OXFYWm9JTkxzQUlHMHVJTjhqMUtxOVZYampheXVYRUs2YUk3b2tENUtUN2ppd3ZEajVvTFBZbEZWTHdHMHYyY3cxWnNRYTR0MnFVZEprTHlEZ09EWmlFM0I5V0NHcURKcTlTejJxVEl0NGVjRld6c1E?oc=5)
+
+---
+
+### [Chickenpox warning signs: When a common infection turns dangerous](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LTms5TkktaDA4ZE1BRTU0UmRWaDlXREFuakF3ZG5GQjhwTWkyYlFxc0VWdEJ2VGwyZEtHVmp6a05aNlVTM2pvaHlFVGVvM2xSLUtvY0ZPeEE1S0Nf?oc=5)
+
+2026-12-13 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [Jagonews24](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LTms5TkktaDA4ZE1BRTU0UmRWaDlXREFuakF3ZG5GQjhwTWkyYlFxc0VWdEJ2VGwyZEtHVmp6a05aNlVTM2pvaHlFVGVvM2xSLUtvY0ZPeEE1S0Nf?oc=5)
 
 ---
 

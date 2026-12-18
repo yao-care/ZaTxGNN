@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Iron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>13 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>16 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,14 +30,44 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <li>vitamin B12- and folate-independent constitutional megaloblastic anemia</li>
 <li>non-syndromic esophageal malformation</li>
 <li>biotin metabolic disease</li>
-<li>vitamin deficiency disorder</li>
+<li class="indication-matched">vitamin deficiency disorder<span class="indication-tag">📰 vitamin deficiency</span></li>
 <li>esophageal disease</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (16)
+
+### [Man, 69, taking fat jab dies with brain damage after vitamin deficiency - The Mirror](https://news.google.com/rss/articles/CBMidkFVX3lxTE5UU2pkbHFvNjd4Y3pHX0tSNDJleXdNMW5IQU1oR3ZOVk5CVUt3YVZpaXdpbEQ0QmlTSUIzVDVISnp1S2h6Ry1RZ2EwY2JSWTRzeXB3aExLRTF3TG16Q1FqOURVc1Z2S0hCQW9JUmhVN19XeHVNWnfSAXtBVV95cUxQY2s2eThlQWV5WjdQTHVjTmstTXZlUGFxam5tTkJ4WU1jdmdwekZmdDJJVkZveDUyTGpvZEd1TDdscU55cWFxZk1BSTNOVkttdG1HeVJvaGFhbG5ZWmU2SE9TUGpnOWlMeHZpeVZjVDJyX0d5aEI5VHZOdEE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">vitamin deficiency</span>
+
+<span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMidkFVX3lxTE5UU2pkbHFvNjd4Y3pHX0tSNDJleXdNMW5IQU1oR3ZOVk5CVUt3YVZpaXdpbEQ0QmlTSUIzVDVISnp1S2h6Ry1RZ2EwY2JSWTRzeXB3aExLRTF3TG16Q1FqOURVc1Z2S0hCQW9JUmhVN19XeHVNWnfSAXtBVV95cUxQY2s2eThlQWV5WjdQTHVjTmstTXZlUGFxam5tTkJ4WU1jdmdwekZmdDJJVkZveDUyTGpvZEd1TDdscU55cWFxZk1BSTNOVkttdG1HeVJvaGFhbG5ZWmU2SE9TUGpnOWlMeHZpeVZjVDJyX0d5aEI5VHZOdEE?oc=5)
+
+---
+
+### [Fat jab warning after man, 69, dies with BRAIN damage triggered by vitamin deficiency - The Sun](https://news.google.com/rss/articles/CBMiggFBVV95cUxOLThlbWU3R2hWczNxR1RCYmNkR0dKaElCRlVCdTU5S0RzOS1fYnBya3JyQzU3RjRnOERpVEEyVnJmOVRlMWhxaXgyU2hIYWlCaXhiakJFaGszLVZWTUJwY1JyQ1pLZEFvd19uRjVzLXNTTGFXUVg2aXFsNURuRG9LRTFR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">vitamin deficiency</span>
+
+<span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMiggFBVV95cUxOLThlbWU3R2hWczNxR1RCYmNkR0dKaElCRlVCdTU5S0RzOS1fYnBya3JyQzU3RjRnOERpVEEyVnJmOVRlMWhxaXgyU2hIYWlCaXhiakJFaGszLVZWTUJwY1JyQ1pLZEFvd19uRjVzLXNTTGFXUVg2aXFsNURuRG9LRTFR?oc=5)
+
+---
+
+### [The One Vitamin Deficiency That May Increase Your Risk of Uterine Fibroids - Verywell Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMnZLMFQweE9XdlJJLWZnYmNndHJtN2NWbGFxQTN5V1BMcC00S2RtektLcHNqM2V0TnloLVRYaDZBOE9PNkFPOUc0Wl9hcTM3SWJpdDgybG43VmloVXhobEJ3dUw0VW5GWHRzYnJRZWJxTmV2TFpGZkhBMjZsMnlaM29Tb1hra29BOEE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">vitamin deficiency</span>
+
+<span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
+
+Source: [Verywell Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMnZLMFQweE9XdlJJLWZnYmNndHJtN2NWbGFxQTN5V1BMcC00S2RtektLcHNqM2V0TnloLVRYaDZBOE9PNkFPOUc0Wl9hcTM3SWJpdDgybG43VmloVXhobEJ3dUw0VW5GWHRzYnJRZWJxTmV2TFpGZkhBMjZsMnlaM29Tb1hra29BOEE?oc=5)
+
+---
 
 ### [Study links CD44 and iron accumulation to desmoid tumor features](https://news.google.com/rss/articles/CBMikwFBVV95cUxPWjdIbFlTc2lHQjVFQ2FkaE5vNy1ncVdFT2RSd3VnOXNQTmQ2NzF4Q1pOQTFqQU5CblRTa1pTWm0tbFZ5RVBZTUVvUUt0YVA1eE1KdHN1VFIzUkpMUldVWG5UX1VTSDFpRGV1d05pRlBnWDg4azIwUDd3SUl4bTVRY21JX1lTTGwxTHRyY3BTdU5UeHM?oc=5)
 

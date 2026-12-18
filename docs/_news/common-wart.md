@@ -3,9 +3,9 @@ layout: default
 title: "wart (common wart) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about wart (common wart). 12 articles, 1 related drugs."
+description: "Health news about wart (common wart). 20 articles, 1 related drugs."
 permalink: /news/common-wart/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # wart (common wart) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="What news is there about wart (common wart)?">
-<strong>wart (common wart)</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
+<strong>wart (common wart)</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,71 @@ This page brings together the latest health news about “wart” and lists the 
 </ul>
 </div>
 
-## Related News (12)
+## Related News (20)
+
+### [Canada to trial over 70 wart-resistant potato breeding lines in 2027](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUHlDWTdPMWtEcVVabGd0QTFwTmtUeWRJV1hFLWlCVVl2SlFzUHA2VzdEYVhVclQtMERtbTVMQmR4bUoxUm12bUhUcjd3ZHVsVXluZkw3c29WYU1sUzE2b1h6V3MyNUlXR1JIRElLamtpVURySjRHR19lWkc4SUlNLXF2dWl6NVQ5VjduWjc2ZEhlMWw3MjZjNUtnRHd4WGVCS0JZSTdaaTcweTVjVl9raUx4SjFiUEVKdG44aGl5Q3JCSEtv?oc=5)
+
+2026-12-18
+
+Source: [FreshPlaza](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUHlDWTdPMWtEcVVabGd0QTFwTmtUeWRJV1hFLWlCVVl2SlFzUHA2VzdEYVhVclQtMERtbTVMQmR4bUoxUm12bUhUcjd3ZHVsVXluZkw3c29WYU1sUzE2b1h6V3MyNUlXR1JIRElLamtpVURySjRHR19lWkc4SUlNLXF2dWl6NVQ5VjduWjc2ZEhlMWw3MjZjNUtnRHd4WGVCS0JZSTdaaTcweTVjVl9raUx4SjFiUEVKdG44aGl5Q3JCSEtv?oc=5)
+
+---
+
+### [Dutch Authorities Ban Potato Cultivation on Five Plots for at Least 20 Years After Potato Wart Finds](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOejBzYkctbmxuVkt4QkxLOEhhR3haazNyZHZyTmRxSjhDbXJ5cGp5NG5Wdm55c3RUMUt6Mk5uVF82NV92TWc5Ri1COHNZbEhFMGNPeWx5bGtHZk9VNVU1TmJsMThhT2YtWk5DeGVXVlctOWZESFJZc1ZscjJsR21NUU91dThwWmdkOUdDa21MNk1RdVpwaFJXdFpickhVSzlmNFJOM2ZfZGdYYk5YREt1ck5TXzNpaFdkcDVpckdEQ3M?oc=5)
+
+2026-12-17
+
+Source: [PotatoPro](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOejBzYkctbmxuVkt4QkxLOEhhR3haazNyZHZyTmRxSjhDbXJ5cGp5NG5Wdm55c3RUMUt6Mk5uVF82NV92TWc5Ri1COHNZbEhFMGNPeWx5bGtHZk9VNVU1TmJsMThhT2YtWk5DeGVXVlctOWZESFJZc1ZscjJsR21NUU91dThwWmdkOUdDa21MNk1RdVpwaFJXdFpickhVSzlmNFJOM2ZfZGdYYk5YREt1ck5TXzNpaFdkcDVpckdEQ3M?oc=5)
+
+---
+
+### [More than 70 wart-resistant potato lines headed for Canadian grower trials in 2027 - Potato News Today](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcUtJSTVDWGhpbFRLR0NiSWE4OXJJT0ZSdHJhTFdKUmk5d3hscEpxTVB0b25BVmRSVDY2d2JJMi1qaHFncWFoamFwYkt4N0hVMFA2VzBvY0VoOUdVdjEyTkNSZjFzVTN3ZTc5UENsdFFMRFZ2LXdjLWRBU1lkNXc2MDBBV1JiVUNyYjJYeXRsN2d0OVhOOXctZGt4NU5LSmNaN0ZkUElrU2EzZHc4TkZiNHZyTTRFNHJDTkdtTS1LMGRZR00x?oc=5)
+
+2026-12-17
+
+Source: [Potato News Today](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcUtJSTVDWGhpbFRLR0NiSWE4OXJJT0ZSdHJhTFdKUmk5d3hscEpxTVB0b25BVmRSVDY2d2JJMi1qaHFncWFoamFwYkt4N0hVMFA2VzBvY0VoOUdVdjEyTkNSZjFzVTN3ZTc5UENsdFFMRFZ2LXdjLWRBU1lkNXc2MDBBV1JiVUNyYjJYeXRsN2d0OVhOOXctZGt4NU5LSmNaN0ZkUElrU2EzZHc4TkZiNHZyTTRFNHJDTkdtTS1LMGRZR00x?oc=5)
+
+---
+
+### [Keep a keen eye on ‘wart-like’ growths](https://news.google.com/rss/articles/CBMilAFBVV95cUxPTXdHVkdaMmtmZmRtSjBLcW9CTi1FVTl5MDI0a3hFMWgxaGlGNnNaQUlzYUl5dWR0cEtQSFp3dm1Xenk5SmJDd184WGpnRjk2UkVMWlVHajJCNDJPQUxveEN0NUlnbko1QUltd05FejFKOGN2QVpCN2lDbG1xaVk5YzVRTWZtRHRJbXdkYTVNWWFqM3By?oc=5)
+
+2026-12-17
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMilAFBVV95cUxPTXdHVkdaMmtmZmRtSjBLcW9CTi1FVTl5MDI0a3hFMWgxaGlGNnNaQUlzYUl5dWR0cEtQSFp3dm1Xenk5SmJDd184WGpnRjk2UkVMWlVHajJCNDJPQUxveEN0NUlnbko1QUltd05FejFKOGN2QVpCN2lDbG1xaVk5YzVRTWZtRHRJbXdkYTVNWWFqM3By?oc=5)
+
+---
+
+### ["Accept Him for His Warts or Lose Him!": Defending Dan Campbell's 4th-Down Aggression!](https://news.google.com/rss/articles/CBMiywFBVV95cUxNdWVHWFd5blJjbUdMZVNGWUxlMUhjdnkzbFdyWmFTUVM1aFpKSmFka3BDMV9SWDdDSVY4TmJ0YWFBS25IS1luMUFoWTcxbm91TXJ5ZEtIMUtpeEtiN2dTSC1tVW93NGpWY3ByT1dheWhSODNfRmRZenYtamZYR013cld1UmFjUHBuNDA1RTBib1pCTDJYUDVWNE05X3Bwdzh5cFpqVGRqZ1BiLUdfM1BrY0t4VmQyVlA0Um9xOWZfSXlzS2tueTVSWDlzdw?oc=5)
+
+2026-12-16
+
+Source: [Audacy](https://news.google.com/rss/articles/CBMiywFBVV95cUxNdWVHWFd5blJjbUdMZVNGWUxlMUhjdnkzbFdyWmFTUVM1aFpKSmFka3BDMV9SWDdDSVY4TmJ0YWFBS25IS1luMUFoWTcxbm91TXJ5ZEtIMUtpeEtiN2dTSC1tVW93NGpWY3ByT1dheWhSODNfRmRZenYtamZYR013cld1UmFjUHBuNDA1RTBib1pCTDJYUDVWNE05X3Bwdzh5cFpqVGRqZ1BiLUdfM1BrY0t4VmQyVlA0Um9xOWZfSXlzS2tueTVSWDlzdw?oc=5)
+
+---
+
+### [Potato industry developing new wart-resistant varieties to safeguard against disease - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQenVldm1TSHp3ZlV4VDBGTjJpcGdOQ2czUWRrLWVraHRNM2pPa2MzczBnYS1qVGoxeGItdjl2R0NzX3BWdDZSNTVLU21qXzY1ZlJUbmtEZWtsVHFTOUlobDhVVkp1MllnUjlqb2ZiZmVTd19kZG9YR1ByTEFSSU9JMzNWWVFBNDU4SThmcnl4LWlTb3hqNGNlamdRdURQcEtTbmNmdmY2cmVsOURuRkRkc0Q0RTl2a0J0MGlmN0VMVGNIY1U5R1FrM3RLdEN5MHBfM1dMdEJ3SmNSNVYzNTVud2xOLWRHTHE2cXBvdmtrMkk3UXM?oc=5)
+
+2026-12-16
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQenVldm1TSHp3ZlV4VDBGTjJpcGdOQ2czUWRrLWVraHRNM2pPa2MzczBnYS1qVGoxeGItdjl2R0NzX3BWdDZSNTVLU21qXzY1ZlJUbmtEZWtsVHFTOUlobDhVVkp1MllnUjlqb2ZiZmVTd19kZG9YR1ByTEFSSU9JMzNWWVFBNDU4SThmcnl4LWlTb3hqNGNlamdRdURQcEtTbmNmdmY2cmVsOURuRkRkc0Q0RTl2a0J0MGlmN0VMVGNIY1U5R1FrM3RLdEN5MHBfM1dMdEJ3SmNSNVYzNTVud2xOLWRHTHE2cXBvdmtrMkk3UXM?oc=5) · [CBC](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nWkVfUE92WGZiQ1h6MkNjWUVsZDRiaFVBN3FtMks0TDN0LUNDZ3FPUHV2cDNzYWtsM1d2UXJuU3lkUEczV2djd1FncTFuS2c3M0tZdlpueWRnZw?oc=5)
+
+---
+
+### [Dutch fields see growing ban in wake of wart disease - Hort News](https://news.google.com/rss/articles/CBMif0FVX3lxTFBoc2dEWUxvYWQtelRVcVlQeml1WFREaUo0d1h5SkhBWkJJUmJ3Rm11ZTRrdWJTQ1A1aDZiRkpZVFlUeUVtdW5sX3NrUFlRLU10Z1Nta1Y5cG54cFpYdjQxaUQxdV81X3Z6VU83STZrb3Jtc1kyNWhkaVBMTm1NNG8?oc=5)
+
+2026-12-16
+
+Source: [Hort News](https://news.google.com/rss/articles/CBMif0FVX3lxTFBoc2dEWUxvYWQtelRVcVlQeml1WFREaUo0d1h5SkhBWkJJUmJ3Rm11ZTRrdWJTQ1A1aDZiRkpZVFlUeUVtdW5sX3NrUFlRLU10Z1Nta1Y5cG54cFpYdjQxaUQxdV81X3Z6VU83STZrb3Jtc1kyNWhkaVBMTm1NNG8?oc=5)
+
+---
+
+### [Convert 100 WART to ETH — Warthog to Ethereum Converter](https://news.google.com/rss/articles/CBMiakFVX3lxTE5PblJVODFveUR6UURmVEszOWtGYnVIYkZ4ZkVMQkp1SDJlN1lrOENqSWhjTVJoYk5LNEFrYUoxdVZkOE9EdVpsTXNDbUQwWlZQeDdwT2hnQkpWN3NJQnBaek9EanRZMkZLV3c?oc=5)
+
+2026-12-16
+
+Source: [CoinCodex](https://news.google.com/rss/articles/CBMiakFVX3lxTE5PblJVODFveUR6UURmVEszOWtGYnVIYkZ4ZkVMQkp1SDJlN1lrOENqSWhjTVJoYk5LNEFrYUoxdVZkOE9EdVpsTXNDbUQwWlZQeDdwT2hnQkpWN3NJQnBaek9EanRZMkZLV3c?oc=5)
+
+---
 
 ### [Small Case Series Links Sinecatechins Regimens With Wart Clearance](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYjJKdGx3RnM1VzVDSk4yZ2Y0SnBpX1FHZjdiVWI1ckxGZS1tNzN4TWlZOUgyekZqMUdvZUJodm9hSGJuSkxyWDAyVlRPUllNM3REZHc4UWJ3c3pkdkw3NVk5eDM2Vi0xdmJFd201RV9EalFlV3lBYWd3WklxN0FQalRYNzU3ZnpQSnZOUkpoelpBeGNEWnc?oc=5)
 
