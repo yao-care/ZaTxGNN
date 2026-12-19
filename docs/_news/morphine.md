@@ -104,6 +104,16 @@ Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMimAFBVV95cUx
 
 ---
 
+### [Noel thought he had a migraine when he went to Ballarat hospital. He died from a brain haemorrhage while still waiting for a doctor - Herald Sun](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMjluYVVydmVXOFItMXgwTWVNQnhBXzBXZGQ0U01GV2l2Y0RvbVlvSXBKbHdXR3Q0X3BSeW55M2NNTGFGYmJNdjBjYjJxZmJsNWYtZGtoODRFT2FTemxURG9iSEJNeFZaVElmY3VtRzZGaFpFQ21zc1dFam5TNTFfbHI0RlVwNmM3azNkcHM1NmN5bEl3anpucC0yLVBfMlNoZXgzSDRjS1VoSW1mdk5BVlBWN3Q5Z2hINV9UUkNzVFE4ZzZiY25hWlFpZXJoZ21BU293OUQyTkVXWkdsZno5cWlUamtvV3dZZzExVFNiY3JaVWlpbGUxbzNPNWc1bnk1R2d4VGlaV1NxWWw1d0tn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">brain haemorrhage</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Herald Sun](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMjluYVVydmVXOFItMXgwTWVNQnhBXzBXZGQ0U01GV2l2Y0RvbVlvSXBKbHdXR3Q0X3BSeW55M2NNTGFGYmJNdjBjYjJxZmJsNWYtZGtoODRFT2FTemxURG9iSEJNeFZaVElmY3VtRzZGaFpFQ21zc1dFam5TNTFfbHI0RlVwNmM3azNkcHM1NmN5bEl3anpucC0yLVBfMlNoZXgzSDRjS1VoSW1mdk5BVlBWN3Q5Z2hINV9UUkNzVFE4ZzZiY25hWlFpZXJoZ21BU293OUQyTkVXWkdsZno5cWlUamtvV3dZZzExVFNiY3JaVWlpbGUxbzNPNWc1bnk1R2d4VGlaV1NxWWw1d0tn?oc=5)
+
+---
+
 ### [Raw roadkill for migraine relief? Inside the risks of ‘dark nutrition’](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHBTbWN5Zzg2VHpJdWU5N3AwQmlZVG1wRlUtV0tUQkJyeURlOGlzVFM2aVhoT0Q1RWI5SVNjZk10cEZRZktfUEpXSDFPeWhCMm9pcUdZTS1SX1FUREwydmdZYUxsMUtkOW8yc1dpOERURlNVdm1wbDgzbFVNVVBkbmlnZnFyM043X01nbTZYbEtJci1LOUZNMWk4T1dDVTdiMHFWQUthNXR2M3BPRDF3ZTVZMkU4d25Pakw5NjN3?oc=5)
 
 2026-12-18 <span class="news-indication-tag">migraine</span>
@@ -533,16 +543,6 @@ Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMikwFBVV95cUxORnJ
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [TradingView](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPX0NqeWZacEJFSGZCRXZ5ek1mcXVHS0Y4MFhuT3F0MFZwdGhqbjFNN2V0VzYzc01fMU1iVTVXQkhua1RKa3dsbzJicXFwdTVNMWt3OE5OR2JwVWJuRHlJa3N3WWNvSDZKMXFRRzcyUmFaS01nSXk0ckQ4QTl0YVVjS3V0RUx3Z0g5dUN2S1ZGRWhiTk5kd2JDaGZJVWdCZ3dVcGFPUF94R3piTkRkRGFickdxcHRxSGs4OVZOaW13Vnp5LUYxRlY5QlJhOWV5QXl2X2ZTclc1WW9lODF5QUpLdXZCb3JvVTFJM1NMak0zeE91clhwUjFKX3p3?oc=5)
-
----
-
-### [AbbVie delivers promising news for millions of migraine sufferers](https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjJLa0Q4TnNzLVIwZWl0cWlkTWVmN0VISGdJSjVEWHkwZl85RFY3eXpybVR1ZVBkUDZqakhnX2RJOTFrdHdDdTEyektkWEVydGYweHpZWkNqM3c1N3VrY1BJQzhUaFN5YjJXa2M5a2NmNlFaZEFuNUlCLWNQOXMzWVRDcUdONVgtVGt3N3Y5VXVlU0JlTWFVYXY3TXJvREVpTUJHZlA1RQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [GuruFocus](https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjJLa0Q4TnNzLVIwZWl0cWlkTWVmN0VISGdJSjVEWHkwZl85RFY3eXpybVR1ZVBkUDZqakhnX2RJOTFrdHdDdTEyektkWEVydGYweHpZWkNqM3c1N3VrY1BJQzhUaFN5YjJXa2M5a2NmNlFaZEFuNUlCLWNQOXMzWVRDcUdONVgtVGt3N3Y5VXVlU0JlTWFVYXY3TXJvREVpTUJHZlA1RQ?oc=5)
 
 ---
 

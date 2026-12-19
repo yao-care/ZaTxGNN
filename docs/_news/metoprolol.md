@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Metoprolol?">
-<strong>Metoprolol</strong> currently has <strong>46 news articles</strong>, with 6 predicted indications.
+<strong>Metoprolol</strong> currently has <strong>47 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Metoprolol with the latest h
 <p><a href="{{ '/drugs/metoprolol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (47)
 
 ### [A 25-year-old suffered a life-threatening heart attack from a torn artery—but doctors avoided a stent - Medical Daily](https://news.google.com/rss/articles/CBMihwFBVV95cUxPU2xkQlhLUnhFN3dsY0lVeHB2RlRRdVVZd2lJUUc0UGZya2N2RjcwWnVmZVUwak5UTmpwWkM1RXBGaFgwQ0RXOUIwc3hpQkEybmNEZHdKMkMwdmxZT1FVcUwwUTdNdllQUXc1b0RVaUJhSmZoRTdYNXFlMlpVVFVUU0ROQjhZOVk?oc=5)
 
@@ -47,6 +47,16 @@ This page combines the AI-predicted indications for Metoprolol with the latest h
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMihwFBVV95cUxPU2xkQlhLUnhFN3dsY0lVeHB2RlRRdVVZd2lJUUc0UGZya2N2RjcwWnVmZVUwak5UTmpwWkM1RXBGaFgwQ0RXOUIwc3hpQkEybmNEZHdKMkMwdmxZT1FVcUwwUTdNdllQUXc1b0RVaUJhSmZoRTdYNXFlMlpVVFVUU0ROQjhZOVk?oc=5)
+
+---
+
+### [Sotagliflozin May Lower Heart Attack and Stroke Risk by Curbing Blood Clots](https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVFvQlgxLTNDaUxsRWtnSzRIbHJXYXhqVUI3SGF0bGRiVDlXVE5TV1NHOU9rZDZMN1Nxajk2YTRGLThCWlBOVE5GdHFyanZ3UThkdTFldDNhZDlzMVZWWW5IaHFnUUJBVWJnaGRKdE5ZclZnNFNzZzVCeGM3R2VwSUMtY3hMdG1uaFpNZDA5LS1ZYzI4dXIxWVhNU0VZREdwMS1NMw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVFvQlgxLTNDaUxsRWtnSzRIbHJXYXhqVUI3SGF0bGRiVDlXVE5TV1NHOU9rZDZMN1Nxajk2YTRGLThCWlBOVE5GdHFyanZ3UThkdTFldDNhZDlzMVZWWW5IaHFnUUJBVWJnaGRKdE5ZclZnNFNzZzVCeGM3R2VwSUMtY3hMdG1uaFpNZDA5LS1ZYzI4dXIxWVhNU0VZREdwMS1NMw?oc=5)
 
 ---
 

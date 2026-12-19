@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Azithromycin. 10 predicted indications."
 permalink: /news/azithromycin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Azithromycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Azithromycin?">
-<strong>Azithromycin</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Azithromycin</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Azithromycin with the latest
 <p><a href="{{ '/drugs/azithromycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (15)
+
+### [When Do You Need a Z-Pak? What to Know About Azithromycin - Banner Health](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaS1vTFFvaG9NN0lFTVNFX2dvLXMyMkVGTzhDcGFlQjBtY0tHVGJXVUpQZDU2VzBKWW10U0ZCeWhIcjFZNTV3NFBlSy1IemZpSmdzelFKZXFFMTZsYWduU015SURDR2RJelI1aUtFVUUzY3Fhb0pFbUtfWWR0cUNqdlZjRFp6TnpWSGVJWA?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Azithromycin</span>
+
+<span class="news-basis">Link: “azithromycin” → the news mentions this drug</span>
+
+Source: [Banner Health](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaS1vTFFvaG9NN0lFTVNFX2dvLXMyMkVGTzhDcGFlQjBtY0tHVGJXVUpQZDU2VzBKWW10U0ZCeWhIcjFZNTV3NFBlSy1IemZpSmdzelFKZXFFMTZsYWduU015SURDR2RJelI1aUtFVUUzY3Fhb0pFbUtfWWR0cUNqdlZjRFp6TnpWSGVJWA?oc=5)
+
+---
 
 ### [What Health Experts Want You to Know About Pneumococcal Pneumonia - Fulton Neighbor](https://news.google.com/rss/articles/CBMiZkFVX3lxTE44ZThIZjhISVVmbEc2OUQxV2dWREJZbW12QXNQRi1XWGN1amRIaUhXS25HS2tDMDd3aEdtUDZwSHJNaVNRUUVHRWRmZUJ5TTRseVp5dHhHLU56UG9QUS1zY3dwcVZfQQ?oc=5)
 

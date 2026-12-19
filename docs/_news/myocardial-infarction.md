@@ -3,7 +3,7 @@ layout: default
 title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 16 articles, 2 related drugs."
+description: "Health news about heart attack (myocardial infarction). 17 articles, 2 related drugs."
 permalink: /news/myocardial-infarction/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>16 news articles</strong> and 2 related drugs.
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>17 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (16)
+## Related News (17)
 
 ### [A 25-year-old suffered a life-threatening heart attack from a torn artery—but doctors avoided a stent - Medical Daily](https://news.google.com/rss/articles/CBMihwFBVV95cUxPU2xkQlhLUnhFN3dsY0lVeHB2RlRRdVVZd2lJUUc0UGZya2N2RjcwWnVmZVUwak5UTmpwWkM1RXBGaFgwQ0RXOUIwc3hpQkEybmNEZHdKMkMwdmxZT1FVcUwwUTdNdllQUXc1b0RVaUJhSmZoRTdYNXFlMlpVVFVUU0ROQjhZOVk?oc=5)
 
 2026-12-18
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMihwFBVV95cUxPU2xkQlhLUnhFN3dsY0lVeHB2RlRRdVVZd2lJUUc0UGZya2N2RjcwWnVmZVUwak5UTmpwWkM1RXBGaFgwQ0RXOUIwc3hpQkEybmNEZHdKMkMwdmxZT1FVcUwwUTdNdllQUXc1b0RVaUJhSmZoRTdYNXFlMlpVVFVUU0ROQjhZOVk?oc=5)
+
+---
+
+### [Sotagliflozin May Lower Heart Attack and Stroke Risk by Curbing Blood Clots](https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVFvQlgxLTNDaUxsRWtnSzRIbHJXYXhqVUI3SGF0bGRiVDlXVE5TV1NHOU9rZDZMN1Nxajk2YTRGLThCWlBOVE5GdHFyanZ3UThkdTFldDNhZDlzMVZWWW5IaHFnUUJBVWJnaGRKdE5ZclZnNFNzZzVCeGM3R2VwSUMtY3hMdG1uaFpNZDA5LS1ZYzI4dXIxWVhNU0VZREdwMS1NMw?oc=5)
+
+2026-12-17
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVFvQlgxLTNDaUxsRWtnSzRIbHJXYXhqVUI3SGF0bGRiVDlXVE5TV1NHOU9rZDZMN1Nxajk2YTRGLThCWlBOVE5GdHFyanZ3UThkdTFldDNhZDlzMVZWWW5IaHFnUUJBVWJnaGRKdE5ZclZnNFNzZzVCeGM3R2VwSUMtY3hMdG1uaFpNZDA5LS1ZYzI4dXIxWVhNU0VZREdwMS1NMw?oc=5)
 
 ---
 

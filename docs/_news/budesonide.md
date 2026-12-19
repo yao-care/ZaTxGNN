@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Budesonide?">
-<strong>Budesonide</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Budesonide</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (18)
+
+### [Urgent recall of asthma medication as MHRA investigates 2 reported deaths - Gloucestershire Live](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM25iOXpEUzljT2FMMXB6MDAtSjJCUFhOZ3ZmczMtQWw3bzhIZXl2RzZwOHM1NG1yZVAtUE0xMGtLWFpUYzJ4UFR6U2NiMF9EMVJBeGIyWUhOUllhRFVRU0d2ZjZzSEZhdllHU01nZllQeUtxb0xMa1JhT0VmRXlJSzNkVEN2N2VZSlBZRmNsQm8yMHBaa3FBTlBYaEtPLXNE0gGgAUFVX3lxTE4zbmI5ekRTOWNPYUwxcHowMC1KMkJQWE5ndmZzMy1BbDdvOEhleXZHNnA4czU0bXJlUC1QTTEwa0tYWlRjMnhQVHpTY2IwX0QxUkF4YjJZSE5SWWFEVVFTR3ZmNnNIRmF2WUdTTWdmWVB5S3FvTExrUmFPRWZFeUlLM2RUQ3Y3ZVlKUFlGY2xCbzIwcFprcUFOUFhoS08tc0Q?oc=5)
+
+2026-12-18 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Gloucestershire Live](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM25iOXpEUzljT2FMMXB6MDAtSjJCUFhOZ3ZmczMtQWw3bzhIZXl2RzZwOHM1NG1yZVAtUE0xMGtLWFpUYzJ4UFR6U2NiMF9EMVJBeGIyWUhOUllhRFVRU0d2ZjZzSEZhdllHU01nZllQeUtxb0xMa1JhT0VmRXlJSzNkVEN2N2VZSlBZRmNsQm8yMHBaa3FBTlBYaEtPLXNE0gGgAUFVX3lxTE4zbmI5ekRTOWNPYUwxcHowMC1KMkJQWE5ndmZzMy1BbDdvOEhleXZHNnA4czU0bXJlUC1QTTEwa0tYWlRjMnhQVHpTY2IwX0QxUkF4YjJZSE5SWWFEVVFTR3ZmNnNIRmF2WUdTTWdmWVB5S3FvTExrUmFPRWZFeUlLM2RUQ3Y3ZVlKUFlGY2xCbzIwcFprcUFOUFhoS08tc0Q?oc=5)
+
+---
+
+### [71-year-old woman with bronchitis symptoms transported, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUXpZRGxHTHlvX0VSWnl3QUlhTHJvME1ObWdLTjg4XzRyaUpwTFU1YVZ5OXhnMjZyQlpxaXB4QXBZcXc2N1BsTHBrUDNlajloZDFUOUFMVW01cTAtaHFWcTlXZVRSSUVOckx6QldyQ0s5cmRLZU0xcHdWbW4zRUZfY2VkZlZBZDM1V0JzR2VQQUVpc2VCZVBERTIyTmNvRWI3WktfQUprdnNDbndDd3BZdlZFVG1rSDZsNXN0eUtKTUVQTk5aTzhWMFJKelpPdThT?oc=5)
+
+2026-12-18 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUXpZRGxHTHlvX0VSWnl3QUlhTHJvME1ObWdLTjg4XzRyaUpwTFU1YVZ5OXhnMjZyQlpxaXB4QXBZcXc2N1BsTHBrUDNlajloZDFUOUFMVW01cTAtaHFWcTlXZVRSSUVOckx6QldyQ0s5cmRLZU0xcHdWbW4zRUZfY2VkZlZBZDM1V0JzR2VQQUVpc2VCZVBERTIyTmNvRWI3WktfQUprdnNDbndDd3BZdlZFVG1rSDZsNXN0eUtKTUVQTk5aTzhWMFJKelpPdThT?oc=5)
+
+---
 
 ### [Why the Allergic Rhinitis Market Is Expected to Grow Significantly by 2036: Key Drivers, Trends, and Opportunities](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdk41ZjFVNVoxTXVSX0lNOGVaTG0yeGlDeTlQSnRJUlg5b1BDTklXVExadGZoRjZaeXo4RU1MSXZGWnM4cU5aTVdPY2NQSV9DN3VhRi1ZdXgzWkdCbTdGTGJpLXpvaVhOQ0VMa1IzbDA3b2Z4anEwXzlPRzA2QlRNZ29ma2lxRmliNjFKNWdxUmNydw?oc=5)
 

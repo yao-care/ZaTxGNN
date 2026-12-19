@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Valine?">
-<strong>Valine</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Valine</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ This page combines the AI-predicted indications for Valine with the latest healt
 <li class="indication-matched">neovascular glaucoma<span class="indication-tag">📰 neovascular glaucoma</span></li>
 <li>glaucomatous atrophy of optic disc</li>
 <li>resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta</li>
-<li>obsolete bundle branch block</li>
+<li class="indication-matched">obsolete bundle branch block<span class="indication-tag">📰 bundle branch block</span></li>
 <li>hyperthyroxinemia</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/valine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Neurocardiac Crosstalk in LGI1 Encephalitis: A Case of Ictal Tachycardia Induced Left Bundle Branch Block - Neurology® Journals](https://news.google.com/rss/articles/CBMid0FVX3lxTFBlRWs2dVcyZHoxdjBRRHB5cDRETFE5dFdzcVM0a1Q2SlQxUHgxbmFSY0xVQkREeG42UmFLcnRCTU5qMmFQUjdDcVhaTVVCa21IeDZhTTBrRU8xZEQ5Z3Rzd2d4VVM3MURYTEUwVG92amszU0RybWo0?oc=5)
+
+2026-12-19 <span class="news-indication-tag">bundle branch block</span>
+
+<span class="news-basis">Link: “bundle branch block” → predicted indication “obsolete bundle branch block” (L5)</span>
+
+Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMid0FVX3lxTFBlRWs2dVcyZHoxdjBRRHB5cDRETFE5dFdzcVM0a1Q2SlQxUHgxbmFSY0xVQkREeG42UmFLcnRCTU5qMmFQUjdDcVhaTVVCa21IeDZhTTBrRU8xZEQ5Z3Rzd2d4VVM3MURYTEUwVG92amszU0RybWo0?oc=5)
+
+---
 
 ### [CHMP recommends approval of Dr. Falk Pharma’s norucholic acid (Yorlivi®) in primary sclerosing cholangitis - The Manila Times](https://news.google.com/rss/articles/CBMihgJBVV95cUxNcFlkR0l1NV9RUVozaXJtV0RvREFpYk1tcDZYM1laQllmXzBIalFkd093bHpEWmxUREhLZ2VNTXhVR1R2Y2pSVkV0WWhHX3Q4TFlEZGNpVlh6VUVkby1feGRNTE52cDV0S1ZYVW9rbGRycHVvQU5pSXZoSFlWeGpsdDNSUU80YXpMMFloVENlZnNIa0ktMXBnSXVTZmZ0amZpWUZqejJSMU0zbnlmV2MzcUpHR1k5YXlpeF92S0VSX295a2VBMTVaXzI2Z1FsbnlNX3VsVnZ0UzFDREtJa1RPVFlScW15Z2kyVXJBZjJRa19aWjdxSWdvUDA2T1dzcFZDalM1X3dn0gGLAkFVX3lxTFBZR1hya01ENy16dThiM29Ud3NLdk1kQmMyeGN1dGhkR1RibzdTQXFVYjlycFVWeklqUkNRYjJVS3RkY2xfLTBZaXdxcndUcExoMTJabjJ2dDBBWXFfS1RjNGNvSHBQcFQzVi15blpoZ3ZBdnR5UXA4MUxtUkduWTFuX0V4MnZlTmNVYVM4UkI3RllLam1uenpMckktYThrdDRDRENmem8teGlmYV9vdTFJTXVWeC1ZaDJEQXhzcVoxeHBqanhvTDBHdDdmREt1VldrTjZtdExMTHRkaGVNSnQxbWNhbTZGTzdHNkZlbFhMSkpqR0JsaE5UaHc5eWhXb1ZkVmNfU1QtMEZnNA?oc=5)
 
