@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Candesartan with the latest 
 
 ## Related News (50)
 
+### [If You Suffer From Menstrual Migraine, a “New” Treatment May Help - Women's Health](https://news.google.com/rss/articles/CBMihgFBVV95cUxPR1I3MkIxd2haU04taExIX0hjU09VTW4ydUtJb3d2ZnBYekplWkJpdW5JSlhIUkFrTjFKSHhXaG9idGVuSW9ONlFvVUtyQjg5d1BablREMUg0Y3lvT3dQNVZlTEhZRjlpQUllZFpTU1Roa0hpYzBidkdsalQyVnZPY3VZVHFCZw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
+
+Source: [Women's Health](https://news.google.com/rss/articles/CBMihgFBVV95cUxPR1I3MkIxd2haU04taExIX0hjU09VTW4ydUtJb3d2ZnBYekplWkJpdW5JSlhIUkFrTjFKSHhXaG9idGVuSW9ONlFvVUtyQjg5d1BablREMUg0Y3lvT3dQNVZlTEhZRjlpQUllZFpTU1Roa0hpYzBidkdsalQyVnZPY3VZVHFCZw?oc=5)
+
+---
+
+### [Review Finds Limited Direct Evidence on Vestibular Migraine in Older Adults](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ01qM0kyTFZzQVZOaUM2Z2IzOGlKaDhhQ3ktOWhORm1fcnR6N3laUnFLMEVsZWNnQmhTMWI3YUxUelFncHJmOGlsem84MjlMQWJHdjZwSXRlTmtDdHgtNm5Tbm1teVBQQ1BiOXVKcVlJNk5KRFdjQVZfdkkxNmtTOGV6R2RYdFh3ZS1hWVRVNGNYVlhEdXJvbHZMTElMU3Jxa2c?oc=5)
+
+2026-12-19 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ01qM0kyTFZzQVZOaUM2Z2IzOGlKaDhhQ3ktOWhORm1fcnR6N3laUnFLMEVsZWNnQmhTMWI3YUxUelFncHJmOGlsem84MjlMQWJHdjZwSXRlTmtDdHgtNm5Tbm1teVBQQ1BiOXVKcVlJNk5KRFdjQVZfdkkxNmtTOGV6R2RYdFh3ZS1hWVRVNGNYVlhEdXJvbHZMTElMU3Jxa2c?oc=5)
+
+---
+
 ### [Review Maps Migraine Treatment Choices Across Mood Disorders](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTEzMXdDMHVTZjRwZW1LSzY4VUZRVklfNUZNSWtYVVo5SlNMRUdmTDFnSHVac1lfWUY5eXlmMDFiYXROUDk5MFRjT3FBUXh1eU9IUGtibXhKQXV2aWg1M3hiTnVZdlhBYTFKQTNzRi14M2plUFlBYldtZmtFemxLamVhM3Q4QVE4dFRvNnJB?oc=5)
 
 2026-12-18 <span class="news-indication-tag">migraine</span>
@@ -522,26 +542,6 @@ Source: [Northwest Signal](https://news.google.com/rss/articles/CBMimAFBVV95cUxN
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Yahoo Lifestyle Canada](https://news.google.com/rss/articles/CBMiswJBVV95cUxNaS1RYU1QV3REaEhuWkRyWndVNXRHMmU4cEZIZVRwLXdLYXhCNWs0akxNQ0kyMGxWdnFmUlJCUHhTUWhDQjNMVHhpMlowUWlqZ1kxU3NTczFwMXduYmRMUmNNRXRETHJmemNPbkEwejJlSmdVekJSdi16TlJrRzdvUjc4Xy00WGUxWnhtckw4dGVYblJMN3FBY3VvWDJtUzhxTVc3ZFZuRklaaVhDLUtBZXhDQ1RuUFQyc3hOV3UwNXVuWGxBUzlmVzU1Sk9vMXRLcVl3cEhWNG1ab3p2Ykk2WHZHaF9GbThRaDkyWG0wT3VZOUFjNnBoaWl3Rm9Qa24tbFc4QWxzVWRuN0tYVUR6Q1JFOXhWR2ZJR0ktd2xHYjdWQnhJb2M2QVlhaUt1X1VnNTg0?oc=5)
-
----
-
-### [New Canadian Real-World Evidence at EHC 2026 Finds Approximately Half of Patients Reported Normal Functioning Four Hours After Acute Migraine Treatment with Ubrogepant - PR Newswire Canada](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOYzlTMm81QjllMWtsMV82a1NoaHVTOVI0eUJCdUVKNzhzbEhVZXFLVVZKMEdHcFFUUWlyVS1UdmNLOUM2RGRqQmRxcWhWVVY5RHRuOE94ZnFKX1VtdXBqY3dfdVUxQkhqeHd2TXJyckI2U3VMNkJGOWhlRXlmQ0tRME1vS0NZTTAxQ21mZ2NvQnZNZG0tLVcwVmRwNW9remFLdWttbHhkdVJxM0NVcGx4TjdwVEREXzA1WlhrcTdvR1pNRmUwWTRMUVRzOWJIcGc0SlNHOVV0bTBNSGxfS2drajNCUWpYSEhCdTIwbWNYSVVuUVNyOE9DZVd1amNhXzYxVmZRR0tjMXZwby1XZGhJVkF4THNHbFVULWhNOVo5YWgtTVhJdTZJM0V5UEp4YWRveFVCeF9US2hFQ0dTdUtrSDNn?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [PR Newswire Canada](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOYzlTMm81QjllMWtsMV82a1NoaHVTOVI0eUJCdUVKNzhzbEhVZXFLVVZKMEdHcFFUUWlyVS1UdmNLOUM2RGRqQmRxcWhWVVY5RHRuOE94ZnFKX1VtdXBqY3dfdVUxQkhqeHd2TXJyckI2U3VMNkJGOWhlRXlmQ0tRME1vS0NZTTAxQ21mZ2NvQnZNZG0tLVcwVmRwNW9remFLdWttbHhkdVJxM0NVcGx4TjdwVEREXzA1WlhrcTdvR1pNRmUwWTRMUVRzOWJIcGc0SlNHOVV0bTBNSGxfS2drajNCUWpYSEhCdTIwbWNYSVVuUVNyOE9DZVd1amNhXzYxVmZRR0tjMXZwby1XZGhJVkF4THNHbFVULWhNOVo5YWgtTVhJdTZJM0V5UEp4YWRveFVCeF9US2hFQ0dTdUtrSDNn?oc=5)
-
----
-
-### [AbbVie (NYSE:ABBV) Puts Menstrual Migraine Relief In The Spotlight With New Data - Kalkine Media](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRFdidDJxQTZQdDJhV3VwS2VRQ092d1VtZ0RJb3ZtSDl2b3V2WTVYSFZFeEpEN0VCYVNRT2pmSDM3OGgwLXRvLTBNSW0yc3Z3VVc4Ty1JRENUVzUwTTd5cW1NN1RRc1g1amIzSlN4RGFfXzZoVVlrM1E3Y2VVZkZjNUU4ZDFqcTktdHVtaUlfa05MU0ppZ181M2tuVll5bmdPQnFmbDhEUm9kZk8tRjJBMzdxU1BzNUNMV1Z0LUtyRWc?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [Kalkine Media](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRFdidDJxQTZQdDJhV3VwS2VRQ092d1VtZ0RJb3ZtSDl2b3V2WTVYSFZFeEpEN0VCYVNRT2pmSDM3OGgwLXRvLTBNSW0yc3Z3VVc4Ty1JRENUVzUwTTd5cW1NN1RRc1g1amIzSlN4RGFfXzZoVVlrM1E3Y2VVZkZjNUU4ZDFqcTktdHVtaUlfa05MU0ppZ181M2tuVll5bmdPQnFmbDhEUm9kZk8tRjJBMzdxU1BzNUNMV1Z0LUtyRWc?oc=5)
 
 ---
 

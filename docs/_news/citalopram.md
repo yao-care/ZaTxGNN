@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Citalopram. 5 predicted indications."
 permalink: /news/citalopram/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Citalopram News
@@ -56,6 +56,16 @@ Source: [GreenevilleSun.com](https://news.google.com/rss/articles/CBMilAJBVV95cU
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [UC Davis Health](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUWFlYk1YS3dIUXZoQ2Y0Xy1qVDVqa2JITkdNbDQtSm16eHZMTldnNVprOXZ6aXJRb09NejNKWWhibVd3RnJnZTZsV01CR29VcDlicGkzLUZ4b29RaFRPZlRvQ29MOWpQQUNVOGVadU8wUWViVk1SOWUzcVdiZkdhNjI4eXphTGl0NURVd1dpZ1Q0bHR4NjRvY2JSQlBCQkxMZGxPbzB6S0UyOGR1WHNIdnFWaUxPZnRNMjdsdEd0MzRQbGktTFhMdXVRNUtoWXdIWGtRWnhtN3BQck1SMW1n?oc=5)
+
+---
+
+### [Depression, anxiety during holidays sometimes leads to suicide - Yahoo Health](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRy02Q3UzanREWHJmelpPMTBRWXlydmNjRnFlbmUydThxZW13b01QYW9aZmU1N0FMWTQxbjZySHZLUjhkUDhtYkxKaktvZlhVOFdSbk9hVWVuc2VydHJiOWh3VXM2YWtyVGN3Qml4eWZTekJXUC1IaUFldEdQOHRRcG80VjdoWS1JOUg0bVdaSTRiTnFmZUtFdVpKdEpFelptUS12cG9VenVfY3gtU1VuQ1NOcjRMVEUwb0EzS2ZJUGh0MEJHX3M0dw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRy02Q3UzanREWHJmelpPMTBRWXlydmNjRnFlbmUydThxZW13b01QYW9aZmU1N0FMWTQxbjZySHZLUjhkUDhtYkxKaktvZlhVOFdSbk9hVWVuc2VydHJiOWh3VXM2YWtyVGN3Qml4eWZTekJXUC1IaUFldEdQOHRRcG80VjdoWS1JOUg0bVdaSTRiTnFmZUtFdVpKdEpFelptUS12cG9VenVfY3gtU1VuQ1NOcjRMVEUwb0EzS2ZJUGh0MEJHX3M0dw?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ Source: [Anadolu Ajansı](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [eKathimerini.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSTZrMWdrakpTNWRuYURzem9relotV0IxLVBaQ2J1dHE1NWNNSS0tQ3FTOGJkdDZQODkxNWZ1cmE5WGItWERLcm1YRWhPdGd4S3lXd0pQM3RwclBqcG5tZ0dremdVMmdJTWpqWGNScjQycnA5OWNUUG5lZ3dmU0p6Q3BEMkp6cjQwQWRv?oc=5)
-
----
-
-### [Prince Harry uses it for anxiety, Miley Cyrus said it saved her life. What is EMDR? - Yahoo News Canada](https://news.google.com/rss/articles/CBMifEFVX3lxTE91dXJHbm4wdTcyYUdCd0psV1BabjgzUXBKMVFBN1I1eWNpWWR1NGJmSndIdS02M2RFQTh3SkVoYW1OdUJJQTh1WmtyVkdSR1pDY0paaml3ZDRuNzhDNkRNcGdxQjhQWFdvcWc5THR4TVJ1eVV1bG92b3U2N28?oc=5)
-
-2026-12-04 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Yahoo News Canada](https://news.google.com/rss/articles/CBMifEFVX3lxTE91dXJHbm4wdTcyYUdCd0psV1BabjgzUXBKMVFBN1I1eWNpWWR1NGJmSndIdS02M2RFQTh3SkVoYW1OdUJJQTh1WmtyVkdSR1pDY0paaml3ZDRuNzhDNkRNcGdxQjhQWFdvcWc5THR4TVJ1eVV1bG92b3U2N28?oc=5)
 
 ---
 

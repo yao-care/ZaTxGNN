@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flucloxacillin. 10 predicted indications."
 permalink: /news/flucloxacillin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Flucloxacillin News
@@ -43,6 +43,46 @@ This page combines the AI-predicted indications for Flucloxacillin with the late
 </div>
 
 ## Related News (50)
+
+### [Tanzanian Interviews Link Leprosy Distress to Gendered Roles and Support](https://news.google.com/rss/articles/CBMingFBVV95cUxQcDVwTV9GTVpLZ0hkc213UVhQbzJBVEF3TE1LeXEtczRKUHRxTU1hWGt0d1VPQkxZMTlYWGFzbDVKM0J0akdrT2pLLVAyRWczQWoxVEIza0tfczJpV1lnTEpqZy1lOUhianZBQ19LWjJ5YV9UYi1YUmJfaXpJOG1HNjNJT01tb1dzRjR6eExSLWVuc2RXRll2WnhsUFZkUQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQcDVwTV9GTVpLZ0hkc213UVhQbzJBVEF3TE1LeXEtczRKUHRxTU1hWGt0d1VPQkxZMTlYWGFzbDVKM0J0akdrT2pLLVAyRWczQWoxVEIza0tfczJpV1lnTEpqZy1lOUhianZBQ19LWjJ5YV9UYi1YUmJfaXpJOG1HNjNJT01tb1dzRjR6eExSLWVuc2RXRll2WnhsUFZkUQ?oc=5)
+
+---
+
+### [Nkanchina leprosy survivors face poverty, rejection - Graphic Online](https://news.google.com/rss/articles/CBMisAFBVV95cUxNUHJDOVBUV2xJWFlabVBTWHdxemktTjZ3LW5Da19vQi0tYWlkVWhEWWVYeGplcjAtcHFtRkZ1R2F6ZmFibHBZckFPZGpNeF9OYTNnOGtvR2V5QjZ3T29JU2s2QTZvM3EwdVBSeEc1TzU5X3I4d0sxYTEtcURQY3ZVbE9yemZ3UktUOUFfQXVTX2dDcDVsN0w4N0NyMXZHeHpVVnlQMzg2SGxnS2N2UHAzOQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Graphic Online](https://news.google.com/rss/articles/CBMisAFBVV95cUxNUHJDOVBUV2xJWFlabVBTWHdxemktTjZ3LW5Da19vQi0tYWlkVWhEWWVYeGplcjAtcHFtRkZ1R2F6ZmFibHBZckFPZGpNeF9OYTNnOGtvR2V5QjZ3T29JU2s2QTZvM3EwdVBSeEc1TzU5X3I4d0sxYTEtcURQY3ZVbE9yemZ3UktUOUFfQXVTX2dDcDVsN0w4N0NyMXZHeHpVVnlQMzg2SGxnS2N2UHAzOQ?oc=5)
+
+---
+
+### [Florida Leprosy Cases Surge: Brevard County Leads Amid Declining Vaccination Rates](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFE2X2NGUWxJN3lyNW1wemozM0dfLXEzS2NqbjF5cXZiejBSQl9PTmxLcmNjd3RGN2F4RlNQaUwzUWxZcmZqdERHT3pfajAyY3NBRGxNUURHZEdyUGE4Y3NxX2dLTWpSeUg5aDBROWZFcHlFdGZnYzhIMFE4TVQ5UkJERHFoUTNPcW5raUdjTlZWekxqczFqeXRST25qSGg0VWE1VEhJTnhHMi1jelhINDEzWC1ITzQtUWdYY3ZkeWpPaHM1dVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Medium](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFE2X2NGUWxJN3lyNW1wemozM0dfLXEzS2NqbjF5cXZiejBSQl9PTmxLcmNjd3RGN2F4RlNQaUwzUWxZcmZqdERHT3pfajAyY3NBRGxNUURHZEdyUGE4Y3NxX2dLTWpSeUg5aDBROWZFcHlFdGZnYzhIMFE4TVQ5UkJERHFoUTNPcW5raUdjTlZWekxqczFqeXRST25qSGg0VWE1VEhJTnhHMi1jelhINDEzWC1ITzQtUWdYY3ZkeWpPaHM1dVE?oc=5)
+
+---
+
+### [Kenya Unveils Policy Framework to Curb Rising TB, Leprosy Cases in Prisons - Health Business](https://news.google.com/rss/articles/CBMisAJBVV95cUxPYlkzbjVncGZjY2YxTkNoTWRSRG4taGtKRzJPM1dpWTFDYlhZNWJ1WmtWajFtYlB5TktkVjBZNTlIN0Y3S3BMQ0pkbG9OVEZxUnpjRjl3cWtmdnU2MVRYS2YweXloc3pnRjRJaW1Rek92cXRjZjEyOTB2N3BtdE8tZkU5eGVVOG1uWGt0QVpqa2V6ZGhIdE1KTE03ZVNLTUFBUTcwd1lTMlcyZGpIR21LTlhLeVphUENkM0NvZW9xMEF5T1Q4bnlSS3dfVlF4M0xVVlpXZm5EMHlzWWh3OUU4TzA3cjF0a0RLa290cG83aFFKdUpGc0FkVnpUQS1jTDhoTVpIdUY4b2xfN1dDS3lIV29QX2JPUGwwYjl3OHhhUEFITjVLU3lWeEMwbWtvZmRu?oc=5)
+
+2026-12-18 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Health Business](https://news.google.com/rss/articles/CBMisAJBVV95cUxPYlkzbjVncGZjY2YxTkNoTWRSRG4taGtKRzJPM1dpWTFDYlhZNWJ1WmtWajFtYlB5TktkVjBZNTlIN0Y3S3BMQ0pkbG9OVEZxUnpjRjl3cWtmdnU2MVRYS2YweXloc3pnRjRJaW1Rek92cXRjZjEyOTB2N3BtdE8tZkU5eGVVOG1uWGt0QVpqa2V6ZGhIdE1KTE03ZVNLTUFBUTcwd1lTMlcyZGpIR21LTlhLeVphUENkM0NvZW9xMEF5T1Q4bnlSS3dfVlF4M0xVVlpXZm5EMHlzWWh3OUU4TzA3cjF0a0RLa290cG83aFFKdUpGc0FkVnpUQS1jTDhoTVpIdUY4b2xfN1dDS3lIV29QX2JPUGwwYjl3OHhhUEFITjVLU3lWeEMwbWtvZmRu?oc=5)
+
+---
 
 ### [Ethiopian Scoping Review Finds Longer Patient Delays in Leprosy Diagnosis](https://news.google.com/rss/articles/CBMinwFBVV95cUxQWEZPZEt6SFczV1hFaHdldGVpOVdnak9pbnJ3R1liN0hPVm52OWpzZ1RkaDluNWlvRVNtdjhJdWU1Mi10Ml9rUkpwUjJXZ1hjMmhDN3hCeGZOQWtGdDFmd2o5eExJYmdZbG43aWI5UUR0ZFd4Wkxpem1FZU5Sb2t6VENrWUZGV3E5RDQzM0pLVGlGUlJjXzB5UTBUUk1ZdTg?oc=5)
 
@@ -501,46 +541,6 @@ Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMitgFBVV95cUx
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [Education International](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQS3otcklZYmQyMWF1QmNPV2NDdWcxTHJoN1RHQ2Jqai1SdXJfNWdndmFVNGVuS2VmZmpibEJFSXVPOUI0YS14aFNIQTI5ZThnbFdyb1JTNGx0X2NhWXJyV2lGT0owZnhfTHZuQTJCdGJaYm1IUjZ2Q3ZoT0J3TEZ1bHNYX0REUDZuYmktRWE5WG9HdzFpOUxlN0JDeVdWTEpYYnRrS2VRTTJvdWtrTV9PbTRDSVVDbmNDRVVMcGZFUTVUUHBCU25Fa1JFZE5yaTdOaVlBSk1MWUx3anBPMnNTeVQ1cmVSa00?oc=5)
-
----
-
-### [Researchers Map Rheumatoid Arthritis Origins for Prevention](https://news.google.com/rss/articles/CBMimAFBVV95cUxQa1pqWnkzdlBYaUo5V09CeW5WZnhRbk40S3J1T3FKc3A1anJSRFk2TURXNGI5VE1tb1pQOHpBbXhsaGMtRG1EdTVIZ1o2b2Noazd3cFF3REZpelNFWTkyNENLdHdMWjREN09pZHF4V1dtZExtTHpYRzI3c1pWcHlNbjlTUF9KV19aUHUzY1JBbUJZYm9NaW1Ldg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMimAFBVV95cUxQa1pqWnkzdlBYaUo5V09CeW5WZnhRbk40S3J1T3FKc3A1anJSRFk2TURXNGI5VE1tb1pQOHpBbXhsaGMtRG1EdTVIZ1o2b2Noazd3cFF3REZpelNFWTkyNENLdHdMWjREN09pZHF4V1dtZExtTHpYRzI3c1pWcHlNbjlTUF9KV19aUHUzY1JBbUJZYm9NaW1Ldg?oc=5)
-
----
-
-### [Scientists Are Uncovering the Hidden Origins of Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTGZnc0RlSzNGMlNvNUVKd0ZXR19LREZkekpqNkJXRXZFWXRfbU50RXNHSUI2bXNOM1lIZVU1ZGpHTExaWU0yY1VwbVRoT0QwSGlYWHA1ZjNRY1FFb21kSnpLZUxoZ21wRUY3OHdEY3RyaFZtR2ZMdkRaMVZ0MGVVNXJvNndCa1VNR1c0WHpGaW83cVVPSjhDUTRR?oc=5)
-
-2026-12-02 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [SciTechDaily](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTGZnc0RlSzNGMlNvNUVKd0ZXR19LREZkekpqNkJXRXZFWXRfbU50RXNHSUI2bXNOM1lIZVU1ZGpHTExaWU0yY1VwbVRoT0QwSGlYWHA1ZjNRY1FFb21kSnpLZUxoZ21wRUY3OHdEY3RyaFZtR2ZMdkRaMVZ0MGVVNXJvNndCa1VNR1c0WHpGaW83cVVPSjhDUTRR?oc=5)
-
----
-
-### [Rheumatoid Arthritis Market Reaches USD 31,000 Million in 2025](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeDQxdzZ3UlVTRm41Q1pEYmZCNUZLOThHQzdJUkN1cHAwZ3ZHSEZRNTBCcTlNSmhYNXRNRm03TzRKVUZKVmJUay1RNFlmNDNGYTRDcVRWX1JkUzhURnkzbXBBemNIWFVuTXRSMGtTRFFKTjNUTE1JUlVob1VjM3E0TTROeTd4ZTZzaTMwcTZGOUtIcXdWblBhaFpGTWk2eFE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeDQxdzZ3UlVTRm41Q1pEYmZCNUZLOThHQzdJUkN1cHAwZ3ZHSEZRNTBCcTlNSmhYNXRNRm03TzRKVUZKVmJUay1RNFlmNDNGYTRDcVRWX1JkUzhURnkzbXBBemNIWFVuTXRSMGtTRFFKTjNUTE1JUlVob1VjM3E0TTROeTd4ZTZzaTMwcTZGOUtIcXdWblBhaFpGTWk2eFE?oc=5)
-
----
-
-### [A Recent Study Links "Keto-Friendly" Sweeteners to Blood Clots. Doctors Explain Which to Avoid - Men's Journal](https://news.google.com/rss/articles/CBMiekFVX3lxTE5kdlpSVkJiVWo2bVV4VGVmT1B5WlBFWUxSOU9MdnJ6S3BUcW5zRU8tanBJY0piT1ZhMTgtSmxxczJaTjVHWjZnaXpsTHR5VFVKWW5DRXdTUm05eThQdWJMOF96bHU2blp0ekgwdGllRlpjVFBOQ0QyQmFB?oc=5)
-
-2026-12-01 <span class="news-indication-tag">blood clots</span>
-
-<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
-
-Source: [Men's Journal](https://news.google.com/rss/articles/CBMiekFVX3lxTE5kdlpSVkJiVWo2bVV4VGVmT1B5WlBFWUxSOU9MdnJ6S3BUcW5zRU8tanBJY0piT1ZhMTgtSmxxczJaTjVHWjZnaXpsTHR5VFVKWW5DRXdTUm05eThQdWJMOF96bHU2blp0ekgwdGllRlpjVFBOQ0QyQmFB?oc=5)
 
 ---
 

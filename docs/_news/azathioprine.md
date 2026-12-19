@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Azathioprine. 7 predicted indications."
 permalink: /news/azathioprine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Azathioprine News
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Azathioprine with the latest
 <li>brachydactyly-syndactyly syndrome</li>
 <li>WHIM syndrome</li>
 <li>granulomatous disease, chronic, autosomal recessive, 5</li>
-<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 osteoarthritis</span></li>
+<li class="indication-matched">osteoarthritis<span class="indication-tag">📰 arthritis</span></li>
 <li>granulomatous disease with defect in neutrophil chemotaxis</li>
 <li>acromesomelic dysplasia, Hunter-Thompson type</li>
 </ul></li>
@@ -40,6 +40,26 @@ This page combines the AI-predicted indications for Azathioprine with the latest
 </div>
 
 ## Related News (50)
+
+### [Dr Reddy's proposed arthritis drug fails to secure USFDA approval - CNBC TV18](https://news.google.com/rss/articles/CBMi3wFBVV95cUxORUQySlJyMzlZU2wya0tQeGdQdHNyYktmUGZEVGZ4TmhJbWNZWHNfU2l6X3RmaW1UdU1OOWFXbzBkektjcDlZQkc5T3NoMERJdnJfeXdUMTRNMzRyVHlpcUE2aC1XaVliNUdFOWhqdHhLVmNUX01PeWs0MlYtYmdBaU5RdVgyWlk3aWJPMmlSWktud2JwRzZoaFNfR3EwV2paNWMxWFIzZ2tNaURGaEJReGNpUXhwWmhva1NFMzg4elJCcGpVSVlJOTVwOWZPQlRISXlBWkxYSWRNQm11dHRV0gHkAUFVX3lxTE1maXNuTTZiNWdLNWlZZ3ItcjBRSTVkSUpYcC1aUU1xYlk1X3JFS2g3REZmaExQMXp0RE1vdXV1SW52TXlRSk5GdHItYzVZXzFPVDRUSDgwM0hTWWk2RGVtTUNJUlFSTXI5TG03V1lvNTVOUElPVHpDYkNMTjVFclIxWU1McjNLT3FRWDctd2V4NlZNVXFQMkMzdS1wb1R6WVlxSHFNTkRHdHpkZ25xbUNiOUZ0R1ZiM2ZCbmNRd2liZm9vZVNsSlVEVTk3VFZKX2JrNGNmRm9aQlZhLWdINmI1Q3MxQg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [CNBC TV18](https://news.google.com/rss/articles/CBMi3wFBVV95cUxORUQySlJyMzlZU2wya0tQeGdQdHNyYktmUGZEVGZ4TmhJbWNZWHNfU2l6X3RmaW1UdU1OOWFXbzBkektjcDlZQkc5T3NoMERJdnJfeXdUMTRNMzRyVHlpcUE2aC1XaVliNUdFOWhqdHhLVmNUX01PeWs0MlYtYmdBaU5RdVgyWlk3aWJPMmlSWktud2JwRzZoaFNfR3EwV2paNWMxWFIzZ2tNaURGaEJReGNpUXhwWmhva1NFMzg4elJCcGpVSVlJOTVwOWZPQlRISXlBWkxYSWRNQm11dHRV0gHkAUFVX3lxTE1maXNuTTZiNWdLNWlZZ3ItcjBRSTVkSUpYcC1aUU1xYlk1X3JFS2g3REZmaExQMXp0RE1vdXV1SW52TXlRSk5GdHItYzVZXzFPVDRUSDgwM0hTWWk2RGVtTUNJUlFSTXI5TG03V1lvNTVOUElPVHpDYkNMTjVFclIxWU1McjNLT3FRWDctd2V4NlZNVXFQMkMzdS1wb1R6WVlxSHFNTkRHdHpkZ25xbUNiOUZ0R1ZiM2ZCbmNRd2liZm9vZVNsSlVEVTk3VFZKX2JrNGNmRm9aQlZhLWdINmI1Q3MxQg?oc=5)
+
+---
+
+### [AbbVie secures EU approval for RINVOQ in juvenile arthritis patients](https://news.google.com/rss/articles/CBMiugFBVV95cUxQWVJ2QmhYR2Z0bXBpYkxMTWpTdzJKTDBZNTVIRFlEMzBCQUE4ZFBTcHJnZ19BOGtpbXpWY1duLWVNTkJmZzZWYVRKYklCX1BncF95QmNiWDJYTmx0bTlPWmhJdmZ5TEJjVlU3RE1IS19XQ1ZGdlhoY2F6MW9MSHFSZmdlcTE0SVQ1bDRxemxYZ1VaLXpiMEtaMUVJRDdvX1pVZTA5SWx1elJxOUpBY1BDNzNFNXVfV1RaZnc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">juvenile arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMiugFBVV95cUxQWVJ2QmhYR2Z0bXBpYkxMTWpTdzJKTDBZNTVIRFlEMzBCQUE4ZFBTcHJnZ19BOGtpbXpWY1duLWVNTkJmZzZWYVRKYklCX1BncF95QmNiWDJYTmx0bTlPWmhJdmZ5TEJjVlU3RE1IS19XQ1ZGdlhoY2F6MW9MSHFSZmdlcTE0SVQ1bDRxemxYZ1VaLXpiMEtaMUVJRDdvX1pVZTA5SWx1elJxOUpBY1BDNzNFNXVfV1RaZnc?oc=5)
+
+---
 
 ### [Miracell’s SMART M-CELL System Demonstrates Clinical Efficacy in Treating End-Stage Knee Osteoarthritis - Detroit Free Press](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQTB3WkJ1UWdLOXNkQUYwM25SaXFlMkgycXUwWDJvekxrM2xJUmV2YWtlZ0FhcEl2cGVTX2tuS2dhc0xfQWUyVDlBeXpMVnlXX0V0NnpROWhPTFNWTHFtMTNQaHlDeXotWTNscjVjcDh6UDcwR2FDNWk1VHQwam5QMVF0OTJkbnVJRnE2b0JwRlZVR0RpaDZGcUlpQXVFNkM0TDZPMVpLaXZKcXl1akpCeWNEWFhRdlU1SEEwNXBFVnlDZjJ2enlWZjUyZHBya1RNWVVSeENTMWh3bkx0Zkk0dTRjaGs4aXM?oc=5)
 
@@ -518,26 +538,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiggJBVV95cUxQVC14NGpVWE
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMimwJBVV95cUxNSkhRXzVndzY0cW1Fem5QTlVNTHVLanQxTXRVUDF6YlUtX1M3S2JqeW9NUkpxVTM2b3lTYjJ5ZFdfOEJKMkZlLVJ4R2JMZHNib2tEZU5OVnJ1Q3NpSk9uTFRfVk93ZFFJR3A5UkcxRG5GOXpWSmZ6RWsza2hlVFpIMS1vd2Vwb0FyekJMbjg3eHdRY0ZlYUFsbTh2NGFRaWhtX3BUMnZ6akxSWWctTUdHREtsZFhsdzdldVNVQVZfMW1DSF9WRGJwWS13X1Rkd2hZcjI3MWpYQUFUMWZCb3RJNFpHTF9QV3dUREV3UEs3MXUxZTBTUHhlYVFCTy0xeURnM1dHM2hXTF9HQ2I0XzFPMEJoVC1WVFpIX1hr?oc=5)
-
----
-
-### [Arthritis Foundation hosts Jingle Bell Run for research and support](https://news.google.com/rss/articles/CBMiowFBVV95cUxOLXluZS0zTTRPQjNhZGpmc3QyUFF6Z19FWC1nNm5sTjlzdkhCOUVhdWZmd0liUC01SFI3T0xxUlJ3SUJpRXFIemdqZW9YbnRweUY2ZkVhNmdWZjBkTThqT3UtQlJ0ZUQ3MjhPdVdOSnVfdnplX21uUTc1eWdZQmZMUXlhRV9NT1M1MEd4emZndXNGQU84REgwdHBHeXRqUlh5bE5r?oc=5)
-
-2026-12-05 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [WRGB](https://news.google.com/rss/articles/CBMiowFBVV95cUxOLXluZS0zTTRPQjNhZGpmc3QyUFF6Z19FWC1nNm5sTjlzdkhCOUVhdWZmd0liUC01SFI3T0xxUlJ3SUJpRXFIemdqZW9YbnRweUY2ZkVhNmdWZjBkTThqT3UtQlJ0ZUQ3MjhPdVdOSnVfdnplX21uUTc1eWdZQmZMUXlhRV9NT1M1MEd4emZndXNGQU84REgwdHBHeXRqUlh5bE5r?oc=5)
-
----
-
-### [Conditional TERT Expression Reduces Cartilage Degradation in a Mouse Osteoarthritis Model](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVJySllIejZzQTRlR2MzYVlCZy1pb2owNjZPQ093NTI4eHR6ZnIwX3lrM0VUemR3a3g3RXJQRklHU2swYTVxN2xHRVZxa3BJdDFtVW94bDVkMGVGb0VSeXJ3SG5SMkJrbW9mTkdEMHo5VTVOLXJkUUhyQkFaR2h2akw0Ukw2S3dqck12WW95OW50QlZCUWh4NDdURGk1T3ZXbEJneXgwTUllMHRxVkcwM0c5Z3I?oc=5)
-
-2026-12-05 <span class="news-indication-tag">osteoarthritis</span>
-
-<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVJySllIejZzQTRlR2MzYVlCZy1pb2owNjZPQ093NTI4eHR6ZnIwX3lrM0VUemR3a3g3RXJQRklHU2swYTVxN2xHRVZxa3BJdDFtVW94bDVkMGVGb0VSeXJ3SG5SMkJrbW9mTkdEMHo5VTVOLXJkUUhyQkFaR2h2akw0Ukw2S3dqck12WW95OW50QlZCUWh4NDdURGk1T3ZXbEJneXgwTUllMHRxVkcwM0c5Z3I?oc=5)
 
 ---
 

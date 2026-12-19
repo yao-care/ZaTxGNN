@@ -35,7 +35,7 @@
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "long COVID (sequela of covid-19) News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/vulvovaginal-candidiasis/",
@@ -193,12 +193,12 @@
     {
       "url": "/news/apixaban/",
       "title": "Apixaban News",
-      "count": 41
+      "count": 43
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 41
+      "count": 43
     }
   ],
   "/drugs/aripiprazole/": [
@@ -290,12 +290,12 @@
     {
       "url": "/news/atropine/",
       "title": "Atropine News",
-      "count": 42
+      "count": 44
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 41
+      "count": 43
     }
   ],
   "/drugs/azathioprine/": [
@@ -545,7 +545,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 41
+      "count": 43
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -690,7 +690,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 41
+      "count": 43
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -707,12 +707,12 @@
     {
       "url": "/news/chloroquine/",
       "title": "Chloroquine News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/juvenile-idiopathic-arthritis/",
       "title": "juvenile arthritis (juvenile idiopathic arthritis) News",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/chlorthalidone/": [
@@ -737,6 +737,13 @@
       "url": "/news/renal-tubular-acidosis/",
       "title": "renal tubular acidosis News",
       "count": 1
+    }
+  ],
+  "/drugs/chromium/": [
+    {
+      "url": "/news/chromium/",
+      "title": "Chromium News",
+      "count": 2
     }
   ],
   "/drugs/cilazapril/": [
@@ -828,13 +835,13 @@
       "count": 50
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "url": "/news/anxiety-disorder/",
+      "title": "anxiety (anxiety disorder) News",
       "count": 50
     },
     {
-      "url": "/news/anxiety-disorder/",
-      "title": "anxiety (anxiety disorder) News",
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
       "count": 50
     },
     {
@@ -879,7 +886,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 41
+      "count": 43
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1061,12 +1068,12 @@
     {
       "url": "/news/dexmedetomidine/",
       "title": "Dexmedetomidine News",
-      "count": 44
+      "count": 46
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 41
+      "count": 43
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
@@ -1124,12 +1131,12 @@
     {
       "url": "/news/diclofenac/",
       "title": "Diclofenac News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/juvenile-idiopathic-arthritis/",
       "title": "juvenile arthritis (juvenile idiopathic arthritis) News",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/dienogest/": [
@@ -1321,7 +1328,7 @@
     {
       "url": "/news/depression/",
       "title": "depression News",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/agoraphobia/",
@@ -1462,7 +1469,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 41
+      "count": 43
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1479,7 +1486,7 @@
     {
       "url": "/news/famciclovir/",
       "title": "Famciclovir News",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/chickenpox/",
@@ -1489,7 +1496,7 @@
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "long COVID (sequela of covid-19) News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/malignant-pleural-mesothelioma/",
@@ -1559,7 +1566,7 @@
     {
       "url": "/news/leprosy/",
       "title": "leprosy News",
-      "count": 29
+      "count": 33
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2125,7 +2132,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 41
+      "count": 43
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -2702,12 +2709,12 @@
     {
       "url": "/news/roxithromycin/",
       "title": "Roxithromycin News",
-      "count": 40
+      "count": 44
     },
     {
       "url": "/news/leprosy/",
       "title": "leprosy News",
-      "count": 29
+      "count": 33
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2763,12 +2770,12 @@
     {
       "url": "/news/salicylamide/",
       "title": "Salicylamide News",
-      "count": 32
+      "count": 36
     },
     {
       "url": "/news/lung-disease/",
       "title": "lung disease News",
-      "count": 19
+      "count": 23
     },
     {
       "url": "/news/pharyngitis/",
@@ -3012,12 +3019,12 @@
     {
       "url": "/news/tramadol/",
       "title": "Tramadol News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/juvenile-idiopathic-arthritis/",
       "title": "juvenile arthritis (juvenile idiopathic arthritis) News",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/trandolapril/": [
@@ -3105,7 +3112,7 @@
     {
       "url": "/news/juvenile-idiopathic-arthritis/",
       "title": "juvenile arthritis (juvenile idiopathic arthritis) News",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/triamterene/": [

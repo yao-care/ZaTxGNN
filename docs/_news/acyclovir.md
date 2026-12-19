@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Acyclovir News
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
 
 Source: [FreshPlaza](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUHlDWTdPMWtEcVVabGd0QTFwTmtUeWRJV1hFLWlCVVl2SlFzUHA2VzdEYVhVclQtMERtbTVMQmR4bUoxUm12bUhUcjd3ZHVsVXluZkw3c29WYU1sUzE2b1h6V3MyNUlXR1JIRElLamtpVURySjRHR19lWkc4SUlNLXF2dWl6NVQ5VjduWjc2ZEhlMWw3MjZjNUtnRHd4WGVCS0JZSTdaaTcweTVjVl9raUx4SjFiUEVKdG44aGl5Q3JCSEtv?oc=5)
+
+---
+
+### [Tiny blood vessels may hold a clue to why long COVID lingers](https://news.google.com/rss/articles/CBMilgFBVV95cUxPanJPZmExWTlFOW5TbnMyOFAyV1VXOHo5NWQ1YUlHRmZxWlNHY0ZPVGxKZVc2cHhiRVdOdzhrSzRJd3o0WldwRko1cXF0LV84NExweURPdU1tWVI1TTFTbGFtTVRET0lkRFNfODVhUndjVFZUQ2dvU0xXLUdqZFEzbVV0akx2V3p3ZmJlT2JjaDZvWE5jUmc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Earth.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxPanJPZmExWTlFOW5TbnMyOFAyV1VXOHo5NWQ1YUlHRmZxWlNHY0ZPVGxKZVc2cHhiRVdOdzhrSzRJd3o0WldwRko1cXF0LV84NExweURPdU1tWVI1TTFTbGFtTVRET0lkRFNfODVhUndjVFZUQ2dvU0xXLUdqZFEzbVV0akx2V3p3ZmJlT2JjaDZvWE5jUmc?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Medical Daily](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZkt
 <span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOUNiOUNRQXFYY242cGNOWUJ1M2hWUjJwb24wREJiVkl2TFQwYmZ5UUFwMDNLNEpNLURUZmg5c2NJVi1WUXA0My02NjhnOGh4OWRBc0o4V2FHdDBxdWppUENkeHZYX3FZb21JaGxvWHlmSzEyZXN2d0ZzN0xnbnp2OFB3ckd5dVVSMEp3c05n?oc=5)
-
----
-
-### [VERIFY: What the difference between chickenpox and shingles?](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWUtkcUR2ZFp6RWttUkZjUUVWYkFyYTJTcWtITVNzYnVJSGRSYVJYa0NSX05YbDhQTmd1TVNQTFZkTV81ekM3UUpqekVWeFpFQTdOczg1VVhULXhtUFRrSFF0S1M0cHRwbFppN21UWEtjN2dITjgzV2o4YnhBTHlwSENkWWtOay1GSHFUc3g4Y0Z6UlNaRUE5U0VoYXhjbkN2Wnh6eXYxUkpsRUx4aTNkcFhDdk9ub0JsQlBYU1hjVHl0SU9zTEhDNDZBNnNlQktGVUxxWHBtQ2VKTnlOZFh4Tg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">chickenpox</span>
-
-<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
-
-Source: [rocketcitynow.com](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWUtkcUR2ZFp6RWttUkZjUUVWYkFyYTJTcWtITVNzYnVJSGRSYVJYa0NSX05YbDhQTmd1TVNQTFZkTV81ekM3UUpqekVWeFpFQTdOczg1VVhULXhtUFRrSFF0S1M0cHRwbFppN21UWEtjN2dITjgzV2o4YnhBTHlwSENkWWtOay1GSHFUc3g4Y0Z6UlNaRUE5U0VoYXhjbkN2Wnh6eXYxUkpsRUx4aTNkcFhDdk9ub0JsQlBYU1hjVHl0SU9zTEhDNDZBNnNlQktGVUxxWHBtQ2VKTnlOZFh4Tg?oc=5)
 
 ---
 

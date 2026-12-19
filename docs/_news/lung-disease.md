@@ -3,9 +3,9 @@ layout: default
 title: "lung disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lung disease. 19 articles, 1 related drugs."
+description: "Health news about lung disease. 23 articles, 1 related drugs."
 permalink: /news/lung-disease/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # lung disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about lung disease?">
-<strong>lung disease</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
+<strong>lung disease</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,45 @@ This page brings together the latest health news about “lung disease” and li
 </ul>
 </div>
 
-## Related News (19)
+## Related News (23)
+
+### [California bans popular countertop material after spike in deadly lung disease](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQlZndjlnT1FCRDY1TmtLWVduaW5PUXhvZmZLRHAzU0VibTZmNFRieWI2SEp5ZXN5VkwzMHJKeEFOT1lFVEszbllmbVBmSmM1UGQxVVZ6eXBrVV83SEpQVGpUWjJrVmZuWUdZMW5lMFBTYjFNdlZKZkJnT2s5blJLUXRjcjVPMW5WQzQwYnpLVF9zalUzUFBseXVjV3NZLWZMME01U201MnA?oc=5)
+
+2026-12-19
+
+Source: [FlipItMoney](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQlZndjlnT1FCRDY1TmtLWVduaW5PUXhvZmZLRHAzU0VibTZmNFRieWI2SEp5ZXN5VkwzMHJKeEFOT1lFVEszbllmbVBmSmM1UGQxVVZ6eXBrVV83SEpQVGpUWjJrVmZuWUdZMW5lMFBTYjFNdlZKZkJnT2s5blJLUXRjcjVPMW5WQzQwYnpLVF9zalUzUFBseXVjV3NZLWZMME01U201MnA?oc=5)
+
+---
+
+### ['Toxic kitchens' banned in California over lung disease fears - Sky News](https://news.google.com/rss/articles/CBMimwFBVV95cUxQNnR4NXgwcmFtMU1aSXd4MmJEM2pwUjIyVFV2dkptdlRfX01jNjRoWkpmTFA1TENoMFNZVFJVdm9ON0d4RXNLYU12RzZwd0hIZ1pwTnRuRDVwR21Cb1BTNGFrSVExelVrb0hkRFVBdG5XZnpYZkllSjl6S1dRNnpPcF9YQ2Q0bnVteTdwNEVFdV9iVUdFZ3hWWEoyRQ?oc=5)
+
+2026-12-19
+
+Source: [Sky News](https://news.google.com/rss/articles/CBMimwFBVV95cUxQNnR4NXgwcmFtMU1aSXd4MmJEM2pwUjIyVFV2dkptdlRfX01jNjRoWkpmTFA1TENoMFNZVFJVdm9ON0d4RXNLYU12RzZwd0hIZ1pwTnRuRDVwR21Cb1BTNGFrSVExelVrb0hkRFVBdG5XZnpYZkllSjl6S1dRNnpPcF9YQ2Q0bnVteTdwNEVFdV9iVUdFZ3hWWEoyRQ?oc=5)
+
+---
 
 ### [California passes historic ban on some artificial stone products amid lung disease crisis - The Guardian](https://news.google.com/rss/articles/CBMiowFBVV95cUxPYXpiTldIMFAyaFpaWlo1SjQ5RGQwdUVFc3J4Y1RzbnhsMzRud3pxRnVWWHhXZDAwM3ZnZ0prSjRiVkNzb2hMMnk1V1pseW5zc0I4eWVHdGV1blhpMzV2eEh0MVhMOUI3Yl9HMEhOU3Z3aE4zSEtnVVUxU0I1ZmFaTXQ0ZWhOTC1LNHRob3NBMWFZanNnOEo5VkkwOW9nZGt2MWM0?oc=5)
 
 2026-12-18
 
 Source: [The Guardian](https://news.google.com/rss/articles/CBMiowFBVV95cUxPYXpiTldIMFAyaFpaWlo1SjQ5RGQwdUVFc3J4Y1RzbnhsMzRud3pxRnVWWHhXZDAwM3ZnZ0prSjRiVkNzb2hMMnk1V1pseW5zc0I4eWVHdGV1blhpMzV2eEh0MVhMOUI3Yl9HMEhOU3Z3aE4zSEtnVVUxU0I1ZmFaTXQ0ZWhOTC1LNHRob3NBMWFZanNnOEo5VkkwOW9nZGt2MWM0?oc=5)
+
+---
+
+### [New Medicaid Work Requirements: What People with Lung Disease Need to Know - American Lung Association](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wU2ZGUmhlVXBoendkYzdvZHlPSkRaLWl4Qi1QdnVoX3RleUFHQ29obXRPMHJwc0U3eG92d1FvLTVMQ2ZNNjJ0RV9pUDdXVjN4RWg2bEZMVTdIcWNlZEZGMmprZWo3bkU?oc=5)
+
+2026-12-18
+
+Source: [American Lung Association](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wU2ZGUmhlVXBoendkYzdvZHlPSkRaLWl4Qi1QdnVoX3RleUFHQ29obXRPMHJwc0U3eG92d1FvLTVMQ2ZNNjJ0RV9pUDdXVjN4RWg2bEZMVTdIcWNlZEZGMmprZWo3bkU?oc=5)
+
+---
+
+### [Silicosis, the incurable lung disease behind California’s quartz countertop crackdown](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUXQyUGM1M1owYmlsUHZGTDQ3Sjg4MVZBOFhSb0czbDFnZ3ZXYkJrZUIyMlN4TFgzVjZLeWR5aHNzaW1hT01QbWxxUFF1aXNCSXJZV0k3ZkhLY094RU9RX0NiNnVWcGdMUkZleXQ1Y3VnMHoyTFB6Z3JpRjduTmhWTTg3YzkwVmlVTjBGQzNJeW80ODZFTi04R2Y4ZlFQZWZaV0pNbE9LRVM1OGRG?oc=5)
+
+2026-12-18
+
+Source: [www.razonysaber.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUXQyUGM1M1owYmlsUHZGTDQ3Sjg4MVZBOFhSb0czbDFnZ3ZXYkJrZUIyMlN4TFgzVjZLeWR5aHNzaW1hT01QbWxxUFF1aXNCSXJZV0k3ZkhLY094RU9RX0NiNnVWcGdMUkZleXQ1Y3VnMHoyTFB6Z3JpRjduTmhWTTg3YzkwVmlVTjBGQzNJeW80ODZFTi04R2Y4ZlFQZWZaV0pNbE9LRVM1OGRG?oc=5)
 
 ---
 
