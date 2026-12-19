@@ -3,9 +3,9 @@ layout: default
 title: "wart (common wart) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about wart (common wart). 20 articles, 1 related drugs."
+description: "Health news about wart (common wart). 21 articles, 1 related drugs."
 permalink: /news/common-wart/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # wart (common wart) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about wart (common wart)?">
-<strong>wart (common wart)</strong> currently has <strong>20 news articles</strong> and 1 related drugs.
+<strong>wart (common wart)</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “wart” and lists the 
 </ul>
 </div>
 
-## Related News (20)
+## Related News (21)
 
 ### [Canada to trial over 70 wart-resistant potato breeding lines in 2027](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUHlDWTdPMWtEcVVabGd0QTFwTmtUeWRJV1hFLWlCVVl2SlFzUHA2VzdEYVhVclQtMERtbTVMQmR4bUoxUm12bUhUcjd3ZHVsVXluZkw3c29WYU1sUzE2b1h6V3MyNUlXR1JIRElLamtpVURySjRHR19lWkc4SUlNLXF2dWl6NVQ5VjduWjc2ZEhlMWw3MjZjNUtnRHd4WGVCS0JZSTdaaTcweTVjVl9raUx4SjFiUEVKdG44aGl5Q3JCSEtv?oc=5)
 
@@ -85,6 +85,14 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 2026-12-16
 
 Source: [Hort News](https://news.google.com/rss/articles/CBMif0FVX3lxTFBoc2dEWUxvYWQtelRVcVlQeml1WFREaUo0d1h5SkhBWkJJUmJ3Rm11ZTRrdWJTQ1A1aDZiRkpZVFlUeUVtdW5sX3NrUFlRLU10Z1Nta1Y5cG54cFpYdjQxaUQxdV81X3Z6VU83STZrb3Jtc1kyNWhkaVBMTm1NNG8?oc=5)
+
+---
+
+### [Convert 10 WART to ETH — Warthog to Ethereum Converter](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEMks5aWdfV2ZoeEtPaHNXTjJLelpKSkVsSXFtbDcwLU9lcXFTd1BOUlpEeVc5czE1bUx1OWNwSE41elJxMHdoUnFGbTMxQWpNSVlSTzJQc3ZXMEV2dDdkMDZrNzV1RURm?oc=5)
+
+2026-12-16
+
+Source: [CoinCodex](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEMks5aWdfV2ZoeEtPaHNXTjJLelpKSkVsSXFtbDcwLU9lcXFTd1BOUlpEeVc5czE1bUx1OWNwSE41elJxMHdoUnFGbTMxQWpNSVlSTzJQc3ZXMEV2dDdkMDZrNzV1RURm?oc=5)
 
 ---
 

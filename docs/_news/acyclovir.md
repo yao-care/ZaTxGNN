@@ -144,6 +144,16 @@ Source: [Hort News](https://news.google.com/rss/articles/CBMif0FVX3lxTFBoc2dEWUx
 
 ---
 
+### [Convert 10 WART to ETH — Warthog to Ethereum Converter](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEMks5aWdfV2ZoeEtPaHNXTjJLelpKSkVsSXFtbDcwLU9lcXFTd1BOUlpEeVc5czE1bUx1OWNwSE41elJxMHdoUnFGbTMxQWpNSVlSTzJQc3ZXMEV2dDdkMDZrNzV1RURm?oc=5)
+
+2026-12-16 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [CoinCodex](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEMks5aWdfV2ZoeEtPaHNXTjJLelpKSkVsSXFtbDcwLU9lcXFTd1BOUlpEeVc5czE1bUx1OWNwSE41elJxMHdoUnFGbTMxQWpNSVlSTzJQc3ZXMEV2dDdkMDZrNzV1RURm?oc=5)
+
+---
+
 ### [Convert 100 WART to ETH — Warthog to Ethereum Converter](https://news.google.com/rss/articles/CBMiakFVX3lxTE5PblJVODFveUR6UURmVEszOWtGYnVIYkZ4ZkVMQkp1SDJlN1lrOENqSWhjTVJoYk5LNEFrYUoxdVZkOE9EdVpsTXNDbUQwWlZQeDdwT2hnQkpWN3NJQnBaek9EanRZMkZLV3c?oc=5)
 
 2026-12-16 <span class="news-indication-tag">wart</span>
@@ -531,16 +541,6 @@ Source: [Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb0xJU
 <span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZktSNGRKTzZydE9hMU9jQ0ZsSTJVY3k3TVVfZ3JmWHZjd2FkYWRlOXVaZ2VreVBhalpia2xhaV9DcHlxR0YxNzFPZ1Y3S3RUOTQ3TXNZNTNGM0NockFtNEtJcUs3OEFRSkhoWmFUODdpSnNQck92cmFxU3RreW14eWlKckpubW1KWHFESktVVWZ1YzZPZWlxSDhYOA?oc=5)
-
----
-
-### [Chickenpox in adults: Be aware of the risk of dangerous complications.](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOUNiOUNRQXFYY242cGNOWUJ1M2hWUjJwb24wREJiVkl2TFQwYmZ5UUFwMDNLNEpNLURUZmg5c2NJVi1WUXA0My02NjhnOGh4OWRBc0o4V2FHdDBxdWppUENkeHZYX3FZb21JaGxvWHlmSzEyZXN2d0ZzN0xnbnp2OFB3ckd5dVVSMEp3c05n?oc=5)
-
-2026-12-03 <span class="news-indication-tag">chickenpox</span>
-
-<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOUNiOUNRQXFYY242cGNOWUJ1M2hWUjJwb24wREJiVkl2TFQwYmZ5UUFwMDNLNEpNLURUZmg5c2NJVi1WUXA0My02NjhnOGh4OWRBc0o4V2FHdDBxdWppUENkeHZYX3FZb21JaGxvWHlmSzEyZXN2d0ZzN0xnbnp2OFB3ckd5dVVSMEp3c05n?oc=5)
 
 ---
 

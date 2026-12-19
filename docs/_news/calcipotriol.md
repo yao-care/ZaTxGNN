@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Calcipotriol. 10 predicted indications."
 permalink: /news/calcipotriol/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Calcipotriol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Calcipotriol?">
-<strong>Calcipotriol</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Calcipotriol</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Calcipotriol with the latest
 <p><a href="{{ '/drugs/calcipotriol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Hefei Study Finds Nitrogen Dioxide Linked to Vaginitis Visits](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaTQ0ak5QdDRlUm1XaUF5MTJKN2Eyb00yci00cGNBMXN1UEYwZldDSnBPYVh5cGRkZktBRFhtRHRtR0c4ZWxCZl81ZFJmcFFmRnZxVlNoQVhQcDE0OFZhU19RMC1USXN2M3FFWm5FcTBaaTZrb2o0LTZvZGNpVDdxcEh4U0NpRFVHdXVjaVByWQ?oc=5)
+
+2026-12-19 <span class="news-drug-tag">Nitrogen</span> <span class="news-indication-tag">vaginitis</span>
+
+<span class="news-basis">Link: “vaginitis” → predicted indication “vulvovaginitis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaTQ0ak5QdDRlUm1XaUF5MTJKN2Eyb00yci00cGNBMXN1UEYwZldDSnBPYVh5cGRkZktBRFhtRHRtR0c4ZWxCZl81ZFJmcFFmRnZxVlNoQVhQcDE0OFZhU19RMC1USXN2M3FFWm5FcTBaaTZrb2o0LTZvZGNpVDdxcEh4U0NpRFVHdXVjaVByWQ?oc=5)
+
+---
 
 ### [When Seborrheic Keratoses Run Wild: A Florid Pseudo-Sign of Leser-Trélat With Pubic and Inguinal Involvement](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWHdSRmFRLV8xSFBUdi1Kd1hOelV5YTRlOFhOZmZJeDdzdWJlTUo0ZmVZN1kySGpUQXlZWlQwUW1rWVp0Yk9SSVcxekZhRzFTc3UwbjNsNWJXeEt3SlUzVjctZmdIVV9acjRRT3NmX3dBZFF6SVNFSGNqSFMzSDI5LVJzQ3NkbHdFSWczRU1JbjZ5OTFZYU1xN0dPaXN4dXlXTkxxS1Y3TU85M0xSMl9nT1prUWRaRjB6NnB2LTZRaVIxWjl3TjVwcnZ0Qjk2b2x2MU1EMnBjZGota0RNOFE?oc=5)
 

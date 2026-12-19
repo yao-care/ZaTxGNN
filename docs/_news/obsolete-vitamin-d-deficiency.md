@@ -3,9 +3,9 @@ layout: default
 title: "vitamin D deficiency (obsolete vitamin d deficiency) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about vitamin D deficiency (obsolete vitamin d deficiency). 3 articles, 1 related drugs."
+description: "Health news about vitamin D deficiency (obsolete vitamin d deficiency). 4 articles, 1 related drugs."
 permalink: /news/obsolete-vitamin-d-deficiency/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # vitamin D deficiency (obsolete vitamin d deficiency) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about vitamin D deficiency (obsolete vitamin d deficiency)?">
-<strong>vitamin D deficiency (obsolete vitamin d deficiency)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>vitamin D deficiency (obsolete vitamin d deficiency)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “vitamin D deficiency�
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Are urban kids missing the ‘sunshine vitamin’? Paediatrician reveals everything about vitamin D deficiency | Health - Hindustan Times](https://news.google.com/rss/articles/CBMi0wFBVV95cUxON25RaXhxNkk1Njk0Rl9PdGV2WUZKWkIxVm9RU1cwN0tndUQwY3RESG1ZMjZfVkRjV3RkcnRHVjExQ0hhTjBmX0hIeEY5MnJsdUtQNFpXa1FQTFZ0dUxGSnhFLWZPQmkteHNJcDZiNGdLakJ3dWtEMFFfcU5OR0VjR1BKZFN3VW5wdThWcmJNS2tmWjJMYUYtdXpPMnB1RlBMTC1JV2hZbFRSY1IzUkpzV2xtYjdsU3NITWszVUhwQmZzMVQtMmpQNldia0JaYUxaX2hz0gHYAUFVX3lxTE9SV0RiMnJqV3VocVBHMXdtLUJrSlNHTm11Y3hjY2NXTUlmZ3hIUUsyckxUUVMtRkdZNDluVEZTNVdGaU42aExyS1hjVVhIaEFUVGZJY0ptczQxeFdrdkwyUU9KQ0lfSWNGSi1QYWREYThkY2VUdTN3NlVmME41WVJZMXlmRFBhLWd1TEljaGNlRGtLLW1fNGdhV3BNb1oyV3RkMlRvRDMwbTU4T256VjJsMmVXUWg1UDIxTW9TQkhCVXJSNm1DanV3ZkZvMHJreG9PZmFmOGVHcA?oc=5)
+
+2026-12-19
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi0wFBVV95cUxON25RaXhxNkk1Njk0Rl9PdGV2WUZKWkIxVm9RU1cwN0tndUQwY3RESG1ZMjZfVkRjV3RkcnRHVjExQ0hhTjBmX0hIeEY5MnJsdUtQNFpXa1FQTFZ0dUxGSnhFLWZPQmkteHNJcDZiNGdLakJ3dWtEMFFfcU5OR0VjR1BKZFN3VW5wdThWcmJNS2tmWjJMYUYtdXpPMnB1RlBMTC1JV2hZbFRSY1IzUkpzV2xtYjdsU3NITWszVUhwQmZzMVQtMmpQNldia0JaYUxaX2hz0gHYAUFVX3lxTE9SV0RiMnJqV3VocVBHMXdtLUJrSlNHTm11Y3hjY2NXTUlmZ3hIUUsyckxUUVMtRkdZNDluVEZTNVdGaU42aExyS1hjVVhIaEFUVGZJY0ptczQxeFdrdkwyUU9KQ0lfSWNGSi1QYWREYThkY2VUdTN3NlVmME41WVJZMXlmRFBhLWd1TEljaGNlRGtLLW1fNGdhV3BNb1oyV3RkMlRvRDMwbTU4T256VjJsMmVXUWg1UDIxTW9TQkhCVXJSNm1DanV3ZkZvMHJreG9PZmFmOGVHcA?oc=5)
+
+---
 
 ### [PHCC expert highlights link between vitamin D deficiency and oral health - Qatar Tribune](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSnJpVS1qSGI2X2NDODh2QWYyemt2S1Rmd0MzY0xMNmRlWVFJdko3cl95S1p1V1VsRUJjeTRPMzJhWVg0RS15UHRzRzJEeG1zaVBab0N3V2ZIcGVlaU81LUhfbDJNTHd2SXZoVjJQeWJYdDJoNXhMRGFMQkhqbVFobEZkcmN3Nkk5RmVnTl9kN0tUU1J2bG1hd3dmbDl3QUtoWnVSLUVrU0VkZ1FJc2lEdEo5eEw3M0JtcUVvUGNEdHJUQQ?oc=5)
 

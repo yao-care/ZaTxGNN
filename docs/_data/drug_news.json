@@ -30,7 +30,7 @@
     {
       "url": "/news/common-wart/",
       "title": "wart (common wart) News",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -176,12 +176,12 @@
     {
       "url": "/news/amylmetacresol/",
       "title": "Amylmetacresol News",
-      "count": 13
+      "count": 18
     },
     {
       "url": "/news/uveitis/",
       "title": "uveitis News",
-      "count": 11
+      "count": 16
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -506,7 +506,7 @@
     {
       "url": "/news/calcipotriol/",
       "title": "Calcipotriol News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/vulvar-neoplasm/",
@@ -514,14 +514,14 @@
       "count": 3
     },
     {
-      "url": "/news/seborrheic-keratosis/",
-      "title": "seborrheic keratoses (seborrheic keratosis) News",
+      "url": "/news/vulvovaginitis/",
+      "title": "vaginitis (vulvovaginitis) News",
       "count": 2
     },
     {
-      "url": "/news/vulvovaginitis/",
-      "title": "vaginitis (vulvovaginitis) News",
-      "count": 1
+      "url": "/news/seborrheic-keratosis/",
+      "title": "seborrheic keratoses (seborrheic keratosis) News",
+      "count": 2
     }
   ],
   "/drugs/calcium/": [
@@ -1832,12 +1832,12 @@
     {
       "url": "/news/ivermectin/",
       "title": "Ivermectin News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/vulvovaginitis/",
       "title": "vaginitis (vulvovaginitis) News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/vulvovaginal-candidiasis/",
@@ -1859,12 +1859,12 @@
     {
       "url": "/news/l-lysine/",
       "title": "L-Lysine News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/obsolete-vitamin-d-deficiency/",
       "title": "vitamin D deficiency (obsolete vitamin d deficiency) News",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/labetalol/": [
@@ -2242,7 +2242,7 @@
     {
       "url": "/news/nitrogen/",
       "title": "Nitrogen News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/nitroglycerin/": [
@@ -2261,12 +2261,12 @@
     {
       "url": "/news/norfloxacin/",
       "title": "Norfloxacin News",
-      "count": 5
+      "count": 13
     },
     {
       "url": "/news/typhoid-fever/",
       "title": "typhoid (typhoid fever) News",
-      "count": 3
+      "count": 11
     },
     {
       "url": "/news/monoclonal-gammopathy/",
@@ -3053,7 +3053,7 @@
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/vascular-disease/",
@@ -3206,16 +3206,16 @@
     {
       "url": "/news/vancomycin/",
       "title": "Vancomycin News",
-      "count": 7
-    },
-    {
-      "url": "/news/salmonellosis/",
-      "title": "salmonella poisoning (salmonellosis) News",
-      "count": 3
+      "count": 15
     },
     {
       "url": "/news/typhoid-fever/",
       "title": "typhoid (typhoid fever) News",
+      "count": 11
+    },
+    {
+      "url": "/news/salmonellosis/",
+      "title": "salmonella poisoning (salmonellosis) News",
       "count": 3
     },
     {
