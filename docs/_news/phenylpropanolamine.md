@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenylpropanolamine. 4 predicted indications."
 permalink: /news/phenylpropanolamine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Phenylpropanolamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Phenylpropanolamine?">
-<strong>Phenylpropanolamine</strong> currently has <strong>20 news articles</strong>, with 4 predicted indications.
+<strong>Phenylpropanolamine</strong> currently has <strong>21 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Phenylpropanolamine with the
 <p><a href="{{ '/drugs/phenylpropanolamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
+
+### [Why the Allergic Rhinitis Market Is Expected to Grow Significantly by 2036: Key Drivers, Trends, and Opportunities](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdk41ZjFVNVoxTXVSX0lNOGVaTG0yeGlDeTlQSnRJUlg5b1BDTklXVExadGZoRjZaeXo4RU1MSXZGWnM4cU5aTVdPY2NQSV9DN3VhRi1ZdXgzWkdCbTdGTGJpLXpvaVhOQ0VMa1IzbDA3b2Z4anEwXzlPRzA2QlRNZ29ma2lxRmliNjFKNWdxUmNydw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">allergic rhinitis</span> <span class="news-indication-tag">rhinitis</span>
+
+<span class="news-basis">Link: “allergic rhinitis” → original (approved) indication; “rhinitis” → original (approved) indication</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdk41ZjFVNVoxTXVSX0lNOGVaTG0yeGlDeTlQSnRJUlg5b1BDTklXVExadGZoRjZaeXo4RU1MSXZGWnM4cU5aTVdPY2NQSV9DN3VhRi1ZdXgzWkdCbTdGTGJpLXpvaVhOQ0VMa1IzbDA3b2Z4anEwXzlPRzA2QlRNZ29ma2lxRmliNjFKNWdxUmNydw?oc=5)
+
+---
 
 ### [Mum, 53, told she has six months to live after complaining of sore throat - Manchester Evening News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcWlZTEg0NFN5bS1CWjJzWnF3NC1nM3dKSURYWWpkVkxJZkNLYWNsUWcwN3dXQWdyMjdTaWh6a1duVE93bmdLajNtd1FsbkRhd0NYYXQ2Vjg1bDZETTNoajZhWnczTUk2NEhrUVlhSjVoRHdJOE5qN1RqN3ZSVkFxLTRWa2E4dGY4UmRZ0gGQAUFVX3lxTE5hcGdDV3lDQ1p1MXA1YlVLNEh4MS1PVk9PSW0ybWprMnM1ZlFabmJBQU9BUWd1dXRoZy0yVDBkNXN2cXBBYTd6aWdQc2RQVmpVQ01BME1lVVVmTlB4SVJvNjluOGR5VW1rM0VudjdPSS1YSHc0aXljdW41MDJ4N1dadnBJUDJGNFN5eWpGbzF5Rg?oc=5)
 

@@ -217,17 +217,17 @@
     {
       "url": "/news/artemether/",
       "title": "Artemether News",
-      "count": 18
+      "count": 20
     },
     {
       "url": "/news/angioedema/",
       "title": "angioedema News",
-      "count": 17
+      "count": 19
     },
     {
       "url": "/news/hereditary-angioedema/",
       "title": "hereditary angioedema News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/conjunctivitis/",
@@ -256,7 +256,7 @@
     {
       "url": "/news/atenolol/",
       "title": "Atenolol News",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/hypertension/",
@@ -266,7 +266,7 @@
     {
       "url": "/news/myocardial-infarction/",
       "title": "heart attack (myocardial infarction) News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
@@ -387,12 +387,12 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Bimatoprost News",
-      "count": 45
+      "count": 50
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 45
+      "count": 50
     },
     {
       "url": "/news/genetic-alopecia/",
@@ -428,17 +428,17 @@
     {
       "url": "/news/budesonide/",
       "title": "Budesonide News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/rhinitis/",
       "title": "rhinitis News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/allergic-rhinitis/",
       "title": "allergic rhinitis News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/asthma/",
@@ -540,7 +540,7 @@
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 45
+      "count": 50
     },
     {
       "url": "/news/migraine-disorder/",
@@ -694,8 +694,8 @@
     },
     {
       "url": "/news/tourette-syndrome/",
-      "title": "Tourettes (tourette syndrome) News",
-      "count": 15
+      "title": "Tourette's (tourette syndrome) News",
+      "count": 17
     },
     {
       "url": "/news/trichotillomania/",
@@ -857,12 +857,12 @@
     {
       "url": "/news/clonazepam/",
       "title": "Clonazepam News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "restless legs (restless legs syndrome) News",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/clopidogrel/": [
@@ -896,21 +896,21 @@
     {
       "url": "/news/cocaine/",
       "title": "Cocaine News",
-      "count": 37
+      "count": 44
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic shock (anaphylaxis) News",
-      "count": 15
-    },
-    {
-      "url": "/news/pharyngitis/",
-      "title": "sore throat (pharyngitis) News",
-      "count": 9
+      "count": 21
     },
     {
       "url": "/news/rhinitis/",
       "title": "rhinitis News",
+      "count": 10
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "sore throat (pharyngitis) News",
       "count": 9
     },
     {
@@ -1182,17 +1182,17 @@
     {
       "url": "/news/diphenylpyraline/",
       "title": "Diphenylpyraline News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/rhinitis/",
       "title": "rhinitis News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/allergic-rhinitis/",
       "title": "allergic rhinitis News",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/docetaxel/": [
@@ -1277,7 +1277,7 @@
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 45
+      "count": 50
     },
     {
       "url": "/news/congestive-heart-failure/",
@@ -1535,12 +1535,12 @@
     {
       "url": "/news/fentanyl/",
       "title": "Fentanyl News",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/tourette-syndrome/",
-      "title": "Tourettes (tourette syndrome) News",
-      "count": 15
+      "title": "Tourette's (tourette syndrome) News",
+      "count": 17
     }
   ],
   "/drugs/finasteride/": [
@@ -1707,12 +1707,12 @@
     {
       "url": "/news/hydrocortisone/",
       "title": "Hydrocortisone News",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "alopecia areata News",
-      "count": 9
+      "count": 12
     }
   ],
   "/drugs/ibuprofen/": [
@@ -1738,12 +1738,12 @@
     {
       "url": "/news/indacaterol/",
       "title": "Indacaterol News",
-      "count": 30
+      "count": 36
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic shock (anaphylaxis) News",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/myositis/",
@@ -1760,12 +1760,12 @@
     {
       "url": "/news/ipratropium/",
       "title": "Ipratropium News",
-      "count": 24
+      "count": 30
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic shock (anaphylaxis) News",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/pharyngitis/",
@@ -2040,7 +2040,7 @@
     {
       "url": "/news/metoprolol/",
       "title": "Metoprolol News",
-      "count": 45
+      "count": 46
     },
     {
       "url": "/news/hypertension/",
@@ -2050,7 +2050,7 @@
     {
       "url": "/news/myocardial-infarction/",
       "title": "heart attack (myocardial infarction) News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/trichotillomania/",
@@ -2129,8 +2129,8 @@
     },
     {
       "url": "/news/tourette-syndrome/",
-      "title": "Tourettes (tourette syndrome) News",
-      "count": 15
+      "title": "Tourette's (tourette syndrome) News",
+      "count": 17
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -2140,7 +2140,7 @@
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "restless legs (restless legs syndrome) News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/trichotillomania/",
@@ -2174,12 +2174,12 @@
     {
       "url": "/news/naphazoline/",
       "title": "Naphazoline News",
-      "count": 45
+      "count": 50
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 45
+      "count": 50
     }
   ],
   "/drugs/nevirapine/": [
@@ -2401,7 +2401,12 @@
     {
       "url": "/news/phenylpropanolamine/",
       "title": "Phenylpropanolamine News",
-      "count": 20
+      "count": 21
+    },
+    {
+      "url": "/news/rhinitis/",
+      "title": "rhinitis News",
+      "count": 10
     },
     {
       "url": "/news/pharyngitis/",
@@ -2409,14 +2414,9 @@
       "count": 9
     },
     {
-      "url": "/news/rhinitis/",
-      "title": "rhinitis News",
-      "count": 9
-    },
-    {
       "url": "/news/allergic-rhinitis/",
       "title": "allergic rhinitis News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/cervical-disc-degenerative-disorder/",
@@ -2493,41 +2493,41 @@
     {
       "url": "/news/prednisolone/",
       "title": "Prednisolone News",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "alopecia areata News",
-      "count": 9
+      "count": 12
     }
   ],
   "/drugs/prednisone/": [
     {
       "url": "/news/prednisone/",
       "title": "Prednisone News",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "alopecia areata News",
-      "count": 9
+      "count": 12
     }
   ],
   "/drugs/procaine/": [
     {
       "url": "/news/procaine/",
       "title": "Procaine News",
-      "count": 37
-    },
-    {
-      "url": "/news/tourette-syndrome/",
-      "title": "Tourettes (tourette syndrome) News",
-      "count": 15
+      "count": 45
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic shock (anaphylaxis) News",
-      "count": 15
+      "count": 21
+    },
+    {
+      "url": "/news/tourette-syndrome/",
+      "title": "Tourette's (tourette syndrome) News",
+      "count": 17
     },
     {
       "url": "/news/tendinitis/",
@@ -2683,7 +2683,7 @@
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "restless legs (restless legs syndrome) News",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/rosuvastatin/": [
@@ -2736,12 +2736,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Salbutamol News",
-      "count": 33
+      "count": 39
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic shock (anaphylaxis) News",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/pharyngitis/",
@@ -2903,12 +2903,12 @@
     {
       "url": "/news/tamsulosin/",
       "title": "Tamsulosin News",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/alopecia/",
       "title": "hair loss (alopecia) News",
-      "count": 45
+      "count": 50
     }
   ],
   "/drugs/telmisartan/": [
@@ -3000,12 +3000,12 @@
     {
       "url": "/news/tocilizumab/",
       "title": "Tocilizumab News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/ankylosing-spondylitis/",
       "title": "axial spondyloarthritis (ankylosing spondylitis) News",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/tramadol/": [
@@ -3046,7 +3046,7 @@
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/vascular-disease/",
@@ -3136,12 +3136,12 @@
     {
       "url": "/news/tryptophan/",
       "title": "Tryptophan News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "restless legs (restless legs syndrome) News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/methemoglobinemia/",

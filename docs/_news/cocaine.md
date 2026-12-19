@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cocaine. 10 predicted indications."
 permalink: /news/cocaine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # Cocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Cocaine?">
-<strong>Cocaine</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
+<strong>Cocaine</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Cocaine with the latest heal
 <p><a href="{{ '/drugs/cocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (44)
+
+### [Why the Allergic Rhinitis Market Is Expected to Grow Significantly by 2036: Key Drivers, Trends, and Opportunities](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdk41ZjFVNVoxTXVSX0lNOGVaTG0yeGlDeTlQSnRJUlg5b1BDTklXVExadGZoRjZaeXo4RU1MSXZGWnM4cU5aTVdPY2NQSV9DN3VhRi1ZdXgzWkdCbTdGTGJpLXpvaVhOQ0VMa1IzbDA3b2Z4anEwXzlPRzA2QlRNZ29ma2lxRmliNjFKNWdxUmNydw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">allergic rhinitis</span> <span class="news-indication-tag">rhinitis</span>
+
+<span class="news-basis">Link: “rhinitis” → predicted indication “rhinitis” (L4)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdk41ZjFVNVoxTXVSX0lNOGVaTG0yeGlDeTlQSnRJUlg5b1BDTklXVExadGZoRjZaeXo4RU1MSXZGWnM4cU5aTVdPY2NQSV9DN3VhRi1ZdXgzWkdCbTdGTGJpLXpvaVhOQ0VMa1IzbDA3b2Z4anEwXzlPRzA2QlRNZ29ma2lxRmliNjFKNWdxUmNydw?oc=5)
+
+---
+
+### [Video: Ex-WWE star Eva Maria hospitalized after 'anaphylactic shock' - Daily Mail](https://news.google.com/rss/articles/CBMivAFBVV95cUxQX2hkY2xkZVg2emdDeVNnSHFxVlhuQllKR2ZCWUJBZ0FmalRKekJfMGg2YkZaTVptUTRKUVR4VWFLN2xxS3ROajkwOVdLbUtPQ0I4TWJPYkExU1pLMzhUUTRKWk5KWVlCWjZFRDBDeXh3ck96RnVkcVdFYXpNVEFXWXM3SUxHYnZsZlNlV05yS3Bhdno4NU41U09FRDhiMjNaXzdlZWpsOXl2WHYyenFneFh4MVhOaDJlQXo5ZQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L4)</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMivAFBVV95cUxQX2hkY2xkZVg2emdDeVNnSHFxVlhuQllKR2ZCWUJBZ0FmalRKekJfMGg2YkZaTVptUTRKUVR4VWFLN2xxS3ROajkwOVdLbUtPQ0I4TWJPYkExU1pLMzhUUTRKWk5KWVlCWjZFRDBDeXh3ck96RnVkcVdFYXpNVEFXWXM3SUxHYnZsZlNlV05yS3Bhdno4NU41U09FRDhiMjNaXzdlZWpsOXl2WHYyenFneFh4MVhOaDJlQXo5ZQ?oc=5)
+
+---
+
+### [Damage to the protective layer of blood vessels opens pathways against anaphylaxis](https://news.google.com/rss/articles/CBMiugFBVV95cUxOck11MHhWb0J4WVhGd1BFSzZxQlpSNUZmckdpMWIwOEpVcVk1cWRzekVBOE40RlJlNy1CV2MtTFJOYUR4cVg1X09oZGFrUVdJdzBNTnlHdmZITzZPUDd3ZXR6WnF1bC1VQWVpYTZ5aG5JdFRnRXh6ZUpTWkM0Z0FRZWEyWnB4SWZyRVlzSnFwdHh2ZXBLLUFPZ2dYODJVcVJCMTQ3UTJvSkYza01OUURuOTlzTEhDMHlkR3fSAb8BQVVfeXFMTXQ0dlh6ekpDOXlKYm14dnNmMHdyc3J1STNLSHNGVVBwcXEzdHhhVXhDeFdiUWVyQ0tkSDY5NnVlWmRrejFtQ1g1VEs3LVVKaU9vZGtzUFY2UjQ5NkpuTEs5QW1VQm1KVnN5dWNFNHhlZmY0ZGN3d3R0TllVcGpFdFUwTzNaa1QtdE1FWDdBRmstZFRacTZ4Q2RBM1U4c3ZXUTJNbUVna1ZLNUxFV0IyVFBpeGNBMzBJTXhzbDgxaWc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L4)</span>
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMiugFBVV95cUxOck11MHhWb0J4WVhGd1BFSzZxQlpSNUZmckdpMWIwOEpVcVk1cWRzekVBOE40RlJlNy1CV2MtTFJOYUR4cVg1X09oZGFrUVdJdzBNTnlHdmZITzZPUDd3ZXR6WnF1bC1VQWVpYTZ5aG5JdFRnRXh6ZUpTWkM0Z0FRZWEyWnB4SWZyRVlzSnFwdHh2ZXBLLUFPZ2dYODJVcVJCMTQ3UTJvSkYza01OUURuOTlzTEhDMHlkR3fSAb8BQVVfeXFMTXQ0dlh6ekpDOXlKYm14dnNmMHdyc3J1STNLSHNGVVBwcXEzdHhhVXhDeFdiUWVyQ0tkSDY5NnVlWmRrejFtQ1g1VEs3LVVKaU9vZGtzUFY2UjQ5NkpuTEs5QW1VQm1KVnN5dWNFNHhlZmY0ZGN3d3R0TllVcGpFdFUwTzNaa1QtdE1FWDdBRmstZFRacTZ4Q2RBM1U4c3ZXUTJNbUVna1ZLNUxFV0IyVFBpeGNBMzBJTXhzbDgxaWc?oc=5)
+
+---
 
 ### [Mum, 53, told she has six months to live after complaining of sore throat - Manchester Evening News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcWlZTEg0NFN5bS1CWjJzWnF3NC1nM3dKSURYWWpkVkxJZkNLYWNsUWcwN3dXQWdyMjdTaWh6a1duVE93bmdLajNtd1FsbkRhd0NYYXQ2Vjg1bDZETTNoajZhWnczTUk2NEhrUVlhSjVoRHdJOE5qN1RqN3ZSVkFxLTRWa2E4dGY4UmRZ0gGQAUFVX3lxTE5hcGdDV3lDQ1p1MXA1YlVLNEh4MS1PVk9PSW0ybWprMnM1ZlFabmJBQU9BUWd1dXRoZy0yVDBkNXN2cXBBYTd6aWdQc2RQVmpVQ01BME1lVVVmTlB4SVJvNjluOGR5VW1rM0VudjdPSS1YSHc0aXljdW41MDJ4N1dadnBJUDJGNFN5eWpGbzF5Rg?oc=5)
 
@@ -81,6 +111,36 @@ Source: [Whole Foods Market](https://news.google.com/rss/articles/CBMiekFVX3lxTE
 <span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
 
 Source: [The Statesman](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcGRaWU5PQTZTZ1ZxOXFJOFJaTzJyX292SG1sR3hRT1pvWVhUbXJGclBzT2w0VFh4YTE1dEtUZVZQSkN6bzJMa0xpSEQwV0h3NHVybkwzYmNzM1M3N3Z1bHdzZHJEcmtrRmVZX3JqTjlJbTg5Nzhibi1td0Fta29WdEJaVlhqSlA3bjJ0Z3Q5SnB1UDFYUHBTN1Z2T1oxVlppT2FfME00TVp3bjQyVWtiRnJPWHlEZEgzdG9ZX3E5dGhOUTBRUzIyeHh4dmFRNE81VURKVG9zWXlzSGxrR29fUzhn0gHnAUFVX3lxTFBxZDhNNEtaQTJBUjNiZW5WNWlPeXZhbm9xcW1uVjBRdzdRbEgxZVpFU1ZpMjE0ZEtPWS1jNXFTY01ueFhJWmxMbXlQbEs4cWsyMm4xQkJMRk4xMm9ndFEweWppNjJYdXF3UjNUbTlTSXRiU20tcnhyT0huSzZMQTJUaUlqcVZSZnZlVm5YeElOcmxXclcxdUdvY0lhUktCQzVMX0FzM1lZdUdibnROdVI3LTM3YUJoY2ljTjc4bkZJbE5CQ3pCWWc0WDRZeU9jcGU1TE1yQkFXWTR4NVQtTUtMYVctbkplYw?oc=5)
+
+---
+
+### [Female, 26, with anaphylaxis at Excelsior Blvd, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOaUJyNVAyT09sVEV5X0lqWHF0Y05PVVJZcFVtbVhrYVgweFRVckhWZVhUQTlFWElOcU15V2NrQmtCdVZqa0Fobm1QNmJpRU9XcTJhN1BpVURKMllUYXJHRzhqQmhsNG1RNXY0eHdxSU9TX0ltTXBjNWRLRVRpSmxVQzB2S1dFOHgtVzBZal9Xa0VzU0FmdjBzSTgteVJsLVE5NHlGOTd6WHZLTVRPVzlELXMtaHhtbHBLSkxJeEJR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L4)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOaUJyNVAyT09sVEV5X0lqWHF0Y05PVVJZcFVtbVhrYVgweFRVckhWZVhUQTlFWElOcU15V2NrQmtCdVZqa0Fobm1QNmJpRU9XcTJhN1BpVURKMllUYXJHRzhqQmhsNG1RNXY0eHdxSU9TX0ltTXBjNWRLRVRpSmxVQzB2S1dFOHgtVzBZal9Xa0VzU0FmdjBzSTgteVJsLVE5NHlGOTd6WHZLTVRPVzlELXMtaHhtbHBLSkxJeEJR?oc=5)
+
+---
+
+### [Penicillin Anaphylaxis in the Past Year Can Predict Allergy](https://news.google.com/rss/articles/CBMipAFBVV95cUxOcHNBY09KdjdOc2RMVHdyeWNTNGFYdmxhNDU1ajJ2NXNSMmwzOE1XWVV4RzRvTkVhX3VWQVdWVmlpWHJCS29pQlNYaFctaGZSUHVsVFlzaS1idFZSMVlVZVdROGZMREJhWVVwVzJNZ1R2RTJlUWppNVhDUkZzZnhtaVNrWThLbEZKdG8yM3lVX0RWcUFwYUtCMUQxTFIxTEVPcUJiNg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L4)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxOcHNBY09KdjdOc2RMVHdyeWNTNGFYdmxhNDU1ajJ2NXNSMmwzOE1XWVV4RzRvTkVhX3VWQVdWVmlpWHJCS29pQlNYaFctaGZSUHVsVFlzaS1idFZSMVlVZVdROGZMREJhWVVwVzJNZ1R2RTJlUWppNVhDUkZzZnhtaVNrWThLbEZKdG8yM3lVX0RWcUFwYUtCMUQxTFIxTEVPcUJiNg?oc=5)
+
+---
+
+### [A bee sting caused anaphylactic shock in a 91-year-old man.](https://news.google.com/rss/articles/CBMif0FVX3lxTE1PU05qbWZ4d1VMWjFzLVBDTHJuODVtN1o5WFJ0MVNBcW9hYXR1akk1YnE3RHNwNUJfWko4ckpoZjVOU01xbXRzUmJKTm1Ibnp0c21YaFotU0ZsM29ZVWVhM2VRc0tWd2VwYVM3cG5jdlRIY2RHUkhLbF9vUUJtQUU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE1PU05qbWZ4d1VMWjFzLVBDTHJuODVtN1o5WFJ0MVNBcW9hYXR1akk1YnE3RHNwNUJfWko4ckpoZjVOU01xbXRzUmJKTm1Ibnp0c21YaFotU0ZsM29ZVWVhM2VRc0tWd2VwYVM3cG5jdlRIY2RHUkhLbF9vUUJtQUU?oc=5)
 
 ---
 
@@ -131,6 +191,16 @@ Source: [HCPLive](https://news.google.com/rss/articles/CBMidEFVX3lxTE1tRWpQR3Jka
 <span class="news-basis">Link: “irritable bowel syndrome” → predicted indication “irritable bowel syndrome” (L5)</span>
 
 Source: [HMP Global Learning Network](https://news.google.com/rss/articles/CBMirwFBVV95cUxPUG45Z1Y3eHRETENYRkdKMDdZRWhuRjA4VGg0VllOMlhJemotSGhqaXNXRzdYNWw4UFVCRHRPd0FxU0lKUjFGektwMTV4RG9FNUc4c3BzWlJLa2U0cDNwcUtmRzdMa3p4Q0VXQ1BPQmM4Zk9ZR3B6TlZKcnBCRmRpbGNQS2pqQjdvN3hrSjg0MllTS0tEU1oxOTViaHg2ZTF2UC01OGFZeDl2SDRwS1Vz?oc=5)
+
+---
+
+### [Person suffering anaphylactic reaction in Sylvania apartment, Sylvania OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOREpXMmtYV0FmSDZyM1Zrd0hDNHhRb1ZYVW5SZTRuVzc2VDM2ZEd5QUl0WkhaSHY3WW44cktKUVRZUk5aUDRfUDJNb19zSnVTcnhob1RzZGFqVkE4TU9reU5kckFqeDB2YUIxcG96Ylc2SlpxcVp3bEJDMXM3a1huSktjRjBSSkxvakdIY0lzU09sa2hjMkktMWZvZWlLRERxdS1mT1BQTkVzbHJ1RVlmVDNTN1FpYzJWNVljbzdvaldRR2hPS3ZMV2NFa0V0VUpP?oc=5)
+
+2026-12-13 <span class="news-indication-tag">anaphylactic reaction</span>
+
+<span class="news-basis">Link: “anaphylactic reaction” → predicted indication “anaphylaxis” (L4)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOREpXMmtYV0FmSDZyM1Zrd0hDNHhRb1ZYVW5SZTRuVzc2VDM2ZEd5QUl0WkhaSHY3WW44cktKUVRZUk5aUDRfUDJNb19zSnVTcnhob1RzZGFqVkE4TU9reU5kckFqeDB2YUIxcG96Ylc2SlpxcVp3bEJDMXM3a1huSktjRjBSSkxvakdIY0lzU09sa2hjMkktMWZvZWlLRERxdS1mT1BQTkVzbHJ1RVlmVDNTN1FpYzJWNVljbzdvaldRR2hPS3ZMV2NFa0V0VUpP?oc=5)
 
 ---
 
