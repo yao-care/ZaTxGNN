@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Docetaxel. 7 predicted indications."
 permalink: /news/docetaxel/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Docetaxel News
@@ -391,6 +391,16 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcTNl
 
 ---
 
+### [HLA Kidney Signals Emerge in Gastric Cancer EV Candidate Analysis](https://news.google.com/rss/articles/CBMilAFBVV95cUxOWlN5Z2N5T3NUUmJ1WTdscnFTQ0ZmX3ZlTXh3LWNkY1lfaUppR25oczJHTlVXZ3pRSkpUZlc2Q25SNGZXWElsLXFzNWJwRmRVbzU1VDB2QUVNYWR0cHJCX25PN04tTkwzbTEwN1ZhajUzNlg5YWtZWGlsNWZCVzVfVXRPME5JRDNkWkM0VEF2LWJFTGRW?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxOWlN5Z2N5T3NUUmJ1WTdscnFTQ0ZmX3ZlTXh3LWNkY1lfaUppR25oczJHTlVXZ3pRSkpUZlc2Q25SNGZXWElsLXFzNWJwRmRVbzU1VDB2QUVNYWR0cHJCX25PN04tTkwzbTEwN1ZhajUzNlg5YWtZWGlsNWZCVzVfVXRPME5JRDNkWkM0VEF2LWJFTGRW?oc=5)
+
+---
+
 ### [My daughter had flu-like symptoms and a rash - it was cancer - Coventry Telegraph](https://news.google.com/rss/articles/CBMimAFBVV95cUxNLTRGWXVNU2FWUE1IeExIUVNTUHNGMWhKUEQ2SERYTGxXUHFkMndzeDJCUkxCSndxUHlzWFJqd0FORzZrVndLeUE5WEEwV3lzWE12YkltRERPRlJqenY3N1B6YzhveU1tQnVxTFkyU0dOcUFCcjlQMUROZFFPUGFKVjQzMWV1YUFuYUhyZFB1ZUJXTmtqZmJSXw?oc=5)
 
 2026-12-15 <span class="news-indication-tag">cancer</span>
@@ -528,16 +538,6 @@ Source: [World Health Organization (WHO)](https://news.google.com/rss/articles/C
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
 
 Source: [Johannesburg Sunday World](https://news.google.com/rss/articles/CBMirwFBVV95cUxNZDlia0loUHI4X25mbUE1elFPUzl3X2s5dzVvY0Y5cExEV21oN1dDT0xKSWNTN2VZTzdDdWEwa2Y0UXJ2WDNMUVVTVk9MT0c0UnJnZTNNVmluUmVEUHFYMUs4ZFBibW5YWTRIUjRtaHpOSVlDY2V0WndmUmxrQU5vXzdSc1B4UVpubDNVY01VeTgwS09nLURZVnphUUVobDNyTVZvRms2TFdkeG42bDNN?oc=5)
-
----
-
-### [Fecal microbiota capsules may cut risk of complications in blood cancer treatment](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZGRaVzFNWXM5dG9yX29HZ0g3VklranJxZjdvRG5TdkRTZUpVcnA2azE0MnFpdTdET0w4TmQySGdNV2d5ZUNYOU5YcC1ZVGFNNFpBcTgtRVotbDdOaDY3VWJCZTZaQ2pUdDZweVdpVnRTWWREaS1Bc0lHWVlYX1RvWXJRWXU2NGRDOExUemV4eFN6dmdfTUVJUXdtYW5JV0JTNGc?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [STAT](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZGRaVzFNWXM5dG9yX29HZ0g3VklranJxZjdvRG5TdkRTZUpVcnA2azE0MnFpdTdET0w4TmQySGdNV2d5ZUNYOU5YcC1ZVGFNNFpBcTgtRVotbDdOaDY3VWJCZTZaQ2pUdDZweVdpVnRTWWREaS1Bc0lHWVlYX1RvWXJRWXU2NGRDOExUemV4eFN6dmdfTUVJUXdtYW5JV0JTNGc?oc=5)
 
 ---
 

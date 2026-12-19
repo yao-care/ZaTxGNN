@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Entacapone. 10 predicted indications."
 permalink: /news/entacapone/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Entacapone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Entacapone?">
-<strong>Entacapone</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
+<strong>Entacapone</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Entacapone with the latest h
 <p><a href="{{ '/drugs/entacapone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (18)
 
 ### [Lewy Body Dementia Market Report Analyzes Market Trends, Segment Details, and Business Strategies - EIN News](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNek04T3lXSVdtTlhPMWVLVUpydmNqUGVpLWk0cFBEUnE1OHVIblh6UmV6TGZlMDItQ0xsa3ZLTUUzcE1JaGdrRWdTLU5QY0lBOVhPcVpIV2NGWF9VbXRhdzNyRS1xWkE3N005UTVrMDVLLTlVbDcxMk9YU25uZ2dCMTVwWnpVWlltZ25QVVhZbTZCRW9LRGJxYnZpaG1id2xpQVA5dEVBZmoycmFQZ0xCc0Y1dmJxcVBHWk40d2lWamE4UUpXVzFiTTd3ODF1Z0E0YWg0?oc=5)
 
@@ -111,6 +111,16 @@ Source: [International Business Times UK](https://news.google.com/rss/articles/C
 <span class="news-basis">Link: “juvenile parkinsonism” → predicted indication “paralysis agitans, juvenile, of Hunt” (L5)</span>
 
 Source: [Mount Sinai](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVHJ0N0tWVmhlTDA1WVJaNjE0Zk44REpxUENuRXBtRkpmMnZ6bU44cmViUWpIOURMMHlNb3lXZWdUSVhZM0dZa2lPMkhFQVdIM3ZsVm8tRjh5eHNtTlhjQkw3cGhYa01vMEF1WVhTbGRBeXpBc1picTZlTDhxSm1qMkt6elhzdjc2SG53S1ZEQTBKeVk1WGNjRE9PY0RHTUlaRy1HYVliUWFCejNCMENZUE93dk9MQ3hzRjhCM1EtYTV6RnBvNDc2UmwyWHBnTXI0?oc=5)
+
+---
+
+### [Parkinson's Disease - UF Health](https://news.google.com/rss/articles/CBMickFVX3lxTE5qY3otSnptbWtwX3dZbUtMVE5DQnVhUVNMaXVxdUd3SW50ZVdnTzNxMkpaTzFCLW1vLWVHTHZ4LUJCU0s2bElHOTJ2X2syOTNta25RdFNPWXJHTVJDQWdPYzlfaHZxd2dkQnByMjZnTGdMdw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [UF Health](https://news.google.com/rss/articles/CBMickFVX3lxTE5qY3otSnptbWtwX3dZbUtMVE5DQnVhUVNMaXVxdUd3SW50ZVdnTzNxMkpaTzFCLW1vLWVHTHZ4LUJCU0s2bElHOTJ2X2syOTNta25RdFNPWXJHTVJDQWdPYzlfaHZxd2dkQnByMjZnTGdMdw?oc=5)
 
 ---
 

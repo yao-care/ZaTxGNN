@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cysteine. 7 predicted indications."
 permalink: /news/cysteine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Cysteine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Cysteine?">
-<strong>Cysteine</strong> currently has <strong>19 news articles</strong>, with 7 predicted indications.
+<strong>Cysteine</strong> currently has <strong>20 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Cysteine with the latest hea
 <p><a href="{{ '/drugs/cysteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (20)
 
 ### [Two Blood Indices Were Associated With Aqueous-Deficient Dry Eye](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRk9RV3piUDBUWmtFX0dtSHFfOW10U0NKSUNuMS13MS1CVHBuc2p1bVZIN1N0enBpNnBPQWdzUXhFaW1YYTNKaERKUGd4MW9pSU16X0ZPVW40b2Ixdko3bWkyYTE1d3JPQmhjcWZkeXBHRi1uVDU3MGt2bGFaVVRMdVRKLVFfRUtMQ0hwMmFHNHBXeWc?oc=5)
 
@@ -138,6 +138,16 @@ Source: [EIN News](https://news.google.com/rss/articles/CBMizwFBVV95cUxQamZhdXNv
 <span class="news-basis">Link: “dry eye syndrome” → predicted indication “dry eye syndrome” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPVzVBenBqYzFEX0doby1HUzFscDVpMXFmZ2JxZ2p5dzktd2NrbTczcHpMcDlKSGRuUHEydDMzeWR1YWFGc2F2ZFBFNnhTdTY1d0lQRGxfd2Fab3F3Wi1lM2cwNUhfVlVvZ0J1V2hEczhuYnhOMHZxeF9hU3pxekdIOTZtdGdYRUwxc1FNckZMeW9yWXMyNVdvZg?oc=5)
+
+---
+
+### [Dry Eye Diagnostic Insights from OSS 2026 - Review of Optometry](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Review of Optometry](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5)
 
 ---
 

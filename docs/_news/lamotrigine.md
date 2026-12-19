@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lamotrigine. 2 predicted indications."
 permalink: /news/lamotrigine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Lamotrigine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Lamotrigine?">
-<strong>Lamotrigine</strong> currently has <strong>6 news articles</strong>, with 2 predicted indications.
+<strong>Lamotrigine</strong> currently has <strong>7 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Lamotrigine with the latest 
 <p><a href="{{ '/drugs/lamotrigine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Valley woman finds relief from 'suicide disease' after years of debilitating facial pain](https://news.google.com/rss/articles/CBMiigFBVV95cUxORFBOd2lpNG15a2MzdXFvT3EtbWhTbE9CdzUyMWh4Y0NkeDJsdGJuUjRYMVFvQVF4cEMyTHdNYk9mTEJCcWg3ZnpPV0IxR0MzVzc0R3VaWlBkWFRTeUNaM19oUnpDT1hVMTRjazRWODJaYzB1bHd1R2ctQWZuQVpzVWs3RV90aHJHRVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">suicide disease</span>
+
+<span class="news-basis">Link: “suicide disease” → predicted indication “trigeminal neuralgia” (L5)</span>
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMiigFBVV95cUxORFBOd2lpNG15a2MzdXFvT3EtbWhTbE9CdzUyMWh4Y0NkeDJsdGJuUjRYMVFvQVF4cEMyTHdNYk9mTEJCcWg3ZnpPV0IxR0MzVzc0R3VaWlBkWFRTeUNaM19oUnpDT1hVMTRjazRWODJaYzB1bHd1R2ctQWZuQVpzVWs3RV90aHJHRVE?oc=5) · [12News](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZTdCVkc3WUc1VVdWOHJieUtEcU9xSTZiSlVSaG5FbE5sdXk0YndrVU13WDJrVDg0QjRRWWp4WF9MZVhSYVUwRlhoMGJfU2x5RTFuVUgyU29ZaFQ1SHB4dUJ5a2d2d2dBZU52Q0M5RTI3elFON25aazV0LWhfQkJnYndZZUFjZ2V5SDRlTGhUdTQtNjRsZlJoSlJGZVhORUNBSENHeHJGZFlQZjNxamt3TmxSQlFvVEoyYW9qdzBsQi0yNGxSVjFwUC1INUhmR0ZteUpWU19PTmtzeUZHYTRuT0toZVg1VW5ZWHdiZE9kemhyalNnYUZIelpQN3ROZw?oc=5)
+
+---
 
 ### [Greg Dickerson’s Health: About the Late Celtics Reporter’s Epilepsy & Medical History - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYVk2bjhxdjQtQ3FHQl9kMTdvMHYzQ2Ewak43VXh6TDRoNkZUZEw5bzEwSjE4Y01OMnQzZUUxOUhUNUQ2UkRta1lYclZWTjJ0Q3BtbGJvZnMwWWJJeGZuZGk0X2F1TGFXUXpqR0NlSzNWSWhOM1g2bzdjS2lmUEdmRnA1QnZaSm1oZklXSFFPTkNaMlVaTkZIdDdPeVFzNUt0d0pERTBTLXoyeFN5a3Z1TFNXMlNVUHRmbTRaY1c0REdxd0s4RHpWNlBVcHFZWlg0ay13WGpVZGJMSnM?oc=5)
 

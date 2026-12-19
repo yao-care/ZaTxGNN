@@ -193,12 +193,12 @@
     {
       "url": "/news/apixaban/",
       "title": "Apixaban News",
-      "count": 38
+      "count": 41
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 38
+      "count": 41
     }
   ],
   "/drugs/aripiprazole/": [
@@ -290,12 +290,12 @@
     {
       "url": "/news/atropine/",
       "title": "Atropine News",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 38
+      "count": 41
     }
   ],
   "/drugs/azathioprine/": [
@@ -472,7 +472,7 @@
     {
       "url": "/news/caffeine/",
       "title": "Caffeine News",
-      "count": 20
+      "count": 23
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -480,13 +480,13 @@
       "count": 12
     },
     {
-      "url": "/news/trigeminal-autonomic-cephalalgia/",
-      "title": "cluster headache (trigeminal autonomic cephalalgia) News",
-      "count": 4
-    },
-    {
       "url": "/news/neuralgia/",
       "title": "nerve pain (neuralgia) News",
+      "count": 7
+    },
+    {
+      "url": "/news/trigeminal-autonomic-cephalalgia/",
+      "title": "cluster headache (trigeminal autonomic cephalalgia) News",
       "count": 4
     }
   ],
@@ -545,7 +545,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 38
+      "count": 41
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -690,7 +690,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 38
+      "count": 41
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -879,7 +879,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 38
+      "count": 41
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -993,12 +993,12 @@
     {
       "url": "/news/cysteine/",
       "title": "Cysteine News",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "dry eye (dry eye syndrome) News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/pharyngitis/",
@@ -1061,12 +1061,12 @@
     {
       "url": "/news/dexmedetomidine/",
       "title": "Dexmedetomidine News",
-      "count": 41
+      "count": 44
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 38
+      "count": 41
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
@@ -1401,12 +1401,12 @@
     {
       "url": "/news/entacapone/",
       "title": "Entacapone News",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/parkinson-disease/",
       "title": "Parkinson's (Parkinson disease) News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/lewy-body-dementia/",
@@ -1462,7 +1462,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 38
+      "count": 41
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1888,7 +1888,7 @@
     {
       "url": "/news/lamotrigine/",
       "title": "Lamotrigine News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/epilepsy/",
@@ -1897,8 +1897,8 @@
     },
     {
       "url": "/news/trigeminal-neuralgia/",
-      "title": "trigeminal neuralgia News",
-      "count": 2
+      "title": "suicide disease (trigeminal neuralgia) News",
+      "count": 3
     }
   ],
   "/drugs/levofloxacin/": [
@@ -1934,7 +1934,12 @@
     {
       "url": "/news/lidocaine/",
       "title": "Lidocaine News",
-      "count": 2
+      "count": 3
+    },
+    {
+      "url": "/news/nephrotic-syndrome/",
+      "title": "nephrotic syndrome News",
+      "count": 1
     },
     {
       "url": "/news/tinea-corporis/",
@@ -2120,7 +2125,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 38
+      "count": 41
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -2336,24 +2341,24 @@
     {
       "url": "/news/phenobarbital/",
       "title": "Phenobarbital News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/trigeminal-neuralgia/",
-      "title": "trigeminal neuralgia News",
-      "count": 2
+      "title": "suicide disease (trigeminal neuralgia) News",
+      "count": 3
     }
   ],
   "/drugs/phenol/": [
     {
       "url": "/news/phenol/",
       "title": "Phenol News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "dry eye (dry eye syndrome) News",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/phenoxymethylpenicillin/": [
@@ -2423,12 +2428,12 @@
     {
       "url": "/news/phenytoin/",
       "title": "Phenytoin News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/trigeminal-neuralgia/",
-      "title": "trigeminal neuralgia News",
-      "count": 2
+      "title": "suicide disease (trigeminal neuralgia) News",
+      "count": 3
     }
   ],
   "/drugs/pioglitazone/": [
@@ -2673,7 +2678,7 @@
     {
       "url": "/news/parkinson-disease/",
       "title": "Parkinson's (Parkinson disease) News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -3041,7 +3046,7 @@
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/vascular-disease/",
@@ -3148,24 +3153,34 @@
     {
       "url": "/news/tyrosine/",
       "title": "Tyrosine News",
-      "count": 39
+      "count": 40
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "POTS (postural orthostatic tachycardia syndrome) News",
       "count": 39
+    },
+    {
+      "url": "/news/neovascular-glaucoma/",
+      "title": "neovascular glaucoma News",
+      "count": 1
     }
   ],
   "/drugs/valine/": [
     {
       "url": "/news/valine/",
       "title": "Valine News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/sclerosing-cholangitis/",
       "title": "sclerosing cholangitis News",
       "count": 3
+    },
+    {
+      "url": "/news/neovascular-glaucoma/",
+      "title": "neovascular glaucoma News",
+      "count": 1
     }
   ],
   "/drugs/valsartan/": [

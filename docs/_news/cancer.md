@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about tumor (cancer). 50 articles, 3 related drugs."
 permalink: /news/cancer/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # tumor (cancer) News
@@ -306,6 +306,14 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcTNl
 
 ---
 
+### [HLA Kidney Signals Emerge in Gastric Cancer EV Candidate Analysis](https://news.google.com/rss/articles/CBMilAFBVV95cUxOWlN5Z2N5T3NUUmJ1WTdscnFTQ0ZmX3ZlTXh3LWNkY1lfaUppR25oczJHTlVXZ3pRSkpUZlc2Q25SNGZXWElsLXFzNWJwRmRVbzU1VDB2QUVNYWR0cHJCX25PN04tTkwzbTEwN1ZhajUzNlg5YWtZWGlsNWZCVzVfVXRPME5JRDNkWkM0VEF2LWJFTGRW?oc=5)
+
+2026-12-15
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxOWlN5Z2N5T3NUUmJ1WTdscnFTQ0ZmX3ZlTXh3LWNkY1lfaUppR25oczJHTlVXZ3pRSkpUZlc2Q25SNGZXWElsLXFzNWJwRmRVbzU1VDB2QUVNYWR0cHJCX25PN04tTkwzbTEwN1ZhajUzNlg5YWtZWGlsNWZCVzVfVXRPME5JRDNkWkM0VEF2LWJFTGRW?oc=5)
+
+---
+
 ### [My daughter had flu-like symptoms and a rash - it was cancer - Coventry Telegraph](https://news.google.com/rss/articles/CBMimAFBVV95cUxNLTRGWXVNU2FWUE1IeExIUVNTUHNGMWhKUEQ2SERYTGxXUHFkMndzeDJCUkxCSndxUHlzWFJqd0FORzZrVndLeUE5WEEwV3lzWE12YkltRERPRlJqenY3N1B6YzhveU1tQnVxTFkyU0dOcUFCcjlQMUROZFFPUGFKVjQzMWV1YUFuYUhyZFB1ZUJXTmtqZmJSXw?oc=5)
 
 2026-12-15
@@ -423,14 +431,6 @@ Source: [Johannesburg Sunday World](https://news.google.com/rss/articles/CBMirwF
 2026-12-13
 
 Source: [STAT](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZGRaVzFNWXM5dG9yX29HZ0g3VklranJxZjdvRG5TdkRTZUpVcnA2azE0MnFpdTdET0w4TmQySGdNV2d5ZUNYOU5YcC1ZVGFNNFpBcTgtRVotbDdOaDY3VWJCZTZaQ2pUdDZweVdpVnRTWWREaS1Bc0lHWVlYX1RvWXJRWXU2NGRDOExUemV4eFN6dmdfTUVJUXdtYW5JV0JTNGc?oc=5)
-
----
-
-### [When Cortisol Signals Cancer: Cushing's Syndrome Due to Adrenocortical Carcinoma](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWEprRm1qSmJucXFhZUFtaVFJYktUSzZpa3d2SHdoWE83MXJlVWhwSnRyR01ramtvaUFVMGkwcWduQ3hlWWU5RnkzSTNQVGJTbGhsdmpkMkJDcmVIdE5XMGxtUnp5OVY4V1RLeWJteVV2SjZqbURfZDFyTFE1T25hcndIZ1RGWWl2akd2d0hEaDBqUGZFc2xmUjVCQmZqUWh6N19kWGZOQUQ0RjZGTlNNbW9ReWQ0TDZs?oc=5)
-
-2026-12-13
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWEprRm1qSmJucXFhZUFtaVFJYktUSzZpa3d2SHdoWE83MXJlVWhwSnRyR01ramtvaUFVMGkwcWduQ3hlWWU5RnkzSTNQVGJTbGhsdmpkMkJDcmVIdE5XMGxtUnp5OVY4V1RLeWJteVV2SjZqbURfZDFyTFE1T25hcndIZ1RGWWl2akd2d0hEaDBqUGZFc2xmUjVCQmZqUWh6N19kWGZOQUQ0RjZGTlNNbW9ReWQ0TDZs?oc=5)
 
 ---
 
