@@ -1,7 +1,1174 @@
 {
-  "generated": "2026-12-20T12:33:22.920389+00:00",
-  "count": 1660,
+  "generated": "2026-12-20T13:29:42.218318+00:00",
+  "count": 1672,
   "news": [
+    {
+      "id": "3dbbdd006543",
+      "title": "Residents concerned as cases of rare cancer emerge in Riverside County",
+      "published": "2026-12-20T04:19:45+00:00",
+      "sources": [
+        {
+          "name": "KTLA",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRWFVbEIyeUN5NU9JTlJoZ2NWZ3l1SWdCQW1VM2lyWWhjMjRoWHRoYTBRWkdKSlhHejRtMHlIZk9haGFhNVFsT0tnV3V1R3FDRXhQMlc2SHZ0Rm1ESHhnZmt0VGlBelRXaE1ydkpsRGpyZDRQM2FBeHduV1NGcjNWVlNR0gGHAUFVX3lxTE4tOFFaam9KejM5d0F5S09qMnZ1bUJLZnJ4WUJ2MUV2VU5zN0ZCQUVGWjZBdENjZ2ZYSVZKSndVWXVzRFZ3eDZYb0VaeEpkV2toN0x2Uy1WWDRUWVFhNFBQenNJZUh6eTZ5R21oRmZCb2h5ekdReU8xN0lMMTZPRGlsV1IzUWJUdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "75ea544c89f4",
+      "title": "California Confirms Ewing Sarcoma Cancer Cluster in Ladera Ranch, With Cases 7.5 Times Higher Than Expected",
+      "published": "2026-12-19T18:17:44+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54RWpYTGZHVEhJTUdEOU5jNzFSSHB1ZzZOYnJrZXFHRDdBVzU0WnhmdFhHOWRDeWZETnM1TndhUy02MC1rcmd5RHE1RFRDY3ZXcjFpTFFWQjJUTmtFSUhZamsyYmNVZk1LWDFmQm8tNWdScEgzZFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "ewing sarcoma",
+          "keyword": "ewing sarcoma",
+          "related_drugs": [
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "553d400cd0ee",
+      "title": "Terrifying Rise in Cancer Cases Rocks Tranquil California Street — as Victims Point the Finger + More - Science, Public Health Policy & the Law",
+      "published": "2026-12-19T13:27:58+00:00",
+      "sources": [
+        {
+          "name": "Science, Public Health Policy & the Law",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUFoyY0tud2xmUU1iekg1UVVvMmZqM29MUEFkWmdaZTJJLWFNNVNtZ2NaQUtCRDdMU2x0TE5ieVplZS1mV09lc29fWFRCdFJ5clZnN0IwQ2VoZnF6SkNjVkhfZkpHWTlDN19VTU9SZDRMU0x5Sjh6eGpudWVNTWZxOHlXWEYzUkhhekllY1RLZUZlbm4td3c3RkJOZVY4WEJ6WnJmSE43NHlVTWVVQ0U3ZE1UcWhMbjdvR0hIWHc1QUY3STNTTTYwRkhia0dpU2FER3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f40c9ae0bf44",
+      "title": "Ladera Ranch cancer cluster confirmed among children and teens",
+      "published": "2026-12-19T13:09:02+00:00",
+      "sources": [
+        {
+          "name": "www.mltzm.com",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1SaWhzTFVBNTc0YnpNZnpuaDlUOEFhRzI3MjZ3UVVUVDFRelNsQ3ZGeUZFSjhLamFzbUtRcFFRd3E1MU9V?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "545fdb051453",
+      "title": "Oregon youth with Ewing sarcoma wrote journal to help other kids live - The Register",
+      "published": "2026-12-19T13:01:35+00:00",
+      "sources": [
+        {
+          "name": "The Register-Guard",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ1pKQXVUY2s3WTg2aHEzTkJwWVU3bHdZaGRwWUJMNU1sOGhEZWZwSFZ0VjQ1ekQzMHJObkN5amVWQmJ4QVhBYzZpYWMxNkZtUWdUX3hEb25zVVM1ZTZfMWtGVG80SDNESjZiWjYyM0dXaWJzRWZQSXBEYURPMTJlVlBCd3l0NFBKeEg3REhla2xFUHdBWEZOVG1kVWNfNVpacVpKcXRJWGJmdi1NQUlN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ewing sarcoma",
+          "keyword": "ewing sarcoma",
+          "related_drugs": [
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3d0a362ae2a0",
+      "title": "State reports higher cancer rate in Ladera Ranch youths | Los Angeles Times - newspaper",
+      "published": "2026-12-19T12:43:38+00:00",
+      "sources": [
+        {
+          "name": "Magzter",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWWpGYS0waGlCMmtFWmpMWmcwNnNNQll4eTFWZ292WTBaSTNBdHEzellUa05LQ0hDQUFhc2IzRlpIeTBSSEs1MnBKNmg5MTZiYWhBNDBPTXRIOWwzUHVOc1lYRGl6cUNabjMxTVdqV0tJX2NFSDYtRmd1Tldlc3laWWcwX0RWMXJXU1dqT0MxcFk1MzA1NVRxWkl5c013Y3l4WUl2RHR2clFjQ2Y4cFJWTjJIei1Qdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5fd9c7c9ddf5",
+      "title": "California community faces concerns over rare cancer case - Hiru News",
+      "published": "2026-12-19T10:44:22+00:00",
+      "sources": [
+        {
+          "name": "Hiru News",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaWFzMlU0TDUtQndaR2xsdTl1MV9UU0FjWi1CR0JjeGZfS1I2TzN0SnJYXzZpcS1YeTlqb09vdWFhZDlaYlpZTzR0S2MtZHByaXpnUmxnOUhaaU42anpDOVBNY3RZZW03bDF0QmRpNDRJa04xN0twWFpUSzFFUEsxbDZ6THdsYnV4aDVXOXJYSFFPNUNKLXN3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "209df7b52780",
+      "title": "California confirms rare cancer cluster in Orange County's Ladera Ranch, but its cause remains unknown | Hindustan Times - Hindustan Times",
+      "published": "2026-12-19T09:25:25+00:00",
+      "sources": [
+        {
+          "name": "Hindustan Times",
+          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNWXFDbjh0bTlpU2JPUWVlZ1dlZ25rd0xTTjRyckI3RGx1RG1KNXZ2NDFGX3RrdzFqYTFVbHNtbEl2NjFMcjczaU1iZ0ZNeUY4c1c0U0ZDM21PWmtVRTBfMmRXOEg5SzdVSmJEMkhFRDBmMVNPejlCRDBza3h2eW9HWEY4bjRzLTFrek5mN3AxY0xTWFpfZF9uTThuN190ZS1SdTRrcnBqVl80Y2Nzc2NhdnZLSFFYcnBOWE1OalM3cThwY1lyRFZoMHQ1ZWNWUU4zd0o3SXVPRlJwU1BidUN5R0s4QThYQy0xZWJMOXp3b1ZmSDBpTkhiZmdxT2NkdDh5ZUFtejhCalJaV3J2UGhSNU9ta9IBmAJBVV95cUxPbXdOUDFfSDVZOUc3V0JncWtsbUNQS1VsOXdlM3llcUZvZ1N1ZjIwcjRBR3YxcGxqRGNBREJfM0JaYS1QMzNpMUNzOWJjaHJNeno3VC1zcUE1TUlPX2tmajVLcVplcjdNb3ZEODdYSHJ6R25NTndRZlkweXo0ckEtWE1lQzd4eUVpMk03bE9KVVhGRk1CWWN6bjZKenVzR1dlYUFNZnMzQ0Z0VGRsOEVrY3BCbExhV2lyS2Q4MGxwallCS3NNUG5xaUVPWmhPb3QxVmE4MDdfZzhPSWZMVGIyMTZaUW9INV9xWFpSVmlnSFVseDFRcXV0bGFzTWF5VGpJNm1xN09OdExSRkNZLXVyVXpsTU5UVXgw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed74aeb6d903",
+      "title": "Watery Eyes, Yet Dry Eyes? The Hidden Eye Health Problem That Gets Worse In Winter - Times Now",
+      "published": "2026-12-19T00:31:00+00:00",
+      "sources": [
+        {
+          "name": "Times Now",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZmZVSDZ6X2hvUERiaVFyMmVrS1pSTm5PdFp3Z3Z1X2RZcFdya1JMYl9OUWdLenJjWVRyUG1aenJvNVY1bVl5bVduOFhNQnRmOU45UTVOSHNNOHFtTzdrUUpmVy1HenJjWl9TQVZhcWVhR3BKZ1l3bDRCa0gxWkNNYkcwa05qeWpNUktxSWFVYnYtUC01VXA3bFJQRUVPQUhLWFBLU3RUQjM2Y3lDVV9tVkxGNXdZQXp6Rjk5dXV1RFYyQjB4ZUpPdEFnUTNKVFXSAdQBQVVfeXFMTS0yd1lJQURFSEZEclktTlF1WU8yVVVLbWNOWHljaGZBbUc0MnBYOU5SMUJqNDZ6cENydHpPck41U3R3VDA0SU83SV9tRmJDNy1lMk9SblAtdVMzenVTMnNlV1NNSUVFSXJwenZpOW5YcTV0Q29jNzVRMGRwNC0tTE8weTRPZm15TS1VVmdvcVJuRU9MUEhYN1JRbHNrRnpTTmNSWFpXY1MyUUl6elJBZmFSS0NodmZyVFRoWEdCMzI3UEJCRkJ5QUlPU09CLURBQWhjNlA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eyes",
+          "related_drugs": [
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8111edd27b60",
+      "title": "Week in Review: Savings With Multiuse Ophthalmic Drop Protocols, Anxiety and Depression in Patients With Macular Disease, G20 Countries’ Cataract Burden - American Academy of Ophthalmology",
+      "published": "2026-12-18T17:59:50+00:00",
+      "sources": [
+        {
+          "name": "American Academy of Ophthalmology",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkFSbWhsWnVsSmNMRkxtalNEOERJTlRMOTk3UUdXSkp2UEhvSzRnQVVZbmpXTjgyZGZJUXJGQVRiMWE2U2pYbWxfdmloWjhXVnNhR0hVYXIyTDhSalo4MVhCcjdHTVVmc0dYZnVBTmdUSF9KMzh6Zlp0dW1vRzZZU3N6ZnVudnZjY3I0cVg0bjVlSWs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depression",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4910a6dd4f9e",
+      "title": "Fibromyalgia as Nociplastic Pain: Evidence It Is Not Imagined - The American Journal of Managed Care",
+      "published": "2026-12-18T15:47:53+00:00",
+      "sources": [
+        {
+          "name": "The American Journal of Managed Care",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWVROZXRkV2tHeDNvNG00RXVnTEZzREE4TTFuSWxiMHYtN0liRHdCczhtaTEyS1Q3R0NIQ2ZPS3oxWEF6QnFBRW5yOFJJSlhIaHl3eWRiMWJnZDdIazdON3RpSl9zYzgzU1BQLXBHUDhyTnJWUmdjVkxYRkJmMTFidkREakZ4UVMxUGZKRzJSVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromyalgia",
+          "related_drugs": [
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f26c0b460fe4",
+      "title": "Fibromyalgia Scoring With 2016 ACR Criteria and Overlapping Pain - The American Journal of Managed Care",
+      "published": "2026-12-18T15:47:53+00:00",
+      "sources": [
+        {
+          "name": "The American Journal of Managed Care",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVzRGTFo1cGVJUUVaOWxlTmVhOFh4VWZ2Wm9ndHV4SERLRTI0QmliaFg5c0EzSkxfbmRNZWVSaGN2T3VQTVBiVU9hMXNjaUdXNmlHd2pMU3YzT1NrS2pvMVlXNE1wSTdzZ1RLMkQ5Yml4enVGZlh1TWJsZkVmbFg3OGZSMzY0MGJLSElvdnpyZ191VjBJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromyalgia",
+          "related_drugs": [
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "45517f2f8396",
+      "title": "Corrie's Catherine Tyldesley Announces Pregnancy After Fearing Early Menopause",
+      "published": "2026-12-17T12:39:56+00:00",
+      "sources": [
+        {
+          "name": "rollercoaster.ie",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUU2UGRjRG1vel8zRGlfaTg1Q1BQS0l0eEdUWkVLMnVITWV1ejdQOUIxRVR2aE5pM0dGYlllZFp1anpqclZKOFpVVWZ0ZkRIUHQ0MnRGZ1NSMTRXZ0lPUWVWMHRmVEhvdUt3UGg2VXBiLXdjU3VXMDVCYjdtbGNtZ0dFX3BEVHV4Qkdj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "primary ovarian failure",
+          "keyword": "early menopause",
+          "related_drugs": [
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "dienogest",
+              "name": "Dienogest",
+              "url": "/drugs/dienogest/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1207fb6f23c",
+      "title": "New 6th Edition of Treating and Beating Fibromyalgia Focuses on Underlying Causes",
+      "published": "2026-12-17T09:08:38+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSnFmbDUzQTR2TkN2enlLMnRXM0JGYnhpYnBkbmxjV1dfMnN6alZSUWc5T1l6cmJMVEpjak0wSW5FMVFKU3ZVZ1V5Nno2aTNsSlRRaFhLdW4yalI2RHpiV3ZCZlluNTg3MGIybjJjMDR2aGFtTmZyMFgtdFRSWHZjRVZmS0JndUxZc1RxVGZteG5XVGRycERyVWJWMUs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromyalgia",
+          "related_drugs": [
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3d8228e78d51",
+      "title": "Could a daily pill become the GLP-1 of hair loss? This US firm eyes an early 2028 market launch - Business Today",
+      "published": "2026-12-17T07:48:42+00:00",
+      "sources": [
+        {
+          "name": "Business Today",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMlJEZW9nYlRQWWZPaHlmYjUxdThoMEdGdEdSTFQxazFRNHp4MGg5YXN4WEdFMkhhd0RGWHhqSFJ6T1JKYmNoNzNRMk9UVmw3VEk2SUJ1cXhPMmZ0QlNJMEtoS0VHbzZPcGdHREVYdVlhQ1FZWXBPUUdZcFJzZWhvRVRtVWlaTU1MUFlDT0RHdmhEUFg0QzBvcHVmSFdSaFkxaTIxVzJ1cGUzZXpiak45QjQzYVpEYmJZTHFFX2l1QkRxRW5aSm5SdnE5dGJyQTNIN01oT3lVd0d6VS1yWTFBM3JhY3Q0UDRJ0gHuAUFVX3lxTFBScFJlOVo0WFJmZ1RrUFUtWi1aMWZNcTJPVzN5anpwVmFhQXZ4VTJNQWFNQk1iWTFqYzRTa18xWHlsQ2xZRmtDeUxDY3R2c2VWUkhRakFZWnRlcTl6RnI5Z21CMnM1SWgyZm5WUFdkUGNMY3VDWmZvSE1WUlFoQWNXREdtd1IzdWpoT0hzRzZ0S2dDS3Y1cFJMc0JVRzc1Q3hVM1BRQ0lyU2taZ3hORkZBbUFqX1YxenhneWxXWDNhUl9yYk5zdTRGdW9tWVJVdnRxLUwwOTVPQ2FEMVRwWVNrcEgwSmJOZV90ZEU0aEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e99c7a00627f",
+      "title": "Veradermics Advances Daily Hair Loss Pill in Clinical Trials",
+      "published": "2026-12-17T05:14:44+00:00",
+      "sources": [
+        {
+          "name": "BeritaJejaring.co.id",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSLWdnVGdQY2gtQlgycGdIVG1VSFJDbjBCOHV1a0N6Z3QzYXFYRTZDdXIxdDBVMzA3U29BbGVUQ0VPaTdOY0htVlY5TEV5eE8wMFhqeHlsV3dpUnJfMnQzaUdtX1VpZ3U1NUtQQm5RQkpMTTA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a61a3fdd53ef",
+      "title": "Veradermics Advances Daily Hair Loss Pill With Extended Release",
+      "published": "2026-12-17T03:34:14+00:00",
+      "sources": [
+        {
+          "name": "Peradaban.id",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zaHN2RWhCTTk2NzVhQlJPal9yMWw1aV9mZkc0b2tzTmlzQU5SOUdSRG1TM3hrdFhHV0VqTlpzcXNzTHprd05xWDRPUGJ4UnRNNUZVeGtnQUZ5Y2pXMW5N?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f42122e4d8a1",
+      "title": "Veradermics Advances Daily Pill for Pattern Hair Loss",
+      "published": "2026-12-17T03:19:10+00:00",
+      "sources": [
+        {
+          "name": "Demokratis.co.id",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OTF9MUG9uMkV0WGNCYzVRc1FfYkdvb3NmbVZveGtfcGw2MG5DejcxMUxzT1p0SGNfY21NaGsyUDVhcnR4Z0M2eTZNV3Y1ajB0bnRFX0RlZmNsNUViY01MUm9LZHA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "192a46979103",
+      "title": "Patient with fibromyalgia transported from hospital to home, Concord NC - NewsBreak: Local News & Alerts",
+      "published": "2026-12-17T03:18:23+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQY2pINUZoNy16eWRkeDh1bkxiMlIxUW52dGVpRjdvUDFoNGxENjZfSkJ6eWtkdVM4anhYTFJyV1RSdDJTSzRHS25taF9CODBaZkVCdnUwdW1YSGtqdzdvTmxVd21OQ3paejFrckwzMThzdUJhdFVaR3Fxa3plUUlwVXd3Q1J5ZnNvREJ0U2pWS21kMl9OVGxkTWlzN3BIaFJkRVRGa09jbDg4RUFicmdTdVV0Uk9sbUJ6Y2dEdEl4Ylp1NmJVeHNTQlB1dlNKdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromyalgia",
+          "related_drugs": [
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5dbafada5328",
+      "title": "OTC Dry Eye Drops Market Analysis Report Examining Demand Patterns and Competitive Landscape - EIN News",
+      "published": "2026-12-17T00:00:00+00:00",
+      "sources": [
+        {
+          "name": "EIN News",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQamZhdXNvWkZ1NDc1WkRyc1AwX3ZiSklKR3pjM3RDaGFKWmxDLVcyR2tOcmxQc0NGTElxQUtqS190Y1ZXU3hFQVphcUEtaXJtZG5XUVFNRVV6OEp5cHROQS1lT1N5cWdZSDBXNTdQTTJWcmpVWFRnS1lBbUhheDdhZ3JZLTlpTTc1ZS1CaG9UV05KNktrUkN6cVN0WUYwQ0J2dm5WMDhWWEFOWEVoU1hkYXRSRllfOUo0RXJyZGNIRVp6MUFmbXM4cFhhbkg3VlU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3e318185cb80",
+      "title": "Daily hair loss pill could attract ‘GLP-1’ buzz without side effects, drugmaker says - Fox News",
+      "published": "2026-12-16T21:31:02+00:00",
+      "sources": [
+        {
+          "name": "Fox News",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNzA5dHlmWTFGRVY0M2hBaGZ0LXBYaXpOcnNON3ZaSmtlSHlzNzdfZENXTU1jMjhHd1VwOTRWbk9HcThZTUpMSS1QMUQwOVYtZktMNzVxT3V6VlZUTTg5ajctaExXVEhnbDBhUWtsLU95eWVCUVVTNnN3OGl4MFFESG80S0F6WDNuOTdOXzVFckVYWWlGalZPbW45ckhNaHdfWmFBWkEyOEdwOGVKVWhBcm9B0gG3AUFVX3lxTFBXYTVEY01TbnZ1dS1aV0prWU9WR1QxVUlXS2ctaDl5dWh3cThmclFoaTB6b01WX3dBbU52UFRLT3YzUUZsd1N4VjlCazlra0pxcTBibWU3UTcwR290UjAyQ3lqMk1wNlBJQ1phMDFEbURhM0dYcFp6TTB0Vld5cjlrZ2VzVkVwQ21OMjQxRGxvNTAtVGNadV9KeXRBaThvSlBHeXA2RHRTZnFTTWJsZy1FMUotRkFhWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4c03d81d9bfe",
+      "title": "Fibromyalgia chaos, Piga (FdI): «Majority should backtrack on the stop to the allowance» - L'Unione Sarda",
+      "published": "2026-12-16T17:15:03+00:00",
+      "sources": [
+        {
+          "name": "L'Unione Sarda",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUUZJYUtCNXBfVDd5RWVNZmRtZnh5ZEE3WkN5d0otME80eFJCemt1OEFYemJiZnhvbXBmVFJmeUNXNzFaLTlVSGJiSFViQkNOR2R0SWhHSmQtcmhEOEVLLUNLOGdSWDJibmtJNDhGOW05Z2pXeWZSNng5WjNxWF9ZN0wwMERNbV9Jb0VCUlV5cTFWOF9sdFU1SlNrcGNOMm9yZlBwZmpTSkNzLWdxRGhVVHY1TEM0OFc4V0lMeVU2Y0x0d9IBwgFBVV95cUxOUUZJYUtCNXBfVDd5RWVNZmRtZnh5ZEE3WkN5d0otME80eFJCemt1OEFYemJiZnhvbXBmVFJmeUNXNzFaLTlVSGJiSFViQkNOR2R0SWhHSmQtcmhEOEVLLUNLOGdSWDJibmtJNDhGOW05Z2pXeWZSNng5WjNxWF9ZN0wwMERNbV9Jb0VCUlV5cTFWOF9sdFU1SlNrcGNOMm9yZlBwZmpTSkNzLWdxRGhVVHY1TEM0OFc4V0lMeVU2Y0x0dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromyalgia",
+          "related_drugs": [
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "704d56e6bab0",
+      "title": "Mum dies from brain tumour after migraines mistaken for ear infection - Northampton Chronicle and Echo",
+      "published": "2026-12-16T16:57:00+00:00",
+      "sources": [
+        {
+          "name": "Northampton Chronicle and Echo",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGNRSGJGTEZ0Y1R0VWI1VGZ4YWhBZ2huV2hJb0tYWm55ZWlsODdVU1dRaURkMDREbndBa0lwNTgxMHFBUV9kOGR2R2lfbGxqaV96cEFvZXdhM2l6cHNKcml5djIyZEhnNEtLQkxGQ0hlZmtBR3RteVRCT2pjQ3RMbndTdjA0MXVQbEIyV19JV2FkTkJka01xeEJmb3d2Sy03Y0NMSl9GekdfTHlna2FkMy1Xa2VrbzZ4TEt3NU1KZHZMdHRXS1FrYXF0bUdQRXFYRGxXT3N6bWM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraines",
+          "related_drugs": [
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "atropine",
+              "name": "Atropine",
+              "url": "/drugs/atropine/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dexmedetomidine",
+              "name": "Dexmedetomidine",
+              "url": "/drugs/dexmedetomidine/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d7c6da64f567",
+      "title": "Early Menopause May Leave Its Mark on the Brain, Review Finds",
+      "published": "2026-12-16T12:38:50+00:00",
+      "sources": [
+        {
+          "name": "NewBeauty",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RTUlaeGdoaFVyWW5feVQybU94VFhVQTV3Y3cyb0ZUZkFMVjNGSlBzMm9RS0ItMUU2MHZIX2RMdEdMaXlSeVdaMmF0OENnTFRwZS1sekFUWlZjbGRHamRBMlZYZ3ROT3dNRnhVMFNsTi0zaWlm?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "primary ovarian failure",
+          "keyword": "early menopause",
+          "related_drugs": [
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "dienogest",
+              "name": "Dienogest",
+              "url": "/drugs/dienogest/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df302d0776f2",
+      "title": "Summer swimming season may be over, but you can still get swimmer's ear – and you don't even need to go in the water",
+      "published": "2026-12-16T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "nwitimes.com",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdS1yM1BNc2l4QW1Hb2lHSHVhMVNqMFFZc0dETkgza3JqenNQYUg2QjZKWTg4Y0Rya210VlJkQWRhdGdNQmU4aFdwZDdnWjhxWXJYZ3N1eUh5T2RXNHVJQXVwanU3NUFhRERuLWU1a3lvazVVSzZfS1k4bm9hWHFiaDVLaTVFd0dyWWx2eW5RSXZwVTdiSW9HUGJjVzNfSDVWQmx6UVMzc19TbjZyclBJM0R4N2o1czR4SmVEOEdMWXg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "otitis externa",
+          "keyword": "swimmer's ear",
+          "related_drugs": [
+            {
+              "slug": "bacitracin",
+              "name": "Bacitracin",
+              "url": "/drugs/bacitracin/"
+            },
+            {
+              "slug": "doxycycline",
+              "name": "Doxycycline",
+              "url": "/drugs/doxycycline/"
+            },
+            {
+              "slug": "oxytetracycline",
+              "name": "Oxytetracycline",
+              "url": "/drugs/oxytetracycline/"
+            },
+            {
+              "slug": "tobramycin",
+              "name": "Tobramycin",
+              "url": "/drugs/tobramycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f726748fbc6",
+      "title": "Clinical Overview of Typhoid Fever and Paratyphoid Fever - Centers for Disease Control and Prevention | CDC (.gov)",
+      "published": "2026-12-16T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Centers for Disease Control and Prevention | CDC (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BUWtvOTBld2Rkd2xqS3JzbHRFZVRkZGJRdlVhUkd4dEZFQmFqOXVGU053b1NHeERnTF9rVW5Ga3BKdkpPazBBVzh0eVBMWTZQU3EzMnFHbVdkbzNScmdlMVJsRWNSeFhGaGNRS2ctRU9sMEI3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "paratyphoid fever",
+          "keyword": "paratyphoid fever",
+          "related_drugs": [
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "typhoid fever",
+          "keyword": "typhoid fever",
+          "related_drugs": [
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6c75c0a24d2a",
+      "title": "Early menopause linked to poorer brain health - Medical Xpress",
+      "published": "2026-12-15T19:40:09+00:00",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZnRsNy1lelJCdk9ScTlRNElzVE5zVmZqcmZSYzJpZHZXQTU1cWVwTkNpZ3k4SWh3WmtGaUJQa2RpOG1XX1VQakV3V1ZTUWhZcEQ2WWIyZzRQaFc3Z0xuTnF3YzRxbHliZE9ucUlzRkM0TGdOZGlnRWVHdEpEeEpLNFBmWTlwZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "primary ovarian failure",
+          "keyword": "early menopause",
+          "related_drugs": [
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "dienogest",
+              "name": "Dienogest",
+              "url": "/drugs/dienogest/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f3300572058",
+      "title": "Veradermics gains 14% amid data from rival hair loss drug developer (MANE) - Seeking Alpha",
+      "published": "2026-12-15T14:59:17+00:00",
+      "sources": [
+        {
+          "name": "Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS3NtZzNGZXQzbTZydmFNMGNkaDBOQUJ3Y3dXOTV4MUxTdkstbUU0c0JmcmJ6aXo5T0l3aEstY205MkN3clYzcFhVSEV3VkxLWElIWmNpcDNnSXZNX0tIdF9UcVhuZjhKQ1NLcmV4amFIZUdTMEtPbTI2N05hMDh1VWlIVnJ5VzRKZ2dwQXA4SlNfYjRKRE1waXduNHhycDFJajE1UUFJWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "88ea8b2c0b81",
+      "title": "Absci Announces Positive Interim Proof-of-Concept Phase 1/2a Data from the HEADLINE™ Trial of ABS-201 in Pattern Hair Loss - The Manila Times",
+      "published": "2026-12-15T12:02:29+00:00",
+      "sources": [
+        {
+          "name": "The Manila Times",
+          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPOUN2Yl90Yk9OanlIaFdiYnBrcnp0ODNlMHhodDMzeGhKS2taWmpDOHZhdFdjdV95dVhRSGNMTHVWSF92WXM0Z1M3N0g2NmE3cjFzdDV3UHRMN1pqc241Z2tLcFNjM2FsRTlyaXRBYWo5cGxfak9mb1dMZmYyMmpxNGV5MjNoNmgwRklzMVZqVm42d19wNHJKZk9TeUtEcFhNbDAzZDhEMWlVVWRxVUV5aXNiVkxQeFFTODdXeE0tUU84MVQzQlRHdW5DblJBUUdWbjBjemN4TVR4YkpHWS1JdUI3UnJsT2ZWQ2VvTFlBX3pBRU96Y3gxM2ZnTHZFOGhYQmFRSVNvRUp2bTdGMV9Xa3pkeVJka0l0QWtFOGZyc9IBpAJBVV95cUxNT1BpREFkR19aVkhkODcySTNFMFdTd2dyUG9JdGNYX0c2cjN4REtfSzBaQ1l5RHhZcjNoaGdzMnlVd184SndQczkyMUd1enF1bnBGT1Q2SHAtTjMwLWRXcjYxUk9wT0tsVXVJdkZSS19nbnNHZVBnRlhsT3oxczBjT01tRy16Y1BaTW9rNXNXSmlEMDRHT2tiaUlEQjRfclVvV21MRTVjVF8yZ1FMck1GNW1ROWo0Vjd0Wk1RT1ZEWkFzakd6eTRrUzRhNEljMnNrQ0xBLXhzanplb2RPTVJDYUlLcnhjTXIwakFaYkt4dllIbE1xUE43RUgwd1BNUTE2NmE4VzBRTWdCc09ubU9kZloydmRqdGFJQXFmZXZoMXhOU0ty?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "73d9e4b36527",
+      "title": "Dry Eye Diagnostic Insights from OSS 2026 - Review of Optometry",
+      "published": "2026-12-15T05:03:18+00:00",
+      "sources": [
+        {
+          "name": "Review of Optometry",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "84d9cab17d03",
+      "title": "School of Medicine to study early menopause in rural Georgia cancer survivors - Mercer University",
+      "published": "2026-12-14T13:57:11+00:00",
+      "sources": [
+        {
+          "name": "Mercer University",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSnRBX3NHN0lEQ2MyRzJxa29QaVFEVVNJenVvbXg0TlMzdlB5dEhmN1FiRFpaTE9YeWgzbVdfcjVCOWZTTUpqcUh0TGt2ckd4UklEWmNXckcwb1RnRlhNNFNoS2Q1NTNuV3lYVGJLa2J5bGU2cGNFcWdwNzR6RVhyYWdieDc1TjF4ZXFtQ2d4d0JuWHJwOFJISWlkLTgxSzg0S3BJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "primary ovarian failure",
+          "keyword": "early menopause",
+          "related_drugs": [
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "dienogest",
+              "name": "Dienogest",
+              "url": "/drugs/dienogest/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cf9a88a5b1de",
+      "title": "my Functional Neurological Disorder starterpack | /r/starterpacks - Know Your Meme",
+      "published": "2026-12-14T02:22:18+00:00",
+      "sources": [
+        {
+          "name": "Know Your Meme",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UT1F4ZVo3ZFpQRFZybDR4a0JtczdiNTZwX3A4c2d5U0FfQ2s5ZDlGZE05MHo2R3FWQThOY0wyQVVEdlk0MkJvSlQwU3pGVVdPNHNfbHhVNVUycW9qb2VkVFVNMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "psychogenic movement disorders",
+          "keyword": "functional neurological disorder",
+          "related_drugs": [
+            {
+              "slug": "donepezil",
+              "name": "Donepezil",
+              "url": "/drugs/donepezil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3ff981db62a",
+      "title": "Concomitant Use of Colchicine and Statin Linked to Small Increase in Adverse Events: Study - Medical Dialogues",
+      "published": "2026-12-13T15:00:38+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcVBWZXJia092SUhsdTBzS0JQb1lUQWY4M0tEY3FEV1NzYkhpZzVtd29RdXpGZFpseVJXZjZ2Uno4ajZLaXFoOG12UDM2QnczUlV6UXNtbTZUMGtTUjhoSHJsMjhlekJIR2YtbGxlaWZTZzhXVHMtcEo0QTFEOTNfenp6bWxCRWdMWEZaREFxT3ZNbVdndGFxLWtfQzRxR0tsUXlRbXJqUUdGVjY1cGxfMVRRV0lqTDlJaGVVR0U1XzRLRXNISWRPTDJJSzdpb0tDWTc1ZNIB2gFBVV95cUxONFlfZUpCUzVuNG1NVm1selJtemVMLUpzcEYzVmRnalVoRFJDVHFqOVVCUlN1OExYUTRnS0lBSHJ6dkRTb1ZwMU5hU05vcU5HMnh4Z1VWamVCallsZVJrS2tVQ3VBXzBlZDVfbVZBNHpsNWlDSVQ0OER5QUQ4Z2pPZlhtQTVXbWp3VmxubDNpSzBfb1lfa2FkeXI1Q2x2RUZ1QjUzZjY0R3c5RFNsRVEwMU9FRHZXQVFjZk51cXVaODFtUFE3empzeWlzVGs0cEFuQm1NaW1ZYy1uZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "colchicine",
+          "name": "Colchicine",
+          "slug": "colchicine",
+          "url": "/drugs/colchicine/"
+        }
+      ]
+    },
     {
       "id": "4229df1a2bfb",
       "title": "Can you be allergic to winter? Cold urticaria can turn an ice cream into a health risk",
@@ -3515,87 +4682,6 @@
       ]
     },
     {
-      "id": "8111edd27b60",
-      "title": "Week in Review: Savings With Multiuse Ophthalmic Drop Protocols, Anxiety and Depression in Patients With Macular Disease, G20 Countries’ Cataract Burden - American Academy of Ophthalmology",
-      "published": "2026-12-18T17:59:50+00:00",
-      "sources": [
-        {
-          "name": "American Academy of Ophthalmology",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkFSbWhsWnVsSmNMRkxtalNEOERJTlRMOTk3UUdXSkp2UEhvSzRnQVVZbmpXTjgyZGZJUXJGQVRiMWE2U2pYbWxfdmloWjhXVnNhR0hVYXIyTDhSalo4MVhCcjdHTVVmc0dYZnVBTmdUSF9KMzh6Zlp0dW1vRzZZU3N6ZnVudnZjY3I0cVg0bjVlSWs?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depression",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "anxiety",
-          "related_drugs": [
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4910a6dd4f9e",
-      "title": "Fibromyalgia as Nociplastic Pain: Evidence It Is Not Imagined - The American Journal of Managed Care",
-      "published": "2026-12-18T15:47:53+00:00",
-      "sources": [
-        {
-          "name": "The American Journal of Managed Care",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWVROZXRkV2tHeDNvNG00RXVnTEZzREE4TTFuSWxiMHYtN0liRHdCczhtaTEyS1Q3R0NIQ2ZPS3oxWEF6QnFBRW5yOFJJSlhIaHl3eWRiMWJnZDdIazdON3RpSl9zYzgzU1BQLXBHUDhyTnJWUmdjVkxYRkJmMTFidkREakZ4UVMxUGZKRzJSVQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromyalgia",
-          "related_drugs": [
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f26c0b460fe4",
-      "title": "Fibromyalgia Scoring With 2016 ACR Criteria and Overlapping Pain - The American Journal of Managed Care",
-      "published": "2026-12-18T15:47:53+00:00",
-      "sources": [
-        {
-          "name": "The American Journal of Managed Care",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVzRGTFo1cGVJUUVaOWxlTmVhOFh4VWZ2Wm9ndHV4SERLRTI0QmliaFg5c0EzSkxfbmRNZWVSaGN2T3VQTVBiVU9hMXNjaUdXNmlHd2pMU3YzT1NrS2pvMVlXNE1wSTdzZ1RLMkQ5Yml4enVGZlh1TWJsZkVmbFg3OGZSMzY0MGJLSElvdnpyZ191VjBJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromyalgia",
-          "related_drugs": [
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c8e7d31cb735",
       "title": "GLP-1s may increase risk of osteoporosis and gout, new research finds - NBC 5 Dallas-Fort Worth",
       "published": "2026-12-18T14:25:30+00:00",
@@ -4147,121 +5233,6 @@
       ]
     },
     {
-      "id": "c1207fb6f23c",
-      "title": "New 6th Edition of Treating and Beating Fibromyalgia Focuses on Underlying Causes",
-      "published": "2026-12-17T09:08:38+00:00",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSnFmbDUzQTR2TkN2enlLMnRXM0JGYnhpYnBkbmxjV1dfMnN6alZSUWc5T1l6cmJMVEpjak0wSW5FMVFKU3ZVZ1V5Nno2aTNsSlRRaFhLdW4yalI2RHpiV3ZCZlluNTg3MGIybjJjMDR2aGFtTmZyMFgtdFRSWHZjRVZmS0JndUxZc1RxVGZteG5XVGRycERyVWJWMUs?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromyalgia",
-          "related_drugs": [
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3d8228e78d51",
-      "title": "Could a daily pill become the GLP-1 of hair loss? This US firm eyes an early 2028 market launch - Business Today",
-      "published": "2026-12-17T07:48:42+00:00",
-      "sources": [
-        {
-          "name": "Business Today",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMlJEZW9nYlRQWWZPaHlmYjUxdThoMEdGdEdSTFQxazFRNHp4MGg5YXN4WEdFMkhhd0RGWHhqSFJ6T1JKYmNoNzNRMk9UVmw3VEk2SUJ1cXhPMmZ0QlNJMEtoS0VHbzZPcGdHREVYdVlhQ1FZWXBPUUdZcFJzZWhvRVRtVWlaTU1MUFlDT0RHdmhEUFg0QzBvcHVmSFdSaFkxaTIxVzJ1cGUzZXpiak45QjQzYVpEYmJZTHFFX2l1QkRxRW5aSm5SdnE5dGJyQTNIN01oT3lVd0d6VS1yWTFBM3JhY3Q0UDRJ0gHuAUFVX3lxTFBScFJlOVo0WFJmZ1RrUFUtWi1aMWZNcTJPVzN5anpwVmFhQXZ4VTJNQWFNQk1iWTFqYzRTa18xWHlsQ2xZRmtDeUxDY3R2c2VWUkhRakFZWnRlcTl6RnI5Z21CMnM1SWgyZm5WUFdkUGNMY3VDWmZvSE1WUlFoQWNXREdtd1IzdWpoT0hzRzZ0S2dDS3Y1cFJMc0JVRzc1Q3hVM1BRQ0lyU2taZ3hORkZBbUFqX1YxenhneWxXWDNhUl9yYk5zdTRGdW9tWVJVdnRxLUwwOTVPQ2FEMVRwWVNrcEgwSmJOZV90ZEU0aEE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hair loss",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e99c7a00627f",
-      "title": "Veradermics Advances Daily Hair Loss Pill in Clinical Trials",
-      "published": "2026-12-17T05:14:44+00:00",
-      "sources": [
-        {
-          "name": "BeritaJejaring.co.id",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSLWdnVGdQY2gtQlgycGdIVG1VSFJDbjBCOHV1a0N6Z3QzYXFYRTZDdXIxdDBVMzA3U29BbGVUQ0VPaTdOY0htVlY5TEV5eE8wMFhqeHlsV3dpUnJfMnQzaUdtX1VpZ3U1NUtQQm5RQkpMTTA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hair loss",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f5575f804e15",
       "title": "K-Wellness Nutrition: Brain-Like Fish Milt Packs Protein and Omega-3s, but High Purines Require Gout Caution",
       "published": "2026-12-17T05:00:00+00:00",
@@ -4301,121 +5272,6 @@
               "slug": "sulfadoxine",
               "name": "Sulfadoxine",
               "url": "/drugs/sulfadoxine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a61a3fdd53ef",
-      "title": "Veradermics Advances Daily Hair Loss Pill With Extended Release",
-      "published": "2026-12-17T03:34:14+00:00",
-      "sources": [
-        {
-          "name": "Peradaban.id",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zaHN2RWhCTTk2NzVhQlJPal9yMWw1aV9mZkc0b2tzTmlzQU5SOUdSRG1TM3hrdFhHV0VqTlpzcXNzTHprd05xWDRPUGJ4UnRNNUZVeGtnQUZ5Y2pXMW5N?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hair loss",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f42122e4d8a1",
-      "title": "Veradermics Advances Daily Pill for Pattern Hair Loss",
-      "published": "2026-12-17T03:19:10+00:00",
-      "sources": [
-        {
-          "name": "Demokratis.co.id",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OTF9MUG9uMkV0WGNCYzVRc1FfYkdvb3NmbVZveGtfcGw2MG5DejcxMUxzT1p0SGNfY21NaGsyUDVhcnR4Z0M2eTZNV3Y1ajB0bnRFX0RlZmNsNUViY01MUm9LZHA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hair loss",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "192a46979103",
-      "title": "Patient with fibromyalgia transported from hospital to home, Concord NC - NewsBreak: Local News & Alerts",
-      "published": "2026-12-17T03:18:23+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQY2pINUZoNy16eWRkeDh1bkxiMlIxUW52dGVpRjdvUDFoNGxENjZfSkJ6eWtkdVM4anhYTFJyV1RSdDJTSzRHS25taF9CODBaZkVCdnUwdW1YSGtqdzdvTmxVd21OQ3paejFrckwzMThzdUJhdFVaR3Fxa3plUUlwVXd3Q1J5ZnNvREJ0U2pWS21kMl9OVGxkTWlzN3BIaFJkRVRGa09jbDg4RUFicmdTdVV0Uk9sbUJ6Y2dEdEl4Ylp1NmJVeHNTQlB1dlNKdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromyalgia",
-          "related_drugs": [
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
             }
           ]
         }
@@ -4502,76 +5358,6 @@
       ]
     },
     {
-      "id": "3e318185cb80",
-      "title": "Daily hair loss pill could attract ‘GLP-1’ buzz without side effects, drugmaker says - Fox News",
-      "published": "2026-12-16T21:31:02+00:00",
-      "sources": [
-        {
-          "name": "Fox News",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNzA5dHlmWTFGRVY0M2hBaGZ0LXBYaXpOcnNON3ZaSmtlSHlzNzdfZENXTU1jMjhHd1VwOTRWbk9HcThZTUpMSS1QMUQwOVYtZktMNzVxT3V6VlZUTTg5ajctaExXVEhnbDBhUWtsLU95eWVCUVVTNnN3OGl4MFFESG80S0F6WDNuOTdOXzVFckVYWWlGalZPbW45ckhNaHdfWmFBWkEyOEdwOGVKVWhBcm9B0gG3AUFVX3lxTFBXYTVEY01TbnZ1dS1aV0prWU9WR1QxVUlXS2ctaDl5dWh3cThmclFoaTB6b01WX3dBbU52UFRLT3YzUUZsd1N4VjlCazlra0pxcTBibWU3UTcwR290UjAyQ3lqMk1wNlBJQ1phMDFEbURhM0dYcFp6TTB0Vld5cjlrZ2VzVkVwQ21OMjQxRGxvNTAtVGNadV9KeXRBaThvSlBHeXA2RHRTZnFTTWJsZy1FMUotRkFhWQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hair loss",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4c03d81d9bfe",
-      "title": "Fibromyalgia chaos, Piga (FdI): «Majority should backtrack on the stop to the allowance» - L'Unione Sarda",
-      "published": "2026-12-16T17:15:03+00:00",
-      "sources": [
-        {
-          "name": "L'Unione Sarda",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUUZJYUtCNXBfVDd5RWVNZmRtZnh5ZEE3WkN5d0otME80eFJCemt1OEFYemJiZnhvbXBmVFJmeUNXNzFaLTlVSGJiSFViQkNOR2R0SWhHSmQtcmhEOEVLLUNLOGdSWDJibmtJNDhGOW05Z2pXeWZSNng5WjNxWF9ZN0wwMERNbV9Jb0VCUlV5cTFWOF9sdFU1SlNrcGNOMm9yZlBwZmpTSkNzLWdxRGhVVHY1TEM0OFc4V0lMeVU2Y0x0d9IBwgFBVV95cUxOUUZJYUtCNXBfVDd5RWVNZmRtZnh5ZEE3WkN5d0otME80eFJCemt1OEFYemJiZnhvbXBmVFJmeUNXNzFaLTlVSGJiSFViQkNOR2R0SWhHSmQtcmhEOEVLLUNLOGdSWDJibmtJNDhGOW05Z2pXeWZSNng5WjNxWF9ZN0wwMERNbV9Jb0VCUlV5cTFWOF9sdFU1SlNrcGNOMm9yZlBwZmpTSkNzLWdxRGhVVHY1TEM0OFc4V0lMeVU2Y0x0dw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromyalgia",
-          "related_drugs": [
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "615aedd3aaea",
       "title": "Fibromyalgia Pain Improved More With Cyclobenzaprine 5.6 mg - Pain Medicine News",
       "published": "2026-12-16T05:01:34+00:00",
@@ -4591,96 +5377,6 @@
               "slug": "procaine",
               "name": "Procaine",
               "url": "/drugs/procaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8f3300572058",
-      "title": "Veradermics gains 14% amid data from rival hair loss drug developer (MANE) - Seeking Alpha",
-      "published": "2026-12-15T14:59:17+00:00",
-      "sources": [
-        {
-          "name": "Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS3NtZzNGZXQzbTZydmFNMGNkaDBOQUJ3Y3dXOTV4MUxTdkstbUU0c0JmcmJ6aXo5T0l3aEstY205MkN3clYzcFhVSEV3VkxLWElIWmNpcDNnSXZNX0tIdF9UcVhuZjhKQ1NLcmV4amFIZUdTMEtPbTI2N05hMDh1VWlIVnJ5VzRKZ2dwQXA4SlNfYjRKRE1waXduNHhycDFJajE1UUFJWQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hair loss",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "88ea8b2c0b81",
-      "title": "Absci Announces Positive Interim Proof-of-Concept Phase 1/2a Data from the HEADLINE™ Trial of ABS-201 in Pattern Hair Loss - The Manila Times",
-      "published": "2026-12-15T12:02:29+00:00",
-      "sources": [
-        {
-          "name": "The Manila Times",
-          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPOUN2Yl90Yk9OanlIaFdiYnBrcnp0ODNlMHhodDMzeGhKS2taWmpDOHZhdFdjdV95dVhRSGNMTHVWSF92WXM0Z1M3N0g2NmE3cjFzdDV3UHRMN1pqc241Z2tLcFNjM2FsRTlyaXRBYWo5cGxfak9mb1dMZmYyMmpxNGV5MjNoNmgwRklzMVZqVm42d19wNHJKZk9TeUtEcFhNbDAzZDhEMWlVVWRxVUV5aXNiVkxQeFFTODdXeE0tUU84MVQzQlRHdW5DblJBUUdWbjBjemN4TVR4YkpHWS1JdUI3UnJsT2ZWQ2VvTFlBX3pBRU96Y3gxM2ZnTHZFOGhYQmFRSVNvRUp2bTdGMV9Xa3pkeVJka0l0QWtFOGZyc9IBpAJBVV95cUxNT1BpREFkR19aVkhkODcySTNFMFdTd2dyUG9JdGNYX0c2cjN4REtfSzBaQ1l5RHhZcjNoaGdzMnlVd184SndQczkyMUd1enF1bnBGT1Q2SHAtTjMwLWRXcjYxUk9wT0tsVXVJdkZSS19nbnNHZVBnRlhsT3oxczBjT01tRy16Y1BaTW9rNXNXSmlEMDRHT2tiaUlEQjRfclVvV21MRTVjVF8yZ1FMck1GNW1ROWo0Vjd0Wk1RT1ZEWkFzakd6eTRrUzRhNEljMnNrQ0xBLXhzanplb2RPTVJDYUlLcnhjTXIwakFaYkt4dllIbE1xUE43RUgwd1BNUTE2NmE4VzBRTWdCc09ubU9kZloydmRqdGFJQXFmZXZoMXhOU0ty?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hair loss",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
             }
           ]
         }
@@ -4721,36 +5417,6 @@
               "slug": "tobramycin",
               "name": "Tobramycin",
               "url": "/drugs/tobramycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "73d9e4b36527",
-      "title": "Dry Eye Diagnostic Insights from OSS 2026 - Review of Optometry",
-      "published": "2026-12-15T05:03:18+00:00",
-      "sources": [
-        {
-          "name": "Review of Optometry",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVy1wMTQzWk15ODItTUI4UUFOSzlER2ZhcFNQOXZuUVk0T0dKZTRKbkRpNEVacU05aXBXS3RiU1RCZnZtZm5XbG1KQ0ZGNFNMQ1hZRm9wdnBPajJxZHcyTGJkSHU1bVBjTTVBM0J4bE1uZTBHTFRndWJSdk1TMG1GQTcxRWtMdkRCSnFR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "dry eye",
-          "related_drugs": [
-            {
-              "slug": "cysteine",
-              "name": "Cysteine",
-              "url": "/drugs/cysteine/"
-            },
-            {
-              "slug": "phenol",
-              "name": "Phenol",
-              "url": "/drugs/phenol/"
             }
           ]
         }
@@ -4844,31 +5510,6 @@
           "name": "HIV infection",
           "keyword": "hiv infection",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "cf9a88a5b1de",
-      "title": "my Functional Neurological Disorder starterpack | /r/starterpacks - Know Your Meme",
-      "published": "2026-12-14T02:22:18+00:00",
-      "sources": [
-        {
-          "name": "Know Your Meme",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UT1F4ZVo3ZFpQRFZybDR4a0JtczdiNTZwX3A4c2d5U0FfQ2s5ZDlGZE05MHo2R3FWQThOY0wyQVVEdlk0MkJvSlQwU3pGVVdPNHNfbHhVNVUycW9qb2VkVFVNMA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "psychogenic movement disorders",
-          "keyword": "functional neurological disorder",
-          "related_drugs": [
-            {
-              "slug": "donepezil",
-              "name": "Donepezil",
-              "url": "/drugs/donepezil/"
-            }
-          ]
         }
       ]
     },
@@ -11890,36 +12531,6 @@
       ]
     },
     {
-      "id": "5dbafada5328",
-      "title": "OTC Dry Eye Drops Market Analysis Report Examining Demand Patterns and Competitive Landscape - EIN News",
-      "published": "2026-12-17T00:00:00+00:00",
-      "sources": [
-        {
-          "name": "EIN News",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQamZhdXNvWkZ1NDc1WkRyc1AwX3ZiSklKR3pjM3RDaGFKWmxDLVcyR2tOcmxQc0NGTElxQUtqS190Y1ZXU3hFQVphcUEtaXJtZG5XUVFNRVV6OEp5cHROQS1lT1N5cWdZSDBXNTdQTTJWcmpVWFRnS1lBbUhheDdhZ3JZLTlpTTc1ZS1CaG9UV05KNktrUkN6cVN0WUYwQ0J2dm5WMDhWWEFOWEVoU1hkYXRSRllfOUo0RXJyZGNIRVp6MUFmbXM4cFhhbkg3VlU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "dry eye",
-          "related_drugs": [
-            {
-              "slug": "cysteine",
-              "name": "Cysteine",
-              "url": "/drugs/cysteine/"
-            },
-            {
-              "slug": "phenol",
-              "name": "Phenol",
-              "url": "/drugs/phenol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "11ad4fcf2025",
       "title": "63-year-old woman with heart failure needs EMS, Williamstown NY - NewsBreak: Local News & Alerts",
       "published": "2026-12-16T21:31:10+00:00",
@@ -17574,66 +18185,6 @@
       ]
     },
     {
-      "id": "704d56e6bab0",
-      "title": "Mum dies from brain tumour after migraines mistaken for ear infection - Northampton Chronicle and Echo",
-      "published": "2026-12-16T16:57:00+00:00",
-      "sources": [
-        {
-          "name": "Northampton Chronicle and Echo",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGNRSGJGTEZ0Y1R0VWI1VGZ4YWhBZ2huV2hJb0tYWm55ZWlsODdVU1dRaURkMDREbndBa0lwNTgxMHFBUV9kOGR2R2lfbGxqaV96cEFvZXdhM2l6cHNKcml5djIyZEhnNEtLQkxGQ0hlZmtBR3RteVRCT2pjQ3RMbndTdjA0MXVQbEIyV19JV2FkTkJka01xeEJmb3d2Sy03Y0NMSl9GekdfTHlna2FkMy1Xa2VrbzZ4TEt3NU1KZHZMdHRXS1FrYXF0bUdQRXFYRGxXT3N6bWM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "migraines",
-          "related_drugs": [
-            {
-              "slug": "apixaban",
-              "name": "Apixaban",
-              "url": "/drugs/apixaban/"
-            },
-            {
-              "slug": "atropine",
-              "name": "Atropine",
-              "url": "/drugs/atropine/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "dexmedetomidine",
-              "name": "Dexmedetomidine",
-              "url": "/drugs/dexmedetomidine/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "ccb16ec78783",
       "title": "Forecasts Predict Dry Eye Syndrome Market Will Reach $5.96 Billion by 2030",
       "published": "2026-12-16T15:14:05+00:00",
@@ -17658,36 +18209,6 @@
               "slug": "phenol",
               "name": "Phenol",
               "url": "/drugs/phenol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d7c6da64f567",
-      "title": "Early Menopause May Leave Its Mark on the Brain, Review Finds",
-      "published": "2026-12-16T12:38:50+00:00",
-      "sources": [
-        {
-          "name": "NewBeauty",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RTUlaeGdoaFVyWW5feVQybU94VFhVQTV3Y3cyb0ZUZkFMVjNGSlBzMm9RS0ItMUU2MHZIX2RMdEdMaXlSeVdaMmF0OENnTFRwZS1sekFUWlZjbGRHamRBMlZYZ3ROT3dNRnhVMFNsTi0zaWlm?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "primary ovarian failure",
-          "keyword": "early menopause",
-          "related_drugs": [
-            {
-              "slug": "desogestrel",
-              "name": "Desogestrel",
-              "url": "/drugs/desogestrel/"
-            },
-            {
-              "slug": "dienogest",
-              "name": "Dienogest",
-              "url": "/drugs/dienogest/"
             }
           ]
         }
@@ -17778,62 +18299,6 @@
               "slug": "ginseng",
               "name": "Ginseng",
               "url": "/drugs/ginseng/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "94e850b3f246",
-      "title": "School of Medicine to study early menopause in rural Georgia cancer survivors",
-      "published": "2026-12-14T13:57:11+00:00",
-      "sources": [
-        {
-          "name": "cedarnews.net",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVJNSmFkY0o1cDJfclpob0tTdmhQckdNUHN6MWRGejcxOF8xLUl3T0JsOE41bkZyNjVpclY2Y0dsXzZqRzQ3a1pOa3RacXJ6QmNaYVRuR0hSajRJWFVqOGktUWxNSkswbzYyVjJzYjJpWlY4RENwZjI0cWJ6OTZKaU8zS25NaVlSQ3ZjXzR6UjVZb1Y5Mjhv?oc=5"
-        },
-        {
-          "name": "Mercer University",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSnRBX3NHN0lEQ2MyRzJxa29QaVFEVVNJenVvbXg0TlMzdlB5dEhmN1FiRFpaTE9YeWgzbVdfcjVCOWZTTUpqcUh0TGt2ckd4UklEWmNXckcwb1RnRlhNNFNoS2Q1NTNuV3lYVGJLa2J5bGU2cGNFcWdwNzR6RVhyYWdieDc1TjF4ZXFtQ2d4d0JuWHJwOFJISWlkLTgxSzg0S3BJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "primary ovarian failure",
-          "keyword": "early menopause",
-          "related_drugs": [
-            {
-              "slug": "desogestrel",
-              "name": "Desogestrel",
-              "url": "/drugs/desogestrel/"
-            },
-            {
-              "slug": "dienogest",
-              "name": "Dienogest",
-              "url": "/drugs/dienogest/"
             }
           ]
         }
@@ -18347,36 +18812,6 @@
               "slug": "trazodone",
               "name": "Trazodone",
               "url": "/drugs/trazodone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6c75c0a24d2a",
-      "title": "Early menopause linked to poorer brain health - Medical Xpress",
-      "published": "2026-12-15T19:40:09+00:00",
-      "sources": [
-        {
-          "name": "Medical Xpress",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZnRsNy1lelJCdk9ScTlRNElzVE5zVmZqcmZSYzJpZHZXQTU1cWVwTkNpZ3k4SWh3WmtGaUJQa2RpOG1XX1VQakV3V1ZTUWhZcEQ2WWIyZzRQaFc3Z0xuTnF3YzRxbHliZE9ucUlzRkM0TGdOZGlnRWVHdEpEeEpLNFBmWTlwZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "primary ovarian failure",
-          "keyword": "early menopause",
-          "related_drugs": [
-            {
-              "slug": "desogestrel",
-              "name": "Desogestrel",
-              "url": "/drugs/desogestrel/"
-            },
-            {
-              "slug": "dienogest",
-              "name": "Dienogest",
-              "url": "/drugs/dienogest/"
             }
           ]
         }
@@ -33873,36 +34308,6 @@
           "name": "glaucoma",
           "keyword": "glaucoma",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "45517f2f8396",
-      "title": "Corrie's Catherine Tyldesley Announces Pregnancy After Fearing Early Menopause",
-      "published": "2026-12-08T12:18:02+00:00",
-      "sources": [
-        {
-          "name": "rollercoaster.ie",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUU2UGRjRG1vel8zRGlfaTg1Q1BQS0l0eEdUWkVLMnVITWV1ejdQOUIxRVR2aE5pM0dGYlllZFp1anpqclZKOFpVVWZ0ZkRIUHQ0MnRGZ1NSMTRXZ0lPUWVWMHRmVEhvdUt3UGg2VXBiLXdjU3VXMDVCYjdtbGNtZ0dFX3BEVHV4Qkdj?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "primary ovarian failure",
-          "keyword": "early menopause",
-          "related_drugs": [
-            {
-              "slug": "desogestrel",
-              "name": "Desogestrel",
-              "url": "/drugs/desogestrel/"
-            },
-            {
-              "slug": "dienogest",
-              "name": "Dienogest",
-              "url": "/drugs/dienogest/"
-            }
-          ]
         }
       ]
     },

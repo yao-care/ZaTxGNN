@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Oxytetracycline. 10 predicted indications."
 permalink: /news/oxytetracycline/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Oxytetracycline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Oxytetracycline?">
-<strong>Oxytetracycline</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
+<strong>Oxytetracycline</strong> currently has <strong>12 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Oxytetracycline with the lat
 <p><a href="{{ '/drugs/oxytetracycline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
 
 ### [Upstream Bio Inc Announces Positive Results From Phase 2 VIBRANT Trial Evaluating Verekitug In Chronic Rhinosinusitis With Nasal Polyps](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNYUZodE1ycC1LVkFfQjlkeDNsTl9EcnVTYzU4dnJ5OEo0cVlaUFhJTVpPNTFWOVRqRm50QnZhdE1SSktvWUNYUE52b1BRRDhDcC1hSXNGTVhVQVBkdlRvLS1BVGlWUDNGT3FZLUNuenV4XzhqUGZLaUJRNmJHMm1QT2Q2dFBxbnA3RWEtZjlwbkRaMV80NC14X2NVSDFIZWRvRHRvNkNFaE5RT3FjYkNGckN3eWNLRUdwT2hzelRoNHpfQUJ3dWxVUGZPMThZWi1hRHBnTUFRQTJwV2RTbUxQeXJ0OHBGci1TM1Foei1RWDBPLWNQVzBSMUcxTGlBQzFRemJsNndteDdKczRweUVVSTA3SHZBOWpkdFZJd0RZMHM1X2gwbnJZTkVZalRDRHl0WkN5djY0eW14X0NkYTRiemo3VHA5M3Q0SVpfTWc1TDNudG5wM3dqV3E5Wmd1VFhm?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Oxytetracycline with the lat
 <span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
 
 Source: [www.marketscreener.com](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNYUZodE1ycC1LVkFfQjlkeDNsTl9EcnVTYzU4dnJ5OEo0cVlaUFhJTVpPNTFWOVRqRm50QnZhdE1SSktvWUNYUE52b1BRRDhDcC1hSXNGTVhVQVBkdlRvLS1BVGlWUDNGT3FZLUNuenV4XzhqUGZLaUJRNmJHMm1QT2Q2dFBxbnA3RWEtZjlwbkRaMV80NC14X2NVSDFIZWRvRHRvNkNFaE5RT3FjYkNGckN3eWNLRUdwT2hzelRoNHpfQUJ3dWxVUGZPMThZWi1hRHBnTUFRQTJwV2RTbUxQeXJ0OHBGci1TM1Foei1RWDBPLWNQVzBSMUcxTGlBQzFRemJsNndteDdKczRweUVVSTA3SHZBOWpkdFZJd0RZMHM1X2gwbnJZTkVZalRDRHl0WkN5djY0eW14X0NkYTRiemo3VHA5M3Q0SVpfTWc1TDNudG5wM3dqV3E5Wmd1VFhm?oc=5)
+
+---
+
+### [Summer swimming season may be over, but you can still get swimmer's ear – and you don't even need to go in the water](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdS1yM1BNc2l4QW1Hb2lHSHVhMVNqMFFZc0dETkgza3JqenNQYUg2QjZKWTg4Y0Rya210VlJkQWRhdGdNQmU4aFdwZDdnWjhxWXJYZ3N1eUh5T2RXNHVJQXVwanU3NUFhRERuLWU1a3lvazVVSzZfS1k4bm9hWHFiaDVLaTVFd0dyWWx2eW5RSXZwVTdiSW9HUGJjVzNfSDVWQmx6UVMzc19TbjZyclBJM0R4N2o1czR4SmVEOEdMWXg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">swimmer's ear</span>
+
+<span class="news-basis">Link: “swimmer's ear” → predicted indication “otitis externa” (L5)</span>
+
+Source: [nwitimes.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdS1yM1BNc2l4QW1Hb2lHSHVhMVNqMFFZc0dETkgza3JqenNQYUg2QjZKWTg4Y0Rya210VlJkQWRhdGdNQmU4aFdwZDdnWjhxWXJYZ3N1eUh5T2RXNHVJQXVwanU3NUFhRERuLWU1a3lvazVVSzZfS1k4bm9hWHFiaDVLaTVFd0dyWWx2eW5RSXZwVTdiSW9HUGJjVzNfSDVWQmx6UVMzc19TbjZyclBJM0R4N2o1czR4SmVEOEdMWXg?oc=5)
 
 ---
 

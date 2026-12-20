@@ -54,6 +54,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSjE0bkM2Wj
 
 ---
 
+### [Corrie's Catherine Tyldesley Announces Pregnancy After Fearing Early Menopause](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUU2UGRjRG1vel8zRGlfaTg1Q1BQS0l0eEdUWkVLMnVITWV1ejdQOUIxRVR2aE5pM0dGYlllZFp1anpqclZKOFpVVWZ0ZkRIUHQ0MnRGZ1NSMTRXZ0lPUWVWMHRmVEhvdUt3UGg2VXBiLXdjU3VXMDVCYjdtbGNtZ0dFX3BEVHV4Qkdj?oc=5)
+
+2026-12-17 <span class="news-indication-tag">early menopause</span>
+
+<span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
+
+Source: [rollercoaster.ie](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUU2UGRjRG1vel8zRGlfaTg1Q1BQS0l0eEdUWkVLMnVITWV1ejdQOUIxRVR2aE5pM0dGYlllZFp1anpqclZKOFpVVWZ0ZkRIUHQ0MnRGZ1NSMTRXZ0lPUWVWMHRmVEhvdUt3UGg2VXBiLXdjU3VXMDVCYjdtbGNtZ0dFX3BEVHV4Qkdj?oc=5)
+
+---
+
 ### [Early Menopause May Leave Its Mark on the Brain, Review Finds](https://news.google.com/rss/articles/CBMidEFVX3lxTE9RTUlaeGdoaFVyWW5feVQybU94VFhVQTV3Y3cyb0ZUZkFMVjNGSlBzMm9RS0ItMUU2MHZIX2RMdEdMaXlSeVdaMmF0OENnTFRwZS1sekFUWlZjbGRHamRBMlZYZ3ROT3dNRnhVMFNsTi0zaWlm?oc=5)
 
 2026-12-16 <span class="news-indication-tag">early menopause</span>
@@ -104,13 +114,13 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMizAFBVV95cUxNdXZLQW13a2
 
 ---
 
-### [School of Medicine to study early menopause in rural Georgia cancer survivors](https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVJNSmFkY0o1cDJfclpob0tTdmhQckdNUHN6MWRGejcxOF8xLUl3T0JsOE41bkZyNjVpclY2Y0dsXzZqRzQ3a1pOa3RacXJ6QmNaYVRuR0hSajRJWFVqOGktUWxNSkswbzYyVjJzYjJpWlY4RENwZjI0cWJ6OTZKaU8zS25NaVlSQ3ZjXzR6UjVZb1Y5Mjhv?oc=5)
+### [School of Medicine to study early menopause in rural Georgia cancer survivors - Mercer University](https://news.google.com/rss/articles/CBMiowFBVV95cUxQSnRBX3NHN0lEQ2MyRzJxa29QaVFEVVNJenVvbXg0TlMzdlB5dEhmN1FiRFpaTE9YeWgzbVdfcjVCOWZTTUpqcUh0TGt2ckd4UklEWmNXckcwb1RnRlhNNFNoS2Q1NTNuV3lYVGJLa2J5bGU2cGNFcWdwNzR6RVhyYWdieDc1TjF4ZXFtQ2d4d0JuWHJwOFJISWlkLTgxSzg0S3BJ?oc=5)
 
 2026-12-14 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">early menopause</span>
 
 <span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
 
-Source: [cedarnews.net](https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVJNSmFkY0o1cDJfclpob0tTdmhQckdNUHN6MWRGejcxOF8xLUl3T0JsOE41bkZyNjVpclY2Y0dsXzZqRzQ3a1pOa3RacXJ6QmNaYVRuR0hSajRJWFVqOGktUWxNSkswbzYyVjJzYjJpWlY4RENwZjI0cWJ6OTZKaU8zS25NaVlSQ3ZjXzR6UjVZb1Y5Mjhv?oc=5) · [Mercer University](https://news.google.com/rss/articles/CBMiowFBVV95cUxQSnRBX3NHN0lEQ2MyRzJxa29QaVFEVVNJenVvbXg0TlMzdlB5dEhmN1FiRFpaTE9YeWgzbVdfcjVCOWZTTUpqcUh0TGt2ckd4UklEWmNXckcwb1RnRlhNNFNoS2Q1NTNuV3lYVGJLa2J5bGU2cGNFcWdwNzR6RVhyYWdieDc1TjF4ZXFtQ2d4d0JuWHJwOFJISWlkLTgxSzg0S3BJ?oc=5)
+Source: [Mercer University](https://news.google.com/rss/articles/CBMiowFBVV95cUxQSnRBX3NHN0lEQ2MyRzJxa29QaVFEVVNJenVvbXg0TlMzdlB5dEhmN1FiRFpaTE9YeWgzbVdfcjVCOWZTTUpqcUh0TGt2ckd4UklEWmNXckcwb1RnRlhNNFNoS2Q1NTNuV3lYVGJLa2J5bGU2cGNFcWdwNzR6RVhyYWdieDc1TjF4ZXFtQ2d4d0JuWHJwOFJISWlkLTgxSzg0S3BJ?oc=5)
 
 ---
 
@@ -141,16 +151,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYkU4
 <span class="news-basis">Link: “premature ovarian insufficiency” → predicted indication “primary ovarian failure” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOWkyUFpXb3Vua21nODA4OE9ZOGl3TlR3cWVhckkxYVZISEphbFBEUGxGLUVhZHFyUFYzWjliVnpUZ3lCV0hFbXRwRkxzdjVnRnV3OXk0elpyNW9UYmxoTFB5dHUwSEF1UVMtc1FzR2RRc2NMR0lZdlFxN3lOVGw3dl91WFlMYkZhOEsteUktV3hxeWlISmVEN3Y0SzRpRVdZOF9NOThDQkRoeXc?oc=5)
-
----
-
-### [Corrie's Catherine Tyldesley Announces Pregnancy After Fearing Early Menopause](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUU2UGRjRG1vel8zRGlfaTg1Q1BQS0l0eEdUWkVLMnVITWV1ejdQOUIxRVR2aE5pM0dGYlllZFp1anpqclZKOFpVVWZ0ZkRIUHQ0MnRGZ1NSMTRXZ0lPUWVWMHRmVEhvdUt3UGg2VXBiLXdjU3VXMDVCYjdtbGNtZ0dFX3BEVHV4Qkdj?oc=5)
-
-2026-12-08 <span class="news-indication-tag">early menopause</span>
-
-<span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
-
-Source: [rollercoaster.ie](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUU2UGRjRG1vel8zRGlfaTg1Q1BQS0l0eEdUWkVLMnVITWV1ejdQOUIxRVR2aE5pM0dGYlllZFp1anpqclZKOFpVVWZ0ZkRIUHQ0MnRGZ1NSMTRXZ0lPUWVWMHRmVEhvdUt3UGg2VXBiLXdjU3VXMDVCYjdtbGNtZ0dFX3BEVHV4Qkdj?oc=5)
 
 ---
 

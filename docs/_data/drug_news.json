@@ -336,7 +336,7 @@
     {
       "url": "/news/bacitracin/",
       "title": "Bacitracin News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/chagas-cardiomyopathy/",
@@ -346,7 +346,7 @@
     {
       "url": "/news/otitis-externa/",
       "title": "swimmer's ear (otitis externa) News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/infection-related-hemolytic-uremic-syndrome/",
@@ -850,13 +850,13 @@
       "count": 50
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "url": "/news/anxiety-disorder/",
+      "title": "anxiety (anxiety disorder) News",
       "count": 50
     },
     {
-      "url": "/news/anxiety-disorder/",
-      "title": "anxiety (anxiety disorder) News",
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
       "count": 50
     },
     {
@@ -962,7 +962,7 @@
     {
       "url": "/news/colchicine/",
       "title": "Colchicine News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/plasmodium-falciparum-malaria/",
@@ -1020,12 +1020,12 @@
     {
       "url": "/news/cysteine/",
       "title": "Cysteine News",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/dry-eye-syndrome/",
-      "title": "dry eye (dry eye syndrome) News",
-      "count": 11
+      "title": "dry eyes (dry eye syndrome) News",
+      "count": 12
     },
     {
       "url": "/news/pharyngitis/",
@@ -1246,7 +1246,7 @@
     {
       "url": "/news/ewing-sarcoma/",
       "title": "Ewing's sarcoma (ewing sarcoma) News",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/dolutegravir/": [
@@ -1331,7 +1331,7 @@
     {
       "url": "/news/doxycycline/",
       "title": "Doxycycline News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/chagas-cardiomyopathy/",
@@ -1341,7 +1341,7 @@
     {
       "url": "/news/otitis-externa/",
       "title": "swimmer's ear (otitis externa) News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/infection-related-hemolytic-uremic-syndrome/",
@@ -2308,12 +2308,12 @@
     {
       "url": "/news/norfloxacin/",
       "title": "Norfloxacin News",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/typhoid-fever/",
       "title": "typhoid (typhoid fever) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/monoclonal-gammopathy/",
@@ -2361,7 +2361,7 @@
     {
       "url": "/news/oxytetracycline/",
       "title": "Oxytetracycline News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
@@ -2376,7 +2376,7 @@
     {
       "url": "/news/otitis-externa/",
       "title": "swimmer's ear (otitis externa) News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/perindopril/": [
@@ -2407,12 +2407,12 @@
     {
       "url": "/news/phenol/",
       "title": "Phenol News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/dry-eye-syndrome/",
-      "title": "dry eye (dry eye syndrome) News",
-      "count": 11
+      "title": "dry eyes (dry eye syndrome) News",
+      "count": 12
     }
   ],
   "/drugs/phenoxymethylpenicillin/": [
@@ -3037,7 +3037,7 @@
     {
       "url": "/news/tobramycin/",
       "title": "Tobramycin News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/chagas-cardiomyopathy/",
@@ -3047,7 +3047,7 @@
     {
       "url": "/news/otitis-externa/",
       "title": "swimmer's ear (otitis externa) News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/infection-related-hemolytic-uremic-syndrome/",
@@ -3268,17 +3268,22 @@
     {
       "url": "/news/vancomycin/",
       "title": "Vancomycin News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/typhoid-fever/",
       "title": "typhoid (typhoid fever) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/salmonellosis/",
       "title": "salmonella poisoning (salmonellosis) News",
       "count": 3
+    },
+    {
+      "url": "/news/paratyphoid-fever/",
+      "title": "paratyphoid fever News",
+      "count": 1
     },
     {
       "url": "/news/streptococcal-pneumonia/",
