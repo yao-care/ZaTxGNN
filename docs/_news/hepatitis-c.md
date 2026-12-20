@@ -3,9 +3,9 @@ layout: default
 title: "hepatitis c (hepatitis C) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis c (hepatitis C). 14 articles, 1 related drugs."
+description: "Health news about hepatitis c (hepatitis C). 25 articles, 1 related drugs."
 permalink: /news/hepatitis-c/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # hepatitis c (hepatitis C) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis c (hepatitis C)?">
-<strong>hepatitis c (hepatitis C)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
+<strong>hepatitis c (hepatitis C)</strong> currently has <strong>25 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,87 @@ This page brings together the latest health news about “hepatitis c” and lis
 </ul>
 </div>
 
-## Related News (14)
+## Related News (25)
+
+### [Hepatitis C alarm in Islamabad as 2,576 people test positive, Tarlai records 16.3 percent positivity - Minute Mirror](https://news.google.com/rss/articles/CBMizwFBVV95cUxPMEkzeDRYd2tOdGRKVUR2aWRjUWxYaVBTU05tRDJIeDRyTzNwRDlqY2t2dm9kRFktRWYzamZxcGczOUNYNHFmcTR4VVZYOHlaVVh5QVRHYkVmeEJvODRwQjVseHEtcng5S19tREZUT2xEdENqOHhfNW9DM3E0cndJOEV2ZUVuMW41eUJBY09mYUNjRUZMMU9QSjRDNi1LVmdPZ0VhSmxyeHVVZndEUk9BdUNiRnBqU0hUbk1oc2R5U0w0TWJWblNlQzh2SWN1RTg?oc=5)
+
+2026-12-19
+
+Source: [Minute Mirror](https://news.google.com/rss/articles/CBMizwFBVV95cUxPMEkzeDRYd2tOdGRKVUR2aWRjUWxYaVBTU05tRDJIeDRyTzNwRDlqY2t2dm9kRFktRWYzamZxcGczOUNYNHFmcTR4VVZYOHlaVVh5QVRHYkVmeEJvODRwQjVseHEtcng5S19tREZUT2xEdENqOHhfNW9DM3E0cndJOEV2ZUVuMW41eUJBY09mYUNjRUZMMU9QSjRDNi1LVmdPZ0VhSmxyeHVVZndEUk9BdUNiRnBqU0hUbk1oc2R5U0w0TWJWblNlQzh2SWN1RTg?oc=5)
+
+---
+
+### [IHRA Screens Employees for Hepatitis C Under National Elimination Drive](https://news.google.com/rss/articles/CBMimAFBVV95cUxPcUtmNzE0eXMxaEFQamJRYlZmM1JXaXktTE5XRThlTmZqbk9ETFZzSGtQVm94N0UxeHdGMm9tTG1SUnFmTDl5dnJlZktSaG5wRUo5b1docUl1dEtFWlUwUzE0eGhfTGZQWHhkbjVyYkoyaXA2NU10M3piTWVXOGdZMV8xbGl4Q0diVllvTk1MQlVJdk9oZkNWSw?oc=5)
+
+2026-12-18
+
+Source: [UrduPoint](https://news.google.com/rss/articles/CBMimAFBVV95cUxPcUtmNzE0eXMxaEFQamJRYlZmM1JXaXktTE5XRThlTmZqbk9ETFZzSGtQVm94N0UxeHdGMm9tTG1SUnFmTDl5dnJlZktSaG5wRUo5b1docUl1dEtFWlUwUzE0eGhfTGZQWHhkbjVyYkoyaXA2NU10M3piTWVXOGdZMV8xbGl4Q0diVllvTk1MQlVJdk9oZkNWSw?oc=5)
+
+---
+
+### [Hepatitis C treatment failure and viral load rebound kinetics after short-course direct acting antiviral treatment](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0TEwzRWFEeElzSmZDU29lMC1EQzVSZ2gzYmhaUkk2S2hjN3pLc3d2c01OZlE1end6dDl6M2laeVQtNjVuaXo1djNCdGtobXhkQUVVRWxuOHk5dUxDTWhF?oc=5)
+
+2026-12-18
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0TEwzRWFEeElzSmZDU29lMC1EQzVSZ2gzYmhaUkk2S2hjN3pLc3d2c01OZlE1end6dDl6M2laeVQtNjVuaXo1djNCdGtobXhkQUVVRWxuOHk5dUxDTWhF?oc=5)
+
+---
+
+### [Islamabad Health Officer Briefs Reporters on Immunisation and Hepatitis C Efforts](https://news.google.com/rss/articles/CBMimAFBVV95cUxQWW45THEwRHlDYVhpUlRDU3F4VWhjRm1FYmczYWRlOTR5QU1mXzRPRmtBaGpMNmZOQmtjWmNyWUs5UlZJMEZfZ3BLRngyakxqSE9Oa3JqUnd4eEdVUTA4bkFzZHdGTHBrMWpwWG5VQ1AyZnItVVpTbWYzVy01THR0c0dRN1VjNUFUVTl6REJxMzdTZm5MNVo4Ng?oc=5)
+
+2026-12-18
+
+Source: [UrduPoint](https://news.google.com/rss/articles/CBMimAFBVV95cUxQWW45THEwRHlDYVhpUlRDU3F4VWhjRm1FYmczYWRlOTR5QU1mXzRPRmtBaGpMNmZOQmtjWmNyWUs5UlZJMEZfZ3BLRngyakxqSE9Oa3JqUnd4eEdVUTA4bkFzZHdGTHBrMWpwWG5VQ1AyZnItVVpTbWYzVy01THR0c0dRN1VjNUFUVTl6REJxMzdTZm5MNVo4Ng?oc=5)
+
+---
+
+### [Abbott Launches Next-Generation Alinity Anti-HCV Assay To Enable Early Detection Of Hepatitis C Antibodies - Free Press Journal](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSmQxRmxSWGUzTTIzenVDSl84Z2Q3ZUlkOU5xaTBIeXpJRGJVVExyT3UzOXA3UXhIWHNfRGpaMmdxVlhfRGpfQVdVdHNvVy1reGxIOGFERTVVYnlldlR5ejdfYVhVZVZnLTNfaFZlMjctbzdmZEVKbE0zRWROV295UnFIVkdOdmEyek5mUmx0WDFBNDRMWUQ3c3BtY2UxV2dYX1FfeGw4VzJHU3ZaQjU2ZUpuamtlbGIweldzUUZ2Vng2VndOb2pZNU5XY0tpY2gzZExsbFRMWWpfOXEzQVV1VWpjNlBPUdIB6wFBVV95cUxPeG9IcDZ0WVJxcy1GRVlfZTV4VnlJSEpiczRLdFZObllrcElsNjJieFhEQ2ZiRnRPVFNiVzBGc0RjaTBSaDRlQ0kwM3BRVmhrTVNoN2lWdW1IZG9RbmhTc3RFWjFkVWxocWgzOFExM1NRNmpCQjM0YkFyT2pGeGZQYnZLNzlqWjRnTWx1WHhaaG9ZSkUta2pMQzBjTXF5UjdWNkxRUmpLTDcxS09TbFlMWXpZNTdHRXhYR1ZJRjN4VjFzZ04wYThiMFNDVVZCLUIxellobl9INmY2d2J0ZURyV19QSzZXd05qMzVN?oc=5)
+
+2026-12-18
+
+Source: [Free Press Journal](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSmQxRmxSWGUzTTIzenVDSl84Z2Q3ZUlkOU5xaTBIeXpJRGJVVExyT3UzOXA3UXhIWHNfRGpaMmdxVlhfRGpfQVdVdHNvVy1reGxIOGFERTVVYnlldlR5ejdfYVhVZVZnLTNfaFZlMjctbzdmZEVKbE0zRWROV295UnFIVkdOdmEyek5mUmx0WDFBNDRMWUQ3c3BtY2UxV2dYX1FfeGw4VzJHU3ZaQjU2ZUpuamtlbGIweldzUUZ2Vng2VndOb2pZNU5XY0tpY2gzZExsbFRMWWpfOXEzQVV1VWpjNlBPUdIB6wFBVV95cUxPeG9IcDZ0WVJxcy1GRVlfZTV4VnlJSEpiczRLdFZObllrcElsNjJieFhEQ2ZiRnRPVFNiVzBGc0RjaTBSaDRlQ0kwM3BRVmhrTVNoN2lWdW1IZG9RbmhTc3RFWjFkVWxocWgzOFExM1NRNmpCQjM0YkFyT2pGeGZQYnZLNzlqWjRnTWx1WHhaaG9ZSkUta2pMQzBjTXF5UjdWNkxRUmpLTDcxS09TbFlMWXpZNTdHRXhYR1ZJRjN4VjFzZ04wYThiMFNDVVZCLUIxellobl9INmY2d2J0ZURyV19QSzZXd05qMzVN?oc=5)
+
+---
+
+### [Abbott Launches Next-Generation Alinity Anti-HCV Assay to Enable Early Detection of Hepatitis C Antibodies](https://news.google.com/rss/articles/CBMi3gFBVV95cUxONUxtd2dRMlNSc1pRNGVDM0Y2a2g5OE5OR1REZUFGQ3FZT2JrWFZaM0Ruc2lTa1UwQ0dqT3JKYk9oZDlmQ2JBT1RIYm9LUzRqT3J1OGk5R0FGblNNOUhldFdmTi1DLTM2a3VXNjBaQVF2ejgwQjlxRlNOMG1uUVA1THhsdEd4NzVUdk9vNlhySC00ZnBYS0VQZ2xOcnhZX1V5UmJ0czN1aHRnNDRWLUZFbmM5N1Zac3RrWHRSS2RjOHFVNVBrc0diX1duNzdDRmtqdmNFeFRrRkZ1elhqWWfSAeMBQVVfeXFMUG9nQ3VBWWtYQTVUaE5KazFHdlVuVS1HYWhaSExMN25lbjRMNFpwZEpOSDd4ZmI3NWoxV2RVQm9CYXhJeVpiQmdsMnRPaWhneWc3QWpyaW95aEMwWDQ4V0c2c1o0MG1ZOXlNYk5USnQ3YlU0Zk9kNS1DeGFnVFg5elJ5N3dQXzBOem1VaFVKUlRPMkYzcXR4U2dXdFNWNEVIbkxELTYyRnVpaVpHWDBORkJaM21fWEtvdVEtUVpMRXdSRTRCVkJaNnVYazNtNDFlVi12UW1vSXliV0dQWHljUnBqVjQ?oc=5)
+
+2026-12-17
+
+Source: [TheWire.in](https://news.google.com/rss/articles/CBMi3gFBVV95cUxONUxtd2dRMlNSc1pRNGVDM0Y2a2g5OE5OR1REZUFGQ3FZT2JrWFZaM0Ruc2lTa1UwQ0dqT3JKYk9oZDlmQ2JBT1RIYm9LUzRqT3J1OGk5R0FGblNNOUhldFdmTi1DLTM2a3VXNjBaQVF2ejgwQjlxRlNOMG1uUVA1THhsdEd4NzVUdk9vNlhySC00ZnBYS0VQZ2xOcnhZX1V5UmJ0czN1aHRnNDRWLUZFbmM5N1Zac3RrWHRSS2RjOHFVNVBrc0diX1duNzdDRmtqdmNFeFRrRkZ1elhqWWfSAeMBQVVfeXFMUG9nQ3VBWWtYQTVUaE5KazFHdlVuVS1HYWhaSExMN25lbjRMNFpwZEpOSDd4ZmI3NWoxV2RVQm9CYXhJeVpiQmdsMnRPaWhneWc3QWpyaW95aEMwWDQ4V0c2c1o0MG1ZOXlNYk5USnQ3YlU0Zk9kNS1DeGFnVFg5elJ5N3dQXzBOem1VaFVKUlRPMkYzcXR4U2dXdFNWNEVIbkxELTYyRnVpaVpHWDBORkJaM21fWEtvdVEtUVpMRXdSRTRCVkJaNnVYazNtNDFlVi12UW1vSXliV0dQWHljUnBqVjQ?oc=5)
+
+---
+
+### [Mothers and Infants Face Gaps in Hepatitis C Screening and Care in San Francisco - Cancer Health](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUVdHUnJ0eXhvSDFRd05MNjlxbURrVnhCX1d4eWk3b09oMXkyUE1PZlJabnE2N3luY1p1WWlOUk45T1p0M19DSXd5M1RoU08xckctMVlsbWN1cGNNTHV5amJ6MGV3TVlFMER6cEd3NHJGYnVqbUdxMHRTNFg5MWR4ZDJUeUc4MUVwUHY2WDF2bHhybUo2UHdPNW1TMzUyUTZFVWd4TXFn?oc=5)
+
+2026-12-16
+
+Source: [Cancer Health](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUVdHUnJ0eXhvSDFRd05MNjlxbURrVnhCX1d4eWk3b09oMXkyUE1PZlJabnE2N3luY1p1WWlOUk45T1p0M19DSXd5M1RoU08xckctMVlsbWN1cGNNTHV5amJ6MGV3TVlFMER6cEd3NHJGYnVqbUdxMHRTNFg5MWR4ZDJUeUc4MUVwUHY2WDF2bHhybUo2UHdPNW1TMzUyUTZFVWd4TXFn?oc=5)
+
+---
+
+### [Minister for health services orders intensified hepatitis C screening](https://news.google.com/rss/articles/CBMikgFBVV95cUxObVlJWDFHWmFkV1VXT0lRdzdYLWRqekxKWE5fX2xRRzJxdWVOaTM4YmF1dE9ta1JKMEZEakxQMGN5cmFEX3R0cUpHYkJxaDBnUDZqREE5QWNkLTZBQ1Y3LVpuVGtjUmVRcndiSFJPZDRpR3JSRXJ5dDNqVnZxNnQ0UUlNbmt6T2o1bEZDLXduQUNOZw?oc=5)
+
+2026-12-15
+
+Source: [ARYnews.tv](https://news.google.com/rss/articles/CBMikgFBVV95cUxObVlJWDFHWmFkV1VXT0lRdzdYLWRqekxKWE5fX2xRRzJxdWVOaTM4YmF1dE9ta1JKMEZEakxQMGN5cmFEX3R0cUpHYkJxaDBnUDZqREE5QWNkLTZBQ1Y3LVpuVGtjUmVRcndiSFJPZDRpR3JSRXJ5dDNqVnZxNnQ0UUlNbmt6T2o1bEZDLXduQUNOZw?oc=5)
+
+---
+
+### [Islamabad Hepatitis C Screening to Be Intensified After High Infection Rates Reported](https://news.google.com/rss/articles/CBMimgFBVV95cUxQVnNlblZRWF9GOHM1bjFoU2RWTDJXNnV6WDk5M3VVdDA4RVNhLXpsN3JOeW5KalMwd2R0X0V4cnpVaC02WmNwcFhQVm4xa0t1UWQ5by1aeG9xUXJ0YklNMkgyMi1pT0Y5dTIwbTNQbW5nM0VhdGh0VlAxZTFmaURZWGFEcm5BRnVfWW5oSEdXUElPcGh6UW5VWHBn?oc=5)
+
+2026-12-15
+
+Source: [UrduPoint](https://news.google.com/rss/articles/CBMimgFBVV95cUxQVnNlblZRWF9GOHM1bjFoU2RWTDJXNnV6WDk5M3VVdDA4RVNhLXpsN3JOeW5KalMwd2R0X0V4cnpVaC02WmNwcFhQVm4xa0t1UWQ5by1aeG9xUXJ0YklNMkgyMi1pT0Y5dTIwbTNQbW5nM0VhdGh0VlAxZTFmaURZWGFEcm5BRnVfWW5oSEdXUElPcGh6UW5VWHBn?oc=5)
+
+---
+
+### [PM’s focal person joins hepatitis C screening drive - | Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVzNtT3c0ekY4bVJ4ZHFFUmdnam5xdnVCSFdGY0tJeWxnMGRuejg1ZE9OcHFnOHQ3VjJKWHFqLTdDRlZsOWtibXlneTNXYWNxQ2JTOEFYc0lxRTlHNnBPNkRQQmhVME4wRnJhRGxOZEdrSGU2OGNKRGpZWS1IVUgtV2RBZ3B3aXVTck1V?oc=5)
+
+2026-12-15
+
+Source: [| Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVzNtT3c0ekY4bVJ4ZHFFUmdnam5xdnVCSFdGY0tJeWxnMGRuejg1ZE9OcHFnOHQ3VjJKWHFqLTdDRlZsOWtibXlneTNXYWNxQ2JTOEFYc0lxRTlHNnBPNkRQQmhVME4wRnJhRGxOZEdrSGU2OGNKRGpZWS1IVUgtV2RBZ3B3aXVTck1V?oc=5)
+
+---
 
 ### [British scientist aims to develop first vaccine for hepatitis C in Hong Kong - South China Morning Post](https://news.google.com/rss/articles/CBMizwFBVV95cUxQSkhORUl2QU9xRzJSaC16c1dGTHAwYnNkeW5obVhvYzZJRjdYTlRVTm9rTW1WQ1RsZzNlOTNiZE1zb29LTV9RTE1ZLWFzYllReGlwcUVNTHh3cUhWeHdDd3I3SXMxcS1rSHNUV2F3S0tFOWVQYncxNEVuekJ2MHcyek9lUDJ5alU0VkdwaTN3MW1Kd25FYk9Ob1JFZ2p5TXhveF9tNFM3UnN0TlJxTXh0Q3E5WTN6Yk1MamFvRnZKaWphZkVTajJOQ1U1ZEsxakE?oc=5)
 
@@ -45,6 +125,14 @@ Source: [South China Morning Post](https://news.google.com/rss/articles/CBMizwFB
 2026-12-10
 
 Source: [South China Morning Post](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZEg2VFhCVkJIRFU4ZDZmQzc3bjgyaV9jUTl5Q2d6YnVvMU5ZZ1g1eEVGdGI4YUdubGU1T3Y2SWRPbjB5MFkzVV9XSU9XSmtLQmU2M3NIZkxJSm83ZTJ1Uk44UDBaYzR6X1o5WDNpREM5ajQ0VkNiSk5CMFQxMTF0SVZEU1pIVmRKdk13S0xNeEtFc2tmb204YlNnZ0s4X1pqRjJMZVVkQzFfYkJsRlVQckZZNUJsUjZZS3JZSF90Rkg?oc=5)
+
+---
+
+### [Abbott Launches Next-Generation Alinity Anti-HCV Assay for Hepatitis C Screening in India - Medical Dialogues](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSlpPNVMxaXV1cjBiZU5Yc01TZFh1QjIxVUVmcEpuemFrdENqQ2k0Qi10dVBqWE5nMWVtVTEwYVUwa1RnZ1ExLXMycnVYbmZVaElKaVdNb2FBNWRxZVJBWDlwbzFzUW9uRDlsLWhxbF81RFNoU2FueXRMWVdJZEx5V1ZBcGFPSE1mcEVwWDRXaFE4VC1SanMzQ2dHTVc0NGRzcmVzRG5CaVowNnRtU3NRMkFvYWE0Qkp4RjhjbDI4MlZXRkRLYWRZaFpNcXNKeHpqRzlET3JpcEFUdVNyNWfSAeMBQVVfeXFMTzFEQ280S0ZoT0JEZk1zUzJoaGlWdnMtRXlYNFFtLWpYYklXVS1IdXRpRFpWa3M5T25FRHRuMENMREw5d3ZwWl9TNGlOU0RvMUFBcVlkcFVRZjBGZ1AxWktmeFR5MWQzbDF2WXFkb2lVWEV3cGVERWVocmNJcW1pOVY2NzFlWTNKbWhRY2JpZmwzZVFLQWVDTjhqVEwycWtDbnNCbTQtSmZBd2lUYmxYM29GNWxjRU5UbkI0c1pHajBtR0ZBVlJJTkhyVl8yVXB6U2JaUlUyTEdYQUlXOFZxQVhfUVE?oc=5)
+
+2026-12-10
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSlpPNVMxaXV1cjBiZU5Yc01TZFh1QjIxVUVmcEpuemFrdENqQ2k0Qi10dVBqWE5nMWVtVTEwYVUwa1RnZ1ExLXMycnVYbmZVaElKaVdNb2FBNWRxZVJBWDlwbzFzUW9uRDlsLWhxbF81RFNoU2FueXRMWVdJZEx5V1ZBcGFPSE1mcEVwWDRXaFE4VC1SanMzQ2dHTVc0NGRzcmVzRG5CaVowNnRtU3NRMkFvYWE0Qkp4RjhjbDI4MlZXRkRLYWRZaFpNcXNKeHpqRzlET3JpcEFUdVNyNWfSAeMBQVVfeXFMTzFEQ280S0ZoT0JEZk1zUzJoaGlWdnMtRXlYNFFtLWpYYklXVS1IdXRpRFpWa3M5T25FRHRuMENMREw5d3ZwWl9TNGlOU0RvMUFBcVlkcFVRZjBGZ1AxWktmeFR5MWQzbDF2WXFkb2lVWEV3cGVERWVocmNJcW1pOVY2NzFlWTNKbWhRY2JpZmwzZVFLQWVDTjhqVEwycWtDbnNCbTQtSmZBd2lUYmxYM29GNWxjRU5UbkI0c1pHajBtR0ZBVlJJTkhyVl8yVXB6U2JaUlUyTEdYQUlXOFZxQVhfUVE?oc=5)
 
 ---
 

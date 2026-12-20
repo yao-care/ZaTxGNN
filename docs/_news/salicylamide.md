@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salicylamide. 9 predicted indications."
 permalink: /news/salicylamide/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-19
 ---
 
 # Salicylamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Salicylamide?">
-<strong>Salicylamide</strong> currently has <strong>12 news articles</strong>, with 9 predicted indications.
+<strong>Salicylamide</strong> currently has <strong>36 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,247 @@ This page combines the AI-predicted indications for Salicylamide with the latest
 <p><a href="{{ '/drugs/salicylamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (12)
+## Related News (36)
+
+### [California bans popular countertop material after spike in deadly lung disease](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQlZndjlnT1FCRDY1TmtLWVduaW5PUXhvZmZLRHAzU0VibTZmNFRieWI2SEp5ZXN5VkwzMHJKeEFOT1lFVEszbllmbVBmSmM1UGQxVVZ6eXBrVV83SEpQVGpUWjJrVmZuWUdZMW5lMFBTYjFNdlZKZkJnT2s5blJLUXRjcjVPMW5WQzQwYnpLVF9zalUzUFBseXVjV3NZLWZMME01U201MnA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [FlipItMoney](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQlZndjlnT1FCRDY1TmtLWVduaW5PUXhvZmZLRHAzU0VibTZmNFRieWI2SEp5ZXN5VkwzMHJKeEFOT1lFVEszbllmbVBmSmM1UGQxVVZ6eXBrVV83SEpQVGpUWjJrVmZuWUdZMW5lMFBTYjFNdlZKZkJnT2s5blJLUXRjcjVPMW5WQzQwYnpLVF9zalUzUFBseXVjV3NZLWZMME01U201MnA?oc=5)
+
+---
+
+### ['Toxic kitchens' banned in California over lung disease fears - Sky News](https://news.google.com/rss/articles/CBMimwFBVV95cUxQNnR4NXgwcmFtMU1aSXd4MmJEM2pwUjIyVFV2dkptdlRfX01jNjRoWkpmTFA1TENoMFNZVFJVdm9ON0d4RXNLYU12RzZwd0hIZ1pwTnRuRDVwR21Cb1BTNGFrSVExelVrb0hkRFVBdG5XZnpYZkllSjl6S1dRNnpPcF9YQ2Q0bnVteTdwNEVFdV9iVUdFZ3hWWEoyRQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [Sky News](https://news.google.com/rss/articles/CBMimwFBVV95cUxQNnR4NXgwcmFtMU1aSXd4MmJEM2pwUjIyVFV2dkptdlRfX01jNjRoWkpmTFA1TENoMFNZVFJVdm9ON0d4RXNLYU12RzZwd0hIZ1pwTnRuRDVwR21Cb1BTNGFrSVExelVrb0hkRFVBdG5XZnpYZkllSjl6S1dRNnpPcF9YQ2Q0bnVteTdwNEVFdV9iVUdFZ3hWWEoyRQ?oc=5)
+
+---
+
+### [California passes historic ban on some artificial stone products amid lung disease crisis - The Guardian](https://news.google.com/rss/articles/CBMiowFBVV95cUxPYXpiTldIMFAyaFpaWlo1SjQ5RGQwdUVFc3J4Y1RzbnhsMzRud3pxRnVWWHhXZDAwM3ZnZ0prSjRiVkNzb2hMMnk1V1pseW5zc0I4eWVHdGV1blhpMzV2eEh0MVhMOUI3Yl9HMEhOU3Z3aE4zSEtnVVUxU0I1ZmFaTXQ0ZWhOTC1LNHRob3NBMWFZanNnOEo5VkkwOW9nZGt2MWM0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [The Guardian](https://news.google.com/rss/articles/CBMiowFBVV95cUxPYXpiTldIMFAyaFpaWlo1SjQ5RGQwdUVFc3J4Y1RzbnhsMzRud3pxRnVWWHhXZDAwM3ZnZ0prSjRiVkNzb2hMMnk1V1pseW5zc0I4eWVHdGV1blhpMzV2eEh0MVhMOUI3Yl9HMEhOU3Z3aE4zSEtnVVUxU0I1ZmFaTXQ0ZWhOTC1LNHRob3NBMWFZanNnOEo5VkkwOW9nZGt2MWM0?oc=5)
+
+---
+
+### [New Medicaid Work Requirements: What People with Lung Disease Need to Know - American Lung Association](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wU2ZGUmhlVXBoendkYzdvZHlPSkRaLWl4Qi1QdnVoX3RleUFHQ29obXRPMHJwc0U3eG92d1FvLTVMQ2ZNNjJ0RV9pUDdXVjN4RWg2bEZMVTdIcWNlZEZGMmprZWo3bkU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [American Lung Association](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wU2ZGUmhlVXBoendkYzdvZHlPSkRaLWl4Qi1QdnVoX3RleUFHQ29obXRPMHJwc0U3eG92d1FvLTVMQ2ZNNjJ0RV9pUDdXVjN4RWg2bEZMVTdIcWNlZEZGMmprZWo3bkU?oc=5)
+
+---
+
+### [Silicosis, the incurable lung disease behind California’s quartz countertop crackdown](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUXQyUGM1M1owYmlsUHZGTDQ3Sjg4MVZBOFhSb0czbDFnZ3ZXYkJrZUIyMlN4TFgzVjZLeWR5aHNzaW1hT01QbWxxUFF1aXNCSXJZV0k3ZkhLY094RU9RX0NiNnVWcGdMUkZleXQ1Y3VnMHoyTFB6Z3JpRjduTmhWTTg3YzkwVmlVTjBGQzNJeW80ODZFTi04R2Y4ZlFQZWZaV0pNbE9LRVM1OGRG?oc=5)
+
+2026-12-18 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [www.razonysaber.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUXQyUGM1M1owYmlsUHZGTDQ3Sjg4MVZBOFhSb0czbDFnZ3ZXYkJrZUIyMlN4TFgzVjZLeWR5aHNzaW1hT01QbWxxUFF1aXNCSXJZV0k3ZkhLY094RU9RX0NiNnVWcGdMUkZleXQ1Y3VnMHoyTFB6Z3JpRjduTmhWTTg3YzkwVmlVTjBGQzNJeW80ODZFTi04R2Y4ZlFQZWZaV0pNbE9LRVM1OGRG?oc=5)
+
+---
+
+### [GSK, RA Capital’s China ‘NewCo’ bet on competing lung disease molecules](https://news.google.com/rss/articles/CBMitwFBVV95cUxQOGxPX1Q1akV0NlZyZHJpOTFDOGpxV1VYQ1lxQ0hGbHJpMlI5dWlsSmtpaHM1OTh4amdzOGxzRHE4XzM2MTVPMG83LTFOSjhVMDF4d2NpRVN1STJOUTQyaTRydjE2WlZISkhDQkEwQUZ6Q0Z3TGUxUUtpVXllc1hrWUl2RExDNmp2aXVyQ085SzBXVmZMMHlTRlNkcUNjaDNLVUVwdnRnSXVDekM1Y1dRalRQSFh3TTQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [STAT](https://news.google.com/rss/articles/CBMitwFBVV95cUxQOGxPX1Q1akV0NlZyZHJpOTFDOGpxV1VYQ1lxQ0hGbHJpMlI5dWlsSmtpaHM1OTh4amdzOGxzRHE4XzM2MTVPMG83LTFOSjhVMDF4d2NpRVN1STJOUTQyaTRydjE2WlZISkhDQkEwQUZ6Q0Z3TGUxUUtpVXllc1hrWUl2RExDNmp2aXVyQ085SzBXVmZMMHlTRlNkcUNjaDNLVUVwdnRnSXVDekM1Y1dRalRQSFh3TTQ?oc=5)
+
+---
+
+### [U.S. Death-Certificate Study Finds Decline in Co-Listed Cancer and Lung Disease](https://news.google.com/rss/articles/CBMipgFBVV95cUxOR2djRzJGaWFzdmlwU1gxTGdvcENUNWV3cmRPb0ZTUHJIWHM1VXhmRVItSURQRFctWnlhdjROTEtEM1NmdkhfWWFYZDFXNDlxYnVfZ0djWjVXMTdkcDBpLVFjM21mVHE5MlBab1ZUa3lOOHcwWVBMbWJSQmozeDA0c1N4MFVGTk5ZQnZyWWh3d3h4Si1PN3dtQ0VRam9va2p4LUhFdzB3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxOR2djRzJGaWFzdmlwU1gxTGdvcENUNWV3cmRPb0ZTUHJIWHM1VXhmRVItSURQRFctWnlhdjROTEtEM1NmdkhfWWFYZDFXNDlxYnVfZ0djWjVXMTdkcDBpLVFjM21mVHE5MlBab1ZUa3lOOHcwWVBMbWJSQmozeDA0c1N4MFVGTk5ZQnZyWWh3d3h4Si1PN3dtQ0VRam9va2p4LUhFdzB3?oc=5)
+
+---
+
+### [Cluster headache sufferer screams from the agonising pain - Daily Mail](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxVV2sxQWtaZEZCSlB5bURTOGhlUnBUWjJEZ2NtZXU5V01XMUNKLXl3T3ZlR3JGZmhuSDZxWUtXcFpNM3REYXZDYkFSTVRnUjJZdHVqTWRBUGRQakpYSEN5RXBvR25sQ2xBWURhVHoya1Vta3dYMU5ITnp2bl8zSURRM0RSUVRPSXhHUFJvTFFDZDMxaTkwcVhpV3FiN1M0TEU5UWVhaEpWa1pOekE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cluster headache</span>
+
+<span class="news-basis">Link: “cluster headache” → predicted indication “trigeminal autonomic cephalalgia” (L5)</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxVV2sxQWtaZEZCSlB5bURTOGhlUnBUWjJEZ2NtZXU5V01XMUNKLXl3T3ZlR3JGZmhuSDZxWUtXcFpNM3REYXZDYkFSTVRnUjJZdHVqTWRBUGRQakpYSEN5RXBvR25sQ2xBWURhVHoya1Vta3dYMU5ITnp2bl8zSURRM0RSUVRPSXhHUFJvTFFDZDMxaTkwcVhpV3FiN1M0TEU5UWVhaEpWa1pOekE?oc=5)
+
+---
+
+### [Mum, 53, told she has six months to live after complaining of sore throat - Manchester Evening News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcWlZTEg0NFN5bS1CWjJzWnF3NC1nM3dKSURYWWpkVkxJZkNLYWNsUWcwN3dXQWdyMjdTaWh6a1duVE93bmdLajNtd1FsbkRhd0NYYXQ2Vjg1bDZETTNoajZhWnczTUk2NEhrUVlhSjVoRHdJOE5qN1RqN3ZSVkFxLTRWa2E4dGY4UmRZ0gGQAUFVX3lxTE5hcGdDV3lDQ1p1MXA1YlVLNEh4MS1PVk9PSW0ybWprMnM1ZlFabmJBQU9BUWd1dXRoZy0yVDBkNXN2cXBBYTd6aWdQc2RQVmpVQ01BME1lVVVmTlB4SVJvNjluOGR5VW1rM0VudjdPSS1YSHc0aXljdW41MDJ4N1dadnBJUDJGNFN5eWpGbzF5Rg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Manchester Evening News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcWlZTEg0NFN5bS1CWjJzWnF3NC1nM3dKSURYWWpkVkxJZkNLYWNsUWcwN3dXQWdyMjdTaWh6a1duVE93bmdLajNtd1FsbkRhd0NYYXQ2Vjg1bDZETTNoajZhWnczTUk2NEhrUVlhSjVoRHdJOE5qN1RqN3ZSVkFxLTRWa2E4dGY4UmRZ0gGQAUFVX3lxTE5hcGdDV3lDQ1p1MXA1YlVLNEh4MS1PVk9PSW0ybWprMnM1ZlFabmJBQU9BUWd1dXRoZy0yVDBkNXN2cXBBYTd6aWdQc2RQVmpVQ01BME1lVVVmTlB4SVJvNjluOGR5VW1rM0VudjdPSS1YSHc0aXljdW41MDJ4N1dadnBJUDJGNFN5eWpGbzF5Rg?oc=5)
+
+---
+
+### [New Simple Test May Predict COPD Risk Years Before Lung Disease Develops: Study - The Indian Awaaz](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdjhzWW0xMy0weVB5VFhxXzJTeWNNTVFmZjU0TG04X2hjOVpldmo1N3lXWUhjXzFsaXJmVVVqcGFseUFtclhsbFBneHNwTGtESVFPYnFIdHdoc19BenJBaUljQUtUeVU3SWRXVzE2OVExT3ZTWUNOUlBEZGVSZHhJa3RlWmJaVGZkcmJvMV9jNGI4UE0xdlNPdGpCWk5aZlNZcC1vbEp3eWlGZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [The Indian Awaaz](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdjhzWW0xMy0weVB5VFhxXzJTeWNNTVFmZjU0TG04X2hjOVpldmo1N3lXWUhjXzFsaXJmVVVqcGFseUFtclhsbFBneHNwTGtESVFPYnFIdHdoc19BenJBaUljQUtUeVU3SWRXVzE2OVExT3ZTWUNOUlBEZGVSZHhJa3RlWmJaVGZkcmJvMV9jNGI4UE0xdlNPdGpCWk5aZlNZcC1vbEp3eWlGZw?oc=5)
+
+---
+
+### [Common household item may help 'soothe and clear' sore throat - The Mirror](https://news.google.com/rss/articles/CBMihgFBVV95cUxOWXlBUXczTmYyeWNfc2NhTnRMWTE3bFJmcllXUlhPM0FLVnktNG9yaGdCNXVZaExVVEdTSTM5QjBna1ZmVGZSVlJ2dkdsS3ByTU1YaUxjdEJleUlJcW0wM0dyZWNyS1Nxb19UTndwWm9YdjFDSjdRZHJybUt5LTJyb3BfNElrd9IBiwFBVV95cUxNSGo5RmFkb0QxUmZYUXZzSHhPX1ZoTTNJR0p5NU9MQnNiTm9OaWdYM1BrZnVTMFpCY2hhdnVqUXEyeWJzcXo0RlU4RVV0LWNRWmdyMEZXS1JzdWptdzR3ZmhQR3JYeWpnQ2NGcEV4R2ZEdHo0eEdLTnVYZ1dtMkhuSUliZVk4b2Jtby1v?oc=5)
+
+2026-12-17 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMihgFBVV95cUxOWXlBUXczTmYyeWNfc2NhTnRMWTE3bFJmcllXUlhPM0FLVnktNG9yaGdCNXVZaExVVEdTSTM5QjBna1ZmVGZSVlJ2dkdsS3ByTU1YaUxjdEJleUlJcW0wM0dyZWNyS1Nxb19UTndwWm9YdjFDSjdRZHJybUt5LTJyb3BfNElrd9IBiwFBVV95cUxNSGo5RmFkb0QxUmZYUXZzSHhPX1ZoTTNJR0p5NU9MQnNiTm9OaWdYM1BrZnVTMFpCY2hhdnVqUXEyeWJzcXo0RlU4RVV0LWNRWmdyMEZXS1JzdWptdzR3ZmhQR3JYeWpnQ2NGcEV4R2ZEdHo0eEdLTnVYZ1dtMkhuSUliZVk4b2Jtby1v?oc=5)
+
+---
+
+### [Beekeeper's Naturals Throat Relief Menthol Cough Drops, Lemon Mint, 18Ct | Propolis & Honey Cough Drops with Menthol, Throat Lozenges for Cough Soothing, Sore Throat Relief & Cooling, Organic lozenges - Whole Foods Market](https://news.google.com/rss/articles/CBMiekFVX3lxTE9XbUVmOVBwUE5KNzA0VFh5a1dwQnBKemdsb1I0U0RRZGd3LWZ3NGFFbzNjT1l2V0lyUjJrMGZQMmdEbG5TMUF1ellxREVfVEJuX1FUTThCY3BWcTktSzVkYWRONUR2ekViMGNVSmZEd0dINGEzWmhIMGpB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [Whole Foods Market](https://news.google.com/rss/articles/CBMiekFVX3lxTE9XbUVmOVBwUE5KNzA0VFh5a1dwQnBKemdsb1I0U0RRZGd3LWZ3NGFFbzNjT1l2V0lyUjJrMGZQMmdEbG5TMUF1ellxREVfVEJuX1FUTThCY3BWcTktSzVkYWRONUR2ekViMGNVSmZEd0dINGEzWmhIMGpB?oc=5)
+
+---
+
+### [Acharya Balkrishna shares simple sore throat remedy: Salt and turmeric gargle explained - The Statesman](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcGRaWU5PQTZTZ1ZxOXFJOFJaTzJyX292SG1sR3hRT1pvWVhUbXJGclBzT2w0VFh4YTE1dEtUZVZQSkN6bzJMa0xpSEQwV0h3NHVybkwzYmNzM1M3N3Z1bHdzZHJEcmtrRmVZX3JqTjlJbTg5Nzhibi1td0Fta29WdEJaVlhqSlA3bjJ0Z3Q5SnB1UDFYUHBTN1Z2T1oxVlppT2FfME00TVp3bjQyVWtiRnJPWHlEZEgzdG9ZX3E5dGhOUTBRUzIyeHh4dmFRNE81VURKVG9zWXlzSGxrR29fUzhn0gHnAUFVX3lxTFBxZDhNNEtaQTJBUjNiZW5WNWlPeXZhbm9xcW1uVjBRdzdRbEgxZVpFU1ZpMjE0ZEtPWS1jNXFTY01ueFhJWmxMbXlQbEs4cWsyMm4xQkJMRk4xMm9ndFEweWppNjJYdXF3UjNUbTlTSXRiU20tcnhyT0huSzZMQTJUaUlqcVZSZnZlVm5YeElOcmxXclcxdUdvY0lhUktCQzVMX0FzM1lZdUdibnROdVI3LTM3YUJoY2ljTjc4bkZJbE5CQ3pCWWc0WDRZeU9jcGU1TE1yQkFXWTR4NVQtTUtMYVctbkplYw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [The Statesman](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcGRaWU5PQTZTZ1ZxOXFJOFJaTzJyX292SG1sR3hRT1pvWVhUbXJGclBzT2w0VFh4YTE1dEtUZVZQSkN6bzJMa0xpSEQwV0h3NHVybkwzYmNzM1M3N3Z1bHdzZHJEcmtrRmVZX3JqTjlJbTg5Nzhibi1td0Fta29WdEJaVlhqSlA3bjJ0Z3Q5SnB1UDFYUHBTN1Z2T1oxVlppT2FfME00TVp3bjQyVWtiRnJPWHlEZEgzdG9ZX3E5dGhOUTBRUzIyeHh4dmFRNE81VURKVG9zWXlzSGxrR29fUzhn0gHnAUFVX3lxTFBxZDhNNEtaQTJBUjNiZW5WNWlPeXZhbm9xcW1uVjBRdzdRbEgxZVpFU1ZpMjE0ZEtPWS1jNXFTY01ueFhJWmxMbXlQbEs4cWsyMm4xQkJMRk4xMm9ndFEweWppNjJYdXF3UjNUbTlTSXRiU20tcnhyT0huSzZMQTJUaUlqcVZSZnZlVm5YeElOcmxXclcxdUdvY0lhUktCQzVMX0FzM1lZdUdibnROdVI3LTM3YUJoY2ljTjc4bkZJbE5CQ3pCWWc0WDRZeU9jcGU1TE1yQkFXWTR4NVQtTUtMYVctbkplYw?oc=5)
+
+---
+
+### [GSK Buys Clement Therapeutics for $1.4B to Expand Its Lung Disease Pipeline (GSK)](https://news.google.com/rss/articles/CBMitwFBVV95cUxNanBTSnVjU2pmV2t3ZUxyU1ZDRHZqZjVaNUo2VE9WOU9qRFAxcHI2NjBLOXdHclJveUZPVlhvc0JrV0ZVbklZRkhPdGFyaHNjWVlRakdkSjBNd05WZ2xaOFJpQUtmNG5SMzVpbXlSZmNIWjJHclZGbkNTbUFOOFR4UU9NT0prUzJ3YjlxNUp4UzFCYmFqWjk1QWNaX0JOT1FWNU0wYkhXQVdfM2lPVGxuT3FXS1pFMUE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [GuruFocus](https://news.google.com/rss/articles/CBMitwFBVV95cUxNanBTSnVjU2pmV2t3ZUxyU1ZDRHZqZjVaNUo2VE9WOU9qRFAxcHI2NjBLOXdHclJveUZPVlhvc0JrV0ZVbklZRkhPdGFyaHNjWVlRakdkSjBNd05WZ2xaOFJpQUtmNG5SMzVpbXlSZmNIWjJHclZGbkNTbUFOOFR4UU9NT0prUzJ3YjlxNUp4UzFCYmFqWjk1QWNaX0JOT1FWNU0wYkhXQVdfM2lPVGxuT3FXS1pFMUE?oc=5)
+
+---
+
+### [GSK agrees to buy lung disease biotech Clement in $1.4B deal (GSK) - Seeking Alpha](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZVJmbXJwdGE2OE1uYVVwWHdCZEdqLWFnR1RvaWRIdzNxVmp2MmZDdnhuTlVFSmFpdTBfQnluMmQ5TUF5WmdZWEhIVDQwRExmR2N2U2lHTmRpbzNneW5KeWhJMlNYQWVmNVhQWmhaSDZzREU2UThzTEQtX2ZuaTQ5dzBWZ1p3QW5KVFdscHpLbDhhQVN6TloxTm43Mnc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZVJmbXJwdGE2OE1uYVVwWHdCZEdqLWFnR1RvaWRIdzNxVmp2MmZDdnhuTlVFSmFpdTBfQnluMmQ5TUF5WmdZWEhIVDQwRExmR2N2U2lHTmRpbzNneW5KeWhJMlNYQWVmNVhQWmhaSDZzREU2UThzTEQtX2ZuaTQ5dzBWZ1p3QW5KVFdscHpLbDhhQVN6TloxTm43Mnc?oc=5)
+
+---
+
+### [Treprostinil approved for pulmonary hypertension linked to lung disease - Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span> <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
+
+---
+
+### [New treatment approved for people with pulmonary hypertension linked to lung disease - Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span> <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
+
+---
+
+### [He's waiting for a kidney and she's battling lung disease. A Secret Santa has a surprise for them. - East Idaho News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPeks4QVNTZ2luWjBLTWppUDRNZE9iSkg5Q0lYcWNSZVEzSEkydk5vWEhHeE5YdlpNakxCNUdLNDNHNGxwNkl4UzJSRWVoVGZKclhZLUk0TnFZcGxJVGpPM0RsQkxmMmhvNFI2MnVob1V1dWJYc19yWmpvYkFsY2FwWWUzdTlfQktmV1RrZ0lyNExUcDlZZWxWMFlzb2lSdmlLQ2lvZTBkSGNxR3piX1F6c1ZQUVM4eTNNUXlWbHV6emtPa3hLUm1TWVAxcS1EUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [East Idaho News](https://news.google.com/rss/articles/CBMizgFBVV95cUxPeks4QVNTZ2luWjBLTWppUDRNZE9iSkg5Q0lYcWNSZVEzSEkydk5vWEhHeE5YdlpNakxCNUdLNDNHNGxwNkl4UzJSRWVoVGZKclhZLUk0TnFZcGxJVGpPM0RsQkxmMmhvNFI2MnVob1V1dWJYc19yWmpvYkFsY2FwWWUzdTlfQktmV1RrZ0lyNExUcDlZZWxWMFlzb2lSdmlLQ2lvZTBkSGNxR3piX1F6c1ZQUVM4eTNNUXlWbHV6emtPa3hLUm1TWVAxcS1EUQ?oc=5)
+
+---
+
+### [Amy Price Obituary: Katie Price’s Mother Dies Aged 74 After Lung Disease Battle](https://news.google.com/rss/articles/CBMipgFBVV95cUxPbFRiMndGNWI5NWp1NjEyWmRQVHFseTNRcUlSRmhRN2J1enRwZVlHRl9wM1VPSXZPZzNpM2JLeFFZVm0zQndZSGUtNngtQ0JwSVoyRE1vdHZhWGJCbFNDQ1NYNWpKZHlTbE0zZlYxRUc0M3BISlQyYkRZX0NhbG0tSWk0MWhHd0ttaWkwaHdEMTF3VVBtV0pZNFdwcDlPTmpYbVQ5RlVR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMipgFBVV95cUxPbFRiMndGNWI5NWp1NjEyWmRQVHFseTNRcUlSRmhRN2J1enRwZVlHRl9wM1VPSXZPZzNpM2JLeFFZVm0zQndZSGUtNngtQ0JwSVoyRE1vdHZhWGJCbFNDQ1NYNWpKZHlTbE0zZlYxRUc0M3BISlQyYkRZX0NhbG0tSWk0MWhHd0ttaWkwaHdEMTF3VVBtV0pZNFdwcDlPTmpYbVQ5RlVR?oc=5)
+
+---
+
+### [Katie Price's mother Amy Price dies at 74 after years with terminal lung disease](https://news.google.com/rss/articles/CBMibEFVX3lxTFBRN2lrakczYjB1RGF4OXFnVjZpTXZUWWJISGVEeUItbHJhbFRQXy1KRTN0Z1Nfcmp1cldWZDNQLWtlWFlzYTlqUkpDQ2RuY1BKN3BTNTBEbkJFNEdwbVFpMWQ1Tkg2ZlhNZXJGaQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [Inquisitr](https://news.google.com/rss/articles/CBMibEFVX3lxTFBRN2lrakczYjB1RGF4OXFnVjZpTXZUWWJISGVEeUItbHJhbFRQXy1KRTN0Z1Nfcmp1cldWZDNQLWtlWFlzYTlqUkpDQ2RuY1BKN3BTNTBEbkJFNEdwbVFpMWQ1Tkg2ZlhNZXJGaQ?oc=5)
+
+---
+
+### [Atybry Approved for Pulmonary Hypertension Linked to Lung Disease - Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxOT2UtQURUSkI0ZlBPMHFZLUtheEJucl8tYk1VSFlLLWpOam1tTVRqUkVHaGtDc3ZUeGE3cmVxd1ItRTExU1lFNUR3SEp5eGQ5ck80NFE4c013OHBDZ0IxNG5jeVU4S2VERDBnOTRSVV96ZUplZ1hUcXdSd3YxX2lNTG1pa0I?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span> <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxOT2UtQURUSkI0ZlBPMHFZLUtheEJucl8tYk1VSFlLLWpOam1tTVRqUkVHaGtDc3ZUeGE3cmVxd1ItRTExU1lFNUR3SEp5eGQ5ck80NFE4c013OHBDZ0IxNG5jeVU4S2VERDBnOTRSVV96ZUplZ1hUcXdSd3YxX2lNTG1pa0I?oc=5)
+
+---
+
+### [Treprostinil (Atybry) approved to treat pulmonary hypertension associated with interstitial lung disease](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVJQWjNlNHp6ZVJ3R2RXNVNHdXNxaUktTWVHcTVHMy1oWkdiZXNHaFZaNDkyUkpJUm9yc1B1ZjVBaHhfYUFuY2VTa2RZZnVYeXhpTlQ4dVhrQnNydU9xUXdIQ3gyVlZybEZCc3ZIcU9tQ24tV0h5LTN6b1VSS1NoMXZEc1hHS2txZ1M3enVOTzlOUGlKUGRwNWxuNVY4U0FQcE1PRUlEcFVnVjRUVHlBSHgzM3kwUU56SWtwdlNfRE9PdEFjenRtQ1ppT2dtb21FSUIw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span> <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [GOV.UK](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVJQWjNlNHp6ZVJ3R2RXNVNHdXNxaUktTWVHcTVHMy1oWkdiZXNHaFZaNDkyUkpJUm9yc1B1ZjVBaHhfYUFuY2VTa2RZZnVYeXhpTlQ4dVhrQnNydU9xUXdIQ3gyVlZybEZCc3ZIcU9tQ24tV0h5LTN6b1VSS1NoMXZEc1hHS2txZ1M3enVOTzlOUGlKUGRwNWxuNVY4U0FQcE1PRUlEcFVnVjRUVHlBSHgzM3kwUU56SWtwdlNfRE9PdEFjenRtQ1ppT2dtb21FSUIw?oc=5)
+
+---
+
+### [According to the Latest Research by The Business Research Company, the Global Interstitial Lung Disease Market - EIN Presswire](https://news.google.com/rss/articles/CBMi7AFBVV95cUxONzUwUVpNRXM2MmxCZldVaXhkUUFTbXV2SjZhNzJDSTlyVU1iT1Y3VWlUa2RuQWpaa2FFU0NqdEdfNFM4WUNFbUJYSTJRT2w5cDZHRVBEMHZtaUFEV0t3MVUyU2JwaGJMZHV1VUlPWUdnak41U2JiWXFENmVIdFJwUWpxVHdCWWhsLVZVRzVPX0w1dFNhcTh2Qm9EWlN2Qmc3Q0pmZFQzeC1xcTU1SkMyUThTNS1Qay1ieno4eDk5Wng3QzBwTzBtbi1kcWlmbEI1RmpFREpaSE1VTGxiYkp0czlXNk5hOFNrazFaZA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi7AFBVV95cUxONzUwUVpNRXM2MmxCZldVaXhkUUFTbXV2SjZhNzJDSTlyVU1iT1Y3VWlUa2RuQWpaa2FFU0NqdEdfNFM4WUNFbUJYSTJRT2w5cDZHRVBEMHZtaUFEV0t3MVUyU2JwaGJMZHV1VUlPWUdnak41U2JiWXFENmVIdFJwUWpxVHdCWWhsLVZVRzVPX0w1dFNhcTh2Qm9EWlN2Qmc3Q0pmZFQzeC1xcTU1SkMyUThTNS1Qay1ieno4eDk5Wng3QzBwTzBtbi1kcWlmbEI1RmpFREpaSE1VTGxiYkp0czlXNk5hOFNrazFaZA?oc=5)
+
+---
+
+### [Katie Price’s mother Amy dies aged 74 after terminal lung disease battle - Reading Chronicle](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWVdZRG4wSl9FZnV6N2tXb0lwLThaa2U5ZWZoWmRGdUhUb0hSNTFnV0tFRGFObEtRd3dyV3BVeEFscnRLbWJKTmtJMTBNTWM2dW40aU01WGUyTVhSMFdhaXEzdVRsOHpVUzN6WmJYcXF4aEl6YWlTTmN2UWVGUmlDOXU0Q3Vqam1CRWcycVhjYzJBZTBpVXFZRjBhRDF0SVJDNmhadzktVFVNSWh6d19SdXBNTjBvYnM4eEQzU3N2bFh3Zw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [Reading Chronicle](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWVdZRG4wSl9FZnV6N2tXb0lwLThaa2U5ZWZoWmRGdUhUb0hSNTFnV0tFRGFObEtRd3dyV3BVeEFscnRLbWJKTmtJMTBNTWM2dW40aU01WGUyTVhSMFdhaXEzdVRsOHpVUzN6WmJYcXF4aEl6YWlTTmN2UWVGUmlDOXU0Q3Vqam1CRWcycVhjYzJBZTBpVXFZRjBhRDF0SVJDNmhadzktVFVNSWh6d19SdXBNTjBvYnM4eEQzU3N2bFh3Zw?oc=5) · [Radio News Hub](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT2R4UTRPUGJJOVVwTl9MM3RYa2NVMExMUHo1YVVPRVNCUWh1UXpKSS05VFRxUk91VGRBMWhOb2xLTXNUR09DbWwzcEpaWVZBd3F6VEZzMVdEaWZub0RKTzZLaVBEZ1ZKSWt6RVN4Z1dyR0laOEZPZEpGLUdKX2xYajdycGZjMzJzOENwR2p0REt1b3dtM1ZRMVVJOVQwaTlHeHFCU3NIeV9WWDBmMjdNZlpnaU1Ob0RW?oc=5)
+
+---
 
 ### [‘Razor-Blade’ Sore Throat Cases Spike as Perijove COVID Variant Spreads, Experts Warn](https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ2M4Q3VMUlFPRVd4aTZxdWIyeUtoNFRBRlRoSzVXa05vOG9vY2FHaDdvX09ZXzRNVDRoWVFqOHRVVmx3NXN6MElITXZtcmRfMEhDQ1B0UGY3LUp1bmhPcWs3dzZadzEwMHNPWGJBaHpvb3BST0ZmLVhYZktrUS1sdzBHdDZNaUJTZ3B0eEE2Z1pFLUphMHRHbUJOdER0UGZvMWUwcFQ0RQ?oc=5)
 

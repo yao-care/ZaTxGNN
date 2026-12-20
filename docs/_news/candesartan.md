@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Candesartan. 9 predicted indications."
 permalink: /news/candesartan/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-20
 ---
 
 # Candesartan News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Candesartan with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L2</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
+<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
 <li>migraine with brainstem aura</li>
 <li class="indication-matched">pulmonary hypertension<span class="indication-tag">📰 pulmonary hypertension</span></li>
 <li>Prinzmetal angina</li>
@@ -35,13 +35,493 @@ This page combines the AI-predicted indications for Candesartan with the latest 
 <li>atrophoderma vermiculata</li>
 <li>ulerythema ophryogenesis</li>
 <li>benign prostatic hyperplasia (disease)</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/candesartan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [Baseline SALT Score Predicts Response in Pediatric Alopecia Areata - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDFLY1Z6ZUlVSXNyRjhIOFB5N0FiRVRCRk5pNVI1WU4wZWNwdE1EZ0FOdGZSakRHQ1o2RTdjMmxZQkdFWXFDb2NBb0ZQM19Xci1sTHZWVEN3ckFjRGFwUTIyZDllUGtUSTd3ZW5yZldINS1hLVR2bk5ZU2lsUFA1cUY1S0VTUEVrZ3c2czJWVmw5Tm15cTJJ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDFLY1Z6ZUlVSXNyRjhIOFB5N0FiRVRCRk5pNVI1WU4wZWNwdE1EZ0FOdGZSakRHQ1o2RTdjMmxZQkdFWXFDb2NBb0ZQM19Xci1sTHZWVEN3ckFjRGFwUTIyZDllUGtUSTd3ZW5yZldINS1hLVR2bk5ZU2lsUFA1cUY1S0VTUEVrZ3c2czJWVmw5Tm15cTJJ?oc=5)
+
+---
+
+### [WWE legend John Cena reveals how fans mocking his bald spot pushed him to fight hair loss - The Economic Times](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVnd2YWQxdFpkUm1GZGdacjhnQjFYN2txdlhoeTJYV1VDNW83a2IwOXZXY05SRE01N2xsdUUzUW1hM1IzVUs2a0FfenNzbHZrVEwxVTkxZTF6aThCUEphSUhHdWRaRWVPeUZYdG1MemdDbzU0eW8wc1dKWXdkLXNNcFlaZ3o1bVVNck5PZUxvRDZ4YUpSRlY5S0U3dmJMNlRJa1NubDltSXhEZEFmZ0MzN2FiMEJnY21zbnYwSG1OcHB1Q2hwTGJnZy0tVmdXRUFVcXc1dGwzZVNRRGpBN1RTbFA1cVZqZWlpcE1qYmR4YXc2d1FZUlNkSEpKc9IBgAJBVV95cUxPV3dRVDBOUEtDYXAtNjJYM0x6X0hucGUtSEUyend2eVAwR0FIZHg5YWY2U0RGd1pJOVEtUE8wT2ItRUpXdFpsdlpqSnh5MWNPM2hmQThXelI0RXAxbGZ0MG81VThIT1A0b3AtYkdUZzE2ckMyUFhRaW5Pc0UtcWNlNWY0OVVES2FjRThBOGtseEpZeERPaHZ3dGpoVWJvRWVuSHZOdTNWU3lUT1Z5QVpIbWczRWhub1Z5allzMHJiNTFudUY0ZFBRNTBLa0FCUmdrNlNucjJRTDZzUVFRSlBXVVl1eXRSdDlZYmpkWGc4TzlOTWRGZjlZdzFVM1RTMDgt?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [The Economic Times](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVnd2YWQxdFpkUm1GZGdacjhnQjFYN2txdlhoeTJYV1VDNW83a2IwOXZXY05SRE01N2xsdUUzUW1hM1IzVUs2a0FfenNzbHZrVEwxVTkxZTF6aThCUEphSUhHdWRaRWVPeUZYdG1MemdDbzU0eW8wc1dKWXdkLXNNcFlaZ3o1bVVNck5PZUxvRDZ4YUpSRlY5S0U3dmJMNlRJa1NubDltSXhEZEFmZ0MzN2FiMEJnY21zbnYwSG1OcHB1Q2hwTGJnZy0tVmdXRUFVcXc1dGwzZVNRRGpBN1RTbFA1cVZqZWlpcE1qYmR4YXc2d1FZUlNkSEpKc9IBgAJBVV95cUxPV3dRVDBOUEtDYXAtNjJYM0x6X0hucGUtSEUyend2eVAwR0FIZHg5YWY2U0RGd1pJOVEtUE8wT2ItRUpXdFpsdlpqSnh5MWNPM2hmQThXelI0RXAxbGZ0MG81VThIT1A0b3AtYkdUZzE2ckMyUFhRaW5Pc0UtcWNlNWY0OVVES2FjRThBOGtseEpZeERPaHZ3dGpoVWJvRWVuSHZOdTNWU3lUT1Z5QVpIbWczRWhub1Z5allzMHJiNTFudUY0ZFBRNTBLa0FCUmdrNlNucjJRTDZzUVFRSlBXVVl1eXRSdDlZYmpkWGc4TzlOTWRGZjlZdzFVM1RTMDgt?oc=5)
+
+---
+
+### [If You Suffer From Menstrual Migraine, a “New” Treatment May Help - Women's Health](https://news.google.com/rss/articles/CBMihgFBVV95cUxPR1I3MkIxd2haU04taExIX0hjU09VTW4ydUtJb3d2ZnBYekplWkJpdW5JSlhIUkFrTjFKSHhXaG9idGVuSW9ONlFvVUtyQjg5d1BablREMUg0Y3lvT3dQNVZlTEhZRjlpQUllZFpTU1Roa0hpYzBidkdsalQyVnZPY3VZVHFCZw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
+
+Source: [Women's Health](https://news.google.com/rss/articles/CBMihgFBVV95cUxPR1I3MkIxd2haU04taExIX0hjU09VTW4ydUtJb3d2ZnBYekplWkJpdW5JSlhIUkFrTjFKSHhXaG9idGVuSW9ONlFvVUtyQjg5d1BablREMUg0Y3lvT3dQNVZlTEhZRjlpQUllZFpTU1Roa0hpYzBidkdsalQyVnZPY3VZVHFCZw?oc=5)
+
+---
+
+### [Review Finds Limited Direct Evidence on Vestibular Migraine in Older Adults](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ01qM0kyTFZzQVZOaUM2Z2IzOGlKaDhhQ3ktOWhORm1fcnR6N3laUnFLMEVsZWNnQmhTMWI3YUxUelFncHJmOGlsem84MjlMQWJHdjZwSXRlTmtDdHgtNm5Tbm1teVBQQ1BiOXVKcVlJNk5KRFdjQVZfdkkxNmtTOGV6R2RYdFh3ZS1hWVRVNGNYVlhEdXJvbHZMTElMU3Jxa2c?oc=5)
+
+2026-12-19 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ01qM0kyTFZzQVZOaUM2Z2IzOGlKaDhhQ3ktOWhORm1fcnR6N3laUnFLMEVsZWNnQmhTMWI3YUxUelFncHJmOGlsem84MjlMQWJHdjZwSXRlTmtDdHgtNm5Tbm1teVBQQ1BiOXVKcVlJNk5KRFdjQVZfdkkxNmtTOGV6R2RYdFh3ZS1hWVRVNGNYVlhEdXJvbHZMTElMU3Jxa2c?oc=5)
+
+---
+
+### [Scalp cooling may help reduce hair loss during chemotherapy | Hindustan Times - Hindustan Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVHVaSF9WbW5YQW85cUt2Q1BYdnBOWjBrWEk1YURiNkhsNmdoTnlwRHRMVF9MU1QwY3hPT2t5NHp1bHlJQmJhTl9JQldGT2N6aklOajlxZlNiZDFBYzNHdjZvOFlYbEV2czIxOU1DZnNLT3E1LUlWMmpnQ3ZLWHlydFNBb0t0YUV5Qm5qSGVUMjc5SjJrTnBDSmt5SDVoOHpjbVM2WFViUnp0ekU2cTFrUWNobHA3RnFiUlVj0gHAAUFVX3lxTE44SzZHNFdRWmk5Q1MzajJrR21tZHNteHdIRUZwcGkzWEhGQkJkY3E1bEQwTGNIbzdaRk5PNjN4bFFLYXg1Q1B3VDJNeHRmYlNtVzNjSkxaWW5fSnZlVHpybXc1aU9OTXhkaWZyaTktSXRFUXkxRGNTQnlCX2k3MlNQWXVXMHhJRm1QREVoYWxkYWN3enlhbFRkYm5aVGNwTDl4UGVjNGUtTWFmUlRHanMxVGNWZGE5N2lUQUZRcG9ZOA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVHVaSF9WbW5YQW85cUt2Q1BYdnBOWjBrWEk1YURiNkhsNmdoTnlwRHRMVF9MU1QwY3hPT2t5NHp1bHlJQmJhTl9JQldGT2N6aklOajlxZlNiZDFBYzNHdjZvOFlYbEV2czIxOU1DZnNLT3E1LUlWMmpnQ3ZLWHlydFNBb0t0YUV5Qm5qSGVUMjc5SjJrTnBDSmt5SDVoOHpjbVM2WFViUnp0ekU2cTFrUWNobHA3RnFiUlVj0gHAAUFVX3lxTE44SzZHNFdRWmk5Q1MzajJrR21tZHNteHdIRUZwcGkzWEhGQkJkY3E1bEQwTGNIbzdaRk5PNjN4bFFLYXg1Q1B3VDJNeHRmYlNtVzNjSkxaWW5fSnZlVHpybXc1aU9OTXhkaWZyaTktSXRFUXkxRGNTQnlCX2k3MlNQWXVXMHhJRm1QREVoYWxkYWN3enlhbFRkYm5aVGNwTDl4UGVjNGUtTWFmUlRHanMxVGNWZGE5N2lUQUZRcG9ZOA?oc=5)
+
+---
+
+### [RELM-β Treatment Worsened Hypoxic Pulmonary Hypertension in Mice](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzNNeEFqZFBkNUdEVWpaLXZoZWc2WmdUQzVVUEFpZ05iTTFrNUFET3FaSWhRSmpVV1ZmVXJuVDlGcFBKNkt2akZIU3c2cFpfcDRULXU2bm9BOW1aa296dEMxRlZpQUo4VGZUa2VNWXlGQmM0MEd0VjRMN0dJMkhTbmhXWnFnQ2owY2h0U1pnT1lFVGExbzA5TDBB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzNNeEFqZFBkNUdEVWpaLXZoZWc2WmdUQzVVUEFpZ05iTTFrNUFET3FaSWhRSmpVV1ZmVXJuVDlGcFBKNkt2akZIU3c2cFpfcDRULXU2bm9BOW1aa296dEMxRlZpQUo4VGZUa2VNWXlGQmM0MEd0VjRMN0dJMkhTbmhXWnFnQ2owY2h0U1pnT1lFVGExbzA5TDBB?oc=5)
+
+---
+
+### [Chinese ginseng compounds ease PAH signs in lab and mouse studies - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Ginseng</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5)
+
+---
+
+### [Review Maps Migraine Treatment Choices Across Mood Disorders](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTEzMXdDMHVTZjRwZW1LSzY4VUZRVklfNUZNSWtYVVo5SlNMRUdmTDFnSHVac1lfWUY5eXlmMDFiYXROUDk5MFRjT3FBUXh1eU9IUGtibXhKQXV2aWg1M3hiTnVZdlhBYTFKQTNzRi14M2plUFlBYldtZmtFemxLamVhM3Q4QVE4dFRvNnJB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTEzMXdDMHVTZjRwZW1LSzY4VUZRVklfNUZNSWtYVVo5SlNMRUdmTDFnSHVac1lfWUY5eXlmMDFiYXROUDk5MFRjT3FBUXh1eU9IUGtibXhKQXV2aWg1M3hiTnVZdlhBYTFKQTNzRi14M2plUFlBYldtZmtFemxLamVhM3Q4QVE4dFRvNnJB?oc=5)
+
+---
+
+### [An Artificial Sweetener Could Be the Next Big Breakthrough Against Hair Loss - ZME Science](https://news.google.com/rss/articles/CBMiekFVX3lxTFBCbzh4ZGFDX0FzTUY5T291aGlKRkllR2lrTWlMUFlIQm10RTFMdXhpRG15N3FndElobi1nbGhIcElJVHhSOERWNWllM0dvcmpGTjFzaHJvclNubjRBbnhrUENfQlExTG50LXhJZXZNcFVFMWM2eWI0SE53?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [ZME Science](https://news.google.com/rss/articles/CBMiekFVX3lxTFBCbzh4ZGFDX0FzTUY5T291aGlKRkllR2lrTWlMUFlIQm10RTFMdXhpRG15N3FndElobi1nbGhIcElJVHhSOERWNWllM0dvcmpGTjFzaHJvclNubjRBbnhrUENfQlExTG50LXhJZXZNcFVFMWM2eWI0SE53?oc=5)
+
+---
+
+### [5 natural supplements people are trying instead of Dutasteride to treat hair loss - The Times of India](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWk9Yc3VXMFgwMjV1VjBldjdaWExIM1c4eWVXbVk5OV9QQXRKcmFnUlVJbS1hRlprbHFYd2EwcUF4S2VRV3RqOF9oN1JtQWNtZy1uMGVwTEpUNU5DbEd0QWFqYU1mM2lPcW5xUG03MldVbHltNWlxdEJOelZoX2pLX0RxeE1seVRud3AyUW4yWFFGSXRhR2kzSXNUWW55VVlwejcwYmU5bU4yX0JXSE1uN2ZITGZqcnNWUGUxdnJmWjlTbkl6WWZRaUhXMWhXbjI0RUNvR29EYVpIenF0WnNVcTc5TkpOeXprTVZreDdETnVEZ9IB-gFBVV95cUxNMkV1d19pNVdWSEpWNkZLMzBjM0hrc2pBTE04RlhFMnh0djdTR3NtckFqMlkwbnljREFJQUdUd3B5a1lUUkpwYVUxRnlPTTVKNVBMNU9qNXg4Nnp2Z3hyY1ptLUgtWHZjWHFQcmtHS1BlQlVTLVpKc09VMm5iR1ZIaFBwUnI5Nlo2cWU4UW9GNFA2ZGtmamUtZWFQMy1FdEF5NXd4M0pldXpWaGhPSGtsVEptdTlWWHFDUjkzbEZBZC1EWldSWTRrNnhvTW4tdU85Ulk4dUQ0aHdGeUFnSThCeWtwZXZJWEk4TVIzUmlhWkdleW15RUpGaGJn?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Dutasteride</span> <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWk9Yc3VXMFgwMjV1VjBldjdaWExIM1c4eWVXbVk5OV9QQXRKcmFnUlVJbS1hRlprbHFYd2EwcUF4S2VRV3RqOF9oN1JtQWNtZy1uMGVwTEpUNU5DbEd0QWFqYU1mM2lPcW5xUG03MldVbHltNWlxdEJOelZoX2pLX0RxeE1seVRud3AyUW4yWFFGSXRhR2kzSXNUWW55VVlwejcwYmU5bU4yX0JXSE1uN2ZITGZqcnNWUGUxdnJmWjlTbkl6WWZRaUhXMWhXbjI0RUNvR29EYVpIenF0WnNVcTc5TkpOeXprTVZreDdETnVEZ9IB-gFBVV95cUxNMkV1d19pNVdWSEpWNkZLMzBjM0hrc2pBTE04RlhFMnh0djdTR3NtckFqMlkwbnljREFJQUdUd3B5a1lUUkpwYVUxRnlPTTVKNVBMNU9qNXg4Nnp2Z3hyY1ptLUgtWHZjWHFQcmtHS1BlQlVTLVpKc09VMm5iR1ZIaFBwUnI5Nlo2cWU4UW9GNFA2ZGtmamUtZWFQMy1FdEF5NXd4M0pldXpWaGhPSGtsVEptdTlWWHFDUjkzbEZBZC1EWldSWTRrNnhvTW4tdU85Ulk4dUQ0aHdGeUFnSThCeWtwZXZJWEk4TVIzUmlhWkdleW15RUpGaGJn?oc=5)
+
+---
+
+### [Qili Qiangxin Capsule alleviates hypoxia-induced pulmonary hypertension and vascular remodeling by inhibiting the HIF-1α/PDK1/PDH-mediated Warburg effect in PASMCs](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uNVUycG9YWDVZVndQbk5zVC1JSkV1cFo1V25KQnlRaXFlTjlCaUtocXZRN19Jd3hvWVYycHZSWUVXd3g2Q3ptZzFCOVdfY2REb3E1bEREN0FzbV9CaEcw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uNVUycG9YWDVZVndQbk5zVC1JSkV1cFo1V25KQnlRaXFlTjlCaUtocXZRN19Jd3hvWVYycHZSWUVXd3g2Q3ptZzFCOVdfY2REb3E1bEREN0FzbV9CaEcw?oc=5)
+
+---
+
+### [Nerve Cluster Botox Injections Fail to Ease Chronic Migraine](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSTg3b1BRb3FnTWpFY0twNk5adlRmUUEyMEV0U2g2aGp0QUJWWWpsYUlaWmlqNld1LU0tSHBhcTJMTDU4c1FhcUFndjJ2dmRFOG45aGY4MWRnMVhtUTlRZ0VoWHUyYWl5bGN4NEZhRlJ4MW5JMTFMdmU2LUVtREJmYmkwY21UcGpQd2FpQ0lZYnBmS2xFZ0poeXpadDZlejdwbjZWR1B3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSTg3b1BRb3FnTWpFY0twNk5adlRmUUEyMEV0U2g2aGp0QUJWWWpsYUlaWmlqNld1LU0tSHBhcTJMTDU4c1FhcUFndjJ2dmRFOG45aGY4MWRnMVhtUTlRZ0VoWHUyYWl5bGN4NEZhRlJ4MW5JMTFMdmU2LUVtREJmYmkwY21UcGpQd2FpQ0lZYnBmS2xFZ0poeXpadDZlejdwbjZWR1B3?oc=5)
+
+---
+
+### [Can Microbiome Treatment Help Alopecia?](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYTVxWC1QSjhGLXlnckJjRFMtMzYzYmFlakMzSDFNZjNsWGhBS2pNV2E5NjM3TEVFRm9tNjFLamxMNHhBd1o3TG0wQnF0Z2lyOEZGUnZUMjlGX3VnWnpvYmlkUGFxZi16OVJMMTduMHlXaFItcWQwMjJMNFhmc1M4cVlnYkwyRlBaZEkxRjc2bzZFUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYTVxWC1QSjhGLXlnckJjRFMtMzYzYmFlakMzSDFNZjNsWGhBS2pNV2E5NjM3TEVFRm9tNjFLamxMNHhBd1o3TG0wQnF0Z2lyOEZGUnZUMjlGX3VnWnpvYmlkUGFxZi16OVJMMTduMHlXaFItcWQwMjJMNFhmc1M4cVlnYkwyRlBaZEkxRjc2bzZFUQ?oc=5)
+
+---
+
+### [Migraine, Smoking Both Associated With Premature Stroke - Neurology Advisor](https://news.google.com/rss/articles/CBMimAFBVV95cUxQczZlU3FsZUt3cHlhQkhiaC1MTEFNcFBjbzViZ2F4bTZJemFQQTZHSGFiejFyd0lUcGo3aFhrZUoxVnpBbm4zdGZxTmt4WVVMdUE4dmZITXcwaHNnU1pLNkFlMTVaOGh1VFVuUGtnUlc4X3FROFpxZmVYbE9uVnp6a2wwUGZNZHlrZG5rUC1oMW1PMjJ6eGU0UA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMimAFBVV95cUxQczZlU3FsZUt3cHlhQkhiaC1MTEFNcFBjbzViZ2F4bTZJemFQQTZHSGFiejFyd0lUcGo3aFhrZUoxVnpBbm4zdGZxTmt4WVVMdUE4dmZITXcwaHNnU1pLNkFlMTVaOGh1VFVuUGtnUlc4X3FROFpxZmVYbE9uVnp6a2wwUGZNZHlrZG5rUC1oMW1PMjJ6eGU0UA?oc=5)
+
+---
+
+### [Noel thought he had a migraine when he went to Ballarat hospital. He died from a brain haemorrhage while still waiting for a doctor - Herald Sun](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMjluYVVydmVXOFItMXgwTWVNQnhBXzBXZGQ0U01GV2l2Y0RvbVlvSXBKbHdXR3Q0X3BSeW55M2NNTGFGYmJNdjBjYjJxZmJsNWYtZGtoODRFT2FTemxURG9iSEJNeFZaVElmY3VtRzZGaFpFQ21zc1dFam5TNTFfbHI0RlVwNmM3azNkcHM1NmN5bEl3anpucC0yLVBfMlNoZXgzSDRjS1VoSW1mdk5BVlBWN3Q5Z2hINV9UUkNzVFE4ZzZiY25hWlFpZXJoZ21BU293OUQyTkVXWkdsZno5cWlUamtvV3dZZzExVFNiY3JaVWlpbGUxbzNPNWc1bnk1R2d4VGlaV1NxWWw1d0tn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">brain haemorrhage</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
+
+Source: [Herald Sun](https://news.google.com/rss/articles/CBMijwJBVV95cUxQMjluYVVydmVXOFItMXgwTWVNQnhBXzBXZGQ0U01GV2l2Y0RvbVlvSXBKbHdXR3Q0X3BSeW55M2NNTGFGYmJNdjBjYjJxZmJsNWYtZGtoODRFT2FTemxURG9iSEJNeFZaVElmY3VtRzZGaFpFQ21zc1dFam5TNTFfbHI0RlVwNmM3azNkcHM1NmN5bEl3anpucC0yLVBfMlNoZXgzSDRjS1VoSW1mdk5BVlBWN3Q5Z2hINV9UUkNzVFE4ZzZiY25hWlFpZXJoZ21BU293OUQyTkVXWkdsZno5cWlUamtvV3dZZzExVFNiY3JaVWlpbGUxbzNPNWc1bnk1R2d4VGlaV1NxWWw1d0tn?oc=5)
+
+---
+
+### [Raw roadkill for migraine relief? Inside the risks of ‘dark nutrition’](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHBTbWN5Zzg2VHpJdWU5N3AwQmlZVG1wRlUtV0tUQkJyeURlOGlzVFM2aVhoT0Q1RWI5SVNjZk10cEZRZktfUEpXSDFPeWhCMm9pcUdZTS1SX1FUREwydmdZYUxsMUtkOW8yc1dpOERURlNVdm1wbDgzbFVNVVBkbmlnZnFyM043X01nbTZYbEtJci1LOUZNMWk4T1dDVTdiMHFWQUthNXR2M3BPRDF3ZTVZMkU4d25Pakw5NjN3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
+
+Source: [MDLinx](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHBTbWN5Zzg2VHpJdWU5N3AwQmlZVG1wRlUtV0tUQkJyeURlOGlzVFM2aVhoT0Q1RWI5SVNjZk10cEZRZktfUEpXSDFPeWhCMm9pcUdZTS1SX1FUREwydmdZYUxsMUtkOW8yc1dpOERURlNVdm1wbDgzbFVNVVBkbmlnZnFyM043X01nbTZYbEtJci1LOUZNMWk4T1dDVTdiMHFWQUthNXR2M3BPRDF3ZTVZMkU4d25Pakw5NjN3?oc=5)
+
+---
+
+### [Man with migraine and vertigo falls and hits head, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNN3dzNGU5SXA2VGJaOEZfMkV3dU43eVZIS3p6VnNJb3pfLU9RX3E4UEFUc2dHYk40d3ZOeGVCQ0NWUlJNbjkzN1R0V0NYUkZtSEY4TklNdEdHeHVSMFhZU2xZd050azNwZjlDZjdkVnplQzZRSXIwaDVZMzBaM3R0djNDdTQxclhQT2lYdVp1bUdCbHUzZTAtZDBQMlNZbi1Lc3g0M0ktUk9XUHhveDNhclRYYlM5VUlUcGpPZHlhUTNhaDRn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNN3dzNGU5SXA2VGJaOEZfMkV3dU43eVZIS3p6VnNJb3pfLU9RX3E4UEFUc2dHYk40d3ZOeGVCQ0NWUlJNbjkzN1R0V0NYUkZtSEY4TklNdEdHeHVSMFhZU2xZd050azNwZjlDZjdkVnplQzZRSXIwaDVZMzBaM3R0djNDdTQxclhQT2lYdVp1bUdCbHUzZTAtZDBQMlNZbi1Lc3g0M0ktUk9XUHhveDNhclRYYlM5VUlUcGpPZHlhUTNhaDRn?oc=5)
+
+---
+
+### [Executive Insights: ABS-201 Blocks Prolactin Receptor in Pattern Hair Loss - Dermatology Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxPOFJMOUJCMXBRRzNCNm4xckRzdnd2Z2xLUmxralFOZDR5cUN1RjVIY25nSlNtT0pudFVlVXl1WWwwNURCN3UwR3NWUW9Udm15d1RHWEM0bFpnTjZsbFRBb0hDOWdNUHdsZWVHSWUtbjNWVTFacmFfdU5WX3ZtRFJBVTR2a2dZc2w3SWFjUE4xSFRnVVJNVzVqODY0UERjb3ZvdUVaY3FXS0FwVTlNQS1fdQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxPOFJMOUJCMXBRRzNCNm4xckRzdnd2Z2xLUmxralFOZDR5cUN1RjVIY25nSlNtT0pudFVlVXl1WWwwNURCN3UwR3NWUW9Udm15d1RHWEM0bFpnTjZsbFRBb0hDOWdNUHdsZWVHSWUtbjNWVTFacmFfdU5WX3ZtRFJBVTR2a2dZc2w3SWFjUE4xSFRnVVJNVzVqODY0UERjb3ZvdUVaY3FXS0FwVTlNQS1fdQ?oc=5)
+
+---
+
+### [Slate Medicines: Passing On The VIP Pass In Migraine Prevention (NASDAQ:SLTE) - Seeking Alpha](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYzhSUk1xNVF4dWtkcWo0NXV2Q1NfOWRkc1MwYkVoaExtOFZoZTViNmVlM3ZmLXdsVkRXeURyeTlKdURzY3d5b2ZZUWtRblh2cE9NblFSLUZaVVFWVTNwZE95T1hHcGxMSUptc0FHbVNfX2xTb1ExOVlxcU1jM1JJS3poMFpLZHdYV0JucG5TcVJCWFBLRjAtam9ocHU4OWVQVlk0WUxR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
+
+Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYzhSUk1xNVF4dWtkcWo0NXV2Q1NfOWRkc1MwYkVoaExtOFZoZTViNmVlM3ZmLXdsVkRXeURyeTlKdURzY3d5b2ZZUWtRblh2cE9NblFSLUZaVVFWVTNwZE95T1hHcGxMSUptc0FHbVNfX2xTb1ExOVlxcU1jM1JJS3poMFpLZHdYV0JucG5TcVJCWFBLRjAtam9ocHU4OWVQVlk0WUxR?oc=5)
+
+---
+
+### [Zhennaoshu Therapy Eased Migraine-Like Signs in Male Rats](https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ0wxWXJPc1dENUdJM0RteTdMQkFCYU9YaGlnMkxLTEkxbkg3aFpKZkVDR1B0MU9qNDBCcnd0MmdwaFdCNk1GWjFfbDBXR0M3clRvaEd1Tm45VTh5V2dWaEZtVjFOTXNHTFBHMW9hcUNrQk5tWnRiU0NFSHg0YWQ1cUIxQk85SHVqalE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ0wxWXJPc1dENUdJM0RteTdMQkFCYU9YaGlnMkxLTEkxbkg3aFpKZkVDR1B0MU9qNDBCcnd0MmdwaFdCNk1GWjFfbDBXR0M3clRvaEd1Tm45VTh5V2dWaEZtVjFOTXNHTFBHMW9hcUNrQk5tWnRiU0NFSHg0YWQ1cUIxQk85SHVqalE?oc=5)
+
+---
+
+### [Some Women Say Pregnancy Erased Allergies, Migraines, and More. The Science Is Now Catching Up. - Women's Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMlYtNGxkWHhkUDN3c0J2eGR5alZ5NXp6Mk0zQlNmaWU4WUduemJxNERBODh2MGtMYnhtTVRhdXhMZXBPaEM3cmhROV9WSnlYWklqUUxhQUN1eHl4ckhoYk5EMXcyemY5dDlsRDRiQlU2LXNsS2UtVXJMMnYtMWFadWdKVXVZRW5td0E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L2)</span>
+
+Source: [Women's Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMlYtNGxkWHhkUDN3c0J2eGR5alZ5NXp6Mk0zQlNmaWU4WUduemJxNERBODh2MGtMYnhtTVRhdXhMZXBPaEM3cmhROV9WSnlYWklqUUxhQUN1eHl4ckhoYk5EMXcyemY5dDlsRDRiQlU2LXNsS2UtVXJMMnYtMWFadWdKVXVZRW5td0E?oc=5)
+
+---
+
+### [A Virginia massage therapist quit her job when migraines left her unable to work and faced a demand to re - The Times of India](https://news.google.com/rss/articles/CBMi_wJBVV95cUxNQWFuSlNwei0tdFd1TG1ieVVEdFpORER6Z0ozYWhZaWpiamlCeHlVQTFpNmFzOE9aZU1UUnVLblZVdGQ0RmNiV29SMkJ2dm1hSnRtRlRwbWc0anhfSUVvb0VhTXZNUnk5S0ROWHVYMmZhT2tRZ2hNc2poWW8zZVhQWnhZaFc4bDRrc0hNcFkzTlNzZkU5aFI1b1ZoY1diMGFvVXZEOWJhaTE5Q2hEZVBPZ1VtMXN2dW1fUXJsZEF3Umo2Vmt5RFZLeXJPV2YwNm8tcVlzV2NoWHFKMzkydGd3ekI4ckhUcFNjN1pVUXhUeHFlY3prQmNyOG9JQ1ZaLXpoSkxIdWY0OUxob2ZiVXZSSkZXeURFZmpieGlFV2pIcUpkOEpadzVmRC1PZFA3VHNZMThTZFA3OWQteVJjT2JtZTFkNlctel9QQmE2bWdoQkRjQUIzZGt0QURHOTRCWXFNUVQ2NVhIVVpLMzQwSUlGTE5qWlBrQXZ1ajVGTF9aRdIBhANBVV95cUxQRmxWQkZnUnAxUFJrY21EUGQzRV9qOW1SZzl4NzlrMVRBMldtTE8ydVQ1YWxwdjIwZ0wzVG5jd19jY2Y5dFNvZ3MzV2pUOHpnOVRHMUNLWVhwVTltd0hkRG5jZkNLZDBRNHJSVllhUkl3eW5ScmZRUGhVMlpSbGN0S3ViRUl5MG5tR2VNcG1LSDByYkRJazFVMWtfdFVnYlRELVZqdWVsVHU5Wk5Uc1BwcVA2VVZyRjhxWnA0RHJzVzdTSF9IT21SYVl4ckdYR3hmMDM2LVBZX0JDa3M0MUtmc0R1U1diWXFnT0RaaHpyOXl6WDhHbW40OTk3ZWRKRmhjclNCc3Y4Q3Rhdl9iSE94ZHN0bk43NlBaTFZ2eUo5V2hGQTU3VjN1eDM0NEdGTGlLLTkwU3ZOQmIyelg5cldfNTBrRE5nWXotSjF2NC1zUFh1aXp0eVFsQ1R1RVlFaVJqLVFkX3UyekZlX0xvZ0pJdG9FM19QRUVDSDZqYVpBUkxQS1J3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L2)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi_wJBVV95cUxNQWFuSlNwei0tdFd1TG1ieVVEdFpORER6Z0ozYWhZaWpiamlCeHlVQTFpNmFzOE9aZU1UUnVLblZVdGQ0RmNiV29SMkJ2dm1hSnRtRlRwbWc0anhfSUVvb0VhTXZNUnk5S0ROWHVYMmZhT2tRZ2hNc2poWW8zZVhQWnhZaFc4bDRrc0hNcFkzTlNzZkU5aFI1b1ZoY1diMGFvVXZEOWJhaTE5Q2hEZVBPZ1VtMXN2dW1fUXJsZEF3Umo2Vmt5RFZLeXJPV2YwNm8tcVlzV2NoWHFKMzkydGd3ekI4ckhUcFNjN1pVUXhUeHFlY3prQmNyOG9JQ1ZaLXpoSkxIdWY0OUxob2ZiVXZSSkZXeURFZmpieGlFV2pIcUpkOEpadzVmRC1PZFA3VHNZMThTZFA3OWQteVJjT2JtZTFkNlctel9QQmE2bWdoQkRjQUIzZGt0QURHOTRCWXFNUVQ2NVhIVVpLMzQwSUlGTE5qWlBrQXZ1ajVGTF9aRdIBhANBVV95cUxQRmxWQkZnUnAxUFJrY21EUGQzRV9qOW1SZzl4NzlrMVRBMldtTE8ydVQ1YWxwdjIwZ0wzVG5jd19jY2Y5dFNvZ3MzV2pUOHpnOVRHMUNLWVhwVTltd0hkRG5jZkNLZDBRNHJSVllhUkl3eW5ScmZRUGhVMlpSbGN0S3ViRUl5MG5tR2VNcG1LSDByYkRJazFVMWtfdFVnYlRELVZqdWVsVHU5Wk5Uc1BwcVA2VVZyRjhxWnA0RHJzVzdTSF9IT21SYVl4ckdYR3hmMDM2LVBZX0JDa3M0MUtmc0R1U1diWXFnT0RaaHpyOXl6WDhHbW40OTk3ZWRKRmhjclNCc3Y4Q3Rhdl9iSE94ZHN0bk43NlBaTFZ2eUo5V2hGQTU3VjN1eDM0NEdGTGlLLTkwU3ZOQmIyelg5cldfNTBrRE5nWXotSjF2NC1zUFh1aXp0eVFsQ1R1RVlFaVJqLVFkX3UyekZlX0xvZ0pJdG9FM19QRUVDSDZqYVpBUkxQS1J3?oc=5)
+
+---
+
+### [Drug plan design fails to match migraine's real impact, experts say - Benefits and Pensions Monitor](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUmZrOU4yc3R2VVFvRTJVcTdQelh0amNDaDNjLUVUX3J1ZUE0WWo4NXJJdlRWT1lTckRqc3AwR1JBUVBSM1NiQ2EtMVZEVmJJbmtrR2M1bnZQM0JyUjM0NHF4UjdiYk9rVm93ekMxazJ4RFAtUHVhTTdRYkRjRERwNnF2Qk1LZjFuZzk1SldQTGFPQXlHUV9DY0gtQXo5NWZNWVM3WjhXVFBVaDh3eHFfZXQ5RVNHMk8wTmc5dzFJRl9QMjh6a0M4NWFac0RybGZ1X1lvck5rSmZvdExkSDl5Xy1GdV8yTXFR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
+
+Source: [Benefits and Pensions Monitor](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUmZrOU4yc3R2VVFvRTJVcTdQelh0amNDaDNjLUVUX3J1ZUE0WWo4NXJJdlRWT1lTckRqc3AwR1JBUVBSM1NiQ2EtMVZEVmJJbmtrR2M1bnZQM0JyUjM0NHF4UjdiYk9rVm93ekMxazJ4RFAtUHVhTTdRYkRjRERwNnF2Qk1LZjFuZzk1SldQTGFPQXlHUV9DY0gtQXo5NWZNWVM3WjhXVFBVaDh3eHFfZXQ5RVNHMk8wTmc5dzFJRl9QMjh6a0M4NWFac0RybGZ1X1lvck5rSmZvdExkSDl5Xy1GdV8yTXFR?oc=5)
+
+---
+
+### [Dementia, Stroke Drive Neurological Deaths In Canada: Migraine Tops Disability Burden - Health and Me](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbGF3MHNfS3Rkc3M5ZjR0RGtBLWJYLU1TVDFodkxkVXdFdUZEYWRVbW9ISmZZYWR0Xy1mRU1uZGdIUnJVSzBEZW93VGE3eTRzSmdOQlp4Y0sxUUtqMGpHUHdkMmZEbVhLOXJVR0JJalpjTXpIQkZDM3BndGhSYUQ2S29uY0N5c0pMT0MzdW5mUDNtc2o5UENadjF0UFBOdUhYanJoNUttTkd3Y0hFUUEyanhRR3B0cHJLTE9wWXpNdEM3TjhXNk9KTjBzZVdnVXdBajExb0FqdHM?oc=5)
+
+2026-12-17 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
+
+Source: [Health and Me](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbGF3MHNfS3Rkc3M5ZjR0RGtBLWJYLU1TVDFodkxkVXdFdUZEYWRVbW9ISmZZYWR0Xy1mRU1uZGdIUnJVSzBEZW93VGE3eTRzSmdOQlp4Y0sxUUtqMGpHUHdkMmZEbVhLOXJVR0JJalpjTXpIQkZDM3BndGhSYUQ2S29uY0N5c0pMT0MzdW5mUDNtc2o5UENadjF0UFBOdUhYanJoNUttTkd3Y0hFUUEyanhRR3B0cHJLTE9wWXpNdEM3TjhXNk9KTjBzZVdnVXdBajExb0FqdHM?oc=5)
+
+---
+
+### [Hair loss at age 24](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMWVmNko1YkVPZjhaTHV2N3lYOG9oUkJuY0ZXbFFMZ1djeFlENmdsam9mcE5WSW94MWctTVpKSzJjWE0wSXY3YXNLUUZJT085RF9nbEJ3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMWVmNko1YkVPZjhaTHV2N3lYOG9oUkJuY0ZXbFFMZ1djeFlENmdsam9mcE5WSW94MWctTVpKSzJjWE0wSXY3YXNLUUZJT085RF9nbEJ3?oc=5)
+
+---
+
+### [Pulmonary Hypertension Review Finds Immune Effects Depend on Context](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
+
+---
+
+### [Muscle strength and physical performance in relation to an incident migraine-like phenotype](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZX3NsRmtaVi1kczZvM1ZlaWtHYUE2c3hwaTE0cWJIa0lvejJFOWZua1laRFBIb21UTHc4dW45bU94czBUQTVmNjlubzdaWnFVSXZUamNnWi1pYUQ4VHhB?oc=5)
+
+2026-12-17 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZX3NsRmtaVi1kczZvM1ZlaWtHYUE2c3hwaTE0cWJIa0lvejJFOWZua1laRFBIb21UTHc4dW45bU94czBUQTVmNjlubzdaWnFVSXZUamNnWi1pYUQ4VHhB?oc=5)
+
+---
+
+### [Could a daily pill become the GLP-1 of hair loss? This US firm eyes an early 2028 market launch - Business Today](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMlJEZW9nYlRQWWZPaHlmYjUxdThoMEdGdEdSTFQxazFRNHp4MGg5YXN4WEdFMkhhd0RGWHhqSFJ6T1JKYmNoNzNRMk9UVmw3VEk2SUJ1cXhPMmZ0QlNJMEtoS0VHbzZPcGdHREVYdVlhQ1FZWXBPUUdZcFJzZWhvRVRtVWlaTU1MUFlDT0RHdmhEUFg0QzBvcHVmSFdSaFkxaTIxVzJ1cGUzZXpiak45QjQzYVpEYmJZTHFFX2l1QkRxRW5aSm5SdnE5dGJyQTNIN01oT3lVd0d6VS1yWTFBM3JhY3Q0UDRJ0gHuAUFVX3lxTFBScFJlOVo0WFJmZ1RrUFUtWi1aMWZNcTJPVzN5anpwVmFhQXZ4VTJNQWFNQk1iWTFqYzRTa18xWHlsQ2xZRmtDeUxDY3R2c2VWUkhRakFZWnRlcTl6RnI5Z21CMnM1SWgyZm5WUFdkUGNMY3VDWmZvSE1WUlFoQWNXREdtd1IzdWpoT0hzRzZ0S2dDS3Y1cFJMc0JVRzc1Q3hVM1BRQ0lyU2taZ3hORkZBbUFqX1YxenhneWxXWDNhUl9yYk5zdTRGdW9tWVJVdnRxLUwwOTVPQ2FEMVRwWVNrcEgwSmJOZV90ZEU0aEE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Business Today](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMlJEZW9nYlRQWWZPaHlmYjUxdThoMEdGdEdSTFQxazFRNHp4MGg5YXN4WEdFMkhhd0RGWHhqSFJ6T1JKYmNoNzNRMk9UVmw3VEk2SUJ1cXhPMmZ0QlNJMEtoS0VHbzZPcGdHREVYdVlhQ1FZWXBPUUdZcFJzZWhvRVRtVWlaTU1MUFlDT0RHdmhEUFg0QzBvcHVmSFdSaFkxaTIxVzJ1cGUzZXpiak45QjQzYVpEYmJZTHFFX2l1QkRxRW5aSm5SdnE5dGJyQTNIN01oT3lVd0d6VS1yWTFBM3JhY3Q0UDRJ0gHuAUFVX3lxTFBScFJlOVo0WFJmZ1RrUFUtWi1aMWZNcTJPVzN5anpwVmFhQXZ4VTJNQWFNQk1iWTFqYzRTa18xWHlsQ2xZRmtDeUxDY3R2c2VWUkhRakFZWnRlcTl6RnI5Z21CMnM1SWgyZm5WUFdkUGNMY3VDWmZvSE1WUlFoQWNXREdtd1IzdWpoT0hzRzZ0S2dDS3Y1cFJMc0JVRzc1Q3hVM1BRQ0lyU2taZ3hORkZBbUFqX1YxenhneWxXWDNhUl9yYk5zdTRGdW9tWVJVdnRxLUwwOTVPQ2FEMVRwWVNrcEgwSmJOZV90ZEU0aEE?oc=5)
+
+---
+
+### [Veradermics Advances Daily Hair Loss Pill in Clinical Trials](https://news.google.com/rss/articles/CBMic0FVX3lxTFBSLWdnVGdQY2gtQlgycGdIVG1VSFJDbjBCOHV1a0N6Z3QzYXFYRTZDdXIxdDBVMzA3U29BbGVUQ0VPaTdOY0htVlY5TEV5eE8wMFhqeHlsV3dpUnJfMnQzaUdtX1VpZ3U1NUtQQm5RQkpMTTA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMic0FVX3lxTFBSLWdnVGdQY2gtQlgycGdIVG1VSFJDbjBCOHV1a0N6Z3QzYXFYRTZDdXIxdDBVMzA3U29BbGVUQ0VPaTdOY0htVlY5TEV5eE8wMFhqeHlsV3dpUnJfMnQzaUdtX1VpZ3U1NUtQQm5RQkpMTTA?oc=5)
+
+---
+
+### [Veradermics Advances Daily Hair Loss Pill With Extended Release](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zaHN2RWhCTTk2NzVhQlJPal9yMWw1aV9mZkc0b2tzTmlzQU5SOUdSRG1TM3hrdFhHV0VqTlpzcXNzTHprd05xWDRPUGJ4UnRNNUZVeGtnQUZ5Y2pXMW5N?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Peradaban.id](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zaHN2RWhCTTk2NzVhQlJPal9yMWw1aV9mZkc0b2tzTmlzQU5SOUdSRG1TM3hrdFhHV0VqTlpzcXNzTHprd05xWDRPUGJ4UnRNNUZVeGtnQUZ5Y2pXMW5N?oc=5)
+
+---
+
+### [Veradermics Advances Daily Pill for Pattern Hair Loss](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OTF9MUG9uMkV0WGNCYzVRc1FfYkdvb3NmbVZveGtfcGw2MG5DejcxMUxzT1p0SGNfY21NaGsyUDVhcnR4Z0M2eTZNV3Y1ajB0bnRFX0RlZmNsNUViY01MUm9LZHA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Demokratis.co.id](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OTF9MUG9uMkV0WGNCYzVRc1FfYkdvb3NmbVZveGtfcGw2MG5DejcxMUxzT1p0SGNfY21NaGsyUDVhcnR4Z0M2eTZNV3Y1ajB0bnRFX0RlZmNsNUViY01MUm9LZHA?oc=5)
+
+---
+
+### [Daily hair loss pill could attract ‘GLP-1’ buzz without side effects, drugmaker says - Fox News](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNzA5dHlmWTFGRVY0M2hBaGZ0LXBYaXpOcnNON3ZaSmtlSHlzNzdfZENXTU1jMjhHd1VwOTRWbk9HcThZTUpMSS1QMUQwOVYtZktMNzVxT3V6VlZUTTg5ajctaExXVEhnbDBhUWtsLU95eWVCUVVTNnN3OGl4MFFESG80S0F6WDNuOTdOXzVFckVYWWlGalZPbW45ckhNaHdfWmFBWkEyOEdwOGVKVWhBcm9B0gG3AUFVX3lxTFBXYTVEY01TbnZ1dS1aV0prWU9WR1QxVUlXS2ctaDl5dWh3cThmclFoaTB6b01WX3dBbU52UFRLT3YzUUZsd1N4VjlCazlra0pxcTBibWU3UTcwR290UjAyQ3lqMk1wNlBJQ1phMDFEbURhM0dYcFp6TTB0Vld5cjlrZ2VzVkVwQ21OMjQxRGxvNTAtVGNadV9KeXRBaThvSlBHeXA2RHRTZnFTTWJsZy1FMUotRkFhWQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNzA5dHlmWTFGRVY0M2hBaGZ0LXBYaXpOcnNON3ZaSmtlSHlzNzdfZENXTU1jMjhHd1VwOTRWbk9HcThZTUpMSS1QMUQwOVYtZktMNzVxT3V6VlZUTTg5ajctaExXVEhnbDBhUWtsLU95eWVCUVVTNnN3OGl4MFFESG80S0F6WDNuOTdOXzVFckVYWWlGalZPbW45ckhNaHdfWmFBWkEyOEdwOGVKVWhBcm9B0gG3AUFVX3lxTFBXYTVEY01TbnZ1dS1aV0prWU9WR1QxVUlXS2ctaDl5dWh3cThmclFoaTB6b01WX3dBbU52UFRLT3YzUUZsd1N4VjlCazlra0pxcTBibWU3UTcwR290UjAyQ3lqMk1wNlBJQ1phMDFEbURhM0dYcFp6TTB0Vld5cjlrZ2VzVkVwQ21OMjQxRGxvNTAtVGNadV9KeXRBaThvSlBHeXA2RHRTZnFTTWJsZy1FMUotRkFhWQ?oc=5)
+
+---
+
+### [Alaunos Therapeutics gets UBS Buy rating on big pulmonary hypertension opportunity - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
+
+---
+
+### [Alaunos Therapeutics gets UBS Buy rating on big pulmonary hypertension opportunity - Proactive financial news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbEs4bFktNGpxMGFac3E3aHpLVE1seHdteGVzWGVIZGlwd0JOTkF6eDBya0F6aTlqYll1RGtBNWtXSENRVzdteEdXMmtfX25fVjFuWGllRmFvLTRfSFdpQkdVZ295Wk4yVXBoS3ZQSjBqbm8xelRQNHdDYjhXQlV5RlJ2VHhNY09FaVZoSTZjbjRLNm16a0RrTlhvLU9uaGJEdEs4VUxWZE9NUlZNS1ZsbVgyajlHQzRQd1JKWEF1N0l1Z0k0UkFvN05fNzkzZDdlbHhhdmJVTm1pSms3Yms1VkViWl9kTlND?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Proactive financial news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbEs4bFktNGpxMGFac3E3aHpLVE1seHdteGVzWGVIZGlwd0JOTkF6eDBya0F6aTlqYll1RGtBNWtXSENRVzdteEdXMmtfX25fVjFuWGllRmFvLTRfSFdpQkdVZ295Wk4yVXBoS3ZQSjBqbm8xelRQNHdDYjhXQlV5RlJ2VHhNY09FaVZoSTZjbjRLNm16a0RrTlhvLU9uaGJEdEs4VUxWZE9NUlZNS1ZsbVgyajlHQzRQd1JKWEF1N0l1Z0k0UkFvN05fNzkzZDdlbHhhdmJVTm1pSms3Yms1VkViWl9kTlND?oc=5)
+
+---
+
+### [Treprostinil approved for pulmonary hypertension linked to lung disease - Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span> <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUxPajVpRDRjMFZtQTVJQ19nOU1BTVpWUzc3MTlCM0kzUXd3dS1BeFdwbEZUZEhLM285ZUhYM3FiQjY0dktvR2djeElDbmRqQTY1U1dXOHJjYWJIaUxoTjl1dnQ0Szhyc2pVT21KOUVYZnhGdDNBTGpQazRBYW42am9UZXNSeUxXTlFZS2RCaDRIZV9QY2NWZWZGRzVfMUpKdw?oc=5)
+
+---
+
+### [Mum dies from brain tumour after migraines mistaken for ear infection - Northampton Chronicle and Echo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGNRSGJGTEZ0Y1R0VWI1VGZ4YWhBZ2huV2hJb0tYWm55ZWlsODdVU1dRaURkMDREbndBa0lwNTgxMHFBUV9kOGR2R2lfbGxqaV96cEFvZXdhM2l6cHNKcml5djIyZEhnNEtLQkxGQ0hlZmtBR3RteVRCT2pjQ3RMbndTdjA0MXVQbEIyV19JV2FkTkJka01xeEJmb3d2Sy03Y0NMSl9GekdfTHlna2FkMy1Xa2VrbzZ4TEt3NU1KZHZMdHRXS1FrYXF0bUdQRXFYRGxXT3N6bWM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L2)</span>
+
+Source: [Northampton Chronicle and Echo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGNRSGJGTEZ0Y1R0VWI1VGZ4YWhBZ2huV2hJb0tYWm55ZWlsODdVU1dRaURkMDREbndBa0lwNTgxMHFBUV9kOGR2R2lfbGxqaV96cEFvZXdhM2l6cHNKcml5djIyZEhnNEtLQkxGQ0hlZmtBR3RteVRCT2pjQ3RMbndTdjA0MXVQbEIyV19JV2FkTkJka01xeEJmb3d2Sy03Y0NMSl9GekdfTHlna2FkMy1Xa2VrbzZ4TEt3NU1KZHZMdHRXS1FrYXF0bUdQRXFYRGxXT3N6bWM?oc=5)
+
+---
+
+### [CalciMedica appoints Lexicon CEO Mike Exton to its board as it advances pulmonary hypertension drug programs.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1pVU0I2c0RESHFFaXVoX3NXVFJfdkhwMGR2QllQalo4WVQ2UEtaQWY4cWtkb2UtM0lfS0FuSVE1THI2ZVZpczhiSmw5SDNiWDZFYktTNDVCZnhmQlE5VVFScHYwU1o2WkRBdlVTM0Y5aHhDRWo5V2Rjdld2bjk1UzZLZXlzMTJYbV9Z?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Pluang](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1pVU0I2c0RESHFFaXVoX3NXVFJfdkhwMGR2QllQalo4WVQ2UEtaQWY4cWtkb2UtM0lfS0FuSVE1THI2ZVZpczhiSmw5SDNiWDZFYktTNDVCZnhmQlE5VVFScHYwU1o2WkRBdlVTM0Y5aHhDRWo5V2Rjdld2bjk1UzZLZXlzMTJYbV9Z?oc=5)
+
+---
+
+### [New treatment approved for people with pulmonary hypertension linked to lung disease - Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span> <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
+
+---
+
+### [Atybry Approved for Pulmonary Hypertension Linked to Lung Disease - Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxOT2UtQURUSkI0ZlBPMHFZLUtheEJucl8tYk1VSFlLLWpOam1tTVRqUkVHaGtDc3ZUeGE3cmVxd1ItRTExU1lFNUR3SEp5eGQ5ck80NFE4c013OHBDZ0IxNG5jeVU4S2VERDBnOTRSVV96ZUplZ1hUcXdSd3YxX2lNTG1pa0I?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span> <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxOT2UtQURUSkI0ZlBPMHFZLUtheEJucl8tYk1VSFlLLWpOam1tTVRqUkVHaGtDc3ZUeGE3cmVxd1ItRTExU1lFNUR3SEp5eGQ5ck80NFE4c013OHBDZ0IxNG5jeVU4S2VERDBnOTRSVV96ZUplZ1hUcXdSd3YxX2lNTG1pa0I?oc=5)
+
+---
+
+### [Treprostinil (Atybry) approved to treat pulmonary hypertension associated with interstitial lung disease](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVJQWjNlNHp6ZVJ3R2RXNVNHdXNxaUktTWVHcTVHMy1oWkdiZXNHaFZaNDkyUkpJUm9yc1B1ZjVBaHhfYUFuY2VTa2RZZnVYeXhpTlQ4dVhrQnNydU9xUXdIQ3gyVlZybEZCc3ZIcU9tQ24tV0h5LTN6b1VSS1NoMXZEc1hHS2txZ1M3enVOTzlOUGlKUGRwNWxuNVY4U0FQcE1PRUlEcFVnVjRUVHlBSHgzM3kwUU56SWtwdlNfRE9PdEFjenRtQ1ppT2dtb21FSUIw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span> <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [GOV.UK](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVJQWjNlNHp6ZVJ3R2RXNVNHdXNxaUktTWVHcTVHMy1oWkdiZXNHaFZaNDkyUkpJUm9yc1B1ZjVBaHhfYUFuY2VTa2RZZnVYeXhpTlQ4dVhrQnNydU9xUXdIQ3gyVlZybEZCc3ZIcU9tQ24tV0h5LTN6b1VSS1NoMXZEc1hHS2txZ1M3enVOTzlOUGlKUGRwNWxuNVY4U0FQcE1PRUlEcFVnVjRUVHlBSHgzM3kwUU56SWtwdlNfRE9PdEFjenRtQ1ppT2dtb21FSUIw?oc=5)
+
+---
+
+### [Veradermics gains 14% amid data from rival hair loss drug developer (MANE) - Seeking Alpha](https://news.google.com/rss/articles/CBMipwFBVV95cUxPS3NtZzNGZXQzbTZydmFNMGNkaDBOQUJ3Y3dXOTV4MUxTdkstbUU0c0JmcmJ6aXo5T0l3aEstY205MkN3clYzcFhVSEV3VkxLWElIWmNpcDNnSXZNX0tIdF9UcVhuZjhKQ1NLcmV4amFIZUdTMEtPbTI2N05hMDh1VWlIVnJ5VzRKZ2dwQXA4SlNfYjRKRE1waXduNHhycDFJajE1UUFJWQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMipwFBVV95cUxPS3NtZzNGZXQzbTZydmFNMGNkaDBOQUJ3Y3dXOTV4MUxTdkstbUU0c0JmcmJ6aXo5T0l3aEstY205MkN3clYzcFhVSEV3VkxLWElIWmNpcDNnSXZNX0tIdF9UcVhuZjhKQ1NLcmV4amFIZUdTMEtPbTI2N05hMDh1VWlIVnJ5VzRKZ2dwQXA4SlNfYjRKRE1waXduNHhycDFJajE1UUFJWQ?oc=5)
+
+---
+
+### [The science of male pattern baldness: Why some men lose their hair and others don’t - The Indian Express](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOE9JOWQ4eVp3M2lmNW5zUEc2QVVzZlZtcVZ3RGFoRXVfenFiNTNLcnloQ2tySmJKU0ZIX2JkMGZrZzRKd2FlbDl0LUQ3a096QVNfQ2xEd3VxYVUxSHFVSVZaR3k0emtvUXRCMlFVOWZiYlpPQ0tIZWhjY1VMdlhiQVFhZG41N21WTFNLY001c1JpaDF2RmFFY1JkbUFMNTVENVpialRIY0p5WUlRcXhGcVhJdzVCZ3Baam9YbHpScGR3enFjX3JRUFkxcEE2aWRkQ0k5WDF5QUFsd9IB4AFBVV95cUxPX3BXajNPZUZQLUMtdk43RVlPN1ZSWTM3bEw4S0ZLaTQxSVlVMWdJUG5oM3BTZ1NHMG9kdjVQQm5ybFJJNGRUWHFGWUpKVTBqc0diNmkxeFZPQjNlR0pmVExGVk5fVXlmajVXeVgwdkY5SzlyejZWSEFYQUNfdmh6ZktxeS16dFdxUTB2enM3Q0VuNUZPQmd0eEFMenhXdTJCSUtLN3dHdVpkVl9jemFUOFdzamktWkxjUC1wR0k1amsyOHNFV25rSEkzb2M0SXl4UUpHNi1xRWdVV0RCSUpNRQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">baldness</span> <span class="news-indication-tag">male pattern baldness</span>
+
+<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOE9JOWQ4eVp3M2lmNW5zUEc2QVVzZlZtcVZ3RGFoRXVfenFiNTNLcnloQ2tySmJKU0ZIX2JkMGZrZzRKd2FlbDl0LUQ3a096QVNfQ2xEd3VxYVUxSHFVSVZaR3k0emtvUXRCMlFVOWZiYlpPQ0tIZWhjY1VMdlhiQVFhZG41N21WTFNLY001c1JpaDF2RmFFY1JkbUFMNTVENVpialRIY0p5WUlRcXhGcVhJdzVCZ3Baam9YbHpScGR3enFjX3JRUFkxcEE2aWRkQ0k5WDF5QUFsd9IB4AFBVV95cUxPX3BXajNPZUZQLUMtdk43RVlPN1ZSWTM3bEw4S0ZLaTQxSVlVMWdJUG5oM3BTZ1NHMG9kdjVQQm5ybFJJNGRUWHFGWUpKVTBqc0diNmkxeFZPQjNlR0pmVExGVk5fVXlmajVXeVgwdkY5SzlyejZWSEFYQUNfdmh6ZktxeS16dFdxUTB2enM3Q0VuNUZPQmd0eEFMenhXdTJCSUtLN3dHdVpkVl9jemFUOFdzamktWkxjUC1wR0k1amsyOHNFV25rSEkzb2M0SXl4UUpHNi1xRWdVV0RCSUpNRQ?oc=5)
+
+---
+
+### [How Long to Wait Before Switching JAK Inhibitors in Alopecia Areata](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUVBNRHk0MXc0ekIxLTlvX0szcmt0a3hCSm1UUnpIbG1fRWZWVDhnNlFnSjc0YUhmT3Y4ZHUyWXNld0tCWkRSbXl0YUJqQjlYMUUzS2dCWFhTMndJY2ZZQTVhY0s5OXE3UXBVeWhJQmxOWWlySTA2XzdLWFBoeVlKdDdSZDJCLVgwSmVVQkRkWU5ha0hyWEJjWEhRM3Q?oc=5)
+
+2026-12-15 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUVBNRHk0MXc0ekIxLTlvX0szcmt0a3hCSm1UUnpIbG1fRWZWVDhnNlFnSjc0YUhmT3Y4ZHUyWXNld0tCWkRSbXl0YUJqQjlYMUUzS2dCWFhTMndJY2ZZQTVhY0s5OXE3UXBVeWhJQmxOWWlySTA2XzdLWFBoeVlKdDdSZDJCLVgwSmVVQkRkWU5ha0hyWEJjWEhRM3Q?oc=5)
+
+---
+
+### [Long-Term JAK Inhibitor Safety and Lab Monitoring in Alopecia Areata](https://news.google.com/rss/articles/CBMingFBVV95cUxNYVBHc05tTWVKdE9hM1NVRkRCOGc0c053aWNfQkE4N3lja25SOTdqVWxvYTNzbWY1emhsWENHd2ItUlM0Y2RiOGJ6NGVlMmdJOTJNS3JDY0FwTkZxaTMxWUdwR3hPLWxyNDFIYUIxV0o3dkRSRUIxRDB3bkdXemN6cmh5NWxDMkpDMllyeF9hcTZLUWxYelE1ZWFtYzVvUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMingFBVV95cUxNYVBHc05tTWVKdE9hM1NVRkRCOGc0c053aWNfQkE4N3lja25SOTdqVWxvYTNzbWY1emhsWENHd2ItUlM0Y2RiOGJ6NGVlMmdJOTJNS3JDY0FwTkZxaTMxWUdwR3hPLWxyNDFIYUIxV0o3dkRSRUIxRDB3bkdXemN6cmh5NWxDMkpDMllyeF9hcTZLUWxYelE1ZWFtYzVvUQ?oc=5)
+
+---
+
+### [Absci Announces Positive Interim Proof-of-Concept Phase 1/2a Data from the HEADLINE™ Trial of ABS-201 in Pattern Hair Loss - The Manila Times](https://news.google.com/rss/articles/CBMinwJBVV95cUxPOUN2Yl90Yk9OanlIaFdiYnBrcnp0ODNlMHhodDMzeGhKS2taWmpDOHZhdFdjdV95dVhRSGNMTHVWSF92WXM0Z1M3N0g2NmE3cjFzdDV3UHRMN1pqc241Z2tLcFNjM2FsRTlyaXRBYWo5cGxfak9mb1dMZmYyMmpxNGV5MjNoNmgwRklzMVZqVm42d19wNHJKZk9TeUtEcFhNbDAzZDhEMWlVVWRxVUV5aXNiVkxQeFFTODdXeE0tUU84MVQzQlRHdW5DblJBUUdWbjBjemN4TVR4YkpHWS1JdUI3UnJsT2ZWQ2VvTFlBX3pBRU96Y3gxM2ZnTHZFOGhYQmFRSVNvRUp2bTdGMV9Xa3pkeVJka0l0QWtFOGZyc9IBpAJBVV95cUxNT1BpREFkR19aVkhkODcySTNFMFdTd2dyUG9JdGNYX0c2cjN4REtfSzBaQ1l5RHhZcjNoaGdzMnlVd184SndQczkyMUd1enF1bnBGT1Q2SHAtTjMwLWRXcjYxUk9wT0tsVXVJdkZSS19nbnNHZVBnRlhsT3oxczBjT01tRy16Y1BaTW9rNXNXSmlEMDRHT2tiaUlEQjRfclVvV21MRTVjVF8yZ1FMck1GNW1ROWo0Vjd0Wk1RT1ZEWkFzakd6eTRrUzRhNEljMnNrQ0xBLXhzanplb2RPTVJDYUlLcnhjTXIwakFaYkt4dllIbE1xUE43RUgwd1BNUTE2NmE4VzBRTWdCc09ubU9kZloydmRqdGFJQXFmZXZoMXhOU0ty?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMinwJBVV95cUxPOUN2Yl90Yk9OanlIaFdiYnBrcnp0ODNlMHhodDMzeGhKS2taWmpDOHZhdFdjdV95dVhRSGNMTHVWSF92WXM0Z1M3N0g2NmE3cjFzdDV3UHRMN1pqc241Z2tLcFNjM2FsRTlyaXRBYWo5cGxfak9mb1dMZmYyMmpxNGV5MjNoNmgwRklzMVZqVm42d19wNHJKZk9TeUtEcFhNbDAzZDhEMWlVVWRxVUV5aXNiVkxQeFFTODdXeE0tUU84MVQzQlRHdW5DblJBUUdWbjBjemN4TVR4YkpHWS1JdUI3UnJsT2ZWQ2VvTFlBX3pBRU96Y3gxM2ZnTHZFOGhYQmFRSVNvRUp2bTdGMV9Xa3pkeVJka0l0QWtFOGZyc9IBpAJBVV95cUxNT1BpREFkR19aVkhkODcySTNFMFdTd2dyUG9JdGNYX0c2cjN4REtfSzBaQ1l5RHhZcjNoaGdzMnlVd184SndQczkyMUd1enF1bnBGT1Q2SHAtTjMwLWRXcjYxUk9wT0tsVXVJdkZSS19nbnNHZVBnRlhsT3oxczBjT01tRy16Y1BaTW9rNXNXSmlEMDRHT2tiaUlEQjRfclVvV21MRTVjVF8yZ1FMck1GNW1ROWo0Vjd0Wk1RT1ZEWkFzakd6eTRrUzRhNEljMnNrQ0xBLXhzanplb2RPTVJDYUlLcnhjTXIwakFaYkt4dllIbE1xUE43RUgwd1BNUTE2NmE4VzBRTWdCc09ubU9kZloydmRqdGFJQXFmZXZoMXhOU0ty?oc=5)
+
+---
+
+### [At just 25 years old, he's already bald like his father in his 50s: Dermatologists warn of premature hair loss in young people.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY05rMl9fMms4ZVZIdG5Nbk9WRVBkTkRDelB6X3FDT3I1NElwQUFKd1drWnZZUTN2YXZkNmVUekZqY09ZQ0lwTkdQX3ZvZjJBLWhSMFRYLTQ5SnpYM3VhQkNmYU9lSUdUeFNCSldDWkkzN2Vmd3R3ZmkwcWhnX2ZmU1FCeERMeVZxWHA5OE5FNkJiOF9XQ3BnTHJWQzV6MmxMMlVtaFI2SU5hMmh0V1lnZTVFYkFXdjJZ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY05rMl9fMms4ZVZIdG5Nbk9WRVBkTkRDelB6X3FDT3I1NElwQUFKd1drWnZZUTN2YXZkNmVUekZqY09ZQ0lwTkdQX3ZvZjJBLWhSMFRYLTQ5SnpYM3VhQkNmYU9lSUdUeFNCSldDWkkzN2Vmd3R3ZmkwcWhnX2ZmU1FCeERMeVZxWHA5OE5FNkJiOF9XQ3BnTHJWQzV6MmxMMlVtaFI2SU5hMmh0V1lnZTVFYkFXdjJZ?oc=5)
+
+---
+
+### [How Likely Is an Alopecia Areata Relapse? - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CUXVhUzBST0VRRWVnZlV4RmQwV25LWHRuUzRJVFhUSE16RGpYLTB5Y2RZbVFBYUJmTW1weEpVN3VHTE1mNng2bFoycXN6MzVTSEJYZEJBVENuQjhuNi1BRzZ3VUFpZlFQY253Qy0yYw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CUXVhUzBST0VRRWVnZlV4RmQwV25LWHRuUzRJVFhUSE16RGpYLTB5Y2RZbVFBYUJmTW1weEpVN3VHTE1mNng2bFoycXN6MzVTSEJYZEJBVENuQjhuNi1BRzZ3VUFpZlFQY253Qy0yYw?oc=5)
+
+---
+
+### [WWE NXT Star Thea Hail Opens Up About Alopecia Struggle - Wrestling Inc.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRWhqYm5EX1h5dHBDbW1Qc2hFWGIzWmNVMmoxY0EzdkYxWUpCZHo5S1FROEcxNV9OeDMyeC1TcmhnaV82Q1R3bVlqcl9kTDg0bk5RSGYtNTdsbHU5b1hra2EzZVQySUV2OC0yQm5xWEJnd0c5Q296TlVzV2FPcl9JUEh6ZkxEazJKMDljOWxITjM?oc=5)
+
+2026-12-14 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Wrestling Inc.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRWhqYm5EX1h5dHBDbW1Qc2hFWGIzWmNVMmoxY0EzdkYxWUpCZHo5S1FROEcxNV9OeDMyeC1TcmhnaV82Q1R3bVlqcl9kTDg0bk5RSGYtNTdsbHU5b1hra2EzZVQySUV2OC0yQm5xWEJnd0c5Q296TlVzV2FPcl9JUEh6ZkxEazJKMDljOWxITjM?oc=5)
+
+---
 
 ### [PRP Hair Treatment vs GFC for Hair Loss (HX-YVRV) | Cost, Results & Exosomes Explained](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KZE1DT3FVQU1PTmxOMlAzbkdxbW9MTU91UWNiMnFCVTY1SXNDYWh3RExKUWJnUzZDYVptRjJzMkhNdGNXUVBHN3daZXROTm5BYU5fa3RLQWt6VFZM?oc=5)
 
@@ -60,488 +540,6 @@ Source: [YouTube](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KZE1DT3FVQ
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Le Temps](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTlZIcTgzc0Vxc0E0VXlBWXJWc0NfaTBpTGJvWlNVSlBiUHJPbGx5WmRpSXNhaTB5eTVvN1FXZll0ck1aci1fM2NBZ2RkTnA0bWh4NTFhV2xzWlBtb2pNcTBKNzREaGp5eE9sLTVDNGE3SGpHWC02eGt3X3pIcE03TEJVT2Z3aGV4ZXhOa0xIRmlRYUNXNjlBYVFQZG1rdTQ1a3VvTElhVFk?oc=5)
-
----
-
-### [Why Did WWE Star Thea Hail Shave Her Head? Her Battle With Alopecia Explained - Yahoo Sports](https://news.google.com/rss/articles/CBMihwFBVV95cUxNS2RGeFVSd3Q3MGVzRl9iamQtU2Z4TnZfdVJYa3M4YkZrNWNXZTQ4YUtSY0QwSTNBNW1adzVZQmw2WW5FcmNpMnZHci1STTBSY0lLWDQyZzR3MkhpblplYmVnMWVHaDdORFBEc2p2ZVFiM2lUVVVWdVc2bXAzNFBEaHVkVU9jUUk?oc=5)
-
-2026-12-12 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMihwFBVV95cUxNS2RGeFVSd3Q3MGVzRl9iamQtU2Z4TnZfdVJYa3M4YkZrNWNXZTQ4YUtSY0QwSTNBNW1adzVZQmw2WW5FcmNpMnZHci1STTBSY0lLWDQyZzR3MkhpblplYmVnMWVHaDdORFBEc2p2ZVFiM2lUVVVWdVc2bXAzNFBEaHVkVU9jUUk?oc=5)
-
----
-
-### [Strabane woman raises £1,000 for alopecia awareness - We Are Tyrone](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMTBfTFRHS3JWYWc1SHctSUt1TktZS2dNeW5uSHhEaDBibklMTklTdTktQ1RIcndmc0NFX0xrX0NYUFlycEs5WnlGcXRpd01KUlctM2JUOGY1eW9sRkxMNDV1cndPSUZMTVRZTGppaEM1cGxGMHc1M1ZhM0E4TVVZZGJhWlpueDFoMmUySmhlVkZRLUE?oc=5)
-
-2026-12-12 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [We Are Tyrone](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMTBfTFRHS3JWYWc1SHctSUt1TktZS2dNeW5uSHhEaDBibklMTklTdTktQ1RIcndmc0NFX0xrX0NYUFlycEs5WnlGcXRpd01KUlctM2JUOGY1eW9sRkxMNDV1cndPSUZMTVRZTGppaEM1cGxGMHc1M1ZhM0E4TVVZZGJhWlpueDFoMmUySmhlVkZRLUE?oc=5)
-
----
-
-### [New Oral Pill for Hair Loss From Veradermics](https://news.google.com/rss/articles/CBMibEFVX3lxTE51Yk9fS1htNl83Ti1PSjZiVDF2Yms1NG5jTTdGTUJ3QldEZ1JwZWhNMWFRdEVYQTFtci05QjFmVVQxbHdteUZzNXZ0NGFrdEdBZmJDZFJGYnhSVjhGNHpGZW9wSFl1endMM0xNSw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Reporteri.net](https://news.google.com/rss/articles/CBMibEFVX3lxTE51Yk9fS1htNl83Ti1PSjZiVDF2Yms1NG5jTTdGTUJ3QldEZ1JwZWhNMWFRdEVYQTFtci05QjFmVVQxbHdteUZzNXZ0NGFrdEdBZmJDZFJGYnhSVjhGNHpGZW9wSFl1endMM0xNSw?oc=5)
-
----
-
-### [Migraine and Smoking Each Raise Premature Stroke Risk, Danish Study Finds, With Highest Risk in Women With Both](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzY0ZmNfWVd3bE01VE81eXM1WmR0YVU2bl9qT3BaQ2taZjlaNW1jbTlNYk52eU5PWENMX3JnaUZ1OWNVVFg2OUZCVDZRZ2E4WmhWSHotVHFDN2RZaDVFWC1PcnVPT1AxajVFQzAzUjBfZ1VsX3Bkcm1zYUdwRjRKZ3lCS3FHRm9pOGxQdXJn?oc=5)
-
-2026-12-11 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzY0ZmNfWVd3bE01VE81eXM1WmR0YVU2bl9qT3BaQ2taZjlaNW1jbTlNYk52eU5PWENMX3JnaUZ1OWNVVFg2OUZCVDZRZ2E4WmhWSHotVHFDN2RZaDVFWC1PcnVPT1AxajVFQzAzUjBfZ1VsX3Bkcm1zYUdwRjRKZ3lCS3FHRm9pOGxQdXJn?oc=5)
-
----
-
-### [University of Utah-born migraine lens technology receives FDA authorization](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMjNvdGdPNnNUQ2RDT20tSlRYUmtETEIwU3NOblQwWV9rZ01YY0lJV3U1VVFVQlNGOXJPSGU2cGxhSUpGLXhxeVJrSUZSMGdCVElrTmEtNmtkX3BwSHIwbkdoTkN3a2xUSjJjNXo1Q1BhSlo5eVhleUpPdktwQ1NjbFQ2aklmalJfOS1VU3ZTYy1BOWdLUTlYYWhLYkY3eWI2T2psakdVWEJTZS1xcDEzaUdR?oc=5)
-
-2026-12-11 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [KSL](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMjNvdGdPNnNUQ2RDT20tSlRYUmtETEIwU3NOblQwWV9rZ01YY0lJV3U1VVFVQlNGOXJPSGU2cGxhSUpGLXhxeVJrSUZSMGdCVElrTmEtNmtkX3BwSHIwbkdoTkN3a2xUSjJjNXo1Q1BhSlo5eVhleUpPdktwQ1NjbFQ2aklmalJfOS1VU3ZTYy1BOWdLUTlYYWhLYkY3eWI2T2psakdVWEJTZS1xcDEzaUdR?oc=5)
-
----
-
-### [Alopecia Areata Market Set for Strong Growth Through 2036 as](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRnJjNWlpQWZ0Z3k0MU9oOVBZNVFtc0NDM0JLOVF4VjZsSGFTNjgtT1A3V1owbHpUeXU0RGgwWmdWNWxlb2o4MjdoOWx1V1RNUkZtWGdRVjVBSnFTbXE2dXNUMG5MRHMyMVpYZm9zNEI0eFpWR2UwS19aVkRCLXdtTEZvR2ZkRzVSN2t4MmVMY1NyRVBlMzRrRHEzZG8?oc=5)
-
-2026-12-11 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRnJjNWlpQWZ0Z3k0MU9oOVBZNVFtc0NDM0JLOVF4VjZsSGFTNjgtT1A3V1owbHpUeXU0RGgwWmdWNWxlb2o4MjdoOWx1V1RNUkZtWGdRVjVBSnFTbXE2dXNUMG5MRHMyMVpYZm9zNEI0eFpWR2UwS19aVkRCLXdtTEZvR2ZkRzVSN2t4MmVMY1NyRVBlMzRrRHEzZG8?oc=5)
-
----
-
-### [Dr. Egilius Spierings Challenges New Migraine Recommendations: 'Migraine Care Has Already Outgrown These Guidelines' - Kitsap Sun](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMDdFZ3BkVUxrRXFnbWFXc1JlSVZaRExOY3V1ZjNlbHhkMEVuNXpaZlBFSG5Gcl9mUHlza0MyeGtjMWVhUDl4d0hJX2JENENGM2t2RnVPNThfeTdoZkllVHFCbDNXRmhfTFRFaVFGXzJpTEpJVHhObmJOYm9kNndhelNLS1VLMzV0ZURKVDlKZ1ZnMG15SHFGN1lEdzlBbmxLMWpwNC1nSjExSno2cGdzRTNqUlIweE5Pc1BaYlo1N0NoSW4wdi1ScWVZQ1hnTUVVejBPN1NwbUo1SVl2cGxNN3VOMFBxbU1ra0NNT0xnLWkycEMxcDhtSEhn?oc=5)
-
-2026-12-11 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [Kitsap Sun](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMDdFZ3BkVUxrRXFnbWFXc1JlSVZaRExOY3V1ZjNlbHhkMEVuNXpaZlBFSG5Gcl9mUHlza0MyeGtjMWVhUDl4d0hJX2JENENGM2t2RnVPNThfeTdoZkllVHFCbDNXRmhfTFRFaVFGXzJpTEpJVHhObmJOYm9kNndhelNLS1VLMzV0ZURKVDlKZ1ZnMG15SHFGN1lEdzlBbmxLMWpwNC1nSjExSno2cGdzRTNqUlIweE5Pc1BaYlo1N0NoSW4wdi1ScWVZQ1hnTUVVejBPN1NwbUo1SVl2cGxNN3VOMFBxbU1ra0NNT0xnLWkycEMxcDhtSEhn?oc=5)
-
----
-
-### [Injection Shows No Preventive Benefit for Treatment-Resistant Chronic Migraine in Trial](https://news.google.com/rss/articles/CBMijgFBVV95cUxPdENrbUNTeG1nOEhWb056Wmp5MWhDQjNpU3RoQzF4SEhWR3A2R1FjVE83bDdHXzdUTkoxQWZzOF95TzVoZDVxSVRkZGstdlhwVEF5blhGTEdISy1NWnJ1bjJkbm14NXI0bUJPQURJRFdqZjNCNDk1VHMySkJ6MFVRRUFvMnJhMTlyb19CT1d3?oc=5)
-
-2026-12-11 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxPdENrbUNTeG1nOEhWb056Wmp5MWhDQjNpU3RoQzF4SEhWR3A2R1FjVE83bDdHXzdUTkoxQWZzOF95TzVoZDVxSVRkZGstdlhwVEF5blhGTEdISy1NWnJ1bjJkbm14NXI0bUJPQURJRFdqZjNCNDk1VHMySkJ6MFVRRUFvMnJhMTlyb19CT1d3?oc=5)
-
----
-
-### [WWE’s Thea Hail Hits Back at Accusations of Faking Alopecia - Yahoo Sports](https://news.google.com/rss/articles/CBMiigFBVV95cUxPZWdJUms3S0daSG1vNWM0a09MT3N4YXZLckRFSXdmT0hTbk9taHJxQThkS19PV0xOWUxrZVZoVmpPOTVHUDFEaS01UTM5LWt5NURzS1FZcGZpbWw3c192b1NtZWdnbkZtY0NBSzd2a0ZWQ2dGWm9yM2s1YnBwd2hPLWNIOWdIY0VROUE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMiigFBVV95cUxPZWdJUms3S0daSG1vNWM0a09MT3N4YXZLckRFSXdmT0hTbk9taHJxQThkS19PV0xOWUxrZVZoVmpPOTVHUDFEaS01UTM5LWt5NURzS1FZcGZpbWw3c192b1NtZWdnbkZtY0NBSzd2a0ZWQ2dGWm9yM2s1YnBwd2hPLWNIOWdIY0VROUE?oc=5)
-
----
-
-### [Chinese Medical Journal article review explores tailored hemodynamic criteria for severe pulmonary hypertension in chronic lung disease](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mTmRTYjY3LTZnVC1xYnlLM2tWakpabncxS3k1ZEpISllPRWEwSkhLSlJoYi1nXzRSaXZQQUdydjl4UzFtRDFTYmtVa2lRQ29yRXhickFSZGQxX1pF?oc=5)
-
-2026-12-11 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span> <span class="news-indication-tag">lung disease</span>
-
-<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mTmRTYjY3LTZnVC1xYnlLM2tWakpabncxS3k1ZEpISllPRWEwSkhLSlJoYi1nXzRSaXZQQUdydjl4UzFtRDFTYmtVa2lRQ29yRXhickFSZGQxX1pF?oc=5)
-
----
-
-### [Migraine vs Headache: कैसे पहचानें दोनों में अंतर? जानें लक्षण और पहचान का आसान तरीका
-
-#migraine #headache #healthtips #migrainesymptoms #dynamitenews](https://news.google.com/rss/articles/CBMi1AVBVV95cUxOUjQ2ZUJxLWZkZk8zNlByMlJLVnhiMDc1WGlPWWhDcUM0eGZKc0lTekZEWHJNRVNaemFrdDNDM3RlT0lyYjM2T2RLU2k5d3FLT3R4MVRQODFGb1RFOVlWOEJjVXZaM21YXzhLRWJ0N2lkODlJSzhsV2ZxNkhsSEJuSTA2cFRLSEtjdFdNUFFKRnNkbTdNMXBkZE5GdVBaSXNfb211RDJSZ1ZHRWtFYTF1a04tOXlVZEh6WjV0MVptQ0tTWkpyeGhJVHR2VGRsQlVHNEp2aU05SDU2Ql9xUV9tQ3JMVDdRWXd2ampzWmtiRVhMRTlBeEhzOVA0TmJKdDhWVHdkT0FzQmJ6Um95REVnRVB4LUJKTlZDeTN0UURKNUxsVHBNWC0wRzk5c0xYWFlOckpHbjVVRjY5bVpmSFpuRVI4aTBBQUVlLXM3Q0NtSjZqS0NlOFlQU1RuZ2FFQ05NUDhtb1NQTi1fUmxQeUpZcm5LRGs5YWpFbkwwMU9qcWJKQTBTWTROT3hZZzBHQVVrZnJrMDVvbEdrMXRTYUxIMGZKbWxBR282alhiVEFSVVVpVEk2WG0tVUlCNC1pZzdZMFU5bmo2RXdkNUFVcE1EX2taYjE2UkdpRXk5UU1tOU4xQmd6VGlIbDNfSEpPajNJSnhSSUdiNWg2MTlCa0Z4alE3bEJCdmlnN0FQZy16clF1bXMzWFd5THdiNnR5TVd2SXpSbmtmTW1PWVZZWTVQUFJZcWdGeS1xdlZXZDhsU3RMb2ZROGFQNjdXcllLTzItSFc4MjBJbjAtWXFlN0RucTlnNnEybHNXQ1FoOE56b0d3NEQ5VHhRTWxZeXJBalNJSmZiZ0plTnRKSXU3OEprSG1zMEVfeHU3ZVA5Y0stTTJ1dDZ6WVp4eG5DVUpSdW10SDgyR0dXVV9VNGNYZHFWQXpycmFIalJaZEx4Ni0tNUIxaVBV?oc=5)
-
-2026-12-11 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [Facebook](https://news.google.com/rss/articles/CBMi1AVBVV95cUxOUjQ2ZUJxLWZkZk8zNlByMlJLVnhiMDc1WGlPWWhDcUM0eGZKc0lTekZEWHJNRVNaemFrdDNDM3RlT0lyYjM2T2RLU2k5d3FLT3R4MVRQODFGb1RFOVlWOEJjVXZaM21YXzhLRWJ0N2lkODlJSzhsV2ZxNkhsSEJuSTA2cFRLSEtjdFdNUFFKRnNkbTdNMXBkZE5GdVBaSXNfb211RDJSZ1ZHRWtFYTF1a04tOXlVZEh6WjV0MVptQ0tTWkpyeGhJVHR2VGRsQlVHNEp2aU05SDU2Ql9xUV9tQ3JMVDdRWXd2ampzWmtiRVhMRTlBeEhzOVA0TmJKdDhWVHdkT0FzQmJ6Um95REVnRVB4LUJKTlZDeTN0UURKNUxsVHBNWC0wRzk5c0xYWFlOckpHbjVVRjY5bVpmSFpuRVI4aTBBQUVlLXM3Q0NtSjZqS0NlOFlQU1RuZ2FFQ05NUDhtb1NQTi1fUmxQeUpZcm5LRGs5YWpFbkwwMU9qcWJKQTBTWTROT3hZZzBHQVVrZnJrMDVvbEdrMXRTYUxIMGZKbWxBR282alhiVEFSVVVpVEk2WG0tVUlCNC1pZzdZMFU5bmo2RXdkNUFVcE1EX2taYjE2UkdpRXk5UU1tOU4xQmd6VGlIbDNfSEpPajNJSnhSSUdiNWg2MTlCa0Z4alE3bEJCdmlnN0FQZy16clF1bXMzWFd5THdiNnR5TVd2SXpSbmtmTW1PWVZZWTVQUFJZcWdGeS1xdlZXZDhsU3RMb2ZROGFQNjdXcllLTzItSFc4MjBJbjAtWXFlN0RucTlnNnEybHNXQ1FoOE56b0d3NEQ5VHhRTWxZeXJBalNJSmZiZ0plTnRKSXU3OEprSG1zMEVfeHU3ZVA5Y0stTTJ1dDZ6WVp4eG5DVUpSdW10SDgyR0dXVV9VNGNYZHFWQXpycmFIalJaZEx4Ni0tNUIxaVBV?oc=5)
-
----
-
-### [This $5 Billion Company Wants Its Anti-Baldness Pill To Be The ‘GLP-1 Of Hair’](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzBaT1EyYmN1VlU2Qk55Zy1PSm94ZUNyMWJLSFlQNlI5bjktMEQtdElTV2hQQ0tqZTRscU15LVZ6ZUx2YmpXTko4VUZVVmc0dUx4bk56Y0t5bkRhT1ZKU1V2NmRjZHhpZ0RkMEl2YXQ2OFV5OEpkX19udjQ0LVJUNXRJZlliaGZKYmxZYzJqczJNYXVOVTRnblRWTGI1RWtueXdha0hfcU0?oc=5)
-
-2026-12-11 <span class="news-indication-tag">baldness</span>
-
-<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
-
-Source: [RamaOnHealthcare](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzBaT1EyYmN1VlU2Qk55Zy1PSm94ZUNyMWJLSFlQNlI5bjktMEQtdElTV2hQQ0tqZTRscU15LVZ6ZUx2YmpXTko4VUZVVmc0dUx4bk56Y0t5bkRhT1ZKU1V2NmRjZHhpZ0RkMEl2YXQ2OFV5OEpkX19udjQ0LVJUNXRJZlliaGZKYmxZYzJqczJNYXVOVTRnblRWTGI1RWtueXdha0hfcU0?oc=5) · [Forbes](https://news.google.com/rss/articles/CBMixgFBVV95cUxQZkUzSjBBU2tHZXB2c0hlN2lPQzExVUUyNmtRNTZlQzc5TGZiYUtZZTZxOGJ3ZS0xc1Zqa3dSOXJCS2NBcmtKWkU4QlNERHN4cl9GR1lJc0JNZHQ3VENNYUsyektLZ3VScHZRUzc0NHNIaU56TFh4TVZVb0RsR2xEbEpmUzZ3SHZOMnFFOTBQVHpVQ3dOQXFIUkU5b1RJSGs4UzZfeFB3MHpuTzFMU0doTTRNT2sxS2dleUttNV9fdFdpazJPbHc?oc=5)
-
----
-
-### [Live Chat: Minoxidil for Hair Loss: Top Doctors Explain Who Needs It, What to Expect and the Side Effects - Times Now](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcC16MkpjMFZlZTFKWHZ5VDBmZm1reU1GWUVqalZWcEZtV19ZYkEwUjFCcU90RGRaQ19FSVFfa2Q4QVlRSFRIYkt4R3ZRZzU2UjVTUm9ndUJOT1NlSUJHb0NxeS1pdnVfeHphdDA2Mzl2X0VadVZJZmx2Ri1mam11QklVR0RHOEpXZnNHblhQWTVBcm9uQS1rck40TWhxTkFPS3A4UzQxYVMwcWtCNGY5aUthOURoWGlZVW5hOHRmaG5sbFFMRVhfSnZXcnBkSEtfU0JZYjk5aXo2dmVncm52QjQ3aE5QRFJXeVF3SQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Times Now](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcC16MkpjMFZlZTFKWHZ5VDBmZm1reU1GWUVqalZWcEZtV19ZYkEwUjFCcU90RGRaQ19FSVFfa2Q4QVlRSFRIYkt4R3ZRZzU2UjVTUm9ndUJOT1NlSUJHb0NxeS1pdnVfeHphdDA2Mzl2X0VadVZJZmx2Ri1mam11QklVR0RHOEpXZnNHblhQWTVBcm9uQS1rck40TWhxTkFPS3A4UzQxYVMwcWtCNGY5aUthOURoWGlZVW5hOHRmaG5sbFFMRVhfSnZXcnBkSEtfU0JZYjk5aXo2dmVncm52QjQ3aE5QRFJXeVF3SQ?oc=5)
-
----
-
-### [Healthcare Barriers Experienced By Diverse Patients With Alopecia Areata | Derm Immuno Today](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSUtqbmxhVlY0ZC12T1BPN2NlSXNwNDMyM1ZXSjhNRG9CbXZwT0NkV2hyUUJvRG8wcVNPLU92LW03VFpzRGVVTTVrRkdoYkZUN2lxZEw0SHBZalp0WFNmN25hbE1RTFE4MmVTQnppc2pBTzhMQzhTQ3NnSFZXVFJKMUhweDk3ZWNhWXlSWkRiMXM1YzJzNm9melJ5d25vMVd6RlZRZUUwa2haQ28?oc=5)
-
-2026-12-11 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [DocWireNews](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSUtqbmxhVlY0ZC12T1BPN2NlSXNwNDMyM1ZXSjhNRG9CbXZwT0NkV2hyUUJvRG8wcVNPLU92LW03VFpzRGVVTTVrRkdoYkZUN2lxZEw0SHBZalp0WFNmN25hbE1RTFE4MmVTQnppc2pBTzhMQzhTQ3NnSFZXVFJKMUhweDk3ZWNhWXlSWkRiMXM1YzJzNm9melJ5d25vMVd6RlZRZUUwa2haQ28?oc=5)
-
----
-
-### [Baricitinib Sustains Scalp Regrowth Through 4 Years in Severe Alopecia Areata - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDNVUHRpOXVmNXRybEFLTXJnVEVqNnFrcnM3aHdaQ3RkRzdEaDJJNHI0X09yWVk4MVdjY3YwX0FnODktdGJZLVJzZGVJVW1CRXdDYW1LWEJZZjd6VzBOOTNYRS1icm5xRm1sX0tmdUNwTkdJYlh2NWRaTmx5WkVkMnpRRjVfOWNWVFBzckZiSGxzVTJ5Q0l5MFc3NWtXWjE4TkZ1ajhn?oc=5)
-
-2026-12-11 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDNVUHRpOXVmNXRybEFLTXJnVEVqNnFrcnM3aHdaQ3RkRzdEaDJJNHI0X09yWVk4MVdjY3YwX0FnODktdGJZLVJzZGVJVW1CRXdDYW1LWEJZZjd6VzBOOTNYRS1icm5xRm1sX0tmdUNwTkdJYlh2NWRaTmx5WkVkMnpRRjVfOWNWVFBzckZiSGxzVTJ5Q0l5MFc3NWtXWjE4TkZ1ajhn?oc=5)
-
----
-
-### [AbobotulinumtoxinA reduced monthly migraine days versus placebo in adults with episodic and chronic migraine - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUWh6YkpSeHlUMEV1aEttR0Q4OXhWbmxaNFdkVVgxdHYxd2otOW1pMEszaENncVp2Tjh2eWVRZlNyWURuYkJlendQNE9oTEozWHNPQk5NdU4talZMemxjTDFCNEpqSngwdnVmTzVDSTV0a2pBdXl5REJzTllJR0tyWjBsc1JkMFJ6MUp5NzU2TWVWakZscVh3eU9HbkNXaVBIV1I5Z3Q5RERfUTdjUkpoLXRtNUlCdm9SaW51djV2cW8xU01ER3pKY2NJSmU2dG5vM3ZYS2N2RXM?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUWh6YkpSeHlUMEV1aEttR0Q4OXhWbmxaNFdkVVgxdHYxd2otOW1pMEszaENncVp2Tjh2eWVRZlNyWURuYkJlendQNE9oTEozWHNPQk5NdU4talZMemxjTDFCNEpqSngwdnVmTzVDSTV0a2pBdXl5REJzTllJR0tyWjBsc1JkMFJ6MUp5NzU2TWVWakZscVh3eU9HbkNXaVBIV1I5Z3Q5RERfUTdjUkpoLXRtNUlCdm9SaW51djV2cW8xU01ER3pKY2NJSmU2dG5vM3ZYS2N2RXM?oc=5)
-
----
-
-### [GLP-1 hair loss: Causes, treatment, and how to prevent it](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbkdiWEFQQkR6UFA2ZU4tclEtYW4xdXVvVS1yYmZOVlpxdUpGTThfemlRRVAxSjh6ZDlObGhWRzJ3V1BkdnI3M0MyRG1COEU1QVZScEJwa0N4OXZQUjdGWU9pRmQzNVh2RzZuMHZsUGR3WHM1UmhGeEFFTENUbHdZTXk1LU5UVjgtY09KT2FkQUViVHM3OEMwd05KaFBST2R0cWJIN0hpbUtvLVgyUHA0YzQ0aERIajA0STVkZGhfWXJpblNtR3JjdWJKYXZSeHMwN2lRX3N6OWV2ZFBKZUE?oc=5)
-
-2026-12-10 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [themercury.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbkdiWEFQQkR6UFA2ZU4tclEtYW4xdXVvVS1yYmZOVlpxdUpGTThfemlRRVAxSjh6ZDlObGhWRzJ3V1BkdnI3M0MyRG1COEU1QVZScEJwa0N4OXZQUjdGWU9pRmQzNVh2RzZuMHZsUGR3WHM1UmhGeEFFTENUbHdZTXk1LU5UVjgtY09KT2FkQUViVHM3OEMwd05KaFBST2R0cWJIN0hpbUtvLVgyUHA0YzQ0aERIajA0STVkZGhfWXJpblNtR3JjdWJKYXZSeHMwN2lRX3N6OWV2ZFBKZUE?oc=5) · [Northwest Signal](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQWpaa2VYaXBwYWdMalg1VF9uandNamdrenZxS1AtZFlLLUhuZjE5TjlZWmxoUXN2Tl9CY3NBRDR5enpxVEJEZ2VOcEdoamZQYXJXT0owUERGVGR0VXRjem1FYVBmV1lXSnJYT1ZISFcyWTNaY08ySkNyNm9QSTdfTjRtd0FubkJpbm5FV2dkRHd2UVdMM2xhRw?oc=5)
-
----
-
-### [My hair started thinning in my 20s. I asked an expert how to prevent hair loss in women, plus 13 dermatologist-approved hair loss treatments for women that actually work - Yahoo Lifestyle Canada](https://news.google.com/rss/articles/CBMiswJBVV95cUxNaS1RYU1QV3REaEhuWkRyWndVNXRHMmU4cEZIZVRwLXdLYXhCNWs0akxNQ0kyMGxWdnFmUlJCUHhTUWhDQjNMVHhpMlowUWlqZ1kxU3NTczFwMXduYmRMUmNNRXRETHJmemNPbkEwejJlSmdVekJSdi16TlJrRzdvUjc4Xy00WGUxWnhtckw4dGVYblJMN3FBY3VvWDJtUzhxTVc3ZFZuRklaaVhDLUtBZXhDQ1RuUFQyc3hOV3UwNXVuWGxBUzlmVzU1Sk9vMXRLcVl3cEhWNG1ab3p2Ykk2WHZHaF9GbThRaDkyWG0wT3VZOUFjNnBoaWl3Rm9Qa24tbFc4QWxzVWRuN0tYVUR6Q1JFOXhWR2ZJR0ktd2xHYjdWQnhJb2M2QVlhaUt1X1VnNTg0?oc=5)
-
-2026-12-10 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Yahoo Lifestyle Canada](https://news.google.com/rss/articles/CBMiswJBVV95cUxNaS1RYU1QV3REaEhuWkRyWndVNXRHMmU4cEZIZVRwLXdLYXhCNWs0akxNQ0kyMGxWdnFmUlJCUHhTUWhDQjNMVHhpMlowUWlqZ1kxU3NTczFwMXduYmRMUmNNRXRETHJmemNPbkEwejJlSmdVekJSdi16TlJrRzdvUjc4Xy00WGUxWnhtckw4dGVYblJMN3FBY3VvWDJtUzhxTVc3ZFZuRklaaVhDLUtBZXhDQ1RuUFQyc3hOV3UwNXVuWGxBUzlmVzU1Sk9vMXRLcVl3cEhWNG1ab3p2Ykk2WHZHaF9GbThRaDkyWG0wT3VZOUFjNnBoaWl3Rm9Qa24tbFc4QWxzVWRuN0tYVUR6Q1JFOXhWR2ZJR0ktd2xHYjdWQnhJb2M2QVlhaUt1X1VnNTg0?oc=5)
-
----
-
-### [New Canadian Real-World Evidence at EHC 2026 Finds Approximately Half of Patients Reported Normal Functioning Four Hours After Acute Migraine Treatment with Ubrogepant - PR Newswire Canada](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOYzlTMm81QjllMWtsMV82a1NoaHVTOVI0eUJCdUVKNzhzbEhVZXFLVVZKMEdHcFFUUWlyVS1UdmNLOUM2RGRqQmRxcWhWVVY5RHRuOE94ZnFKX1VtdXBqY3dfdVUxQkhqeHd2TXJyckI2U3VMNkJGOWhlRXlmQ0tRME1vS0NZTTAxQ21mZ2NvQnZNZG0tLVcwVmRwNW9remFLdWttbHhkdVJxM0NVcGx4TjdwVEREXzA1WlhrcTdvR1pNRmUwWTRMUVRzOWJIcGc0SlNHOVV0bTBNSGxfS2drajNCUWpYSEhCdTIwbWNYSVVuUVNyOE9DZVd1amNhXzYxVmZRR0tjMXZwby1XZGhJVkF4THNHbFVULWhNOVo5YWgtTVhJdTZJM0V5UEp4YWRveFVCeF9US2hFQ0dTdUtrSDNn?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [PR Newswire Canada](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOYzlTMm81QjllMWtsMV82a1NoaHVTOVI0eUJCdUVKNzhzbEhVZXFLVVZKMEdHcFFUUWlyVS1UdmNLOUM2RGRqQmRxcWhWVVY5RHRuOE94ZnFKX1VtdXBqY3dfdVUxQkhqeHd2TXJyckI2U3VMNkJGOWhlRXlmQ0tRME1vS0NZTTAxQ21mZ2NvQnZNZG0tLVcwVmRwNW9remFLdWttbHhkdVJxM0NVcGx4TjdwVEREXzA1WlhrcTdvR1pNRmUwWTRMUVRzOWJIcGc0SlNHOVV0bTBNSGxfS2drajNCUWpYSEhCdTIwbWNYSVVuUVNyOE9DZVd1amNhXzYxVmZRR0tjMXZwby1XZGhJVkF4THNHbFVULWhNOVo5YWgtTVhJdTZJM0V5UEp4YWRveFVCeF9US2hFQ0dTdUtrSDNn?oc=5)
-
----
-
-### [AbbVie (NYSE:ABBV) Puts Menstrual Migraine Relief In The Spotlight With New Data - Kalkine Media](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRFdidDJxQTZQdDJhV3VwS2VRQ092d1VtZ0RJb3ZtSDl2b3V2WTVYSFZFeEpEN0VCYVNRT2pmSDM3OGgwLXRvLTBNSW0yc3Z3VVc4Ty1JRENUVzUwTTd5cW1NN1RRc1g1amIzSlN4RGFfXzZoVVlrM1E3Y2VVZkZjNUU4ZDFqcTktdHVtaUlfa05MU0ppZ181M2tuVll5bmdPQnFmbDhEUm9kZk8tRjJBMzdxU1BzNUNMV1Z0LUtyRWc?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [Kalkine Media](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRFdidDJxQTZQdDJhV3VwS2VRQ092d1VtZ0RJb3ZtSDl2b3V2WTVYSFZFeEpEN0VCYVNRT2pmSDM3OGgwLXRvLTBNSW0yc3Z3VVc4Ty1JRENUVzUwTTd5cW1NN1RRc1g1amIzSlN4RGFfXzZoVVlrM1E3Y2VVZkZjNUU4ZDFqcTktdHVtaUlfa05MU0ppZ181M2tuVll5bmdPQnFmbDhEUm9kZk8tRjJBMzdxU1BzNUNMV1Z0LUtyRWc?oc=5)
-
----
-
-### [Anti-CGRP antibodies show strongest evidence for treating migraine with aura](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTWpPamdHZUIzeTJETGhKM3JwNkQzTXNrdzJfMGVZSFB4WHpxbEJQTkZ4MU54MWx2V01WSjlWYTIteFZ6SGpzeXEwN0dJVFc2cm1udDFyWUpQYWNpMlIwYUM3TTY3ZHdTRW5DUXpSeGY3S3V1NjhfdVhtU09MUzRENE53YmVEUmxLWGxab2NTaWQzaGZ0M2d5SUE3NnU1cXNHdWln?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTWpPamdHZUIzeTJETGhKM3JwNkQzTXNrdzJfMGVZSFB4WHpxbEJQTkZ4MU54MWx2V01WSjlWYTIteFZ6SGpzeXEwN0dJVFc2cm1udDFyWUpQYWNpMlIwYUM3TTY3ZHdTRW5DUXpSeGY3S3V1NjhfdVhtU09MUzRENE53YmVEUmxLWGxab2NTaWQzaGZ0M2d5SUE3NnU1cXNHdWln?oc=5)
-
----
-
-### [AbbVie Updates Phase 3 Menstrual Migraine Study as Investors Await Results](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcXFLMUt0WGFwN1BPcE5JZl9pZUt2Zm54SzUtcmVFZXUyUmZ2UU1YNHVXbHEzSW4wSXRuclZvbmlUYklmckJYRVVoMmpIeEpUcFlwYjNoYjdFOVpsNXNSQmIxQzVCTV82emx6c0pyUlJ0NHE1MENjcVo0eVVDSm5CREszemZIT2x2RXJCMlFmXy03SFFJUlEwYTctNWdteEJCWGxSdXpoLW5oelZsdFhma3dpbktMTmhneHJyblQ1cGtEbERT?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [TipRanks](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcXFLMUt0WGFwN1BPcE5JZl9pZUt2Zm54SzUtcmVFZXUyUmZ2UU1YNHVXbHEzSW4wSXRuclZvbmlUYklmckJYRVVoMmpIeEpUcFlwYjNoYjdFOVpsNXNSQmIxQzVCTV82emx6c0pyUlJ0NHE1MENjcVo0eVVDSm5CREszemZIT2x2RXJCMlFmXy03SFFJUlEwYTctNWdteEJCWGxSdXpoLW5oelZsdFhma3dpbktMTmhneHJyblQ1cGtEbERT?oc=5)
-
----
-
-### [Alopecia Areata Treatment Goals, Early Escalation, and Shared Decision-Making - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDZLNHZEOFFoVFA0b0pHLVF3MkdKX2dNakxpcDZDQjgwdXhnenRkV3laYWxnMlE1TUt6M0JoSFZzTkk0dVAycHJBaDFaMjZhM1g1MVktQ3NLb3EzbHI0YWM5Q2E3azhWVmYxYXA4QWI2OXF6ZTlfNlpPU3drSWMxSG5SU05jbWNLbTh2R0pMY0hzeE9aX3B2bW9MZW1ZbDZ1MWlJ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDZLNHZEOFFoVFA0b0pHLVF3MkdKX2dNakxpcDZDQjgwdXhnenRkV3laYWxnMlE1TUt6M0JoSFZzTkk0dVAycHJBaDFaMjZhM1g1MVktQ3NLb3EzbHI0YWM5Q2E3azhWVmYxYXA4QWI2OXF6ZTlfNlpPU3drSWMxSG5SU05jbWNLbTh2R0pMY0hzeE9aX3B2bW9MZW1ZbDZ1MWlJ?oc=5)
-
----
-
-### [New Alopecia Areata Severity Scale and SALT 50 Coverage Thresholds - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbUFkazc4bVJnVTJ2YklhVS1UR0xNd3F3OGJXQkxzRy1EZ0MwTFlfT3ZvSExQVW1lSmFLVFJwcnZMcGFzSU1mOUFzbGRPWUVzdUl2WTg5SnplTURYd29rdFNWZVJMWlZxTTZVRFlMNDBxTm9mSVFPVm9pdEhMWDlNeWVJZlo4NnNPUDRoeG9XZjluTlBmSkpn?oc=5)
-
-2026-12-10 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbUFkazc4bVJnVTJ2YklhVS1UR0xNd3F3OGJXQkxzRy1EZ0MwTFlfT3ZvSExQVW1lSmFLVFJwcnZMcGFzSU1mOUFzbGRPWUVzdUl2WTg5SnplTURYd29rdFNWZVJMWlZxTTZVRFlMNDBxTm9mSVFPVm9pdEhMWDlNeWVJZlo4NnNPUDRoeG9XZjluTlBmSkpn?oc=5)
-
----
-
-### [Women Who Smoke and Have Migraines Face Highest Stroke Risk, Study Finds](https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXh1S3U1NEdPQ3hZZTg3Q1hyNW43dURYSy1MSFZuWUROaWxUajRwa3hoakQ2RkxQWWs3SWlLajNwc2JlaHZOLUpBTkoxSkJYS2tRQjlvVUllYzlxRkxJdzFMZU5zS0ExQ3otSkJheUlJbVRPZzZkTDNMOXQwbjdIeXJjYWRDeHM?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXh1S3U1NEdPQ3hZZTg3Q1hyNW43dURYSy1MSFZuWUROaWxUajRwa3hoakQ2RkxQWWs3SWlLajNwc2JlaHZOLUpBTkoxSkJYS2tRQjlvVUllYzlxRkxJdzFMZU5zS0ExQ3otSkJheUlJbVRPZzZkTDNMOXQwbjdIeXJjYWRDeHM?oc=5)
-
----
-
-### [Smoking and migraine together raise stroke risk in women](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2emtma25pam1POVRKQ1dGdlJQMGhTaXJTaGRlMW9WbDJ1MmZXX214cHc2Z0M5eFBSakc2VjRfd2lKUnRNV1d4cERB?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [سانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2emtma25pam1POVRKQ1dGdlJQMGhTaXJTaGRlMW9WbDJ1MmZXX214cHc2Z0M5eFBSakc2VjRfd2lKUnRNV1d4cERB?oc=5)
-
----
-
-### [Top 10 Hair Transplant Clinics in Turkey 2027 for Advanced Hair Loss - The State](https://news.google.com/rss/articles/CBMiekFVX3lxTE1Cel9qc0I0T3N2QXBJRHFTbVpvYngtNlRsLTExVmlfWjRmVG1FeUE1ekpXQ1h4RWM2QUtldDVzYWU4bFI5d2txc1V6c0cwQjBkb2g4WmRCakR5UmU3SW9oLVE0NEpUYVpvSUo2YWJTc09MOGYwZTdfbmdn?oc=5)
-
-2026-12-10 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [The State](https://news.google.com/rss/articles/CBMiekFVX3lxTE1Cel9qc0I0T3N2QXBJRHFTbVpvYngtNlRsLTExVmlfWjRmVG1FeUE1ekpXQ1h4RWM2QUtldDVzYWU4bFI5d2txc1V6c0cwQjBkb2g4WmRCakR5UmU3SW9oLVE0NEpUYVpvSUo2YWJTc09MOGYwZTdfbmdn?oc=5)
-
----
-
-### [The Truth About Migraines](https://news.google.com/rss/articles/CBMickFVX3lxTE52LVgtZ1hkY0hDVkVFTERZcU51eTVBRjZzZzZxLTY5Tzg4ZUdDcFAwNkxMdzVTTWIxSms1T0lDT3FLNHlOT3E5MkpiNnhXcjJtZEpEY05lRXhRbW14LURUd2JhU3hVTG5lN0E1OEVYZlpkdw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMickFVX3lxTE52LVgtZ1hkY0hDVkVFTERZcU51eTVBRjZzZzZxLTY5Tzg4ZUdDcFAwNkxMdzVTTWIxSms1T0lDT3FLNHlOT3E5MkpiNnhXcjJtZEpEY05lRXhRbW14LURUd2JhU3hVTG5lN0E1OEVYZlpkdw?oc=5)
-
----
-
-### [Alopecia Areata as a Clue to the Diagnosis of Non-classical Celiac Disease](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMm84aDU2UTZhbmhhVTF5cGVTY0NXWFFVYmZpS3kxWlllaHBlczluUjdpTlpPTWpJU0RrVnp3Yjd5Y1FKLVNaQ2VZMG45a0NIN0dmYWZ0ZGIwbkVQLUZwdW9URlJ2b0JtUGlLOGtUV1pHVkxvQTFqekFSaVpnUG1OX0N5QnVfdHRUaDlwMWk2ZzVfZXB2OVFqQWNidkVkYUdtNThnQllIY1hSR0lPV0NaalROTQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMm84aDU2UTZhbmhhVTF5cGVTY0NXWFFVYmZpS3kxWlllaHBlczluUjdpTlpPTWpJU0RrVnp3Yjd5Y1FKLVNaQ2VZMG45a0NIN0dmYWZ0ZGIwbkVQLUZwdW9URlJ2b0JtUGlLOGtUV1pHVkxvQTFqekFSaVpnUG1OX0N5QnVfdHRUaDlwMWk2ZzVfZXB2OVFqQWNidkVkYUdtNThnQllIY1hSR0lPV0NaalROTQ?oc=5)
-
----
-
-### [Why the holidays trigger migraine attacks – and 5 ways to reduce your risk - The Medical University of South Carolina](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdW1vcWJjZHpiVGx6d3hUS3hMaXVELUdwRV9UT2dFeHNSSXBxdzlidFpHRVk0VldpZGc3QkhCVzlfSVhIc0dXVG5ua2FfSWJOdi1ycHpMWmo1RC1IQWc1YnhDdEtzX1huTDF6VFNVSmhCREswLTU2bExYLXd5UHpmVzVkUzVQMllPczdncDAwQ1hoT2w1c3dkVTRsbW16NF9DSGlTYlNfUjUxVDJCVjlhdU1vcDBUU1VnV2s3QzJJUVFWdw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [The Medical University of South Carolina](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdW1vcWJjZHpiVGx6d3hUS3hMaXVELUdwRV9UT2dFeHNSSXBxdzlidFpHRVk0VldpZGc3QkhCVzlfSVhIc0dXVG5ua2FfSWJOdi1ycHpMWmo1RC1IQWc1YnhDdEtzX1huTDF6VFNVSmhCREswLTU2bExYLXd5UHpmVzVkUzVQMllPczdncDAwQ1hoT2w1c3dkVTRsbW16NF9DSGlTYlNfUjUxVDJCVjlhdU1vcDBUU1VnV2s3QzJJUVFWdw?oc=5)
-
----
-
-### [Inside the Glow: Migraines and recurring headaches can take whole days from you - NonStop Local KHQ](https://news.google.com/rss/articles/CBMigAJBVV95cUxPZFlxLXZNMlRjaFlZaExSRm9aRG5QaGhHLVpqdGtLbDhOMWYtbjk1N2JxT1kzeDJvOFhtMkFqY29sYlh1cC1PQWk3ZVFxbkZSRWJINk0xX3RIZ1RzQnJUVnExYkYwZXk1UlpmVE4ta2F0cnh0TWJ4WkdVY29iM1dkSTJLMVM0Z2VOTVlNcC1WNEtwdHJRZGxHSmltUnljSDRiYTJvLU9GR2tvSG5hdkl2dTJSVS1RNExKYVp0M0xXcHBZWE8wWVVKTnBESU5GeFpMN3VvS0h3WXpZMFlOdGJYcVRNMnEwTlEzRmtYVGxVQTJ4TU0xY2prVUV1NXpNaktx?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [NonStop Local KHQ](https://news.google.com/rss/articles/CBMigAJBVV95cUxPZFlxLXZNMlRjaFlZaExSRm9aRG5QaGhHLVpqdGtLbDhOMWYtbjk1N2JxT1kzeDJvOFhtMkFqY29sYlh1cC1PQWk3ZVFxbkZSRWJINk0xX3RIZ1RzQnJUVnExYkYwZXk1UlpmVE4ta2F0cnh0TWJ4WkdVY29iM1dkSTJLMVM0Z2VOTVlNcC1WNEtwdHJRZGxHSmltUnljSDRiYTJvLU9GR2tvSG5hdkl2dTJSVS1RNExKYVp0M0xXcHBZWE8wWVVKTnBESU5GeFpMN3VvS0h3WXpZMFlOdGJYcVRNMnEwTlEzRmtYVGxVQTJ4TU0xY2prVUV1NXpNaktx?oc=5)
-
----
-
-### [Lundbeck Projects $2.3 Billion Migraine Peak Sales](https://news.google.com/rss/articles/CBMikgFBVV95cUxNOVZKeHdTNElOR0pkcExVMWVNZi1uZjRiZVdiS0UyZjFOMWVMX2tCV1lUcjRuOFFpdVVJZkc1a3VuUTZmN2hhV2kyZUk0VmpkeGxQZ2NwcTllem9HOWRxaUxjNE5JdkMySUQyTXd6S3Z0TXZIb0h3dUVVTHM2OFRuQmZsS20wX09NV0l6TTRnWEk5QQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMikgFBVV95cUxNOVZKeHdTNElOR0pkcExVMWVNZi1uZjRiZVdiS0UyZjFOMWVMX2tCV1lUcjRuOFFpdVVJZkc1a3VuUTZmN2hhV2kyZUk0VmpkeGxQZ2NwcTllem9HOWRxaUxjNE5JdkMySUQyTXd6S3Z0TXZIb0h3dUVVTHM2OFRuQmZsS20wX09NV0l6TTRnWEk5QQ?oc=5)
-
----
-
-### [Lundbeck doubles down on migraine, projecting $2.3B portfolio by 2036 - Fierce Pharma](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObG1DZVJIcjViT0NsOE94Y0tXdkdWTGd1NHFiZGc1d29DQ1BscGdtcDVMRzhIZE83RVlqREF0M25Zak9NcDdmRllZQVR1SGYxU3FxYTNzc1p5SGx5dUhKX2F3TVJWNG1XUXhTUmVSdy1VQ2djaGhjb2E0N05LbHdQYXM3bU8weDh3cmhVSVlNanRRZnhpbnpsU1FtdnNWQXpqdHV5MS0wa2w?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [Fierce Pharma](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObG1DZVJIcjViT0NsOE94Y0tXdkdWTGd1NHFiZGc1d29DQ1BscGdtcDVMRzhIZE83RVlqREF0M25Zak9NcDdmRllZQVR1SGYxU3FxYTNzc1p5SGx5dUhKX2F3TVJWNG1XUXhTUmVSdy1VQ2djaGhjb2E0N05LbHdQYXM3bU8weDh3cmhVSVlNanRRZnhpbnpsU1FtdnNWQXpqdHV5MS0wa2w?oc=5)
-
----
-
-### [AbbVie (ABBV) Says AQUIPTA Cut Menstrual Migraine Days In Phase 3 Trial - Yahoo Finance](https://news.google.com/rss/articles/CBMikwFBVV95cUxORnJrM2JrbGJXY2Vid2pYek16MXBYbUNKUUhxM0hsQVFhV3NMZWpGSzhNZFJuY09mZHNyeHdRTkI1ZTMybTliYVZXeEw2QjFZY29WRnNhbFMxN0JxYnNjT0J2N3NXSXBERVp4eE9GZS1reHc4NlA2WklzLWVpYURmVDU3MnRFN2ZWbVBKd05VRDFtLTg?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMikwFBVV95cUxORnJrM2JrbGJXY2Vid2pYek16MXBYbUNKUUhxM0hsQVFhV3NMZWpGSzhNZFJuY09mZHNyeHdRTkI1ZTMybTliYVZXeEw2QjFZY29WRnNhbFMxN0JxYnNjT0J2N3NXSXBERVp4eE9GZS1reHc4NlA2WklzLWVpYURmVDU3MnRFN2ZWbVBKd05VRDFtLTg?oc=5)
-
----
-
-### [Holiday Cabaret Returns to Raise Funds for Pulmonary Hypertension](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM05qbjVxQU1RU1NuYUZjd3dtRDgyZHQwZndyU3ZJUk1DZG4yNFZwYlRjVmdNRl9DS3ppSUcxb2xKMWhxc3JQUkxuZkJhcU5pN3oyTVpnX1U1Nlp4VFkyLVdtRUloTFpQR1J4M1ZqMUFhanNYZTNIUXA3aUpOZXJJanlxZ0ZBczY5cUZsY2dFRngxdklVOFRoX1l4b1FDUEFLY1N4NzdVMEIxVUxlVFhOdWJGNHZMbTdISlZVRGdqVXdPUQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
-
-Source: [StreetInsider](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM05qbjVxQU1RU1NuYUZjd3dtRDgyZHQwZndyU3ZJUk1DZG4yNFZwYlRjVmdNRl9DS3ppSUcxb2xKMWhxc3JQUkxuZkJhcU5pN3oyTVpnX1U1Nlp4VFkyLVdtRUloTFpQR1J4M1ZqMUFhanNYZTNIUXA3aUpOZXJJanlxZ0ZBczY5cUZsY2dFRngxdklVOFRoX1l4b1FDUEFLY1N4NzdVMEIxVUxlVFhOdWJGNHZMbTdISlZVRGdqVXdPUQ?oc=5)
-
----
-
-### [HLUN_A: Vyepti’s $1.8bn peak outlook anchors a potential $2.3bn migraine franchise](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPX0NqeWZacEJFSGZCRXZ5ek1mcXVHS0Y4MFhuT3F0MFZwdGhqbjFNN2V0VzYzc01fMU1iVTVXQkhua1RKa3dsbzJicXFwdTVNMWt3OE5OR2JwVWJuRHlJa3N3WWNvSDZKMXFRRzcyUmFaS01nSXk0ckQ4QTl0YVVjS3V0RUx3Z0g5dUN2S1ZGRWhiTk5kd2JDaGZJVWdCZ3dVcGFPUF94R3piTkRkRGFickdxcHRxSGs4OVZOaW13Vnp5LUYxRlY5QlJhOWV5QXl2X2ZTclc1WW9lODF5QUpLdXZCb3JvVTFJM1NMak0zeE91clhwUjFKX3p3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPX0NqeWZacEJFSGZCRXZ5ek1mcXVHS0Y4MFhuT3F0MFZwdGhqbjFNN2V0VzYzc01fMU1iVTVXQkhua1RKa3dsbzJicXFwdTVNMWt3OE5OR2JwVWJuRHlJa3N3WWNvSDZKMXFRRzcyUmFaS01nSXk0ckQ4QTl0YVVjS3V0RUx3Z0g5dUN2S1ZGRWhiTk5kd2JDaGZJVWdCZ3dVcGFPUF94R3piTkRkRGFickdxcHRxSGs4OVZOaW13Vnp5LUYxRlY5QlJhOWV5QXl2X2ZTclc1WW9lODF5QUpLdXZCb3JvVTFJM1NMak0zeE91clhwUjFKX3p3?oc=5)
-
----
-
-### [AbbVie delivers promising news for millions of migraine sufferers](https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjJLa0Q4TnNzLVIwZWl0cWlkTWVmN0VISGdJSjVEWHkwZl85RFY3eXpybVR1ZVBkUDZqakhnX2RJOTFrdHdDdTEyektkWEVydGYweHpZWkNqM3c1N3VrY1BJQzhUaFN5YjJXa2M5a2NmNlFaZEFuNUlCLWNQOXMzWVRDcUdONVgtVGt3N3Y5VXVlU0JlTWFVYXY3TXJvREVpTUJHZlA1RQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [GuruFocus](https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjJLa0Q4TnNzLVIwZWl0cWlkTWVmN0VISGdJSjVEWHkwZl85RFY3eXpybVR1ZVBkUDZqakhnX2RJOTFrdHdDdTEyektkWEVydGYweHpZWkNqM3c1N3VrY1BJQzhUaFN5YjJXa2M5a2NmNlFaZEFuNUlCLWNQOXMzWVRDcUdONVgtVGt3N3Y5VXVlU0JlTWFVYXY3TXJvREVpTUJHZlA1RQ?oc=5)
-
----
-
-### [AbbVie announces full phase 3 menstrual migraine responder data for atogepant - Contemporary OB/GYN](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdy1GRER1S0htR0FIWXExNEdpSzFPUzRfc0xGMlZfcC1PSmx3dmM5Ui11eG9YUV9FUjR2WlJOSEozM3VXU0lucERtVU9mVHJEZm5ZR0lWa1dZRk1UNzNBTE5wUm02Vmg4S09lbUw1dHNrenJvOGtvMFFDN1lxQjRxcHFWSnhQaHgxZWc?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [Contemporary OB/GYN](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdy1GRER1S0htR0FIWXExNEdpSzFPUzRfc0xGMlZfcC1PSmx3dmM5Ui11eG9YUV9FUjR2WlJOSEozM3VXU0lucERtVU9mVHJEZm5ZR0lWa1dZRk1UNzNBTE5wUm02Vmg4S09lbUw1dHNrenJvOGtvMFFDN1lxQjRxcHFWSnhQaHgxZWc?oc=5)
-
----
-
-### [Ipsen touts Dysport potential in migraine - The Pharma Letter](https://news.google.com/rss/articles/CBMijgFBVV95cUxPaUxXdkxacEZ0aHNsWUZEZDF2U0M4SVI5VC11aWhDMW04S0FxYmZPWEo3Q0RhcVExSEhNSGZGdEFhXzNQc1V0eThWTjFqa3hFejNuQWpTYzRCcVN3UGNuQXJyUmRhX3VXdTlISzJKQ3dEY3Z1dVR5Slo0XzBJTDJ2U29lVzBMSFdJQVZoNnB3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMijgFBVV95cUxPaUxXdkxacEZ0aHNsWUZEZDF2U0M4SVI5VC11aWhDMW04S0FxYmZPWEo3Q0RhcVExSEhNSGZGdEFhXzNQc1V0eThWTjFqa3hFejNuQWpTYzRCcVN3UGNuQXJyUmRhX3VXdTlISzJKQ3dEY3Z1dVR5Slo0XzBJTDJ2U29lVzBMSFdJQVZoNnB3?oc=5)
-
----
-
-### [Ipsen Looks To Close Gap On Botox With Dysport Double Migraine Win](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOakZHbnJCNE1vWUNoUndON0F1d2o1VkVMeGRVOEo2dVhZdEl4LWZuQzBmMzhUM0Z4Q0VyRmFmczZKc0ZPa09SVHIwdER2MzBNRERDTDVRb05hd3M4X3FGUkEwaFJyNGhKeEd0TThtcFBlN3JldEJWVmVpNG1CRm5Ya1doSmZQbjZ2QWRXYUk2cm9HX3FWZExMYUpWYmJRWHdkNlZhTzlUOEhCdmRqTTFJb29jWV84OEEwdHlpeXFYTktYOTdROXhWa202enQ0ekVLRy1PWVJjQU44bjNTTkVXU2FzM0ZvUGJLUzJkcHM5emNqc0ZTbFVZ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [Scrip](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOakZHbnJCNE1vWUNoUndON0F1d2o1VkVMeGRVOEo2dVhZdEl4LWZuQzBmMzhUM0Z4Q0VyRmFmczZKc0ZPa09SVHIwdER2MzBNRERDTDVRb05hd3M4X3FGUkEwaFJyNGhKeEd0TThtcFBlN3JldEJWVmVpNG1CRm5Ya1doSmZQbjZ2QWRXYUk2cm9HX3FWZExMYUpWYmJRWHdkNlZhTzlUOEhCdmRqTTFJb29jWV84OEEwdHlpeXFYTktYOTdROXhWa202enQ0ekVLRy1PWVJjQU44bjNTTkVXU2FzM0ZvUGJLUzJkcHM5emNqc0ZTbFVZ?oc=5)
-
----
-
-### [A double-edged defect: Ventricular septal defect as a cause of severe pulmonary hypertension and a gate for left ventricular ablation | Skrzyńska-Kowalczyk | Polish Heart Journal (Kardiologia Polska) - Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxTE43b1ZibHVfRlIxSjl2UnBocnJOLWVBd21NS0xfYU96d2dvVk16aDdBb3pUTGQ2OXdlZk1uemdiWnd2NVJVN2w5NjVKaFNVSFliY1ZUSS1FenJraVVNNU5EOVBScHVXMGMxbExGMWtUNXVTMDB3bTM4OWlB?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
-
-Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxTE43b1ZibHVfRlIxSjl2UnBocnJOLWVBd21NS0xfYU96d2dvVk16aDdBb3pUTGQ2OXdlZk1uemdiWnd2NVJVN2w5NjVKaFNVSFliY1ZUSS1FenJraVVNNU5EOVBScHVXMGMxbExGMWtUNXVTMDB3bTM4OWlB?oc=5)
-
----
-
-### [Late-breaking Phase III BEOND data at EHC demonstrate Dysport® potential to become the first and only botulinum toxin to prevent both episodic and chronic migraine in adults - Yahoo Finance UK](https://news.google.com/rss/articles/CBMihAFBVV95cUxNYkM4VUx0aDhuZUtOQ2VWVDNYMEpwZk9GR0V5cENzeHR0NFgwbUtHRW1reVgxOFJsOUEzSHl6LUhjQm85LW04M3Jhb19VLW84Z3h0NmFFbmtHdlJwUGNmMElXdVJXaXluN1VGTmdMNDFuOHpmQ0N6Nnp0cGlqUzVYWnNOTVI?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMihAFBVV95cUxNYkM4VUx0aDhuZUtOQ2VWVDNYMEpwZk9GR0V5cENzeHR0NFgwbUtHRW1reVgxOFJsOUEzSHl6LUhjQm85LW04M3Jhb19VLW84Z3h0NmFFbmtHdlJwUGNmMElXdVJXaXluN1VGTmdMNDFuOHpmQ0N6Nnp0cGlqUzVYWnNOTVI?oc=5)
-
----
-
-### [Participants sought for Phase 2 trial of experimental oral PAH treatment - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzg0bHJ6TzRMenV0Q3BmVll3YXE3Q0dhcHdZTUVIenhoS21LSURIcm1xUTNDVzFrQUJCZXlUbEJuZURkOWU4Yk81UE92RGtGYW1hRkUxSHRmRDBaNmQ3dEhhbDhvUVBmb3MtUGFJRWFfcnZtT29BejNiYnJPRDFhSVk3d0FfMVBlS3NwLU1jaVBvaXBvREtmVG5KRF85bDRpYVBN?oc=5)
-
-2026-12-07 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
-
-Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzg0bHJ6TzRMenV0Q3BmVll3YXE3Q0dhcHdZTUVIenhoS21LSURIcm1xUTNDVzFrQUJCZXlUbEJuZURkOWU4Yk81UE92RGtGYW1hRkUxSHRmRDBaNmQ3dEhhbDhvUVBmb3MtUGFJRWFfcnZtT29BejNiYnJPRDFhSVk3d0FfMVBlS3NwLU1jaVBvaXBvREtmVG5KRF85bDRpYVBN?oc=5)
-
----
-
-### [Menopause does not mean the end of migraine: A closer look at hormonal influence on migraine](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUEJxVFhsR3lFUHJ4cDEtUVhvcHpVbGlmczhCeENDU2JISWd4aU1mNmEzN2ozUU81LVdadVRybzVwY1hZaXZkWnFodEIwYlBpN2ZobE9EZFEwamJwVlUwd3d5YXpibDFCbkhlSEJELTluMEVISmFiVm5uUm95ME9lSUlfYTRQOWRYQkRBb1RBQUJTbVZmT3BZbnRkeWg0MnJuZmZNV2FxZWN5QkxNdm5rQkZyMlh6dWZUTlNRYkxBMHZJdzBkaWhvTzVxWEJ1cFBDWmdCU1l2M1RiUjFMTEE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L2)</span>
-
-Source: [MDLinx](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUEJxVFhsR3lFUHJ4cDEtUVhvcHpVbGlmczhCeENDU2JISWd4aU1mNmEzN2ozUU81LVdadVRybzVwY1hZaXZkWnFodEIwYlBpN2ZobE9EZFEwamJwVlUwd3d5YXpibDFCbkhlSEJELTluMEVISmFiVm5uUm95ME9lSUlfYTRQOWRYQkRBb1RBQUJTbVZmT3BZbnRkeWg0MnJuZmZNV2FxZWN5QkxNdm5rQkZyMlh6dWZUTlNRYkxBMHZJdzBkaWhvTzVxWEJ1cFBDWmdCU1l2M1RiUjFMTEE?oc=5)
-
----
-
-### [South Africa makes global top 35 for male pattern baldness - Briefly News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPd3FabENlcV9FZzhjSDFLTlhwSEIxREt0aUt5X0QyOE1LWHB1YjByYlhkN3ZqRGlyeUZZaFVtOHpKOFR3Tnd5bmsyQ3JjM1NuUkVMQU1TZ0UteVFvRkZ0U09hV0xKcVkwc0xITHZQS1ZGdGlNWmpLQVJ3VnhyVjFsQzhmT0NDMmpzSUZySkVXVVliVlRVT0pIRzhZdXF1eVhCcUdScmxiSVVzVHF2?oc=5)
-
-2026-12-07 <span class="news-indication-tag">baldness</span> <span class="news-indication-tag">male pattern baldness</span>
-
-<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
-
-Source: [Briefly News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPd3FabENlcV9FZzhjSDFLTlhwSEIxREt0aUt5X0QyOE1LWHB1YjByYlhkN3ZqRGlyeUZZaFVtOHpKOFR3Tnd5bmsyQ3JjM1NuUkVMQU1TZ0UteVFvRkZ0U09hV0xKcVkwc0xITHZQS1ZGdGlNWmpLQVJ3VnhyVjFsQzhmT0NDMmpzSUZySkVXVVliVlRVT0pIRzhZdXF1eVhCcUdScmxiSVVzVHF2?oc=5)
-
----
-
-### [Rubedo Life Sciences Doses First Patient in Phase 2a Pattern Hair Loss Study Following Confirmatory Human Ex Vivo Results](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWXJvcXllVmtELXZHRlpvWWxTVzBtSkhjamp1Zm9EYldLV0xCTWk2RF9GYTVWUXYySFI3WXJvaGJqWjR3cjdWLTFaMTMxWXhhMnBEUFBSenhyUjdLQVROV2FncHo1dXRCZW1zZmJ3X0dwVVJrMUN6OWpPbW50ZmlCc05GYTRyc00wVXg5OEY0YVdKYWdITmNiX0pkRkdGNWo5TzMtSkdKaTBQUG9Vejd4RWhxV3VTNmR1ZG0wMU9GTEthTGgzSmNTalp4SkJsX0xhMDZNaHhHNEY2LXk3WmM4WEpITmthdUJIZTA2YTMtT0VsTEU?oc=5)
-
-2026-12-07 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [BioSpace](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWXJvcXllVmtELXZHRlpvWWxTVzBtSkhjamp1Zm9EYldLV0xCTWk2RF9GYTVWUXYySFI3WXJvaGJqWjR3cjdWLTFaMTMxWXhhMnBEUFBSenhyUjdLQVROV2FncHo1dXRCZW1zZmJ3X0dwVVJrMUN6OWpPbW50ZmlCc05GYTRyc00wVXg5OEY0YVdKYWdITmNiX0pkRkdGNWo5TzMtSkdKaTBQUG9Vejd4RWhxV3VTNmR1ZG0wMU9GTEthTGgzSmNTalp4SkJsX0xhMDZNaHhHNEY2LXk3WmM4WEpITmthdUJIZTA2YTMtT0VsTEU?oc=5)
-
----
-
-### [An Artificial Sweetener Could Be the Next Big Breakthrough Against Hair Loss - ZME Science](https://news.google.com/rss/articles/CBMiekFVX3lxTFBCbzh4ZGFDX0FzTUY5T291aGlKRkllR2lrTWlMUFlIQm10RTFMdXhpRG15N3FndElobi1nbGhIcElJVHhSOERWNWllM0dvcmpGTjFzaHJvclNubjRBbnhrUENfQlExTG50LXhJZXZNcFVFMWM2eWI0SE53?oc=5)
-
-2026-12-07 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [ZME Science](https://news.google.com/rss/articles/CBMiekFVX3lxTFBCbzh4ZGFDX0FzTUY5T291aGlKRkllR2lrTWlMUFlIQm10RTFMdXhpRG15N3FndElobi1nbGhIcElJVHhSOERWNWllM0dvcmpGTjFzaHJvclNubjRBbnhrUENfQlExTG50LXhJZXZNcFVFMWM2eWI0SE53?oc=5)
-
----
-
-### [WWE Star Thea Hail Reveals She Has No Regrets About Shaving Her Head Amid Alopecia Battle - NDTV Sports](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLXpMU2VYUWc1QllET1pia2hmTFhyZGhjNjBKN1Jya3UtaVFyQ3pkWlFIMk9UUTNUS1pwN1dnbjBCdGJHSHI5bEl5VGNSR0ctTzJCVTJuRWJVS1FfOXE0bFU4bjI1UVNMTHBJMl8xMlh3QzRZeXd4QlkySHRkVWtja1dteWlmZ3d1S0xNS3VLTVl3OWswTnVOeHVtSndiZnFiZlRSbDVhb084dW1oY3hHV2xmcm4tSlloZ0NXSUR3YmlMY0dHMlJ5SA?oc=5)
-
-2026-12-07 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [NDTV Sports](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLXpMU2VYUWc1QllET1pia2hmTFhyZGhjNjBKN1Jya3UtaVFyQ3pkWlFIMk9UUTNUS1pwN1dnbjBCdGJHSHI5bEl5VGNSR0ctTzJCVTJuRWJVS1FfOXE0bFU4bjI1UVNMTHBJMl8xMlh3QzRZeXd4QlkySHRkVWtja1dteWlmZ3d1S0xNS3VLTVl3OWswTnVOeHVtSndiZnFiZlRSbDVhb084dW1oY3hHV2xmcm4tSlloZ0NXSUR3YmlMY0dHMlJ5SA?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "tendinitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tendinitis. 2 articles, 3 related drugs."
+description: "Health news about tendinitis. 3 articles, 3 related drugs."
 permalink: /news/tendinitis/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # tendinitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about tendinitis?">
-<strong>tendinitis</strong> currently has <strong>2 news articles</strong> and 3 related drugs.
+<strong>tendinitis</strong> currently has <strong>3 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “tendinitis” and list
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Gio Manu Wrongly Hid Achilles Tendinitis From Detroit Lions - Yahoo Sports](https://news.google.com/rss/articles/CBMijAFBVV95cUxPNEd0MEh5RF9fa19XTmFjRm5sVFdUc2p2ZnNkbVA5UW1Fc1ZZajFGLXNBTEs2VnBoV3hHQ0RSRTFVRmhack9aYl9hLXFuTnVEVXhmT1BxQjNLTWpmTkw5aS1CUHZycE1pcUNwZ0pTaUc4RjRtWUlIMENDZjZ5MjgtNTRFbzVjemVwMVBXTA?oc=5)
+
+2026-12-17
+
+Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMijAFBVV95cUxPNEd0MEh5RF9fa19XTmFjRm5sVFdUc2p2ZnNkbVA5UW1Fc1ZZajFGLXNBTEs2VnBoV3hHQ0RSRTFVRmhack9aYl9hLXFuTnVEVXhmT1BxQjNLTWpmTkw5aS1CUHZycE1pcUNwZ0pTaUc4RjRtWUlIMENDZjZ5MjgtNTRFbzVjemVwMVBXTA?oc=5)
+
+---
 
 ### [Mike Evans May Skip Rest of Season's Practices With Achilles Tendinitis](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yM1JJbWhwSTVJWXE4QXVUOFh1QWVYT3gtUTJVZ0RZNzFrZlVOaGZUTlA4T2FGRC02RXpEeVB5Q3MtaFhmYVVmYzN3bVB0SWM?oc=5)
 

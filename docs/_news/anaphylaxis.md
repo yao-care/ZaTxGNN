@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "anaphylactic shock (anaphylaxis) News"
+title: "severe allergic reaction (anaphylaxis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anaphylactic shock (anaphylaxis). 12 articles, 5 related drugs."
+description: "Health news about severe allergic reaction (anaphylaxis). 23 articles, 5 related drugs."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
-# anaphylactic shock (anaphylaxis) News
+# severe allergic reaction (anaphylaxis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about anaphylactic shock (anaphylaxis)?">
-<strong>anaphylactic shock (anaphylaxis)</strong> currently has <strong>12 news articles</strong> and 5 related drugs.
+<p class="key-answer" data-question="What news is there about severe allergic reaction (anaphylaxis)?">
+<strong>severe allergic reaction (anaphylaxis)</strong> currently has <strong>23 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “anaphylactic shock” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “severe allergic reaction” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -34,7 +34,95 @@ This page brings together the latest health news about “anaphylactic shock” 
 </ul>
 </div>
 
-## Related News (12)
+## Related News (23)
+
+### [Patient having severe allergic reaction at East Holmes Road, Memphis TN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQXzA5UVh5WVByS0hCblF3b3JRQ0dvWGlfLVE3MTFoYldUZU1QcUJ5WFFxMnFrOFVlbVV0bWRYYy1uUThIcWRjZFJoaEplSG9oZFptMlM3MkVFUUZ6bTVUTGMzSjAyUWt0ckdjSmVRSGdwOGFUX1R6LVY0LWVOSlNmbzBGaDFXX0FNWEh4d2N0R3hNcEF6SXVuZ2lYa2wxMUxfeTJBeFdUdmxqUTdJREpMVTdHcFRJbEtHWm5YU3Fid1JtbFc0ZXRV?oc=5)
+
+2026-12-18
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQXzA5UVh5WVByS0hCblF3b3JRQ0dvWGlfLVE3MTFoYldUZU1QcUJ5WFFxMnFrOFVlbVV0bWRYYy1uUThIcWRjZFJoaEplSG9oZFptMlM3MkVFUUZ6bTVUTGMzSjAyUWt0ckdjSmVRSGdwOGFUX1R6LVY0LWVOSlNmbzBGaDFXX0FNWEh4d2N0R3hNcEF6SXVuZ2lYa2wxMUxfeTJBeFdUdmxqUTdJREpMVTdHcFRJbEtHWm5YU3Fid1JtbFc0ZXRV?oc=5)
+
+---
+
+### [Person having severe allergic reaction in Burlington Township, Willingboro NJ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRHBwbVpMN0RfeGhRRnJsUXhZaXp1VEh3NVVfc29NUW1wRVFEcWphMklOUnNoTnU3bmJnb0VSbno5R19QaWVZWUpDRzcwdUtSYlFLMXBiRlRoVWExMHFTb0pndnhlR25LLXowdWZfNDhmVUhLSDEtQmt3bEJjUC1vZ2hMN0t5QTh6RTlBZWd5akQ4OGFxSW9PNHo5UGJ4T0N3Vlc4a2dvQTRqRTFCbzdzM0o4ZkZ2NkE1NkZIb0ZZaDlBSm5PMm5xRmJsZlpXdVJESHR5Zg?oc=5)
+
+2026-12-17
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRHBwbVpMN0RfeGhRRnJsUXhZaXp1VEh3NVVfc29NUW1wRVFEcWphMklOUnNoTnU3bmJnb0VSbno5R19QaWVZWUpDRzcwdUtSYlFLMXBiRlRoVWExMHFTb0pndnhlR25LLXowdWZfNDhmVUhLSDEtQmt3bEJjUC1vZ2hMN0t5QTh6RTlBZWd5akQ4OGFxSW9PNHo5UGJ4T0N3Vlc4a2dvQTRqRTFCbzdzM0o4ZkZ2NkE1NkZIb0ZZaDlBSm5PMm5xRmJsZlpXdVJESHR5Zg?oc=5)
+
+---
+
+### [Video: Ex-WWE star Eva Maria hospitalized after 'anaphylactic shock' - Daily Mail](https://news.google.com/rss/articles/CBMivAFBVV95cUxQX2hkY2xkZVg2emdDeVNnSHFxVlhuQllKR2ZCWUJBZ0FmalRKekJfMGg2YkZaTVptUTRKUVR4VWFLN2xxS3ROajkwOVdLbUtPQ0I4TWJPYkExU1pLMzhUUTRKWk5KWVlCWjZFRDBDeXh3ck96RnVkcVdFYXpNVEFXWXM3SUxHYnZsZlNlV05yS3Bhdno4NU41U09FRDhiMjNaXzdlZWpsOXl2WHYyenFneFh4MVhOaDJlQXo5ZQ?oc=5)
+
+2026-12-17
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMivAFBVV95cUxQX2hkY2xkZVg2emdDeVNnSHFxVlhuQllKR2ZCWUJBZ0FmalRKekJfMGg2YkZaTVptUTRKUVR4VWFLN2xxS3ROajkwOVdLbUtPQ0I4TWJPYkExU1pLMzhUUTRKWk5KWVlCWjZFRDBDeXh3ck96RnVkcVdFYXpNVEFXWXM3SUxHYnZsZlNlV05yS3Bhdno4NU41U09FRDhiMjNaXzdlZWpsOXl2WHYyenFneFh4MVhOaDJlQXo5ZQ?oc=5)
+
+---
+
+### [Damage to the protective layer of blood vessels opens pathways against anaphylaxis](https://news.google.com/rss/articles/CBMiugFBVV95cUxOck11MHhWb0J4WVhGd1BFSzZxQlpSNUZmckdpMWIwOEpVcVk1cWRzekVBOE40RlJlNy1CV2MtTFJOYUR4cVg1X09oZGFrUVdJdzBNTnlHdmZITzZPUDd3ZXR6WnF1bC1VQWVpYTZ5aG5JdFRnRXh6ZUpTWkM0Z0FRZWEyWnB4SWZyRVlzSnFwdHh2ZXBLLUFPZ2dYODJVcVJCMTQ3UTJvSkYza01OUURuOTlzTEhDMHlkR3fSAb8BQVVfeXFMTXQ0dlh6ekpDOXlKYm14dnNmMHdyc3J1STNLSHNGVVBwcXEzdHhhVXhDeFdiUWVyQ0tkSDY5NnVlWmRrejFtQ1g1VEs3LVVKaU9vZGtzUFY2UjQ5NkpuTEs5QW1VQm1KVnN5dWNFNHhlZmY0ZGN3d3R0TllVcGpFdFUwTzNaa1QtdE1FWDdBRmstZFRacTZ4Q2RBM1U4c3ZXUTJNbUVna1ZLNUxFV0IyVFBpeGNBMzBJTXhzbDgxaWc?oc=5)
+
+2026-12-17
+
+Source: [Demócrata](https://news.google.com/rss/articles/CBMiugFBVV95cUxOck11MHhWb0J4WVhGd1BFSzZxQlpSNUZmckdpMWIwOEpVcVk1cWRzekVBOE40RlJlNy1CV2MtTFJOYUR4cVg1X09oZGFrUVdJdzBNTnlHdmZITzZPUDd3ZXR6WnF1bC1VQWVpYTZ5aG5JdFRnRXh6ZUpTWkM0Z0FRZWEyWnB4SWZyRVlzSnFwdHh2ZXBLLUFPZ2dYODJVcVJCMTQ3UTJvSkYza01OUURuOTlzTEhDMHlkR3fSAb8BQVVfeXFMTXQ0dlh6ekpDOXlKYm14dnNmMHdyc3J1STNLSHNGVVBwcXEzdHhhVXhDeFdiUWVyQ0tkSDY5NnVlWmRrejFtQ1g1VEs3LVVKaU9vZGtzUFY2UjQ5NkpuTEs5QW1VQm1KVnN5dWNFNHhlZmY0ZGN3d3R0TllVcGpFdFUwTzNaa1QtdE1FWDdBRmstZFRacTZ4Q2RBM1U4c3ZXUTJNbUVna1ZLNUxFV0IyVFBpeGNBMzBJTXhzbDgxaWc?oc=5)
+
+---
+
+### [Female, 26, with anaphylaxis at Excelsior Blvd, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOaUJyNVAyT09sVEV5X0lqWHF0Y05PVVJZcFVtbVhrYVgweFRVckhWZVhUQTlFWElOcU15V2NrQmtCdVZqa0Fobm1QNmJpRU9XcTJhN1BpVURKMllUYXJHRzhqQmhsNG1RNXY0eHdxSU9TX0ltTXBjNWRLRVRpSmxVQzB2S1dFOHgtVzBZal9Xa0VzU0FmdjBzSTgteVJsLVE5NHlGOTd6WHZLTVRPVzlELXMtaHhtbHBLSkxJeEJR?oc=5)
+
+2026-12-16
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOaUJyNVAyT09sVEV5X0lqWHF0Y05PVVJZcFVtbVhrYVgweFRVckhWZVhUQTlFWElOcU15V2NrQmtCdVZqa0Fobm1QNmJpRU9XcTJhN1BpVURKMllUYXJHRzhqQmhsNG1RNXY0eHdxSU9TX0ltTXBjNWRLRVRpSmxVQzB2S1dFOHgtVzBZal9Xa0VzU0FmdjBzSTgteVJsLVE5NHlGOTd6WHZLTVRPVzlELXMtaHhtbHBLSkxJeEJR?oc=5)
+
+---
+
+### [Penicillin Anaphylaxis in the Past Year Can Predict Allergy](https://news.google.com/rss/articles/CBMipAFBVV95cUxOcHNBY09KdjdOc2RMVHdyeWNTNGFYdmxhNDU1ajJ2NXNSMmwzOE1XWVV4RzRvTkVhX3VWQVdWVmlpWHJCS29pQlNYaFctaGZSUHVsVFlzaS1idFZSMVlVZVdROGZMREJhWVVwVzJNZ1R2RTJlUWppNVhDUkZzZnhtaVNrWThLbEZKdG8yM3lVX0RWcUFwYUtCMUQxTFIxTEVPcUJiNg?oc=5)
+
+2026-12-16
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxOcHNBY09KdjdOc2RMVHdyeWNTNGFYdmxhNDU1ajJ2NXNSMmwzOE1XWVV4RzRvTkVhX3VWQVdWVmlpWHJCS29pQlNYaFctaGZSUHVsVFlzaS1idFZSMVlVZVdROGZMREJhWVVwVzJNZ1R2RTJlUWppNVhDUkZzZnhtaVNrWThLbEZKdG8yM3lVX0RWcUFwYUtCMUQxTFIxTEVPcUJiNg?oc=5)
+
+---
+
+### [A bee sting caused anaphylactic shock in a 91-year-old man.](https://news.google.com/rss/articles/CBMif0FVX3lxTE1PU05qbWZ4d1VMWjFzLVBDTHJuODVtN1o5WFJ0MVNBcW9hYXR1akk1YnE3RHNwNUJfWko4ckpoZjVOU01xbXRzUmJKTm1Ibnp0c21YaFotU0ZsM29ZVWVhM2VRc0tWd2VwYVM3cG5jdlRIY2RHUkhLbF9vUUJtQUU?oc=5)
+
+2026-12-16
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE1PU05qbWZ4d1VMWjFzLVBDTHJuODVtN1o5WFJ0MVNBcW9hYXR1akk1YnE3RHNwNUJfWko4ckpoZjVOU01xbXRzUmJKTm1Ibnp0c21YaFotU0ZsM29ZVWVhM2VRc0tWd2VwYVM3cG5jdlRIY2RHUkhLbF9vUUJtQUU?oc=5)
+
+---
+
+### [Elderly man suffers severe anaphylactic shock after being stung by a bee.](https://news.google.com/rss/articles/CBMid0FVX3lxTE05Y2JyVE5OYnZFRndZQTdYaXF4NTljVENLcXg0Smxpc29LRWZUX3BSZFFNTDlYOWFvLXJ3cTEyYllGUmZaUk5YM2Zndm9rS193MTRKODlvbDhKUndFRUhFbHFBaGhrM3lxSklFS0pVY3hfZmpzWC1z?oc=5)
+
+2026-12-15
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE05Y2JyVE5OYnZFRndZQTdYaXF4NTljVENLcXg0Smxpc29LRWZUX3BSZFFNTDlYOWFvLXJ3cTEyYllGUmZaUk5YM2Zndm9rS193MTRKODlvbDhKUndFRUhFbHFBaGhrM3lxSklFS0pVY3hfZmpzWC1z?oc=5)
+
+---
+
+### [Pregnant Lumberton Mom, 40, Dies After Severe Allergic Reaction, Baby Girl Survives: Family](https://news.google.com/rss/articles/CBMifEFVX3lxTE5EZmRFWkR3TUl5anhGMDAzWHNZVU1mOEtaLU1aOTFQdy1ZcHdEb09Ob1FMSTh5Sm8xUWROOUFxczRqQ21YSGRKdWNBeEtVU3pGQmNVX3BBLVpGV19PQ0ZlUlJwdnk1OUJueWk1WVhxYWlkVzVBbEpXRkFIelk?oc=5)
+
+2026-12-14
+
+Source: [DailyVoice.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE5EZmRFWkR3TUl5anhGMDAzWHNZVU1mOEtaLU1aOTFQdy1ZcHdEb09Ob1FMSTh5Sm8xUWROOUFxczRqQ21YSGRKdWNBeEtVU3pGQmNVX3BBLVpGV19PQ0ZlUlJwdnk1OUJueWk1WVhxYWlkVzVBbEpXRkFIelk?oc=5)
+
+---
+
+### [Top 10 Allergy Videos of 2026: HAE, Anaphylaxis, Urticaria](https://news.google.com/rss/articles/CBMidEFVX3lxTE1tRWpQR3JkaktrRGFEWTREQ3VJU0t5SU53WHkyRFhQMWMxSUg5R091OUdYaU9yU2d5MFJocG5UZUdNcVVmNmtSYkFhZDJnRFdyWlBOOTc0dnFqT2VjWnRBYTYxOExlVkNnMFBndEpNdmFaanNV?oc=5)
+
+2026-12-14
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMidEFVX3lxTE1tRWpQR3JkaktrRGFEWTREQ3VJU0t5SU53WHkyRFhQMWMxSUg5R091OUdYaU9yU2d5MFJocG5UZUdNcVVmNmtSYkFhZDJnRFdyWlBOOTc0dnFqT2VjWnRBYTYxOExlVkNnMFBndEpNdmFaanNV?oc=5)
+
+---
+
+### [Person suffering anaphylactic reaction in Sylvania apartment, Sylvania OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOREpXMmtYV0FmSDZyM1Zrd0hDNHhRb1ZYVW5SZTRuVzc2VDM2ZEd5QUl0WkhaSHY3WW44cktKUVRZUk5aUDRfUDJNb19zSnVTcnhob1RzZGFqVkE4TU9reU5kckFqeDB2YUIxcG96Ylc2SlpxcVp3bEJDMXM3a1huSktjRjBSSkxvakdIY0lzU09sa2hjMkktMWZvZWlLRERxdS1mT1BQTkVzbHJ1RVlmVDNTN1FpYzJWNVljbzdvaldRR2hPS3ZMV2NFa0V0VUpP?oc=5)
+
+2026-12-13
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOREpXMmtYV0FmSDZyM1Zrd0hDNHhRb1ZYVW5SZTRuVzc2VDM2ZEd5QUl0WkhaSHY3WW44cktKUVRZUk5aUDRfUDJNb19zSnVTcnhob1RzZGFqVkE4TU9reU5kckFqeDB2YUIxcG96Ylc2SlpxcVp3bEJDMXM3a1huSktjRjBSSkxvakdIY0lzU09sa2hjMkktMWZvZWlLRERxdS1mT1BQTkVzbHJ1RVlmVDNTN1FpYzJWNVljbzdvaldRR2hPS3ZMV2NFa0V0VUpP?oc=5)
+
+---
 
 ### [Person with anaphylactic shock near Lampwick Place, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSlhOWFFyYUswRkJYUGNnaTBQY3dBVVBscHpIejBlYU15RnQwUkxUb0dSamhZYUNMLURrRHQzc2paMkNBdlBSczdleWVwUENmVjNEU2dyYTFyY29xZVZ5Vy1rdHJ0Zmt5OERzeWNzZXZ2RFMzUE9DMlhMbFc4Mm14R094Q1VHbUNpOU8tc1FEbjlpWFJ4bkVJVDIyLXJON3M2Y3dmaXhQQmk3WlZvQW1YaGlMQVZPVnMzeGZyeks0RVI?oc=5)
 

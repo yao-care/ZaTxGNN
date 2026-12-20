@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lidocaine. 10 predicted indications."
 permalink: /news/lidocaine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-20
 ---
 
 # Lidocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="What news is there about Lidocaine?">
-<strong>Lidocaine</strong> currently has <strong>1 news articles</strong>, with 10 predicted indications.
+<strong>Lidocaine</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Lidocaine with the latest he
 <li>exposure keratitis</li>
 <li>atopic conjunctivitis</li>
 <li>conjunctival disorder</li>
-<li>nephrotic syndrome</li>
+<li class="indication-matched">nephrotic syndrome<span class="indication-tag">📰 nephrotic syndrome</span></li>
 <li>non-human animal disease</li>
 <li class="indication-matched">tinea corporis<span class="indication-tag">📰 ringworm</span></li>
 <li>sporadic idiopathic steroid-resistant nephrotic syndrome</li>
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Lidocaine with the latest he
 <p><a href="{{ '/drugs/lidocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (4)
+
+### [Molly Ringworm, Chest Pain (18th anniversary), Puppy Mill, Pain God, Imminent End | Brushy Street Commons | Music - The Austin Chronicle](https://news.google.com/rss/articles/CBMixgFBVV95cUxPVkhWXzRPYV9wOEFIV09EbFNMTVNPNjF4SFdvVl9TaXhLNjhmTGtiQ3NEcUtfU2hBV3FlYVZVVXpmSEJxYWxxY0dEZ3RkWmdHM05QOVZodW5TLXBSbGhOb3JscnBqVTR2dlREZXdtMzR2czM0dHEtNkF3SGJzbnNoVjNwWXl3V19EakVINWp6LVctdkd1b0Y2cVhVUVNraVRReElwbC03M3B6alBXWHhwXzFuRHVMMlhWd1lCNzJXT1QtUE00SVE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">ringworm</span>
+
+<span class="news-basis">Link: “ringworm” → predicted indication “tinea corporis” (L5)</span>
+
+Source: [The Austin Chronicle](https://news.google.com/rss/articles/CBMixgFBVV95cUxPVkhWXzRPYV9wOEFIV09EbFNMTVNPNjF4SFdvVl9TaXhLNjhmTGtiQ3NEcUtfU2hBV3FlYVZVVXpmSEJxYWxxY0dEZ3RkWmdHM05QOVZodW5TLXBSbGhOb3JscnBqVTR2dlREZXdtMzR2czM0dHEtNkF3SGJzbnNoVjNwWXl3V19EakVINWp6LVctdkd1b0Y2cVhVUVNraVRReElwbC03M3B6alBXWHhwXzFuRHVMMlhWd1lCNzJXT1QtUE00SVE?oc=5)
+
+---
+
+### [Lidocaine-loaded microspheres show early promise for SAH-related headache management - NeuroNews International](https://news.google.com/rss/articles/CBMingFBVV95cUxQOG5xOWVSM0V1VWdoRVdKMy1qdlZGWmlXRlNSVHBHbjRqUmNYYk9sd3F5MFIzNTctZ2xpSkowTUcwdXRVOHp6S0NkVDlMYjRFRUtCekVlYkFmZGJkMXVVNGxYTk5MRU9GRlhKR2hGYmQ0OVMwWDhybWF4cHl1d0lCTUNHc2xMZ3I5d1k0bWpaWUZsY2VYc2RkT1g1dFFqZw?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Lidocaine</span>
+
+<span class="news-basis">Link: “lidocaine” → the news mentions this drug</span>
+
+Source: [NeuroNews International](https://news.google.com/rss/articles/CBMingFBVV95cUxQOG5xOWVSM0V1VWdoRVdKMy1qdlZGWmlXRlNSVHBHbjRqUmNYYk9sd3F5MFIzNTctZ2xpSkowTUcwdXRVOHp6S0NkVDlMYjRFRUtCekVlYkFmZGJkMXVVNGxYTk5MRU9GRlhKR2hGYmQ0OVMwWDhybWF4cHl1d0lCTUNHc2xMZ3I5d1k0bWpaWUZsY2VYc2RkT1g1dFFqZw?oc=5)
+
+---
+
+### [Rituximab May Improve Relapse-Free Survival in Children With Frequently Relapsing or Steroid-Dependent Nephrotic Syndrome](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRWgtSzk3N3JLMDV5Yl9PVTgxcDRVS0R1TGlwX2tzQ2pseXBBYjhjS0tPc0EwTFEyeklic09xYk5CTFVhblVvNGs5UmQtSFVGR1ZIN0dfVTBGZC1BVFF3eHVKSDNMSFlUV0hQQlRzMENSYWN0VW9CNEUzYmlqRXVmTGIwcktxamk2VGdnWFZCNGdiSVFYVFNoZ2Jxb1djSDJpSHBIaVZ2dFltU25yYThZQW12ZG9yM1dGNThWOEwxcHk1WXowMWR2OWFEOGFQcTZnUGpLQk01VnlIR1NKd1lV?oc=5)
+
+2026-12-15 <span class="news-indication-tag">nephrotic syndrome</span>
+
+<span class="news-basis">Link: “nephrotic syndrome” → predicted indication “nephrotic syndrome” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRWgtSzk3N3JLMDV5Yl9PVTgxcDRVS0R1TGlwX2tzQ2pseXBBYjhjS0tPc0EwTFEyeklic09xYk5CTFVhblVvNGs5UmQtSFVGR1ZIN0dfVTBGZC1BVFF3eHVKSDNMSFlUV0hQQlRzMENSYWN0VW9CNEUzYmlqRXVmTGIwcktxamk2VGdnWFZCNGdiSVFYVFNoZ2Jxb1djSDJpSHBIaVZ2dFltU25yYThZQW12ZG9yM1dGNThWOEwxcHk1WXowMWR2OWFEOGFQcTZnUGpLQk01VnlIR1NKd1lV?oc=5)
+
+---
 
 ### [From Jalen Hurts to 'Ringworm', here are the most memorable 'Abbott Elementary' guest stars and episodes](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnpRZVdLMUhLenhTaDJUbHBtYUdsVnpIZjJ4VnpWYUZqSWlBTzc1QXY2MFdQTDZ3Nm96NWNpdk1YYlJuYnNLaVhOc2JMa2xQQVN5SWVzMFNSYl8wRlEtYXVYQ2FRaXZTLTBBZFN0Wl9OM0ZTYm03VmhMZzJkdnhWMzdKejlJUkVrX2NwMUFn?oc=5)
 

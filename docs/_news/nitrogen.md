@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nitrogen. 4 predicted indications."
 permalink: /news/nitrogen/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-19
 ---
 
 # Nitrogen News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="What news is there about Nitrogen?">
-<strong>Nitrogen</strong> currently has <strong>1 news articles</strong>, with 4 predicted indications.
+<strong>Nitrogen</strong> currently has <strong>2 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Nitrogen with the latest hea
 <p><a href="{{ '/drugs/nitrogen/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Hefei Study Finds Nitrogen Dioxide Linked to Vaginitis Visits](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaTQ0ak5QdDRlUm1XaUF5MTJKN2Eyb00yci00cGNBMXN1UEYwZldDSnBPYVh5cGRkZktBRFhtRHRtR0c4ZWxCZl81ZFJmcFFmRnZxVlNoQVhQcDE0OFZhU19RMC1USXN2M3FFWm5FcTBaaTZrb2o0LTZvZGNpVDdxcEh4U0NpRFVHdXVjaVByWQ?oc=5)
+
+2026-12-19 <span class="news-drug-tag">Nitrogen</span> <span class="news-indication-tag">vaginitis</span>
+
+<span class="news-basis">Link: “nitrogen” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaTQ0ak5QdDRlUm1XaUF5MTJKN2Eyb00yci00cGNBMXN1UEYwZldDSnBPYVh5cGRkZktBRFhtRHRtR0c4ZWxCZl81ZFJmcFFmRnZxVlNoQVhQcDE0OFZhU19RMC1USXN2M3FFWm5FcTBaaTZrb2o0LTZvZGNpVDdxcEh4U0NpRFVHdXVjaVByWQ?oc=5)
+
+---
 
 ### [Children with common warts cleared them about 85 percent of the time under ordinary duct tape and only 60 percent of the time after liquid nitrogen freezing at a pediatric clinic in Washington state](https://news.google.com/rss/articles/CBMieEFVX3lxTE1hbEVGZUtfNzhVMTNhaGU3NmlkTkNsUlpTcTRJcE1DN1UxZGk5ZUF0QWpNYUNsRFAtTFk0SldNcEdMeFFRbERwQ0FMaHMtMXROLUpvdzU0bHRaMHFmTG5DOHEwN1FzVDdYSHVhTFhPM01NbmhtN1VPYQ?oc=5)
 

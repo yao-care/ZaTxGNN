@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Caffeine. 8 predicted indications."
 permalink: /news/caffeine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Caffeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about Caffeine?">
-<strong>Caffeine</strong> currently has <strong>19 news articles</strong>, with 8 predicted indications.
+<strong>Caffeine</strong> currently has <strong>28 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,107 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (28)
+
+### [Jalen Hurts Is Reportedly Back in the Eagles’ Weight Room as He Recovers From Blood Clots - The Quintessential Gentleman](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNTcySlFVNEtOODNBR3U2ZUkyampYdkw2Tlppc2FpOWpuNHVhc2MzcmtleHNfbnh0bjgxUS1FZmdqN2I0eHlmREJJajlNN1Nhc0dHWDRGdkNBOU9lbGotNnFuZTljMHA0N25KQWVYajlKemJfSU83b0tXdE85alJHNFE3WlB5QzUyQXdCcTNVUm1GdGNaMGVxbVVWREh0c0lSRU5sZWk2Y05tR3M5bjVJWUlKTDdMYzVaZ1BjXzlUTVRoNGtQTVBNZGl2X3g?oc=5)
+
+2026-12-18 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [The Quintessential Gentleman](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNTcySlFVNEtOODNBR3U2ZUkyampYdkw2Tlppc2FpOWpuNHVhc2MzcmtleHNfbnh0bjgxUS1FZmdqN2I0eHlmREJJajlNN1Nhc0dHWDRGdkNBOU9lbGotNnFuZTljMHA0N25KQWVYajlKemJfSU83b0tXdE85alJHNFE3WlB5QzUyQXdCcTNVUm1GdGNaMGVxbVVWREh0c0lSRU5sZWk2Y05tR3M5bjVJWUlKTDdMYzVaZ1BjXzlUTVRoNGtQTVBNZGl2X3g?oc=5)
+
+---
+
+### [Eagles coach defends handling of Jalen Hurts' blood clots diagnosis - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTTlNNlhoNDNFMUwtZDhrR1ZVWHByRDU4TXZ6cUFlbnlxVUxRbFdmWTdrdmdNVzl2bmkxV0JCY2FSUHNRd2FSdThQRktpaUxNc2NkYjNieGdIRmZFblhhbks0clZJaGFjd3hCNGtsc1N3dy1nU2YtUXNmcW1jTkhTY0RfcjhHblB2MElhekhoa255cXg2RFHSAZsBQVVfeXFMUHdZSWNmRHhfeEpNek55eDFrdzY1MnJMcC1PWjcxVmg4R3dLbDdhTTlDcWgyenl0ZnJhYkdnX2xuRzYyNkJBX3A5a3FyN2QyY1BXZFhhWGZWMkNGcG9mTU9HMWp6dnUxLXBNaXZsaW11VzNBTnppQUFkVURMRXpETnpQSzFQX09xUDZ0cEJBbHQ1OE5iUmRqQkh3N2c?oc=5)
+
+2026-12-18 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTTlNNlhoNDNFMUwtZDhrR1ZVWHByRDU4TXZ6cUFlbnlxVUxRbFdmWTdrdmdNVzl2bmkxV0JCY2FSUHNRd2FSdThQRktpaUxNc2NkYjNieGdIRmZFblhhbks0clZJaGFjd3hCNGtsc1N3dy1nU2YtUXNmcW1jTkhTY0RfcjhHblB2MElhekhoa255cXg2RFHSAZsBQVVfeXFMUHdZSWNmRHhfeEpNek55eDFrdzY1MnJMcC1PWjcxVmg4R3dLbDdhTTlDcWgyenl0ZnJhYkdnX2xuRzYyNkJBX3A5a3FyN2QyY1BXZFhhWGZWMkNGcG9mTU9HMWp6dnUxLXBNaXZsaW11VzNBTnppQUFkVURMRXpETnpQSzFQX09xUDZ0cEJBbHQ1OE5iUmRqQkh3N2c?oc=5)
+
+---
+
+### [Nerve Fresh Review 2027 Does It Really Relieve Nerve Pain.png - The Arab Tribune](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQclNaa1Q4OVEwOXZ3WDVMX3lmSF9kLW9ScFVGdXBaMjU3bWdGTGVDclowSlJCWmVTeV9lTGw3R19GZ3hEMklhaENoR2NERC1MZzhLRUFwQ05PWFRkODVvSmlIVlNxSEYzSmdPaFFTQ2JXcVJRSE1xcHB0encyS0FVQnRBX1ZxNXJvbGVER0hNM2FwVFk0VW9ld0RjNVlkb2YyVDdVRF9yUVhLR2dMZHg3bEh6VWZyT2drZk91QTUwaTJ6OTRHbk9FcEM0eUptVzRzdFZFQk1ZUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">nerve pain</span>
+
+<span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L5)</span>
+
+Source: [The Arab Tribune](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQclNaa1Q4OVEwOXZ3WDVMX3lmSF9kLW9ScFVGdXBaMjU3bWdGTGVDclowSlJCWmVTeV9lTGw3R19GZ3hEMklhaENoR2NERC1MZzhLRUFwQ05PWFRkODVvSmlIVlNxSEYzSmdPaFFTQ2JXcVJRSE1xcHB0encyS0FVQnRBX1ZxNXJvbGVER0hNM2FwVFk0VW9ld0RjNVlkb2YyVDdVRF9yUVhLR2dMZHg3bEh6VWZyT2drZk91QTUwaTJ6OTRHbk9FcEM0eUptVzRzdFZFQk1ZUQ?oc=5)
+
+---
+
+### [The Postherpetic Neuralgia (PHN) Market Size Is Projected To Grow To $1.06 Billion With Increasing Demand](https://news.google.com/rss/articles/CBMilgFBVV95cUxOcWdvNVUwVzRIZXl1Y2lZRl9hTU83eHJ5VGJyZGZzZzBfdThCeEZueXJIQ0d2dmVsN3pVR0lWZEJjR2NFZklkVlNVa01vajQ3a01BR005Z1AxWDBBSGxlMHN0VEtRRXFFdktDVC13TEpYSmk4WjJyVmlFSTFHLV9Yb1FzUnZLTXBmaEdNUU9pRFNLY1NpaGc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">neuralgia</span>
+
+<span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxOcWdvNVUwVzRIZXl1Y2lZRl9hTU83eHJ5VGJyZGZzZzBfdThCeEZueXJIQ0d2dmVsN3pVR0lWZEJjR2NFZklkVlNVa01vajQ3a01BR005Z1AxWDBBSGxlMHN0VEtRRXFFdktDVC13TEpYSmk4WjJyVmlFSTFHLV9Yb1FzUnZLTXBmaEdNUU9pRFNLY1NpaGc?oc=5)
+
+---
+
+### [Lower Cystatin C Estimates Linked to Blood Clots in UK Biobank Study](https://news.google.com/rss/articles/CBMimAFBVV95cUxOT1VScVE0eEJjSFdpSmVzaTdVR1ZjbjVfWWwzakMtdURGZTdqN0ZDNXhNSzRod0FWbXpILVB3N2VGd3FIakJpMUlFMElsSG53ZlpaYWY4MUFvM29pLW53UjRQcTlNZXlVQnZTM3FsTXp1cWI4Y0YxeXcyNXgyb2I5WUhVa2pzM19WT0lSZWNoTS1nZlFrVm1IYw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxOT1VScVE0eEJjSFdpSmVzaTdVR1ZjbjVfWWwzakMtdURGZTdqN0ZDNXhNSzRod0FWbXpILVB3N2VGd3FIakJpMUlFMElsSG53ZlpaYWY4MUFvM29pLW53UjRQcTlNZXlVQnZTM3FsTXp1cWI4Y0YxeXcyNXgyb2I5WUhVa2pzM19WT0lSZWNoTS1nZlFrVm1IYw?oc=5)
+
+---
+
+### [Millions Live With Nerve Pain That Today's Drugs Barely Touch. A Newly Patented, Non-Opioid Pill Aims to Change That](https://news.google.com/rss/articles/CBMi7wFBVV95cUxONDZVZzNNRWVJREJZZUZhSklMYWlIbGE5UzlwandOTUllY2R3eXZJanh2VFZfU0N5LVNRN3hUckx3R1E5RnB6TWlJSllXVHRWLTd5blRuaDJ1bkE2QTAtQzVHemp1cHZsNGF5X216SGQxZjdncWV1M3dqRFljaFBsQ203enk4MktJRXlqODBMQTVhNzBZWXJ2OEJvWGFrMU9yR1doX09WbUlvM3lZNUVfaWJxeWtpWW5JTExVNzRCNHdpejR1MkVOUTJUWUVTbHVDRlNzTTJHelY5T1hRQ3ZiRkRvTUlUcm1qZzVHWXc5cw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">nerve pain</span>
+
+<span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L5)</span>
+
+Source: [Barchart.com](https://news.google.com/rss/articles/CBMi7wFBVV95cUxONDZVZzNNRWVJREJZZUZhSklMYWlIbGE5UzlwandOTUllY2R3eXZJanh2VFZfU0N5LVNRN3hUckx3R1E5RnB6TWlJSllXVHRWLTd5blRuaDJ1bkE2QTAtQzVHemp1cHZsNGF5X216SGQxZjdncWV1M3dqRFljaFBsQ203enk4MktJRXlqODBMQTVhNzBZWXJ2OEJvWGFrMU9yR1doX09WbUlvM3lZNUVfaWJxeWtpWW5JTExVNzRCNHdpejR1MkVOUTJUWUVTbHVDRlNzTTJHelY5T1hRQ3ZiRkRvTUlUcm1qZzVHWXc5cw?oc=5)
+
+---
+
+### [Sotagliflozin May Lower Heart Attack and Stroke Risk by Curbing Blood Clots](https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVFvQlgxLTNDaUxsRWtnSzRIbHJXYXhqVUI3SGF0bGRiVDlXVE5TV1NHOU9rZDZMN1Nxajk2YTRGLThCWlBOVE5GdHFyanZ3UThkdTFldDNhZDlzMVZWWW5IaHFnUUJBVWJnaGRKdE5ZclZnNFNzZzVCeGM3R2VwSUMtY3hMdG1uaFpNZDA5LS1ZYzI4dXIxWVhNU0VZREdwMS1NMw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVFvQlgxLTNDaUxsRWtnSzRIbHJXYXhqVUI3SGF0bGRiVDlXVE5TV1NHOU9rZDZMN1Nxajk2YTRGLThCWlBOVE5GdHFyanZ3UThkdTFldDNhZDlzMVZWWW5IaHFnUUJBVWJnaGRKdE5ZclZnNFNzZzVCeGM3R2VwSUMtY3hMdG1uaFpNZDA5LS1ZYzI4dXIxWVhNU0VZREdwMS1NMw?oc=5)
+
+---
+
+### [One Simple Habit on Flights Can Lower Your Risk of Blood Clots](https://news.google.com/rss/articles/CBMickFVX3lxTE41TGpiM2VFekh5RkhWQ1FKMU9OVDlMdjJIaWxzRDJPdWowQWRJOGJ0ZDNzcEpRVmRLanVYRk1pZ2VzN3NoV1gxdkpKRU9qU0dkUExtQnM4ckNxWkVzT0hKekEyY2VXbzRKLVY2MUNqWlY0Zw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [Health.com](https://news.google.com/rss/articles/CBMickFVX3lxTE41TGpiM2VFekh5RkhWQ1FKMU9OVDlMdjJIaWxzRDJPdWowQWRJOGJ0ZDNzcEpRVmRLanVYRk1pZ2VzN3NoV1gxdkpKRU9qU0dkUExtQnM4ckNxWkVzT0hKekEyY2VXbzRKLVY2MUNqWlY0Zw?oc=5)
+
+---
+
+### [Cluster headache sufferer screams from the agonising pain - Daily Mail](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxVV2sxQWtaZEZCSlB5bURTOGhlUnBUWjJEZ2NtZXU5V01XMUNKLXl3T3ZlR3JGZmhuSDZxWUtXcFpNM3REYXZDYkFSTVRnUjJZdHVqTWRBUGRQakpYSEN5RXBvR25sQ2xBWURhVHoya1Vta3dYMU5ITnp2bl8zSURRM0RSUVRPSXhHUFJvTFFDZDMxaTkwcVhpV3FiN1M0TEU5UWVhaEpWa1pOekE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cluster headache</span>
+
+<span class="news-basis">Link: “cluster headache” → predicted indication “trigeminal autonomic cephalalgia” (L5)</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxVV2sxQWtaZEZCSlB5bURTOGhlUnBUWjJEZ2NtZXU5V01XMUNKLXl3T3ZlR3JGZmhuSDZxWUtXcFpNM3REYXZDYkFSTVRnUjJZdHVqTWRBUGRQakpYSEN5RXBvR25sQ2xBWURhVHoya1Vta3dYMU5ITnp2bl8zSURRM0RSUVRPSXhHUFJvTFFDZDMxaTkwcVhpV3FiN1M0TEU5UWVhaEpWa1pOekE?oc=5)
+
+---
+
+### [After Shingles, Neuralgia Linked to Higher Dementia, Stroke and Mortality Hazards](https://news.google.com/rss/articles/CBMipwFBVV95cUxNOFZYWEVPbFFMTno2TXZUVUZNZGZOZG5WVWRGMDVDTkpTSFB4RTYyaTRCM3g2T2FRVnR1eTdhTUxoQUZTdmZwbWRyUHRxUUhBMkkwbzNXTXBfWW1zcndWckNrSk1lQTRnVUVQdHk4eC1OWnpzZUZHX2l3V3o2djF5QVJCVTJfTk50czBvUWhLY0h5eUF4NWpBZGxLdUZJeEwxbFl0MERsaw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">neuralgia</span>
+
+<span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxNOFZYWEVPbFFMTno2TXZUVUZNZGZOZG5WVWRGMDVDTkpTSFB4RTYyaTRCM3g2T2FRVnR1eTdhTUxoQUZTdmZwbWRyUHRxUUhBMkkwbzNXTXBfWW1zcndWckNrSk1lQTRnVUVQdHk4eC1OWnpzZUZHX2l3V3o2djF5QVJCVTJfTk50czBvUWhLY0h5eUF4NWpBZGxLdUZJeEwxbFl0MERsaw?oc=5)
+
+---
 
 ### [Serena Williams Addresses Life-Threatening Blood Clots, Rivalry With Venus in 'Intimate' New Documentary - Parade Magazine](https://news.google.com/rss/articles/CBMihgFBVV95cUxPNS1HWE9iaVRNTWw4dHpUVmJjU0RhZE41dmZReFlqeWtiNTlJeFI0U2wtdEJCVWJfbURSZ1BVeGR5ekUxVEdIVmFucExaLTNSUnhPeGNFZ1JsQ052eXBodnlLMHFaRG1CeTIwQzZ6dHpreXZFVFNUcDBsdWtRRU8tN1BTOUE0QQ?oc=5)
 
@@ -129,16 +229,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPa0JsRj
 <span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L5)</span>
 
 Source: [Gilmore Health News](https://news.google.com/rss/articles/CBMihgFBVV95cUxOM0QzUnRPM241WnM0bldVdTBicUVucklGZFk1NmxPSWFLbzdQR0FnRXE2VXlLSEozZ3FzODhPSUJuT2NWc0dscEhQZzlQMTBQb0hYNVBRaDdKekxjNWtxaDVDVmtTRVBDMU0zVVMyZ1RSY2tDRXdNYUFRNTFLVUdNVmxTOXNKZw?oc=5)
-
----
-
-### [Millions Live With Nerve Pain That Today's Drugs Barely Touch. A Newly Patented, Non-Opioid Pill Aims to Change That](https://news.google.com/rss/articles/CBMi7wFBVV95cUxONDZVZzNNRWVJREJZZUZhSklMYWlIbGE5UzlwandOTUllY2R3eXZJanh2VFZfU0N5LVNRN3hUckx3R1E5RnB6TWlJSllXVHRWLTd5blRuaDJ1bkE2QTAtQzVHemp1cHZsNGF5X216SGQxZjdncWV1M3dqRFljaFBsQ203enk4MktJRXlqODBMQTVhNzBZWXJ2OEJvWGFrMU9yR1doX09WbUlvM3lZNUVfaWJxeWtpWW5JTExVNzRCNHdpejR1MkVOUTJUWUVTbHVDRlNzTTJHelY5T1hRQ3ZiRkRvTUlUcm1qZzVHWXc5cw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">nerve pain</span>
-
-<span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L5)</span>
-
-Source: [Barchart.com](https://news.google.com/rss/articles/CBMi7wFBVV95cUxONDZVZzNNRWVJREJZZUZhSklMYWlIbGE5UzlwandOTUllY2R3eXZJanh2VFZfU0N5LVNRN3hUckx3R1E5RnB6TWlJSllXVHRWLTd5blRuaDJ1bkE2QTAtQzVHemp1cHZsNGF5X216SGQxZjdncWV1M3dqRFljaFBsQ203enk4MktJRXlqODBMQTVhNzBZWXJ2OEJvWGFrMU9yR1doX09WbUlvM3lZNUVfaWJxeWtpWW5JTExVNzRCNHdpejR1MkVOUTJUWUVTbHVDRlNzTTJHelY5T1hRQ3ZiRkRvTUlUcm1qZzVHWXc5cw?oc=5)
 
 ---
 

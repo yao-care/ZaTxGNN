@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dorzolamide. 7 predicted indications."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-20
 ---
 
 # Dorzolamide News
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <li><strong>Predicted indications (7)</strong>:<ul>
 <li>hypotrichosis simplex of the scalp</li>
 <li>congenital hypotrichosis milia</li>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 baldness</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
 <li>diffuse alopecia areata</li>
 <li class="indication-matched">congestive heart failure<span class="indication-tag">📰 heart failure</span></li>
 <li>acute pulmonary heart disease</li>
@@ -40,6 +40,356 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 </div>
 
 ## Related News (50)
+
+### [Warning: RSV virus can cause pneumonia and severe respiratory failure.](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JY0FHZkpCTjNmRVo0Z3RRcXBRYm9oektXU1ZUbDRybGZTV1NycWR0d05IVTRmbUVWcEt1clBaUWtSeFNMeFBRQzc5aXMycXc0dzZ5bkVjQlRPcmZuNEhMdVZKcVpvUTA4UlhBd0ZOR2dzeHNMWnVCTlM1a2EzTDA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JY0FHZkpCTjNmRVo0Z3RRcXBRYm9oektXU1ZUbDRybGZTV1NycWR0d05IVTRmbUVWcEt1clBaUWtSeFNMeFBRQzc5aXMycXc0dzZ5bkVjQlRPcmZuNEhMdVZKcVpvUTA4UlhBd0ZOR2dzeHNMWnVCTlM1a2EzTDA?oc=5)
+
+---
+
+### [Canadian Emergency Physicians Publish Acute Heart Failure Checklist](https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1pUd0dFeWY4WjExeUIxM3pEN01EaVJqcVJVazFEWVhvMU9IMXh6X0RYbU5mekdQTHA5b1ZTRzB4ZUIxdU1GTllRSDJ6SUFyU2NsaHpia0NJbnI4YUEtcy13TlVuajdHRGtOazBBcE5sREsyZlhjV1VUOTM4X3ExbkdsTHllOTMtYkJmTEVSci0yNlU4bmVn?oc=5)
+
+2026-12-20 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1pUd0dFeWY4WjExeUIxM3pEN01EaVJqcVJVazFEWVhvMU9IMXh6X0RYbU5mekdQTHA5b1ZTRzB4ZUIxdU1GTllRSDJ6SUFyU2NsaHpia0NJbnI4YUEtcy13TlVuajdHRGtOazBBcE5sREsyZlhjV1VUOTM4X3ExbkdsTHllOTMtYkJmTEVSci0yNlU4bmVn?oc=5)
+
+---
+
+### [From Screening to Treatment: Unmet Needs in Iron Deficiency Management in Heart Failure](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbGpWdGQ4V0RYM0xfSDA3NXY0OFRDdEJSQTJkbDJVaHlNNEJNOGRRN1lSMzk3cW1tRC1vWENLOHpCcTdodmk0SXdYQnhIUmJna0tVMnEtbFh4MzJUU2FTd2lWbzhRc0hySHdHZU4xYkp5NDE2V3NIQWM0WWtXQVRZd0tVU1ZPdUh4cFpqZHNHU29WX2pkVDdyVTBIT2FMeV9HSmlxRmhZWHpZelhXZnRheU9SQmlqcUZPblROS1Z5a0VaZlk?oc=5)
+
+2026-12-19 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbGpWdGQ4V0RYM0xfSDA3NXY0OFRDdEJSQTJkbDJVaHlNNEJNOGRRN1lSMzk3cW1tRC1vWENLOHpCcTdodmk0SXdYQnhIUmJna0tVMnEtbFh4MzJUU2FTd2lWbzhRc0hySHdHZU4xYkp5NDE2V3NIQWM0WWtXQVRZd0tVU1ZPdUh4cFpqZHNHU29WX2pkVDdyVTBIT2FMeV9HSmlxRmhZWHpZelhXZnRheU9SQmlqcUZPblROS1Z5a0VaZlk?oc=5)
+
+---
+
+### [Baseline SALT Score Predicts Response in Pediatric Alopecia Areata - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDFLY1Z6ZUlVSXNyRjhIOFB5N0FiRVRCRk5pNVI1WU4wZWNwdE1EZ0FOdGZSakRHQ1o2RTdjMmxZQkdFWXFDb2NBb0ZQM19Xci1sTHZWVEN3ckFjRGFwUTIyZDllUGtUSTd3ZW5yZldINS1hLVR2bk5ZU2lsUFA1cUY1S0VTUEVrZ3c2czJWVmw5Tm15cTJJ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTDFLY1Z6ZUlVSXNyRjhIOFB5N0FiRVRCRk5pNVI1WU4wZWNwdE1EZ0FOdGZSakRHQ1o2RTdjMmxZQkdFWXFDb2NBb0ZQM19Xci1sTHZWVEN3ckFjRGFwUTIyZDllUGtUSTd3ZW5yZldINS1hLVR2bk5ZU2lsUFA1cUY1S0VTUEVrZ3c2czJWVmw5Tm15cTJJ?oc=5)
+
+---
+
+### [WWE legend John Cena reveals how fans mocking his bald spot pushed him to fight hair loss - The Economic Times](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVnd2YWQxdFpkUm1GZGdacjhnQjFYN2txdlhoeTJYV1VDNW83a2IwOXZXY05SRE01N2xsdUUzUW1hM1IzVUs2a0FfenNzbHZrVEwxVTkxZTF6aThCUEphSUhHdWRaRWVPeUZYdG1MemdDbzU0eW8wc1dKWXdkLXNNcFlaZ3o1bVVNck5PZUxvRDZ4YUpSRlY5S0U3dmJMNlRJa1NubDltSXhEZEFmZ0MzN2FiMEJnY21zbnYwSG1OcHB1Q2hwTGJnZy0tVmdXRUFVcXc1dGwzZVNRRGpBN1RTbFA1cVZqZWlpcE1qYmR4YXc2d1FZUlNkSEpKc9IBgAJBVV95cUxPV3dRVDBOUEtDYXAtNjJYM0x6X0hucGUtSEUyend2eVAwR0FIZHg5YWY2U0RGd1pJOVEtUE8wT2ItRUpXdFpsdlpqSnh5MWNPM2hmQThXelI0RXAxbGZ0MG81VThIT1A0b3AtYkdUZzE2ckMyUFhRaW5Pc0UtcWNlNWY0OVVES2FjRThBOGtseEpZeERPaHZ3dGpoVWJvRWVuSHZOdTNWU3lUT1Z5QVpIbWczRWhub1Z5allzMHJiNTFudUY0ZFBRNTBLa0FCUmdrNlNucjJRTDZzUVFRSlBXVVl1eXRSdDlZYmpkWGc4TzlOTWRGZjlZdzFVM1RTMDgt?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [The Economic Times](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVnd2YWQxdFpkUm1GZGdacjhnQjFYN2txdlhoeTJYV1VDNW83a2IwOXZXY05SRE01N2xsdUUzUW1hM1IzVUs2a0FfenNzbHZrVEwxVTkxZTF6aThCUEphSUhHdWRaRWVPeUZYdG1MemdDbzU0eW8wc1dKWXdkLXNNcFlaZ3o1bVVNck5PZUxvRDZ4YUpSRlY5S0U3dmJMNlRJa1NubDltSXhEZEFmZ0MzN2FiMEJnY21zbnYwSG1OcHB1Q2hwTGJnZy0tVmdXRUFVcXc1dGwzZVNRRGpBN1RTbFA1cVZqZWlpcE1qYmR4YXc2d1FZUlNkSEpKc9IBgAJBVV95cUxPV3dRVDBOUEtDYXAtNjJYM0x6X0hucGUtSEUyend2eVAwR0FIZHg5YWY2U0RGd1pJOVEtUE8wT2ItRUpXdFpsdlpqSnh5MWNPM2hmQThXelI0RXAxbGZ0MG81VThIT1A0b3AtYkdUZzE2ckMyUFhRaW5Pc0UtcWNlNWY0OVVES2FjRThBOGtseEpZeERPaHZ3dGpoVWJvRWVuSHZOdTNWU3lUT1Z5QVpIbWczRWhub1Z5allzMHJiNTFudUY0ZFBRNTBLa0FCUmdrNlNucjJRTDZzUVFRSlBXVVl1eXRSdDlZYmpkWGc4TzlOTWRGZjlZdzFVM1RTMDgt?oc=5)
+
+---
+
+### [Scalp cooling may help reduce hair loss during chemotherapy | Hindustan Times - Hindustan Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVHVaSF9WbW5YQW85cUt2Q1BYdnBOWjBrWEk1YURiNkhsNmdoTnlwRHRMVF9MU1QwY3hPT2t5NHp1bHlJQmJhTl9JQldGT2N6aklOajlxZlNiZDFBYzNHdjZvOFlYbEV2czIxOU1DZnNLT3E1LUlWMmpnQ3ZLWHlydFNBb0t0YUV5Qm5qSGVUMjc5SjJrTnBDSmt5SDVoOHpjbVM2WFViUnp0ekU2cTFrUWNobHA3RnFiUlVj0gHAAUFVX3lxTE44SzZHNFdRWmk5Q1MzajJrR21tZHNteHdIRUZwcGkzWEhGQkJkY3E1bEQwTGNIbzdaRk5PNjN4bFFLYXg1Q1B3VDJNeHRmYlNtVzNjSkxaWW5fSnZlVHpybXc1aU9OTXhkaWZyaTktSXRFUXkxRGNTQnlCX2k3MlNQWXVXMHhJRm1QREVoYWxkYWN3enlhbFRkYm5aVGNwTDl4UGVjNGUtTWFmUlRHanMxVGNWZGE5N2lUQUZRcG9ZOA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVHVaSF9WbW5YQW85cUt2Q1BYdnBOWjBrWEk1YURiNkhsNmdoTnlwRHRMVF9MU1QwY3hPT2t5NHp1bHlJQmJhTl9JQldGT2N6aklOajlxZlNiZDFBYzNHdjZvOFlYbEV2czIxOU1DZnNLT3E1LUlWMmpnQ3ZLWHlydFNBb0t0YUV5Qm5qSGVUMjc5SjJrTnBDSmt5SDVoOHpjbVM2WFViUnp0ekU2cTFrUWNobHA3RnFiUlVj0gHAAUFVX3lxTE44SzZHNFdRWmk5Q1MzajJrR21tZHNteHdIRUZwcGkzWEhGQkJkY3E1bEQwTGNIbzdaRk5PNjN4bFFLYXg1Q1B3VDJNeHRmYlNtVzNjSkxaWW5fSnZlVHpybXc1aU9OTXhkaWZyaTktSXRFUXkxRGNTQnlCX2k3MlNQWXVXMHhJRm1QREVoYWxkYWN3enlhbFRkYm5aVGNwTDl4UGVjNGUtTWFmUlRHanMxVGNWZGE5N2lUQUZRcG9ZOA?oc=5)
+
+---
+
+### [Japan extends cover to a stem cell treatment for severe heart failure - Nation Thailand](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xYUdGYVgyYUJCOUFOVEJuNU54STJBUjREZ3VRRHdOa2VsTHo3dkVicGNIb1RHZ0t4dENGSVJqUjgzV2tEa0dIZ0Z0ZEpiODI1dWt1U2tIcHQwN0VUWkE0?oc=5)
+
+2026-12-19 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [Nation Thailand](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xYUdGYVgyYUJCOUFOVEJuNU54STJBUjREZ3VRRHdOa2VsTHo3dkVicGNIb1RHZ0t4dENGSVJqUjgzV2tEa0dIZ0Z0ZEpiODI1dWt1U2tIcHQwN0VUWkE0?oc=5)
+
+---
+
+### [SGLT2 Inhibitor Therapy Offers Greater CV Benefits among Patients with Type 2 Diabetes and Heart Failure: ... - Medical Dialogues](https://news.google.com/rss/articles/CBMiggJBVV95cUxPUEYzeFlvWTBQTDc4ZExzOEhqcmppWXlWZk1ULUJRZnVWWXRrMkZ0ZmlBZUVpYjdvTEluN0NtazJpOFJXbHpKTm93ajJXRkVSSHJOa2dEWnlFQUVKTU96TlFua1FKbml3ZmVLQmx2OWxxWktmZjY1R3cxcTE3ZnlicDE4N0k0dnZXeUsteElBTlNCSDdnUUgzXzZGd0drYjJSSDQySTRkWWxpTlNCVjlhQ2ZkQlBYcXMwQ0dBOXBtQnRJLTNPbkl0QTBjU3V0eXprMU1fZnlTaU5Sbm9xM2lfb3FCQlpmX0JWaXZ5TkJFbl8xM2VRaHBqcDI5a2ROdlJvbFHSAYcCQVVfeXFMTm16U21NeG9jMG9hTHV1Q0lMLS1mRVVWTUpJcnFtVGlGSWtNY0pzcjl4b21sNXNNd0JlTmZQZVktcXZWbDVORlJqcHFCaEJ3S1ZKYVNpaDEyT2ZULUxzSFdESUtjRk1CUkRlNzZ4UU1YNmsxRDZUaFpNS0w3ZEprdTRwb3JFeDYzbGJ4RWlHanJrSFV4U3N0cV96LUp6TmJCUnlvY0NhNGE5WU1sclNlWVI3b0IyZnJwT1d4b0dzSFVqSHFRM3NiaUZCTS1xMlRDR1YxeHlxNDdmX01rT1RRTFhmbjF6a3NicnhSOUpiZU53NG95ZkZKWFloYk82ZkFLbWZTemRHYUU?oc=5)
+
+2026-12-19 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiggJBVV95cUxPUEYzeFlvWTBQTDc4ZExzOEhqcmppWXlWZk1ULUJRZnVWWXRrMkZ0ZmlBZUVpYjdvTEluN0NtazJpOFJXbHpKTm93ajJXRkVSSHJOa2dEWnlFQUVKTU96TlFua1FKbml3ZmVLQmx2OWxxWktmZjY1R3cxcTE3ZnlicDE4N0k0dnZXeUsteElBTlNCSDdnUUgzXzZGd0drYjJSSDQySTRkWWxpTlNCVjlhQ2ZkQlBYcXMwQ0dBOXBtQnRJLTNPbkl0QTBjU3V0eXprMU1fZnlTaU5Sbm9xM2lfb3FCQlpmX0JWaXZ5TkJFbl8xM2VRaHBqcDI5a2ROdlJvbFHSAYcCQVVfeXFMTm16U21NeG9jMG9hTHV1Q0lMLS1mRVVWTUpJcnFtVGlGSWtNY0pzcjl4b21sNXNNd0JlTmZQZVktcXZWbDVORlJqcHFCaEJ3S1ZKYVNpaDEyT2ZULUxzSFdESUtjRk1CUkRlNzZ4UU1YNmsxRDZUaFpNS0w3ZEprdTRwb3JFeDYzbGJ4RWlHanJrSFV4U3N0cV96LUp6TmJCUnlvY0NhNGE5WU1sclNlWVI3b0IyZnJwT1d4b0dzSFVqSHFRM3NiaUZCTS1xMlRDR1YxeHlxNDdmX01rT1RRTFhmbjF6a3NicnhSOUpiZU53NG95ZkZKWFloYk82ZkFLbWZTemRHYUU?oc=5)
+
+---
+
+### [Oura Joins ARPA-H Initiative to Develop AI Tools for Heart Failure Treatment](https://news.google.com/rss/articles/CBMipwFBVV95cUxNeEdpaTZ6dVFxSWRBUm1JQnVhUEo4YmhnY1dITTNYcFpfeUFjZHJkVkQzVy1xLXBHNXY5Rk5ReHM0b05JRGIwdkR2N253LUM0c0dobVFmQzdmRENTa1ppcXMwa2JWcjFDMVlzYl9DYmhqU1BVNWs4ejFjbEY4bDdaT3dQV3hvNk1vUFZKazNtbXN4RDdadzRNUHkxeTZFamNoZUV5SmEzNA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMipwFBVV95cUxNeEdpaTZ6dVFxSWRBUm1JQnVhUEo4YmhnY1dITTNYcFpfeUFjZHJkVkQzVy1xLXBHNXY5Rk5ReHM0b05JRGIwdkR2N253LUM0c0dobVFmQzdmRENTa1ppcXMwa2JWcjFDMVlzYl9DYmhqU1BVNWs4ejFjbEY4bDdaT3dQV3hvNk1vUFZKazNtbXN4RDdadzRNUHkxeTZFamNoZUV5SmEzNA?oc=5)
+
+---
+
+### [Early SGLT2i Use Linked to Fewer Six-Month Events in Ischemic Heart Failure](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTk5UMGozUFZIZXJ5MG1yRTJ6czNCM1p2S0xkbldtdXlUczBZR0gtQVBLcXBhRkswOXppTWFIWUUxc2t5eTJlcVdDMDZNanhCem14S2tyVGdTVE9iVzZ4dEFkT1UyT3I0d0NGWm5IY09fQ0xjcEx3QzZCTFVkZ3EwUHQ5SlBRekpEOVJTU3A5OEt6cXpNaVRUM2VYZndOQVN5UVE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTk5UMGozUFZIZXJ5MG1yRTJ6czNCM1p2S0xkbldtdXlUczBZR0gtQVBLcXBhRkswOXppTWFIWUUxc2t5eTJlcVdDMDZNanhCem14S2tyVGdTVE9iVzZ4dEFkT1UyT3I0d0NGWm5IY09fQ0xjcEx3QzZCTFVkZ3EwUHQ5SlBRekpEOVJTU3A5OEt6cXpNaVRUM2VYZndOQVN5UVE?oc=5)
+
+---
+
+### [Heart Failure Iron Deficiency Care Lags After First Dose, Faculty Say - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdkNWdDEyUUxnazA0X1dBd0NxdTViS1A0OGxKVm5oZ1g5Rm04dGd5bVpQSXNuZ3JrdHVtMXg0TGJVem9GUjF0TXFwdkZYbGhRQi1KazZVNXVsM0JaRDhJRDJoelB0bDhoc2ZYbDd3R3VHVm1lbnNnWUc2WVA2NFBGM3BBcWppQXhuU2pWWEwzZzB2TGdmdHdiZFRR?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Iron</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdkNWdDEyUUxnazA0X1dBd0NxdTViS1A0OGxKVm5oZ1g5Rm04dGd5bVpQSXNuZ3JrdHVtMXg0TGJVem9GUjF0TXFwdkZYbGhRQi1KazZVNXVsM0JaRDhJRDJoelB0bDhoc2ZYbDd3R3VHVm1lbnNnWUc2WVA2NFBGM3BBcWppQXhuU2pWWEwzZzB2TGdmdHdiZFRR?oc=5)
+
+---
+
+### [An Artificial Sweetener Could Be the Next Big Breakthrough Against Hair Loss - ZME Science](https://news.google.com/rss/articles/CBMiekFVX3lxTFBCbzh4ZGFDX0FzTUY5T291aGlKRkllR2lrTWlMUFlIQm10RTFMdXhpRG15N3FndElobi1nbGhIcElJVHhSOERWNWllM0dvcmpGTjFzaHJvclNubjRBbnhrUENfQlExTG50LXhJZXZNcFVFMWM2eWI0SE53?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [ZME Science](https://news.google.com/rss/articles/CBMiekFVX3lxTFBCbzh4ZGFDX0FzTUY5T291aGlKRkllR2lrTWlMUFlIQm10RTFMdXhpRG15N3FndElobi1nbGhIcElJVHhSOERWNWllM0dvcmpGTjFzaHJvclNubjRBbnhrUENfQlExTG50LXhJZXZNcFVFMWM2eWI0SE53?oc=5)
+
+---
+
+### [5 natural supplements people are trying instead of Dutasteride to treat hair loss - The Times of India](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWk9Yc3VXMFgwMjV1VjBldjdaWExIM1c4eWVXbVk5OV9QQXRKcmFnUlVJbS1hRlprbHFYd2EwcUF4S2VRV3RqOF9oN1JtQWNtZy1uMGVwTEpUNU5DbEd0QWFqYU1mM2lPcW5xUG03MldVbHltNWlxdEJOelZoX2pLX0RxeE1seVRud3AyUW4yWFFGSXRhR2kzSXNUWW55VVlwejcwYmU5bU4yX0JXSE1uN2ZITGZqcnNWUGUxdnJmWjlTbkl6WWZRaUhXMWhXbjI0RUNvR29EYVpIenF0WnNVcTc5TkpOeXprTVZreDdETnVEZ9IB-gFBVV95cUxNMkV1d19pNVdWSEpWNkZLMzBjM0hrc2pBTE04RlhFMnh0djdTR3NtckFqMlkwbnljREFJQUdUd3B5a1lUUkpwYVUxRnlPTTVKNVBMNU9qNXg4Nnp2Z3hyY1ptLUgtWHZjWHFQcmtHS1BlQlVTLVpKc09VMm5iR1ZIaFBwUnI5Nlo2cWU4UW9GNFA2ZGtmamUtZWFQMy1FdEF5NXd4M0pldXpWaGhPSGtsVEptdTlWWHFDUjkzbEZBZC1EWldSWTRrNnhvTW4tdU85Ulk4dUQ0aHdGeUFnSThCeWtwZXZJWEk4TVIzUmlhWkdleW15RUpGaGJn?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Dutasteride</span> <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWk9Yc3VXMFgwMjV1VjBldjdaWExIM1c4eWVXbVk5OV9QQXRKcmFnUlVJbS1hRlprbHFYd2EwcUF4S2VRV3RqOF9oN1JtQWNtZy1uMGVwTEpUNU5DbEd0QWFqYU1mM2lPcW5xUG03MldVbHltNWlxdEJOelZoX2pLX0RxeE1seVRud3AyUW4yWFFGSXRhR2kzSXNUWW55VVlwejcwYmU5bU4yX0JXSE1uN2ZITGZqcnNWUGUxdnJmWjlTbkl6WWZRaUhXMWhXbjI0RUNvR29EYVpIenF0WnNVcTc5TkpOeXprTVZreDdETnVEZ9IB-gFBVV95cUxNMkV1d19pNVdWSEpWNkZLMzBjM0hrc2pBTE04RlhFMnh0djdTR3NtckFqMlkwbnljREFJQUdUd3B5a1lUUkpwYVUxRnlPTTVKNVBMNU9qNXg4Nnp2Z3hyY1ptLUgtWHZjWHFQcmtHS1BlQlVTLVpKc09VMm5iR1ZIaFBwUnI5Nlo2cWU4UW9GNFA2ZGtmamUtZWFQMy1FdEF5NXd4M0pldXpWaGhPSGtsVEptdTlWWHFDUjkzbEZBZC1EWldSWTRrNnhvTW4tdU85Ulk4dUQ0aHdGeUFnSThCeWtwZXZJWEk4TVIzUmlhWkdleW15RUpGaGJn?oc=5)
+
+---
+
+### [Can Microbiome Treatment Help Alopecia?](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYTVxWC1QSjhGLXlnckJjRFMtMzYzYmFlakMzSDFNZjNsWGhBS2pNV2E5NjM3TEVFRm9tNjFLamxMNHhBd1o3TG0wQnF0Z2lyOEZGUnZUMjlGX3VnWnpvYmlkUGFxZi16OVJMMTduMHlXaFItcWQwMjJMNFhmc1M4cVlnYkwyRlBaZEkxRjc2bzZFUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYTVxWC1QSjhGLXlnckJjRFMtMzYzYmFlakMzSDFNZjNsWGhBS2pNV2E5NjM3TEVFRm9tNjFLamxMNHhBd1o3TG0wQnF0Z2lyOEZGUnZUMjlGX3VnWnpvYmlkUGFxZi16OVJMMTduMHlXaFItcWQwMjJMNFhmc1M4cVlnYkwyRlBaZEkxRjc2bzZFUQ?oc=5)
+
+---
+
+### [Heart Failure Societies from the U.S., Europe and Japan Release Joint Position Statement on Obesity and Heart Failure](https://news.google.com/rss/articles/CBMi6wFBVV95cUxONUc1MWRtdER6ZEROM2xFV05aeTlwM3o5c00xZldRZkNLaXM5MnFtcDJBaFpub1diNEQ2dVEzQWs1MGU3R3QwSDBPYkFFdXpEVHd0UnhtdUxlOVBpQ1RqQ2YwYmVOTTI4LUVaM2p4X3NPbDFHN1ZnY3d3alVvS3NBT3ljcW8wWi1OV2pYMTNFYm1TajlZR3ZMMU8tSkl4UWRTaWxvdHpRZmxIcWcxUDhFcnRMZ29KVW5fdzZONjNvUTZLRHU4ME1KNTZtTGp4N3FLOXNRTFZCMTZibzVLdGRZWlBQYm9ISlFiVTZB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">obesity</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [BioSpace](https://news.google.com/rss/articles/CBMi6wFBVV95cUxONUc1MWRtdER6ZEROM2xFV05aeTlwM3o5c00xZldRZkNLaXM5MnFtcDJBaFpub1diNEQ2dVEzQWs1MGU3R3QwSDBPYkFFdXpEVHd0UnhtdUxlOVBpQ1RqQ2YwYmVOTTI4LUVaM2p4X3NPbDFHN1ZnY3d3alVvS3NBT3ljcW8wWi1OV2pYMTNFYm1TajlZR3ZMMU8tSkl4UWRTaWxvdHpRZmxIcWcxUDhFcnRMZ29KVW5fdzZONjNvUTZLRHU4ME1KNTZtTGp4N3FLOXNRTFZCMTZibzVLdGRZWlBQYm9ISlFiVTZB?oc=5)
+
+---
+
+### [Albon says ‘no big issues’ during first day in Singapore as he returns to cockpit after recovery from respiratory failure - Formula 1](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcGNiOW4zSUlOWXlSQUhHSFZEVHdLM2poRjBFcXFWYmdBWWdjYjN2UjZsbl81b2hxYmU2OGpTN3c2bjY1am03b0ZYZENiRlNocllWVXU2YVJEVVNONkl5b3JpaGtKZ2EyU05IaWhfalJVMUQ5dHhrMXBJeE1pX0gyRm40U0UtTkQyNFlpWXE1cnIyb2ltMnc1R2pPeU5kOFloZFd0dzVPcGVrQkV3XzR6VXdOdEdxaUpOMmZVQktMbnB5eThYcFJTcEc4eFJWMmlFdnZWM1VESQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [Formula 1](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcGNiOW4zSUlOWXlSQUhHSFZEVHdLM2poRjBFcXFWYmdBWWdjYjN2UjZsbl81b2hxYmU2OGpTN3c2bjY1am03b0ZYZENiRlNocllWVXU2YVJEVVNONkl5b3JpaGtKZ2EyU05IaWhfalJVMUQ5dHhrMXBJeE1pX0gyRm40U0UtTkQyNFlpWXE1cnIyb2ltMnc1R2pPeU5kOFloZFd0dzVPcGVrQkV3XzR6VXdOdEdxaUpOMmZVQktMbnB5eThYcFJTcEc4eFJWMmlFdnZWM1VESQ?oc=5)
+
+---
+
+### [Executive Insights: ABS-201 Blocks Prolactin Receptor in Pattern Hair Loss - Dermatology Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxPOFJMOUJCMXBRRzNCNm4xckRzdnd2Z2xLUmxralFOZDR5cUN1RjVIY25nSlNtT0pudFVlVXl1WWwwNURCN3UwR3NWUW9Udm15d1RHWEM0bFpnTjZsbFRBb0hDOWdNUHdsZWVHSWUtbjNWVTFacmFfdU5WX3ZtRFJBVTR2a2dZc2w3SWFjUE4xSFRnVVJNVzVqODY0UERjb3ZvdUVaY3FXS0FwVTlNQS1fdQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Dermatology Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxPOFJMOUJCMXBRRzNCNm4xckRzdnd2Z2xLUmxralFOZDR5cUN1RjVIY25nSlNtT0pudFVlVXl1WWwwNURCN3UwR3NWUW9Udm15d1RHWEM0bFpnTjZsbFRBb0hDOWdNUHdsZWVHSWUtbjNWVTFacmFfdU5WX3ZtRFJBVTR2a2dZc2w3SWFjUE4xSFRnVVJNVzVqODY0UERjb3ZvdUVaY3FXS0FwVTlNQS1fdQ?oc=5)
+
+---
+
+### [Implantation of novel defibrillator wire helps heart failure patients - Vanderbilt Health News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnh5cTYtM1dMR2ZCSFdoZ3RsZWpSRmgzUnRLQXlYelJ6NEg5ZTlmYUJ3ekc4S0V3dmFHR2ZLd3hIVHdoZ090ZGxyQ2FHQlFsOHVEeG8wWGNaZUJ5d05aYmhkWl9YRHVINFRadTZqbHJDRVJScXZaQ1U2VDVZTWktT2xaRDBUdUExdnJpbmxydnozanU3RDdnWWJrbnRtUVNCTVQtNmRR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [Vanderbilt Health News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnh5cTYtM1dMR2ZCSFdoZ3RsZWpSRmgzUnRLQXlYelJ6NEg5ZTlmYUJ3ekc4S0V3dmFHR2ZLd3hIVHdoZ090ZGxyQ2FHQlFsOHVEeG8wWGNaZUJ5d05aYmhkWl9YRHVINFRadTZqbHJDRVJScXZaQ1U2VDVZTWktT2xaRDBUdUExdnJpbmxydnozanU3RDdnWWJrbnRtUVNCTVQtNmRR?oc=5)
+
+---
+
+### [65-year-old female with COPD and heart failure breathes hard, Streator IL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
+
+2026-12-17 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVBSNDVPVkZwaG5fb2hiSUI3YW9lclozeEU4UGxIbnlPbDFocVAxa3FZNHozX3FLUXU5MW5pSVV3U3ptSFRFSmNqMUdjSE43ZVd3SmtjU0NKbEo2R1BYTnJlVGJXVjlaMTh5X241V1d4SWlWQWppemh2YURCTi05a2lMZTRrclF0TzBmTHBrN1FKWXJ3R3UtM3RVSlE0WmlJbllHOUlPWm9rVHFUaDBYS2xQOWtvVFYzck96SjZmMWE3M0J1ZlVCOG13?oc=5)
+
+---
+
+### [Hair loss at age 24](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMWVmNko1YkVPZjhaTHV2N3lYOG9oUkJuY0ZXbFFMZ1djeFlENmdsam9mcE5WSW94MWctTVpKSzJjWE0wSXY3YXNLUUZJT085RF9nbEJ3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMWVmNko1YkVPZjhaTHV2N3lYOG9oUkJuY0ZXbFFMZ1djeFlENmdsam9mcE5WSW94MWctTVpKSzJjWE0wSXY3YXNLUUZJT085RF9nbEJ3?oc=5)
+
+---
+
+### [Could a daily pill become the GLP-1 of hair loss? This US firm eyes an early 2028 market launch - Business Today](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMlJEZW9nYlRQWWZPaHlmYjUxdThoMEdGdEdSTFQxazFRNHp4MGg5YXN4WEdFMkhhd0RGWHhqSFJ6T1JKYmNoNzNRMk9UVmw3VEk2SUJ1cXhPMmZ0QlNJMEtoS0VHbzZPcGdHREVYdVlhQ1FZWXBPUUdZcFJzZWhvRVRtVWlaTU1MUFlDT0RHdmhEUFg0QzBvcHVmSFdSaFkxaTIxVzJ1cGUzZXpiak45QjQzYVpEYmJZTHFFX2l1QkRxRW5aSm5SdnE5dGJyQTNIN01oT3lVd0d6VS1yWTFBM3JhY3Q0UDRJ0gHuAUFVX3lxTFBScFJlOVo0WFJmZ1RrUFUtWi1aMWZNcTJPVzN5anpwVmFhQXZ4VTJNQWFNQk1iWTFqYzRTa18xWHlsQ2xZRmtDeUxDY3R2c2VWUkhRakFZWnRlcTl6RnI5Z21CMnM1SWgyZm5WUFdkUGNMY3VDWmZvSE1WUlFoQWNXREdtd1IzdWpoT0hzRzZ0S2dDS3Y1cFJMc0JVRzc1Q3hVM1BRQ0lyU2taZ3hORkZBbUFqX1YxenhneWxXWDNhUl9yYk5zdTRGdW9tWVJVdnRxLUwwOTVPQ2FEMVRwWVNrcEgwSmJOZV90ZEU0aEE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Business Today](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMlJEZW9nYlRQWWZPaHlmYjUxdThoMEdGdEdSTFQxazFRNHp4MGg5YXN4WEdFMkhhd0RGWHhqSFJ6T1JKYmNoNzNRMk9UVmw3VEk2SUJ1cXhPMmZ0QlNJMEtoS0VHbzZPcGdHREVYdVlhQ1FZWXBPUUdZcFJzZWhvRVRtVWlaTU1MUFlDT0RHdmhEUFg0QzBvcHVmSFdSaFkxaTIxVzJ1cGUzZXpiak45QjQzYVpEYmJZTHFFX2l1QkRxRW5aSm5SdnE5dGJyQTNIN01oT3lVd0d6VS1yWTFBM3JhY3Q0UDRJ0gHuAUFVX3lxTFBScFJlOVo0WFJmZ1RrUFUtWi1aMWZNcTJPVzN5anpwVmFhQXZ4VTJNQWFNQk1iWTFqYzRTa18xWHlsQ2xZRmtDeUxDY3R2c2VWUkhRakFZWnRlcTl6RnI5Z21CMnM1SWgyZm5WUFdkUGNMY3VDWmZvSE1WUlFoQWNXREdtd1IzdWpoT0hzRzZ0S2dDS3Y1cFJMc0JVRzc1Q3hVM1BRQ0lyU2taZ3hORkZBbUFqX1YxenhneWxXWDNhUl9yYk5zdTRGdW9tWVJVdnRxLUwwOTVPQ2FEMVRwWVNrcEgwSmJOZV90ZEU0aEE?oc=5)
+
+---
+
+### [Veradermics Advances Daily Hair Loss Pill in Clinical Trials](https://news.google.com/rss/articles/CBMic0FVX3lxTFBSLWdnVGdQY2gtQlgycGdIVG1VSFJDbjBCOHV1a0N6Z3QzYXFYRTZDdXIxdDBVMzA3U29BbGVUQ0VPaTdOY0htVlY5TEV5eE8wMFhqeHlsV3dpUnJfMnQzaUdtX1VpZ3U1NUtQQm5RQkpMTTA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMic0FVX3lxTFBSLWdnVGdQY2gtQlgycGdIVG1VSFJDbjBCOHV1a0N6Z3QzYXFYRTZDdXIxdDBVMzA3U29BbGVUQ0VPaTdOY0htVlY5TEV5eE8wMFhqeHlsV3dpUnJfMnQzaUdtX1VpZ3U1NUtQQm5RQkpMTTA?oc=5)
+
+---
+
+### [Veradermics Advances Daily Hair Loss Pill With Extended Release](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zaHN2RWhCTTk2NzVhQlJPal9yMWw1aV9mZkc0b2tzTmlzQU5SOUdSRG1TM3hrdFhHV0VqTlpzcXNzTHprd05xWDRPUGJ4UnRNNUZVeGtnQUZ5Y2pXMW5N?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Peradaban.id](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zaHN2RWhCTTk2NzVhQlJPal9yMWw1aV9mZkc0b2tzTmlzQU5SOUdSRG1TM3hrdFhHV0VqTlpzcXNzTHprd05xWDRPUGJ4UnRNNUZVeGtnQUZ5Y2pXMW5N?oc=5)
+
+---
+
+### [Veradermics Advances Daily Pill for Pattern Hair Loss](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OTF9MUG9uMkV0WGNCYzVRc1FfYkdvb3NmbVZveGtfcGw2MG5DejcxMUxzT1p0SGNfY21NaGsyUDVhcnR4Z0M2eTZNV3Y1ajB0bnRFX0RlZmNsNUViY01MUm9LZHA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Demokratis.co.id](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OTF9MUG9uMkV0WGNCYzVRc1FfYkdvb3NmbVZveGtfcGw2MG5DejcxMUxzT1p0SGNfY21NaGsyUDVhcnR4Z0M2eTZNV3Y1ajB0bnRFX0RlZmNsNUViY01MUm9LZHA?oc=5)
+
+---
+
+### [63-year-old woman with heart failure needs EMS, Williamstown NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUENaOWpibWU1bEswbE9SZ2gyQXc0RUdNeFdEdHJKS1FPejd6T2xBS1pnMWZKVWNIWnh0OGl2Zm1uM3pGT3VaODctZXZZcktSbUltNzNDWWhGLUV1b0I1UEdLQ0k5SGVtWF92MjRuLXMtZk9CSjBOVkgwVnktdFBCaVN2U3JwczRKVkJCbE5jWExjb0NrMXhmNmY3YWkwQlktaTJuY3ZRcjA3UVJRZWRKemtNNW5DOHZ6R1lpcFZlT191Zw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUENaOWpibWU1bEswbE9SZ2gyQXc0RUdNeFdEdHJKS1FPejd6T2xBS1pnMWZKVWNIWnh0OGl2Zm1uM3pGT3VaODctZXZZcktSbUltNzNDWWhGLUV1b0I1UEdLQ0k5SGVtWF92MjRuLXMtZk9CSjBOVkgwVnktdFBCaVN2U3JwczRKVkJCbE5jWExjb0NrMXhmNmY3YWkwQlktaTJuY3ZRcjA3UVJRZWRKemtNNW5DOHZ6R1lpcFZlT191Zw?oc=5)
+
+---
+
+### [Daily hair loss pill could attract ‘GLP-1’ buzz without side effects, drugmaker says - Fox News](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNzA5dHlmWTFGRVY0M2hBaGZ0LXBYaXpOcnNON3ZaSmtlSHlzNzdfZENXTU1jMjhHd1VwOTRWbk9HcThZTUpMSS1QMUQwOVYtZktMNzVxT3V6VlZUTTg5ajctaExXVEhnbDBhUWtsLU95eWVCUVVTNnN3OGl4MFFESG80S0F6WDNuOTdOXzVFckVYWWlGalZPbW45ckhNaHdfWmFBWkEyOEdwOGVKVWhBcm9B0gG3AUFVX3lxTFBXYTVEY01TbnZ1dS1aV0prWU9WR1QxVUlXS2ctaDl5dWh3cThmclFoaTB6b01WX3dBbU52UFRLT3YzUUZsd1N4VjlCazlra0pxcTBibWU3UTcwR290UjAyQ3lqMk1wNlBJQ1phMDFEbURhM0dYcFp6TTB0Vld5cjlrZ2VzVkVwQ21OMjQxRGxvNTAtVGNadV9KeXRBaThvSlBHeXA2RHRTZnFTTWJsZy1FMUotRkFhWQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNzA5dHlmWTFGRVY0M2hBaGZ0LXBYaXpOcnNON3ZaSmtlSHlzNzdfZENXTU1jMjhHd1VwOTRWbk9HcThZTUpMSS1QMUQwOVYtZktMNzVxT3V6VlZUTTg5ajctaExXVEhnbDBhUWtsLU95eWVCUVVTNnN3OGl4MFFESG80S0F6WDNuOTdOXzVFckVYWWlGalZPbW45ckhNaHdfWmFBWkEyOEdwOGVKVWhBcm9B0gG3AUFVX3lxTFBXYTVEY01TbnZ1dS1aV0prWU9WR1QxVUlXS2ctaDl5dWh3cThmclFoaTB6b01WX3dBbU52UFRLT3YzUUZsd1N4VjlCazlra0pxcTBibWU3UTcwR290UjAyQ3lqMk1wNlBJQ1phMDFEbURhM0dYcFp6TTB0Vld5cjlrZ2VzVkVwQ21OMjQxRGxvNTAtVGNadV9KeXRBaThvSlBHeXA2RHRTZnFTTWJsZy1FMUotRkFhWQ?oc=5)
+
+---
+
+### [Cow-Calf Corner Mark Johnson: Bovine Congestive Heart Failure in Feedlot Cattle - Oklahoma Farm Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">congestive heart failure</span>
+
+<span class="news-basis">Link: “congestive heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [Oklahoma Farm Report](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNkQ5VUlWV2xZaXhSZzVoQmpGQmdlSDZ3NTA5ZmR0RmRGWVlBRU1yUS1rX2Z1UGtGVFY5T0J3aW83bmRqOEdpRDBZbWpkN2F0TC1aOHpXeDNiQ2gwT0tzME9QanJlLUpJZjBXbG9fVTlKS1dPdWRFekpsamswLTAyQnM5R0VGNzZPZVRLR0d4cHI3VHlzZTZSZGxES1ZTY055ZFR2V2N1cnc5MEh5SXhOZnZnTEpSSDlXUnJ2a0lDcUpkeFJRWVRzNQ?oc=5)
+
+---
+
+### [Veradermics gains 14% amid data from rival hair loss drug developer (MANE) - Seeking Alpha](https://news.google.com/rss/articles/CBMipwFBVV95cUxPS3NtZzNGZXQzbTZydmFNMGNkaDBOQUJ3Y3dXOTV4MUxTdkstbUU0c0JmcmJ6aXo5T0l3aEstY205MkN3clYzcFhVSEV3VkxLWElIWmNpcDNnSXZNX0tIdF9UcVhuZjhKQ1NLcmV4amFIZUdTMEtPbTI2N05hMDh1VWlIVnJ5VzRKZ2dwQXA4SlNfYjRKRE1waXduNHhycDFJajE1UUFJWQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMipwFBVV95cUxPS3NtZzNGZXQzbTZydmFNMGNkaDBOQUJ3Y3dXOTV4MUxTdkstbUU0c0JmcmJ6aXo5T0l3aEstY205MkN3clYzcFhVSEV3VkxLWElIWmNpcDNnSXZNX0tIdF9UcVhuZjhKQ1NLcmV4amFIZUdTMEtPbTI2N05hMDh1VWlIVnJ5VzRKZ2dwQXA4SlNfYjRKRE1waXduNHhycDFJajE1UUFJWQ?oc=5)
+
+---
+
+### [The science of male pattern baldness: Why some men lose their hair and others don’t - The Indian Express](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOE9JOWQ4eVp3M2lmNW5zUEc2QVVzZlZtcVZ3RGFoRXVfenFiNTNLcnloQ2tySmJKU0ZIX2JkMGZrZzRKd2FlbDl0LUQ3a096QVNfQ2xEd3VxYVUxSHFVSVZaR3k0emtvUXRCMlFVOWZiYlpPQ0tIZWhjY1VMdlhiQVFhZG41N21WTFNLY001c1JpaDF2RmFFY1JkbUFMNTVENVpialRIY0p5WUlRcXhGcVhJdzVCZ3Baam9YbHpScGR3enFjX3JRUFkxcEE2aWRkQ0k5WDF5QUFsd9IB4AFBVV95cUxPX3BXajNPZUZQLUMtdk43RVlPN1ZSWTM3bEw4S0ZLaTQxSVlVMWdJUG5oM3BTZ1NHMG9kdjVQQm5ybFJJNGRUWHFGWUpKVTBqc0diNmkxeFZPQjNlR0pmVExGVk5fVXlmajVXeVgwdkY5SzlyejZWSEFYQUNfdmh6ZktxeS16dFdxUTB2enM3Q0VuNUZPQmd0eEFMenhXdTJCSUtLN3dHdVpkVl9jemFUOFdzamktWkxjUC1wR0k1amsyOHNFV25rSEkzb2M0SXl4UUpHNi1xRWdVV0RCSUpNRQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">baldness</span> <span class="news-indication-tag">male pattern baldness</span>
+
+<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
+
+Source: [The Indian Express](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOE9JOWQ4eVp3M2lmNW5zUEc2QVVzZlZtcVZ3RGFoRXVfenFiNTNLcnloQ2tySmJKU0ZIX2JkMGZrZzRKd2FlbDl0LUQ3a096QVNfQ2xEd3VxYVUxSHFVSVZaR3k0emtvUXRCMlFVOWZiYlpPQ0tIZWhjY1VMdlhiQVFhZG41N21WTFNLY001c1JpaDF2RmFFY1JkbUFMNTVENVpialRIY0p5WUlRcXhGcVhJdzVCZ3Baam9YbHpScGR3enFjX3JRUFkxcEE2aWRkQ0k5WDF5QUFsd9IB4AFBVV95cUxPX3BXajNPZUZQLUMtdk43RVlPN1ZSWTM3bEw4S0ZLaTQxSVlVMWdJUG5oM3BTZ1NHMG9kdjVQQm5ybFJJNGRUWHFGWUpKVTBqc0diNmkxeFZPQjNlR0pmVExGVk5fVXlmajVXeVgwdkY5SzlyejZWSEFYQUNfdmh6ZktxeS16dFdxUTB2enM3Q0VuNUZPQmd0eEFMenhXdTJCSUtLN3dHdVpkVl9jemFUOFdzamktWkxjUC1wR0k1amsyOHNFV25rSEkzb2M0SXl4UUpHNi1xRWdVV0RCSUpNRQ?oc=5)
+
+---
+
+### [How Long to Wait Before Switching JAK Inhibitors in Alopecia Areata](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUVBNRHk0MXc0ekIxLTlvX0szcmt0a3hCSm1UUnpIbG1fRWZWVDhnNlFnSjc0YUhmT3Y4ZHUyWXNld0tCWkRSbXl0YUJqQjlYMUUzS2dCWFhTMndJY2ZZQTVhY0s5OXE3UXBVeWhJQmxOWWlySTA2XzdLWFBoeVlKdDdSZDJCLVgwSmVVQkRkWU5ha0hyWEJjWEhRM3Q?oc=5)
+
+2026-12-15 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMinAFBVV95cUxOUVBNRHk0MXc0ekIxLTlvX0szcmt0a3hCSm1UUnpIbG1fRWZWVDhnNlFnSjc0YUhmT3Y4ZHUyWXNld0tCWkRSbXl0YUJqQjlYMUUzS2dCWFhTMndJY2ZZQTVhY0s5OXE3UXBVeWhJQmxOWWlySTA2XzdLWFBoeVlKdDdSZDJCLVgwSmVVQkRkWU5ha0hyWEJjWEhRM3Q?oc=5)
+
+---
+
+### [Long-Term JAK Inhibitor Safety and Lab Monitoring in Alopecia Areata](https://news.google.com/rss/articles/CBMingFBVV95cUxNYVBHc05tTWVKdE9hM1NVRkRCOGc0c053aWNfQkE4N3lja25SOTdqVWxvYTNzbWY1emhsWENHd2ItUlM0Y2RiOGJ6NGVlMmdJOTJNS3JDY0FwTkZxaTMxWUdwR3hPLWxyNDFIYUIxV0o3dkRSRUIxRDB3bkdXemN6cmh5NWxDMkpDMllyeF9hcTZLUWxYelE1ZWFtYzVvUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMingFBVV95cUxNYVBHc05tTWVKdE9hM1NVRkRCOGc0c053aWNfQkE4N3lja25SOTdqVWxvYTNzbWY1emhsWENHd2ItUlM0Y2RiOGJ6NGVlMmdJOTJNS3JDY0FwTkZxaTMxWUdwR3hPLWxyNDFIYUIxV0o3dkRSRUIxRDB3bkdXemN6cmh5NWxDMkpDMllyeF9hcTZLUWxYelE1ZWFtYzVvUQ?oc=5)
+
+---
+
+### [Absci Announces Positive Interim Proof-of-Concept Phase 1/2a Data from the HEADLINE™ Trial of ABS-201 in Pattern Hair Loss - The Manila Times](https://news.google.com/rss/articles/CBMinwJBVV95cUxPOUN2Yl90Yk9OanlIaFdiYnBrcnp0ODNlMHhodDMzeGhKS2taWmpDOHZhdFdjdV95dVhRSGNMTHVWSF92WXM0Z1M3N0g2NmE3cjFzdDV3UHRMN1pqc241Z2tLcFNjM2FsRTlyaXRBYWo5cGxfak9mb1dMZmYyMmpxNGV5MjNoNmgwRklzMVZqVm42d19wNHJKZk9TeUtEcFhNbDAzZDhEMWlVVWRxVUV5aXNiVkxQeFFTODdXeE0tUU84MVQzQlRHdW5DblJBUUdWbjBjemN4TVR4YkpHWS1JdUI3UnJsT2ZWQ2VvTFlBX3pBRU96Y3gxM2ZnTHZFOGhYQmFRSVNvRUp2bTdGMV9Xa3pkeVJka0l0QWtFOGZyc9IBpAJBVV95cUxNT1BpREFkR19aVkhkODcySTNFMFdTd2dyUG9JdGNYX0c2cjN4REtfSzBaQ1l5RHhZcjNoaGdzMnlVd184SndQczkyMUd1enF1bnBGT1Q2SHAtTjMwLWRXcjYxUk9wT0tsVXVJdkZSS19nbnNHZVBnRlhsT3oxczBjT01tRy16Y1BaTW9rNXNXSmlEMDRHT2tiaUlEQjRfclVvV21MRTVjVF8yZ1FMck1GNW1ROWo0Vjd0Wk1RT1ZEWkFzakd6eTRrUzRhNEljMnNrQ0xBLXhzanplb2RPTVJDYUlLcnhjTXIwakFaYkt4dllIbE1xUE43RUgwd1BNUTE2NmE4VzBRTWdCc09ubU9kZloydmRqdGFJQXFmZXZoMXhOU0ty?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [The Manila Times](https://news.google.com/rss/articles/CBMinwJBVV95cUxPOUN2Yl90Yk9OanlIaFdiYnBrcnp0ODNlMHhodDMzeGhKS2taWmpDOHZhdFdjdV95dVhRSGNMTHVWSF92WXM0Z1M3N0g2NmE3cjFzdDV3UHRMN1pqc241Z2tLcFNjM2FsRTlyaXRBYWo5cGxfak9mb1dMZmYyMmpxNGV5MjNoNmgwRklzMVZqVm42d19wNHJKZk9TeUtEcFhNbDAzZDhEMWlVVWRxVUV5aXNiVkxQeFFTODdXeE0tUU84MVQzQlRHdW5DblJBUUdWbjBjemN4TVR4YkpHWS1JdUI3UnJsT2ZWQ2VvTFlBX3pBRU96Y3gxM2ZnTHZFOGhYQmFRSVNvRUp2bTdGMV9Xa3pkeVJka0l0QWtFOGZyc9IBpAJBVV95cUxNT1BpREFkR19aVkhkODcySTNFMFdTd2dyUG9JdGNYX0c2cjN4REtfSzBaQ1l5RHhZcjNoaGdzMnlVd184SndQczkyMUd1enF1bnBGT1Q2SHAtTjMwLWRXcjYxUk9wT0tsVXVJdkZSS19nbnNHZVBnRlhsT3oxczBjT01tRy16Y1BaTW9rNXNXSmlEMDRHT2tiaUlEQjRfclVvV21MRTVjVF8yZ1FMck1GNW1ROWo0Vjd0Wk1RT1ZEWkFzakd6eTRrUzRhNEljMnNrQ0xBLXhzanplb2RPTVJDYUlLcnhjTXIwakFaYkt4dllIbE1xUE43RUgwd1BNUTE2NmE4VzBRTWdCc09ubU9kZloydmRqdGFJQXFmZXZoMXhOU0ty?oc=5)
+
+---
+
+### [At just 25 years old, he's already bald like his father in his 50s: Dermatologists warn of premature hair loss in young people.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY05rMl9fMms4ZVZIdG5Nbk9WRVBkTkRDelB6X3FDT3I1NElwQUFKd1drWnZZUTN2YXZkNmVUekZqY09ZQ0lwTkdQX3ZvZjJBLWhSMFRYLTQ5SnpYM3VhQkNmYU9lSUdUeFNCSldDWkkzN2Vmd3R3ZmkwcWhnX2ZmU1FCeERMeVZxWHA5OE5FNkJiOF9XQ3BnTHJWQzV6MmxMMlVtaFI2SU5hMmh0V1lnZTVFYkFXdjJZ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY05rMl9fMms4ZVZIdG5Nbk9WRVBkTkRDelB6X3FDT3I1NElwQUFKd1drWnZZUTN2YXZkNmVUekZqY09ZQ0lwTkdQX3ZvZjJBLWhSMFRYLTQ5SnpYM3VhQkNmYU9lSUdUeFNCSldDWkkzN2Vmd3R3ZmkwcWhnX2ZmU1FCeERMeVZxWHA5OE5FNkJiOF9XQ3BnTHJWQzV6MmxMMlVtaFI2SU5hMmh0V1lnZTVFYkFXdjJZ?oc=5)
+
+---
+
+### [How Likely Is an Alopecia Areata Relapse? - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CUXVhUzBST0VRRWVnZlV4RmQwV25LWHRuUzRJVFhUSE16RGpYLTB5Y2RZbVFBYUJmTW1weEpVN3VHTE1mNng2bFoycXN6MzVTSEJYZEJBVENuQjhuNi1BRzZ3VUFpZlFQY253Qy0yYw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMib0FVX3lxTE5CUXVhUzBST0VRRWVnZlV4RmQwV25LWHRuUzRJVFhUSE16RGpYLTB5Y2RZbVFBYUJmTW1weEpVN3VHTE1mNng2bFoycXN6MzVTSEJYZEJBVENuQjhuNi1BRzZ3VUFpZlFQY253Qy0yYw?oc=5)
+
+---
+
+### [WWE NXT Star Thea Hail Opens Up About Alopecia Struggle - Wrestling Inc.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRWhqYm5EX1h5dHBDbW1Qc2hFWGIzWmNVMmoxY0EzdkYxWUpCZHo5S1FROEcxNV9OeDMyeC1TcmhnaV82Q1R3bVlqcl9kTDg0bk5RSGYtNTdsbHU5b1hra2EzZVQySUV2OC0yQm5xWEJnd0c5Q296TlVzV2FPcl9JUEh6ZkxEazJKMDljOWxITjM?oc=5)
+
+2026-12-14 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [Wrestling Inc.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPRWhqYm5EX1h5dHBDbW1Qc2hFWGIzWmNVMmoxY0EzdkYxWUpCZHo5S1FROEcxNV9OeDMyeC1TcmhnaV82Q1R3bVlqcl9kTDg0bk5RSGYtNTdsbHU5b1hra2EzZVQySUV2OC0yQm5xWEJnd0c5Q296TlVzV2FPcl9JUEh6ZkxEazJKMDljOWxITjM?oc=5)
+
+---
 
 ### [PRP Hair Treatment vs GFC for Hair Loss (HX-YVRV) | Cost, Results & Exosomes Explained](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KZE1DT3FVQU1PTmxOMlAzbkdxbW9MTU91UWNiMnFCVTY1SXNDYWh3RExKUWJnUzZDYVptRjJzMkhNdGNXUVBHN3daZXROTm5BYU5fa3RLQWt6VFZM?oc=5)
 
@@ -61,6 +411,16 @@ Source: [Le Temps](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTlZIcTgz
 
 ---
 
+### [Thea Hail denies faking alopecia, says she has lost about 40 percent of her hair](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vTkx3TDNmc1ZBclNJTTBUd19MeWQ4d3EtUEtVYURia1lQbEpUSktwWWtoQXhuTEVCVDdsY0E3WHVyVWI2THJhb29uYnVqNFE?oc=5)
+
+2026-12-13 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vTkx3TDNmc1ZBclNJTTBUd19MeWQ4d3EtUEtVYURia1lQbEpUSktwWWtoQXhuTEVCVDdsY0E3WHVyVWI2THJhb29uYnVqNFE?oc=5)
+
+---
+
 ### [Why Did WWE Star Thea Hail Shave Her Head? Her Battle With Alopecia Explained - Yahoo Sports](https://news.google.com/rss/articles/CBMihwFBVV95cUxNS2RGeFVSd3Q3MGVzRl9iamQtU2Z4TnZfdVJYa3M4YkZrNWNXZTQ4YUtSY0QwSTNBNW1adzVZQmw2WW5FcmNpMnZHci1STTBSY0lLWDQyZzR3MkhpblplYmVnMWVHaDdORFBEc2p2ZVFiM2lUVVVWdVc2bXAzNFBEaHVkVU9jUUk?oc=5)
 
 2026-12-12 <span class="news-indication-tag">alopecia</span>
@@ -71,6 +431,16 @@ Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMihwFBVV95cUxNS2RG
 
 ---
 
+### [Vitamin D Levels Track Cognitive Scores in Heart Failure Study](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaWM3cnBHV1RKekZqbnhzM242Y2hsakJ2YVRGLUtESHgySklvbnJONWhpa1dPQ3BXcWVGNkwyUzBUamxobVQxTV9BR3NBc1NOQzJYQUpjMlhKLUYyS1FkOUFBRjdJTVRNZU92eTFBcjlyYXN5VktrbTQzcXB0U0FOT2ZfemxXZ05YckpHYkNLdzc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxOaWM3cnBHV1RKekZqbnhzM242Y2hsakJ2YVRGLUtESHgySklvbnJONWhpa1dPQ3BXcWVGNkwyUzBUamxobVQxTV9BR3NBc1NOQzJYQUpjMlhKLUYyS1FkOUFBRjdJTVRNZU92eTFBcjlyYXN5VktrbTQzcXB0U0FOT2ZfemxXZ05YckpHYkNLdzc?oc=5)
+
+---
+
 ### [Strabane woman raises £1,000 for alopecia awareness - We Are Tyrone](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMTBfTFRHS3JWYWc1SHctSUt1TktZS2dNeW5uSHhEaDBibklMTklTdTktQ1RIcndmc0NFX0xrX0NYUFlycEs5WnlGcXRpd01KUlctM2JUOGY1eW9sRkxMNDV1cndPSUZMTVRZTGppaEM1cGxGMHc1M1ZhM0E4TVVZZGJhWlpueDFoMmUySmhlVkZRLUE?oc=5)
 
 2026-12-12 <span class="news-indication-tag">alopecia</span>
@@ -78,6 +448,16 @@ Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMihwFBVV95cUxNS2RG
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [We Are Tyrone](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMTBfTFRHS3JWYWc1SHctSUt1TktZS2dNeW5uSHhEaDBibklMTklTdTktQ1RIcndmc0NFX0xrX0NYUFlycEs5WnlGcXRpd01KUlctM2JUOGY1eW9sRkxMNDV1cndPSUZMTVRZTGppaEM1cGxGMHc1M1ZhM0E4TVVZZGJhWlpueDFoMmUySmhlVkZRLUE?oc=5)
+
+---
+
+### [72-year-old female with heart failure and fluid buildup, Rome GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxPTVRlRmFvRGMwcGRXbEcwU0NDTmhWX0RJRXI0c0hIUUFWUTg5akVBelJwaXVNQWZ6bW4yUFo5RzNmWTNSUk9qS01DLUZ4a3RIYWNnMHNuOFZvbzBwdV9FTUNNenRrOUtvVEM4VFFqVEs5RXZqVVhoOHVSc1pQOVNGaGhuMEcwUDhKM0hjY1R5OE5iSlFKLUxjRVN5YXZPSXoxQXdCYWVua1RDZ1haR0hrS1VkZ0dzQzRLUUVkekFR?oc=5)
+
+2026-12-12 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxPTVRlRmFvRGMwcGRXbEcwU0NDTmhWX0RJRXI0c0hIUUFWUTg5akVBelJwaXVNQWZ6bW4yUFo5RzNmWTNSUk9qS01DLUZ4a3RIYWNnMHNuOFZvbzBwdV9FTUNNenRrOUtvVEM4VFFqVEs5RXZqVVhoOHVSc1pQOVNGaGhuMEcwUDhKM0hjY1R5OE5iSlFKLUxjRVN5YXZPSXoxQXdCYWVua1RDZ1haR0hrS1VkZ0dzQzRLUUVkekFR?oc=5)
 
 ---
 
@@ -98,6 +478,16 @@ Source: [Reporteri.net](https://news.google.com/rss/articles/CBMibEFVX3lxTE51Yk9
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxPRnJjNWlpQWZ0Z3k0MU9oOVBZNVFtc0NDM0JLOVF4VjZsSGFTNjgtT1A3V1owbHpUeXU0RGgwWmdWNWxlb2o4MjdoOWx1V1RNUkZtWGdRVjVBSnFTbXE2dXNUMG5MRHMyMVpYZm9zNEI0eFpWR2UwS19aVkRCLXdtTEZvR2ZkRzVSN2t4MmVMY1NyRVBlMzRrRHEzZG8?oc=5)
+
+---
+
+### [Where Bumetanide Nasal Spray Fits in Heart Failure: Andrew Ambrosy, MD - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaUZXYzFQeHdVcS1FQk1nbUs5UW9WOVoyT2piajNMWGh2YWxReHMtWEE5bVpSVUFneS1uVkcyWXhpU1pnSjVBSTNNOUJ1QWhYZW5weEp6UDZXbUdManJvd1Z2eGU0Uk5Sc09Ed2E4cFZrLXQwQTRLZkhMVVhndWlWcXcxT3U2VWl2X1JNUWxPYVZRU1AyQ2N4cjNn?oc=5)
+
+2026-12-11 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxOaUZXYzFQeHdVcS1FQk1nbUs5UW9WOVoyT2piajNMWGh2YWxReHMtWEE5bVpSVUFneS1uVkcyWXhpU1pnSjVBSTNNOUJ1QWhYZW5weEp6UDZXbUdManJvd1Z2eGU0Uk5Sc09Ed2E4cFZrLXQwQTRLZkhMVVhndWlWcXcxT3U2VWl2X1JNUWxPYVZRU1AyQ2N4cjNn?oc=5)
 
 ---
 
@@ -148,396 +538,6 @@ Source: [Times Now](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcC16Mkp
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [DocWireNews](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSUtqbmxhVlY0ZC12T1BPN2NlSXNwNDMyM1ZXSjhNRG9CbXZwT0NkV2hyUUJvRG8wcVNPLU92LW03VFpzRGVVTTVrRkdoYkZUN2lxZEw0SHBZalp0WFNmN25hbE1RTFE4MmVTQnppc2pBTzhMQzhTQ3NnSFZXVFJKMUhweDk3ZWNhWXlSWkRiMXM1YzJzNm9melJ5d25vMVd6RlZRZUUwa2haQ28?oc=5)
-
----
-
-### [What a 130,000-Person AHA Analysis Reveals About Long-Term Melatonin Use and Heart Failure Risk](https://news.google.com/rss/articles/CBMidkFVX3lxTFBFUmRHMUpoQjhfWTZ1SDU0cEFMaVpuaXQzc3pLUUtOUGxxcDBaMWc5aFlDOU9LcUd1MFpoSm10VWtRSnl1dzF6ak5iZ1Q4RlR5eFVpT09jSWdsOEpGZ2lYZFRxSGNoSmo1eFQyc3VFY0JsRjJ2TFE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
-
-Source: [Engineerine](https://news.google.com/rss/articles/CBMidkFVX3lxTFBFUmRHMUpoQjhfWTZ1SDU0cEFMaVpuaXQzc3pLUUtOUGxxcDBaMWc5aFlDOU9LcUd1MFpoSm10VWtRSnl1dzF6ak5iZ1Q4RlR5eFVpT09jSWdsOEpGZ2lYZFRxSGNoSmo1eFQyc3VFY0JsRjJ2TFE?oc=5)
-
----
-
-### [Baricitinib Sustains Scalp Regrowth Through 4 Years in Severe Alopecia Areata - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDNVUHRpOXVmNXRybEFLTXJnVEVqNnFrcnM3aHdaQ3RkRzdEaDJJNHI0X09yWVk4MVdjY3YwX0FnODktdGJZLVJzZGVJVW1CRXdDYW1LWEJZZjd6VzBOOTNYRS1icm5xRm1sX0tmdUNwTkdJYlh2NWRaTmx5WkVkMnpRRjVfOWNWVFBzckZiSGxzVTJ5Q0l5MFc3NWtXWjE4TkZ1ajhn?oc=5)
-
-2026-12-11 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDNVUHRpOXVmNXRybEFLTXJnVEVqNnFrcnM3aHdaQ3RkRzdEaDJJNHI0X09yWVk4MVdjY3YwX0FnODktdGJZLVJzZGVJVW1CRXdDYW1LWEJZZjd6VzBOOTNYRS1icm5xRm1sX0tmdUNwTkdJYlh2NWRaTmx5WkVkMnpRRjVfOWNWVFBzckZiSGxzVTJ5Q0l5MFc3NWtXWjE4TkZ1ajhn?oc=5)
-
----
-
-### [GLP-1 hair loss: Causes, treatment, and how to prevent it](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbkdiWEFQQkR6UFA2ZU4tclEtYW4xdXVvVS1yYmZOVlpxdUpGTThfemlRRVAxSjh6ZDlObGhWRzJ3V1BkdnI3M0MyRG1COEU1QVZScEJwa0N4OXZQUjdGWU9pRmQzNVh2RzZuMHZsUGR3WHM1UmhGeEFFTENUbHdZTXk1LU5UVjgtY09KT2FkQUViVHM3OEMwd05KaFBST2R0cWJIN0hpbUtvLVgyUHA0YzQ0aERIajA0STVkZGhfWXJpblNtR3JjdWJKYXZSeHMwN2lRX3N6OWV2ZFBKZUE?oc=5)
-
-2026-12-10 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [themercury.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbkdiWEFQQkR6UFA2ZU4tclEtYW4xdXVvVS1yYmZOVlpxdUpGTThfemlRRVAxSjh6ZDlObGhWRzJ3V1BkdnI3M0MyRG1COEU1QVZScEJwa0N4OXZQUjdGWU9pRmQzNVh2RzZuMHZsUGR3WHM1UmhGeEFFTENUbHdZTXk1LU5UVjgtY09KT2FkQUViVHM3OEMwd05KaFBST2R0cWJIN0hpbUtvLVgyUHA0YzQ0aERIajA0STVkZGhfWXJpblNtR3JjdWJKYXZSeHMwN2lRX3N6OWV2ZFBKZUE?oc=5) · [Northwest Signal](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQWpaa2VYaXBwYWdMalg1VF9uandNamdrenZxS1AtZFlLLUhuZjE5TjlZWmxoUXN2Tl9CY3NBRDR5enpxVEJEZ2VOcEdoamZQYXJXT0owUERGVGR0VXRjem1FYVBmV1lXSnJYT1ZISFcyWTNaY08ySkNyNm9QSTdfTjRtd0FubkJpbm5FV2dkRHd2UVdMM2xhRw?oc=5)
-
----
-
-### [My hair started thinning in my 20s. I asked an expert how to prevent hair loss in women, plus 13 dermatologist-approved hair loss treatments for women that actually work - Yahoo Lifestyle Canada](https://news.google.com/rss/articles/CBMiswJBVV95cUxNaS1RYU1QV3REaEhuWkRyWndVNXRHMmU4cEZIZVRwLXdLYXhCNWs0akxNQ0kyMGxWdnFmUlJCUHhTUWhDQjNMVHhpMlowUWlqZ1kxU3NTczFwMXduYmRMUmNNRXRETHJmemNPbkEwejJlSmdVekJSdi16TlJrRzdvUjc4Xy00WGUxWnhtckw4dGVYblJMN3FBY3VvWDJtUzhxTVc3ZFZuRklaaVhDLUtBZXhDQ1RuUFQyc3hOV3UwNXVuWGxBUzlmVzU1Sk9vMXRLcVl3cEhWNG1ab3p2Ykk2WHZHaF9GbThRaDkyWG0wT3VZOUFjNnBoaWl3Rm9Qa24tbFc4QWxzVWRuN0tYVUR6Q1JFOXhWR2ZJR0ktd2xHYjdWQnhJb2M2QVlhaUt1X1VnNTg0?oc=5)
-
-2026-12-10 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Yahoo Lifestyle Canada](https://news.google.com/rss/articles/CBMiswJBVV95cUxNaS1RYU1QV3REaEhuWkRyWndVNXRHMmU4cEZIZVRwLXdLYXhCNWs0akxNQ0kyMGxWdnFmUlJCUHhTUWhDQjNMVHhpMlowUWlqZ1kxU3NTczFwMXduYmRMUmNNRXRETHJmemNPbkEwejJlSmdVekJSdi16TlJrRzdvUjc4Xy00WGUxWnhtckw4dGVYblJMN3FBY3VvWDJtUzhxTVc3ZFZuRklaaVhDLUtBZXhDQ1RuUFQyc3hOV3UwNXVuWGxBUzlmVzU1Sk9vMXRLcVl3cEhWNG1ab3p2Ykk2WHZHaF9GbThRaDkyWG0wT3VZOUFjNnBoaWl3Rm9Qa24tbFc4QWxzVWRuN0tYVUR6Q1JFOXhWR2ZJR0ktd2xHYjdWQnhJb2M2QVlhaUt1X1VnNTg0?oc=5)
-
----
-
-### [Alopecia Areata Treatment Goals, Early Escalation, and Shared Decision-Making - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDZLNHZEOFFoVFA0b0pHLVF3MkdKX2dNakxpcDZDQjgwdXhnenRkV3laYWxnMlE1TUt6M0JoSFZzTkk0dVAycHJBaDFaMjZhM1g1MVktQ3NLb3EzbHI0YWM5Q2E3azhWVmYxYXA4QWI2OXF6ZTlfNlpPU3drSWMxSG5SU05jbWNLbTh2R0pMY0hzeE9aX3B2bW9MZW1ZbDZ1MWlJ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDZLNHZEOFFoVFA0b0pHLVF3MkdKX2dNakxpcDZDQjgwdXhnenRkV3laYWxnMlE1TUt6M0JoSFZzTkk0dVAycHJBaDFaMjZhM1g1MVktQ3NLb3EzbHI0YWM5Q2E3azhWVmYxYXA4QWI2OXF6ZTlfNlpPU3drSWMxSG5SU05jbWNLbTh2R0pMY0hzeE9aX3B2bW9MZW1ZbDZ1MWlJ?oc=5)
-
----
-
-### [New Alopecia Areata Severity Scale and SALT 50 Coverage Thresholds - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbUFkazc4bVJnVTJ2YklhVS1UR0xNd3F3OGJXQkxzRy1EZ0MwTFlfT3ZvSExQVW1lSmFLVFJwcnZMcGFzSU1mOUFzbGRPWUVzdUl2WTg5SnplTURYd29rdFNWZVJMWlZxTTZVRFlMNDBxTm9mSVFPVm9pdEhMWDlNeWVJZlo4NnNPUDRoeG9XZjluTlBmSkpn?oc=5)
-
-2026-12-10 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbUFkazc4bVJnVTJ2YklhVS1UR0xNd3F3OGJXQkxzRy1EZ0MwTFlfT3ZvSExQVW1lSmFLVFJwcnZMcGFzSU1mOUFzbGRPWUVzdUl2WTg5SnplTURYd29rdFNWZVJMWlZxTTZVRFlMNDBxTm9mSVFPVm9pdEhMWDlNeWVJZlo4NnNPUDRoeG9XZjluTlBmSkpn?oc=5)
-
----
-
-### [Top 10 Hair Transplant Clinics in Turkey 2027 for Advanced Hair Loss - The State](https://news.google.com/rss/articles/CBMiekFVX3lxTE1Cel9qc0I0T3N2QXBJRHFTbVpvYngtNlRsLTExVmlfWjRmVG1FeUE1ekpXQ1h4RWM2QUtldDVzYWU4bFI5d2txc1V6c0cwQjBkb2g4WmRCakR5UmU3SW9oLVE0NEpUYVpvSUo2YWJTc09MOGYwZTdfbmdn?oc=5)
-
-2026-12-10 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [The State](https://news.google.com/rss/articles/CBMiekFVX3lxTE1Cel9qc0I0T3N2QXBJRHFTbVpvYngtNlRsLTExVmlfWjRmVG1FeUE1ekpXQ1h4RWM2QUtldDVzYWU4bFI5d2txc1V6c0cwQjBkb2g4WmRCakR5UmU3SW9oLVE0NEpUYVpvSUo2YWJTc09MOGYwZTdfbmdn?oc=5)
-
----
-
-### [Alopecia Areata as a Clue to the Diagnosis of Non-classical Celiac Disease](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMm84aDU2UTZhbmhhVTF5cGVTY0NXWFFVYmZpS3kxWlllaHBlczluUjdpTlpPTWpJU0RrVnp3Yjd5Y1FKLVNaQ2VZMG45a0NIN0dmYWZ0ZGIwbkVQLUZwdW9URlJ2b0JtUGlLOGtUV1pHVkxvQTFqekFSaVpnUG1OX0N5QnVfdHRUaDlwMWk2ZzVfZXB2OVFqQWNidkVkYUdtNThnQllIY1hSR0lPV0NaalROTQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMm84aDU2UTZhbmhhVTF5cGVTY0NXWFFVYmZpS3kxWlllaHBlczluUjdpTlpPTWpJU0RrVnp3Yjd5Y1FKLVNaQ2VZMG45a0NIN0dmYWZ0ZGIwbkVQLUZwdW9URlJ2b0JtUGlLOGtUV1pHVkxvQTFqekFSaVpnUG1OX0N5QnVfdHRUaDlwMWk2ZzVfZXB2OVFqQWNidkVkYUdtNThnQllIY1hSR0lPV0NaalROTQ?oc=5)
-
----
-
-### [Oura heart failure AI: what ARPA-H's CONDUIT-HF project plans to build](https://news.google.com/rss/articles/CBMimgFBVV95cUxORFVXSHQ2MjdpN0tZZkZQZVduVmlKbXJySElPOXFMWTg3ZDdIZTRqaTJYOHVRMGtYU0lRckR3aHZnM2M4RUJsMWRkVW1BTm03OWR4SHJTQWU0cmwxbU83aFozNTdSSy1GSUJzckl6cktQZEViQmg0WGdkRzItYVpldmQzUHIwYWVtWFdmTnk2bzJpT2hnak9mZmZR?oc=5)
-
-2026-12-09 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
-
-Source: [NeoTeo](https://news.google.com/rss/articles/CBMimgFBVV95cUxORFVXSHQ2MjdpN0tZZkZQZVduVmlKbXJySElPOXFMWTg3ZDdIZTRqaTJYOHVRMGtYU0lRckR3aHZnM2M4RUJsMWRkVW1BTm03OWR4SHJTQWU0cmwxbU83aFozNTdSSy1GSUJzckl6cktQZEViQmg0WGdkRzItYVpldmQzUHIwYWVtWFdmTnk2bzJpT2hnak9mZmZR?oc=5)
-
----
-
-### [Bruno Mars' father Peter Hernandez's cause of death revealed: Official record lists respiratory failure, - The Times of India](https://news.google.com/rss/articles/CBMizAJBVV95cUxPUFhmSTZiTUlfb0hlbmpaZm1LVlVGUG9VU2dIbkdCUHA1U3NzTlc2LUtEajZ2NnVsZ19NcG1kaVc3TUNqaER2Rk1CRVhTVEVYMHBFWVRLeFlsc20wX3YzMzY3ZTJzd2VRN1hfcWdhTkhyWjBOTHRsMmZ5WVNJcEVkNlJIRkppT3gyekRFQ2tHb3hjM0k1LUlEMHlQYWswa3lfcEViN25UUy1qX2NjNUhGb2FpeHptVlBVRkFFd1RhdFk1WnVXUEY5VDQxMDI4S1czZ0ZpWFN0OU05R2xiN2pDRVByWHhvc0RfTEM2c1hOQUFiNGFDS3FENERieXR2VHlTd29GZUU5TEpWdUdic3NBWnV6OVlvWGFCYUFZTkJNN1doNGFfZ0pJSmR1OFRHLXZKSzV5cTRKZDkzUDBZektjV0d2aWwzNUc4bFNnUdIBzAJBVV95cUxPUFhmSTZiTUlfb0hlbmpaZm1LVlVGUG9VU2dIbkdCUHA1U3NzTlc2LUtEajZ2NnVsZ19NcG1kaVc3TUNqaER2Rk1CRVhTVEVYMHBFWVRLeFlsc20wX3YzMzY3ZTJzd2VRN1hfcWdhTkhyWjBOTHRsMmZ5WVNJcEVkNlJIRkppT3gyekRFQ2tHb3hjM0k1LUlEMHlQYWswa3lfcEViN25UUy1qX2NjNUhGb2FpeHptVlBVRkFFd1RhdFk1WnVXUEY5VDQxMDI4S1czZ0ZpWFN0OU05R2xiN2pDRVByWHhvc0RfTEM2c1hOQUFiNGFDS3FENERieXR2VHlTd29GZUU5TEpWdUdic3NBWnV6OVlvWGFCYUFZTkJNN1doNGFfZ0pJSmR1OFRHLXZKSzV5cTRKZDkzUDBZektjV0d2aWwzNUc4bFNnUQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">respiratory failure</span>
-
-<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMizAJBVV95cUxPUFhmSTZiTUlfb0hlbmpaZm1LVlVGUG9VU2dIbkdCUHA1U3NzTlc2LUtEajZ2NnVsZ19NcG1kaVc3TUNqaER2Rk1CRVhTVEVYMHBFWVRLeFlsc20wX3YzMzY3ZTJzd2VRN1hfcWdhTkhyWjBOTHRsMmZ5WVNJcEVkNlJIRkppT3gyekRFQ2tHb3hjM0k1LUlEMHlQYWswa3lfcEViN25UUy1qX2NjNUhGb2FpeHptVlBVRkFFd1RhdFk1WnVXUEY5VDQxMDI4S1czZ0ZpWFN0OU05R2xiN2pDRVByWHhvc0RfTEM2c1hOQUFiNGFDS3FENERieXR2VHlTd29GZUU5TEpWdUdic3NBWnV6OVlvWGFCYUFZTkJNN1doNGFfZ0pJSmR1OFRHLXZKSzV5cTRKZDkzUDBZektjV0d2aWwzNUc4bFNnUdIBzAJBVV95cUxPUFhmSTZiTUlfb0hlbmpaZm1LVlVGUG9VU2dIbkdCUHA1U3NzTlc2LUtEajZ2NnVsZ19NcG1kaVc3TUNqaER2Rk1CRVhTVEVYMHBFWVRLeFlsc20wX3YzMzY3ZTJzd2VRN1hfcWdhTkhyWjBOTHRsMmZ5WVNJcEVkNlJIRkppT3gyekRFQ2tHb3hjM0k1LUlEMHlQYWswa3lfcEViN25UUy1qX2NjNUhGb2FpeHptVlBVRkFFd1RhdFk1WnVXUEY5VDQxMDI4S1czZ0ZpWFN0OU05R2xiN2pDRVByWHhvc0RfTEM2c1hOQUFiNGFDS3FENERieXR2VHlTd29GZUU5TEpWdUdic3NBWnV6OVlvWGFCYUFZTkJNN1doNGFfZ0pJSmR1OFRHLXZKSzV5cTRKZDkzUDBZektjV0d2aWwzNUc4bFNnUQ?oc=5)
-
----
-
-### [BNP fell and frailty grades shifted in 100 older heart failure patients](https://news.google.com/rss/articles/CBMinAFBVV95cUxOb05VZm4wOHVJNkx2RkNQVlJleXRiUkdmSnNhM2Q5dWJ5cEFYdUJRMm5WU0VBX0lwanQzS181ZHhsTngtQXFoX2N3SjVwS0pnWWpuQjhjRXBrUHNKR3JoMF84OUtaeEVnazlpSS1Yb1plc1ozZ2FSUlhLdUxEMlgzcmhKNVRwSWc5TXFwRm5naHdxQ0ZDZDlxVGp2SXc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOb05VZm4wOHVJNkx2RkNQVlJleXRiUkdmSnNhM2Q5dWJ5cEFYdUJRMm5WU0VBX0lwanQzS181ZHhsTngtQXFoX2N3SjVwS0pnWWpuQjhjRXBrUHNKR3JoMF84OUtaeEVnazlpSS1Yb1plc1ozZ2FSUlhLdUxEMlgzcmhKNVRwSWc5TXFwRm5naHdxQ0ZDZDlxVGp2SXc?oc=5)
-
----
-
-### [The Whale 2022 ‧ Drama⧸Melodrama ‧ 1h 57m 📜 Storyline Confined to his modest apartment and living with severe congestive heart failure, reclusive En [Dfgh B5DcCb] - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOdUdVanRFVW5TNXoyWmhJY09NSnpwLVNjM2J2UnhEZjlxNVNIRnhZaHlxTHUzc1VoSnNaUGZjLVJDVjFCU0FRdlhXaHlQR3FMRkpMS0M4NERvVnhSQUtrLU1hWDlhSzh3RE0xTXFJY3ktUW5tVE9Hclc2SzdYcDBhTExTQXdNVUszOWl1eER0ZXNuYVdMU0QtOVR2NWxsSVRaVEIxeWliS3NWMUUzWjFyb29tdUd3bEd6MDVLMDBMSlZQNnJXSnR0TndFeVVMajZPeGd5aldTTThwcnl5QkhDbjlCX3h5OEQwSmh2RWx6RXpidnZZdm9jVzNYRWI5eGpSY1lTdzFIcGZaNUV3Qm1IVWNncE1UcUFnZ1dPZWJHLTNuYjg0OU9pdTJWeWxxNU5ZWWpoTXN6SVF2TUE?oc=5)
-
-2026-12-09 <span class="news-indication-tag">congestive heart failure</span>
-
-<span class="news-basis">Link: “congestive heart failure” → predicted indication “congestive heart failure” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOdUdVanRFVW5TNXoyWmhJY09NSnpwLVNjM2J2UnhEZjlxNVNIRnhZaHlxTHUzc1VoSnNaUGZjLVJDVjFCU0FRdlhXaHlQR3FMRkpMS0M4NERvVnhSQUtrLU1hWDlhSzh3RE0xTXFJY3ktUW5tVE9Hclc2SzdYcDBhTExTQXdNVUszOWl1eER0ZXNuYVdMU0QtOVR2NWxsSVRaVEIxeWliS3NWMUUzWjFyb29tdUd3bEd6MDVLMDBMSlZQNnJXSnR0TndFeVVMajZPeGd5aldTTThwcnl5QkhDbjlCX3h5OEQwSmh2RWx6RXpidnZZdm9jVzNYRWI5eGpSY1lTdzFIcGZaNUV3Qm1IVWNncE1UcUFnZ1dPZWJHLTNuYjg0OU9pdTJWeWxxNU5ZWWpoTXN6SVF2TUE?oc=5)
-
----
-
-### [Megan's Recovery From Acute Respiratory Failure and Seizure - Kindred Hospitals](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTUVIRzZROXZ1bVVlbGVKTVh6LW1TUFd3VGZBX0IySlduZW9rM2ZTLXQ0ZERkTmVMYmVMZFhJcXZpVVJEYnJjS0JhVFBJVG9wTjFBSE5nTXVNekpfWmt2Sjg2U3A2aE1oQ09DXzRCaU45RWRhTEdWTXBkU3pPZmZRVnJRTlpNTGhlNk1hNFVsY2xYWU1sUUIxYkdaeUxDbmhRX1VuTVpfNzI0TFhDVHc0?oc=5)
-
-2026-12-08 <span class="news-indication-tag">respiratory failure</span>
-
-<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
-
-Source: [Kindred Hospitals](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTUVIRzZROXZ1bVVlbGVKTVh6LW1TUFd3VGZBX0IySlduZW9rM2ZTLXQ0ZERkTmVMYmVMZFhJcXZpVVJEYnJjS0JhVFBJVG9wTjFBSE5nTXVNekpfWmt2Sjg2U3A2aE1oQ09DXzRCaU45RWRhTEdWTXBkU3pPZmZRVnJRTlpNTGhlNk1hNFVsY2xYWU1sUUIxYkdaeUxDbmhRX1VuTVpfNzI0TFhDVHc0?oc=5)
-
----
-
-### [Bruno Mars’ Father Peter Hernandez’s Cause of Death Revealed as Respiratory Failure, Stroke and Cancer (Exclusive)](https://news.google.com/rss/articles/CBMimwFBVV95cUxPcFFmaGdJMGExU1RJOFZyV3dMYi1fNG1ONWtZQXJwdEZrV1llQ2lnR0dVQUdMRklZRXlfeHhucHQ1ZGpGZm1xTFpCSTV0Vm5xMkRqT0hZYURqQUlRcWVsREZ6aTdlQlJKUlE5TzQyUW5BT2piYi1wRjJGZnNtZWRVY1Y3c2VUQXVQUUYxeXUxdWZpdlU3MFJ1aDdmQQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">respiratory failure</span>
-
-<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
-
-Source: [People.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxPcFFmaGdJMGExU1RJOFZyV3dMYi1fNG1ONWtZQXJwdEZrV1llQ2lnR0dVQUdMRklZRXlfeHhucHQ1ZGpGZm1xTFpCSTV0Vm5xMkRqT0hZYURqQUlRcWVsREZ6aTdlQlJKUlE5TzQyUW5BT2piYi1wRjJGZnNtZWRVY1Y3c2VUQXVQUUYxeXUxdWZpdlU3MFJ1aDdmQQ?oc=5)
-
----
-
-### [Woman undergoes intensive treatment after developing respiratory failure - The Hindu](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPR081UGJYT1pkbTNBdjd2aWZZZkh5ZUFGSXA1dzQ0RHJnbHhjcll1OGVnLUl1SW5MS2ZjQzNFN1l2Vk90WVdRRzlSUkcxZjNwVy11WjJzZUl4NXp4cEVIMTNWQWVoU2lXbHAzR1h6QVVPWkZVY3o4c3kwN3poYUZpcGpzQ1lJeXpDYlNYaHpZN3hVY1BOQklxQk00M0s2Z3RFZi1heGRxSHlXSmJ3MUw0R0JFem5Jd2c0emlYQU1YTVJNelo0eFBqdi0yUmswNHBrR1lv0gHaAUFVX3lxTE5HYTk2NXZ6RWxwOUg5N1g2dm1JdmZROVNrRHg5bHNFV2gtaUkzOWFtRDZnd3RQbkxJZWo3RWljMkpRckIwVEdCWEgzQ1R6THZObC01NFJaSnFjVXZvRVExbGtNUHU0YnVxbXhJN1VFdlRGTWMycW9Jam42blJUUUdaQ0FMeHpzaGVoMHg0NmRYaUk4Zk9VRExRcnZUNG5oS1EycmxmaVF0QTNRcG5wUzhuRFljdU1fMTNmUzhCTHNvc2N4d2h5WnJ3X3MzcGJoZGo2ZjVQQUNHZGN3?oc=5)
-
-2026-12-07 <span class="news-indication-tag">respiratory failure</span>
-
-<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
-
-Source: [The Hindu](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPR081UGJYT1pkbTNBdjd2aWZZZkh5ZUFGSXA1dzQ0RHJnbHhjcll1OGVnLUl1SW5MS2ZjQzNFN1l2Vk90WVdRRzlSUkcxZjNwVy11WjJzZUl4NXp4cEVIMTNWQWVoU2lXbHAzR1h6QVVPWkZVY3o4c3kwN3poYUZpcGpzQ1lJeXpDYlNYaHpZN3hVY1BOQklxQk00M0s2Z3RFZi1heGRxSHlXSmJ3MUw0R0JFem5Jd2c0emlYQU1YTVJNelo0eFBqdi0yUmswNHBrR1lv0gHaAUFVX3lxTE5HYTk2NXZ6RWxwOUg5N1g2dm1JdmZROVNrRHg5bHNFV2gtaUkzOWFtRDZnd3RQbkxJZWo3RWljMkpRckIwVEdCWEgzQ1R6THZObC01NFJaSnFjVXZvRVExbGtNUHU0YnVxbXhJN1VFdlRGTWMycW9Jam42blJUUUdaQ0FMeHpzaGVoMHg0NmRYaUk4Zk9VRExRcnZUNG5oS1EycmxmaVF0QTNRcG5wUzhuRFljdU1fMTNmUzhCTHNvc2N4d2h5WnJ3X3MzcGJoZGo2ZjVQQUNHZGN3?oc=5)
-
----
-
-### [South Africa makes global top 35 for male pattern baldness - Briefly News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPd3FabENlcV9FZzhjSDFLTlhwSEIxREt0aUt5X0QyOE1LWHB1YjByYlhkN3ZqRGlyeUZZaFVtOHpKOFR3Tnd5bmsyQ3JjM1NuUkVMQU1TZ0UteVFvRkZ0U09hV0xKcVkwc0xITHZQS1ZGdGlNWmpLQVJ3VnhyVjFsQzhmT0NDMmpzSUZySkVXVVliVlRVT0pIRzhZdXF1eVhCcUdScmxiSVVzVHF2?oc=5)
-
-2026-12-07 <span class="news-indication-tag">baldness</span> <span class="news-indication-tag">male pattern baldness</span>
-
-<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
-
-Source: [Briefly News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPd3FabENlcV9FZzhjSDFLTlhwSEIxREt0aUt5X0QyOE1LWHB1YjByYlhkN3ZqRGlyeUZZaFVtOHpKOFR3Tnd5bmsyQ3JjM1NuUkVMQU1TZ0UteVFvRkZ0U09hV0xKcVkwc0xITHZQS1ZGdGlNWmpLQVJ3VnhyVjFsQzhmT0NDMmpzSUZySkVXVVliVlRVT0pIRzhZdXF1eVhCcUdScmxiSVVzVHF2?oc=5)
-
----
-
-### [Rubedo Life Sciences Doses First Patient in Phase 2a Pattern Hair Loss Study Following Confirmatory Human Ex Vivo Results](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWXJvcXllVmtELXZHRlpvWWxTVzBtSkhjamp1Zm9EYldLV0xCTWk2RF9GYTVWUXYySFI3WXJvaGJqWjR3cjdWLTFaMTMxWXhhMnBEUFBSenhyUjdLQVROV2FncHo1dXRCZW1zZmJ3X0dwVVJrMUN6OWpPbW50ZmlCc05GYTRyc00wVXg5OEY0YVdKYWdITmNiX0pkRkdGNWo5TzMtSkdKaTBQUG9Vejd4RWhxV3VTNmR1ZG0wMU9GTEthTGgzSmNTalp4SkJsX0xhMDZNaHhHNEY2LXk3WmM4WEpITmthdUJIZTA2YTMtT0VsTEU?oc=5)
-
-2026-12-07 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [BioSpace](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWXJvcXllVmtELXZHRlpvWWxTVzBtSkhjamp1Zm9EYldLV0xCTWk2RF9GYTVWUXYySFI3WXJvaGJqWjR3cjdWLTFaMTMxWXhhMnBEUFBSenhyUjdLQVROV2FncHo1dXRCZW1zZmJ3X0dwVVJrMUN6OWpPbW50ZmlCc05GYTRyc00wVXg5OEY0YVdKYWdITmNiX0pkRkdGNWo5TzMtSkdKaTBQUG9Vejd4RWhxV3VTNmR1ZG0wMU9GTEthTGgzSmNTalp4SkJsX0xhMDZNaHhHNEY2LXk3WmM4WEpITmthdUJIZTA2YTMtT0VsTEU?oc=5)
-
----
-
-### [An Artificial Sweetener Could Be the Next Big Breakthrough Against Hair Loss - ZME Science](https://news.google.com/rss/articles/CBMiekFVX3lxTFBCbzh4ZGFDX0FzTUY5T291aGlKRkllR2lrTWlMUFlIQm10RTFMdXhpRG15N3FndElobi1nbGhIcElJVHhSOERWNWllM0dvcmpGTjFzaHJvclNubjRBbnhrUENfQlExTG50LXhJZXZNcFVFMWM2eWI0SE53?oc=5)
-
-2026-12-07 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [ZME Science](https://news.google.com/rss/articles/CBMiekFVX3lxTFBCbzh4ZGFDX0FzTUY5T291aGlKRkllR2lrTWlMUFlIQm10RTFMdXhpRG15N3FndElobi1nbGhIcElJVHhSOERWNWllM0dvcmpGTjFzaHJvclNubjRBbnhrUENfQlExTG50LXhJZXZNcFVFMWM2eWI0SE53?oc=5)
-
----
-
-### [WWE Star Thea Hail Reveals She Has No Regrets About Shaving Her Head Amid Alopecia Battle - NDTV Sports](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLXpMU2VYUWc1QllET1pia2hmTFhyZGhjNjBKN1Jya3UtaVFyQ3pkWlFIMk9UUTNUS1pwN1dnbjBCdGJHSHI5bEl5VGNSR0ctTzJCVTJuRWJVS1FfOXE0bFU4bjI1UVNMTHBJMl8xMlh3QzRZeXd4QlkySHRkVWtja1dteWlmZ3d1S0xNS3VLTVl3OWswTnVOeHVtSndiZnFiZlRSbDVhb084dW1oY3hHV2xmcm4tSlloZ0NXSUR3YmlMY0dHMlJ5SA?oc=5)
-
-2026-12-07 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [NDTV Sports](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLXpMU2VYUWc1QllET1pia2hmTFhyZGhjNjBKN1Jya3UtaVFyQ3pkWlFIMk9UUTNUS1pwN1dnbjBCdGJHSHI5bEl5VGNSR0ctTzJCVTJuRWJVS1FfOXE0bFU4bjI1UVNMTHBJMl8xMlh3QzRZeXd4QlkySHRkVWtja1dteWlmZ3d1S0xNS3VLTVl3OWswTnVOeHVtSndiZnFiZlRSbDVhb084dW1oY3hHV2xmcm4tSlloZ0NXSUR3YmlMY0dHMlJ5SA?oc=5)
-
----
-
-### [Sleep apnea test signals flag heart failure without ECG in new study](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcHloX2FjUGdnNER2LVNsWjVIU3Nqc3JqOVdNYTE0MF9VN0lXWE9ocGZLVmtHeDFDRkxUWjVPNVo3SmUxQy10VTN0RXBRSlNqQkRNMmZycXl4Z25USVp6cGRuVkhJRnQ2M3VKVkJVZk5qWldOY1FzWGpqclE5RmJ5TmxSb0thZ0xpcno5SnJXSXl4MmUxYjJPMA?oc=5)
-
-2026-12-06 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcHloX2FjUGdnNER2LVNsWjVIU3Nqc3JqOVdNYTE0MF9VN0lXWE9ocGZLVmtHeDFDRkxUWjVPNVo3SmUxQy10VTN0RXBRSlNqQkRNMmZycXl4Z25USVp6cGRuVkhJRnQ2M3VKVkJVZk5qWldOY1FzWGpqclE5RmJ5TmxSb0thZ0xpcno5SnJXSXl4MmUxYjJPMA?oc=5)
-
----
-
-### [Popular sleep supplement linked to a 90% higher risk of heart failure - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZVE5yNjUxX1E0T2tEdUpxZkpRV29QcWZnUFRyZHdlSy1CV3ZZdm55NFFqWG5PUjM0TjBvNzg3ZFppODItNHlPZ3NGS2Raby1nZ2M2d0JLdkgySWFOT200Q3ZBRE41N3pvTVltSi02QQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZVE5yNjUxX1E0T2tEdUpxZkpRV29QcWZnUFRyZHdlSy1CV3ZZdm55NFFqWG5PUjM0TjBvNzg3ZFppODItNHlPZ3NGS2Raby1nZ2M2d0JLdkgySWFOT200Q3ZBRE41N3pvTVltSi02QQ?oc=5)
-
----
-
-### [Topical Cetirizine Shows Promise in Androgenetic Alopecia, but Evidence Remains Limited: Review Shows - Medical Dialogues](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSl9BNFNhdlRyWU1FT1c4QzVIV1dTLXExZ2VQbGUtNHJ3Rk45ZFNXaUYxYl9fSVNSNEQwM0JtRjg1NTR0TVF1cHUyNmFUb29TZ0R6ZXpnWGpndkhaaHJnUEl5NVlZdzladk5QWUdVY2paSFZRNUlNelQ2czgxcVAyWUU4cURRY1JKQl9DUzFDaVlHcjhhWVY3OG5BUS03RUMwd3ZOM1ZLaE9MV2tnS0gyVFozSmxEUWp0UUt1RHdkSElSeGphQ2g2TkMxM3NRQ2ZBT2lscGUtQ1g4eHl2U0xwRTI3X1FtZ9IB6wFBVV95cUxNNTFGZWswNUNEd1RhbzBINXpwYUtBcWxBM0N4dXg3dG55WFVsa25TTjdpc2NCWkF5RjdDZXhheVF0RkdvWTRmZTRRUmlLN1NwU2RVY3ZsYVVYUmFfT2lwTGV1STVkaENGeXZLRHUzdW5IaHRTOTdlNE1CX3czc1U4a05Qb3ZHUVZ2TkVPRGRqUUh6RWZDNEFqWDJKZFo2cjk5SFIybTNzVkQ2dVhzSnljSDJaVXRhRzFZalM3T2hJaHVpbUQ2MTVacGx2Zk11T2N5MXYzcXdFUUZVSFFDNHJ6MjlfN0hmWVFTeUtn?oc=5)
-
-2026-12-06 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSl9BNFNhdlRyWU1FT1c4QzVIV1dTLXExZ2VQbGUtNHJ3Rk45ZFNXaUYxYl9fSVNSNEQwM0JtRjg1NTR0TVF1cHUyNmFUb29TZ0R6ZXpnWGpndkhaaHJnUEl5NVlZdzladk5QWUdVY2paSFZRNUlNelQ2czgxcVAyWUU4cURRY1JKQl9DUzFDaVlHcjhhWVY3OG5BUS03RUMwd3ZOM1ZLaE9MV2tnS0gyVFozSmxEUWp0UUt1RHdkSElSeGphQ2g2TkMxM3NRQ2ZBT2lscGUtQ1g4eHl2U0xwRTI3X1FtZ9IB6wFBVV95cUxNNTFGZWswNUNEd1RhbzBINXpwYUtBcWxBM0N4dXg3dG55WFVsa25TTjdpc2NCWkF5RjdDZXhheVF0RkdvWTRmZTRRUmlLN1NwU2RVY3ZsYVVYUmFfT2lwTGV1STVkaENGeXZLRHUzdW5IaHRTOTdlNE1CX3czc1U4a05Qb3ZHUVZ2TkVPRGRqUUh6RWZDNEFqWDJKZFo2cjk5SFIybTNzVkQ2dVhzSnljSDJaVXRhRzFZalM3T2hJaHVpbUQ2MTVacGx2Zk11T2N5MXYzcXdFUUZVSFFDNHJ6MjlfN0hmWVFTeUtn?oc=5)
-
----
-
-### [Topical Cetirizine Shows Promise in Androgenetic Alopecia, but Evidence Remains Limited: Review Shows - Medical Dialogues](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNTFGZWswNUNEd1RhbzBINXpwYUtBcWxBM0N4dXg3dG55WFVsa25TTjdpc2NCWkF5RjdDZXhheVF0RkdvWTRmZTRRUmlLN1NwU2RVY3ZsYVVYUmFfT2lwTGV1STVkaENGeXZLRHUzdW5IaHRTOTdlNE1CX3czc1U4a05Qb3ZHUVZ2TkVPRGRqUUh6RWZDNEFqWDJKZFo2cjk5SFIybTNzVkQ2dVhzSnljSDJaVXRhRzFZalM3T2hJaHVpbUQ2MTVacGx2Zk11T2N5MXYzcXdFUUZVSFFDNHJ6MjlfN0hmWVFTeUtn0gHrAUFVX3lxTE01MUZlazA1Q0R3VGFvMEg1enBhS0FxbEEzQ3h1eDd0bnlYVWxrblNON2lzY0JaQXlGN0NleGF5UXRGR29ZNGZlNFFSaUs3U3BTZFVjdmxhVVhSYV9PaXBMZXVJNWRoQ0Z5dktEdTN1bkhodFM5N2U0TUJfdzNzVThrTlBvdkdRVnZORU9EZGpRSHpFZkM0QWpYMkpkWjZyOTlIUjJtM3NWRDZ1WHNKeWNIMlpVdGFHMVlqUzdPaElodWltRDYxNVpwbHZmTXVPY3kxdjNxd0VRRlVIUUM0cnoyOV83SGZZUVN5S2c?oc=5)
-
-2026-12-06 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNTFGZWswNUNEd1RhbzBINXpwYUtBcWxBM0N4dXg3dG55WFVsa25TTjdpc2NCWkF5RjdDZXhheVF0RkdvWTRmZTRRUmlLN1NwU2RVY3ZsYVVYUmFfT2lwTGV1STVkaENGeXZLRHUzdW5IaHRTOTdlNE1CX3czc1U4a05Qb3ZHUVZ2TkVPRGRqUUh6RWZDNEFqWDJKZFo2cjk5SFIybTNzVkQ2dVhzSnljSDJaVXRhRzFZalM3T2hJaHVpbUQ2MTVacGx2Zk11T2N5MXYzcXdFUUZVSFFDNHJ6MjlfN0hmWVFTeUtn0gHrAUFVX3lxTE01MUZlazA1Q0R3VGFvMEg1enBhS0FxbEEzQ3h1eDd0bnlYVWxrblNON2lzY0JaQXlGN0NleGF5UXRGR29ZNGZlNFFSaUs3U3BTZFVjdmxhVVhSYV9PaXBMZXVJNWRoQ0Z5dktEdTN1bkhodFM5N2U0TUJfdzNzVThrTlBvdkdRVnZORU9EZGpRSHpFZkM0QWpYMkpkWjZyOTlIUjJtM3NWRDZ1WHNKeWNIMlpVdGFHMVlqUzdPaElodWltRDYxNVpwbHZmTXVPY3kxdjNxd0VRRlVIUUM0cnoyOV83SGZZUVN5S2c?oc=5)
-
----
-
-### [Are you making your hair loss worse? A dermatologist reveals 6 men's haircare mistakes to avoid](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWEg2MUZZbmZYRjhZUXNDS1JWdHpNNnRNUDJZUkE1amIzR1lNODY3UkdzLURud0xyaE5DTzV5bl9uZ05KbExZYmVHVDNLdnpvbGpVckl4dk1SUTlBTVdtZmFHLTc1eWdpSXc3TS03eHJwcHNvWUNXN3ZhSXZxSUkxQ1YxY2hjVUd5aXRMMEFFWnJsWlJ0T1ZKWDhNdVFGZmtSdGNOOWNGd3FQYldNRXBnY0h5R2t1U05TenlHNkx6Z0V2cGVmVW14QQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [mensfitness.co.uk](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWEg2MUZZbmZYRjhZUXNDS1JWdHpNNnRNUDJZUkE1amIzR1lNODY3UkdzLURud0xyaE5DTzV5bl9uZ05KbExZYmVHVDNLdnpvbGpVckl4dk1SUTlBTVdtZmFHLTc1eWdpSXc3TS03eHJwcHNvWUNXN3ZhSXZxSUkxQ1YxY2hjVUd5aXRMMEFFWnJsWlJ0T1ZKWDhNdVFGZmtSdGNOOWNGd3FQYldNRXBnY0h5R2t1U05TenlHNkx6Z0V2cGVmVW14QQ?oc=5)
-
----
-
-### [WWE Star Reveals How Bullying Affected Her While She Was Dealing With Alopecia And Hair Loss - NDTV Sports](https://news.google.com/rss/articles/CBMizAFBVV95cUxPeWIyb0RNaDU0TGpteFkwVENIdXpuMlY5Ri1hTTRfeW9LMi1kSWNiQ0NSbWY1cTM1VW1wWVVwMW9wT0R2MjJJdGd0QjRGdUo2X3hmT3dERUx3aU1aekZ6OE1wUUZLcURKTVA5S0VTb3B1OWNzbHRXODhDTmZ5bDBIUHJFU25ZeEhiV2NxSW1LZXp1UHQ0bkZlWHFfM1ZyUjljVUZQUkRkMGx2eWlMTUFVWm5BZ3JsMTBVdkI5b2x5dHNqVzhrTWp0TDc5YUU?oc=5)
-
-2026-12-05 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [NDTV Sports](https://news.google.com/rss/articles/CBMizAFBVV95cUxPeWIyb0RNaDU0TGpteFkwVENIdXpuMlY5Ri1hTTRfeW9LMi1kSWNiQ0NSbWY1cTM1VW1wWVVwMW9wT0R2MjJJdGd0QjRGdUo2X3hmT3dERUx3aU1aekZ6OE1wUUZLcURKTVA5S0VTb3B1OWNzbHRXODhDTmZ5bDBIUHJFU25ZeEhiV2NxSW1LZXp1UHQ0bkZlWHFfM1ZyUjljVUZQUkRkMGx2eWlMTUFVWm5BZ3JsMTBVdkI5b2x5dHNqVzhrTWp0TDc5YUU?oc=5)
-
----
-
-### ['Would You Date A Bald Guy?': Man In His 20s Seeks Women's Honest Opinion On Early Hair Loss; Reddit Reacts](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbW1PaDlIemxObDlSa1h1ZUxRczhHWXVLZ05ydjF5ZW9YSnhGWmZFWTZ6Y3ItUnJPUlRhMFI3c0RCR2h5ZGp1ZTF6U3B2WVdlRGZOVjRlNk5SMUVFdk96N3ZYaGNPcXFDSTd1LWZ3UmhRTk5ydnM2MGtaSFFkeEt4MTh2TmN6SnBoaTNmOVBRUGRRSm9rbzVQUy1tY2JRTEVvZTZnVVkwejBPUkoxTFpnMTJvWW1iYWFFMWpuOHpwSThVVlp6UnVvcXhrTEw0MWUyamppRnExMEg1YUtJOTFBN2RIWdIB6AFBVV95cUxOcjRNb2NPUzJRMnhWT3NwWnBldDlnR2hHbmZ6bkstVzJ6azBhNElYSVdmUVNFeTJFZFBMM0pnaUVnRHMtN3JQWnJ4Uml4UnpDOXlZMHR0R0RITVE0VzFlU0FuaW5tc0tIcnhaSTg1X3dpcWxZZ2NqYm1xOWpaRHpUUk5VVWY0NlZHaWFMY0tnZzF5OV9SdHRKSXpPSzBiNWF0bTZXcExxVWNkR2pDbmxtX3VTam4weEMwYXgwSDNoeElFMVBYR0hFcHNoYWkyT3BNRUlKUUpYT0lfaW1IZlBneHAxRnNWdGRr?oc=5)
-
-2026-12-05 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [News18](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbW1PaDlIemxObDlSa1h1ZUxRczhHWXVLZ05ydjF5ZW9YSnhGWmZFWTZ6Y3ItUnJPUlRhMFI3c0RCR2h5ZGp1ZTF6U3B2WVdlRGZOVjRlNk5SMUVFdk96N3ZYaGNPcXFDSTd1LWZ3UmhRTk5ydnM2MGtaSFFkeEt4MTh2TmN6SnBoaTNmOVBRUGRRSm9rbzVQUy1tY2JRTEVvZTZnVVkwejBPUkoxTFpnMTJvWW1iYWFFMWpuOHpwSThVVlp6UnVvcXhrTEw0MWUyamppRnExMEg1YUtJOTFBN2RIWdIB6AFBVV95cUxOcjRNb2NPUzJRMnhWT3NwWnBldDlnR2hHbmZ6bkstVzJ6azBhNElYSVdmUVNFeTJFZFBMM0pnaUVnRHMtN3JQWnJ4Uml4UnpDOXlZMHR0R0RITVE0VzFlU0FuaW5tc0tIcnhaSTg1X3dpcWxZZ2NqYm1xOWpaRHpUUk5VVWY0NlZHaWFMY0tnZzF5OV9SdHRKSXpPSzBiNWF0bTZXcExxVWNkR2pDbmxtX3VTam4weEMwYXgwSDNoeElFMVBYR0hFcHNoYWkyT3BNRUlKUUpYT0lfaW1IZlBneHAxRnNWdGRr?oc=5)
-
----
-
-### [Stephanie McMahon Recalls Terrifying WWE Botch, Thea Hail Details Painful Alopecia Battle](https://news.google.com/rss/articles/CBMizgFBVV95cUxNM3Q2bThMblNyeG5kd0pxVnU3RHBXZ0xYVEdqOWpDNmtWV0NWRUh2QWZzYnEtMXBIOE9BNDBZbEcydHJXcy13UFRFOXYzcHlyemE2T3REX1RoYmVxeldwNTJ2ZTFTZDFKT3BQdFZTaGV3OWF5YlNVaGlSX3hxU01MVE01LWZQTDB4bHN4MWhWY1p3ekZBTDlrdVNVMl8tU2xPMnlEbUlqQndSSzdFSGFNOF95djdTLW5fR2FGR193SDN1bWpNSkk1MHAtYnpPdw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [eWrestlingNews.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxNM3Q2bThMblNyeG5kd0pxVnU3RHBXZ0xYVEdqOWpDNmtWV0NWRUh2QWZzYnEtMXBIOE9BNDBZbEcydHJXcy13UFRFOXYzcHlyemE2T3REX1RoYmVxeldwNTJ2ZTFTZDFKT3BQdFZTaGV3OWF5YlNVaGlSX3hxU01MVE01LWZQTDB4bHN4MWhWY1p3ekZBTDlrdVNVMl8tU2xPMnlEbUlqQndSSzdFSGFNOF95djdTLW5fR2FGR193SDN1bWpNSkk1MHAtYnpPdw?oc=5)
-
----
-
-### [Paige Gets Teary-Eyed Over Thea Hail Shaving Her Head For Alopecia At 23](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSFdaTGN4QlNRMU1Iem40aHdfYzZVY0Z1VzJTNHpuSG92MWlBTXFLUE4xRkwzVFRnQTlKN3lrX2V0NG1Temt1UXZWdUtUMUhPSmNtNldFT0JhTTVhZ2dwV1dUTmR5S0ZFT2FlNE5mWm5pLTkzMUN6NzFXazZuOFNiVnZOeWtpdmEtTnpqclpKeTZrTlNMUUhIZFlGRFMzREJlaElxLUhwbVY5X0ZyOFE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Sportskeeda](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSFdaTGN4QlNRMU1Iem40aHdfYzZVY0Z1VzJTNHpuSG92MWlBTXFLUE4xRkwzVFRnQTlKN3lrX2V0NG1Temt1UXZWdUtUMUhPSmNtNldFT0JhTTVhZ2dwV1dUTmR5S0ZFT2FlNE5mWm5pLTkzMUN6NzFXazZuOFNiVnZOeWtpdmEtTnpqclpKeTZrTlNMUUhIZFlGRFMzREJlaElxLUhwbVY5X0ZyOFE?oc=5)
-
----
-
-### [WWE NXT Star Thea Hail Gets Candid About Hair Loss, Mental Health And Shaving Her Head - Wrestling Headlines](https://news.google.com/rss/articles/CBMivgFBVV95cUxNVzA0aUFDTXpuUGl3d1FKTkQ4TW80eC1oaE1fUWdJWjVpNjdTRkJaUERmbGJMd2llZS10NGVUbmNfdEUyNmwwenhiTWZNY0hLSl96dzF3N3VXMzlsYWJBZnBoQ2RBY2JJTDdiUFhLRlgtMm93X1RzeGZIRzlFNkw5U1R0Wk9LQm5CX0dJY1RRb0I2Wkd0UmZ1SU4ycGlQZi1GcmdhU1c1X0VmenJLY05oUFotYzFqcVZIZUptMWRB0gG-AUFVX3lxTE1XMDRpQUNNem5QaXd3UUpORDhNbzR4LWhoTV9RZ0laNWk2N1NGQlpQRGZsYkx3aWVlLXQ0ZVRuY190RTI2bDB6eGJNZk1jSEtKX3p3MXc3dVczOWxhYkFmcGhDZEFjYklMN2JQWEtGWC0yb3dfVHN4ZkhHOUU2TDlTVHRaT0tCbkJfR0ljVFFvQjZaR3RSZnVJTjJwaVBmLUZyZ2FTVzVfRWZ6cktjTmhQWi1jMWpxVkhlSm0xZEE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Wrestling Headlines](https://news.google.com/rss/articles/CBMivgFBVV95cUxNVzA0aUFDTXpuUGl3d1FKTkQ4TW80eC1oaE1fUWdJWjVpNjdTRkJaUERmbGJMd2llZS10NGVUbmNfdEUyNmwwenhiTWZNY0hLSl96dzF3N3VXMzlsYWJBZnBoQ2RBY2JJTDdiUFhLRlgtMm93X1RzeGZIRzlFNkw5U1R0Wk9LQm5CX0dJY1RRb0I2Wkd0UmZ1SU4ycGlQZi1GcmdhU1c1X0VmenJLY05oUFotYzFqcVZIZUptMWRB0gG-AUFVX3lxTE1XMDRpQUNNem5QaXd3UUpORDhNbzR4LWhoTV9RZ0laNWk2N1NGQlpQRGZsYkx3aWVlLXQ0ZVRuY190RTI2bDB6eGJNZk1jSEtKX3p3MXc3dVczOWxhYkFmcGhDZEFjYklMN2JQWEtGWC0yb3dfVHN4ZkhHOUU2TDlTVHRaT0tCbkJfR0ljVFFvQjZaR3RSZnVJTjJwaVBmLUZyZ2FTVzVfRWZ6cktjTmhQWi1jMWpxVkhlSm0xZEE?oc=5)
-
----
-
-### [Paige Got Emotional Over Thea Hail’s Alopecia Promo In NXT, Comments On Match With Kelani Jordan](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWFRIWjFzSzkwOC1aYTFRRlFFemFzNzFrTWNUV0dvSldhcFpPVjFxd1B2Rmd5dEZZMG5LMWxFenZpc3VqbXpaOGFzaWRERjdDMmpYRU5kYVc1SzZfMHd1SVZNNEZpeGF1UE1tNkZQZGxnMkYtelY0WGl3d3huWnNYOW5TcG53SGpfcnA5cmtpbFV1dDNtLXFz?oc=5)
-
-2026-12-04 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [411Mania.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPWFRIWjFzSzkwOC1aYTFRRlFFemFzNzFrTWNUV0dvSldhcFpPVjFxd1B2Rmd5dEZZMG5LMWxFenZpc3VqbXpaOGFzaWRERjdDMmpYRU5kYVc1SzZfMHd1SVZNNEZpeGF1UE1tNkZQZGxnMkYtelY0WGl3d3huWnNYOW5TcG53SGpfcnA5cmtpbFV1dDNtLXFz?oc=5)
-
----
-
-### [Jerry's Recovery From Respiratory Failure and Severe Infection - Kindred Hospitals](https://news.google.com/rss/articles/CBMipAFBVV95cUxPSUxmWjBnUENNamFaZ3E0Tm5uOUpqMHBWd3FxZTU3SjhRb3pGRm12UHlfWDVPdjQ0NFB1U1FodjRwY1NmUkNUd2Z6T0cxOHA5TGZaSE1MQ2ptX2V6aWs4bG1jREpzd3l4MU5PVE4wbmJVbGRoWnRrNjhmQnhGblk1X09jWGlRUUxxRDA1QUZGUXZ5UWJqVEFOMlpzbktZZWl3ZEtJMg?oc=5)
-
-2026-12-04 <span class="news-indication-tag">respiratory failure</span>
-
-<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
-
-Source: [Kindred Hospitals](https://news.google.com/rss/articles/CBMipAFBVV95cUxPSUxmWjBnUENNamFaZ3E0Tm5uOUpqMHBWd3FxZTU3SjhRb3pGRm12UHlfWDVPdjQ0NFB1U1FodjRwY1NmUkNUd2Z6T0cxOHA5TGZaSE1MQ2ptX2V6aWs4bG1jREpzd3l4MU5PVE4wbmJVbGRoWnRrNjhmQnhGblk1X09jWGlRUUxxRDA1QUZGUXZ5UWJqVEFOMlpzbktZZWl3ZEtJMg?oc=5)
-
----
-
-### [Thea Hail Explains Why She Turned Down Alopecia Treatment Despite Potential Hair Regrowth - Ringside News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeHFHdy1GWktGYnY4bWpzekJZalU0ZUtuZkt0bFUwR0Q0RWloejIyckRTc1h2ck5GY2hZTzdYQzhxdUd3b0phOUZfZWVsck5ENVd0OFVJSk9oLVFkU3hlSGRZZWxjWXlSUjF4ZGpOclNJMjg4THhXSEJJdDg4YkZrbm43Zi04MUVYenBtZng2bTFyS3NGTC03aEdCa3FTUnhwdktpc0lIWHhwdmpiX1RkbTM0V1JNRE1tdjZ3?oc=5)
-
-2026-12-04 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Ringside News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeHFHdy1GWktGYnY4bWpzekJZalU0ZUtuZkt0bFUwR0Q0RWloejIyckRTc1h2ck5GY2hZTzdYQzhxdUd3b0phOUZfZWVsck5ENVd0OFVJSk9oLVFkU3hlSGRZZWxjWXlSUjF4ZGpOclNJMjg4THhXSEJJdDg4YkZrbm43Zi04MUVYenBtZng2bTFyS3NGTC03aEdCa3FTUnhwdktpc0lIWHhwdmpiX1RkbTM0V1JNRE1tdjZ3?oc=5)
-
----
-
-### [An electric comb could help reverse baldness. It has outperformed minoxidil in mice](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPci0tS0Q2SW9NREtfSnJBSjhtQ0RPZzRVQWRjVmFWV0pST1VHNDlqY0ktX0FzTl8xUnExNW12dHc0VXpZNW9WWDN2RVVZTkxXRkttX3VqVGdXUERTV1phNmVCby04R01yakpPeG04U2JfTjhMTXZBQTdwYjIwTVpkUXhlUlp5U3l5eThCclVEcjJfWmRHa0hYczV4ZURLa0ROWE8xZFFKVndEWGdHNS1iRjRlOFNFdG1ZNDNv0gHAAUFVX3lxTE1WZlc2ekI2OWh5Qzl0SFhWUlJlaG4xWng2ZkJ1Ulc1OHg1MmJWSDZoWmtKVUt3akcxLWVIOXRfcC04YmtfTW1LTWNaZ1UtZkVoZGl3ZEtlN0dKWlRZLV9oaVRLRWVHbTZISXZPaFFORXlWSHM2MnJHcDdWSmNOc3ozLWdOWWpuYW0yaEtxeVRXNkpmWm96eHZBcE1iZE1ZYU81MUVremdKUGNJb19SUFhGZV9aNDNmWm5LYmdCdFRlZw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">baldness</span>
-
-<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
-
-Source: [ThePrint](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPci0tS0Q2SW9NREtfSnJBSjhtQ0RPZzRVQWRjVmFWV0pST1VHNDlqY0ktX0FzTl8xUnExNW12dHc0VXpZNW9WWDN2RVVZTkxXRkttX3VqVGdXUERTV1phNmVCby04R01yakpPeG04U2JfTjhMTXZBQTdwYjIwTVpkUXhlUlp5U3l5eThCclVEcjJfWmRHa0hYczV4ZURLa0ROWE8xZFFKVndEWGdHNS1iRjRlOFNFdG1ZNDNv0gHAAUFVX3lxTE1WZlc2ekI2OWh5Qzl0SFhWUlJlaG4xWng2ZkJ1Ulc1OHg1MmJWSDZoWmtKVUt3akcxLWVIOXRfcC04YmtfTW1LTWNaZ1UtZkVoZGl3ZEtlN0dKWlRZLV9oaVRLRWVHbTZISXZPaFFORXlWSHM2MnJHcDdWSmNOc3ozLWdOWWpuYW0yaEtxeVRXNkpmWm96eHZBcE1iZE1ZYU81MUVremdKUGNJb19SUFhGZV9aNDNmWm5LYmdCdFRlZw?oc=5)
-
----
-
-### [Assessing Alopecia Areata Severity in Practice Beyond the SALT Score](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUVFDSUFaMk04M3YzRmViWXdxWHI4UUNWTU9VcWRKdW42MlpGeElQbHdmWWVWYmZYd21hUXNrVnNya2h4cVZUVWRSSWp2cVdpNFF6aDc3VXRMME5lZU8xdUttWWxqaDRNTVV4TTZzQi1YS3VLdUZjNmFDeXJSUmdqOEFYVGI4ODVkcWpvclQ0b2JsZUJpRHhveHRR?oc=5)
-
-2026-12-03 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [AJMC](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUVFDSUFaMk04M3YzRmViWXdxWHI4UUNWTU9VcWRKdW42MlpGeElQbHdmWWVWYmZYd21hUXNrVnNya2h4cVZUVWRSSWp2cVdpNFF6aDc3VXRMME5lZU8xdUttWWxqaDRNTVV4TTZzQi1YS3VLdUZjNmFDeXJSUmdqOEFYVGI4ODVkcWpvclQ0b2JsZUJpRHhveHRR?oc=5)
-
----
-
-### [Why Alopecia Areata Is an Autoimmune Disease, Not a Cosmetic Condition](https://news.google.com/rss/articles/CBMimwFBVV95cUxPR1lUN0xoR2UzdGFlMVFRaVdPWEYxaGNPNG01Vmh6aEw3YVdEVzM5MWlOeDVDdkMxSm42N0prcHgzVTdfN0lsVTVrZDBXZ0ZMel9BRWUyRW8xNXJqellhZjJvRXppUk9yUF85UHN2RFlsSTRadzVnQ3Bod2t5ZWxKTTZGMFZKSGRJRWNTZGc1R0Z3M1N3REtnZC1vdw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [AJMC](https://news.google.com/rss/articles/CBMimwFBVV95cUxPR1lUN0xoR2UzdGFlMVFRaVdPWEYxaGNPNG01Vmh6aEw3YVdEVzM5MWlOeDVDdkMxSm42N0prcHgzVTdfN0lsVTVrZDBXZ0ZMel9BRWUyRW8xNXJqellhZjJvRXppUk9yUF85UHN2RFlsSTRadzVnQ3Bod2t5ZWxKTTZGMFZKSGRJRWNTZGc1R0Z3M1N3REtnZC1vdw?oc=5)
-
----
-
-### [Ritlecitinib for severe alopecia areata: real-world prescribing and treatment outcomes - Hospital Pharmacy Europe](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNejh5RUIyUzU0VHBQaDFHMU9GcEVuMlVWRTM5ek9yYlhWSDM1OHlZUjRnRW5UWHh3bmUyZmpXeXBUeVFmNWRFTjI2N2pWelNoOFotT011RVJnamEtOEhrNzgwNlJJdHphZ2F2M04zT09KQW5JT3VFNTFzYWx0YXEwXzZKTlV1NGJnUFQ3dzNjZjE4NjFrd1h4bEJPNVVwM19kell5amxuaF82QlBWZ3NDTG85TG56VV9rVHZ0alhQd0FpNDJZUmhUS2FpQnBnY2podTlRZm44cVFmdw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Hospital Pharmacy Europe](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNejh5RUIyUzU0VHBQaDFHMU9GcEVuMlVWRTM5ek9yYlhWSDM1OHlZUjRnRW5UWHh3bmUyZmpXeXBUeVFmNWRFTjI2N2pWelNoOFotT011RVJnamEtOEhrNzgwNlJJdHphZ2F2M04zT09KQW5JT3VFNTFzYWx0YXEwXzZKTlV1NGJnUFQ3dzNjZjE4NjFrd1h4bEJPNVVwM19kell5amxuaF82QlBWZ3NDTG85TG56VV9rVHZ0alhQd0FpNDJZUmhUS2FpQnBnY2podTlRZm44cVFmdw?oc=5)
-
----
-
-### [Stevia patch offers new hope for hair loss - Bol News](https://news.google.com/rss/articles/CBMieEFVX3lxTE1GS2M2WURzM29IbGd4YVVZWDN1MGVYNV9PVUd4aFhySTF5YkwyQzlzV29COVpZOHF0OHZSUHlCb3RJVGRId2RZR1ljcXA3c2V0OURYQUc5TFVqN3hpdi1LeWk3VnAtR1Y0VHZlN3NNSUxzdnpVdW1VNw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Bol News](https://news.google.com/rss/articles/CBMieEFVX3lxTE1GS2M2WURzM29IbGd4YVVZWDN1MGVYNV9PVUd4aFhySTF5YkwyQzlzV29COVpZOHF0OHZSUHlCb3RJVGRId2RZR1ljcXA3c2V0OURYQUc5TFVqN3hpdi1LeWk3VnAtR1Y0VHZlN3NNSUxzdnpVdW1VNw?oc=5)
-
----
-
-### [Mental health warnings for baldness, prostate medications - Australian Journal of Pharmacy](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNW1kZGZuRzVkWklOX0RWV2NVTl9UdnBjQmhhOUNQdmZDTHk2a1N0dVVDZ29UUGswYTZQYndyLVFFc05wTnVhcFh3eXJ5RjJRcDV4U0hSZ2NzV1NScXNKVWgxLWFjMS1oZDluNFFnRVZ3M1BfS1dvdVU3dzBTQWNZZjhsR0RZZWJo?oc=5)
-
-2026-12-02 <span class="news-indication-tag">baldness</span>
-
-<span class="news-basis">Link: “baldness” → predicted indication “alopecia” (L5)</span>
-
-Source: [Australian Journal of Pharmacy](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNW1kZGZuRzVkWklOX0RWV2NVTl9UdnBjQmhhOUNQdmZDTHk2a1N0dVVDZ29UUGswYTZQYndyLVFFc05wTnVhcFh3eXJ5RjJRcDV4U0hSZ2NzV1NScXNKVWgxLWFjMS1oZDluNFFnRVZ3M1BfS1dvdVU3dzBTQWNZZjhsR0RZZWJo?oc=5)
-
----
-
-### [US researchers find how a hormone linked to heart failure promotes blood clots — ScienceDaily](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT2VocjgzcDR6YzdxUV9fY0oyazBfQ2pZd2RySWNnZmhiTU11eWNrbTB1NWZYdjRUUUNJbDZ4Z0cxX3RNbnVqX3JnOHdHOVZRbVRMSUR2TkJTekVYa0NGd3BQX0J4c0MzbTlJT1otSWlINnNsT3NDV2lMRV9ZTXNjcW5mSGgxTXZMSXExUzM3N2x6ZlRFbzZBNktjaGNSWmhNWTJ1c3ZmVW9IREMyNTljSGVtaUZ4V095dVhxckw4azVuWnB4MGczZA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">blood clots</span> <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
-
-Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT2VocjgzcDR6YzdxUV9fY0oyazBfQ2pZd2RySWNnZmhiTU11eWNrbTB1NWZYdjRUUUNJbDZ4Z0cxX3RNbnVqX3JnOHdHOVZRbVRMSUR2TkJTekVYa0NGd3BQX0J4c0MzbTlJT1otSWlINnNsT3NDV2lMRV9ZTXNjcW5mSGgxTXZMSXExUzM3N2x6ZlRFbzZBNktjaGNSWmhNWTJ1c3ZmVW9IREMyNTljSGVtaUZ4V095dVhxckw4azVuWnB4MGczZA?oc=5)
 
 ---
 

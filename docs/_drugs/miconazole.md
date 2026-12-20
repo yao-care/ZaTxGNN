@@ -5,10 +5,10 @@ parent: Moderate Evidence (L3-L4)
 nav_order: 324
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 monitor_inn: "Miconazole"
 predicted_indications: ["acne (disease)"]
-description: "Miconazole: predicted new indication Acne (disease) (evidence level L4). In South Africa: 22 SAHPRA registrations (9 valid)"
+description: "Miconazole: predicted new indication Acne (disease) (evidence level L4). In South Africa: 22 SAHPRA registrations (8 valid)"
 ---
 
 # Miconazole
@@ -48,8 +48,8 @@ Miconazole is an imidazole antifungal used on the skin and mucous membranes. The
 | Predicted New Indication | Acne (disease) |
 | TxGNN Prediction Score | 0.9954 |
 | Evidence Level | L4 |
-| South Africa Market Status | Marketed (valid licences: 9 of 22) |
-| Number of SAHPRA Registrations | 22 (valid: 9) |
+| South Africa Market Status | Marketed (valid licences: 8 of 22) |
+| Number of SAHPRA Registrations | 22 (valid: 8) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
@@ -87,11 +87,11 @@ No approved indication text is recorded for any of them. Essential Medicines Lis
 
 | Licence | Product | Dosage form | Status |
 |------|------|------|------|
-| L/20.2.2/183 | Daktarin oral | Geo | Valid |
 | 33/13.9.2/0124 | Covarex | cream | Valid |
 | 34/13.9.2/0182 | Dermazole | cream | Valid |
 | 35/13.4.1/0392 | Elozart | cream | Valid |
 | 36/13.9.2/0509 | Sutharex Cream | cream | Valid |
+| 36/20.2.2/0233 | Vari miconazole 2% | Geo | Valid |
 
 Showing 5 of 22 registrations (valid registrations first).
 

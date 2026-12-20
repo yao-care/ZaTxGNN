@@ -3,9 +3,9 @@ layout: default
 title: "indigestion (dyspepsia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about indigestion (dyspepsia). 2 articles, 2 related drugs."
+description: "Health news about indigestion (dyspepsia). 8 articles, 2 related drugs."
 permalink: /news/dyspepsia/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-17
 ---
 
 # indigestion (dyspepsia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about indigestion (dyspepsia)?">
-<strong>indigestion (dyspepsia)</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>indigestion (dyspepsia)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,55 @@ This page brings together the latest health news about “indigestion” and lis
 </ul>
 </div>
 
-## Related News (2)
+## Related News (8)
+
+### [Cardiologist says 'never ignore' key symptoms as 'it's not indigestion' - The Mirror](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGpDaXBWUDBnX0VtNWJjRlhaVzNBeWFUampleVpSYVJaRHFuVGVDRTYtYWQ1dXo2dldVZ0ZLVEhnSmkwZDA4LThwaHFUQzdBRS02bTF4OUYxdVhESldfUnhIdkxnOF9ieEhlYW9pSUM2Ny1IRXd2dEV5dzdzMXJ1UjJ4MHEwY2JO0gGOAUFVX3lxTE1jTUotOFlFdlRaLU1oRlNQTUtmSWVJUzZVcXE4RENjbnRIY19pcUE2V3d0ZF9ydjhnc0V1SjBMREpjbThYZ3lPYmt6MTFFcnVnckcyZTRoSmNUX2J1ZEw0ZE80cVlncUc2YmVtajFyN0JxVzYyTHdfbXFtWXZITDNOQlk2eHdNWXFub3FTeWc?oc=5)
+
+2026-12-16
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGpDaXBWUDBnX0VtNWJjRlhaVzNBeWFUampleVpSYVJaRHFuVGVDRTYtYWQ1dXo2dldVZ0ZLVEhnSmkwZDA4LThwaHFUQzdBRS02bTF4OUYxdVhESldfUnhIdkxnOF9ieEhlYW9pSUM2Ny1IRXd2dEV5dzdzMXJ1UjJ4MHEwY2JO0gGOAUFVX3lxTE1jTUotOFlFdlRaLU1oRlNQTUtmSWVJUzZVcXE4RENjbnRIY19pcUE2V3d0ZF9ydjhnc0V1SjBMREpjbThYZ3lPYmt6MTFFcnVnckcyZTRoSmNUX2J1ZEw0ZE80cVlncUc2YmVtajFyN0JxVzYyTHdfbXFtWXZITDNOQlk2eHdNWXFub3FTeWc?oc=5)
+
+---
+
+### [Cardiologist says you could mistake heart attack sign for indigestion this month - Belfast Live](https://news.google.com/rss/articles/CBMijwFBVV95cUxPOW5qSW1jeDNXR1Q2RFlTTE43eWkyRDJDWmhBbjRNS2VxRnZWcm8zYkxvWkRtR0pJRGRkZmxOQklqWWhoa0RFWEpLMTl5ckFCUVlsSmhIWTByQW1DT0xHWWM2WEdpRWRmUDB5dlBHWTk2cTBQZlUzdTRrSnc4ZTlZTTlLZlo3M3dqa2tTU1hXUQ?oc=5)
+
+2026-12-16
+
+Source: [Belfast Live](https://news.google.com/rss/articles/CBMijwFBVV95cUxPOW5qSW1jeDNXR1Q2RFlTTE43eWkyRDJDWmhBbjRNS2VxRnZWcm8zYkxvWkRtR0pJRGRkZmxOQklqWWhoa0RFWEpLMTl5ckFCUVlsSmhIWTByQW1DT0xHWWM2WEdpRWRmUDB5dlBHWTk2cTBQZlUzdTRrSnc4ZTlZTTlLZlo3M3dqa2tTU1hXUQ?oc=5)
+
+---
+
+### [Analysis of Functional Dyspepsia Drug Market Size Forecasts Growth to $12.24 Billion by 2030](https://news.google.com/rss/articles/CBMimwFBVV95cUxPSV9OYVZuUHFpaG9CLUlwS0h4azJrYVpDakN2MDY3MVpna3hTUHkzbFpsWnRKa0JSRDR2MTFOZHV0NmhlbHNNeW1wYUxzVi1ZZGFWSWdnVG1kUTQ5bHY2T2wwZDlSZS1qTFRFbFM3QmNsSkIxcE1fOGx4d2xNSEQ5YlozSUV3aDVicWM2M0ZzTTh1RW5tQlNtUklISQ?oc=5)
+
+2026-12-16
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxPSV9OYVZuUHFpaG9CLUlwS0h4azJrYVpDakN2MDY3MVpna3hTUHkzbFpsWnRKa0JSRDR2MTFOZHV0NmhlbHNNeW1wYUxzVi1ZZGFWSWdnVG1kUTQ5bHY2T2wwZDlSZS1qTFRFbFM3QmNsSkIxcE1fOGx4d2xNSEQ5YlozSUV3aDVicWM2M0ZzTTh1RW5tQlNtUklISQ?oc=5)
+
+---
+
+### [Goodbye to Christmas bloating: expert shares four simple steps to ease holiday bloating and indigestion - Diario AS](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc2IzVWZKY0YxQ2dXOFc0REFYX0V5bTREQ05nOU9xdlVLbldPY2RpQkxRZW5SWk9RWGE0ekRjcjlpUVRoUGxOUjU0Vm9QRDdxWHdnTUtOQVhva0E1WFdYd1lwSkRHTUEtR3BVRWQ0U2NlRWNWaFktYmxUWk50enRaelp6eHBRNExnWE96N0VDcE1iMEZBMzRHUXpid1dyUDFwUkFRbW92UVhiVHJlOHk0aTlCbkp5bnQ0OGtRcWlOMDFRb0NHODctN1J3SGNzdWZTZWxCdmUzR3U0UHPSAe8BQVVfeXFMTUZtRWpMMlZwT2lSNjNVQmtPVWVuMWN0TTI1U3ZaX0lnYmk1UnlwanhWMXVuXzhCSklGQ0NzTDB0UU5HSVZFVW1EOENCNF92VlMyM2RvaFlkYUJmYjBnMHVGdTNLT0hBbk8zZmpZbENFVC1SY3hLUkVXc3ItV3dSalprdnpCRDQ0UkNtQUs3aGJJN2djS1pEeWNOQ2JRUlg5TER2SUVLc183YlBINWR1ZFJWcmNMVndFZ0I3d2ZvY0RTZ3Y3WkpjeFNISUlVNGQ5YUJ4RF9RNlFBQWl6VEZVTG5DTjdPUl9IWm1CaUZ5bDA?oc=5)
+
+2026-12-15
+
+Source: [Diario AS](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc2IzVWZKY0YxQ2dXOFc0REFYX0V5bTREQ05nOU9xdlVLbldPY2RpQkxRZW5SWk9RWGE0ekRjcjlpUVRoUGxOUjU0Vm9QRDdxWHdnTUtOQVhva0E1WFdYd1lwSkRHTUEtR3BVRWQ0U2NlRWNWaFktYmxUWk50enRaelp6eHBRNExnWE96N0VDcE1iMEZBMzRHUXpid1dyUDFwUkFRbW92UVhiVHJlOHk0aTlCbkp5bnQ0OGtRcWlOMDFRb0NHODctN1J3SGNzdWZTZWxCdmUzR3U0UHPSAe8BQVVfeXFMTUZtRWpMMlZwT2lSNjNVQmtPVWVuMWN0TTI1U3ZaX0lnYmk1UnlwanhWMXVuXzhCSklGQ0NzTDB0UU5HSVZFVW1EOENCNF92VlMyM2RvaFlkYUJmYjBnMHVGdTNLT0hBbk8zZmpZbENFVC1SY3hLUkVXc3ItV3dSalprdnpCRDQ0UkNtQUs3aGJJN2djS1pEeWNOQ2JRUlg5TER2SUVLc183YlBINWR1ZFJWcmNMVndFZ0I3d2ZvY0RTZ3Y3WkpjeFNISUlVNGQ5YUJ4RF9RNlFBQWl6VEZVTG5DTjdPUl9IWm1CaUZ5bDA?oc=5)
+
+---
+
+### [UBS sees a real risk of AI capex indigestion, but says the long-term case still holds](https://news.google.com/rss/articles/CBMiugFBVV95cUxPeHVKYlN3TFBTRDZNcVhvdEVDdFB2TE9meHRJV2FTRENYdjk5T29NMVRRS0htbkpxMzhNXzdJLUtPcDlDSzVoTmVlQ2g3SzFmMGp4SWlHa1puMFpBNktpWTBOM2xXWlJWVlFOU1VfSEJxQ3Q2MENCcjNySG1qakttbXZ2dXZtRi1qejhBU2NGaGpGMEJXZDFyOUllRVZJSjBhc0pTRjFGckd6Q0ZJZF9zM2JSSzNIWXBNSFE?oc=5)
+
+2026-12-15
+
+Source: [investingLive](https://news.google.com/rss/articles/CBMiugFBVV95cUxPeHVKYlN3TFBTRDZNcVhvdEVDdFB2TE9meHRJV2FTRENYdjk5T29NMVRRS0htbkpxMzhNXzdJLUtPcDlDSzVoTmVlQ2g3SzFmMGp4SWlHa1puMFpBNktpWTBOM2xXWlJWVlFOU1VfSEJxQ3Q2MENCcjNySG1qakttbXZ2dXZtRi1qejhBU2NGaGpGMEJXZDFyOUllRVZJSjBhc0pTRjFGckd6Q0ZJZF9zM2JSSzNIWXBNSFE?oc=5)
+
+---
+
+### [Postmeal Stomach Signals Differ Across Scales in Dyspepsia Study](https://news.google.com/rss/articles/CBMikwFBVV95cUxObnVtX2dxRzlIRy1LS01yT2gzNWdvWGlWTGlaTXZLcERwQUo5RFhJd2tKX0lJa3BEVGtQUHRVYVJUU0d2QVlyZ3p5SVdxRnNiSXRMMXJINW9LS0JENjZnbF9LaEJVY1h3eWVJdlZlWkc5U0pneDVZZXM0WWVXUXlxeVhqVmNmeWlUN0laTmxXWkxUYTQ?oc=5)
+
+2026-12-11
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxObnVtX2dxRzlIRy1LS01yT2gzNWdvWGlWTGlaTXZLcERwQUo5RFhJd2tKX0lJa3BEVGtQUHRVYVJUU0d2QVlyZ3p5SVdxRnNiSXRMMXJINW9LS0JENjZnbF9LaEJVY1h3eWVJdlZlWkc5U0pneDVZZXM0WWVXUXlxeVhqVmNmeWlUN0laTmxXWkxUYTQ?oc=5)
+
+---
 
 ### [The Roma V guideline places certain phytotherapy treatments among the first options for functional dyspepsia](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNX01JYWRpd1NGdkdkZTlkM0ZkOGJQSDhKU1JEbGZaTFE0ZDZ1YVFMWWR5N0d0X3JSWU5QT19ob0dseFFPYXlpVWloSTNLcmw2elBwaldHQS1yQUYwT3hwMmRMNDRXeElLYmNoZmYzcFM1TW1aNi1za3NJNHg0Ry16R0ZCeVRzMTF6MlRMc0JYY0NsV3Y5SGR1dWRoU2hlbklJb1huMk5JbHFjcE00dHNyNDlKTjE0QmVQS3YxNDY3Q3lkX1J1NlJJUVZKaDcyb1VObDNYbkYzcFlLTktf0gHiAUFVX3lxTFBCZ1owTEFkY296WXVXcjQzZy15RjNLcVo2ZVZBS2ZYY3YyczgwR2VLalVhZ245UXpDbE1oNy1jWnF4Qzc3V0RVOVNMV1FGcUVrYVBVeklCQmh6aGNMeXVXN1BRWGM0eDFKVXlpY0pyRXZiZldsZGttMWl5UVJOMkIyb3VJTUd6amFmSDZtV2ozLVhXYVFLSE95RWtvN0Q5X2hTSFZ1OFJhZ2Z3R29Pc2NxVEo1VHJSUHpxS3AxNk80QlRTUXJiY203MjQ0cWkyblpaUEFfWUZ6U1o3Rm43RmZIdkE?oc=5)
 

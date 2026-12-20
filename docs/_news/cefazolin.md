@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cefazolin. 8 predicted indications."
 permalink: /news/cefazolin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-19
 ---
 
 # Cefazolin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="What news is there about Cefazolin?">
-<strong>Cefazolin</strong> currently has <strong>1 news articles</strong>, with 8 predicted indications.
+<strong>Cefazolin</strong> currently has <strong>3 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Cefazolin with the latest he
 <li>infectious otitis media</li>
 <li class="indication-matched">bronchitis<span class="indication-tag">📰 bronchitis</span></li>
 <li>middle ear disease</li>
-<li>chronic otitis media</li>
+<li class="indication-matched">chronic otitis media<span class="indication-tag">📰 chronic otitis media</span></li>
 <li>suppurative otitis media</li>
 <li>otosalpingitis</li>
 <li>non-suppurative otitis media</li>
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Cefazolin with the latest he
 <p><a href="{{ '/drugs/cefazolin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [71-year-old woman with bronchitis symptoms transported, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUXpZRGxHTHlvX0VSWnl3QUlhTHJvME1ObWdLTjg4XzRyaUpwTFU1YVZ5OXhnMjZyQlpxaXB4QXBZcXc2N1BsTHBrUDNlajloZDFUOUFMVW01cTAtaHFWcTlXZVRSSUVOckx6QldyQ0s5cmRLZU0xcHdWbW4zRUZfY2VkZlZBZDM1V0JzR2VQQUVpc2VCZVBERTIyTmNvRWI3WktfQUprdnNDbndDd3BZdlZFVG1rSDZsNXN0eUtKTUVQTk5aTzhWMFJKelpPdThT?oc=5)
+
+2026-12-18 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUXpZRGxHTHlvX0VSWnl3QUlhTHJvME1ObWdLTjg4XzRyaUpwTFU1YVZ5OXhnMjZyQlpxaXB4QXBZcXc2N1BsTHBrUDNlajloZDFUOUFMVW01cTAtaHFWcTlXZVRSSUVOckx6QldyQ0s5cmRLZU0xcHdWbW4zRUZfY2VkZlZBZDM1V0JzR2VQQUVpc2VCZVBERTIyTmNvRWI3WktfQUprdnNDbndDd3BZdlZFVG1rSDZsNXN0eUtKTUVQTk5aTzhWMFJKelpPdThT?oc=5)
+
+---
+
+### [Bacteriological Profile and Antimicrobial Susceptibility Pattern of Chronic Otitis Media in a Tertiary Care Hospital of Northeast India: A Three-Year Retrospective Study](https://news.google.com/rss/articles/CBMisAJBVV95cUxPWTZZYWtGWldrQlQ5eEpDOVk2T1Y2dERuVnhVMkhra0Y4WU9LNm94dkM4REtDOFgwUXRVSVppUDBJd3hyVXVSX3RadVVlM0FPZm5FMUVQWkpCT0Q2S3FOODJxN3hLZ1lPampSX05uWXZlQXd5Sms1MGplQzhEZXlFRGhUV0d4RlIwQ0otOHh1ZHQwU0ZDVmdHREM3THdDR2g5aGNCY2laZXZWOFd0V2pLRjN3aDBLWHZQTDI2Y1MwRVhMYVRYV0UzMUZIZTZjbFVpTS1lNnBSRkl6UDFLWjVQYUYxcG1ER3hTekd4WU5ld0dGUkdPWXRZZjl0Y0YwM3JYd3dGN0RucG4walV1cW9DS3M2UHYwOWdkWnlfNC15WVF3QVB6OXhQTnBVRkliWllp?oc=5)
+
+2026-12-16 <span class="news-indication-tag">chronic otitis media</span>
+
+<span class="news-basis">Link: “chronic otitis media” → predicted indication “chronic otitis media” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMisAJBVV95cUxPWTZZYWtGWldrQlQ5eEpDOVk2T1Y2dERuVnhVMkhra0Y4WU9LNm94dkM4REtDOFgwUXRVSVppUDBJd3hyVXVSX3RadVVlM0FPZm5FMUVQWkpCT0Q2S3FOODJxN3hLZ1lPampSX05uWXZlQXd5Sms1MGplQzhEZXlFRGhUV0d4RlIwQ0otOHh1ZHQwU0ZDVmdHREM3THdDR2g5aGNCY2laZXZWOFd0V2pLRjN3aDBLWHZQTDI2Y1MwRVhMYVRYV0UzMUZIZTZjbFVpTS1lNnBSRkl6UDFLWjVQYUYxcG1ER3hTekd4WU5ld0dGUkdPWXRZZjl0Y0YwM3JYd3dGN0RucG4walV1cW9DS3M2UHYwOWdkWnlfNC15WVF3QVB6OXhQTnBVRkliWllp?oc=5)
+
+---
 
 ### [Amanda Marshall Postpones Kitchener, Hamilton Shows Due to Bronchitis](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZm5lTGRtRlJoWUphRl9KeFRqUXZ5WUgxU2RDcnBabXh4bWhha2E3TjBCOUZqVENRYmt6aXBNR0l6bkF5ME41SUhvZDZtMzR5b1ZLalRqMC1JRlAxZ01OY3ROc0ktYl9GZFpZZTJsdXVkODZMb1lnWkhSb2tPMmlIaEIyTHFMWGswbm5rbmxkMWZZOGxaYlpLZkRlZ1RoRXVCRnQyOVI0ZGhnYXRnY1hR?oc=5)
 

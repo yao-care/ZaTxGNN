@@ -3,9 +3,9 @@ layout: default
 title: "degenerative disc disease (cervical disc degenerative disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about degenerative disc disease (cervical disc degenerative disorder). 1 articles, 4 related drugs."
+description: "Health news about degenerative disc disease (cervical disc degenerative disorder). 2 articles, 4 related drugs."
 permalink: /news/cervical-disc-degenerative-disorder/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-16
 ---
 
 # degenerative disc disease (cervical disc degenerative disorder) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about degenerative disc disease (cervical disc degenerative disorder)?">
-<strong>degenerative disc disease (cervical disc degenerative disorder)</strong> currently has <strong>1 news articles</strong> and 4 related drugs.
+<strong>degenerative disc disease (cervical disc degenerative disorder)</strong> currently has <strong>2 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ This page brings together the latest health news about “degenerative disc dise
 </ul>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [Dr. Jordan Burns Tested 40+ Mattresses to Find the 10 Best Mattresses for Degenerative Disc Disease of 2026](https://news.google.com/rss/articles/CBMiigFBVV95cUxOMmxpeVFNSXpvYTZtdVowa2dJN3VrbHVlX3ktQVN1Sklxby1iWjJTdlZvNWV0WEdtY0RsaklCWHdmQmM5WlR1c2pVZTRkS3hJblByQVFTb3BvQnRTbzJvVjBaTmRlbHFaVzI5Vm9lUUk4cDRmSmtqczF1OGloUGZZQXFRNmdJbGhmOHc?oc=5)
+
+2026-12-11
+
+Source: [eachnight](https://news.google.com/rss/articles/CBMiigFBVV95cUxOMmxpeVFNSXpvYTZtdVowa2dJN3VrbHVlX3ktQVN1Sklxby1iWjJTdlZvNWV0WEdtY0RsaklCWHdmQmM5WlR1c2pVZTRkS3hJblByQVFTb3BvQnRTbzJvVjBaTmRlbHFaVzI5Vm9lUUk4cDRmSmtqczF1OGloUGZZQXFRNmdJbGhmOHc?oc=5)
+
+---
 
 ### [Degenerative Disc Disease Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZHoycFFua3lObUVRTm1ULWxhNm5HQzREZlE2QmZhUWdkbFlCM1JFV1gzYnQ2TE1udW02blp6aVMyTXhxQVE4NHZTX0FlMTNSZC0zUTctVGlKeHlBVmE2TC13eVJPbmQtOFVhZlFTczJPQ3FXVFlCSzZBYWVEbkNxX0ZNWDBiNVJLcUVxODYxSnRJeTRHT1RmekdXQQ?oc=5)
 

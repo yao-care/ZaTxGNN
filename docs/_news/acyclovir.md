@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 ---
 
 # Acyclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Acyclovir?">
-<strong>Acyclovir</strong> currently has <strong>35 news articles</strong>, with 10 predicted indications.
+<strong>Acyclovir</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -28,12 +28,12 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>punctate epithelial keratoconjunctivitis</li>
-<li class="indication-matched">common wart<span class="indication-tag">📰 wart</span></li>
+<li class="indication-matched">common wart<span class="indication-tag">📰 warts</span></li>
 <li>post-infectious neuralgia</li>
 <li>hepatitis C induced liver cirrhosis</li>
 <li>eosinophilic pustular folliculitis</li>
 <li>sequela of COVID-19</li>
-<li>vulvovaginal candidiasis</li>
+<li class="indication-matched">vulvovaginal candidiasis<span class="indication-tag">📰 vulvovaginal candidiasis</span></li>
 <li>papular urticaria</li>
 <li>disease of orbital region</li>
 <li>epidemic keratoconjunctivitis</li>
@@ -42,7 +42,197 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (50)
+
+### [Canada to trial over 70 wart-resistant potato breeding lines in 2027](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUHlDWTdPMWtEcVVabGd0QTFwTmtUeWRJV1hFLWlCVVl2SlFzUHA2VzdEYVhVclQtMERtbTVMQmR4bUoxUm12bUhUcjd3ZHVsVXluZkw3c29WYU1sUzE2b1h6V3MyNUlXR1JIRElLamtpVURySjRHR19lWkc4SUlNLXF2dWl6NVQ5VjduWjc2ZEhlMWw3MjZjNUtnRHd4WGVCS0JZSTdaaTcweTVjVl9raUx4SjFiUEVKdG44aGl5Q3JCSEtv?oc=5)
+
+2026-12-18 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [FreshPlaza](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUHlDWTdPMWtEcVVabGd0QTFwTmtUeWRJV1hFLWlCVVl2SlFzUHA2VzdEYVhVclQtMERtbTVMQmR4bUoxUm12bUhUcjd3ZHVsVXluZkw3c29WYU1sUzE2b1h6V3MyNUlXR1JIRElLamtpVURySjRHR19lWkc4SUlNLXF2dWl6NVQ5VjduWjc2ZEhlMWw3MjZjNUtnRHd4WGVCS0JZSTdaaTcweTVjVl9raUx4SjFiUEVKdG44aGl5Q3JCSEtv?oc=5)
+
+---
+
+### [Tiny blood vessels may hold a clue to why long COVID lingers](https://news.google.com/rss/articles/CBMilgFBVV95cUxPanJPZmExWTlFOW5TbnMyOFAyV1VXOHo5NWQ1YUlHRmZxWlNHY0ZPVGxKZVc2cHhiRVdOdzhrSzRJd3o0WldwRko1cXF0LV84NExweURPdU1tWVI1TTFTbGFtTVRET0lkRFNfODVhUndjVFZUQ2dvU0xXLUdqZFEzbVV0akx2V3p3ZmJlT2JjaDZvWE5jUmc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Earth.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxPanJPZmExWTlFOW5TbnMyOFAyV1VXOHo5NWQ1YUlHRmZxWlNHY0ZPVGxKZVc2cHhiRVdOdzhrSzRJd3o0WldwRko1cXF0LV84NExweURPdU1tWVI1TTFTbGFtTVRET0lkRFNfODVhUndjVFZUQ2dvU0xXLUdqZFEzbVV0akx2V3p3ZmJlT2JjaDZvWE5jUmc?oc=5)
+
+---
+
+### [The key to understanding long COVID may be the viral spike protein](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sLVFKR1gyQ2lEeHhZS1BwVmRJdTc1Smk3Uk41ZXFlRUhRMDVoZWpGenFKT2pEeU93eHJhaldaUzRwR1I4S0RHN1pVdUtoYmpvTVFuZ3pIeFRWcXgy?oc=5)
+
+2026-12-18 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sLVFKR1gyQ2lEeHhZS1BwVmRJdTc1Smk3Uk41ZXFlRUhRMDVoZWpGenFKT2pEeU93eHJhaldaUzRwR1I4S0RHN1pVdUtoYmpvTVFuZ3pIeFRWcXgy?oc=5)
+
+---
+
+### [Dutch Authorities Ban Potato Cultivation on Five Plots for at Least 20 Years After Potato Wart Finds](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOejBzYkctbmxuVkt4QkxLOEhhR3haazNyZHZyTmRxSjhDbXJ5cGp5NG5Wdm55c3RUMUt6Mk5uVF82NV92TWc5Ri1COHNZbEhFMGNPeWx5bGtHZk9VNVU1TmJsMThhT2YtWk5DeGVXVlctOWZESFJZc1ZscjJsR21NUU91dThwWmdkOUdDa21MNk1RdVpwaFJXdFpickhVSzlmNFJOM2ZfZGdYYk5YREt1ck5TXzNpaFdkcDVpckdEQ3M?oc=5)
+
+2026-12-17 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [PotatoPro](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOejBzYkctbmxuVkt4QkxLOEhhR3haazNyZHZyTmRxSjhDbXJ5cGp5NG5Wdm55c3RUMUt6Mk5uVF82NV92TWc5Ri1COHNZbEhFMGNPeWx5bGtHZk9VNVU1TmJsMThhT2YtWk5DeGVXVlctOWZESFJZc1ZscjJsR21NUU91dThwWmdkOUdDa21MNk1RdVpwaFJXdFpickhVSzlmNFJOM2ZfZGdYYk5YREt1ck5TXzNpaFdkcDVpckdEQ3M?oc=5)
+
+---
+
+### [More than 70 wart-resistant potato lines headed for Canadian grower trials in 2027 - Potato News Today](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcUtJSTVDWGhpbFRLR0NiSWE4OXJJT0ZSdHJhTFdKUmk5d3hscEpxTVB0b25BVmRSVDY2d2JJMi1qaHFncWFoamFwYkt4N0hVMFA2VzBvY0VoOUdVdjEyTkNSZjFzVTN3ZTc5UENsdFFMRFZ2LXdjLWRBU1lkNXc2MDBBV1JiVUNyYjJYeXRsN2d0OVhOOXctZGt4NU5LSmNaN0ZkUElrU2EzZHc4TkZiNHZyTTRFNHJDTkdtTS1LMGRZR00x?oc=5)
+
+2026-12-17 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [Potato News Today](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcUtJSTVDWGhpbFRLR0NiSWE4OXJJT0ZSdHJhTFdKUmk5d3hscEpxTVB0b25BVmRSVDY2d2JJMi1qaHFncWFoamFwYkt4N0hVMFA2VzBvY0VoOUdVdjEyTkNSZjFzVTN3ZTc5UENsdFFMRFZ2LXdjLWRBU1lkNXc2MDBBV1JiVUNyYjJYeXRsN2d0OVhOOXctZGt4NU5LSmNaN0ZkUElrU2EzZHc4TkZiNHZyTTRFNHJDTkdtTS1LMGRZR00x?oc=5)
+
+---
+
+### [Could Ozempic treat long COVID? NIH launches a new study to test semaglutide for the condition.](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUVJxcGE0ZkxfZTkzUlo0MVd3ZlJ5WkJBYUFsSGdrM3dIUXBtbTY1cTJ0VDEzX1hsVFJieF9rTHJCeTA2Y0dGUmF5LWM1UDZMN2s3UFhISzRkUTA0c1l1amRVUW9IUDdmNklScnZoQ3RvaWdMT2h2ZnMyR2NIQWJJRVJ6bGhwc1k2UmN4ZDdneXdvSjNqNm1DVTlyTmQtYWh3QjN2Zjg3VVRhTjR5ck9qRVpiYzNiMWZzVWZnUGlOSU9acUdNRXlkWHZrYUQzbzdmWjJVOV9QbE1Gdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUVJxcGE0ZkxfZTkzUlo0MVd3ZlJ5WkJBYUFsSGdrM3dIUXBtbTY1cTJ0VDEzX1hsVFJieF9rTHJCeTA2Y0dGUmF5LWM1UDZMN2s3UFhISzRkUTA0c1l1amRVUW9IUDdmNklScnZoQ3RvaWdMT2h2ZnMyR2NIQWJJRVJ6bGhwc1k2UmN4ZDdneXdvSjNqNm1DVTlyTmQtYWh3QjN2Zjg3VVRhTjR5ck9qRVpiYzNiMWZzVWZnUGlOSU9acUdNRXlkWHZrYUQzbzdmWjJVOV9QbE1Gdw?oc=5)
+
+---
+
+### [Keep a keen eye on ‘wart-like’ growths](https://news.google.com/rss/articles/CBMilAFBVV95cUxPTXdHVkdaMmtmZmRtSjBLcW9CTi1FVTl5MDI0a3hFMWgxaGlGNnNaQUlzYUl5dWR0cEtQSFp3dm1Xenk5SmJDd184WGpnRjk2UkVMWlVHajJCNDJPQUxveEN0NUlnbko1QUltd05FejFKOGN2QVpCN2lDbG1xaVk5YzVRTWZtRHRJbXdkYTVNWWFqM3By?oc=5)
+
+2026-12-17 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [Magzter](https://news.google.com/rss/articles/CBMilAFBVV95cUxPTXdHVkdaMmtmZmRtSjBLcW9CTi1FVTl5MDI0a3hFMWgxaGlGNnNaQUlzYUl5dWR0cEtQSFp3dm1Xenk5SmJDd184WGpnRjk2UkVMWlVHajJCNDJPQUxveEN0NUlnbko1QUltd05FejFKOGN2QVpCN2lDbG1xaVk5YzVRTWZtRHRJbXdkYTVNWWFqM3By?oc=5)
+
+---
+
+### ["Accept Him for His Warts or Lose Him!": Defending Dan Campbell's 4th-Down Aggression!](https://news.google.com/rss/articles/CBMiywFBVV95cUxNdWVHWFd5blJjbUdMZVNGWUxlMUhjdnkzbFdyWmFTUVM1aFpKSmFka3BDMV9SWDdDSVY4TmJ0YWFBS25IS1luMUFoWTcxbm91TXJ5ZEtIMUtpeEtiN2dTSC1tVW93NGpWY3ByT1dheWhSODNfRmRZenYtamZYR013cld1UmFjUHBuNDA1RTBib1pCTDJYUDVWNE05X3Bwdzh5cFpqVGRqZ1BiLUdfM1BrY0t4VmQyVlA0Um9xOWZfSXlzS2tueTVSWDlzdw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">warts</span>
+
+<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
+
+Source: [Audacy](https://news.google.com/rss/articles/CBMiywFBVV95cUxNdWVHWFd5blJjbUdMZVNGWUxlMUhjdnkzbFdyWmFTUVM1aFpKSmFka3BDMV9SWDdDSVY4TmJ0YWFBS25IS1luMUFoWTcxbm91TXJ5ZEtIMUtpeEtiN2dTSC1tVW93NGpWY3ByT1dheWhSODNfRmRZenYtamZYR013cld1UmFjUHBuNDA1RTBib1pCTDJYUDVWNE05X3Bwdzh5cFpqVGRqZ1BiLUdfM1BrY0t4VmQyVlA0Um9xOWZfSXlzS2tueTVSWDlzdw?oc=5)
+
+---
+
+### [Potato industry developing new wart-resistant varieties to safeguard against disease - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQenVldm1TSHp3ZlV4VDBGTjJpcGdOQ2czUWRrLWVraHRNM2pPa2MzczBnYS1qVGoxeGItdjl2R0NzX3BWdDZSNTVLU21qXzY1ZlJUbmtEZWtsVHFTOUlobDhVVkp1MllnUjlqb2ZiZmVTd19kZG9YR1ByTEFSSU9JMzNWWVFBNDU4SThmcnl4LWlTb3hqNGNlamdRdURQcEtTbmNmdmY2cmVsOURuRkRkc0Q0RTl2a0J0MGlmN0VMVGNIY1U5R1FrM3RLdEN5MHBfM1dMdEJ3SmNSNVYzNTVud2xOLWRHTHE2cXBvdmtrMkk3UXM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQenVldm1TSHp3ZlV4VDBGTjJpcGdOQ2czUWRrLWVraHRNM2pPa2MzczBnYS1qVGoxeGItdjl2R0NzX3BWdDZSNTVLU21qXzY1ZlJUbmtEZWtsVHFTOUlobDhVVkp1MllnUjlqb2ZiZmVTd19kZG9YR1ByTEFSSU9JMzNWWVFBNDU4SThmcnl4LWlTb3hqNGNlamdRdURQcEtTbmNmdmY2cmVsOURuRkRkc0Q0RTl2a0J0MGlmN0VMVGNIY1U5R1FrM3RLdEN5MHBfM1dMdEJ3SmNSNVYzNTVud2xOLWRHTHE2cXBvdmtrMkk3UXM?oc=5) · [CBC](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nWkVfUE92WGZiQ1h6MkNjWUVsZDRiaFVBN3FtMks0TDN0LUNDZ3FPUHV2cDNzYWtsM1d2UXJuU3lkUEczV2djd1FncTFuS2c3M0tZdlpueWRnZw?oc=5)
+
+---
+
+### [Dutch fields see growing ban in wake of wart disease - Hort News](https://news.google.com/rss/articles/CBMif0FVX3lxTFBoc2dEWUxvYWQtelRVcVlQeml1WFREaUo0d1h5SkhBWkJJUmJ3Rm11ZTRrdWJTQ1A1aDZiRkpZVFlUeUVtdW5sX3NrUFlRLU10Z1Nta1Y5cG54cFpYdjQxaUQxdV81X3Z6VU83STZrb3Jtc1kyNWhkaVBMTm1NNG8?oc=5)
+
+2026-12-16 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [Hort News](https://news.google.com/rss/articles/CBMif0FVX3lxTFBoc2dEWUxvYWQtelRVcVlQeml1WFREaUo0d1h5SkhBWkJJUmJ3Rm11ZTRrdWJTQ1A1aDZiRkpZVFlUeUVtdW5sX3NrUFlRLU10Z1Nta1Y5cG54cFpYdjQxaUQxdV81X3Z6VU83STZrb3Jtc1kyNWhkaVBMTm1NNG8?oc=5)
+
+---
+
+### [Convert 10 WART to ETH — Warthog to Ethereum Converter](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEMks5aWdfV2ZoeEtPaHNXTjJLelpKSkVsSXFtbDcwLU9lcXFTd1BOUlpEeVc5czE1bUx1OWNwSE41elJxMHdoUnFGbTMxQWpNSVlSTzJQc3ZXMEV2dDdkMDZrNzV1RURm?oc=5)
+
+2026-12-16 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [CoinCodex](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEMks5aWdfV2ZoeEtPaHNXTjJLelpKSkVsSXFtbDcwLU9lcXFTd1BOUlpEeVc5czE1bUx1OWNwSE41elJxMHdoUnFGbTMxQWpNSVlSTzJQc3ZXMEV2dDdkMDZrNzV1RURm?oc=5)
+
+---
+
+### [Convert 100 WART to ETH — Warthog to Ethereum Converter](https://news.google.com/rss/articles/CBMiakFVX3lxTE5PblJVODFveUR6UURmVEszOWtGYnVIYkZ4ZkVMQkp1SDJlN1lrOENqSWhjTVJoYk5LNEFrYUoxdVZkOE9EdVpsTXNDbUQwWlZQeDdwT2hnQkpWN3NJQnBaek9EanRZMkZLV3c?oc=5)
+
+2026-12-16 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [CoinCodex](https://news.google.com/rss/articles/CBMiakFVX3lxTE5PblJVODFveUR6UURmVEszOWtGYnVIYkZ4ZkVMQkp1SDJlN1lrOENqSWhjTVJoYk5LNEFrYUoxdVZkOE9EdVpsTXNDbUQwWlZQeDdwT2hnQkpWN3NJQnBaek9EanRZMkZLV3c?oc=5)
+
+---
+
+### [Severe COVID may awaken dormant viruses, leading to autoimmune disease, long COVID](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [CIDRAP](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3Bya3lfNEtQMC1BVUtYZW5NVGVLWHN0N0JWME9MVy00S0p2aERzdm9pS21RUGxNaHJvZlhLRDNiVVdFLWhKRW9PVE9BRWFKR1VVYUk2enRza1FHcUJObG1Sak1SaEotOGN5RDNBaUFsRHVlMWI3UThLN1A0Z2VCbnZLem1kQUhlbDFmS0l3dU4wejk2YVdmNmVFR0JaOFc1R3p6NXFkdk40MmFvemp1aU5Ydw?oc=5)
+
+---
+
+### [PHAC links "long COVID" to severe infection, but can't tell it from anything else - Rebel News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTC1mYnVxbjI0dTNjQUtkMmQ0Z3luU215Znk5R1JINDI1VFhaVjlaSU1wdXpGN1dDMW05bzlCRjM3VkxYR1R6RkVJcXpvYmNVLWdZUUtzdXppd3dGTkg0cWlXSDAyenRId2RGbEkybWJNVDNjcWQwSTNnbFNHTHNqbXdLOWJ4bm54OVhTRk1qbWV6XzFPX09ndGJmRWtpNm1ITHNHeERR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Rebel News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTC1mYnVxbjI0dTNjQUtkMmQ0Z3luU215Znk5R1JINDI1VFhaVjlaSU1wdXpGN1dDMW05bzlCRjM3VkxYR1R6RkVJcXpvYmNVLWdZUUtzdXppd3dGTkg0cWlXSDAyenRId2RGbEkybWJNVDNjcWQwSTNnbFNHTHNqbXdLOWJ4bm54OVhTRk1qbWV6XzFPX09ndGJmRWtpNm1ITHNHeERR?oc=5)
+
+---
+
+### [Sweden to add chickenpox vaccine to childhood immunization program in 2027 - وكالة فيديو الإخبارية](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QeDU1TnVCNURWVV9ObDV1cUZYLWZuZU16cnF1Q0IwdkJjQkdtTGxMMjQ3aGktc2lMT204bnVQenZpOGI3MGpkX3dBWTZrYnNDZ0xoQw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
+
+Source: [وكالة فيديو الإخبارية](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QeDU1TnVCNURWVV9ObDV1cUZYLWZuZU16cnF1Q0IwdkJjQkdtTGxMMjQ3aGktc2lMT204bnVQenZpOGI3MGpkX3dBWTZrYnNDZ0xoQw?oc=5)
+
+---
+
+### [Sanofi cuts R&D pipeline; Amatica raised $3.7M for long COVID; PulseSight secures €2.04M - European Biotechnology Magazine](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ3E2UTQxa3dJUlZ6U2MzeEhGUG40THBDSVROMVpQRUJTRHdTM0Y3YlVTT05nbXZqcVROanIzenJUZG5kZ2haWGdwUENad2tnY2JGdHViLS00QWd4ZlBxNktnTGJPVDUyWlNUazI3S3cwMDI2TkpONlgtVThfLW9IYU9GWHpDbkltcDVOWXJqSzdKNk9qWnYydlBWTkFCLTFZbXhQZ0o3VDJFWGxsUG5UeVZyZlhtQnBWcVpWa3ZWQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [European Biotechnology Magazine](https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ3E2UTQxa3dJUlZ6U2MzeEhGUG40THBDSVROMVpQRUJTRHdTM0Y3YlVTT05nbXZqcVROanIzenJUZG5kZ2haWGdwUENad2tnY2JGdHViLS00QWd4ZlBxNktnTGJPVDUyWlNUazI3S3cwMDI2TkpONlgtVThfLW9IYU9GWHpDbkltcDVOWXJqSzdKNk9qWnYydlBWTkFCLTFZbXhQZ0o3VDJFWGxsUG5UeVZyZlhtQnBWcVpWa3ZWQQ?oc=5)
+
+---
+
+### [Chickenpox cases ‘high’ across Island as school issues warning to parents - Jersey Evening Post](https://news.google.com/rss/articles/CBMiugFBVV95cUxQY0kzVlJMOGVscXY0RW1KV1lyQXc4ZjZHa2kxQl92TXlsaWFEY2Y1OG9vWHhBM05yaUh2NGpkS0F5bGtJSGtHTjd2OXFYWm9JTkxzQUlHMHVJTjhqMUtxOVZYampheXVYRUs2YUk3b2tENUtUN2ppd3ZEajVvTFBZbEZWTHdHMHYyY3cxWnNRYTR0MnFVZEprTHlEZ09EWmlFM0I5V0NHcURKcTlTejJxVEl0NGVjRld6c1E?oc=5)
+
+2026-12-15 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
+
+Source: [Jersey Evening Post](https://news.google.com/rss/articles/CBMiugFBVV95cUxQY0kzVlJMOGVscXY0RW1KV1lyQXc4ZjZHa2kxQl92TXlsaWFEY2Y1OG9vWHhBM05yaUh2NGpkS0F5bGtJSGtHTjd2OXFYWm9JTkxzQUlHMHVJTjhqMUtxOVZYampheXVYRUs2YUk3b2tENUtUN2ppd3ZEajVvTFBZbEZWTHdHMHYyY3cxWnNRYTR0MnFVZEprTHlEZ09EWmlFM0I5V0NHcURKcTlTejJxVEl0NGVjRld6c1E?oc=5)
+
+---
+
+### [Vulvovaginal Candidiasis Treatment Market Outlook Reveals Major Growth Opportunities up to 2030](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaGFUNEpvNmhxT3VVZk9wMkJPbDdJSU1zWW9XZTVndlFuaXVMMlc4UTg0SXlueHpJWWRUMEgtZ0xpeWJoTzQwSlRNU2I5VVpjdWxXZzJHOGNVT0VxRm16aFdOOWU3cldhUndiVzdxT2t6bkxSZzVYa2RmUkloeXBMNGVHRGdUY05fUjJXSGRld3BQUm5vLU44Tg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">vulvovaginal candidiasis</span>
+
+<span class="news-basis">Link: “vulvovaginal candidiasis” → predicted indication “vulvovaginal candidiasis” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaGFUNEpvNmhxT3VVZk9wMkJPbDdJSU1zWW9XZTVndlFuaXVMMlc4UTg0SXlueHpJWWRUMEgtZ0xpeWJoTzQwSlRNU2I5VVpjdWxXZzJHOGNVT0VxRm16aFdOOWU3cldhUndiVzdxT2t6bkxSZzVYa2RmUkloeXBMNGVHRGdUY05fUjJXSGRld3BQUm5vLU44Tg?oc=5)
+
+---
+
+### [Chickenpox warning signs: When a common infection turns dangerous](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LTms5TkktaDA4ZE1BRTU0UmRWaDlXREFuakF3ZG5GQjhwTWkyYlFxc0VWdEJ2VGwyZEtHVmp6a05aNlVTM2pvaHlFVGVvM2xSLUtvY0ZPeEE1S0Nf?oc=5)
+
+2026-12-13 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
+
+Source: [Jagonews24](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LTms5TkktaDA4ZE1BRTU0UmRWaDlXREFuakF3ZG5GQjhwTWkyYlFxc0VWdEJ2VGwyZEtHVmp6a05aNlVTM2pvaHlFVGVvM2xSLUtvY0ZPeEE1S0Nf?oc=5)
+
+---
 
 ### [Western Warns Saugeen-Maitland Hall Residents of Recent Chickenpox Exposure](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ1dzbGFjcVpOakV3RFhpdGUtTmJYZlRhMm5ycWVCbzYxMk5RbmEwcEZaM0prZWdEa0t2NXl4TEU4d0JRMXAyNnpmOHRlMmtrMVBCQTYxdEV0YWx2Zm91RWpSUHJZWjJTUFVMRUNVTldDR1RnLU5VZG1FbnhudTZYbXdZSUJIanplTWxlMjBwbHE5MUVnaUhESlFSZGJ0SGdORTRN?oc=5)
 
@@ -71,6 +261,16 @@ Source: [The Gazette • Western University's Newspaper](https://news.google.com
 <span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYjJKdGx3RnM1VzVDSk4yZ2Y0SnBpX1FHZjdiVWI1ckxGZS1tNzN4TWlZOUgyekZqMUdvZUJodm9hSGJuSkxyWDAyVlRPUllNM3REZHc4UWJ3c3pkdkw3NVk5eDM2Vi0xdmJFd201RV9EalFlV3lBYWd3WklxN0FQalRYNzU3ZnpQSnZOUkpoelpBeGNEWnc?oc=5)
+
+---
+
+### [Tiny Soil Microbes Offer Hope for Potato Wart Control](https://news.google.com/rss/articles/CBMioAFBVV95cUxOYlZLSElIdkJfVm92clVNN2t2NnFfUVFIRU9mZFkyVVJQZ016dk5lTnFMaEtUYjJxczNPWUlsLTRiTHZ0Q2tqeGk4SEl5LWZTVFpVQlFWSHN1WlQ3blI5bEF0ZVVqYTRVdmZaOENHRFR4cTZJWi0yOXpYMGI0dWxVaDdpUHI3bFdZSHNERl9lRlhER0ZoaXlaUDgxeXp5YzBL?oc=5)
+
+2026-12-11 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [Farms.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxOYlZLSElIdkJfVm92clVNN2t2NnFfUVFIRU9mZFkyVVJQZ016dk5lTnFMaEtUYjJxczNPWUlsLTRiTHZ0Q2tqeGk4SEl5LWZTVFpVQlFWSHN1WlQ3blI5bEF0ZVVqYTRVdmZaOENHRFR4cTZJWi0yOXpYMGI0dWxVaDdpUHI3bFdZSHNERl9lRlhER0ZoaXlaUDgxeXp5YzBL?oc=5)
 
 ---
 
@@ -151,6 +351,26 @@ Source: [41NBC News](https://news.google.com/rss/articles/CBMif0FVX3lxTE9NTmk3aD
 <span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
 
 Source: [13WMAZ](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcGJHOHlLVHVkNWdLbXY0c2UwNkxabVNZcGlKVWZxRUZrazF4OWdJVld1S0NrX092a0l1MnlkLV9EMDhqRGxCbkhoV1YtY2dkTkE5ZWxFT3VabjB0dnpkd19IY0I1bjBPLTFsaUJpUl9zVXJvaGlBQ3FvX0xHcm9MRDc0WVJzVXM5MVVaVDN2ZHk0YmliVFFTZTZEZDYtYU15M3hNUEw4eVFpa2xmSXVxZ2x1LWxxU3A4b0Yxek0tZmRjSTVCWVFFdzlSTURLaEUtaFZSaHVmNjFsQzNMZXRQQkdTZU96QzBRbFNEag?oc=5)
+
+---
+
+### [Potato wart findings bring 20-year growing bans to five Dutch plots - Potato News Today](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSzVscGJ2Y19paUY5a3REc0x0bUhNR3dYeGZDY3pHSnYzVmV3M0hsX2ZROGdMSjdMMmpET1RjZ05WeDQ3TlRySVVkcGZ3RS10NEdMT1Q1UFZWUU5HWjIzOWhPdDhfOEN1cnhTcldxdzN1MmgzVXhaVE4xOHBGOXFSUHRvY3F6V01YbTE2SDdXdko2STFfZVpDR0RGbW83LWJyVFJrWVVoeUhaY05meWpzbA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [Potato News Today](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSzVscGJ2Y19paUY5a3REc0x0bUhNR3dYeGZDY3pHSnYzVmV3M0hsX2ZROGdMSjdMMmpET1RjZ05WeDQ3TlRySVVkcGZ3RS10NEdMT1Q1UFZWUU5HWjIzOWhPdDhfOEN1cnhTcldxdzN1MmgzVXhaVE4xOHBGOXFSUHRvY3F6V01YbTE2SDdXdko2STFfZVpDR0RGbW83LWJyVFJrWVVoeUhaY05meWpzbA?oc=5)
+
+---
+
+### [Potato wart fungus found on five farms in northern provinces](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcEJoSm5YaU05T1luSGFmNmdBVUV3OVFycE5uaDZ2LU5yMWdsZWc5MjRPTmhWaFRJRzBZU2c3NWdoWlpPZ0FHN1NGVlRoQlpESHRPMWdFWEl1NExEbWh2by0ydmRNamJ6Ry1xbjdOQlpLUkRLa1MwRkFtV2NkR2ZxeTRvdDdySzliTFVSWU9kUzVPOG56MHFHS0Fn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [DutchNews.nl](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcEJoSm5YaU05T1luSGFmNmdBVUV3OVFycE5uaDZ2LU5yMWdsZWc5MjRPTmhWaFRJRzBZU2c3NWdoWlpPZ0FHN1NGVlRoQlpESHRPMWdFWEl1NExEbWh2by0ydmRNamJ6Ry1xbjdOQlpLUkRLa1MwRkFtV2NkR2ZxeTRvdDdySzliTFVSWU9kUzVPOG56MHFHS0Fn?oc=5)
 
 ---
 
@@ -321,76 +541,6 @@ Source: [Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb0xJU
 <span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZktSNGRKTzZydE9hMU9jQ0ZsSTJVY3k3TVVfZ3JmWHZjd2FkYWRlOXVaZ2VreVBhalpia2xhaV9DcHlxR0YxNzFPZ1Y3S3RUOTQ3TXNZNTNGM0NockFtNEtJcUs3OEFRSkhoWmFUODdpSnNQck92cmFxU3RreW14eWlKckpubW1KWHFESktVVWZ1YzZPZWlxSDhYOA?oc=5)
-
----
-
-### [Chickenpox in adults: Be aware of the risk of dangerous complications.](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOUNiOUNRQXFYY242cGNOWUJ1M2hWUjJwb24wREJiVkl2TFQwYmZ5UUFwMDNLNEpNLURUZmg5c2NJVi1WUXA0My02NjhnOGh4OWRBc0o4V2FHdDBxdWppUENkeHZYX3FZb21JaGxvWHlmSzEyZXN2d0ZzN0xnbnp2OFB3ckd5dVVSMEp3c05n?oc=5)
-
-2026-12-03 <span class="news-indication-tag">chickenpox</span>
-
-<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOUNiOUNRQXFYY242cGNOWUJ1M2hWUjJwb24wREJiVkl2TFQwYmZ5UUFwMDNLNEpNLURUZmg5c2NJVi1WUXA0My02NjhnOGh4OWRBc0o4V2FHdDBxdWppUENkeHZYX3FZb21JaGxvWHlmSzEyZXN2d0ZzN0xnbnp2OFB3ckd5dVVSMEp3c05n?oc=5)
-
----
-
-### [VERIFY: What the difference between chickenpox and shingles?](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWUtkcUR2ZFp6RWttUkZjUUVWYkFyYTJTcWtITVNzYnVJSGRSYVJYa0NSX05YbDhQTmd1TVNQTFZkTV81ekM3UUpqekVWeFpFQTdOczg1VVhULXhtUFRrSFF0S1M0cHRwbFppN21UWEtjN2dITjgzV2o4YnhBTHlwSENkWWtOay1GSHFUc3g4Y0Z6UlNaRUE5U0VoYXhjbkN2Wnh6eXYxUkpsRUx4aTNkcFhDdk9ub0JsQlBYU1hjVHl0SU9zTEhDNDZBNnNlQktGVUxxWHBtQ2VKTnlOZFh4Tg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">chickenpox</span>
-
-<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
-
-Source: [rocketcitynow.com](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWUtkcUR2ZFp6RWttUkZjUUVWYkFyYTJTcWtITVNzYnVJSGRSYVJYa0NSX05YbDhQTmd1TVNQTFZkTV81ekM3UUpqekVWeFpFQTdOczg1VVhULXhtUFRrSFF0S1M0cHRwbFppN21UWEtjN2dITjgzV2o4YnhBTHlwSENkWWtOay1GSHFUc3g4Y0Z6UlNaRUE5U0VoYXhjbkN2Wnh6eXYxUkpsRUx4aTNkcFhDdk9ub0JsQlBYU1hjVHl0SU9zTEhDNDZBNnNlQktGVUxxWHBtQ2VKTnlOZFh4Tg?oc=5)
-
----
-
-### [Wellness Wednesday: Health experts urge chickenpox precautions as holidays near](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWlZZWGJORGdpamg1NXNKbkFoTHVpUDNhcGtjeEtCT0RrT1ZaMmRJc2sxdXJYUllpQ1phaEJQMnZJNjQ4YnpETkNFYWswaUdHeUFfMUttaWhOaG5zdWtEcGgydDJEV0lBeXp4ZkJ5VFEtVmFUUzZ2aGFUTjRrd3R2RC1VWDZZR2xadkFHTWVBY1YtZUZYeW5nVGpYWGxYakFXM1RkYmg1dXNOdTJNaG9hNV9YcEEtVm1xYjZiV2dyWTJZb0xtNUV6MDczVUtTdi1oUDE1MUtOamp0VU5JOWRjdUQwdWtmTkN5Qm5meUtaemtfcDB5OWE0V1JKWG1QUQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">chickenpox</span>
-
-<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
-
-Source: [rocketcitynow.com](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWlZZWGJORGdpamg1NXNKbkFoTHVpUDNhcGtjeEtCT0RrT1ZaMmRJc2sxdXJYUllpQ1phaEJQMnZJNjQ4YnpETkNFYWswaUdHeUFfMUttaWhOaG5zdWtEcGgydDJEV0lBeXp4ZkJ5VFEtVmFUUzZ2aGFUTjRrd3R2RC1VWDZZR2xadkFHTWVBY1YtZUZYeW5nVGpYWGxYakFXM1RkYmg1dXNOdTJNaG9hNV9YcEEtVm1xYjZiV2dyWTJZb0xtNUV6MDczVUtTdi1oUDE1MUtOamp0VU5JOWRjdUQwdWtmTkN5Qm5meUtaemtfcDB5OWE0V1JKWG1QUQ?oc=5) · [Yahoo Health](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVkJMSFBaR25fU3lqN3pkaUZjNloxam91NThYRHZsQzR1aWJRUl95MUxQZzVUSll3NDFrbzQ4WHBka0xFQ2J4S2l2eXlFZ0pyMXJFcUlqYnlPMkFJSkJ5LWNZeW1kYTNBM3p5dU1DNVVuOTZDai1SSVQwWDBlUlZKNVVyZm5mVjVQSU1qdUhFa2poVEJYcXNqckp1SDl3OVdoYkhLSTNVQV82NVF3ZjVmcDcxVkE4NHdOU05xZlhn?oc=5)
-
----
-
-### [Limestone County Pediatric Clinic Reports Chickenpox Exposure | Dec. 1, 2026 | News 19 at 6 p.m.](https://news.google.com/rss/articles/CBMivwFBVV95cUxQb0NQYm9ER3FvOWMxSDRWN3FqanB6b09GMy16N2d3U0xnOVdpb0psQXVIeXhUM3l6ODZaUVZ2eEN0RWZRRDh1UjB6aGx1RVJTVW5lZTY3ZGhqUnUzeno1X2JyV3FzMDhLWWxiWF9KS2p4M0JQaGVmaTZEbHBLN2pwQXpYRVJZdzJNVVBVRDNyNGRVSUwtNTVqOGJrVnI0dHl6VDBSSkNDd0E3bmZycHRoc2dqbk5UUWdFcnYzLURjZw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">chickenpox</span>
-
-<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
-
-Source: [WHNT.com](https://news.google.com/rss/articles/CBMivwFBVV95cUxQb0NQYm9ER3FvOWMxSDRWN3FqanB6b09GMy16N2d3U0xnOVdpb0psQXVIeXhUM3l6ODZaUVZ2eEN0RWZRRDh1UjB6aGx1RVJTVW5lZTY3ZGhqUnUzeno1X2JyV3FzMDhLWWxiWF9KS2p4M0JQaGVmaTZEbHBLN2pwQXpYRVJZdzJNVVBVRDNyNGRVSUwtNTVqOGJrVnI0dHl6VDBSSkNDd0E3bmZycHRoc2dqbk5UUWdFcnYzLURjZw?oc=5)
-
----
-
-### [Athens medical office alerts patients of possible chickenpox exposure - Athens The News Courier](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOEZvNG5zR2tVSkw1R3I0M3hLTG5KN1BJdXdyamxvNmhrWk1YR2V2U0hRaXdkYms5NG53NmlWS0pPZXF4Y3NsQy02Y1JJaG5hSXdPOV9EM2RKbkhEcGpIN3ZRbTBGdkY0NkdBYWhOX3ROaGQ1RXpvYXNjaUJqUWJoSFkzUTR5RXBXRFVaR3R5YVZSSmtOX1BNNVNpV1ctMzJSVXFmcHJUWWZ3QQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">chickenpox</span>
-
-<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
-
-Source: [Athens The News Courier](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOEZvNG5zR2tVSkw1R3I0M3hLTG5KN1BJdXdyamxvNmhrWk1YR2V2U0hRaXdkYms5NG53NmlWS0pPZXF4Y3NsQy02Y1JJaG5hSXdPOV9EM2RKbkhEcGpIN3ZRbTBGdkY0NkdBYWhOX3ROaGQ1RXpvYXNjaUJqUWJoSFkzUTR5RXBXRFVaR3R5YVZSSmtOX1BNNVNpV1ctMzJSVXFmcHJUWWZ3QQ?oc=5)
-
----
-
-### [Y&R Spoilers December 1: The Wart Man Fills In the Blanks About Matt Clark - Soap Central](https://news.google.com/rss/articles/CBMivgFBVV95cUxPQllnd05COHJ3Q3I2YXJqWTJQamI1T21DZElrYV9ENW40STY4OEFRdC1YU1laTXVfaFR6QnRUWkZBaXNnWWxVQlVYVml1bC13bFR2RC1GLWpIRFVXMGMxeHAyQWZ0dEZycjFqcFNKcDRZVkNnYkkxY201REs2MVAtdGU0Nnh1eFQ0RUVob2JpVWxfLXpmVmNodmZieGZtXy1fRFdaWFdBay1TVzlZNElMVVItcmtDakJyLWhEdDZ3?oc=5)
-
-2026-11-30 <span class="news-indication-tag">wart</span>
-
-<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
-
-Source: [Soap Central](https://news.google.com/rss/articles/CBMivgFBVV95cUxPQllnd05COHJ3Q3I2YXJqWTJQamI1T21DZElrYV9ENW40STY4OEFRdC1YU1laTXVfaFR6QnRUWkZBaXNnWWxVQlVYVml1bC13bFR2RC1GLWpIRFVXMGMxeHAyQWZ0dEZycjFqcFNKcDRZVkNnYkkxY201REs2MVAtdGU0Nnh1eFQ0RUVob2JpVWxfLXpmVmNodmZieGZtXy1fRFdaWFdBay1TVzlZNElMVVItcmtDakJyLWhEdDZ3?oc=5)
-
----
-
-### [Chickenpox in adults: A few blisters can quickly become life-threatening.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYUhIRldJMHJxaG1EMjl4ZEp0bEYzSmdsd1NPTnhjbzU0eUtmdmZmVHozRjRLV1hURm1hTG5EMVh6Qk10SGZrVTNWS2VQT2JUdzI2cXpLaWRURlU3U0tJR1BSaDViYmNfanU5VkM1NDhqMTlsQXFWcFdKV1RQOHlGNHNzSHFyeERwb1ZPYVd1TVdpWjd5ZGRiWWNLdGM?oc=5)
-
-2026-11-30 <span class="news-indication-tag">chickenpox</span>
-
-<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYUhIRldJMHJxaG1EMjl4ZEp0bEYzSmdsd1NPTnhjbzU0eUtmdmZmVHozRjRLV1hURm1hTG5EMVh6Qk10SGZrVTNWS2VQT2JUdzI2cXpLaWRURlU3U0tJR1BSaDViYmNfanU5VkM1NDhqMTlsQXFWcFdKV1RQOHlGNHNzSHFyeERwb1ZPYVd1TVdpWjd5ZGRiWWNLdGM?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "depression News"
 parent: Health News
 nav_exclude: true
-description: "Health news about depression. 16 articles, 1 related drugs."
+description: "Health news about depression. 21 articles, 1 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-20
 ---
 
 # depression News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about depression?">
-<strong>depression</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
+<strong>depression</strong> currently has <strong>21 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ This page brings together the latest health news about “depression” and list
 </ul>
 </div>
 
-## Related News (16)
+## Related News (21)
+
+### [Week in Review: Savings With Multiuse Ophthalmic Drop Protocols, Anxiety and Depression in Patients With Macular Disease, G20 Countries’ Cataract Burden - American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkFSbWhsWnVsSmNMRkxtalNEOERJTlRMOTk3UUdXSkp2UEhvSzRnQVVZbmpXTjgyZGZJUXJGQVRiMWE2U2pYbWxfdmloWjhXVnNhR0hVYXIyTDhSalo4MVhCcjdHTVVmc0dYZnVBTmdUSF9KMzh6Zlp0dW1vRzZZU3N6ZnVudnZjY3I0cVg0bjVlSWs?oc=5)
+
+2026-12-18
+
+Source: [American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkFSbWhsWnVsSmNMRkxtalNEOERJTlRMOTk3UUdXSkp2UEhvSzRnQVVZbmpXTjgyZGZJUXJGQVRiMWE2U2pYbWxfdmloWjhXVnNhR0hVYXIyTDhSalo4MVhCcjdHTVVmc0dYZnVBTmdUSF9KMzh6Zlp0dW1vRzZZU3N6ZnVudnZjY3I0cVg0bjVlSWs?oc=5)
+
+---
+
+### [Genetic predisposition to depression and insomnia linked to more reported COVID-19 symptoms - Medical Xpress](https://news.google.com/rss/articles/CBMimAFBVV95cUxNMlpkTjZZanpBMXpYYmFJdUlUaTREQ0VoaVZkUmxLSm82eDRQYzdNZHVzTVozWjNEZXRHWC1aMmE2Nm1RTXNPTkV0bVpoV0xNQmxxSWdQTnEzM0FnTHpESERnUzczbG1ZaC1hbm1DNXZzOFllMFowbll5b0Fsbl9kdXZYZGplN0ZkT0ZWOEJyV21EeDNBdGk1OA?oc=5)
+
+2026-12-16
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMimAFBVV95cUxNMlpkTjZZanpBMXpYYmFJdUlUaTREQ0VoaVZkUmxLSm82eDRQYzdNZHVzTVozWjNEZXRHWC1aMmE2Nm1RTXNPTkV0bVpoV0xNQmxxSWdQTnEzM0FnTHpESERnUzczbG1ZaC1hbm1DNXZzOFllMFowbll5b0Fsbl9kdXZYZGplN0ZkT0ZWOEJyV21EeDNBdGk1OA?oc=5)
+
+---
+
+### [How Early Trauma Predicts Treatment-Resistant Depression - Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcHBRcDZCcG9JUjZmZGpHZ1hfeVdkdU8wVnREYS1IOFVybG5rNU4yYUtYdjhkNXdRaGt4SkY1eFdCYUhMak1xVm9nTFIweWZFQ19rczM4Zl9WNVJtc0FQZHlQX2dSdllBWFFfT1F5ZmkwNWdYMzRkcWtYVko2S3RTV0lLbzgySy1wMTNMQjRITF9Sc3VRZWdJZmFBZGI?oc=5)
+
+2026-12-15
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcHBRcDZCcG9JUjZmZGpHZ1hfeVdkdU8wVnREYS1IOFVybG5rNU4yYUtYdjhkNXdRaGt4SkY1eFdCYUhMak1xVm9nTFIweWZFQ19rczM4Zl9WNVJtc0FQZHlQX2dSdllBWFFfT1F5ZmkwNWdYMzRkcWtYVko2S3RTV0lLbzgySy1wMTNMQjRITF9Sc3VRZWdJZmFBZGI?oc=5)
+
+---
+
+### [Depression, anxiety during holidays sometimes leads to suicide - Yahoo Health](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRy02Q3UzanREWHJmelpPMTBRWXlydmNjRnFlbmUydThxZW13b01QYW9aZmU1N0FMWTQxbjZySHZLUjhkUDhtYkxKaktvZlhVOFdSbk9hVWVuc2VydHJiOWh3VXM2YWtyVGN3Qml4eWZTekJXUC1IaUFldEdQOHRRcG80VjdoWS1JOUg0bVdaSTRiTnFmZUtFdVpKdEpFelptUS12cG9VenVfY3gtU1VuQ1NOcjRMVEUwb0EzS2ZJUGh0MEJHX3M0dw?oc=5)
+
+2026-12-15
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRy02Q3UzanREWHJmelpPMTBRWXlydmNjRnFlbmUydThxZW13b01QYW9aZmU1N0FMWTQxbjZySHZLUjhkUDhtYkxKaktvZlhVOFdSbk9hVWVuc2VydHJiOWh3VXM2YWtyVGN3Qml4eWZTekJXUC1IaUFldEdQOHRRcG80VjdoWS1JOUg0bVdaSTRiTnFmZUtFdVpKdEpFelptUS12cG9VenVfY3gtU1VuQ1NOcjRMVEUwb0EzS2ZJUGh0MEJHX3M0dw?oc=5)
+
+---
+
+### [“Circadian Depression” May Affect 1 in 4 People with Depressive Symptoms](https://news.google.com/rss/articles/CBMic0FVX3lxTE1mQmxrRElKZ0tNUy1Ed01nYWZxb0l3bFI3amNfbXRsRGRlZE1mcXNIYy1jR0pzN3NkS3U5QWphLVVjUTNBeUVieWxEMVBIM1NrYkdyTHlZQlEtbFhnTmdCLXZGd2kydFl5VHotc1VMellkdHM?oc=5)
+
+2026-12-14
+
+Source: [ADDitude](https://news.google.com/rss/articles/CBMic0FVX3lxTE1mQmxrRElKZ0tNUy1Ed01nYWZxb0l3bFI3amNfbXRsRGRlZE1mcXNIYy1jR0pzN3NkS3U5QWphLVVjUTNBeUVieWxEMVBIM1NrYkdyTHlZQlEtbFhnTmdCLXZGd2kydFl5VHotc1VMellkdHM?oc=5)
+
+---
 
 ### [Structured Interviews Map Perceived Symptom Links in Fibromyalgia and Depression](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEdqS0R6NzFBWTEwRVp2NFgtRHZ4VkZ4OEJSX182Z1RselBLaFcwblZITWtUNWgxNlZXV0ZiNFkxM0ZrXzFaSzFMbkRSRzYxWE1uM0tEbFc0d29pcmgwaUFQdjQ0Sm5RN3ZmQlAyMjEwMko3cVd5TE1sYVZRSEhCVHQzZ0Yzd2g5VWhVdFl4N3V5RFRkUzRfZlJzZWY3QmtvbC05MTdMYjI?oc=5)
 

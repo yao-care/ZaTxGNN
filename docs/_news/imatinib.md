@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Imatinib. 10 predicted indications."
 permalink: /news/imatinib/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-18
 ---
 
 # Imatinib News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="What news is there about Imatinib?">
-<strong>Imatinib</strong> currently has <strong>4 news articles</strong>, with 10 predicted indications.
+<strong>Imatinib</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Imatinib with the latest hea
 <p><a href="{{ '/drugs/imatinib/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Lifileucel Shows 50% Response Rate in Refractory UPS and Liposarcoma - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">liposarcoma</span>
+
+<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
+
+---
+
+### [One Patient’s Two Retroperitoneal Tumors Had Different Liposarcoma Subtypes](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUXhhN0t5R195WXZRU3prTU9fdWlPRnUtNjMxWkQ5VTEyZUxTOEx4cEstdDBhWC1IMnA1R0ZFSU5oc0VVYVdfT0VUOU1CZE5iOE94dVN0UFp5WUtVSUdEa2VBYmx1aXFOWS1kc180ejI4SnF2akVKaGtQMTZ0NjkyYUJfbDVUQnBEX2QxUDk2SHpDT1F0M193MkRWMHRVVkwy?oc=5)
+
+2026-12-14 <span class="news-indication-tag">liposarcoma</span>
+
+<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUXhhN0t5R195WXZRU3prTU9fdWlPRnUtNjMxWkQ5VTEyZUxTOEx4cEstdDBhWC1IMnA1R0ZFSU5oc0VVYVdfT0VUOU1CZE5iOE94dVN0UFp5WUtVSUdEa2VBYmx1aXFOWS1kc180ejI4SnF2akVKaGtQMTZ0NjkyYUJfbDVUQnBEX2QxUDk2SHpDT1F0M193MkRWMHRVVkwy?oc=5)
+
+---
 
 ### [Giant Myxoid Liposarcoma of the Small Bowel Mesentery: Rapid Growth During Surveillance and Early Suspected Recurrence Despite Complete Resection](https://news.google.com/rss/articles/CBMikAJBVV95cUxQaUdoQjl6MDh2VFhONFdSYU15Q2lrSWVlWkk0T3F0S25rOHZlMmJaVHFYbHZzM2toczNRTTBHR205b2Nrd3lLWjFqTE83UjBNcmlnSG9vQmE5UE9ockxQNXh0eUQzMEtPaUVqRTJKR2xnSGRFd2Nqck9CRVNzYUtlZWdSXzFmb2xjbXc5V1MzTlRmc1hYMHpUejJTSGdJMlBXaERlZFRMc0JLMDNjdldTZjFjLVNRaXg2UlJWS3VYTVFjN3RRUjFVTE1uY2cyWURiMDRkeHJaMXZySm1tcGx4bEFMb01Yb1BqX2Vmb1NuMEtlWjJ5YWN1ZTZESGxpUW03MEZjeHdNTS00SW1felpxYw?oc=5)
 
@@ -71,16 +91,6 @@ Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMirgFBVV95cUxQVnF
 <span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
 
 Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMijAJBVV95cUxQMVFlaXU1SnV5YjYxeWRRaEVyNUZOUTlVZE1TYVBEdVh6bDFlUVc0dXlFVV8wWm9GOEUxR3dGWXhLUVVtaWNUZGoyVm5GX2ZnWlBZSjhWMXFmMGVNRFlLbzhVT1VCZzJqT0d2c2xOTVJFNE9zcUttUG96QjdFc2JUS3NLSkhnam45S1J0R2t3Y01pc1ZOTG5RYml2dE9VX2lWSHFxcnp4emlkY1BseEUwUVB5aUlmdE5zcXBwYUlTb3ZsZXNJdVJIRUhtbkdSeFFfRTF5V1dfTENpLUdfTWxMamMyeS1PR1hNSzNjQ3pocnJaRGhhNWxKNndhMFFnOEQ2R2RadTgwRHJpdjN3?oc=5)
-
----
-
-### [Lifileucel Shows 50% Response Rate in Refractory UPS and Liposarcoma](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">liposarcoma</span>
-
-<span class="news-basis">Link: “liposarcoma” → predicted indication “liposarcoma” (L5)</span>
-
-Source: [AJMC](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
 
 ---
 

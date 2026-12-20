@@ -3,9 +3,9 @@ layout: default
 title: "myositis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about myositis. 6 articles, 1 related drugs."
+description: "Health news about myositis. 12 articles, 1 related drugs."
 permalink: /news/myositis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # myositis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about myositis?">
-<strong>myositis</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>myositis</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,55 @@ This page brings together the latest health news about “myositis” and lists 
 </ul>
 </div>
 
-## Related News (6)
+## Related News (12)
+
+### [Exagen Targets 2027 Myositis Test Launch, Outlines Autoimmune Diagnostics Pipeline](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWTkzLU5TRTZTOGZ0ZmtlSWJKMG0xSFVZbEpDQmR2NlRUNVVlbEFmLXhDWUktLUFtdDBkNk9vaTRKdWhxYVFHbGtlcHM0djJIZkFCdHI5VWEtYm9LQmNRWVprYVNFbG5jdkZONHI0cGtIUHVTZllFYTJPdnNMXzhvaXhSMWhta3VHVE94NVlXTXc2OC1WSGdFMmpWaURDSHFnZWIwM2haamxuMkVfYTczeUJjZlhvRi1RS1JSeTBLS2dfWGdyRE1OMjF4VkF6Y0d6VlhmX0ZtQ0ZSUQ?oc=5)
+
+2026-12-20
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWTkzLU5TRTZTOGZ0ZmtlSWJKMG0xSFVZbEpDQmR2NlRUNVVlbEFmLXhDWUktLUFtdDBkNk9vaTRKdWhxYVFHbGtlcHM0djJIZkFCdHI5VWEtYm9LQmNRWVprYVNFbG5jdkZONHI0cGtIUHVTZllFYTJPdnNMXzhvaXhSMWhta3VHVE94NVlXTXc2OC1WSGdFMmpWaURDSHFnZWIwM2haamxuMkVfYTczeUJjZlhvRi1RS1JSeTBLS2dfWGdyRE1OMjF4VkF6Y0d6VlhmX0ZtQ0ZSUQ?oc=5)
+
+---
+
+### [Argenx reports positive Phase 3 data for efgartigimod in myositis](https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUxZR2pjbERnSHRfR2FVTTJNcDF4Z2dRWnJhQ1FGMjVYeFZBd3ZLNE9LbjNoRWpuQ05vLVc5TjVUcFBoVG9rdmlpZVJHdEVNb1hwdmNOVk5fRklXMFpUTkt2dmxhV1NadE92ZnE0UllyMjhldlBJNmVVR3FNVjlPNF9GcTFtcTdJVW5Ha29XZlVfaHFjZXFYdWFyUm9QMHFFX0lYeW9tUHd5ek5oVG5OaE1hcThwLWxHR0E?oc=5)
+
+2026-12-17
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUxZR2pjbERnSHRfR2FVTTJNcDF4Z2dRWnJhQ1FGMjVYeFZBd3ZLNE9LbjNoRWpuQ05vLVc5TjVUcFBoVG9rdmlpZVJHdEVNb1hwdmNOVk5fRklXMFpUTkt2dmxhV1NadE92ZnE0UllyMjhldlBJNmVVR3FNVjlPNF9GcTFtcTdJVW5Ha29XZlVfaHFjZXFYdWFyUm9QMHFFX0lYeW9tUHd5ek5oVG5OaE1hcThwLWxHR0E?oc=5)
+
+---
+
+### [Exagen Inc. (XGN) Exagen Forward: Myositis Solution and Autoimmune Pipeline Development - Slideshow - Seeking Alpha](https://news.google.com/rss/articles/CBMizwFBVV95cUxNN2REUHJNWHNJZFF3cXZwUGdLWDkwZHIwQzBscVFZWngyUkluVXZZQXR0U2dmMDY3bGFucGF4aFljc2RONm5aSXJIeFRsOGJXUFlLWUhnbUdkZExadlh6d2JoVEk5Z0JkQlRTUVBuWE16cDhyY1p5dkRDSlJGeXpsd01aa0hVbWc0ZXF3QVNMcUR5QjhOd0pMR25yZ0xoUXUydS11d2pNLUtYZ2kwRVZvWHprOW9WbDYybDhfS1V4eDhLZzZ4andzS2dIMG5PVlk?oc=5)
+
+2026-12-16
+
+Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMizwFBVV95cUxNN2REUHJNWHNJZFF3cXZwUGdLWDkwZHIwQzBscVFZWngyUkluVXZZQXR0U2dmMDY3bGFucGF4aFljc2RONm5aSXJIeFRsOGJXUFlLWUhnbUdkZExadlh6d2JoVEk5Z0JkQlRTUVBuWE16cDhyY1p5dkRDSlJGeXpsd01aa0hVbWc0ZXF3QVNMcUR5QjhOd0pMR25yZ0xoUXUydS11d2pNLUtYZ2kwRVZvWHprOW9WbDYybDhfS1V4eDhLZzZ4andzS2dIMG5PVlk?oc=5)
+
+---
+
+### [Cabaletta Bio Pauses All RESET Trials After Myositis Patient Dies Following CAR-T Infusion - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE8zUGpPcEx0QUpYWXJxVXdiRHRGb2kzampQbEdKUnZsSndVX19jUTB1N1RsdlBBTTJDdVJIMGN2OW80dFJwdHk4VHdabTdCWnl0dWJTOUFHRlZuMVZPbVViSjBUY1hSMkRhTE5KU2N4OURwUGdCckE?oc=5)
+
+2026-12-14
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE8zUGpPcEx0QUpYWXJxVXdiRHRGb2kzampQbEdKUnZsSndVX19jUTB1N1RsdlBBTTJDdVJIMGN2OW80dFJwdHk4VHdabTdCWnl0dWJTOUFHRlZuMVZPbVViSjBUY1hSMkRhTE5KU2N4OURwUGdCckE?oc=5)
+
+---
+
+### [When Strength Suddenly Slips Away: Larisa’s Journey to a Myositis Diagnosis](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNa1dsRVZfQUZyNnZuenJrZFVwMFJKT0prOGFRQjNLRWNieTd2VFVHbzNUdzFtdFdaV24yWk9NVXRLSk5IUDcwX2gtT3otNmtGX0FmbUNpeDZlZVB1c1dVNU1FYllJZ1lJZ3NmRnJzclJabnVDVGpCbEE3allDc1lFS1RDMGQxRlZLXzZja29wVkhOSzFENTZGQkJvTS15el9IM2plZml3ZGVtMlk4WVdkX00xUk1WV25OaE1PTTB2aGQwSWdENGx1Mms4cGIydWw3RFE1WlFSZjVBa2tjM2U0?oc=5)
+
+2026-12-13
+
+Source: [Argenx](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNa1dsRVZfQUZyNnZuenJrZFVwMFJKT0prOGFRQjNLRWNieTd2VFVHbzNUdzFtdFdaV24yWk9NVXRLSk5IUDcwX2gtT3otNmtGX0FmbUNpeDZlZVB1c1dVNU1FYllJZ1lJZ3NmRnJzclJabnVDVGpCbEE3allDc1lFS1RDMGQxRlZLXzZja29wVkhOSzFENTZGQkJvTS15el9IM2plZml3ZGVtMlk4WVdkX00xUk1WV25OaE1PTTB2aGQwSWdENGx1Mms4cGIydWw3RFE1WlFSZjVBa2tjM2U0?oc=5)
+
+---
+
+### [The Myositis Association awards $575,000 to fuel new discoveries - The Des Moines Register](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVHlLQmVmZXRoMHZLNWd3Mm9ZaXlQdm9TY2JjcnJRNk0yY3Y0Z1NKVm5YWkp0TXFZT0xXMlowMU9Jc2FUN0ktMFhfampBWm54MkRGeTdOMVJweEtPeVRaamxnTll5d3ptTmM5Nkxlakw2WjUtVENxQ2RyTW5aREdMTWRiTzBUOXVFMHF0TDFxTW5SaWlFdmtSTDlXc2E0dmRwd3BJaC1jVWdFQ2pLemxCTnBjMlpQS01GT0EwNmJWclNZQQ?oc=5)
+
+2026-12-10
+
+Source: [The Des Moines Register](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVHlLQmVmZXRoMHZLNWd3Mm9ZaXlQdm9TY2JjcnJRNk0yY3Y0Z1NKVm5YWkp0TXFZT0xXMlowMU9Jc2FUN0ktMFhfampBWm54MkRGeTdOMVJweEtPeVRaamxnTll5d3ptTmM5Nkxlakw2WjUtVENxQ2RyTW5aREdMTWRiTzBUOXVFMHF0TDFxTW5SaWlFdmtSTDlXc2E0dmRwd3BJaC1jVWdFQ2pLemxCTnBjMlpQS01GT0EwNmJWclNZQQ?oc=5)
+
+---
 
 ### [The Myositis Association awards $575,000 to fuel new discoveries](https://news.google.com/rss/articles/CBMitgFBVV95cUxOSUxqOWhNb0QyMC1ZMzN3cnhqNm1tTVNZLVFoeEUwX1A4Rlo0N21lOFV1TGpacjNVRmhqaTZSeklidGpWV0thVE84Q2czbFB6UnZZRnZlX2JFaUtodkFUUEhyZDJKNDVXRlRfR0ZBZF9CcUNBSVZDRExBQ2dLZHNVX2xFUks4Ry1hZWVJd3VBSXROTVZjN0JyOEFHWm5oUXlMdnBDX3VsdGRWUlFIQ3BTSnpfbExfdw?oc=5)
 

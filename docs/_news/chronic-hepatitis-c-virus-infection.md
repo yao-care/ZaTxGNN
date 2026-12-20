@@ -3,9 +3,9 @@ layout: default
 title: "hepatitis C (chronic hepatitis c virus infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis C (chronic hepatitis c virus infection). 8 articles, 2 related drugs."
+description: "Health news about hepatitis C (chronic hepatitis c virus infection). 11 articles, 2 related drugs."
 permalink: /news/chronic-hepatitis-c-virus-infection/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # hepatitis C (chronic hepatitis c virus infection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis C (chronic hepatitis c virus infection)?">
-<strong>hepatitis C (chronic hepatitis c virus infection)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
+<strong>hepatitis C (chronic hepatitis c virus infection)</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,31 @@ This page brings together the latest health news about “hepatitis C” and lis
 </ul>
 </div>
 
-## Related News (8)
+## Related News (11)
+
+### [Minister for health services orders intensified hepatitis C screening](https://news.google.com/rss/articles/CBMikgFBVV95cUxObVlJWDFHWmFkV1VXT0lRdzdYLWRqekxKWE5fX2xRRzJxdWVOaTM4YmF1dE9ta1JKMEZEakxQMGN5cmFEX3R0cUpHYkJxaDBnUDZqREE5QWNkLTZBQ1Y3LVpuVGtjUmVRcndiSFJPZDRpR3JSRXJ5dDNqVnZxNnQ0UUlNbmt6T2o1bEZDLXduQUNOZw?oc=5)
+
+2026-12-15
+
+Source: [ARYnews.tv](https://news.google.com/rss/articles/CBMikgFBVV95cUxObVlJWDFHWmFkV1VXT0lRdzdYLWRqekxKWE5fX2xRRzJxdWVOaTM4YmF1dE9ta1JKMEZEakxQMGN5cmFEX3R0cUpHYkJxaDBnUDZqREE5QWNkLTZBQ1Y3LVpuVGtjUmVRcndiSFJPZDRpR3JSRXJ5dDNqVnZxNnQ0UUlNbmt6T2o1bEZDLXduQUNOZw?oc=5)
+
+---
+
+### [PM’s focal person joins hepatitis C screening drive - | Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVzNtT3c0ekY4bVJ4ZHFFUmdnam5xdnVCSFdGY0tJeWxnMGRuejg1ZE9OcHFnOHQ3VjJKWHFqLTdDRlZsOWtibXlneTNXYWNxQ2JTOEFYc0lxRTlHNnBPNkRQQmhVME4wRnJhRGxOZEdrSGU2OGNKRGpZWS1IVUgtV2RBZ3B3aXVTck1V?oc=5)
+
+2026-12-15
+
+Source: [| Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVzNtT3c0ekY4bVJ4ZHFFUmdnam5xdnVCSFdGY0tJeWxnMGRuejg1ZE9OcHFnOHQ3VjJKWHFqLTdDRlZsOWtibXlneTNXYWNxQ2JTOEFYc0lxRTlHNnBPNkRQQmhVME4wRnJhRGxOZEdrSGU2OGNKRGpZWS1IVUgtV2RBZ3B3aXVTck1V?oc=5)
+
+---
+
+### [Tackling Mental Health, Hep C, and Fentanyl: Sen Bill Cassidy, MD - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMGltaUw0YzMwTkI1dlY0Z1JLdWxfRTREazYtb0lNZmJBVnYxVVByVFZ3dk5UM3V3Y1JoX2UtNV9oSDBObHg4QXdKTTRMemZuSExvUml3cmt6MHJXSlRWNHdwLS1zQ0VycXRTNVkwUl9LR2xVeWlsTDd2aV9uY3pjR1o4UUlPZ2trX0NlZk41SkI?oc=5)
+
+2026-12-11
+
+Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMGltaUw0YzMwTkI1dlY0Z1JLdWxfRTREazYtb0lNZmJBVnYxVVByVFZ3dk5UM3V3Y1JoX2UtNV9oSDBObHg4QXdKTTRMemZuSExvUml3cmt6MHJXSlRWNHdwLS1zQ0VycXRTNVkwUl9LR2xVeWlsTDd2aV9uY3pjR1o4UUlPZ2trX0NlZk41SkI?oc=5)
+
+---
 
 ### [British scientist aims to develop first vaccine for hepatitis C in Hong Kong - South China Morning Post](https://news.google.com/rss/articles/CBMizwFBVV95cUxQSkhORUl2QU9xRzJSaC16c1dGTHAwYnNkeW5obVhvYzZJRjdYTlRVTm9rTW1WQ1RsZzNlOTNiZE1zb29LTV9RTE1ZLWFzYllReGlwcUVNTHh3cUhWeHdDd3I3SXMxcS1rSHNUV2F3S0tFOWVQYncxNEVuekJ2MHcyek9lUDJ5alU0VkdwaTN3MW1Kd25FYk9Ob1JFZ2p5TXhveF9tNFM3UnN0TlJxTXh0Q3E5WTN6Yk1MamFvRnZKaWphZkVTajJOQ1U1ZEsxakE?oc=5)
 

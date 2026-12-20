@@ -457,7 +457,7 @@
     "l": "L4",
     "i": "acne (disease)",
     "lt": 22,
-    "lv": 9,
+    "lv": 8,
     "r": 2,
     "rs": "Removed: \"Six of the nine SAHPRA registrations are currently valid and three are cancelled. All are…",
     "x": 0
@@ -720,7 +720,7 @@
     "l": "L5",
     "i": "nasal cavity disease",
     "lt": 269,
-    "lv": 152,
+    "lv": 151,
     "r": 2,
     "rs": "Removed: \"The data compiled for this report list 20 valid single-ingredient registrations, and the list may…",
     "x": 0
@@ -852,7 +852,7 @@
     "l": "L5",
     "i": "gaze palsy, familial horizontal, with progressive scoliosis",
     "lt": 147,
-    "lv": 105,
+    "lv": 104,
     "r": 3,
     "rs": "Removed: \"Two further registrations are not listed above: Rispevon (tablet) and Mylan Risperidone 0,5…",
     "x": 0
@@ -1089,17 +1089,6 @@
     "x": 0
    },
    {
-    "t": "Pseudoephedrine",
-    "u": "/drugs/pseudoephedrine/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 124,
-    "lv": 64,
-    "r": 3,
-    "rs": "Removed: \"for the 19 SAHPRA registrations\"",
-    "x": 0
-   },
-   {
     "t": "Cefuroxime",
     "u": "/drugs/cefuroxime/",
     "l": "L5",
@@ -1108,6 +1097,17 @@
     "lv": 63,
     "r": 3,
     "rs": "Corrected: \"marketed in South Africa as injectable products.\"",
+    "x": 0
+   },
+   {
+    "t": "Pseudoephedrine",
+    "u": "/drugs/pseudoephedrine/",
+    "l": "L5",
+    "i": "nasal cavity disease",
+    "lt": 124,
+    "lv": 63,
+    "r": 3,
+    "rs": "Removed: \"for the 19 SAHPRA registrations\"",
     "x": 0
    },
    {
@@ -1303,7 +1303,7 @@
     "l": "L5",
     "i": "nasal cavity disease",
     "lt": 80,
-    "lv": 48,
+    "lv": 47,
     "r": 2,
     "rs": "Removed: \"All 8 registered products are single-ingredient syrups and currently valid\"",
     "x": 0
@@ -1749,17 +1749,6 @@
     "x": 0
    },
    {
-    "t": "Triprolidine",
-    "u": "/drugs/triprolidine/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 54,
-    "lv": 28,
-    "r": 3,
-    "rs": "Removed: \"Eight further syrup registrations exist. There is also one topical cream, Medaspor topical…",
-    "x": 0
-   },
-   {
     "t": "Zolpidem",
     "u": "/drugs/zolpidem/",
     "l": "L5",
@@ -1812,6 +1801,17 @@
     "lv": 27,
     "r": 2,
     "rs": "Removed: \"Both registrations are valid single-ingredient products. No combination products and no cancelled…",
+    "x": 0
+   },
+   {
+    "t": "Triprolidine",
+    "u": "/drugs/triprolidine/",
+    "l": "L5",
+    "i": "nasal cavity disease",
+    "lt": 54,
+    "lv": 27,
+    "r": 3,
+    "rs": "Removed: \"Eight further syrup registrations exist. There is also one topical cream, Medaspor topical…",
     "x": 0
    },
    {
@@ -2112,28 +2112,6 @@
     "x": 0
    },
    {
-    "t": "Carbocisteine",
-    "u": "/drugs/carbocisteine/",
-    "l": "L5",
-    "i": "gout",
-    "lt": 36,
-    "lv": 22,
-    "r": 1,
-    "rs": "Corrected: \"marketed in South Africa as a single-ingredient syrup.\"",
-    "x": 0
-   },
-   {
-    "t": "Clindamycin",
-    "u": "/drugs/clindamycin/",
-    "l": "L5",
-    "i": "punctate epithelial keratoconjunctivitis",
-    "lt": 25,
-    "lv": 22,
-    "r": 2,
-    "rs": "Removed: \"All five registrations are currently valid\"",
-    "x": 0
-   },
-   {
     "t": "Theophylline",
     "u": "/drugs/theophylline/",
     "l": "L5",
@@ -2142,6 +2120,17 @@
     "lv": 22,
     "r": 3,
     "rs": "Removed: \"Three further valid registrations are not shown: Alcophyllex (G720 (OM)), Diatussin (biotussin)…",
+    "x": 0
+   },
+   {
+    "t": "Carbocisteine",
+    "u": "/drugs/carbocisteine/",
+    "l": "L5",
+    "i": "gout",
+    "lt": 36,
+    "lv": 21,
+    "r": 1,
+    "rs": "Corrected: \"marketed in South Africa as a single-ingredient syrup.\"",
     "x": 0
    },
    {
@@ -2175,6 +2164,17 @@
     "lv": 21,
     "r": 2,
     "rs": "Removed: \"Paroxetine has 5 valid single-ingredient registrations in South Africa\"",
+    "x": 0
+   },
+   {
+    "t": "Clindamycin",
+    "u": "/drugs/clindamycin/",
+    "l": "L5",
+    "i": "punctate epithelial keratoconjunctivitis",
+    "lt": 25,
+    "lv": 20,
+    "r": 2,
+    "rs": "Removed: \"All five registrations are currently valid\"",
     "x": 0
    },
    {

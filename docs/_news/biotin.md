@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Biotin. 2 predicted indications."
 permalink: /news/biotin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # Biotin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="What news is there about Biotin?">
-<strong>Biotin</strong> currently has <strong>4 news articles</strong>, with 2 predicted indications.
+<strong>Biotin</strong> currently has <strong>10 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,57 @@ This page combines the AI-predicted indications for Biotin with the latest healt
 <p><a href="{{ '/drugs/biotin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (10)
+
+### [Cardiologist says 'never ignore' key symptoms as 'it's not indigestion' - The Mirror](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGpDaXBWUDBnX0VtNWJjRlhaVzNBeWFUampleVpSYVJaRHFuVGVDRTYtYWQ1dXo2dldVZ0ZLVEhnSmkwZDA4LThwaHFUQzdBRS02bTF4OUYxdVhESldfUnhIdkxnOF9ieEhlYW9pSUM2Ny1IRXd2dEV5dzdzMXJ1UjJ4MHEwY2JO0gGOAUFVX3lxTE1jTUotOFlFdlRaLU1oRlNQTUtmSWVJUzZVcXE4RENjbnRIY19pcUE2V3d0ZF9ydjhnc0V1SjBMREpjbThYZ3lPYmt6MTFFcnVnckcyZTRoSmNUX2J1ZEw0ZE80cVlncUc2YmVtajFyN0JxVzYyTHdfbXFtWXZITDNOQlk2eHdNWXFub3FTeWc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">indigestion</span>
+
+<span class="news-basis">Link: “indigestion” → predicted indication “dyspepsia” (L5)</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGpDaXBWUDBnX0VtNWJjRlhaVzNBeWFUampleVpSYVJaRHFuVGVDRTYtYWQ1dXo2dldVZ0ZLVEhnSmkwZDA4LThwaHFUQzdBRS02bTF4OUYxdVhESldfUnhIdkxnOF9ieEhlYW9pSUM2Ny1IRXd2dEV5dzdzMXJ1UjJ4MHEwY2JO0gGOAUFVX3lxTE1jTUotOFlFdlRaLU1oRlNQTUtmSWVJUzZVcXE4RENjbnRIY19pcUE2V3d0ZF9ydjhnc0V1SjBMREpjbThYZ3lPYmt6MTFFcnVnckcyZTRoSmNUX2J1ZEw0ZE80cVlncUc2YmVtajFyN0JxVzYyTHdfbXFtWXZITDNOQlk2eHdNWXFub3FTeWc?oc=5)
+
+---
+
+### [Cardiologist says you could mistake heart attack sign for indigestion this month - Belfast Live](https://news.google.com/rss/articles/CBMijwFBVV95cUxPOW5qSW1jeDNXR1Q2RFlTTE43eWkyRDJDWmhBbjRNS2VxRnZWcm8zYkxvWkRtR0pJRGRkZmxOQklqWWhoa0RFWEpLMTl5ckFCUVlsSmhIWTByQW1DT0xHWWM2WEdpRWRmUDB5dlBHWTk2cTBQZlUzdTRrSnc4ZTlZTTlLZlo3M3dqa2tTU1hXUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">indigestion</span>
+
+<span class="news-basis">Link: “indigestion” → predicted indication “dyspepsia” (L5)</span>
+
+Source: [Belfast Live](https://news.google.com/rss/articles/CBMijwFBVV95cUxPOW5qSW1jeDNXR1Q2RFlTTE43eWkyRDJDWmhBbjRNS2VxRnZWcm8zYkxvWkRtR0pJRGRkZmxOQklqWWhoa0RFWEpLMTl5ckFCUVlsSmhIWTByQW1DT0xHWWM2WEdpRWRmUDB5dlBHWTk2cTBQZlUzdTRrSnc4ZTlZTTlLZlo3M3dqa2tTU1hXUQ?oc=5)
+
+---
+
+### [Analysis of Functional Dyspepsia Drug Market Size Forecasts Growth to $12.24 Billion by 2030](https://news.google.com/rss/articles/CBMimwFBVV95cUxPSV9OYVZuUHFpaG9CLUlwS0h4azJrYVpDakN2MDY3MVpna3hTUHkzbFpsWnRKa0JSRDR2MTFOZHV0NmhlbHNNeW1wYUxzVi1ZZGFWSWdnVG1kUTQ5bHY2T2wwZDlSZS1qTFRFbFM3QmNsSkIxcE1fOGx4d2xNSEQ5YlozSUV3aDVicWM2M0ZzTTh1RW5tQlNtUklISQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">dyspepsia</span>
+
+<span class="news-basis">Link: “dyspepsia” → predicted indication “dyspepsia” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxPSV9OYVZuUHFpaG9CLUlwS0h4azJrYVpDakN2MDY3MVpna3hTUHkzbFpsWnRKa0JSRDR2MTFOZHV0NmhlbHNNeW1wYUxzVi1ZZGFWSWdnVG1kUTQ5bHY2T2wwZDlSZS1qTFRFbFM3QmNsSkIxcE1fOGx4d2xNSEQ5YlozSUV3aDVicWM2M0ZzTTh1RW5tQlNtUklISQ?oc=5)
+
+---
+
+### [Goodbye to Christmas bloating: expert shares four simple steps to ease holiday bloating and indigestion - Diario AS](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc2IzVWZKY0YxQ2dXOFc0REFYX0V5bTREQ05nOU9xdlVLbldPY2RpQkxRZW5SWk9RWGE0ekRjcjlpUVRoUGxOUjU0Vm9QRDdxWHdnTUtOQVhva0E1WFdYd1lwSkRHTUEtR3BVRWQ0U2NlRWNWaFktYmxUWk50enRaelp6eHBRNExnWE96N0VDcE1iMEZBMzRHUXpid1dyUDFwUkFRbW92UVhiVHJlOHk0aTlCbkp5bnQ0OGtRcWlOMDFRb0NHODctN1J3SGNzdWZTZWxCdmUzR3U0UHPSAe8BQVVfeXFMTUZtRWpMMlZwT2lSNjNVQmtPVWVuMWN0TTI1U3ZaX0lnYmk1UnlwanhWMXVuXzhCSklGQ0NzTDB0UU5HSVZFVW1EOENCNF92VlMyM2RvaFlkYUJmYjBnMHVGdTNLT0hBbk8zZmpZbENFVC1SY3hLUkVXc3ItV3dSalprdnpCRDQ0UkNtQUs3aGJJN2djS1pEeWNOQ2JRUlg5TER2SUVLc183YlBINWR1ZFJWcmNMVndFZ0I3d2ZvY0RTZ3Y3WkpjeFNISUlVNGQ5YUJ4RF9RNlFBQWl6VEZVTG5DTjdPUl9IWm1CaUZ5bDA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">indigestion</span>
+
+<span class="news-basis">Link: “indigestion” → predicted indication “dyspepsia” (L5)</span>
+
+Source: [Diario AS](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc2IzVWZKY0YxQ2dXOFc0REFYX0V5bTREQ05nOU9xdlVLbldPY2RpQkxRZW5SWk9RWGE0ekRjcjlpUVRoUGxOUjU0Vm9QRDdxWHdnTUtOQVhva0E1WFdYd1lwSkRHTUEtR3BVRWQ0U2NlRWNWaFktYmxUWk50enRaelp6eHBRNExnWE96N0VDcE1iMEZBMzRHUXpid1dyUDFwUkFRbW92UVhiVHJlOHk0aTlCbkp5bnQ0OGtRcWlOMDFRb0NHODctN1J3SGNzdWZTZWxCdmUzR3U0UHPSAe8BQVVfeXFMTUZtRWpMMlZwT2lSNjNVQmtPVWVuMWN0TTI1U3ZaX0lnYmk1UnlwanhWMXVuXzhCSklGQ0NzTDB0UU5HSVZFVW1EOENCNF92VlMyM2RvaFlkYUJmYjBnMHVGdTNLT0hBbk8zZmpZbENFVC1SY3hLUkVXc3ItV3dSalprdnpCRDQ0UkNtQUs3aGJJN2djS1pEeWNOQ2JRUlg5TER2SUVLc183YlBINWR1ZFJWcmNMVndFZ0I3d2ZvY0RTZ3Y3WkpjeFNISUlVNGQ5YUJ4RF9RNlFBQWl6VEZVTG5DTjdPUl9IWm1CaUZ5bDA?oc=5)
+
+---
+
+### [UBS sees a real risk of AI capex indigestion, but says the long-term case still holds](https://news.google.com/rss/articles/CBMiugFBVV95cUxPeHVKYlN3TFBTRDZNcVhvdEVDdFB2TE9meHRJV2FTRENYdjk5T29NMVRRS0htbkpxMzhNXzdJLUtPcDlDSzVoTmVlQ2g3SzFmMGp4SWlHa1puMFpBNktpWTBOM2xXWlJWVlFOU1VfSEJxQ3Q2MENCcjNySG1qakttbXZ2dXZtRi1qejhBU2NGaGpGMEJXZDFyOUllRVZJSjBhc0pTRjFGckd6Q0ZJZF9zM2JSSzNIWXBNSFE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">indigestion</span>
+
+<span class="news-basis">Link: “indigestion” → predicted indication “dyspepsia” (L5)</span>
+
+Source: [investingLive](https://news.google.com/rss/articles/CBMiugFBVV95cUxPeHVKYlN3TFBTRDZNcVhvdEVDdFB2TE9meHRJV2FTRENYdjk5T29NMVRRS0htbkpxMzhNXzdJLUtPcDlDSzVoTmVlQ2g3SzFmMGp4SWlHa1puMFpBNktpWTBOM2xXWlJWVlFOU1VfSEJxQ3Q2MENCcjNySG1qakttbXZ2dXZtRi1qejhBU2NGaGpGMEJXZDFyOUllRVZJSjBhc0pTRjFGckd6Q0ZJZF9zM2JSSzNIWXBNSFE?oc=5)
+
+---
 
 ### [Shoppers With “Dry, Thinning” Hair Say This $15 Biotin Growth Shampoo Made Their Hair “Twice as Thick”](https://news.google.com/rss/articles/CBMigwFBVV95cUxNeWpqUktOYXJLQmxIREwydU1EdmpXRmwtMjBiVDJ1WjBFOTFGNEhkQVV2emoyS3hMMHQxR2tQYUt0eHhVWjlTSmt0UUQ1TDVPWEo5TTNlSWJCdUlBS3VDZ0E0aGhsMGM5YlBZaWlNbjVLWHpUYzNidm5sMDlIWHYzVUhRaw?oc=5)
 
@@ -43,6 +93,16 @@ This page combines the AI-predicted indications for Biotin with the latest healt
 <span class="news-basis">Link: “biotin” → the news mentions this drug</span>
 
 Source: [InStyle](https://news.google.com/rss/articles/CBMigwFBVV95cUxNeWpqUktOYXJLQmxIREwydU1EdmpXRmwtMjBiVDJ1WjBFOTFGNEhkQVV2emoyS3hMMHQxR2tQYUt0eHhVWjlTSmt0UUQ1TDVPWEo5TTNlSWJCdUlBS3VDZ0E0aGhsMGM5YlBZaWlNbjVLWHpUYzNidm5sMDlIWHYzVUhRaw?oc=5)
+
+---
+
+### [Postmeal Stomach Signals Differ Across Scales in Dyspepsia Study](https://news.google.com/rss/articles/CBMikwFBVV95cUxObnVtX2dxRzlIRy1LS01yT2gzNWdvWGlWTGlaTXZLcERwQUo5RFhJd2tKX0lJa3BEVGtQUHRVYVJUU0d2QVlyZ3p5SVdxRnNiSXRMMXJINW9LS0JENjZnbF9LaEJVY1h3eWVJdlZlWkc5U0pneDVZZXM0WWVXUXlxeVhqVmNmeWlUN0laTmxXWkxUYTQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">dyspepsia</span>
+
+<span class="news-basis">Link: “dyspepsia” → predicted indication “dyspepsia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxObnVtX2dxRzlIRy1LS01yT2gzNWdvWGlWTGlaTXZLcERwQUo5RFhJd2tKX0lJa3BEVGtQUHRVYVJUU0d2QVlyZ3p5SVdxRnNiSXRMMXJINW9LS0JENjZnbF9LaEJVY1h3eWVJdlZlWkc5U0pneDVZZXM0WWVXUXlxeVhqVmNmeWlUN0laTmxXWkxUYTQ?oc=5)
 
 ---
 

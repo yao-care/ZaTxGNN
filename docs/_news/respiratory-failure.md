@@ -3,9 +3,9 @@ layout: default
 title: "respiratory failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about respiratory failure. 5 articles, 1 related drugs."
+description: "Health news about respiratory failure. 7 articles, 1 related drugs."
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-20
 ---
 
 # respiratory failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about respiratory failure?">
-<strong>respiratory failure</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
+<strong>respiratory failure</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “respiratory failure”
 </ul>
 </div>
 
-## Related News (5)
+## Related News (7)
+
+### [Warning: RSV virus can cause pneumonia and severe respiratory failure.](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JY0FHZkpCTjNmRVo0Z3RRcXBRYm9oektXU1ZUbDRybGZTV1NycWR0d05IVTRmbUVWcEt1clBaUWtSeFNMeFBRQzc5aXMycXc0dzZ5bkVjQlRPcmZuNEhMdVZKcVpvUTA4UlhBd0ZOR2dzeHNMWnVCTlM1a2EzTDA?oc=5)
+
+2026-12-20
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JY0FHZkpCTjNmRVo0Z3RRcXBRYm9oektXU1ZUbDRybGZTV1NycWR0d05IVTRmbUVWcEt1clBaUWtSeFNMeFBRQzc5aXMycXc0dzZ5bkVjQlRPcmZuNEhMdVZKcVpvUTA4UlhBd0ZOR2dzeHNMWnVCTlM1a2EzTDA?oc=5)
+
+---
+
+### [Albon says ‘no big issues’ during first day in Singapore as he returns to cockpit after recovery from respiratory failure - Formula 1](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcGNiOW4zSUlOWXlSQUhHSFZEVHdLM2poRjBFcXFWYmdBWWdjYjN2UjZsbl81b2hxYmU2OGpTN3c2bjY1am03b0ZYZENiRlNocllWVXU2YVJEVVNONkl5b3JpaGtKZ2EyU05IaWhfalJVMUQ5dHhrMXBJeE1pX0gyRm40U0UtTkQyNFlpWXE1cnIyb2ltMnc1R2pPeU5kOFloZFd0dzVPcGVrQkV3XzR6VXdOdEdxaUpOMmZVQktMbnB5eThYcFJTcEc4eFJWMmlFdnZWM1VESQ?oc=5)
+
+2026-12-18
+
+Source: [Formula 1](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcGNiOW4zSUlOWXlSQUhHSFZEVHdLM2poRjBFcXFWYmdBWWdjYjN2UjZsbl81b2hxYmU2OGpTN3c2bjY1am03b0ZYZENiRlNocllWVXU2YVJEVVNONkl5b3JpaGtKZ2EyU05IaWhfalJVMUQ5dHhrMXBJeE1pX0gyRm40U0UtTkQyNFlpWXE1cnIyb2ltMnc1R2pPeU5kOFloZFd0dzVPcGVrQkV3XzR6VXdOdEdxaUpOMmZVQktMbnB5eThYcFJTcEc4eFJWMmlFdnZWM1VESQ?oc=5)
+
+---
 
 ### [Bruno Mars' father Peter Hernandez's cause of death revealed: Official record lists respiratory failure, - The Times of India](https://news.google.com/rss/articles/CBMizAJBVV95cUxPUFhmSTZiTUlfb0hlbmpaZm1LVlVGUG9VU2dIbkdCUHA1U3NzTlc2LUtEajZ2NnVsZ19NcG1kaVc3TUNqaER2Rk1CRVhTVEVYMHBFWVRLeFlsc20wX3YzMzY3ZTJzd2VRN1hfcWdhTkhyWjBOTHRsMmZ5WVNJcEVkNlJIRkppT3gyekRFQ2tHb3hjM0k1LUlEMHlQYWswa3lfcEViN25UUy1qX2NjNUhGb2FpeHptVlBVRkFFd1RhdFk1WnVXUEY5VDQxMDI4S1czZ0ZpWFN0OU05R2xiN2pDRVByWHhvc0RfTEM2c1hOQUFiNGFDS3FENERieXR2VHlTd29GZUU5TEpWdUdic3NBWnV6OVlvWGFCYUFZTkJNN1doNGFfZ0pJSmR1OFRHLXZKSzV5cTRKZDkzUDBZektjV0d2aWwzNUc4bFNnUdIBzAJBVV95cUxPUFhmSTZiTUlfb0hlbmpaZm1LVlVGUG9VU2dIbkdCUHA1U3NzTlc2LUtEajZ2NnVsZ19NcG1kaVc3TUNqaER2Rk1CRVhTVEVYMHBFWVRLeFlsc20wX3YzMzY3ZTJzd2VRN1hfcWdhTkhyWjBOTHRsMmZ5WVNJcEVkNlJIRkppT3gyekRFQ2tHb3hjM0k1LUlEMHlQYWswa3lfcEViN25UUy1qX2NjNUhGb2FpeHptVlBVRkFFd1RhdFk1WnVXUEY5VDQxMDI4S1czZ0ZpWFN0OU05R2xiN2pDRVByWHhvc0RfTEM2c1hOQUFiNGFDS3FENERieXR2VHlTd29GZUU5TEpWdUdic3NBWnV6OVlvWGFCYUFZTkJNN1doNGFfZ0pJSmR1OFRHLXZKSzV5cTRKZDkzUDBZektjV0d2aWwzNUc4bFNnUQ?oc=5)
 

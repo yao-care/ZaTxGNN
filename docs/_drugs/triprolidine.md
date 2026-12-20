@@ -5,10 +5,10 @@ parent: Model Prediction Only (L5)
 nav_order: 462
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-15
 monitor_inn: "TRIPROLIDINE"
 predicted_indications: ["nasal cavity disease", "pharyngitis", "acute laryngopharyngitis", "recalcitrant atopic dermatitis", "IgE responsiveness, atopic"]
-description: "Triprolidine: predicted new indication Nasal cavity disease (evidence level L5). In South Africa: 54 SAHPRA registrations (28 valid)"
+description: "Triprolidine: predicted new indication Nasal cavity disease (evidence level L5). In South Africa: 54 SAHPRA registrations (27 valid)"
 ---
 
 # Triprolidine
@@ -51,8 +51,8 @@ Much of this is an extension of an existing indication rather than true repurpos
 | Predicted New Indication | Nasal cavity disease |
 | TxGNN Prediction Score | 0.9983 |
 | Evidence Level | L5 |
-| South Africa Market Status | Marketed (valid licences: 28 of 54) |
-| Number of SAHPRA Registrations | 54 (valid: 28) |
+| South Africa Market Status | Marketed (valid licences: 27 of 54) |
+| Number of SAHPRA Registrations | 54 (valid: 27) |
 | Recommended Decision | Hold |
 
 ---
