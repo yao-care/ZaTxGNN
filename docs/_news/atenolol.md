@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atenolol. 5 predicted indications."
 permalink: /news/atenolol/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Atenolol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Atenolol?">
-<strong>Atenolol</strong> currently has <strong>45 news articles</strong>, with 5 predicted indications.
+<strong>Atenolol</strong> currently has <strong>50 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,47 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 <p><a href="{{ '/drugs/atenolol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (50)
+
+### [Alembic Pharma gets USFDA nod for hypertension tablet Riociguat - ET Manufacturing](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck5Fa1dzVlU5aC1wT3ZXRU9GQ3ZuSXhEcFBvWWFPT1huZFhKUkNCRlJ2SUk2NC1GaHItaFloQmZEOGpxdkJMYlVpc0tFYzJkcl81OTRKQjI4V3pZYUhIQkktd3pybDdIQmE5NVQyOTJhUHhaZ2RDdUZrZVZpeDdrbm5DNW9ZMDhDejBtblpsUHJ3Z196VVI5czZTdVA4d0pTNzVGNU1JdjBqY0dKZjV3YU9uV1AwcUZjT1RhZjAtLVVZbmJtZjJaWVVQTDJGemFmSGNoN0dRbnBJc1XSAeABQVVfeXFMT2pZemZveHM5OXNaV1Zub2ZuR1VqRE9yNDVCRHZPSjY0QWdsc2xZd0E3TVMyQURSOFFQaU5zdkFHQWRMWXpqXzVDcFBseFdubk10NHh0S2pWMDRWUExfN09qS3pxaVFtZEdBZUZrWkx0UHY2VGdrTGpZdWUwNWlFTDBnRTdSVDlidEVnUjVBdkZOWGtpYUxGTGtXbzJXb0RCV190ZGkzTFJLS0VRNUhaTDRNUGxLaFFuVTJyOGhVWDlxNjZuTUpGdHg3TG8yUWZWc1ZVS3lOWEpEejdiMUR1OW4?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [ET Manufacturing](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck5Fa1dzVlU5aC1wT3ZXRU9GQ3ZuSXhEcFBvWWFPT1huZFhKUkNCRlJ2SUk2NC1GaHItaFloQmZEOGpxdkJMYlVpc0tFYzJkcl81OTRKQjI4V3pZYUhIQkktd3pybDdIQmE5NVQyOTJhUHhaZ2RDdUZrZVZpeDdrbm5DNW9ZMDhDejBtblpsUHJ3Z196VVI5czZTdVA4d0pTNzVGNU1JdjBqY0dKZjV3YU9uV1AwcUZjT1RhZjAtLVVZbmJtZjJaWVVQTDJGemFmSGNoN0dRbnBJc1XSAeABQVVfeXFMT2pZemZveHM5OXNaV1Zub2ZuR1VqRE9yNDVCRHZPSjY0QWdsc2xZd0E3TVMyQURSOFFQaU5zdkFHQWRMWXpqXzVDcFBseFdubk10NHh0S2pWMDRWUExfN09qS3pxaVFtZEdBZUZrWkx0UHY2VGdrTGpZdWUwNWlFTDBnRTdSVDlidEVnUjVBdkZOWGtpYUxGTGtXbzJXb0RCV190ZGkzTFJLS0VRNUhaTDRNUGxLaFFuVTJyOGhVWDlxNjZuTUpGdHg3TG8yUWZWc1ZVS3lOWEpEejdiMUR1OW4?oc=5)
+
+---
+
+### [RELM-β Treatment Worsened Hypoxic Pulmonary Hypertension in Mice](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzNNeEFqZFBkNUdEVWpaLXZoZWc2WmdUQzVVUEFpZ05iTTFrNUFET3FaSWhRSmpVV1ZmVXJuVDlGcFBKNkt2akZIU3c2cFpfcDRULXU2bm9BOW1aa296dEMxRlZpQUo4VGZUa2VNWXlGQmM0MEd0VjRMN0dJMkhTbmhXWnFnQ2owY2h0U1pnT1lFVGExbzA5TDBB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzNNeEFqZFBkNUdEVWpaLXZoZWc2WmdUQzVVUEFpZ05iTTFrNUFET3FaSWhRSmpVV1ZmVXJuVDlGcFBKNkt2akZIU3c2cFpfcDRULXU2bm9BOW1aa296dEMxRlZpQUo4VGZUa2VNWXlGQmM0MEd0VjRMN0dJMkhTbmhXWnFnQ2owY2h0U1pnT1lFVGExbzA5TDBB?oc=5)
+
+---
+
+### [Chinese ginseng compounds ease PAH signs in lab and mouse studies - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Ginseng</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5)
+
+---
+
+### [Qili Qiangxin Capsule alleviates hypoxia-induced pulmonary hypertension and vascular remodeling by inhibiting the HIF-1α/PDK1/PDH-mediated Warburg effect in PASMCs](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uNVUycG9YWDVZVndQbk5zVC1JSkV1cFo1V25KQnlRaXFlTjlCaUtocXZRN19Jd3hvWVYycHZSWUVXd3g2Q3ptZzFCOVdfY2REb3E1bEREN0FzbV9CaEcw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uNVUycG9YWDVZVndQbk5zVC1JSkV1cFo1V25KQnlRaXFlTjlCaUtocXZRN19Jd3hvWVYycHZSWUVXd3g2Q3ptZzFCOVdfY2REb3E1bEREN0FzbV9CaEcw?oc=5)
+
+---
 
 ### [A 25-year-old suffered a life-threatening heart attack from a torn artery—but doctors avoided a stent - Medical Daily](https://news.google.com/rss/articles/CBMihwFBVV95cUxPU2xkQlhLUnhFN3dsY0lVeHB2RlRRdVVZd2lJUUc0UGZya2N2RjcwWnVmZVUwak5UTmpwWkM1RXBGaFgwQ0RXOUIwc3hpQkEybmNEZHdKMkMwdmxZT1FVcUwwUTdNdllQUXc1b0RVaUJhSmZoRTdYNXFlMlpVVFVUU0ROQjhZOVk?oc=5)
 
@@ -66,6 +106,26 @@ Source: [SSBCrack](https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVFvQlgx
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMGJ3ZzNaWXpDNTFlaUxzVWRkQXo2X0U1WEw2cTJCUU9JZzlYcUxZbWdHSUVIZkxKZzVmSkswalFmT3c2SU1SdUNlMnBzUGZ4dWdEVDRUWW5RbWVYbk9lVW5jR3NCZUIxNEE0OTFfd2VkaWlkSHdvdlFjUEtDU0pvZTZKN1RQRERLX2NQOW8ycWRRNk5ZVGNOOV9ZYkZhdDNHSEM2ejJfOGhzeHB3V2JLZXBPR01nQ1FZaW9ZMWJZbTFhY0NBX1pHb1U1Um15V2xWblFkbXRGQmlSWW04NnVPYW5nNU1jWGU2V01qeWFpRmhMbEszUlo3QVFsYnZiYUNPdVpmMS1BTkN1a0d3R1FSTldEaEZLNElDRUlnRkZTdUtXV2ZiN3JRckkwNnVFZjE0aTJzeFU3bDh0YVlHSVRRaDBwekF4OUE0RW9iMURpcEYwdFlxcVVLMnZmSlptTmR4b3E2TjVQcmloMll3?oc=5)
+
+---
+
+### [Pulmonary Hypertension Review Finds Immune Effects Depend on Context](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
+
+---
+
+### [Alaunos Therapeutics gets UBS Buy rating on big pulmonary hypertension opportunity - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
+
+2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
 
 ---
 
@@ -476,16 +536,6 @@ Source: [Optometry Advisor](https://news.google.com/rss/articles/CBMipgFBVV95cUx
 <span class="news-basis">Link: “PH-ILD” → predicted indication “pulmonary hypertension owing to lung disease and/or hypoxia” (L5)</span>
 
 Source: [TradingView](https://news.google.com/rss/articles/CBMikwJBVV95cUxPb1Z0dWxuY1EzcHF0dllFU3FnWmhzWm5fWTl5YXZVcmdSNTNVYi02TWRodXFqenN6eTNEVF9tSWM0NjVVNUk2MC1HTFFTVkYzN2pnYlVJN1V4bEpLM1hTQXhhRnVVM2pOb1ZhVzFkUTZnLXdtaWRZcTFudmZFNFdkUHNfaWY3ZmdLdEhWRW40ZVVXektvWVNzOHF5VktJcXlnQWxCX1I4LWU0NkNBSkRjYjB6U01uUVctUDlCYmdaYllxckNtSXpxZ1RFWExobU4tQWNmSkJ5bzlYSzVOeUttSmo2R3FySDhWaXhFTW1oVUREVDNKejBRM1Y3Zy1Id2VjdUFEQVcwSVBjelAyM1dydko3OA?oc=5)
-
----
-
-### [Mum-of-four reveals warning sign before major heart attack](https://news.google.com/rss/articles/CBMi_gFBVV95cUxONmpEaWNGWVhPMW40N1hvelk5MUhYcWswUGdWbERUNGxnYjBPWTlYMkROM3hqNTZvSUQ0T01NMEpwR0s0Y3p5SXlmNklmQkdCckpLc3lxZHRQdnZwRUNXdl9seEpqVUZPcWlNcWpVaTBRTU9sWF9EczJOUTE4enhpMUpSTXM4aE5hQzN2OFQyNmJrRDNPVkZUazFFOEF6YVlOYmNHdGY4QlVVOXpzVWNQQWFxUGI3UFVhZ3cwMUpfNy1wenU3UDhneWg5b1NqSGdEdmRTYWZtMDdKR295THllb3hPX3RZMEpwcm9qcExEQ2lSX3UyOFphSVFLM19lQQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">heart attack</span>
-
-<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
-
-Source: [PerthNow](https://news.google.com/rss/articles/CBMi_gFBVV95cUxONmpEaWNGWVhPMW40N1hvelk5MUhYcWswUGdWbERUNGxnYjBPWTlYMkROM3hqNTZvSUQ0T01NMEpwR0s0Y3p5SXlmNklmQkdCckpLc3lxZHRQdnZwRUNXdl9seEpqVUZPcWlNcWpVaTBRTU9sWF9EczJOUTE4enhpMUpSTXM4aE5hQzN2OFQyNmJrRDNPVkZUazFFOEF6YVlOYmNHdGY4QlVVOXpzVWNQQWFxUGI3UFVhZ3cwMUpfNy1wenU3UDhneWg5b1NqSGdEdmRTYWZtMDdKR295THllb3hPX3RZMEpwcm9qcExEQ2lSX3UyOFphSVFLM19lQQ?oc=5)
 
 ---
 

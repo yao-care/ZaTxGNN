@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenylpropanolamine. 4 predicted indications."
 permalink: /news/phenylpropanolamine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Phenylpropanolamine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Phenylpropanolamine?">
-<strong>Phenylpropanolamine</strong> currently has <strong>21 news articles</strong>, with 4 predicted indications.
+<strong>Phenylpropanolamine</strong> currently has <strong>22 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ This page combines the AI-predicted indications for Phenylpropanolamine with the
 <p><a href="{{ '/drugs/phenylpropanolamine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (21)
+## Related News (22)
 
 ### [Why the Allergic Rhinitis Market Is Expected to Grow Significantly by 2036: Key Drivers, Trends, and Opportunities](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdk41ZjFVNVoxTXVSX0lNOGVaTG0yeGlDeTlQSnRJUlg5b1BDTklXVExadGZoRjZaeXo4RU1MSXZGWnM4cU5aTVdPY2NQSV9DN3VhRi1ZdXgzWkdCbTdGTGJpLXpvaVhOQ0VMa1IzbDA3b2Z4anEwXzlPRzA2QlRNZ29ma2lxRmliNjFKNWdxUmNydw?oc=5)
 
@@ -85,6 +85,16 @@ Source: [Whole Foods Market](https://news.google.com/rss/articles/CBMiekFVX3lxTE
 <span class="news-basis">Link: “sore throat” → original (approved) indication</span>
 
 Source: [The Statesman](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcGRaWU5PQTZTZ1ZxOXFJOFJaTzJyX292SG1sR3hRT1pvWVhUbXJGclBzT2w0VFh4YTE1dEtUZVZQSkN6bzJMa0xpSEQwV0h3NHVybkwzYmNzM1M3N3Z1bHdzZHJEcmtrRmVZX3JqTjlJbTg5Nzhibi1td0Fta29WdEJaVlhqSlA3bjJ0Z3Q5SnB1UDFYUHBTN1Z2T1oxVlppT2FfME00TVp3bjQyVWtiRnJPWHlEZEgzdG9ZX3E5dGhOUTBRUzIyeHh4dmFRNE81VURKVG9zWXlzSGxrR29fUzhn0gHnAUFVX3lxTFBxZDhNNEtaQTJBUjNiZW5WNWlPeXZhbm9xcW1uVjBRdzdRbEgxZVpFU1ZpMjE0ZEtPWS1jNXFTY01ueFhJWmxMbXlQbEs4cWsyMm4xQkJMRk4xMm9ndFEweWppNjJYdXF3UjNUbTlTSXRiU20tcnhyT0huSzZMQTJUaUlqcVZSZnZlVm5YeElOcmxXclcxdUdvY0lhUktCQzVMX0FzM1lZdUdibnROdVI3LTM3YUJoY2ljTjc4bkZJbE5CQ3pCWWc0WDRZeU9jcGU1TE1yQkFXWTR4NVQtTUtMYVctbkplYw?oc=5)
+
+---
+
+### [Allermi - Custom Nasal Allergy Care](https://news.google.com/rss/articles/CBMiQEFVX3lxTFB2bkx5Tl9TY3BUZHF2N3pSWmdwbDBWQWhWZ1VSOUIxcGdvTGhXdl8zRmc5THV4UVhKVGtNTWxjTGE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">nasal allergy</span>
+
+<span class="news-basis">Link: “nasal allergy” → original (approved) indication</span>
+
+Source: [yespress.io](https://news.google.com/rss/articles/CBMiQEFVX3lxTFB2bkx5Tl9TY3BUZHF2N3pSWmdwbDBWQWhWZ1VSOUIxcGdvTGhXdl8zRmc5THV4UVhKVGtNTWxjTGE?oc=5)
 
 ---
 

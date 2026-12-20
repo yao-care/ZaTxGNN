@@ -298,6 +298,14 @@ Source: [The ASCO Post](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWUh
 
 ---
 
+### [JAK Inhibitors Impair Cancer Cell Clearance in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNUtrcFhqN09FNkEzUFE4X3BuaW4tNFhFSUlmWU9xVjRpSnJScmVjdVRjdVI1YmtWLVVjU2NLYWNVbE1NZ3VPMmhvWHk3TGVaMV9TQzFBX2FqOWNqOFBGY0p5RUVXaXlKZkFyQldISjRUZVpvVVcxb1NEaGhMNlpNWk1BY1RlMFhsR3RkTHRpVXlBNWYzVi0zeHY1LVp4T1JfT1NvR0JobTVoZVRkYzMyQzY0SQ?oc=5)
+
+2026-12-18
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNUtrcFhqN09FNkEzUFE4X3BuaW4tNFhFSUlmWU9xVjRpSnJScmVjdVRjdVI1YmtWLVVjU2NLYWNVbE1NZ3VPMmhvWHk3TGVaMV9TQzFBX2FqOWNqOFBGY0p5RUVXaXlKZkFyQldISjRUZVpvVVcxb1NEaGhMNlpNWk1BY1RlMFhsR3RkTHRpVXlBNWYzVi0zeHY1LVp4T1JfT1NvR0JobTVoZVRkYzMyQzY0SQ?oc=5)
+
+---
+
 ### ['No 20-year-old should have to face this journey': Family's fight after devastating cancer diagnosis - Belfast Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxPOTRBeGo1cDdaLWxEUThhSFgyVURqbmtzODhwN0N2Mi1uREpRaWxTdmxVVHVFeV9uaG9OdW9saDVYM3doOXFfcFk4RlZZMVFpaWk4bGJqR0RwZXZzcDJYRUEyZ1ZMYkcyelJYc3RWdkRwdVBiZzFoVWtFOU56djBZeXZRMl8zU3RkWGfSAY8BQVVfeXFMTW9NZEtnV184OERiWHZ6V19zaUhJX0M1bWFhS3NhaExmZnNXTFlhUzB2b2pjZm9rcC1WNXZrSnEzX2dzQ1lCSV9SekNMSzB5QWNDUExWYmhsLW5qUFlIWmFhM1lncVhHcFZUTVFpck94RFN5cUVUM2M4c01qRW9uYzQ3Szl0UFJSb2FWUW9jZWc?oc=5)
 
 2026-12-18
@@ -423,14 +431,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxeENLbFV
 2026-12-17
 
 Source: [EIN News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVHR3ek8ySlU1aUlKNmdIWGJ2WEI1eTlSWFNCeUFzQUFQc3QwZmhkUmdEUGVQYUJydHlHR29mZ0k0SmV1UmlMeVV1cnNDU2tidjR6a041SzVqLVdXYWhsaEoxM2FNRVZ6VHZjdV81QjhqVW1NekpUaGxfUGQxSlhKdFltRkFWdzNXS2QyMnp0MGJIQTduNUZKQzFmTlM2bkRUek9jUHBkR25jeHdXOVBJeUFySmhOWkFBY2wxZmxTb0s1aWY5dHhCblNlWnFjVS1lMHJGZGdmb0FXMkcxWEE?oc=5)
-
----
-
-### [Study Links Obesity to Risk of Common Stomach Cancer - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmdTN01jS1Y5cmFWT1FTbkpGVHFvcmJNOC05V2F4QW1nbGxrTFFWMDNKVUo1dUJXVVNxVUpiWi1DNkdyc182bkNmUUc1Uldidk1ZejFZSnFudUlKd2lfSlFqRHZVWUlMYVBFNGpIVWdFbkdkX1NZbzRKQVQ2bkg5YzZwNTZFYU5NRjhYdnhQWGNUUk41ekpIUFZ4U1BQSHdGN0VMNW5zU2l0clU3QTV3TFFaZmxSVXlWTk5Edg?oc=5)
-
-2026-12-17
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmdTN01jS1Y5cmFWT1FTbkpGVHFvcmJNOC05V2F4QW1nbGxrTFFWMDNKVUo1dUJXVVNxVUpiWi1DNkdyc182bkNmUUc1Uldidk1ZejFZSnFudUlKd2lfSlFqRHZVWUlMYVBFNGpIVWdFbkdkX1NZbzRKQVQ2bkg5YzZwNTZFYU5NRjhYdnhQWGNUUk41ekpIUFZ4U1BQSHdGN0VMNW5zU2l0clU3QTV3TFFaZmxSVXlWTk5Edg?oc=5)
 
 ---
 

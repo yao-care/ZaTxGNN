@@ -3,7 +3,7 @@ layout: default
 title: "osteoporosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about osteoporosis. 8 articles, 1 related drugs."
+description: "Health news about osteoporosis. 9 articles, 1 related drugs."
 permalink: /news/osteoporosis/
 last_modified_at: 2026-12-20
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about osteoporosis?">
-<strong>osteoporosis</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
+<strong>osteoporosis</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “osteoporosis” and li
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
 
 ### [GLP-1s may increase risk of osteoporosis and gout, new research finds - NBC 5 Dallas-Fort Worth](https://news.google.com/rss/articles/CBMie0FVX3lxTFBETG1XcTl0TjhHanVuQk5WY1NMQm90WmR6cjhlYm1DcHZVeXlTdDVFZDZKeFd3MmRCVk1Xc29mdG5jN0U2ZEZ1b28yR20tYmpyQi1JeUJOd3J0SWtnU2E5Q1dLQUJ1ZmdxRTdkbHB1dVA1eDlUWXo0UHFFb9IBgwFBVV95cUxNQXZBTVVERUFHb21waVBhMkdFaExPNEs2bUE4OUhrOEQzaHM2ZUJvdmhvRXFWTVI2OFd5d3hwZnphRzctRVZfLTdFTDR6emV0T1ZmZnd4WEliVVluVjV1NkIxaHNiT1dOa2NGUUNUZDRyWnlkZ2FISU1qdkZ6Q05TR0puOA?oc=5)
 
 2026-12-18
 
 Source: [NBC 5 Dallas-Fort Worth](https://news.google.com/rss/articles/CBMie0FVX3lxTFBETG1XcTl0TjhHanVuQk5WY1NMQm90WmR6cjhlYm1DcHZVeXlTdDVFZDZKeFd3MmRCVk1Xc29mdG5jN0U2ZEZ1b28yR20tYmpyQi1JeUJOd3J0SWtnU2E5Q1dLQUJ1ZmdxRTdkbHB1dVA1eDlUWXo0UHFFb9IBgwFBVV95cUxNQXZBTVVERUFHb21waVBhMkdFaExPNEs2bUE4OUhrOEQzaHM2ZUJvdmhvRXFWTVI2OFd5d3hwZnphRzctRVZfLTdFTDR6emV0T1ZmZnd4WEliVVluVjV1NkIxaHNiT1dOa2NGUUNUZDRyWnlkZ2FISU1qdkZ6Q05TR0puOA?oc=5)
+
+---
+
+### [Severe Multifactorial Hypophosphatemic Osteomalacia Misdiagnosed as Osteoporosis and Mimicking Metastatic Bone Disease: A Case Report](https://news.google.com/rss/articles/CBMigAJBVV95cUxPUlczaGF4MGpwU2YyR2I0RmY1TXU3SnYyUXF2bUJuaTFlWVUyX0g1TmFfcVdKa2tBSjVHd21DTHdnOTFzRTI3RDhySVdmWXlpZHc0RjdQNzNOTXR0Q0tUSnVQaVhHQm5TRjdudnkyUDhJSDIwQW50ejNRQ21Vem1rVlpvVFNEZnJjLXRlYmZ6OVltQkZLY0kyaGZoUTl2djNwNDZlR2tfQlFldldpUnFvd1NCeERQWEItbEo1bHh5cEx5SUhwVkttb2JGUTd6NUM5TUllZnQ0UWxpaDZvSEYtNFd3VzVGS1d0SFN4aWRGb0c1NHJLNE8ya3dwQUs1OG03?oc=5)
+
+2026-12-16
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMigAJBVV95cUxPUlczaGF4MGpwU2YyR2I0RmY1TXU3SnYyUXF2bUJuaTFlWVUyX0g1TmFfcVdKa2tBSjVHd21DTHdnOTFzRTI3RDhySVdmWXlpZHc0RjdQNzNOTXR0Q0tUSnVQaVhHQm5TRjdudnkyUDhJSDIwQW50ejNRQ21Vem1rVlpvVFNEZnJjLXRlYmZ6OVltQkZLY0kyaGZoUTl2djNwNDZlR2tfQlFldldpUnFvd1NCeERQWEItbEo1bHh5cEx5SUhwVkttb2JGUTd6NUM5TUllZnQ0UWxpaDZvSEYtNFd3VzVGS1d0SFN4aWRGb0c1NHJLNE8ya3dwQUs1OG03?oc=5)
 
 ---
 

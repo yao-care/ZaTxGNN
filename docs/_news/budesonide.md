@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Budesonide. 10 predicted indications."
 permalink: /news/budesonide/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Budesonide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Budesonide?">
-<strong>Budesonide</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
+<strong>Budesonide</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
 
 ### [Urgent recall of asthma medication as MHRA investigates 2 reported deaths - Gloucestershire Live](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM25iOXpEUzljT2FMMXB6MDAtSjJCUFhOZ3ZmczMtQWw3bzhIZXl2RzZwOHM1NG1yZVAtUE0xMGtLWFpUYzJ4UFR6U2NiMF9EMVJBeGIyWUhOUllhRFVRU0d2ZjZzSEZhdllHU01nZllQeUtxb0xMa1JhT0VmRXlJSzNkVEN2N2VZSlBZRmNsQm8yMHBaa3FBTlBYaEtPLXNE0gGgAUFVX3lxTE4zbmI5ekRTOWNPYUwxcHowMC1KMkJQWE5ndmZzMy1BbDdvOEhleXZHNnA4czU0bXJlUC1QTTEwa0tYWlRjMnhQVHpTY2IwX0QxUkF4YjJZSE5SWWFEVVFTR3ZmNnNIRmF2WUdTTWdmWVB5S3FvTExrUmFPRWZFeUlLM2RUQ3Y3ZVlKUFlGY2xCbzIwcFprcUFOUFhoS08tc0Q?oc=5)
 
@@ -71,6 +71,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “allergic rhinitis” → original (approved) indication; “rhinitis” → original (approved) indication</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdk41ZjFVNVoxTXVSX0lNOGVaTG0yeGlDeTlQSnRJUlg5b1BDTklXVExadGZoRjZaeXo4RU1MSXZGWnM4cU5aTVdPY2NQSV9DN3VhRi1ZdXgzWkdCbTdGTGJpLXpvaVhOQ0VMa1IzbDA3b2Z4anEwXzlPRzA2QlRNZ29ma2lxRmliNjFKNWdxUmNydw?oc=5)
+
+---
+
+### [Allermi - Custom Nasal Allergy Care](https://news.google.com/rss/articles/CBMiQEFVX3lxTFB2bkx5Tl9TY3BUZHF2N3pSWmdwbDBWQWhWZ1VSOUIxcGdvTGhXdl8zRmc5THV4UVhKVGtNTWxjTGE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">nasal allergy</span>
+
+<span class="news-basis">Link: “nasal allergy” → original (approved) indication</span>
+
+Source: [yespress.io](https://news.google.com/rss/articles/CBMiQEFVX3lxTFB2bkx5Tl9TY3BUZHF2N3pSWmdwbDBWQWhWZ1VSOUIxcGdvTGhXdl8zRmc5THV4UVhKVGtNTWxjTGE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Diphenylpyraline. 1 predicted indications."
 permalink: /news/diphenylpyraline/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Diphenylpyraline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Diphenylpyraline?">
-<strong>Diphenylpyraline</strong> currently has <strong>10 news articles</strong>, with 1 predicted indications.
+<strong>Diphenylpyraline</strong> currently has <strong>11 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Diphenylpyraline with the la
 <p><a href="{{ '/drugs/diphenylpyraline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
 
 ### [Why the Allergic Rhinitis Market Is Expected to Grow Significantly by 2036: Key Drivers, Trends, and Opportunities](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdk41ZjFVNVoxTXVSX0lNOGVaTG0yeGlDeTlQSnRJUlg5b1BDTklXVExadGZoRjZaeXo4RU1MSXZGWnM4cU5aTVdPY2NQSV9DN3VhRi1ZdXgzWkdCbTdGTGJpLXpvaVhOQ0VMa1IzbDA3b2Z4anEwXzlPRzA2QlRNZ29ma2lxRmliNjFKNWdxUmNydw?oc=5)
 
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Diphenylpyraline with the la
 <span class="news-basis">Link: “allergic rhinitis” → original (approved) indication; “rhinitis” → original (approved) indication</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdk41ZjFVNVoxTXVSX0lNOGVaTG0yeGlDeTlQSnRJUlg5b1BDTklXVExadGZoRjZaeXo4RU1MSXZGWnM4cU5aTVdPY2NQSV9DN3VhRi1ZdXgzWkdCbTdGTGJpLXpvaVhOQ0VMa1IzbDA3b2Z4anEwXzlPRzA2QlRNZ29ma2lxRmliNjFKNWdxUmNydw?oc=5)
+
+---
+
+### [Allermi - Custom Nasal Allergy Care](https://news.google.com/rss/articles/CBMiQEFVX3lxTFB2bkx5Tl9TY3BUZHF2N3pSWmdwbDBWQWhWZ1VSOUIxcGdvTGhXdl8zRmc5THV4UVhKVGtNTWxjTGE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">nasal allergy</span>
+
+<span class="news-basis">Link: “nasal allergy” → original (approved) indication</span>
+
+Source: [yespress.io](https://news.google.com/rss/articles/CBMiQEFVX3lxTFB2bkx5Tl9TY3BUZHF2N3pSWmdwbDBWQWhWZ1VSOUIxcGdvTGhXdl8zRmc5THV4UVhKVGtNTWxjTGE?oc=5)
 
 ---
 

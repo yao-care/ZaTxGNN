@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "allergic rhinitis News"
+title: "nasal allergy (allergic rhinitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about allergic rhinitis. 6 articles, 3 related drugs."
+description: "Health news about nasal allergy (allergic rhinitis). 7 articles, 3 related drugs."
 permalink: /news/allergic-rhinitis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
-# allergic rhinitis News
+# nasal allergy (allergic rhinitis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about allergic rhinitis?">
-<strong>allergic rhinitis</strong> currently has <strong>6 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about nasal allergy (allergic rhinitis)?">
+<strong>nasal allergy (allergic rhinitis)</strong> currently has <strong>7 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “allergic rhinitis” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “nasal allergy” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -32,13 +32,21 @@ This page brings together the latest health news about “allergic rhinitis” a
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
 
 ### [Why the Allergic Rhinitis Market Is Expected to Grow Significantly by 2036: Key Drivers, Trends, and Opportunities](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdk41ZjFVNVoxTXVSX0lNOGVaTG0yeGlDeTlQSnRJUlg5b1BDTklXVExadGZoRjZaeXo4RU1MSXZGWnM4cU5aTVdPY2NQSV9DN3VhRi1ZdXgzWkdCbTdGTGJpLXpvaVhOQ0VMa1IzbDA3b2Z4anEwXzlPRzA2QlRNZ29ma2lxRmliNjFKNWdxUmNydw?oc=5)
 
 2026-12-17
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxNdk41ZjFVNVoxTXVSX0lNOGVaTG0yeGlDeTlQSnRJUlg5b1BDTklXVExadGZoRjZaeXo4RU1MSXZGWnM4cU5aTVdPY2NQSV9DN3VhRi1ZdXgzWkdCbTdGTGJpLXpvaVhOQ0VMa1IzbDA3b2Z4anEwXzlPRzA2QlRNZ29ma2lxRmliNjFKNWdxUmNydw?oc=5)
+
+---
+
+### [Allermi - Custom Nasal Allergy Care](https://news.google.com/rss/articles/CBMiQEFVX3lxTFB2bkx5Tl9TY3BUZHF2N3pSWmdwbDBWQWhWZ1VSOUIxcGdvTGhXdl8zRmc5THV4UVhKVGtNTWxjTGE?oc=5)
+
+2026-12-15
+
+Source: [yespress.io](https://news.google.com/rss/articles/CBMiQEFVX3lxTFB2bkx5Tl9TY3BUZHF2N3pSWmdwbDBWQWhWZ1VSOUIxcGdvTGhXdl8zRmc5THV4UVhKVGtNTWxjTGE?oc=5)
 
 ---
 
