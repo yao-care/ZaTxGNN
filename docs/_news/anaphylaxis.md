@@ -3,7 +3,7 @@ layout: default
 title: "severe allergic reaction (anaphylaxis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about severe allergic reaction (anaphylaxis). 23 articles, 5 related drugs."
+description: "Health news about severe allergic reaction (anaphylaxis). 24 articles, 5 related drugs."
 permalink: /news/anaphylaxis/
 last_modified_at: 2026-12-20
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about severe allergic reaction (anaphylaxis)?">
-<strong>severe allergic reaction (anaphylaxis)</strong> currently has <strong>23 news articles</strong> and 5 related drugs.
+<strong>severe allergic reaction (anaphylaxis)</strong> currently has <strong>24 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “severe allergic reacti
 </ul>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [Person suffering anaphylaxis at 69th St and Northern Blvd, Queens NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxNelNVNURBZmZGYU9oQWR2WkczMU1VVFhGSFhKWXprY25HaHc1NWhLSFhxTzl0dEd5Nzh6SXdvQ0tDMzhkd3NicF9WQzlrdllMeG1aandJUmJsc1lpak40dUxxcHlaX1lTbmFpWU1mbGJlTkppSGRnLS04RmozTkw1d0hGVE9qYWJIWnBITDNoQ2FJSmd1QVkxT3plUmk1UFJMbEpyNG5Id2Iwemlkdlgzc0VjOFh3N1NOSEVmckZRNWEtY2l0bWhN?oc=5)
+
+2026-12-20
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxNelNVNURBZmZGYU9oQWR2WkczMU1VVFhGSFhKWXprY25HaHc1NWhLSFhxTzl0dEd5Nzh6SXdvQ0tDMzhkd3NicF9WQzlrdllMeG1aandJUmJsc1lpak40dUxxcHlaX1lTbmFpWU1mbGJlTkppSGRnLS04RmozTkw1d0hGVE9qYWJIWnBITDNoQ2FJSmd1QVkxT3plUmk1UFJMbEpyNG5Id2Iwemlkdlgzc0VjOFh3N1NOSEVmckZRNWEtY2l0bWhN?oc=5)
+
+---
 
 ### [Patient having severe allergic reaction at East Holmes Road, Memphis TN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQXzA5UVh5WVByS0hCblF3b3JRQ0dvWGlfLVE3MTFoYldUZU1QcUJ5WFFxMnFrOFVlbVV0bWRYYy1uUThIcWRjZFJoaEplSG9oZFptMlM3MkVFUUZ6bTVUTGMzSjAyUWt0ckdjSmVRSGdwOGFUX1R6LVY0LWVOSlNmbzBGaDFXX0FNWEh4d2N0R3hNcEF6SXVuZ2lYa2wxMUxfeTJBeFdUdmxqUTdJREpMVTdHcFRJbEtHWm5YU3Fid1JtbFc0ZXRV?oc=5)
 

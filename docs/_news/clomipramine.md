@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 <li>histrionic personality disorder (disease)</li>
 <li>schizoid personality disorder</li>
 <li>paranoid personality disorder</li>
-<li>agoraphobia</li>
+<li class="indication-matched">agoraphobia<span class="indication-tag">📰 agoraphobia</span></li>
 <li class="indication-matched">attention deficit-hyperactivity disorder<span class="indication-tag">📰 ADHD</span></li>
 </ul></li>
 </ul>
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 </div>
 
 ## Related News (50)
+
+### ['Severe agoraphobia left me unable to open my front door - now I run my own business’ - Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L3)</span>
+
+Source: [Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
+
+---
 
 ### [Week in Review: Savings With Multiuse Ophthalmic Drop Protocols, Anxiety and Depression in Patients With Macular Disease, G20 Countries’ Cataract Burden - American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkFSbWhsWnVsSmNMRkxtalNEOERJTlRMOTk3UUdXSkp2UEhvSzRnQVVZbmpXTjgyZGZJUXJGQVRiMWE2U2pYbWxfdmloWjhXVnNhR0hVYXIyTDhSalo4MVhCcjdHTVVmc0dYZnVBTmdUSF9KMzh6Zlp0dW1vRzZZU3N6ZnVudnZjY3I0cVg0bjVlSWs?oc=5)
 
@@ -529,16 +539,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxPT
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
 
 Source: [NewsNation](https://news.google.com/rss/articles/CBMikgFBVV95cUxPU01TcXhzdHE2djRLcWlDTkdabE5rUzJrUmRDeVBpamlhRjEtaUVrUE5KcWlLdHVnZ19CdHFzdDNqc0VpR2tRb2pSVmxQRmw1RkRrS1lYNGZFb1JqUzNHbUNEaHA0NWVrclVPZV9DcnJZbGZhbUtUeF9XeVc5MXNfX256aVZueE5XYUU1RHV4alFZd9IBlwFBVV95cUxQMWVOeVBPd0pObFlaQkV3bGl3MC1fU243ajlKeTNLN3pzSnF5dXU2VVUyeV9BRi1aQkhEdmRjdS1FMllLTHhqWDVzY0VMMUtubWIzV0tLbV80SzlzRFBubkx4ZTE0Q2NtMjdGMWpuckIzX1NWWG9PMWx5OEQ3ZUZWaERoWEdIZTc0WnVVc0RyWHhKRWdmejZr?oc=5)
-
----
-
-### [JJ McCarthy Blames ADHD for Insane Behavior, Maturity Issues with Vikings - Minnesota Sports Fan](https://news.google.com/rss/articles/CBMinwFBVV95cUxNYUgtYTJSRkQxY1BJWVRHVldhbmRYOGpIVUE2TllWdVBJMXVTMF9ZeXMzSVRya3dHbi11UjZNMXcxbDRjLVBla2k3STVkZElSeVFxYy1ZLU9mRDh2c3otcjN3MFZybWRRdTU1R01qLVJZOXdPbHNhcFRrSHNyUWM3Y1dnaU9GTHBZemVlaXM4anFKYmloZGxkaXE1dUViTk0?oc=5)
-
-2026-12-11 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Minnesota Sports Fan](https://news.google.com/rss/articles/CBMinwFBVV95cUxNYUgtYTJSRkQxY1BJWVRHVldhbmRYOGpIVUE2TllWdVBJMXVTMF9ZeXMzSVRya3dHbi11UjZNMXcxbDRjLVBla2k3STVkZElSeVFxYy1ZLU9mRDh2c3otcjN3MFZybWRRdTU1R01qLVJZOXdPbHNhcFRrSHNyUWM3Y1dnaU9GTHBZemVlaXM4anFKYmloZGxkaXE1dUViTk0?oc=5)
 
 ---
 
