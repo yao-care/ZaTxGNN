@@ -44,6 +44,36 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 
 ## Related News (50)
 
+### [Schizophrenia Biomarker Project Testing Agent to Enhance Cognition - Psychiatry Online](https://news.google.com/rss/articles/CBMib0FVX3lxTE9McDl0cXJ5LWVIMDFHM2ZZZEx3bzd6RnhYOFUtWFc3QXdBVy1TQmVjcnpEd2ZmSWxsbFlyZkdUUjV3MW9kTktrcmtYcGY4WUw3V3V4WHc2UEtIeE1oajFnQ1pPRkpQeU9OcUd0TzN1Zw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Psychiatry Online](https://news.google.com/rss/articles/CBMib0FVX3lxTE9McDl0cXJ5LWVIMDFHM2ZZZEx3bzd6RnhYOFUtWFc3QXdBVy1TQmVjcnpEd2ZmSWxsbFlyZkdUUjV3MW9kTktrcmtYcGY4WUw3V3V4WHc2UEtIeE1oajFnQ1pPRkpQeU9OcUd0TzN1Zw?oc=5)
+
+---
+
+### [Bilateral Self-Enucleation in a Patient With Suspected Substance-Induced Psychosis: A Case Report](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVkNWZzUwQjJHdGtfXzNkZHNIcTBib21Ec3NUYWRYU3dlMWJNcVExM1dSbDZjX29VNzlyQmtqTmFtTGNjQ1NOT1ROejVRcUVtMEZrVVNRenJqb3lDSFVaR3RlTHh0cmtaSzNZS1kzR1d0bjZsNHNSbTctMGE1aUxRa3FGckpkSUR4dHdBN0lMREM4U29HdERpWjBlWFYta0YwODBzRFlONWZFdlR3LXlfZjg2SVNuQzE4NTFGb1pQb3lLLUZER3FiY2RaSlJQdTlf?oc=5)
+
+2026-12-20 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVkNWZzUwQjJHdGtfXzNkZHNIcTBib21Ec3NUYWRYU3dlMWJNcVExM1dSbDZjX29VNzlyQmtqTmFtTGNjQ1NOT1ROejVRcUVtMEZrVVNRenJqb3lDSFVaR3RlTHh0cmtaSzNZS1kzR1d0bjZsNHNSbTctMGE1aUxRa3FGckpkSUR4dHdBN0lMREM4U29HdERpWjBlWFYta0YwODBzRFlONWZFdlR3LXlfZjg2SVNuQzE4NTFGb1pQb3lLLUZER3FiY2RaSlJQdTlf?oc=5)
+
+---
+
+### [Resident in psychosis causing disturbance at sober home, Scottsdale AZ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOMVZrTGJnQnp0bl8ycDFrc2dHNklYd3lGLVRFTXVVNVVNbHNzMkwwQzh5MEVEZmNPZDFqdkxubmp6NFN0Qi1VSzV2LUhiOG9hSF9QeDZIeXFwSmxxSFJ5U2YxMXhzNDhqaUUxdTZhV014RUFSWHZRc1pnUi1Fbll2QWw2MkwzcnJzS0JkSzVtMU5fbXJTcE0ybzFWcEhpRWR6ZDYxeTVqLTB6bW40YXNRSGZDSVFqUXVES0pLZ3pRenFVRzNQUmc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOMVZrTGJnQnp0bl8ycDFrc2dHNklYd3lGLVRFTXVVNVVNbHNzMkwwQzh5MEVEZmNPZDFqdkxubmp6NFN0Qi1VSzV2LUhiOG9hSF9QeDZIeXFwSmxxSFJ5U2YxMXhzNDhqaUUxdTZhV014RUFSWHZRc1pnUi1Fbll2QWw2MkwzcnJzS0JkSzVtMU5fbXJTcE0ybzFWcEhpRWR6ZDYxeTVqLTB6bW40YXNRSGZDSVFqUXVES0pLZ3pRenFVRzNQUmc?oc=5)
+
+---
+
 ### [Man with schizophrenia off meds sees hallucinations at hotel, Gastonia NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPcnExeWxnWVZmdU5iRUc1Q3BKQkNrNW5iS0RHSkJxSmpMVWZiR05SQjhOQ09UN3RVQXdpYU9NR2wxWHhxb0NRWTViaVhqb0xvUG9fQ0hHWTZFdlRLc3EwUkF4RnVBYzBNV0dpOFlfWjNjUHU3Tm9zd1k3SWdNakpsTFdIMjZZWDQzZjB4SjNoWlJqVWg3VVVYcmhJYnpUelpWTlF0VUw0a2VNOXhlX29aSV90OHdZblFqNGt0R21sbkx4YmplLXR0bWZ3?oc=5)
 
 2026-12-20 <span class="news-indication-tag">schizophrenia</span>
@@ -511,36 +541,6 @@ Source: [CBS News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPR3k1bzBx
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [CBS News](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZzMtVmZOZnN4OUY0aXJmSDVjb3R5MVVuOEpxYlNQWmVleEpjdDZSZ09aS2pWd0tHMXU5TDdHay1VMWdSVTNoMWZSWHJIaVlUSHVMSTdhLVF5eDdoajhxcE91dUN6MDRObjlLSzItdlR4a0tLOUFxSzNFZ3F4SkhKR212SEN5WWJLanVJTEJqOGpfLTJfaTNxelpR?oc=5) · [CBS News](https://news.google.com/rss/articles/CBMif0FVX3lxTE1BZ1REcjhIMHQzclJaTlBaSEJxVm1fSUt1bERCcldGMkJpMllkaFdJMHZwNmFteUo3T3l5RjA3dmZlYnhZanExeldJZ2g0VWZkSERUbnJFZFIyZ2E4SkFrMUhzWjZHbG41Y0VzN0Z6QUNYU2QxTnQzYjhCS01MVU0?oc=5)
-
----
-
-### [Nearly 8% of US adults have an ADHD diagnosis, new CDC data shows](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOd0dtdHg0V0ZrOV9xZW9aRzVvRHY1YTVOZkdQRUFCNUxJa3I4dHlhaVF6ZHE0MG96dmlNQUFZSklEWmdEZHZtanJxWmhSZ2VTZ0JPUVpvcktIamQyLVFhbEZXVzNBaUVYX09ValhJZUs5QkxCbzBOUFE1WEkyYUZyZ2J4MkEzcTJaX21YNFQzUVE2RG1wcXlKcE50WWpOcmlaLW5VWFU0S3JZT21IX1JOYnUxVFpVQnQ1TmpvUTRxTVJTanphdGVqM3Q0YmRtaW5FakRVRWQ3ckRiTzQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [WUSA9](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOd0dtdHg0V0ZrOV9xZW9aRzVvRHY1YTVOZkdQRUFCNUxJa3I4dHlhaVF6ZHE0MG96dmlNQUFZSklEWmdEZHZtanJxWmhSZ2VTZ0JPUVpvcktIamQyLVFhbEZXVzNBaUVYX09ValhJZUs5QkxCbzBOUFE1WEkyYUZyZ2J4MkEzcTJaX21YNFQzUVE2RG1wcXlKcE50WWpOcmlaLW5VWFU0S3JZT21IX1JOYnUxVFpVQnQ1TmpvUTRxTVJTanphdGVqM3Q0YmRtaW5FakRVRWQ3ckRiTzQ?oc=5)
-
----
-
-### [Restless Legs Syndrome Treatment: 5 Things Neurologists Should Know](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWlCc2oxY0lxMjZ2dGtaN1l4SGJ1LUxuaW1WLW9WT1dOMkNVNzhuTGdnZGd0MUZMRlpNbVhIT3hjNXVUcTJiQURONDhGTW9vOU1wa3pGR1RfMXFGZlMwZEdDRlA0Q2dpZE9oeXZTVTBELTBMU3Q1RlJKQ216T1hvUHFoMjFfTGlUZWljbDNmejJCV21sbXQtaHkyaVJjQUliMDloSTN1MDI2c1JxNThoMjN5WDJlODNHNmZkeWZCSk0yUzhLR0dN?oc=5)
-
-2026-12-14 <span class="news-indication-tag">restless legs syndrome</span>
-
-<span class="news-basis">Link: “restless legs syndrome” → original (approved) indication</span>
-
-Source: [practicalneurology.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWlCc2oxY0lxMjZ2dGtaN1l4SGJ1LUxuaW1WLW9WT1dOMkNVNzhuTGdnZGd0MUZMRlpNbVhIT3hjNXVUcTJiQURONDhGTW9vOU1wa3pGR1RfMXFGZlMwZEdDRlA0Q2dpZE9oeXZTVTBELTBMU3Q1RlJKQ216T1hvUHFoMjFfTGlUZWljbDNmejJCV21sbXQtaHkyaVJjQUliMDloSTN1MDI2c1JxNThoMjN5WDJlODNHNmZkeWZCSk0yUzhLR0dN?oc=5)
-
----
-
-### [Researchers: Exercise beneficial for ADHD as add-on treatment](https://news.google.com/rss/articles/CBMijgFBVV95cUxQeU1ETHNYcWEtR1FrUDJXSWpPZ1VtLU9uVExJMWd2cHNURUZ6UU42bFljYmpuM1k5cWM0MTB2elVEcFBMd1FSTDU1NTNJWVFkVmtfX2dWS2xkeE11RF9ZWHFCOGNOMk1jNERJV0tmcTBhbTdYbXo2X09lLWVOUzNXNm9rRmNtWGJtdDFoYl9n?oc=5)
-
-2026-12-14 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [WBAL-TV](https://news.google.com/rss/articles/CBMijgFBVV95cUxQeU1ETHNYcWEtR1FrUDJXSWpPZ1VtLU9uVExJMWd2cHNURUZ6UU42bFljYmpuM1k5cWM0MTB2elVEcFBMd1FSTDU1NTNJWVFkVmtfX2dWS2xkeE11RF9ZWHFCOGNOMk1jNERJV0tmcTBhbTdYbXo2X09lLWVOUzNXNm9rRmNtWGJtdDFoYl9n?oc=5)
 
 ---
 

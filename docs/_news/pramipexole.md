@@ -44,6 +44,36 @@ This page combines the AI-predicted indications for Pramipexole with the latest 
 
 ## Related News (50)
 
+### [Schizophrenia Biomarker Project Testing Agent to Enhance Cognition - Psychiatry Online](https://news.google.com/rss/articles/CBMib0FVX3lxTE9McDl0cXJ5LWVIMDFHM2ZZZEx3bzd6RnhYOFUtWFc3QXdBVy1TQmVjcnpEd2ZmSWxsbFlyZkdUUjV3MW9kTktrcmtYcGY4WUw3V3V4WHc2UEtIeE1oajFnQ1pPRkpQeU9OcUd0TzN1Zw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Psychiatry Online](https://news.google.com/rss/articles/CBMib0FVX3lxTE9McDl0cXJ5LWVIMDFHM2ZZZEx3bzd6RnhYOFUtWFc3QXdBVy1TQmVjcnpEd2ZmSWxsbFlyZkdUUjV3MW9kTktrcmtYcGY4WUw3V3V4WHc2UEtIeE1oajFnQ1pPRkpQeU9OcUd0TzN1Zw?oc=5)
+
+---
+
+### [Bilateral Self-Enucleation in a Patient With Suspected Substance-Induced Psychosis: A Case Report](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVkNWZzUwQjJHdGtfXzNkZHNIcTBib21Ec3NUYWRYU3dlMWJNcVExM1dSbDZjX29VNzlyQmtqTmFtTGNjQ1NOT1ROejVRcUVtMEZrVVNRenJqb3lDSFVaR3RlTHh0cmtaSzNZS1kzR1d0bjZsNHNSbTctMGE1aUxRa3FGckpkSUR4dHdBN0lMREM4U29HdERpWjBlWFYta0YwODBzRFlONWZFdlR3LXlfZjg2SVNuQzE4NTFGb1pQb3lLLUZER3FiY2RaSlJQdTlf?oc=5)
+
+2026-12-20 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVkNWZzUwQjJHdGtfXzNkZHNIcTBib21Ec3NUYWRYU3dlMWJNcVExM1dSbDZjX29VNzlyQmtqTmFtTGNjQ1NOT1ROejVRcUVtMEZrVVNRenJqb3lDSFVaR3RlTHh0cmtaSzNZS1kzR1d0bjZsNHNSbTctMGE1aUxRa3FGckpkSUR4dHdBN0lMREM4U29HdERpWjBlWFYta0YwODBzRFlONWZFdlR3LXlfZjg2SVNuQzE4NTFGb1pQb3lLLUZER3FiY2RaSlJQdTlf?oc=5)
+
+---
+
+### [Resident in psychosis causing disturbance at sober home, Scottsdale AZ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOMVZrTGJnQnp0bl8ycDFrc2dHNklYd3lGLVRFTXVVNVVNbHNzMkwwQzh5MEVEZmNPZDFqdkxubmp6NFN0Qi1VSzV2LUhiOG9hSF9QeDZIeXFwSmxxSFJ5U2YxMXhzNDhqaUUxdTZhV014RUFSWHZRc1pnUi1Fbll2QWw2MkwzcnJzS0JkSzVtMU5fbXJTcE0ybzFWcEhpRWR6ZDYxeTVqLTB6bW40YXNRSGZDSVFqUXVES0pLZ3pRenFVRzNQUmc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOMVZrTGJnQnp0bl8ycDFrc2dHNklYd3lGLVRFTXVVNVVNbHNzMkwwQzh5MEVEZmNPZDFqdkxubmp6NFN0Qi1VSzV2LUhiOG9hSF9QeDZIeXFwSmxxSFJ5U2YxMXhzNDhqaUUxdTZhV014RUFSWHZRc1pnUi1Fbll2QWw2MkwzcnJzS0JkSzVtMU5fbXJTcE0ybzFWcEhpRWR6ZDYxeTVqLTB6bW40YXNRSGZDSVFqUXVES0pLZ3pRenFVRzNQUmc?oc=5)
+
+---
+
 ### [Man with schizophrenia off meds sees hallucinations at hotel, Gastonia NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPcnExeWxnWVZmdU5iRUc1Q3BKQkNrNW5iS0RHSkJxSmpMVWZiR05SQjhOQ09UN3RVQXdpYU9NR2wxWHhxb0NRWTViaVhqb0xvUG9fQ0hHWTZFdlRLc3EwUkF4RnVBYzBNV0dpOFlfWjNjUHU3Tm9zd1k3SWdNakpsTFdIMjZZWDQzZjB4SjNoWlJqVWg3VVVYcmhJYnpUelpWTlF0VUw0a2VNOXhlX29aSV90OHdZblFqNGt0R21sbkx4YmplLXR0bWZ3?oc=5)
 
 2026-12-20 <span class="news-indication-tag">schizophrenia</span>
@@ -511,36 +541,6 @@ Source: [Stratford Herald](https://news.google.com/rss/articles/CBMiqwFBVV95cUxN
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
 
 Source: [The Channels](https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZJalhzYS1ZUnZfUkFicGZtV1F5T0tQVU1ONVplTHg4RTVVWDBuN2U5UVdEWHhOVmMtVndUdEpaTG91eGpQWGJkaVpFMGNKd0J3X01mMXJuQldHb05od2pGTkE4X3F6V0dZdDBTUURFMVJEOXlTdzRkNzBpcFQ1dmtVYy1OUzltU0I1VjdtT3N4bnRNbUFWTl9xS3AzT2wxcjBLWmFB?oc=5)
-
----
-
-### [Schizophrenia Linked to Higher Heart Disease Death Rates in Systematic Review of 33 Studies](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPREQxLTNPRW9sRlp1UDVDQlRjTGd5RzRoOGwzdkZ3aFdHbUNVN0dJVTllTGRBSlItbkg1dEtpUGhsSzNiajh0TzBrRFM0SmtwanpQVC1qc3k5WFdTdmMtNkcyT1dJZmRBdU9YYjE4b2tkTDA0cnVWcXRFSDQzQk1HTzM0dnJMSjhheUVj?oc=5)
-
-2026-12-11 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPREQxLTNPRW9sRlp1UDVDQlRjTGd5RzRoOGwzdkZ3aFdHbUNVN0dJVTllTGRBSlItbkg1dEtpUGhsSzNiajh0TzBrRFM0SmtwanpQVC1qc3k5WFdTdmMtNkcyT1dJZmRBdU9YYjE4b2tkTDA0cnVWcXRFSDQzQk1HTzM0dnJMSjhheUVj?oc=5)
-
----
-
-### [A Henan Court Agreed to Annul a Flash Marriage After the Groom Discovered His Wife's Premarital Schizophrenia Diagnosis - Trending on Weibo](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSk5SUmZicnJQWXI4YkpVZkw5Z1l5aDV2Y3ZUckU5WG8yZFVnWTM0TGtjcWxoQ1RrZGVEYm1tVllOVGVLTGs3YUYzcXN6czJQSUE4a3VYaDZHbmFPM19ZWVBzYkNiWERCMy1CbHhwaG00eTloNlF4YjdYMzNhUXMxSHBzdFN0cXRldjBpQ1Rn?oc=5)
-
-2026-12-11 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Trending on Weibo](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSk5SUmZicnJQWXI4YkpVZkw5Z1l5aDV2Y3ZUckU5WG8yZFVnWTM0TGtjcWxoQ1RrZGVEYm1tVllOVGVLTGs3YUYzcXN6czJQSUE4a3VYaDZHbmFPM19ZWVBzYkNiWERCMy1CbHhwaG00eTloNlF4YjdYMzNhUXMxSHBzdFN0cXRldjBpQ1Rn?oc=5)
-
----
-
-### [Patient with schizophrenia transported to hospital, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxPRkt6YUdzenZ0blp6amZXaUhBaXZ4bnVid1FWTTdocmY3RnhrNXRfRFp5TXFOVVdqT2dtWDhlcDZUcjV5WDAxTkNRZGd2OW1HTTJTem1tcUV3MjR0YXRMY19LQmhGSVp6QkwxYnk0MmdsY0hGVjUzMGdtMXhjZ2VfRmZ2TjBEWlEzeTJpeTQ1aDZmZjc3OFN4SW4wcmFVRnFUQ0lURXpFR2VSeWhiSEdreWpKNWYzbjNNcnk3TmJZaUVaS1hBb3c?oc=5)
-
-2026-12-11 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxPRkt6YUdzenZ0blp6amZXaUhBaXZ4bnVid1FWTTdocmY3RnhrNXRfRFp5TXFOVVdqT2dtWDhlcDZUcjV5WDAxTkNRZGd2OW1HTTJTem1tcUV3MjR0YXRMY19LQmhGSVp6QkwxYnk0MmdsY0hGVjUzMGdtMXhjZ2VfRmZ2TjBEWlEzeTJpeTQ1aDZmZjc3OFN4SW4wcmFVRnFUQ0lURXpFR2VSeWhiSEdreWpKNWYzbjNNcnk3TmJZaUVaS1hBb3c?oc=5)
 
 ---
 

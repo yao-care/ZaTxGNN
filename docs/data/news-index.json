@@ -1,7 +1,681 @@
 {
-  "generated": "2026-12-20T13:29:42.218318+00:00",
-  "count": 1672,
+  "generated": "2026-12-20T18:32:38.988203+00:00",
+  "count": 1675,
   "news": [
+    {
+      "id": "1af21ce25d71",
+      "title": "Schizophrenia Biomarker Project Testing Agent to Enhance Cognition - Psychiatry Online",
+      "published": "2026-12-20T12:37:57+00:00",
+      "sources": [
+        {
+          "name": "Psychiatry Online",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9McDl0cXJ5LWVIMDFHM2ZZZEx3bzd6RnhYOFUtWFc3QXdBVy1TQmVjcnpEd2ZmSWxsbFlyZkdUUjV3MW9kTktrcmtYcGY4WUw3V3V4WHc2UEtIeE1oajFnQ1pPRkpQeU9OcUd0TzN1Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d2dd3bba0a60",
+      "title": "Bilateral Self-Enucleation in a Patient With Suspected Substance-Induced Psychosis: A Case Report",
+      "published": "2026-12-20T11:16:13+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVkNWZzUwQjJHdGtfXzNkZHNIcTBib21Ec3NUYWRYU3dlMWJNcVExM1dSbDZjX29VNzlyQmtqTmFtTGNjQ1NOT1ROejVRcUVtMEZrVVNRenJqb3lDSFVaR3RlTHh0cmtaSzNZS1kzR1d0bjZsNHNSbTctMGE1aUxRa3FGckpkSUR4dHdBN0lMREM4U29HdERpWjBlWFYta0YwODBzRFlONWZFdlR3LXlfZjg2SVNuQzE4NTFGb1pQb3lLLUZER3FiY2RaSlJQdTlf?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "psychosis",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "70de6a829bca",
+      "title": "Resident in psychosis causing disturbance at sober home, Scottsdale AZ - NewsBreak: Local News & Alerts",
+      "published": "2026-12-20T05:13:15+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMVZrTGJnQnp0bl8ycDFrc2dHNklYd3lGLVRFTXVVNVVNbHNzMkwwQzh5MEVEZmNPZDFqdkxubmp6NFN0Qi1VSzV2LUhiOG9hSF9QeDZIeXFwSmxxSFJ5U2YxMXhzNDhqaUUxdTZhV014RUFSWHZRc1pnUi1Fbll2QWw2MkwzcnJzS0JkSzVtMU5fbXJTcE0ybzFWcEhpRWR6ZDYxeTVqLTB6bW40YXNRSGZDSVFqUXVES0pLZ3pRenFVRzNQUmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "psychosis",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "39cc54d54dcc",
+      "title": "GTA VI psychosis is not a clinical disorder, psychologist says - Mix Vale",
+      "published": "2026-12-19T12:45:25+00:00",
+      "sources": [
+        {
+          "name": "Mix Vale",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMGZWa2JQMlJhNGRYanZFWFpDR0IyQktOdURLd2lLTGtqNEhPbG50LXFFZGxaY2dpdi1vWWV4Rjh2SVFaQ1ZFem9GRE1MWFB2MDR4RGVrakJ6QzhSN0k2X0VZRXRydUd3NWNMb3hTeVAzc19SdXZsaVRTUTJjSnBMdG9qMlZIUHdodV9ZUXV6cGM2MXFtVERJOW1wT0tnMXA4dmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "psychosis",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2f1e0fb28352",
+      "title": "Alembic Pharma gets USFDA nod for hypertension tablet Riociguat - ET Manufacturing",
+      "published": "2026-12-19T07:13:07+00:00",
+      "sources": [
+        {
+          "name": "ET Manufacturing",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck5Fa1dzVlU5aC1wT3ZXRU9GQ3ZuSXhEcFBvWWFPT1huZFhKUkNCRlJ2SUk2NC1GaHItaFloQmZEOGpxdkJMYlVpc0tFYzJkcl81OTRKQjI4V3pZYUhIQkktd3pybDdIQmE5NVQyOTJhUHhaZ2RDdUZrZVZpeDdrbm5DNW9ZMDhDejBtblpsUHJ3Z196VVI5czZTdVA4d0pTNzVGNU1JdjBqY0dKZjV3YU9uV1AwcUZjT1RhZjAtLVVZbmJtZjJaWVVQTDJGemFmSGNoN0dRbnBJc1XSAeABQVVfeXFMT2pZemZveHM5OXNaV1Zub2ZuR1VqRE9yNDVCRHZPSjY0QWdsc2xZd0E3TVMyQURSOFFQaU5zdkFHQWRMWXpqXzVDcFBseFdubk10NHh0S2pWMDRWUExfN09qS3pxaVFtZEdBZUZrWkx0UHY2VGdrTGpZdWUwNWlFTDBnRTdSVDlidEVnUjVBdkZOWGtpYUxGTGtXbzJXb0RCV190ZGkzTFJLS0VRNUhaTDRNUGxLaFFuVTJyOGhVWDlxNjZuTUpGdHg3TG8yUWZWc1ZVS3lOWEpEejdiMUR1OW4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a774e53a036c",
+      "title": "Delphi murder case overturned after court ruled Richard Allen was in ‘psychosis' - NBC 5 Chicago",
+      "published": "2026-12-18T23:07:05+00:00",
+      "sources": [
+        {
+          "name": "NBC 5 Chicago",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNanF2ZlFCa0VGUmJzWlVmd2lzdC1Xcm0wREJNQWlYc1FqdXQ3cTgxUExWOTRDY1A5QVBSdkNUMUJydk1ILVppQmdPaVZmN2R6Mk95Y05KOUY0ZTByUVlJT3h6WlF3cHd3U1M5NFp5dHk2WmotMzhpd04tUjRRUFZLbVFYVU9tTVpkTlV0MWRudVVMTVhJS3hmSURoWkM1akRDZjBfTGVZY1lYVnNjc1I2bXNiV2tyVUFZY0xud1hUcHhTcUZHMmVYT0ZUQk1fTE84TlHSAdoBQVVfeXFMTjMyeWdLOHU5ZlpPRjhIXy1CMGN1bE51TDJhelpSQUcyME8yWXp5QXc3YWJNWFdqbW9hRndJQXJOU3ZrUHRRSGlKdnI4RnpMclRQbWRZS0F5MWl0Vnp4OV84bHdrOW5ydGFYWlotS3JzRUhSMjR6SzQ5WWVWcE96SDZTbWwyRjhvNjZoTUhSS0JKc1ZoNlM3NUlxMWc4TnhsbUZ4WWwtUGtQanNJV1g0YnQ3VmJESFpBN0Y0bkdsQ19mamJkelJScHJmSXRRVUhOWndVNkdrTXFEb3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "psychosis",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "54e9f90cdda0",
+      "title": "Woman with acute psychosis en route to hospital, Minneapolis MN - NewsBreak: Local News & Alerts",
+      "published": "2026-12-18T21:52:20+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOREdnMTYyelhWT0RsU2FpclRzVTJ2S293dncwVlhsMzVtdVJITEsydWtuWDJvY1ZjR2hQelhYMlNQaEZ4ZkxuUVlnSTZWZ0RTQWVjN1czRHA0MjJEOEFQTVNhVTJpc19neDR3d0g3ZFZzdUlSc3VhNmdDWlpmN1N3blB5TVNNZGhEanIxNjVtTmx3NGk1UmdrQ3RNZG5xY3oxS2p4Zzh5aXEyRzJOTkJLVTRrUDVVQnVlOGlTMFBubGIyQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "psychosis",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0b850450c33a",
+      "title": "RELM-β Treatment Worsened Hypoxic Pulmonary Hypertension in Mice",
+      "published": "2026-12-18T21:03:46+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzNNeEFqZFBkNUdEVWpaLXZoZWc2WmdUQzVVUEFpZ05iTTFrNUFET3FaSWhRSmpVV1ZmVXJuVDlGcFBKNkt2akZIU3c2cFpfcDRULXU2bm9BOW1aa296dEMxRlZpQUo4VGZUa2VNWXlGQmM0MEd0VjRMN0dJMkhTbmhXWnFnQ2owY2h0U1pnT1lFVGExbzA5TDBB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e9aea5b07ba4",
+      "title": "Chinese ginseng compounds ease PAH signs in lab and mouse studies - Pulmonary Hypertension News",
+      "published": "2026-12-18T19:25:40+00:00",
+      "sources": [
+        {
+          "name": "Pulmonary Hypertension News",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "ginseng",
+          "name": "Ginseng",
+          "slug": "ginseng",
+          "url": "/drugs/ginseng/"
+        },
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "91d63ea33810",
+      "title": "Qili Qiangxin Capsule alleviates hypoxia-induced pulmonary hypertension and vascular remodeling by inhibiting the HIF-1α/PDK1/PDH-mediated Warburg effect in PASMCs",
+      "published": "2026-12-18T09:50:23+00:00",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uNVUycG9YWDVZVndQbk5zVC1JSkV1cFo1V25KQnlRaXFlTjlCaUtocXZRN19Jd3hvWVYycHZSWUVXd3g2Q3ptZzFCOVdfY2REb3E1bEREN0FzbV9CaEcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee34cda32784",
+      "title": "Cancer Cells Have a Strange Electrical Weakness Scientists Want To Exploit",
+      "published": "2026-12-17T15:31:00+00:00",
+      "sources": [
+        {
+          "name": "SciTechDaily",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3hvSmFaTENFMWJaS2FKWlVSSWpyMHpQemRQWmhFck53NWR4azVTZ1BzZmQ5OTdpNVNZUTZqOVNYTmNXZnpEb3RyUk11WVFpdlNaV0hIM2hlbXpMcVJVNXBPQ19IS2wtcHY4WkhWNzlBYUhWVWp1OFJTTVNtalBLWFp6QUhfa3ZUQm1rU1ZoNmkyYWM4ckdicVl3NnlaVXprWmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9f63d6c9d63e",
+      "title": "Pulmonary Hypertension Review Finds Immune Effects Depend on Context",
+      "published": "2026-12-17T11:12:01+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c51e81e1a2e5",
+      "title": "Severe Multifactorial Hypophosphatemic Osteomalacia Misdiagnosed as Osteoporosis and Mimicking Metastatic Bone Disease: A Case Report",
+      "published": "2026-12-16T23:59:50+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUlczaGF4MGpwU2YyR2I0RmY1TXU3SnYyUXF2bUJuaTFlWVUyX0g1TmFfcVdKa2tBSjVHd21DTHdnOTFzRTI3RDhySVdmWXlpZHc0RjdQNzNOTXR0Q0tUSnVQaVhHQm5TRjdudnkyUDhJSDIwQW50ejNRQ21Vem1rVlpvVFNEZnJjLXRlYmZ6OVltQkZLY0kyaGZoUTl2djNwNDZlR2tfQlFldldpUnFvd1NCeERQWEItbEo1bHh5cEx5SUhwVkttb2JGUTd6NUM5TUllZnQ0UWxpaDZvSEYtNFd3VzVGS1d0SFN4aWRGb0c1NHJLNE8ya3dwQUs1OG03?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoporosis",
+          "keyword": "osteoporosis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f7e4518bc5b3",
+      "title": "Alaunos Therapeutics gets UBS Buy rating on big pulmonary hypertension opportunity - Yahoo Finance",
+      "published": "2026-12-16T20:35:00+00:00",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fae6a3fdc87a",
+      "title": "Entera Bio's Osteoporosis Pill Could Expand The Market For Teriparatide (NASDAQ:ENTX) - Seeking Alpha",
+      "published": "2026-12-16T14:28:28+00:00",
+      "sources": [
+        {
+          "name": "Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMFNaeU16b3BfT2RacXhwaDUxaVJkenoxbTdiTnhxSk12d0FjVl9SdjJqNndXYUtRcDRsOXpFNV9CR3hfbkJhcHZIeXYtal9ETkk4clV2ekxQMjZFcUk5SWU1V09wTWVncWpJTC1tbHZzd2JsNm12MHk4d2x1M0Q5dG9GN1B0RTR0S083SlBieFd5ai1hNHhtQVZMXzBfWXZBTE9XR0JpRlhzVTE0a2hqcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoporosis",
+          "keyword": "osteoporosis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d7c6da64f567",
+      "title": "Early Menopause May Leave Its Mark on the Brain, Review Finds",
+      "published": "2026-12-16T12:38:50+00:00",
+      "sources": [
+        {
+          "name": "NewBeauty",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RTUlaeGdoaFVyWW5feVQybU94VFhVQTV3Y3cyb0ZUZkFMVjNGSlBzMm9RS0ItMUU2MHZIX2RMdEdMaXlSeVdaMmF0OENnTFRwZS1sekFUWlZjbGRHamRBMlZYZ3ROT3dNRnhVMFNsTi0zaWlm?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "primary ovarian failure",
+          "keyword": "early menopause",
+          "related_drugs": [
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "dienogest",
+              "name": "Dienogest",
+              "url": "/drugs/dienogest/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6c75c0a24d2a",
+      "title": "Early menopause linked to poorer brain health - Medical Xpress",
+      "published": "2026-12-15T19:40:09+00:00",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZnRsNy1lelJCdk9ScTlRNElzVE5zVmZqcmZSYzJpZHZXQTU1cWVwTkNpZ3k4SWh3WmtGaUJQa2RpOG1XX1VQakV3V1ZTUWhZcEQ2WWIyZzRQaFc3Z0xuTnF3YzRxbHliZE9ucUlzRkM0TGdOZGlnRWVHdEpEeEpLNFBmWTlwZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "primary ovarian failure",
+          "keyword": "early menopause",
+          "related_drugs": [
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "dienogest",
+              "name": "Dienogest",
+              "url": "/drugs/dienogest/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d89be8d1a08f",
+      "title": "People Who 'Tried EVERYTHING’ For Receding Gums Say This Toothpaste Showed ‘Amazing Results’ In 4 Days",
+      "published": "2026-12-15T14:15:48+00:00",
+      "sources": [
+        {
+          "name": "HuffPost",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeElnQmFNMzZiWW82MmY1Z2NDVWJlWUVlS3hWd1ZYb3c3bWRva2pCMUUtM3dicjl0RDc1SjdtX2JMSzhBYWk5eXZiN0JmX0VXWDA0NmZxNDVrazVUOUdGSFdMZ3Z5M3RIRlc4SGs4S1lkNDdzWE9GcVdLc0p4MWFkSTdBM0MwcGFlaDdnVWVqRjNBTTDSAZgBQVVfeXFMTW44WkliQ1dDQXVMZXNlNVBkRUxaaXpYRHVZVFFxZ1lzd3lBQVpGZXNxRmNNakNRTnRpTUtKZ21WRG5fN19pck16cERTRUItaDI3ZjN4d05nNzJsTG1hRVI5cXJ1VUxXTU1yblEwaG55cE8tcnpIcWtqQTlRVmhBdGJJWHJPYWVyZkdYMXQtdEdnaTdabGUtdlM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gingival recession",
+          "keyword": "receding gums",
+          "related_drugs": [
+            {
+              "slug": "benzylpenicillin",
+              "name": "Benzylpenicillin",
+              "url": "/drugs/benzylpenicillin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41a4af949814",
+      "title": "New Perspectives on Osteoporosis Care",
+      "published": "2026-12-15T07:52:18+00:00",
+      "sources": [
+        {
+          "name": "EMJ",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMlR2QjNkMzFtU0ZHc1NBWXhjQmNkdnRrU2FYUFJQWkoyVzc1QlNTNU9RUXh4NHc4aTMtYnNfeGxSQ0hGMXEteTgwZUxLMlhLZmVkM2oxUTdpR0wxM3NGWkItMVNOV3pqSWgwS3BHSVFFTGJ4ZnBUN21PZ1o4UWdENWwwbHFabzkzUXZxNUFhTTRNQ3BwOFhOU1lIbGt5QVB1U2NiN2FpWGQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoporosis",
+          "keyword": "osteoporosis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d89b58fefc50",
+      "title": "What Health Experts Want You to Know About Pneumococcal Pneumonia - Fulton Neighbor",
+      "published": "2026-12-13T18:51:28+00:00",
+      "sources": [
+        {
+          "name": "Fulton Neighbor",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44ZThIZjhISVVmbEc2OUQxV2dWREJZbW12QXNQRi1XWGN1amRIaUhXS25HS2tDMDd3aEdtUDZwSHJNaVNRUUVHRWRmZUJ5TTRseVp5dHhHLU56UG9QUS1zY3dwcVZfQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "streptococcal pneumonia",
+          "keyword": "pneumococcal pneumonia",
+          "related_drugs": [
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "3dbbdd006543",
       "title": "Residents concerned as cases of rare cancer emerge in Riverside County",
@@ -816,36 +1490,6 @@
       ]
     },
     {
-      "id": "d7c6da64f567",
-      "title": "Early Menopause May Leave Its Mark on the Brain, Review Finds",
-      "published": "2026-12-16T12:38:50+00:00",
-      "sources": [
-        {
-          "name": "NewBeauty",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RTUlaeGdoaFVyWW5feVQybU94VFhVQTV3Y3cyb0ZUZkFMVjNGSlBzMm9RS0ItMUU2MHZIX2RMdEdMaXlSeVdaMmF0OENnTFRwZS1sekFUWlZjbGRHamRBMlZYZ3ROT3dNRnhVMFNsTi0zaWlm?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "primary ovarian failure",
-          "keyword": "early menopause",
-          "related_drugs": [
-            {
-              "slug": "desogestrel",
-              "name": "Desogestrel",
-              "url": "/drugs/desogestrel/"
-            },
-            {
-              "slug": "dienogest",
-              "name": "Dienogest",
-              "url": "/drugs/dienogest/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "df302d0776f2",
       "title": "Summer swimming season may be over, but you can still get swimmer's ear – and you don't even need to go in the water",
       "published": "2026-12-16T08:00:00+00:00",
@@ -917,36 +1561,6 @@
               "slug": "vancomycin",
               "name": "Vancomycin",
               "url": "/drugs/vancomycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6c75c0a24d2a",
-      "title": "Early menopause linked to poorer brain health - Medical Xpress",
-      "published": "2026-12-15T19:40:09+00:00",
-      "sources": [
-        {
-          "name": "Medical Xpress",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZnRsNy1lelJCdk9ScTlRNElzVE5zVmZqcmZSYzJpZHZXQTU1cWVwTkNpZ3k4SWh3WmtGaUJQa2RpOG1XX1VQakV3V1ZTUWhZcEQ2WWIyZzRQaFc3Z0xuTnF3YzRxbHliZE9ucUlzRkM0TGdOZGlnRWVHdEpEeEpLNFBmWTlwZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "primary ovarian failure",
-          "keyword": "early menopause",
-          "related_drugs": [
-            {
-              "slug": "desogestrel",
-              "name": "Desogestrel",
-              "url": "/drugs/desogestrel/"
-            },
-            {
-              "slug": "dienogest",
-              "name": "Dienogest",
-              "url": "/drugs/dienogest/"
             }
           ]
         }
@@ -2118,41 +2732,6 @@
       ]
     },
     {
-      "id": "39cc54d54dcc",
-      "title": "GTA VI psychosis is not a clinical disorder, psychologist says - Mix Vale",
-      "published": "2026-12-19T12:45:25+00:00",
-      "sources": [
-        {
-          "name": "Mix Vale",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMGZWa2JQMlJhNGRYanZFWFpDR0IyQktOdURLd2lLTGtqNEhPbG50LXFFZGxaY2dpdi1vWWV4Rjh2SVFaQ1ZFem9GRE1MWFB2MDR4RGVrakJ6QzhSN0k2X0VZRXRydUd3NWNMb3hTeVAzc19SdXZsaVRTUTJjSnBMdG9qMlZIUHdodV9ZUXV6cGM2MXFtVERJOW1wT0tnMXA4dmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "psychosis",
-          "related_drugs": [
-            {
-              "slug": "orphenadrine",
-              "name": "Orphenadrine",
-              "url": "/drugs/orphenadrine/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "7ab3a3f1971d",
       "title": "Hajduk's European summary: Exceeded expectations and a schizophrenic environment",
       "published": "2026-12-19T11:19:41+00:00",
@@ -2332,25 +2911,6 @@
       ]
     },
     {
-      "id": "2f1e0fb28352",
-      "title": "Alembic Pharma gets USFDA nod for hypertension tablet Riociguat - ET Manufacturing",
-      "published": "2026-12-19T07:13:07+00:00",
-      "sources": [
-        {
-          "name": "ET Manufacturing",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck5Fa1dzVlU5aC1wT3ZXRU9GQ3ZuSXhEcFBvWWFPT1huZFhKUkNCRlJ2SUk2NC1GaHItaFloQmZEOGpxdkJMYlVpc0tFYzJkcl81OTRKQjI4V3pZYUhIQkktd3pybDdIQmE5NVQyOTJhUHhaZ2RDdUZrZVZpeDdrbm5DNW9ZMDhDejBtblpsUHJ3Z196VVI5czZTdVA4d0pTNzVGNU1JdjBqY0dKZjV3YU9uV1AwcUZjT1RhZjAtLVVZbmJtZjJaWVVQTDJGemFmSGNoN0dRbnBJc1XSAeABQVVfeXFMT2pZemZveHM5OXNaV1Zub2ZuR1VqRE9yNDVCRHZPSjY0QWdsc2xZd0E3TVMyQURSOFFQaU5zdkFHQWRMWXpqXzVDcFBseFdubk10NHh0S2pWMDRWUExfN09qS3pxaVFtZEdBZUZrWkx0UHY2VGdrTGpZdWUwNWlFTDBnRTdSVDlidEVnUjVBdkZOWGtpYUxGTGtXbzJXb0RCV190ZGkzTFJLS0VRNUhaTDRNUGxLaFFuVTJyOGhVWDlxNjZuTUpGdHg3TG8yUWZWc1ZVS3lOWEpEejdiMUR1OW4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hypertension",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "6184eb6e90b5",
       "title": "Dr Reddy's proposed arthritis drug fails to secure USFDA approval - CNBC TV18",
       "published": "2026-12-19T05:59:47+00:00",
@@ -2472,122 +3032,6 @@
               "slug": "tretinoin",
               "name": "Tretinoin",
               "url": "/drugs/tretinoin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a774e53a036c",
-      "title": "Delphi murder case overturned after court ruled Richard Allen was in ‘psychosis' - NBC 5 Chicago",
-      "published": "2026-12-18T23:07:05+00:00",
-      "sources": [
-        {
-          "name": "NBC 5 Chicago",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNanF2ZlFCa0VGUmJzWlVmd2lzdC1Xcm0wREJNQWlYc1FqdXQ3cTgxUExWOTRDY1A5QVBSdkNUMUJydk1ILVppQmdPaVZmN2R6Mk95Y05KOUY0ZTByUVlJT3h6WlF3cHd3U1M5NFp5dHk2WmotMzhpd04tUjRRUFZLbVFYVU9tTVpkTlV0MWRudVVMTVhJS3hmSURoWkM1akRDZjBfTGVZY1lYVnNjc1I2bXNiV2tyVUFZY0xud1hUcHhTcUZHMmVYT0ZUQk1fTE84TlHSAdoBQVVfeXFMTjMyeWdLOHU5ZlpPRjhIXy1CMGN1bE51TDJhelpSQUcyME8yWXp5QXc3YWJNWFdqbW9hRndJQXJOU3ZrUHRRSGlKdnI4RnpMclRQbWRZS0F5MWl0Vnp4OV84bHdrOW5ydGFYWlotS3JzRUhSMjR6SzQ5WWVWcE96SDZTbWwyRjhvNjZoTUhSS0JKc1ZoNlM3NUlxMWc4TnhsbUZ4WWwtUGtQanNJV1g0YnQ3VmJESFpBN0Y0bkdsQ19mamJkelJScHJmSXRRVUhOWndVNkdrTXFEb3c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "psychosis",
-          "related_drugs": [
-            {
-              "slug": "orphenadrine",
-              "name": "Orphenadrine",
-              "url": "/drugs/orphenadrine/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "54e9f90cdda0",
-      "title": "Woman with acute psychosis en route to hospital, Minneapolis MN - NewsBreak: Local News & Alerts",
-      "published": "2026-12-18T21:52:20+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOREdnMTYyelhWT0RsU2FpclRzVTJ2S293dncwVlhsMzVtdVJITEsydWtuWDJvY1ZjR2hQelhYMlNQaEZ4ZkxuUVlnSTZWZ0RTQWVjN1czRHA0MjJEOEFQTVNhVTJpc19neDR3d0g3ZFZzdUlSc3VhNmdDWlpmN1N3blB5TVNNZGhEanIxNjVtTmx3NGk1UmdrQ3RNZG5xY3oxS2p4Zzh5aXEyRzJOTkJLVTRrUDVVQnVlOGlTMFBubGIyQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "psychosis",
-          "related_drugs": [
-            {
-              "slug": "orphenadrine",
-              "name": "Orphenadrine",
-              "url": "/drugs/orphenadrine/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0b850450c33a",
-      "title": "RELM-β Treatment Worsened Hypoxic Pulmonary Hypertension in Mice",
-      "published": "2026-12-18T21:03:46+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzNNeEFqZFBkNUdEVWpaLXZoZWc2WmdUQzVVUEFpZ05iTTFrNUFET3FaSWhRSmpVV1ZmVXJuVDlGcFBKNkt2akZIU3c2cFpfcDRULXU2bm9BOW1aa296dEMxRlZpQUo4VGZUa2VNWXlGQmM0MEd0VjRMN0dJMkhTbmhXWnFnQ2owY2h0U1pnT1lFVGExbzA5TDBB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hypertension",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "pulmonary hypertension",
-          "keyword": "pulmonary hypertension",
-          "related_drugs": [
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "nitroglycerin",
-              "name": "Nitroglycerin",
-              "url": "/drugs/nitroglycerin/"
-            },
-            {
-              "slug": "roxithromycin",
-              "name": "Roxithromycin",
-              "url": "/drugs/roxithromycin/"
             }
           ]
         }
@@ -2745,59 +3189,6 @@
               "slug": "tretinoin",
               "name": "Tretinoin",
               "url": "/drugs/tretinoin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e9aea5b07ba4",
-      "title": "Chinese ginseng compounds ease PAH signs in lab and mouse studies - Pulmonary Hypertension News",
-      "published": "2026-12-18T19:25:40+00:00",
-      "sources": [
-        {
-          "name": "Pulmonary Hypertension News",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "ginseng",
-          "name": "Ginseng",
-          "slug": "ginseng",
-          "url": "/drugs/ginseng/"
-        },
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hypertension",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "pulmonary hypertension",
-          "keyword": "pulmonary hypertension",
-          "related_drugs": [
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "nitroglycerin",
-              "name": "Nitroglycerin",
-              "url": "/drugs/nitroglycerin/"
-            },
-            {
-              "slug": "roxithromycin",
-              "name": "Roxithromycin",
-              "url": "/drugs/roxithromycin/"
             }
           ]
         }
@@ -3203,52 +3594,6 @@
       ]
     },
     {
-      "id": "91d63ea33810",
-      "title": "Qili Qiangxin Capsule alleviates hypoxia-induced pulmonary hypertension and vascular remodeling by inhibiting the HIF-1α/PDK1/PDH-mediated Warburg effect in PASMCs",
-      "published": "2026-12-18T09:50:23+00:00",
-      "sources": [
-        {
-          "name": "Nature",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uNVUycG9YWDVZVndQbk5zVC1JSkV1cFo1V25KQnlRaXFlTjlCaUtocXZRN19Jd3hvWVYycHZSWUVXd3g2Q3ptZzFCOVdfY2REb3E1bEREN0FzbV9CaEcw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hypertension",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "pulmonary hypertension",
-          "keyword": "pulmonary hypertension",
-          "related_drugs": [
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "nitroglycerin",
-              "name": "Nitroglycerin",
-              "url": "/drugs/nitroglycerin/"
-            },
-            {
-              "slug": "roxithromycin",
-              "name": "Roxithromycin",
-              "url": "/drugs/roxithromycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "094d60cc8450",
       "title": "Schizophrenic woman begs not to be jailed for TV licence blunder - The Telegraph",
       "published": "2026-12-18T09:07:00+00:00",
@@ -3590,117 +3935,6 @@
       ]
     },
     {
-      "id": "9f63d6c9d63e",
-      "title": "Pulmonary Hypertension Review Finds Immune Effects Depend on Context",
-      "published": "2026-12-17T11:12:01+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hypertension",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "pulmonary hypertension",
-          "keyword": "pulmonary hypertension",
-          "related_drugs": [
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "nitroglycerin",
-              "name": "Nitroglycerin",
-              "url": "/drugs/nitroglycerin/"
-            },
-            {
-              "slug": "roxithromycin",
-              "name": "Roxithromycin",
-              "url": "/drugs/roxithromycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c51e81e1a2e5",
-      "title": "Severe Multifactorial Hypophosphatemic Osteomalacia Misdiagnosed as Osteoporosis and Mimicking Metastatic Bone Disease: A Case Report",
-      "published": "2026-12-16T23:59:50+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUlczaGF4MGpwU2YyR2I0RmY1TXU3SnYyUXF2bUJuaTFlWVUyX0g1TmFfcVdKa2tBSjVHd21DTHdnOTFzRTI3RDhySVdmWXlpZHc0RjdQNzNOTXR0Q0tUSnVQaVhHQm5TRjdudnkyUDhJSDIwQW50ejNRQ21Vem1rVlpvVFNEZnJjLXRlYmZ6OVltQkZLY0kyaGZoUTl2djNwNDZlR2tfQlFldldpUnFvd1NCeERQWEItbEo1bHh5cEx5SUhwVkttb2JGUTd6NUM5TUllZnQ0UWxpaDZvSEYtNFd3VzVGS1d0SFN4aWRGb0c1NHJLNE8ya3dwQUs1OG03?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "osteoporosis",
-          "keyword": "osteoporosis",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "f7e4518bc5b3",
-      "title": "Alaunos Therapeutics gets UBS Buy rating on big pulmonary hypertension opportunity - Yahoo Finance",
-      "published": "2026-12-16T20:35:00+00:00",
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hypertension",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "pulmonary hypertension",
-          "keyword": "pulmonary hypertension",
-          "related_drugs": [
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "nitroglycerin",
-              "name": "Nitroglycerin",
-              "url": "/drugs/nitroglycerin/"
-            },
-            {
-              "slug": "roxithromycin",
-              "name": "Roxithromycin",
-              "url": "/drugs/roxithromycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "9c19d428a4a7",
       "title": "'I grabbed the knife and stabbed him' - Schizophrenic when he stabbed stepfather 18 times, court hears - Irish Mirror",
       "published": "2026-12-16T20:08:07+00:00",
@@ -3981,31 +4215,6 @@
               "slug": "calcipotriol",
               "name": "Calcipotriol",
               "url": "/drugs/calcipotriol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d89be8d1a08f",
-      "title": "People Who 'Tried EVERYTHING’ For Receding Gums Say This Toothpaste Showed ‘Amazing Results’ In 4 Days",
-      "published": "2026-12-15T14:15:48+00:00",
-      "sources": [
-        {
-          "name": "HuffPost",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeElnQmFNMzZiWW82MmY1Z2NDVWJlWUVlS3hWd1ZYb3c3bWRva2pCMUUtM3dicjl0RDc1SjdtX2JMSzhBYWk5eXZiN0JmX0VXWDA0NmZxNDVrazVUOUdGSFdMZ3Z5M3RIRlc4SGs4S1lkNDdzWE9GcVdLc0p4MWFkSTdBM0MwcGFlaDdnVWVqRjNBTTDSAZgBQVVfeXFMTW44WkliQ1dDQXVMZXNlNVBkRUxaaXpYRHVZVFFxZ1lzd3lBQVpGZXNxRmNNakNRTnRpTUtKZ21WRG5fN19pck16cERTRUItaDI3ZjN4d05nNzJsTG1hRVI5cXJ1VUxXTU1yblEwaG55cE8tcnpIcWtqQTlRVmhBdGJJWHJPYWVyZkdYMXQtdEdnaTdabGUtdlM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "gingival recession",
-          "keyword": "receding gums",
-          "related_drugs": [
-            {
-              "slug": "benzylpenicillin",
-              "name": "Benzylpenicillin",
-              "url": "/drugs/benzylpenicillin/"
             }
           ]
         }
@@ -10015,41 +10224,6 @@
         {
           "name": "아이알팜",
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94U3NzSWYzSnJrWVdJNWxYZkN3S295TEdack5qUTR6LTl3TkJYeW52M3o0N0Y1OS1PX21xUDR0LUh2LVkxNkRTbXJQdGVkOUVrN0hNeDgyRDNfSnJjWU1mQ0t5ZEFFUW8?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ee34cda32784",
-      "title": "Cancer Cells Have a Strange Electrical Weakness Scientists Want To Exploit",
-      "published": "2026-12-17T15:31:00+00:00",
-      "sources": [
-        {
-          "name": "SciTechDaily",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3hvSmFaTENFMWJaS2FKWlVSSWpyMHpQemRQWmhFck53NWR4azVTZ1BzZmQ5OTdpNVNZUTZqOVNYTmNXZnpEb3RyUk11WVFpdlNaV0hIM2hlbXpMcVJVNXBPQ19IS2wtcHY4WkhWNzlBYUhWVWp1OFJTTVNtalBLWFp6QUhfa3ZUQm1rU1ZoNmkyYWM4ckdicVl3NnlaVXprWmc?oc=5"
         }
       ],
       "keywords": [
@@ -18689,25 +18863,6 @@
       ]
     },
     {
-      "id": "fae6a3fdc87a",
-      "title": "Entera Bio's Osteoporosis Pill Could Expand The Market For Teriparatide (NASDAQ:ENTX) - Seeking Alpha",
-      "published": "2026-12-16T14:28:28+00:00",
-      "sources": [
-        {
-          "name": "Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMFNaeU16b3BfT2RacXhwaDUxaVJkenoxbTdiTnhxSk12d0FjVl9SdjJqNndXYUtRcDRsOXpFNV9CR3hfbkJhcHZIeXYtal9ETkk4clV2ekxQMjZFcUk5SWU1V09wTWVncWpJTC1tbHZzd2JsNm12MHk4d2x1M0Q5dG9GN1B0RTR0S083SlBieFd5ai1hNHhtQVZMXzBfWXZBTE9XR0JpRlhzVTE0a2hqcw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "osteoporosis",
-          "keyword": "osteoporosis",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "2a166b476c58",
       "title": "CalciMedica appoints Lexicon CEO Mike Exton to its board as it advances pulmonary hypertension drug programs.",
       "published": "2026-12-16T12:20:26+00:00",
@@ -18890,25 +19045,6 @@
       ]
     },
     {
-      "id": "41a4af949814",
-      "title": "New Perspectives on Osteoporosis Care",
-      "published": "2026-12-15T07:52:18+00:00",
-      "sources": [
-        {
-          "name": "EMJ",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMlR2QjNkMzFtU0ZHc1NBWXhjQmNkdnRrU2FYUFJQWkoyVzc1QlNTNU9RUXh4NHc4aTMtYnNfeGxSQ0hGMXEteTgwZUxLMlhLZmVkM2oxUTdpR0wxM3NGWkItMVNOV3pqSWgwS3BHSVFFTGJ4ZnBUN21PZ1o4UWdENWwwbHFabzkzUXZxNUFhTTRNQ3BwOFhOU1lIbGt5QVB1U2NiN2FpWGQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "osteoporosis",
-          "keyword": "osteoporosis",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "1ae4da1d0e71",
       "title": "A Homozygous Nonsense Variant in the RESF1 Gene in an Adolescent With Primary Ovarian Failure",
       "published": "2026-12-14T14:44:05+00:00",
@@ -18954,37 +19090,6 @@
           "name": "osteoporosis",
           "keyword": "osteoporosis",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "d89b58fefc50",
-      "title": "What Health Experts Want You to Know About Pneumococcal Pneumonia - Fulton Neighbor",
-      "published": "2026-12-13T18:51:28+00:00",
-      "sources": [
-        {
-          "name": "Fulton Neighbor",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44ZThIZjhISVVmbEc2OUQxV2dWREJZbW12QXNQRi1XWGN1amRIaUhXS25HS2tDMDd3aEdtUDZwSHJNaVNRUUVHRWRmZUJ5TTRseVp5dHhHLU56UG9QUS1zY3dwcVZfQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pneumonia",
-          "keyword": "pneumonia",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "streptococcal pneumonia",
-          "keyword": "pneumococcal pneumonia",
-          "related_drugs": [
-            {
-              "slug": "vancomycin",
-              "name": "Vancomycin",
-              "url": "/drugs/vancomycin/"
-            }
-          ]
         }
       ]
     },

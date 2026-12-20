@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "schizophrenic (schizophrenia) News"
+title: "psychosis (schizophrenia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about schizophrenic (schizophrenia). 50 articles, 3 related drugs."
+description: "Health news about psychosis (schizophrenia). 50 articles, 3 related drugs."
 permalink: /news/schizophrenia/
 last_modified_at: 2026-12-20
 ---
 
-# schizophrenic (schizophrenia) News
+# psychosis (schizophrenia) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about schizophrenic (schizophrenia)?">
-<strong>schizophrenic (schizophrenia)</strong> currently has <strong>50 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about psychosis (schizophrenia)?">
+<strong>psychosis (schizophrenia)</strong> currently has <strong>50 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “schizophrenic” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “psychosis” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -33,6 +33,30 @@ This page brings together the latest health news about “schizophrenic” and l
 </div>
 
 ## Related News (50)
+
+### [Schizophrenia Biomarker Project Testing Agent to Enhance Cognition - Psychiatry Online](https://news.google.com/rss/articles/CBMib0FVX3lxTE9McDl0cXJ5LWVIMDFHM2ZZZEx3bzd6RnhYOFUtWFc3QXdBVy1TQmVjcnpEd2ZmSWxsbFlyZkdUUjV3MW9kTktrcmtYcGY4WUw3V3V4WHc2UEtIeE1oajFnQ1pPRkpQeU9OcUd0TzN1Zw?oc=5)
+
+2026-12-20
+
+Source: [Psychiatry Online](https://news.google.com/rss/articles/CBMib0FVX3lxTE9McDl0cXJ5LWVIMDFHM2ZZZEx3bzd6RnhYOFUtWFc3QXdBVy1TQmVjcnpEd2ZmSWxsbFlyZkdUUjV3MW9kTktrcmtYcGY4WUw3V3V4WHc2UEtIeE1oajFnQ1pPRkpQeU9OcUd0TzN1Zw?oc=5)
+
+---
+
+### [Bilateral Self-Enucleation in a Patient With Suspected Substance-Induced Psychosis: A Case Report](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVkNWZzUwQjJHdGtfXzNkZHNIcTBib21Ec3NUYWRYU3dlMWJNcVExM1dSbDZjX29VNzlyQmtqTmFtTGNjQ1NOT1ROejVRcUVtMEZrVVNRenJqb3lDSFVaR3RlTHh0cmtaSzNZS1kzR1d0bjZsNHNSbTctMGE1aUxRa3FGckpkSUR4dHdBN0lMREM4U29HdERpWjBlWFYta0YwODBzRFlONWZFdlR3LXlfZjg2SVNuQzE4NTFGb1pQb3lLLUZER3FiY2RaSlJQdTlf?oc=5)
+
+2026-12-20
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVkNWZzUwQjJHdGtfXzNkZHNIcTBib21Ec3NUYWRYU3dlMWJNcVExM1dSbDZjX29VNzlyQmtqTmFtTGNjQ1NOT1ROejVRcUVtMEZrVVNRenJqb3lDSFVaR3RlTHh0cmtaSzNZS1kzR1d0bjZsNHNSbTctMGE1aUxRa3FGckpkSUR4dHdBN0lMREM4U29HdERpWjBlWFYta0YwODBzRFlONWZFdlR3LXlfZjg2SVNuQzE4NTFGb1pQb3lLLUZER3FiY2RaSlJQdTlf?oc=5)
+
+---
+
+### [Resident in psychosis causing disturbance at sober home, Scottsdale AZ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOMVZrTGJnQnp0bl8ycDFrc2dHNklYd3lGLVRFTXVVNVVNbHNzMkwwQzh5MEVEZmNPZDFqdkxubmp6NFN0Qi1VSzV2LUhiOG9hSF9QeDZIeXFwSmxxSFJ5U2YxMXhzNDhqaUUxdTZhV014RUFSWHZRc1pnUi1Fbll2QWw2MkwzcnJzS0JkSzVtMU5fbXJTcE0ybzFWcEhpRWR6ZDYxeTVqLTB6bW40YXNRSGZDSVFqUXVES0pLZ3pRenFVRzNQUmc?oc=5)
+
+2026-12-20
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOMVZrTGJnQnp0bl8ycDFrc2dHNklYd3lGLVRFTXVVNVVNbHNzMkwwQzh5MEVEZmNPZDFqdkxubmp6NFN0Qi1VSzV2LUhiOG9hSF9QeDZIeXFwSmxxSFJ5U2YxMXhzNDhqaUUxdTZhV014RUFSWHZRc1pnUi1Fbll2QWw2MkwzcnJzS0JkSzVtMU5fbXJTcE0ybzFWcEhpRWR6ZDYxeTVqLTB6bW40YXNRSGZDSVFqUXVES0pLZ3pRenFVRzNQUmc?oc=5)
+
+---
 
 ### [Man with schizophrenia off meds sees hallucinations at hotel, Gastonia NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPcnExeWxnWVZmdU5iRUc1Q3BKQkNrNW5iS0RHSkJxSmpMVWZiR05SQjhOQ09UN3RVQXdpYU9NR2wxWHhxb0NRWTViaVhqb0xvUG9fQ0hHWTZFdlRLc3EwUkF4RnVBYzBNV0dpOFlfWjNjUHU3Tm9zd1k3SWdNakpsTFdIMjZZWDQzZjB4SjNoWlJqVWg3VVVYcmhJYnpUelpWTlF0VUw0a2VNOXhlX29aSV90OHdZblFqNGt0R21sbkx4YmplLXR0bWZ3?oc=5)
 
@@ -407,30 +431,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilAFBVV95cUxPVT
 2026-12-09
 
 Source: [Dawn](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1xVE5sb0dlbnVGd3YybkVxY3JacjdSVU5JQUhwenJIV2dqVXl1QWZTZ3BqSXpCc2xhM1NwU0llb29aTkdFSFNRRQ?oc=5)
-
----
-
-### [How Black Patients May Experience Schizophrenia Spectrum Disorders - Psychology Today](https://news.google.com/rss/articles/CBMizwFBVV95cUxOb0tSWjdKcHFKMndjNGhfTFdUV1pBLW5nUmU2b0JzbmhlWUhySFdRLTNzRF9mVm0xaXY2VzZqVF9NcDBJUFp4XzVkLWw2a3BJMzVudWg0dUVnRDhhZVJWOVFRNUNEZmVoVUM0TzIxNTVKQnpGSm9Tb2RrM25TbDM0bmhQQmxMRnFxcUpDOW5MRzdRVjVLbFpSVnpwdGVNUGFkR1pzZ1JHS200djdxR21MM2QyTUVmT3BTMTRmb01NQkdjSkZCMTU3Rjl4T29fZHc?oc=5)
-
-2026-12-08
-
-Source: [Psychology Today](https://news.google.com/rss/articles/CBMizwFBVV95cUxOb0tSWjdKcHFKMndjNGhfTFdUV1pBLW5nUmU2b0JzbmhlWUhySFdRLTNzRF9mVm0xaXY2VzZqVF9NcDBJUFp4XzVkLWw2a3BJMzVudWg0dUVnRDhhZVJWOVFRNUNEZmVoVUM0TzIxNTVKQnpGSm9Tb2RrM25TbDM0bmhQQmxMRnFxcUpDOW5MRzdRVjVLbFpSVnpwdGVNUGFkR1pzZ1JHS200djdxR21MM2QyTUVmT3BTMTRmb01NQkdjSkZCMTU3Rjl4T29fZHc?oc=5)
-
----
-
-### [Women with post-partum psychosis are too often dismissed when they seek help - The Conversation](https://news.google.com/rss/articles/CBMisAFBVV95cUxOOEZLRl9aRUV2UEFQMnRScGk2SkRFZUVXNkNTeEFjd2xzTC02b3hoYUF5MlhGeGZ1bjdQTExCQ29kdGJ3MVJPU2xZeXZvQnJWelpBQ0tZNFNOUHFvOGpveUpkNktQYTJibTI1ejI4aV9sXzBpM28zcDk3VE8zTVUxVDNmOXpKbER3a1ZKTlBzN0FWalRLZ0dxM1hCaE5rY1BHbTEyTDJnTzY2VkYtTGRDag?oc=5)
-
-2026-12-08
-
-Source: [The Conversation](https://news.google.com/rss/articles/CBMisAFBVV95cUxOOEZLRl9aRUV2UEFQMnRScGk2SkRFZUVXNkNTeEFjd2xzTC02b3hoYUF5MlhGeGZ1bjdQTExCQ29kdGJ3MVJPU2xZeXZvQnJWelpBQ0tZNFNOUHFvOGpveUpkNktQYTJibTI1ejI4aV9sXzBpM28zcDk3VE8zTVUxVDNmOXpKbER3a1ZKTlBzN0FWalRLZ0dxM1hCaE5rY1BHbTEyTDJnTzY2VkYtTGRDag?oc=5)
-
----
-
-### [Gerald Maguire, MD, on Earlier LAI Use in Schizophrenia and Treating Alzheimer Disease Agitation - Psychiatric Times](https://news.google.com/rss/articles/CBMizAFBVV95cUxNenpPM0pMdDJVZ2NIUXgtNnVIYl9zUy1CZDRjcDlLbjllNlRjRV9CdE5NQ1IwNGFWaVR5bk9BRVd0RkF1ZDZ2OFNFU2VfUThsNnAydkRycE1ZQkVqeDVKLUVIWkxlT0tqbF9FcFFuMHB4T29ieE5TUmo1dHJsNGpZVkhKdGJZdW5uUzdIOFIyb3lTVjFhNlQteDB4WGhRelJPaVRNajdTNVR2ekFzN1poaExlemtENC1JT2VrZGJWeklpeXNRb3hNZVFzTVE?oc=5)
-
-2026-12-08
-
-Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMizAFBVV95cUxNenpPM0pMdDJVZ2NIUXgtNnVIYl9zUy1CZDRjcDlLbjllNlRjRV9CdE5NQ1IwNGFWaVR5bk9BRVd0RkF1ZDZ2OFNFU2VfUThsNnAydkRycE1ZQkVqeDVKLUVIWkxlT0tqbF9FcFFuMHB4T29ieE5TUmo1dHJsNGpZVkhKdGJZdW5uUzdIOFIyb3lTVjFhNlQteDB4WGhRelJPaVRNajdTNVR2ekFzN1poaExlemtENC1JT2VrZGJWeklpeXNRb3hNZVFzTVE?oc=5)
 
 ---
 

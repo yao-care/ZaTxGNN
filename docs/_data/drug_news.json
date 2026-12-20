@@ -2353,7 +2353,7 @@
     },
     {
       "url": "/news/schizophrenia/",
-      "title": "schizophrenic (schizophrenia) News",
+      "title": "psychosis (schizophrenia) News",
       "count": 50
     }
   ],
@@ -2522,7 +2522,7 @@
     },
     {
       "url": "/news/schizophrenia/",
-      "title": "schizophrenic (schizophrenia) News",
+      "title": "psychosis (schizophrenia) News",
       "count": 50
     },
     {
@@ -2721,7 +2721,7 @@
     },
     {
       "url": "/news/schizophrenia/",
-      "title": "schizophrenic (schizophrenia) News",
+      "title": "psychosis (schizophrenia) News",
       "count": 50
     },
     {
@@ -3281,13 +3281,13 @@
       "count": 3
     },
     {
-      "url": "/news/paratyphoid-fever/",
-      "title": "paratyphoid fever News",
+      "url": "/news/streptococcal-pneumonia/",
+      "title": "pneumococcal pneumonia (streptococcal pneumonia) News",
       "count": 1
     },
     {
-      "url": "/news/streptococcal-pneumonia/",
-      "title": "pneumococcal pneumonia (streptococcal pneumonia) News",
+      "url": "/news/paratyphoid-fever/",
+      "title": "paratyphoid fever News",
       "count": 1
     }
   ],
