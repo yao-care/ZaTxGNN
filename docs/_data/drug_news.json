@@ -319,12 +319,12 @@
     {
       "url": "/news/azithromycin/",
       "title": "Azithromycin News",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/pneumonia/",
       "title": "pneumonia News",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/monoclonal-gammopathy/",
@@ -981,12 +981,17 @@
     {
       "url": "/news/cyclizine/",
       "title": "Cyclizine News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
       "title": "cluster headache (trigeminal autonomic cephalalgia) News",
       "count": 4
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "cold urticaria News",
+      "count": 1
     }
   ],
   "/drugs/cycloserine/": [
@@ -1185,7 +1190,7 @@
     {
       "url": "/news/dihydrocodeine/",
       "title": "Dihydrocodeine News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
@@ -1196,6 +1201,11 @@
       "url": "/news/cervical-disc-degenerative-disorder/",
       "title": "degenerative disc disease (cervical disc degenerative disorder) News",
       "count": 2
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "cold urticaria News",
+      "count": 1
     }
   ],
   "/drugs/diltiazem/": [
@@ -1309,7 +1319,7 @@
     {
       "url": "/news/congestive-heart-failure/",
       "title": "heart failure (congestive heart failure) News",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/respiratory-failure/",
@@ -2111,12 +2121,12 @@
     {
       "url": "/news/metronidazole/",
       "title": "Metronidazole News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/cryptococcal-meningitis/",
       "title": "cryptococcal meningitis News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pneumocystosis/",
