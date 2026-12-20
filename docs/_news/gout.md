@@ -3,9 +3,9 @@ layout: default
 title: "hyperuricemia (gout) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hyperuricemia (gout). 7 articles, 6 related drugs."
+description: "Health news about hyperuricemia (gout). 15 articles, 6 related drugs."
 permalink: /news/gout/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-20
 ---
 
 # hyperuricemia (gout) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about hyperuricemia (gout)?">
-<strong>hyperuricemia (gout)</strong> currently has <strong>7 news articles</strong> and 6 related drugs.
+<strong>hyperuricemia (gout)</strong> currently has <strong>15 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,13 +42,77 @@ This page brings together the latest health news about “hyperuricemia” and l
 </ul>
 </div>
 
-## Related News (7)
+## Related News (15)
+
+### [Middle Ear Tophaceous Gout With Ossicular Chain Involvement: A Case Report](https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3FWeDhNdldtc01wYk85MnZZRmk1MmRsUjk2TEpFV0J2QXFaeTNZclhkN1VKRWFtNEdQd2FJNVlkbVZZT3U1N1U3VU11a3lqLUYtZ18yYjd4MTBaMUFmMTVlb09WaVI1TzBsSnZaTnNaSjFra1U5bDdvT1hfNUMxVWU3aFNIU005c3VMYlpraWpNVmh2dGFCcVlsSURIdVhxNVlHaUdBRHZvUldLMXZJNS1B?oc=5)
+
+2026-12-19
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3FWeDhNdldtc01wYk85MnZZRmk1MmRsUjk2TEpFV0J2QXFaeTNZclhkN1VKRWFtNEdQd2FJNVlkbVZZT3U1N1U3VU11a3lqLUYtZ18yYjd4MTBaMUFmMTVlb09WaVI1TzBsSnZaTnNaSjFra1U5bDdvT1hfNUMxVWU3aFNIU005c3VMYlpraWpNVmh2dGFCcVlsSURIdVhxNVlHaUdBRHZvUldLMXZJNS1B?oc=5)
+
+---
+
+### [GLP-1s may increase risk of osteoporosis and gout, new research finds - NBC 5 Dallas-Fort Worth](https://news.google.com/rss/articles/CBMie0FVX3lxTFBETG1XcTl0TjhHanVuQk5WY1NMQm90WmR6cjhlYm1DcHZVeXlTdDVFZDZKeFd3MmRCVk1Xc29mdG5jN0U2ZEZ1b28yR20tYmpyQi1JeUJOd3J0SWtnU2E5Q1dLQUJ1ZmdxRTdkbHB1dVA1eDlUWXo0UHFFb9IBgwFBVV95cUxNQXZBTVVERUFHb21waVBhMkdFaExPNEs2bUE4OUhrOEQzaHM2ZUJvdmhvRXFWTVI2OFd5d3hwZnphRzctRVZfLTdFTDR6emV0T1ZmZnd4WEliVVluVjV1NkIxaHNiT1dOa2NGUUNUZDRyWnlkZ2FISU1qdkZ6Q05TR0puOA?oc=5)
+
+2026-12-18
+
+Source: [NBC 5 Dallas-Fort Worth](https://news.google.com/rss/articles/CBMie0FVX3lxTFBETG1XcTl0TjhHanVuQk5WY1NMQm90WmR6cjhlYm1DcHZVeXlTdDVFZDZKeFd3MmRCVk1Xc29mdG5jN0U2ZEZ1b28yR20tYmpyQi1JeUJOd3J0SWtnU2E5Q1dLQUJ1ZmdxRTdkbHB1dVA1eDlUWXo0UHFFb9IBgwFBVV95cUxNQXZBTVVERUFHb21waVBhMkdFaExPNEs2bUE4OUhrOEQzaHM2ZUJvdmhvRXFWTVI2OFd5d3hwZnphRzctRVZfLTdFTDR6emV0T1ZmZnd4WEliVVluVjV1NkIxaHNiT1dOa2NGUUNUZDRyWnlkZ2FISU1qdkZ6Q05TR0puOA?oc=5)
+
+---
+
+### [Proteinmaxxing Could Raise Your Risk of Gout - Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ01kOHZkX1BqWkdqVkpvSFdLWE42dVlWQTVSSTUxVnBGNEZhcXJRbVFEX0xKenBZU2tBV1h6MmkyNWlPTkFKRGJ3bzdVYWllanNSRFVwZGxUYS1lQy1rRERBSXdYVUxfTFQ3b1A2T2xpM0wtTS1fcllqdWFyeUxaem0yOHl5dTRJNmFuNGdXMkVlU2tTX3NtTjVfelBKYUl0WWZn?oc=5)
+
+2026-12-17
+
+Source: [Everyday Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ01kOHZkX1BqWkdqVkpvSFdLWE42dVlWQTVSSTUxVnBGNEZhcXJRbVFEX0xKenBZU2tBV1h6MmkyNWlPTkFKRGJ3bzdVYWllanNSRFVwZGxUYS1lQy1rRERBSXdYVUxfTFQ3b1A2T2xpM0wtTS1fcllqdWFyeUxaem0yOHl5dTRJNmFuNGdXMkVlU2tTX3NtTjVfelBKYUl0WWZn?oc=5)
+
+---
+
+### [Why Gout Hits the Black Community Harder and What Needs to Change - Black Doctor](https://news.google.com/rss/articles/CBMic0FVX3lxTE1aRkhuZ0otUFlkVmc5UkQ1SWxfZ1hHMVA4bDFLaXFOLXFoc3IyRk5SQXVvUjdxbHoyOWs2NXRNRlZrSk9EN3paa3g2TUlUZDhFQzYwU1hVYWkxNjFjUXNuOWtIOEMyOUpZWGdzb1RMYWdjOVU?oc=5)
+
+2026-12-17
+
+Source: [Black Doctor](https://news.google.com/rss/articles/CBMic0FVX3lxTE1aRkhuZ0otUFlkVmc5UkQ1SWxfZ1hHMVA4bDFLaXFOLXFoc3IyRk5SQXVvUjdxbHoyOWs2NXRNRlZrSk9EN3paa3g2TUlUZDhFQzYwU1hVYWkxNjFjUXNuOWtIOEMyOUpZWGdzb1RMYWdjOVU?oc=5)
+
+---
+
+### [Combining traditional and modern medicine in the treatment of gout and stroke.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOOFd5ZkltSHdjcFRvNXVfQy12cXdrdHBmSWNEUmtBRTZpWWVjUlVULTdKN2dhUEpvd1NaWkJ0SkdsWGlnbnRMT2JXYkZMUlV0M1VHVDJIR3QzVUltNFR1QXlpTmNLS2xoekZIbGVkQzdTX3hYSzhkN05oM0dwSmhmeWU0ajJaY01yUWpPREtBODRtcXM?oc=5)
+
+2026-12-17
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOOFd5ZkltSHdjcFRvNXVfQy12cXdrdHBmSWNEUmtBRTZpWWVjUlVULTdKN2dhUEpvd1NaWkJ0SkdsWGlnbnRMT2JXYkZMUlV0M1VHVDJIR3QzVUltNFR1QXlpTmNLS2xoekZIbGVkQzdTX3hYSzhkN05oM0dwSmhmeWU0ajJaY01yUWpPREtBODRtcXM?oc=5)
+
+---
+
+### [K-Wellness Nutrition: Brain-Like Fish Milt Packs Protein and Omega-3s, but High Purines Require Gout Caution](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcnVCNmRYQWFrVUpDM3lQdzlSSExmck1Za1RwdU82eTMyZHhDZU1kajlkdFdid1FMdlBOR2lJR3pCWnJJQWZJRVdWNFYxWDR4dzlkU1NJZVc2U1p2eUtURExKRzdNelZWZV9GNFlwdVpyb3F0WjA5YkJpQS1oTldId0hWYVN6UVdUbEE?oc=5)
+
+2026-12-17
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcnVCNmRYQWFrVUpDM3lQdzlSSExmck1Za1RwdU82eTMyZHhDZU1kajlkdFdid1FMdlBOR2lJR3pCWnJJQWZJRVdWNFYxWDR4dzlkU1NJZVc2U1p2eUtURExKRzdNelZWZV9GNFlwdVpyb3F0WjA5YkJpQS1oTldId0hWYVN6UVdUbEE?oc=5)
+
+---
+
+### [Monte Rosa Therapeutics stock advances as gout trial enters Phase 2 - AD HOC NEWS](https://news.google.com/rss/articles/CBMixAFBVV95cUxQS1VLS21FOE40TmxhbVVFenhHX3FLbmVjM29WanBJRWpVUUxnU0ZuNVl0RFZRR25CVG92NEtUdVktVFh6ZlVJb1NEQTh2NkJTZktaa1ZFZVlLM1VERUlIdmpGZVQyejl0WFJNSktMU1MxYmo0QklKY1N0bDRRT0FIR05JYWNHdjFPVkRPWG5NR19jbGJKeVhrS1pZSGpZcHBGLUVOLW9mRUdzVHcwdklpeDJHLTZSd0ZteGdXX0toTWxmb3Q2?oc=5)
+
+2026-12-17
+
+Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMixAFBVV95cUxQS1VLS21FOE40TmxhbVVFenhHX3FLbmVjM29WanBJRWpVUUxnU0ZuNVl0RFZRR25CVG92NEtUdVktVFh6ZlVJb1NEQTh2NkJTZktaa1ZFZVlLM1VERUlIdmpGZVQyejl0WFJNSktMU1MxYmo0QklKY1N0bDRRT0FIR05JYWNHdjFPVkRPWG5NR19jbGJKeVhrS1pZSGpZcHBGLUVOLW9mRUdzVHcwdklpeDJHLTZSd0ZteGdXX0toTWxmb3Q2?oc=5)
+
+---
 
 ### [Growth in the Hyperuricemia Drugs Market Driven by Innovation and Broader Applications](https://news.google.com/rss/articles/CBMingFBVV95cUxONUxqY1BfblNlV1hWdGY1N19DNDJDLWItbWViRTRGampTSXRyLURNYWYtR1p0blRnRnVKN3RTeWdMOWtxWGVNWTdxbFRCR0hVSGFwWXJYYnFzWV9RNF9aUm5MVDVwNXgzbXZKYjJ6a2NvM25ITjFLQXNERW9NN3ZUUjVYY1ctT2t4cTNBWC01TnRBVjRTOWVzS2VvNFpYdw?oc=5)
 
 2026-12-16
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMingFBVV95cUxONUxqY1BfblNlV1hWdGY1N19DNDJDLWItbWViRTRGampTSXRyLURNYWYtR1p0blRnRnVKN3RTeWdMOWtxWGVNWTdxbFRCR0hVSGFwWXJYYnFzWV9RNF9aUm5MVDVwNXgzbXZKYjJ6a2NvM25ITjFLQXNERW9NN3ZUUjVYY1ctT2t4cTNBWC01TnRBVjRTOWVzS2VvNFpYdw?oc=5)
+
+---
+
+### [Apichope's Unit Receives Trial Approval On Tablets For Treating Acute Gouty Arthritis](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPM3RZTU1tUUFWOXRhekpFOUxoekJIVEs4dUQzSUl2bG1FTVZTUFlqZDduTkZmSW5McDBYTUVyZXBFREhOTndFQmhVRENlZ2FZMGRNSTVPbl9tZ0Z3eWZYYmtnbFItVkhBRllwS2pzNTFsS3RzcURmOEp2ZzBjUk40RmN2OER1dkhLOGV0UDZ5Mmp1WjhQNk1kVTVvNlJYMnlNNDA3eE40X3BXTkQ0RjBwc2VuNlpDSHZaejlJb045b2I5ajVRMFh6UDhGWDRDZHRFRHQ1RHRsSTl6Tnc1TmVaZWlnNUp5N1JXREtn?oc=5)
+
+2026-12-15
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPM3RZTU1tUUFWOXRhekpFOUxoekJIVEs4dUQzSUl2bG1FTVZTUFlqZDduTkZmSW5McDBYTUVyZXBFREhOTndFQmhVRENlZ2FZMGRNSTVPbl9tZ0Z3eWZYYmtnbFItVkhBRllwS2pzNTFsS3RzcURmOEp2ZzBjUk40RmN2OER1dkhLOGV0UDZ5Mmp1WjhQNk1kVTVvNlJYMnlNNDA3eE40X3BXTkQ0RjBwc2VuNlpDSHZaejlJb045b2I5ajVRMFh6UDhGWDRDZHRFRHQ1RHRsSTl6Tnc1TmVaZWlnNUp5N1JXREtn?oc=5)
 
 ---
 

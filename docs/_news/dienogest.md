@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dienogest. 10 predicted indications."
 permalink: /news/dienogest/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Dienogest News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Dienogest?">
-<strong>Dienogest</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
+<strong>Dienogest</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Dienogest with the latest he
 <li>amenorrhea (disease)</li>
 <li class="indication-matched">primary ovarian failure<span class="indication-tag">📰 early menopause</span></li>
 <li>breast fibrocystic disease</li>
-<li>isolated growth hormone deficiency</li>
+<li class="indication-matched">isolated growth hormone deficiency<span class="indication-tag">📰 growth hormone deficiency</span></li>
 <li>symptomatic form of fragile X syndrome in female carrier</li>
 <li class="indication-matched">blepharophimosis-epicanthus inversus-ptosis<span class="indication-tag">📰 BPES</span></li>
 <li class="indication-matched">hypogonadotropic hypogonadism with or without anosmia<span class="indication-tag">📰 Kallmann syndrome</span></li>
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Dienogest with the latest he
 <p><a href="{{ '/drugs/dienogest/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Psychoemotional Status and Quality of Life in Children and Adolescents With Growth Hormone Deficiency: A Narrative Review](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSjE0bkM2WjBlcm0xektWSjByVzlvZ3dVNDI3VkhKanFiMWJxSTVMZ2FVQUQxamFfZUx3NkJjQXBGbHAxUWhjRmEwNDRaZkppeDZwdUFhOERnMHlDeUN2M1hJYjc2OUU1Umt4NzR5RmpnYnZQdTh3cDZKbVNocnMzbUlBTHRzVU9VekRTeUs4eVZqa0V4dFFONF9lVEhVanBwUkdlUU9lbTg4ZS1NaFNtTnVqcHlZeXNDdlhkUzJQODcwVzNFS0hYLVZBV2R0MWVxY2Q5SEJ3czNWcDRNWG1Na2dQRm9SVk94WWdRaktPUUE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">growth hormone deficiency</span>
+
+<span class="news-basis">Link: “growth hormone deficiency” → predicted indication “isolated growth hormone deficiency” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSjE0bkM2WjBlcm0xektWSjByVzlvZ3dVNDI3VkhKanFiMWJxSTVMZ2FVQUQxamFfZUx3NkJjQXBGbHAxUWhjRmEwNDRaZkppeDZwdUFhOERnMHlDeUN2M1hJYjc2OUU1Umt4NzR5RmpnYnZQdTh3cDZKbVNocnMzbUlBTHRzVU9VekRTeUs4eVZqa0V4dFFONF9lVEhVanBwUkdlUU9lbTg4ZS1NaFNtTnVqcHlZeXNDdlhkUzJQODcwVzNFS0hYLVZBV2R0MWVxY2Q5SEJ3czNWcDRNWG1Na2dQRm9SVk94WWdRaktPUUE?oc=5)
+
+---
 
 ### [Early Menopause May Leave Its Mark on the Brain, Review Finds](https://news.google.com/rss/articles/CBMidEFVX3lxTE9RTUlaeGdoaFVyWW5feVQybU94VFhVQTV3Y3cyb0ZUZkFMVjNGSlBzMm9RS0ItMUU2MHZIX2RMdEdMaXlSeVdaMmF0OENnTFRwZS1sekFUWlZjbGRHamRBMlZYZ3ROT3dNRnhVMFNsTi0zaWlm?oc=5)
 

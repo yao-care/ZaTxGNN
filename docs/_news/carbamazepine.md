@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carbamazepine. 3 predicted indications."
 permalink: /news/carbamazepine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Carbamazepine News
@@ -387,6 +387,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRTJ4Qn
 
 ---
 
+### [How Cancer Unexpectedly Ended Nigel Hamilton’s Lifelong Battle With Haemophilia A - International Business Times](https://news.google.com/rss/articles/CBMie0FVX3lxTE5UckwwenUwbUYyZ3Q2T2RPUnhrWEFBZWlaVmtETTd3a0dCNFpUczFWVmVYN1BTSmtGdXRsbmY2UXRDcUxyc3F4TkowOEVxa3RqbjM1bXE2dFhPVmZEa2hjdXNManVfdUd5S2xfanFicDh3QWdaOVhBbXhhSQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
+
+Source: [International Business Times](https://news.google.com/rss/articles/CBMie0FVX3lxTE5UckwwenUwbUYyZ3Q2T2RPUnhrWEFBZWlaVmtETTd3a0dCNFpUczFWVmVYN1BTSmtGdXRsbmY2UXRDcUxyc3F4TkowOEVxa3RqbjM1bXE2dFhPVmZEa2hjdXNManVfdUd5S2xfanFicDh3QWdaOVhBbXhhSQ?oc=5)
+
+---
+
 ### [TCF7L2-driven transcriptional programs integrate ferroptosis resistance and immunosuppression in clear cell renal cell carcinoma](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KanpybmNHdmlVMFVBUnJIUEc3WHdyU3ZwcUJoV2h4YjJZd0NEZVdib1RSYVF1SFVuWXVqeFgwbjZEMjFsdkYtTVV6R291UTlGS2RLZGpjNTB2SlI4ZU53?oc=5)
 
 2026-12-18 <span class="news-indication-tag">carcinoma</span>
@@ -524,16 +534,6 @@ Source: [EIN News](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVHR3ek8y
 <span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmdTN01jS1Y5cmFWT1FTbkpGVHFvcmJNOC05V2F4QW1nbGxrTFFWMDNKVUo1dUJXVVNxVUpiWi1DNkdyc182bkNmUUc1Uldidk1ZejFZSnFudUlKd2lfSlFqRHZVWUlMYVBFNGpIVWdFbkdkX1NZbzRKQVQ2bkg5YzZwNTZFYU5NRjhYdnhQWGNUUk41ekpIUFZ4U1BQSHdGN0VMNW5zU2l0clU3QTV3TFFaZmxSVXlWTk5Edg?oc=5)
-
----
-
-### [Palmitoylation Connects Distinct Cancer Pathways to Treatment Resistance](https://news.google.com/rss/articles/CBMingFBVV95cUxONWZzZjNQRC1fUjh2Sm5EU0hBbjFlaHBidjRFMEtDOC1tVlRHeHZ4YXNhM05CUTItWW15SGlXTnY0a3dVN2NkdE50dElGeHMyaGloWVJUdXRPTVZtMnRtSTBlQ3ZQZHlibTFHN3dVU2xreHJQTTR5UW9mZ3Q5NFhmT19HcUR1MjdIWTZTaHdjcUh1WGQ2djU1bUpJcmZjUQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxONWZzZjNQRC1fUjh2Sm5EU0hBbjFlaHBidjRFMEtDOC1tVlRHeHZ4YXNhM05CUTItWW15SGlXTnY0a3dVN2NkdE50dElGeHMyaGloWVJUdXRPTVZtMnRtSTBlQ3ZQZHlibTFHN3dVU2xreHJQTTR5UW9mZ3Q5NFhmT19HcUR1MjdIWTZTaHdjcUh1WGQ2djU1bUpJcmZjUQ?oc=5)
 
 ---
 

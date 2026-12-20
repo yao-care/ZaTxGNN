@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Glimepiride. 9 predicted indications."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Glimepiride News
@@ -50,6 +50,16 @@ This page combines the AI-predicted indications for Glimepiride with the latest 
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [خبرگزاری آنا](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbTR2R2NZaHNMVlZtbUJEVTFCZUpkZGNES19uZzdlYkhuby16U3BFcl93TTJhZVZYMTlpZHlITEc0N3pCaEFOeDVNTGFiRnlzSXQtdS1wOFN6YnJaNnhVdEx3NWZ4N0dzNldRZjlTVU42Vm9xZU01VVR6MzROOXo1MmIxUXFENmVEQnBCSGJYSjkxQQ?oc=5)
+
+---
+
+### [SGLT2 Inhibitor Therapy Offers Greater CV Benefits among Patients with Type 2 Diabetes and Heart Failure: ... - Medical Dialogues](https://news.google.com/rss/articles/CBMiggJBVV95cUxPUEYzeFlvWTBQTDc4ZExzOEhqcmppWXlWZk1ULUJRZnVWWXRrMkZ0ZmlBZUVpYjdvTEluN0NtazJpOFJXbHpKTm93ajJXRkVSSHJOa2dEWnlFQUVKTU96TlFua1FKbml3ZmVLQmx2OWxxWktmZjY1R3cxcTE3ZnlicDE4N0k0dnZXeUsteElBTlNCSDdnUUgzXzZGd0drYjJSSDQySTRkWWxpTlNCVjlhQ2ZkQlBYcXMwQ0dBOXBtQnRJLTNPbkl0QTBjU3V0eXprMU1fZnlTaU5Sbm9xM2lfb3FCQlpmX0JWaXZ5TkJFbl8xM2VRaHBqcDI5a2ROdlJvbFHSAYcCQVVfeXFMTm16U21NeG9jMG9hTHV1Q0lMLS1mRVVWTUpJcnFtVGlGSWtNY0pzcjl4b21sNXNNd0JlTmZQZVktcXZWbDVORlJqcHFCaEJ3S1ZKYVNpaDEyT2ZULUxzSFdESUtjRk1CUkRlNzZ4UU1YNmsxRDZUaFpNS0w3ZEprdTRwb3JFeDYzbGJ4RWlHanJrSFV4U3N0cV96LUp6TmJCUnlvY0NhNGE5WU1sclNlWVI3b0IyZnJwT1d4b0dzSFVqSHFRM3NiaUZCTS1xMlRDR1YxeHlxNDdmX01rT1RRTFhmbjF6a3NicnhSOUpiZU53NG95ZkZKWFloYk82ZkFLbWZTemRHYUU?oc=5)
+
+2026-12-19 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiggJBVV95cUxPUEYzeFlvWTBQTDc4ZExzOEhqcmppWXlWZk1ULUJRZnVWWXRrMkZ0ZmlBZUVpYjdvTEluN0NtazJpOFJXbHpKTm93ajJXRkVSSHJOa2dEWnlFQUVKTU96TlFua1FKbml3ZmVLQmx2OWxxWktmZjY1R3cxcTE3ZnlicDE4N0k0dnZXeUsteElBTlNCSDdnUUgzXzZGd0drYjJSSDQySTRkWWxpTlNCVjlhQ2ZkQlBYcXMwQ0dBOXBtQnRJLTNPbkl0QTBjU3V0eXprMU1fZnlTaU5Sbm9xM2lfb3FCQlpmX0JWaXZ5TkJFbl8xM2VRaHBqcDI5a2ROdlJvbFHSAYcCQVVfeXFMTm16U21NeG9jMG9hTHV1Q0lMLS1mRVVWTUpJcnFtVGlGSWtNY0pzcjl4b21sNXNNd0JlTmZQZVktcXZWbDVORlJqcHFCaEJ3S1ZKYVNpaDEyT2ZULUxzSFdESUtjRk1CUkRlNzZ4UU1YNmsxRDZUaFpNS0w3ZEprdTRwb3JFeDYzbGJ4RWlHanJrSFV4U3N0cV96LUp6TmJCUnlvY0NhNGE5WU1sclNlWVI3b0IyZnJwT1d4b0dzSFVqSHFRM3NiaUZCTS1xMlRDR1YxeHlxNDdmX01rT1RRTFhmbjF6a3NicnhSOUpiZU53NG95ZkZKWFloYk82ZkFLbWZTemRHYUU?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxNV
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS1JHc2p1bFBzdmdkN3FqRVBnbTdXUVJsQjZZTTFZSGgxUVhTdVpETWg2Yy1obm4tS0IySFZoS2djZjRhbjFPenNENmtWVUI3aDBsUDZZdTRGZFpvTzdPT2p0aGRqeE9xcHFNVHB5Vl9JZk9GZU10NmpWSjJnd3JtV3RxbFA5ek5mcmF4NnNXaERoTzRHaUxaX3FJVldNRnZZZFpQTk1IZFA2ZVF4eVdGYzd5OXpKNl9ON2ZFZ05TdUN6Umc?oc=5)
-
----
-
-### [Can Physical Activity Affect Microvascular Complications? - Diabetes In Control](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRkNneTlsTDBja0JsaW5jN25Pb040OVBlSzY1TzI5bjhyU2NqV1lLQmRrU0JyM1FaYm44a05ZOGN3TktvcGEwU0xxZFJ1SmhvN291Uk5nLWFGR0hDaTZsT0I0YnhKclNOMnRxekVRVDFIcG1Iak1fN3JTa0lNaG9td2RPbks5NlBkdXVIMQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRkNneTlsTDBja0JsaW5jN25Pb040OVBlSzY1TzI5bjhyU2NqV1lLQmRrU0JyM1FaYm44a05ZOGN3TktvcGEwU0xxZFJ1SmhvN291Uk5nLWFGR0hDaTZsT0I0YnhKclNOMnRxekVRVDFIcG1Iak1fN3JTa0lNaG9td2RPbks5NlBkdXVIMQ?oc=5)
 
 ---
 

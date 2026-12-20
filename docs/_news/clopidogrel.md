@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clopidogrel. 7 predicted indications."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Clopidogrel News
@@ -281,6 +281,16 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVFtV3VBOG9wM
 
 ---
 
+### [Apichope's Unit Receives Trial Approval On Tablets For Treating Acute Gouty Arthritis](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPM3RZTU1tUUFWOXRhekpFOUxoekJIVEs4dUQzSUl2bG1FTVZTUFlqZDduTkZmSW5McDBYTUVyZXBFREhOTndFQmhVRENlZ2FZMGRNSTVPbl9tZ0Z3eWZYYmtnbFItVkhBRllwS2pzNTFsS3RzcURmOEp2ZzBjUk40RmN2OER1dkhLOGV0UDZ5Mmp1WjhQNk1kVTVvNlJYMnlNNDA3eE40X3BXTkQ0RjBwc2VuNlpDSHZaejlJb045b2I5ajVRMFh6UDhGWDRDZHRFRHQ1RHRsSTl6Tnc1TmVaZWlnNUp5N1JXREtn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">gouty arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPM3RZTU1tUUFWOXRhekpFOUxoekJIVEs4dUQzSUl2bG1FTVZTUFlqZDduTkZmSW5McDBYTUVyZXBFREhOTndFQmhVRENlZ2FZMGRNSTVPbl9tZ0Z3eWZYYmtnbFItVkhBRllwS2pzNTFsS3RzcURmOEp2ZzBjUk40RmN2OER1dkhLOGV0UDZ5Mmp1WjhQNk1kVTVvNlJYMnlNNDA3eE40X3BXTkQ0RjBwc2VuNlpDSHZaejlJb045b2I5ajVRMFh6UDhGWDRDZHRFRHQ1RHRsSTl6Tnc1TmVaZWlnNUp5N1JXREtn?oc=5)
+
+---
+
 ### [Molded Arch Inserts May Do Little to Ease Foot Arthritis - Everyday Health](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcE5oTW5pREFqYTJzSnZrelhEUWsydklrQUhRN1dZakgyZkNNTkNSTEpNSFR4WEw0VG1ydHlnM0hiQ050MDZCOVNETmtqVDJXTTZSTUJLM3I3ZDRsVUxXQXZmWE4yN3BfTG1nY2ROYS1Ya1JZd212X1h0SDRRbkVrRTF6c1hBaXRaaFBaZXZ2UXpTV3lvZURjTEp1ZTNTWnppWGNwNk5qRE52c3lpM1E?oc=5)
 
 2026-12-14 <span class="news-indication-tag">arthritis</span>
@@ -530,16 +540,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSndLbm
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUWh6YkpSeHlUMEV1aEttR0Q4OXhWbmxaNFdkVVgxdHYxd2otOW1pMEszaENncVp2Tjh2eWVRZlNyWURuYkJlendQNE9oTEozWHNPQk5NdU4talZMemxjTDFCNEpqSngwdnVmTzVDSTV0a2pBdXl5REJzTllJR0tyWjBsc1JkMFJ6MUp5NzU2TWVWakZscVh3eU9HbkNXaVBIV1I5Z3Q5RERfUTdjUkpoLXRtNUlCdm9SaW51djV2cW8xU01ER3pKY2NJSmU2dG5vM3ZYS2N2RXM?oc=5)
-
----
-
-### [New Canadian Real-World Evidence at EHC 2026 Finds Approximately Half of Patients Reported Normal Functioning Four Hours After Acute Migraine Treatment with Ubrogepant - PR Newswire Canada](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOYzlTMm81QjllMWtsMV82a1NoaHVTOVI0eUJCdUVKNzhzbEhVZXFLVVZKMEdHcFFUUWlyVS1UdmNLOUM2RGRqQmRxcWhWVVY5RHRuOE94ZnFKX1VtdXBqY3dfdVUxQkhqeHd2TXJyckI2U3VMNkJGOWhlRXlmQ0tRME1vS0NZTTAxQ21mZ2NvQnZNZG0tLVcwVmRwNW9remFLdWttbHhkdVJxM0NVcGx4TjdwVEREXzA1WlhrcTdvR1pNRmUwWTRMUVRzOWJIcGc0SlNHOVV0bTBNSGxfS2drajNCUWpYSEhCdTIwbWNYSVVuUVNyOE9DZVd1amNhXzYxVmZRR0tjMXZwby1XZGhJVkF4THNHbFVULWhNOVo5YWgtTVhJdTZJM0V5UEp4YWRveFVCeF9US2hFQ0dTdUtrSDNn?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [PR Newswire Canada](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOYzlTMm81QjllMWtsMV82a1NoaHVTOVI0eUJCdUVKNzhzbEhVZXFLVVZKMEdHcFFUUWlyVS1UdmNLOUM2RGRqQmRxcWhWVVY5RHRuOE94ZnFKX1VtdXBqY3dfdVUxQkhqeHd2TXJyckI2U3VMNkJGOWhlRXlmQ0tRME1vS0NZTTAxQ21mZ2NvQnZNZG0tLVcwVmRwNW9remFLdWttbHhkdVJxM0NVcGx4TjdwVEREXzA1WlhrcTdvR1pNRmUwWTRMUVRzOWJIcGc0SlNHOVV0bTBNSGxfS2drajNCUWpYSEhCdTIwbWNYSVVuUVNyOE9DZVd1amNhXzYxVmZRR0tjMXZwby1XZGhJVkF4THNHbFVULWhNOVo5YWgtTVhJdTZJM0V5UEp4YWRveFVCeF9US2hFQ0dTdUtrSDNn?oc=5)
 
 ---
 

@@ -59,7 +59,7 @@
     {
       "url": "/news/allopurinol/",
       "title": "Allopurinol News",
-      "count": 33
+      "count": 41
     },
     {
       "url": "/news/immune-mediated-necrotizing-myopathy/",
@@ -69,7 +69,7 @@
     {
       "url": "/news/gout/",
       "title": "hyperuricemia (gout) News",
-      "count": 7
+      "count": 15
     }
   ],
   "/drugs/amiloride/": [
@@ -88,17 +88,17 @@
     {
       "url": "/news/amiodarone/",
       "title": "Amiodarone News",
-      "count": 24
+      "count": 32
+    },
+    {
+      "url": "/news/gout/",
+      "title": "hyperuricemia (gout) News",
+      "count": 15
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "inflammatory arthritis (rheumatoid arthritis) News",
       "count": 14
-    },
-    {
-      "url": "/news/gout/",
-      "title": "hyperuricemia (gout) News",
-      "count": 7
     },
     {
       "url": "/news/trichotillomania/",
@@ -336,7 +336,7 @@
     {
       "url": "/news/bacitracin/",
       "title": "Bacitracin News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/chagas-cardiomyopathy/",
@@ -347,6 +347,11 @@
       "url": "/news/otitis-externa/",
       "title": "swimmer's ear (otitis externa) News",
       "count": 2
+    },
+    {
+      "url": "/news/infection-related-hemolytic-uremic-syndrome/",
+      "title": "hemolytic uremic syndrome (infection-related hemolytic uremic syndrome) News",
+      "count": 1
     }
   ],
   "/drugs/benazepril/": [
@@ -591,12 +596,12 @@
     {
       "url": "/news/carbocisteine/",
       "title": "Carbocisteine News",
-      "count": 7
+      "count": 15
     },
     {
       "url": "/news/gout/",
       "title": "hyperuricemia (gout) News",
-      "count": 7
+      "count": 15
     }
   ],
   "/drugs/carvedilol/": [
@@ -649,7 +654,7 @@
     {
       "url": "/news/ceftriaxone/",
       "title": "Ceftriaxone News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/chronic-otitis-media/",
@@ -673,12 +678,17 @@
     {
       "url": "/news/chloramphenicol/",
       "title": "Chloramphenicol News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/chagas-cardiomyopathy/",
       "title": "Chagas disease (chagas cardiomyopathy) News",
       "count": 4
+    },
+    {
+      "url": "/news/infection-related-hemolytic-uremic-syndrome/",
+      "title": "hemolytic uremic syndrome (infection-related hemolytic uremic syndrome) News",
+      "count": 1
     }
   ],
   "/drugs/chlorobutanol/": [
@@ -1148,12 +1158,17 @@
     {
       "url": "/news/dienogest/",
       "title": "Dienogest News",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/primary-ovarian-failure/",
       "title": "early menopause (primary ovarian failure) News",
       "count": 11
+    },
+    {
+      "url": "/news/isolated-growth-hormone-deficiency/",
+      "title": "growth hormone deficiency (isolated growth hormone deficiency) News",
+      "count": 1
     },
     {
       "url": "/news/blepharophimosis-epicanthus-inversus-ptosis/",
@@ -1294,7 +1309,7 @@
     {
       "url": "/news/congestive-heart-failure/",
       "title": "heart failure (congestive heart failure) News",
-      "count": 17
+      "count": 24
     },
     {
       "url": "/news/respiratory-failure/",
@@ -1306,7 +1321,7 @@
     {
       "url": "/news/doxycycline/",
       "title": "Doxycycline News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/chagas-cardiomyopathy/",
@@ -1317,6 +1332,11 @@
       "url": "/news/otitis-externa/",
       "title": "swimmer's ear (otitis externa) News",
       "count": 2
+    },
+    {
+      "url": "/news/infection-related-hemolytic-uremic-syndrome/",
+      "title": "hemolytic uremic syndrome (infection-related hemolytic uremic syndrome) News",
+      "count": 1
     }
   ],
   "/drugs/duloxetine/": [
@@ -1333,7 +1353,7 @@
     {
       "url": "/news/depression/",
       "title": "depression News",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/agoraphobia/",
@@ -1452,12 +1472,12 @@
     {
       "url": "/news/ergocalciferol/",
       "title": "Ergocalciferol News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/osteoporosis/",
       "title": "osteoporosis News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/renal-tubular-acidosis/",
@@ -1632,17 +1652,17 @@
     {
       "url": "/news/framycetin/",
       "title": "Framycetin News",
-      "count": 5
+      "count": 7
+    },
+    {
+      "url": "/news/gonococcal-urethritis/",
+      "title": "gonorrhoea (gonococcal urethritis) News",
+      "count": 4
     },
     {
       "url": "/news/sclerosing-cholangitis/",
       "title": "sclerosing cholangitis News",
       "count": 3
-    },
-    {
-      "url": "/news/gonococcal-urethritis/",
-      "title": "gonorrhea (gonococcal urethritis) News",
-      "count": 2
     }
   ],
   "/drugs/ginseng/": [
@@ -1719,12 +1739,12 @@
     {
       "url": "/news/hydrocortisone/",
       "title": "Hydrocortisone News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "alopecia areata News",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/ibuprofen/": [
@@ -1801,7 +1821,7 @@
     {
       "url": "/news/iron/",
       "title": "Iron News",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/vitamin-deficiency-disorder/",
@@ -2227,7 +2247,12 @@
     {
       "url": "/news/nitrofurantoin/",
       "title": "Nitrofurantoin News",
-      "count": 40
+      "count": 48
+    },
+    {
+      "url": "/news/gout/",
+      "title": "hyperuricemia (gout) News",
+      "count": 15
     },
     {
       "url": "/news/diabetic-nephropathy/",
@@ -2238,11 +2263,6 @@
       "url": "/news/rheumatoid-arthritis/",
       "title": "inflammatory arthritis (rheumatoid arthritis) News",
       "count": 14
-    },
-    {
-      "url": "/news/gout/",
-      "title": "hyperuricemia (gout) News",
-      "count": 7
     },
     {
       "url": "/news/sclerosing-cholangitis/",
@@ -2517,31 +2537,31 @@
     {
       "url": "/news/prednisolone/",
       "title": "Prednisolone News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "alopecia areata News",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/prednisone/": [
     {
       "url": "/news/prednisone/",
       "title": "Prednisone News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "alopecia areata News",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/procaine/": [
     {
       "url": "/news/procaine/",
       "title": "Procaine News",
-      "count": 45
+      "count": 50
     },
     {
       "url": "/news/anaphylaxis/",
@@ -2554,14 +2574,14 @@
       "count": 17
     },
     {
+      "url": "/news/fibromyalgia/",
+      "title": "fibromyalgia News",
+      "count": 8
+    },
+    {
       "url": "/news/tendinitis/",
       "title": "tendinitis News",
       "count": 3
-    },
-    {
-      "url": "/news/fibromyalgia/",
-      "title": "fibromyalgia News",
-      "count": 2
     },
     {
       "url": "/news/methemoglobinemia/",
@@ -2638,17 +2658,17 @@
     {
       "url": "/news/ritonavir/",
       "title": "Ritonavir News",
-      "count": 44
+      "count": 49
+    },
+    {
+      "url": "/news/hepatitis-c/",
+      "title": "hepatitis c (hepatitis C) News",
+      "count": 25
     },
     {
       "url": "/news/hiv-infection/",
       "title": "hiv infection (HIV infection) News",
       "count": 23
-    },
-    {
-      "url": "/news/hepatitis-c/",
-      "title": "hepatitis c (hepatitis C) News",
-      "count": 20
     },
     {
       "url": "/news/chronic-hepatitis-c-virus-infection/",
@@ -2665,17 +2685,17 @@
     {
       "url": "/news/rivaroxaban/",
       "title": "Rivaroxaban News",
-      "count": 25
+      "count": 33
+    },
+    {
+      "url": "/news/gout/",
+      "title": "hyperuricemia (gout) News",
+      "count": 15
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "inflammatory arthritis (rheumatoid arthritis) News",
       "count": 14
-    },
-    {
-      "url": "/news/gout/",
-      "title": "hyperuricemia (gout) News",
-      "count": 7
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -2821,12 +2841,12 @@
     {
       "url": "/news/serine/",
       "title": "Serine News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/intestinal-obstruction/",
       "title": "bowel obstruction (intestinal obstruction) News",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/sertraline/": [
@@ -2886,12 +2906,12 @@
     {
       "url": "/news/sulfadoxine/",
       "title": "Sulfadoxine News",
-      "count": 7
+      "count": 15
     },
     {
       "url": "/news/gout/",
       "title": "hyperuricemia (gout) News",
-      "count": 7
+      "count": 15
     }
   ],
   "/drugs/sulfanilamide/": [
@@ -2956,7 +2976,7 @@
     {
       "url": "/news/tenofovir/",
       "title": "Tenofovir News",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/hiv-infection/",
@@ -2966,7 +2986,7 @@
     {
       "url": "/news/hepatitis-b/",
       "title": "hepatitis b (hepatitis B) News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -3007,7 +3027,7 @@
     {
       "url": "/news/tobramycin/",
       "title": "Tobramycin News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/chagas-cardiomyopathy/",
@@ -3018,6 +3038,11 @@
       "url": "/news/otitis-externa/",
       "title": "swimmer's ear (otitis externa) News",
       "count": 2
+    },
+    {
+      "url": "/news/infection-related-hemolytic-uremic-syndrome/",
+      "title": "hemolytic uremic syndrome (infection-related hemolytic uremic syndrome) News",
+      "count": 1
     }
   ],
   "/drugs/tocilizumab/": [

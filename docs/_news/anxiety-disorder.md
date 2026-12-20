@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about anxiety (anxiety disorder). 50 articles, 4 related drugs."
 permalink: /news/anxiety-disorder/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # anxiety (anxiety disorder) News
@@ -41,6 +41,30 @@ This page brings together the latest health news about “anxiety” and lists t
 </div>
 
 ## Related News (50)
+
+### [Week in Review: Savings With Multiuse Ophthalmic Drop Protocols, Anxiety and Depression in Patients With Macular Disease, G20 Countries’ Cataract Burden - American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkFSbWhsWnVsSmNMRkxtalNEOERJTlRMOTk3UUdXSkp2UEhvSzRnQVVZbmpXTjgyZGZJUXJGQVRiMWE2U2pYbWxfdmloWjhXVnNhR0hVYXIyTDhSalo4MVhCcjdHTVVmc0dYZnVBTmdUSF9KMzh6Zlp0dW1vRzZZU3N6ZnVudnZjY3I0cVg0bjVlSWs?oc=5)
+
+2026-12-18
+
+Source: [American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkFSbWhsWnVsSmNMRkxtalNEOERJTlRMOTk3UUdXSkp2UEhvSzRnQVVZbmpXTjgyZGZJUXJGQVRiMWE2U2pYbWxfdmloWjhXVnNhR0hVYXIyTDhSalo4MVhCcjdHTVVmc0dYZnVBTmdUSF9KMzh6Zlp0dW1vRzZZU3N6ZnVudnZjY3I0cVg0bjVlSWs?oc=5)
+
+---
+
+### [Brain–Cerebellum Signals Differed in Anxiety, but Adjusted Results Weakened](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQVBCa1VPT1BjdXZjZmxLV21GR0s1dGtHdmNhR3BXc0dGS3RvTmVIZEZOcG5aXzNabEtLTkdBaWExQnFwWTZteVFkdk5FTE16ZkRrcE1uZUx3MVpOLUV6NW5LYW5BNHNsNXZqMXZlaVlyUXpaeXktOVJwWmE5Q0E4bWJwdy1adENaZUJOZmx2TzRzS1I3MmdvOFAwRVRqdnpP?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQVBCa1VPT1BjdXZjZmxLV21GR0s1dGtHdmNhR3BXc0dGS3RvTmVIZEZOcG5aXzNabEtLTkdBaWExQnFwWTZteVFkdk5FTE16ZkRrcE1uZUx3MVpOLUV6NW5LYW5BNHNsNXZqMXZlaVlyUXpaeXktOVJwWmE5Q0E4bWJwdy1adENaZUJOZmx2TzRzS1I3MmdvOFAwRVRqdnpP?oc=5)
+
+---
+
+### [Study Maps Four Provisional Psychological Profiles in Social Anxiety](https://news.google.com/rss/articles/CBMimAFBVV95cUxPaDVYSV84dE53UG96Y2RDZl9FcDdxQUN4cnl3RFhQNm1SbFZTSFpVd3dkb2dwLXVaREFPMk53b2EwbTQ1ZkxDOGtaRW9EcmdoSmU0Vm9MekFiaUlJNWFCdzlnSXRFYXBTM1kwZHNxeTNnNHY0VURqb0VFSVFNaU1pUlpaSktyX1ZjS2Y3Vk1yWG91Tlh0M3BYcw?oc=5)
+
+2026-12-18
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxPaDVYSV84dE53UG96Y2RDZl9FcDdxQUN4cnl3RFhQNm1SbFZTSFpVd3dkb2dwLXVaREFPMk53b2EwbTQ1ZkxDOGtaRW9EcmdoSmU0Vm9MekFiaUlJNWFCdzlnSXRFYXBTM1kwZHNxeTNnNHY0VURqb0VFSVFNaU1pUlpaSktyX1ZjS2Y3Vk1yWG91Tlh0M3BYcw?oc=5)
+
+---
 
 ### [Magnesium supplements promise better sleep and less anxiety, but the evidence doesn't match the hype](https://news.google.com/rss/articles/CBMilAJBVV95cUxNVWEtY2JmUmlNemR2b2hsdTN4Mmh5MGMwOWFfNjRtaHBtMzIxekJaaWxOQ0Q1eUd2OUxTMFBib1JfRUktNU5lbFBGX2xJSml1cy1GWmtWd3lOV19DSDBsUGdIYzl6cFlFLTcySE5RTHFOdGRVczdFV1hKZHdCVk1nVTlXaDFhS1BXT1g2aU9YQ09iZDBBVFJ6clZmV2l5am80Vjh3MzM4Sk9tQ1FQTW1vRDhkMXk2SndfVVVoMnFxR0dCMHNZa1AzdTl1Q0diVS1aQ3RyRmh0TTV5TU9NaEZCUy14VWhQbXlva1B3UXVPY3lUeDhZZDg2YnBWdEk4VXNaV0wtM09wd05NdTJVbEh3NXRJWVg?oc=5)
 
@@ -415,30 +439,6 @@ Source: [Trend Hunter](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUEVG
 2026-12-04
 
 Source: [www.heart.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SYkc3dmR4MXBDc2dhZk9LdkVhcGFuWEotVkt3ZEdRaXp4QmFKM1puQU1SNkpBeDRnNmVWQmFDN0Q4enF4SXhGbm1FRWpXYWx0ZUVBY3NKNXF4M0RKZW1yNnRoV2pwUQ?oc=5)
-
----
-
-### [More than 1 in 3 young adults in Italy report anxiety or depression - Anadolu Ajansı](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUGlwUWtiSnZaYUlvdVEyZGtLS1ZpTTEyUGV2dzREeVNoMGhRYlpwOXRvS2hyTXdLb1c0aXhQLWM3emdPUzQ3cnJvWFo5WUdHOE92eU5ETHFUUkZIdnNRLUJfX0tNMHQ2bVNkNV9vMGdTWDFWZEc0MW5lbE1vdk5fbW5MUWk4OEFyVEhEQWVCZ2U5NUhYYjRyakw4Uy1OZUN1bl90V2tfWTljQlU?oc=5)
-
-2026-12-04
-
-Source: [Anadolu Ajansı](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUGlwUWtiSnZaYUlvdVEyZGtLS1ZpTTEyUGV2dzREeVNoMGhRYlpwOXRvS2hyTXdLb1c0aXhQLWM3emdPUzQ3cnJvWFo5WUdHOE92eU5ETHFUUkZIdnNRLUJfX0tNMHQ2bVNkNV9vMGdTWDFWZEc0MW5lbE1vdk5fbW5MUWk4OEFyVEhEQWVCZ2U5NUhYYjRyakw4Uy1OZUN1bl90V2tfWTljQlU?oc=5)
-
----
-
-### [Crisis anxiety fuels supermarket boom](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSTZrMWdrakpTNWRuYURzem9relotV0IxLVBaQ2J1dHE1NWNNSS0tQ3FTOGJkdDZQODkxNWZ1cmE5WGItWERLcm1YRWhPdGd4S3lXd0pQM3RwclBqcG5tZ0dremdVMmdJTWpqWGNScjQycnA5OWNUUG5lZ3dmU0p6Q3BEMkp6cjQwQWRv?oc=5)
-
-2026-12-04
-
-Source: [eKathimerini.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSTZrMWdrakpTNWRuYURzem9relotV0IxLVBaQ2J1dHE1NWNNSS0tQ3FTOGJkdDZQODkxNWZ1cmE5WGItWERLcm1YRWhPdGd4S3lXd0pQM3RwclBqcG5tZ0dremdVMmdJTWpqWGNScjQycnA5OWNUUG5lZ3dmU0p6Q3BEMkp6cjQwQWRv?oc=5)
-
----
-
-### [Prince Harry uses it for anxiety, Miley Cyrus said it saved her life. What is EMDR? - Yahoo News Canada](https://news.google.com/rss/articles/CBMifEFVX3lxTE91dXJHbm4wdTcyYUdCd0psV1BabjgzUXBKMVFBN1I1eWNpWWR1NGJmSndIdS02M2RFQTh3SkVoYW1OdUJJQTh1WmtyVkdSR1pDY0paaml3ZDRuNzhDNkRNcGdxQjhQWFdvcWc5THR4TVJ1eVV1bG92b3U2N28?oc=5)
-
-2026-12-04
-
-Source: [Yahoo News Canada](https://news.google.com/rss/articles/CBMifEFVX3lxTE91dXJHbm4wdTcyYUdCd0psV1BabjgzUXBKMVFBN1I1eWNpWWR1NGJmSndIdS02M2RFQTh3SkVoYW1OdUJJQTh1WmtyVkdSR1pDY0paaml3ZDRuNzhDNkRNcGdxQjhQWFdvcWc5THR4TVJ1eVV1bG92b3U2N28?oc=5)
 
 ---
 

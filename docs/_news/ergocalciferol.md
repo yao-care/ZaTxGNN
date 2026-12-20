@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ergocalciferol. 5 predicted indications."
 permalink: /news/ergocalciferol/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Ergocalciferol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Ergocalciferol?">
-<strong>Ergocalciferol</strong> currently has <strong>8 news articles</strong>, with 5 predicted indications.
+<strong>Ergocalciferol</strong> currently has <strong>9 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Ergocalciferol with the late
 <p><a href="{{ '/drugs/ergocalciferol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [GLP-1s may increase risk of osteoporosis and gout, new research finds - NBC 5 Dallas-Fort Worth](https://news.google.com/rss/articles/CBMie0FVX3lxTFBETG1XcTl0TjhHanVuQk5WY1NMQm90WmR6cjhlYm1DcHZVeXlTdDVFZDZKeFd3MmRCVk1Xc29mdG5jN0U2ZEZ1b28yR20tYmpyQi1JeUJOd3J0SWtnU2E5Q1dLQUJ1ZmdxRTdkbHB1dVA1eDlUWXo0UHFFb9IBgwFBVV95cUxNQXZBTVVERUFHb21waVBhMkdFaExPNEs2bUE4OUhrOEQzaHM2ZUJvdmhvRXFWTVI2OFd5d3hwZnphRzctRVZfLTdFTDR6emV0T1ZmZnd4WEliVVluVjV1NkIxaHNiT1dOa2NGUUNUZDRyWnlkZ2FISU1qdkZ6Q05TR0puOA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">osteoporosis</span> <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “osteoporosis” → original (approved) indication</span>
+
+Source: [NBC 5 Dallas-Fort Worth](https://news.google.com/rss/articles/CBMie0FVX3lxTFBETG1XcTl0TjhHanVuQk5WY1NMQm90WmR6cjhlYm1DcHZVeXlTdDVFZDZKeFd3MmRCVk1Xc29mdG5jN0U2ZEZ1b28yR20tYmpyQi1JeUJOd3J0SWtnU2E5Q1dLQUJ1ZmdxRTdkbHB1dVA1eDlUWXo0UHFFb9IBgwFBVV95cUxNQXZBTVVERUFHb21waVBhMkdFaExPNEs2bUE4OUhrOEQzaHM2ZUJvdmhvRXFWTVI2OFd5d3hwZnphRzctRVZfLTdFTDR6emV0T1ZmZnd4WEliVVluVjV1NkIxaHNiT1dOa2NGUUNUZDRyWnlkZ2FISU1qdkZ6Q05TR0puOA?oc=5)
+
+---
 
 ### [Entera Bio's Osteoporosis Pill Could Expand The Market For Teriparatide (NASDAQ:ENTX) - Seeking Alpha](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMFNaeU16b3BfT2RacXhwaDUxaVJkenoxbTdiTnhxSk12d0FjVl9SdjJqNndXYUtRcDRsOXpFNV9CR3hfbkJhcHZIeXYtal9ETkk4clV2ekxQMjZFcUk5SWU1V09wTWVncWpJTC1tbHZzd2JsNm12MHk4d2x1M0Q5dG9GN1B0RTR0S083SlBieFd5ai1hNHhtQVZMXzBfWXZBTE9XR0JpRlhzVTE0a2hqcw?oc=5)
 

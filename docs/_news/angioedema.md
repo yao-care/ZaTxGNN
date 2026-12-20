@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about angioedema. 19 articles, 1 related drugs."
 permalink: /news/angioedema/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # angioedema News
@@ -40,7 +40,7 @@ Source: [IDIBELL – Institut d'Investigació Biomèdica de Bellvitge](https://n
 
 ---
 
-### [HAE symptom tracker app helps spot early warning signs: Study - Angioedema News](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUENLOWFwNzh4WUU1V2xHXzhkTjM1a1dwNFRQa1cyWWdvUkpzYkVTazN4ZnE4SmdKZ3lUa0ZsdnRmblBDZnFRYUZmUHBsZ19BWFJkTTh3YzFxV2g5NHlpdXZYWG0za1FjZWIycFR3VFJQc1ZKajMyMm9Oa2tqeXhVcTlVbHNBWFJBVXlkUTUwTENhQzIyeGo4Sw?oc=5)
+### [Mobile app helps patients track HAE attacks and spot early warning signs - Angioedema News](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUENLOWFwNzh4WUU1V2xHXzhkTjM1a1dwNFRQa1cyWWdvUkpzYkVTazN4ZnE4SmdKZ3lUa0ZsdnRmblBDZnFRYUZmUHBsZ19BWFJkTTh3YzFxV2g5NHlpdXZYWG0za1FjZWIycFR3VFJQc1ZKajMyMm9Oa2tqeXhVcTlVbHNBWFJBVXlkUTUwTENhQzIyeGo4Sw?oc=5)
 
 2026-12-17
 
