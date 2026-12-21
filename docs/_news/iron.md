@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Iron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>18 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>19 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (19)
+
+### [Royal tofu is rich in fiber, iron and notable health benefits](https://news.google.com/rss/articles/CBMipgFBVV95cUxQLWFfZVFna01jcEJQMC1xYlJxQzRQcENXd2hnMnNlRktfTmRjLU5tNGY2YmxpVGhpM0xNX0czbmV6QjFyWVYxYU5DX2lDcG1lNkQ5OWRIWnVfd0g2aE9PdnVCN1FrZWl5ZnZjcER0bk01X3Y5aVJaa2pGVi1mek84Ni0xR09aVlZlVDlJVExsLTNVejVyS1d0WGt4MDY0dlVsYmJVNV9n?oc=5)
+
+2026-12-20 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxQLWFfZVFna01jcEJQMC1xYlJxQzRQcENXd2hnMnNlRktfTmRjLU5tNGY2YmxpVGhpM0xNX0czbmV6QjFyWVYxYU5DX2lDcG1lNkQ5OWRIWnVfd0g2aE9PdnVCN1FrZWl5ZnZjcER0bk01X3Y5aVJaa2pGVi1mek84Ni0xR09aVlZlVDlJVExsLTNVejVyS1d0WGt4MDY0dlVsYmJVNV9n?oc=5)
+
+---
 
 ### [From Screening to Treatment: Unmet Needs in Iron Deficiency Management in Heart Failure](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbGpWdGQ4V0RYM0xfSDA3NXY0OFRDdEJSQTJkbDJVaHlNNEJNOGRRN1lSMzk3cW1tRC1vWENLOHpCcTdodmk0SXdYQnhIUmJna0tVMnEtbFh4MzJUU2FTd2lWbzhRc0hySHdHZU4xYkp5NDE2V3NIQWM0WWtXQVRZd0tVU1ZPdUh4cFpqZHNHU29WX2pkVDdyVTBIT2FMeV9HSmlxRmhZWHpZelhXZnRheU9SQmlqcUZPblROS1Z5a0VaZlk?oc=5)
 

@@ -59,7 +59,7 @@
     {
       "url": "/news/allopurinol/",
       "title": "Allopurinol News",
-      "count": 41
+      "count": 42
     },
     {
       "url": "/news/immune-mediated-necrotizing-myopathy/",
@@ -69,7 +69,7 @@
     {
       "url": "/news/gout/",
       "title": "hyperuricemia (gout) News",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/amiloride/": [
@@ -88,7 +88,7 @@
     {
       "url": "/news/amiodarone/",
       "title": "Amiodarone News",
-      "count": 35
+      "count": 36
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -98,7 +98,7 @@
     {
       "url": "/news/gout/",
       "title": "hyperuricemia (gout) News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/trichotillomania/",
@@ -596,12 +596,12 @@
     {
       "url": "/news/carbocisteine/",
       "title": "Carbocisteine News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/gout/",
       "title": "hyperuricemia (gout) News",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/carvedilol/": [
@@ -1246,7 +1246,7 @@
     {
       "url": "/news/ewing-sarcoma/",
       "title": "Ewing's sarcoma (ewing sarcoma) News",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/dolutegravir/": [
@@ -1665,13 +1665,13 @@
       "count": 8
     },
     {
-      "url": "/news/sclerosing-cholangitis/",
-      "title": "sclerosing cholangitis News",
+      "url": "/news/gonococcal-urethritis/",
+      "title": "gonorrhoea (gonococcal urethritis) News",
       "count": 4
     },
     {
-      "url": "/news/gonococcal-urethritis/",
-      "title": "gonorrhoea (gonococcal urethritis) News",
+      "url": "/news/sclerosing-cholangitis/",
+      "title": "sclerosing cholangitis News",
       "count": 4
     }
   ],
@@ -1831,7 +1831,7 @@
     {
       "url": "/news/iron/",
       "title": "Iron News",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/vitamin-deficiency-disorder/",
@@ -2267,7 +2267,7 @@
     {
       "url": "/news/gout/",
       "title": "hyperuricemia (gout) News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/diabetic-nephropathy/",
@@ -2695,7 +2695,7 @@
     {
       "url": "/news/rivaroxaban/",
       "title": "Rivaroxaban News",
-      "count": 36
+      "count": 37
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2705,7 +2705,7 @@
     {
       "url": "/news/gout/",
       "title": "hyperuricemia (gout) News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -2916,12 +2916,12 @@
     {
       "url": "/news/sulfadoxine/",
       "title": "Sulfadoxine News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/gout/",
       "title": "hyperuricemia (gout) News",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/sulfanilamide/": [
@@ -3281,13 +3281,13 @@
       "count": 3
     },
     {
-      "url": "/news/streptococcal-pneumonia/",
-      "title": "pneumococcal pneumonia (streptococcal pneumonia) News",
+      "url": "/news/paratyphoid-fever/",
+      "title": "paratyphoid fever News",
       "count": 1
     },
     {
-      "url": "/news/paratyphoid-fever/",
-      "title": "paratyphoid fever News",
+      "url": "/news/streptococcal-pneumonia/",
+      "title": "pneumococcal pneumonia (streptococcal pneumonia) News",
       "count": 1
     }
   ],
