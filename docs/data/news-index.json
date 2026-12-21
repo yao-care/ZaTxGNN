@@ -1,7 +1,480 @@
 {
-  "generated": "2026-12-21T16:15:35.688780+00:00",
-  "count": 1748,
+  "generated": "2026-12-21T19:07:47.565033+00:00",
+  "count": 1757,
   "news": [
+    {
+      "id": "c7b53f86abb8",
+      "title": "Young people with anxiety disorders have older brains - Mare Online",
+      "published": "2026-12-21T16:21:09+00:00",
+      "sources": [
+        {
+          "name": "Mare Online",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSk8xeXBrZWZIZVluc2NrS1hYWjBmWmFYSFdKZ3JpQ0ZJcHAyNTlQb3lTM0tBdWZ1NVBLOHRJWllMS2hocm9PM3JKZkdULWUtbjJBSlJNd1FHc21qeTNudEVTNTdQOGZfRi1mOTNfREc5MWRMdmZWb2tFTmw4clRHV1l1LXhLaXBjVGU1UTdfUEtseW9Q?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e806577bacd3",
+      "title": "Phenylketonuria (PKU), Cefalo: \"Today it is possible to build a full and active life\" - jiji press",
+      "published": "2026-12-20T21:53:01+00:00",
+      "sources": [
+        {
+          "name": "jiji press",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdjMyeFd6S2EwakxDc01GalBQVzB1LVVkcTdCRUNYb1pfNHJ2TkZfMEduazhZTDhETlVFQnA5TjFRdTloWVVaSXJsVzdsQnpzS0JwMmRPT3lwWDBsT0RWcTB2Z21LWmhQN1JVZTdDc3RNUXV1b2IxTjNmOTJBUmZNYXdaQUtwZk5VM0VlaTBzMTFNeWtWU0hQUk1UcUtMeVM1a0VB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "disorder of phenylalanine metabolism",
+          "keyword": "phenylketonuria",
+          "related_drugs": [
+            {
+              "slug": "allopurinol",
+              "name": "Allopurinol",
+              "url": "/drugs/allopurinol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "576163c52caf",
+      "title": "What forms does LGBTI-phobia take in Barcelona? - Ajuntament de Barcelona",
+      "published": "2026-12-20T14:36:04+00:00",
+      "sources": [
+        {
+          "name": "Ajuntament de Barcelona",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVjRWVDNKWE1yQzZpc1VFdFRYSmNNa2EwTWpSWE1mTkdoeWJNcGN1YXRTT0RTekZaMVYxLU8tVWlZamRUYzRoZGxJRnB4SHNXUkc4TEh3a0NBa3BILW5sVHNJcnk0MEZjam9rX1lNakllZVdLOThSYVJOYkptRG9scVFxVjFuSm9QQVFnNG9sU3lzaG1NSUJBVVZZWllPSDJpLWVNNnVOQ2NCaHFjOGtIeFR3aUpaSGIwNmtIc2xxcVZzSkk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7f727d4f27a6",
+      "title": "Exclusive: Nike 27-28 Third Kits to Feature 'Phobia' Theme - Footy Headlines",
+      "published": "2026-12-20T06:59:00+00:00",
+      "sources": [
+        {
+          "name": "Footy Headlines",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY3JmQzFxbTJsWnVoQ2dnWmNhci1uLTNSRHN6RFhTN0duX3p0UWFDYXJCVVVhS2k4eXpaZUtSRy01dXBqUGFHQ1h2THFldFNmdVVGdHlRTVpvdEdPOTdZSXBMaG8yUmJuZlVCUXRTcWdDZnJPZTBqd044UkhYR2VHc1p0VHdGS1JCdEluTjhMT0pmTUhCd2ltNzVGUFhnUzFaNjNMdA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f50f8816e950",
+      "title": "Devendra Fadnavis alleges ‘Hindu phobia’ in the West, cites removal of World Hindu Congress video | Mumbai news - Hindustan Times",
+      "published": "2026-12-20T01:05:10+00:00",
+      "sources": [
+        {
+          "name": "Hindustan Times",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNc0hTVEk1TEd6aFoyak9XelFXN2gtTjZFV0d1aXlTOVp6UXdxanAzZWdVcVd4akphZFBsSHNOamJrZDdvYXZZOUJVWXpRN2NBemoxTmpySGdKZk0tNHh1M2NlbDBIcFNfdUtPNGd5aGJDRTBtVXJBaU5VTUxXakcwU1VDdnpwcWlrSjR3NmFhRFlhM1BtM2M5cHdkZXg1QlotMEV2RXFhcWEySzlHSHAwNXdndXlzMlZjdWs5T2ZjYVBYSThhX19BYzhoeGZKNzYwMEdDNnVYOFZkbDJyc3RUaS1qTzZQN3FBbDYzbzc1Y1paVkRBWGNneTc4TGtaQdIB_gFBVV95cUxNc0hTVEk1TEd6aFoyak9XelFXN2gtTjZFV0d1aXlTOVp6UXdxanAzZWdVcVd4akphZFBsSHNOamJrZDdvYXZZOUJVWXpRN2NBemoxTmpySGdKZk0tNHh1M2NlbDBIcFNfdUtPNGd5aGJDRTBtVXJBaU5VTUxXakcwU1VDdnpwcWlrSjR3NmFhRFlhM1BtM2M5cHdkZXg1QlotMEV2RXFhcWEySzlHSHAwNXdndXlzMlZjdWs5T2ZjYVBYSThhX19BYzhoeGZKNzYwMEdDNnVYOFZkbDJyc3RUaS1qTzZQN3FBbDYzbzc1Y1paVkRBWGNneTc4TGtaQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "62547f204dbb",
+      "title": "From Regression to Revelation: SHANK3-related Phelan-McDermid Syndrome Presenting as Lennox-Gastaut Syndrome (P3-8.008) - Neurology® Journals",
+      "published": "2026-12-19T10:22:10+00:00",
+      "sources": [
+        {
+          "name": "Neurology® Journals",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFTW5BVkFHWE9jVEZPdHdOSkJlb2VVb05UMXRpOEl1YUlfd094ZkVRaDU4QVlLWjRjR1d5WUV1NmZnVk5na2x4eUlHdnNjN3gtUnlycy1rR0RSWjdWTlhRNG5yLVpLWFJ3Tmd2Vkxvbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phelan-mcdermid syndrome",
+          "keyword": "phelan-mcdermid syndrome",
+          "related_drugs": [
+            {
+              "slug": "aripiprazole",
+              "name": "Aripiprazole",
+              "url": "/drugs/aripiprazole/"
+            },
+            {
+              "slug": "risperidone",
+              "name": "Risperidone",
+              "url": "/drugs/risperidone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee34cda32784",
+      "title": "Cancer Cells Have a Strange Electrical Weakness Scientists Want To Exploit",
+      "published": "2026-12-17T15:31:00+00:00",
+      "sources": [
+        {
+          "name": "SciTechDaily",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3hvSmFaTENFMWJaS2FKWlVSSWpyMHpQemRQWmhFck53NWR4azVTZ1BzZmQ5OTdpNVNZUTZqOVNYTmNXZnpEb3RyUk11WVFpdlNaV0hIM2hlbXpMcVJVNXBPQ19IS2wtcHY4WkhWNzlBYUhWVWp1OFJTTVNtalBLWFp6QUhfa3ZUQm1rU1ZoNmkyYWM4ckdicVl3NnlaVXprWmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "972504b13fb0",
+      "title": "Review Maps a Possible Hypoxia–Gut–Bone Pathway in Osteoporosis",
+      "published": "2026-12-17T14:12:15+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcXVSUUlWSFNhd0p6ZXVRYjFMNU53MC1ZM20zRFZaUzdjcUc0WEJiSGtzTXRQckZSc1JvQUxvT0dweDVfb2FpNUpnWFBOV3UyOE5pOTAxOERoMC0tX09uUzlyQWlyU0c2TnlpNnkyS3d6cTNBeDkteHB2aVJ4UWJkTllJN0VPY2VGTU1vY3JJZjhLZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoporosis",
+          "keyword": "osteoporosis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "bb65ae5368e0",
+      "title": "Persistent hoarseness: A warning sign of laryngeal cancer.",
+      "published": "2026-12-17T10:08:52+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeXN5MGhJcjhOVVZXYmJYa3R5bUh6bm1YWWVCMEZOZXlnX290N2RDSDNMeDg2Q0laaEo0dlg1TGZDUXFHbEpwTHdpc004UmVXazd3WmFkd0U4ZzFFcTQ3RTlTSTJzUzNmcnQwbHNhN2ZQdlgycXpFTEhNODhWeGtWQmxyX2pvT184?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "62d2e832f1a9",
+      "title": "Elvira’s TOP 5 Dark and Twisted Phobias #elvirastwistedcircus #elviramarquez #phobias #darkandtwisted #horrorqueen - NewsBreak: Local News & Alerts",
+      "published": "2026-12-17T00:59:58+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOWmcyQVpZaTFKVzhyTVVzWW04T2Z5bzdKS2ZCV1NoYXVfNl8yWXN1d01zV2wzYXg5bDAwaE5mNXRUa2oxQVZQcmZCd21lcmN0enBzb2FzMGZVVUU1WENjVll5YW5GSC1QaUN1V1dscTBlZmpqbDRtaUhLWlpubFZrRDNKak1JVmg2WTRpNkJPbGhIWWRnNjFfVi1TYnJGYUoyZFZtX19lcVNvRkxpMmsweEcyV2Q4ZmU4UFFBUmVHUWZGdnNrY0oxTEdIZzhxMnJpWEdIbnB4M1VIWHNDTE5fOW0yRE01Y2VRMk5ucWlGbkhBVlVxd1ZDclgtT3JKWXdMTVJN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobias",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fae6a3fdc87a",
+      "title": "Entera Bio's Osteoporosis Pill Could Expand The Market For Teriparatide (NASDAQ:ENTX) - Seeking Alpha",
+      "published": "2026-12-16T14:28:28+00:00",
+      "sources": [
+        {
+          "name": "Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMFNaeU16b3BfT2RacXhwaDUxaVJkenoxbTdiTnhxSk12d0FjVl9SdjJqNndXYUtRcDRsOXpFNV9CR3hfbkJhcHZIeXYtal9ETkk4clV2ekxQMjZFcUk5SWU1V09wTWVncWpJTC1tbHZzd2JsNm12MHk4d2x1M0Q5dG9GN1B0RTR0S083SlBieFd5ai1hNHhtQVZMXzBfWXZBTE9XR0JpRlhzVTE0a2hqcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoporosis",
+          "keyword": "osteoporosis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "5000c06bdc4d",
+      "title": "Autistic Kids With Specific Phobias May Have 3 Brain Differences - HuffPost UK",
+      "published": "2026-12-16T11:57:16+00:00",
+      "sources": [
+        {
+          "name": "HuffPost UK",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHlXN0VwR3Z5bzh4X0ZDS0xCNVpGZGEtSy1zdHNIWDBvTlBDTG9MVHlINDlMd1hNdmdfVkNqemptVGhOUWl2WmNPdXBjQjNGb2NEYmJFekdHSXd6VFlNVjhMamczekkwOFJ0VGRJQzM4OXg5djNNWG5LN2MzajB2aWNNZDN4STBqODQ4R29tWHMtU2tHSjdieGttWDQ1RHp0QUtQekJTUjA3VXFza2lqby1TcHNDQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobias",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f726748fbc6",
+      "title": "Clinical Overview of Typhoid Fever and Paratyphoid Fever - Centers for Disease Control and Prevention | CDC (.gov)",
+      "published": "2026-12-16T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Centers for Disease Control and Prevention | CDC (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BUWtvOTBld2Rkd2xqS3JzbHRFZVRkZGJRdlVhUkd4dEZFQmFqOXVGU053b1NHeERnTF9rVW5Ga3BKdkpPazBBVzh0eVBMWTZQU3EzMnFHbVdkbzNScmdlMVJsRWNSeFhGaGNRS2ctRU9sMEI3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "paratyphoid fever",
+          "keyword": "paratyphoid fever",
+          "related_drugs": [
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "typhoid fever",
+          "keyword": "typhoid fever",
+          "related_drugs": [
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "42214042a9f2",
+      "title": "Brain differences may predict specific phobias in autistic children",
+      "published": "2026-12-16T02:48:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWFZFWVNvMndyMFZWVXNvSm1fMmV5WXZUVnVxeHptZWkwOFdjMmNBQWFISVNkWDB1V2JyX3U0VmVEbHZRdkhDek10dlpVU3NnOEZQVlBIUVdMWHlxOG9HNG5BYUZ3V2JGOF9Ua2l6SFdzbUtKTEk1R3d0cnRMRDVJWTVCT0VMMjRERUwwVjJEQXNiLXN4YWJoTWJxa3B5Q3BKbXJDOFBEcmVMX2tOTzNSM21HQ0Nadw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobias",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8eccd76502e3",
+      "title": "On losing two phobias ...",
+      "published": "2026-12-15T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "JNS",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rMXJaTFFaQjUyR21sSXMybEtGTmF3SnN6emh3LWtBVEhNMXNQa2lORHhCbHgxNjFRdEUxdkhwNDJNWHcwWUEzUWZSYXQydDZORmdfTzNXQXlPTzlkcWp6QS0tMGxPZjlqUkdrdGFNa1VOUl9xY05z?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobias",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3f0d53559ea5",
+      "title": "History of the AIDS Crisis: A Timeline | Emergence, AZT, World AIDS Day, PrEP, PEPFAR, UNAIDS, HAART, Prevention, & Facts",
+      "published": "2026-12-15T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Britannica",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4yVG9TSGJ2VVJGbmpEd09rSUtaOUQ3eGY1NTM5Y3BKcmgzc2JQcXlET2NSV25MWmprb0hGMjJkcFRiTVlQMDNlaDlpX1p4MER3Vjl0UXJIU0J4MUJBd2VJSW1IRDlXMi1GdGtkUkhjcTk5UXdBYkxTcTJ6QS0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV infection",
+          "keyword": "AIDS",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "41a4af949814",
+      "title": "New Perspectives on Osteoporosis Care",
+      "published": "2026-12-15T07:52:18+00:00",
+      "sources": [
+        {
+          "name": "EMJ",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMlR2QjNkMzFtU0ZHc1NBWXhjQmNkdnRrU2FYUFJQWkoyVzc1QlNTNU9RUXh4NHc4aTMtYnNfeGxSQ0hGMXEteTgwZUxLMlhLZmVkM2oxUTdpR0wxM3NGWkItMVNOV3pqSWgwS3BHSVFFTGJ4ZnBUN21PZ1o4UWdENWwwbHFabzkzUXZxNUFhTTRNQ3BwOFhOU1lIbGt5QVB1U2NiN2FpWGQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoporosis",
+          "keyword": "osteoporosis",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "db7edf689839",
       "title": "Lohypto's FDA nod gives hypertension a second aldosterone-targeting option - FirstWord Pharma",
@@ -3074,43 +3547,6 @@
       ]
     },
     {
-      "id": "8f726748fbc6",
-      "title": "Clinical Overview of Typhoid Fever and Paratyphoid Fever - Centers for Disease Control and Prevention | CDC (.gov)",
-      "published": "2026-12-16T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Centers for Disease Control and Prevention | CDC (.gov)",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BUWtvOTBld2Rkd2xqS3JzbHRFZVRkZGJRdlVhUkd4dEZFQmFqOXVGU053b1NHeERnTF9rVW5Ga3BKdkpPazBBVzh0eVBMWTZQU3EzMnFHbVdkbzNScmdlMVJsRWNSeFhGaGNRS2ctRU9sMEI3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "paratyphoid fever",
-          "keyword": "paratyphoid fever",
-          "related_drugs": [
-            {
-              "slug": "vancomycin",
-              "name": "Vancomycin",
-              "url": "/drugs/vancomycin/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "typhoid fever",
-          "keyword": "typhoid fever",
-          "related_drugs": [
-            {
-              "slug": "vancomycin",
-              "name": "Vancomycin",
-              "url": "/drugs/vancomycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a3f922001cc2",
       "title": "The One Vitamin Deficiency That May Increase Your Risk of Uterine Fibroids - Verywell Health",
       "published": "2026-12-16T08:00:00+00:00",
@@ -5845,41 +6281,6 @@
       ]
     },
     {
-      "id": "ee34cda32784",
-      "title": "Cancer Cells Have a Strange Electrical Weakness Scientists Want To Exploit",
-      "published": "2026-12-17T15:31:00+00:00",
-      "sources": [
-        {
-          "name": "SciTechDaily",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3hvSmFaTENFMWJaS2FKWlVSSWpyMHpQemRQWmhFck53NWR4azVTZ1BzZmQ5OTdpNVNZUTZqOVNYTmNXZnpEb3RyUk11WVFpdlNaV0hIM2hlbXpMcVJVNXBPQ19IS2wtcHY4WkhWNzlBYUhWVWp1OFJTTVNtalBLWFp6QUhfa3ZUQm1rU1ZoNmkyYWM4ckdicVl3NnlaVXprWmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "9f63d6c9d63e",
       "title": "Pulmonary Hypertension Review Finds Immune Effects Depend on Context",
       "published": "2026-12-17T11:12:01+00:00",
@@ -5991,25 +6392,6 @@
       ]
     },
     {
-      "id": "fae6a3fdc87a",
-      "title": "Entera Bio's Osteoporosis Pill Could Expand The Market For Teriparatide (NASDAQ:ENTX) - Seeking Alpha",
-      "published": "2026-12-16T14:28:28+00:00",
-      "sources": [
-        {
-          "name": "Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMFNaeU16b3BfT2RacXhwaDUxaVJkenoxbTdiTnhxSk12d0FjVl9SdjJqNndXYUtRcDRsOXpFNV9CR3hfbkJhcHZIeXYtal9ETkk4clV2ekxQMjZFcUk5SWU1V09wTWVncWpJTC1tbHZzd2JsNm12MHk4d2x1M0Q5dG9GN1B0RTR0S083SlBieFd5ai1hNHhtQVZMXzBfWXZBTE9XR0JpRlhzVTE0a2hqcw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "osteoporosis",
-          "keyword": "osteoporosis",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "d7c6da64f567",
       "title": "Early Menopause May Leave Its Mark on the Brain, Review Finds",
       "published": "2026-12-16T12:38:50+00:00",
@@ -6066,25 +6448,6 @@
               "url": "/drugs/dienogest/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "41a4af949814",
-      "title": "New Perspectives on Osteoporosis Care",
-      "published": "2026-12-15T07:52:18+00:00",
-      "sources": [
-        {
-          "name": "EMJ",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMlR2QjNkMzFtU0ZHc1NBWXhjQmNkdnRrU2FYUFJQWkoyVzc1QlNTNU9RUXh4NHc4aTMtYnNfeGxSQ0hGMXEteTgwZUxLMlhLZmVkM2oxUTdpR0wxM3NGWkItMVNOV3pqSWgwS3BHSVFFTGJ4ZnBUN21PZ1o4UWdENWwwbHFabzkzUXZxNUFhTTRNQ3BwOFhOU1lIbGt5QVB1U2NiN2FpWGQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "osteoporosis",
-          "keyword": "osteoporosis",
-          "related_drugs": []
         }
       ]
     },
@@ -13340,41 +13703,6 @@
       ]
     },
     {
-      "id": "bb65ae5368e0",
-      "title": "Persistent hoarseness: A warning sign of laryngeal cancer.",
-      "published": "2026-12-17T10:08:52+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeXN5MGhJcjhOVVZXYmJYa3R5bUh6bm1YWWVCMEZOZXlnX290N2RDSDNMeDg2Q0laaEo0dlg1TGZDUXFHbEpwTHdpc004UmVXazd3WmFkd0U4ZzFFcTQ3RTlTSTJzUzNmcnQwbHNhN2ZQdlgycXpFTEhNODhWeGtWQmxyX2pvT184?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "57fe071cf536",
       "title": "Vicente Belloch places, in the detection of the risk of malignancy, the challenge of pulmonary nodules",
       "published": "2026-12-17T09:47:15+00:00",
@@ -17893,25 +18221,6 @@
       ]
     },
     {
-      "id": "3f0d53559ea5",
-      "title": "History of the AIDS Crisis: A Timeline | Emergence, AZT, World AIDS Day, PrEP, PEPFAR, UNAIDS, HAART, Prevention, & Facts",
-      "published": "2026-12-15T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Britannica",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4yVG9TSGJ2VVJGbmpEd09rSUtaOUQ3eGY1NTM5Y3BKcmgzc2JQcXlET2NSV25MWmprb0hGMjJkcFRiTVlQMDNlaDlpX1p4MER3Vjl0UXJIU0J4MUJBd2VJSW1IRDlXMi1GdGtkUkhjcTk5UXdBYkxTcTJ6QS0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "HIV infection",
-          "keyword": "AIDS",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "c3abfcc3f14d",
       "title": "SCAD SERVE celebrates 32 Years of holiday giving",
       "published": "2026-12-15T01:42:00+00:00",
@@ -21373,36 +21682,6 @@
               "slug": "roxithromycin",
               "name": "Roxithromycin",
               "url": "/drugs/roxithromycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5000c06bdc4d",
-      "title": "Autistic Kids With Specific Phobias May Have 3 Brain Differences - HuffPost UK",
-      "published": "2026-12-16T11:57:16+00:00",
-      "sources": [
-        {
-          "name": "HuffPost UK",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHlXN0VwR3Z5bzh4X0ZDS0xCNVpGZGEtSy1zdHNIWDBvTlBDTG9MVHlINDlMd1hNdmdfVkNqemptVGhOUWl2WmNPdXBjQjNGb2NEYmJFekdHSXd6VFlNVjhMamczekkwOFJ0VGRJQzM4OXg5djNNWG5LN2MzajB2aWNNZDN4STBqODQ4R29tWHMtU2tHSjdieGttWDQ1RHp0QUtQekJTUjA3VXFza2lqby1TcHNDQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phobic disorder",
-          "keyword": "phobias",
-          "related_drugs": [
-            {
-              "slug": "fluoxetine",
-              "name": "Fluoxetine",
-              "url": "/drugs/fluoxetine/"
-            },
-            {
-              "slug": "trazodone",
-              "name": "Trazodone",
-              "url": "/drugs/trazodone/"
             }
           ]
         }
@@ -40535,36 +40814,6 @@
               "slug": "triprolidine",
               "name": "Triprolidine",
               "url": "/drugs/triprolidine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8eccd76502e3",
-      "title": "On losing two phobias ...",
-      "published": "2026-12-06T00:37:08+00:00",
-      "sources": [
-        {
-          "name": "JNS",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rMXJaTFFaQjUyR21sSXMybEtGTmF3SnN6emh3LWtBVEhNMXNQa2lORHhCbHgxNjFRdEUxdkhwNDJNWHcwWUEzUWZSYXQydDZORmdfTzNXQXlPTzlkcWp6QS0tMGxPZjlqUkdrdGFNa1VOUl9xY05z?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phobic disorder",
-          "keyword": "phobias",
-          "related_drugs": [
-            {
-              "slug": "fluoxetine",
-              "name": "Fluoxetine",
-              "url": "/drugs/fluoxetine/"
-            },
-            {
-              "slug": "trazodone",
-              "name": "Trazodone",
-              "url": "/drugs/trazodone/"
             }
           ]
         }

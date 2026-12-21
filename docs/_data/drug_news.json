@@ -59,7 +59,7 @@
     {
       "url": "/news/allopurinol/",
       "title": "Allopurinol News",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/immune-mediated-necrotizing-myopathy/",
@@ -70,6 +70,11 @@
       "url": "/news/gout/",
       "title": "hyperuricemia (gout) News",
       "count": 17
+    },
+    {
+      "url": "/news/disorder-of-phenylalanine-metabolism/",
+      "title": "phenylketonuria (disorder of phenylalanine metabolism) News",
+      "count": 1
     }
   ],
   "/drugs/amiloride/": [
@@ -210,12 +215,17 @@
     {
       "url": "/news/aripiprazole/",
       "title": "Aripiprazole News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/trichotillomania/",
       "title": "trichotillomania News",
       "count": 2
+    },
+    {
+      "url": "/news/phelan-mcdermid-syndrome/",
+      "title": "phelan-mcdermid syndrome News",
+      "count": 1
     }
   ],
   "/drugs/artemether/": [
@@ -855,13 +865,13 @@
       "count": 50
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "url": "/news/anxiety-disorder/",
+      "title": "anxiety (anxiety disorder) News",
       "count": 50
     },
     {
-      "url": "/news/anxiety-disorder/",
-      "title": "anxiety (anxiety disorder) News",
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
       "count": 50
     },
     {
@@ -1499,12 +1509,12 @@
     {
       "url": "/news/ergocalciferol/",
       "title": "Ergocalciferol News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/osteoporosis/",
       "title": "osteoporosis News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/renal-tubular-acidosis/",
@@ -1645,12 +1655,12 @@
     {
       "url": "/news/fluoxetine/",
       "title": "Fluoxetine News",
-      "count": 25
+      "count": 30
     },
     {
       "url": "/news/phobic-disorder/",
-      "title": "phobias (phobic disorder) News",
-      "count": 18
+      "title": "phobia (phobic disorder) News",
+      "count": 23
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -2693,12 +2703,17 @@
     {
       "url": "/news/risperidone/",
       "title": "Risperidone News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/trichotillomania/",
       "title": "trichotillomania News",
       "count": 2
+    },
+    {
+      "url": "/news/phelan-mcdermid-syndrome/",
+      "title": "phelan-mcdermid syndrome News",
+      "count": 1
     }
   ],
   "/drugs/ritonavir/": [
@@ -3174,12 +3189,12 @@
     {
       "url": "/news/trazodone/",
       "title": "Trazodone News",
-      "count": 26
+      "count": 31
     },
     {
       "url": "/news/phobic-disorder/",
-      "title": "phobias (phobic disorder) News",
-      "count": 18
+      "title": "phobia (phobic disorder) News",
+      "count": 23
     },
     {
       "url": "/news/agoraphobia/",

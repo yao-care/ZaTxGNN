@@ -3,9 +3,9 @@ layout: default
 title: "osteoporosis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about osteoporosis. 9 articles, 1 related drugs."
+description: "Health news about osteoporosis. 10 articles, 1 related drugs."
 permalink: /news/osteoporosis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # osteoporosis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about osteoporosis?">
-<strong>osteoporosis</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>osteoporosis</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “osteoporosis” and li
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
 
 ### [GLP-1s may increase risk of osteoporosis and gout, new research finds - NBC 5 Dallas-Fort Worth](https://news.google.com/rss/articles/CBMie0FVX3lxTFBETG1XcTl0TjhHanVuQk5WY1NMQm90WmR6cjhlYm1DcHZVeXlTdDVFZDZKeFd3MmRCVk1Xc29mdG5jN0U2ZEZ1b28yR20tYmpyQi1JeUJOd3J0SWtnU2E5Q1dLQUJ1ZmdxRTdkbHB1dVA1eDlUWXo0UHFFb9IBgwFBVV95cUxNQXZBTVVERUFHb21waVBhMkdFaExPNEs2bUE4OUhrOEQzaHM2ZUJvdmhvRXFWTVI2OFd5d3hwZnphRzctRVZfLTdFTDR6emV0T1ZmZnd4WEliVVluVjV1NkIxaHNiT1dOa2NGUUNUZDRyWnlkZ2FISU1qdkZ6Q05TR0puOA?oc=5)
 
 2026-12-18
 
 Source: [NBC 5 Dallas-Fort Worth](https://news.google.com/rss/articles/CBMie0FVX3lxTFBETG1XcTl0TjhHanVuQk5WY1NMQm90WmR6cjhlYm1DcHZVeXlTdDVFZDZKeFd3MmRCVk1Xc29mdG5jN0U2ZEZ1b28yR20tYmpyQi1JeUJOd3J0SWtnU2E5Q1dLQUJ1ZmdxRTdkbHB1dVA1eDlUWXo0UHFFb9IBgwFBVV95cUxNQXZBTVVERUFHb21waVBhMkdFaExPNEs2bUE4OUhrOEQzaHM2ZUJvdmhvRXFWTVI2OFd5d3hwZnphRzctRVZfLTdFTDR6emV0T1ZmZnd4WEliVVluVjV1NkIxaHNiT1dOa2NGUUNUZDRyWnlkZ2FISU1qdkZ6Q05TR0puOA?oc=5)
+
+---
+
+### [Review Maps a Possible Hypoxia–Gut–Bone Pathway in Osteoporosis](https://news.google.com/rss/articles/CBMikgFBVV95cUxOcXVSUUlWSFNhd0p6ZXVRYjFMNU53MC1ZM20zRFZaUzdjcUc0WEJiSGtzTXRQckZSc1JvQUxvT0dweDVfb2FpNUpnWFBOV3UyOE5pOTAxOERoMC0tX09uUzlyQWlyU0c2TnlpNnkyS3d6cTNBeDkteHB2aVJ4UWJkTllJN0VPY2VGTU1vY3JJZjhLZw?oc=5)
+
+2026-12-17
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxOcXVSUUlWSFNhd0p6ZXVRYjFMNU53MC1ZM20zRFZaUzdjcUc0WEJiSGtzTXRQckZSc1JvQUxvT0dweDVfb2FpNUpnWFBOV3UyOE5pOTAxOERoMC0tX09uUzlyQWlyU0c2TnlpNnkyS3d6cTNBeDkteHB2aVJ4UWJkTllJN0VPY2VGTU1vY3JJZjhLZw?oc=5)
 
 ---
 
