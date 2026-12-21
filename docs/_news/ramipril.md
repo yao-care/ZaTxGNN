@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ramipril. 9 predicted indications."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Ramipril News
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Ramipril with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Heart Strain Improved After Vasospastic Angina Treatment in Pilot Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">vasospastic angina</span>
+
+<span class="news-basis">Link: “vasospastic angina” → predicted indication “Prinzmetal angina” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
+
+---
+
+### [Influencer’s Vitamin K Claims Influenced Mother to Refuse Newborn Shot Before Baby Developed Brain Bleed](https://news.google.com/rss/articles/CBMiygFBVV95cUxNOHQ4NmVlb2xWYUh3X1BGSHJPNVN4R3Zqcms1REE4VG10ZnZRUUt0V0hqcVNiWG5uTlhOYjN2U0p0YmJhVTZyQzJhRGVGRGs4VTJWaDl1ZEFUUUNBbXdDN1h2OGNNWHdLNGZkT0w4ZU5KRGZNaW4xOGkzNlRCVm5CYzdRa1J0cGtTaHJZeXhpc2hCU1VqMEhGMmtIYXpMQ2J0U1VqdUYtVDhVRV9sZmgtY183VS1fUlZ5RWFVOTFVUHE3emhMX1kwT1F3?oc=5)
+
+2026-12-20 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMiygFBVV95cUxNOHQ4NmVlb2xWYUh3X1BGSHJPNVN4R3Zqcms1REE4VG10ZnZRUUt0V0hqcVNiWG5uTlhOYjN2U0p0YmJhVTZyQzJhRGVGRGs4VTJWaDl1ZEFUUUNBbXdDN1h2OGNNWHdLNGZkT0w4ZU5KRGZNaW4xOGkzNlRCVm5CYzdRa1J0cGtTaHJZeXhpc2hCU1VqMEhGMmtIYXpMQ2J0U1VqdUYtVDhVRV9sZmgtY183VS1fUlZ5RWFVOTFVUHE3emhMX1kwT1F3?oc=5)
+
+---
 
 ### [Alembic Pharma gets USFDA nod for hypertension tablet Riociguat - ET Manufacturing](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck5Fa1dzVlU5aC1wT3ZXRU9GQ3ZuSXhEcFBvWWFPT1huZFhKUkNCRlJ2SUk2NC1GaHItaFloQmZEOGpxdkJMYlVpc0tFYzJkcl81OTRKQjI4V3pZYUhIQkktd3pybDdIQmE5NVQyOTJhUHhaZ2RDdUZrZVZpeDdrbm5DNW9ZMDhDejBtblpsUHJ3Z196VVI5czZTdVA4d0pTNzVGNU1JdjBqY0dKZjV3YU9uV1AwcUZjT1RhZjAtLVVZbmJtZjJaWVVQTDJGemFmSGNoN0dRbnBJc1XSAeABQVVfeXFMT2pZemZveHM5OXNaV1Zub2ZuR1VqRE9yNDVCRHZPSjY0QWdsc2xZd0E3TVMyQURSOFFQaU5zdkFHQWRMWXpqXzVDcFBseFdubk10NHh0S2pWMDRWUExfN09qS3pxaVFtZEdBZUZrWkx0UHY2VGdrTGpZdWUwNWlFTDBnRTdSVDlidEVnUjVBdkZOWGtpYUxGTGtXbzJXb0RCV190ZGkzTFJLS0VRNUhaTDRNUGxLaFFuVTJyOGhVWDlxNjZuTUpGdHg3TG8yUWZWc1ZVS3lOWEpEejdiMUR1OW4?oc=5)
 
@@ -536,26 +556,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRk
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Via Medica Journals](https://news.google.com/rss/articles/CBMiekFVX3lxTE43b1ZibHVfRlIxSjl2UnBocnJOLWVBd21NS0xfYU96d2dvVk16aDdBb3pUTGQ2OXdlZk1uemdiWnd2NVJVN2w5NjVKaFNVSFliY1ZUSS1FenJraVVNNU5EOVBScHVXMGMxbExGMWtUNXVTMDB3bTM4OWlB?oc=5)
-
----
-
-### [Participants sought for Phase 2 trial of experimental oral PAH treatment - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzg0bHJ6TzRMenV0Q3BmVll3YXE3Q0dhcHdZTUVIenhoS21LSURIcm1xUTNDVzFrQUJCZXlUbEJuZURkOWU4Yk81UE92RGtGYW1hRkUxSHRmRDBaNmQ3dEhhbDhvUVBmb3MtUGFJRWFfcnZtT29BejNiYnJPRDFhSVk3d0FfMVBlS3NwLU1jaVBvaXBvREtmVG5KRF85bDRpYVBN?oc=5)
-
-2026-12-07 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzg0bHJ6TzRMenV0Q3BmVll3YXE3Q0dhcHdZTUVIenhoS21LSURIcm1xUTNDVzFrQUJCZXlUbEJuZURkOWU4Yk81UE92RGtGYW1hRkUxSHRmRDBaNmQ3dEhhbDhvUVBmb3MtUGFJRWFfcnZtT29BejNiYnJPRDFhSVk3d0FfMVBlS3NwLU1jaVBvaXBvREtmVG5KRF85bDRpYVBN?oc=5)
-
----
-
-### [Hidden Hormone Cause of High Blood Pressure Often Missed](https://news.google.com/rss/articles/CBMiekFVX3lxTE1PVHZkY05Kd2w1ZUVFNmM5eUxKdnNscTlPWENjUXR5WVpsR2Nzejl1RFluVEVwVy1fbDdObVpGRGh3bVBubjhCdFExVEJpT2ZmczVfUzNMeDh6dmtfRWJLSEFVR3lpcjU3OERjdk55RmN5QWJpV0x4OWtB?oc=5)
-
-2026-12-07 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Reporteri.net](https://news.google.com/rss/articles/CBMiekFVX3lxTE1PVHZkY05Kd2w1ZUVFNmM5eUxKdnNscTlPWENjUXR5WVpsR2Nzejl1RFluVEVwVy1fbDdObVpGRGh3bVBubjhCdFExVEJpT2ZmczVfUzNMeDh6dmtfRWJLSEFVR3lpcjU3OERjdk55RmN5QWJpV0x4OWtB?oc=5)
 
 ---
 

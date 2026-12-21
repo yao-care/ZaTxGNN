@@ -23,14 +23,14 @@
       "count": 50
     },
     {
+      "url": "/news/common-wart/",
+      "title": "warts (common wart) News",
+      "count": 23
+    },
+    {
       "url": "/news/chickenpox/",
       "title": "chickenpox News",
       "count": 22
-    },
-    {
-      "url": "/news/common-wart/",
-      "title": "wart (common wart) News",
-      "count": 21
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -115,12 +115,12 @@
     {
       "url": "/news/amlodipine/",
       "title": "Amlodipine News",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/mri-defined-brain-infarct/",
@@ -482,7 +482,7 @@
     {
       "url": "/news/caffeine/",
       "title": "Caffeine News",
-      "count": 28
+      "count": 31
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -492,7 +492,7 @@
     {
       "url": "/news/neuralgia/",
       "title": "nerve pain (neuralgia) News",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
@@ -524,13 +524,13 @@
       "count": 3
     },
     {
-      "url": "/news/seborrheic-keratosis/",
-      "title": "seborrheic keratoses (seborrheic keratosis) News",
+      "url": "/news/vulvovaginitis/",
+      "title": "vaginitis (vulvovaginitis) News",
       "count": 2
     },
     {
-      "url": "/news/vulvovaginitis/",
-      "title": "vaginitis (vulvovaginitis) News",
+      "url": "/news/seborrheic-keratosis/",
+      "title": "seborrheic keratoses (seborrheic keratosis) News",
       "count": 2
     }
   ],
@@ -561,6 +561,11 @@
       "url": "/news/pulmonary-hypertension/",
       "title": "pulmonary hypertension News",
       "count": 16
+    },
+    {
+      "url": "/news/prinzmetal-angina/",
+      "title": "vasospastic angina (prinzmetal angina) News",
+      "count": 1
     }
   ],
   "/drugs/captopril/": [
@@ -1186,6 +1191,18 @@
       "count": 1
     }
   ],
+  "/drugs/digoxin/": [
+    {
+      "url": "/news/digoxin/",
+      "title": "Digoxin News",
+      "count": 1
+    },
+    {
+      "url": "/news/prinzmetal-angina/",
+      "title": "vasospastic angina (prinzmetal angina) News",
+      "count": 1
+    }
+  ],
   "/drugs/dihydrocodeine/": [
     {
       "url": "/news/dihydrocodeine/",
@@ -1614,6 +1631,11 @@
       "count": 17
     },
     {
+      "url": "/news/prinzmetal-angina/",
+      "title": "vasospastic angina (prinzmetal angina) News",
+      "count": 1
+    },
+    {
       "url": "/news/conjunctivitis/",
       "title": "conjunctivitis News",
       "count": 1
@@ -1930,17 +1952,17 @@
     {
       "url": "/news/lamotrigine/",
       "title": "Lamotrigine News",
+      "count": 11
+    },
+    {
+      "url": "/news/trigeminal-neuralgia/",
+      "title": "suicide disease (trigeminal neuralgia) News",
       "count": 7
     },
     {
       "url": "/news/epilepsy/",
       "title": "epilepsy News",
       "count": 4
-    },
-    {
-      "url": "/news/trigeminal-neuralgia/",
-      "title": "suicide disease (trigeminal neuralgia) News",
-      "count": 3
     }
   ],
   "/drugs/latanoprost/": [
@@ -2058,6 +2080,11 @@
     {
       "url": "/news/losartan/",
       "title": "Losartan News",
+      "count": 2
+    },
+    {
+      "url": "/news/prinzmetal-angina/",
+      "title": "vasospastic angina (prinzmetal angina) News",
       "count": 1
     },
     {
@@ -2395,12 +2422,12 @@
     {
       "url": "/news/phenobarbital/",
       "title": "Phenobarbital News",
-      "count": 3
+      "count": 7
     },
     {
       "url": "/news/trigeminal-neuralgia/",
       "title": "suicide disease (trigeminal neuralgia) News",
-      "count": 3
+      "count": 7
     }
   ],
   "/drugs/phenol/": [
@@ -2482,12 +2509,12 @@
     {
       "url": "/news/phenytoin/",
       "title": "Phenytoin News",
-      "count": 3
+      "count": 7
     },
     {
       "url": "/news/trigeminal-neuralgia/",
       "title": "suicide disease (trigeminal neuralgia) News",
-      "count": 3
+      "count": 7
     }
   ],
   "/drugs/pioglitazone/": [
@@ -2644,7 +2671,12 @@
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 24
+      "count": 25
+    },
+    {
+      "url": "/news/prinzmetal-angina/",
+      "title": "vasospastic angina (prinzmetal angina) News",
+      "count": 1
     },
     {
       "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
@@ -2969,12 +3001,17 @@
     {
       "url": "/news/telmisartan/",
       "title": "Telmisartan News",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 24
+      "count": 25
+    },
+    {
+      "url": "/news/prinzmetal-angina/",
+      "title": "vasospastic angina (prinzmetal angina) News",
+      "count": 1
     },
     {
       "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
@@ -3110,7 +3147,7 @@
     {
       "url": "/news/vascular-disease/",
       "title": "vascular disease News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
@@ -3256,6 +3293,11 @@
     {
       "url": "/news/valsartan/",
       "title": "Valsartan News",
+      "count": 2
+    },
+    {
+      "url": "/news/prinzmetal-angina/",
+      "title": "vasospastic angina (prinzmetal angina) News",
       "count": 1
     },
     {

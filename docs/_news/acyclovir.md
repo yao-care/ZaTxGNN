@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Acyclovir News
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>punctate epithelial keratoconjunctivitis</li>
-<li class="indication-matched">common wart<span class="indication-tag">📰 warts</span></li>
+<li class="indication-matched">common wart<span class="indication-tag">📰 wart</span></li>
 <li>post-infectious neuralgia</li>
 <li>hepatitis C induced liver cirrhosis</li>
 <li>eosinophilic pustular folliculitis</li>
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 </div>
 
 ## Related News (50)
+
+### [Repeated Questions Shortened DeepSeek Answers on HIV-Related Anal Warts](https://news.google.com/rss/articles/CBMinAFBVV95cUxQM0Zkdzk0YlZ0Y2JrSU9GaDNsZHh5d3kwT19GeTJfaHE3dFU1UjJEaGtuNmNBNDZpWjZLZnJTb0NGWFdreXpzLUNXOHVVbGowcHNpWmxaakJlREpsaTd4c2ZEbDB3X0FhVkRCOENRcHhLLU5uV25zQ001YmgxamNlRVRvYm10UmwtbVNVUzVsaWwzdUVnbFVBZG5jM2U?oc=5)
+
+2026-12-21 <span class="news-indication-tag">warts</span>
+
+<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxQM0Zkdzk0YlZ0Y2JrSU9GaDNsZHh5d3kwT19GeTJfaHE3dFU1UjJEaGtuNmNBNDZpWjZLZnJTb0NGWFdreXpzLUNXOHVVbGowcHNpWmxaakJlREpsaTd4c2ZEbDB3X0FhVkRCOENRcHhLLU5uV25zQ001YmgxamNlRVRvYm10UmwtbVNVUzVsaWwzdUVnbFVBZG5jM2U?oc=5)
+
+---
+
+### ['Warts and all': regional cancer survivors bare all to spread a vital message - The Land](https://news.google.com/rss/articles/CBMingFBVV95cUxQeVNUV0Y0RVBQdVM4V0czZTBqOVhsUjc3VjdJcGIwek9yOXZGcjN2M255S1l6cl9sWmhlWTZVajF1Vk5pb3draWxzd1FfZnRMTElBUzFWU1FHazAxdGZfcmkzQTFQd3lHb0czR3lzWHRKV2M5WTJiVmUyeGNzblJzbGt5Y3ZCRDlGVlQ1QzFKQ3hIc3pQOVJvdTd2N1FFZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">warts</span>
+
+<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
+
+Source: [The Land](https://news.google.com/rss/articles/CBMingFBVV95cUxQeVNUV0Y0RVBQdVM4V0czZTBqOVhsUjc3VjdJcGIwek9yOXZGcjN2M255S1l6cl9sWmhlWTZVajF1Vk5pb3draWxzd1FfZnRMTElBUzFWU1FHazAxdGZfcmkzQTFQd3lHb0czR3lzWHRKV2M5WTJiVmUyeGNzblJzbGt5Y3ZCRDlGVlQ1QzFKQ3hIc3pQOVJvdTd2N1FFZw?oc=5)
+
+---
 
 ### [Canada to trial over 70 wart-resistant potato breeding lines in 2027](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUHlDWTdPMWtEcVVabGd0QTFwTmtUeWRJV1hFLWlCVVl2SlFzUHA2VzdEYVhVclQtMERtbTVMQmR4bUoxUm12bUhUcjd3ZHVsVXluZkw3c29WYU1sUzE2b1h6V3MyNUlXR1JIRElLamtpVURySjRHR19lWkc4SUlNLXF2dWl6NVQ5VjduWjc2ZEhlMWw3MjZjNUtnRHd4WGVCS0JZSTdaaTcweTVjVl9raUx4SjFiUEVKdG44aGl5Q3JCSEtv?oc=5)
 
@@ -521,26 +541,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOMVBJN0
 <span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
 
 Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
-
----
-
-### [About 22 million Americans have common warts; no FDA-approved prescription drug treats them. Both trials are fully enrolled. - Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb0xJUlUyQ3VZMTdvUGRCR25za0tiUjJJSEdYUVRTelBHSEgtM091SDYxTkJNR0hVTWVJVHdqVm85eE5yay1Ud2VSd2xwY1lpakNYVHlUZzAwanVEaDdJVWFSRWp5R3ktUG5xTVdNNGxhNXFpQWlGZjNmYlFzbTV6bkZKSmxfVjhoR3JQSjJiMTRNVXZPTTVFMm5EcHNuQ3Y1cVRna3FXQThZVGQxTnVWRXE0dDJNU2VHbDhTUVo3eTU?oc=5)
-
-2026-12-03 <span class="news-indication-tag">warts</span>
-
-<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
-
-Source: [Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb0xJUlUyQ3VZMTdvUGRCR25za0tiUjJJSEdYUVRTelBHSEgtM091SDYxTkJNR0hVTWVJVHdqVm85eE5yay1Ud2VSd2xwY1lpakNYVHlUZzAwanVEaDdJVWFSRWp5R3ktUG5xTVdNNGxhNXFpQWlGZjNmYlFzbTV6bkZKSmxfVjhoR3JQSjJiMTRNVXZPTTVFMm5EcHNuQ3Y1cVRna3FXQThZVGQxTnVWRXE0dDJNU2VHbDhTUVo3eTU?oc=5)
-
----
-
-### [Two Months of Hiccups Signaled Fatal Brainstem Inflammation Tied to the Chickenpox Virus - Medical Daily](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZktSNGRKTzZydE9hMU9jQ0ZsSTJVY3k3TVVfZ3JmWHZjd2FkYWRlOXVaZ2VreVBhalpia2xhaV9DcHlxR0YxNzFPZ1Y3S3RUOTQ3TXNZNTNGM0NockFtNEtJcUs3OEFRSkhoWmFUODdpSnNQck92cmFxU3RreW14eWlKckpubW1KWHFESktVVWZ1YzZPZWlxSDhYOA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">chickenpox</span>
-
-<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZktSNGRKTzZydE9hMU9jQ0ZsSTJVY3k3TVVfZ3JmWHZjd2FkYWRlOXVaZ2VreVBhalpia2xhaV9DcHlxR0YxNzFPZ1Y3S3RUOTQ3TXNZNTNGM0NockFtNEtJcUs3OEFRSkhoWmFUODdpSnNQck92cmFxU3RreW14eWlKckpubW1KWHFESktVVWZ1YzZPZWlxSDhYOA?oc=5)
 
 ---
 

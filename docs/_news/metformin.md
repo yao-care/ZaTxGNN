@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metformin. 5 predicted indications."
 permalink: /news/metformin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Metformin News
@@ -216,6 +216,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOa
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [MSF - Médecins Sans Frontières](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX2NxNjRES2pZVzdyaHNaeXJhTmNUYXhkeVhSWGVFUUtpWnowTGhkZEdFenA2YnB0aW93T2dUQk42N0JyRUdsY1pLYk9wTWl0ZksyUWpwTnNwN0NPdkRLZmJSd1czMWxDQTcwdWRSV2VMRUdkcTFELTU2bDh4VjJrdldvTmNzUEgwMmJGcnB0dDNhdG9GN1UtNXliU3FJSHFZWUlBQ2gzem94RmRLeEZNS2duY0pYVE0y?oc=5)
+
+---
+
+### [Metformin Tied to Reduced Odds of Postoperative Proliferative Vitreoretinopathy - Ophthalmology Advisor](https://news.google.com/rss/articles/CBMimAFBVV95cUxOM1oyOF9WdXJqeEMxT05BNU91ZnlLQkFCcmMxWm84TUdMZmlfYURLWWl4Vm9oRElvVnRBSnl6SUxlamhCcWg2WmFKRUNORHJzcjZRTXhjY1gtdHktMHljRlNZcFE0RFA0TWZEQW42Y2VKMEl4NXlieC1CcGE4OVJkSlhEOW9OSmkzMDdIaUpJelRqdzFSbnVqVg?oc=5)
+
+2026-12-16 <span class="news-drug-tag">Metformin</span>
+
+<span class="news-basis">Link: “metformin” → the news mentions this drug</span>
+
+Source: [Ophthalmology Advisor](https://news.google.com/rss/articles/CBMimAFBVV95cUxOM1oyOF9WdXJqeEMxT05BNU91ZnlLQkFCcmMxWm84TUdMZmlfYURLWWl4Vm9oRElvVnRBSnl6SUxlamhCcWg2WmFKRUNORHJzcjZRTXhjY1gtdHktMHljRlNZcFE0RFA0TWZEQW42Y2VKMEl4NXlieC1CcGE4OVJkSlhEOW9OSmkzMDdIaUpJelRqdzFSbnVqVg?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ Source: [Hugo News](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQUh4ZjB
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxQRUxIdkcwQ1N4dElTOXY4ZmZZS3Q1cUdVMHN2d2tRNGFuQXJ0RnVXTml4Ukl1eGhTeG8tVGxBZnBwelZmbGFWNlZfcWpVbFBEVnBTNDJzczVGdk90RndqZlpxZzRfQjlodXRrd3VySm9iNDhzQ29IeVpGQ082NXZScWVBZEhyZVVxd1VKWW5CZzZlMTFpQzJXbS1OeFY?oc=5)
-
----
-
-### [Review finds AI diabetes tools promising but rarely validated for clinics](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVmlNN2RaeDFES1VxY0JpaElzbEh3T1pTaHA3RFZuaDg2Y0FGR3RYeUN3R2ZSUkVVY0xUNTI3SWRIVlE4TzktOTlYdmVGd21WTlJvd3BEU0F4cVZqOEpyN3luN0o4Ui04bzd2ZVQyc2FkdXR5b3U0dENtelhubVk4MEwxc2M2YXloYzViWldPYWtSbjN6eC1TVDhvVUdVOXM?oc=5)
-
-2026-12-08 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVmlNN2RaeDFES1VxY0JpaElzbEh3T1pTaHA3RFZuaDg2Y0FGR3RYeUN3R2ZSUkVVY0xUNTI3SWRIVlE4TzktOTlYdmVGd21WTlJvd3BEU0F4cVZqOEpyN3luN0o4Ui04bzd2ZVQyc2FkdXR5b3U0dENtelhubVk4MEwxc2M2YXloYzViWldPYWtSbjN6eC1TVDhvVUdVOXM?oc=5)
 
 ---
 
