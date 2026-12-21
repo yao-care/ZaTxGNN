@@ -18,7 +18,7 @@
   "drugs_without_data": 1,
   "drugs_partial": 0,
   "items_total": 15999,
-  "items_current": 11850
+  "items_current": 11818
  },
  "reviews": {
   "records": 809,
@@ -40,7 +40,7 @@
    "u": "/drugs/acetaminophen/",
    "l": "N/A",
    "lt": 560,
-   "lv": 388,
+   "lv": 387,
    "r": 1,
    "i": ""
   },
@@ -94,7 +94,7 @@
    "u": "/drugs/codeine/",
    "l": "L5",
    "lt": 269,
-   "lv": 151,
+   "lv": 150,
    "r": 2,
    "i": "nasal cavity disease"
   },

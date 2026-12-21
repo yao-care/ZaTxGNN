@@ -5,7 +5,7 @@ parent: High Evidence (L1-L2)
 nav_order: 136
 evidence_level: L1
 indication_count: 8
-last_modified_at: 2026-11-20
+last_modified_at: 2026-12-22
 description: "Clomipramine: predicted new indication Anxiety disorder (evidence level L1). Approved use: Obsessive-compulsive disorder"
 monitor_inn: "Clomipramine"
 predicted_indications: ["anxiety disorder", "benign paroxysmal torticollis of infancy", "schizotypal personality disorder", "histrionic personality disorder (disease)", "schizoid personality disorder", "paranoid personality disorder", "agoraphobia", "attention deficit-hyperactivity disorder"]
@@ -52,8 +52,8 @@ with **8 clinical trials** and **20 publications** in the data compiled for this
 | Predicted New Indication | Anxiety disorder |
 | TxGNN Prediction Score | 0.9993 |
 | Evidence Level | L1 |
-| South Africa Market Status | Marketed (valid licences: 15 of 20) |
-| Number of SAHPRA Registrations | 20 (valid: 15) |
+| South Africa Market Status | Marketed (valid licences: 13 of 20) |
+| Number of SAHPRA Registrations | 20 (valid: 13) |
 | Recommended Decision | Proceed with Guardrails |
 
 ---
@@ -110,7 +110,7 @@ OCD is closely related to anxiety disorders. Guideline-level and network meta-an
 | B1532 | Anafranil | tablet | Valid |
 | C/1.2/182 | Anafranil | tablet | Valid |
 | W/1.2/140 | Anafranil sr | Srt | Valid |
-| Y/1.2/268 | Equinorm | tablet | Valid |
+| 33/1.2/0473 | Micro-Clomipramine | injection | Valid |
 
 Showing 5 of 20 registrations (valid registrations first).
 

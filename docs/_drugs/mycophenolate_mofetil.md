@@ -5,7 +5,7 @@ parent: High Evidence (L1-L2)
 nav_order: 335
 evidence_level: L2
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-22
 description: "Mycophenolate Mofetil: predicted new indication HIV infectious disease (evidence level L2). Approved use: Not stated in the registration data compiled for this report"
 monitor_inn: "Mycophenolate mofetil"
 predicted_indications: ["HIV infectious disease", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "bone Paget disease", "feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "multiple sclerosis", "hemosiderosis", "Heiner syndrome", "African iron overload", "neonatal hemochromatosis"]
@@ -57,8 +57,8 @@ The TxGNN model predicts it may be effective for **HIV infectious disease**, wit
 | Predicted New Indication | HIV infectious disease |
 | TxGNN Prediction Score | 0.9986 |
 | Evidence Level | L2 (as assigned in the compiled data; see the note under Clinical Trial Evidence) |
-| South Africa Market Status | Marketed (valid licences: 23 of 29; 1 of the valid not confirmed by SAHPRA) |
-| Number of SAHPRA Registrations | 29 (valid: 23, of which 1 not confirmed by SAHPRA) |
+| South Africa Market Status | Marketed (valid licences: 22 of 29; 1 of the valid not confirmed by SAHPRA) |
+| Number of SAHPRA Registrations | 29 (valid: 22, of which 1 not confirmed by SAHPRA) |
 | Recommended Decision | Hold |
 
 ---

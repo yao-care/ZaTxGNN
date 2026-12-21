@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Doxycycline"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "otitis externa", "postinfectious vasculitis", "post-bacterial disorder", "post-infectious syndrome", "infective urethral stricture", "Chagas cardiomyopathy", "infection-related hemolytic uremic syndrome", "exposure keratitis", "chronic gingivitis"]
-last_modified_at: 2026-11-24
-description: "Doxycycline: predicted new indication punctate epithelial keratoconjunctivitis (evidence level L5). In South Africa: 28 SAHPRA registrations (15 valid)"
+last_modified_at: 2026-12-22
+description: "Doxycycline: predicted new indication punctate epithelial keratoconjunctivitis (evidence level L5). In South Africa: 28 SAHPRA registrations (13 valid)"
 ---
 
 # Doxycycline
@@ -50,8 +50,8 @@ but there are **no registered clinical trials** and only **1 publication** (a 19
 | Predicted New Indication | punctate epithelial keratoconjunctivitis |
 | TxGNN Prediction Score | 0.9994 |
 | Evidence Level | L5 |
-| South Africa Market Status | Marketed (valid licences: 15 of 28; 1 of the valid not confirmed by SAHPRA) |
-| Number of SAHPRA Registrations | 28 (valid: 15, of which 1 not confirmed by SAHPRA) |
+| South Africa Market Status | Marketed (valid licences: 13 of 28; 1 of the valid not confirmed by SAHPRA) |
+| Number of SAHPRA Registrations | 28 (valid: 13, of which 1 not confirmed by SAHPRA) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

@@ -5,7 +5,7 @@ parent: Model Prediction Only (L5)
 nav_order: 330
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-22
 description: "Mometasone: predicted new indication Primary cutaneous T-cell lymphoma (evidence level L5). Approved use: Not stated in the SAHPRA registration data compiled for this report (…"
 monitor_inn: "Mometasone"
 predicted_indications: ["primary cutaneous T-cell lymphoma"]
@@ -54,8 +54,8 @@ Mometasone is a potent corticosteroid, marketed in South Africa as topical produ
 | Predicted New Indication | Primary cutaneous T-cell lymphoma |
 | TxGNN Prediction Score | 0.9936 |
 | Evidence Level | L5 |
-| South Africa Market Status | Marketed (valid licences: 46 of 50) |
-| Number of SAHPRA Registrations | 50 (valid: 46) |
+| South Africa Market Status | Marketed (valid licences: 44 of 50) |
+| Number of SAHPRA Registrations | 50 (valid: 44) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

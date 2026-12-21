@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "Erythromycin"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "exposure keratitis", "lymphogranuloma venereum", "necrotizing ulcerative gingivitis"]
-last_modified_at: 2026-11-24
-description: "Erythromycin: predicted new indication punctate epithelial keratoconjunctivitis (evidence level L5). In South Africa: 58 SAHPRA registrations (32 valid)"
+last_modified_at: 2026-12-22
+description: "Erythromycin: predicted new indication punctate epithelial keratoconjunctivitis (evidence level L5). In South Africa: 58 SAHPRA registrations (31 valid)"
 ---
 
 # Erythromycin
@@ -52,8 +52,8 @@ but currently there are **no registered clinical trials** and only **1 publicati
 | Predicted New Indication | punctate epithelial keratoconjunctivitis |
 | TxGNN Prediction Score | 0.9989 |
 | Evidence Level | L5 |
-| South Africa Market Status | Marketed (valid licences: 32 of 58) |
-| Number of SAHPRA Registrations | 58 (valid: 32) |
+| South Africa Market Status | Marketed (valid licences: 31 of 58) |
+| Number of SAHPRA Registrations | 58 (valid: 31) |
 | Recommended Decision | Hold |
 
 ---

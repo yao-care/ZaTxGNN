@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "Clarithromycin"
 predicted_indications: ["polyclonal hyperviscosity syndrome", "hyperamylasemia", "congenital analbuminemia", "punctate epithelial keratoconjunctivitis", "blood group incompatibility"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-22
 description: "Clarithromycin: predicted new indication Polyclonal hyperviscosity syndrome (evidence level L5). Approved use: Relations recorded in the knowledge graph: infectious otitis media…"
 ---
 
@@ -48,8 +48,8 @@ Clarithromycin is a macrolide antibiotic. The TxGNN model (deep learning) predic
 | Predicted New Indication | Polyclonal hyperviscosity syndrome |
 | TxGNN Prediction Score | 0.9935 |
 | Evidence Level | L5 |
-| South Africa Market Status | Marketed (valid licences: 51 of 56) |
-| Number of SAHPRA Registrations | 56 (valid: 51) |
+| South Africa Market Status | Marketed (valid licences: 49 of 56) |
+| Number of SAHPRA Registrations | 56 (valid: 49) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

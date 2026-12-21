@@ -17,7 +17,7 @@
     "l": "L1",
     "i": "anxiety disorder",
     "lt": 20,
-    "lv": 15,
+    "lv": 13,
     "r": 1,
     "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
     "x": 0
@@ -182,7 +182,7 @@
     "l": "L2",
     "i": "HIV infectious disease",
     "lt": 29,
-    "lv": 23,
+    "lv": 22,
     "r": 2,
     "rs": "Corrected: \"that is registered in South Africa as an oral capsule (Mycocept).\"",
     "x": 0
@@ -468,7 +468,7 @@
     "l": "L4",
     "i": "simian immunodeficiency virus infection",
     "lt": 38,
-    "lv": 20,
+    "lv": 19,
     "r": 2,
     "rs": "Removed: \"All four registrations are valid, single-ingredient oral tablets\"",
     "x": 0
@@ -720,7 +720,7 @@
     "l": "L5",
     "i": "nasal cavity disease",
     "lt": 269,
-    "lv": 151,
+    "lv": 150,
     "r": 2,
     "rs": "Removed: \"The data compiled for this report list 20 valid single-ingredient registrations, and the list may…",
     "x": 0
@@ -742,7 +742,7 @@
     "l": "L5",
     "i": "nasal cavity disease",
     "lt": 205,
-    "lv": 136,
+    "lv": 135,
     "r": 2,
     "rs": "Removed: \"Twenty valid registrations are recorded, all for single-ingredient products\"",
     "x": 0
@@ -847,17 +847,6 @@
     "x": 0
    },
    {
-    "t": "Risperidone",
-    "u": "/drugs/risperidone/",
-    "l": "L5",
-    "i": "gaze palsy, familial horizontal, with progressive scoliosis",
-    "lt": 147,
-    "lv": 104,
-    "r": 3,
-    "rs": "Removed: \"Two further registrations are not listed above: Rispevon (tablet) and Mylan Risperidone 0,5…",
-    "x": 0
-   },
-   {
     "t": "Dolutegravir",
     "u": "/drugs/dolutegravir/",
     "l": "L5",
@@ -866,6 +855,17 @@
     "lv": 99,
     "r": 3,
     "rs": "Removed: \"Showing 5 of 20 registrations. Others include a paediatric effervescent tablet (Damicava Paed).\"",
+    "x": 0
+   },
+   {
+    "t": "Risperidone",
+    "u": "/drugs/risperidone/",
+    "l": "L5",
+    "i": "gaze palsy, familial horizontal, with progressive scoliosis",
+    "lt": 147,
+    "lv": 99,
+    "r": 3,
+    "rs": "Removed: \"Two further registrations are not listed above: Rispevon (tablet) and Mylan Risperidone 0,5…",
     "x": 0
    },
    {
@@ -1001,17 +1001,6 @@
     "x": 0
    },
    {
-    "t": "Aripiprazole",
-    "u": "/drugs/aripiprazole/",
-    "l": "L5",
-    "i": "gaze palsy, familial horizontal, with progressive scoliosis",
-    "lt": 87,
-    "lv": 69,
-    "r": 3,
-    "rs": "Corrected: \"that is currently marketed in South Africa as an injectable product.\"",
-    "x": 0
-   },
-   {
     "t": "Sodium Citrate",
     "u": "/drugs/sodium-citrate/",
     "l": "L5",
@@ -1020,6 +1009,17 @@
     "lv": 69,
     "r": 2,
     "rs": "Removed: \"The remaining nine registrations include further cough syrups (Tussitot cough, Alcophyllex…",
+    "x": 0
+   },
+   {
+    "t": "Aripiprazole",
+    "u": "/drugs/aripiprazole/",
+    "l": "L5",
+    "i": "gaze palsy, familial horizontal, with progressive scoliosis",
+    "lt": 87,
+    "lv": 68,
+    "r": 3,
+    "rs": "Corrected: \"that is currently marketed in South Africa as an injectable product.\"",
     "x": 0
    },
    {
@@ -1105,7 +1105,7 @@
     "l": "L5",
     "i": "nasal cavity disease",
     "lt": 124,
-    "lv": 63,
+    "lv": 62,
     "r": 3,
     "rs": "Removed: \"for the 19 SAHPRA registrations\"",
     "x": 0
@@ -1210,17 +1210,6 @@
     "x": 0
    },
    {
-    "t": "Clarithromycin",
-    "u": "/drugs/clarithromycin/",
-    "l": "L5",
-    "i": "polyclonal hyperviscosity syndrome",
-    "lt": 56,
-    "lv": 51,
-    "r": 2,
-    "rs": "Removed: \"Both registrations are single-ingredient, valid oral tablet products\"",
-    "x": 0
-   },
-   {
     "t": "Levofloxacin",
     "u": "/drugs/levofloxacin/",
     "l": "L5",
@@ -1243,17 +1232,6 @@
     "x": 0
    },
    {
-    "t": "Ritonavir",
-    "u": "/drugs/ritonavir/",
-    "l": "L5",
-    "i": "feline acquired immunodeficiency syndrome",
-    "lt": 60,
-    "lv": 51,
-    "r": 3,
-    "rs": "Removed: \"Four further registrations (Emcovir, Paxlovid, Quadrimune, Lopimune 40/10 Oral Pellets) are also…",
-    "x": 0
-   },
-   {
     "t": "Abacavir",
     "u": "/drugs/abacavir/",
     "l": "L5",
@@ -1262,6 +1240,28 @@
     "lv": 50,
     "r": 3,
     "rs": "Removed: \"Showing 5 of 11 registrations. even though the records label them as single-ingredient\"",
+    "x": 0
+   },
+   {
+    "t": "Ritonavir",
+    "u": "/drugs/ritonavir/",
+    "l": "L5",
+    "i": "feline acquired immunodeficiency syndrome",
+    "lt": 60,
+    "lv": 50,
+    "r": 3,
+    "rs": "Removed: \"Four further registrations (Emcovir, Paxlovid, Quadrimune, Lopimune 40/10 Oral Pellets) are also…",
+    "x": 0
+   },
+   {
+    "t": "Clarithromycin",
+    "u": "/drugs/clarithromycin/",
+    "l": "L5",
+    "i": "polyclonal hyperviscosity syndrome",
+    "lt": 56,
+    "lv": 49,
+    "r": 2,
+    "rs": "Removed: \"Both registrations are single-ingredient, valid oral tablet products\"",
     "x": 0
    },
    {
@@ -1298,17 +1298,6 @@
     "x": 0
    },
    {
-    "t": "Guaifenesin",
-    "u": "/drugs/guaifenesin/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 80,
-    "lv": 47,
-    "r": 2,
-    "rs": "Removed: \"All 8 registered products are single-ingredient syrups and currently valid\"",
-    "x": 0
-   },
-   {
     "t": "Budesonide",
     "u": "/drugs/budesonide/",
     "l": "L5",
@@ -1331,14 +1320,14 @@
     "x": 0
    },
    {
-    "t": "Mometasone",
-    "u": "/drugs/mometasone/",
+    "t": "Guaifenesin",
+    "u": "/drugs/guaifenesin/",
     "l": "L5",
-    "i": "primary cutaneous T-cell lymphoma",
-    "lt": 50,
-    "lv": 46,
-    "r": 4,
-    "rs": "Corrected: \"marketed in South Africa as a topical cream and as nasal sprays.\"",
+    "i": "nasal cavity disease",
+    "lt": 80,
+    "lv": 45,
+    "r": 2,
+    "rs": "Removed: \"All 8 registered products are single-ingredient syrups and currently valid\"",
     "x": 0
    },
    {
@@ -1372,6 +1361,17 @@
     "lv": 44,
     "r": 3,
     "rs": "Removed: \"The remaining six include Soluvit Novum (injection), Gericomplex (capsule), Linctifed wet cough…",
+    "x": 0
+   },
+   {
+    "t": "Mometasone",
+    "u": "/drugs/mometasone/",
+    "l": "L5",
+    "i": "primary cutaneous T-cell lymphoma",
+    "lt": 50,
+    "lv": 44,
+    "r": 4,
+    "rs": "Corrected: \"marketed in South Africa as a topical cream and as nasal sprays.\"",
     "x": 0
    },
    {
@@ -1606,17 +1606,6 @@
     "x": 0
    },
    {
-    "t": "Erythromycin",
-    "u": "/drugs/erythromycin/",
-    "l": "L5",
-    "i": "punctate epithelial keratoconjunctivitis",
-    "lt": 58,
-    "lv": 32,
-    "r": 2,
-    "rs": "Removed: \"Four single-ingredient SAHPRA registrations are valid\"",
-    "x": 0
-   },
-   {
     "t": "Histidine",
     "u": "/drugs/histidine/",
     "l": "L5",
@@ -1661,14 +1650,14 @@
     "x": 0
    },
    {
-    "t": "Dexmedetomidine",
-    "u": "/drugs/dexmedetomidine/",
+    "t": "Erythromycin",
+    "u": "/drugs/erythromycin/",
     "l": "L5",
-    "i": "nephrogenic syndrome of inappropriate antidiuresis",
-    "lt": 31,
+    "i": "punctate epithelial keratoconjunctivitis",
+    "lt": 58,
     "lv": 31,
-    "r": 3,
-    "rs": "“…show no cancelled registrations” → registrations include single-ingredient products; pointer",
+    "r": 2,
+    "rs": "Removed: \"Four single-ingredient SAHPRA registrations are valid\"",
     "x": 0
    },
    {
@@ -1691,6 +1680,17 @@
     "lv": 30,
     "r": 2,
     "rs": "Removed: \"Three valid single-ingredient registrations are on record\"",
+    "x": 0
+   },
+   {
+    "t": "Dexmedetomidine",
+    "u": "/drugs/dexmedetomidine/",
+    "l": "L5",
+    "i": "nephrogenic syndrome of inappropriate antidiuresis",
+    "lt": 31,
+    "lv": 30,
+    "r": 3,
+    "rs": "“…show no cancelled registrations” → registrations include single-ingredient products; pointer",
     "x": 0
    },
    {
@@ -1804,17 +1804,6 @@
     "x": 0
    },
    {
-    "t": "Triprolidine",
-    "u": "/drugs/triprolidine/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 54,
-    "lv": 27,
-    "r": 3,
-    "rs": "Removed: \"Eight further syrup registrations exist. There is also one topical cream, Medaspor topical…",
-    "x": 0
-   },
-   {
     "t": "Mepyramine",
     "u": "/drugs/mepyramine/",
     "l": "L5",
@@ -1834,6 +1823,17 @@
     "lv": 26,
     "r": 2,
     "rs": "Removed: \"Prednisolone acetate has one valid single-ingredient registration, with no cancelled or…",
+    "x": 0
+   },
+   {
+    "t": "Triprolidine",
+    "u": "/drugs/triprolidine/",
+    "l": "L5",
+    "i": "nasal cavity disease",
+    "lt": 54,
+    "lv": 26,
+    "r": 3,
+    "rs": "Removed: \"Eight further syrup registrations exist. There is also one topical cream, Medaspor topical…",
     "x": 0
    },
    {
@@ -1947,28 +1947,6 @@
     "x": 0
    },
    {
-    "t": "Dextromethorphan",
-    "u": "/drugs/dextromethorphan/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 40,
-    "lv": 24,
-    "r": 2,
-    "rs": "Removed: \"All 5 SAHPRA registrations found are valid single-ingredient products\"",
-    "x": 0
-   },
-   {
-    "t": "Fentanyl",
-    "u": "/drugs/fentanyl/",
-    "l": "L5",
-    "i": "nephrogenic syndrome of inappropriate antidiuresis",
-    "lt": 33,
-    "lv": 24,
-    "r": 2,
-    "rs": "Removed: \"Both registrations are single-ingredient products and both are currently valid\"",
-    "x": 0
-   },
-   {
     "t": "Lopinavir",
     "u": "/drugs/lopinavir/",
     "l": "L5",
@@ -2043,6 +2021,17 @@
     "lv": 23,
     "r": 2,
     "rs": "Removed: \"Both registrations are valid single-ingredient products\"",
+    "x": 0
+   },
+   {
+    "t": "Dextromethorphan",
+    "u": "/drugs/dextromethorphan/",
+    "l": "L5",
+    "i": "nasal cavity disease",
+    "lt": 40,
+    "lv": 23,
+    "r": 2,
+    "rs": "Removed: \"All 5 SAHPRA registrations found are valid single-ingredient products\"",
     "x": 0
    },
    {
@@ -2142,6 +2131,17 @@
     "lv": 21,
     "r": 2,
     "rs": "Removed: \"All four registrations are single-ingredient products and currently valid\"",
+    "x": 0
+   },
+   {
+    "t": "Fentanyl",
+    "u": "/drugs/fentanyl/",
+    "l": "L5",
+    "i": "nephrogenic syndrome of inappropriate antidiuresis",
+    "lt": 33,
+    "lv": 21,
+    "r": 2,
+    "rs": "Removed: \"Both registrations are single-ingredient products and both are currently valid\"",
     "x": 0
    },
    {
@@ -2508,17 +2508,6 @@
     "x": 0
    },
    {
-    "t": "Doxycycline",
-    "u": "/drugs/doxycycline/",
-    "l": "L5",
-    "i": "punctate epithelial keratoconjunctivitis",
-    "lt": 28,
-    "lv": 15,
-    "r": 2,
-    "rs": "Removed: \"All three registrations are single-ingredient products and are currently valid\"",
-    "x": 0
-   },
-   {
     "t": "Levodopa",
     "u": "/drugs/levodopa/",
     "l": "L5",
@@ -2618,6 +2607,17 @@
     "x": 0
    },
    {
+    "t": "Doxycycline",
+    "u": "/drugs/doxycycline/",
+    "l": "L5",
+    "i": "punctate epithelial keratoconjunctivitis",
+    "lt": 28,
+    "lv": 13,
+    "r": 2,
+    "rs": "Removed: \"All three registrations are single-ingredient products and are currently valid\"",
+    "x": 0
+   },
+   {
     "t": "Fenofibrate",
     "u": "/drugs/fenofibrate/",
     "l": "L5",
@@ -2659,17 +2659,6 @@
     "lv": 12,
     "r": 3,
     "rs": "Corrected: \"EML status of the two registered products (Deriva Co and Acneclear)\"",
-    "x": 0
-   },
-   {
-    "t": "Indacaterol",
-    "u": "/drugs/indacaterol/",
-    "l": "L5",
-    "i": "nephrogenic syndrome of inappropriate antidiuresis",
-    "lt": 12,
-    "lv": 12,
-    "r": 3,
-    "rs": "Removed: \"The registrations are nonetheless classified as single-entry products in the source data\"",
     "x": 0
    },
    {
@@ -2824,6 +2813,17 @@
     "lv": 10,
     "r": 5,
     "rs": "Corrected: \"and is marketed in South Africa as topical products.\"",
+    "x": 0
+   },
+   {
+    "t": "Indacaterol",
+    "u": "/drugs/indacaterol/",
+    "l": "L5",
+    "i": "nephrogenic syndrome of inappropriate antidiuresis",
+    "lt": 12,
+    "lv": 10,
+    "r": 3,
+    "rs": "Removed: \"The registrations are nonetheless classified as single-entry products in the source data\"",
     "x": 0
    },
    {

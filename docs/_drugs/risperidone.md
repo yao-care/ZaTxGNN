@@ -5,10 +5,10 @@ parent: Model Prediction Only (L5)
 nav_order: 404
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-22
 monitor_inn: "RISPERIDONE"
 predicted_indications: ["gaze palsy, familial horizontal, with progressive scoliosis", "amelocerebrohypohidrotic syndrome", "Phelan-McDermid syndrome", "trichotillomania"]
-description: "Risperidone: predicted new indication Gaze palsy, familial horizontal, with progressive scoliosis (evidence level L5). In South Africa: 147 SAHPRA registrations (104 valid)"
+description: "Risperidone: predicted new indication Gaze palsy, familial horizontal, with progressive scoliosis (evidence level L5). In South Africa: 147 SAHPRA registrations (99 valid)"
 ---
 
 # Risperidone
@@ -50,8 +50,8 @@ This is a computational prediction only: **0 clinical trials** and **0 publicati
 | Predicted New Indication | Gaze palsy, familial horizontal, with progressive scoliosis |
 | TxGNN Prediction Score | 0.9976 |
 | Evidence Level | L5 |
-| South Africa Market Status | Marketed (valid licences: 104 of 147) |
-| Number of SAHPRA Registrations | 147 (valid: 104) |
+| South Africa Market Status | Marketed (valid licences: 99 of 147) |
+| Number of SAHPRA Registrations | 147 (valid: 99) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?
