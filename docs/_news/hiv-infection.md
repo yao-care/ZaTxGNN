@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "hiv infection (HIV infection) News"
+title: "AIDS (HIV infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hiv infection (HIV infection). 23 articles, 13 related drugs."
+description: "Health news about AIDS (HIV infection). 24 articles, 13 related drugs."
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
-# hiv infection (HIV infection) News
+# AIDS (HIV infection) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about hiv infection (HIV infection)?">
-<strong>hiv infection (HIV infection)</strong> currently has <strong>23 news articles</strong> and 13 related drugs.
+<p class="key-answer" data-question="What news is there about AIDS (HIV infection)?">
+<strong>AIDS (HIV infection)</strong> currently has <strong>24 news articles</strong> and 13 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “hiv infection” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “AIDS” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -41,7 +41,15 @@ This page brings together the latest health news about “hiv infection” and l
 </ul>
 </div>
 
-## Related News (23)
+## Related News (24)
+
+### [EurekAlert! | Curative hepatitis C therapy is not enough: review maps persistent gaps across the global care cascade - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX3ZmXzNRbWF0NS1veGVZeXJCTzd2cjYzX1pOZVZZLUpKdTNWaGtqb0YxMjlHMi04cE9VRGVOOTFCMFlXMERkTjhjcnFwN0xMZEg3azNITHlGeVNNaXJpNTlZUFEybUc1NmpGbUpLNlE1WHNLdEJpejB4SHdxYzJQVWxuWG5XNjl5NDBBRnhUaFpCQWtvVkdKWDNjVTFTdzE2MU42NzNnd2lmNENyc1RPVC1iX2FWdGY0OUw5QjlHaGMtVEd2YmJxaWpSVGhZajVuZEdBU29TcW5GVEE?oc=5)
+
+2026-12-21
+
+Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX3ZmXzNRbWF0NS1veGVZeXJCTzd2cjYzX1pOZVZZLUpKdTNWaGtqb0YxMjlHMi04cE9VRGVOOTFCMFlXMERkTjhjcnFwN0xMZEg3azNITHlGeVNNaXJpNTlZUFEybUc1NmpGbUpLNlE1WHNLdEJpejB4SHdxYzJQVWxuWG5XNjl5NDBBRnhUaFpCQWtvVkdKWDNjVTFTdzE2MU42NzNnd2lmNENyc1RPVC1iX2FWdGY0OUw5QjlHaGMtVEd2YmJxaWpSVGhZajVuZEdBU29TcW5GVEE?oc=5)
+
+---
 
 ### [Small study shows one-time cell therapy can control HIV infection - DD News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNc1hGWnB0V2FjbVZLU2lDS0NyWHZoV1dfRGd2SlplZl9HM1RROXkxX1VnSXY5bzhuQlhhS3N5UDQ4OFFoVzZQS1R0UWVuX2QwOVRIa2pDcGVVMGJIVHNfazRHNlJsUVlNNV8wZGpQZTV5WVBlZG5LTVBkdTJmb1lLWUlrRDhJRXYwVzluV01xSFMtbFY1T0E?oc=5)
 

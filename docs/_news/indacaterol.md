@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Indacaterol. 10 predicted indications."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Indacaterol News
@@ -64,6 +64,16 @@ Source: [TradingView](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWTkzL
 
 ---
 
+### [Argenx reports positive Phase 3 data for efgartigimod in myositis](https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUxZR2pjbERnSHRfR2FVTTJNcDF4Z2dRWnJhQ1FGMjVYeFZBd3ZLNE9LbjNoRWpuQ05vLVc5TjVUcFBoVG9rdmlpZVJHdEVNb1hwdmNOVk5fRklXMFpUTkt2dmxhV1NadE92ZnE0UllyMjhldlBJNmVVR3FNVjlPNF9GcTFtcTdJVW5Ha29XZlVfaHFjZXFYdWFyUm9QMHFFX0lYeW9tUHd5ek5oVG5OaE1hcThwLWxHR0E?oc=5)
+
+2026-12-19 <span class="news-indication-tag">myositis</span>
+
+<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
+
+Source: [scanx.trade](https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUxZR2pjbERnSHRfR2FVTTJNcDF4Z2dRWnJhQ1FGMjVYeFZBd3ZLNE9LbjNoRWpuQ05vLVc5TjVUcFBoVG9rdmlpZVJHdEVNb1hwdmNOVk5fRklXMFpUTkt2dmxhV1NadE92ZnE0UllyMjhldlBJNmVVR3FNVjlPNF9GcTFtcTdJVW5Ha29XZlVfaHFjZXFYdWFyUm9QMHFFX0lYeW9tUHd5ek5oVG5OaE1hcThwLWxHR0E?oc=5)
+
+---
+
 ### [Patient having severe allergic reaction at East Holmes Road, Memphis TN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQXzA5UVh5WVByS0hCblF3b3JRQ0dvWGlfLVE3MTFoYldUZU1QcUJ5WFFxMnFrOFVlbVV0bWRYYy1uUThIcWRjZFJoaEplSG9oZFptMlM3MkVFUUZ6bTVUTGMzSjAyUWt0ckdjSmVRSGdwOGFUX1R6LVY0LWVOSlNmbzBGaDFXX0FNWEh4d2N0R3hNcEF6SXVuZ2lYa2wxMUxfeTJBeFdUdmxqUTdJREpMVTdHcFRJbEtHWm5YU3Fid1JtbFc0ZXRV?oc=5)
 
 2026-12-18 <span class="news-indication-tag">severe allergic reaction</span>
@@ -71,16 +81,6 @@ Source: [TradingView](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWTkzL
 <span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQXzA5UVh5WVByS0hCblF3b3JRQ0dvWGlfLVE3MTFoYldUZU1QcUJ5WFFxMnFrOFVlbVV0bWRYYy1uUThIcWRjZFJoaEplSG9oZFptMlM3MkVFUUZ6bTVUTGMzSjAyUWt0ckdjSmVRSGdwOGFUX1R6LVY0LWVOSlNmbzBGaDFXX0FNWEh4d2N0R3hNcEF6SXVuZ2lYa2wxMUxfeTJBeFdUdmxqUTdJREpMVTdHcFRJbEtHWm5YU3Fid1JtbFc0ZXRV?oc=5)
-
----
-
-### [Argenx reports positive Phase 3 data for efgartigimod in myositis](https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUxZR2pjbERnSHRfR2FVTTJNcDF4Z2dRWnJhQ1FGMjVYeFZBd3ZLNE9LbjNoRWpuQ05vLVc5TjVUcFBoVG9rdmlpZVJHdEVNb1hwdmNOVk5fRklXMFpUTkt2dmxhV1NadE92ZnE0UllyMjhldlBJNmVVR3FNVjlPNF9GcTFtcTdJVW5Ha29XZlVfaHFjZXFYdWFyUm9QMHFFX0lYeW9tUHd5ek5oVG5OaE1hcThwLWxHR0E?oc=5)
-
-2026-12-17 <span class="news-indication-tag">myositis</span>
-
-<span class="news-basis">Link: “myositis” → predicted indication “myositis” (L5)</span>
-
-Source: [scanx.trade](https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUxZR2pjbERnSHRfR2FVTTJNcDF4Z2dRWnJhQ1FGMjVYeFZBd3ZLNE9LbjNoRWpuQ05vLVc5TjVUcFBoVG9rdmlpZVJHdEVNb1hwdmNOVk5fRklXMFpUTkt2dmxhV1NadE92ZnE0UllyMjhldlBJNmVVR3FNVjlPNF9GcTFtcTdJVW5Ha29XZlVfaHFjZXFYdWFyUm9QMHFFX0lYeW9tUHd5ek5oVG5OaE1hcThwLWxHR0E?oc=5)
 
 ---
 

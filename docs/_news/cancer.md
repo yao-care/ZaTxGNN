@@ -74,6 +74,14 @@ Source: [The Land](https://news.google.com/rss/articles/CBMingFBVV95cUxQeVNUV0Y0
 
 ---
 
+### [Clostridium septicum Bacteremia in the Absence of Radiologically Apparent Malignancy: A Case Report](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSHFuUjJGdElQUzdXV1UwbHhDZXFrNEVMd1VIMzZQUXdXaTFaTWs3djNPX3FpT1dPSUoyTXMxYWM0SjdLRWhPTDNOZy1TNzFaU1VfSDRqZkRPWEhWRkh4bGN2LXJoaTZ0VlZGSUdoTmtTb0E1TVZCMnJvMDdTanh2V20zMW02TFpWeTJ3dlFQQ0RzbUlxSWpYZ285RzA4WmNkSHlZbHd6d1VWRE5IVm5zdmdaNk9DSDVVeXRPeG1FX0VfUUJwbVU4RzRxaDgxaTFicy04?oc=5)
+
+2026-12-20
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSHFuUjJGdElQUzdXV1UwbHhDZXFrNEVMd1VIMzZQUXdXaTFaTWs3djNPX3FpT1dPSUoyTXMxYWM0SjdLRWhPTDNOZy1TNzFaU1VfSDRqZkRPWEhWRkh4bGN2LXJoaTZ0VlZGSUdoTmtTb0E1TVZCMnJvMDdTanh2V20zMW02TFpWeTJ3dlFQQ0RzbUlxSWpYZ285RzA4WmNkSHlZbHd6d1VWRE5IVm5zdmdaNk9DSDVVeXRPeG1FX0VfUUJwbVU4RzRxaDgxaTFicy04?oc=5)
+
+---
+
 ### [California Confirms Ewing Sarcoma Cancer Cluster in Ladera Ranch — but Still Can't Explain the Cause - Latin Times](https://news.google.com/rss/articles/CBMiggFBVV95cUxNamlWUjNZcmRzMFQ2WmFHRlNIaXZINlM2MlZhVHB6c09PbnFFOHFYNmNfaG80aGZORzk1ZDFIZmJVQUlzaE4yYm80ZXZsUFVoeXN4UHJidldMM2VSQktrcVNmNkw4SXZYM0VjLWdlTmNEbTIyenhqVXNDUWZHMHMtZjFR?oc=5)
 
 2026-12-20
@@ -111,6 +119,14 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtTEI5TExVS3
 2026-12-20
 
 Source: [Medical Daily](https://news.google.com/rss/articles/CBMijAFBVV95cUxOWHhRTml3UEpuUVoxb2pfaG5hZ0wwZnhrN0VBS2xRcWtyQ2FhbU5MWEcwS2dPZlRfMmt0ZjlYUnZGa1U5S2hDcXM1RU9HVVVXTWVSR3Z3VWZpYWRIWGdpYkRwbF80U1c5amI5RFVCa2l0TktVdk1UTmNqSGhRNU03cGdKRXFTdUVicmtORA?oc=5)
+
+---
+
+### [Isaiah Rwanyekiro seeks Shs130 million from well-wishers for colon cancer treatment - Pulse Uganda](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTEgzekNjcHVqaDRZUTA3d2VOX3J4UXdoZzR1ckJCbUxZUnV6aWtWcXZFNTNsWEhLUl9ERnFnbVhZTHJmR25Wb2NmOXJnSWVlc3JSOTg5REJpSHNqMjRDS09ZUWpWX3RsaEF6WEFMZ09Bc1dPV0dlblRvVmRIaDRIOEc5MklHSi1rRGx6Z3ZVUkhISjUtWkt6a281b0JNSE1Senc?oc=5)
+
+2026-12-20
+
+Source: [Pulse Uganda](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTEgzekNjcHVqaDRZUTA3d2VOX3J4UXdoZzR1ckJCbUxZUnV6aWtWcXZFNTNsWEhLUl9ERnFnbVhZTHJmR25Wb2NmOXJnSWVlc3JSOTg5REJpSHNqMjRDS09ZUWpWX3RsaEF6WEFMZ09Bc1dPV0dlblRvVmRIaDRIOEc5MklHSi1rRGx6Z3ZVUkhISjUtWkt6a281b0JNSE1Senc?oc=5)
 
 ---
 
@@ -415,22 +431,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HY1JfZk9SSV
 2026-12-18
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZUdBTTdjRVRyYXU2UDRPMTA3b0RXbFRndkN6SVdmM1pPaU40cWtKaGd3ZmVPVUFadXJfZTVGWmpWcWRpVC1iODgwLXh4bS02VWJtWDZaOGpmOUxOM0pnV3Q1YnVBU29sQlJRVHo4QTJBVVBQdGVkeFJFWDk2MnliTFFUc3Bod1RwOElyR1ln?oc=5)
-
----
-
-### [FDA approves first blood test to screen for multiple types of cancer - Rare Cancer News](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZWota3Q0eWpaSzFqWjlVXzVvY3FkeXB3d3lBX3Q3RExZS0dfX1JlQi1mYjFtcU9LNnh5emJzeWRoRlRnLXgtc1Vnd3hiTGd3QUJERktBYlBKT2NHT2xiSkZJQmZkbTh6ejV5VGEyZXFBdE5BSnRpVWVQVkpRRVZ3T2hMcDVQR1hoWFFYU2poY2p5QWVnZmc?oc=5)
-
-2026-12-18
-
-Source: [Rare Cancer News](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZWota3Q0eWpaSzFqWjlVXzVvY3FkeXB3d3lBX3Q3RExZS0dfX1JlQi1mYjFtcU9LNnh5emJzeWRoRlRnLXgtc1Vnd3hiTGd3QUJERktBYlBKT2NHT2xiSkZJQmZkbTh6ejV5VGEyZXFBdE5BSnRpVWVQVkpRRVZ3T2hMcDVQR1hoWFFYU2poY2p5QWVnZmc?oc=5)
-
----
-
-### [Advanced Genomic Profiling in Patients With High-Grade Serous Carcinoma - The ASCO Post](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWUhMclM4MUZVSUc1YjFEU0JiMDVUQWNRblhHcjUyM0hzNC1vaUVWZld4enY1SlcxekVISFBTT241TjNnM0RJTnRpTlg0MlZNa1d1Rmx5MTE4Nm15Z19TVVVNQXZSdTZEZzRMVXJKaFQ3MzhHZHpQRUs3NXd0di1GZmZ4dDh2MGtYRXNWSXNLaFJES2gyWU9TSXFHXzRGZU1LcTZqRHRwdGo2ZTlLUjR3bUlPM0trWDVzMFRr?oc=5)
-
-2026-12-18
-
-Source: [The ASCO Post](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWUhMclM4MUZVSUc1YjFEU0JiMDVUQWNRblhHcjUyM0hzNC1vaUVWZld4enY1SlcxekVISFBTT241TjNnM0RJTnRpTlg0MlZNa1d1Rmx5MTE4Nm15Z19TVVVNQXZSdTZEZzRMVXJKaFQ3MzhHZHpQRUs3NXd0di1GZmZ4dDh2MGtYRXNWSXNLaFJES2gyWU9TSXFHXzRGZU1LcTZqRHRwdGo2ZTlLUjR3bUlPM0trWDVzMFRr?oc=5)
 
 ---
 

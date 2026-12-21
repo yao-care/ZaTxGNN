@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tyrosine. 10 predicted indications."
 permalink: /news/tyrosine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Tyrosine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Tyrosine?">
-<strong>Tyrosine</strong> currently has <strong>41 news articles</strong>, with 10 predicted indications.
+<strong>Tyrosine</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Tyrosine with the latest hea
 <li>cauda equina syndrome</li>
 <li>obsolete neurogenic bladder (disease)</li>
 <li>angle-closure glaucoma</li>
-<li>hyperthyroidism</li>
+<li class="indication-matched">hyperthyroidism<span class="indication-tag">📰 hyperthyroidism</span></li>
 <li class="indication-matched">postural orthostatic tachycardia syndrome<span class="indication-tag">📰 POTS</span></li>
 <li>hyperthyroxinemia</li>
 <li>resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta</li>
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Tyrosine with the latest hea
 <p><a href="{{ '/drugs/tyrosine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (44)
+
+### [Gareth.T and “Hyperthyroidism Guy” Sing Together; Netizens Wildly Comment: Was He Late?](https://news.google.com/rss/articles/CBMi1AJBVV95cUxOd2wwMmV3S1JLcU84WlQwY1NtMy1QVEZ1RmJYWk0tMmxfUzNQVldGbHhSYjJpZ3Z3OVhRY0FGRF9kR0ItU0VpVGNQeVNaYVdNZTFISnhsaW9jWjQ4Y0szcWdaTUltalFYSGhTNkRpd09SZngtaG0ycm1DaU0zbFFHMThRYUhFMlFfMDdEUkJfSEpzV2VZS25GazBPVUF6S3dQQS1MdlEyUkV0NkZhRUU5VGY5bXQwV01xbllnYUhLM0NtMXowVlJxUldXVU5JTnp3UWszX2ptYmdsZzUtZ01WSlR3dTY1dWVvdjgteFNLQkpMUzI1V3pNU05rd1paMF95OG9NNnBRVThlTnhRRlU5RFQ5WkdEZHNGcWhXUWNVYUxveHZ6TDlMODN0c01Qd1BBS05ZRFJBZnhoSzNtcjYwMFYzdS1MVms4ZW4tWXZ6M2duWGZ6?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hyperthyroidism</span>
+
+<span class="news-basis">Link: “hyperthyroidism” → predicted indication “hyperthyroidism” (L5)</span>
+
+Source: [联合日报](https://news.google.com/rss/articles/CBMi1AJBVV95cUxOd2wwMmV3S1JLcU84WlQwY1NtMy1QVEZ1RmJYWk0tMmxfUzNQVldGbHhSYjJpZ3Z3OVhRY0FGRF9kR0ItU0VpVGNQeVNaYVdNZTFISnhsaW9jWjQ4Y0szcWdaTUltalFYSGhTNkRpd09SZngtaG0ycm1DaU0zbFFHMThRYUhFMlFfMDdEUkJfSEpzV2VZS25GazBPVUF6S3dQQS1MdlEyUkV0NkZhRUU5VGY5bXQwV01xbllnYUhLM0NtMXowVlJxUldXVU5JTnp3UWszX2ptYmdsZzUtZ01WSlR3dTY1dWVvdjgteFNLQkpMUzI1V3pNU05rd1paMF95OG9NNnBRVThlTnhRRlU5RFQ5WkdEZHNGcWhXUWNVYUxveHZ6TDlMODN0c01Qd1BBS05ZRFJBZnhoSzNtcjYwMFYzdS1MVms4ZW4tWXZ6M2duWGZ6?oc=5)
+
+---
+
+### [Medical transport for hyperthyroidism patient in New London, New London CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNaXVtVnFwai0yU3d4RDhvOHU4aXQwZ28xSDcyMjA1ZWRoWlRHbXBIRjNSRnkwMHFvLXNFUDNxRC1vb2RvREJYZTJfeUJxVXY3bnl0NXpHTnV3X2d0MjFRQ3N5d2h4dGhPeGZmTHZkbEpIUnowcTFoQUZWY2lacHNMbXZKRVNCREVBU1BndXdmQ18zMzNidXktbUpETEw4Wk9VdXVxM3Z6cFFiSHQ5MGtkVEdSXzJCQVlRVmVsUWJBcklzM2hBUml5YVpsdw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hyperthyroidism</span>
+
+<span class="news-basis">Link: “hyperthyroidism” → predicted indication “hyperthyroidism” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNaXVtVnFwai0yU3d4RDhvOHU4aXQwZ28xSDcyMjA1ZWRoWlRHbXBIRjNSRnkwMHFvLXNFUDNxRC1vb2RvREJYZTJfeUJxVXY3bnl0NXpHTnV3X2d0MjFRQ3N5d2h4dGhPeGZmTHZkbEpIUnowcTFoQUZWY2lacHNMbXZKRVNCREVBU1BndXdmQ18zMzNidXktbUpETEw4Wk9VdXVxM3Z6cFFiSHQ5MGtkVEdSXzJCQVlRVmVsUWJBcklzM2hBUml5YVpsdw?oc=5)
+
+---
 
 ### [Flipkart charged extra fees on customer’s Rs 112 flower pots purchase; Odisha consumer commission calls i - The Times of India](https://news.google.com/rss/articles/CBMiuwNBVV95cUxOS1AyVU5yeXBmdXc2UVZwc0tpVW5tVGExVkhySEM2NDFDYkFRdHlsRTc4d1g4MVZuWVhDQzBEeVZtdjlzS3hHaDFyQnV0NWF4QnZtdkl1cndjdFlpbmFuRFJTYjBYS0FiRXpBdEZPWHY2cVpVeWEtU2lJcTV6bmp1bnRqOWRqLUNDNWtlVi01RGx4cHZsNWpzSURaQjdoaHRBdy1kMVl5ZkUtVjVsWkdjWlQ2TWRwWkVVNThHWmVyajVOQllsTUhqZ0hoMnZac3llSGwyVWtoVFNJc3UzajRCdzg2YTBoNEFVczNJNDZhRHBHdlhoWmFJVHVRd0E5S0VJeWU2TnNWM3RPOEpJa0tfQlo2RTJQUWNwQS1JRjkzb3ZPa2NHT005ejc3OVlEdEgyV0U5dm9zbUtIaFVsd2FwSkI5RFZ0OUdRem5KVGFnTFBVdkRqS2k4WDFJeHZTd0VWLTQwQkVRTVdKTUdsWHJZc0tVT3REa3JpN1RKbGlMV0hMUEstOFhkcFJqUVE2YU9JN3hsdzRkel84NDM2M2hMRHJLNEx5bHVxZ1JGYXJBUGJydFkzbDJsc1ZPY9IBwANBVV95cUxQNksyclphRXN0eWVRRVF0T2Q1V0lTYWVzZU1DSC1TbHNaQndEdXA4VkVjcS04bjVIT2FZS3lCaWxXT2I0bFAtdTJEb25Ub0dhekJCdW4ybG51SmZneG4tdklBY3czQzYyenRzV3RGaXk0cktUWW93ckIweGNFSmVlV3IxTGc0NFFtWW9fS3AzakwwVG8tVDliN05WaEtPbW01NC1Cdk5zZzdhYnlnajRfb1ZaR3NoeFJHMHAxQVlMTzM3RjVkQ1dQTFZlRDhvc2dVZzNNN2VfdldqOTFKU2xlSGVRMkk5anp5cThyaUdrNTc1MEFleG9XWG11ellsVWd2TmtjaGNfNXhnbjNvUUpIM3ZEMS1TbVNiMWo4Szhsa1htcWRhbUE5bFcxVnlwcHRCNUVQUzNBVlhsamhBRXRrVEV5YUFNYzJDazBiTU9nVzU1bjhPYUt4XzFUWGltQXBhY0gwbENJVC1GSVptQ1FaQjlMZkNneDV5S2E2NUVzeE1HLThVaUd1UnRNY3MySmJDdVJkWWd5ckEteHZSbnVNeFk3TGQwRW5iNkI3d0tydGNtaUNEeU5vSWkwY2lqbUxz?oc=5)
 
@@ -101,6 +121,16 @@ Source: [National Business Review](https://news.google.com/rss/articles/CBMic0FV
 <span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
 
 Source: [OneFootball](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTFlYN2pVZmhmcUE5VGtsZ0UxR3hXRlZXT1d2cGlZYkpKUXFYclhwUzRpRUJYN1ZKY2ExRmlRS05KUmFrU3g2ekVUVUdOdk5Qdk5TZnZERjFQaDNNWWIySEVLSGVDMmd5d2J1elVGc2RfMllseU84dU5NZ0pkZHdsU2VHcUI0aFVaUmxzbUVZMTl3N05zRGpDNU5pZ0NrMGVhcDJOQVVxeUZnc2s?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUWN5R0RkTTltZV9xUlRHOVpSTlRaVGFCSnZiZUI2UE56Y0hkN3ZnbkN5Q3VRN2I5dU8yck5ya1BybUhwLWZMWUdBaFo0dlplSzNNUmVQSDdTa1ZFLUxTUU1OdU5MOG5Cb2VieVoyWktJTnYybTVTSHhRWGRoYU1TWjZ2LUUwaFpqQWEwMnZtbW91Zl9Hd3ZSV3M5REhpd1R4cUQwbjRHYw?oc=5)
+
+---
+
+### [The 'Apathetic' Hyperthyroidism You Might Be Missing(1) - Psychiatric Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxPNDNZMG1tdmUzQW1JSVRueUZDZ1pYa1ZjWlAyQzRrd1V4M0FVMzVpeWpNcEV1cHYyeDVpZlpDeHBJQWtYZmdUUUVoTmx0T3VpR3FoVHNvOVpZaDZMeEQ2NGNkam8wT1V4M2JGekZENGVraHdUaF9zYmRlT1d3UXlXc2tCZ2RnY1ZpbG5OUDc5emdpQ1Bf?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hyperthyroidism</span>
+
+<span class="news-basis">Link: “hyperthyroidism” → predicted indication “hyperthyroidism” (L5)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxPNDNZMG1tdmUzQW1JSVRueUZDZ1pYa1ZjWlAyQzRrd1V4M0FVMzVpeWpNcEV1cHYyeDVpZlpDeHBJQWtYZmdUUUVoTmx0T3VpR3FoVHNvOVpZaDZMeEQ2NGNkam8wT1V4M2JGekZENGVraHdUaF9zYmRlT1d3UXlXc2tCZ2RnY1ZpbG5OUDc5emdpQ1Bf?oc=5)
 
 ---
 

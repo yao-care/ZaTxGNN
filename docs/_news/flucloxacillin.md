@@ -254,6 +254,16 @@ Source: [DD News](https://news.google.com/rss/articles/CBMivwFBVV95cUxQczh2a192c
 
 ---
 
+### [Greater Work Productivity Loss Tied to a Poorer Quality of Life in Inflammatory Arthritis](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWjN3OXJ6Nzhwal9Pc2xSc3lDOVVPRTlvOV9XTkJKVHdWdFBpTzNJVTNkSWRCZjVrZjlQbHhrZDZGNnRpdFFLcGxmUkhORUFEWHIzMVF4bUR1WThmem5HYlZqX1dqejMtNDk4T1NGcjNhUE12S25Wa0xod0dhS1IzX0pmcjhxTjNXZWFtd1VJSU1xcXV4OENjV0dQVlFjTWpyTHdrZGtEWUk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">inflammatory arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “inflammatory arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWjN3OXJ6Nzhwal9Pc2xSc3lDOVVPRTlvOV9XTkJKVHdWdFBpTzNJVTNkSWRCZjVrZjlQbHhrZDZGNnRpdFFLcGxmUkhORUFEWHIzMVF4bUR1WThmem5HYlZqX1dqejMtNDk4T1NGcjNhUE12S25Wa0xod0dhS1IzX0pmcjhxTjNXZWFtd1VJSU1xcXV4OENjV0dQVlFjTWpyTHdrZGtEWUk?oc=5)
+
+---
+
 ### [Productivity Loss Tied to Poor QOL in Inflammatory Arthritis](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTU5jZWthNVJZTUw1UjZfcXNxS2ZyaklXZmYtd0QzUzVqSTdkWDlJeXUySllCV1p3UEN6dWQzUG5JbkxZRC1SRnRna0RpcGJXNGp0dmlFQ3owZElscnVlVS1MVktPbURLWmVWZV83dHhoZm5oeDlxVHIweDcyY3JlNjMwelEyWkVwSVQtX2kzcl9NX1dPd25qQnA0R0lDODlRQkdhcktBc0pNNFJsN1hPd2xDcw?oc=5)
 
 2026-12-15 <span class="news-indication-tag">inflammatory arthritis</span> <span class="news-indication-tag">arthritis</span>
@@ -531,16 +541,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMie0FVX3lxTE1kYl
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE13X0pnNGFWTXpOUTYtT0dhZGM3Z2s1RXhxWjVIcXMzamJuMTlOTElxWWxTYnlGa19keExFbThhX2VMNHJyRk5oZHlKTGtUbl8zRy1aSHM3Q2o4V21mQW1mVXZVYUwyd09PUjJiaVltY1JndDFIamtWWE1R?oc=5)
-
----
-
-### [Lincoln dig reveals remains of a medieval leprosy hospital](https://news.google.com/rss/articles/CBMivgFBVV95cUxQWDRRWS1KeDhJb29JWmwxYmpCMkM2bFJjclhBcFVQci1vbjMxU1haenlxZHNNR0IxSFZfbGlzN3ZXZS1MTi1fU0ZEaTBVem92TjBzTVhSZVZ0T0hsYnNxemlXWlQzMXVmSFN2ek1sWlVTQ1pTMXNNbjA3bWIwZWdaeXdsdnlLOE5LY0psTS1YXzJrWlJGX3d6ZXZfSXhjdGhFU2k2YVk1RVBaaEc4QkVDVGJsMDQ0cU5VbVBOd2JR?oc=5)
-
-2026-12-06 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [KarloBag.eu](https://news.google.com/rss/articles/CBMivgFBVV95cUxQWDRRWS1KeDhJb29JWmwxYmpCMkM2bFJjclhBcFVQci1vbjMxU1haenlxZHNNR0IxSFZfbGlzN3ZXZS1MTi1fU0ZEaTBVem92TjBzTVhSZVZ0T0hsYnNxemlXWlQzMXVmSFN2ek1sWlVTQ1pTMXNNbjA3bWIwZWdaeXdsdnlLOE5LY0psTS1YXzJrWlJGX3d6ZXZfSXhjdGhFU2k2YVk1RVBaaEc4QkVDVGJsMDQ0cU5VbVBOd2JR?oc=5)
 
 ---
 

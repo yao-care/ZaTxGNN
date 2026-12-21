@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ritonavir. 3 predicted indications."
 permalink: /news/ritonavir/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Ritonavir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Ritonavir?">
-<strong>Ritonavir</strong> currently has <strong>49 news articles</strong>, with 3 predicted indications.
+<strong>Ritonavir</strong> currently has <strong>50 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,47 @@ This page combines the AI-predicted indications for Ritonavir with the latest he
 <p><a href="{{ '/drugs/ritonavir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [Five New Jurisdictions Join National Effort to Expand Hepatitis C Cures - HCI Innovation Group](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMTE1UTMzZy1xNXJMTDVXekY5S0VQTDRsRTZhRk1KVkkybEtLeEpTeFFjSFFwZE9wVDRHdHBxWmtva2JVV1JtUllQWGVWX3pmTzY0Ujc4aTlvbWNkWE1Oakx2S0JVWDZCVi1qZ2JrcmlRVS00VGVhVW9halpUU0psQnl1ODhHRk93REllZ0diTUhjdzZhXzB4b1ZMUFc2aEtJYjNnX2pDQUN6V1RkOVUwWTh3YlljUE5LdlFTT1hDVjluYV9SbTZIdldpN1NnNVE1V3lxVm10MjlXbHEwUGVUV2ZUVzh1UDA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hepatitis c</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
+
+Source: [HCI Innovation Group](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMTE1UTMzZy1xNXJMTDVXekY5S0VQTDRsRTZhRk1KVkkybEtLeEpTeFFjSFFwZE9wVDRHdHBxWmtva2JVV1JtUllQWGVWX3pmTzY0Ujc4aTlvbWNkWE1Oakx2S0JVWDZCVi1qZ2JrcmlRVS00VGVhVW9halpUU0psQnl1ODhHRk93REllZ0diTUhjdzZhXzB4b1ZMUFc2aEtJYjNnX2pDQUN6V1RkOVUwWTh3YlljUE5LdlFTT1hDVjluYV9SbTZIdldpN1NnNVE1V3lxVm10MjlXbHEwUGVUV2ZUVzh1UDA?oc=5)
+
+---
+
+### [Islamabad Offers Free Hepatitis C Screening and Treatment](https://news.google.com/rss/articles/CBMimgFBVV95cUxORkRtVnpLc3V3WlRkYmlheWRGUjRLV0trUGFFS0NMTzAxTzlWUWZJSVMxOHQ2LWhROUZJWkxaZDFMNEI5Y2VkaS1ZaUpBeXRYSDdJczEtMWRyRGRlUm51YWZFX3dFbWZ4a3NJLTJ5RER4VnNnV2xURjNvOWhiS1ctLU5QMmtvQm5UZHpUMmpmUFB5a0NvMC1SaGFR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hepatitis c</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
+
+Source: [UrduPoint](https://news.google.com/rss/articles/CBMimgFBVV95cUxORkRtVnpLc3V3WlRkYmlheWRGUjRLV0trUGFFS0NMTzAxTzlWUWZJSVMxOHQ2LWhROUZJWkxaZDFMNEI5Y2VkaS1ZaUpBeXRYSDdJczEtMWRyRGRlUm51YWZFX3dFbWZ4a3NJLTJ5RER4VnNnV2xURjNvOWhiS1ctLU5QMmtvQm5UZHpUMmpmUFB5a0NvMC1SaGFR?oc=5)
+
+---
+
+### [Hepatitis C Genotype 1b Declined in a 13-Year Gaziantep Study](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZVBiWmh4S2R1LTZfUl9RWEpsN05iS0g5LVd4ZG1abUdFel9Kc3oxOENIOVFIVFVXSU84ektpSGk1dm5iU0N0Z21SUHduYm4zTnFXUnVSTUh5bmRWVTlCMDg5SUpZZ3hWbFRZMkRnZlJtSGZYelU3SE01dkc2V05Va3lDZHRSRTRvb1FSQmRxWQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hepatitis c</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZVBiWmh4S2R1LTZfUl9RWEpsN05iS0g5LVd4ZG1abUdFel9Kc3oxOENIOVFIVFVXSU84ektpSGk1dm5iU0N0Z21SUHduYm4zTnFXUnVSTUh5bmRWVTlCMDg5SUpZZ3hWbFRZMkRnZlJtSGZYelU3SE01dkc2V05Va3lDZHRSRTRvb1FSQmRxWQ?oc=5)
+
+---
+
+### [EurekAlert! | Curative hepatitis C therapy is not enough: review maps persistent gaps across the global care cascade - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX3ZmXzNRbWF0NS1veGVZeXJCTzd2cjYzX1pOZVZZLUpKdTNWaGtqb0YxMjlHMi04cE9VRGVOOTFCMFlXMERkTjhjcnFwN0xMZEg3azNITHlGeVNNaXJpNTlZUFEybUc1NmpGbUpLNlE1WHNLdEJpejB4SHdxYzJQVWxuWG5XNjl5NDBBRnhUaFpCQWtvVkdKWDNjVTFTdzE2MU42NzNnd2lmNENyc1RPVC1iX2FWdGY0OUw5QjlHaGMtVEd2YmJxaWpSVGhZajVuZEdBU29TcW5GVEE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">hepatitis c</span> <span class="news-indication-tag">hepatitis C</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication; “hepatitis c” → original (approved) indication; “hepatitis C” → original (approved) indication</span>
+
+Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX3ZmXzNRbWF0NS1veGVZeXJCTzd2cjYzX1pOZVZZLUpKdTNWaGtqb0YxMjlHMi04cE9VRGVOOTFCMFlXMERkTjhjcnFwN0xMZEg3azNITHlGeVNNaXJpNTlZUFEybUc1NmpGbUpLNlE1WHNLdEJpejB4SHdxYzJQVWxuWG5XNjl5NDBBRnhUaFpCQWtvVkdKWDNjVTFTdzE2MU42NzNnd2lmNENyc1RPVC1iX2FWdGY0OUw5QjlHaGMtVEd2YmJxaWpSVGhZajVuZEdBU29TcW5GVEE?oc=5)
+
+---
 
 ### [Hepatitis C alarm in Islamabad as 2,576 people test positive, Tarlai records 16.3 percent positivity - Minute Mirror](https://news.google.com/rss/articles/CBMizwFBVV95cUxPMEkzeDRYd2tOdGRKVUR2aWRjUWxYaVBTU05tRDJIeDRyTzNwRDlqY2t2dm9kRFktRWYzamZxcGczOUNYNHFmcTR4VVZYOHlaVVh5QVRHYkVmeEJvODRwQjVseHEtcng5S19tREZUT2xEdENqOHhfNW9DM3E0cndJOEV2ZUVuMW41eUJBY09mYUNjRUZMMU9QSjRDNi1LVmdPZ0VhSmxyeHVVZndEUk9BdUNiRnBqU0hUbk1oc2R5U0w0TWJWblNlQzh2SWN1RTg?oc=5)
 
@@ -504,36 +544,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QZUxLVl9
 <span class="news-basis">Link: “AIDS” → original (approved) indication</span>
 
 Source: [American Council on Science and Health](https://news.google.com/rss/articles/CBMic0FVX3lxTFBUTGtucXJEUlIwU2haTVQwS0R4Z09ZN05nQ1lZbnBlNHk0MGpXajR4RllnZGROMXZkaDdoVkY5Q19IZTBmV0RrVll6YXJpRHFpTmtnTVc2OVJwQUxIWXIxdm9RWkJaQ3BaQmRBWWxsRkVHNlE?oc=5)
-
----
-
-### [World AIDS Day 2026: India Has Free HIV Treatment. Why Do Patients Still Reach Hospitals Late?](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNUN3RHJNT2ppeThyTkpWUVJGQnRVNEpGVk5XcDBGSEJnUDdQN0VtYWdwUXBRU2ZzaWxZc2tLZHIzaHJLQzFTaVU4cWprcm5mMzJDejlvUmUwQnduTHZiV3hmM2MyeUk2UkF2eVdqQmo4Sm9SMFFxSFJCVVFiTXNtaE5uLVRkYmhLZ3h2MXItVnN5QkhWcVE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
-
-Source: [NDTV](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNUN3RHJNT2ppeThyTkpWUVJGQnRVNEpGVk5XcDBGSEJnUDdQN0VtYWdwUXBRU2ZzaWxZc2tLZHIzaHJLQzFTaVU4cWprcm5mMzJDejlvUmUwQnduTHZiV3hmM2MyeUk2UkF2eVdqQmo4Sm9SMFFxSFJCVVFiTXNtaE5uLVRkYmhLZ3h2MXItVnN5QkhWcVE?oc=5)
-
----
-
-### [More states nix barriers to hepatitis C cure — but many people still don’t get treated](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVJFTGEwbEtmZmJhcEZnMVZmOEw5MHZxZTRNdkZocExFZ3RLS25vSEI1MzZWRklZMVdPNFpSb0xua0stcTRlNVUyY0J2Z1hCTDhLTjJiRXpSRlZBMFAxUHN5VkVKUDhmc01uRllUN2hlUEJBLXNmSTNndzQtWTIxMEVObGVjVnJwODNWakp1QTJ3RGloT1dQblFZQ0l2dFVPOUF0TV9ZQjZvUlFvTURDTGJNc09PVXkt?oc=5)
-
-2026-11-30 <span class="news-indication-tag">hepatitis c</span> <span class="news-indication-tag">hepatitis C</span>
-
-<span class="news-basis">Link: “hepatitis c” → original (approved) indication; “hepatitis C” → original (approved) indication</span>
-
-Source: [Stateline](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVJFTGEwbEtmZmJhcEZnMVZmOEw5MHZxZTRNdkZocExFZ3RLS25vSEI1MzZWRklZMVdPNFpSb0xua0stcTRlNVUyY0J2Z1hCTDhLTjJiRXpSRlZBMFAxUHN5VkVKUDhmc01uRllUN2hlUEJBLXNmSTNndzQtWTIxMEVObGVjVnJwODNWakp1QTJ3RGloT1dQblFZQ0l2dFVPOUF0TV9ZQjZvUlFvTURDTGJNc09PVXkt?oc=5)
-
----
-
-### [Host Gene Interactions Influence Liver Cancer Risk in Chronic Hepatitis C](https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2FzTG5JNHhCTHlMeElVQjltVUNfeEJMRnZsOXd0SWN6U1ZGcm9ITHJBenFmSFZYdGFzSXNxSFhUWE9qV3JWbmxtTXBpLXlIUEloMXgxRl9LU1d1cWVDLTJTT1A3Z2F2c3JmeHF6YTZwaExMaTJRMURFcjI1dC1iLWdGTE8takltS2FmTzNLcVB6aGV5V3piMU5EUVRwWHM?oc=5)
-
-2026-11-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">hepatitis c</span>
-
-<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2FzTG5JNHhCTHlMeElVQjltVUNfeEJMRnZsOXd0SWN6U1ZGcm9ITHJBenFmSFZYdGFzSXNxSFhUWE9qV3JWbmxtTXBpLXlIUEloMXgxRl9LU1d1cWVDLTJTT1A3Z2F2c3JmeHF6YTZwaExMaTJRMURFcjI1dC1iLWdGTE8takltS2FmTzNLcVB6aGV5V3piMU5EUVRwWHM?oc=5)
 
 ---
 

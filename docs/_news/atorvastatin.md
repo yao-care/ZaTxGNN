@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atorvastatin. 4 predicted indications."
 permalink: /news/atorvastatin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Atorvastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Atorvastatin?">
-<strong>Atorvastatin</strong> currently has <strong>5 news articles</strong>, with 4 predicted indications.
+<strong>Atorvastatin</strong> currently has <strong>9 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,47 @@ This page combines the AI-predicted indications for Atorvastatin with the latest
 <p><a href="{{ '/drugs/atorvastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (9)
+
+### [Pharmacist fresh warning to Atorvastatin, Simvastatin, and Lovastatin users over 'strangest' side effect - Wales Online](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQXFnSVNaNlk1YkgwTTdEa1d2R0RjR1BGYVlUWTRrblpobk5mc0h4MVNPYnI2VmxpYmNNZG9NQ0M3MHZuVFEwZHhzeHBGSTVJUmtRZEpOcXpxTl9RaEtEWXRjS01kMzRLcDJYWTltaFlDRFI4UklyUnFkdFd4cWJWMGhiSk4xekd5MzhtNjF5TEVCVzBxYnNOckI2UXphRUVybVHSAacBQVVfeXFMUHZaWU9HZ0did1BmMEF0WkNvbVJCZmRSQXNyZGNpYUNwdUJwem11NjNMc1hPSmtkTm5mcWFQMzVaRzIwOHZYTlk4Q2NiMFVoZjhmNmpSLVRxTTNKSGd5SmlTbzlBVWxqOFRFV29SOFlEbEtIS2JDYnZDei11Y2ktWUZNZ0Q4dnR3ODduSHNHWEduUmdGTEdydThrMGtINkNMNm1IWnVHa1E?oc=5)
+
+2026-12-20 <span class="news-drug-tag">Atorvastatin</span> <span class="news-drug-tag">Simvastatin</span>
+
+<span class="news-basis">Link: “atorvastatin” → the news mentions this drug</span>
+
+Source: [Wales Online](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQXFnSVNaNlk1YkgwTTdEa1d2R0RjR1BGYVlUWTRrblpobk5mc0h4MVNPYnI2VmxpYmNNZG9NQ0M3MHZuVFEwZHhzeHBGSTVJUmtRZEpOcXpxTl9RaEtEWXRjS01kMzRLcDJYWTltaFlDRFI4UklyUnFkdFd4cWJWMGhiSk4xekd5MzhtNjF5TEVCVzBxYnNOckI2UXphRUVybVHSAacBQVVfeXFMUHZaWU9HZ0did1BmMEF0WkNvbVJCZmRSQXNyZGNpYUNwdUJwem11NjNMc1hPSmtkTm5mcWFQMzVaRzIwOHZYTlk4Q2NiMFVoZjhmNmpSLVRxTTNKSGd5SmlTbzlBVWxqOFRFV29SOFlEbEtIS2JDYnZDei11Y2ktWUZNZ0Q4dnR3ODduSHNHWEduUmdGTEdydThrMGtINkNMNm1IWnVHa1E?oc=5)
+
+---
+
+### [Pharmacist reveals 3 warning signs you should never ignore when taking Atorvastatin - The News International](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd3JMazlsYnNPVkFwNXBhaXR4TjFXQUZSeWE1SXZLdnMzM1RKY1MtR2RiTWNWOXc0aU9WbVBnNXA3cUtfbjVaVU5NbDI2RTZoZi1Qa3Fyem90LVRJbGF0T3ZUcnlqTEYtelhHZzdJZkZ1NXZkay1fbzhrZlpkVDFvYzE2RlVkVi1PWFYteUlzcjVHaF9HQ05yNmU5ZkJSZWhldlZsaWo1ODNTNlExUjVXUmwzRUlFQ0NPZXhXaE1VYWxiUmPSAb8BQVVfeXFMTU1rclRpS2hBNmNpdmxlS0lRYVRzWXlOWW5kMGNRZGpLYkFwcDFfdHBtdDJ6THYzaFpjdVJ3MDFsZHM0ODZTZjRnb09lMEJKYVJwMGktaW0xUFNwckVFRmpvZDE0c3FtMEN1RC1VakYxZ0ZPQ2E5emtsM2ktYTFnUXQ0TVpDWFAyOTgwVHlPbE0xMWpRX3dZQ2RRX1BJWW1veDIwNzNzaGJKVjlzdmsteFJ1XzFTdjR5X01jTUNhclU?oc=5)
+
+2026-12-20 <span class="news-drug-tag">Atorvastatin</span>
+
+<span class="news-basis">Link: “atorvastatin” → the news mentions this drug</span>
+
+Source: [The News International](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd3JMazlsYnNPVkFwNXBhaXR4TjFXQUZSeWE1SXZLdnMzM1RKY1MtR2RiTWNWOXc0aU9WbVBnNXA3cUtfbjVaVU5NbDI2RTZoZi1Qa3Fyem90LVRJbGF0T3ZUcnlqTEYtelhHZzdJZkZ1NXZkay1fbzhrZlpkVDFvYzE2RlVkVi1PWFYteUlzcjVHaF9HQ05yNmU5ZkJSZWhldlZsaWo1ODNTNlExUjVXUmwzRUlFQ0NPZXhXaE1VYWxiUmPSAb8BQVVfeXFMTU1rclRpS2hBNmNpdmxlS0lRYVRzWXlOWW5kMGNRZGpLYkFwcDFfdHBtdDJ6THYzaFpjdVJ3MDFsZHM0ODZTZjRnb09lMEJKYVJwMGktaW0xUFNwckVFRmpvZDE0c3FtMEN1RC1VakYxZ0ZPQ2E5emtsM2ktYTFnUXQ0TVpDWFAyOTgwVHlPbE0xMWpRX3dZQ2RRX1BJWW1veDIwNzNzaGJKVjlzdmsteFJ1XzFTdjR5X01jTUNhclU?oc=5)
+
+---
+
+### [Pharmacist urges Atorvastatin users to never 'ignore' three key symptoms - Irish Mirror](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOazhNbXZHT0w1YUVxVXlEQXFkZUNwcWJNREl4ODYyOGxIUzZHMExWSDRYMktESlU5ZEFhOUloREhLWmUwYUI3Q0xlVWR4WlZLN3QzRG5BcWpXR0ZDTjREZzNEc3ZsdTMwaHJEcm5Pd1VrRGtiSW5GdkxrWE5IZklwcmc2VGpPMlJndG5BQU9vX1k1b3VwTVlFSEsxMXV3NVVXX2dPYXhMWkLSAa4BQVVfeXFMUDdndHVsM25EUk0xWUx4dVlkOEN4NTEyS1VLdk40ZkhUbkdnYTFqaXd4STZvSFdDOHg2S3FQMkEydlZNYmY3d3BOb3p4ckZuVWd0anBPUmxWZ2F6MExtaGRfcHo0VVZsZzFkQ1I5OVBLclRpZjBSRHowTlZQR3loR1hhR2hDRmZoZFNUa0l5T2RsQmd2a250ZV9pRWFkQThfdy1XQk1UWWhKQ05nMC1R?oc=5)
+
+2026-12-20 <span class="news-drug-tag">Atorvastatin</span>
+
+<span class="news-basis">Link: “atorvastatin” → the news mentions this drug</span>
+
+Source: [Irish Mirror](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOazhNbXZHT0w1YUVxVXlEQXFkZUNwcWJNREl4ODYyOGxIUzZHMExWSDRYMktESlU5ZEFhOUloREhLWmUwYUI3Q0xlVWR4WlZLN3QzRG5BcWpXR0ZDTjREZzNEc3ZsdTMwaHJEcm5Pd1VrRGtiSW5GdkxrWE5IZklwcmc2VGpPMlJndG5BQU9vX1k1b3VwTVlFSEsxMXV3NVVXX2dPYXhMWkLSAa4BQVVfeXFMUDdndHVsM25EUk0xWUx4dVlkOEN4NTEyS1VLdk40ZkhUbkdnYTFqaXd4STZvSFdDOHg2S3FQMkEydlZNYmY3d3BOb3p4ckZuVWd0anBPUmxWZ2F6MExtaGRfcHo0VVZsZzFkQ1I5OVBLclRpZjBSRHowTlZQR3loR1hhR2hDRmZoZFNUa0l5T2RsQmd2a250ZV9pRWFkQThfdy1XQk1UWWhKQ05nMC1R?oc=5)
+
+---
+
+### [Pharmacist 'shouldn't ignore' warning for anyone on Atorvastatin - The Mirror](https://news.google.com/rss/articles/CBMikAFBVV95cUxPS2k4bGxwSEJmR0ZZQWFzUUJxVVlQaURzczg5dDVfeklNYzNpcFlKQXB3Zy1RSGpEV1dWOWxVYS1qSXFCNjN6Y0hTaFVaTmZRZXVWcUlyRnh0am55SXNoZ2ZHcDRfMWc3WXNsSEI3d1BSTnV0Q1MweDJvTzd3SExqNFZtM1QzU2RJV3BmdjBQdHjSAZYBQVVfeXFMUFZyTndKd0ZMd19ZSnVqUEpidHVIc1p5bjhBUldXUldrc285X0R5VnZDT1JFZldVbkw3bTVuczF0YjN5SlRZVkVnRDJ4bVJIWVBVcVpDOFFPU2JnVzJPczItc3NTRFhhbXZQem80OVBZR3phd0VyVUNNYzZ2NG5HWjM2eFVrcGE1Z1hHaUFiWXpDX3NzSXhR?oc=5)
+
+2026-12-20 <span class="news-drug-tag">Atorvastatin</span>
+
+<span class="news-basis">Link: “atorvastatin” → the news mentions this drug</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMikAFBVV95cUxPS2k4bGxwSEJmR0ZZQWFzUUJxVVlQaURzczg5dDVfeklNYzNpcFlKQXB3Zy1RSGpEV1dWOWxVYS1qSXFCNjN6Y0hTaFVaTmZRZXVWcUlyRnh0am55SXNoZ2ZHcDRfMWc3WXNsSEI3d1BSTnV0Q1MweDJvTzd3SExqNFZtM1QzU2RJV3BmdjBQdHjSAZYBQVVfeXFMUFZyTndKd0ZMd19ZSnVqUEpidHVIc1p5bjhBUldXUldrc285X0R5VnZDT1JFZldVbkw3bTVuczF0YjN5SlRZVkVnRDJ4bVJIWVBVcVpDOFFPU2JnVzJPczItc3NTRFhhbXZQem80OVBZR3phd0VyVUNNYzZ2NG5HWjM2eFVrcGE1Z1hHaUFiWXpDX3NzSXhR?oc=5)
+
+---
 
 ### [Small study shows one-time cell therapy can control HIV infection - DD News](https://news.google.com/rss/articles/CBMilgFBVV95cUxNc1hGWnB0V2FjbVZLU2lDS0NyWHZoV1dfRGd2SlplZl9HM1RROXkxX1VnSXY5bzhuQlhhS3N5UDQ4OFFoVzZQS1R0UWVuX2QwOVRIa2pDcGVVMGJIVHNfazRHNlJsUVlNNV8wZGpQZTV5WVBlZG5LTVBkdTJmb1lLWUlrRDhJRXYwVzluV01xSFMtbFY1T0E?oc=5)
 

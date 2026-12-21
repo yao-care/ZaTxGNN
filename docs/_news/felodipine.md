@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Felodipine. 5 predicted indications."
 permalink: /news/felodipine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Felodipine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Felodipine?">
-<strong>Felodipine</strong> currently has <strong>34 news articles</strong>, with 5 predicted indications.
+<strong>Felodipine</strong> currently has <strong>40 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,67 @@ This page combines the AI-predicted indications for Felodipine with the latest h
 <p><a href="{{ '/drugs/felodipine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (40)
+
+### [Lohypto's FDA nod gives hypertension a second aldosterone-targeting option - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RQnVVTjQ5b2lwbnhzZFBoelpQeEdZc1YwdE8tZXFVTzBUMHBPZjV4VUZ2TDVLVkptTzNKY2lfUUpWV1phY0JiTFV5VG5OVWxtV0VV?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RQnVVTjQ5b2lwbnhzZFBoelpQeEdZc1YwdE8tZXFVTzBUMHBPZjV4VUZ2TDVLVkptTzNKY2lfUUpWV1phY0JiTFV5VG5OVWxtV0VV?oc=5)
+
+---
+
+### [MLYS: FDA approval clears Lohypto for uncontrolled hypertension, with U.S. launch planned for early January 2027](https://news.google.com/rss/articles/CBMiogJBVV95cUxPeVNDeGRyVjlvMzNFWjZTUm85ZWdvYnlvMzZ2RldLZXg5Q3NqWjJyTGZTbVVtMm0xbS1VYURlbVpMVWxyd0Z1dFM4UTBqR3JJWWhpYjhXak1lblNyV09SWHlYdUpUZUtyYkZHLWFUSFRKV3ZDbzNOR2RxZF9oNUVVVWxINmI0VDNZOVBmRVl3R0tWTk9fS0tTOUFLRWRKZnJqRnVnVmF0NjUxUXNXWGNUUFRmMTVDemJFdV96alJKMmdaUHUwa21zX0k3ZHlMQWI1U3BVVWFUSlUyTVlaUExBN3F0b3Z5ekE0MlRXazVUak9fcXRPdGgyLWlheEJ4QmFwV0tGMzFiLXZhalBBQXZhZ19XTUl6cDJwVUNJZndEVnFFdw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMiogJBVV95cUxPeVNDeGRyVjlvMzNFWjZTUm85ZWdvYnlvMzZ2RldLZXg5Q3NqWjJyTGZTbVVtMm0xbS1VYURlbVpMVWxyd0Z1dFM4UTBqR3JJWWhpYjhXak1lblNyV09SWHlYdUpUZUtyYkZHLWFUSFRKV3ZDbzNOR2RxZF9oNUVVVWxINmI0VDNZOVBmRVl3R0tWTk9fS0tTOUFLRWRKZnJqRnVnVmF0NjUxUXNXWGNUUFRmMTVDemJFdV96alJKMmdaUHUwa21zX0k3ZHlMQWI1U3BVVWFUSlUyTVlaUExBN3F0b3Z5ekE0MlRXazVUak9fcXRPdGgyLWlheEJ4QmFwV0tGMzFiLXZhalBBQXZhZ19XTUl6cDJwVUNJZndEVnFFdw?oc=5)
+
+---
+
+### [Lorundrostat Approved in Adults With Hypertension Who Are Not Adequately Controlled - Pharmacy Times](https://news.google.com/rss/articles/CBMiugFBVV95cUxPWEFVVkRpWnVBbHkySWVfbnFqajNlOV81X3dhNThXOENhN2ZNYmNUZm1qT3c3U3RGX3VlUFhMZGozMVNzWUNqSm1DWnd0eVFycFVCYlN6TmpqaWtUbktHX01XV3EwaE5qSGpSZWVKNTJmckFiQVdpUXhGNy1vTEZFWFJ2TXB5MzZVY0JiQmhiMVR0Nmt6NDIxX2Fab1V5RTBCMnNaX19XTUV6aGJ6My1nMV9LWHpTdHdZQXc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMiugFBVV95cUxPWEFVVkRpWnVBbHkySWVfbnFqajNlOV81X3dhNThXOENhN2ZNYmNUZm1qT3c3U3RGX3VlUFhMZGozMVNzWUNqSm1DWnd0eVFycFVCYlN6TmpqaWtUbktHX01XV3EwaE5qSGpSZWVKNTJmckFiQVdpUXhGNy1vTEZFWFJ2TXB5MzZVY0JiQmhiMVR0Nmt6NDIxX2Fab1V5RTBCMnNaX19XTUV6aGJ6My1nMV9LWHpTdHdZQXc?oc=5)
+
+---
+
+### [Mineralys Shares Up on FDA Approval for Hypertension Drug](https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ1ZEWURqVnBaUWwtYzNnTWU4TlVxazZNVFRMcXNrS0RIOC0wRzNQdTlZSkFoT2xTaGYyWnRmZWJEaUJucURMQktBUjYyTVNyV0dmeGx3Z2VLODhLSnRSS010SEJGS0hZMFFmTFRaMmoxMmVCWW5HSW5sZUxJSlRDUU1objZnT1ZYaGZENW5SdEhmeWhCcjBHOUZMLTVEMS1Db2VnSGZycHI1el8xbU1N?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [marketscreener.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ1ZEWURqVnBaUWwtYzNnTWU4TlVxazZNVFRMcXNrS0RIOC0wRzNQdTlZSkFoT2xTaGYyWnRmZWJEaUJucURMQktBUjYyTVNyV0dmeGx3Z2VLODhLSnRSS010SEJGS0hZMFFmTFRaMmoxMmVCWW5HSW5sZUxJSlRDUU1objZnT1ZYaGZENW5SdEhmeWhCcjBHOUZMLTVEMS1Db2VnSGZycHI1el8xbU1N?oc=5)
+
+---
+
+### [FDA Approves Lorundrostat (Lohypto) for Hypertension](https://news.google.com/rss/articles/CBMihgFBVV95cUxOYUloSzk5aXlYMm55c1AtZ25lc0lkQkRLOU1QTTJBU2pqaGtxVGZKdnNlbk82V3ktQllFVk5tSE9kRUprMi0tVGxCNjUyOThfVGhaV19uMkM1TnhnWUNZbFB1ZjRPS1hPRHAxXzlqb1JMeE1jbG1raVEyQUZpVTZ5cG55MmRiUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [HCPLive](https://news.google.com/rss/articles/CBMihgFBVV95cUxOYUloSzk5aXlYMm55c1AtZ25lc0lkQkRLOU1QTTJBU2pqaGtxVGZKdnNlbk82V3ktQllFVk5tSE9kRUprMi0tVGxCNjUyOThfVGhaV19uMkM1TnhnWUNZbFB1ZjRPS1hPRHAxXzlqb1JMeE1jbG1raVEyQUZpVTZ5cG55MmRiUQ?oc=5)
+
+---
+
+### [NJ Assembly advances Fantasia-backed bill to strengthen screening for pregnancy-related hypertension, endometriosis - WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5)
+
+---
 
 ### [Alembic Pharma gets USFDA nod for hypertension tablet Riociguat - ET Manufacturing](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck5Fa1dzVlU5aC1wT3ZXRU9GQ3ZuSXhEcFBvWWFPT1huZFhKUkNCRlJ2SUk2NC1GaHItaFloQmZEOGpxdkJMYlVpc0tFYzJkcl81OTRKQjI4V3pZYUhIQkktd3pybDdIQmE5NVQyOTJhUHhaZ2RDdUZrZVZpeDdrbm5DNW9ZMDhDejBtblpsUHJ3Z196VVI5czZTdVA4d0pTNzVGNU1JdjBqY0dKZjV3YU9uV1AwcUZjT1RhZjAtLVVZbmJtZjJaWVVQTDJGemFmSGNoN0dRbnBJc1XSAeABQVVfeXFMT2pZemZveHM5OXNaV1Zub2ZuR1VqRE9yNDVCRHZPSjY0QWdsc2xZd0E3TVMyQURSOFFQaU5zdkFHQWRMWXpqXzVDcFBseFdubk10NHh0S2pWMDRWUExfN09qS3pxaVFtZEdBZUZrWkx0UHY2VGdrTGpZdWUwNWlFTDBnRTdSVDlidEVnUjVBdkZOWGtpYUxGTGtXbzJXb0RCV190ZGkzTFJLS0VRNUhaTDRNUGxLaFFuVTJyOGhVWDlxNjZuTUpGdHg3TG8yUWZWc1ZVS3lOWEpEejdiMUR1OW4?oc=5)
 

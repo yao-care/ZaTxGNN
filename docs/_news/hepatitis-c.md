@@ -3,9 +3,9 @@ layout: default
 title: "hepatitis c (hepatitis C) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis c (hepatitis C). 25 articles, 1 related drugs."
+description: "Health news about hepatitis c (hepatitis C). 29 articles, 1 related drugs."
 permalink: /news/hepatitis-c/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # hepatitis c (hepatitis C) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis c (hepatitis C)?">
-<strong>hepatitis c (hepatitis C)</strong> currently has <strong>25 news articles</strong> and 1 related drugs.
+<strong>hepatitis c (hepatitis C)</strong> currently has <strong>29 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ This page brings together the latest health news about “hepatitis c” and lis
 </ul>
 </div>
 
-## Related News (25)
+## Related News (29)
+
+### [Five New Jurisdictions Join National Effort to Expand Hepatitis C Cures - HCI Innovation Group](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMTE1UTMzZy1xNXJMTDVXekY5S0VQTDRsRTZhRk1KVkkybEtLeEpTeFFjSFFwZE9wVDRHdHBxWmtva2JVV1JtUllQWGVWX3pmTzY0Ujc4aTlvbWNkWE1Oakx2S0JVWDZCVi1qZ2JrcmlRVS00VGVhVW9halpUU0psQnl1ODhHRk93REllZ0diTUhjdzZhXzB4b1ZMUFc2aEtJYjNnX2pDQUN6V1RkOVUwWTh3YlljUE5LdlFTT1hDVjluYV9SbTZIdldpN1NnNVE1V3lxVm10MjlXbHEwUGVUV2ZUVzh1UDA?oc=5)
+
+2026-12-21
+
+Source: [HCI Innovation Group](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMTE1UTMzZy1xNXJMTDVXekY5S0VQTDRsRTZhRk1KVkkybEtLeEpTeFFjSFFwZE9wVDRHdHBxWmtva2JVV1JtUllQWGVWX3pmTzY0Ujc4aTlvbWNkWE1Oakx2S0JVWDZCVi1qZ2JrcmlRVS00VGVhVW9halpUU0psQnl1ODhHRk93REllZ0diTUhjdzZhXzB4b1ZMUFc2aEtJYjNnX2pDQUN6V1RkOVUwWTh3YlljUE5LdlFTT1hDVjluYV9SbTZIdldpN1NnNVE1V3lxVm10MjlXbHEwUGVUV2ZUVzh1UDA?oc=5)
+
+---
+
+### [Islamabad Offers Free Hepatitis C Screening and Treatment](https://news.google.com/rss/articles/CBMimgFBVV95cUxORkRtVnpLc3V3WlRkYmlheWRGUjRLV0trUGFFS0NMTzAxTzlWUWZJSVMxOHQ2LWhROUZJWkxaZDFMNEI5Y2VkaS1ZaUpBeXRYSDdJczEtMWRyRGRlUm51YWZFX3dFbWZ4a3NJLTJ5RER4VnNnV2xURjNvOWhiS1ctLU5QMmtvQm5UZHpUMmpmUFB5a0NvMC1SaGFR?oc=5)
+
+2026-12-21
+
+Source: [UrduPoint](https://news.google.com/rss/articles/CBMimgFBVV95cUxORkRtVnpLc3V3WlRkYmlheWRGUjRLV0trUGFFS0NMTzAxTzlWUWZJSVMxOHQ2LWhROUZJWkxaZDFMNEI5Y2VkaS1ZaUpBeXRYSDdJczEtMWRyRGRlUm51YWZFX3dFbWZ4a3NJLTJ5RER4VnNnV2xURjNvOWhiS1ctLU5QMmtvQm5UZHpUMmpmUFB5a0NvMC1SaGFR?oc=5)
+
+---
+
+### [Hepatitis C Genotype 1b Declined in a 13-Year Gaziantep Study](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZVBiWmh4S2R1LTZfUl9RWEpsN05iS0g5LVd4ZG1abUdFel9Kc3oxOENIOVFIVFVXSU84ektpSGk1dm5iU0N0Z21SUHduYm4zTnFXUnVSTUh5bmRWVTlCMDg5SUpZZ3hWbFRZMkRnZlJtSGZYelU3SE01dkc2V05Va3lDZHRSRTRvb1FSQmRxWQ?oc=5)
+
+2026-12-21
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZVBiWmh4S2R1LTZfUl9RWEpsN05iS0g5LVd4ZG1abUdFel9Kc3oxOENIOVFIVFVXSU84ektpSGk1dm5iU0N0Z21SUHduYm4zTnFXUnVSTUh5bmRWVTlCMDg5SUpZZ3hWbFRZMkRnZlJtSGZYelU3SE01dkc2V05Va3lDZHRSRTRvb1FSQmRxWQ?oc=5)
+
+---
+
+### [EurekAlert! | Curative hepatitis C therapy is not enough: review maps persistent gaps across the global care cascade - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX3ZmXzNRbWF0NS1veGVZeXJCTzd2cjYzX1pOZVZZLUpKdTNWaGtqb0YxMjlHMi04cE9VRGVOOTFCMFlXMERkTjhjcnFwN0xMZEg3azNITHlGeVNNaXJpNTlZUFEybUc1NmpGbUpLNlE1WHNLdEJpejB4SHdxYzJQVWxuWG5XNjl5NDBBRnhUaFpCQWtvVkdKWDNjVTFTdzE2MU42NzNnd2lmNENyc1RPVC1iX2FWdGY0OUw5QjlHaGMtVEd2YmJxaWpSVGhZajVuZEdBU29TcW5GVEE?oc=5)
+
+2026-12-21
+
+Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX3ZmXzNRbWF0NS1veGVZeXJCTzd2cjYzX1pOZVZZLUpKdTNWaGtqb0YxMjlHMi04cE9VRGVOOTFCMFlXMERkTjhjcnFwN0xMZEg3azNITHlGeVNNaXJpNTlZUFEybUc1NmpGbUpLNlE1WHNLdEJpejB4SHdxYzJQVWxuWG5XNjl5NDBBRnhUaFpCQWtvVkdKWDNjVTFTdzE2MU42NzNnd2lmNENyc1RPVC1iX2FWdGY0OUw5QjlHaGMtVEd2YmJxaWpSVGhZajVuZEdBU29TcW5GVEE?oc=5)
+
+---
 
 ### [Hepatitis C alarm in Islamabad as 2,576 people test positive, Tarlai records 16.3 percent positivity - Minute Mirror](https://news.google.com/rss/articles/CBMizwFBVV95cUxPMEkzeDRYd2tOdGRKVUR2aWRjUWxYaVBTU05tRDJIeDRyTzNwRDlqY2t2dm9kRFktRWYzamZxcGczOUNYNHFmcTR4VVZYOHlaVVh5QVRHYkVmeEJvODRwQjVseHEtcng5S19tREZUT2xEdENqOHhfNW9DM3E0cndJOEV2ZUVuMW41eUJBY09mYUNjRUZMMU9QSjRDNi1LVmdPZ0VhSmxyeHVVZndEUk9BdUNiRnBqU0hUbk1oc2R5U0w0TWJWblNlQzh2SWN1RTg?oc=5)
 
