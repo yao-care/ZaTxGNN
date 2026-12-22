@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pramipexole. 10 predicted indications."
 permalink: /news/pramipexole/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Pramipexole News
@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Pramipexole with the latest 
 <li>polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis</li>
 <li>congenital disorder of glycosylation with defective fucosylation</li>
 <li>retinal dystrophy with or without extraocular anomalies</li>
-<li class="indication-matched">schizophrenia<span class="indication-tag">📰 schizophrenia</span></li>
+<li class="indication-matched">schizophrenia<span class="indication-tag">📰 schizophrenic</span></li>
 <li>atypical glycine encephalopathy</li>
 </ul></li>
 </ul>
@@ -43,6 +43,96 @@ This page combines the AI-predicted indications for Pramipexole with the latest 
 </div>
 
 ## Related News (50)
+
+### [mRNA therapy developed for rare mutation linked to schizophrenia — News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM0d6RlpDZUlkazBYbXp4QkhkYVJjUW5qSXN1dVd0cmtRbDRNRmsxMmJrNVlNNzVvdl9VNmcxUWtld1J1NDQ3U2lXak5IWDlZZmxQUXFtRVRxUmlRTVJaNTRHT0dDOVFxUUZXMTdxX1NtS2NrN1UzNUxTR1FiQTZKcU9BOEswUkhwd0dOU2NlSUVtbTNodmFNRC1Sd0NCQlkyV1N4RXZGY0ZrUEVaSXY2ajlVal83WFItSVliNVVHTzFodlU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM0d6RlpDZUlkazBYbXp4QkhkYVJjUW5qSXN1dVd0cmtRbDRNRmsxMmJrNVlNNzVvdl9VNmcxUWtld1J1NDQ3U2lXak5IWDlZZmxQUXFtRVRxUmlRTVJaNTRHT0dDOVFxUUZXMTdxX1NtS2NrN1UzNUxTR1FiQTZKcU9BOEswUkhwd0dOU2NlSUVtbTNodmFNRC1Sd0NCQlkyV1N4RXZGY0ZrUEVaSXY2ajlVal83WFItSVliNVVHTzFodlU?oc=5)
+
+---
+
+### [Experimental mRNA therapy targets genetic cause of schizophrenia](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGVwbldFb3NlR3ZVWkNURkJmNERHRm1zNmxqRVNscXczZ3ZZblpDLXJQNUU1WnJoRHpaVFJBc1hZaEN6Y0ZTU2RvbURkMnZiVmRnbWc1YWF2T0lndEQzdk4xQjljbVh6RXZYU2RHai1IdEhmdDVqU1BuUDdCNHBPckNNWHN4S2lCdzc5MjY5em5aR2M3cGZDbWxmVV9JSG9GLUlqRkJrc0otVGdFWHJXdzdB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGVwbldFb3NlR3ZVWkNURkJmNERHRm1zNmxqRVNscXczZ3ZZblpDLXJQNUU1WnJoRHpaVFJBc1hZaEN6Y0ZTU2RvbURkMnZiVmRnbWc1YWF2T0lndEQzdk4xQjljbVh6RXZYU2RHai1IdEhmdDVqU1BuUDdCNHBPckNNWHN4S2lCdzc5MjY5em5aR2M3cGZDbWxmVV9JSG9GLUlqRkJrc0otVGdFWHJXdzdB?oc=5)
+
+---
+
+### [MK-801 Alters Six Schizophrenia-Relevant Behaviors in Rodent Studies](https://news.google.com/rss/articles/CBMimAFBVV95cUxQcE9lWWNKUEttV1F3dzdaNHM3VUd5R3pqOHpSbVBCdFE5emV3YVNHM2ZqTVBSaXd6R0hvQWtGNFZ5d3pHdzFadnNGUnlZUURWQ01vNVRmT1RfRUlFdW9JZDZrZEF6NEhkS25SYjFxVmVOdWFyU01weEdoang2eGdWUkFJc1B3NUhVV2VHakxGUXdXS1NhNWhkOQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQcE9lWWNKUEttV1F3dzdaNHM3VUd5R3pqOHpSbVBCdFE5emV3YVNHM2ZqTVBSaXd6R0hvQWtGNFZ5d3pHdzFadnNGUnlZUURWQ01vNVRmT1RfRUlFdW9JZDZrZEF6NEhkS25SYjFxVmVOdWFyU01weEdoang2eGdWUkFJc1B3NUhVV2VHakxGUXdXS1NhNWhkOQ?oc=5)
+
+---
+
+### [Experimental mRNA therapy for schizophrenia shows promise](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KaHp5dURzZnRJbHFtcGJNaTZBM3dFM2FHTlR4ZWNIUTMtR01DMUFub2h3ZGFDWGczYkNsYmhWV1EtdzBuQ2I3SUdyTlhIenlKSzVzVU45M3RwZ0hC?oc=5)
+
+2026-12-21 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KaHp5dURzZnRJbHFtcGJNaTZBM3dFM2FHTlR4ZWNIUTMtR01DMUFub2h3ZGFDWGczYkNsYmhWV1EtdzBuQ2I3SUdyTlhIenlKSzVzVU45M3RwZ0hC?oc=5)
+
+---
+
+### [Schizophrenia Risk Tracks RNA Processing Changes in Neurons](https://news.google.com/rss/articles/CBMijAFBVV95cUxQR2JqVVBBOFBCWVdNVVpKUFVjVC1RMUJmTGJUVWNzVXlxWlFnUU5Pby1uZkg3UmRETWdEMFVWa3ZmUDdrSGx0emRtbDdMamxUWTV1TkNsR1N1em16QUJxREdXRWYzOExuNGdfUVNFWF9Tdlk1R1ZEWWNOQ2VZMG5fc3FlUC1PNjRNaFpGMQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxQR2JqVVBBOFBCWVdNVVpKUFVjVC1RMUJmTGJUVWNzVXlxWlFnUU5Pby1uZkg3UmRETWdEMFVWa3ZmUDdrSGx0emRtbDdMamxUWTV1TkNsR1N1em16QUJxREdXRWYzOExuNGdfUVNFWF9Tdlk1R1ZEWWNOQ2VZMG5fc3FlUC1PNjRNaFpGMQ?oc=5)
+
+---
+
+### [Woman with schizophrenia shows bizarre behavior at home, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPYXY0Z0xIel9hTmRtUEd0R0lkQzVnSnhLcEhCX0UycGVpTC15blhRLWlHczMwZVNQRXVlenhPd1dFOWNGS0RId1ZxSS1WOGxDaVhjc1lZU2hCZXNvQ3VrNUtjSjhWdFA2M1loYVFfazRnbzFfYTJ4V0o2YjM1d2VvbS1wZVhkQk53YjF1Zmt4Ukh2NGZKMWtwVGJpNUZXRmtUXy1fNmFqZ1NmeW1ZY0x2SHE1QXlaMGtGZVA4bXBEbmRmUHhnQzR2R0NEN1c?oc=5)
+
+2026-12-21 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPYXY0Z0xIel9hTmRtUEd0R0lkQzVnSnhLcEhCX0UycGVpTC15blhRLWlHczMwZVNQRXVlenhPd1dFOWNGS0RId1ZxSS1WOGxDaVhjc1lZU2hCZXNvQ3VrNUtjSjhWdFA2M1loYVFfazRnbzFfYTJ4V0o2YjM1d2VvbS1wZVhkQk53YjF1Zmt4Ukh2NGZKMWtwVGJpNUZXRmtUXy1fNmFqZ1NmeW1ZY0x2SHE1QXlaMGtGZVA4bXBEbmRmUHhnQzR2R0NEN1c?oc=5)
+
+---
+
+### [Polygenic risk for schizophrenia is associated with alternative polyadenylation as a molecular mechanism contributing to synaptic impairment](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WdGttZHY1TkNmOHRSakVSWXNPR3lqTXo1MURxMGVrcGNuRW5wUnZKaEtlSzlzVzNQSEU4UllMeUJIblpMTFFJN1RoREhGdmh6ZHFkOHYwNktMRmMyd1JV?oc=5)
+
+2026-12-21 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WdGttZHY1TkNmOHRSakVSWXNPR3lqTXo1MURxMGVrcGNuRW5wUnZKaEtlSzlzVzNQSEU4UllMeUJIblpMTFFJN1RoREhGdmh6ZHFkOHYwNktMRmMyd1JV?oc=5)
+
+---
+
+### [Schizophrenic man who stabbed parents and younger special needs brother to death jailed - Irish Mirror](https://news.google.com/rss/articles/CBMimwFBVV95cUxOT19jN2thUVpkNDhiWXBkaGFtejBDY1pWZlZfZ2VTS3p5aGJfNU9vOTFYSm1FRmFKS24xNUM3cGhzT0FBRjNRbDNlLUMzZ0djRGpZOGVlOGFIdmpwOEhacktyYjl1WFFxdWhPRlM3UzVic0s1cDYyREJtMFJqZU1yTWt6RWJXdTkzQkF2Wmt0UWRfMFROTXlsZm4wQdIBoAFBVV95cUxQVXV2LW1qT0x6U1NKSjNnLVZZRnF5dUpnR3pRR3pJa09VTXEzanFHcTI5Ym5JaW8xTFR0dUpVblZqMWZIX1ppMGluM1lXcWlMVUN3TENsTGcyZjRoRm9IZUhtRVlzOVk2Z2FNM1Q0TVFnRXl1YTl6LURHRWtuaktzd0lxSnBqWUpuRGpzNHJWLXRobWhUOXl6OGJNcENBTmo4?oc=5)
+
+2026-12-21 <span class="news-indication-tag">schizophrenic</span>
+
+<span class="news-basis">Link: “schizophrenic” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Irish Mirror](https://news.google.com/rss/articles/CBMimwFBVV95cUxOT19jN2thUVpkNDhiWXBkaGFtejBDY1pWZlZfZ2VTS3p5aGJfNU9vOTFYSm1FRmFKS24xNUM3cGhzT0FBRjNRbDNlLUMzZ0djRGpZOGVlOGFIdmpwOEhacktyYjl1WFFxdWhPRlM3UzVic0s1cDYyREJtMFJqZU1yTWt6RWJXdTkzQkF2Wmt0UWRfMFROTXlsZm4wQdIBoAFBVV95cUxQVXV2LW1qT0x6U1NKSjNnLVZZRnF5dUpnR3pRR3pJa09VTXEzanFHcTI5Ym5JaW8xTFR0dUpVblZqMWZIX1ppMGluM1lXcWlMVUN3TENsTGcyZjRoRm9IZUhtRVlzOVk2Z2FNM1Q0TVFnRXl1YTl6LURHRWtuaktzd0lxSnBqWUpuRGpzNHJWLXRobWhUOXl6OGJNcENBTmo4?oc=5)
+
+---
+
+### [Speech-Turn Model Outperforms Averaged Embeddings in Chilean Psychosis Study](https://news.google.com/rss/articles/CBMiowFBVV95cUxOTmFCb1V5MWFTWUxBNFB4empOUGtDdWxBQ2o0X1NVbmhsQXFNMXFZc1RoTExWSnlMdlZ0ejFMajFpY2hVNnppc1E3ZWJVM3AtYThlNDVMcTJ2OWxnX3hzVG9rSnk5QlJQRmhTc2ZJZ0pnbGRkYVBvZDJjbExZd3pZOC1oWVU1ZzRtNXVLY0RyUk8zbEpOYlVnYVVGS1pMX2FtQ1Vz?oc=5)
+
+2026-12-21 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxOTmFCb1V5MWFTWUxBNFB4empOUGtDdWxBQ2o0X1NVbmhsQXFNMXFZc1RoTExWSnlMdlZ0ejFMajFpY2hVNnppc1E3ZWJVM3AtYThlNDVMcTJ2OWxnX3hzVG9rSnk5QlJQRmhTc2ZJZ0pnbGRkYVBvZDJjbExZd3pZOC1oWVU1ZzRtNXVLY0RyUk8zbEpOYlVnYVVGS1pMX2FtQ1Vz?oc=5)
+
+---
 
 ### [Schizophrenia Biomarker Project Testing Agent to Enhance Cognition - Psychiatry Online](https://news.google.com/rss/articles/CBMib0FVX3lxTE9McDl0cXJ5LWVIMDFHM2ZZZEx3bzd6RnhYOFUtWFc3QXdBVy1TQmVjcnpEd2ZmSWxsbFlyZkdUUjV3MW9kTktrcmtYcGY4WUw3V3V4WHc2UEtIeE1oajFnQ1pPRkpQeU9OcUd0TzN1Zw?oc=5)
 
@@ -451,96 +541,6 @@ Source: [CBS News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPR3k1bzBx
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
 
 Source: [CBS News](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZzMtVmZOZnN4OUY0aXJmSDVjb3R5MVVuOEpxYlNQWmVleEpjdDZSZ09aS2pWd0tHMXU5TDdHay1VMWdSVTNoMWZSWHJIaVlUSHVMSTdhLVF5eDdoajhxcE91dUN6MDRObjlLSzItdlR4a0tLOUFxSzNFZ3F4SkhKR212SEN5WWJLanVJTEJqOGpfLTJfaTNxelpR?oc=5) · [CBS News](https://news.google.com/rss/articles/CBMif0FVX3lxTE1BZ1REcjhIMHQzclJaTlBaSEJxVm1fSUt1bERCcldGMkJpMllkaFdJMHZwNmFteUo3T3l5RjA3dmZlYnhZanExeldJZ2g0VWZkSERUbnJFZFIyZ2E4SkFrMUhzWjZHbG41Y0VzN0Z6QUNYU2QxTnQzYjhCS01MVU0?oc=5)
-
----
-
-### [Nearly 8% of US adults have an ADHD diagnosis, new CDC data shows](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOd0dtdHg0V0ZrOV9xZW9aRzVvRHY1YTVOZkdQRUFCNUxJa3I4dHlhaVF6ZHE0MG96dmlNQUFZSklEWmdEZHZtanJxWmhSZ2VTZ0JPUVpvcktIamQyLVFhbEZXVzNBaUVYX09ValhJZUs5QkxCbzBOUFE1WEkyYUZyZ2J4MkEzcTJaX21YNFQzUVE2RG1wcXlKcE50WWpOcmlaLW5VWFU0S3JZT21IX1JOYnUxVFpVQnQ1TmpvUTRxTVJTanphdGVqM3Q0YmRtaW5FakRVRWQ3ckRiTzQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
-
-Source: [WUSA9](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOd0dtdHg0V0ZrOV9xZW9aRzVvRHY1YTVOZkdQRUFCNUxJa3I4dHlhaVF6ZHE0MG96dmlNQUFZSklEWmdEZHZtanJxWmhSZ2VTZ0JPUVpvcktIamQyLVFhbEZXVzNBaUVYX09ValhJZUs5QkxCbzBOUFE1WEkyYUZyZ2J4MkEzcTJaX21YNFQzUVE2RG1wcXlKcE50WWpOcmlaLW5VWFU0S3JZT21IX1JOYnUxVFpVQnQ1TmpvUTRxTVJTanphdGVqM3Q0YmRtaW5FakRVRWQ3ckRiTzQ?oc=5)
-
----
-
-### [Researchers: Exercise beneficial for ADHD as add-on treatment](https://news.google.com/rss/articles/CBMijgFBVV95cUxQeU1ETHNYcWEtR1FrUDJXSWpPZ1VtLU9uVExJMWd2cHNURUZ6UU42bFljYmpuM1k5cWM0MTB2elVEcFBMd1FSTDU1NTNJWVFkVmtfX2dWS2xkeE11RF9ZWHFCOGNOMk1jNERJV0tmcTBhbTdYbXo2X09lLWVOUzNXNm9rRmNtWGJtdDFoYl9n?oc=5)
-
-2026-12-14 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
-
-Source: [WBAL-TV](https://news.google.com/rss/articles/CBMijgFBVV95cUxQeU1ETHNYcWEtR1FrUDJXSWpPZ1VtLU9uVExJMWd2cHNURUZ6UU42bFljYmpuM1k5cWM0MTB2elVEcFBMd1FSTDU1NTNJWVFkVmtfX2dWS2xkeE11RF9ZWHFCOGNOMk1jNERJV0tmcTBhbTdYbXo2X09lLWVOUzNXNm9rRmNtWGJtdDFoYl9n?oc=5)
-
----
-
-### [More adults diagnosed with ADHD later in life, CDC data shows](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSjVBSlZwZWhVc1dlZ2xGeVZDTmJvRWpPLWROR080RmVoVXlSazZFd01zVnQ1eUNheHNtMERwSkpLX0VfTUhSMDFCYUlSM2FNSlRxX2RZOWlmazcwZW55WnFURGxlMjhRSDRmcXJhUG1rd2dsYkdzZDFkZ0VEQlhQSUo3cy1NRFpoT0RidVp2WDRhVmEtRG5yX1VfTFZCWHZwVjZXbjlQc3pDR2hqcXF4NkE3MGZqTzFDSFZMYUlRUzE3cEMyNmtWUVRSQUtZNk1JQkFZX3p3?oc=5)
-
-2026-12-14 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
-
-Source: [cbs19.tv](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSjVBSlZwZWhVc1dlZ2xGeVZDTmJvRWpPLWROR080RmVoVXlSazZFd01zVnQ1eUNheHNtMERwSkpLX0VfTUhSMDFCYUlSM2FNSlRxX2RZOWlmazcwZW55WnFURGxlMjhRSDRmcXJhUG1rd2dsYkdzZDFkZ0VEQlhQSUo3cy1NRFpoT0RidVp2WDRhVmEtRG5yX1VfTFZCWHZwVjZXbjlQc3pDR2hqcXF4NkE3MGZqTzFDSFZMYUlRUzE3cEMyNmtWUVRSQUtZNk1JQkFZX3p3?oc=5)
-
----
-
-### [Are more adults being diagnosed with ADHD?](https://news.google.com/rss/articles/CBMixgFBVV95cUxONHpNcjQ3S21TVmZmVUp4NTdKd0NONHVsSTc4NG9zcU9Vb3A1MDBDNks3VWFTZE5EQXpDdHc0ejFHZTJWV1d6M3M5cTBzMlRXZ0xpaW1jM25IQ3hvZjREZEhta2cxbXBmWWloY1h4UWtJa2NuN2J4NlYyQy0zNTdkdkFBUWFBNmkydVhmcjNjdUxYWHRVR01lQUwySW9CZFNSeHhYcGRUWmgtRE1RemxucndwbTBDWC1rTTF3Wk5reDEzMC1nSWc?oc=5)
-
-2026-12-14 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
-
-Source: [THV11](https://news.google.com/rss/articles/CBMixgFBVV95cUxONHpNcjQ3S21TVmZmVUp4NTdKd0NONHVsSTc4NG9zcU9Vb3A1MDBDNks3VWFTZE5EQXpDdHc0ejFHZTJWV1d6M3M5cTBzMlRXZ0xpaW1jM25IQ3hvZjREZEhta2cxbXBmWWloY1h4UWtJa2NuN2J4NlYyQy0zNTdkdkFBUWFBNmkydVhmcjNjdUxYWHRVR01lQUwySW9CZFNSeHhYcGRUWmgtRE1RemxucndwbTBDWC1rTTF3Wk5reDEzMC1nSWc?oc=5)
-
----
-
-### [Live Webinar January 26: One Key to Aging with an ADHD Brain: Learning New Skills](https://news.google.com/rss/articles/CBMiggFBVV95cUxPNG9FLW45NG9XQXRnbTBXRV90alF5eFgzU2YtM1Q4UG0xdWxRb0FKQy1nV2NheWZiMWdMRm1OOTBHcWVXdWZqRXg4S3FOS3Z2VlZHQk1WaUZ4Z0NBYTBWN0VRUTBlT0tMd1JqNHNvLTFmSjY4VHZUYXlWWGh3bjRnNVZn?oc=5)
-
-2026-12-14 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
-
-Source: [ADDitude](https://news.google.com/rss/articles/CBMiggFBVV95cUxPNG9FLW45NG9XQXRnbTBXRV90alF5eFgzU2YtM1Q4UG0xdWxRb0FKQy1nV2NheWZiMWdMRm1OOTBHcWVXdWZqRXg4S3FOS3Z2VlZHQk1WaUZ4Z0NBYTBWN0VRUTBlT0tMd1JqNHNvLTFmSjY4VHZUYXlWWGh3bjRnNVZn?oc=5)
-
----
-
-### [Does Maternal Antidepressant Use Increase a Child's Risk of ADHD or Autism? - Technology Networks](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1pEOXc2d1czSzNkSnpsWTlFQmliRkg5UG9FOHVjQl84V0JTeTdaT3V4VUNUMmdiMXRLV0VPZ2VMWEs2VnViY2xXSHlqcno0RWwwRk1iaURVbjJsemJnM2xPMUlkM0RsdGlwVExWd0V4cWE5R2FVUDkxRWwtOWFyOVJZd0dpd2podkc0YWphRk54YTJyamN2QVpKREpNNlZpZEhQSGZmWXdUX2llZnVtRjI1TWVOVW9sN1J6b2x5MUE3TzVUM1BSUjRJNDJWalJpUFowZ29Cbw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
-
-Source: [Technology Networks](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1pEOXc2d1czSzNkSnpsWTlFQmliRkg5UG9FOHVjQl84V0JTeTdaT3V4VUNUMmdiMXRLV0VPZ2VMWEs2VnViY2xXSHlqcno0RWwwRk1iaURVbjJsemJnM2xPMUlkM0RsdGlwVExWd0V4cWE5R2FVUDkxRWwtOWFyOVJZd0dpd2podkc0YWphRk54YTJyamN2QVpKREpNNlZpZEhQSGZmWXdUX2llZnVtRjI1TWVOVW9sN1J6b2x5MUE3TzVUM1BSUjRJNDJWalJpUFowZ29Cbw?oc=5)
-
----
-
-### [Otsuka’s Phase III trial for ulotaront in adults with schizophrenia disappoints - The Pharma Letter](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVzN6aGg1MG5lamRPSkVWYUNWQzBlX2tkUzlKZ2o2TmhsS2ZhTlZsb1gyMVpZVzZWV3lYWXMyT19NQmJhWkpzVGRCbmdmTFJWMkx6Ujl6WVRkazZNNzFxMTZIck5ubHpid21kVU55UEpDN2NGUzY2UFM5cWdYTjFOZjJzLTlQeDI3cHJYVEVtWjFRdUFYVUlvVGNibFU5SVRka0tWd1hOQ3NLb0w4MGNVWGNBeUFvUGI3QTVzX0pKcw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVzN6aGg1MG5lamRPSkVWYUNWQzBlX2tkUzlKZ2o2TmhsS2ZhTlZsb1gyMVpZVzZWV3lYWXMyT19NQmJhWkpzVGRCbmdmTFJWMkx6Ujl6WVRkazZNNzFxMTZIck5ubHpid21kVU55UEpDN2NGUzY2UFM5cWdYTjFOZjJzLTlQeDI3cHJYVEVtWjFRdUFYVUlvVGNibFU5SVRka0tWd1hOQ3NLb0w4MGNVWGNBeUFvUGI3QTVzX0pKcw?oc=5)
-
----
-
-### [Warwickshire mum tells of devastating impact of diagnosis delays with son’s ADHD - Stratford Herald](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVUZSNW1BbjVSczNCUmFzWHJvbk1DaXVjNTlrNkptSElEY0JTOVJ3WWJPNEVMV0JIMDBOX2VJaUNKQzJrbElZT0VlQXJxWmhTa1kyel9xdlJJSnRNaHB2TXBodEMzaXVjVlUtR2hDeTlOd2x2bHVMeC1aRlU5QmZ4bDcwNmlxajNmb1o4TzFYRlM5RTFhZ1NNQXE1RHJwRDZEZU52RnZzR2hUTGc?oc=5)
-
-2026-12-12 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
-
-Source: [Stratford Herald](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVUZSNW1BbjVSczNCUmFzWHJvbk1DaXVjNTlrNkptSElEY0JTOVJ3WWJPNEVMV0JIMDBOX2VJaUNKQzJrbElZT0VlQXJxWmhTa1kyel9xdlJJSnRNaHB2TXBodEMzaXVjVlUtR2hDeTlOd2x2bHVMeC1aRlU5QmZ4bDcwNmlxajNmb1o4TzFYRlM5RTFhZ1NNQXE1RHJwRDZEZU52RnZzR2hUTGc?oc=5)
-
----
-
-### [Column: Understanding my ADHD helped me come into my own - The Channels](https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZJalhzYS1ZUnZfUkFicGZtV1F5T0tQVU1ONVplTHg4RTVVWDBuN2U5UVdEWHhOVmMtVndUdEpaTG91eGpQWGJkaVpFMGNKd0J3X01mMXJuQldHb05od2pGTkE4X3F6V0dZdDBTUURFMVJEOXlTdzRkNzBpcFQ1dmtVYy1OUzltU0I1VjdtT3N4bnRNbUFWTl9xS3AzT2wxcjBLWmFB?oc=5)
-
-2026-12-12 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
-
-Source: [The Channels](https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZJalhzYS1ZUnZfUkFicGZtV1F5T0tQVU1ONVplTHg4RTVVWDBuN2U5UVdEWHhOVmMtVndUdEpaTG91eGpQWGJkaVpFMGNKd0J3X01mMXJuQldHb05od2pGTkE4X3F6V0dZdDBTUURFMVJEOXlTdzRkNzBpcFQ1dmtVYy1OUzltU0I1VjdtT3N4bnRNbUFWTl9xS3AzT2wxcjBLWmFB?oc=5)
 
 ---
 

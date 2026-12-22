@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 <li>paranoid personality disorder</li>
 <li>histrionic personality disorder (disease)</li>
 <li class="indication-matched">schizotypal personality disorder<span class="indication-tag">📰 schizotypal</span></li>
-<li>schizoid personality disorder</li>
+<li class="indication-matched">schizoid personality disorder<span class="indication-tag">📰 schizoid</span></li>
 <li>Ohdo syndrome and variants</li>
 <li>ligneous conjunctivitis</li>
 <li>blepharophimosis - intellectual disability syndrome, Ohdo type</li>
@@ -61,6 +61,16 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiswFBVV95cUxNV0V
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Mare Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSk8xeXBrZWZIZVluc2NrS1hYWjBmWmFYSFdKZ3JpQ0ZJcHAyNTlQb3lTM0tBdWZ1NVBLOHRJWllMS2hocm9PM3JKZkdULWUtbjJBSlJNd1FHc21qeTNudEVTNTdQOGZfRi1mOTNfREc5MWRMdmZWb2tFTmw4clRHV1l1LXhLaXBjVGU1UTdfUEtseW9Q?oc=5)
+
+---
+
+### [Schizoid (1980)](https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRjhCdTFTOHhUN1hFVkZ6Wk9aODR4UkxRNU1aMHY2ZEF6b29faEJUVGxCZWpFQjA2UWFFdlVvaVdCTzdvVG9CczBRSHVNb3A5U3JxMjAtcmpvZkl1UnNNZFpmS3JWTE5EdnZwMU1R?oc=5)
+
+2026-12-21 <span class="news-indication-tag">schizoid</span>
+
+<span class="news-basis">Link: “schizoid” → predicted indication “schizoid personality disorder” (L5)</span>
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRjhCdTFTOHhUN1hFVkZ6Wk9aODR4UkxRNU1aMHY2ZEF6b29faEJUVGxCZWpFQjA2UWFFdlVvaVdCTzdvVG9CczBRSHVNb3A5U3JxMjAtcmpvZkl1UnNNZFpmS3JWTE5EdnZwMU1R?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [BreakingNews.ie](https://news.google.com/rss/articles/CBMitwFBVV95cUxPW
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [ScienceNorway](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTW9yd3dYZ1FuclFkOHhJU2lFcDV5eE5OWVFCcF9oODNuVmtEdXpLXzZibTI2aHpjRm9kdmRnblJ3aVZaVXF0djRTeXB6SXp2ejVSX0RqN1BvaVR5Nno2NWZrTjJ4c3VOOTBSeC1QQTJEUXp4NVZLd1J1dXo3VHo1dHJfU2ptMlhmWFhIakpYbkdMU0M0c1ZZV1FTUGlERkt0YjBONHlaUGtHY2w3RlBGVG9KWlBCVkwzY3NVX3Z6cTBzblBONFdaaTJoLVBQYzc5RGNEZWg2S2xINHpQN3Fial9GQkJ4QlNJSVE?oc=5)
-
----
-
-### [Nvidia's 10-Q delay adds to investor anxiety over Huang testimony](https://news.google.com/rss/articles/CBMickFVX3lxTFA2bzdDSmJGZ1JfRzU0MnNQZEVPc3pyZThZLXl2WUVZLTNRVHJueEFBWGtuTmhkTXpnSW5QTW9YTVU4QnhQS3R3eWFYTTZna1U4TXkxTHZ2VF9wRG40SXR4UkpqQXNQdXRjamZUY1ZVek1KQdIBd0FVX3lxTE1wd1RXWEtPUGFEQXlwS1hkWEh3R2hYdk9BZ1hVWUZ1azY1X1JzZjZ5aDduNkFudWM0TnMxTzgxdFJLVVdBZ0ZiMndMZEV4d28tb1BiZ2g5by1BNG1FV1Y4dmM1bU5JUGdQd1luSzFuVlM0RWpvWlNn?oc=5)
-
-2026-12-05 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [CNBC](https://news.google.com/rss/articles/CBMickFVX3lxTFA2bzdDSmJGZ1JfRzU0MnNQZEVPc3pyZThZLXl2WUVZLTNRVHJueEFBWGtuTmhkTXpnSW5QTW9YTVU4QnhQS3R3eWFYTTZna1U4TXkxTHZ2VF9wRG40SXR4UkpqQXNQdXRjamZUY1ZVek1KQdIBd0FVX3lxTE1wd1RXWEtPUGFEQXlwS1hkWEh3R2hYdk9BZ1hVWUZ1azY1X1JzZjZ5aDduNkFudWM0TnMxTzgxdFJLVVdBZ0ZiMndMZEV4d28tb1BiZ2g5by1BNG1FV1Y4dmM1bU5JUGdQd1luSzFuVlM0RWpvWlNn?oc=5)
 
 ---
 

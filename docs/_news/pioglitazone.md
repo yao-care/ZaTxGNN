@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pioglitazone. 9 predicted indications."
 permalink: /news/pioglitazone/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Pioglitazone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about Pioglitazone?">
-<strong>Pioglitazone</strong> currently has <strong>2 news articles</strong>, with 9 predicted indications.
+<strong>Pioglitazone</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ This page combines the AI-predicted indications for Pioglitazone with the latest
 <p><a href="{{ '/drugs/pioglitazone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (5)
+
+### [Mivocabtagene Autoleucel Gets FDA Priority Review for Stiff Person Syndrome - Neurology Advisor](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdGNBWWtWcVktdGNYdGJfMElRbjl0ZFBWY203SnBEdGhyc0tLYkk5ZWFlSV9xYXZNNUN0WEpPdC1heTdUWTRsSXRBRm13VmdWRlFUQTZOSjRGdVowcXZBcDc2clNQWURES1hUQkRwQkliVDJJT0dCYWQzSko4NFFCaHFOdXZFTHdUVjZmUVhMdFFMWURsd3ZpR2xsMmFDYkI5UkVET1YwSmh0cjVCNlU3Zm9tdw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">stiff person syndrome</span>
+
+<span class="news-basis">Link: “stiff person syndrome” → predicted indication “classic stiff person syndrome” (L5)</span>
+
+Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdGNBWWtWcVktdGNYdGJfMElRbjl0ZFBWY203SnBEdGhyc0tLYkk5ZWFlSV9xYXZNNUN0WEpPdC1heTdUWTRsSXRBRm13VmdWRlFUQTZOSjRGdVowcXZBcDc2clNQWURES1hUQkRwQkliVDJJT0dCYWQzSko4NFFCaHFOdXZFTHdUVjZmUVhMdFFMWURsd3ZpR2xsMmFDYkI5UkVET1YwSmh0cjVCNlU3Zm9tdw?oc=5)
+
+---
+
+### [Kyverna Shares Jump 25% as FDA Grants Priority Review to First CAR T-Cell Candidate for Stiff Person Syndrome - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE90cWZNblJoSFNtdmxxSGlmX1pMSGtnVi1uN0hCcE9XakxmaEdxLTktNENQZnlYMkd0Y3oyWXNKUmR5X09lNXBaS1otWVFVeklZWXFyR2xZQlRqc0JfaUk3Z3ZrRi1RaTBTMTJfQllOblRRYTVmeHc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">stiff person syndrome</span>
+
+<span class="news-basis">Link: “stiff person syndrome” → predicted indication “classic stiff person syndrome” (L5)</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE90cWZNblJoSFNtdmxxSGlmX1pMSGtnVi1uN0hCcE9XakxmaEdxLTktNENQZnlYMkd0Y3oyWXNKUmR5X09lNXBaS1otWVFVeklZWXFyR2xZQlRqc0JfaUk3Z3ZrRi1RaTBTMTJfQllOblRRYTVmeHc?oc=5)
+
+---
+
+### [KYTX Stock On Track For Best Week In Over A Year After FDA Accepts Stiff Person Syndrome Therapy Application, Grants Priority Review](https://news.google.com/rss/articles/CBMinAJBVV95cUxONGdGRWltSS14eUhfeGFsaVNKVGRkZXNhaEwzMVRQYXloejdndEZrV2pxQ0lVLVJnMGRjMWdqMDZSZ0dCUE8zZUtHb1ljX0NhaTZ3dVZTWWV1eEMzdE1yZFNLWmpCcEJxS21sZ1FLMmpaRU95QmtyZ1dlRGwzdEFaZUZwSWJFaWV0TzFoaUtGVW1LT2I0d3NQN0FiRmd0ZmNDa3JhdTQ2OWRMNzg0WHRoZU41eUROTkdnSUVLSjhibEpMWDU4alJRal8zOGV6ay1XZmlJTDQ1N1FTcVQtZUZ3R1Z3dHVobFptTGRyNWhwVEZUQ0lUaEpQZUU1NEVfUTNha0NQY2JnNW1yOFk1cktBc2pZakEwc29oVjRaSg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">stiff person syndrome</span>
+
+<span class="news-basis">Link: “stiff person syndrome” → predicted indication “classic stiff person syndrome” (L5)</span>
+
+Source: [TradingView](https://news.google.com/rss/articles/CBMinAJBVV95cUxONGdGRWltSS14eUhfeGFsaVNKVGRkZXNhaEwzMVRQYXloejdndEZrV2pxQ0lVLVJnMGRjMWdqMDZSZ0dCUE8zZUtHb1ljX0NhaTZ3dVZTWWV1eEMzdE1yZFNLWmpCcEJxS21sZ1FLMmpaRU95QmtyZ1dlRGwzdEFaZUZwSWJFaWV0TzFoaUtGVW1LT2I0d3NQN0FiRmd0ZmNDa3JhdTQ2OWRMNzg0WHRoZU41eUROTkdnSUVLSjhibEpMWDU4alJRal8zOGV6ay1XZmlJTDQ1N1FTcVQtZUZ3R1Z3dHVobFptTGRyNWhwVEZUQ0lUaEpQZUU1NEVfUTNha0NQY2JnNW1yOFk1cktBc2pZakEwc29oVjRaSg?oc=5) · [Yahoo Finance](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSGxWdm4zTnBSWjd4WWdwcFF0cXhKa2htQXR2cXliWHR1U0oyS1RQdUxJLThvYks1dmtqVy1EdThIQ1ZLSU00a3VGYWFwZEtRT3FQLWt2eDRFc3JBNDVVOEJIdXdmS09JSTdwcUJVZEhCYldZdFE4RUFJdC0wQnUwQTB2ZUpQcnR4YnJyM2FOOUJyYzkydUE?oc=5)
+
+---
 
 ### [CAR T-cell Therapy Results in Mobility Improvement for Patients With Stiff Person Syndrome - Neurology Today](https://news.google.com/rss/articles/CBMieEFVX3lxTE1LZGFFWFR5ZmlBeGlaT0s2ZTBvMnhxZ0Y4dkNSNWlMN01aTkQzTl9OdERPYk5tUUg2dzhKdl9fajhwUUlzVUtycW9POXBQQjh4aml3dUVHQzdQY2xvYjFLZWFTejFDV1NwdG5zNXEwcVpPcXgxVGhIeA?oc=5)
 

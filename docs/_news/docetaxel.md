@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Docetaxel with the latest he
 
 ## Related News (50)
 
+### [Fungal Ulcer in Patient With Rheumatoid Arthritis Preceded Cancer Diagnosis](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3Ixdm00UW4zWjN6X3lwMlB1dkZ6dHdpT3dVMzU2SVJrV2hDdjJ0SGM4d1hBa2JQc01IMFFGNWZmLTVnVklKZzJhZHFpdG8tdEpxMC13OVc3akhGX3JneEhSQUFLa2FBUmY4UGZwUktYVmJ4QnNTU0VZcGxkRTRvRk5NR0RUV21RQWR0dm1NRDRUQ2hoUDM4ZV9vSlhGbnNBNVE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3Ixdm00UW4zWjN6X3lwMlB1dkZ6dHdpT3dVMzU2SVJrV2hDdjJ0SGM4d1hBa2JQc01IMFFGNWZmLTVnVklKZzJhZHFpdG8tdEpxMC13OVc3akhGX3JneEhSQUFLa2FBUmY4UGZwUktYVmJ4QnNTU0VZcGxkRTRvRk5NR0RUV21RQWR0dm1NRDRUQ2hoUDM4ZV9vSlhGbnNBNVE?oc=5)
+
+---
+
 ### [CAR T-Cell Care Model May Reduce Disparities for Rural Patients - Cancer Nursing Today](https://news.google.com/rss/articles/CBMipgFBVV95cUxOZXdIaWxmSDhDajlPazdDNUFZeUR0dUhXU3lfRk01RXhkcURNWlVuZXptNU8xSFBFMFhuRFAyVWRFakV5RFZqOHhNUk9ZMWdMUjBXM1BxUmRMWHNKV0dFd2lvWHZVdGpIWklOSjBnX1JFalU1d2ZiNm1mV0ExM3JoRG9IeVN0LWRzY0dQY0dOWlNnTldZZV8yWjhKRzJGQ0Z1bmNnbl9R?oc=5)
 
 2026-12-21 <span class="news-indication-tag">cancer</span>
@@ -546,16 +556,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMif0FVX3lxTE0ybkZMRGJ
 <span class="news-basis">Link: “tumor” → predicted indication “Ewing sarcoma” (L2)</span>
 
 Source: [Syracuse.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3hJTlBaUUgtMnFlVmg1NkdXZnA5SDR5YzFMd2J2MjhVWndhUlRDdHJsZkF5cEFHWm41dzhGeV9jTWdMUnVKUXp5ZjBheXhodlBxSHFGbGlQNm15aXZjU1ZpMWd3VlhGNllDLVNsMl90TjlBYmQ3S294MS1PME9aUmZwTThnY1p2b3Bvam8yQTFpNDNiQVFmckZkYWlzcFJxRkpRNG5IVURkZnBsdC0xVS10bFAyMFFvbFFz0gHPAUFVX3lxTE15U28zWU03T21ObTJmRG1lN212UHdldFBheGdZUWVmejA5UHVpMk1MWi1fblpyanRGV2p6akdiYXNpbEdtTmVPcTdxY2o4TzR1UE1XZmpHU3VzcmxRdDVJcnpsb2pWVUR3Z1daQXZnMk1sR01BU05GZDUyeWNvZmJ1SHpGZF9meVhhcXhGZmEzVEV3RTAxZHBCZTFtSW9HTi1qRDVOUEllQ0xSeFNESFhlY1dTbC0ybjZMZkRpNE5xWjFIbWlON2tlOW04OV9lWQ?oc=5)
-
----
-
-### [California community faces concerns over rare cancer case - Hiru News](https://news.google.com/rss/articles/CBMilwFBVV95cUxOaWFzMlU0TDUtQndaR2xsdTl1MV9UU0FjWi1CR0JjeGZfS1I2TzN0SnJYXzZpcS1YeTlqb09vdWFhZDlaYlpZTzR0S2MtZHByaXpnUmxnOUhaaU42anpDOVBNY3RZZW03bDF0QmRpNDRJa04xN0twWFpUSzFFUEsxbDZ6THdsYnV4aDVXOXJYSFFPNUNKLXN3?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [Hiru News](https://news.google.com/rss/articles/CBMilwFBVV95cUxOaWFzMlU0TDUtQndaR2xsdTl1MV9UU0FjWi1CR0JjeGZfS1I2TzN0SnJYXzZpcS1YeTlqb09vdWFhZDlaYlpZTzR0S2MtZHByaXpnUmxnOUhaaU42anpDOVBNY3RZZW03bDF0QmRpNDRJa04xN0twWFpUSzFFUEsxbDZ6THdsYnV4aDVXOXJYSFFPNUNKLXN3?oc=5)
 
 ---
 

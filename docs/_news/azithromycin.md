@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Azithromycin. 10 predicted indications."
 permalink: /news/azithromycin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Azithromycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Azithromycin?">
-<strong>Azithromycin</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
+<strong>Azithromycin</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Azithromycin with the latest
 <p><a href="{{ '/drugs/azithromycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (20)
+
+### [Frankie Valli Died From Pneumonia After Respiratory Failure](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DY3E1ZEZ2LWlaMERpNXV6WWozNDdWZ0Q1M19yV1N3OEZWQnJMWEhsRHkyVnhaRUJPX1BxLXY2U1EyVjM2Yk5fM3dmQTBkYnNPWGp2UjRVS1BOSEkzT1UwbkhQQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [Peradaban.id](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DY3E1ZEZ2LWlaMERpNXV6WWozNDdWZ0Q1M19yV1N3OEZWQnJMWEhsRHkyVnhaRUJPX1BxLXY2U1EyVjM2Yk5fM3dmQTBkYnNPWGp2UjRVS1BOSEkzT1UwbkhQQQ?oc=5) · [Limapagi](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BMHNVRlllWmZNcW5lVnRReEFJUGZZRlVSdk0zUjRGQmFDbTJYOVVQYzlWdFhDSy1iNUZpLWVpSFFOd1VZYy1lOU4xSGhnTUVSN3V2cWJoZmJWbWtBeERwX0FR?oc=5) · [cwibc.co.id](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PckdzejBHZlNSM2NYU1NoMDJmc1FIdC1Qc0lTWXM2a2VQalp4MmdtYzZDaDVvcFVYcGRKZG9aZW5hWktyZ3paRDZFM0MzU3B3Qlo0anloZlVQeUVjMXVmTzBB?oc=5) · [bsinews.id](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HUVpRTDk0RHRsMkxQQTNDeW9zUUlPaHczSGJrcjdWZm44cnV5UDk2X01ib1ExWmtmR0IybU5Odkp1YkFxOTRiUFUzTW5WclBKV1pPcUd6VHdYN0NDT2xGNFpXMWJ0RmM?oc=5)
+
+---
+
+### [Frankie Valli died of pneumonia due to respiratory failure: Report](https://news.google.com/rss/articles/CBMiswFBVV95cUxNa1YwOFZfdDN5LVhiSlo5NHV1TzBvNGRxYmlBa2xqSENiRHRkOUdiODBfLS1VZ3ZiNkdGNUNUZVFwejY5c2Jmck1xQTh4OGxsdEVFcUg3NlpwdW9TNmVLRFFZZHFUeEZtQzByMlhuaGhHSG5GakJIenNNSDRqMmZpQ1B0RW5zTHNNYWczNndmdThLb3BSclZXVllNNGRHTFBzdjJ2cnU3QW5xYUZnUmJsRy1BSdIBuAFBVV95cUxQSWZNNmRpak5pVGRzUjA1Q3dsUzVZemgxOUpIZThDYVJwRksyUHo3elpUTUx6NUpCMEVHVXB0TF9Ib1NNVURGNmlkNkxIaDBkOE5XWnY3T2JQSm02VnZPQVVEZVcySnE0aWVibVNkVG84djlVcFdHWmJJaGlNWWwtclNNREJlOWU5VDdVS2UzQ1FWZjJnZ0lDLWVXbk5qV0JPTHFodEl4UXdZNzhkcnI5YXFpdGUyRzQ1?oc=5)
+
+2026-12-22 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [OzarksFirst.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxNa1YwOFZfdDN5LVhiSlo5NHV1TzBvNGRxYmlBa2xqSENiRHRkOUdiODBfLS1VZ3ZiNkdGNUNUZVFwejY5c2Jmck1xQTh4OGxsdEVFcUg3NlpwdW9TNmVLRFFZZHFUeEZtQzByMlhuaGhHSG5GakJIenNNSDRqMmZpQ1B0RW5zTHNNYWczNndmdThLb3BSclZXVllNNGRHTFBzdjJ2cnU3QW5xYUZnUmJsRy1BSdIBuAFBVV95cUxQSWZNNmRpak5pVGRzUjA1Q3dsUzVZemgxOUpIZThDYVJwRksyUHo3elpUTUx6NUpCMEVHVXB0TF9Ib1NNVURGNmlkNkxIaDBkOE5XWnY3T2JQSm02VnZPQVVEZVcySnE0aWVibVNkVG84djlVcFdHWmJJaGlNWWwtclNNREJlOWU5VDdVS2UzQ1FWZjJnZ0lDLWVXbk5qV0JPTHFodEl4UXdZNzhkcnI5YXFpdGUyRzQ1?oc=5)
+
+---
+
+### [Frankie Valli Cause of Death: Pneumonia Due to Respiratory Failure, Representative Confirms](https://news.google.com/rss/articles/CBMibEFVX3lxTE1vYzhDZ3E4NVZlLWZCWUdVakNUbDNkZDE4bGRlSUZyZVRJSHhYb2JCWGpTdnhCa2pFQmVNWkZiS2pRSE01emVVU1M2NWwtRVlvUG1vdmh0TmFKeVdJSk5vNXNHS2JlbHdmX2RIdw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [stupidDOPE](https://news.google.com/rss/articles/CBMibEFVX3lxTE1vYzhDZ3E4NVZlLWZCWUdVakNUbDNkZDE4bGRlSUZyZVRJSHhYb2JCWGpTdnhCa2pFQmVNWkZiS2pRSE01emVVU1M2NWwtRVlvUG1vdmh0TmFKeVdJSk5vNXNHS2JlbHdmX2RIdw?oc=5)
+
+---
 
 ### [Warning: RSV virus can cause pneumonia and severe respiratory failure.](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JY0FHZkpCTjNmRVo0Z3RRcXBRYm9oektXU1ZUbDRybGZTV1NycWR0d05IVTRmbUVWcEt1clBaUWtSeFNMeFBRQzc5aXMycXc0dzZ5bkVjQlRPcmZuNEhMdVZKcVpvUTA4UlhBd0ZOR2dzeHNMWnVCTlM1a2EzTDA?oc=5)
 

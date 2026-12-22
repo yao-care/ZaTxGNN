@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Trazodone. 9 predicted indications."
 permalink: /news/trazodone/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Trazodone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Trazodone?">
-<strong>Trazodone</strong> currently has <strong>31 news articles</strong>, with 9 predicted indications.
+<strong>Trazodone</strong> currently has <strong>32 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Trazodone with the latest he
 <p><a href="{{ '/drugs/trazodone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (32)
+
+### [Schizoid (1980)](https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRjhCdTFTOHhUN1hFVkZ6Wk9aODR4UkxRNU1aMHY2ZEF6b29faEJUVGxCZWpFQjA2UWFFdlVvaVdCTzdvVG9CczBRSHVNb3A5U3JxMjAtcmpvZkl1UnNNZFpmS3JWTE5EdnZwMU1R?oc=5)
+
+2026-12-21 <span class="news-indication-tag">schizoid</span>
+
+<span class="news-basis">Link: “schizoid” → predicted indication “schizoid personality disorder” (L5)</span>
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRjhCdTFTOHhUN1hFVkZ6Wk9aODR4UkxRNU1aMHY2ZEF6b29faEJUVGxCZWpFQjA2UWFFdlVvaVdCTzdvVG9CczBRSHVNb3A5U3JxMjAtcmpvZkl1UnNNZFpmS3JWTE5EdnZwMU1R?oc=5)
+
+---
 
 ### [What forms does LGBTI-phobia take in Barcelona? - Ajuntament de Barcelona](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVjRWVDNKWE1yQzZpc1VFdFRYSmNNa2EwTWpSWE1mTkdoeWJNcGN1YXRTT0RTekZaMVYxLU8tVWlZamRUYzRoZGxJRnB4SHNXUkc4TEh3a0NBa3BILW5sVHNJcnk0MEZjam9rX1lNakllZVdLOThSYVJOYkptRG9scVFxVjFuSm9QQVFnNG9sU3lzaG1NSUJBVVZZWllPSDJpLWVNNnVOQ2NCaHFjOGtIeFR3aUpaSGIwNmtIc2xxcVZzSkk?oc=5)
 

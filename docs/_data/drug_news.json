@@ -93,12 +93,12 @@
     {
       "url": "/news/amiodarone/",
       "title": "Amiodarone News",
-      "count": 38
+      "count": 43
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "inflammatory arthritis (rheumatoid arthritis) News",
-      "count": 18
+      "count": 23
     },
     {
       "url": "/news/gout/",
@@ -329,12 +329,12 @@
     {
       "url": "/news/azithromycin/",
       "title": "Azithromycin News",
-      "count": 17
+      "count": 20
     },
     {
       "url": "/news/pneumonia/",
       "title": "pneumonia News",
-      "count": 14
+      "count": 17
     },
     {
       "url": "/news/monoclonal-gammopathy/",
@@ -448,27 +448,27 @@
     {
       "url": "/news/budesonide/",
       "title": "Budesonide News",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/rhinitis/",
       "title": "rhinitis News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/allergic-rhinitis/",
       "title": "nasal allergy (allergic rhinitis) News",
-      "count": 7
+      "count": 8
+    },
+    {
+      "url": "/news/asthma/",
+      "title": "asthma News",
+      "count": 5
     },
     {
       "url": "/news/bronchitis/",
       "title": "bronchitis News",
       "count": 5
-    },
-    {
-      "url": "/news/asthma/",
-      "title": "asthma News",
-      "count": 4
     },
     {
       "url": "/news/fibroepithelial-polyp/",
@@ -662,7 +662,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "inflammatory arthritis (rheumatoid arthritis) News",
-      "count": 18
+      "count": 23
     }
   ],
   "/drugs/ceftriaxone/": [
@@ -824,13 +824,13 @@
       "count": 50
     },
     {
-      "url": "/news/schizotypal-personality-disorder/",
-      "title": "schizotypal (schizotypal personality disorder) News",
-      "count": 1
+      "url": "/news/schizoid-personality-disorder/",
+      "title": "schizoid (schizoid personality disorder) News",
+      "count": 2
     },
     {
-      "url": "/news/schizoid-personality-disorder/",
-      "title": "schizoid personality disorder News",
+      "url": "/news/schizotypal-personality-disorder/",
+      "title": "schizotypal (schizotypal personality disorder) News",
       "count": 1
     }
   ],
@@ -865,13 +865,13 @@
       "count": 50
     },
     {
-      "url": "/news/anxiety-disorder/",
-      "title": "anxiety (anxiety disorder) News",
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
       "count": 50
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "url": "/news/anxiety-disorder/",
+      "title": "anxiety (anxiety disorder) News",
       "count": 50
     },
     {
@@ -880,13 +880,13 @@
       "count": 6
     },
     {
-      "url": "/news/schizotypal-personality-disorder/",
-      "title": "schizotypal (schizotypal personality disorder) News",
-      "count": 1
+      "url": "/news/schizoid-personality-disorder/",
+      "title": "schizoid (schizoid personality disorder) News",
+      "count": 2
     },
     {
-      "url": "/news/schizoid-personality-disorder/",
-      "title": "schizoid personality disorder News",
+      "url": "/news/schizotypal-personality-disorder/",
+      "title": "schizotypal (schizotypal personality disorder) News",
       "count": 1
     }
   ],
@@ -921,7 +921,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "inflammatory arthritis (rheumatoid arthritis) News",
-      "count": 18
+      "count": 23
     },
     {
       "url": "/news/tendinitis/",
@@ -933,17 +933,17 @@
     {
       "url": "/news/cocaine/",
       "title": "Cocaine News",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "severe allergic reaction (anaphylaxis) News",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/rhinitis/",
       "title": "rhinitis News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/pharyngitis/",
@@ -1081,7 +1081,7 @@
     {
       "url": "/news/desvenlafaxine/",
       "title": "Desvenlafaxine News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/agoraphobia/",
@@ -1089,13 +1089,13 @@
       "count": 6
     },
     {
-      "url": "/news/schizotypal-personality-disorder/",
-      "title": "schizotypal (schizotypal personality disorder) News",
-      "count": 1
+      "url": "/news/schizoid-personality-disorder/",
+      "title": "schizoid (schizoid personality disorder) News",
+      "count": 2
     },
     {
-      "url": "/news/schizoid-personality-disorder/",
-      "title": "schizoid personality disorder News",
+      "url": "/news/schizotypal-personality-disorder/",
+      "title": "schizotypal (schizotypal personality disorder) News",
       "count": 1
     }
   ],
@@ -1158,8 +1158,8 @@
     },
     {
       "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
-      "title": "insomnia (sleep disorder, initiating and maintaining sleep) News",
-      "count": 23
+      "title": "sleeplessness (sleep disorder, initiating and maintaining sleep) News",
+      "count": 26
     }
   ],
   "/drugs/diclofenac/": [
@@ -1246,17 +1246,17 @@
     {
       "url": "/news/diphenylpyraline/",
       "title": "Diphenylpyraline News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/rhinitis/",
       "title": "rhinitis News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/allergic-rhinitis/",
       "title": "nasal allergy (allergic rhinitis) News",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/docetaxel/": [
@@ -1351,14 +1351,14 @@
     {
       "url": "/news/respiratory-failure/",
       "title": "respiratory failure News",
-      "count": 7
+      "count": 10
     }
   ],
   "/drugs/doxycycline/": [
     {
       "url": "/news/doxycycline/",
       "title": "Doxycycline News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/chagas-cardiomyopathy/",
@@ -1398,13 +1398,13 @@
       "count": 6
     },
     {
-      "url": "/news/schizotypal-personality-disorder/",
-      "title": "schizotypal (schizotypal personality disorder) News",
-      "count": 1
+      "url": "/news/schizoid-personality-disorder/",
+      "title": "schizoid (schizoid personality disorder) News",
+      "count": 2
     },
     {
-      "url": "/news/schizoid-personality-disorder/",
-      "title": "schizoid personality disorder News",
+      "url": "/news/schizotypal-personality-disorder/",
+      "title": "schizotypal (schizotypal personality disorder) News",
       "count": 1
     }
   ],
@@ -1446,7 +1446,7 @@
     {
       "url": "/news/classic-stiff-person-syndrome/",
       "title": "stiff person syndrome (classic stiff person syndrome) News",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/emtricitabine/": [
@@ -1631,14 +1631,14 @@
       "count": 33
     },
     {
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "inflammatory arthritis (rheumatoid arthritis) News",
+      "count": 23
+    },
+    {
       "url": "/news/thrombotic-disease/",
       "title": "blood clots (thrombotic disease) News",
       "count": 20
-    },
-    {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "inflammatory arthritis (rheumatoid arthritis) News",
-      "count": 18
     },
     {
       "url": "/news/prinzmetal-angina/",
@@ -1655,7 +1655,7 @@
     {
       "url": "/news/fluoxetine/",
       "title": "Fluoxetine News",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/phobic-disorder/",
@@ -1668,13 +1668,13 @@
       "count": 5
     },
     {
-      "url": "/news/schizotypal-personality-disorder/",
-      "title": "schizotypal (schizotypal personality disorder) News",
-      "count": 1
+      "url": "/news/schizoid-personality-disorder/",
+      "title": "schizoid (schizoid personality disorder) News",
+      "count": 2
     },
     {
-      "url": "/news/schizoid-personality-disorder/",
-      "title": "schizoid personality disorder News",
+      "url": "/news/schizotypal-personality-disorder/",
+      "title": "schizotypal (schizotypal personality disorder) News",
       "count": 1
     }
   ],
@@ -1738,7 +1738,7 @@
     {
       "url": "/news/classic-stiff-person-syndrome/",
       "title": "stiff person syndrome (classic stiff person syndrome) News",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/griseofulvin/": [
@@ -1812,12 +1812,12 @@
     {
       "url": "/news/indacaterol/",
       "title": "Indacaterol News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "severe allergic reaction (anaphylaxis) News",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/myositis/",
@@ -1834,12 +1834,12 @@
     {
       "url": "/news/ipratropium/",
       "title": "Ipratropium News",
-      "count": 33
+      "count": 35
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "severe allergic reaction (anaphylaxis) News",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/pharyngitis/",
@@ -2124,7 +2124,7 @@
     {
       "url": "/news/classic-stiff-person-syndrome/",
       "title": "stiff person syndrome (classic stiff person syndrome) News",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/metoprolol/": [
@@ -2299,7 +2299,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "inflammatory arthritis (rheumatoid arthritis) News",
-      "count": 18
+      "count": 23
     },
     {
       "url": "/news/gout/",
@@ -2390,7 +2390,7 @@
     },
     {
       "url": "/news/schizophrenia/",
-      "title": "psychosis (schizophrenia) News",
+      "title": "schizophrenic (schizophrenia) News",
       "count": 50
     }
   ],
@@ -2492,12 +2492,12 @@
     {
       "url": "/news/phenylpropanolamine/",
       "title": "Phenylpropanolamine News",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/rhinitis/",
       "title": "rhinitis News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/pharyngitis/",
@@ -2507,7 +2507,7 @@
     {
       "url": "/news/allergic-rhinitis/",
       "title": "nasal allergy (allergic rhinitis) News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/cervical-disc-degenerative-disorder/",
@@ -2531,12 +2531,12 @@
     {
       "url": "/news/pioglitazone/",
       "title": "Pioglitazone News",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/classic-stiff-person-syndrome/",
       "title": "stiff person syndrome (classic stiff person syndrome) News",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/potassium/": [
@@ -2558,13 +2558,13 @@
       "count": 50
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "url": "/news/schizophrenia/",
+      "title": "schizophrenic (schizophrenia) News",
       "count": 50
     },
     {
-      "url": "/news/schizophrenia/",
-      "title": "psychosis (schizophrenia) News",
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
       "count": 50
     }
   ],
@@ -2613,7 +2613,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "severe allergic reaction (anaphylaxis) News",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -2747,12 +2747,12 @@
     {
       "url": "/news/rivaroxaban/",
       "title": "Rivaroxaban News",
-      "count": 39
+      "count": 44
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "inflammatory arthritis (rheumatoid arthritis) News",
-      "count": 18
+      "count": 23
     },
     {
       "url": "/news/gout/",
@@ -2772,13 +2772,13 @@
       "count": 50
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "url": "/news/schizophrenia/",
+      "title": "schizophrenic (schizophrenia) News",
       "count": 50
     },
     {
-      "url": "/news/schizophrenia/",
-      "title": "psychosis (schizophrenia) News",
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
       "count": 50
     },
     {
@@ -2825,12 +2825,12 @@
     {
       "url": "/news/sacubitril/",
       "title": "Sacubitril News",
-      "count": 32
+      "count": 37
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "inflammatory arthritis (rheumatoid arthritis) News",
-      "count": 18
+      "count": 23
     },
     {
       "url": "/news/diabetic-nephropathy/",
@@ -2842,12 +2842,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Salbutamol News",
-      "count": 42
+      "count": 44
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "severe allergic reaction (anaphylaxis) News",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/pharyngitis/",
@@ -2915,7 +2915,12 @@
     {
       "url": "/news/sertraline/",
       "title": "Sertraline News",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/schizoid-personality-disorder/",
+      "title": "schizoid (schizoid personality disorder) News",
+      "count": 2
     },
     {
       "url": "/news/schizotypal-personality-disorder/",
@@ -2925,11 +2930,6 @@
     {
       "url": "/news/narcissistic-personality-disorder/",
       "title": "narcissistic personality disorder News",
-      "count": 1
-    },
-    {
-      "url": "/news/schizoid-personality-disorder/",
-      "title": "schizoid personality disorder News",
       "count": 1
     }
   ],
@@ -3189,7 +3189,7 @@
     {
       "url": "/news/trazodone/",
       "title": "Trazodone News",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/phobic-disorder/",
@@ -3202,13 +3202,13 @@
       "count": 6
     },
     {
-      "url": "/news/schizotypal-personality-disorder/",
-      "title": "schizotypal (schizotypal personality disorder) News",
-      "count": 1
+      "url": "/news/schizoid-personality-disorder/",
+      "title": "schizoid (schizoid personality disorder) News",
+      "count": 2
     },
     {
-      "url": "/news/schizoid-personality-disorder/",
-      "title": "schizoid personality disorder News",
+      "url": "/news/schizotypal-personality-disorder/",
+      "title": "schizotypal (schizotypal personality disorder) News",
       "count": 1
     }
   ],
@@ -3340,7 +3340,7 @@
     {
       "url": "/news/vancomycin/",
       "title": "Vancomycin News",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/typhoid-fever/",
@@ -3350,7 +3350,7 @@
     {
       "url": "/news/salmonellosis/",
       "title": "salmonella poisoning (salmonellosis) News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/paratyphoid-fever/",
@@ -3394,24 +3394,24 @@
     {
       "url": "/news/classic-stiff-person-syndrome/",
       "title": "stiff person syndrome (classic stiff person syndrome) News",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/warfarin/": [
     {
       "url": "/news/warfarin/",
       "title": "Warfarin News",
-      "count": 40
+      "count": 45
+    },
+    {
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "inflammatory arthritis (rheumatoid arthritis) News",
+      "count": 23
     },
     {
       "url": "/news/thrombotic-disease/",
       "title": "blood clots (thrombotic disease) News",
       "count": 20
-    },
-    {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "inflammatory arthritis (rheumatoid arthritis) News",
-      "count": 18
     },
     {
       "url": "/news/pulmonary-embolism/",
