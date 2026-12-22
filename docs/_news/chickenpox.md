@@ -3,9 +3,9 @@ layout: default
 title: "chickenpox News"
 parent: Health News
 nav_exclude: true
-description: "Health news about chickenpox. 22 articles, 2 related drugs."
+description: "Health news about chickenpox. 28 articles, 2 related drugs."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # chickenpox News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about chickenpox?">
-<strong>chickenpox</strong> currently has <strong>22 news articles</strong> and 2 related drugs.
+<strong>chickenpox</strong> currently has <strong>28 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,55 @@ This page brings together the latest health news about “chickenpox” and list
 </ul>
 </div>
 
-## Related News (22)
+## Related News (28)
+
+### [Kwai Chung Hospital reports chickenpox cluster in male ward - The Standard (HK)](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMEJRRU5PNWIxdzVlX1diaTdfV1piSi1sTjJNY1pjaUZPV3dYZTRlUU51dnFic19KRkhaSnpaTDh5eW5nd0EwLW1zSGNLMjZ5OS15RGRQOVhPbWNOMGROalVmUjQwYmcwbnpZLVRkc3J0S3dwWjBjakNyOGRjOFFzRk4wWTJ3M0lOUVNuMlUyUzFQb1BQa0s0WnpQc2MyLVU3NVdKeVdsQUpWZFBZdVJV?oc=5)
+
+2026-12-21
+
+Source: [The Standard (HK)](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMEJRRU5PNWIxdzVlX1diaTdfV1piSi1sTjJNY1pjaUZPV3dYZTRlUU51dnFic19KRkhaSnpaTDh5eW5nd0EwLW1zSGNLMjZ5OS15RGRQOVhPbWNOMGROalVmUjQwYmcwbnpZLVRkc3J0S3dwWjBjakNyOGRjOFFzRk4wWTJ3M0lOUVNuMlUyUzFQb1BQa0s0WnpQc2MyLVU3NVdKeVdsQUpWZFBZdVJV?oc=5)
+
+---
+
+### [Kwai Chung Hospital Reports Chickenpox Cases Among Patients, Infection Control Measures Implemented](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeU9XRTUyWG1fQXJEMjJPSzVyR1ktbTZYUk5jVlpPSW5SQjYzSmFCTVluOF9qU2FHa1J1MHZjM1JHRjhsTFRWTmliSFZfWFZkWTFReUNxbTh5RS1VOVl4c01VdVZ2WHJEZlVyN1lTSGx2aTFBNUN4bFlIR044UlVFVzY5czhOUXNQb0FpSmU2ejhHVzNpd2VOZ2tUdlBWcVpXTHVFWFFpSi1xOE5LRGpKSVBXTkFYal9XUGV6NXVZSWRQSTBRY2ZaMHc0U3ZwOE1Fc3Q1TXE3NFNZVU80bEtJWmRNN3I?oc=5)
+
+2026-12-21
+
+Source: [巴士的報](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeU9XRTUyWG1fQXJEMjJPSzVyR1ktbTZYUk5jVlpPSW5SQjYzSmFCTVluOF9qU2FHa1J1MHZjM1JHRjhsTFRWTmliSFZfWFZkWTFReUNxbTh5RS1VOVl4c01VdVZ2WHJEZlVyN1lTSGx2aTFBNUN4bFlIR044UlVFVzY5czhOUXNQb0FpSmU2ejhHVzNpd2VOZ2tUdlBWcVpXTHVFWFFpSi1xOE5LRGpKSVBXTkFYal9XUGV6NXVZSWRQSTBRY2ZaMHc0U3ZwOE1Fc3Q1TXE3NFNZVU80bEtJWmRNN3I?oc=5)
+
+---
+
+### [Woman with chickenpox has grand mal seizure, La Mesa CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxNMG5KaU9kTjZpQzRvR0ZRN2otek00Wk5mZ2hIc0pqQmh5eGFGOWRHTzJuV3lGc0tJWl91c0ZTdVN2QUpKZlJ6UHFCWU5lc1ZVYld2SzQ3aFVBekh2V21IUlZETS1yazE3b2szdl9IODJKRkFlZU9KT0VnRnNVcmVrSWtNVW84NklVamRYWjRLU0g2amtjUHFkQnczX0lDMXo4blRxY1ZiaHBkemlDSExiRUhTblBsdU0?oc=5)
+
+2026-12-21
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxNMG5KaU9kTjZpQzRvR0ZRN2otek00Wk5mZ2hIc0pqQmh5eGFGOWRHTzJuV3lGc0tJWl91c0ZTdVN2QUpKZlJ6UHFCWU5lc1ZVYld2SzQ3aFVBekh2V21IUlZETS1yazE3b2szdl9IODJKRkFlZU9KT0VnRnNVcmVrSWtNVW84NklVamRYWjRLU0g2amtjUHFkQnczX0lDMXo4blRxY1ZiaHBkemlDSExiRUhTblBsdU0?oc=5)
+
+---
+
+### [Six children are in intensive care in Bishkek with acute respiratory viral infections and chickenpox.](https://news.google.com/rss/articles/CBMirwFBVV95cUxPVDNSczJaTUhUMXZHTzU0M0tQLWxGVFFZeVVCVUdJSWgwc1hPazZXckVjeUdCSWtrdTFRUk1qbzRKTGNYY25ITjBSZHM5ZWV6YWs5ZThFbVRIX1hnNGUwZVRtMHBYdlZpT2dQRlBydEphY2FCTkxjRGhmOUN6SFBOeEJDeFNNVjM5SFlLaGVCaUZvQmo2SEZMaDBPQ2pKU0pZWGNfR0JoclBYLWdobHdJ?oc=5)
+
+2026-12-21
+
+Source: [open.kg](https://news.google.com/rss/articles/CBMirwFBVV95cUxPVDNSczJaTUhUMXZHTzU0M0tQLWxGVFFZeVVCVUdJSWgwc1hPazZXckVjeUdCSWtrdTFRUk1qbzRKTGNYY25ITjBSZHM5ZWV6YWs5ZThFbVRIX1hnNGUwZVRtMHBYdlZpT2dQRlBydEphY2FCTkxjRGhmOUN6SFBOeEJDeFNNVjM5SFlLaGVCaUZvQmo2SEZMaDBPQ2pKU0pZWGNfR0JoclBYLWdobHdJ?oc=5)
+
+---
+
+### [V.I. Health Department Finds Software Error That Left Chickenpox Cases Unreported, CDC Says - The Virgin Islands Consortium](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNenZGNmhlcnBIT1NUMTFPZnBUTGRjSGEzYnEzczFqWm1qSm5yNjNkQlE1ZDdkVUR5ZUFJSFI5Vk0xMlJoRHdVMnVtNzN6WjhERHIxN0MwSGxUMHQxSWZkNTFUOEZvXzRIaW04VFZVVEZUVHlFNkU1VkQ2V25uUmwzb1hWa0V0LXh4a1hiOW9Ob0Vkb2djM2dxVzVPeGx2Mlo5c2VGWTB6ek9Gcmx1T0ZjdmhtX1c3ZzRWTkNSaUZJY01zLUc4RjdJVTFmOGxrRXNVRzgyVUNCbWY?oc=5)
+
+2026-12-20
+
+Source: [The Virgin Islands Consortium](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNenZGNmhlcnBIT1NUMTFPZnBUTGRjSGEzYnEzczFqWm1qSm5yNjNkQlE1ZDdkVUR5ZUFJSFI5Vk0xMlJoRHdVMnVtNzN6WjhERHIxN0MwSGxUMHQxSWZkNTFUOEZvXzRIaW04VFZVVEZUVHlFNkU1VkQ2V25uUmwzb1hWa0V0LXh4a1hiOW9Ob0Vkb2djM2dxVzVPeGx2Mlo5c2VGWTB6ek9Gcmx1T0ZjdmhtX1c3ZzRWTkNSaUZJY01zLUc4RjdJVTFmOGxrRXNVRzgyVUNCbWY?oc=5)
+
+---
+
+### [Free chickenpox vaccines available from Manx Care - 3FM Isle of Man](https://news.google.com/rss/articles/CBMimAFBVV95cUxNam9XcTNLZVhCNlJuelRuUDgtek1ISjVhRnJUWkRLUFhrbml0M0NEOXRod243emFqbHdFeUpaV0UzUjczNThLYTVEOHFjb2dUMmk1S3EzdUNrei02UVdBYTNTV1J3MVJwUDZMckJWRmJrc1YySmdyaGVXUU55bVRUX3hubFNCMmUycTlsUDh6bjhxa3pUNXZISg?oc=5)
+
+2026-12-18
+
+Source: [3FM Isle of Man](https://news.google.com/rss/articles/CBMimAFBVV95cUxNam9XcTNLZVhCNlJuelRuUDgtek1ISjVhRnJUWkRLUFhrbml0M0NEOXRod243emFqbHdFeUpaV0UzUjczNThLYTVEOHFjb2dUMmk1S3EzdUNrei02UVdBYTNTV1J3MVJwUDZMckJWRmJrc1YySmdyaGVXUU55bVRUX3hubFNCMmUycTlsUDh6bjhxa3pUNXZISg?oc=5)
+
+---
 
 ### [Sweden to add chickenpox vaccine to childhood immunization program in 2027 - وكالة فيديو الإخبارية](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QeDU1TnVCNURWVV9ObDV1cUZYLWZuZU16cnF1Q0IwdkJjQkdtTGxMMjQ3aGktc2lMT204bnVQenZpOGI3MGpkX3dBWTZrYnNDZ0xoQw?oc=5)
 

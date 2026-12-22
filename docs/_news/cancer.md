@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "tumor (cancer) News"
+title: "oncology (cancer) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tumor (cancer). 50 articles, 3 related drugs."
+description: "Health news about oncology (cancer). 50 articles, 3 related drugs."
 permalink: /news/cancer/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
-# tumor (cancer) News
+# oncology (cancer) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about tumor (cancer)?">
-<strong>tumor (cancer)</strong> currently has <strong>50 news articles</strong> and 3 related drugs.
+<p class="key-answer" data-question="What news is there about oncology (cancer)?">
+<strong>oncology (cancer)</strong> currently has <strong>50 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “tumor” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “oncology” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -33,6 +33,184 @@ This page brings together the latest health news about “tumor” and lists the
 </div>
 
 ## Related News (50)
+
+### [CAR T-Cell Care Model May Reduce Disparities for Rural Patients - Cancer Nursing Today](https://news.google.com/rss/articles/CBMipgFBVV95cUxOZXdIaWxmSDhDajlPazdDNUFZeUR0dUhXU3lfRk01RXhkcURNWlVuZXptNU8xSFBFMFhuRFAyVWRFakV5RFZqOHhNUk9ZMWdMUjBXM1BxUmRMWHNKV0dFd2lvWHZVdGpIWklOSjBnX1JFalU1d2ZiNm1mV0ExM3JoRG9IeVN0LWRzY0dQY0dOWlNnTldZZV8yWjhKRzJGQ0Z1bmNnbl9R?oc=5)
+
+2026-12-21
+
+Source: [Cancer Nursing Today](https://news.google.com/rss/articles/CBMipgFBVV95cUxOZXdIaWxmSDhDajlPazdDNUFZeUR0dUhXU3lfRk01RXhkcURNWlVuZXptNU8xSFBFMFhuRFAyVWRFakV5RFZqOHhNUk9ZMWdMUjBXM1BxUmRMWHNKV0dFd2lvWHZVdGpIWklOSjBnX1JFalU1d2ZiNm1mV0ExM3JoRG9IeVN0LWRzY0dQY0dOWlNnTldZZV8yWjhKRzJGQ0Z1bmNnbl9R?oc=5)
+
+---
+
+### [“Battling blood cancer” Heo Ji-woong’s recent update, graying hair… “Let’s live long” in tears](https://news.google.com/rss/articles/CBMid0FVX3lxTE11ZTV5TFlpZy1EUmhXNmN2TUEzc1BlUHpKNkxYamFqY1JBTUt4VE5aaVNKX2pWN1RRR0tubmd1eEFhSmJnR3lLSG45SFZGNjBtYVYtdmI2UVhYS21IR0tLOUQtcDBXMkxzNjFha2hHa1lsbldqU3hj?oc=5)
+
+2026-12-21
+
+Source: [머니투데이](https://news.google.com/rss/articles/CBMid0FVX3lxTE11ZTV5TFlpZy1EUmhXNmN2TUEzc1BlUHpKNkxYamFqY1JBTUt4VE5aaVNKX2pWN1RRR0tubmd1eEFhSmJnR3lLSG45SFZGNjBtYVYtdmI2UVhYS21IR0tLOUQtcDBXMkxzNjFha2hHa1lsbldqU3hj?oc=5)
+
+---
+
+### [Boost for research into premature babies, blood cancer, sepsis prevention and more - Australian Government Department of Health, Disability and Ageing](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdTlZZHRyZ0FLeXNHTm9JbnlhWVlGS09CQlpUSW9rNEhHZ3UxZTVZM2dqYXEzanB1eVVuT2lxSG82eDRHSmlWX3JSellpTm45ajRHdTEybHJ0Y3BjRGFZRFFWV3FLUExBQ2FWU3FQeUJNOFY3cGt0R252aThockxhekVXMjByOTBXT0RBWVBjc0pSNDZBczd4dXlOTzVWVGxmNHhrN3FuRGtJeDBrcGlwc0xiZGZtWGg5SUM2WW5VSlRsdTJhMHRZRjg4VzV5SEJELVM1NjU4cG01MDc5dDJzazJNMFBzUUpWZzVlVHd3?oc=5)
+
+2026-12-21
+
+Source: [Australian Government Department of Health, Disability and Ageing](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdTlZZHRyZ0FLeXNHTm9JbnlhWVlGS09CQlpUSW9rNEhHZ3UxZTVZM2dqYXEzanB1eVVuT2lxSG82eDRHSmlWX3JSellpTm45ajRHdTEybHJ0Y3BjRGFZRFFWV3FLUExBQ2FWU3FQeUJNOFY3cGt0R252aThockxhekVXMjByOTBXT0RBWVBjc0pSNDZBczd4dXlOTzVWVGxmNHhrN3FuRGtJeDBrcGlwc0xiZGZtWGg5SUM2WW5VSlRsdTJhMHRZRjg4VzV5SEJELVM1NjU4cG01MDc5dDJzazJNMFBzUUpWZzVlVHd3?oc=5)
+
+---
+
+### [Amazing news ❤️ Four-year-old Ellie has completed her cancer treatment in time for Christmas 👏 Now she is hoping Santa brings her a doll this Christmas after surviving nearly six months in hospital fighting blood cancer.
+
+This is Ellie, a four-year-old who has Down's syndrome.
+
+Before February, she was thriving and loved nursery, dancing and swimming lessons.
+
+Then staff at her nursery called her parents, Natascha and Graeme Beveridge, to say she was not herself.
+
+Within days, tiny dots appeared on the back of her lower legs alongside unexplained bruising.
+
+A trip to hospital turned terrifying when she suffered a nose bleed, haemorrhaging and a fluctuating body temperature.
+
+Doctors had to intubate her.
+
+She nearly died when her oxygen levels dropped as doctors tried to remove the breathing tube, before she was diagnosed with acute myeloid leukaemia.
+
+Over almost six months in hospital, Ellie endured four cycles of chemotherapy, ten blood transfusions and 22 platelet transfusions.
+
+Nat](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSHB6Q2ZuTjJ6aU9SMG5uSjlfQTZvbWtSWU5lZVZkSk9BZE55RDRERHJCQU5BN2x5eXM3YmItQVdYNkpQNWJhdUx1d2FZdTlYR2xJMjdjemZRdWFLVjBPVEMtc0syUzJFTkc2QzBEZDRzN0pxWWxMaGRaSWNndENOa3Q3d1hDUS1lX2tDbGJUTEFNMWxjZkNielR6Tld6c3hYZFdlczBieFQwbldSQm9ndUQzdE9FU1ZtR0xmZ3dtbWZrb1p0aGRSdGE2a1hNMmJRWDM1aUtnLWRLc2dud2c?oc=5)
+
+2026-12-21
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSHB6Q2ZuTjJ6aU9SMG5uSjlfQTZvbWtSWU5lZVZkSk9BZE55RDRERHJCQU5BN2x5eXM3YmItQVdYNkpQNWJhdUx1d2FZdTlYR2xJMjdjemZRdWFLVjBPVEMtc0syUzJFTkc2QzBEZDRzN0pxWWxMaGRaSWNndENOa3Q3d1hDUS1lX2tDbGJUTEFNMWxjZkNielR6Tld6c3hYZFdlczBieFQwbldSQm9ndUQzdE9FU1ZtR0xmZ3dtbWZrb1p0aGRSdGE2a1hNMmJRWDM1aUtnLWRLc2dud2c?oc=5)
+
+---
+
+### [What the First Generic Esketamine Approval Means for Depression in Cancer Care](https://news.google.com/rss/articles/CBMiswFBVV95cUxNV0VlNlRLa2hWNFdDNDVSNzdqTEtvUHg0ZkVLWFJNLVBZalBvTG1fRHg3aDdJRS1RM0tybG1ZZk00bXRneXh1NHVSWnRJOVlHcGcyaFktV3ZOelpkYnowdEtwcVVndTlLazVURmRITGpwV3V0OWNfWGJHSlJ0eGdxRU50RjR0QU92dHE5VzE3ODdtQVNKYlIwRURSam5PT3J1Si1ZenM3U2ZDb0NhM2ZxRy1qcw?oc=5)
+
+2026-12-21
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiswFBVV95cUxNV0VlNlRLa2hWNFdDNDVSNzdqTEtvUHg0ZkVLWFJNLVBZalBvTG1fRHg3aDdJRS1RM0tybG1ZZk00bXRneXh1NHVSWnRJOVlHcGcyaFktV3ZOelpkYnowdEtwcVVndTlLazVURmRITGpwV3V0OWNfWGJHSlJ0eGdxRU50RjR0QU92dHE5VzE3ODdtQVNKYlIwRURSam5PT3J1Si1ZenM3U2ZDb0NhM2ZxRy1qcw?oc=5)
+
+---
+
+### [No Time Like the Present: Michael’s Prostate Cancer Pluvicto Story - University of Missouri Health Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxPSm5rX09Sb2I2UUdObFZFQ0R0T2YteXNrbDl6VjBjSjBFV1VpLXhvanlxdjRaVEVNdGVCajlWMUVNLWFqZEZ0d3l3M3NodkptSkNETzRmUUZ6U1d4ejhtc1QyemY5RnlwNUFvaXd1TkZPTmtjd3hRX3dqSzdYVG5DVTJDTkdGUDZseTc5STBHYjFrNElZRGlN?oc=5)
+
+2026-12-21
+
+Source: [University of Missouri Health Care](https://news.google.com/rss/articles/CBMilwFBVV95cUxPSm5rX09Sb2I2UUdObFZFQ0R0T2YteXNrbDl6VjBjSjBFV1VpLXhvanlxdjRaVEVNdGVCajlWMUVNLWFqZEZ0d3l3M3NodkptSkNETzRmUUZ6U1d4ejhtc1QyemY5RnlwNUFvaXd1TkZPTmtjd3hRX3dqSzdYVG5DVTJDTkdGUDZseTc5STBHYjFrNElZRGlN?oc=5)
+
+---
+
+### [Kenneth Walker III Fundraising For Those With Blood Cancer](https://news.google.com/rss/articles/CBMijgFBVV95cUxPa1FOWTBFRkZaYTJJaWkydkNaaHpmS3Z6eDRRbXlpZmY5NTdjbHd2bzZOOG41MVFFbktmM0JTemlpWFZINGNqLXFoc2w1ZTY1bll0QlB6Y0xVM0Q4Qy1jQUl5X3Y2dlJhMVB3SE9CQm5HdU9KT2daWnNKcXN0aDVNanNHeUN0SzBhZWRYbW9n?oc=5)
+
+2026-12-21
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMijgFBVV95cUxPa1FOWTBFRkZaYTJJaWkydkNaaHpmS3Z6eDRRbXlpZmY5NTdjbHd2bzZOOG41MVFFbktmM0JTemlpWFZINGNqLXFoc2w1ZTY1bll0QlB6Y0xVM0Q4Qy1jQUl5X3Y2dlJhMVB3SE9CQm5HdU9KT2daWnNKcXN0aDVNanNHeUN0SzBhZWRYbW9n?oc=5)
+
+---
+
+### [Kenneth Walker III Fundraising For Those With Blood Cancer – FOX 4 Kansas City WDAF-TV | News, Weather, Sports](https://news.google.com/rss/articles/CBMimAFBVV95cUxPa0E2X0lVcW5QZ29CdEswVGdNY2J6R2EzMTdyMUhuVWdvdENuZkVkTXdzOTU5bzFQTmc0ZS1kMmNqZC1tWVZLZVpNLXFXWU1IVlpFVGxjclBDajAyNmJ0US1QS1Z4dldfbVBvanM0aW53cEt6UjVJanRKQ21rbkM4WVRvRVM0WVZ1UmljaUFNdzRpcU0wN3pYNA?oc=5)
+
+2026-12-21
+
+Source: [FOX4KC.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPa0E2X0lVcW5QZ29CdEswVGdNY2J6R2EzMTdyMUhuVWdvdENuZkVkTXdzOTU5bzFQTmc0ZS1kMmNqZC1tWVZLZVpNLXFXWU1IVlpFVGxjclBDajAyNmJ0US1QS1Z4dldfbVBvanM0aW53cEt6UjVJanRKQ21rbkM4WVRvRVM0WVZ1UmljaUFNdzRpcU0wN3pYNA?oc=5)
+
+---
+
+### [French drugmaker Ipsen licenses Corellia blood cancer ADC candidate for up to $880M](https://news.google.com/rss/articles/CBMirwFBVV95cUxNUFJ1UHpoVDRZbDktbTBYa3Z5V1lCZ1IwcGVtdjdlY1V4dzVsVXUwZ011WmZaTURPV2Q5UlVvSTVzM2Z5Q0hGREZjQ29ud1lDTE5rSEdNRFJZSGhrOFZVOFYxbVdBSkNiMUpoOVM5bVdRcDhBVWJqVDUzaEIwN3dhNFJNTzRaeW5FWjdEb0c0eENiMXZVdFUyTWcwZDFmNWpfNGVZUFN1TThDSEtheTVF?oc=5)
+
+2026-12-21
+
+Source: [더파마뉴스](https://news.google.com/rss/articles/CBMirwFBVV95cUxNUFJ1UHpoVDRZbDktbTBYa3Z5V1lCZ1IwcGVtdjdlY1V4dzVsVXUwZ011WmZaTURPV2Q5UlVvSTVzM2Z5Q0hGREZjQ29ud1lDTE5rSEdNRFJZSGhrOFZVOFYxbVdBSkNiMUpoOVM5bVdRcDhBVWJqVDUzaEIwN3dhNFJNTzRaeW5FWjdEb0c0eENiMXZVdFUyTWcwZDFmNWpfNGVZUFN1TThDSEtheTVF?oc=5)
+
+---
+
+### [Column | I’m an oncologist. These are the cancer breakthroughs I am most excited about. - The Washington Post](https://news.google.com/rss/articles/CBMitAFBVV95cUxQWjY1QkQzM0o2T3VpYVMwWDVWYm1CMVRCaXdaUElPV0VJVWFaZUY2enhoeDNaZHNqQkhyVUE1M2o1S0hKY1RWTXpoaHhwVVZUd2J0dVVIcnN6MHZ5X01TTEZSd2RFZF9RMWt5Sk1SanN2aGRodWdqZGxPRGlMcEJla2NFQlMwODZIWEl3bkdLVENGSXB0OFgwVXRLTGJlYXFuLTU3X3R0NHpUOWw2Tjg5UVNPR3c?oc=5)
+
+2026-12-21
+
+Source: [The Washington Post](https://news.google.com/rss/articles/CBMitAFBVV95cUxQWjY1QkQzM0o2T3VpYVMwWDVWYm1CMVRCaXdaUElPV0VJVWFaZUY2enhoeDNaZHNqQkhyVUE1M2o1S0hKY1RWTXpoaHhwVVZUd2J0dVVIcnN6MHZ5X01TTEZSd2RFZF9RMWt5Sk1SanN2aGRodWdqZGxPRGlMcEJla2NFQlMwODZIWEl3bkdLVENGSXB0OFgwVXRLTGJlYXFuLTU3X3R0NHpUOWw2Tjg5UVNPR3c?oc=5)
+
+---
+
+### [Abdominal fluid could be used as a liquid biopsy in stomach cancer, study suggests - Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNlg1UnV3RTVTc3prMXBseDVIa09STHNzUFQ4THcxVjlibGVBSHYxVEFTcUxMNVBhb3o2LU1TaGpMbTNlbWtfbTV1eFgzbkI2elV2dmU4N2s2X1BmMUhySzRNM3hsTUUwRGFLdmVUSDNkRF90dWdieGdWUUk2cVZiYW85OGZqWHd1?oc=5)
+
+2026-12-21
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNlg1UnV3RTVTc3prMXBseDVIa09STHNzUFQ4THcxVjlibGVBSHYxVEFTcUxMNVBhb3o2LU1TaGpMbTNlbWtfbTV1eFgzbkI2elV2dmU4N2s2X1BmMUhySzRNM3hsTUUwRGFLdmVUSDNkRF90dWdieGdWUUk2cVZiYW85OGZqWHd1?oc=5)
+
+---
+
+### [What AI in colorectal cancer care means for drug developers - Drug Discovery News](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZHdOMTZrWV80ejA1cTFZVVQzbkJROWNOU2hNVnNreFpLR3VKSzhJYkV4cjFkUzFOVEt1LV9ONld3WUZhOWFCYklsRDhJMnNPWW9LdVFNbmdpOFUwaFg3NDBNVUxtWFlyOHVwX0FhVXRGNmgtLTd6bWlMNUs2eHBNUmhFMmdSSVdxSVdwSU83dGhDRkJHWDk3SGVzODQ2ZjNf?oc=5)
+
+2026-12-21
+
+Source: [Drug Discovery News](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZHdOMTZrWV80ejA1cTFZVVQzbkJROWNOU2hNVnNreFpLR3VKSzhJYkV4cjFkUzFOVEt1LV9ONld3WUZhOWFCYklsRDhJMnNPWW9LdVFNbmdpOFUwaFg3NDBNVUxtWFlyOHVwX0FhVXRGNmgtLTd6bWlMNUs2eHBNUmhFMmdSSVdxSVdwSU83dGhDRkJHWDk3SGVzODQ2ZjNf?oc=5)
+
+---
+
+### [Ipsen bets up to $880M on experimental blood cancer treatment - European Biotechnology Magazine](https://news.google.com/rss/articles/CBMirAFBVV95cUxOR0gzcjBJRWR3N1l0VXcwQ1VaVTktRlM2S1Z5YTlMQVcwYTI5WGs2SXRpSmdOUjNkLVBjMFBUdDZxbkRYWjZwZ09DQlo1eVZlTFMzalFMbEhUOGg1MzBidnB6YzZIYk5Pbm9TX1NLZGxQM3hUZTl4RVVKSzVjdFZIVHlRZ3VveUp6WjgyU1VEVzZFLTZSMjBMODdVNFZxMmMteVM2NDRYaGIwSU1N?oc=5)
+
+2026-12-21
+
+Source: [European Biotechnology Magazine](https://news.google.com/rss/articles/CBMirAFBVV95cUxOR0gzcjBJRWR3N1l0VXcwQ1VaVTktRlM2S1Z5YTlMQVcwYTI5WGs2SXRpSmdOUjNkLVBjMFBUdDZxbkRYWjZwZ09DQlo1eVZlTFMzalFMbEhUOGg1MzBidnB6YzZIYk5Pbm9TX1NLZGxQM3hUZTl4RVVKSzVjdFZIVHlRZ3VveUp6WjgyU1VEVzZFLTZSMjBMODdVNFZxMmMteVM2NDRYaGIwSU1N?oc=5)
+
+---
+
+### [Hidden genetic switches reveal new tumor suppressor genes in prostate cancer - Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNSWVWcE1mVVNqbWZNUW9LWlBHZ2prUnZyejB0elN1bVhrYVhiNENyeVI2bmlQTmNUT09XQVQtbE1TT2xLQlBIM0ZjQUF1V3RfS25NMjI1YkRwMGFOeTdWeVd1NHlsM291a01FVnhTYUJMWFNVM09nQi1EdnViRDFURnRZMWk0YzA5SEE?oc=5)
+
+2026-12-21
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiigFBVV95cUxNSWVWcE1mVVNqbWZNUW9LWlBHZ2prUnZyejB0elN1bVhrYVhiNENyeVI2bmlQTmNUT09XQVQtbE1TT2xLQlBIM0ZjQUF1V3RfS25NMjI1YkRwMGFOeTdWeVd1NHlsM291a01FVnhTYUJMWFNVM09nQi1EdnViRDFURnRZMWk0YzA5SEE?oc=5)
+
+---
+
+### [How Diet and Meal Timing May Help People With Kidney Cancer - Cure Today](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcTZaOEZSeTdqQUw5dVJ5V0lIdkhKUHlBY1hzMC1lb3NiTnRIYkNjemkzcXdDZU1Ob1N5QjdvQi1pam81VHdWVDBVc2k3c0E2ME43RlJUZmFYSFlFbnNkbDBMNzU3bmJ3OTVnYjh3WnpGSzRNZkZNMmRmSFh1VTVUMWZOQ1REUTdIdDJmNV9QcHV4Undy?oc=5)
+
+2026-12-21
+
+Source: [Cure Today](https://news.google.com/rss/articles/CBMilAFBVV95cUxNcTZaOEZSeTdqQUw5dVJ5V0lIdkhKUHlBY1hzMC1lb3NiTnRIYkNjemkzcXdDZU1Ob1N5QjdvQi1pam81VHdWVDBVc2k3c0E2ME43RlJUZmFYSFlFbnNkbDBMNzU3bmJ3OTVnYjh3WnpGSzRNZkZNMmRmSFh1VTVUMWZOQ1REUTdIdDJmNV9QcHV4Undy?oc=5)
+
+---
+
+### [Age-associated differences in clinicopathological features of triple-negative breast cancer: implications for patient outcomes](https://news.google.com/rss/articles/CBMiX0FVX3lxTE15SmlfbVBtb2EtSTRnQ29BejNISmt5SWVjaWo5LVYyVl9pVzV0YmFlNU1JdXJIQk9IWUJEUWJXTWctT1pHb29FaXZPZWhHM0JjRzJtWUV1alNiOXhQdG13?oc=5)
+
+2026-12-21
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE15SmlfbVBtb2EtSTRnQ29BejNISmt5SWVjaWo5LVYyVl9pVzV0YmFlNU1JdXJIQk9IWUJEUWJXTWctT1pHb29FaXZPZWhHM0JjRzJtWUV1alNiOXhQdG13?oc=5)
+
+---
+
+### [5 Takeaways on GLP-1 Agonists in Breast Cancer From SABCS 2026](https://news.google.com/rss/articles/CBMingFBVV95cUxQRmJ4M04tMGg4cVlpZjZlY2U5Mmk4c3VxOFJhWUxCd3FEN1JqcmhZZTJMWGVncENNdjVkRFpiLVJlWnpQZW14eVZldXNId0E2VXcyNGo5SGJ3VF9mM3RKMmlDdGdKb1djQnRvbHNKdGN5dzlGTEFiRFFya1BwaThyRFV6dTVaUG9YbkdMcmc5LUw2U0pwWUxfamREd1FJdw?oc=5)
+
+2026-12-21
+
+Source: [CancerNetwork](https://news.google.com/rss/articles/CBMingFBVV95cUxQRmJ4M04tMGg4cVlpZjZlY2U5Mmk4c3VxOFJhWUxCd3FEN1JqcmhZZTJMWGVncENNdjVkRFpiLVJlWnpQZW14eVZldXNId0E2VXcyNGo5SGJ3VF9mM3RKMmlDdGdKb1djQnRvbHNKdGN5dzlGTEFiRFFya1BwaThyRFV6dTVaUG9YbkdMcmc5LUw2U0pwWUxfamREd1FJdw?oc=5)
+
+---
+
+### [Ipsen, Corellia ink $880M deal for preclinical blood cancer ADC - BioWorld News](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ1NYWk9Bb2ZUNlNvTUFXck9ENVUxb2hZLUtBMnVsRlNQQ3V2cjZCOUpwRFJkOXpBZTZHT19QNmpoVG5fMXFTbVpFVGI4dDBvV2RVVGdCVjcyRWdncWVWWFMwbVozbFBpRnhpMkhTMG1tal9aUFI1bW5mNll1cUFXX3lycUxFUDhxTmVNV21WMEd2MlcwOWhJU1JuNFJ1S2RBU2lySw?oc=5)
+
+2026-12-21
+
+Source: [BioWorld News](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ1NYWk9Bb2ZUNlNvTUFXck9ENVUxb2hZLUtBMnVsRlNQQ3V2cjZCOUpwRFJkOXpBZTZHT19QNmpoVG5fMXFTbVpFVGI4dDBvV2RVVGdCVjcyRWdncWVWWFMwbVozbFBpRnhpMkhTMG1tal9aUFI1bW5mNll1cUFXX3lycUxFUDhxTmVNV21WMEd2MlcwOWhJU1JuNFJ1S2RBU2lySw?oc=5)
+
+---
+
+### [AI and the autonomous future of cancer research labs](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Md1NMN0E5RkpWNHZ5MS10SFBBdmo2dkpPS1Y5ZENXbWVXMkNVbE44bjRPS0JzbEdieHp3OW1DTzZ2UDFic253VG93cHBvQUpHdUNUT1hEcnR1TGEwd1pZ?oc=5)
+
+2026-12-21
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Md1NMN0E5RkpWNHZ5MS10SFBBdmo2dkpPS1Y5ZENXbWVXMkNVbE44bjRPS0JzbEdieHp3OW1DTzZ2UDFic253VG93cHBvQUpHdUNUT1hEcnR1TGEwd1pZ?oc=5)
+
+---
+
+### [Galleri Is FDA Approved: What Nurses and PAs Need to Tell Patients - Oncology Nursing News](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTHJHYnlYMTVJSG5ScXEyTG1vaDFsSmJHSk55R3N3bGtvV1p6WWVTanpNTTVWSEQxcE16azdMX0ctOFRaRW9ZZ0sxSWJYQXoyUEwwWW1LVWw1XzhpYzVoOV9INkl3aXlnaWtyR3VMakdpRlZaTEs0dXdDb1huMUhsM3pzLUV6eWNLNXdqREpQM3FzNnJMdTgzVXZhUjE3SU44Vm9z?oc=5)
+
+2026-12-21
+
+Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTHJHYnlYMTVJSG5ScXEyTG1vaDFsSmJHSk55R3N3bGtvV1p6WWVTanpNTTVWSEQxcE16azdMX0ctOFRaRW9ZZ0sxSWJYQXoyUEwwWW1LVWw1XzhpYzVoOV9INkl3aXlnaWtyR3VMakdpRlZaTEs0dXdDb1huMUhsM3pzLUV6eWNLNXdqREpQM3FzNnJMdTgzVXZhUjE3SU44Vm9z?oc=5)
+
+---
 
 ### [Study Estimates 811 HPV-Attributable Cancer Deaths in Chile in 2024](https://news.google.com/rss/articles/CBMilwFBVV95cUxQOFRHbG8ycVY0eHR3UVk2T1oyeVFXUVk2UHNzNHF3R0JXTXFYSDFRcHRFeGU1SzRqcUNKbmsxZmoyZDdCc2tyN1BiMUdYWTg2MVlqbzM4VUROS2ZKNGxQaUZuTFB3QjFfVjNQcHRLUmRhQ0ZtRFIzS1N6dHpYUzlSVC00MnJDZ05pM3JQbmRaOU90ZEZvc2Rj?oc=5)
 
@@ -271,166 +449,6 @@ Source: [Hiru News](https://news.google.com/rss/articles/CBMilwFBVV95cUxOaWFzMlU
 2026-12-19
 
 Source: [AFP.com](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ORGg0cFBhdUVldWlpUy1jcWMzS2dtd00xVDFDc2t6aGJyMlE1Q2V1WDREVWJkRmRzODJ6LThqM1VUWDNUMGRiQWR0OA?oc=5)
-
----
-
-### [Torin2 impairs PINK1-Parkin-mediated mitophagy to promote tumor pyroptosis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XMTBaclgzWUJDV0tEZjlscm9KWDhmTTlBeXpBUlVQa0tSamFmbGpNT1R5Y0tpWHVTQ18xdnRxVzBydFR3cEhjOTVUZjhMQmUxbTBpSmk3bFhXVzBlVURz?oc=5)
-
-2026-12-19
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XMTBaclgzWUJDV0tEZjlscm9KWDhmTTlBeXpBUlVQa0tSamFmbGpNT1R5Y0tpWHVTQ18xdnRxVzBydFR3cEhjOTVUZjhMQmUxbTBpSmk3bFhXVzBlVURz?oc=5)
-
----
-
-### [Tumor-Informed ctDNA Assay Performance in Head and Neck Cancer](https://news.google.com/rss/articles/CBMilgFBVV95cUxNRlB1ZXdOakVXNEV0UkpEZGpzUkhsVUFyS1g2cHU2Sjdkb0RwOGJYNXEyMnhTTzIzclh2ZjFxYXpDTnhrbmZCS3NGRWNjNDZfVWVLcDVxTVFidTA5SUprOUJDVU9JX3NUaGtrZHMxU0VyS3dKSXl6WFdIT2JxamhacjU0VTZWMEdYNUdkSTlGLWIyQ1VzZGc?oc=5)
-
-2026-12-19
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMilgFBVV95cUxNRlB1ZXdOakVXNEV0UkpEZGpzUkhsVUFyS1g2cHU2Sjdkb0RwOGJYNXEyMnhTTzIzclh2ZjFxYXpDTnhrbmZCS3NGRWNjNDZfVWVLcDVxTVFidTA5SUprOUJDVU9JX3NUaGtrZHMxU0VyS3dKSXl6WFdIT2JxamhacjU0VTZWMEdYNUdkSTlGLWIyQ1VzZGc?oc=5)
-
----
-
-### [Choosing Tumor-Informed vs HPV-Directed ctDNA Assays](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVU0TGZ4WWttZHZGREdnMk5nRXc3dnBTeDM4MjBEbHoxNW13U3p0d0tJTHFXX1FNOWZCakV1OEkzUVdvZzltYkxRV3A3LWI3cFlZZ295djUxN3F3dHYwbExYaElPQW5jU3NiTXRJNGk0V2tPU292X2xxXzB3YVFqTGc2QUo3Zm5y?oc=5)
-
-2026-12-19
-
-Source: [OncLive](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVU0TGZ4WWttZHZGREdnMk5nRXc3dnBTeDM4MjBEbHoxNW13U3p0d0tJTHFXX1FNOWZCakV1OEkzUVdvZzltYkxRV3A3LWI3cFlZZ295djUxN3F3dHYwbExYaElPQW5jU3NiTXRJNGk0V2tPU292X2xxXzB3YVFqTGc2QUo3Zm5y?oc=5)
-
----
-
-### [California confirms rare cancer cluster in Orange County's Ladera Ranch, but its cause remains unknown | Hindustan Times - Hindustan Times](https://news.google.com/rss/articles/CBMikwJBVV95cUxNWXFDbjh0bTlpU2JPUWVlZ1dlZ25rd0xTTjRyckI3RGx1RG1KNXZ2NDFGX3RrdzFqYTFVbHNtbEl2NjFMcjczaU1iZ0ZNeUY4c1c0U0ZDM21PWmtVRTBfMmRXOEg5SzdVSmJEMkhFRDBmMVNPejlCRDBza3h2eW9HWEY4bjRzLTFrek5mN3AxY0xTWFpfZF9uTThuN190ZS1SdTRrcnBqVl80Y2Nzc2NhdnZLSFFYcnBOWE1OalM3cThwY1lyRFZoMHQ1ZWNWUU4zd0o3SXVPRlJwU1BidUN5R0s4QThYQy0xZWJMOXp3b1ZmSDBpTkhiZmdxT2NkdDh5ZUFtejhCalJaV3J2UGhSNU9ta9IBmAJBVV95cUxPbXdOUDFfSDVZOUc3V0JncWtsbUNQS1VsOXdlM3llcUZvZ1N1ZjIwcjRBR3YxcGxqRGNBREJfM0JaYS1QMzNpMUNzOWJjaHJNeno3VC1zcUE1TUlPX2tmajVLcVplcjdNb3ZEODdYSHJ6R25NTndRZlkweXo0ckEtWE1lQzd4eUVpMk03bE9KVVhGRk1CWWN6bjZKenVzR1dlYUFNZnMzQ0Z0VGRsOEVrY3BCbExhV2lyS2Q4MGxwallCS3NNUG5xaUVPWmhPb3QxVmE4MDdfZzhPSWZMVGIyMTZaUW9INV9xWFpSVmlnSFVseDFRcXV0bGFzTWF5VGpJNm1xN09OdExSRkNZLXVyVXpsTU5UVXgw?oc=5)
-
-2026-12-19
-
-Source: [Hindustan Times](https://news.google.com/rss/articles/CBMikwJBVV95cUxNWXFDbjh0bTlpU2JPUWVlZ1dlZ25rd0xTTjRyckI3RGx1RG1KNXZ2NDFGX3RrdzFqYTFVbHNtbEl2NjFMcjczaU1iZ0ZNeUY4c1c0U0ZDM21PWmtVRTBfMmRXOEg5SzdVSmJEMkhFRDBmMVNPejlCRDBza3h2eW9HWEY4bjRzLTFrek5mN3AxY0xTWFpfZF9uTThuN190ZS1SdTRrcnBqVl80Y2Nzc2NhdnZLSFFYcnBOWE1OalM3cThwY1lyRFZoMHQ1ZWNWUU4zd0o3SXVPRlJwU1BidUN5R0s4QThYQy0xZWJMOXp3b1ZmSDBpTkhiZmdxT2NkdDh5ZUFtejhCalJaV3J2UGhSNU9ta9IBmAJBVV95cUxPbXdOUDFfSDVZOUc3V0JncWtsbUNQS1VsOXdlM3llcUZvZ1N1ZjIwcjRBR3YxcGxqRGNBREJfM0JaYS1QMzNpMUNzOWJjaHJNeno3VC1zcUE1TUlPX2tmajVLcVplcjdNb3ZEODdYSHJ6R25NTndRZlkweXo0ckEtWE1lQzd4eUVpMk03bE9KVVhGRk1CWWN6bjZKenVzR1dlYUFNZnMzQ0Z0VGRsOEVrY3BCbExhV2lyS2Q4MGxwallCS3NNUG5xaUVPWmhPb3QxVmE4MDdfZzhPSWZMVGIyMTZaUW9INV9xWFpSVmlnSFVseDFRcXV0bGFzTWF5VGpJNm1xN09OdExSRkNZLXVyVXpsTU5UVXgw?oc=5)
-
----
-
-### [Antagonism of the α7nAChR exerts anti-tumor and immunomodulatory activity in metastatic colorectal cancer via expansion of C1qa+ macrophages | Cell Death & Disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yd2NWd0FGTWZQX0drSGVyV1NpeW5NV2E0NVMxcFp1SG41SmMzemRYYUhjcFRQd0dRWVlleFpIbEwzX2t5NWZvb0lWQXQwcHl5cElwYTlaLTdkYzFaeTZJ?oc=5)
-
-2026-12-19
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yd2NWd0FGTWZQX0drSGVyV1NpeW5NV2E0NVMxcFp1SG41SmMzemRYYUhjcFRQd0dRWVlleFpIbEwzX2t5NWZvb0lWQXQwcHl5cElwYTlaLTdkYzFaeTZJ?oc=5)
-
----
-
-### [Integrated signal-autonomous costimulation with CD3ζ-CD28 chimeras optimizes the antitumor efficacy of tumor-infiltrating lymphocytes-based immunotherapy](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YblFxa05WTUJvbFg3SHFxeGF0djJSdGFLVm1KNEFOZnBrZ2lWVjNPb0plenZSRDhIcHdtcDI2RENsaTUxeXlYTUxRZVFuZExEOXRPNThHdDE4bk5ZTjFB?oc=5)
-
-2026-12-19
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YblFxa05WTUJvbFg3SHFxeGF0djJSdGFLVm1KNEFOZnBrZ2lWVjNPb0plenZSRDhIcHdtcDI2RENsaTUxeXlYTUxRZVFuZExEOXRPNThHdDE4bk5ZTjFB?oc=5)
-
----
-
-### [Cesaltina Lorenzoni։ Mozambique Launches Investment Case to Strengthen Cancer Prevention and Control](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VZ01acnFEQ3hsVnY4WFNLT2pBMGtvYzM5ZUViSXRGMV9YeFl2Y3p1MFJwNUJKSDZ4QXdVYmR3Y0dvdThkdDlfbXk0R1lXNENyM3lKMm51SUtxdWMzeGJlMHZNMGR5dw?oc=5)
-
-2026-12-19
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VZ01acnFEQ3hsVnY4WFNLT2pBMGtvYzM5ZUViSXRGMV9YeFl2Y3p1MFJwNUJKSDZ4QXdVYmR3Y0dvdThkdDlfbXk0R1lXNENyM3lKMm51SUtxdWMzeGJlMHZNMGR5dw?oc=5)
-
----
-
-### [A standardized orthotopic xenograft model of anaplastic thyroid carcinoma that captures selected clinicopathological features](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BdTdDUGlZSnFacUFiRy1ZMDFiMF92MS16dTIyNGVFNW14UkZucDl2LTNmSWZnTnNPWm5rSjVvYlYzNmo4bUFwSWROZVJnLVowdUZ6UWZYWF80V3RFbEhJ?oc=5)
-
-2026-12-19
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BdTdDUGlZSnFacUFiRy1ZMDFiMF92MS16dTIyNGVFNW14UkZucDl2LTNmSWZnTnNPWm5rSjVvYlYzNmo4bUFwSWROZVJnLVowdUZ6UWZYWF80V3RFbEhJ?oc=5)
-
----
-
-### [OncoIntel: Renal Cell Carcinoma](https://news.google.com/rss/articles/CBMicEFVX3lxTE9QMElDaFFXVVRheGNPb2ljN19wWHVXZE9JcWRpWXNWTHQ5SlVCZUxiN05NMTBNMjRLUkNYVjIyelAxZWh6QzFlWkJLZ09ob0otVEdEMXl0Ym5vNEVYOUlwZWYzSHctcjZ1SVBhcVpOUUo?oc=5)
-
-2026-12-19
-
-Source: [Healio](https://news.google.com/rss/articles/CBMicEFVX3lxTE9QMElDaFFXVVRheGNPb2ljN19wWHVXZE9JcWRpWXNWTHQ5SlVCZUxiN05NMTBNMjRLUkNYVjIyelAxZWh6QzFlWkJLZ09ob0otVEdEMXl0Ym5vNEVYOUlwZWYzSHctcjZ1SVBhcVpOUUo?oc=5)
-
----
-
-### [GoFundMe launched for beloved TX meteorologist fighting cancer](https://news.google.com/rss/articles/CBMimwFBVV95cUxQMzJTcVYtUlhaTFFoa08ybXFQamd5aE5LQkZxUE5HMXVUeGxPZU82TEZnQ1dWT0RFZkZfbF9EbUN0TW5HR0VkZXFCQ19CYzRNVTMzTEhfWW5wdnZ2eW82WnR3VFpSU3BxVFdSMWdrbWRwbWRMdFg3b0Y5eHQ1cXhxRU5rZEVIQTl5Z2hDWGJjWVk0VlJUbTZqeG4wdw?oc=5)
-
-2026-12-19
-
-Source: [MySA](https://news.google.com/rss/articles/CBMimwFBVV95cUxQMzJTcVYtUlhaTFFoa08ybXFQamd5aE5LQkZxUE5HMXVUeGxPZU82TEZnQ1dWT0RFZkZfbF9EbUN0TW5HR0VkZXFCQ19CYzRNVTMzTEhfWW5wdnZ2eW82WnR3VFpSU3BxVFdSMWdrbWRwbWRMdFg3b0Y5eHQ1cXhxRU5rZEVIQTl5Z2hDWGJjWVk0VlJUbTZqeG4wdw?oc=5)
-
----
-
-### [Blood cancer: Recognizing the signs and causes of the disease.](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSlFwNXc0UmlEMVlBaTNSeUlfLXJIRklvclFpVGgzVEtOUF9lMVV6dHdQbFNJak41ekJPUEJ6VEJxQTRfWkdOajRwdkF2U1VKb3owWTVBbE1YU25CYUdlU05HNzhYRFlEb3ZDdVF3YWw4alR0V2VJNEIwZzhOSU01TEREVjlQOXM?oc=5)
-
-2026-12-19
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSlFwNXc0UmlEMVlBaTNSeUlfLXJIRklvclFpVGgzVEtOUF9lMVV6dHdQbFNJak41ekJPUEJ6VEJxQTRfWkdOajRwdkF2U1VKb3owWTVBbE1YU25CYUdlU05HNzhYRFlEb3ZDdVF3YWw4alR0V2VJNEIwZzhOSU01TEREVjlQOXM?oc=5)
-
----
-
-### ['I feel like a beggar' - the financial burden cancer patients face in Kenya](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5acjRpc29QdGdJUkxzUUpqejd1UnlNVXNsMFp0dDNZWGx4cTZEZHZRYTBoVHZQTVhtazctZHRSV19NTkV6US1xazNxRmNuV1VWdmlMNWt4OUtGenc?oc=5)
-
-2026-12-19
-
-Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5acjRpc29QdGdJUkxzUUpqejd1UnlNVXNsMFp0dDNZWGx4cTZEZHZRYTBoVHZQTVhtazctZHRSV19NTkV6US1xazNxRmNuV1VWdmlMNWt4OUtGenc?oc=5)
-
----
-
-### [Sinus Surgery After Years of Lost Smell Exposed a Rare Nerve Tumor Hiding Behind Her Nose - Medical Daily](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaUYwejNGNzRWOG9sM3k1aHhtVWZDTXZEQV9FeTJLX2ViRVd6MVh1QnJlQm00TExud3VQdlFmNzNXbFF4TUctRXdRNnc5Ym1GMDBvTHN3eWJGY0JBN2d0SWhURmF6YnRINWFGUlNKVWtacXZta3MzUm1lc3FrQ2w1S1I5Z3E4dDdNZWNGeGxfU1pnRTNaTzhyMA?oc=5)
-
-2026-12-18
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaUYwejNGNzRWOG9sM3k1aHhtVWZDTXZEQV9FeTJLX2ViRVd6MVh1QnJlQm00TExud3VQdlFmNzNXbFF4TUctRXdRNnc5Ym1GMDBvTHN3eWJGY0JBN2d0SWhURmF6YnRINWFGUlNKVWtacXZta3MzUm1lc3FrQ2w1S1I5Z3E4dDdNZWNGeGxfU1pnRTNaTzhyMA?oc=5)
-
----
-
-### [Director of the Leukemia Center speaks about blood cancer treatment.](https://news.google.com/rss/articles/CBMijwFBVV95cUxPaTBYRk5rNVl0N0JSRi16U25hck0yRTA1VmhHNTMydFJ2UUZMRndBZDBYb1d0UEl0TE9LVi1oUjl3anJqclRzc0NsbXhfc3pjM2lqWGM3clNNYTBWa2x5azJiZG1qUlNLa2hXTWhCNWhrcFJtUlNVcVdDNDI5cVZseDZ5Z3ZyNkk4c182TWxqZw?oc=5)
-
-2026-12-18
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPaTBYRk5rNVl0N0JSRi16U25hck0yRTA1VmhHNTMydFJ2UUZMRndBZDBYb1d0UEl0TE9LVi1oUjl3anJqclRzc0NsbXhfc3pjM2lqWGM3clNNYTBWa2x5azJiZG1qUlNLa2hXTWhCNWhrcFJtUlNVcVdDNDI5cVZseDZ5Z3ZyNkk4c182TWxqZw?oc=5)
-
----
-
-### [FDA approves Galleri blood test, offering some patients earlier cancer detection option](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQN21rb3RRcEpiMWpSYTA0d0k1dG4wbzZRejF5SE16Ym96YXZtVUZZblNUSTY2aG41cTgxa1ppenBROTZPMDBnNFlkcUlkeTg5SVNraUw0c0twalgycnh4Z0lvNG5kTWpaTF9RYnI5aF9aT2ZEQU1CZC1NVTM1UFJXZHJZQy0zSHdXc200V0FRXzJoRzQ3RW5JeWFfTVNkVmRER1lDV05kM3dVVWFFaTZqVGM0NVdsRS1hTnBEc2pCR1g2dzJJQXVwUzR0V2d0cjItQlpFQmNHRzJnaXNxdndMVFpwdHg?oc=5)
-
-2026-12-18
-
-Source: [WKRC](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQN21rb3RRcEpiMWpSYTA0d0k1dG4wbzZRejF5SE16Ym96YXZtVUZZblNUSTY2aG41cTgxa1ppenBROTZPMDBnNFlkcUlkeTg5SVNraUw0c0twalgycnh4Z0lvNG5kTWpaTF9RYnI5aF9aT2ZEQU1CZC1NVTM1UFJXZHJZQy0zSHdXc200V0FRXzJoRzQ3RW5JeWFfTVNkVmRER1lDV05kM3dVVWFFaTZqVGM0NVdsRS1hTnBEc2pCR1g2dzJJQXVwUzR0V2d0cjItQlpFQmNHRzJnaXNxdndMVFpwdHg?oc=5)
-
----
-
-### [E. Anders Kolb։ Reflecting on Blood Cancer United’s Research and Initiatives at ASH 2026](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGVm8xVzlnUGZUN1hZWTdlblE2TXZzRUZUZHY5Y1lWR3h3ckd0Skh2aXh0OWc0QVFfOEhBMHdxN3FKN0Z3MTAxa2JtNi03WHBrUmlhclF3WFZNWGN0OHc?oc=5)
-
-2026-12-18
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGVm8xVzlnUGZUN1hZWTdlblE2TXZzRUZUZHY5Y1lWR3h3ckd0Skh2aXh0OWc0QVFfOEhBMHdxN3FKN0Z3MTAxa2JtNi03WHBrUmlhclF3WFZNWGN0OHc?oc=5)
-
----
-
-### [Valvoline, Hendrick Motorsports launch blood cancer awareness initiative](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMnB3SFdhZk4tbVl3WWhBNXA2T0Q4ejBhM24zN1NVMDRsS2QzUlA5R0UwWWxEdjVadlRMdjhaVXFjMFNZd2g0bXlqX0ZYQmlqcEx3Sm5SQUVDaEtVcTNMZjV1b3NVVy1heDVTWjBjai1DTlkyZXpaSFN1S3VicDZ0UnJWWi1uSHhtdU1jWEhwdlZLXzh2RkNHZlRUNUQtVzdocTU4LXhCc1dmSWhrclEwTVFoZkxNaWVn?oc=5)
-
-2026-12-18
-
-Source: [scanx.trade](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMnB3SFdhZk4tbVl3WWhBNXA2T0Q4ejBhM24zN1NVMDRsS2QzUlA5R0UwWWxEdjVadlRMdjhaVXFjMFNZd2g0bXlqX0ZYQmlqcEx3Sm5SQUVDaEtVcTNMZjV1b3NVVy1heDVTWjBjai1DTlkyZXpaSFN1S3VicDZ0UnJWWi1uSHhtdU1jWEhwdlZLXzh2RkNHZlRUNUQtVzdocTU4LXhCc1dmSWhrclEwTVFoZkxNaWVn?oc=5)
-
----
-
-### [California finds cluster of rare childhood bone cancer in Orange county community - The Guardian](https://news.google.com/rss/articles/CBMigAFBVV95cUxOT2RGLXRMS09sVDdVb2NjSGU0el84UTZtM252bFVqM1lrcUFWbmlESVE3R1FYSDBJLVFNV184MlZPUWxxcUhCNXc2RzZUR1dUQ0NzTWV4dnJjWEJtc2hlbTU2Y3RaYUxZZVFnWDBjUmVZMVBHZVZZNWJJM2RYYTJvWA?oc=5)
-
-2026-12-18
-
-Source: [The Guardian](https://news.google.com/rss/articles/CBMigAFBVV95cUxOT2RGLXRMS09sVDdVb2NjSGU0el84UTZtM252bFVqM1lrcUFWbmlESVE3R1FYSDBJLVFNV184MlZPUWxxcUhCNXc2RzZUR1dUQ0NzTWV4dnJjWEJtc2hlbTU2Y3RaYUxZZVFnWDBjUmVZMVBHZVZZNWJJM2RYYTJvWA?oc=5)
-
----
-
-### [A population-based study of second primary lung cancer examines incidence trends relative risk and survival](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HY1JfZk9SSVMyNzVLZlhNSFFSMTVKSTgzV3Azc2lhdm1rYjBDS0puRzNjQXFVRTEtOWhSU0tXSHZ1blBTZXJRY1NOQ0NaU2ExS2J0YkxXZE91ME1OdW1Z?oc=5)
-
-2026-12-18
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HY1JfZk9SSVMyNzVLZlhNSFFSMTVKSTgzV3Azc2lhdm1rYjBDS0puRzNjQXFVRTEtOWhSU0tXSHZ1blBTZXJRY1NOQ0NaU2ExS2J0YkxXZE91ME1OdW1Z?oc=5)
-
----
-
-### [Rare Ileal Medullary Carcinoma Reported in a 70-Year-Old Man](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZUdBTTdjRVRyYXU2UDRPMTA3b0RXbFRndkN6SVdmM1pPaU40cWtKaGd3ZmVPVUFadXJfZTVGWmpWcWRpVC1iODgwLXh4bS02VWJtWDZaOGpmOUxOM0pnV3Q1YnVBU29sQlJRVHo4QTJBVVBQdGVkeFJFWDk2MnliTFFUc3Bod1RwOElyR1ln?oc=5)
-
-2026-12-18
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZUdBTTdjRVRyYXU2UDRPMTA3b0RXbFRndkN6SVdmM1pPaU40cWtKaGd3ZmVPVUFadXJfZTVGWmpWcWRpVC1iODgwLXh4bS02VWJtWDZaOGpmOUxOM0pnV3Q1YnVBU29sQlJRVHo4QTJBVVBQdGVkeFJFWDk2MnliTFFUc3Bod1RwOElyR1ln?oc=5)
 
 ---
 

@@ -23,14 +23,14 @@
       "count": 50
     },
     {
+      "url": "/news/chickenpox/",
+      "title": "chickenpox News",
+      "count": 28
+    },
+    {
       "url": "/news/common-wart/",
       "title": "warts (common wart) News",
       "count": 23
-    },
-    {
-      "url": "/news/chickenpox/",
-      "title": "chickenpox News",
-      "count": 22
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -120,12 +120,12 @@
     {
       "url": "/news/amlodipine/",
       "title": "Amlodipine News",
-      "count": 32
+      "count": 35
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
-      "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 29
+      "title": "bleed on the brain (intracerebral hemorrhage) News",
+      "count": 32
     },
     {
       "url": "/news/mri-defined-brain-infarct/",
@@ -448,7 +448,7 @@
     {
       "url": "/news/budesonide/",
       "title": "Budesonide News",
-      "count": 19
+      "count": 22
     },
     {
       "url": "/news/rhinitis/",
@@ -461,14 +461,14 @@
       "count": 7
     },
     {
+      "url": "/news/bronchitis/",
+      "title": "bronchitis News",
+      "count": 5
+    },
+    {
       "url": "/news/asthma/",
       "title": "asthma News",
       "count": 4
-    },
-    {
-      "url": "/news/bronchitis/",
-      "title": "bronchitis News",
-      "count": 2
     },
     {
       "url": "/news/fibroepithelial-polyp/",
@@ -492,12 +492,12 @@
     {
       "url": "/news/caffeine/",
       "title": "Caffeine News",
-      "count": 31
+      "count": 34
     },
     {
       "url": "/news/thrombotic-disease/",
       "title": "blood clots (thrombotic disease) News",
-      "count": 17
+      "count": 20
     },
     {
       "url": "/news/neuralgia/",
@@ -598,7 +598,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "oncology (cancer) News",
       "count": 50
     },
     {
@@ -635,12 +635,12 @@
     {
       "url": "/news/cefazolin/",
       "title": "Cefazolin News",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/bronchitis/",
       "title": "bronchitis News",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/chronic-otitis-media/",
@@ -792,12 +792,12 @@
     {
       "url": "/news/cinchocaine/",
       "title": "Cinchocaine News",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/bronchitis/",
       "title": "bronchitis News",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/ciprofloxacin/": [
@@ -849,7 +849,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "oncology (cancer) News",
       "count": 50
     },
     {
@@ -1267,7 +1267,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "oncology (cancer) News",
       "count": 50
     },
     {
@@ -1346,7 +1346,7 @@
     {
       "url": "/news/congestive-heart-failure/",
       "title": "heart failure (congestive heart failure) News",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/respiratory-failure/",
@@ -1390,7 +1390,7 @@
     {
       "url": "/news/depression/",
       "title": "depression News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/agoraphobia/",
@@ -1548,12 +1548,12 @@
     {
       "url": "/news/famciclovir/",
       "title": "Famciclovir News",
-      "count": 38
+      "count": 44
     },
     {
       "url": "/news/chickenpox/",
       "title": "chickenpox News",
-      "count": 22
+      "count": 28
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -1631,14 +1631,14 @@
       "count": 33
     },
     {
+      "url": "/news/thrombotic-disease/",
+      "title": "blood clots (thrombotic disease) News",
+      "count": 20
+    },
+    {
       "url": "/news/rheumatoid-arthritis/",
       "title": "inflammatory arthritis (rheumatoid arthritis) News",
       "count": 18
-    },
-    {
-      "url": "/news/thrombotic-disease/",
-      "title": "blood clots (thrombotic disease) News",
-      "count": 17
     },
     {
       "url": "/news/prinzmetal-angina/",
@@ -2199,12 +2199,12 @@
     {
       "url": "/news/montelukast/",
       "title": "Montelukast News",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/bronchitis/",
       "title": "bronchitis News",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/morphine/": [
@@ -2248,12 +2248,12 @@
     {
       "url": "/news/moxifloxacin/",
       "title": "Moxifloxacin News",
-      "count": 35
+      "count": 43
     },
     {
       "url": "/news/hematopoietic-and-lymphoid-system-neoplasm/",
       "title": "blood cancer (hematopoietic and lymphoid system neoplasm) News",
-      "count": 33
+      "count": 41
     },
     {
       "url": "/news/monoclonal-gammopathy/",
@@ -2685,8 +2685,8 @@
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
-      "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 29
+      "title": "bleed on the brain (intracerebral hemorrhage) News",
+      "count": 32
     },
     {
       "url": "/news/prinzmetal-angina/",
@@ -2903,12 +2903,12 @@
     {
       "url": "/news/serine/",
       "title": "Serine News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/intestinal-obstruction/",
       "title": "bowel obstruction (intestinal obstruction) News",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/sertraline/": [
@@ -3021,12 +3021,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Telmisartan News",
-      "count": 31
+      "count": 34
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
-      "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 29
+      "title": "bleed on the brain (intracerebral hemorrhage) News",
+      "count": 32
     },
     {
       "url": "/news/prinzmetal-angina/",
@@ -3077,12 +3077,12 @@
     {
       "url": "/news/theophylline/",
       "title": "Theophylline News",
-      "count": 26
+      "count": 29
     },
     {
       "url": "/news/thrombotic-disease/",
       "title": "blood clots (thrombotic disease) News",
-      "count": 17
+      "count": 20
     },
     {
       "url": "/news/pharyngitis/",
@@ -3401,17 +3401,17 @@
     {
       "url": "/news/warfarin/",
       "title": "Warfarin News",
-      "count": 37
+      "count": 40
+    },
+    {
+      "url": "/news/thrombotic-disease/",
+      "title": "blood clots (thrombotic disease) News",
+      "count": 20
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "inflammatory arthritis (rheumatoid arthritis) News",
       "count": 18
-    },
-    {
-      "url": "/news/thrombotic-disease/",
-      "title": "blood clots (thrombotic disease) News",
-      "count": 17
     },
     {
       "url": "/news/pulmonary-embolism/",

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cinchocaine. 7 predicted indications."
 permalink: /news/cinchocaine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Cinchocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Cinchocaine?">
-<strong>Cinchocaine</strong> currently has <strong>2 news articles</strong>, with 7 predicted indications.
+<strong>Cinchocaine</strong> currently has <strong>5 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,37 @@ This page combines the AI-predicted indications for Cinchocaine with the latest 
 <p><a href="{{ '/drugs/cinchocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (5)
+
+### [Bronchitis symptoms and when to worry about a cough - Her World Singapore](https://news.google.com/rss/articles/CBMisgFBVV95cUxNb2RGMUV1NTJUNUFvSjZQOS1TLWVNVVY4Z3lYUHBxZlRmU01VQUJ0QjgtN3pGc2RJZl93bEExeVV4MlF0b01HNWtMSlozWXZOU1Bmb3ZHdlB6Ry1ldGt1Tjg3NEdMVTFEcEktRElaRmd2NjhCN1ZRVlJIZDBZRHhFQUNWNzFFTnJmVU14X2ZuMEpXVEQyR2x6RllieUpqR2laZ29vSVpaeDFvSWxBWEZkMlRB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [Her World Singapore](https://news.google.com/rss/articles/CBMisgFBVV95cUxNb2RGMUV1NTJUNUFvSjZQOS1TLWVNVVY4Z3lYUHBxZlRmU01VQUJ0QjgtN3pGc2RJZl93bEExeVV4MlF0b01HNWtMSlozWXZOU1Bmb3ZHdlB6Ry1ldGt1Tjg3NEdMVTFEcEktRElaRmd2NjhCN1ZRVlJIZDBZRHhFQUNWNzFFTnJmVU14X2ZuMEpXVEQyR2x6RllieUpqR2laZ29vSVpaeDFvSWxBWEZkMlRB?oc=5)
+
+---
+
+### [Host Protein Calreticulin Facilitates Infectious Bronchitis Virus Replication and Cell Adsorption](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUW5LYzg5VE1QRU5tUU1DYkhac010cnkxOWh6NjdTVF95ZUV6TDBSUzQyMTQ3N2NfQXBaazgyQ0pWRGhCRmNyX2tyUElNSENLc2dSbXpING9aSlI1aDN6ajdlOU9aTFU1czlfN3FWcE5QZGstNlFYaDV2aEYxSTRCbFZfbXZTSGRVQXItU21GV2VrMWtvbFJrRFRiaFBLZmpwN0lRLTBYTmdJYnV0alVLUktZRTk4TUNscnd3ZVVrMzR3NlE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUW5LYzg5VE1QRU5tUU1DYkhac010cnkxOWh6NjdTVF95ZUV6TDBSUzQyMTQ3N2NfQXBaazgyQ0pWRGhCRmNyX2tyUElNSENLc2dSbXpING9aSlI1aDN6ajdlOU9aTFU1czlfN3FWcE5QZGstNlFYaDV2aEYxSTRCbFZfbXZTSGRVQXItU21GV2VrMWtvbFJrRFRiaFBLZmpwN0lRLTBYTmdJYnV0alVLUktZRTk4TUNscnd3ZVVrMzR3NlE?oc=5)
+
+---
+
+### [Woman with bronchitis and low oxygen has breathing trouble, Farmington NM - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOVW5qUGdiS09DWWNEVjI3a1Nwb0JMbVI0blliSkI0TmtwR3M1dDkxbUtpejZmRU5kYkstWnNTRW9HWnlUeG5Fd0RMQUxYN05XMnYtWUstX3NmcHhGQzdsMDdLX2tqRWF6LVRlVFN5S1M3NUhlekZydVF2WnUxWXRHQ1RlY1JYRk5TMDZXQzFOTzBwcnUxZ2Q1YWJtT3loa1psYjRLa0ZHaXk5Qk4xT1NFaEpnTzBXVFFEdm9GanZOYnRxSFpheVE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOVW5qUGdiS09DWWNEVjI3a1Nwb0JMbVI0blliSkI0TmtwR3M1dDkxbUtpejZmRU5kYkstWnNTRW9HWnlUeG5Fd0RMQUxYN05XMnYtWUstX3NmcHhGQzdsMDdLX2tqRWF6LVRlVFN5S1M3NUhlekZydVF2WnUxWXRHQ1RlY1JYRk5TMDZXQzFOTzBwcnUxZ2Q1YWJtT3loa1psYjRLa0ZHaXk5Qk4xT1NFaEpnTzBXVFFEdm9GanZOYnRxSFpheVE?oc=5)
+
+---
 
 ### [71-year-old woman with bronchitis symptoms transported, West Palm Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUXpZRGxHTHlvX0VSWnl3QUlhTHJvME1ObWdLTjg4XzRyaUpwTFU1YVZ5OXhnMjZyQlpxaXB4QXBZcXc2N1BsTHBrUDNlajloZDFUOUFMVW01cTAtaHFWcTlXZVRSSUVOckx6QldyQ0s5cmRLZU0xcHdWbW4zRUZfY2VkZlZBZDM1V0JzR2VQQUVpc2VCZVBERTIyTmNvRWI3WktfQUprdnNDbndDd3BZdlZFVG1rSDZsNXN0eUtKTUVQTk5aTzhWMFJKelpPdThT?oc=5)
 

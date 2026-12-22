@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Budesonide. 10 predicted indications."
 permalink: /news/budesonide/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Budesonide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Budesonide?">
-<strong>Budesonide</strong> currently has <strong>19 news articles</strong>, with 10 predicted indications.
+<strong>Budesonide</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (19)
+## Related News (22)
+
+### [Bronchitis symptoms and when to worry about a cough - Her World Singapore](https://news.google.com/rss/articles/CBMisgFBVV95cUxNb2RGMUV1NTJUNUFvSjZQOS1TLWVNVVY4Z3lYUHBxZlRmU01VQUJ0QjgtN3pGc2RJZl93bEExeVV4MlF0b01HNWtMSlozWXZOU1Bmb3ZHdlB6Ry1ldGt1Tjg3NEdMVTFEcEktRElaRmd2NjhCN1ZRVlJIZDBZRHhFQUNWNzFFTnJmVU14X2ZuMEpXVEQyR2x6RllieUpqR2laZ29vSVpaeDFvSWxBWEZkMlRB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [Her World Singapore](https://news.google.com/rss/articles/CBMisgFBVV95cUxNb2RGMUV1NTJUNUFvSjZQOS1TLWVNVVY4Z3lYUHBxZlRmU01VQUJ0QjgtN3pGc2RJZl93bEExeVV4MlF0b01HNWtMSlozWXZOU1Bmb3ZHdlB6Ry1ldGt1Tjg3NEdMVTFEcEktRElaRmd2NjhCN1ZRVlJIZDBZRHhFQUNWNzFFTnJmVU14X2ZuMEpXVEQyR2x6RllieUpqR2laZ29vSVpaeDFvSWxBWEZkMlRB?oc=5)
+
+---
+
+### [Host Protein Calreticulin Facilitates Infectious Bronchitis Virus Replication and Cell Adsorption](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUW5LYzg5VE1QRU5tUU1DYkhac010cnkxOWh6NjdTVF95ZUV6TDBSUzQyMTQ3N2NfQXBaazgyQ0pWRGhCRmNyX2tyUElNSENLc2dSbXpING9aSlI1aDN6ajdlOU9aTFU1czlfN3FWcE5QZGstNlFYaDV2aEYxSTRCbFZfbXZTSGRVQXItU21GV2VrMWtvbFJrRFRiaFBLZmpwN0lRLTBYTmdJYnV0alVLUktZRTk4TUNscnd3ZVVrMzR3NlE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUW5LYzg5VE1QRU5tUU1DYkhac010cnkxOWh6NjdTVF95ZUV6TDBSUzQyMTQ3N2NfQXBaazgyQ0pWRGhCRmNyX2tyUElNSENLc2dSbXpING9aSlI1aDN6ajdlOU9aTFU1czlfN3FWcE5QZGstNlFYaDV2aEYxSTRCbFZfbXZTSGRVQXItU21GV2VrMWtvbFJrRFRiaFBLZmpwN0lRLTBYTmdJYnV0alVLUktZRTk4TUNscnd3ZVVrMzR3NlE?oc=5)
+
+---
+
+### [Woman with bronchitis and low oxygen has breathing trouble, Farmington NM - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOVW5qUGdiS09DWWNEVjI3a1Nwb0JMbVI0blliSkI0TmtwR3M1dDkxbUtpejZmRU5kYkstWnNTRW9HWnlUeG5Fd0RMQUxYN05XMnYtWUstX3NmcHhGQzdsMDdLX2tqRWF6LVRlVFN5S1M3NUhlekZydVF2WnUxWXRHQ1RlY1JYRk5TMDZXQzFOTzBwcnUxZ2Q1YWJtT3loa1psYjRLa0ZHaXk5Qk4xT1NFaEpnTzBXVFFEdm9GanZOYnRxSFpheVE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOVW5qUGdiS09DWWNEVjI3a1Nwb0JMbVI0blliSkI0TmtwR3M1dDkxbUtpejZmRU5kYkstWnNTRW9HWnlUeG5Fd0RMQUxYN05XMnYtWUstX3NmcHhGQzdsMDdLX2tqRWF6LVRlVFN5S1M3NUhlekZydVF2WnUxWXRHQ1RlY1JYRk5TMDZXQzFOTzBwcnUxZ2Q1YWJtT3loa1psYjRLa0ZHaXk5Qk4xT1NFaEpnTzBXVFFEdm9GanZOYnRxSFpheVE?oc=5)
+
+---
 
 ### [Urgent recall of asthma medication as MHRA investigates 2 reported deaths - Gloucestershire Live](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM25iOXpEUzljT2FMMXB6MDAtSjJCUFhOZ3ZmczMtQWw3bzhIZXl2RzZwOHM1NG1yZVAtUE0xMGtLWFpUYzJ4UFR6U2NiMF9EMVJBeGIyWUhOUllhRFVRU0d2ZjZzSEZhdllHU01nZllQeUtxb0xMa1JhT0VmRXlJSzNkVEN2N2VZSlBZRmNsQm8yMHBaa3FBTlBYaEtPLXNE0gGgAUFVX3lxTE4zbmI5ekRTOWNPYUwxcHowMC1KMkJQWE5ndmZzMy1BbDdvOEhleXZHNnA4czU0bXJlUC1QTTEwa0tYWlRjMnhQVHpTY2IwX0QxUkF4YjJZSE5SWWFEVVFTR3ZmNnNIRmF2WUdTTWdmWVB5S3FvTExrUmFPRWZFeUlLM2RUQ3Y3ZVlKUFlGY2xCbzIwcFprcUFOUFhoS08tc0Q?oc=5)
 

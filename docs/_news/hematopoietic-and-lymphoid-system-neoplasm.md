@@ -3,9 +3,9 @@ layout: default
 title: "blood cancer (hematopoietic and lymphoid system neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 33 articles, 1 related drugs."
+description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 41 articles, 1 related drugs."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # blood cancer (hematopoietic and lymphoid system neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (hematopoietic and lymphoid system neoplasm)?">
-<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>33 news articles</strong> and 1 related drugs.
+<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>41 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,89 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (33)
+## Related News (41)
+
+### [“Battling blood cancer” Heo Ji-woong’s recent update, graying hair… “Let’s live long” in tears](https://news.google.com/rss/articles/CBMid0FVX3lxTE11ZTV5TFlpZy1EUmhXNmN2TUEzc1BlUHpKNkxYamFqY1JBTUt4VE5aaVNKX2pWN1RRR0tubmd1eEFhSmJnR3lLSG45SFZGNjBtYVYtdmI2UVhYS21IR0tLOUQtcDBXMkxzNjFha2hHa1lsbldqU3hj?oc=5)
+
+2026-12-21
+
+Source: [머니투데이](https://news.google.com/rss/articles/CBMid0FVX3lxTE11ZTV5TFlpZy1EUmhXNmN2TUEzc1BlUHpKNkxYamFqY1JBTUt4VE5aaVNKX2pWN1RRR0tubmd1eEFhSmJnR3lLSG45SFZGNjBtYVYtdmI2UVhYS21IR0tLOUQtcDBXMkxzNjFha2hHa1lsbldqU3hj?oc=5)
+
+---
+
+### [Boost for research into premature babies, blood cancer, sepsis prevention and more - Australian Government Department of Health, Disability and Ageing](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdTlZZHRyZ0FLeXNHTm9JbnlhWVlGS09CQlpUSW9rNEhHZ3UxZTVZM2dqYXEzanB1eVVuT2lxSG82eDRHSmlWX3JSellpTm45ajRHdTEybHJ0Y3BjRGFZRFFWV3FLUExBQ2FWU3FQeUJNOFY3cGt0R252aThockxhekVXMjByOTBXT0RBWVBjc0pSNDZBczd4dXlOTzVWVGxmNHhrN3FuRGtJeDBrcGlwc0xiZGZtWGg5SUM2WW5VSlRsdTJhMHRZRjg4VzV5SEJELVM1NjU4cG01MDc5dDJzazJNMFBzUUpWZzVlVHd3?oc=5)
+
+2026-12-21
+
+Source: [Australian Government Department of Health, Disability and Ageing](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdTlZZHRyZ0FLeXNHTm9JbnlhWVlGS09CQlpUSW9rNEhHZ3UxZTVZM2dqYXEzanB1eVVuT2lxSG82eDRHSmlWX3JSellpTm45ajRHdTEybHJ0Y3BjRGFZRFFWV3FLUExBQ2FWU3FQeUJNOFY3cGt0R252aThockxhekVXMjByOTBXT0RBWVBjc0pSNDZBczd4dXlOTzVWVGxmNHhrN3FuRGtJeDBrcGlwc0xiZGZtWGg5SUM2WW5VSlRsdTJhMHRZRjg4VzV5SEJELVM1NjU4cG01MDc5dDJzazJNMFBzUUpWZzVlVHd3?oc=5)
+
+---
+
+### [Amazing news ❤️ Four-year-old Ellie has completed her cancer treatment in time for Christmas 👏 Now she is hoping Santa brings her a doll this Christmas after surviving nearly six months in hospital fighting blood cancer.
+
+This is Ellie, a four-year-old who has Down's syndrome.
+
+Before February, she was thriving and loved nursery, dancing and swimming lessons.
+
+Then staff at her nursery called her parents, Natascha and Graeme Beveridge, to say she was not herself.
+
+Within days, tiny dots appeared on the back of her lower legs alongside unexplained bruising.
+
+A trip to hospital turned terrifying when she suffered a nose bleed, haemorrhaging and a fluctuating body temperature.
+
+Doctors had to intubate her.
+
+She nearly died when her oxygen levels dropped as doctors tried to remove the breathing tube, before she was diagnosed with acute myeloid leukaemia.
+
+Over almost six months in hospital, Ellie endured four cycles of chemotherapy, ten blood transfusions and 22 platelet transfusions.
+
+Nat](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSHB6Q2ZuTjJ6aU9SMG5uSjlfQTZvbWtSWU5lZVZkSk9BZE55RDRERHJCQU5BN2x5eXM3YmItQVdYNkpQNWJhdUx1d2FZdTlYR2xJMjdjemZRdWFLVjBPVEMtc0syUzJFTkc2QzBEZDRzN0pxWWxMaGRaSWNndENOa3Q3d1hDUS1lX2tDbGJUTEFNMWxjZkNielR6Tld6c3hYZFdlczBieFQwbldSQm9ndUQzdE9FU1ZtR0xmZ3dtbWZrb1p0aGRSdGE2a1hNMmJRWDM1aUtnLWRLc2dud2c?oc=5)
+
+2026-12-21
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSHB6Q2ZuTjJ6aU9SMG5uSjlfQTZvbWtSWU5lZVZkSk9BZE55RDRERHJCQU5BN2x5eXM3YmItQVdYNkpQNWJhdUx1d2FZdTlYR2xJMjdjemZRdWFLVjBPVEMtc0syUzJFTkc2QzBEZDRzN0pxWWxMaGRaSWNndENOa3Q3d1hDUS1lX2tDbGJUTEFNMWxjZkNielR6Tld6c3hYZFdlczBieFQwbldSQm9ndUQzdE9FU1ZtR0xmZ3dtbWZrb1p0aGRSdGE2a1hNMmJRWDM1aUtnLWRLc2dud2c?oc=5)
+
+---
+
+### [Kenneth Walker III Fundraising For Those With Blood Cancer](https://news.google.com/rss/articles/CBMijgFBVV95cUxPa1FOWTBFRkZaYTJJaWkydkNaaHpmS3Z6eDRRbXlpZmY5NTdjbHd2bzZOOG41MVFFbktmM0JTemlpWFZINGNqLXFoc2w1ZTY1bll0QlB6Y0xVM0Q4Qy1jQUl5X3Y2dlJhMVB3SE9CQm5HdU9KT2daWnNKcXN0aDVNanNHeUN0SzBhZWRYbW9n?oc=5)
+
+2026-12-21
+
+Source: [Yahoo](https://news.google.com/rss/articles/CBMijgFBVV95cUxPa1FOWTBFRkZaYTJJaWkydkNaaHpmS3Z6eDRRbXlpZmY5NTdjbHd2bzZOOG41MVFFbktmM0JTemlpWFZINGNqLXFoc2w1ZTY1bll0QlB6Y0xVM0Q4Qy1jQUl5X3Y2dlJhMVB3SE9CQm5HdU9KT2daWnNKcXN0aDVNanNHeUN0SzBhZWRYbW9n?oc=5)
+
+---
+
+### [Kenneth Walker III Fundraising For Those With Blood Cancer – FOX 4 Kansas City WDAF-TV | News, Weather, Sports](https://news.google.com/rss/articles/CBMimAFBVV95cUxPa0E2X0lVcW5QZ29CdEswVGdNY2J6R2EzMTdyMUhuVWdvdENuZkVkTXdzOTU5bzFQTmc0ZS1kMmNqZC1tWVZLZVpNLXFXWU1IVlpFVGxjclBDajAyNmJ0US1QS1Z4dldfbVBvanM0aW53cEt6UjVJanRKQ21rbkM4WVRvRVM0WVZ1UmljaUFNdzRpcU0wN3pYNA?oc=5)
+
+2026-12-21
+
+Source: [FOX4KC.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPa0E2X0lVcW5QZ29CdEswVGdNY2J6R2EzMTdyMUhuVWdvdENuZkVkTXdzOTU5bzFQTmc0ZS1kMmNqZC1tWVZLZVpNLXFXWU1IVlpFVGxjclBDajAyNmJ0US1QS1Z4dldfbVBvanM0aW53cEt6UjVJanRKQ21rbkM4WVRvRVM0WVZ1UmljaUFNdzRpcU0wN3pYNA?oc=5)
+
+---
+
+### [French drugmaker Ipsen licenses Corellia blood cancer ADC candidate for up to $880M](https://news.google.com/rss/articles/CBMirwFBVV95cUxNUFJ1UHpoVDRZbDktbTBYa3Z5V1lCZ1IwcGVtdjdlY1V4dzVsVXUwZ011WmZaTURPV2Q5UlVvSTVzM2Z5Q0hGREZjQ29ud1lDTE5rSEdNRFJZSGhrOFZVOFYxbVdBSkNiMUpoOVM5bVdRcDhBVWJqVDUzaEIwN3dhNFJNTzRaeW5FWjdEb0c0eENiMXZVdFUyTWcwZDFmNWpfNGVZUFN1TThDSEtheTVF?oc=5)
+
+2026-12-21
+
+Source: [더파마뉴스](https://news.google.com/rss/articles/CBMirwFBVV95cUxNUFJ1UHpoVDRZbDktbTBYa3Z5V1lCZ1IwcGVtdjdlY1V4dzVsVXUwZ011WmZaTURPV2Q5UlVvSTVzM2Z5Q0hGREZjQ29ud1lDTE5rSEdNRFJZSGhrOFZVOFYxbVdBSkNiMUpoOVM5bVdRcDhBVWJqVDUzaEIwN3dhNFJNTzRaeW5FWjdEb0c0eENiMXZVdFUyTWcwZDFmNWpfNGVZUFN1TThDSEtheTVF?oc=5)
+
+---
+
+### [Ipsen bets up to $880M on experimental blood cancer treatment - European Biotechnology Magazine](https://news.google.com/rss/articles/CBMirAFBVV95cUxOR0gzcjBJRWR3N1l0VXcwQ1VaVTktRlM2S1Z5YTlMQVcwYTI5WGs2SXRpSmdOUjNkLVBjMFBUdDZxbkRYWjZwZ09DQlo1eVZlTFMzalFMbEhUOGg1MzBidnB6YzZIYk5Pbm9TX1NLZGxQM3hUZTl4RVVKSzVjdFZIVHlRZ3VveUp6WjgyU1VEVzZFLTZSMjBMODdVNFZxMmMteVM2NDRYaGIwSU1N?oc=5)
+
+2026-12-21
+
+Source: [European Biotechnology Magazine](https://news.google.com/rss/articles/CBMirAFBVV95cUxOR0gzcjBJRWR3N1l0VXcwQ1VaVTktRlM2S1Z5YTlMQVcwYTI5WGs2SXRpSmdOUjNkLVBjMFBUdDZxbkRYWjZwZ09DQlo1eVZlTFMzalFMbEhUOGg1MzBidnB6YzZIYk5Pbm9TX1NLZGxQM3hUZTl4RVVKSzVjdFZIVHlRZ3VveUp6WjgyU1VEVzZFLTZSMjBMODdVNFZxMmMteVM2NDRYaGIwSU1N?oc=5)
+
+---
+
+### [Ipsen, Corellia ink $880M deal for preclinical blood cancer ADC - BioWorld News](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ1NYWk9Bb2ZUNlNvTUFXck9ENVUxb2hZLUtBMnVsRlNQQ3V2cjZCOUpwRFJkOXpBZTZHT19QNmpoVG5fMXFTbVpFVGI4dDBvV2RVVGdCVjcyRWdncWVWWFMwbVozbFBpRnhpMkhTMG1tal9aUFI1bW5mNll1cUFXX3lycUxFUDhxTmVNV21WMEd2MlcwOWhJU1JuNFJ1S2RBU2lySw?oc=5)
+
+2026-12-21
+
+Source: [BioWorld News](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ1NYWk9Bb2ZUNlNvTUFXck9ENVUxb2hZLUtBMnVsRlNQQ3V2cjZCOUpwRFJkOXpBZTZHT19QNmpoVG5fMXFTbVpFVGI4dDBvV2RVVGdCVjcyRWdncWVWWFMwbVozbFBpRnhpMkhTMG1tal9aUFI1bW5mNll1cUFXX3lycUxFUDhxTmVNV21WMEd2MlcwOWhJU1JuNFJ1S2RBU2lySw?oc=5)
+
+---
 
 ### [Lore Gruenbaum: Second Grant to Blood Cancer United to Advance Agentic AI in Clinical Trials](https://news.google.com/rss/articles/CBMicEFVX3lxTE9mcTM5NkMzTjJUZUxQX056U01OX1A5ZHlSNUV1WnVrVVdybk51NTV0aHdydDNaR21rU3FDQmpsZjJkQ3dKS2ZJTXhTTEtYOXN0X1ZRcU16YkhTSTBGX0Exb0ZhYktuMlU3Nk5WSmZxNDI?oc=5)
 

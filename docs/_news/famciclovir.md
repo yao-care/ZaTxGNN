@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Famciclovir. 9 predicted indications."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Famciclovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Famciclovir?">
-<strong>Famciclovir</strong> currently has <strong>38 news articles</strong>, with 9 predicted indications.
+<strong>Famciclovir</strong> currently has <strong>44 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,67 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (44)
+
+### [Kwai Chung Hospital reports chickenpox cluster in male ward - The Standard (HK)](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMEJRRU5PNWIxdzVlX1diaTdfV1piSi1sTjJNY1pjaUZPV3dYZTRlUU51dnFic19KRkhaSnpaTDh5eW5nd0EwLW1zSGNLMjZ5OS15RGRQOVhPbWNOMGROalVmUjQwYmcwbnpZLVRkc3J0S3dwWjBjakNyOGRjOFFzRk4wWTJ3M0lOUVNuMlUyUzFQb1BQa0s0WnpQc2MyLVU3NVdKeVdsQUpWZFBZdVJV?oc=5)
+
+2026-12-21 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [The Standard (HK)](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMEJRRU5PNWIxdzVlX1diaTdfV1piSi1sTjJNY1pjaUZPV3dYZTRlUU51dnFic19KRkhaSnpaTDh5eW5nd0EwLW1zSGNLMjZ5OS15RGRQOVhPbWNOMGROalVmUjQwYmcwbnpZLVRkc3J0S3dwWjBjakNyOGRjOFFzRk4wWTJ3M0lOUVNuMlUyUzFQb1BQa0s0WnpQc2MyLVU3NVdKeVdsQUpWZFBZdVJV?oc=5)
+
+---
+
+### [Kwai Chung Hospital Reports Chickenpox Cases Among Patients, Infection Control Measures Implemented](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeU9XRTUyWG1fQXJEMjJPSzVyR1ktbTZYUk5jVlpPSW5SQjYzSmFCTVluOF9qU2FHa1J1MHZjM1JHRjhsTFRWTmliSFZfWFZkWTFReUNxbTh5RS1VOVl4c01VdVZ2WHJEZlVyN1lTSGx2aTFBNUN4bFlIR044UlVFVzY5czhOUXNQb0FpSmU2ejhHVzNpd2VOZ2tUdlBWcVpXTHVFWFFpSi1xOE5LRGpKSVBXTkFYal9XUGV6NXVZSWRQSTBRY2ZaMHc0U3ZwOE1Fc3Q1TXE3NFNZVU80bEtJWmRNN3I?oc=5)
+
+2026-12-21 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [巴士的報](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeU9XRTUyWG1fQXJEMjJPSzVyR1ktbTZYUk5jVlpPSW5SQjYzSmFCTVluOF9qU2FHa1J1MHZjM1JHRjhsTFRWTmliSFZfWFZkWTFReUNxbTh5RS1VOVl4c01VdVZ2WHJEZlVyN1lTSGx2aTFBNUN4bFlIR044UlVFVzY5czhOUXNQb0FpSmU2ejhHVzNpd2VOZ2tUdlBWcVpXTHVFWFFpSi1xOE5LRGpKSVBXTkFYal9XUGV6NXVZSWRQSTBRY2ZaMHc0U3ZwOE1Fc3Q1TXE3NFNZVU80bEtJWmRNN3I?oc=5)
+
+---
+
+### [Woman with chickenpox has grand mal seizure, La Mesa CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxNMG5KaU9kTjZpQzRvR0ZRN2otek00Wk5mZ2hIc0pqQmh5eGFGOWRHTzJuV3lGc0tJWl91c0ZTdVN2QUpKZlJ6UHFCWU5lc1ZVYld2SzQ3aFVBekh2V21IUlZETS1yazE3b2szdl9IODJKRkFlZU9KT0VnRnNVcmVrSWtNVW84NklVamRYWjRLU0g2amtjUHFkQnczX0lDMXo4blRxY1ZiaHBkemlDSExiRUhTblBsdU0?oc=5)
+
+2026-12-21 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxNMG5KaU9kTjZpQzRvR0ZRN2otek00Wk5mZ2hIc0pqQmh5eGFGOWRHTzJuV3lGc0tJWl91c0ZTdVN2QUpKZlJ6UHFCWU5lc1ZVYld2SzQ3aFVBekh2V21IUlZETS1yazE3b2szdl9IODJKRkFlZU9KT0VnRnNVcmVrSWtNVW84NklVamRYWjRLU0g2amtjUHFkQnczX0lDMXo4blRxY1ZiaHBkemlDSExiRUhTblBsdU0?oc=5)
+
+---
+
+### [Six children are in intensive care in Bishkek with acute respiratory viral infections and chickenpox.](https://news.google.com/rss/articles/CBMirwFBVV95cUxPVDNSczJaTUhUMXZHTzU0M0tQLWxGVFFZeVVCVUdJSWgwc1hPazZXckVjeUdCSWtrdTFRUk1qbzRKTGNYY25ITjBSZHM5ZWV6YWs5ZThFbVRIX1hnNGUwZVRtMHBYdlZpT2dQRlBydEphY2FCTkxjRGhmOUN6SFBOeEJDeFNNVjM5SFlLaGVCaUZvQmo2SEZMaDBPQ2pKU0pZWGNfR0JoclBYLWdobHdJ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [open.kg](https://news.google.com/rss/articles/CBMirwFBVV95cUxPVDNSczJaTUhUMXZHTzU0M0tQLWxGVFFZeVVCVUdJSWgwc1hPazZXckVjeUdCSWtrdTFRUk1qbzRKTGNYY25ITjBSZHM5ZWV6YWs5ZThFbVRIX1hnNGUwZVRtMHBYdlZpT2dQRlBydEphY2FCTkxjRGhmOUN6SFBOeEJDeFNNVjM5SFlLaGVCaUZvQmo2SEZMaDBPQ2pKU0pZWGNfR0JoclBYLWdobHdJ?oc=5)
+
+---
+
+### [V.I. Health Department Finds Software Error That Left Chickenpox Cases Unreported, CDC Says - The Virgin Islands Consortium](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNenZGNmhlcnBIT1NUMTFPZnBUTGRjSGEzYnEzczFqWm1qSm5yNjNkQlE1ZDdkVUR5ZUFJSFI5Vk0xMlJoRHdVMnVtNzN6WjhERHIxN0MwSGxUMHQxSWZkNTFUOEZvXzRIaW04VFZVVEZUVHlFNkU1VkQ2V25uUmwzb1hWa0V0LXh4a1hiOW9Ob0Vkb2djM2dxVzVPeGx2Mlo5c2VGWTB6ek9Gcmx1T0ZjdmhtX1c3ZzRWTkNSaUZJY01zLUc4RjdJVTFmOGxrRXNVRzgyVUNCbWY?oc=5)
+
+2026-12-20 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [The Virgin Islands Consortium](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNenZGNmhlcnBIT1NUMTFPZnBUTGRjSGEzYnEzczFqWm1qSm5yNjNkQlE1ZDdkVUR5ZUFJSFI5Vk0xMlJoRHdVMnVtNzN6WjhERHIxN0MwSGxUMHQxSWZkNTFUOEZvXzRIaW04VFZVVEZUVHlFNkU1VkQ2V25uUmwzb1hWa0V0LXh4a1hiOW9Ob0Vkb2djM2dxVzVPeGx2Mlo5c2VGWTB6ek9Gcmx1T0ZjdmhtX1c3ZzRWTkNSaUZJY01zLUc4RjdJVTFmOGxrRXNVRzgyVUNCbWY?oc=5)
+
+---
+
+### [Free chickenpox vaccines available from Manx Care - 3FM Isle of Man](https://news.google.com/rss/articles/CBMimAFBVV95cUxNam9XcTNLZVhCNlJuelRuUDgtek1ISjVhRnJUWkRLUFhrbml0M0NEOXRod243emFqbHdFeUpaV0UzUjczNThLYTVEOHFjb2dUMmk1S3EzdUNrei02UVdBYTNTV1J3MVJwUDZMckJWRmJrc1YySmdyaGVXUU55bVRUX3hubFNCMmUycTlsUDh6bjhxa3pUNXZISg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [3FM Isle of Man](https://news.google.com/rss/articles/CBMimAFBVV95cUxNam9XcTNLZVhCNlJuelRuUDgtek1ISjVhRnJUWkRLUFhrbml0M0NEOXRod243emFqbHdFeUpaV0UzUjczNThLYTVEOHFjb2dUMmk1S3EzdUNrei02UVdBYTNTV1J3MVJwUDZMckJWRmJrc1YySmdyaGVXUU55bVRUX3hubFNCMmUycTlsUDh6bjhxa3pUNXZISg?oc=5)
+
+---
 
 ### [Tiny blood vessels may hold a clue to why long COVID lingers](https://news.google.com/rss/articles/CBMilgFBVV95cUxPanJPZmExWTlFOW5TbnMyOFAyV1VXOHo5NWQ1YUlHRmZxWlNHY0ZPVGxKZVc2cHhiRVdOdzhrSzRJd3o0WldwRko1cXF0LV84NExweURPdU1tWVI1TTFTbGFtTVRET0lkRFNfODVhUndjVFZUQ2dvU0xXLUdqZFEzbVV0akx2V3p3ZmJlT2JjaDZvWE5jUmc?oc=5)
 
