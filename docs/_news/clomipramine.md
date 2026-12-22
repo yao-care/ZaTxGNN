@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clomipramine. 8 predicted indications."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Clomipramine News
@@ -31,9 +31,9 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 <li>benign paroxysmal torticollis of infancy</li>
 <li class="indication-matched">schizotypal personality disorder<span class="indication-tag">📰 schizotypal</span></li>
 <li>histrionic personality disorder (disease)</li>
-<li>schizoid personality disorder</li>
+<li class="indication-matched">schizoid personality disorder<span class="indication-tag">📰 schizoid</span></li>
 <li>paranoid personality disorder</li>
-<li>agoraphobia</li>
+<li class="indication-matched">agoraphobia<span class="indication-tag">📰 agoraphobia</span></li>
 <li class="indication-matched">attention deficit-hyperactivity disorder<span class="indication-tag">📰 ADHD</span></li>
 </ul></li>
 </ul>
@@ -41,6 +41,36 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 </div>
 
 ## Related News (50)
+
+### [Young people with anxiety disorders have older brains - Mare Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSk8xeXBrZWZIZVluc2NrS1hYWjBmWmFYSFdKZ3JpQ0ZJcHAyNTlQb3lTM0tBdWZ1NVBLOHRJWllMS2hocm9PM3JKZkdULWUtbjJBSlJNd1FHc21qeTNudEVTNTdQOGZfRi1mOTNfREc5MWRMdmZWb2tFTmw4clRHV1l1LXhLaXBjVGU1UTdfUEtseW9Q?oc=5)
+
+2026-12-21 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
+
+Source: [Mare Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSk8xeXBrZWZIZVluc2NrS1hYWjBmWmFYSFdKZ3JpQ0ZJcHAyNTlQb3lTM0tBdWZ1NVBLOHRJWllMS2hocm9PM3JKZkdULWUtbjJBSlJNd1FHc21qeTNudEVTNTdQOGZfRi1mOTNfREc5MWRMdmZWb2tFTmw4clRHV1l1LXhLaXBjVGU1UTdfUEtseW9Q?oc=5)
+
+---
+
+### [Schizoid (1980)](https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRjhCdTFTOHhUN1hFVkZ6Wk9aODR4UkxRNU1aMHY2ZEF6b29faEJUVGxCZWpFQjA2UWFFdlVvaVdCTzdvVG9CczBRSHVNb3A5U3JxMjAtcmpvZkl1UnNNZFpmS3JWTE5EdnZwMU1R?oc=5)
+
+2026-12-21 <span class="news-indication-tag">schizoid</span>
+
+<span class="news-basis">Link: “schizoid” → predicted indication “schizoid personality disorder” (L5)</span>
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRjhCdTFTOHhUN1hFVkZ6Wk9aODR4UkxRNU1aMHY2ZEF6b29faEJUVGxCZWpFQjA2UWFFdlVvaVdCTzdvVG9CczBRSHVNb3A5U3JxMjAtcmpvZkl1UnNNZFpmS3JWTE5EdnZwMU1R?oc=5)
+
+---
+
+### ['Severe agoraphobia left me unable to open my front door - now I run my own business’ - Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L3)</span>
+
+Source: [Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
+
+---
 
 ### [Week in Review: Savings With Multiuse Ophthalmic Drop Protocols, Anxiety and Depression in Patients With Macular Disease, G20 Countries’ Cataract Burden - American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkFSbWhsWnVsSmNMRkxtalNEOERJTlRMOTk3UUdXSkp2UEhvSzRnQVVZbmpXTjgyZGZJUXJGQVRiMWE2U2pYbWxfdmloWjhXVnNhR0hVYXIyTDhSalo4MVhCcjdHTVVmc0dYZnVBTmdUSF9KMzh6Zlp0dW1vRzZZU3N6ZnVudnZjY3I0cVg0bjVlSWs?oc=5)
 
@@ -509,36 +539,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxOc
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [The Channels](https://news.google.com/rss/articles/CBMipgFBVV95cUxQd1ZJalhzYS1ZUnZfUkFicGZtV1F5T0tQVU1ONVplTHg4RTVVWDBuN2U5UVdEWHhOVmMtVndUdEpaTG91eGpQWGJkaVpFMGNKd0J3X01mMXJuQldHb05od2pGTkE4X3F6V0dZdDBTUURFMVJEOXlTdzRkNzBpcFQ1dmtVYy1OUzltU0I1VjdtT3N4bnRNbUFWTl9xS3AzT2wxcjBLWmFB?oc=5)
-
----
-
-### [Callosal MRI Measures Associated With Anxiety Symptoms in IBS-D](https://news.google.com/rss/articles/CBMikgFBVV95cUxPTkFlVVVVLXRfdUJ4OEJ1ZDBQR20wZEl4VFVzREkzT01QM2ljbnk5bzRpdUo2YXBDSWEwbHhiVzlwMGFSOTBzVjR6c0poWkRXdFNwTk9aZW5ETkUta0VpbndibFV0UFZpbXpGam95SlozdTZ6STA5WXI4eGV1M25ZZFpmTW9XSzhNWUJRZjBOUjRkUQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxPTkFlVVVVLXRfdUJ4OEJ1ZDBQR20wZEl4VFVzREkzT01QM2ljbnk5bzRpdUo2YXBDSWEwbHhiVzlwMGFSOTBzVjR6c0poWkRXdFNwTk9aZW5ETkUta0VpbndibFV0UFZpbXpGam95SlozdTZ6STA5WXI4eGV1M25ZZFpmTW9XSzhNWUJRZjBOUjRkUQ?oc=5)
-
----
-
-### [Prolonged fasting may increase anxiety, depression symptoms, study finds](https://news.google.com/rss/articles/CBMikgFBVV95cUxPU01TcXhzdHE2djRLcWlDTkdabE5rUzJrUmRDeVBpamlhRjEtaUVrUE5KcWlLdHVnZ19CdHFzdDNqc0VpR2tRb2pSVmxQRmw1RkRrS1lYNGZFb1JqUzNHbUNEaHA0NWVrclVPZV9DcnJZbGZhbUtUeF9XeVc5MXNfX256aVZueE5XYUU1RHV4alFZd9IBlwFBVV95cUxQMWVOeVBPd0pObFlaQkV3bGl3MC1fU243ajlKeTNLN3pzSnF5dXU2VVUyeV9BRi1aQkhEdmRjdS1FMllLTHhqWDVzY0VMMUtubWIzV0tLbV80SzlzRFBubkx4ZTE0Q2NtMjdGMWpuckIzX1NWWG9PMWx5OEQ3ZUZWaERoWEdIZTc0WnVVc0RyWHhKRWdmejZr?oc=5)
-
-2026-12-11 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
-
-Source: [NewsNation](https://news.google.com/rss/articles/CBMikgFBVV95cUxPU01TcXhzdHE2djRLcWlDTkdabE5rUzJrUmRDeVBpamlhRjEtaUVrUE5KcWlLdHVnZ19CdHFzdDNqc0VpR2tRb2pSVmxQRmw1RkRrS1lYNGZFb1JqUzNHbUNEaHA0NWVrclVPZV9DcnJZbGZhbUtUeF9XeVc5MXNfX256aVZueE5XYUU1RHV4alFZd9IBlwFBVV95cUxQMWVOeVBPd0pObFlaQkV3bGl3MC1fU243ajlKeTNLN3pzSnF5dXU2VVUyeV9BRi1aQkhEdmRjdS1FMllLTHhqWDVzY0VMMUtubWIzV0tLbV80SzlzRFBubkx4ZTE0Q2NtMjdGMWpuckIzX1NWWG9PMWx5OEQ3ZUZWaERoWEdIZTc0WnVVc0RyWHhKRWdmejZr?oc=5)
-
----
-
-### [JJ McCarthy Blames ADHD for Insane Behavior, Maturity Issues with Vikings - Minnesota Sports Fan](https://news.google.com/rss/articles/CBMinwFBVV95cUxNYUgtYTJSRkQxY1BJWVRHVldhbmRYOGpIVUE2TllWdVBJMXVTMF9ZeXMzSVRya3dHbi11UjZNMXcxbDRjLVBla2k3STVkZElSeVFxYy1ZLU9mRDh2c3otcjN3MFZybWRRdTU1R01qLVJZOXdPbHNhcFRrSHNyUWM3Y1dnaU9GTHBZemVlaXM4anFKYmloZGxkaXE1dUViTk0?oc=5)
-
-2026-12-11 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Minnesota Sports Fan](https://news.google.com/rss/articles/CBMinwFBVV95cUxNYUgtYTJSRkQxY1BJWVRHVldhbmRYOGpIVUE2TllWdVBJMXVTMF9ZeXMzSVRya3dHbi11UjZNMXcxbDRjLVBla2k3STVkZElSeVFxYy1ZLU9mRDh2c3otcjN3MFZybWRRdTU1R01qLVJZOXdPbHNhcFRrSHNyUWM3Y1dnaU9GTHBZemVlaXM4anFKYmloZGxkaXE1dUViTk0?oc=5)
 
 ---
 

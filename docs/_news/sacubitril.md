@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sacubitril. 5 predicted indications."
 permalink: /news/sacubitril/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Sacubitril News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Sacubitril?">
-<strong>Sacubitril</strong> currently has <strong>31 news articles</strong>, with 5 predicted indications.
+<strong>Sacubitril</strong> currently has <strong>37 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,57 @@ This page combines the AI-predicted indications for Sacubitril with the latest h
 <p><a href="{{ '/drugs/sacubitril/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (37)
+
+### [Fungal Ulcer in Patient With Rheumatoid Arthritis Preceded Cancer Diagnosis](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3Ixdm00UW4zWjN6X3lwMlB1dkZ6dHdpT3dVMzU2SVJrV2hDdjJ0SGM4d1hBa2JQc01IMFFGNWZmLTVnVklKZzJhZHFpdG8tdEpxMC13OVc3akhGX3JneEhSQUFLa2FBUmY4UGZwUktYVmJ4QnNTU0VZcGxkRTRvRk5NR0RUV21RQWR0dm1NRDRUQ2hoUDM4ZV9vSlhGbnNBNVE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3Ixdm00UW4zWjN6X3lwMlB1dkZ6dHdpT3dVMzU2SVJrV2hDdjJ0SGM4d1hBa2JQc01IMFFGNWZmLTVnVklKZzJhZHFpdG8tdEpxMC13OVc3akhGX3JneEhSQUFLa2FBUmY4UGZwUktYVmJ4QnNTU0VZcGxkRTRvRk5NR0RUV21RQWR0dm1NRDRUQ2hoUDM4ZV9vSlhGbnNBNVE?oc=5)
+
+---
+
+### [Clinical and demographic profile of difficult-to-treat rheumatoid arthritis in Mexican patients: insights from a 25-year cohort](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSC1vVHJzdWJFX2xuMk5uRlhudU1fNGpGcTVENEZzWEZGOVdFWWh4akw4cDZWejFMUmNURWYtb3FPeEQzS2xWZHVsdnNlTDJCVDRBQS00d0xkUmpCRGlpRnJTTGNwXzN0WDBjZTRTN1VXSEtFNzVaSlA4MVlTUS05dHd2RzNtTEpBejBNM0labG9YT2c0clhxU2xzdjc2V0FOOUZJNFNTV0ttdw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSC1vVHJzdWJFX2xuMk5uRlhudU1fNGpGcTVENEZzWEZGOVdFWWh4akw4cDZWejFMUmNURWYtb3FPeEQzS2xWZHVsdnNlTDJCVDRBQS00d0xkUmpCRGlpRnJTTGNwXzN0WDBjZTRTN1VXSEtFNzVaSlA4MVlTUS05dHd2RzNtTEpBejBNM0labG9YT2c0clhxU2xzdjc2V0FOOUZJNFNTV0ttdw?oc=5)
+
+---
+
+### [Rheumatoid Arthritis Patients Show Strong Support, Gaps in Health Information](https://news.google.com/rss/articles/CBMiowFBVV95cUxPWTJ4c253N0w4a2VtN1pMZk52Q2ZKemtSU3pZMmdtcExXTXo3QTlBTEhEZWhzRDc0NHlFMnB1VzNQbG5LWlFDc1NOcDMzaVJic01xVWVEanZPVGEycnczdUdxalRvSEU2MUFmeGo3TEFpMDBvckVnZVpJZXdKT3BId2NRSVhVcE5yeFBKdjdzaDhuR0J5TWNFaHhPbFVJeTJsSjVN?oc=5)
+
+2026-12-22 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxPWTJ4c253N0w4a2VtN1pMZk52Q2ZKemtSU3pZMmdtcExXTXo3QTlBTEhEZWhzRDc0NHlFMnB1VzNQbG5LWlFDc1NOcDMzaVJic01xVWVEanZPVGEycnczdUdxalRvSEU2MUFmeGo3TEFpMDBvckVnZVpJZXdKT3BId2NRSVhVcE5yeFBKdjdzaDhuR0J5TWNFaHhPbFVJeTJsSjVN?oc=5)
+
+---
+
+### [Cullinan Therapeutics to Host Webcast to Present Updated Clinical Results for CLN-978, a CD19 T Cell Engager, in Systemic Lupus Erythematosus, Rheumatoid Arthritis and Sjögrens Disease](https://news.google.com/rss/articles/CBMi8wJBVV95cUxOUkRqUThrSTlBZGtxTzVna3RndklZZm9sR00tVDZzamNqaGxyeFJFcEpFV1lDdmN0SmhtZ3dIc3JTT0hyc1B1UUNmdUtXYlV6SHI3TzVPM0VZdU4xZV83d21tY3VIbzdIcjdPdXA5M0lpOGN1VnRkZU51MzU0ck9jcjg4SzlGcTdWbWtOakdPSkNERTFMcUZOb2NyMVFiTUhTZWYteFprQUhpaWxvT2FnWlRCT0EtTGxOb1NYcE0zSDFkcTQ1bWpmNGJoaUpPUDl1V28wUmUzNVU5MW5DWGlFd3ZHSVdVaGs3ZmtOSG02RTltcVRrTEZnaVVyZVN6bHNCQVlaV1FnZTlQY21BQnVSMXhXUUFhMndMcnZQbm5EVjFoY09tckFVcDhPcklXQTQzejlSQll6OVNVaFA4cXdwOGJSZ1VhbVBmOHlMa2JSOGNsUjkzOG8zTlFqQ0hDbmh6U3E0ejNQLTh4cXpBSmduQURGcw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMi8wJBVV95cUxOUkRqUThrSTlBZGtxTzVna3RndklZZm9sR00tVDZzamNqaGxyeFJFcEpFV1lDdmN0SmhtZ3dIc3JTT0hyc1B1UUNmdUtXYlV6SHI3TzVPM0VZdU4xZV83d21tY3VIbzdIcjdPdXA5M0lpOGN1VnRkZU51MzU0ck9jcjg4SzlGcTdWbWtOakdPSkNERTFMcUZOb2NyMVFiTUhTZWYteFprQUhpaWxvT2FnWlRCT0EtTGxOb1NYcE0zSDFkcTQ1bWpmNGJoaUpPUDl1V28wUmUzNVU5MW5DWGlFd3ZHSVdVaGs3ZmtOSG02RTltcVRrTEZnaVVyZVN6bHNCQVlaV1FnZTlQY21BQnVSMXhXUUFhMndMcnZQbm5EVjFoY09tckFVcDhPcklXQTQzejlSQll6OVNVaFA4cXdwOGJSZ1VhbVBmOHlMa2JSOGNsUjkzOG8zTlFqQ0hDbmh6U3E0ejNQLTh4cXpBSmduQURGcw?oc=5)
+
+---
+
+### [Vagus Nerve Stimulation in Rheumatoid Arthritis: Neuroimmune Mechanisms, Clinical Evidence, and Implications for Practice](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYTBHV3NmYnBZaXdNOWt4SmNOeWlLaEtoMVNYbTBfV3hGYXZJelBqckNKcVdibm1RaUxCbmc0SjN2LTV4QmpnQm5QWC1DbW02RGl6RXdlQndsbmdLLXpHUmxQajR4RVRFN2lFVnBNQlF3WGMxWXVJRFpVemhjY0ZFTEticmFUNWoycGxoOEJvdFVWWUpTZ0MzclJ5NHRTbnVSX3dxdDRtMnlZdUVId0g0dkNtQjZJNzBialVWZ2lUelpFZ1gtY0JKaXh2MXQwNUFGUnRzUFNiRG5aOXBNU3B4WmR2bmNTTExZb09PUV9R?oc=5)
+
+2026-12-21 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYTBHV3NmYnBZaXdNOWt4SmNOeWlLaEtoMVNYbTBfV3hGYXZJelBqckNKcVdibm1RaUxCbmc0SjN2LTV4QmpnQm5QWC1DbW02RGl6RXdlQndsbmdLLXpHUmxQajR4RVRFN2lFVnBNQlF3WGMxWXVJRFpVemhjY0ZFTEticmFUNWoycGxoOEJvdFVWWUpTZ0MzclJ5NHRTbnVSX3dxdDRtMnlZdUVId0g0dkNtQjZJNzBialVWZ2lUelpFZ1gtY0JKaXh2MXQwNUFGUnRzUFNiRG5aOXBNU3B4WmR2bmNTTExZb09PUV9R?oc=5)
+
+---
 
 ### [Natural compound could fight rheumatoid arthritis at its source: Study finds - Medical Dialogues](https://news.google.com/rss/articles/CBMixwFBVV95cUxOeFJQT1FpT1hRNEZ5MlRJcW1GZ1ROZ3VqU2FkRjRhU3BkSlNoamZ6VGZWQ0JiU3pFY2dnQVBOQVhnVjYwT1lEMEZpa2JaR3ZmMFk1aUVCVjlLUlA3ZjRXVG5iNGp3LVNRSG9GbG8wRDJCSWY0WGRUX1dESmozY3U2R0NFd2pWZTh5TFlkYk10MzNKY0owd1F4ek1TVWhqcUh5NnFIdDgwSGVEQ05xNFU2NXdRN0xra01UU0ZtbTFmaHNUS3ktTmdV0gHMAUFVX3lxTE84UWFqYzFFVFI4bGpLbkR4U2s5Vi1YZXh5cExmSjcwQ29xaERFTVgxSXViQVBtT3UwT1dPbVhSMVE4X21iUk1Fdy1RMTRuQXUyREt0SkFaTlR5aTVmMVF1cy13OG1SaWs3Nk1xd01RaWZHMXkxcUFPWXNDWENaRi1vaWF5cmFaeXl2U2hhaGdtSUNjU3pyRFU1TEk2c0FFNy1yNzhOVktMam9CUUdabVN6M200dm9mUGZGTTZyV1djSGg4THRndHVGR1dKUg?oc=5)
 
@@ -136,6 +186,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wX2hXWmtiVF
 <span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L3)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOazNFYW8wZDJneFBTMFVOVUwwaTc1UzRCVXBwempjRWtzZGJJM1h5WFJLV1lVbGJtZUpDcUtPTUhLdy1IbWo2a1ZleFFsVXJSNUZEWmFpUzVsNEQtS1JjeTEwSWwwOVFCbDd0bF9kVHBCN2o5cWRlNm1YcjUxUHpiUHVYMXMydmpFaDdDN3B5V3R0aFdVRVNlY3JzV0NKQQ?oc=5)
+
+---
+
+### [Greater Work Productivity Loss Tied to a Poorer Quality of Life in Inflammatory Arthritis](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWjN3OXJ6Nzhwal9Pc2xSc3lDOVVPRTlvOV9XTkJKVHdWdFBpTzNJVTNkSWRCZjVrZjlQbHhrZDZGNnRpdFFLcGxmUkhORUFEWHIzMVF4bUR1WThmem5HYlZqX1dqejMtNDk4T1NGcjNhUE12S25Wa0xod0dhS1IzX0pmcjhxTjNXZWFtd1VJSU1xcXV4OENjV0dQVlFjTWpyTHdrZGtEWUk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">inflammatory arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “inflammatory arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWjN3OXJ6Nzhwal9Pc2xSc3lDOVVPRTlvOV9XTkJKVHdWdFBpTzNJVTNkSWRCZjVrZjlQbHhrZDZGNnRpdFFLcGxmUkhORUFEWHIzMVF4bUR1WThmem5HYlZqX1dqejMtNDk4T1NGcjNhUE12S25Wa0xod0dhS1IzX0pmcjhxTjNXZWFtd1VJSU1xcXV4OENjV0dQVlFjTWpyTHdrZGtEWUk?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flucloxacillin. 10 predicted indications."
 permalink: /news/flucloxacillin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Flucloxacillin News
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Flucloxacillin with the late
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li class="indication-matched">conjunctivitis<span class="indication-tag">📰 conjunctivitis</span></li>
-<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid</span></li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
 <li class="indication-matched">leprosy<span class="indication-tag">📰 leprosy</span></li>
 <li>Prinzmetal angina</li>
 <li>conjunctivitis (disease)</li>
@@ -43,6 +43,76 @@ This page combines the AI-predicted indications for Flucloxacillin with the late
 </div>
 
 ## Related News (50)
+
+### [Fungal Ulcer in Patient With Rheumatoid Arthritis Preceded Cancer Diagnosis](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3Ixdm00UW4zWjN6X3lwMlB1dkZ6dHdpT3dVMzU2SVJrV2hDdjJ0SGM4d1hBa2JQc01IMFFGNWZmLTVnVklKZzJhZHFpdG8tdEpxMC13OVc3akhGX3JneEhSQUFLa2FBUmY4UGZwUktYVmJ4QnNTU0VZcGxkRTRvRk5NR0RUV21RQWR0dm1NRDRUQ2hoUDM4ZV9vSlhGbnNBNVE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3Ixdm00UW4zWjN6X3lwMlB1dkZ6dHdpT3dVMzU2SVJrV2hDdjJ0SGM4d1hBa2JQc01IMFFGNWZmLTVnVklKZzJhZHFpdG8tdEpxMC13OVc3akhGX3JneEhSQUFLa2FBUmY4UGZwUktYVmJ4QnNTU0VZcGxkRTRvRk5NR0RUV21RQWR0dm1NRDRUQ2hoUDM4ZV9vSlhGbnNBNVE?oc=5)
+
+---
+
+### [Clinical and demographic profile of difficult-to-treat rheumatoid arthritis in Mexican patients: insights from a 25-year cohort](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSC1vVHJzdWJFX2xuMk5uRlhudU1fNGpGcTVENEZzWEZGOVdFWWh4akw4cDZWejFMUmNURWYtb3FPeEQzS2xWZHVsdnNlTDJCVDRBQS00d0xkUmpCRGlpRnJTTGNwXzN0WDBjZTRTN1VXSEtFNzVaSlA4MVlTUS05dHd2RzNtTEpBejBNM0labG9YT2c0clhxU2xzdjc2V0FOOUZJNFNTV0ttdw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSC1vVHJzdWJFX2xuMk5uRlhudU1fNGpGcTVENEZzWEZGOVdFWWh4akw4cDZWejFMUmNURWYtb3FPeEQzS2xWZHVsdnNlTDJCVDRBQS00d0xkUmpCRGlpRnJTTGNwXzN0WDBjZTRTN1VXSEtFNzVaSlA4MVlTUS05dHd2RzNtTEpBejBNM0labG9YT2c0clhxU2xzdjc2V0FOOUZJNFNTV0ttdw?oc=5)
+
+---
+
+### [Rheumatoid Arthritis Patients Show Strong Support, Gaps in Health Information](https://news.google.com/rss/articles/CBMiowFBVV95cUxPWTJ4c253N0w4a2VtN1pMZk52Q2ZKemtSU3pZMmdtcExXTXo3QTlBTEhEZWhzRDc0NHlFMnB1VzNQbG5LWlFDc1NOcDMzaVJic01xVWVEanZPVGEycnczdUdxalRvSEU2MUFmeGo3TEFpMDBvckVnZVpJZXdKT3BId2NRSVhVcE5yeFBKdjdzaDhuR0J5TWNFaHhPbFVJeTJsSjVN?oc=5)
+
+2026-12-22 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxPWTJ4c253N0w4a2VtN1pMZk52Q2ZKemtSU3pZMmdtcExXTXo3QTlBTEhEZWhzRDc0NHlFMnB1VzNQbG5LWlFDc1NOcDMzaVJic01xVWVEanZPVGEycnczdUdxalRvSEU2MUFmeGo3TEFpMDBvckVnZVpJZXdKT3BId2NRSVhVcE5yeFBKdjdzaDhuR0J5TWNFaHhPbFVJeTJsSjVN?oc=5)
+
+---
+
+### [Cullinan Therapeutics to Host Webcast to Present Updated Clinical Results for CLN-978, a CD19 T Cell Engager, in Systemic Lupus Erythematosus, Rheumatoid Arthritis and Sjögrens Disease](https://news.google.com/rss/articles/CBMi8wJBVV95cUxOUkRqUThrSTlBZGtxTzVna3RndklZZm9sR00tVDZzamNqaGxyeFJFcEpFV1lDdmN0SmhtZ3dIc3JTT0hyc1B1UUNmdUtXYlV6SHI3TzVPM0VZdU4xZV83d21tY3VIbzdIcjdPdXA5M0lpOGN1VnRkZU51MzU0ck9jcjg4SzlGcTdWbWtOakdPSkNERTFMcUZOb2NyMVFiTUhTZWYteFprQUhpaWxvT2FnWlRCT0EtTGxOb1NYcE0zSDFkcTQ1bWpmNGJoaUpPUDl1V28wUmUzNVU5MW5DWGlFd3ZHSVdVaGs3ZmtOSG02RTltcVRrTEZnaVVyZVN6bHNCQVlaV1FnZTlQY21BQnVSMXhXUUFhMndMcnZQbm5EVjFoY09tckFVcDhPcklXQTQzejlSQll6OVNVaFA4cXdwOGJSZ1VhbVBmOHlMa2JSOGNsUjkzOG8zTlFqQ0hDbmh6U3E0ejNQLTh4cXpBSmduQURGcw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMi8wJBVV95cUxOUkRqUThrSTlBZGtxTzVna3RndklZZm9sR00tVDZzamNqaGxyeFJFcEpFV1lDdmN0SmhtZ3dIc3JTT0hyc1B1UUNmdUtXYlV6SHI3TzVPM0VZdU4xZV83d21tY3VIbzdIcjdPdXA5M0lpOGN1VnRkZU51MzU0ck9jcjg4SzlGcTdWbWtOakdPSkNERTFMcUZOb2NyMVFiTUhTZWYteFprQUhpaWxvT2FnWlRCT0EtTGxOb1NYcE0zSDFkcTQ1bWpmNGJoaUpPUDl1V28wUmUzNVU5MW5DWGlFd3ZHSVdVaGs3ZmtOSG02RTltcVRrTEZnaVVyZVN6bHNCQVlaV1FnZTlQY21BQnVSMXhXUUFhMndMcnZQbm5EVjFoY09tckFVcDhPcklXQTQzejlSQll6OVNVaFA4cXdwOGJSZ1VhbVBmOHlMa2JSOGNsUjkzOG8zTlFqQ0hDbmh6U3E0ejNQLTh4cXpBSmduQURGcw?oc=5)
+
+---
+
+### [Vagus Nerve Stimulation in Rheumatoid Arthritis: Neuroimmune Mechanisms, Clinical Evidence, and Implications for Practice](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYTBHV3NmYnBZaXdNOWt4SmNOeWlLaEtoMVNYbTBfV3hGYXZJelBqckNKcVdibm1RaUxCbmc0SjN2LTV4QmpnQm5QWC1DbW02RGl6RXdlQndsbmdLLXpHUmxQajR4RVRFN2lFVnBNQlF3WGMxWXVJRFpVemhjY0ZFTEticmFUNWoycGxoOEJvdFVWWUpTZ0MzclJ5NHRTbnVSX3dxdDRtMnlZdUVId0g0dkNtQjZJNzBialVWZ2lUelpFZ1gtY0JKaXh2MXQwNUFGUnRzUFNiRG5aOXBNU3B4WmR2bmNTTExZb09PUV9R?oc=5)
+
+2026-12-21 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYTBHV3NmYnBZaXdNOWt4SmNOeWlLaEtoMVNYbTBfV3hGYXZJelBqckNKcVdibm1RaUxCbmc0SjN2LTV4QmpnQm5QWC1DbW02RGl6RXdlQndsbmdLLXpHUmxQajR4RVRFN2lFVnBNQlF3WGMxWXVJRFpVemhjY0ZFTEticmFUNWoycGxoOEJvdFVWWUpTZ0MzclJ5NHRTbnVSX3dxdDRtMnlZdUVId0g0dkNtQjZJNzBialVWZ2lUelpFZ1gtY0JKaXh2MXQwNUFGUnRzUFNiRG5aOXBNU3B4WmR2bmNTTExZb09PUV9R?oc=5)
+
+---
+
+### [Heart Strain Improved After Vasospastic Angina Treatment in Pilot Study](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">vasospastic angina</span>
+
+<span class="news-basis">Link: “vasospastic angina” → predicted indication “Prinzmetal angina” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxObzQySGh0RjIyMVpFd1FXOTBnVFVwQk1LSWJnbl9TMlhwVUFieXh1X2tOUDdoRWYya3B5T05MRlNhWHR3aWZRSlVubUlLSWJrZDBtLW1rTW9LWldobVQxY1hNQWMtc2VqMjBFQ1RIa3A2dDVHek9FcjduNGlCc2hWT2VpV2IzMklRN3VhTEhVa0FKUHA2RmhOb1FVdDA?oc=5)
+
+---
+
+### [75-year-old woman with blood clots in catheter at apartment, Brookings SD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZFB1ODhxWVJGX3Z6dVl1Y1BmSXU0N1Zlb3JWdWhKOEtkaGhHamhFbUdyb1JpYzlPbnUwNGlZNDZFT1Byb2d3ZEFRZ1RTR1dhYUVYb3BDQzREN195c0c1R3FseUtJVG0wUl96c1VJQ1ZoLUY4d1RWUDZqc2k3MzZobThfZUxFVWhPUVhXLVNINkJOXzE2V2VESnVQMHRDdTZPNGpvV2tydzVOUjVQSERKeFp3OE1xZjFPcVdKbldITXRJUWhxWDFOVU9R?oc=5)
+
+2026-12-19 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZFB1ODhxWVJGX3Z6dVl1Y1BmSXU0N1Zlb3JWdWhKOEtkaGhHamhFbUdyb1JpYzlPbnUwNGlZNDZFT1Byb2d3ZEFRZ1RTR1dhYUVYb3BDQzREN195c0c1R3FseUtJVG0wUl96c1VJQ1ZoLUY4d1RWUDZqc2k3MzZobThfZUxFVWhPUVhXLVNINkJOXzE2V2VESnVQMHRDdTZPNGpvV2tydzVOUjVQSERKeFp3OE1xZjFPcVdKbldITXRJUWhxWDFOVU9R?oc=5)
+
+---
 
 ### [Tanzanian Interviews Link Leprosy Distress to Gendered Roles and Support](https://news.google.com/rss/articles/CBMingFBVV95cUxQcDVwTV9GTVpLZ0hkc213UVhQbzJBVEF3TE1LeXEtczRKUHRxTU1hWGt0d1VPQkxZMTlYWGFzbDVKM0J0akdrT2pLLVAyRWczQWoxVEIza0tfczJpV1lnTEpqZy1lOUhianZBQ19LWjJ5YV9UYi1YUmJfaXpJOG1HNjNJT01tb1dzRjR6eExSLWVuc2RXRll2WnhsUFZkUQ?oc=5)
 
@@ -61,6 +131,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQc
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [Graphic Online](https://news.google.com/rss/articles/CBMisAFBVV95cUxNUHJDOVBUV2xJWFlabVBTWHdxemktTjZ3LW5Da19vQi0tYWlkVWhEWWVYeGplcjAtcHFtRkZ1R2F6ZmFibHBZckFPZGpNeF9OYTNnOGtvR2V5QjZ3T29JU2s2QTZvM3EwdVBSeEc1TzU5X3I4d0sxYTEtcURQY3ZVbE9yemZ3UktUOUFfQXVTX2dDcDVsN0w4N0NyMXZHeHpVVnlQMzg2SGxnS2N2UHAzOQ?oc=5)
+
+---
+
+### [Ill 63-year-old man with blood clots at Shunpike Road, Waterford PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxOY3Q5NGt6b1VaU0xWTWoyUnhZWlZYRk5VdVk0aVNPTF9UMWt1blI0Zk1jX2lsN2hzcHNWVldCZlRtU3MxT2RMYlFKNkxwWGJ1ZlRra21QMDVaam9tUEJidi04NVRfQVBQNHBlTlFMbWNmSU1XYWdaUG43TmhUcVJPUk15MkNHUlZXczVoU2w5dkM1TnBhTnFIeXhiSWtCWXRpMUdFVWJJWXFnRkNLemdtR3pVOVA5eFdENnkzTkdXZjhQQ1BkZGpF?oc=5)
+
+2026-12-19 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxOY3Q5NGt6b1VaU0xWTWoyUnhZWlZYRk5VdVk0aVNPTF9UMWt1blI0Zk1jX2lsN2hzcHNWVldCZlRtU3MxT2RMYlFKNkxwWGJ1ZlRra21QMDVaam9tUEJidi04NVRfQVBQNHBlTlFMbWNmSU1XYWdaUG43TmhUcVJPUk15MkNHUlZXczVoU2w5dkM1TnBhTnFIeXhiSWtCWXRpMUdFVWJJWXFnRkNLemdtR3pVOVA5eFdENnkzTkdXZjhQQ1BkZGpF?oc=5)
 
 ---
 
@@ -91,6 +171,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPR
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [Medium](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFE2X2NGUWxJN3lyNW1wemozM0dfLXEzS2NqbjF5cXZiejBSQl9PTmxLcmNjd3RGN2F4RlNQaUwzUWxZcmZqdERHT3pfajAyY3NBRGxNUURHZEdyUGE4Y3NxX2dLTWpSeUg5aDBROWZFcHlFdGZnYzhIMFE4TVQ5UkJERHFoUTNPcW5raUdjTlZWekxqczFqeXRST25qSGg0VWE1VEhJTnhHMi1jelhINDEzWC1ITzQtUWdYY3ZkeWpPaHM1dVE?oc=5)
+
+---
+
+### [Woman with blood clots having shallow breathing at home, Madison OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLTI2Q1hKTXFXRWNRaDlxaTNfWTBGLXJkWHpVZVdHRmdKM0xzdHctVEpod2F4cXlxS1Z1Skp2UVVrUnVYS04xdXhzUU9MejlmeTAwcmU3bllMVU8tNU0zaV9fbHEyMnVPemQwd200VE44dkl1b0tFdEZLZ3B4Z3drNDFScGp6RDJ3Z1AxVDdRbG9xNUlWSjdXbzMtcWFNWEVibXBvVFRGNkZ3RlJIZThhd285bWlyX19yLUxobEpkdDk0dw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLTI2Q1hKTXFXRWNRaDlxaTNfWTBGLXJkWHpVZVdHRmdKM0xzdHctVEpod2F4cXlxS1Z1Skp2UVVrUnVYS04xdXhzUU9MejlmeTAwcmU3bllMVU8tNU0zaV9fbHEyMnVPemQwd200VE44dkl1b0tFdEZLZ3B4Z3drNDFScGp6RDJ3Z1AxVDdRbG9xNUlWSjdXbzMtcWFNWEVibXBvVFRGNkZ3RlJIZThhd285bWlyX19yLUxobEpkdDk0dw?oc=5)
 
 ---
 
@@ -241,6 +331,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [DD News](https://news.google.com/rss/articles/CBMivwFBVV95cUxQczh2a192cUVTNFp3R29wYVpJSDFSM0w1SHlKd29IM2dJME94WmNPTV9WdmxiM0oteEVDaVBrVUJsbGxSQTJVQ0xTaXp4MzZhcFQyR1hJdElsQlBuQ21VOFJyRjU5SzYzZHU1dXE4TXA4c1BJQm44RmJ2bFJzeG55SmJ0NFdRRjVSNFFSeDhaUWw5RWdmRzZkeGlNZ0xWRlNSOE96ZTdoX3pQTlRpdHlSRFNyUGJrNk94NWxuODhCZw?oc=5)
+
+---
+
+### [Greater Work Productivity Loss Tied to a Poorer Quality of Life in Inflammatory Arthritis](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWjN3OXJ6Nzhwal9Pc2xSc3lDOVVPRTlvOV9XTkJKVHdWdFBpTzNJVTNkSWRCZjVrZjlQbHhrZDZGNnRpdFFLcGxmUkhORUFEWHIzMVF4bUR1WThmem5HYlZqX1dqejMtNDk4T1NGcjNhUE12S25Wa0xod0dhS1IzX0pmcjhxTjNXZWFtd1VJSU1xcXV4OENjV0dQVlFjTWpyTHdrZGtEWUk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">inflammatory arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “inflammatory arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWjN3OXJ6Nzhwal9Pc2xSc3lDOVVPRTlvOV9XTkJKVHdWdFBpTzNJVTNkSWRCZjVrZjlQbHhrZDZGNnRpdFFLcGxmUkhORUFEWHIzMVF4bUR1WThmem5HYlZqX1dqejMtNDk4T1NGcjNhUE12S25Wa0xod0dhS1IzX0pmcjhxTjNXZWFtd1VJSU1xcXV4OENjV0dQVlFjTWpyTHdrZGtEWUk?oc=5)
 
 ---
 
@@ -441,106 +541,6 @@ Source: [Diabetes.co.uk](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE10cDVYekNZYlFZZjdtU2JnM0MzbXI1V0dxdWNIM2ItZEY5WkxqTHNXejNObDJhUHlXODFWUThZVWhwVjlKR1lEU3JINE1ZOHctLXRGZG5rX3lHaWVUaTA1UDE5cVZGdUlBU1lzRWQyUlJMTURNc0twR0VR?oc=5)
-
----
-
-### [Govt makes reporting of leprosy cases mandatory](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMGkwaHk5dzNVQXA0alZiTm5taWtLazZYRGtDNXFxYnFfN0FFZTl0M3JMcnhocjhIRlY5S3JHRWt1c2F0aXdYQnNERHRod1p1QnlwbDUwazRYYUhWNjJfMGZMN0JaV201VXBzTkRNR0NmWGxfTlNPblJLOGVNU1FFdGs4MUxrU0FDN2JuYmVoXzk3OUd50gGaAUFVX3lxTE5wdFpObml4TTcwMmFoaGFWMmptU3FLRzRsd1o2SDJ4S2d0bHNSaDUxRGFiVkx0U1NIcUpBSXgtd2xjMmQ4SGlqTy10Mnp0amsyVFhGZVZmd0o5T2dnb0JySUJscEVMTmpBSThPT3JhdmRHSVVheTVoX3BJd0xTRWRGekFJVVdOdUVwN3JFNDAwSllKel9YSHlzQXc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [MillenniumPost](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMGkwaHk5dzNVQXA0alZiTm5taWtLazZYRGtDNXFxYnFfN0FFZTl0M3JMcnhocjhIRlY5S3JHRWt1c2F0aXdYQnNERHRod1p1QnlwbDUwazRYYUhWNjJfMGZMN0JaV201VXBzTkRNR0NmWGxfTlNPblJLOGVNU1FFdGs4MUxrU0FDN2JuYmVoXzk3OUd50gGaAUFVX3lxTE5wdFpObml4TTcwMmFoaGFWMmptU3FLRzRsd1o2SDJ4S2d0bHNSaDUxRGFiVkx0U1NIcUpBSXgtd2xjMmQ4SGlqTy10Mnp0amsyVFhGZVZmd0o5T2dnb0JySUJscEVMTmpBSThPT3JhdmRHSVVheTVoX3BJd0xTRWRGekFJVVdOdUVwN3JFNDAwSllKel9YSHlzQXc?oc=5)
-
----
-
-### [Applications Open for LRI Flagship Grant for Leprosy Research - fundsforNGOs - Grants and Resources for Sustainability](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [fundsforNGOs - Grants and Resources for Sustainability](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
-
----
-
-### [Delhi govt launches leprosy survey, makes reporting of cases compulsory](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSFQ4SUZGNTdYalptVDdKRHNRa3VSRFI5NTlUaVR6ektMSlVxUy15V1REY212NDk2NTRjWUlYLWZ4Uy1tMkFhcXU2eFdCN1JLX29aRTJzR3BXLS0xQU1jdnJiQUVRTDROT29udGdvQk05bEQzSEZReXpnQUN0ak14cDJPUDVlWXRic1dkdG1raWE4aDhj?oc=5)
-
-2026-12-09 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [tennews.in](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSFQ4SUZGNTdYalptVDdKRHNRa3VSRFI5NTlUaVR6ektMSlVxUy15V1REY212NDk2NTRjWUlYLWZ4Uy1tMkFhcXU2eFdCN1JLX29aRTJzR3BXLS0xQU1jdnJiQUVRTDROT29udGdvQk05bEQzSEZReXpnQUN0ak14cDJPUDVlWXRic1dkdG1raWE4aDhj?oc=5)
-
----
-
-### [Monument Health neurosurgeon performs region’s first vagus nerve stimulation implant for rheumatoid arthritis - Black Hills Pioneer](https://news.google.com/rss/articles/CBMiogJBVV95cUxQQ2xNdVQ0MWoxVl9Ma3BOWUtkajVxTHpleTFVZGt4Y1pMNDdneWVuUkpTc3VMbzR6S0lwZVplOFhIUGFQWTN6M0M0OHFLbG5BLVpzNXJ5cHFqbUMybVZLY2FSU1VISF9DV292S0JjbjVmSWZlOG5Cc0lkVHBPdm9uTm5UaWk1OUw2djI3bGp6WnZlZFNIenFYSzJ4WUlwRHpJeEt4OU9zam5TbkEwbGxTZUtLMnFXUGNDVHg2RUlpV3hVbzhUU3EzU2FYVW8wU2RnV1RhWjltX01Ea3NoY0c1NjEyakdOM0h6V2FHQ0Y3V3NvdXdKMkk5bDRaYkhFU29hQmNMdFJteHR0U2JhR1lFdDFoZVUtTFhwTXJDQXdSLThIdw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Black Hills Pioneer](https://news.google.com/rss/articles/CBMiogJBVV95cUxQQ2xNdVQ0MWoxVl9Ma3BOWUtkajVxTHpleTFVZGt4Y1pMNDdneWVuUkpTc3VMbzR6S0lwZVplOFhIUGFQWTN6M0M0OHFLbG5BLVpzNXJ5cHFqbUMybVZLY2FSU1VISF9DV292S0JjbjVmSWZlOG5Cc0lkVHBPdm9uTm5UaWk1OUw2djI3bGp6WnZlZFNIenFYSzJ4WUlwRHpJeEt4OU9zam5TbkEwbGxTZUtLMnFXUGNDVHg2RUlpV3hVbzhUU3EzU2FYVW8wU2RnV1RhWjltX01Ea3NoY0c1NjEyakdOM0h6V2FHQ0Y3V3NvdXdKMkk5bDRaYkhFU29hQmNMdFJteHR0U2JhR1lFdDFoZVUtTFhwTXJDQXdSLThIdw?oc=5)
-
----
-
-### [Rheumatoid Arthritis Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdERpT0pCZl9LY1Ztc2VPUmlnM0Q0SEJ6WGc0S2FVNmN1OUhmRFRUUEdmZkxtQ0VBX3g0czRVZEhqYjJyYmVWNENucG9QT1o4TGxaWlY2VWZaMW1GUHl6QjJTaFpFWFR3Yml6U2JZZVlrRGcxQ0MxVWVwUkc2eXFzYmtickdyVjZ1UUtSZEtBMXJZcW1W?oc=5)
-
-2026-12-09 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdERpT0pCZl9LY1Ztc2VPUmlnM0Q0SEJ6WGc0S2FVNmN1OUhmRFRUUEdmZkxtQ0VBX3g0czRVZEhqYjJyYmVWNENucG9QT1o4TGxaWlY2VWZaMW1GUHl6QjJTaFpFWFR3Yml6U2JZZVlrRGcxQ0MxVWVwUkc2eXFzYmtickdyVjZ1UUtSZEtBMXJZcW1W?oc=5)
-
----
-
-### ['See the person, not the disease': Leprosy surgeon wins HD Hyundai award - Korea JoongAng Daily](https://news.google.com/rss/articles/CBMivgFBVV95cUxQc3ZiVG9wZHphQm1ZbUlvZThCTUVILUoySmVla1Q1b0JxcUZmODBFVjRnQnBhOWFZSGdFdEFWZVJJazZDd2JYM2ZMNnVwNXdVQVRJbkY4TXpBS1pIQ0VUZVhwRlVQenliQnVIMG1uQ1V6U0NTem44U1FETXpINHNrRzZtdzRxVHJudENFTHFlcWV3N3JZcnozVG5LVURvWVhHaV93UTdxdUlISk5PenE1WHBwa3pYV0tJUVkxbEd3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [Korea JoongAng Daily](https://news.google.com/rss/articles/CBMivgFBVV95cUxQc3ZiVG9wZHphQm1ZbUlvZThCTUVILUoySmVla1Q1b0JxcUZmODBFVjRnQnBhOWFZSGdFdEFWZVJJazZDd2JYM2ZMNnVwNXdVQVRJbkY4TXpBS1pIQ0VUZVhwRlVQenliQnVIMG1uQ1V6U0NTem44U1FETXpINHNrRzZtdzRxVHJudENFTHFlcWV3N3JZcnozVG5LVURvWVhHaV93UTdxdUlISk5PenE1WHBwa3pYV0tJUVkxbEd3?oc=5)
-
----
-
-### [No difference seen in MACE risk with TNFi, IL-6Ri in rheumatoid arthritis - Medical Xpress](https://news.google.com/rss/articles/CBMie0FVX3lxTE1kYlQtMGN0TWdXWmFROFZzUW1jTjVseEtBaEV5NExZbVQ2OWhkb0VXdkpUa0VqalhlV1h0dmhxa3E4anZ1bHRuWW1TV24tVlhFWnV2MEFJWFZKNkotWmdoODJ3LXBnYnZnbTl0QzdNQTlNN0U3akJUYTZEOA?oc=5)
-
-2026-12-07 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMie0FVX3lxTE1kYlQtMGN0TWdXWmFROFZzUW1jTjVseEtBaEV5NExZbVQ2OWhkb0VXdkpUa0VqalhlV1h0dmhxa3E4anZ1bHRuWW1TV24tVlhFWnV2MEFJWFZKNkotWmdoODJ3LXBnYnZnbTl0QzdNQTlNN0U3akJUYTZEOA?oc=5) · [HealthDay](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWmwwMWI3bkltbFJlWG5aNXg2OFVmTFZCS3hkaHRBUXB5MG45bGFQTWNpNHFsbncxM3U1cGRRcVBRV1VydTVjeTlFcUxJWlRIWjJoN1JzRjBzSkU5SENnZEhFUlZBeXJvWE9hcnltWXhBWU5xYzQ1cGRKZ1AzcGphSzY2LU5FVjhDMmt5Z2J1YkhxSW1aVktRRTNGR2x5VzUzZm92WXh3WnpVM2haSjBGVHptSlktYWVjb2JBWkRyQUN2R3hKdm9hYU53?oc=5)
-
----
-
-### [Khunti leprosy search campaign to cover every household - Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE13X0pnNGFWTXpOUTYtT0dhZGM3Z2s1RXhxWjVIcXMzamJuMTlOTElxWWxTYnlGa19keExFbThhX2VMNHJyRk5oZHlKTGtUbl8zRy1aSHM3Q2o4V21mQW1mVXZVYUwyd09PUjJiaVltY1JndDFIamtWWE1R?oc=5)
-
-2026-12-07 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE13X0pnNGFWTXpOUTYtT0dhZGM3Z2s1RXhxWjVIcXMzamJuMTlOTElxWWxTYnlGa19keExFbThhX2VMNHJyRk5oZHlKTGtUbl8zRy1aSHM3Q2o4V21mQW1mVXZVYUwyd09PUjJiaVltY1JndDFIamtWWE1R?oc=5)
-
----
-
-### [Lincoln dig reveals remains of a medieval leprosy hospital](https://news.google.com/rss/articles/CBMivgFBVV95cUxQWDRRWS1KeDhJb29JWmwxYmpCMkM2bFJjclhBcFVQci1vbjMxU1haenlxZHNNR0IxSFZfbGlzN3ZXZS1MTi1fU0ZEaTBVem92TjBzTVhSZVZ0T0hsYnNxemlXWlQzMXVmSFN2ek1sWlVTQ1pTMXNNbjA3bWIwZWdaeXdsdnlLOE5LY0psTS1YXzJrWlJGX3d6ZXZfSXhjdGhFU2k2YVk1RVBaaEc4QkVDVGJsMDQ0cU5VbVBOd2JR?oc=5)
-
-2026-12-06 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [KarloBag.eu](https://news.google.com/rss/articles/CBMivgFBVV95cUxQWDRRWS1KeDhJb29JWmwxYmpCMkM2bFJjclhBcFVQci1vbjMxU1haenlxZHNNR0IxSFZfbGlzN3ZXZS1MTi1fU0ZEaTBVem92TjBzTVhSZVZ0T0hsYnNxemlXWlQzMXVmSFN2ek1sWlVTQ1pTMXNNbjA3bWIwZWdaeXdsdnlLOE5LY0psTS1YXzJrWlJGX3d6ZXZfSXhjdGhFU2k2YVk1RVBaaEc4QkVDVGJsMDQ0cU5VbVBOd2JR?oc=5)
-
----
-
-### [Rheumatoid and Other Inflammatory Arthritis Associated With a Modestly Higher Risk of Infection-Related Revision After Total Knee Replacement: A Registry Study of 464,041 Procedures - Gilmore Health News](https://news.google.com/rss/articles/CBMitAJBVV95cUxNbkJVNGQ5eW5TdWdhZDhpeHNhaF9LZmI0WEN6aU9vdkotQTZzbm52YzF0eGV0RFZLZ0xIdXhraVhsNjVlQlFhcXNPY1lhbThJVHl5b3UxenhQMjIxUXQ1Wl8yTU43dWZub0FoZV96LWlHUnF2ZnBvQ1dRb3p0TzJxMVFsbm0tZ2dvSWx3V29Pc0hGS2RueTEtMk15LVBES2VIV2RPQVE4SDFCVkduVWxvb2tnejFoM1YtYlhuNmRFQXJ5ZGd4V2ZOeWRScHNYMjdtaTF4enNJUmdBaGo1LVY0a3dZbEt1dDlOV2lILUVmU1FjcXZfZGUxVGNsSE1haVhzay04UWFNY0t3UEZCZHNhRFJRTXlvdzlSaElfYmtlNEFlWWF0NUotVUVnVUJoMm9rT182OA?oc=5)
-
-2026-12-06 <span class="news-indication-tag">rheumatoid</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Gilmore Health News](https://news.google.com/rss/articles/CBMitAJBVV95cUxNbkJVNGQ5eW5TdWdhZDhpeHNhaF9LZmI0WEN6aU9vdkotQTZzbm52YzF0eGV0RFZLZ0xIdXhraVhsNjVlQlFhcXNPY1lhbThJVHl5b3UxenhQMjIxUXQ1Wl8yTU43dWZub0FoZV96LWlHUnF2ZnBvQ1dRb3p0TzJxMVFsbm0tZ2dvSWx3V29Pc0hGS2RueTEtMk15LVBES2VIV2RPQVE4SDFCVkduVWxvb2tnejFoM1YtYlhuNmRFQXJ5ZGd4V2ZOeWRScHNYMjdtaTF4enNJUmdBaGo1LVY0a3dZbEt1dDlOV2lILUVmU1FjcXZfZGUxVGNsSE1haVhzay04UWFNY0t3UEZCZHNhRFJRTXlvdzlSaElfYmtlNEFlWWF0NUotVUVnVUJoMm9rT182OA?oc=5)
 
 ---
 

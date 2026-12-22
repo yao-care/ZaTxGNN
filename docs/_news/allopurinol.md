@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Allopurinol. 10 predicted indications."
 permalink: /news/allopurinol/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Allopurinol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Allopurinol?">
-<strong>Allopurinol</strong> currently has <strong>41 news articles</strong>, with 10 predicted indications.
+<strong>Allopurinol</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Allopurinol with the latest 
 <li>idiopathic copper-associated cirrhosis</li>
 <li>hepatoportal sclerosis</li>
 <li>primitive portal vein thrombosis</li>
-<li>disorder of phenylalanine metabolism</li>
+<li class="indication-matched">disorder of phenylalanine metabolism<span class="indication-tag">📰 phenylketonuria</span></li>
 <li class="indication-matched">immune-mediated necrotizing myopathy<span class="indication-tag">📰 IMNM</span></li>
 <li>antisynthetase syndrome</li>
 <li>idiopathic eosinophilic myositis</li>
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Allopurinol with the latest 
 <p><a href="{{ '/drugs/allopurinol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (44)
+
+### [Frequent Alcohol and Sweet Drinks: Gout Surges Among People in Their 30s - SBS 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE01MXoxU2JKM012Qk9KQVU4VFVMYTlCVDEwbkpKa0EzenRoUzYtUHRuYnRnZFJvNjF5UnRHT2k5bmJNbHV3X0VOcEZuOEZzNmtGTDlndmtLdnNWVFBocS1iNFhFRFVMVFVMR2F6cm130gFmQVVfeXFMUDdjNmJINGlfRFVDRnEtZVBuTlNPd1RZNTg4ZUZrMmU5RG5WeXFBZ0VNWHVFODFFVFJHd0drdHFmWE5Kc1hhejRpWWtLVHVaRjVOQWJ5QmFhdklZYnlFblNFVzRxTUlR?oc=5)
+
+2026-12-20 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [SBS 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE01MXoxU2JKM012Qk9KQVU4VFVMYTlCVDEwbkpKa0EzenRoUzYtUHRuYnRnZFJvNjF5UnRHT2k5bmJNbHV3X0VOcEZuOEZzNmtGTDlndmtLdnNWVFBocS1iNFhFRFVMVFVMR2F6cm130gFmQVVfeXFMUDdjNmJINGlfRFVDRnEtZVBuTlNPd1RZNTg4ZUZrMmU5RG5WeXFBZ0VNWHVFODFFVFJHd0drdHFmWE5Kc1hhejRpWWtLVHVaRjVOQWJ5QmFhdklZYnlFblNFVzRxTUlR?oc=5)
+
+---
+
+### [Phenylketonuria (PKU), Cefalo: "Today it is possible to build a full and active life" - jiji press](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdjMyeFd6S2EwakxDc01GalBQVzB1LVVkcTdCRUNYb1pfNHJ2TkZfMEduazhZTDhETlVFQnA5TjFRdTloWVVaSXJsVzdsQnpzS0JwMmRPT3lwWDBsT0RWcTB2Z21LWmhQN1JVZTdDc3RNUXV1b2IxTjNmOTJBUmZNYXdaQUtwZk5VM0VlaTBzMTFNeWtWU0hQUk1UcUtMeVM1a0VB?oc=5)
+
+2026-12-20 <span class="news-indication-tag">phenylketonuria</span>
+
+<span class="news-basis">Link: “phenylketonuria” → predicted indication “disorder of phenylalanine metabolism” (L5)</span>
+
+Source: [jiji press](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdjMyeFd6S2EwakxDc01GalBQVzB1LVVkcTdCRUNYb1pfNHJ2TkZfMEduazhZTDhETlVFQnA5TjFRdTloWVVaSXJsVzdsQnpzS0JwMmRPT3lwWDBsT0RWcTB2Z21LWmhQN1JVZTdDc3RNUXV1b2IxTjNmOTJBUmZNYXdaQUtwZk5VM0VlaTBzMTFNeWtWU0hQUk1UcUtMeVM1a0VB?oc=5)
+
+---
 
 ### [Middle Ear Tophaceous Gout With Ossicular Chain Involvement: A Case Report](https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3FWeDhNdldtc01wYk85MnZZRmk1MmRsUjk2TEpFV0J2QXFaeTNZclhkN1VKRWFtNEdQd2FJNVlkbVZZT3U1N1U3VU11a3lqLUYtZ18yYjd4MTBaMUFmMTVlb09WaVI1TzBsSnZaTnNaSjFra1U5bDdvT1hfNUMxVWU3aFNIU005c3VMYlpraWpNVmh2dGFCcVlsSURIdVhxNVlHaUdBRHZvUldLMXZJNS1B?oc=5)
 
@@ -71,6 +91,16 @@ Source: [NBC 5 Dallas-Fort Worth](https://news.google.com/rss/articles/CBMie0FVX
 <span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
 
 Source: [Investing.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ3VQdlNTQ0cxVi15YnNqYXRZYVIzXzNtUm5vTE5Fdk9NNmdBMm5UY01oU3BlUks3NFR3YkxGRzF2ZlNpc2FPZVNscDNLN0NqeDRpZnFTMFVtRGtObkY5U1BfRjBjTXBRSWxveW5rN1NDU2QxMFlCNzVzZGFndTI1QUl1TG12cGRzbjFNMF8zRWtUaThucXRPUFAtMzdGXzJKVC16N1ZiUXJsLTg1eDN5cnoyT0lYYlZ4ZUpWSTVEQkl6Tkhr?oc=5)
+
+---
+
+### [PFAS Mixtures Linked to Hyperuricemia in a U.S. Adult Survey](https://news.google.com/rss/articles/CBMijAFBVV95cUxPX2liMG5wek5tUnZpLTkwdmNzbHNOU010dU5IVWE4elVxN3NCRkR0bTZxVFhvX2t6MUw2Y0xhWGVSMWlqYmd3UE01YWpOX2F5cnNUN1k1aURSLTA0MEpGeDFOdVVvQ1B6b0NyVEhjTnF2Q084N2NydDVRdDZZOXQwenE0WF9NZW9jRWY1Wg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hyperuricemia</span>
+
+<span class="news-basis">Link: “hyperuricemia” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxPX2liMG5wek5tUnZpLTkwdmNzbHNOU010dU5IVWE4elVxN3NCRkR0bTZxVFhvX2t6MUw2Y0xhWGVSMWlqYmd3UE01YWpOX2F5cnNUN1k1aURSLTA0MEpGeDFOdVVvQ1B6b0NyVEhjTnF2Q084N2NydDVRdDZZOXQwenE0WF9NZW9jRWY1Wg?oc=5)
 
 ---
 

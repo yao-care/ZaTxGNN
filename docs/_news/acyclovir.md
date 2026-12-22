@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Acyclovir News
@@ -44,6 +44,76 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 
 ## Related News (50)
 
+### [Kwai Chung Hospital reports chickenpox cluster in male ward - The Standard (HK)](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMEJRRU5PNWIxdzVlX1diaTdfV1piSi1sTjJNY1pjaUZPV3dYZTRlUU51dnFic19KRkhaSnpaTDh5eW5nd0EwLW1zSGNLMjZ5OS15RGRQOVhPbWNOMGROalVmUjQwYmcwbnpZLVRkc3J0S3dwWjBjakNyOGRjOFFzRk4wWTJ3M0lOUVNuMlUyUzFQb1BQa0s0WnpQc2MyLVU3NVdKeVdsQUpWZFBZdVJV?oc=5)
+
+2026-12-21 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
+
+Source: [The Standard (HK)](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMEJRRU5PNWIxdzVlX1diaTdfV1piSi1sTjJNY1pjaUZPV3dYZTRlUU51dnFic19KRkhaSnpaTDh5eW5nd0EwLW1zSGNLMjZ5OS15RGRQOVhPbWNOMGROalVmUjQwYmcwbnpZLVRkc3J0S3dwWjBjakNyOGRjOFFzRk4wWTJ3M0lOUVNuMlUyUzFQb1BQa0s0WnpQc2MyLVU3NVdKeVdsQUpWZFBZdVJV?oc=5)
+
+---
+
+### [Kwai Chung Hospital Reports Chickenpox Cases Among Patients, Infection Control Measures Implemented](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeU9XRTUyWG1fQXJEMjJPSzVyR1ktbTZYUk5jVlpPSW5SQjYzSmFCTVluOF9qU2FHa1J1MHZjM1JHRjhsTFRWTmliSFZfWFZkWTFReUNxbTh5RS1VOVl4c01VdVZ2WHJEZlVyN1lTSGx2aTFBNUN4bFlIR044UlVFVzY5czhOUXNQb0FpSmU2ejhHVzNpd2VOZ2tUdlBWcVpXTHVFWFFpSi1xOE5LRGpKSVBXTkFYal9XUGV6NXVZSWRQSTBRY2ZaMHc0U3ZwOE1Fc3Q1TXE3NFNZVU80bEtJWmRNN3I?oc=5)
+
+2026-12-21 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
+
+Source: [巴士的報](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeU9XRTUyWG1fQXJEMjJPSzVyR1ktbTZYUk5jVlpPSW5SQjYzSmFCTVluOF9qU2FHa1J1MHZjM1JHRjhsTFRWTmliSFZfWFZkWTFReUNxbTh5RS1VOVl4c01VdVZ2WHJEZlVyN1lTSGx2aTFBNUN4bFlIR044UlVFVzY5czhOUXNQb0FpSmU2ejhHVzNpd2VOZ2tUdlBWcVpXTHVFWFFpSi1xOE5LRGpKSVBXTkFYal9XUGV6NXVZSWRQSTBRY2ZaMHc0U3ZwOE1Fc3Q1TXE3NFNZVU80bEtJWmRNN3I?oc=5)
+
+---
+
+### [Woman with chickenpox has grand mal seizure, La Mesa CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxNMG5KaU9kTjZpQzRvR0ZRN2otek00Wk5mZ2hIc0pqQmh5eGFGOWRHTzJuV3lGc0tJWl91c0ZTdVN2QUpKZlJ6UHFCWU5lc1ZVYld2SzQ3aFVBekh2V21IUlZETS1yazE3b2szdl9IODJKRkFlZU9KT0VnRnNVcmVrSWtNVW84NklVamRYWjRLU0g2amtjUHFkQnczX0lDMXo4blRxY1ZiaHBkemlDSExiRUhTblBsdU0?oc=5)
+
+2026-12-21 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxNMG5KaU9kTjZpQzRvR0ZRN2otek00Wk5mZ2hIc0pqQmh5eGFGOWRHTzJuV3lGc0tJWl91c0ZTdVN2QUpKZlJ6UHFCWU5lc1ZVYld2SzQ3aFVBekh2V21IUlZETS1yazE3b2szdl9IODJKRkFlZU9KT0VnRnNVcmVrSWtNVW84NklVamRYWjRLU0g2amtjUHFkQnczX0lDMXo4blRxY1ZiaHBkemlDSExiRUhTblBsdU0?oc=5)
+
+---
+
+### [Repeated Questions Shortened DeepSeek Answers on HIV-Related Anal Warts](https://news.google.com/rss/articles/CBMinAFBVV95cUxQM0Zkdzk0YlZ0Y2JrSU9GaDNsZHh5d3kwT19GeTJfaHE3dFU1UjJEaGtuNmNBNDZpWjZLZnJTb0NGWFdreXpzLUNXOHVVbGowcHNpWmxaakJlREpsaTd4c2ZEbDB3X0FhVkRCOENRcHhLLU5uV25zQ001YmgxamNlRVRvYm10UmwtbVNVUzVsaWwzdUVnbFVBZG5jM2U?oc=5)
+
+2026-12-21 <span class="news-indication-tag">warts</span>
+
+<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxQM0Zkdzk0YlZ0Y2JrSU9GaDNsZHh5d3kwT19GeTJfaHE3dFU1UjJEaGtuNmNBNDZpWjZLZnJTb0NGWFdreXpzLUNXOHVVbGowcHNpWmxaakJlREpsaTd4c2ZEbDB3X0FhVkRCOENRcHhLLU5uV25zQ001YmgxamNlRVRvYm10UmwtbVNVUzVsaWwzdUVnbFVBZG5jM2U?oc=5)
+
+---
+
+### [Six children are in intensive care in Bishkek with acute respiratory viral infections and chickenpox.](https://news.google.com/rss/articles/CBMirwFBVV95cUxPVDNSczJaTUhUMXZHTzU0M0tQLWxGVFFZeVVCVUdJSWgwc1hPazZXckVjeUdCSWtrdTFRUk1qbzRKTGNYY25ITjBSZHM5ZWV6YWs5ZThFbVRIX1hnNGUwZVRtMHBYdlZpT2dQRlBydEphY2FCTkxjRGhmOUN6SFBOeEJDeFNNVjM5SFlLaGVCaUZvQmo2SEZMaDBPQ2pKU0pZWGNfR0JoclBYLWdobHdJ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
+
+Source: [open.kg](https://news.google.com/rss/articles/CBMirwFBVV95cUxPVDNSczJaTUhUMXZHTzU0M0tQLWxGVFFZeVVCVUdJSWgwc1hPazZXckVjeUdCSWtrdTFRUk1qbzRKTGNYY25ITjBSZHM5ZWV6YWs5ZThFbVRIX1hnNGUwZVRtMHBYdlZpT2dQRlBydEphY2FCTkxjRGhmOUN6SFBOeEJDeFNNVjM5SFlLaGVCaUZvQmo2SEZMaDBPQ2pKU0pZWGNfR0JoclBYLWdobHdJ?oc=5)
+
+---
+
+### ['Warts and all': regional cancer survivors bare all to spread a vital message - The Land](https://news.google.com/rss/articles/CBMingFBVV95cUxQeVNUV0Y0RVBQdVM4V0czZTBqOVhsUjc3VjdJcGIwek9yOXZGcjN2M255S1l6cl9sWmhlWTZVajF1Vk5pb3draWxzd1FfZnRMTElBUzFWU1FHazAxdGZfcmkzQTFQd3lHb0czR3lzWHRKV2M5WTJiVmUyeGNzblJzbGt5Y3ZCRDlGVlQ1QzFKQ3hIc3pQOVJvdTd2N1FFZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">warts</span>
+
+<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
+
+Source: [The Land](https://news.google.com/rss/articles/CBMingFBVV95cUxQeVNUV0Y0RVBQdVM4V0czZTBqOVhsUjc3VjdJcGIwek9yOXZGcjN2M255S1l6cl9sWmhlWTZVajF1Vk5pb3draWxzd1FfZnRMTElBUzFWU1FHazAxdGZfcmkzQTFQd3lHb0czR3lzWHRKV2M5WTJiVmUyeGNzblJzbGt5Y3ZCRDlGVlQ1QzFKQ3hIc3pQOVJvdTd2N1FFZw?oc=5)
+
+---
+
+### [V.I. Health Department Finds Software Error That Left Chickenpox Cases Unreported, CDC Says - The Virgin Islands Consortium](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNenZGNmhlcnBIT1NUMTFPZnBUTGRjSGEzYnEzczFqWm1qSm5yNjNkQlE1ZDdkVUR5ZUFJSFI5Vk0xMlJoRHdVMnVtNzN6WjhERHIxN0MwSGxUMHQxSWZkNTFUOEZvXzRIaW04VFZVVEZUVHlFNkU1VkQ2V25uUmwzb1hWa0V0LXh4a1hiOW9Ob0Vkb2djM2dxVzVPeGx2Mlo5c2VGWTB6ek9Gcmx1T0ZjdmhtX1c3ZzRWTkNSaUZJY01zLUc4RjdJVTFmOGxrRXNVRzgyVUNCbWY?oc=5)
+
+2026-12-20 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
+
+Source: [The Virgin Islands Consortium](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNenZGNmhlcnBIT1NUMTFPZnBUTGRjSGEzYnEzczFqWm1qSm5yNjNkQlE1ZDdkVUR5ZUFJSFI5Vk0xMlJoRHdVMnVtNzN6WjhERHIxN0MwSGxUMHQxSWZkNTFUOEZvXzRIaW04VFZVVEZUVHlFNkU1VkQ2V25uUmwzb1hWa0V0LXh4a1hiOW9Ob0Vkb2djM2dxVzVPeGx2Mlo5c2VGWTB6ek9Gcmx1T0ZjdmhtX1c3ZzRWTkNSaUZJY01zLUc4RjdJVTFmOGxrRXNVRzgyVUNCbWY?oc=5)
+
+---
+
 ### [Canada to trial over 70 wart-resistant potato breeding lines in 2027](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUHlDWTdPMWtEcVVabGd0QTFwTmtUeWRJV1hFLWlCVVl2SlFzUHA2VzdEYVhVclQtMERtbTVMQmR4bUoxUm12bUhUcjd3ZHVsVXluZkw3c29WYU1sUzE2b1h6V3MyNUlXR1JIRElLamtpVURySjRHR19lWkc4SUlNLXF2dWl6NVQ5VjduWjc2ZEhlMWw3MjZjNUtnRHd4WGVCS0JZSTdaaTcweTVjVl9raUx4SjFiUEVKdG44aGl5Q3JCSEtv?oc=5)
 
 2026-12-18 <span class="news-indication-tag">wart</span>
@@ -51,6 +121,16 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
 
 Source: [FreshPlaza](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUHlDWTdPMWtEcVVabGd0QTFwTmtUeWRJV1hFLWlCVVl2SlFzUHA2VzdEYVhVclQtMERtbTVMQmR4bUoxUm12bUhUcjd3ZHVsVXluZkw3c29WYU1sUzE2b1h6V3MyNUlXR1JIRElLamtpVURySjRHR19lWkc4SUlNLXF2dWl6NVQ5VjduWjc2ZEhlMWw3MjZjNUtnRHd4WGVCS0JZSTdaaTcweTVjVl9raUx4SjFiUEVKdG44aGl5Q3JCSEtv?oc=5)
+
+---
+
+### [Free chickenpox vaccines available from Manx Care - 3FM Isle of Man](https://news.google.com/rss/articles/CBMimAFBVV95cUxNam9XcTNLZVhCNlJuelRuUDgtek1ISjVhRnJUWkRLUFhrbml0M0NEOXRod243emFqbHdFeUpaV0UzUjczNThLYTVEOHFjb2dUMmk1S3EzdUNrei02UVdBYTNTV1J3MVJwUDZMckJWRmJrc1YySmdyaGVXUU55bVRUX3hubFNCMmUycTlsUDh6bjhxa3pUNXZISg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
+
+Source: [3FM Isle of Man](https://news.google.com/rss/articles/CBMimAFBVV95cUxNam9XcTNLZVhCNlJuelRuUDgtek1ISjVhRnJUWkRLUFhrbml0M0NEOXRod243emFqbHdFeUpaV0UzUjczNThLYTVEOHFjb2dUMmk1S3EzdUNrei02UVdBYTNTV1J3MVJwUDZMckJWRmJrc1YySmdyaGVXUU55bVRUX3hubFNCMmUycTlsUDh6bjhxa3pUNXZISg?oc=5)
 
 ---
 
@@ -461,86 +541,6 @@ Source: [EIN News](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYS1ubmpI
 <span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
 
 Source: [WJRT ABC12](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaU8xTU1hNHpqc0ZvLUhJSnBReEczLTZHbUgtOThFMjJLZllhd05TNEZMY2lqaU5wOWdGcGczZEJxZ3VUZU1MUC12cFRILXMyUnBIN0dSN084d2VlaUNvZ1kzZ2dyTlByVldpVUJXb0UtX2tfUzJJY0RrRnJzX2NJTGtwSHhwQXFtbFE5dzdSSjRoZnZ0ejZPYXBhQzl5LU1reWtoQ3JxVTlqTmZjaDlUWUlNRC1pX2lzX0M3QWJpUUgtbEpROW91RDBYN2tETzRMVng0MlV6VHBmLWJDcWc?oc=5)
-
----
-
-### [Y&R's Cane Ashby Made An Off The Books Call And The Wart Man Might Have Answered - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY3VkakhIelJpWXpkdEdiNjAxeW5iUHNMSmVPVEtkb2NjVURJS0VPZW80V1hLN05kUHdPYzZGSmFHcGhWWFdMQW9rRUw1NDhhOFRFMmxTUHJqeUVvZnhQUG5BdVhMTzBrcloxRGxSZE9TdGtGNnlyelBDdnRUUW9GRTBGOFAyOVlGQ19mdGQyUnZSTE5QYjN3eTVlZGxkX3NpcGwyMGRiYUd0MG11RC1fOWJVVXpyd1hDRVAwLU1Rd1BYLXZ3WGUwY01GUEZYM1lLeDhRWjFZOW1XUm5JNGlHelFGSm0?oc=5)
-
-2026-12-06 <span class="news-indication-tag">wart</span>
-
-<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY3VkakhIelJpWXpkdEdiNjAxeW5iUHNMSmVPVEtkb2NjVURJS0VPZW80V1hLN05kUHdPYzZGSmFHcGhWWFdMQW9rRUw1NDhhOFRFMmxTUHJqeUVvZnhQUG5BdVhMTzBrcloxRGxSZE9TdGtGNnlyelBDdnRUUW9GRTBGOFAyOVlGQ19mdGQyUnZSTE5QYjN3eTVlZGxkX3NpcGwyMGRiYUd0MG11RC1fOWJVVXpyd1hDRVAwLU1Rd1BYLXZ3WGUwY01GUEZYM1lLeDhRWjFZOW1XUm5JNGlHelFGSm0?oc=5)
-
----
-
-### [Real-world US study finds greater risk of long COVID in 1 EDS type - Ehlers-Danlos News](https://news.google.com/rss/articles/CBMimwFBVV95cUxNbDVVbFd4bkFhajR0ZVB0NW9sc2lwOUIzSzYyMmFCQnowbnhhUExCdDV6Q21tbnc2b1RZOHgwUk1ZZ20xWkR0TFB3dGNVMFVYeHBOWXNodTdWcmplT0Ywc0RKLThrN2M5ZVhaX2N6WUlBaEpMdFYxMGdYQXNlcjhHUklQendRbFB5SEI0dkFvWl9HOFFkeFNtNFBPbw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">long COVID</span>
-
-<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
-
-Source: [Ehlers-Danlos News](https://news.google.com/rss/articles/CBMimwFBVV95cUxNbDVVbFd4bkFhajR0ZVB0NW9sc2lwOUIzSzYyMmFCQnowbnhhUExCdDV6Q21tbnc2b1RZOHgwUk1ZZ20xWkR0TFB3dGNVMFVYeHBOWXNodTdWcmplT0Ywc0RKLThrN2M5ZVhaX2N6WUlBaEpMdFYxMGdYQXNlcjhHUklQendRbFB5SEI0dkFvWl9HOFFkeFNtNFBPbw?oc=5)
-
----
-
-### [Local Author Paul Feist Launches New Humour Book, Warts and All, at Bracebridge Library - South Muskoka Doppler](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaUtvZ04wS2szdlA0T3RSRnhJQlFqX3MtVkRHdHhJT1JzVEZ5UFFxZ2twWGZhWlhPcXZRaksxZmt2WDhFcU9GNk1lQzFvQnNTYTl3Tm1yaEtPVE82R3k4TS11QWE0YXhpYjJ2MXgxVXkxdm5NNVpCYlBidzVXYVVNX3d3UHgtNDgwR1c0U21CbTlBbEE3dTBXQXR4Q0cxWmVfUDJaVUlSd2s4aE90TGlyNUJrZ1hWTnZrbGZ4SFBydWxmUQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">warts</span>
-
-<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
-
-Source: [South Muskoka Doppler](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaUtvZ04wS2szdlA0T3RSRnhJQlFqX3MtVkRHdHhJT1JzVEZ5UFFxZ2twWGZhWlhPcXZRaksxZmt2WDhFcU9GNk1lQzFvQnNTYTl3Tm1yaEtPVE82R3k4TS11QWE0YXhpYjJ2MXgxVXkxdm5NNVpCYlBidzVXYVVNX3d3UHgtNDgwR1c0U21CbTlBbEE3dTBXQXR4Q0cxWmVfUDJaVUlSd2s4aE90TGlyNUJrZ1hWTnZrbGZ4SFBydWxmUQ?oc=5)
-
----
-
-### [Man, 35, dies after two months of non-stop hiccups turned out to be CHICKENPOX attacking his brain - The Irish Sun](https://news.google.com/rss/articles/CBMilgFBVV95cUxNUzl0cGZuQUJBRHIyZ2FDbmQ4OU5OVS11Tnc2UXM2QmdDVlR4dXpxQ3B2eGFhV1Z2aXlCUl9KNWt3T29XWllhN3BsamhsOUNzeFhkRzk2V2JFd2ZTQ1Z6R0EybzdZS28xV2JvenVxRzNiOVdqSi1nRjBscXVHemxxZXpjV3ljeXhJY3pWWVV4SnRBM2VGdnc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">chickenpox</span>
-
-<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
-
-Source: [The Irish Sun](https://news.google.com/rss/articles/CBMilgFBVV95cUxNUzl0cGZuQUJBRHIyZ2FDbmQ4OU5OVS11Tnc2UXM2QmdDVlR4dXpxQ3B2eGFhV1Z2aXlCUl9KNWt3T29XWllhN3BsamhsOUNzeFhkRzk2V2JFd2ZTQ1Z6R0EybzdZS28xV2JvenVxRzNiOVdqSi1nRjBscXVHemxxZXpjV3ljeXhJY3pWWVV4SnRBM2VGdnc?oc=5)
-
----
-
-### [Chickenpox in adults: Don't underestimate the risk of serious complications.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOMVBJN05UZkNKNEZzTUJWdDkxaHNxaWhSOVFSUUlnNEY5ZmRDeXVJOGczbmcyMkx3dWhMRlhFX3VmNjNCaHctRU0wdU5LQllXeFZNRWVIXy1OQ3BOdjMxTEdkVDdmNU1IenRKcGlRLU9mdU4xTGkxaU5xOWxfcUJZNDJ5REw3T3JuVzFmRTdULXFaWnM?oc=5)
-
-2026-12-03 <span class="news-indication-tag">chickenpox</span>
-
-<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOMVBJN05UZkNKNEZzTUJWdDkxaHNxaWhSOVFSUUlnNEY5ZmRDeXVJOGczbmcyMkx3dWhMRlhFX3VmNjNCaHctRU0wdU5LQllXeFZNRWVIXy1OQ3BOdjMxTEdkVDdmNU1IenRKcGlRLU9mdU4xTGkxaU5xOWxfcUJZNDJ5REw3T3JuVzFmRTdULXFaWnM?oc=5)
-
----
-
-### [People’s Pharmacy: Reader says coconut oil helped deal with wart, skin tags - The Spokesman](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">wart</span> <span class="news-indication-tag">skin tags</span>
-
-<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
-
-Source: [The Spokesman-Review](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
-
----
-
-### [About 22 million Americans have common warts; no FDA-approved prescription drug treats them. Both trials are fully enrolled. - Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb0xJUlUyQ3VZMTdvUGRCR25za0tiUjJJSEdYUVRTelBHSEgtM091SDYxTkJNR0hVTWVJVHdqVm85eE5yay1Ud2VSd2xwY1lpakNYVHlUZzAwanVEaDdJVWFSRWp5R3ktUG5xTVdNNGxhNXFpQWlGZjNmYlFzbTV6bkZKSmxfVjhoR3JQSjJiMTRNVXZPTTVFMm5EcHNuQ3Y1cVRna3FXQThZVGQxTnVWRXE0dDJNU2VHbDhTUVo3eTU?oc=5)
-
-2026-12-03 <span class="news-indication-tag">warts</span>
-
-<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
-
-Source: [Stock Titan](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb0xJUlUyQ3VZMTdvUGRCR25za0tiUjJJSEdYUVRTelBHSEgtM091SDYxTkJNR0hVTWVJVHdqVm85eE5yay1Ud2VSd2xwY1lpakNYVHlUZzAwanVEaDdJVWFSRWp5R3ktUG5xTVdNNGxhNXFpQWlGZjNmYlFzbTV6bkZKSmxfVjhoR3JQSjJiMTRNVXZPTTVFMm5EcHNuQ3Y1cVRna3FXQThZVGQxTnVWRXE0dDJNU2VHbDhTUVo3eTU?oc=5)
-
----
-
-### [Two Months of Hiccups Signaled Fatal Brainstem Inflammation Tied to the Chickenpox Virus - Medical Daily](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZktSNGRKTzZydE9hMU9jQ0ZsSTJVY3k3TVVfZ3JmWHZjd2FkYWRlOXVaZ2VreVBhalpia2xhaV9DcHlxR0YxNzFPZ1Y3S3RUOTQ3TXNZNTNGM0NockFtNEtJcUs3OEFRSkhoWmFUODdpSnNQck92cmFxU3RreW14eWlKckpubW1KWHFESktVVWZ1YzZPZWlxSDhYOA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">chickenpox</span>
-
-<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZktSNGRKTzZydE9hMU9jQ0ZsSTJVY3k3TVVfZ3JmWHZjd2FkYWRlOXVaZ2VreVBhalpia2xhaV9DcHlxR0YxNzFPZ1Y3S3RUOTQ3TXNZNTNGM0NockFtNEtJcUs3OEFRSkhoWmFUODdpSnNQck92cmFxU3RreW14eWlKckpubW1KWHFESktVVWZ1YzZPZWlxSDhYOA?oc=5)
 
 ---
 

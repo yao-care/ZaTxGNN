@@ -3,9 +3,9 @@ layout: default
 title: "Ewing's sarcoma (ewing sarcoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Ewing's sarcoma (ewing sarcoma). 1 articles, 1 related drugs."
+description: "Health news about Ewing's sarcoma (ewing sarcoma). 4 articles, 1 related drugs."
 permalink: /news/ewing-sarcoma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Ewing's sarcoma (ewing sarcoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Ewing's sarcoma (ewing sarcoma)?">
-<strong>Ewing's sarcoma (ewing sarcoma)</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
+<strong>Ewing's sarcoma (ewing sarcoma)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “Ewing's sarcoma” and
 </ul>
 </div>
 
-## Related News (1)
+## Related News (4)
+
+### [California Confirms Ewing Sarcoma Cancer Cluster in Ladera Ranch — but Still Can't Explain the Cause - Latin Times](https://news.google.com/rss/articles/CBMiggFBVV95cUxNamlWUjNZcmRzMFQ2WmFHRlNIaXZINlM2MlZhVHB6c09PbnFFOHFYNmNfaG80aGZORzk1ZDFIZmJVQUlzaE4yYm80ZXZsUFVoeXN4UHJidldMM2VSQktrcVNmNkw4SXZYM0VjLWdlTmNEbTIyenhqVXNDUWZHMHMtZjFR?oc=5)
+
+2026-12-20
+
+Source: [Latin Times](https://news.google.com/rss/articles/CBMiggFBVV95cUxNamlWUjNZcmRzMFQ2WmFHRlNIaXZINlM2MlZhVHB6c09PbnFFOHFYNmNfaG80aGZORzk1ZDFIZmJVQUlzaE4yYm80ZXZsUFVoeXN4UHJidldMM2VSQktrcVNmNkw4SXZYM0VjLWdlTmNEbTIyenhqVXNDUWZHMHMtZjFR?oc=5)
+
+---
+
+### [California Confirms Ewing Sarcoma Cancer Cluster in Ladera Ranch, With Cases 7.5 Times Higher Than Expected](https://news.google.com/rss/articles/CBMidkFVX3lxTE54RWpYTGZHVEhJTUdEOU5jNzFSSHB1ZzZOYnJrZXFHRDdBVzU0WnhmdFhHOWRDeWZETnM1TndhUy02MC1rcmd5RHE1RFRDY3ZXcjFpTFFWQjJUTmtFSUhZamsyYmNVZk1LWDFmQm8tNWdScEgzZFE?oc=5)
+
+2026-12-19
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMidkFVX3lxTE54RWpYTGZHVEhJTUdEOU5jNzFSSHB1ZzZOYnJrZXFHRDdBVzU0WnhmdFhHOWRDeWZETnM1TndhUy02MC1rcmd5RHE1RFRDY3ZXcjFpTFFWQjJUTmtFSUhZamsyYmNVZk1LWDFmQm8tNWdScEgzZFE?oc=5)
+
+---
+
+### [Oregon youth with Ewing sarcoma wrote journal to help other kids live - The Register](https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ1pKQXVUY2s3WTg2aHEzTkJwWVU3bHdZaGRwWUJMNU1sOGhEZWZwSFZ0VjQ1ekQzMHJObkN5amVWQmJ4QVhBYzZpYWMxNkZtUWdUX3hEb25zVVM1ZTZfMWtGVG80SDNESjZiWjYyM0dXaWJzRWZQSXBEYURPMTJlVlBCd3l0NFBKeEg3REhla2xFUHdBWEZOVG1kVWNfNVpacVpKcXRJWGJmdi1NQUlN?oc=5)
+
+2026-12-19
+
+Source: [The Register-Guard](https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ1pKQXVUY2s3WTg2aHEzTkJwWVU3bHdZaGRwWUJMNU1sOGhEZWZwSFZ0VjQ1ekQzMHJObkN5amVWQmJ4QVhBYzZpYWMxNkZtUWdUX3hEb25zVVM1ZTZfMWtGVG80SDNESjZiWjYyM0dXaWJzRWZQSXBEYURPMTJlVlBCd3l0NFBKeEg3REhla2xFUHdBWEZOVG1kVWNfNVpacVpKcXRJWGJmdi1NQUlN?oc=5)
+
+---
 
 ### [The Aless Lequio Foundation awards a project from the CBM to search for a drug against Ewing's sarcoma](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa2NyZUllWlNFTDBGUUFCbWcyS2I1aUZXQnVCdVBaZzRoM2lDM204bml1N0F0YUdCd1NNbDdQOEhZT3hGM3RZZWc0ZDR1dUZJOUtZZHU3eWpJY0Ftd2xHdTVWZUt0b25RaUI4bzJDejBCZDVpVFUzMzdZRmVMMUxoVHBSSzc4Y1NSdWI4VEREdGpwMG1ReHpqTm5lTkZRX0lQZHpxcWxfLVdXMnFnWEhOM3FRUTlON0k1RmYyMlBGM2hQRndkWVRCTUUzYWFKN0xZWGY2YtIB2gFBVV95cUxQTkE2WHhULTVtNUJ2TkZQX0hEV3VMa0I3UmhkZnR6SWxiSGtuQlB6d2FWQWdqTGVKcm1Mcmd2QzhXUmRKSld3X1JTRnN5LXlWMEFnS1o0SHdtUE56OVZSTThCZXRyMzhlNy1FS0FjbnktSFp2YjFjN3dhd1pMLWlVWFdNamNwaTV6R2lQTl9MbGh1UmN5V19fdUNMb2IzWXBQQm5zOTdnM3lPRWxjdUNONTUtWVZBTjV0VGI5MWNqdmJqYmMwWUozWVFsSXRzdWFlR3lKUG9ud0owUQ?oc=5)
 

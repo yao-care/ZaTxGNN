@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sibutramine. 4 predicted indications."
 permalink: /news/sibutramine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Sibutramine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Sibutramine?">
-<strong>Sibutramine</strong> currently has <strong>6 news articles</strong>, with 4 predicted indications.
+<strong>Sibutramine</strong> currently has <strong>7 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Sibutramine with the latest 
 <p><a href="{{ '/drugs/sibutramine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [AbbVie (NYSE:ABBV) Signs $150M Raynovent Obesity Deal](https://news.google.com/rss/articles/CBMingFBVV95cUxORUtkYmhTLTNwUWc4MW8tbjFOWXdodGMxVjFUREIweEljOE9YRW9sUTJvczdxY2VJVHNRRlNGdEVZOHA2cTkyNWNPYWtoZGE4SXlITU1mWS1HUDZrS2RNWDI5ejBqZF83bnpSN1htc21UMzNZeDJWRnFEU0d6OFc3WDdPN3M0bFU1WVlFMkoyRzhSNmh4a2VYbWlxeTczZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [grafa.com](https://news.google.com/rss/articles/CBMingFBVV95cUxORUtkYmhTLTNwUWc4MW8tbjFOWXdodGMxVjFUREIweEljOE9YRW9sUTJvczdxY2VJVHNRRlNGdEVZOHA2cTkyNWNPYWtoZGE4SXlITU1mWS1HUDZrS2RNWDI5ejBqZF83bnpSN1htc21UMzNZeDJWRnFEU0d6OFc3WDdPN3M0bFU1WVlFMkoyRzhSNmh4a2VYbWlxeTczZw?oc=5)
+
+---
 
 ### [Heart Failure Societies from the U.S., Europe and Japan Release Joint Position Statement on Obesity and Heart Failure](https://news.google.com/rss/articles/CBMi6wFBVV95cUxONUc1MWRtdER6ZEROM2xFV05aeTlwM3o5c00xZldRZkNLaXM5MnFtcDJBaFpub1diNEQ2dVEzQWs1MGU3R3QwSDBPYkFFdXpEVHd0UnhtdUxlOVBpQ1RqQ2YwYmVOTTI4LUVaM2p4X3NPbDFHN1ZnY3d3alVvS3NBT3ljcW8wWi1OV2pYMTNFYm1TajlZR3ZMMU8tSkl4UWRTaWxvdHpRZmxIcWcxUDhFcnRMZ29KVW5fdzZONjNvUTZLRHU4ME1KNTZtTGp4N3FLOXNRTFZCMTZibzVLdGRZWlBQYm9ISlFiVTZB?oc=5)
 

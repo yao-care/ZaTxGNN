@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Valine. 10 predicted indications."
 permalink: /news/valine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Valine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Valine?">
-<strong>Valine</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
+<strong>Valine</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ This page combines the AI-predicted indications for Valine with the latest healt
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li class="indication-matched">sclerosing cholangitis<span class="indication-tag">📰 sclerosing cholangitis</span></li>
 <li>angle-closure glaucoma</li>
-<li>hyperthyroidism</li>
+<li class="indication-matched">hyperthyroidism<span class="indication-tag">📰 hyperthyroidism</span></li>
 <li>traumatic glaucoma</li>
 <li>aqueous misdirection</li>
 <li class="indication-matched">neovascular glaucoma<span class="indication-tag">📰 neovascular glaucoma</span></li>
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Valine with the latest healt
 <p><a href="{{ '/drugs/valine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (9)
+
+### [Gareth.T and “Hyperthyroidism Guy” Sing Together; Netizens Wildly Comment: Was He Late?](https://news.google.com/rss/articles/CBMi1AJBVV95cUxOd2wwMmV3S1JLcU84WlQwY1NtMy1QVEZ1RmJYWk0tMmxfUzNQVldGbHhSYjJpZ3Z3OVhRY0FGRF9kR0ItU0VpVGNQeVNaYVdNZTFISnhsaW9jWjQ4Y0szcWdaTUltalFYSGhTNkRpd09SZngtaG0ycm1DaU0zbFFHMThRYUhFMlFfMDdEUkJfSEpzV2VZS25GazBPVUF6S3dQQS1MdlEyUkV0NkZhRUU5VGY5bXQwV01xbllnYUhLM0NtMXowVlJxUldXVU5JTnp3UWszX2ptYmdsZzUtZ01WSlR3dTY1dWVvdjgteFNLQkpMUzI1V3pNU05rd1paMF95OG9NNnBRVThlTnhRRlU5RFQ5WkdEZHNGcWhXUWNVYUxveHZ6TDlMODN0c01Qd1BBS05ZRFJBZnhoSzNtcjYwMFYzdS1MVms4ZW4tWXZ6M2duWGZ6?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hyperthyroidism</span>
+
+<span class="news-basis">Link: “hyperthyroidism” → predicted indication “hyperthyroidism” (L4)</span>
+
+Source: [联合日报](https://news.google.com/rss/articles/CBMi1AJBVV95cUxOd2wwMmV3S1JLcU84WlQwY1NtMy1QVEZ1RmJYWk0tMmxfUzNQVldGbHhSYjJpZ3Z3OVhRY0FGRF9kR0ItU0VpVGNQeVNaYVdNZTFISnhsaW9jWjQ4Y0szcWdaTUltalFYSGhTNkRpd09SZngtaG0ycm1DaU0zbFFHMThRYUhFMlFfMDdEUkJfSEpzV2VZS25GazBPVUF6S3dQQS1MdlEyUkV0NkZhRUU5VGY5bXQwV01xbllnYUhLM0NtMXowVlJxUldXVU5JTnp3UWszX2ptYmdsZzUtZ01WSlR3dTY1dWVvdjgteFNLQkpMUzI1V3pNU05rd1paMF95OG9NNnBRVThlTnhRRlU5RFQ5WkdEZHNGcWhXUWNVYUxveHZ6TDlMODN0c01Qd1BBS05ZRFJBZnhoSzNtcjYwMFYzdS1MVms4ZW4tWXZ6M2duWGZ6?oc=5)
+
+---
+
+### [Medical transport for hyperthyroidism patient in New London, New London CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNaXVtVnFwai0yU3d4RDhvOHU4aXQwZ28xSDcyMjA1ZWRoWlRHbXBIRjNSRnkwMHFvLXNFUDNxRC1vb2RvREJYZTJfeUJxVXY3bnl0NXpHTnV3X2d0MjFRQ3N5d2h4dGhPeGZmTHZkbEpIUnowcTFoQUZWY2lacHNMbXZKRVNCREVBU1BndXdmQ18zMzNidXktbUpETEw4Wk9VdXVxM3Z6cFFiSHQ5MGtkVEdSXzJCQVlRVmVsUWJBcklzM2hBUml5YVpsdw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hyperthyroidism</span>
+
+<span class="news-basis">Link: “hyperthyroidism” → predicted indication “hyperthyroidism” (L4)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNaXVtVnFwai0yU3d4RDhvOHU4aXQwZ28xSDcyMjA1ZWRoWlRHbXBIRjNSRnkwMHFvLXNFUDNxRC1vb2RvREJYZTJfeUJxVXY3bnl0NXpHTnV3X2d0MjFRQ3N5d2h4dGhPeGZmTHZkbEpIUnowcTFoQUZWY2lacHNMbXZKRVNCREVBU1BndXdmQ18zMzNidXktbUpETEw4Wk9VdXVxM3Z6cFFiSHQ5MGtkVEdSXzJCQVlRVmVsUWJBcklzM2hBUml5YVpsdw?oc=5)
+
+---
 
 ### [Neurocardiac Crosstalk in LGI1 Encephalitis: A Case of Ictal Tachycardia Induced Left Bundle Branch Block - Neurology® Journals](https://news.google.com/rss/articles/CBMid0FVX3lxTFBlRWs2dVcyZHoxdjBRRHB5cDRETFE5dFdzcVM0a1Q2SlQxUHgxbmFSY0xVQkREeG42UmFLcnRCTU5qMmFQUjdDcVhaTVVCa21IeDZhTTBrRU8xZEQ5Z3Rzd2d4VVM3MURYTEUwVG92amszU0RybWo0?oc=5)
 
@@ -51,6 +71,16 @@ This page combines the AI-predicted indications for Valine with the latest healt
 <span class="news-basis">Link: “bundle branch block” → predicted indication “obsolete bundle branch block” (L5)</span>
 
 Source: [Neurology® Journals](https://news.google.com/rss/articles/CBMid0FVX3lxTFBlRWs2dVcyZHoxdjBRRHB5cDRETFE5dFdzcVM0a1Q2SlQxUHgxbmFSY0xVQkREeG42UmFLcnRCTU5qMmFQUjdDcVhaTVVCa21IeDZhTTBrRU8xZEQ5Z3Rzd2d4VVM3MURYTEUwVG92amszU0RybWo0?oc=5)
+
+---
+
+### [The 'Apathetic' Hyperthyroidism You Might Be Missing(1) - Psychiatric Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxPNDNZMG1tdmUzQW1JSVRueUZDZ1pYa1ZjWlAyQzRrd1V4M0FVMzVpeWpNcEV1cHYyeDVpZlpDeHBJQWtYZmdUUUVoTmx0T3VpR3FoVHNvOVpZaDZMeEQ2NGNkam8wT1V4M2JGekZENGVraHdUaF9zYmRlT1d3UXlXc2tCZ2RnY1ZpbG5OUDc5emdpQ1Bf?oc=5)
+
+2026-12-17 <span class="news-indication-tag">hyperthyroidism</span>
+
+<span class="news-basis">Link: “hyperthyroidism” → predicted indication “hyperthyroidism” (L4)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMilAFBVV95cUxPNDNZMG1tdmUzQW1JSVRueUZDZ1pYa1ZjWlAyQzRrd1V4M0FVMzVpeWpNcEV1cHYyeDVpZlpDeHBJQWtYZmdUUUVoTmx0T3VpR3FoVHNvOVpZaDZMeEQ2NGNkam8wT1V4M2JGekZENGVraHdUaF9zYmRlT1d3UXlXc2tCZ2RnY1ZpbG5OUDc5emdpQ1Bf?oc=5)
 
 ---
 

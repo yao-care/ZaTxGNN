@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cocaine. 10 predicted indications."
 permalink: /news/cocaine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Cocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Cocaine?">
-<strong>Cocaine</strong> currently has <strong>46 news articles</strong>, with 10 predicted indications.
+<strong>Cocaine</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Cocaine with the latest heal
 <p><a href="{{ '/drugs/cocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (50)
+
+### [Person has severe allergic reaction in Cupertino, Cupertino CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLUJUTnRmaFUzQ3l3SGloWkQzZHMtMjZPYTJVd2lzbDRDeXAweGFubGh6Y1pHWDl6OEVhWkxCSkZvckFpcGhVOGc1S05JRzE2MmhLeEYycUFiV1JDcFVKQzlFVk5xX2N0R1o4a0lzLTBSZkMzLU8xcm9hZ3pTRjFsbGpuLUdZc3NMTFlmMkVtVVJMUVVDcEVBd3Fzc2hwcng2WHBvWnAwb0sxYml4YVJLVm5vWk1yRG00TUFaeU00RmFwTGNzZ2RnNzNpNndzVWl6LTBJ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L4)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLUJUTnRmaFUzQ3l3SGloWkQzZHMtMjZPYTJVd2lzbDRDeXAweGFubGh6Y1pHWDl6OEVhWkxCSkZvckFpcGhVOGc1S05JRzE2MmhLeEYycUFiV1JDcFVKQzlFVk5xX2N0R1o4a0lzLTBSZkMzLU8xcm9hZ3pTRjFsbGpuLUdZc3NMTFlmMkVtVVJMUVVDcEVBd3Fzc2hwcng2WHBvWnAwb0sxYml4YVJLVm5vWk1yRG00TUFaeU00RmFwTGNzZ2RnNzNpNndzVWl6LTBJ?oc=5)
+
+---
+
+### [Children With Allergic Rhinitis Had Higher Atopic Dermatitis Prevalence](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">allergic rhinitis</span> <span class="news-indication-tag">rhinitis</span>
+
+<span class="news-basis">Link: “rhinitis” → predicted indication “rhinitis” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5)
+
+---
+
+### [Person has severe allergic reaction at Groton apartment, Groton CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQTRUWWFwNWQzdjZLMTQ5Z0NvYlhIS21qMHVZQlJ3QmdIX09BbU9fUE1pUkhjSGdzUzdHOXJuY252NmpwbjlodnlFZkxhQ29adkdOQklOMzB1SHByUTBDWkJtNlNqbGFtTjNnMVd1MDJaN2RTcERIODJ3dC11TU5mTWJadEtidXhIVEZfUWlWODdQeFZmQUlfeC03SjAzRTVlbkFGRnBaR3VKb0lWdGN6WW1SZXJsa3UyS1FEclltVzU?oc=5)
+
+2026-12-20 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L4)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQTRUWWFwNWQzdjZLMTQ5Z0NvYlhIS21qMHVZQlJ3QmdIX09BbU9fUE1pUkhjSGdzUzdHOXJuY252NmpwbjlodnlFZkxhQ29adkdOQklOMzB1SHByUTBDWkJtNlNqbGFtTjNnMVd1MDJaN2RTcERIODJ3dC11TU5mTWJadEtidXhIVEZfUWlWODdQeFZmQUlfeC03SjAzRTVlbkFGRnBaR3VKb0lWdGN6WW1SZXJsa3UyS1FEclltVzU?oc=5)
+
+---
+
+### [Person suffering anaphylaxis at 69th St and Northern Blvd, Queens NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxNelNVNURBZmZGYU9oQWR2WkczMU1VVFhGSFhKWXprY25HaHc1NWhLSFhxTzl0dEd5Nzh6SXdvQ0tDMzhkd3NicF9WQzlrdllMeG1aandJUmJsc1lpak40dUxxcHlaX1lTbmFpWU1mbGJlTkppSGRnLS04RmozTkw1d0hGVE9qYWJIWnBITDNoQ2FJSmd1QVkxT3plUmk1UFJMbEpyNG5Id2Iwemlkdlgzc0VjOFh3N1NOSEVmckZRNWEtY2l0bWhN?oc=5)
+
+2026-12-20 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L4)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxNelNVNURBZmZGYU9oQWR2WkczMU1VVFhGSFhKWXprY25HaHc1NWhLSFhxTzl0dEd5Nzh6SXdvQ0tDMzhkd3NicF9WQzlrdllMeG1aandJUmJsc1lpak40dUxxcHlaX1lTbmFpWU1mbGJlTkppSGRnLS04RmozTkw1d0hGVE9qYWJIWnBITDNoQ2FJSmd1QVkxT3plUmk1UFJMbEpyNG5Id2Iwemlkdlgzc0VjOFh3N1NOSEVmckZRNWEtY2l0bWhN?oc=5)
+
+---
 
 ### [Patient having severe allergic reaction at East Holmes Road, Memphis TN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQXzA5UVh5WVByS0hCblF3b3JRQ0dvWGlfLVE3MTFoYldUZU1QcUJ5WFFxMnFrOFVlbVV0bWRYYy1uUThIcWRjZFJoaEplSG9oZFptMlM3MkVFUUZ6bTVUTGMzSjAyUWt0ckdjSmVRSGdwOGFUX1R6LVY0LWVOSlNmbzBGaDFXX0FNWEh4d2N0R3hNcEF6SXVuZ2lYa2wxMUxfeTJBeFdUdmxqUTdJREpMVTdHcFRJbEtHWm5YU3Fid1JtbFc0ZXRV?oc=5)
 

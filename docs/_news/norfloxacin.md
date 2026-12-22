@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Norfloxacin. 10 predicted indications."
 permalink: /news/norfloxacin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Norfloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Norfloxacin?">
-<strong>Norfloxacin</strong> currently has <strong>13 news articles</strong>, with 10 predicted indications.
+<strong>Norfloxacin</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Norfloxacin with the latest 
 <p><a href="{{ '/drugs/norfloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
 
 ### [97pc children vaccinated against typhoid in Bangladesh: UNICEF - New Age BD](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWHNpWUl1clpVTXNRRF9MbmRRVXl0dURwNU1odTB3RUEtLXU0LWs2UWpDdTJGYi1LMDRHZGwwMlJ0OFhJWGJnVDAwQ3dOaXNpMnFFcnpCSkxlSnNUazFyaWR2UklxWDN1aDNVV0tqTlFJTURBTW8zSVRiOTI1TmZWQkd1S2RIV0ZXZ0pmN013cUhNeWc?oc=5)
 
@@ -81,6 +81,16 @@ Source: [New Age BD](https://news.google.com/rss/articles/CBMifEFVX3lxTFBvRURrej
 <span class="news-basis">Link: “typhoid” → original (approved) indication</span>
 
 Source: [New Age BD](https://news.google.com/rss/articles/CBMidkFVX3lxTFAyZFJ6MWt4TGRwUWVDSmhERU9obGFwWUZoTTZPS2VKaGgyUVdBT3dleXdhRFhuT2YwMm9JWjBHVUFwQWwxd3FOUTJUMFJoTzdCcWs2MGRuOGxJTjBBTDV0ZW93SFlvZWxseEJQZ3RIX2JTT1Y4TkE?oc=5)
+
+---
+
+### [Clinical Overview of Typhoid Fever and Paratyphoid Fever - Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMidEFVX3lxTE9BUWtvOTBld2Rkd2xqS3JzbHRFZVRkZGJRdlVhUkd4dEZFQmFqOXVGU053b1NHeERnTF9rVW5Ga3BKdkpPazBBVzh0eVBMWTZQU3EzMnFHbVdkbzNScmdlMVJsRWNSeFhGaGNRS2ctRU9sMEI3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">paratyphoid fever</span> <span class="news-indication-tag">typhoid fever</span>
+
+<span class="news-basis">Link: “typhoid fever” → original (approved) indication</span>
+
+Source: [Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMidEFVX3lxTE9BUWtvOTBld2Rkd2xqS3JzbHRFZVRkZGJRdlVhUkd4dEZFQmFqOXVGU053b1NHeERnTF9rVW5Ga3BKdkpPazBBVzh0eVBMWTZQU3EzMnFHbVdkbzNScmdlMVJsRWNSeFhGaGNRS2ctRU9sMEI3?oc=5)
 
 ---
 

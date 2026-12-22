@@ -3,9 +3,9 @@ layout: default
 title: "pneumonia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pneumonia. 13 articles, 2 related drugs."
+description: "Health news about pneumonia. 17 articles, 2 related drugs."
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # pneumonia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about pneumonia?">
-<strong>pneumonia</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
+<strong>pneumonia</strong> currently has <strong>17 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,45 @@ This page brings together the latest health news about “pneumonia” and lists
 </ul>
 </div>
 
-## Related News (13)
+## Related News (17)
+
+### [Frankie Valli Died From Pneumonia After Respiratory Failure](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DY3E1ZEZ2LWlaMERpNXV6WWozNDdWZ0Q1M19yV1N3OEZWQnJMWEhsRHkyVnhaRUJPX1BxLXY2U1EyVjM2Yk5fM3dmQTBkYnNPWGp2UjRVS1BOSEkzT1UwbkhQQQ?oc=5)
+
+2026-12-22
+
+Source: [Peradaban.id](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DY3E1ZEZ2LWlaMERpNXV6WWozNDdWZ0Q1M19yV1N3OEZWQnJMWEhsRHkyVnhaRUJPX1BxLXY2U1EyVjM2Yk5fM3dmQTBkYnNPWGp2UjRVS1BOSEkzT1UwbkhQQQ?oc=5) · [Limapagi](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BMHNVRlllWmZNcW5lVnRReEFJUGZZRlVSdk0zUjRGQmFDbTJYOVVQYzlWdFhDSy1iNUZpLWVpSFFOd1VZYy1lOU4xSGhnTUVSN3V2cWJoZmJWbWtBeERwX0FR?oc=5) · [cwibc.co.id](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PckdzejBHZlNSM2NYU1NoMDJmc1FIdC1Qc0lTWXM2a2VQalp4MmdtYzZDaDVvcFVYcGRKZG9aZW5hWktyZ3paRDZFM0MzU3B3Qlo0anloZlVQeUVjMXVmTzBB?oc=5) · [bsinews.id](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HUVpRTDk0RHRsMkxQQTNDeW9zUUlPaHczSGJrcjdWZm44cnV5UDk2X01ib1ExWmtmR0IybU5Odkp1YkFxOTRiUFUzTW5WclBKV1pPcUd6VHdYN0NDT2xGNFpXMWJ0RmM?oc=5)
+
+---
+
+### [Frankie Valli died of pneumonia due to respiratory failure: Report](https://news.google.com/rss/articles/CBMiswFBVV95cUxNa1YwOFZfdDN5LVhiSlo5NHV1TzBvNGRxYmlBa2xqSENiRHRkOUdiODBfLS1VZ3ZiNkdGNUNUZVFwejY5c2Jmck1xQTh4OGxsdEVFcUg3NlpwdW9TNmVLRFFZZHFUeEZtQzByMlhuaGhHSG5GakJIenNNSDRqMmZpQ1B0RW5zTHNNYWczNndmdThLb3BSclZXVllNNGRHTFBzdjJ2cnU3QW5xYUZnUmJsRy1BSdIBuAFBVV95cUxQSWZNNmRpak5pVGRzUjA1Q3dsUzVZemgxOUpIZThDYVJwRksyUHo3elpUTUx6NUpCMEVHVXB0TF9Ib1NNVURGNmlkNkxIaDBkOE5XWnY3T2JQSm02VnZPQVVEZVcySnE0aWVibVNkVG84djlVcFdHWmJJaGlNWWwtclNNREJlOWU5VDdVS2UzQ1FWZjJnZ0lDLWVXbk5qV0JPTHFodEl4UXdZNzhkcnI5YXFpdGUyRzQ1?oc=5)
+
+2026-12-22
+
+Source: [OzarksFirst.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxNa1YwOFZfdDN5LVhiSlo5NHV1TzBvNGRxYmlBa2xqSENiRHRkOUdiODBfLS1VZ3ZiNkdGNUNUZVFwejY5c2Jmck1xQTh4OGxsdEVFcUg3NlpwdW9TNmVLRFFZZHFUeEZtQzByMlhuaGhHSG5GakJIenNNSDRqMmZpQ1B0RW5zTHNNYWczNndmdThLb3BSclZXVllNNGRHTFBzdjJ2cnU3QW5xYUZnUmJsRy1BSdIBuAFBVV95cUxQSWZNNmRpak5pVGRzUjA1Q3dsUzVZemgxOUpIZThDYVJwRksyUHo3elpUTUx6NUpCMEVHVXB0TF9Ib1NNVURGNmlkNkxIaDBkOE5XWnY3T2JQSm02VnZPQVVEZVcySnE0aWVibVNkVG84djlVcFdHWmJJaGlNWWwtclNNREJlOWU5VDdVS2UzQ1FWZjJnZ0lDLWVXbk5qV0JPTHFodEl4UXdZNzhkcnI5YXFpdGUyRzQ1?oc=5)
+
+---
+
+### [Frankie Valli Cause of Death: Pneumonia Due to Respiratory Failure, Representative Confirms](https://news.google.com/rss/articles/CBMibEFVX3lxTE1vYzhDZ3E4NVZlLWZCWUdVakNUbDNkZDE4bGRlSUZyZVRJSHhYb2JCWGpTdnhCa2pFQmVNWkZiS2pRSE01emVVU1M2NWwtRVlvUG1vdmh0TmFKeVdJSk5vNXNHS2JlbHdmX2RIdw?oc=5)
+
+2026-12-22
+
+Source: [stupidDOPE](https://news.google.com/rss/articles/CBMibEFVX3lxTE1vYzhDZ3E4NVZlLWZCWUdVakNUbDNkZDE4bGRlSUZyZVRJSHhYb2JCWGpTdnhCa2pFQmVNWkZiS2pRSE01emVVU1M2NWwtRVlvUG1vdmh0TmFKeVdJSk5vNXNHS2JlbHdmX2RIdw?oc=5)
+
+---
 
 ### [Warning: RSV virus can cause pneumonia and severe respiratory failure.](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JY0FHZkpCTjNmRVo0Z3RRcXBRYm9oektXU1ZUbDRybGZTV1NycWR0d05IVTRmbUVWcEt1clBaUWtSeFNMeFBRQzc5aXMycXc0dzZ5bkVjQlRPcmZuNEhMdVZKcVpvUTA4UlhBd0ZOR2dzeHNMWnVCTlM1a2EzTDA?oc=5)
 
 2026-12-20
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE5JY0FHZkpCTjNmRVo0Z3RRcXBRYm9oektXU1ZUbDRybGZTV1NycWR0d05IVTRmbUVWcEt1clBaUWtSeFNMeFBRQzc5aXMycXc0dzZ5bkVjQlRPcmZuNEhMdVZKcVpvUTA4UlhBd0ZOR2dzeHNMWnVCTlM1a2EzTDA?oc=5)
+
+---
+
+### [RSV Can Lead to Bronchiolitis in Young Children, Pneumonia in Older Adults](https://news.google.com/rss/articles/CBMigAFBVV95cUxPVmFoWXNIRjVCMmY1bGZ4UW9feWcxaURPRnVYSy02dGM5SkRHRGkxX0wyODh0RGVwLWlTYi1NbjhMN3hvVUtWU2c3eDR0LVB0b05LdmIzRGxRUWs5LXByYkY4UVBSc3NmMEJmamtzZk1rU2JndFhCbGlOeHZoMzhIZg?oc=5)
+
+2026-12-19
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxPVmFoWXNIRjVCMmY1bGZ4UW9feWcxaURPRnVYSy02dGM5SkRHRGkxX0wyODh0RGVwLWlTYi1NbjhMN3hvVUtWU2c3eDR0LVB0b05LdmIzRGxRUWs5LXByYkY4UVBSc3NmMEJmamtzZk1rU2JndFhCbGlOeHZoMzhIZg?oc=5)
 
 ---
 

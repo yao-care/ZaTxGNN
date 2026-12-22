@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "DEXTROMETHORPHAN"
 predicted_indications: ["nasal cavity disease", "faucial diphtheria", "trigeminal autonomic cephalalgia", "cervical disc degenerative disorder", "allergic urticaria"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-22
 description: "Dextromethorphan: predicted new indication nasal cavity disease (evidence level L5). In South Africa: 40 SAHPRA registrations (23 valid)"
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Iron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>18 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>23 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,47 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (23)
+
+### [Ferroportin Inhibition for MDS Iron Overload Treatment - Pharmacy Practice News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLU9RVV9tcUxCeVAwRXJ0R3RQY01DMGhSYUtGUWdRSVZPVnhHaWRhNHlXVUdLSnZLXzhTZDFta0NiVE5LMGtuM0tnWVByOHR1OFFxSm11X0VRRUUwckVqeUtTcnNnLVNabGtHZHBRUEMwaXJhdG9ORzRjN3FfcEp6SDVQZXNBd1lvUk9aWnRWUS1YWkUzWExqQmwtOUJGUTFuc242QUZ5bnlmbmRSLWZFLXFOUXQxaXRxVjFyRF9vQ3FIc3BmN1k0N2lvOHgtZWxh?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Pharmacy Practice News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLU9RVV9tcUxCeVAwRXJ0R3RQY01DMGhSYUtGUWdRSVZPVnhHaWRhNHlXVUdLSnZLXzhTZDFta0NiVE5LMGtuM0tnWVByOHR1OFFxSm11X0VRRUUwckVqeUtTcnNnLVNabGtHZHBRUEMwaXJhdG9ORzRjN3FfcEp6SDVQZXNBd1lvUk9aWnRWUS1YWkUzWExqQmwtOUJGUTFuc242QUZ5bnlmbmRSLWZFLXFOUXQxaXRxVjFyRF9vQ3FIc3BmN1k0N2lvOHgtZWxh?oc=5)
+
+---
+
+### [High-Iron Diet Alters Liver Zonation and Lipid Metabolism in Mice](https://news.google.com/rss/articles/CBMilAFBVV95cUxQdHhwOGVDY1Q3cUp3MXBkSlhVTWNla2ZScXNTcGREWExOUkt5SlpqRWFlclQ3T1QyLUFIQUtMZk5mLWpPdXpUdnJZNDhGckZGOXJPVEhFV2lyZmg3ZWRKSGg3ZmdkX2FjQWh3YkRnVkRVcFdwZXM4VWdRRWptUXBlRE5wZUxXVDhkNUd0OWN3TWJ3R3JI?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxQdHhwOGVDY1Q3cUp3MXBkSlhVTWNla2ZScXNTcGREWExOUkt5SlpqRWFlclQ3T1QyLUFIQUtMZk5mLWpPdXpUdnJZNDhGckZGOXJPVEhFV2lyZmg3ZWRKSGg3ZmdkX2FjQWh3YkRnVkRVcFdwZXM4VWdRRWptUXBlRE5wZUxXVDhkNUd0OWN3TWJ3R3JI?oc=5)
+
+---
+
+### [Iron Saturation Transferrin Binding Tests Market Growth Supported by Anemia Screening and Chronic Kidney Disease Monitoring Through 2035 - News and Statistics](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcjVrVE5zRjhJODYyYnNyUHY2UHNFdm1POXRwNkFHNExBLUpzVWVDbFBDcmRwNllJNHc5TmtOQ0dLTzBkdnl3dHkxajJyV3B4Qko0MHJ4TGRJRFdCWDdiRGpEajlJb1JfSlhoSW9venludTNGQWNucWdsT2M1NnRvWnZRdWhsVnBYanJNWXV6cTNyWDhmQ0tjTXFOdGFTVXhoZ3VUYk96TEluUm9RalJqNEplSFUwWE1iMld2WGRuV1ZCdm5uaTNUZU5FWkVpaUozWl9TSFRpcE14T0F2YWhOM0NTRFJsQndOMElHb1lqUnZtbGp6QmZn?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [IndexBox](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcjVrVE5zRjhJODYyYnNyUHY2UHNFdm1POXRwNkFHNExBLUpzVWVDbFBDcmRwNllJNHc5TmtOQ0dLTzBkdnl3dHkxajJyV3B4Qko0MHJ4TGRJRFdCWDdiRGpEajlJb1JfSlhoSW9venludTNGQWNucWdsT2M1NnRvWnZRdWhsVnBYanJNWXV6cTNyWDhmQ0tjTXFOdGFTVXhoZ3VUYk96TEluUm9RalJqNEplSFUwWE1iMld2WGRuV1ZCdm5uaTNUZU5FWkVpaUozWl9TSFRpcE14T0F2YWhOM0NTRFJsQndOMElHb1lqUnZtbGp6QmZn?oc=5)
+
+---
+
+### [Royal tofu is rich in fiber, iron and notable health benefits](https://news.google.com/rss/articles/CBMipgFBVV95cUxQLWFfZVFna01jcEJQMC1xYlJxQzRQcENXd2hnMnNlRktfTmRjLU5tNGY2YmxpVGhpM0xNX0czbmV6QjFyWVYxYU5DX2lDcG1lNkQ5OWRIWnVfd0g2aE9PdnVCN1FrZWl5ZnZjcER0bk01X3Y5aVJaa2pGVi1mek84Ni0xR09aVlZlVDlJVExsLTNVejVyS1d0WGt4MDY0dlVsYmJVNV9n?oc=5)
+
+2026-12-20 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxQLWFfZVFna01jcEJQMC1xYlJxQzRQcENXd2hnMnNlRktfTmRjLU5tNGY2YmxpVGhpM0xNX0czbmV6QjFyWVYxYU5DX2lDcG1lNkQ5OWRIWnVfd0g2aE9PdnVCN1FrZWl5ZnZjcER0bk01X3Y5aVJaa2pGVi1mek84Ni0xR09aVlZlVDlJVExsLTNVejVyS1d0WGt4MDY0dlVsYmJVNV9n?oc=5)
+
+---
 
 ### [From Screening to Treatment: Unmet Needs in Iron Deficiency Management in Heart Failure](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbGpWdGQ4V0RYM0xfSDA3NXY0OFRDdEJSQTJkbDJVaHlNNEJNOGRRN1lSMzk3cW1tRC1vWENLOHpCcTdodmk0SXdYQnhIUmJna0tVMnEtbFh4MzJUU2FTd2lWbzhRc0hySHdHZU4xYkp5NDE2V3NIQWM0WWtXQVRZd0tVU1ZPdUh4cFpqZHNHU29WX2pkVDdyVTBIT2FMeV9HSmlxRmhZWHpZelhXZnRheU9SQmlqcUZPblROS1Z5a0VaZlk?oc=5)
 
@@ -66,6 +106,16 @@ Source: [The American Journal of Managed Care](https://news.google.com/rss/artic
 <span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
 
 Source: [The Mirror](https://news.google.com/rss/articles/CBMidkFVX3lxTE5UU2pkbHFvNjd4Y3pHX0tSNDJleXdNMW5IQU1oR3ZOVk5CVUt3YVZpaXdpbEQ0QmlTSUIzVDVISnp1S2h6Ry1RZ2EwY2JSWTRzeXB3aExLRTF3TG16Q1FqOURVc1Z2S0hCQW9JUmhVN19XeHVNWnfSAXtBVV95cUxQY2s2eThlQWV5WjdQTHVjTmstTXZlUGFxam5tTkJ4WU1jdmdwekZmdDJJVkZveDUyTGpvZEd1TDdscU55cWFxZk1BSTNOVkttdG1HeVJvaGFhbG5ZWmU2SE9TUGpnOWlMeHZpeVZjVDJyX0d5aEI5VHZOdEE?oc=5)
+
+---
+
+### [Forecast Indicates Global Iron Chelation Therapy Market Will Exceed $3.68 Billion by 2030 - EIN News](https://news.google.com/rss/articles/CBMiygFBVV95cUxOS01kOXdnZlRydHJzMjFRTmlMc1ZPR3ExMEZ6cklWaXBNLTczd0gtNHpWd3VCcDQweHo5TXc3RGlwRFBCaWJoYVhZcWRsMHdjYWJCSklPNGdwVjg0V2tKWU5YcFdkc3NITTNoT2syMHhyTDc1Y0pINVNCcC01bURJajF4WDU2V1BLeGVDODNpdGhfY0ZWZzVWLUZ2N29fcms0empuSjNHSENIc1BjVnMzOTdoZjVvd3gwV2xvU2Z6a2x4SmdGNVA5ZWFn?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMiygFBVV95cUxOS01kOXdnZlRydHJzMjFRTmlMc1ZPR3ExMEZ6cklWaXBNLTczd0gtNHpWd3VCcDQweHo5TXc3RGlwRFBCaWJoYVhZcWRsMHdjYWJCSklPNGdwVjg0V2tKWU5YcFdkc3NITTNoT2syMHhyTDc1Y0pINVNCcC01bURJajF4WDU2V1BLeGVDODNpdGhfY0ZWZzVWLUZ2N29fcms0empuSjNHSENIc1BjVnMzOTdoZjVvd3gwV2xvU2Z6a2x4SmdGNVA5ZWFn?oc=5)
 
 ---
 

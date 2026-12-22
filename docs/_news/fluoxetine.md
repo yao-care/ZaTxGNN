@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluoxetine. 8 predicted indications."
 permalink: /news/fluoxetine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Fluoxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Fluoxetine?">
-<strong>Fluoxetine</strong> currently has <strong>25 news articles</strong>, with 8 predicted indications.
+<strong>Fluoxetine</strong> currently has <strong>31 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,57 @@ This page combines the AI-predicted indications for Fluoxetine with the latest h
 <p><a href="{{ '/drugs/fluoxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (31)
+
+### [Schizoid (1980)](https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRjhCdTFTOHhUN1hFVkZ6Wk9aODR4UkxRNU1aMHY2ZEF6b29faEJUVGxCZWpFQjA2UWFFdlVvaVdCTzdvVG9CczBRSHVNb3A5U3JxMjAtcmpvZkl1UnNNZFpmS3JWTE5EdnZwMU1R?oc=5)
+
+2026-12-21 <span class="news-indication-tag">schizoid</span>
+
+<span class="news-basis">Link: “schizoid” → predicted indication “schizoid personality disorder” (L5)</span>
+
+Source: [IMDb](https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRjhCdTFTOHhUN1hFVkZ6Wk9aODR4UkxRNU1aMHY2ZEF6b29faEJUVGxCZWpFQjA2UWFFdlVvaVdCTzdvVG9CczBRSHVNb3A5U3JxMjAtcmpvZkl1UnNNZFpmS3JWTE5EdnZwMU1R?oc=5)
+
+---
+
+### [What forms does LGBTI-phobia take in Barcelona? - Ajuntament de Barcelona](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVjRWVDNKWE1yQzZpc1VFdFRYSmNNa2EwTWpSWE1mTkdoeWJNcGN1YXRTT0RTekZaMVYxLU8tVWlZamRUYzRoZGxJRnB4SHNXUkc4TEh3a0NBa3BILW5sVHNJcnk0MEZjam9rX1lNakllZVdLOThSYVJOYkptRG9scVFxVjFuSm9QQVFnNG9sU3lzaG1NSUJBVVZZWllPSDJpLWVNNnVOQ2NCaHFjOGtIeFR3aUpaSGIwNmtIc2xxcVZzSkk?oc=5)
+
+2026-12-20 <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [Ajuntament de Barcelona](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVjRWVDNKWE1yQzZpc1VFdFRYSmNNa2EwTWpSWE1mTkdoeWJNcGN1YXRTT0RTekZaMVYxLU8tVWlZamRUYzRoZGxJRnB4SHNXUkc4TEh3a0NBa3BILW5sVHNJcnk0MEZjam9rX1lNakllZVdLOThSYVJOYkptRG9scVFxVjFuSm9QQVFnNG9sU3lzaG1NSUJBVVZZWllPSDJpLWVNNnVOQ2NCaHFjOGtIeFR3aUpaSGIwNmtIc2xxcVZzSkk?oc=5)
+
+---
+
+### [Exclusive: Nike 27-28 Third Kits to Feature 'Phobia' Theme - Footy Headlines](https://news.google.com/rss/articles/CBMipAFBVV95cUxPY3JmQzFxbTJsWnVoQ2dnWmNhci1uLTNSRHN6RFhTN0duX3p0UWFDYXJCVVVhS2k4eXpaZUtSRy01dXBqUGFHQ1h2THFldFNmdVVGdHlRTVpvdEdPOTdZSXBMaG8yUmJuZlVCUXRTcWdDZnJPZTBqd044UkhYR2VHc1p0VHdGS1JCdEluTjhMT0pmTUhCd2ltNzVGUFhnUzFaNjNMdA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [Footy Headlines](https://news.google.com/rss/articles/CBMipAFBVV95cUxPY3JmQzFxbTJsWnVoQ2dnWmNhci1uLTNSRHN6RFhTN0duX3p0UWFDYXJCVVVhS2k4eXpaZUtSRy01dXBqUGFHQ1h2THFldFNmdVVGdHlRTVpvdEdPOTdZSXBMaG8yUmJuZlVCUXRTcWdDZnJPZTBqd044UkhYR2VHc1p0VHdGS1JCdEluTjhMT0pmTUhCd2ltNzVGUFhnUzFaNjNMdA?oc=5)
+
+---
+
+### [Devendra Fadnavis alleges ‘Hindu phobia’ in the West, cites removal of World Hindu Congress video | Mumbai news - Hindustan Times](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNc0hTVEk1TEd6aFoyak9XelFXN2gtTjZFV0d1aXlTOVp6UXdxanAzZWdVcVd4akphZFBsSHNOamJrZDdvYXZZOUJVWXpRN2NBemoxTmpySGdKZk0tNHh1M2NlbDBIcFNfdUtPNGd5aGJDRTBtVXJBaU5VTUxXakcwU1VDdnpwcWlrSjR3NmFhRFlhM1BtM2M5cHdkZXg1QlotMEV2RXFhcWEySzlHSHAwNXdndXlzMlZjdWs5T2ZjYVBYSThhX19BYzhoeGZKNzYwMEdDNnVYOFZkbDJyc3RUaS1qTzZQN3FBbDYzbzc1Y1paVkRBWGNneTc4TGtaQdIB_gFBVV95cUxNc0hTVEk1TEd6aFoyak9XelFXN2gtTjZFV0d1aXlTOVp6UXdxanAzZWdVcVd4akphZFBsSHNOamJrZDdvYXZZOUJVWXpRN2NBemoxTmpySGdKZk0tNHh1M2NlbDBIcFNfdUtPNGd5aGJDRTBtVXJBaU5VTUxXakcwU1VDdnpwcWlrSjR3NmFhRFlhM1BtM2M5cHdkZXg1QlotMEV2RXFhcWEySzlHSHAwNXdndXlzMlZjdWs5T2ZjYVBYSThhX19BYzhoeGZKNzYwMEdDNnVYOFZkbDJyc3RUaS1qTzZQN3FBbDYzbzc1Y1paVkRBWGNneTc4TGtaQQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [Hindustan Times](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNc0hTVEk1TEd6aFoyak9XelFXN2gtTjZFV0d1aXlTOVp6UXdxanAzZWdVcVd4akphZFBsSHNOamJrZDdvYXZZOUJVWXpRN2NBemoxTmpySGdKZk0tNHh1M2NlbDBIcFNfdUtPNGd5aGJDRTBtVXJBaU5VTUxXakcwU1VDdnpwcWlrSjR3NmFhRFlhM1BtM2M5cHdkZXg1QlotMEV2RXFhcWEySzlHSHAwNXdndXlzMlZjdWs5T2ZjYVBYSThhX19BYzhoeGZKNzYwMEdDNnVYOFZkbDJyc3RUaS1qTzZQN3FBbDYzbzc1Y1paVkRBWGNneTc4TGtaQdIB_gFBVV95cUxNc0hTVEk1TEd6aFoyak9XelFXN2gtTjZFV0d1aXlTOVp6UXdxanAzZWdVcVd4akphZFBsSHNOamJrZDdvYXZZOUJVWXpRN2NBemoxTmpySGdKZk0tNHh1M2NlbDBIcFNfdUtPNGd5aGJDRTBtVXJBaU5VTUxXakcwU1VDdnpwcWlrSjR3NmFhRFlhM1BtM2M5cHdkZXg1QlotMEV2RXFhcWEySzlHSHAwNXdndXlzMlZjdWs5T2ZjYVBYSThhX19BYzhoeGZKNzYwMEdDNnVYOFZkbDJyc3RUaS1qTzZQN3FBbDYzbzc1Y1paVkRBWGNneTc4TGtaQQ?oc=5)
+
+---
+
+### [Elvira’s TOP 5 Dark and Twisted Phobias #elvirastwistedcircus #elviramarquez #phobias #darkandtwisted #horrorqueen - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMigwJBVV95cUxOWmcyQVpZaTFKVzhyTVVzWW04T2Z5bzdKS2ZCV1NoYXVfNl8yWXN1d01zV2wzYXg5bDAwaE5mNXRUa2oxQVZQcmZCd21lcmN0enBzb2FzMGZVVUU1WENjVll5YW5GSC1QaUN1V1dscTBlZmpqbDRtaUhLWlpubFZrRDNKak1JVmg2WTRpNkJPbGhIWWRnNjFfVi1TYnJGYUoyZFZtX19lcVNvRkxpMmsweEcyV2Q4ZmU4UFFBUmVHUWZGdnNrY0oxTEdIZzhxMnJpWEdIbnB4M1VIWHNDTE5fOW0yRE01Y2VRMk5ucWlGbkhBVlVxd1ZDclgtT3JKWXdMTVJN?oc=5)
+
+2026-12-17 <span class="news-indication-tag">phobias</span>
+
+<span class="news-basis">Link: “phobias” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMigwJBVV95cUxOWmcyQVpZaTFKVzhyTVVzWW04T2Z5bzdKS2ZCV1NoYXVfNl8yWXN1d01zV2wzYXg5bDAwaE5mNXRUa2oxQVZQcmZCd21lcmN0enBzb2FzMGZVVUU1WENjVll5YW5GSC1QaUN1V1dscTBlZmpqbDRtaUhLWlpubFZrRDNKak1JVmg2WTRpNkJPbGhIWWRnNjFfVi1TYnJGYUoyZFZtX19lcVNvRkxpMmsweEcyV2Q4ZmU4UFFBUmVHUWZGdnNrY0oxTEdIZzhxMnJpWEdIbnB4M1VIWHNDTE5fOW0yRE01Y2VRMk5ucWlGbkhBVlVxd1ZDclgtT3JKWXdMTVJN?oc=5)
+
+---
 
 ### [Autistic Kids With Specific Phobias May Have 3 Brain Differences - HuffPost UK](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHlXN0VwR3Z5bzh4X0ZDS0xCNVpGZGEtSy1zdHNIWDBvTlBDTG9MVHlINDlMd1hNdmdfVkNqemptVGhOUWl2WmNPdXBjQjNGb2NEYmJFekdHSXd6VFlNVjhMamczekkwOFJ0VGRJQzM4OXg5djNNWG5LN2MzajB2aWNNZDN4STBqODQ4R29tWHMtU2tHSjdieGttWDQ1RHp0QUtQekJTUjA3VXFza2lqby1TcHNDQQ?oc=5)
 
@@ -72,6 +122,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
+### [Brain differences may predict specific phobias in autistic children](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWFZFWVNvMndyMFZWVXNvSm1fMmV5WXZUVnVxeHptZWkwOFdjMmNBQWFISVNkWDB1V2JyX3U0VmVEbHZRdkhDek10dlpVU3NnOEZQVlBIUVdMWHlxOG9HNG5BYUZ3V2JGOF9Ua2l6SFdzbUtKTEk1R3d0cnRMRDVJWTVCT0VMMjRERUwwVjJEQXNiLXN4YWJoTWJxa3B5Q3BKbXJDOFBEcmVMX2tOTzNSM21HQ0Nadw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">phobias</span>
+
+<span class="news-basis">Link: “phobias” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWFZFWVNvMndyMFZWVXNvSm1fMmV5WXZUVnVxeHptZWkwOFdjMmNBQWFISVNkWDB1V2JyX3U0VmVEbHZRdkhDek10dlpVU3NnOEZQVlBIUVdMWHlxOG9HNG5BYUZ3V2JGOF9Ua2l6SFdzbUtKTEk1R3d0cnRMRDVJWTVCT0VMMjRERUwwVjJEQXNiLXN4YWJoTWJxa3B5Q3BKbXJDOFBEcmVMX2tOTzNSM21HQ0Nadw?oc=5)
+
+---
+
 ### [These are most common phobias passed down to children](https://news.google.com/rss/articles/CBMijwFBVV95cUxQODU2a2lrWEZ1MUc5MzRrMlJZejc4YVVVYjd1aHFzbXNRbEQyTHBPMTlkZy1Ddk5KbGsxd2VqSl9uWEZjMDRlcGNNWEpZZnd0RUxQOERyWkNVVy1NMW4yc0RsUjhwOHhyN2t1eW9WQ3dRMmZ6NDBMV1NxdVVzaVg1dHJZZE4yTHNDV2RPbXFfcw?oc=5)
 
 2026-12-15 <span class="news-indication-tag">phobias</span>
@@ -89,6 +149,16 @@ Source: [rollercoaster.ie](https://news.google.com/rss/articles/CBMijwFBVV95cUxQ
 <span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
 
 Source: [UC Davis Health](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUWFlYk1YS3dIUXZoQ2Y0Xy1qVDVqa2JITkdNbDQtSm16eHZMTldnNVprOXZ6aXJRb09NejNKWWhibVd3RnJnZTZsV01CR29VcDlicGkzLUZ4b29RaFRPZlRvQ29MOWpQQUNVOGVadU8wUWViVk1SOWUzcVdiZkdhNjI4eXphTGl0NURVd1dpZ1Q0bHR4NjRvY2JSQlBCQkxMZGxPbzB6S0UyOGR1WHNIdnFWaUxPZnRNMjdsdEd0MzRQbGktTFhMdXVRNUtoWXdIWGtRWnhtN3BQck1SMW1n?oc=5)
+
+---
+
+### [On losing two phobias ...](https://news.google.com/rss/articles/CBMid0FVX3lxTE9rMXJaTFFaQjUyR21sSXMybEtGTmF3SnN6emh3LWtBVEhNMXNQa2lORHhCbHgxNjFRdEUxdkhwNDJNWHcwWUEzUWZSYXQydDZORmdfTzNXQXlPTzlkcWp6QS0tMGxPZjlqUkdrdGFNa1VOUl9xY05z?oc=5)
+
+2026-12-15 <span class="news-indication-tag">phobias</span>
+
+<span class="news-basis">Link: “phobias” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [JNS](https://news.google.com/rss/articles/CBMid0FVX3lxTE9rMXJaTFFaQjUyR21sSXMybEtGTmF3SnN6emh3LWtBVEhNMXNQa2lORHhCbHgxNjFRdEUxdkhwNDJNWHcwWUEzUWZSYXQydDZORmdfTzNXQXlPTzlkcWp6QS0tMGxPZjlqUkdrdGFNa1VOUl9xY05z?oc=5)
 
 ---
 
@@ -209,16 +279,6 @@ Source: [Harper's BAZAAR](https://news.google.com/rss/articles/CBMilAFBVV95cUxPU
 <span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
 
 Source: [Las Vegas Review-Journal](https://news.google.com/rss/articles/CBMihwFBVV95cUxNUDhiSUJkVTFwTGJyb2hoeWhKdkFzeS1oUzlqcWFyRDJQOUZrMWJQRDhucUJ1UDNiM1hrSXBYS1EzcmlYMHhJSDVxajQtMVBMbGFncXU3X1RwMGFid3Q3OFNGbmJsNDl6eUpreWU4d2l5aF9WeUVSMjBTTTA4NUU1MFNiazJjNkE?oc=5)
-
----
-
-### [On losing two phobias ...](https://news.google.com/rss/articles/CBMid0FVX3lxTE9rMXJaTFFaQjUyR21sSXMybEtGTmF3SnN6emh3LWtBVEhNMXNQa2lORHhCbHgxNjFRdEUxdkhwNDJNWHcwWUEzUWZSYXQydDZORmdfTzNXQXlPTzlkcWp6QS0tMGxPZjlqUkdrdGFNa1VOUl9xY05z?oc=5)
-
-2026-12-06 <span class="news-indication-tag">phobias</span>
-
-<span class="news-basis">Link: “phobias” → predicted indication “phobic disorder” (L5)</span>
-
-Source: [JNS](https://news.google.com/rss/articles/CBMid0FVX3lxTE9rMXJaTFFaQjUyR21sSXMybEtGTmF3SnN6emh3LWtBVEhNMXNQa2lORHhCbHgxNjFRdEUxdkhwNDJNWHcwWUEzUWZSYXQydDZORmdfTzNXQXlPTzlkcWp6QS0tMGxPZjlqUkdrdGFNa1VOUl9xY05z?oc=5)
 
 ---
 
