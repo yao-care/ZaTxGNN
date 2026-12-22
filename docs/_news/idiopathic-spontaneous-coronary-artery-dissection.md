@@ -3,7 +3,7 @@ layout: default
 title: "SCAD (idiopathic spontaneous coronary artery dissection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about SCAD (idiopathic spontaneous coronary artery dissection). 7 articles, 2 related drugs."
+description: "Health news about SCAD (idiopathic spontaneous coronary artery dissection). 8 articles, 2 related drugs."
 permalink: /news/idiopathic-spontaneous-coronary-artery-dissection/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about SCAD (idiopathic spontaneous coronary artery dissection)?">
-<strong>SCAD (idiopathic spontaneous coronary artery dissection)</strong> currently has <strong>7 news articles</strong> and 2 related drugs.
+<strong>SCAD (idiopathic spontaneous coronary artery dissection)</strong> currently has <strong>8 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ This page brings together the latest health news about “SCAD” and lists the 
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
 
 ### [‘Common Threads’ connects Atlanta History Center’s archives with SCAD student designers - ARTS ATL](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTWhuTVVoek5lUzBuSUZDLUlUZVFWWXkyTDFCR0VTNHVXdXA4aU1oTGc5cWJZTmIyV3hvZUg1NkU0NUdmQldCbW84MGw1UTZxNG5yeUt2OFVuWHM5TGhsdTZJLTBRVy0zOGo1M3BFZHZ3RkZhbGVBb2k4SmJEb19SNXc5RXBGaDFOT0F0Sjk0M2pweFoyOFZtR2ZPaTA3UGhzRzBLQXptVWdGR2N1dUE?oc=5)
 
 2026-12-22
 
 Source: [ARTS ATL](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTWhuTVVoek5lUzBuSUZDLUlUZVFWWXkyTDFCR0VTNHVXdXA4aU1oTGc5cWJZTmIyV3hvZUg1NkU0NUdmQldCbW84MGw1UTZxNG5yeUt2OFVuWHM5TGhsdTZJLTBRVy0zOGo1M3BFZHZ3RkZhbGVBb2k4SmJEb19SNXc5RXBGaDFOT0F0Sjk0M2pweFoyOFZtR2ZPaTA3UGhzRzBLQXptVWdGR2N1dUE?oc=5)
+
+---
+
+### [MKA Welcomes Tony Award Winner Leslie Odom Jr. and SCAD President Paula Wallace - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYm5MUGFMSnhacFp4cm5SRzQ4cEhjX2tDUm9MRlhvbTdHWTVMZFp1SG5OMmhjMS1CZFN6eU5zaDV5RTRxTEVmSThXcFRaanZQanZTekJ6SGVDejVfQnpqYzVSVko2M2tWV1JpbFRUTUJRT3llem44X0NRR3h4bUdPaFNxM1IwNko1Y211ZGJ3MGhhRWREUktHV0hfdjBiaU5fT3ZrRnlwMzdmYkZuX0k0MUFYYW1JNTBXTHktRTVIc0trWVdDMy0zQnJuTEdGbm1ROTRoT2NjOXc?oc=5)
+
+2026-12-22
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYm5MUGFMSnhacFp4cm5SRzQ4cEhjX2tDUm9MRlhvbTdHWTVMZFp1SG5OMmhjMS1CZFN6eU5zaDV5RTRxTEVmSThXcFRaanZQanZTekJ6SGVDejVfQnpqYzVSVko2M2tWV1JpbFRUTUJRT3llem44X0NRR3h4bUdPaFNxM1IwNko1Y211ZGJ3MGhhRWREUktHV0hfdjBiaU5fT3ZrRnlwMzdmYkZuX0k0MUFYYW1JNTBXTHktRTVIc0trWVdDMy0zQnJuTEdGbm1ROTRoT2NjOXc?oc=5)
 
 ---
 

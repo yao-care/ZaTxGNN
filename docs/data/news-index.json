@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T16:13:27.381836+00:00",
-  "count": 1860,
+  "generated": "2026-12-22T16:56:04.194945+00:00",
+  "count": 1863,
   "news": [
     {
       "id": "cc0fda1c422b",
@@ -48,10 +48,14 @@
       ]
     },
     {
-      "id": "8d38c3bf0c82",
-      "title": "RCN Technologies Projects 417% Public-Sector POTS Replacement Bookings Growth in 2026 - Bergen Record",
+      "id": "6cc7a93d13a5",
+      "title": "RCN Technologies Projects 417% Public-Sector POTS Replacement Bookings Growth in 2026 - The Tennessean",
       "published": "2026-12-22T14:39:21+00:00",
       "sources": [
+        {
+          "name": "The Tennessean",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSzF5OWhWNnkwaVg5UVZEbFMzb1ZCdktEREF6QWNMTDQyekhxYkcwRW01WVZTcG1fUVcxSGZzYW5meXlDUUJKOE1ncENNNDFTRF9RRDNaZzI1aEtpaWpMNzZoRUJLdmJHUm9RTTJ5WFVZeW9WbGFXQzZNLTRHYWhpV1BSS1huVkNBb1M1R2ZNOTFJaXJZamFTQU9PTV9sY3k0S0RENDNjUlB4QWJuOUJPMlo5TmdWNk4zR2R2VU5ZODMtMnlaMHk1cVcxMHNlTjMyVWZMcDN3?oc=5"
+        },
         {
           "name": "Bergen Record",
           "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNnY3NWlBbTk4M1UwQ25ZSllIbExzSnprc3lHekZXUmxqb1Z3WTlYLXlsNEVkV2FJcTYyekpUZzcyRU1YbWhjOE9iRHZWd3dSX3ZMT1Ffd1pub0tPd0wyS2d2dlhSVnhsdEVjcHZxZXFhMHF1MklOdkFPYXFNMDVMa2FvRHhaSTcycUk2VVRid3FVTWdjaE1iaC1hc0c5aW9wN2JFLVlwOFVpbkhzNnZ1WlFieEp5b0xfZVlzbl93RFJmUUtReEdNNEYzVklnRFozRDVkRk05Zw?oc=5"
@@ -339,7 +343,7 @@
     {
       "id": "d918dd778b62",
       "title": "With one visible puberty change, girls' ADHD traits predict later rule-breaking more than twice as strongly, researchers find",
-      "published": "2026-12-22T11:17:51+00:00",
+      "published": "2026-12-22T11:23:48+00:00",
       "sources": [
         {
           "name": "PsyPost",
@@ -461,6 +465,31 @@
               "slug": "tobramycin",
               "name": "Tobramycin",
               "url": "/drugs/tobramycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "67f8411b72ea",
+      "title": "MKA Welcomes Tony Award Winner Leslie Odom Jr. and SCAD President Paula Wallace - NewsBreak: Local News & Alerts",
+      "published": "2026-12-22T09:52:12+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYm5MUGFMSnhacFp4cm5SRzQ4cEhjX2tDUm9MRlhvbTdHWTVMZFp1SG5OMmhjMS1CZFN6eU5zaDV5RTRxTEVmSThXcFRaanZQanZTekJ6SGVDejVfQnpqYzVSVko2M2tWV1JpbFRUTUJRT3llem44X0NRR3h4bUdPaFNxM1IwNko1Y211ZGJ3MGhhRWREUktHV0hfdjBiaU5fT3ZrRnlwMzdmYkZuX0k0MUFYYW1JNTBXTHktRTVIc0trWVdDMy0zQnJuTEdGbm1ROTRoT2NjOXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
             }
           ]
         }
@@ -676,35 +705,50 @@
       ]
     },
     {
-      "id": "d5be3cdb93a5",
-      "title": "POTS Review Finds Promising Treatments, but Evidence Remains Weak",
-      "published": "2026-12-22T03:31:29+00:00",
+      "id": "6381a4afd479",
+      "title": "Youth with ADHD show weaker links between key brain networks at rest",
+      "published": "2026-12-22T01:21:49+00:00",
       "sources": [
         {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOUliR0JjM2dTMGVhQjhQamxWVzlnTGlYTUlhaW1SdUJVVER0REtDWHltN24wSVFQRmZxOERPQ2tTVHZLV2NxRlJvWEQwT3ZLekRvMXNNeXUyU2h0bG9ndEtvNmFWRlkweFo0NE1tZEZNdkhZQmJyQnFJVjhFNWFpTGxFSHhfMEVFazVKVEZ0eEN4c0E?oc=5"
+          "name": "PsyPost",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVW4tUU5VaGVFU2xZa0xwMWFOUEJYZFBpTDJiNlJGbFZQTkRXREdXT2tBWDhBZTQ2QnNpaTdfSTlTSU5jaFltT2JuaUt2bm5pZ3RTYTRwb09ja1B0VmVKbEhqdy1vWVVlV1FNcWlFcE9lY054RTM5d0JlV0JsczBKM2lNaFQ3SWxNYjZ5VVJzYnRIOUtodWZmTw?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "postural orthostatic tachycardia syndrome",
-          "keyword": "POTS",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
           "related_drugs": [
             {
-              "slug": "fenoterol",
-              "name": "Fenoterol",
-              "url": "/drugs/fenoterol/"
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
             },
             {
-              "slug": "l-tyrosine",
-              "name": "L-Tyrosine",
-              "url": "/drugs/l-tyrosine/"
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
             },
             {
-              "slug": "tyrosine",
-              "name": "Tyrosine",
-              "url": "/drugs/tyrosine/"
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
             }
           ]
         }
@@ -1640,6 +1684,36 @@
       ]
     },
     {
+      "id": "4facc8b60911",
+      "title": "Dignity without Borders: Interculturality and Human Rights in the Elimination of Leprosy in the Americas - Pan American Health Organization (PAHO)",
+      "published": "2026-12-16T20:28:53+00:00",
+      "sources": [
+        {
+          "name": "Pan American Health Organization (PAHO)",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQXBZTGlVWVRaV2VDNDZXay1YRVhfSlB0UTNNRlR0NDlXVk83RFdKN2d4QU5aWnZpR3BmRmRpSVRwQWZOTmhTXzlHMElNV2dmS2RieXNvMlBHYmdEOVlsTVk5MmxsaEg4YVgxS3o2SGV3REt6dllMcXpnQzhROFQzVGNPNmpvYzNUT1dzaTdYbHlweDl5ZWt1YXhzb1N0MEo2NHI2RkZJQUhWMkRTdVp3UXd0RFR1LUNn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "leprosy",
+          "related_drugs": [
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "9e2c9befe1eb",
       "title": "Nidra Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome - Investing News Network",
       "published": "2026-12-16T03:02:14+00:00",
@@ -1674,6 +1748,41 @@
               "slug": "tryptophan",
               "name": "Tryptophan",
               "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d5be3cdb93a5",
+      "title": "POTS Review Finds Promising Treatments, but Evidence Remains Weak",
+      "published": "2026-12-22T03:31:29+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOUliR0JjM2dTMGVhQjhQamxWVzlnTGlYTUlhaW1SdUJVVER0REtDWHltN24wSVFQRmZxOERPQ2tTVHZLV2NxRlJvWEQwT3ZLekRvMXNNeXUyU2h0bG9ndEtvNmFWRlkweFo0NE1tZEZNdkhZQmJyQnFJVjhFNWFpTGxFSHhfMEVFazVKVEZ0eEN4c0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "fenoterol",
+              "name": "Fenoterol",
+              "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
             }
           ]
         }

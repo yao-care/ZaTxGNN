@@ -114,6 +114,16 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxOY1dhVF
 
 ---
 
+### [Youth with ADHD show weaker links between key brain networks at rest](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVW4tUU5VaGVFU2xZa0xwMWFOUEJYZFBpTDJiNlJGbFZQTkRXREdXT2tBWDhBZTQ2QnNpaTdfSTlTSU5jaFltT2JuaUt2bm5pZ3RTYTRwb09ja1B0VmVKbEhqdy1vWVVlV1FNcWlFcE9lY054RTM5d0JlV0JsczBKM2lNaFQ3SWxNYjZ5VVJzYnRIOUtodWZmTw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVW4tUU5VaGVFU2xZa0xwMWFOUEJYZFBpTDJiNlJGbFZQTkRXREdXT2tBWDhBZTQ2QnNpaTdfSTlTSU5jaFltT2JuaUt2bm5pZ3RTYTRwb09ja1B0VmVKbEhqdy1vWVVlV1FNcWlFcE9lY054RTM5d0JlV0JsczBKM2lNaFQ3SWxNYjZ5VVJzYnRIOUtodWZmTw?oc=5)
+
+---
+
 ### [Insomnia linked to higher risk of stroke in new review - Medical Dialogues](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYjlpLWpkSUR1OGU5RmYxVTR5MjNzSEh2Q2ViOXE0aHV4Tm9yMS1NZW0zSUs5RFdqRGw5YjhlLXBWRzFpNzRGR1ExUGk2WlJOSlhrWkw3dUFMMVdsS2JQOXRGOEo1aTU4aDBHdGZuUmIwdHRBVDFJa1dPcHI1S1ZOSVduQ1ZnV0w2dEd4NGtlUnFkMERkZWJ1N1gtV1duNkNBMUd6VVJpVHRHNnFaWWNlNHlwM1JnYzZn?oc=5)
 
 2026-12-21 <span class="news-indication-tag">insomnia</span>
@@ -531,16 +541,6 @@ Source: [Kalkine Media](https://news.google.com/rss/articles/CBMivwFBVV95cUxOZE1
 <span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUUNKdWVSWmJmN1JKUkk5by1lTXkycG54WDJSZzFoV041cDZCcWZETmFaUnk4Z3lMbnp2M1NqMS1KSzdPa1UySGxTS2dodVh1d1hFc29aZURnekdMY2Qxc1AyaXlZWVZKRFNGYzltaUR2TmkwMjVFWmtSTTg4aXJyUG1IUzZOdzdZenk1MEZ5MENmZ3BON3BiQU9KUlVsYWxXYThqc0lzUTRjRGdWZXc?oc=5)
-
----
-
-### [Insomnia Cookies Dropped The Dessert Version Of Spotify Wrapped](https://news.google.com/rss/articles/CBMilwFBVV95cUxOR1lyNU9nOFFSZmU3WmZtQWRKVmZkMXF6Zm5yRllCdVpmdDFTV3BZd1Jwc18zQmkxZ3ZNS2JSZUlfNHYyNkVCRzJabm9UWnp1RzBlaWRMcmFwLUhlY0lqeWFnVHk2aHFPS3NLb2RFcU1DdUc4TkZUR0ZUQnNzd3RJQ21zc1NCbjI1Mzd0NkxIZkR6Q2VzLUFr?oc=5)
-
-2026-12-10 <span class="news-indication-tag">insomnia</span>
-
-<span class="news-basis">Link: “insomnia” → predicted indication “sleep disorder, initiating and maintaining sleep” (L5)</span>
-
-Source: [Sporked](https://news.google.com/rss/articles/CBMilwFBVV95cUxOR1lyNU9nOFFSZmU3WmZtQWRKVmZkMXF6Zm5yRllCdVpmdDFTV3BZd1Jwc18zQmkxZ3ZNS2JSZUlfNHYyNkVCRzJabm9UWnp1RzBlaWRMcmFwLUhlY0lqeWFnVHk2aHFPS3NLb2RFcU1DdUc4TkZUR0ZUQnNzd3RJQ21zc1NCbjI1Mzd0NkxIZkR6Q2VzLUFr?oc=5)
 
 ---
 

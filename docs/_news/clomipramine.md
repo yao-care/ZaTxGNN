@@ -102,6 +102,16 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMTU1
 
 ---
 
+### [Youth with ADHD show weaker links between key brain networks at rest](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVW4tUU5VaGVFU2xZa0xwMWFOUEJYZFBpTDJiNlJGbFZQTkRXREdXT2tBWDhBZTQ2QnNpaTdfSTlTSU5jaFltT2JuaUt2bm5pZ3RTYTRwb09ja1B0VmVKbEhqdy1vWVVlV1FNcWlFcE9lY054RTM5d0JlV0JsczBKM2lNaFQ3SWxNYjZ5VVJzYnRIOUtodWZmTw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVW4tUU5VaGVFU2xZa0xwMWFOUEJYZFBpTDJiNlJGbFZQTkRXREdXT2tBWDhBZTQ2QnNpaTdfSTlTSU5jaFltT2JuaUt2bm5pZ3RTYTRwb09ja1B0VmVKbEhqdy1vWVVlV1FNcWlFcE9lY054RTM5d0JlV0JsczBKM2lNaFQ3SWxNYjZ5VVJzYnRIOUtodWZmTw?oc=5)
+
+---
+
 ### [Young people with anxiety disorders have older brains - Mare Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSk8xeXBrZWZIZVluc2NrS1hYWjBmWmFYSFdKZ3JpQ0ZJcHAyNTlQb3lTM0tBdWZ1NVBLOHRJWllMS2hocm9PM3JKZkdULWUtbjJBSlJNd1FHc21qeTNudEVTNTdQOGZfRi1mOTNfREc5MWRMdmZWb2tFTmw4clRHV1l1LXhLaXBjVGU1UTdfUEtseW9Q?oc=5)
 
 2026-12-21 <span class="news-indication-tag">anxiety</span>
@@ -529,16 +539,6 @@ Source: [The Straits Times](https://news.google.com/rss/articles/CBMivwFBVV95cUx
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
 
 Source: [HCPLive](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZW5fUDFONkQ5MmFfcDFIVHZ2NmF3c3kxM0M5elBQSWh0ekt1YWtManF2VzJ1VGRSY2htTHRUZ3g3QV9UVzdXZ3l3LTMtNDg0TDhsdmppUllkQThnVEVzWWlETFRDREVlS2dQRVJMbzRsRTlDemxQUEwwTDRFbVQtU2xXLUxWMjdlNnZjd1B3?oc=5)
-
----
-
-### [Share of Young Adults Ever Told They Have Anxiety Rose to 23.4% in 2024 From 17.9% in 2020 - Medical Daily](https://news.google.com/rss/articles/CBMikAFBVV95cUxNbHRpOEREY0syUTM4aVZjcFFwNldydE1vRUlsR3Z0TW45LURvY3U3RkE3aTh3cjNnOEphOVBpTkwyNGUxUjVMeEdQakV5SGFZZEZJOHV0d1g3SXdPLXY5QTNjMXR6Q0I2eTFMRW13YXR0RU5OSmtLR3laREpQbHVFSFF3aDBnTjNOcWoxa0g0c3M?oc=5)
-
-2026-12-12 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMikAFBVV95cUxNbHRpOEREY0syUTM4aVZjcFFwNldydE1vRUlsR3Z0TW45LURvY3U3RkE3aTh3cjNnOEphOVBpTkwyNGUxUjVMeEdQakV5SGFZZEZJOHV0d1g3SXdPLXY5QTNjMXR6Q0I2eTFMRW13YXR0RU5OSmtLR3laREpQbHVFSFF3aDBnTjNOcWoxa0g0c3M?oc=5)
 
 ---
 

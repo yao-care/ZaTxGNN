@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-22T16:13:27.035535+00:00",
-  "total_count": 1949,
-  "matched_count": 1860,
+  "last_updated": "2026-12-22T16:56:04.045660+00:00",
+  "total_count": 1950,
+  "matched_count": 1863,
   "news": [
+    {
+      "id": "276c7df64578",
+      "title": "Rafael Pavarotti on Color, Identity, and the Power of Fashion Photography",
+      "published": "2026-12-22T16:43:04+00:00",
+      "summary": "Rafael Pavarotti on Color, Identity, and the Power of Fashion Photography&nbsp;&nbsp;whitewall.art",
+      "sources": [
+        {
+          "name": "whitewall.art",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NemhBWWt6ZGFtanFwSWlEWl9mSEMyY2xrTHpTVXFGQWF2NnA5dUFUVE1aWklUM2U0NXNDTWFZb2lrTzU1NUx5WGk2ZVZPem1QaWZXR3dXejZUNmU4TmxHOEFKaDNoT3VJdVVFc1Nya3Ria3c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "cc0fda1c422b",
       "title": "IMNM Breaks Below $15.79 Support - Stock Traders Daily",
@@ -21,6 +34,19 @@
           "keyword": "IMNM"
         }
       ]
+    },
+    {
+      "id": "1a43d8b6668d",
+      "title": "Germany Train Delay? How to Claim Up to Half Your Fare Back",
+      "published": "2026-12-22T16:00:37+00:00",
+      "summary": "Germany Train Delay? How to Claim Up to Half Your Fare Back&nbsp;&nbsp;Reporteri.net",
+      "sources": [
+        {
+          "name": "Reporteri.net",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwdmlBc29uNUYyVFpYSTVKMFd6U2lfSUk5OE1QcUltZmdIY0tIN2ZtenRlNXFmNGhpbmRtd212MF9XNEx6ZG9PX05pbnZ3NEJqelBaTFN5aU5WMGdNSDRwSVRobkdWWklCZ3VFRy1QaVhpXzlhbU5N?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "55f27c7e4d28",
@@ -109,24 +135,15 @@
       "matched_keywords": []
     },
     {
-      "id": "19c6f6db28c9",
-      "title": "Uterine rupture with complete fetal and placental extrusion into the a | IMCRJ - Dove Medical Press",
-      "published": "2026-12-22T14:46:23+00:00",
-      "summary": "Uterine rupture with complete fetal and placental extrusion into the a | IMCRJ&nbsp;&nbsp;Dove Medical Press",
+      "id": "6cc7a93d13a5",
+      "title": "RCN Technologies Projects 417% Public-Sector POTS Replacement Bookings Growth in 2026 - The Tennessean",
+      "published": "2026-12-22T14:39:21+00:00",
+      "summary": "RCN Technologies Projects 417% Public-Sector POTS Replacement Bookings Growth in 2026&nbsp;&nbsp;The Tennessean",
       "sources": [
         {
-          "name": "Dove Medical Press",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcEM4QzVDT2I1MlBCbHNuOWNCRlJacE5VM2FkdWREZWtEVTF3amM5bU4zZkg2eXI5ZjFPVnlIRDVRWWoyazNja2pGa19vaVlfbW04S29GRlZmeGpOVnRlS1AtSkxfdHNmQVZvd1gyQXpzS0ZReEU0OW04dkJQcHhkVjN0czVnSHBjUjY1eS1pbE5UN29MRU4zcXk1a2xyVmxWX3JHQ1ZvaTg4SHdDM3BTTDRTTlBDUlNrYTRjangzSHpwNFpPLXdPX1Jyc1VJQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8d38c3bf0c82",
-      "title": "RCN Technologies Projects 417% Public-Sector POTS Replacement Bookings Growth in 2026 - Bergen Record",
-      "published": "2026-12-22T14:39:21+00:00",
-      "summary": "RCN Technologies Projects 417% Public-Sector POTS Replacement Bookings Growth in 2026&nbsp;&nbsp;Bergen Record",
-      "sources": [
+          "name": "The Tennessean",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSzF5OWhWNnkwaVg5UVZEbFMzb1ZCdktEREF6QWNMTDQyekhxYkcwRW01WVZTcG1fUVcxSGZzYW5meXlDUUJKOE1ncENNNDFTRF9RRDNaZzI1aEtpaWpMNzZoRUJLdmJHUm9RTTJ5WFVZeW9WbGFXQzZNLTRHYWhpV1BSS1huVkNBb1M1R2ZNOTFJaXJZamFTQU9PTV9sY3k0S0RENDNjUlB4QWJuOUJPMlo5TmdWNk4zR2R2VU5ZODMtMnlaMHk1cVcxMHNlTjMyVWZMcDN3?oc=5"
+        },
         {
           "name": "Bergen Record",
           "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNnY3NWlBbTk4M1UwQ25ZSllIbExzSnprc3lHekZXUmxqb1Z3WTlYLXlsNEVkV2FJcTYyekpUZzcyRU1YbWhjOE9iRHZWd3dSX3ZMT1Ffd1pub0tPd0wyS2d2dlhSVnhsdEVjcHZxZXFhMHF1MklOdkFPYXFNMDVMa2FvRHhaSTcycUk2VVRid3FVTWdjaE1iaC1hc0c5aW9wN2JFLVlwOFVpbkhzNnZ1WlFieEp5b0xfZVlzbl93RFJmUUtReEdNNEYzVklnRFozRDVkRk05Zw?oc=5"
@@ -139,6 +156,19 @@
           "keyword": "POTS"
         }
       ]
+    },
+    {
+      "id": "19c6f6db28c9",
+      "title": "Uterine rupture with complete fetal and placental extrusion into the a | IMCRJ - Dove Medical Press",
+      "published": "2026-12-22T14:46:23+00:00",
+      "summary": "Uterine rupture with complete fetal and placental extrusion into the a | IMCRJ&nbsp;&nbsp;Dove Medical Press",
+      "sources": [
+        {
+          "name": "Dove Medical Press",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcEM4QzVDT2I1MlBCbHNuOWNCRlJacE5VM2FkdWREZWtEVTF3amM5bU4zZkg2eXI5ZjFPVnlIRDVRWWoyazNja2pGa19vaVlfbW04S29GRlZmeGpOVnRlS1AtSkxfdHNmQVZvd1gyQXpzS0ZReEU0OW04dkJQcHhkVjN0czVnSHBjUjY1eS1pbE5UN29MRU4zcXk1a2xyVmxWX3JHQ1ZvaTg4SHdDM3BTTDRTTlBDUlNrYTRjangzSHpwNFpPLXdPX1Jyc1VJQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "01b7d5763087",
@@ -289,7 +319,7 @@
     {
       "id": "d918dd778b62",
       "title": "With one visible puberty change, girls' ADHD traits predict later rule-breaking more than twice as strongly, researchers find",
-      "published": "2026-12-22T11:17:51+00:00",
+      "published": "2026-12-22T11:23:48+00:00",
       "summary": "With one visible puberty change, girls' ADHD traits predict later rule-breaking more than twice as strongly, researchers find&nbsp;&nbsp;PsyPost",
       "sources": [
         {
@@ -355,6 +385,25 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "67f8411b72ea",
+      "title": "MKA Welcomes Tony Award Winner Leslie Odom Jr. and SCAD President Paula Wallace - NewsBreak: Local News & Alerts",
+      "published": "2026-12-22T09:52:12+00:00",
+      "summary": "MKA Welcomes Tony Award Winner Leslie Odom Jr. and SCAD President Paula Wallace&nbsp;&nbsp;NewsBreak: Local News & Alerts",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYm5MUGFMSnhacFp4cm5SRzQ4cEhjX2tDUm9MRlhvbTdHWTVMZFp1SG5OMmhjMS1CZFN6eU5zaDV5RTRxTEVmSThXcFRaanZQanZTekJ6SGVDejVfQnpqYzVSVko2M2tWV1JpbFRUTUJRT3llem44X0NRR3h4bUdPaFNxM1IwNko1Y211ZGJ3MGhhRWREUktHV0hfdjBiaU5fT3ZrRnlwMzdmYkZuX0k0MUFYYW1JNTBXTHktRTVIc0trWVdDMy0zQnJuTEdGbm1ROTRoT2NjOXc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD"
+        }
+      ]
     },
     {
       "id": "d93b63775b71",
@@ -483,19 +532,6 @@
       "matched_keywords": []
     },
     {
-      "id": "c16ef2c7a027",
-      "title": "Snorting crushed pills in the library: the new drug crisis hitting Canberra - The Canberra Times",
-      "published": "2026-12-22T05:37:29+00:00",
-      "summary": "Snorting crushed pills in the library: the new drug crisis hitting Canberra&nbsp;&nbsp;The Canberra Times",
-      "sources": [
-        {
-          "name": "The Canberra Times",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUk1DbW1ScHYxbWNUWWFGSGVpU0RKZ1BYZFRaNWFQMUVoVy1BSkQ4YzhST3duUHR5X1dNUjBMUUgta0tUMjdEUTUwZ2RaX2NNLW90UlBCdEJxQzlOWTc5TDcwbTVGNjRSN1VwQ3ZTUnpvdjJ6OVNUTnJBdkh1WFBKZWpCSWR1UGkyQjBTckR5Y3F1MDlEZVBiX1pjVnJ5VTRxb3FXOGRWWXR0Wi13eWFJ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "d889b7334b25",
       "title": "Capitals' Ryan Leonard: Pots game-winner against Leafs - CBS Sports",
       "published": "2026-12-22T04:12:09+00:00",
@@ -560,25 +596,6 @@
       "matched_keywords": []
     },
     {
-      "id": "d5be3cdb93a5",
-      "title": "POTS Review Finds Promising Treatments, but Evidence Remains Weak",
-      "published": "2026-12-22T03:31:29+00:00",
-      "summary": "POTS Review Finds Promising Treatments, but Evidence Remains Weak&nbsp;&nbsp;Bioengineer.org",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOUliR0JjM2dTMGVhQjhQamxWVzlnTGlYTUlhaW1SdUJVVER0REtDWHltN24wSVFQRmZxOERPQ2tTVHZLV2NxRlJvWEQwT3ZLekRvMXNNeXUyU2h0bG9ndEtvNmFWRlkweFo0NE1tZEZNdkhZQmJyQnFJVjhFNWFpTGxFSHhfMEVFazVKVEZ0eEN4c0E?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "postural orthostatic tachycardia syndrome",
-          "keyword": "POTS"
-        }
-      ]
-    },
-    {
       "id": "98a57a250a79",
       "title": "Vyvanse users say the medication changed how they see their partners",
       "published": "2026-12-22T01:55:47+00:00",
@@ -590,6 +607,25 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "6381a4afd479",
+      "title": "Youth with ADHD show weaker links between key brain networks at rest",
+      "published": "2026-12-22T01:21:49+00:00",
+      "summary": "Youth with ADHD show weaker links between key brain networks at rest&nbsp;&nbsp;PsyPost",
+      "sources": [
+        {
+          "name": "PsyPost",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVW4tUU5VaGVFU2xZa0xwMWFOUEJYZFBpTDJiNlJGbFZQTkRXREdXT2tBWDhBZTQ2QnNpaTdfSTlTSU5jaFltT2JuaUt2bm5pZ3RTYTRwb09ja1B0VmVKbEhqdy1vWVVlV1FNcWlFcE9lY054RTM5d0JlV0JsczBKM2lNaFQ3SWxNYjZ5VVJzYnRIOUtodWZmTw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
     },
     {
       "id": "c817696512a1",
@@ -905,19 +941,6 @@
       "matched_keywords": []
     },
     {
-      "id": "500eacd10b93",
-      "title": "Uiwang Railroad Museum: Steam and Tickets",
-      "published": "2026-12-21T00:05:02+00:00",
-      "summary": "Uiwang Railroad Museum: Steam and Tickets&nbsp;&nbsp;www.famtimes.co.kr",
-      "sources": [
-        {
-          "name": "www.famtimes.co.kr",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9fUkIxeEl5dW5wZnRjQTZFVEdSbk1CRXVxc3BLNnpGZlEwNVlQVEMwNzlFajVkSXhRWXFQNTNwR2M2TE9yZk1udExnWE5QRWhTS3pvS2VUbFF6ZjlUaER3bVBSTTdXa3N1Z3FwejgxZHB1QQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "51d74b444274",
       "title": "Proactively securing seafood supply for the Tet holiday market.",
       "published": "2026-12-20T23:06:46+00:00",
@@ -971,19 +994,6 @@
         {
           "name": "mina.news",
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQXVxUFZCZy1ZMTg1ZW4xNVpydk1zb0l3TDhDQm4tczBETVMteUFxUTNoU01DQkU3c2xSZk1qdDFMS3FRUW5jYnBmRVlFQm5IUFBGUTJ2N0lUS3gyalFGdVE1Y0ZFRjg0d2lqUWZBWU1OUHUwTVY4bXd4N3FpMVA3VWg2amExeldfMC1xb1djU0tMZlF1eWc1TFlUZm5zbEdhcUowbFlKRGtsRXRLRndsZTFicE9tUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "cb5b0ce05605",
-      "title": "Jimmy Fallon Asked the 20-Year-Old Director of ‘Backrooms’ to Explain One Word in a Rolling Stone Review - Creepy Catalog",
-      "published": "2026-12-20T15:04:03+00:00",
-      "summary": "Jimmy Fallon Asked the 20-Year-Old Director of ‘Backrooms’ to Explain One Word in a Rolling Stone Review&nbsp;&nbsp;Creepy Catalog",
-      "sources": [
-        {
-          "name": "Creepy Catalog",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNd2VFNU11WVZUekpEazFJeGJJV09aWFJWbUpQbzlTQ2NHQjdrQTdOajBSaDdER2tJUlVNT2NSaHNKeGRCSy05Nno5S0ZEejYtYmxEdU9uVlUwMXZvT21xOVZtejJlOV9hS1hJREVQYnFrU3lhYnZJbFZTYjFENjJ5OF90cmtOWmRUbWVlYTQ3LVdCZ1pFYjVTcXhOblRoeWVWWU82aDVwbkVGejJqWUhzM0lvOGNwYTh6cVZWb3hzSVBGZ2h3SmtKYw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1652,31 +1662,14 @@
       "matched_keywords": []
     },
     {
-      "id": "649a9e3896b5",
-      "title": "Twitch star Sweet Anita explains the two types of “creepy” fans",
-      "published": "2026-12-18T08:00:00+00:00",
-      "summary": "Twitch star Sweet Anita explains the two types of “creepy” fans&nbsp;&nbsp;Dexerto",
+      "id": "b9475b74c5c3",
+      "title": "Spark Design & Architecture Awards 2026 Winners - The Detroit News",
+      "published": "2026-12-18T07:27:08+00:00",
+      "summary": "Spark Design & Architecture Awards 2026 Winners&nbsp;&nbsp;The Detroit News",
       "sources": [
         {
-          "name": "Dexerto",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNjFPU1lWSTkzY01fNFBwZGRuelR1dzhkTk5EcERzTV96NHBLQzNpOVZDOHFaUzVUTFJGZzBCZlpJYjhSUnptOHZaenB0aW42a1hGWUQ1Z2hGS1dTVENVOVI2a3ZrcU1YSktGeUV3UzRiZEFRTnB0Y1g1NlBBaXJ2MTRteXNHTnpUS0NtVVNLd1R0RmgzWnQzOVNLa2xFOEZyVUNzQlIyV0t0RElG?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "070124c1c3c7",
-      "title": "Spark Design & Architecture Awards 2026 Winners - USA Today",
-      "published": "2026-12-18T07:29:05+00:00",
-      "summary": "Spark Design & Architecture Awards 2026 Winners&nbsp;&nbsp;USA Today",
-      "sources": [
-        {
-          "name": "USA Today",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQXNvYzM5bFNGWlh2NENYdjFJRzZENW9malNGNDNLTDNDQ3R2U1kzRWt2c05TVHV4elQwemhmTmdObkFlVHZ3X1lGLXJXcGRERU11TkVfZG9JWjR3YlBMX19rTHFrTVFGMzgxREpZNTVJczdYcTRyU09DbXcxcGhYREFXd3Z3MFNDQUNFR1pfd25tbXM4NklxZ3NseVNvZw?oc=5"
-        },
-        {
-          "name": "Daytona Beach News-Journal",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS3NodDNaaU5uRXYwU2o3bERlSUJVb1NTRzlfd0o0TWJzLWVQYlA5UU12cFc4NjhCNVZsYUl3SjlGaElWMWFSYkd6Q3hmejFJZzBPVlBaQW10S0pIcVhEMkhmN2dIQXVGelV2eVpmOVJKWjRhMG5KVGJNTkJKMnA2bU5md0trNDBvYTA4VFJ4XzYtUGh4TjczOF9IYkpiU0pxcGpkd0F6aXA1NmUy?oc=5"
+          "name": "The Detroit News",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVGw1SzlFQTBLRUhNak1fazYwME5NellLT1Z2dmw5RXo3SDhWTkh6aGxjT3VYOFR5NUFxMEhJT1cxMnV3eUhBOGc1SUtYZ0hqbEpLZjh0OGVUYVFrdmt0emxqQjItSU1aSzB1Xy1zdTNSXzMzQVdiajBtMmFBdHRfQjZIN1dPdjlXUXpJRFJaV2FqY0hUN2xXWlRQdTlxTWlRXzVr?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1927,19 +1920,6 @@
       "matched_keywords": []
     },
     {
-      "id": "c51b061d6725",
-      "title": "MeiraGTx stock: BofA cuts target to 18 USD, keeps Buy rating - AD HOC NEWS",
-      "published": "2026-12-17T02:11:39+00:00",
-      "summary": "MeiraGTx stock: BofA cuts target to 18 USD, keeps Buy rating&nbsp;&nbsp;AD HOC NEWS",
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOUNtRmxKbm80NWctejg3Y2VOSlh3MlNHT0lOQTQ0Xzc4ZGFiazdGVGJ0U1VSUHBFMmdRLW4tWTlPb3A3ekJ2WUx5azhLNXkwb2o1NHV1U3F1djVXeFpmcEFFcHBlQkU0amF6WndreDNVU0w3azJKdkw2Tld5d05qN29qRnFFWDdic2RxREZZZzlldXZrbGF3MTN3T3ppUVI4VHNBdGY1djhtNG5HV3g0T05IX2pIR1FT?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "ce6b1cc8e2f1",
       "title": "Respiratory Syncytial Virus (RSV) - Medical Park",
       "published": "2026-12-16T22:00:00+00:00",
@@ -1961,6 +1941,38 @@
         {
           "name": "scanx.trade",
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUkxhVGxhSlpkdGItbWhWUl9oc2toYklYWG9Xd042UzFKZm02RnZGZFY0SUI3aC02M2FkUU9iUFR4SFJaancwMmpyTm5XNDJXUU05NWtpUzNMREp3YlNrRWsxaC1Ya1IzMGhHajdWelVWOEM5SDEyVWR3UzhweExCLXBXSm0zam9rTk1VbUJxQTRwNjdOVjdDSFkyc0pPZnpTOXFfSE1yTWpLRE5MM2pLNV9PaUotS1gwVjRaZGx3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4facc8b60911",
+      "title": "Dignity without Borders: Interculturality and Human Rights in the Elimination of Leprosy in the Americas - Pan American Health Organization (PAHO)",
+      "published": "2026-12-16T20:28:53+00:00",
+      "summary": "Dignity without Borders: Interculturality and Human Rights in the Elimination of Leprosy in the Americas&nbsp;&nbsp;Pan American Health Organization (PAHO)",
+      "sources": [
+        {
+          "name": "Pan American Health Organization (PAHO)",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQXBZTGlVWVRaV2VDNDZXay1YRVhfSlB0UTNNRlR0NDlXVk83RFdKN2d4QU5aWnZpR3BmRmRpSVRwQWZOTmhTXzlHMElNV2dmS2RieXNvMlBHYmdEOVlsTVk5MmxsaEg4YVgxS3o2SGV3REt6dllMcXpnQzhROFQzVGNPNmpvYzNUT1dzaTdYbHlweDl5ZWt1YXhzb1N0MEo2NHI2RkZJQUhWMkRTdVp3UXd0RFR1LUNn?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "leprosy"
+        }
+      ]
+    },
+    {
+      "id": "2f4b3c4779ad",
+      "title": "The BBC, Wireless, Channel 4… the biggest comms crises and mishaps of 2026 – part one - PR Week UK",
+      "published": "2026-12-16T16:43:07+00:00",
+      "summary": "The BBC, Wireless, Channel 4… the biggest comms crises and mishaps of 2026 – part one&nbsp;&nbsp;PR Week UK",
+      "sources": [
+        {
+          "name": "PR Week UK",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcHFRR1d1WXZBYmZ6M2RUMDRnd2MyZmo5SHdXZklRcktYTHFFenNxQjczcEMtMnEtTmRCXy1pUTBWWUh4WUI1bGdteUZfc2ItenJIUmZzTjhZNGNHcmFDeTdSMC1wYXlZYUJBYmx0Q2dwUjNrZl8yc3VLY2dadzY1cEZhalVaUHo3WjFNMEdramxjRlFTaDhqN2xKdmhyRjF3OVBxbVoycGxlN0VKaXVQVk1FR3psc2ZZS2EtMEFMbDUxZFk?oc=5"
         }
       ],
       "matched_keywords": []
@@ -2128,6 +2140,19 @@
       "matched_keywords": []
     },
     {
+      "id": "628a472db54e",
+      "title": "Joshua-Fury Fight Draws 21 Million Netflix Viewers",
+      "published": "2026-12-15T17:00:19+00:00",
+      "summary": "Joshua-Fury Fight Draws 21 Million Netflix Viewers&nbsp;&nbsp;Reporteri.net",
+      "sources": [
+        {
+          "name": "Reporteri.net",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1id3pmWmxCdmlWc0xLYTVLbDdSeTVoRmV2UEdkM2Q3Qm45Yk8zSloxSEhqSFNjOUdtUzMwTllGdE5CSnQyR2tzbEVQeUNJdnBMUmxvRURLaXpSSjRxOXFyWFN0TmhVUmpn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "72ea03a9b37d",
       "title": "Novartis wins Sjogren’s race with FDA nod for Khondaya - BioWorld News",
       "published": "2026-12-15T17:00:00+00:00",
@@ -2141,17 +2166,23 @@
       "matched_keywords": []
     },
     {
-      "id": "4ccd4d9bff38",
-      "title": "Cabaletta Pauses Clinical Program After Patient Dies Following Treatment with Lead CAR T-Cell Candidate - Genetic Engineering and Biotechnology News",
-      "published": "2026-12-15T16:16:03+00:00",
-      "summary": "Cabaletta Pauses Clinical Program After Patient Dies Following Treatment with Lead CAR T-Cell Candidate&nbsp;&nbsp;Genetic Engineering and Biotechnology News",
+      "id": "d5be3cdb93a5",
+      "title": "POTS Review Finds Promising Treatments, but Evidence Remains Weak",
+      "published": "2026-12-22T03:31:29+00:00",
+      "summary": "POTS Review Finds Promising Treatments, but Evidence Remains Weak&nbsp;&nbsp;Bioengineer.org",
       "sources": [
         {
-          "name": "Genetic Engineering and Biotechnology News",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMlJIRWt5Tk5ZWVNiY1RGLUJnOWFUVWJmRW9MYzZKSklvRlFYYUdaSlAtUXJpSXFGa2F1cTdxSjFyRFUwcHpwMTVkNWVKUnl4ZEVPcHdmUGlyaGRlVzRwd1YtUk9GVkVrRmItRXVreHJIeEhzRldPQkx5dlV4cnlRcEVmclhTRjZiRmk3aU1fbXRORnZrNDRRWGtWN3Ric3BwNS1UM0JaVWdPRDkwRTBPTVp5VVdEM0FWX0FpVDNMOGxJMzNvZ29aSEp0R3hHV0tkOGhtRHFjME51VHZLZnM0OHE1MG5QTkZH?oc=5"
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOUliR0JjM2dTMGVhQjhQamxWVzlnTGlYTUlhaW1SdUJVVER0REtDWHltN24wSVFQRmZxOERPQ2tTVHZLV2NxRlJvWEQwT3ZLekRvMXNNeXUyU2h0bG9ndEtvNmFWRlkweFo0NE1tZEZNdkhZQmJyQnFJVjhFNWFpTGxFSHhfMEVFazVKVEZ0eEN4c0E?oc=5"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS"
+        }
+      ]
     },
     {
       "id": "4f476b843e97",
