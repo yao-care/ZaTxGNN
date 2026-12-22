@@ -1,6 +1,6 @@
 {
   "generated": "2026-03-26",
-  "drug_count": 415,
+  "drug_count": 414,
   "drugs": [
     {
       "slug": "abacavir",
@@ -1717,17 +1717,6 @@
         "local": []
       },
       "url": "/drugs/ferrous-gluconate/"
-    },
-    {
-      "slug": "ferrous-sulfate",
-      "name": "Ferrous Sulfate",
-      "keywords": {
-        "en": [
-          "ferrous sulfate"
-        ],
-        "local": []
-      },
-      "url": "/drugs/ferrous-sulfate/"
     },
     {
       "slug": "ferrous-sulfate-anhydrous",
@@ -11535,7 +11524,6 @@
         "ascorbic-acid",
         "ferrous-fumarate",
         "ferrous-gluconate",
-        "ferrous-sulfate",
         "ferrous-sulfate-anhydrous",
         "iron",
         "vitamin-a"
@@ -11554,12 +11542,6 @@
           }
         ],
         "ferrous-gluconate": [
-          {
-            "name": "non-syndromic esophageal malformation",
-            "level": "L5"
-          }
-        ],
-        "ferrous-sulfate": [
           {
             "name": "non-syndromic esophageal malformation",
             "level": "L5"
@@ -11731,7 +11713,6 @@
         "ascorbic-acid",
         "cyanocobalamin",
         "ferrous-gluconate",
-        "ferrous-sulfate",
         "ferrous-sulfate-anhydrous",
         "folic-acid",
         "iron",
@@ -11752,12 +11733,6 @@
           }
         ],
         "ferrous-gluconate": [
-          {
-            "name": "biotin metabolic disease",
-            "level": "L5"
-          }
-        ],
-        "ferrous-sulfate": [
           {
             "name": "biotin metabolic disease",
             "level": "L5"
@@ -21626,7 +21601,6 @@
       },
       "related_drugs": [
         "ferrous-gluconate",
-        "ferrous-sulfate",
         "ferrous-sulfate-anhydrous",
         "iron"
       ],
@@ -21634,12 +21608,6 @@
         "ferrous-gluconate": [
           {
             "name": "vitamin B12- and folate-independent constitutional megaloblastic anemia",
-            "level": "L5"
-          }
-        ],
-        "ferrous-sulfate": [
-          {
-            "name": "Vitamin B12- and folate-independent constitutional megaloblastic anemia",
             "level": "L5"
           }
         ],
@@ -21693,36 +21661,6 @@
         "folic-acid",
         "vitamin-a"
       ]
-    },
-    {
-      "name": "plummer-vinson syndrome",
-      "keywords": {
-        "en": [
-          "plummer-vinson syndrome"
-        ],
-        "local": [
-          "Paterson-Kelly syndrome",
-          "Paterson-Brown-Kelly syndrome",
-          "sideropenic dysphagia"
-        ]
-      },
-      "auto_terms": [
-        "Paterson-Kelly syndrome",
-        "Paterson-Brown-Kelly syndrome",
-        "sideropenic dysphagia"
-      ],
-      "related_drugs": [
-        "ferrous-sulfate"
-      ],
-      "related_basis": {
-        "ferrous-sulfate": [
-          {
-            "name": "Plummer-Vinson syndrome",
-            "level": "L5"
-          }
-        ]
-      },
-      "original_drugs": []
     },
     {
       "name": "leprosy",
@@ -27401,6 +27339,6 @@
     }
   },
   "category_max_level": 4,
-  "indication_count": 590,
+  "indication_count": 589,
   "links_note": "related_drugs＝預測適應症對上（related_basis 記是哪個預測）；original_drugs＝原適應症含此詞，不是預測。由 scripts/news_links.py 依 search-index.json 重算。"
 }
