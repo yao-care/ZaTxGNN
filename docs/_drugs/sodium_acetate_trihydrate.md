@@ -48,6 +48,8 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 
 Sodium acetate trihydrate appears in 11 SAHPRA registrations, of which 10 are valid and 1 is cancelled. All are formulated infusion, dialysis or solution products. Each licence describes the whole product, not sodium acetate used alone. The licence records carry no indication text.
 
+<!-- licenses:begin -->
+
 | Licence | Product | Dosage form | Status |
 |------|------|------|------|
 | 38/34/0172 | Extraneal 2L single bag | infusion | Valid |
@@ -57,6 +59,8 @@ Sodium acetate trihydrate appears in 11 SAHPRA registrations, of which 10 are va
 | D/24/208 | Sabax ringer-lactate 500ml | solution | Valid |
 
 Showing 5 of 11 registrations (valid registrations first).
+
+<!-- licenses:end -->
 
 ## Safety Considerations
 

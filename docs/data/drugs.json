@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21",
-  "total_count": 506,
+  "generated": "2026-12-22",
+  "total_count": 507,
   "source": "ZaTxGNN",
   "drugs": [
     {
@@ -3972,6 +3972,16 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/pseudoephedrine-hcl/"
+    },
+    {
+      "slug": "pseudoephedrine-hydrochloride",
+      "name": "Pseudoephedrine Hydrochloride",
+      "evidence_level": "N/A",
+      "indication_count": 0,
+      "original_indication": "",
+      "predicted_indication": "",
+      "txgnn_score": "",
+      "url": "/drugs/pseudoephedrine-hydrochloride/"
     },
     {
       "slug": "pyridoxine",

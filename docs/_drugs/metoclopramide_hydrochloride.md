@@ -48,6 +48,8 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 
 The data compiled for this report show 39 SAHPRA registrations: 14 valid single-ingredient, 10 valid combination-type records and 15 cancelled. No approved-indication text is recorded for any of them. The main valid single-ingredient registrations are:
 
+<!-- licenses:begin -->
+
 | Licence | Product | Dosage form | Status |
 |------|------|------|------|
 | 28/5.7.2/0210 | Merck-Metoclopramide | tablet | Valid |
@@ -57,6 +59,8 @@ The data compiled for this report show 39 SAHPRA registrations: 14 valid single-
 | M/5.7.2/141 | Setin | tablet | Valid |
 
 Showing 5 of 39 registrations (valid registrations first).
+
+<!-- licenses:end -->
 
 Available forms include tablets, suppositories, syrups and injections.
 

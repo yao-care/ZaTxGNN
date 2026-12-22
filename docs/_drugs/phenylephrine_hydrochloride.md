@@ -50,6 +50,8 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 
 Phenylephrine hydrochloride is marketed in South Africa. The licence records show both single-ingredient and combination products, with some valid and some cancelled. A few records have unconfirmed status. The table below lists five single-ingredient registrations with a valid status.
 
+<!-- licenses:begin -->
+
 | Licence | Product | Dosage form | Status |
 |------|------|------|------|
 | 49/7.2/0153 | Tacyphen | injection | Valid |
@@ -59,6 +61,8 @@ Phenylephrine hydrochloride is marketed in South Africa. The licence records sho
 | 28/5.8/0230 | Flustat | capsule | Valid |
 
 Showing 5 of 120 registrations (valid registrations first).
+
+<!-- licenses:end -->
 
 ---
 

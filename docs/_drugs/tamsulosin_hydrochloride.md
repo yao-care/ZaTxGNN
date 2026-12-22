@@ -48,6 +48,8 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 
 Single-ingredient tamsulosin products are registered with SAHPRA. Examples are listed below. The registration records contain no approved-indication text, and Essential Medicines List status is not recorded in the data compiled for this report.
 
+<!-- licenses:begin -->
+
 | Licence | Product | Dosage form | Status |
 |------|------|------|------|
 | 30/34/0428 | Flomax sr | Src | Valid |
@@ -57,6 +59,8 @@ Single-ingredient tamsulosin products are registered with SAHPRA. Examples are l
 | 56/34/0989 | Urilosin 0,4 | capsule | Valid |
 
 Showing 5 of 28 registrations (valid registrations first).
+
+<!-- licenses:end -->
 
 ## Safety Considerations
 

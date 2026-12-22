@@ -14,12 +14,12 @@ Evidence levels range from L1 (stronger clinical evidence) to L5 (model predicti
 ## Site data
 
 - Drug dataset: Medicine Price Registry (search API) — https://medicineprices.org.za/api/v2/search; registration status: SAHPRA medapps export — https://medapps.sahpra.org.za:6006/DateSearch/ExportData
-- Evidence levels of the 506 drug reports: L1 4 · L2 16 · L3 13 · L4 36 · L5 385 · N/A 52 (N/A = Known Uses Only (No New Predictions))
+- Evidence levels of the 507 drug reports: L1 4 · L2 16 · L3 13 · L4 36 · L5 385 · N/A 53 (N/A = Known Uses Only (No New Predictions))
 <!-- site-data:end -->
 
 ## Main content
 
-- `/` Drug Repurposing Reports — AI-powered drug repurposing predictions for 506 South African Health Products Regulatory Authority (SAHPRA) approved drugs. TxGNN model identifies potential new therapeutic uses with evidence-based validation.
+- `/` Drug Repurposing Reports — AI-powered drug repurposing predictions for 507 South African Health Products Regulatory Authority (SAHPRA) approved drugs. TxGNN model identifies potential new therapeutic uses with evidence-based validation.
 - `/drugs/` All Drugs — All drug validation reports and evidence level statistics in ZaTxGNN.
 - `/evidence-high/` High Evidence (L1-L2) — 20 medicines at evidence level L1–L2 on this site (South Africa), e.g. Clomipramine, Potassium, Tacrolimus, with the main predicted new indication, local registrations (SAHPRA / MPR) and review-log entries for each.
 - `/clinical-trial-evidence/` South African Drugs with Trial Evidence for a New Use — South African medicines whose TxGNN-predicted new indication has clinical-trial evidence (L1-L2): indication, evidence level, registered trials.
