@@ -3,9 +3,9 @@ layout: default
 title: "high blood pressure (hypertension) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about high blood pressure (hypertension). 39 articles, 6 related drugs."
+description: "Health news about high blood pressure (hypertension). 41 articles, 6 related drugs."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # high blood pressure (hypertension) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about high blood pressure (hypertension)?">
-<strong>high blood pressure (hypertension)</strong> currently has <strong>39 news articles</strong> and 6 related drugs.
+<strong>high blood pressure (hypertension)</strong> currently has <strong>41 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “high blood pressure”
 </ul>
 </div>
 
-## Related News (39)
+## Related News (41)
+
+### [Improvement in Gas Exchange in Mild Pulmonary Hypertension Associated With Chronic Obstructive Pulmonary Disease Following Transition From Macitentan to Tadalafil: A Case Report](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5)
+
+2026-12-22
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5)
+
+---
 
 ### [Lohypto's FDA nod gives hypertension a second aldosterone-targeting option - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RQnVVTjQ5b2lwbnhzZFBoelpQeEdZc1YwdE8tZXFVTzBUMHBPZjV4VUZ2TDVLVkptTzNKY2lfUUpWV1phY0JiTFV5VG5OVWxtV0VV?oc=5)
 
@@ -73,6 +81,14 @@ Source: [marketscreener.com](https://news.google.com/rss/articles/CBMirwFBVV95cU
 2026-12-21
 
 Source: [HCPLive](https://news.google.com/rss/articles/CBMihgFBVV95cUxOYUloSzk5aXlYMm55c1AtZ25lc0lkQkRLOU1QTTJBU2pqaGtxVGZKdnNlbk82V3ktQllFVk5tSE9kRUprMi0tVGxCNjUyOThfVGhaV19uMkM1TnhnWUNZbFB1ZjRPS1hPRHAxXzlqb1JMeE1jbG1raVEyQUZpVTZ5cG55MmRiUQ?oc=5)
+
+---
+
+### [Inhaled treatment approved for pulmonary hypertension in lung disease - The Pharmacist](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZDZ2dGo4UDNYMDZfdmlIcFF0Qy13ZmJxQnM1cnIyczktZ29aRW05SlMzdFFnbTVxU2w5SzQ5dFhIaFpCSWJYMy1rNnlnYXBOZ2NSUnloU1MxVEtJSGVOdDNKRXAzUkJyd1hNbjZzVkZ5MHZLNDJ0ZXdsRWVhS04zbG1MVl9JZzhVYnA2VDJTVUZuaFlaaFprNFdVZEFzeW80VXFTWEZBcUwtNnZpVHc0eQ?oc=5)
+
+2026-12-21
+
+Source: [The Pharmacist](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZDZ2dGo4UDNYMDZfdmlIcFF0Qy13ZmJxQnM1cnIyczktZ29aRW05SlMzdFFnbTVxU2w5SzQ5dFhIaFpCSWJYMy1rNnlnYXBOZ2NSUnloU1MxVEtJSGVOdDNKRXAzUkJyd1hNbjZzVkZ5MHZLNDJ0ZXdsRWVhS04zbG1MVl9JZzhVYnA2VDJTVUZuaFlaaFprNFdVZEFzeW80VXFTWEZBcUwtNnZpVHc0eQ?oc=5)
 
 ---
 

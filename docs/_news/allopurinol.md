@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Allopurinol. 10 predicted indications."
 permalink: /news/allopurinol/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Allopurinol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Allopurinol?">
-<strong>Allopurinol</strong> currently has <strong>44 news articles</strong>, with 10 predicted indications.
+<strong>Allopurinol</strong> currently has <strong>50 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Allopurinol with the latest 
 <p><a href="{{ '/drugs/allopurinol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (50)
+
+### [IMNM Breaks Below $15.79 Support - Stock Traders Daily](https://news.google.com/rss/articles/CBMivwFBVV95cUxPX0tlSkZuS3Fnd0pYYjNhRTVGUTRMTWRWbUJOcGtXVU5XSnIteWFERFRPSVJBRC1iV0k3WWpjU3pldFlhZ0E1dTdJMDRNa3ZjU3lnakIweUFFZTJQQV9VR2lIMUludl9ZaXpQaWtvbG5YRG1ZVzhWcXVmRVF0M21PR0F0T3RUVkUzUmxMZFlYNkktRXdPT3NzNHIyZHM1NVJhMzBOX2RDcWVhdlRaVEZhVmhzZTk3T0lWNXpKdnc1SQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [Stock Traders Daily](https://news.google.com/rss/articles/CBMivwFBVV95cUxPX0tlSkZuS3Fnd0pYYjNhRTVGUTRMTWRWbUJOcGtXVU5XSnIteWFERFRPSVJBRC1iV0k3WWpjU3pldFlhZ0E1dTdJMDRNa3ZjU3lnakIweUFFZTJQQV9VR2lIMUludl9ZaXpQaWtvbG5YRG1ZVzhWcXVmRVF0M21PR0F0T3RUVkUzUmxMZFlYNkktRXdPT3NzNHIyZHM1NVJhMzBOX2RDcWVhdlRaVEZhVmhzZTk3T0lWNXpKdnc1SQ?oc=5)
+
+---
+
+### [IMNM,CABA,PFX,FFIN,ELUT,HYPD,ZBIO,AVBC,ALT,BLCO,FRST,TSLX,ENTX,BLIN,GRNT,SSP,PCF,GAIA,SPMC,GEF-B,APCX,IRIX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTzVKWjN3bnB1aWwzVVBoSXNHT1NiQ2FVZ1hqR3JOTDhIMmhSMXZLdHFsNmRacEVPd2I4THJqS01lVTdRQVEzU1ZPOFhydEtibThtaG1rT3UtelF2SUxTcDFHWFBBWDhldzg0VlVfSjBSQ0NxXzc4cEgtSVlUS2Y2eW9rbXF6R1BvREVabjZNbVpXRE1Id29MdmFjRUhNTGU2Sktvemdmb3Vjc1VHcmo4dnlMOFQ3emhaUlMzMElaNkVnZmd1dU9jUkFDRGt6U0xwMV9hcEdkYzk3Y04yMjlWNg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTzVKWjN3bnB1aWwzVVBoSXNHT1NiQ2FVZ1hqR3JOTDhIMmhSMXZLdHFsNmRacEVPd2I4THJqS01lVTdRQVEzU1ZPOFhydEtibThtaG1rT3UtelF2SUxTcDFHWFBBWDhldzg0VlVfSjBSQ0NxXzc4cEgtSVlUS2Y2eW9rbXF6R1BvREVabjZNbVpXRE1Id29MdmFjRUhNTGU2Sktvemdmb3Vjc1VHcmo4dnlMOFQ3emhaUlMzMElaNkVnZmd1dU9jUkFDRGt6U0xwMV9hcEdkYzk3Y04yMjlWNg?oc=5)
+
+---
 
 ### [Frequent Alcohol and Sweet Drinks: Gout Surges Among People in Their 30s - SBS 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE01MXoxU2JKM012Qk9KQVU4VFVMYTlCVDEwbkpKa0EzenRoUzYtUHRuYnRnZFJvNjF5UnRHT2k5bmJNbHV3X0VOcEZuOEZzNmtGTDlndmtLdnNWVFBocS1iNFhFRFVMVFVMR2F6cm130gFmQVVfeXFMUDdjNmJINGlfRFVDRnEtZVBuTlNPd1RZNTg4ZUZrMmU5RG5WeXFBZ0VNWHVFODFFVFJHd0drdHFmWE5Kc1hhejRpWWtLVHVaRjVOQWJ5QmFhdklZYnlFblNFVzRxTUlR?oc=5)
 
@@ -64,6 +84,46 @@ Source: [jiji press](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdjMyeF
 
 ---
 
+### [Immunome (IMNM) Could Be 61% Undervalued As IM 1021 Early Data Draws Focus - Yahoo Finance](https://news.google.com/rss/articles/CBMimwFBVV95cUxNYTNOSWg2QnN4bHhKTXpOQVJHSWg4VGNrLURIc1VvdVg5UDBhWnI3cFJ0MERrVjZ2N01BSktwN3hIUkc0MktISXFDelJSNFFyUm1FZTZ3emRkM2FrQTRBWV9hcEl6M3h3NTFqUHRvbFhQUVVmSmY4UndOLVlkRnlCcDdRblloVENiZzQtOFFXSTE1SktpZ2M5aFV1RQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimwFBVV95cUxNYTNOSWg2QnN4bHhKTXpOQVJHSWg4VGNrLURIc1VvdVg5UDBhWnI3cFJ0MERrVjZ2N01BSktwN3hIUkc0MktISXFDelJSNFFyUm1FZTZ3emRkM2FrQTRBWV9hcEl6M3h3NTFqUHRvbFhQUVVmSmY4UndOLVlkRnlCcDdRblloVENiZzQtOFFXSTE1SktpZ2M5aFV1RQ?oc=5)
+
+---
+
+### [IMNM Jan 2027 16.000 call (IMNM270115C00016000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMibkFVX3lxTE0wVXJxSXJJb3J1cWw3NXNMN0VXR3ZZaWxWeGpCNm8yTW9xN1NBSWRIZF9PaVBFTEo3WEVaLVhlcXQzMTRRajVic01MYllfaFdGRTUzZHlnZ3hkMGNBdHdpZGo3ZnNwVHVfT0J1c3Vn?oc=5)
+
+2026-12-19 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMibkFVX3lxTE0wVXJxSXJJb3J1cWw3NXNMN0VXR3ZZaWxWeGpCNm8yTW9xN1NBSWRIZF9PaVBFTEo3WEVaLVhlcXQzMTRRajVic01MYllfaFdGRTUzZHlnZ3hkMGNBdHdpZGo3ZnNwVHVfT0J1c3Vn?oc=5)
+
+---
+
+### [IMNM270115P00037000 interactive stock chart | IMNM Jan 2027 37.000 put stock - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mdVNsZ0RHYWs4OVhnb0MyWDd3MXplS3oxWVprY0xPdlg2ZVFGdkswd1FwRzdGTWRWQ0U2MkRnaFNLalU0dW45YkFwZEVHT19STmFzdGdEQm41UGpxdUJOMk5ONU0?oc=5)
+
+2026-12-19 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mdVNsZ0RHYWs4OVhnb0MyWDd3MXplS3oxWVprY0xPdlg2ZVFGdkswd1FwRzdGTWRWQ0U2MkRnaFNLalU0dW45YkFwZEVHT19STmFzdGdEQm41UGpxdUJOMk5ONU0?oc=5)
+
+---
+
+### [IMNM Jan 2027 16.000 call (IMNM270115C00016000) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0SlRVS2dMQ2l5d3loTC1WMUtwanpCLTdvYzJDZkcydXN3ZGlHX2lJNl9OYlhsRzlzYzdQVExLU1VQOVVyTG9HeF93S3A1N2tvTE9zWEFMdk05dUxIaWJVR01KS3VqUQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0SlRVS2dMQ2l5d3loTC1WMUtwanpCLTdvYzJDZkcydXN3ZGlHX2lJNl9OYlhsRzlzYzdQVExLU1VQOVVyTG9HeF93S3A1N2tvTE9zWEFMdk05dUxIaWJVR01KS3VqUQ?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vaUkzVC1yeG9CV2NaRlVVNXB3ckdNNzZfYVdZQXpleWZ1eFozVGJfMmhBdXR4eXBkSXY3RVh3MTc5ZXBpbHVZc0pZWnJncDV1TDZMa3NqN25Xb2NwYUhjVmxwRXJldw?oc=5)
+
+---
+
 ### [Middle Ear Tophaceous Gout With Ossicular Chain Involvement: A Case Report](https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3FWeDhNdldtc01wYk85MnZZRmk1MmRsUjk2TEpFV0J2QXFaeTNZclhkN1VKRWFtNEdQd2FJNVlkbVZZT3U1N1U3VU11a3lqLUYtZ18yYjd4MTBaMUFmMTVlb09WaVI1TzBsSnZaTnNaSjFra1U5bDdvT1hfNUMxVWU3aFNIU005c3VMYlpraWpNVmh2dGFCcVlsSURIdVhxNVlHaUdBRHZvUldLMXZJNS1B?oc=5)
 
 2026-12-19 <span class="news-indication-tag">gout</span>
@@ -71,6 +131,16 @@ Source: [jiji press](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdjMyeF
 <span class="news-basis">Link: “gout” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3FWeDhNdldtc01wYk85MnZZRmk1MmRsUjk2TEpFV0J2QXFaeTNZclhkN1VKRWFtNEdQd2FJNVlkbVZZT3U1N1U3VU11a3lqLUYtZ18yYjd4MTBaMUFmMTVlb09WaVI1TzBsSnZaTnNaSjFra1U5bDdvT1hfNUMxVWU3aFNIU005c3VMYlpraWpNVmh2dGFCcVlsSURIdVhxNVlHaUdBRHZvUldLMXZJNS1B?oc=5)
+
+---
+
+### [IMNM,CABA,PFX,FFIN,ELUT,HYPD,ZBIO,AVBC,ALT,BLCO,VSNT,LAKE,TSLX,FRST,ENTX,BLIN,GRNT,SSP,GAIA,GEF-B,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOal9HajdwUHRLWkp4SnVicVZZZFlrOWtyUDJXY2NUNURhd2tmNFFfbEVMaGNpTE5tVVNnYWtudGNZRDd6SGo2SmVqa3FOeFpZSEphMElDcF9lUjN6VXN2UTF5MW55OENrRThncW81MllNSWJsR1FUSzl2Y1kwVFQyeE9ZRW9BMnBrWHRqNmhYQUdIVXo3MHZ3ZDVvZDdveTBhYmdQX0U5ek5XZnNDSDh2bGJlYWdxVDVJZVFsLWpMTVRGYTktaldTR0tZMGJndHJsVW05d2Z6dEptNDQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">IMNM</span>
+
+<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOal9HajdwUHRLWkp4SnVicVZZZFlrOWtyUDJXY2NUNURhd2tmNFFfbEVMaGNpTE5tVVNnYWtudGNZRDd6SGo2SmVqa3FOeFpZSEphMElDcF9lUjN6VXN2UTF5MW55OENrRThncW81MllNSWJsR1FUSzl2Y1kwVFQyeE9ZRW9BMnBrWHRqNmhYQUdIVXo3MHZ3ZDVvZDdveTBhYmdQX0U5ek5XZnNDSDh2bGJlYWdxVDVJZVFsLWpMTVRGYTktaldTR0tZMGJndHJsVW05d2Z6dEptNDQ?oc=5)
 
 ---
 
@@ -101,16 +171,6 @@ Source: [Investing.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ3V
 <span class="news-basis">Link: “hyperuricemia” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxPX2liMG5wek5tUnZpLTkwdmNzbHNOU010dU5IVWE4elVxN3NCRkR0bTZxVFhvX2t6MUw2Y0xhWGVSMWlqYmd3UE01YWpOX2F5cnNUN1k1aURSLTA0MEpGeDFOdVVvQ1B6b0NyVEhjTnF2Q084N2NydDVRdDZZOXQwenE0WF9NZW9jRWY1Wg?oc=5)
-
----
-
-### [IMNM,CABA,PFX,FFIN,ELUT,HYPD,ZBIO,AVBC,ALT,BLCO,VSNT,LAKE,TSLX,FRST,ENTX,BLIN,GRNT,SSP,GAIA,GEF-B,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOal9HajdwUHRLWkp4SnVicVZZZFlrOWtyUDJXY2NUNURhd2tmNFFfbEVMaGNpTE5tVVNnYWtudGNZRDd6SGo2SmVqa3FOeFpZSEphMElDcF9lUjN6VXN2UTF5MW55OENrRThncW81MllNSWJsR1FUSzl2Y1kwVFQyeE9ZRW9BMnBrWHRqNmhYQUdIVXo3MHZ3ZDVvZDdveTBhYmdQX0U5ek5XZnNDSDh2bGJlYWdxVDVJZVFsLWpMTVRGYTktaldTR0tZMGJndHJsVW05d2Z6dEptNDQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">IMNM</span>
-
-<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
-
-Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOal9HajdwUHRLWkp4SnVicVZZZFlrOWtyUDJXY2NUNURhd2tmNFFfbEVMaGNpTE5tVVNnYWtudGNZRDd6SGo2SmVqa3FOeFpZSEphMElDcF9lUjN6VXN2UTF5MW55OENrRThncW81MllNSWJsR1FUSzl2Y1kwVFQyeE9ZRW9BMnBrWHRqNmhYQUdIVXo3MHZ3ZDVvZDdveTBhYmdQX0U5ek5XZnNDSDh2bGJlYWdxVDVJZVFsLWpMTVRGYTktaldTR0tZMGJndHJsVW05d2Z6dEptNDQ?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcldNc0VMMC1wVnAzMElkaXEyS293b3lPdGltZmVqWUdSTTdSREJsaU1vVEtoeUgzVTNCYVE1dUpEaUFsM3o0S1BTb0gyRkFmVmNjSHBZWXM2OFN4WnNrZkRYeEJCZUN1TGxGWjIxRUJXc0ZUNFdaUzJKdzJEZE9oYm5vNkE0RDdTaUdwMUdDTHdoWmlXUlpfRGhfYWFONF9YR2ZxcXE5WHMxUEJzR2ZoTjA3VzZyUkZ0b3h1VEIyNUczYU5pYW1VR2NPbXItUFVQVWx2b2tvVGw3WDhfc3NaZw?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVm5qU3lmY192OXlKSXFFMVJZTGgwNU5HUDY3ZkNnTnlVTjZaMk9rdWRFcnNtTF9RZlVmbGpJWVlPMTlLTy16RnZrUENlbWYzRVlxRWwtbnpQd0x2WlJNZXN2RWNzZmtoV2FoTHA5Q0N4VDRfZ2FGYi1IZF9Ob1dIODg4T1JMdFN0enI4NnI3Y1VwRUFjUnBfdWJoRmxqLVdNRmdVRWllX2tiMnlOenZrNF83SV92QjJIU2pmUGt1Z0RpUnRYOTB3ODl2a2VNX0p6YTBtMTltUnhON00?oc=5)
 
 ---
 

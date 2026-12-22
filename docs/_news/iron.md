@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Iron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>23 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>24 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (24)
 
 ### [Ferroportin Inhibition for MDS Iron Overload Treatment - Pharmacy Practice News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLU9RVV9tcUxCeVAwRXJ0R3RQY01DMGhSYUtGUWdRSVZPVnhHaWRhNHlXVUdLSnZLXzhTZDFta0NiVE5LMGtuM0tnWVByOHR1OFFxSm11X0VRRUUwckVqeUtTcnNnLVNabGtHZHBRUEMwaXJhdG9ORzRjN3FfcEp6SDVQZXNBd1lvUk9aWnRWUS1YWkUzWExqQmwtOUJGUTFuc242QUZ5bnlmbmRSLWZFLXFOUXQxaXRxVjFyRF9vQ3FIc3BmN1k0N2lvOHgtZWxh?oc=5)
 
@@ -66,6 +66,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxQd
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [IndexBox](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcjVrVE5zRjhJODYyYnNyUHY2UHNFdm1POXRwNkFHNExBLUpzVWVDbFBDcmRwNllJNHc5TmtOQ0dLTzBkdnl3dHkxajJyV3B4Qko0MHJ4TGRJRFdCWDdiRGpEajlJb1JfSlhoSW9venludTNGQWNucWdsT2M1NnRvWnZRdWhsVnBYanJNWXV6cTNyWDhmQ0tjTXFOdGFTVXhoZ3VUYk96TEluUm9RalJqNEplSFUwWE1iMld2WGRuV1ZCdm5uaTNUZU5FWkVpaUozWl9TSFRpcE14T0F2YWhOM0NTRFJsQndOMElHb1lqUnZtbGp6QmZn?oc=5)
+
+---
+
+### [Gimhae National Museum: Why the iron changes](https://news.google.com/rss/articles/CBMickFVX3lxTE0xUFFxeXUxSWFfdWxpcEV2aXhoT00yU1FCdi1Dam5pVkVabjB1ajhrc19hbFZOcEQzdzZ3emJaSGpoSDYyR3hFYmRTOVFXaklfOGVHWDJYWXJ1d2ZDci1rZTZaS3cxT214YlVZUXRmZVdtdw?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTE0xUFFxeXUxSWFfdWxpcEV2aXhoT00yU1FCdi1Dam5pVkVabjB1ajhrc19hbFZOcEQzdzZ3emJaSGpoSDYyR3hFYmRTOVFXaklfOGVHWDJYWXJ1d2ZDci1rZTZaS3cxT214YlVZUXRmZVdtdw?oc=5)
 
 ---
 

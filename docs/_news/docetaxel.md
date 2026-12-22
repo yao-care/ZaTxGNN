@@ -259,6 +259,16 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Md1NMN0E5Rk
 
 ---
 
+### [The Pleural Impostor: Extraskeletal Ewing Sarcoma Presenting as a Massive Pleural Effusion in a Young Adult](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPa3dHaEREVnVHVU1ZM1NYZnl0RmMyRVdJNzdfTUZfN20zeVV0TzRTVklTSkFvZVFDNUJCTmRnVWo1RDFHaWRKX044dTNWY1NCYzBKM2pQeW1fRVJkV3JNTG5vcV8zbVVMWjJzWURVemxHcjU5ZzlKVDdTckVlTXNUN3pLOXcxQmQ3SlBVeFEwekFZVk1zdTBSblktYXRyOGlRaW1FbXRlc21TeW5hcGJXQjl4VkI3bjBWRW9sRFNwTlJLeUlXbmkwWXFQNkRBaERuZkxXWGIwUlpYV0tGTlE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPa3dHaEREVnVHVU1ZM1NYZnl0RmMyRVdJNzdfTUZfN20zeVV0TzRTVklTSkFvZVFDNUJCTmRnVWo1RDFHaWRKX044dTNWY1NCYzBKM2pQeW1fRVJkV3JNTG5vcV8zbVVMWjJzWURVemxHcjU5ZzlKVDdTckVlTXNUN3pLOXcxQmQ3SlBVeFEwekFZVk1zdTBSblktYXRyOGlRaW1FbXRlc21TeW5hcGJXQjl4VkI3bjBWRW9sRFNwTlJLeUlXbmkwWXFQNkRBaERuZkxXWGIwUlpYV0tGTlE?oc=5)
+
+---
+
 ### [Galleri Is FDA Approved: What Nurses and PAs Need to Tell Patients - Oncology Nursing News](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTHJHYnlYMTVJSG5ScXEyTG1vaDFsSmJHSk55R3N3bGtvV1p6WWVTanpNTTVWSEQxcE16azdMX0ctOFRaRW9ZZ0sxSWJYQXoyUEwwWW1LVWw1XzhpYzVoOV9INkl3aXlnaWtyR3VMakdpRlZaTEs0dXdDb1huMUhsM3pzLUV6eWNLNXdqREpQM3FzNnJMdTgzVXZhUjE3SU44Vm9z?oc=5)
 
 2026-12-21 <span class="news-indication-tag">oncology</span>
@@ -546,16 +556,6 @@ Source: [Magzter](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWWpGYS0wa
 <span class="news-basis">Link: “carcinoma” → predicted indication “Ewing sarcoma” (L2)</span>
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMif0FVX3lxTE0ybkZMRGJkb29NeEFjS3ZIeGxUZGU1aWVwUS1VWTRqNXpSZndKeWFYOUQxcTk5dUh6Wms4WHRvaFloOUhFaGFSUlpWZ2RwUWJWZWx0N3l3NDdpRmVqdmNxTXdjaFpMeF94c1ZyRHpuYnN6YkxPWXpNSm9RYjg1Y2s?oc=5)
-
----
-
-### [Pop icon’s ex dead at 55 weeks after undergoing spinal tumor surgery](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3hJTlBaUUgtMnFlVmg1NkdXZnA5SDR5YzFMd2J2MjhVWndhUlRDdHJsZkF5cEFHWm41dzhGeV9jTWdMUnVKUXp5ZjBheXhodlBxSHFGbGlQNm15aXZjU1ZpMWd3VlhGNllDLVNsMl90TjlBYmQ3S294MS1PME9aUmZwTThnY1p2b3Bvam8yQTFpNDNiQVFmckZkYWlzcFJxRkpRNG5IVURkZnBsdC0xVS10bFAyMFFvbFFz0gHPAUFVX3lxTE15U28zWU03T21ObTJmRG1lN212UHdldFBheGdZUWVmejA5UHVpMk1MWi1fblpyanRGV2p6akdiYXNpbEdtTmVPcTdxY2o4TzR1UE1XZmpHU3VzcmxRdDVJcnpsb2pWVUR3Z1daQXZnMk1sR01BU05GZDUyeWNvZmJ1SHpGZF9meVhhcXhGZmEzVEV3RTAxZHBCZTFtSW9HTi1qRDVOUEllQ0xSeFNESFhlY1dTbC0ybjZMZkRpNE5xWjFIbWlON2tlOW04OV9lWQ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [Syracuse.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3hJTlBaUUgtMnFlVmg1NkdXZnA5SDR5YzFMd2J2MjhVWndhUlRDdHJsZkF5cEFHWm41dzhGeV9jTWdMUnVKUXp5ZjBheXhodlBxSHFGbGlQNm15aXZjU1ZpMWd3VlhGNllDLVNsMl90TjlBYmQ3S294MS1PME9aUmZwTThnY1p2b3Bvam8yQTFpNDNiQVFmckZkYWlzcFJxRkpRNG5IVURkZnBsdC0xVS10bFAyMFFvbFFz0gHPAUFVX3lxTE15U28zWU03T21ObTJmRG1lN212UHdldFBheGdZUWVmejA5UHVpMk1MWi1fblpyanRGV2p6akdiYXNpbEdtTmVPcTdxY2o4TzR1UE1XZmpHU3VzcmxRdDVJcnpsb2pWVUR3Z1daQXZnMk1sR01BU05GZDUyeWNvZmJ1SHpGZF9meVhhcXhGZmEzVEV3RTAxZHBCZTFtSW9HTi1qRDVOUEllQ0xSeFNESFhlY1dTbC0ybjZMZkRpNE5xWjFIbWlON2tlOW04OV9lWQ?oc=5)
 
 ---
 

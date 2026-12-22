@@ -44,6 +44,36 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 
 ## Related News (50)
 
+### [‘Common Threads’ connects Atlanta History Center’s archives with SCAD student designers - ARTS ATL](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTWhuTVVoek5lUzBuSUZDLUlUZVFWWXkyTDFCR0VTNHVXdXA4aU1oTGc5cWJZTmIyV3hvZUg1NkU0NUdmQldCbW84MGw1UTZxNG5yeUt2OFVuWHM5TGhsdTZJLTBRVy0zOGo1M3BFZHZ3RkZhbGVBb2k4SmJEb19SNXc5RXBGaDFOT0F0Sjk0M2pweFoyOFZtR2ZPaTA3UGhzRzBLQXptVWdGR2N1dUE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [ARTS ATL](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTWhuTVVoek5lUzBuSUZDLUlUZVFWWXkyTDFCR0VTNHVXdXA4aU1oTGc5cWJZTmIyV3hvZUg1NkU0NUdmQldCbW84MGw1UTZxNG5yeUt2OFVuWHM5TGhsdTZJLTBRVy0zOGo1M3BFZHZ3RkZhbGVBb2k4SmJEb19SNXc5RXBGaDFOT0F0Sjk0M2pweFoyOFZtR2ZPaTA3UGhzRzBLQXptVWdGR2N1dUE?oc=5)
+
+---
+
+### [Improvement in Gas Exchange in Mild Pulmonary Hypertension Associated With Chronic Obstructive Pulmonary Disease Following Transition From Macitentan to Tadalafil: A Case Report](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Tadalafil</span> <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5)
+
+---
+
+### [A new exhibit at the Atlanta History Center pairs SCAD student designs with historical fashion - Atlanta Magazine](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWWRGa3E4WGJZUE9BcTZhbmdnaGJKNzg2Y2hSRnUxQnNYR0tiQWh5Zm52STJfb2phUjJBamt2ZERBREI5Z1lJbEhLNTRTaFJUTWV3SFQ2Tl85ZVBoVXg1RDdfSEdpRmowSWxSeTQ2Uk02OEdaWHk3U1RsSm1ZUjlzNzdZOC05U29zWDE4NGZvVVZOOW1mQ29jeDZ3aURZd0E1NEFqYk1yejgySGVYQ2lJeG9KR3JoWUVzVllXUGxwWTFRNXMyNGJyLXNjZ1ZyN1Zi?oc=5)
+
+2026-12-21 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [Atlanta Magazine](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWWRGa3E4WGJZUE9BcTZhbmdnaGJKNzg2Y2hSRnUxQnNYR0tiQWh5Zm52STJfb2phUjJBamt2ZERBREI5Z1lJbEhLNTRTaFJUTWV3SFQ2Tl85ZVBoVXg1RDdfSEdpRmowSWxSeTQ2Uk02OEdaWHk3U1RsSm1ZUjlzNzdZOC05U29zWDE4NGZvVVZOOW1mQ29jeDZ3aURZd0E1NEFqYk1yejgySGVYQ2lJeG9KR3JoWUVzVllXUGxwWTFRNXMyNGJyLXNjZ1ZyN1Zi?oc=5)
+
+---
+
 ### [Lohypto's FDA nod gives hypertension a second aldosterone-targeting option - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RQnVVTjQ5b2lwbnhzZFBoelpQeEdZc1YwdE8tZXFVTzBUMHBPZjV4VUZ2TDVLVkptTzNKY2lfUUpWV1phY0JiTFV5VG5OVWxtV0VV?oc=5)
 
 2026-12-21 <span class="news-indication-tag">hypertension</span>
@@ -94,6 +124,16 @@ Source: [HCPLive](https://news.google.com/rss/articles/CBMihgFBVV95cUxOYUloSzk5a
 
 ---
 
+### [Inhaled treatment approved for pulmonary hypertension in lung disease - The Pharmacist](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZDZ2dGo4UDNYMDZfdmlIcFF0Qy13ZmJxQnM1cnIyczktZ29aRW05SlMzdFFnbTVxU2w5SzQ5dFhIaFpCSWJYMy1rNnlnYXBOZ2NSUnloU1MxVEtJSGVOdDNKRXAzUkJyd1hNbjZzVkZ5MHZLNDJ0ZXdsRWVhS04zbG1MVl9JZzhVYnA2VDJTVUZuaFlaaFprNFdVZEFzeW80VXFTWEZBcUwtNnZpVHc0eQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span> <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [The Pharmacist](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZDZ2dGo4UDNYMDZfdmlIcFF0Qy13ZmJxQnM1cnIyczktZ29aRW05SlMzdFFnbTVxU2w5SzQ5dFhIaFpCSWJYMy1rNnlnYXBOZ2NSUnloU1MxVEtJSGVOdDNKRXAzUkJyd1hNbjZzVkZ5MHZLNDJ0ZXdsRWVhS04zbG1MVl9JZzhVYnA2VDJTVUZuaFlaaFprNFdVZEFzeW80VXFTWEZBcUwtNnZpVHc0eQ?oc=5)
+
+---
+
 ### [Clinical and neurocognitive outcomes in patients with supra-arch vascular disease following transcatheter aortic valve replacement](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnR1I4NWVZM3dtWkswSi1fdWFJT0MxTFZrSTJsc1FzZmEwN0cyUm1BNnEySEpkYnZaNmNrbXY0aEotREpua0tjR1dkNjBYWVdqMUZZY0pUc25CbXFnSG1V?oc=5)
 
 2026-12-21 <span class="news-indication-tag">vascular disease</span>
@@ -101,6 +141,16 @@ Source: [HCPLive](https://news.google.com/rss/articles/CBMihgFBVV95cUxOYUloSzk5a
 <span class="news-basis">Link: “vascular disease” → predicted indication “vascular disease” (L5)</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnR1I4NWVZM3dtWkswSi1fdWFJT0MxTFZrSTJsc1FzZmEwN0cyUm1BNnEySEpkYnZaNmNrbXY0aEotREpua0tjR1dkNjBYWVdqMUZZY0pUc25CbXFnSG1V?oc=5)
+
+---
+
+### [MKA Welcomes Tony Award Winner Leslie Odom Jr. and SCAD President Paula Wallace - Montclair Local News](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZUt2R1oxaWdQc01GcngzblNiajZ5aThkMUxvcmtPdWVnalI4bE9TdVF6TDVFYjZHUXZ2UFdPcTQ4elVLaDJQQmpCRVdja0JYOEZUMGcxdldBQ09vT2N4Z1J0eGpYY011dGtNUXNLMlFfN1dLUXVLRXoxLVI5eEh6OHQxNlpxcXVXbV9zTG1MLTRFM085RFRoUzRadWpiZm03dy14ZXZRUzYzb0ZrUGNQblBVRVQ5Zw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [Montclair Local News](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZUt2R1oxaWdQc01GcngzblNiajZ5aThkMUxvcmtPdWVnalI4bE9TdVF6TDVFYjZHUXZ2UFdPcTQ4elVLaDJQQmpCRVdja0JYOEZUMGcxdldBQ09vT2N4Z1J0eGpYY011dGtNUXNLMlFfN1dLUXVLRXoxLVI5eEh6OHQxNlpxcXVXbV9zTG1MLTRFM085RFRoUzRadWpiZm03dy14ZXZRUzYzb0ZrUGNQblBVRVQ5Zw?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Source: [DVM360](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOGM1TV9oZG
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdFF4ZENiWDJyOUZVT1hnQmZXYTVNWTRlbGxpVm1RODFmQmFIZTJ2OXBOZHI3TnpFek1JWmp1SHJJYjA4ZlZvRUhCNVhkUTNBV1Z4QWczcFYxSm9KWDg4WXdhelM1MjNjeW84Vnhmd3RNZDRMdmk3YThPLWFhVHNXMXZIcUhuTUFWLXJQU2Rpa3EyTW5WSDgxblJldzhMMkVQUGs5MA?oc=5)
-
----
-
-### [Holiday Cabaret Returns to Raise Funds for Pulmonary Hypertension](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM05qbjVxQU1RU1NuYUZjd3dtRDgyZHQwZndyU3ZJUk1DZG4yNFZwYlRjVmdNRl9DS3ppSUcxb2xKMWhxc3JQUkxuZkJhcU5pN3oyTVpnX1U1Nlp4VFkyLVdtRUloTFpQR1J4M1ZqMUFhanNYZTNIUXA3aUpOZXJJanlxZ0ZBczY5cUZsY2dFRngxdklVOFRoX1l4b1FDUEFLY1N4NzdVMEIxVUxlVFhOdWJGNHZMbTdISlZVRGdqVXdPUQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [StreetInsider](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM05qbjVxQU1RU1NuYUZjd3dtRDgyZHQwZndyU3ZJUk1DZG4yNFZwYlRjVmdNRl9DS3ppSUcxb2xKMWhxc3JQUkxuZkJhcU5pN3oyTVpnX1U1Nlp4VFkyLVdtRUloTFpQR1J4M1ZqMUFhanNYZTNIUXA3aUpOZXJJanlxZ0ZBczY5cUZsY2dFRngxdklVOFRoX1l4b1FDUEFLY1N4NzdVMEIxVUxlVFhOdWJGNHZMbTdISlZVRGdqVXdPUQ?oc=5)
-
----
-
-### [A 15-year-old boy was found to have high blood pressure during a health check-up and is now in critical condition due to heart problems.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQNTljTkdJMzhzS1dVYU1pVGRrWUcxMDBsVWpRNVhoOXlEYWJDTC0yUjVOTGJSV1J4R0JtTm1OOS1ZQ0JsUkJCS1oxeW80ZkdpVFg0LW1JM3otOWlWNS0zeHhvWDVqUldTSjc2X21GX18tU09Zc2FEa3Jtdnhlb0dXYTlvWFBiU08tTjNBLVZhZVRkZ01LMFQxeEVPTUdHUUJDWG9r?oc=5)
-
-2026-12-08 <span class="news-indication-tag">high blood pressure</span>
-
-<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQNTljTkdJMzhzS1dVYU1pVGRrWUcxMDBsVWpRNVhoOXlEYWJDTC0yUjVOTGJSV1J4R0JtTm1OOS1ZQ0JsUkJCS1oxeW80ZkdpVFg0LW1JM3otOWlWNS0zeHhvWDVqUldTSjc2X21GX18tU09Zc2FEa3Jtdnhlb0dXYTlvWFBiU08tTjNBLVZhZVRkZ01LMFQxeEVPTUdHUUJDWG9r?oc=5)
-
----
-
-### [Case report: combined MIGS surgery controlled refractory glaucoma in nanophthalmos](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdVdGNmg5NEJjblMxOFcwZkNCZDdUcVJndlloUms0TGRRN2xuSHpFZTNTSm83QkFQNUZOZ0VnMTQ2cjE4a3lFMU5QWWgtTUJWRC1nT2JQcldhdGc1a0dBQmFWR2hpRHJLUjAxX20wc0pFeWZXdDMwVVJYRkhvVGtkR3ZvZkpFeW9lYnprY2pYbnFZT2dCcXQtV2xVN3p4QWo5MmF6c2FDUlRWZw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdVdGNmg5NEJjblMxOFcwZkNCZDdUcVJndlloUms0TGRRN2xuSHpFZTNTSm83QkFQNUZOZ0VnMTQ2cjE4a3lFMU5QWWgtTUJWRC1nT2JQcldhdGc1a0dBQmFWR2hpRHJLUjAxX20wc0pFeWZXdDMwVVJYRkhvVGtkR3ZvZkpFeW9lYnprY2pYbnFZT2dCcXQtV2xVN3p4QWo5MmF6c2FDUlRWZw?oc=5)
-
----
-
-### [AI Glaucoma Screening Shows High Accuracy in Labs, Weakens in Real World](https://news.google.com/rss/articles/CBMinAFBVV95cUxNT1V5VEJuM2dxZE0xSEtNRjdJcjBlVGd6UXgtRjZlb0NJNWUzVUlXVWVvMWNjQmJCM0ZlcTZ3S1h3UEtWbWNtQVZET2JCZ1MySURyak1WcGtiWWM4R1BSNEtNTnUtTDhIcWlWSDNIU3dVUkxtRlNSb0ZlMWNBdS1NTVRmM3RVZzBBNVpYX0FSWE5CTHZtN201c3J2U2o?oc=5)
-
-2026-12-08 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxNT1V5VEJuM2dxZE0xSEtNRjdJcjBlVGd6UXgtRjZlb0NJNWUzVUlXVWVvMWNjQmJCM0ZlcTZ3S1h3UEtWbWNtQVZET2JCZ1MySURyak1WcGtiWWM4R1BSNEtNTnUtTDhIcWlWSDNIU3dVUkxtRlNSb0ZlMWNBdS1NTVRmM3RVZzBBNVpYX0FSWE5CTHZtN201c3J2U2o?oc=5)
-
----
-
-### [Chronic hypertension and leptomeningeal collateral circulation in acute ischemic stroke](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5)
 
 ---
 

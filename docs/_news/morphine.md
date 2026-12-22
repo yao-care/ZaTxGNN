@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Morphine. 10 predicted indications."
 permalink: /news/morphine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Morphine News
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Morphine with the latest hea
 <li>Tourette syndrome</li>
 <li class="indication-matched">restless legs syndrome<span class="indication-tag">📰 restless legs syndrome</span></li>
 <li>attention deficit hyperactivity disorder, inattentive type</li>
-<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
+<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
 <li>trichotillomania</li>
 <li>methemoglobinemia</li>
 <li>migraine with brainstem aura</li>
@@ -261,6 +261,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “Tourettes” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [CILISOS](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVpMdlAySG1zRXotQTVrT2Z2VGVoZzc5aU4wZERkYUNrdFBzNlYzZmZaSElvNnpsODhSeXo2QnFSeGRUVFNHc2NwbTlGVHdnbG5idFktckk2X3R0Y0pSVkNJTVlRVjBHS2F3UDBpTlNxSlRVV1Z5WWZqUlRZd3lNUU1qWmFndjM5VDFrSFg4LU1HdW5pejlXVDZ4N21ibmNLX3VCSGRjN1lSdFpQMWfSAbMBQVVfeXFMTWxtVkU2MzJqd3lLYU93NXJjdVBUOWgyb0ZoSzBxTlV4N2tkOGU1VVFDZzVMNkRUZHAtNmpTQUpqZ0VLYWUwNGxfVVZucU1mOHM3NWNCeHFfVHZpd3NCbEd3Wno5SlFEQWJVNGc5N2ZNXzBBMGVHMWczanJVU2ZNSWpMS2hRU3VoMC1td2lpaG1IeTE2cV9hYXMwX29kVHJKM2F1dTNEUGZTQ2ZvMmpLYnE4Vk0?oc=5)
+
+---
+
+### [Nidra Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome - Investing News Network](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdDcyRmdfYlBBRTlaN1NYYjh2aUNibFNsQ2pYSndwdjBOTXdEYXROMUc1VldRa21fdW5ieG1wMnFzMFRvTlRtaDdqbFA1VG9jSGhnS2JoSnA0Mm5XRXRuRUxiUmY1VFZfUHZieTdsdzJ6RzV3Znd4bl9uRjF0aGVkYTMtU3dDV2dvZzRVT2M2UTFHeEd6RmlDb0FINDgwOWdhUVp5RUhRY2xPQVROVWM3SDVmQmtRSHdtV2c?oc=5)
+
+2026-12-16 <span class="news-indication-tag">restless legs syndrome</span>
+
+<span class="news-basis">Link: “restless legs syndrome” → predicted indication “restless legs syndrome” (L5)</span>
+
+Source: [Investing News Network](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdDcyRmdfYlBBRTlaN1NYYjh2aUNibFNsQ2pYSndwdjBOTXdEYXROMUc1VldRa21fdW5ieG1wMnFzMFRvTlRtaDdqbFA1VG9jSGhnS2JoSnA0Mm5XRXRuRUxiUmY1VFZfUHZieTdsdzJ6RzV3Znd4bl9uRjF0aGVkYTMtU3dDV2dvZzRVT2M2UTFHeEd6RmlDb0FINDgwOWdhUVp5RUhRY2xPQVROVWM3SDVmQmtRSHdtV2c?oc=5)
 
 ---
 
@@ -533,16 +543,6 @@ Source: [Yahoo](https://news.google.com/rss/articles/CBMickFVX3lxTE52LVgtZ1hkY0h
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [The Medical University of South Carolina](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdW1vcWJjZHpiVGx6d3hUS3hMaXVELUdwRV9UT2dFeHNSSXBxdzlidFpHRVk0VldpZGc3QkhCVzlfSVhIc0dXVG5ua2FfSWJOdi1ycHpMWmo1RC1IQWc1YnhDdEtzX1huTDF6VFNVSmhCREswLTU2bExYLXd5UHpmVzVkUzVQMllPczdncDAwQ1hoT2w1c3dkVTRsbW16NF9DSGlTYlNfUjUxVDJCVjlhdU1vcDBUU1VnV2s3QzJJUVFWdw?oc=5)
-
----
-
-### [Inside the Glow: Migraines and recurring headaches can take whole days from you - NonStop Local KHQ](https://news.google.com/rss/articles/CBMigAJBVV95cUxPZFlxLXZNMlRjaFlZaExSRm9aRG5QaGhHLVpqdGtLbDhOMWYtbjk1N2JxT1kzeDJvOFhtMkFqY29sYlh1cC1PQWk3ZVFxbkZSRWJINk0xX3RIZ1RzQnJUVnExYkYwZXk1UlpmVE4ta2F0cnh0TWJ4WkdVY29iM1dkSTJLMVM0Z2VOTVlNcC1WNEtwdHJRZGxHSmltUnljSDRiYTJvLU9GR2tvSG5hdkl2dTJSVS1RNExKYVp0M0xXcHBZWE8wWVVKTnBESU5GeFpMN3VvS0h3WXpZMFlOdGJYcVRNMnEwTlEzRmtYVGxVQTJ4TU0xY2prVUV1NXpNaktx?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraines</span>
-
-<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [NonStop Local KHQ](https://news.google.com/rss/articles/CBMigAJBVV95cUxPZFlxLXZNMlRjaFlZaExSRm9aRG5QaGhHLVpqdGtLbDhOMWYtbjk1N2JxT1kzeDJvOFhtMkFqY29sYlh1cC1PQWk3ZVFxbkZSRWJINk0xX3RIZ1RzQnJUVnExYkYwZXk1UlpmVE4ta2F0cnh0TWJ4WkdVY29iM1dkSTJLMVM0Z2VOTVlNcC1WNEtwdHJRZGxHSmltUnljSDRiYTJvLU9GR2tvSG5hdkl2dTJSVS1RNExKYVp0M0xXcHBZWE8wWVVKTnBESU5GeFpMN3VvS0h3WXpZMFlOdGJYcVRNMnEwTlEzRmtYVGxVQTJ4TU0xY2prVUV1NXpNaktx?oc=5)
 
 ---
 

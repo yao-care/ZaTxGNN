@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salicylamide. 9 predicted indications."
 permalink: /news/salicylamide/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Salicylamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Salicylamide?">
-<strong>Salicylamide</strong> currently has <strong>36 news articles</strong>, with 9 predicted indications.
+<strong>Salicylamide</strong> currently has <strong>38 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ This page combines the AI-predicted indications for Salicylamide with the latest
 <p><a href="{{ '/drugs/salicylamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (36)
+## Related News (38)
+
+### [Interstitial Lung Disease (ILD) Market 2026-2036: New](https://news.google.com/rss/articles/CBMijwFBVV95cUxNd1UtQktWREFOTGRJdUdOQ1JBTm1HT3lyTU9ncDZpNE9abnRQQm54aVNBUkw5Tmpxck1XRXY5ZGRwM2V6Vl8xRWM1WWhEVnZEd3BONFJ0dEc1b3hLMnVENG13R21FTkdjeVI3Mk45UURvMXhRNlB5S01rMXZ0MzdVUDYxZnpmNV9QaUppMDFScw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxNd1UtQktWREFOTGRJdUdOQ1JBTm1HT3lyTU9ncDZpNE9abnRQQm54aVNBUkw5Tmpxck1XRXY5ZGRwM2V6Vl8xRWM1WWhEVnZEd3BONFJ0dEc1b3hLMnVENG13R21FTkdjeVI3Mk45UURvMXhRNlB5S01rMXZ0MzdVUDYxZnpmNV9QaUppMDFScw?oc=5)
+
+---
+
+### [Inhaled treatment approved for pulmonary hypertension in lung disease - The Pharmacist](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZDZ2dGo4UDNYMDZfdmlIcFF0Qy13ZmJxQnM1cnIyczktZ29aRW05SlMzdFFnbTVxU2w5SzQ5dFhIaFpCSWJYMy1rNnlnYXBOZ2NSUnloU1MxVEtJSGVOdDNKRXAzUkJyd1hNbjZzVkZ5MHZLNDJ0ZXdsRWVhS04zbG1MVl9JZzhVYnA2VDJTVUZuaFlaaFprNFdVZEFzeW80VXFTWEZBcUwtNnZpVHc0eQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span> <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [The Pharmacist](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZDZ2dGo4UDNYMDZfdmlIcFF0Qy13ZmJxQnM1cnIyczktZ29aRW05SlMzdFFnbTVxU2w5SzQ5dFhIaFpCSWJYMy1rNnlnYXBOZ2NSUnloU1MxVEtJSGVOdDNKRXAzUkJyd1hNbjZzVkZ5MHZLNDJ0ZXdsRWVhS04zbG1MVl9JZzhVYnA2VDJTVUZuaFlaaFprNFdVZEFzeW80VXFTWEZBcUwtNnZpVHc0eQ?oc=5)
+
+---
 
 ### [California bans popular countertop material after spike in deadly lung disease](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQlZndjlnT1FCRDY1TmtLWVduaW5PUXhvZmZLRHAzU0VibTZmNFRieWI2SEp5ZXN5VkwzMHJKeEFOT1lFVEszbllmbVBmSmM1UGQxVVZ6eXBrVV83SEpQVGpUWjJrVmZuWUdZMW5lMFBTYjFNdlZKZkJnT2s5blJLUXRjcjVPMW5WQzQwYnpLVF9zalUzUFBseXVjV3NZLWZMME01U201MnA?oc=5)
 

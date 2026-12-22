@@ -3,9 +3,9 @@ layout: default
 title: "vasospastic angina (prinzmetal angina) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about vasospastic angina (prinzmetal angina). 1 articles, 9 related drugs."
+description: "Health news about vasospastic angina (prinzmetal angina). 1 articles, 11 related drugs."
 permalink: /news/prinzmetal-angina/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # vasospastic angina (prinzmetal angina) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about vasospastic angina (prinzmetal angina)?">
-<strong>vasospastic angina (prinzmetal angina)</strong> currently has <strong>1 news articles</strong> and 9 related drugs.
+<strong>vasospastic angina (prinzmetal angina)</strong> currently has <strong>1 news articles</strong> and 11 related drugs.
 </p>
 
 <div class="key-takeaway">

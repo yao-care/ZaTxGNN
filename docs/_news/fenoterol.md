@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fenoterol. 8 predicted indications."
 permalink: /news/fenoterol/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Fenoterol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Fenoterol?">
-<strong>Fenoterol</strong> currently has <strong>44 news articles</strong>, with 8 predicted indications.
+<strong>Fenoterol</strong> currently has <strong>50 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,77 @@ This page combines the AI-predicted indications for Fenoterol with the latest he
 <p><a href="{{ '/drugs/fenoterol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (44)
+## Related News (50)
+
+### [RCN Technologies Projects 417% Public-Sector POTS Replacement Bookings Growth in 2026 - Bergen Record](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNnY3NWlBbTk4M1UwQ25ZSllIbExzSnprc3lHekZXUmxqb1Z3WTlYLXlsNEVkV2FJcTYyekpUZzcyRU1YbWhjOE9iRHZWd3dSX3ZMT1Ffd1pub0tPd0wyS2d2dlhSVnhsdEVjcHZxZXFhMHF1MklOdkFPYXFNMDVMa2FvRHhaSTcycUk2VVRid3FVTWdjaE1iaC1hc0c5aW9wN2JFLVlwOFVpbkhzNnZ1WlFieEp5b0xfZVlzbl93RFJmUUtReEdNNEYzVklnRFozRDVkRk05Zw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Bergen Record](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNnY3NWlBbTk4M1UwQ25ZSllIbExzSnprc3lHekZXUmxqb1Z3WTlYLXlsNEVkV2FJcTYyekpUZzcyRU1YbWhjOE9iRHZWd3dSX3ZMT1Ffd1pub0tPd0wyS2d2dlhSVnhsdEVjcHZxZXFhMHF1MklOdkFPYXFNMDVMa2FvRHhaSTcycUk2VVRid3FVTWdjaE1iaC1hc0c5aW9wN2JFLVlwOFVpbkhzNnZ1WlFieEp5b0xfZVlzbl93RFJmUUtReEdNNEYzVklnRFozRDVkRk05Zw?oc=5)
+
+---
+
+### [Guest died of carbon monoxide poisoning after hotelier instructed chimney pots be covered - The Caterer](https://news.google.com/rss/articles/CBMivgFBVV95cUxNOG5Ua2NYVnJaMUJGSDFaSGItbnZsOGVfQjRZSF9fMDRRcGx4aDJJSVRicy1JbUZQd0QtamEwSWxUR3Y5aGdxakhmSVo5N09oWmU4TkVHN2x4NlhhTndOdWtnZTlVRFQydk01RTA5alp0ZlNrU1g0X2JfemlBLUdrOTlnZHJJRy1RVm9FVnFlTXZTeU5HTll2b3AxU2VYWFFYMlEtRl9yX3lHMVk2cFdTaVF5N1l4Rl81TEdpSkFn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [The Caterer](https://news.google.com/rss/articles/CBMivgFBVV95cUxNOG5Ua2NYVnJaMUJGSDFaSGItbnZsOGVfQjRZSF9fMDRRcGx4aDJJSVRicy1JbUZQd0QtamEwSWxUR3Y5aGdxakhmSVo5N09oWmU4TkVHN2x4NlhhTndOdWtnZTlVRFQydk01RTA5alp0ZlNrU1g0X2JfemlBLUdrOTlnZHJJRy1RVm9FVnFlTXZTeU5HTll2b3AxU2VYWFFYMlEtRl9yX3lHMVk2cFdTaVF5N1l4Rl81TEdpSkFn?oc=5)
+
+---
+
+### [Culina & Aldi support children’s breakfast clubs with donation of 10,000 porridge pots - Packaging News](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZTcwbV9SUE1JRDl6MDI3ajA1WnBqYW9adUhEeW9vaWJQQTdVWGtCYWtYWTAwSEo5YVBTdXhvX1kxNmJiNV9LaVdGY19aei1haEhoQ1lWekpFby1uRGVQSlkyN2tFc0RnejVBdzN3MmpIa2tETkpGdjJucXppQ19nMWtVb0tIMTcwQXFlZ21ReDF6bm9ZZE8tcXhXbXpla3VieU9rS09rRS1DTzJWZ25DeGdMZzhvYXVhdW5kWm15RHdLRHdFWnRGQ3RxMUUxcUIzTV9HekRSdU5ISXM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Packaging News](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZTcwbV9SUE1JRDl6MDI3ajA1WnBqYW9adUhEeW9vaWJQQTdVWGtCYWtYWTAwSEo5YVBTdXhvX1kxNmJiNV9LaVdGY19aei1haEhoQ1lWekpFby1uRGVQSlkyN2tFc0RnejVBdzN3MmpIa2tETkpGdjJucXppQ19nMWtVb0tIMTcwQXFlZ21ReDF6bm9ZZE8tcXhXbXpla3VieU9rS09rRS1DTzJWZ25DeGdMZzhvYXVhdW5kWm15RHdLRHdFWnRGQ3RxMUUxcUIzTV9HekRSdU5ISXM?oc=5)
+
+---
+
+### [Hotel guest died after chimney pots covered with plastic bags](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yMWZtNnJOSEdITXFrRUhDcVEyQWpQTXhhbVVOYUhrV1VyRXFXWUREazloMzRBeEtPUW9HMXFfaU9RUktKTWY3Y3hEYUliT0wyN20wcmZlaE5SX0k?oc=5)
+
+2026-12-22 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yMWZtNnJOSEdITXFrRUhDcVEyQWpQTXhhbVVOYUhrV1VyRXFXWUREazloMzRBeEtPUW9HMXFfaU9RUktKTWY3Y3hEYUliT0wyN20wcmZlaE5SX0k?oc=5) · [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1bUtNd3h5bUVrczRpa2xRaWc1LUN0MlJpWFZYbC1SRTlnZG5WcjV6c0JlaVo1TXFPWnlMUWpCb0dBZmpuLXRtbnJUdktwWmNqS2lxUU1sNW5vei1PcFE?oc=5)
+
+---
+
+### [Capitals' Ryan Leonard: Pots game-winner against Leafs - CBS Sports](https://news.google.com/rss/articles/CBMioAFBVV95cUxPMlF3STNUS18tZTRmSXllY0lyVG5wT1BfSHNlRmw2Q2MtQVQtQXNaTWx3SzhPV24zaWdxa1RsLTZxYmJhYXpZUjJjbzlVZXJocHdCUzQwSGZGekoyVnNMNGxZMXNaZnlmNExNWnRBUFJhY3pEZUtJTXB2OEtxZTMzNUdBaVpES0UtaU9MQzlfaUpKVVAwVDRLYzBPc0FsYkRn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [CBS Sports](https://news.google.com/rss/articles/CBMioAFBVV95cUxPMlF3STNUS18tZTRmSXllY0lyVG5wT1BfSHNlRmw2Q2MtQVQtQXNaTWx3SzhPV24zaWdxa1RsLTZxYmJhYXpZUjJjbzlVZXJocHdCUzQwSGZGekoyVnNMNGxZMXNaZnlmNExNWnRBUFJhY3pEZUtJTXB2OEtxZTMzNUdBaVpES0UtaU9MQzlfaUpKVVAwVDRLYzBPc0FsYkRn?oc=5)
+
+---
+
+### [Ryan Leonard News: Pots game-winner against Leafs](https://news.google.com/rss/articles/CBMingFBVV95cUxPczYwcjJyaUtEN09nZGxQbnJndFBrNlYzbzhaQUxOQVpTYUVjRldMSXRfcUxWQm5YTVo0cWZzVkJmZzdSUG90SWNnclRKdGhoYVB3LUxPZW9YV204eVRnbHItaWthSUtpV3duZVF6MXViamUtT0RNUEd6ajg4M2hzT0diZ1VSeGdQX0V4ZWlrX3dKM0pGclU1NGNyOUpuUQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [RotoWire](https://news.google.com/rss/articles/CBMingFBVV95cUxPczYwcjJyaUtEN09nZGxQbnJndFBrNlYzbzhaQUxOQVpTYUVjRldMSXRfcUxWQm5YTVo0cWZzVkJmZzdSUG90SWNnclRKdGhoYVB3LUxPZW9YV204eVRnbHItaWthSUtpV3duZVF6MXViamUtT0RNUEd6ajg4M2hzT0diZ1VSeGdQX0V4ZWlrX3dKM0pGclU1NGNyOUpuUQ?oc=5)
+
+---
+
+### [POTS Review Finds Promising Treatments, but Evidence Remains Weak](https://news.google.com/rss/articles/CBMikwFBVV95cUxNOUliR0JjM2dTMGVhQjhQamxWVzlnTGlYTUlhaW1SdUJVVER0REtDWHltN24wSVFQRmZxOERPQ2tTVHZLV2NxRlJvWEQwT3ZLekRvMXNNeXUyU2h0bG9ndEtvNmFWRlkweFo0NE1tZEZNdkhZQmJyQnFJVjhFNWFpTGxFSHhfMEVFazVKVEZ0eEN4c0E?oc=5)
+
+2026-12-22 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxNOUliR0JjM2dTMGVhQjhQamxWVzlnTGlYTUlhaW1SdUJVVER0REtDWHltN24wSVFQRmZxOERPQ2tTVHZLV2NxRlJvWEQwT3ZLekRvMXNNeXUyU2h0bG9ndEtvNmFWRlkweFo0NE1tZEZNdkhZQmJyQnFJVjhFNWFpTGxFSHhfMEVFazVKVEZ0eEN4c0E?oc=5)
+
+---
 
 ### [Flipkart charged extra fees on customer’s Rs 112 flower pots purchase; Odisha consumer commission calls i - The Times of India](https://news.google.com/rss/articles/CBMiuwNBVV95cUxOS1AyVU5yeXBmdXc2UVZwc0tpVW5tVGExVkhySEM2NDFDYkFRdHlsRTc4d1g4MVZuWVhDQzBEeVZtdjlzS3hHaDFyQnV0NWF4QnZtdkl1cndjdFlpbmFuRFJTYjBYS0FiRXpBdEZPWHY2cVpVeWEtU2lJcTV6bmp1bnRqOWRqLUNDNWtlVi01RGx4cHZsNWpzSURaQjdoaHRBdy1kMVl5ZkUtVjVsWkdjWlQ2TWRwWkVVNThHWmVyajVOQllsTUhqZ0hoMnZac3llSGwyVWtoVFNJc3UzajRCdzg2YTBoNEFVczNJNDZhRHBHdlhoWmFJVHVRd0E5S0VJeWU2TnNWM3RPOEpJa0tfQlo2RTJQUWNwQS1JRjkzb3ZPa2NHT005ejc3OVlEdEgyV0U5dm9zbUtIaFVsd2FwSkI5RFZ0OUdRem5KVGFnTFBVdkRqS2k4WDFJeHZTd0VWLTQwQkVRTVdKTUdsWHJZc0tVT3REa3JpN1RKbGlMV0hMUEstOFhkcFJqUVE2YU9JN3hsdzRkel84NDM2M2hMRHJLNEx5bHVxZ1JGYXJBUGJydFkzbDJsc1ZPY9IBwANBVV95cUxQNksyclphRXN0eWVRRVF0T2Q1V0lTYWVzZU1DSC1TbHNaQndEdXA4VkVjcS04bjVIT2FZS3lCaWxXT2I0bFAtdTJEb25Ub0dhekJCdW4ybG51SmZneG4tdklBY3czQzYyenRzV3RGaXk0cktUWW93ckIweGNFSmVlV3IxTGc0NFFtWW9fS3AzakwwVG8tVDliN05WaEtPbW01NC1Cdk5zZzdhYnlnajRfb1ZaR3NoeFJHMHAxQVlMTzM3RjVkQ1dQTFZlRDhvc2dVZzNNN2VfdldqOTFKU2xlSGVRMkk5anp5cThyaUdrNTc1MEFleG9XWG11ellsVWd2TmtjaGNfNXhnbjNvUUpIM3ZEMS1TbVNiMWo4Szhsa1htcWRhbUE5bFcxVnlwcHRCNUVQUzNBVlhsamhBRXRrVEV5YUFNYzJDazBiTU9nVzU1bjhPYUt4XzFUWGltQXBhY0gwbENJVC1GSVptQ1FaQjlMZkNneDV5S2E2NUVzeE1HLThVaUd1UnRNY3MySmJDdVJkWWd5ckEteHZSbnVNeFk3TGQwRW5iNkI3d0tydGNtaUNEeU5vSWkwY2lqbUxz?oc=5)
 
@@ -469,16 +539,6 @@ Source: [https://3dprinting.com/](https://news.google.com/rss/articles/CBMiggFBV
 <span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
 
 Source: [Eugene Weekly](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYRndObjVzdUxQZ2lZaVNNZzlla3A2NkYxTjR4RjhSYkVlMHlVd0M5R0JBc282WHpIcWdYTHFUZkN3Wlk0ZncxTjVyRmMwUm40a2N0STdkSnhKVldXSWlYRGd2aXFLdTQ?oc=5)
-
----
-
-### [When is the Euro 2028 qualifying draw? Date, start time, pots and how to watch - Paddy Power News](https://news.google.com/rss/articles/CBMitAFBVV95cUxNT3dHak9WZGw3bjRIdGpQaHJMRWxvZ2tiTWxaYUdQV0tUTERoWnRBcmpIN0JHQXZ6R0lRd2Vqd3ZySll1RWxkcmlmMWJoOXg2c0hpR1dENF93aHhLbXZPb3NVREIzekZuWVNmWGtabnZmWTlxYXFXT0tWZmo2Vkw5V2IzMHpkWGNkVEVGNkdlelF6eEtDUDVIWkdYYnpNdzI2UVhWQzN2VHNtbjB4eG03dGJQVng?oc=5)
-
-2026-12-03 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
-
-Source: [Paddy Power News](https://news.google.com/rss/articles/CBMitAFBVV95cUxNT3dHak9WZGw3bjRIdGpQaHJMRWxvZ2tiTWxaYUdQV0tUTERoWnRBcmpIN0JHQXZ6R0lRd2Vqd3ZySll1RWxkcmlmMWJoOXg2c0hpR1dENF93aHhLbXZPb3NVREIzekZuWVNmWGtabnZmWTlxYXFXT0tWZmo2Vkw5V2IzMHpkWGNkVEVGNkdlelF6eEtDUDVIWkdYYnpNdzI2UVhWQzN2VHNtbjB4eG03dGJQVng?oc=5)
 
 ---
 

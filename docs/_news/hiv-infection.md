@@ -3,9 +3,9 @@ layout: default
 title: "AIDS (HIV infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about AIDS (HIV infection). 24 articles, 13 related drugs."
+description: "Health news about AIDS (HIV infection). 28 articles, 13 related drugs."
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # AIDS (HIV infection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about AIDS (HIV infection)?">
-<strong>AIDS (HIV infection)</strong> currently has <strong>24 news articles</strong> and 13 related drugs.
+<strong>AIDS (HIV infection)</strong> currently has <strong>28 news articles</strong> and 13 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,13 +41,45 @@ This page brings together the latest health news about “AIDS” and lists the 
 </ul>
 </div>
 
-## Related News (24)
+## Related News (28)
+
+### [Impact of HIV/AIDS on household vulnerability and poverty in Viet Nam](https://news.google.com/rss/articles/CBMingFBVV95cUxNN09xMy1Zcm5EU2RobFFMZ1lVM3p5N0hfRDlMMzNEcTJmRmpZZ2FVMW01UHRXNTc5Qy0wVTlHSGs0SlVaVWg3X3JZMnlZQ2xMWXJzVmJzNHpaaVlkQjJoZkR4cWpnRU5wNnJuRGNvSUpiMENXWUJhMkRiLXh6ODdmcUtRQUpYM3V3VXFRUlMtZGU2U1RiLURaTXFMLUk0Zw?oc=5)
+
+2026-12-22
+
+Source: [ReliefWeb](https://news.google.com/rss/articles/CBMingFBVV95cUxNN09xMy1Zcm5EU2RobFFMZ1lVM3p5N0hfRDlMMzNEcTJmRmpZZ2FVMW01UHRXNTc5Qy0wVTlHSGs0SlVaVWg3X3JZMnlZQ2xMWXJzVmJzNHpaaVlkQjJoZkR4cWpnRU5wNnJuRGNvSUpiMENXWUJhMkRiLXh6ODdmcUtRQUpYM3V3VXFRUlMtZGU2U1RiLURaTXFMLUk0Zw?oc=5)
+
+---
 
 ### [EurekAlert! | Curative hepatitis C therapy is not enough: review maps persistent gaps across the global care cascade - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX3ZmXzNRbWF0NS1veGVZeXJCTzd2cjYzX1pOZVZZLUpKdTNWaGtqb0YxMjlHMi04cE9VRGVOOTFCMFlXMERkTjhjcnFwN0xMZEg3azNITHlGeVNNaXJpNTlZUFEybUc1NmpGbUpLNlE1WHNLdEJpejB4SHdxYzJQVWxuWG5XNjl5NDBBRnhUaFpCQWtvVkdKWDNjVTFTdzE2MU42NzNnd2lmNENyc1RPVC1iX2FWdGY0OUw5QjlHaGMtVEd2YmJxaWpSVGhZajVuZEdBU29TcW5GVEE?oc=5)
 
 2026-12-21
 
 Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX3ZmXzNRbWF0NS1veGVZeXJCTzd2cjYzX1pOZVZZLUpKdTNWaGtqb0YxMjlHMi04cE9VRGVOOTFCMFlXMERkTjhjcnFwN0xMZEg3azNITHlGeVNNaXJpNTlZUFEybUc1NmpGbUpLNlE1WHNLdEJpejB4SHdxYzJQVWxuWG5XNjl5NDBBRnhUaFpCQWtvVkdKWDNjVTFTdzE2MU42NzNnd2lmNENyc1RPVC1iX2FWdGY0OUw5QjlHaGMtVEd2YmJxaWpSVGhZajVuZEdBU29TcW5GVEE?oc=5)
+
+---
+
+### [Ghana AIDS Commission warns of Christmas HIV risk, points to PEP within 72 hours](https://news.google.com/rss/articles/CBMie0FVX3lxTE5mYjZaMWxkV2R2SWFoeERtNThDT3lmM2ZJdUVhTzlIdmFtR2ZPUmoyb2tYNndfTEdvdTJwcWhDWmk5eXFwZ2FOLWZnM3hMR0o1Q3REeHBJd3pfYlhCVnowZE96RGpBSzcxTFdBM00tVVRaUWdtWW9iODRQUQ?oc=5)
+
+2026-12-20
+
+Source: [3News](https://news.google.com/rss/articles/CBMie0FVX3lxTE5mYjZaMWxkV2R2SWFoeERtNThDT3lmM2ZJdUVhTzlIdmFtR2ZPUmoyb2tYNndfTEdvdTJwcWhDWmk5eXFwZ2FOLWZnM3hMR0o1Q3REeHBJd3pfYlhCVnowZE96RGpBSzcxTFdBM00tVVRaUWdtWW9iODRQUQ?oc=5)
+
+---
+
+### [Advances in HIV/AIDS Research - NIH (.gov)](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsbGVxWFczalFvbFFlRXo0NDlFbURndC1sYXZqXzNzUjFLR1FCV21tTFN0cVFfS3Z6czI4ak1xQWx3eFlmUjRMdVVBaEZYZ09OOU9GcVFaSVg?oc=5)
+
+2026-12-18
+
+Source: [NIH (.gov)](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsbGVxWFczalFvbFFlRXo0NDlFbURndC1sYXZqXzNzUjFLR1FCV21tTFN0cVFfS3Z6czI4ak1xQWx3eFlmUjRMdVVBaEZYZ09OOU9GcVFaSVg?oc=5)
+
+---
+
+### [29 people with HIV infection registered in Montenegro this year](https://news.google.com/rss/articles/CBMikwFBVV95cUxQOXBUUy1yWU4wMkRWVUdfaGN4R2pxcUZUbDRjOEIzSUs4d0s3NWN2Zm1zWENmbmJhNGhtN05tRHhFX0s2T2RQYW9XazdZMG9fcC1veENpVFpfMWhnaWRhNTQtb1BpSk56QUE5SjVHZkYtU2FZZ0RaUkZlMFdrWDg3RmpZYTg2RkpiRDVfN3hUWHQ4cTA?oc=5)
+
+2026-12-18
+
+Source: [mina.news](https://news.google.com/rss/articles/CBMikwFBVV95cUxQOXBUUy1yWU4wMkRWVUdfaGN4R2pxcUZUbDRjOEIzSUs4d0s3NWN2Zm1zWENmbmJhNGhtN05tRHhFX0s2T2RQYW9XazdZMG9fcC1veENpVFpfMWhnaWRhNTQtb1BpSk56QUE5SjVHZkYtU2FZZ0RaUkZlMFdrWDg3RmpZYTg2RkpiRDVfN3hUWHQ4cTA?oc=5)
 
 ---
 

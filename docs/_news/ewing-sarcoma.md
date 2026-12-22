@@ -3,9 +3,9 @@ layout: default
 title: "Ewing's sarcoma (ewing sarcoma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Ewing's sarcoma (ewing sarcoma). 4 articles, 1 related drugs."
+description: "Health news about Ewing's sarcoma (ewing sarcoma). 5 articles, 2 related drugs."
 permalink: /news/ewing-sarcoma/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Ewing's sarcoma (ewing sarcoma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Ewing's sarcoma (ewing sarcoma)?">
-<strong>Ewing's sarcoma (ewing sarcoma)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>Ewing's sarcoma (ewing sarcoma)</strong> currently has <strong>5 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “Ewing's sarcoma” and
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [The Pleural Impostor: Extraskeletal Ewing Sarcoma Presenting as a Massive Pleural Effusion in a Young Adult](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPa3dHaEREVnVHVU1ZM1NYZnl0RmMyRVdJNzdfTUZfN20zeVV0TzRTVklTSkFvZVFDNUJCTmRnVWo1RDFHaWRKX044dTNWY1NCYzBKM2pQeW1fRVJkV3JNTG5vcV8zbVVMWjJzWURVemxHcjU5ZzlKVDdTckVlTXNUN3pLOXcxQmQ3SlBVeFEwekFZVk1zdTBSblktYXRyOGlRaW1FbXRlc21TeW5hcGJXQjl4VkI3bjBWRW9sRFNwTlJLeUlXbmkwWXFQNkRBaERuZkxXWGIwUlpYV0tGTlE?oc=5)
+
+2026-12-21
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPa3dHaEREVnVHVU1ZM1NYZnl0RmMyRVdJNzdfTUZfN20zeVV0TzRTVklTSkFvZVFDNUJCTmRnVWo1RDFHaWRKX044dTNWY1NCYzBKM2pQeW1fRVJkV3JNTG5vcV8zbVVMWjJzWURVemxHcjU5ZzlKVDdTckVlTXNUN3pLOXcxQmQ3SlBVeFEwekFZVk1zdTBSblktYXRyOGlRaW1FbXRlc21TeW5hcGJXQjl4VkI3bjBWRW9sRFNwTlJLeUlXbmkwWXFQNkRBaERuZkxXWGIwUlpYV0tGTlE?oc=5)
+
+---
 
 ### [California Confirms Ewing Sarcoma Cancer Cluster in Ladera Ranch — but Still Can't Explain the Cause - Latin Times](https://news.google.com/rss/articles/CBMiggFBVV95cUxNamlWUjNZcmRzMFQ2WmFHRlNIaXZINlM2MlZhVHB6c09PbnFFOHFYNmNfaG80aGZORzk1ZDFIZmJVQUlzaE4yYm80ZXZsUFVoeXN4UHJidldMM2VSQktrcVNmNkw4SXZYM0VjLWdlTmNEbTIyenhqVXNDUWZHMHMtZjFR?oc=5)
 

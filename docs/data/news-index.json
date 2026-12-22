@@ -1,7 +1,1684 @@
 {
-  "generated": "2026-12-22T09:03:33.286777+00:00",
-  "count": 1824,
+  "generated": "2026-12-22T16:13:27.381836+00:00",
+  "count": 1860,
   "news": [
+    {
+      "id": "cc0fda1c422b",
+      "title": "IMNM Breaks Below $15.79 Support - Stock Traders Daily",
+      "published": "2026-12-22T16:04:02+00:00",
+      "sources": [
+        {
+          "name": "Stock Traders Daily",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX0tlSkZuS3Fnd0pYYjNhRTVGUTRMTWRWbUJOcGtXVU5XSnIteWFERFRPSVJBRC1iV0k3WWpjU3pldFlhZ0E1dTdJMDRNa3ZjU3lnakIweUFFZTJQQV9VR2lIMUludl9ZaXpQaWtvbG5YRG1ZVzhWcXVmRVF0M21PR0F0T3RUVkUzUmxMZFlYNkktRXdPT3NzNHIyZHM1NVJhMzBOX2RDcWVhdlRaVEZhVmhzZTk3T0lWNXpKdnc1SQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "immune-mediated necrotizing myopathy",
+          "keyword": "IMNM",
+          "related_drugs": [
+            {
+              "slug": "allopurinol",
+              "name": "Allopurinol",
+              "url": "/drugs/allopurinol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b414c881db41",
+      "title": "Does Magnesium Help You Sleep, Boost Energy and Focus? What Science Says",
+      "published": "2026-12-22T15:36:03+00:00",
+      "sources": [
+        {
+          "name": "Reporteri.net",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCc3Joa0hSVUZNRXdkQW1ISGwwMWVJemFHQzZIMTNZNlRhTDhUWkRMZGxkLTZYZjZxTmR0ZXQ4cHp2c2FhN3dQVDhvSlliUWMtd2w5WDl5SUpyeHdZYmRVZVlFMk9OOWk1X2E5MS1YRzBZc0ZK?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "magnesium",
+          "name": "Magnesium",
+          "slug": "magnesium",
+          "url": "/drugs/magnesium/"
+        }
+      ]
+    },
+    {
+      "id": "8d38c3bf0c82",
+      "title": "RCN Technologies Projects 417% Public-Sector POTS Replacement Bookings Growth in 2026 - Bergen Record",
+      "published": "2026-12-22T14:39:21+00:00",
+      "sources": [
+        {
+          "name": "Bergen Record",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNnY3NWlBbTk4M1UwQ25ZSllIbExzSnprc3lHekZXUmxqb1Z3WTlYLXlsNEVkV2FJcTYyekpUZzcyRU1YbWhjOE9iRHZWd3dSX3ZMT1Ffd1pub0tPd0wyS2d2dlhSVnhsdEVjcHZxZXFhMHF1MklOdkFPYXFNMDVMa2FvRHhaSTcycUk2VVRid3FVTWdjaE1iaC1hc0c5aW9wN2JFLVlwOFVpbkhzNnZ1WlFieEp5b0xfZVlzbl93RFJmUUtReEdNNEYzVklnRFozRDVkRk05Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "fenoterol",
+              "name": "Fenoterol",
+              "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01b7d5763087",
+      "title": "How ADHD Shapes Speech Patterns in Children and Adults",
+      "published": "2026-12-22T14:05:29+00:00",
+      "sources": [
+        {
+          "name": "EMJ",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNclhCTVhLeG1HOUhoQ1VCcjVqb3ZYY1V4UjJzSG9saVowNWNTX0J2bzIzYzlaa253d0dEVG5pRDkycnJoVUszeXF5OGllLTA5YjFYX0VBV0xQXzk1MUNtdmFHaldDVXR6bERzb2U4b0lhZDRHM2QtR0MtUXg0MFBLcVhvWnVxc3BVNW51bVRPd05DUHFOS2d2anRrYXI3UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a201dfee50ae",
+      "title": "‘Common Threads’ connects Atlanta History Center’s archives with SCAD student designers - ARTS ATL",
+      "published": "2026-12-22T14:00:00+00:00",
+      "sources": [
+        {
+          "name": "ARTS ATL",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTWhuTVVoek5lUzBuSUZDLUlUZVFWWXkyTDFCR0VTNHVXdXA4aU1oTGc5cWJZTmIyV3hvZUg1NkU0NUdmQldCbW84MGw1UTZxNG5yeUt2OFVuWHM5TGhsdTZJLTBRVy0zOGo1M3BFZHZ3RkZhbGVBb2k4SmJEb19SNXc5RXBGaDFOT0F0Sjk0M2pweFoyOFZtR2ZPaTA3UGhzRzBLQXptVWdGR2N1dUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d923bc0c0a11",
+      "title": "Impact of HIV/AIDS on household vulnerability and poverty in Viet Nam",
+      "published": "2026-12-22T13:03:32+00:00",
+      "sources": [
+        {
+          "name": "ReliefWeb",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN09xMy1Zcm5EU2RobFFMZ1lVM3p5N0hfRDlMMzNEcTJmRmpZZ2FVMW01UHRXNTc5Qy0wVTlHSGs0SlVaVWg3X3JZMnlZQ2xMWXJzVmJzNHpaaVlkQjJoZkR4cWpnRU5wNnJuRGNvSUpiMENXWUJhMkRiLXh6ODdmcUtRQUpYM3V3VXFRUlMtZGU2U1RiLURaTXFMLUk0Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV infection",
+          "keyword": "AIDS",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "28904c107bb5",
+      "title": "The Self-Diagnosis Trap: Why Everyone On Social Media Thinks They Have ADHD",
+      "published": "2026-12-22T12:37:35+00:00",
+      "sources": [
+        {
+          "name": "Herzindagi",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSGF6NDBqcGtqMFBBa3YxUDhLc2xkUC1fMUdPZnhnanVqVnhQcG1EdldERkc4X2laZ21mZnhTUnppX2F6T1VTcFNFQ2ljR2drZTFIU2tEcE5ETGs2QjF5YUtqaXdIbks4Y29wVEsyUldwVkZLN05CSjNnNTZRa3hhOGJOVTZ6QlFja0xROFg2akVXLVZJeEFtanJDZkR6S1E4WnN0SzZNaE9NUG5ZTUVyTTNna2tWQTZZTnIwUmNTc1dmQzlmZEHSAcwBQVVfeXFMUFdVUTI2bGF3eVdsRUVVdkNYajRsU1BWYVNlbmJQUktWUUhFOFJ3VGZWYlBGODVYLTZKcDJHVzFpX2VaM2doN0hhWmVscTJpLWJ1TUxXTE04T1R1WC1oSzA3THBGX3Z5WTNQdDRvd1JHRlQwVkkwc0FQaXhiUmZlQldFZmN5RjdXZHdYNGZWS3l2OWFhSnlZVE1pcWVUVkV0Ml9NQnBGSnl1Vm9jSkNMNkxaeEpyNnVJNFRLaEpJWk84SjFlNlYxOW9QYnZR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a5c4fea30983",
+      "title": "Guest died of carbon monoxide poisoning after hotelier instructed chimney pots be covered - The Caterer",
+      "published": "2026-12-22T12:02:36+00:00",
+      "sources": [
+        {
+          "name": "The Caterer",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOG5Ua2NYVnJaMUJGSDFaSGItbnZsOGVfQjRZSF9fMDRRcGx4aDJJSVRicy1JbUZQd0QtamEwSWxUR3Y5aGdxakhmSVo5N09oWmU4TkVHN2x4NlhhTndOdWtnZTlVRFQydk01RTA5alp0ZlNrU1g0X2JfemlBLUdrOTlnZHJJRy1RVm9FVnFlTXZTeU5HTll2b3AxU2VYWFFYMlEtRl9yX3lHMVk2cFdTaVF5N1l4Rl81TEdpSkFn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "fenoterol",
+              "name": "Fenoterol",
+              "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc979a82cdc3",
+      "title": "MPR Reviews Limited Amendment to the 1945 Constitution for PPHN, Other Issues Yet to be Discussed",
+      "published": "2026-12-22T11:38:21+00:00",
+      "sources": [
+        {
+          "name": "Kompas.com",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYmZDRXZpMWE4UmFYemZNTEF0RDUxUHpxZV9sLTJuTlBZeXZoWDlaclFYOVh1WDlSX2lfWjNXQS02enB4V0dQT1NXX2hCRWE0QVFQanBkRlpPeXc1RlBhVmF2STk4dVRUcG1vUnRWaU9QSTAyeHBOQ05xVUkwZ2wxU3dqNXk1Yl9Tb3c3dDJzSVRQaDNBdW9ZRUh6Q3h1am11eElia0JsMzJFbXZIRGxqd0FGYXloRzRPMHRhS1YxaV9ES0Zjam9N?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "persistent fetal circulation syndrome",
+          "keyword": "PPHN",
+          "related_drugs": [
+            {
+              "slug": "alfuzosin",
+              "name": "Alfuzosin",
+              "url": "/drugs/alfuzosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "265d12d9cb27",
+      "title": "Why are women discovering they have ADHD as adults?",
+      "published": "2026-12-22T11:35:30+00:00",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82d1ZCU3pNMVk3dmxmM2JfdFZ0Ym1UZzRTemVTUnozUEI3d0J2SENjZU9sdnc0Vy1jX2QxYjJZb0RkNFl4cHFZVW0ycU1wZnpvUjBoLWZCb1Q?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d918dd778b62",
+      "title": "With one visible puberty change, girls' ADHD traits predict later rule-breaking more than twice as strongly, researchers find",
+      "published": "2026-12-22T11:17:51+00:00",
+      "sources": [
+        {
+          "name": "PsyPost",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPM3VjeWU0ckNBWGJ2bDI2QVhPeFMzZVFMTTRGbGc4RGY2TG1HS1F4bEwwNGhFckFDWnZuNWlQc001b0xMcmEzY2VrUGNrMjd3WmsySHQ1NHVHbW9MVFVjSnJwMFNrZWFnR0huanh1a2h0Qlp1Ukk3NjZlVXRaQjNtTVJwd0dmTElWWHpiamdrV2Nmc3o1Y0JIX3NYVl9pNUlndERNTURJRklJUTNfYmxUVmxsWEdIcXRkS1pnbi1qekJsMUprQ0lRcTQtN1JpQnI4QW1tRVp2TVBoaGlEMjJscg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a5a0280f3dd9",
+      "title": "Culina & Aldi support children’s breakfast clubs with donation of 10,000 porridge pots - Packaging News",
+      "published": "2026-12-22T11:05:05+00:00",
+      "sources": [
+        {
+          "name": "Packaging News",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZTcwbV9SUE1JRDl6MDI3ajA1WnBqYW9adUhEeW9vaWJQQTdVWGtCYWtYWTAwSEo5YVBTdXhvX1kxNmJiNV9LaVdGY19aei1haEhoQ1lWekpFby1uRGVQSlkyN2tFc0RnejVBdzN3MmpIa2tETkpGdjJucXppQ19nMWtVb0tIMTcwQXFlZ21ReDF6bm9ZZE8tcXhXbXpla3VieU9rS09rRS1DTzJWZ25DeGdMZzhvYXVhdW5kWm15RHdLRHdFWnRGQ3RxMUUxcUIzTV9HekRSdU5ISXM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "fenoterol",
+              "name": "Fenoterol",
+              "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cb3b49d2c34b",
+      "title": "ABC Transporters Identified as Potential Factors in Chagas Disease Drug Resistance",
+      "published": "2026-12-22T10:49:04+00:00",
+      "sources": [
+        {
+          "name": "GeneOnline",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUTM5UlVpS1l3cHVyRXBYYTE0UzRmMkhGTHVVdDRNYndtdU5iQXlwS0N3N1paRFVTUVQ4d2Q1dm54MmpjV0VOQVFNSUFpZmVTaVNKOXVKR0tuUkFoaVg5LUhCakhpUFZxcFQ1dm5iYm94M04xc2NMSE5Tekowd1RtSUVpOHF4XzNuOTZEV2t6eEJ4bjlMWmliS3JQYUZmQldYeGpOUjI0SG8taUNWUG5Z?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chagas cardiomyopathy",
+          "keyword": "Chagas disease",
+          "related_drugs": [
+            {
+              "slug": "bacitracin",
+              "name": "Bacitracin",
+              "url": "/drugs/bacitracin/"
+            },
+            {
+              "slug": "chloramphenicol",
+              "name": "Chloramphenicol",
+              "url": "/drugs/chloramphenicol/"
+            },
+            {
+              "slug": "doxycycline",
+              "name": "Doxycycline",
+              "url": "/drugs/doxycycline/"
+            },
+            {
+              "slug": "oxytetracycline",
+              "name": "Oxytetracycline",
+              "url": "/drugs/oxytetracycline/"
+            },
+            {
+              "slug": "tobramycin",
+              "name": "Tobramycin",
+              "url": "/drugs/tobramycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d93b63775b71",
+      "title": "Hotel guest died after chimney pots covered with plastic bags",
+      "published": "2026-12-22T09:39:09+00:00",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yMWZtNnJOSEdITXFrRUhDcVEyQWpQTXhhbVVOYUhrV1VyRXFXWUREazloMzRBeEtPUW9HMXFfaU9RUktKTWY3Y3hEYUliT0wyN20wcmZlaE5SX0k?oc=5"
+        },
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1bUtNd3h5bUVrczRpa2xRaWc1LUN0MlJpWFZYbC1SRTlnZG5WcjV6c0JlaVo1TXFPWnlMUWpCb0dBZmpuLXRtbnJUdktwWmNqS2lxUU1sNW5vei1PcFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "fenoterol",
+              "name": "Fenoterol",
+              "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5baef188eabb",
+      "title": "Two Scholars Describe ADHD-Affirmative Collaboration as a Research Method",
+      "published": "2026-12-22T07:31:33+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbi1JN1pGVDJOMktJT3BTMFFiZTdEMGlqbENZRURqb3B3R3hxRkV3NnFCbTBtM1pWZEJlaEVXbHpmamFnendUYV9vMHZvRC1NUmNCcl9kT2E3TFgxUUtzQ21OcGl6STB5a19ycmllWXphREl6VldOVy1ZY0ZCanhHdmtnQjNndkl6R1AzU1k0VjhVSmhLV0Jma2xHcjY0blE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4dc4744633cc",
+      "title": "Longer Infant Breastfeeding Linked to Lower ADHD Symptom Scores, Even Among Siblings",
+      "published": "2026-12-22T06:30:00+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMTU1ZnJoSnlDYklGRWhXMkFrOFFISUQyekN4Vl92TVpETHlLQ1NRV0w5aTFhaS1NVmU2ZzVkWVJYNGkzWFJzY0hLbFpLQktEdXRGQi1oVDk3SXpFZVJjUjM0b2lzSmhJUDMtcGNzTS1hejFpYW5OdThMM3ExQmpKNjd6a094aEhYLXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d889b7334b25",
+      "title": "Capitals' Ryan Leonard: Pots game-winner against Leafs - CBS Sports",
+      "published": "2026-12-22T04:12:09+00:00",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMlF3STNUS18tZTRmSXllY0lyVG5wT1BfSHNlRmw2Q2MtQVQtQXNaTWx3SzhPV24zaWdxa1RsLTZxYmJhYXpZUjJjbzlVZXJocHdCUzQwSGZGekoyVnNMNGxZMXNaZnlmNExNWnRBUFJhY3pEZUtJTXB2OEtxZTMzNUdBaVpES0UtaU9MQzlfaUpKVVAwVDRLYzBPc0FsYkRn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "fenoterol",
+              "name": "Fenoterol",
+              "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cca94d131ad1",
+      "title": "Ryan Leonard News: Pots game-winner against Leafs",
+      "published": "2026-12-22T04:12:09+00:00",
+      "sources": [
+        {
+          "name": "RotoWire",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPczYwcjJyaUtEN09nZGxQbnJndFBrNlYzbzhaQUxOQVpTYUVjRldMSXRfcUxWQm5YTVo0cWZzVkJmZzdSUG90SWNnclRKdGhoYVB3LUxPZW9YV204eVRnbHItaWthSUtpV3duZVF6MXViamUtT0RNUEd6ajg4M2hzT0diZ1VSeGdQX0V4ZWlrX3dKM0pGclU1NGNyOUpuUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "fenoterol",
+              "name": "Fenoterol",
+              "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d5be3cdb93a5",
+      "title": "POTS Review Finds Promising Treatments, but Evidence Remains Weak",
+      "published": "2026-12-22T03:31:29+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOUliR0JjM2dTMGVhQjhQamxWVzlnTGlYTUlhaW1SdUJVVER0REtDWHltN24wSVFQRmZxOERPQ2tTVHZLV2NxRlJvWEQwT3ZLekRvMXNNeXUyU2h0bG9ndEtvNmFWRlkweFo0NE1tZEZNdkhZQmJyQnFJVjhFNWFpTGxFSHhfMEVFazVKVEZ0eEN4c0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "fenoterol",
+              "name": "Fenoterol",
+              "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c817696512a1",
+      "title": "Improvement in Gas Exchange in Mild Pulmonary Hypertension Associated With Chronic Obstructive Pulmonary Disease Following Transition From Macitentan to Tadalafil: A Case Report",
+      "published": "2026-12-22T00:46:26+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "tadalafil",
+          "name": "Tadalafil",
+          "slug": "tadalafil",
+          "url": "/drugs/tadalafil/"
+        },
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "50aa68dbd5a7",
+      "title": "IMNM,CABA,PFX,FFIN,ELUT,HYPD,ZBIO,AVBC,ALT,BLCO,FRST,TSLX,ENTX,BLIN,GRNT,SSP,PCF,GAIA,SPMC,GEF-B,APCX,IRIX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada",
+      "published": "2026-12-21T23:49:52+00:00",
+      "sources": [
+        {
+          "name": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTzVKWjN3bnB1aWwzVVBoSXNHT1NiQ2FVZ1hqR3JOTDhIMmhSMXZLdHFsNmRacEVPd2I4THJqS01lVTdRQVEzU1ZPOFhydEtibThtaG1rT3UtelF2SUxTcDFHWFBBWDhldzg0VlVfSjBSQ0NxXzc4cEgtSVlUS2Y2eW9rbXF6R1BvREVabjZNbVpXRE1Id29MdmFjRUhNTGU2Sktvemdmb3Vjc1VHcmo4dnlMOFQ3emhaUlMzMElaNkVnZmd1dU9jUkFDRGt6U0xwMV9hcEdkYzk3Y04yMjlWNg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "immune-mediated necrotizing myopathy",
+          "keyword": "IMNM",
+          "related_drugs": [
+            {
+              "slug": "allopurinol",
+              "name": "Allopurinol",
+              "url": "/drugs/allopurinol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ea310bb21390",
+      "title": "A new exhibit at the Atlanta History Center pairs SCAD student designs with historical fashion - Atlanta Magazine",
+      "published": "2026-12-21T19:07:47+00:00",
+      "sources": [
+        {
+          "name": "Atlanta Magazine",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWWRGa3E4WGJZUE9BcTZhbmdnaGJKNzg2Y2hSRnUxQnNYR0tiQWh5Zm52STJfb2phUjJBamt2ZERBREI5Z1lJbEhLNTRTaFJUTWV3SFQ2Tl85ZVBoVXg1RDdfSEdpRmowSWxSeTQ2Uk02OEdaWHk3U1RsSm1ZUjlzNzdZOC05U29zWDE4NGZvVVZOOW1mQ29jeDZ3aURZd0E1NEFqYk1yejgySGVYQ2lJeG9KR3JoWUVzVllXUGxwWTFRNXMyNGJyLXNjZ1ZyN1Zi?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ce031b36f9f3",
+      "title": "The Pleural Impostor: Extraskeletal Ewing Sarcoma Presenting as a Massive Pleural Effusion in a Young Adult",
+      "published": "2026-12-21T16:41:22+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPa3dHaEREVnVHVU1ZM1NYZnl0RmMyRVdJNzdfTUZfN20zeVV0TzRTVklTSkFvZVFDNUJCTmRnVWo1RDFHaWRKX044dTNWY1NCYzBKM2pQeW1fRVJkV3JNTG5vcV8zbVVMWjJzWURVemxHcjU5ZzlKVDdTckVlTXNUN3pLOXcxQmQ3SlBVeFEwekFZVk1zdTBSblktYXRyOGlRaW1FbXRlc21TeW5hcGJXQjl4VkI3bjBWRW9sRFNwTlJLeUlXbmkwWXFQNkRBaERuZkxXWGIwUlpYV0tGTlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ewing sarcoma",
+          "keyword": "ewing sarcoma",
+          "related_drugs": [
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "19a6a3458338",
+      "title": "Interstitial Lung Disease (ILD) Market 2026-2036: New",
+      "published": "2026-12-21T12:54:09+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNd1UtQktWREFOTGRJdUdOQ1JBTm1HT3lyTU9ncDZpNE9abnRQQm54aVNBUkw5Tmpxck1XRXY5ZGRwM2V6Vl8xRWM1WWhEVnZEd3BONFJ0dEc1b3hLMnVENG13R21FTkdjeVI3Mk45UURvMXhRNlB5S01rMXZ0MzdVUDYxZnpmNV9QaUppMDFScw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lung disease",
+          "keyword": "lung disease",
+          "related_drugs": [
+            {
+              "slug": "salicylamide",
+              "name": "Salicylamide",
+              "url": "/drugs/salicylamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e57b2282ecd1",
+      "title": "Inhaled treatment approved for pulmonary hypertension in lung disease - The Pharmacist",
+      "published": "2026-12-21T08:43:50+00:00",
+      "sources": [
+        {
+          "name": "The Pharmacist",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZDZ2dGo4UDNYMDZfdmlIcFF0Qy13ZmJxQnM1cnIyczktZ29aRW05SlMzdFFnbTVxU2w5SzQ5dFhIaFpCSWJYMy1rNnlnYXBOZ2NSUnloU1MxVEtJSGVOdDNKRXAzUkJyd1hNbjZzVkZ5MHZLNDJ0ZXdsRWVhS04zbG1MVl9JZzhVYnA2VDJTVUZuaFlaaFprNFdVZEFzeW80VXFTWEZBcUwtNnZpVHc0eQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "lung disease",
+          "keyword": "lung disease",
+          "related_drugs": [
+            {
+              "slug": "salicylamide",
+              "name": "Salicylamide",
+              "url": "/drugs/salicylamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8c784b548e75",
+      "title": "Gimhae National Museum: Why the iron changes",
+      "published": "2026-12-21T04:09:38+00:00",
+      "sources": [
+        {
+          "name": "www.famtimes.co.kr",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xUFFxeXUxSWFfdWxpcEV2aXhoT00yU1FCdi1Dam5pVkVabjB1ajhrc19hbFZOcEQzdzZ3emJaSGpoSDYyR3hFYmRTOVFXaklfOGVHWDJYWXJ1d2ZDci1rZTZaS3cxT214YlVZUXRmZVdtdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "iron",
+          "name": "Iron",
+          "slug": "iron",
+          "url": "/drugs/iron/"
+        }
+      ]
+    },
+    {
+      "id": "d79dcbc95ae6",
+      "title": "MKA Welcomes Tony Award Winner Leslie Odom Jr. and SCAD President Paula Wallace - Montclair Local News",
+      "published": "2026-12-20T22:29:17+00:00",
+      "sources": [
+        {
+          "name": "Montclair Local News",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZUt2R1oxaWdQc01GcngzblNiajZ5aThkMUxvcmtPdWVnalI4bE9TdVF6TDVFYjZHUXZ2UFdPcTQ4elVLaDJQQmpCRVdja0JYOEZUMGcxdldBQ09vT2N4Z1J0eGpYY011dGtNUXNLMlFfN1dLUXVLRXoxLVI5eEh6OHQxNlpxcXVXbV9zTG1MLTRFM085RFRoUzRadWpiZm03dy14ZXZRUzYzb0ZrUGNQblBVRVQ5Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2a0c4bc88bf0",
+      "title": "Ghana AIDS Commission warns of Christmas HIV risk, points to PEP within 72 hours",
+      "published": "2026-12-20T13:20:02+00:00",
+      "sources": [
+        {
+          "name": "3News",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mYjZaMWxkV2R2SWFoeERtNThDT3lmM2ZJdUVhTzlIdmFtR2ZPUmoyb2tYNndfTEdvdTJwcWhDWmk5eXFwZ2FOLWZnM3hMR0o1Q3REeHBJd3pfYlhCVnowZE96RGpBSzcxTFdBM00tVVRaUWdtWW9iODRQUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV infection",
+          "keyword": "AIDS",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ea75ccb424e1",
+      "title": "ARMGO Pharma - Investigating Calcium Channel Repair",
+      "published": "2026-12-20T03:47:58+00:00",
+      "sources": [
+        {
+          "name": "yespress.io",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1rMFBZSUxhdk9relhTVWRseUUzXzFSb2hnZ081N3BKUFhIdC1MN0FhYjl6NEZaTGRROG83LWVzQjRrZGhwMW5R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "calcium",
+          "name": "Calcium",
+          "slug": "calcium",
+          "url": "/drugs/calcium/"
+        }
+      ]
+    },
+    {
+      "id": "e2a759dcf8a6",
+      "title": "IMNM Jan 2027 16.000 call (IMNM270115C00016000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "published": "2026-12-19T13:51:25+00:00",
+      "sources": [
+        {
+          "name": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0SlRVS2dMQ2l5d3loTC1WMUtwanpCLTdvYzJDZkcydXN3ZGlHX2lJNl9OYlhsRzlzYzdQVExLU1VQOVVyTG9HeF93S3A1N2tvTE9zWEFMdk05dUxIaWJVR01KS3VqUQ?oc=5"
+        },
+        {
+          "name": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vaUkzVC1yeG9CV2NaRlVVNXB3ckdNNzZfYVdZQXpleWZ1eFozVGJfMmhBdXR4eXBkSXY3RVh3MTc5ZXBpbHVZc0pZWnJncDV1TDZMa3NqN25Xb2NwYUhjVmxwRXJldw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "immune-mediated necrotizing myopathy",
+          "keyword": "IMNM",
+          "related_drugs": [
+            {
+              "slug": "allopurinol",
+              "name": "Allopurinol",
+              "url": "/drugs/allopurinol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a2a5a2723f37",
+      "title": "Immunome (IMNM) Could Be 61% Undervalued As IM 1021 Early Data Draws Focus - Yahoo Finance",
+      "published": "2026-12-19T23:07:40+00:00",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYTNOSWg2QnN4bHhKTXpOQVJHSWg4VGNrLURIc1VvdVg5UDBhWnI3cFJ0MERrVjZ2N01BSktwN3hIUkc0MktISXFDelJSNFFyUm1FZTZ3emRkM2FrQTRBWV9hcEl6M3h3NTFqUHRvbFhQUVVmSmY4UndOLVlkRnlCcDdRblloVENiZzQtOFFXSTE1SktpZ2M5aFV1RQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "immune-mediated necrotizing myopathy",
+          "keyword": "IMNM",
+          "related_drugs": [
+            {
+              "slug": "allopurinol",
+              "name": "Allopurinol",
+              "url": "/drugs/allopurinol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b32c515fcf2a",
+      "title": "IMNM Jan 2027 16.000 call (IMNM270115C00016000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "published": "2026-12-19T22:50:16+00:00",
+      "sources": [
+        {
+          "name": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wVXJxSXJJb3J1cWw3NXNMN0VXR3ZZaWxWeGpCNm8yTW9xN1NBSWRIZF9PaVBFTEo3WEVaLVhlcXQzMTRRajVic01MYllfaFdGRTUzZHlnZ3hkMGNBdHdpZGo3ZnNwVHVfT0J1c3Vn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "immune-mediated necrotizing myopathy",
+          "keyword": "IMNM",
+          "related_drugs": [
+            {
+              "slug": "allopurinol",
+              "name": "Allopurinol",
+              "url": "/drugs/allopurinol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bb9fa3a719e3",
+      "title": "Omental Tumor Removal Resolved Hypoglycemia in an 83-Year-Old Woman",
+      "published": "2026-12-19T15:44:35+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUWZJckRIR0RfcFoySlpBMlY3YzZLUElVM0RIQnZScXR5T2JsQ0pZR0xvenNJLVVGV2tpU0RSQkMzODJuX0RJNGNxUkJuT1pER1h2ZEZOQ1VlZXFTSVpWVnRvdXRpTm5RUVpfRV9UdURNakJ4WWRCZ2xyZnM1RE9RZDdpVHdjcTNpRXJsLVhMdGZMeUZwbXRR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4ecfc56f5034",
+      "title": "IMNM270115P00037000 interactive stock chart | IMNM Jan 2027 37.000 put stock - Yahoo Finance UK",
+      "published": "2026-12-19T14:37:01+00:00",
+      "sources": [
+        {
+          "name": "Yahoo Finance UK",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mdVNsZ0RHYWs4OVhnb0MyWDd3MXplS3oxWVprY0xPdlg2ZVFGdkswd1FwRzdGTWRWQ0U2MkRnaFNLalU0dW45YkFwZEVHT19STmFzdGdEQm41UGpxdUJOMk5ONU0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "immune-mediated necrotizing myopathy",
+          "keyword": "IMNM",
+          "related_drugs": [
+            {
+              "slug": "allopurinol",
+              "name": "Allopurinol",
+              "url": "/drugs/allopurinol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "62547f204dbb",
+      "title": "From Regression to Revelation: SHANK3-related Phelan-McDermid Syndrome Presenting as Lennox-Gastaut Syndrome (P3-8.008) - Neurology® Journals",
+      "published": "2026-12-19T10:22:10+00:00",
+      "sources": [
+        {
+          "name": "Neurology® Journals",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFTW5BVkFHWE9jVEZPdHdOSkJlb2VVb05UMXRpOEl1YUlfd094ZkVRaDU4QVlLWjRjR1d5WUV1NmZnVk5na2x4eUlHdnNjN3gtUnlycy1rR0RSWjdWTlhRNG5yLVpLWFJ3Tmd2Vkxvbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phelan-mcdermid syndrome",
+          "keyword": "phelan-mcdermid syndrome",
+          "related_drugs": [
+            {
+              "slug": "aripiprazole",
+              "name": "Aripiprazole",
+              "url": "/drugs/aripiprazole/"
+            },
+            {
+              "slug": "risperidone",
+              "name": "Risperidone",
+              "url": "/drugs/risperidone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b54fb0084058",
+      "title": "Argenx reports positive Phase 3 data for efgartigimod in myositis",
+      "published": "2026-12-19T01:52:44+00:00",
+      "sources": [
+        {
+          "name": "scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUxZR2pjbERnSHRfR2FVTTJNcDF4Z2dRWnJhQ1FGMjVYeFZBd3ZLNE9LbjNoRWpuQ05vLVc5TjVUcFBoVG9rdmlpZVJHdEVNb1hwdmNOVk5fRklXMFpUTkt2dmxhV1NadE92ZnE0UllyMjhldlBJNmVVR3FNVjlPNF9GcTFtcTdJVW5Ha29XZlVfaHFjZXFYdWFyUm9QMHFFX0lYeW9tUHd5ek5oVG5OaE1hcThwLWxHR0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myositis",
+          "keyword": "myositis",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df818822026d",
+      "title": "Advances in HIV/AIDS Research - NIH (.gov)",
+      "published": "2026-12-18T22:10:49+00:00",
+      "sources": [
+        {
+          "name": "NIH (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsbGVxWFczalFvbFFlRXo0NDlFbURndC1sYXZqXzNzUjFLR1FCV21tTFN0cVFfS3Z6czI4ak1xQWx3eFlmUjRMdVVBaEZYZ09OOU9GcVFaSVg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV infection",
+          "keyword": "AIDS",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b3498be36325",
+      "title": "Florida Leprosy Cases Surge: Brevard County Leads Amid Declining Vaccination Rates",
+      "published": "2026-12-18T20:10:46+00:00",
+      "sources": [
+        {
+          "name": "Medium",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFE2X2NGUWxJN3lyNW1wemozM0dfLXEzS2NqbjF5cXZiejBSQl9PTmxLcmNjd3RGN2F4RlNQaUwzUWxZcmZqdERHT3pfajAyY3NBRGxNUURHZEdyUGE4Y3NxX2dLTWpSeUg5aDBROWZFcHlFdGZnYzhIMFE4TVQ5UkJERHFoUTNPcW5raUdjTlZWekxqczFqeXRST25qSGg0VWE1VEhJTnhHMi1jelhINDEzWC1ITzQtUWdYY3ZkeWpPaHM1dVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "leprosy",
+          "related_drugs": [
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daeac81fc542",
+      "title": "29 people with HIV infection registered in Montenegro this year",
+      "published": "2026-12-18T19:28:54+00:00",
+      "sources": [
+        {
+          "name": "mina.news",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOXBUUy1yWU4wMkRWVUdfaGN4R2pxcUZUbDRjOEIzSUs4d0s3NWN2Zm1zWENmbmJhNGhtN05tRHhFX0s2T2RQYW9XazdZMG9fcC1veENpVFpfMWhnaWRhNTQtb1BpSk56QUE5SjVHZkYtU2FZZ0RaUkZlMFdrWDg3RmpZYTg2RkpiRDVfN3hUWHQ4cTA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV infection",
+          "keyword": "hiv infection",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "HIV infection",
+          "related_drugs": [
+            {
+              "slug": "atorvastatin",
+              "name": "Atorvastatin",
+              "url": "/drugs/atorvastatin/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "Pravastatin",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            },
+            {
+              "slug": "rosuvastatin",
+              "name": "Rosuvastatin",
+              "url": "/drugs/rosuvastatin/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e9aea5b07ba4",
+      "title": "Chinese ginseng compounds ease PAH signs in lab and mouse studies - Pulmonary Hypertension News",
+      "published": "2026-12-18T19:25:40+00:00",
+      "sources": [
+        {
+          "name": "Pulmonary Hypertension News",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "ginseng",
+          "name": "Ginseng",
+          "slug": "ginseng",
+          "url": "/drugs/ginseng/"
+        },
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3a1897885cc0",
+      "title": "'No 20-year-old should have to face this journey': Family's fight after devastating cancer diagnosis - Belfast Live",
+      "published": "2026-12-18T17:15:00+00:00",
+      "sources": [
+        {
+          "name": "Belfast Live",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOTRBeGo1cDdaLWxEUThhSFgyVURqbmtzODhwN0N2Mi1uREpRaWxTdmxVVHVFeV9uaG9OdW9saDVYM3doOXFfcFk4RlZZMVFpaWk4bGJqR0RwZXZzcDJYRUEyZ1ZMYkcyelJYc3RWdkRwdVBiZzFoVWtFOU56djBZeXZRMl8zU3RkWGfSAY8BQVVfeXFMTW9NZEtnV184OERiWHZ6V19zaUhJX0M1bWFhS3NhaExmZnNXTFlhUzB2b2pjZm9rcC1WNXZrSnEzX2dzQ1lCSV9SekNMSzB5QWNDUExWYmhsLW5qUFlIWmFhM1lncVhHcFZUTVFpck94RFN5cUVUM2M4c01qRW9uYzQ3Szl0UFJSb2FWUW9jZWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b417d1e1ce36",
+      "title": "IMNM,CABA,PFX,FFIN,ELUT,HYPD,ZBIO,AVBC,ALT,BLCO,VSNT,LAKE,TSLX,FRST,ENTX,BLIN,GRNT,SSP,GAIA,GEF-B,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada",
+      "published": "2026-12-18T16:28:20+00:00",
+      "sources": [
+        {
+          "name": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOal9HajdwUHRLWkp4SnVicVZZZFlrOWtyUDJXY2NUNURhd2tmNFFfbEVMaGNpTE5tVVNnYWtudGNZRDd6SGo2SmVqa3FOeFpZSEphMElDcF9lUjN6VXN2UTF5MW55OENrRThncW81MllNSWJsR1FUSzl2Y1kwVFQyeE9ZRW9BMnBrWHRqNmhYQUdIVXo3MHZ3ZDVvZDdveTBhYmdQX0U5ek5XZnNDSDh2bGJlYWdxVDVJZVFsLWpMTVRGYTktaldTR0tZMGJndHJsVW05d2Z6dEptNDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "immune-mediated necrotizing myopathy",
+          "keyword": "IMNM",
+          "related_drugs": [
+            {
+              "slug": "allopurinol",
+              "name": "Allopurinol",
+              "url": "/drugs/allopurinol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4c0884a99651",
+      "title": "Scottish Tourette's Syndrome campaigner John Davidson to 'share untold stories' at 2027 event - Daily Record",
+      "published": "2026-12-18T13:30:00+00:00",
+      "sources": [
+        {
+          "name": "Daily Record",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjNqWGk5U1VYb18zMUtCQS02bFJpOTVVN3pJengxVnJwTzQzb3VnMkxhWXRUcDBwNkJnclBUZVBOeXdaemlpQnNDTDgxcDJ1cVpMOTFkY1g2ci1PSm1KTWhEckZoaFhOYzVWa3FLajBaSi1fWEFEVmxNS1lxLTFfQUVMcWJMdkh2emJWR2J2N0RmbGZacjFlX0RxcDdNTEllalpr0gGoAUFVX3lxTFBYeUhvMVA5dmlVLUdWWWRmY1ZIMFVrc1ZTUW9jNkNlYUcycVQxVTdGcWNKTFRVSEN5M21yNG5DMGFjbFlhRDh4eDhVaFc2MW9wb1BjTThKZFpfT25PNm1lV1E4TXp4ODg2Mno0XzFweHlyNnQtRi1kZEVYVy1RcTMxOU1hMnFSdDNRblF3R3RYTU85elkzVVhhSUhzd0FoOFozRHVfQUlUXw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette's",
+          "related_drugs": [
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "fentanyl",
+              "name": "Fentanyl",
+              "url": "/drugs/fentanyl/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f9757b493ac7",
+      "title": "Bellvitge participates in an international trial of a potential new oral treatment for hereditary angioedema - IDIBELL – Institut d'Investigació Biomèdica de Bellvitge",
+      "published": "2026-12-18T11:20:57+00:00",
+      "sources": [
+        {
+          "name": "IDIBELL – Institut d'Investigació Biomèdica de Bellvitge",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYm43ZFllSXlHQzhjQjR4LTRmRGpuRXg1ZGVWbHdDM09KRjJNcEIwUFh4b2c5SGw5cGNkNHhRNmhDcFEzeDl0X1RaVWZMSThVaWdMTEJNYXdGdXIwb21kSkl2V2x2V2pnaWF5S0RVV1B0MlhSQ2pSTVcwSUdFTEIyX3VQYWxkSVZrSHlCNmZfNE96NlRIdl9kOUZZME9oT0xCbnYwaks4X3pDZ2dQTVo2S1J5TDZVVDZ4X2xtVXNUOXhIY0RfdkdISTdVeG1nOFhJSFQtY3hvOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "angioedema",
+          "keyword": "angioedema",
+          "related_drugs": [
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hereditary angioedema",
+          "keyword": "hereditary angioedema",
+          "related_drugs": [
+            {
+              "slug": "artemether",
+              "name": "Artemether",
+              "url": "/drugs/artemether/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "42f32eac895b",
+      "title": "Prostate Cancer Therapeutics Market Outlook Analyzes Industry Opportunities and Growth Trends",
+      "published": "2026-12-18T06:24:54+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZGJIV1E1ZDF3dFNxQkREYm05dk0tSTFQUUdXWE43Zm5rQldPOERPaGJwTGQ3LURhMHFEQ3RmdVdnRU9ldVc5ZUEzUTdFTC02eUloNzRvX0pmMUc3UktsNW1aM01Zd3RZdjNiS1VSVVVPd3cyQmpNYjRkNlJDQnRqaFg1RHV4cnNyM3c3bVRWdUxWTlBiU0dXYmR0dDNBdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6c1e70876390",
+      "title": "The Aless Lequio Foundation awards a project from the CBM to search for a drug against Ewing's sarcoma",
+      "published": "2026-12-17T15:50:49+00:00",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa2NyZUllWlNFTDBGUUFCbWcyS2I1aUZXQnVCdVBaZzRoM2lDM204bml1N0F0YUdCd1NNbDdQOEhZT3hGM3RZZWc0ZDR1dUZJOUtZZHU3eWpJY0Ftd2xHdTVWZUt0b25RaUI4bzJDejBCZDVpVFUzMzdZRmVMMUxoVHBSSzc4Y1NSdWI4VEREdGpwMG1ReHpqTm5lTkZRX0lQZHpxcWxfLVdXMnFnWEhOM3FRUTlON0k1RmYyMlBGM2hQRndkWVRCTUUzYWFKN0xZWGY2YtIB2gFBVV95cUxQTkE2WHhULTVtNUJ2TkZQX0hEV3VMa0I3UmhkZnR6SWxiSGtuQlB6d2FWQWdqTGVKcm1Mcmd2QzhXUmRKSld3X1JTRnN5LXlWMEFnS1o0SHdtUE56OVZSTThCZXRyMzhlNy1FS0FjbnktSFp2YjFjN3dhd1pMLWlVWFdNamNwaTV6R2lQTl9MbGh1UmN5V19fdUNMb2IzWXBQQm5zOTdnM3lPRWxjdUNONTUtWVZBTjV0VGI5MWNqdmJqYmMwWUozWVFsSXRzdWFlR3lKUG9ud0owUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ewing sarcoma",
+          "keyword": "Ewing's sarcoma",
+          "related_drugs": [
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d1b43ba3a661",
+      "title": "The popular idea of ‘masked’ autism and ADHD doesn’t add up",
+      "published": "2026-12-17T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "Psyche",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "44797fbf0771",
+      "title": "I Swear Review: BAFTA-winning biopic is a moving look at Tourette Syndrome advocate John Davidson",
+      "published": "2026-12-17T08:23:25+00:00",
+      "sources": [
+        {
+          "name": "JoBlo",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iTGhXS1N0VEpFUmFrU3dQNlVlblFvN3dwTURjS1hqUFgxXzRfU2Vib05HVzU2TngzZFM1d21GSWUtOVNXbjE3RG41VU5JZ9IBU0FVX3lxTE9fUXkzU1FoSXJfUTRrejczRWVFUlA3czVVRDFrQlMtZkwyZHQ1WTVPcmpTcVJuRlQ3QmtUMnBGd2E2M3VDMHJkMTZHekE1bF95c25J?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "tourette syndrome",
+          "related_drugs": [
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "fentanyl",
+              "name": "Fentanyl",
+              "url": "/drugs/fentanyl/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9e2c9befe1eb",
+      "title": "Nidra Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome - Investing News Network",
+      "published": "2026-12-16T03:02:14+00:00",
+      "sources": [
+        {
+          "name": "Investing News Network",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdDcyRmdfYlBBRTlaN1NYYjh2aUNibFNsQ2pYSndwdjBOTXdEYXROMUc1VldRa21fdW5ieG1wMnFzMFRvTlRtaDdqbFA1VG9jSGhnS2JoSnA0Mm5XRXRuRUxiUmY1VFZfUHZieTdsdzJ6RzV3Znd4bl9uRjF0aGVkYTMtU3dDV2dvZzRVT2M2UTFHeEd6RmlDb0FINDgwOWdhUVp5RUhRY2xPQVROVWM3SDVmQmtRSHdtV2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "restless legs syndrome",
+          "related_drugs": [
+            {
+              "slug": "clonazepam",
+              "name": "Clonazepam",
+              "url": "/drugs/clonazepam/"
+            },
+            {
+              "slug": "l-tryptophan",
+              "name": "L-Tryptophan",
+              "url": "/drugs/l-tryptophan/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "4f476b843e97",
       "title": "Fungal Ulcer in Patient With Rheumatoid Arthritis Preceded Cancer Diagnosis",
@@ -1493,6 +3170,11 @@
               "url": "/drugs/clonazepam/"
             },
             {
+              "slug": "l-tryptophan",
+              "name": "L-Tryptophan",
+              "url": "/drugs/l-tryptophan/"
+            },
+            {
               "slug": "morphine",
               "name": "Morphine",
               "url": "/drugs/morphine/"
@@ -1526,6 +3208,11 @@
               "slug": "clonazepam",
               "name": "Clonazepam",
               "url": "/drugs/clonazepam/"
+            },
+            {
+              "slug": "l-tryptophan",
+              "name": "L-Tryptophan",
+              "url": "/drugs/l-tryptophan/"
             },
             {
               "slug": "morphine",
@@ -1662,6 +3349,11 @@
               "url": "/drugs/clonazepam/"
             },
             {
+              "slug": "l-tryptophan",
+              "name": "L-Tryptophan",
+              "url": "/drugs/l-tryptophan/"
+            },
+            {
               "slug": "morphine",
               "name": "Morphine",
               "url": "/drugs/morphine/"
@@ -1739,6 +3431,11 @@
               "slug": "clonazepam",
               "name": "Clonazepam",
               "url": "/drugs/clonazepam/"
+            },
+            {
+              "slug": "l-tryptophan",
+              "name": "L-Tryptophan",
+              "url": "/drugs/l-tryptophan/"
             },
             {
               "slug": "morphine",
@@ -3107,6 +4804,11 @@
           "keyword": "bowel obstruction",
           "related_drugs": [
             {
+              "slug": "l-serine",
+              "name": "L-Serine",
+              "url": "/drugs/l-serine/"
+            },
+            {
               "slug": "serine",
               "name": "Serine",
               "url": "/drugs/serine/"
@@ -3399,6 +5101,11 @@
           "keyword": "bowel obstruction",
           "related_drugs": [
             {
+              "slug": "l-serine",
+              "name": "L-Serine",
+              "url": "/drugs/l-serine/"
+            },
+            {
               "slug": "serine",
               "name": "Serine",
               "url": "/drugs/serine/"
@@ -3459,6 +5166,11 @@
           "keyword": "bowel obstruction",
           "related_drugs": [
             {
+              "slug": "l-serine",
+              "name": "L-Serine",
+              "url": "/drugs/l-serine/"
+            },
+            {
               "slug": "serine",
               "name": "Serine",
               "url": "/drugs/serine/"
@@ -3483,6 +5195,11 @@
           "name": "intestinal obstruction",
           "keyword": "bowel obstruction",
           "related_drugs": [
+            {
+              "slug": "l-serine",
+              "name": "L-Serine",
+              "url": "/drugs/l-serine/"
+            },
             {
               "slug": "serine",
               "name": "Serine",
@@ -3662,36 +5379,6 @@
               "slug": "trazodone",
               "name": "Trazodone",
               "url": "/drugs/trazodone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "62547f204dbb",
-      "title": "From Regression to Revelation: SHANK3-related Phelan-McDermid Syndrome Presenting as Lennox-Gastaut Syndrome (P3-8.008) - Neurology® Journals",
-      "published": "2026-12-19T10:22:10+00:00",
-      "sources": [
-        {
-          "name": "Neurology® Journals",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFTW5BVkFHWE9jVEZPdHdOSkJlb2VVb05UMXRpOEl1YUlfd094ZkVRaDU4QVlLWjRjR1d5WUV1NmZnVk5na2x4eUlHdnNjN3gtUnlycy1rR0RSWjdWTlhRNG5yLVpLWFJ3Tmd2Vkxvbw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phelan-mcdermid syndrome",
-          "keyword": "phelan-mcdermid syndrome",
-          "related_drugs": [
-            {
-              "slug": "aripiprazole",
-              "name": "Aripiprazole",
-              "url": "/drugs/aripiprazole/"
-            },
-            {
-              "slug": "risperidone",
-              "name": "Risperidone",
-              "url": "/drugs/risperidone/"
             }
           ]
         }
@@ -4121,6 +5808,11 @@
               "slug": "biotin",
               "name": "Biotin",
               "url": "/drugs/biotin/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
             }
           ]
         }
@@ -4718,6 +6410,11 @@
           "keyword": "intestinal obstruction",
           "related_drugs": [
             {
+              "slug": "l-serine",
+              "name": "L-Serine",
+              "url": "/drugs/l-serine/"
+            },
+            {
               "slug": "serine",
               "name": "Serine",
               "url": "/drugs/serine/"
@@ -4761,6 +6458,16 @@
           "name": "hyperthyroidism",
           "keyword": "hyperthyroidism",
           "related_drugs": [
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
+              "slug": "l-valine",
+              "name": "L-Valine",
+              "url": "/drugs/l-valine/"
+            },
             {
               "slug": "procaine",
               "name": "Procaine",
@@ -4877,6 +6584,16 @@
           "keyword": "hyperthyroidism",
           "related_drugs": [
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
+              "slug": "l-valine",
+              "name": "L-Valine",
+              "url": "/drugs/l-valine/"
+            },
+            {
               "slug": "procaine",
               "name": "Procaine",
               "url": "/drugs/procaine/"
@@ -4890,31 +6607,6 @@
               "slug": "valine",
               "name": "Valine",
               "url": "/drugs/valine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b54fb0084058",
-      "title": "Argenx reports positive Phase 3 data for efgartigimod in myositis",
-      "published": "2026-12-19T01:52:44+00:00",
-      "sources": [
-        {
-          "name": "scanx.trade",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUxZR2pjbERnSHRfR2FVTTJNcDF4Z2dRWnJhQ1FGMjVYeFZBd3ZLNE9LbjNoRWpuQ05vLVc5TjVUcFBoVG9rdmlpZVJHdEVNb1hwdmNOVk5fRklXMFpUTkt2dmxhV1NadE92ZnE0UllyMjhldlBJNmVVR3FNVjlPNF9GcTFtcTdJVW5Ha29XZlVfaHFjZXFYdWFyUm9QMHFFX0lYeW9tUHd5ek5oVG5OaE1hcThwLWxHR0E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myositis",
-          "keyword": "myositis",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
             }
           ]
         }
@@ -4962,43 +6654,6 @@
           "name": "Chromium",
           "slug": "chromium",
           "url": "/drugs/chromium/"
-        }
-      ]
-    },
-    {
-      "id": "f9757b493ac7",
-      "title": "Bellvitge participates in an international trial of a potential new oral treatment for hereditary angioedema - IDIBELL – Institut d'Investigació Biomèdica de Bellvitge",
-      "published": "2026-12-18T11:20:57+00:00",
-      "sources": [
-        {
-          "name": "IDIBELL – Institut d'Investigació Biomèdica de Bellvitge",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYm43ZFllSXlHQzhjQjR4LTRmRGpuRXg1ZGVWbHdDM09KRjJNcEIwUFh4b2c5SGw5cGNkNHhRNmhDcFEzeDl0X1RaVWZMSThVaWdMTEJNYXdGdXIwb21kSkl2V2x2V2pnaWF5S0RVV1B0MlhSQ2pSTVcwSUdFTEIyX3VQYWxkSVZrSHlCNmZfNE96NlRIdl9kOUZZME9oT0xCbnYwaks4X3pDZ2dQTVo2S1J5TDZVVDZ4X2xtVXNUOXhIY0RfdkdISTdVeG1nOFhJSFQtY3hvOA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "angioedema",
-          "keyword": "angioedema",
-          "related_drugs": [
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "hereditary angioedema",
-          "keyword": "hereditary angioedema",
-          "related_drugs": [
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
-            }
-          ]
         }
       ]
     },
@@ -5311,6 +6966,16 @@
           "keyword": "hyperthyroidism",
           "related_drugs": [
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
+              "slug": "l-valine",
+              "name": "L-Valine",
+              "url": "/drugs/l-valine/"
+            },
+            {
               "slug": "procaine",
               "name": "Procaine",
               "url": "/drugs/procaine/"
@@ -5523,6 +7188,11 @@
           "keyword": "intestinal obstruction",
           "related_drugs": [
             {
+              "slug": "l-serine",
+              "name": "L-Serine",
+              "url": "/drugs/l-serine/"
+            },
+            {
               "slug": "serine",
               "name": "Serine",
               "url": "/drugs/serine/"
@@ -5547,6 +7217,11 @@
           "name": "intestinal obstruction",
           "keyword": "bowel obstruction",
           "related_drugs": [
+            {
+              "slug": "l-serine",
+              "name": "L-Serine",
+              "url": "/drugs/l-serine/"
+            },
             {
               "slug": "serine",
               "name": "Serine",
@@ -6311,41 +7986,6 @@
         {
           "name": "Bioengineer.org",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMzdnT2t5OXhGejctcVN2a3BRcXVXNGFIdklsZ044Nzhoa05La2hNT1dCc1dhTmIzMklncDMyZjZ3c0lKYnN3UTlCT3RyNE9kdkpsVmJGRXZUVkUxcnhIMFFzX1Nid1hTRVJHV1NfMnRhbmhyS01WNWhSYTY5dlg3anlkbFVZd3BLXzlheFR3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumor",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bb9fa3a719e3",
-      "title": "Omental Tumor Removal Resolved Hypoglycemia in an 83-Year-Old Woman",
-      "published": "2026-12-19T15:44:35+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUWZJckRIR0RfcFoySlpBMlY3YzZLUElVM0RIQnZScXR5T2JsQ0pZR0xvenNJLVVGV2tpU0RSQkMzODJuX0RJNGNxUkJuT1pER1h2ZEZOQ1VlZXFTSVpWVnRvdXRpTm5RUVpfRV9UdURNakJ4WWRCZ2xyZnM1RE9RZDdpVHdjcTNpRXJsLVhMdGZMeUZwbXRR?oc=5"
         }
       ],
       "keywords": [
@@ -7721,6 +9361,11 @@
               "slug": "framycetin",
               "name": "Framycetin",
               "url": "/drugs/framycetin/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
             }
           ]
         }
@@ -7771,6 +9416,11 @@
               "slug": "framycetin",
               "name": "Framycetin",
               "url": "/drugs/framycetin/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
             }
           ]
         }
@@ -8318,6 +9968,11 @@
               "url": "/drugs/cysteine/"
             },
             {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
               "slug": "phenol",
               "name": "Phenol",
               "url": "/drugs/phenol/"
@@ -8674,46 +10329,6 @@
       ]
     },
     {
-      "id": "4c0884a99651",
-      "title": "Scottish Tourette's Syndrome campaigner John Davidson to 'share untold stories' at 2027 event - Daily Record",
-      "published": "2026-12-18T13:30:00+00:00",
-      "sources": [
-        {
-          "name": "Daily Record",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjNqWGk5U1VYb18zMUtCQS02bFJpOTVVN3pJengxVnJwTzQzb3VnMkxhWXRUcDBwNkJnclBUZVBOeXdaemlpQnNDTDgxcDJ1cVpMOTFkY1g2ci1PSm1KTWhEckZoaFhOYzVWa3FLajBaSi1fWEFEVmxNS1lxLTFfQUVMcWJMdkh2emJWR2J2N0RmbGZacjFlX0RxcDdNTEllalpr0gGoAUFVX3lxTFBYeUhvMVA5dmlVLUdWWWRmY1ZIMFVrc1ZTUW9jNkNlYUcycVQxVTdGcWNKTFRVSEN5M21yNG5DMGFjbFlhRDh4eDhVaFc2MW9wb1BjTThKZFpfT25PNm1lV1E4TXp4ODg2Mno0XzFweHlyNnQtRi1kZEVYVy1RcTMxOU1hMnFSdDNRblF3R3RYTU85elkzVVhhSUhzd0FoOFozRHVfQUlUXw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette's",
-          "related_drugs": [
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "fentanyl",
-              "name": "Fentanyl",
-              "url": "/drugs/fentanyl/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "597d20121fb1",
       "title": "A 25-year-old suffered a life-threatening heart attack from a torn artery—but doctors avoided a stent - Medical Daily",
       "published": "2026-12-18T06:55:39+00:00",
@@ -8817,96 +10432,6 @@
               "slug": "tamsulosin",
               "name": "Tamsulosin",
               "url": "/drugs/tamsulosin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d1b43ba3a661",
-      "title": "The popular idea of ‘masked’ autism and ADHD doesn’t add up",
-      "published": "2026-12-17T11:00:00+00:00",
-      "sources": [
-        {
-          "name": "Psyche",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMGZ1UndSWmVIMGhCMkNEM0Q1V1ZlamMwUHpBTUdKcmNscWM0djNFRWJHb29WMUVGYWt5YU5mY1RTazhjYTF6VnJic2JFME1kSTh5RFU3WnVGMjlqeGh1TzM0bldmOVFpYzVlQ082MnBLRHJRbnBnQ1A2OVdfUzZfa0U?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "44797fbf0771",
-      "title": "I Swear Review: BAFTA-winning biopic is a moving look at Tourette Syndrome advocate John Davidson",
-      "published": "2026-12-17T08:23:25+00:00",
-      "sources": [
-        {
-          "name": "JoBlo",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iTGhXS1N0VEpFUmFrU3dQNlVlblFvN3dwTURjS1hqUFgxXzRfU2Vib05HVzU2TngzZFM1d21GSWUtOVNXbjE3RG41VU5JZ9IBU0FVX3lxTE9fUXkzU1FoSXJfUTRrejczRWVFUlA3czVVRDFrQlMtZkwyZHQ1WTVPcmpTcVJuRlQ3QmtUMnBGd2E2M3VDMHJkMTZHekE1bF95c25J?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "tourette syndrome",
-          "related_drugs": [
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "fentanyl",
-              "name": "Fentanyl",
-              "url": "/drugs/fentanyl/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
             }
           ]
         }
@@ -9571,59 +11096,6 @@
       ]
     },
     {
-      "id": "e9aea5b07ba4",
-      "title": "Chinese ginseng compounds ease PAH signs in lab and mouse studies - Pulmonary Hypertension News",
-      "published": "2026-12-18T19:25:40+00:00",
-      "sources": [
-        {
-          "name": "Pulmonary Hypertension News",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQmpFWHlHbUFleXowd3p1Y0dqY1ctSDZNQ29Eb01USUhVTEtrY2VvNUJ2aDNRUXAwV1dsYk02YUxkcHk0TGVjZTlCaE82SnBwTF9WNUxPdkpaV3A3VDZndlo2eURIYVN5ajhhY0k1WmtyWEd0TVRzcW5hUGFNWEJBZmJBcUprMUdBMENxaC1HTERVWl9VVEg4bG9zR2REZnltMVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "ginseng",
-          "name": "Ginseng",
-          "slug": "ginseng",
-          "url": "/drugs/ginseng/"
-        },
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hypertension",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "pulmonary hypertension",
-          "keyword": "pulmonary hypertension",
-          "related_drugs": [
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "nitroglycerin",
-              "name": "Nitroglycerin",
-              "url": "/drugs/nitroglycerin/"
-            },
-            {
-              "slug": "roxithromycin",
-              "name": "Roxithromycin",
-              "url": "/drugs/roxithromycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "91d63ea33810",
       "title": "Qili Qiangxin Capsule alleviates hypoxia-induced pulmonary hypertension and vascular remodeling by inhibiting the HIF-1α/PDK1/PDH-mediated Warburg effect in PASMCs",
       "published": "2026-12-18T09:50:23+00:00",
@@ -9963,6 +11435,11 @@
               "url": "/drugs/cysteine/"
             },
             {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
               "slug": "phenol",
               "name": "Phenol",
               "url": "/drugs/phenol/"
@@ -10097,6 +11574,11 @@
               "slug": "cysteine",
               "name": "Cysteine",
               "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
             },
             {
               "slug": "phenol",
@@ -11925,41 +13407,6 @@
       ]
     },
     {
-      "id": "42f32eac895b",
-      "title": "Prostate Cancer Therapeutics Market Outlook Analyzes Industry Opportunities and Growth Trends",
-      "published": "2026-12-18T06:24:54+00:00",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZGJIV1E1ZDF3dFNxQkREYm05dk0tSTFQUUdXWE43Zm5rQldPOERPaGJwTGQ3LURhMHFEQ3RmdVdnRU9ldVc5ZUEzUTdFTC02eUloNzRvX0pmMUc3UktsNW1aM01Zd3RZdjNiS1VSVVVPd3cyQmpNYjRkNlJDQnRqaFg1RHV4cnNyM3c3bVRWdUxWTlBiU0dXYmR0dDNBdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "ae1a630c2be5",
       "title": "Albon says ‘no big issues’ during first day in Singapore as he returns to cockpit after recovery from respiratory failure - Formula 1",
       "published": "2026-12-18T05:27:11+00:00",
@@ -12243,6 +13690,11 @@
               "url": "/drugs/clonazepam/"
             },
             {
+              "slug": "l-tryptophan",
+              "name": "L-Tryptophan",
+              "url": "/drugs/l-tryptophan/"
+            },
+            {
               "slug": "morphine",
               "name": "Morphine",
               "url": "/drugs/morphine/"
@@ -12283,6 +13735,21 @@
               "url": "/drugs/histidine/"
             },
             {
+              "slug": "l-histidine",
+              "name": "L-Histidine",
+              "url": "/drugs/l-histidine/"
+            },
+            {
+              "slug": "l-phenylalanine",
+              "name": "L-Phenylalanine",
+              "url": "/drugs/l-phenylalanine/"
+            },
+            {
+              "slug": "l-valine",
+              "name": "L-Valine",
+              "url": "/drugs/l-valine/"
+            },
+            {
               "slug": "nitrofurantoin",
               "name": "Nitrofurantoin",
               "url": "/drugs/nitrofurantoin/"
@@ -12296,6 +13763,11 @@
               "slug": "selenium",
               "name": "Selenium",
               "url": "/drugs/selenium/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
             },
             {
               "slug": "valine",
@@ -13874,6 +15346,11 @@
               "url": "/drugs/amiodarone/"
             },
             {
+              "slug": "l-valine",
+              "name": "L-Valine",
+              "url": "/drugs/l-valine/"
+            },
+            {
               "slug": "valine",
               "name": "Valine",
               "url": "/drugs/valine/"
@@ -14846,6 +16323,11 @@
           "keyword": "bowel obstruction",
           "related_drugs": [
             {
+              "slug": "l-serine",
+              "name": "L-Serine",
+              "url": "/drugs/l-serine/"
+            },
+            {
               "slug": "serine",
               "name": "Serine",
               "url": "/drugs/serine/"
@@ -14870,6 +16352,11 @@
           "name": "intestinal obstruction",
           "keyword": "bowel obstruction",
           "related_drugs": [
+            {
+              "slug": "l-serine",
+              "name": "L-Serine",
+              "url": "/drugs/l-serine/"
+            },
             {
               "slug": "serine",
               "name": "Serine",
@@ -15876,36 +17363,6 @@
               "slug": "salicylamide",
               "name": "Salicylamide",
               "url": "/drugs/salicylamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b3498be36325",
-      "title": "Florida Leprosy Cases Surge: Brevard County Leads Amid Declining Vaccination Rates",
-      "published": "2026-12-18T20:10:46+00:00",
-      "sources": [
-        {
-          "name": "Medium",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbFE2X2NGUWxJN3lyNW1wemozM0dfLXEzS2NqbjF5cXZiejBSQl9PTmxLcmNjd3RGN2F4RlNQaUwzUWxZcmZqdERHT3pfajAyY3NBRGxNUURHZEdyUGE4Y3NxX2dLTWpSeUg5aDBROWZFcHlFdGZnYzhIMFE4TVQ5UkJERHFoUTNPcW5raUdjTlZWekxqczFqeXRST25qSGg0VWE1VEhJTnhHMi1jelhINDEzWC1ITzQtUWdYY3ZkeWpPaHM1dVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "leprosy",
-          "keyword": "leprosy",
-          "related_drugs": [
-            {
-              "slug": "flucloxacillin",
-              "name": "Flucloxacillin",
-              "url": "/drugs/flucloxacillin/"
-            },
-            {
-              "slug": "roxithromycin",
-              "name": "Roxithromycin",
-              "url": "/drugs/roxithromycin/"
             }
           ]
         }
@@ -17892,6 +19349,16 @@
           "keyword": "neovascular glaucoma",
           "related_drugs": [
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
+              "slug": "l-valine",
+              "name": "L-Valine",
+              "url": "/drugs/l-valine/"
+            },
+            {
               "slug": "tyrosine",
               "name": "Tyrosine",
               "url": "/drugs/tyrosine/"
@@ -18017,6 +19484,11 @@
               "url": "/drugs/cysteine/"
             },
             {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
               "slug": "phenol",
               "name": "Phenol",
               "url": "/drugs/phenol/"
@@ -18076,6 +19548,11 @@
               "slug": "cysteine",
               "name": "Cysteine",
               "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
             },
             {
               "slug": "phenol",
@@ -18173,6 +19650,11 @@
               "slug": "cysteine",
               "name": "Cysteine",
               "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
             },
             {
               "slug": "phenol",
@@ -18545,74 +20027,6 @@
               "slug": "phenylpropanolamine",
               "name": "Phenylpropanolamine",
               "url": "/drugs/phenylpropanolamine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3a1897885cc0",
-      "title": "'No 20-year-old should have to face this journey': Family's fight after devastating cancer diagnosis - Belfast Live",
-      "published": "2026-12-18T17:15:00+00:00",
-      "sources": [
-        {
-          "name": "Belfast Live",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOTRBeGo1cDdaLWxEUThhSFgyVURqbmtzODhwN0N2Mi1uREpRaWxTdmxVVHVFeV9uaG9OdW9saDVYM3doOXFfcFk4RlZZMVFpaWk4bGJqR0RwZXZzcDJYRUEyZ1ZMYkcyelJYc3RWdkRwdVBiZzFoVWtFOU56djBZeXZRMl8zU3RkWGfSAY8BQVVfeXFMTW9NZEtnV184OERiWHZ6V19zaUhJX0M1bWFhS3NhaExmZnNXTFlhUzB2b2pjZm9rcC1WNXZrSnEzX2dzQ1lCSV9SekNMSzB5QWNDUExWYmhsLW5qUFlIWmFhM1lncVhHcFZUTVFpck94RFN5cUVUM2M4c01qRW9uYzQ3Szl0UFJSb2FWUW9jZWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b417d1e1ce36",
-      "title": "IMNM,CABA,PFX,FFIN,ELUT,HYPD,ZBIO,AVBC,ALT,BLCO,VSNT,LAKE,TSLX,FRST,ENTX,BLIN,GRNT,SSP,GAIA,GEF-B,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada",
-      "published": "2026-12-18T04:22:54+00:00",
-      "sources": [
-        {
-          "name": "Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOal9HajdwUHRLWkp4SnVicVZZZFlrOWtyUDJXY2NUNURhd2tmNFFfbEVMaGNpTE5tVVNnYWtudGNZRDd6SGo2SmVqa3FOeFpZSEphMElDcF9lUjN6VXN2UTF5MW55OENrRThncW81MllNSWJsR1FUSzl2Y1kwVFQyeE9ZRW9BMnBrWHRqNmhYQUdIVXo3MHZ3ZDVvZDdveTBhYmdQX0U5ek5XZnNDSDh2bGJlYWdxVDVJZVFsLWpMTVRGYTktaldTR0tZMGJndHJsVW05d2Z6dEptNDQ?oc=5"
-        },
-        {
-          "name": "Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcldNc0VMMC1wVnAzMElkaXEyS293b3lPdGltZmVqWUdSTTdSREJsaU1vVEtoeUgzVTNCYVE1dUpEaUFsM3o0S1BTb0gyRkFmVmNjSHBZWXM2OFN4WnNrZkRYeEJCZUN1TGxGWjIxRUJXc0ZUNFdaUzJKdzJEZE9oYm5vNkE0RDdTaUdwMUdDTHdoWmlXUlpfRGhfYWFONF9YR2ZxcXE5WHMxUEJzR2ZoTjA3VzZyUkZ0b3h1VEIyNUczYU5pYW1VR2NPbXItUFVQVWx2b2tvVGw3WDhfc3NaZw?oc=5"
-        },
-        {
-          "name": "Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVm5qU3lmY192OXlKSXFFMVJZTGgwNU5HUDY3ZkNnTnlVTjZaMk9rdWRFcnNtTF9RZlVmbGpJWVlPMTlLTy16RnZrUENlbWYzRVlxRWwtbnpQd0x2WlJNZXN2RWNzZmtoV2FoTHA5Q0N4VDRfZ2FGYi1IZF9Ob1dIODg4T1JMdFN0enI4NnI3Y1VwRUFjUnBfdWJoRmxqLVdNRmdVRWllX2tiMnlOenZrNF83SV92QjJIU2pmUGt1Z0RpUnRYOTB3ODl2a2VNX0p6YTBtMTltUnhON00?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "immune-mediated necrotizing myopathy",
-          "keyword": "IMNM",
-          "related_drugs": [
-            {
-              "slug": "allopurinol",
-              "name": "Allopurinol",
-              "url": "/drugs/allopurinol/"
             }
           ]
         }
@@ -19340,31 +20754,6 @@
               "slug": "allopurinol",
               "name": "Allopurinol",
               "url": "/drugs/allopurinol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6c1e70876390",
-      "title": "The Aless Lequio Foundation awards a project from the CBM to search for a drug against Ewing's sarcoma",
-      "published": "2026-12-17T15:50:49+00:00",
-      "sources": [
-        {
-          "name": "Demócrata",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa2NyZUllWlNFTDBGUUFCbWcyS2I1aUZXQnVCdVBaZzRoM2lDM204bml1N0F0YUdCd1NNbDdQOEhZT3hGM3RZZWc0ZDR1dUZJOUtZZHU3eWpJY0Ftd2xHdTVWZUt0b25RaUI4bzJDejBCZDVpVFUzMzdZRmVMMUxoVHBSSzc4Y1NSdWI4VEREdGpwMG1ReHpqTm5lTkZRX0lQZHpxcWxfLVdXMnFnWEhOM3FRUTlON0k1RmYyMlBGM2hQRndkWVRCTUUzYWFKN0xZWGY2YtIB2gFBVV95cUxQTkE2WHhULTVtNUJ2TkZQX0hEV3VMa0I3UmhkZnR6SWxiSGtuQlB6d2FWQWdqTGVKcm1Mcmd2QzhXUmRKSld3X1JTRnN5LXlWMEFnS1o0SHdtUE56OVZSTThCZXRyMzhlNy1FS0FjbnktSFp2YjFjN3dhd1pMLWlVWFdNamNwaTV6R2lQTl9MbGh1UmN5V19fdUNMb2IzWXBQQm5zOTdnM3lPRWxjdUNONTUtWVZBTjV0VGI5MWNqdmJqYmMwWUozWVFsSXRzdWFlR3lKUG9ud0owUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "ewing sarcoma",
-          "keyword": "Ewing's sarcoma",
-          "related_drugs": [
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
             }
           ]
         }
@@ -20461,6 +21850,11 @@
               "url": "/drugs/fenoterol/"
             },
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
               "slug": "tyrosine",
               "name": "Tyrosine",
               "url": "/drugs/tyrosine/"
@@ -20489,6 +21883,11 @@
               "slug": "fenoterol",
               "name": "Fenoterol",
               "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
             },
             {
               "slug": "tyrosine",
@@ -20521,6 +21920,11 @@
               "url": "/drugs/fenoterol/"
             },
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
               "slug": "tyrosine",
               "name": "Tyrosine",
               "url": "/drugs/tyrosine/"
@@ -20551,6 +21955,11 @@
               "url": "/drugs/fenoterol/"
             },
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
               "slug": "tyrosine",
               "name": "Tyrosine",
               "url": "/drugs/tyrosine/"
@@ -20579,6 +21988,11 @@
               "slug": "fenoterol",
               "name": "Fenoterol",
               "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
             },
             {
               "slug": "tyrosine",
@@ -20613,6 +22027,11 @@
               "slug": "fenoterol",
               "name": "Fenoterol",
               "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
             },
             {
               "slug": "tyrosine",
@@ -20650,6 +22069,11 @@
               "slug": "fenoterol",
               "name": "Fenoterol",
               "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
             },
             {
               "slug": "tyrosine",
@@ -20828,6 +22252,11 @@
               "slug": "clonazepam",
               "name": "Clonazepam",
               "url": "/drugs/clonazepam/"
+            },
+            {
+              "slug": "l-tryptophan",
+              "name": "L-Tryptophan",
+              "url": "/drugs/l-tryptophan/"
             },
             {
               "slug": "morphine",
@@ -22801,6 +24230,11 @@
               "url": "/drugs/ipratropium/"
             },
             {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
               "slug": "salbutamol",
               "name": "Salbutamol",
               "url": "/drugs/salbutamol/"
@@ -22861,6 +24295,11 @@
               "url": "/drugs/ipratropium/"
             },
             {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
               "slug": "salbutamol",
               "name": "Salbutamol",
               "url": "/drugs/salbutamol/"
@@ -22919,6 +24358,11 @@
               "slug": "ipratropium",
               "name": "Ipratropium",
               "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
             },
             {
               "slug": "salbutamol",
@@ -23098,6 +24542,11 @@
               "slug": "ipratropium",
               "name": "Ipratropium",
               "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
             },
             {
               "slug": "salbutamol",
@@ -23355,6 +24804,21 @@
               "url": "/drugs/histidine/"
             },
             {
+              "slug": "l-histidine",
+              "name": "L-Histidine",
+              "url": "/drugs/l-histidine/"
+            },
+            {
+              "slug": "l-phenylalanine",
+              "name": "L-Phenylalanine",
+              "url": "/drugs/l-phenylalanine/"
+            },
+            {
+              "slug": "l-valine",
+              "name": "L-Valine",
+              "url": "/drugs/l-valine/"
+            },
+            {
               "slug": "nitrofurantoin",
               "name": "Nitrofurantoin",
               "url": "/drugs/nitrofurantoin/"
@@ -23368,6 +24832,11 @@
               "slug": "selenium",
               "name": "Selenium",
               "url": "/drugs/selenium/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
             },
             {
               "slug": "valine",
@@ -23544,6 +25013,21 @@
               "url": "/drugs/histidine/"
             },
             {
+              "slug": "l-histidine",
+              "name": "L-Histidine",
+              "url": "/drugs/l-histidine/"
+            },
+            {
+              "slug": "l-phenylalanine",
+              "name": "L-Phenylalanine",
+              "url": "/drugs/l-phenylalanine/"
+            },
+            {
+              "slug": "l-valine",
+              "name": "L-Valine",
+              "url": "/drugs/l-valine/"
+            },
+            {
               "slug": "nitrofurantoin",
               "name": "Nitrofurantoin",
               "url": "/drugs/nitrofurantoin/"
@@ -23557,6 +25041,11 @@
               "slug": "selenium",
               "name": "Selenium",
               "url": "/drugs/selenium/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
             },
             {
               "slug": "valine",
@@ -23810,6 +25299,11 @@
               "url": "/drugs/cysteine/"
             },
             {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
               "slug": "phenol",
               "name": "Phenol",
               "url": "/drugs/phenol/"
@@ -23840,6 +25334,11 @@
               "url": "/drugs/cysteine/"
             },
             {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
               "slug": "phenol",
               "name": "Phenol",
               "url": "/drugs/phenol/"
@@ -23868,6 +25367,11 @@
               "slug": "biotin",
               "name": "Biotin",
               "url": "/drugs/biotin/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
             }
           ]
         }
@@ -24227,6 +25731,11 @@
               "slug": "biotin",
               "name": "Biotin",
               "url": "/drugs/biotin/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
             }
           ]
         }
@@ -24598,6 +26107,11 @@
               "slug": "fenoterol",
               "name": "Fenoterol",
               "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
             },
             {
               "slug": "tyrosine",
@@ -25042,6 +26556,11 @@
               "slug": "biotin",
               "name": "Biotin",
               "url": "/drugs/biotin/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
             }
           ]
         }
@@ -25073,6 +26592,11 @@
               "slug": "biotin",
               "name": "Biotin",
               "url": "/drugs/biotin/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
             }
           ]
         }
@@ -25694,6 +27218,11 @@
               "slug": "biotin",
               "name": "Biotin",
               "url": "/drugs/biotin/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
             }
           ]
         }
@@ -25744,6 +27273,11 @@
               "slug": "biotin",
               "name": "Biotin",
               "url": "/drugs/biotin/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
             }
           ]
         }
@@ -28451,6 +29985,11 @@
               "slug": "framycetin",
               "name": "Framycetin",
               "url": "/drugs/framycetin/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
             }
           ]
         }
@@ -28530,6 +30069,11 @@
               "slug": "framycetin",
               "name": "Framycetin",
               "url": "/drugs/framycetin/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
             }
           ]
         }
@@ -29660,6 +31204,11 @@
           "keyword": "bowel obstruction",
           "related_drugs": [
             {
+              "slug": "l-serine",
+              "name": "L-Serine",
+              "url": "/drugs/l-serine/"
+            },
+            {
               "slug": "serine",
               "name": "Serine",
               "url": "/drugs/serine/"
@@ -30000,6 +31549,11 @@
           "name": "intestinal obstruction",
           "keyword": "bowel obstruction",
           "related_drugs": [
+            {
+              "slug": "l-serine",
+              "name": "L-Serine",
+              "url": "/drugs/l-serine/"
+            },
             {
               "slug": "serine",
               "name": "Serine",
@@ -34647,6 +36201,11 @@
               "url": "/drugs/ipratropium/"
             },
             {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
               "slug": "salbutamol",
               "name": "Salbutamol",
               "url": "/drugs/salbutamol/"
@@ -34705,6 +36264,11 @@
               "slug": "ipratropium",
               "name": "Ipratropium",
               "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
             },
             {
               "slug": "salbutamol",
@@ -39040,6 +40604,11 @@
           "keyword": "intestinal obstruction",
           "related_drugs": [
             {
+              "slug": "l-serine",
+              "name": "L-Serine",
+              "url": "/drugs/l-serine/"
+            },
+            {
               "slug": "serine",
               "name": "Serine",
               "url": "/drugs/serine/"
@@ -39196,6 +40765,11 @@
               "url": "/drugs/cysteine/"
             },
             {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
               "slug": "phenol",
               "name": "Phenol",
               "url": "/drugs/phenol/"
@@ -39243,6 +40817,11 @@
               "slug": "biotin",
               "name": "Biotin",
               "url": "/drugs/biotin/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
             }
           ]
         }
@@ -39268,6 +40847,11 @@
               "slug": "cysteine",
               "name": "Cysteine",
               "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
             },
             {
               "slug": "phenol",
@@ -39473,6 +41057,11 @@
               "url": "/drugs/cysteine/"
             },
             {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
               "slug": "phenol",
               "name": "Phenol",
               "url": "/drugs/phenol/"
@@ -39539,6 +41128,11 @@
               "slug": "cysteine",
               "name": "Cysteine",
               "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
             },
             {
               "slug": "phenol",
@@ -39984,6 +41578,11 @@
               "slug": "biotin",
               "name": "Biotin",
               "url": "/drugs/biotin/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
             }
           ]
         }
@@ -42747,6 +44346,13 @@
           "name": "Tenofovir Disoproxil",
           "slug": "tenofovir-disoproxil",
           "url": "/drugs/tenofovir-disoproxil/"
+        },
+        {
+          "type": "drug",
+          "keyword": "tenofovir disoproxil fumarate",
+          "name": "Tenofovir Disoproxil Fumarate",
+          "slug": "tenofovir-disoproxil-fumarate",
+          "url": "/drugs/tenofovir-disoproxil-fumarate/"
         }
       ]
     },
@@ -43475,6 +45081,11 @@
               "slug": "ipratropium",
               "name": "Ipratropium",
               "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
             },
             {
               "slug": "salbutamol",
@@ -44907,6 +46518,11 @@
               "url": "/drugs/fenoterol/"
             },
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
               "slug": "tyrosine",
               "name": "Tyrosine",
               "url": "/drugs/tyrosine/"
@@ -45021,6 +46637,11 @@
           "name": "methemoglobinemia",
           "keyword": "methemoglobinemia",
           "related_drugs": [
+            {
+              "slug": "l-tryptophan",
+              "name": "L-Tryptophan",
+              "url": "/drugs/l-tryptophan/"
+            },
             {
               "slug": "morphine",
               "name": "Morphine",
@@ -45296,6 +46917,11 @@
           "name": "methemoglobinemia",
           "keyword": "methemoglobinemia",
           "related_drugs": [
+            {
+              "slug": "l-tryptophan",
+              "name": "L-Tryptophan",
+              "url": "/drugs/l-tryptophan/"
+            },
             {
               "slug": "morphine",
               "name": "Morphine",
@@ -46596,6 +48222,11 @@
               "url": "/drugs/ipratropium/"
             },
             {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
               "slug": "salbutamol",
               "name": "Salbutamol",
               "url": "/drugs/salbutamol/"
@@ -46770,6 +48401,11 @@
               "url": "/drugs/fenoterol/"
             },
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
               "slug": "tyrosine",
               "name": "Tyrosine",
               "url": "/drugs/tyrosine/"
@@ -46798,6 +48434,11 @@
               "slug": "fenoterol",
               "name": "Fenoterol",
               "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
             },
             {
               "slug": "tyrosine",
@@ -46830,6 +48471,11 @@
               "url": "/drugs/fenoterol/"
             },
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
               "slug": "tyrosine",
               "name": "Tyrosine",
               "url": "/drugs/tyrosine/"
@@ -46860,6 +48506,11 @@
               "url": "/drugs/fenoterol/"
             },
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
               "slug": "tyrosine",
               "name": "Tyrosine",
               "url": "/drugs/tyrosine/"
@@ -46888,6 +48539,11 @@
               "slug": "fenoterol",
               "name": "Fenoterol",
               "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
             },
             {
               "slug": "tyrosine",
@@ -46963,6 +48619,11 @@
               "slug": "fenoterol",
               "name": "Fenoterol",
               "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
             },
             {
               "slug": "tyrosine",
@@ -47509,6 +49170,13 @@
           "name": "Tenofovir Disoproxil",
           "slug": "tenofovir-disoproxil",
           "url": "/drugs/tenofovir-disoproxil/"
+        },
+        {
+          "type": "drug",
+          "keyword": "tenofovir disoproxil fumarate",
+          "name": "Tenofovir Disoproxil Fumarate",
+          "slug": "tenofovir-disoproxil-fumarate",
+          "url": "/drugs/tenofovir-disoproxil-fumarate/"
         }
       ]
     },
@@ -47617,6 +49285,11 @@
               "slug": "ipratropium",
               "name": "Ipratropium",
               "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
             },
             {
               "slug": "salbutamol",
@@ -49558,6 +51231,11 @@
               "url": "/drugs/fenoterol/"
             },
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
               "slug": "tyrosine",
               "name": "Tyrosine",
               "url": "/drugs/tyrosine/"
@@ -49638,6 +51316,11 @@
               "url": "/drugs/fenoterol/"
             },
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
               "slug": "tyrosine",
               "name": "Tyrosine",
               "url": "/drugs/tyrosine/"
@@ -49693,6 +51376,11 @@
               "url": "/drugs/fenoterol/"
             },
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
               "slug": "tyrosine",
               "name": "Tyrosine",
               "url": "/drugs/tyrosine/"
@@ -49721,6 +51409,11 @@
               "slug": "fenoterol",
               "name": "Fenoterol",
               "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
             },
             {
               "slug": "tyrosine",
@@ -49753,6 +51446,11 @@
               "url": "/drugs/fenoterol/"
             },
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
               "slug": "tyrosine",
               "name": "Tyrosine",
               "url": "/drugs/tyrosine/"
@@ -49781,6 +51479,11 @@
               "slug": "fenoterol",
               "name": "Fenoterol",
               "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
             },
             {
               "slug": "tyrosine",
@@ -49861,6 +51564,11 @@
               "slug": "fenoterol",
               "name": "Fenoterol",
               "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
             },
             {
               "slug": "tyrosine",
@@ -55340,6 +57048,11 @@
               "url": "/drugs/fenoterol/"
             },
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
               "slug": "tyrosine",
               "name": "Tyrosine",
               "url": "/drugs/tyrosine/"
@@ -55420,6 +57133,11 @@
               "url": "/drugs/fenoterol/"
             },
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
               "slug": "tyrosine",
               "name": "Tyrosine",
               "url": "/drugs/tyrosine/"
@@ -55452,6 +57170,11 @@
               "slug": "fenoterol",
               "name": "Fenoterol",
               "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
             },
             {
               "slug": "tyrosine",
@@ -55557,6 +57280,11 @@
               "slug": "fenoterol",
               "name": "Fenoterol",
               "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
             },
             {
               "slug": "tyrosine",
@@ -55690,6 +57418,11 @@
               "url": "/drugs/fenoterol/"
             },
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
               "slug": "tyrosine",
               "name": "Tyrosine",
               "url": "/drugs/tyrosine/"
@@ -55718,6 +57451,11 @@
               "slug": "fenoterol",
               "name": "Fenoterol",
               "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
             },
             {
               "slug": "tyrosine",
@@ -55798,6 +57536,11 @@
               "slug": "fenoterol",
               "name": "Fenoterol",
               "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
             },
             {
               "slug": "tyrosine",
@@ -55928,6 +57671,11 @@
               "slug": "fenoterol",
               "name": "Fenoterol",
               "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
             },
             {
               "slug": "tyrosine",
@@ -58098,6 +59846,21 @@
               "url": "/drugs/histidine/"
             },
             {
+              "slug": "l-histidine",
+              "name": "L-Histidine",
+              "url": "/drugs/l-histidine/"
+            },
+            {
+              "slug": "l-phenylalanine",
+              "name": "L-Phenylalanine",
+              "url": "/drugs/l-phenylalanine/"
+            },
+            {
+              "slug": "l-valine",
+              "name": "L-Valine",
+              "url": "/drugs/l-valine/"
+            },
+            {
               "slug": "nitrofurantoin",
               "name": "Nitrofurantoin",
               "url": "/drugs/nitrofurantoin/"
@@ -58111,6 +59874,11 @@
               "slug": "selenium",
               "name": "Selenium",
               "url": "/drugs/selenium/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
             },
             {
               "slug": "valine",
@@ -58722,6 +60490,11 @@
               "url": "/drugs/clonazepam/"
             },
             {
+              "slug": "l-tryptophan",
+              "name": "L-Tryptophan",
+              "url": "/drugs/l-tryptophan/"
+            },
+            {
               "slug": "morphine",
               "name": "Morphine",
               "url": "/drugs/morphine/"
@@ -58802,6 +60575,11 @@
               "slug": "clonazepam",
               "name": "Clonazepam",
               "url": "/drugs/clonazepam/"
+            },
+            {
+              "slug": "l-tryptophan",
+              "name": "L-Tryptophan",
+              "url": "/drugs/l-tryptophan/"
             },
             {
               "slug": "morphine",
@@ -60559,6 +62337,11 @@
               "url": "/drugs/fenoterol/"
             },
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
               "slug": "tyrosine",
               "name": "Tyrosine",
               "url": "/drugs/tyrosine/"
@@ -60789,6 +62572,11 @@
               "url": "/drugs/fenoterol/"
             },
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
               "slug": "tyrosine",
               "name": "Tyrosine",
               "url": "/drugs/tyrosine/"
@@ -60817,6 +62605,11 @@
               "slug": "fenoterol",
               "name": "Fenoterol",
               "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
             },
             {
               "slug": "tyrosine",
@@ -60849,6 +62642,11 @@
               "url": "/drugs/fenoterol/"
             },
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
               "slug": "tyrosine",
               "name": "Tyrosine",
               "url": "/drugs/tyrosine/"
@@ -60877,6 +62675,11 @@
               "slug": "fenoterol",
               "name": "Fenoterol",
               "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
             },
             {
               "slug": "tyrosine",
@@ -60909,6 +62712,11 @@
               "url": "/drugs/fenoterol/"
             },
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
               "slug": "tyrosine",
               "name": "Tyrosine",
               "url": "/drugs/tyrosine/"
@@ -60937,6 +62745,11 @@
               "slug": "fenoterol",
               "name": "Fenoterol",
               "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
             },
             {
               "slug": "tyrosine",
@@ -60969,6 +62782,11 @@
               "url": "/drugs/fenoterol/"
             },
             {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
               "slug": "tyrosine",
               "name": "Tyrosine",
               "url": "/drugs/tyrosine/"
@@ -60997,6 +62815,11 @@
               "slug": "fenoterol",
               "name": "Fenoterol",
               "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
             },
             {
               "slug": "tyrosine",

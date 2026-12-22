@@ -3,7 +3,7 @@ layout: default
 title: "blood clots (thrombotic disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood clots (thrombotic disease). 20 articles, 4 related drugs."
+description: "Health news about blood clots (thrombotic disease). 20 articles, 7 related drugs."
 permalink: /news/thrombotic-disease/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about blood clots (thrombotic disease)?">
-<strong>blood clots (thrombotic disease)</strong> currently has <strong>20 news articles</strong> and 4 related drugs.
+<strong>blood clots (thrombotic disease)</strong> currently has <strong>20 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">

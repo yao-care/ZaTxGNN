@@ -3,7 +3,7 @@ layout: default
 title: "inflammatory arthritis (rheumatoid arthritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about inflammatory arthritis (rheumatoid arthritis). 23 articles, 9 related drugs."
+description: "Health news about inflammatory arthritis (rheumatoid arthritis). 23 articles, 12 related drugs."
 permalink: /news/rheumatoid-arthritis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about inflammatory arthritis (rheumatoid arthritis)?">
-<strong>inflammatory arthritis (rheumatoid arthritis)</strong> currently has <strong>23 news articles</strong> and 9 related drugs.
+<strong>inflammatory arthritis (rheumatoid arthritis)</strong> currently has <strong>23 news articles</strong> and 12 related drugs.
 </p>
 
 <div class="key-takeaway">

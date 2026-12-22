@@ -3,9 +3,9 @@ layout: default
 title: "nerve pain (neuralgia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about nerve pain (neuralgia). 10 articles, 1 related drugs."
+description: "Health news about nerve pain (neuralgia). 10 articles, 2 related drugs."
 permalink: /news/neuralgia/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # nerve pain (neuralgia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about nerve pain (neuralgia)?">
-<strong>nerve pain (neuralgia)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<strong>nerve pain (neuralgia)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Magnesium. 0 predicted indications."
 permalink: /news/magnesium/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # Magnesium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="What news is there about Magnesium?">
-<strong>Magnesium</strong> currently has <strong>6 news articles</strong>, with 0 predicted indications.
+<strong>Magnesium</strong> currently has <strong>7 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Magnesium with the latest he
 <p><a href="{{ '/drugs/magnesium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Does Magnesium Help You Sleep, Boost Energy and Focus? What Science Says](https://news.google.com/rss/articles/CBMidEFVX3lxTFBCc3Joa0hSVUZNRXdkQW1ISGwwMWVJemFHQzZIMTNZNlRhTDhUWkRMZGxkLTZYZjZxTmR0ZXQ4cHp2c2FhN3dQVDhvSlliUWMtd2w5WDl5SUpyeHdZYmRVZVlFMk9OOWk1X2E5MS1YRzBZc0ZK?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Magnesium</span>
+
+<span class="news-basis">Link: “magnesium” → the news mentions this drug</span>
+
+Source: [Reporteri.net](https://news.google.com/rss/articles/CBMidEFVX3lxTFBCc3Joa0hSVUZNRXdkQW1ISGwwMWVJemFHQzZIMTNZNlRhTDhUWkRMZGxkLTZYZjZxTmR0ZXQ4cHp2c2FhN3dQVDhvSlliUWMtd2w5WDl5SUpyeHdZYmRVZVlFMk9OOWk1X2E5MS1YRzBZc0ZK?oc=5)
+
+---
 
 ### [Magnesium supplements promise better sleep and less anxiety, but the evidence doesn't match the hype](https://news.google.com/rss/articles/CBMilAJBVV95cUxNVWEtY2JmUmlNemR2b2hsdTN4Mmh5MGMwOWFfNjRtaHBtMzIxekJaaWxOQ0Q1eUd2OUxTMFBib1JfRUktNU5lbFBGX2xJSml1cy1GWmtWd3lOV19DSDBsUGdIYzl6cFlFLTcySE5RTHFOdGRVczdFV1hKZHdCVk1nVTlXaDFhS1BXT1g2aU9YQ09iZDBBVFJ6clZmV2l5am80Vjh3MzM4Sk9tQ1FQTW1vRDhkMXk2SndfVVVoMnFxR0dCMHNZa1AzdTl1Q0diVS1aQ3RyRmh0TTV5TU9NaEZCUy14VWhQbXlva1B3UXVPY3lUeDhZZDg2YnBWdEk4VXNaV0wtM09wd05NdTJVbEh3NXRJWVg?oc=5)
 

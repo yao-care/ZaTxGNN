@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Calcium. 0 predicted indications."
 permalink: /news/calcium/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Calcium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Calcium?">
-<strong>Calcium</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
+<strong>Calcium</strong> currently has <strong>3 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Calcium with the latest heal
 <p><a href="{{ '/drugs/calcium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [ARMGO Pharma - Investigating Calcium Channel Repair](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1rMFBZSUxhdk9relhTVWRseUUzXzFSb2hnZ081N3BKUFhIdC1MN0FhYjl6NEZaTGRROG83LWVzQjRrZGhwMW5R?oc=5)
+
+2026-12-20 <span class="news-drug-tag">Calcium</span>
+
+<span class="news-basis">Link: “calcium” → the news mentions this drug</span>
+
+Source: [yespress.io](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1rMFBZSUxhdk9relhTVWRseUUzXzFSb2hnZ081N3BKUFhIdC1MN0FhYjl6NEZaTGRROG83LWVzQjRrZGhwMW5R?oc=5)
+
+---
 
 ### [Mataas na Calcium at Mataas na Creatinine: Ano ang Susunod na Dapat Suriin - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMiigFBVV95cUxOd0QyUW8zaUtsX1FnbnRDOU1WdFUtZnI5b3k4Ni02WjduNUtkTFhQSnZIbW5mU01yaHkwUTVIWW90S0ZNR3dmdXZsRGRaaUYzMkNkMHk0U1B2TkJUS21iTW13Qi02UktSNzVmNXlralpTVUdRN2NTM1lick9QTXFKejNZZ0dnZkZDZWc?oc=5)
 

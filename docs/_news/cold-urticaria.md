@@ -3,9 +3,9 @@ layout: default
 title: "cold urticaria News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cold urticaria. 1 articles, 2 related drugs."
+description: "Health news about cold urticaria. 1 articles, 4 related drugs."
 permalink: /news/cold-urticaria/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # cold urticaria News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about cold urticaria?">
-<strong>cold urticaria</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>cold urticaria</strong> currently has <strong>1 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">

@@ -3,9 +3,9 @@ layout: default
 title: "lung disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lung disease. 23 articles, 1 related drugs."
+description: "Health news about lung disease. 25 articles, 1 related drugs."
 permalink: /news/lung-disease/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # lung disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about lung disease?">
-<strong>lung disease</strong> currently has <strong>23 news articles</strong> and 1 related drugs.
+<strong>lung disease</strong> currently has <strong>25 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “lung disease” and li
 </ul>
 </div>
 
-## Related News (23)
+## Related News (25)
+
+### [Interstitial Lung Disease (ILD) Market 2026-2036: New](https://news.google.com/rss/articles/CBMijwFBVV95cUxNd1UtQktWREFOTGRJdUdOQ1JBTm1HT3lyTU9ncDZpNE9abnRQQm54aVNBUkw5Tmpxck1XRXY5ZGRwM2V6Vl8xRWM1WWhEVnZEd3BONFJ0dEc1b3hLMnVENG13R21FTkdjeVI3Mk45UURvMXhRNlB5S01rMXZ0MzdVUDYxZnpmNV9QaUppMDFScw?oc=5)
+
+2026-12-21
+
+Source: [openPR.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxNd1UtQktWREFOTGRJdUdOQ1JBTm1HT3lyTU9ncDZpNE9abnRQQm54aVNBUkw5Tmpxck1XRXY5ZGRwM2V6Vl8xRWM1WWhEVnZEd3BONFJ0dEc1b3hLMnVENG13R21FTkdjeVI3Mk45UURvMXhRNlB5S01rMXZ0MzdVUDYxZnpmNV9QaUppMDFScw?oc=5)
+
+---
+
+### [Inhaled treatment approved for pulmonary hypertension in lung disease - The Pharmacist](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZDZ2dGo4UDNYMDZfdmlIcFF0Qy13ZmJxQnM1cnIyczktZ29aRW05SlMzdFFnbTVxU2w5SzQ5dFhIaFpCSWJYMy1rNnlnYXBOZ2NSUnloU1MxVEtJSGVOdDNKRXAzUkJyd1hNbjZzVkZ5MHZLNDJ0ZXdsRWVhS04zbG1MVl9JZzhVYnA2VDJTVUZuaFlaaFprNFdVZEFzeW80VXFTWEZBcUwtNnZpVHc0eQ?oc=5)
+
+2026-12-21
+
+Source: [The Pharmacist](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZDZ2dGo4UDNYMDZfdmlIcFF0Qy13ZmJxQnM1cnIyczktZ29aRW05SlMzdFFnbTVxU2w5SzQ5dFhIaFpCSWJYMy1rNnlnYXBOZ2NSUnloU1MxVEtJSGVOdDNKRXAzUkJyd1hNbjZzVkZ5MHZLNDJ0ZXdsRWVhS04zbG1MVl9JZzhVYnA2VDJTVUZuaFlaaFprNFdVZEFzeW80VXFTWEZBcUwtNnZpVHc0eQ?oc=5)
+
+---
 
 ### [California bans popular countertop material after spike in deadly lung disease](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQlZndjlnT1FCRDY1TmtLWVduaW5PUXhvZmZLRHAzU0VibTZmNFRieWI2SEp5ZXN5VkwzMHJKeEFOT1lFVEszbllmbVBmSmM1UGQxVVZ6eXBrVV83SEpQVGpUWjJrVmZuWUdZMW5lMFBTYjFNdlZKZkJnT2s5blJLUXRjcjVPMW5WQzQwYnpLVF9zalUzUFBseXVjV3NZLWZMME01U201MnA?oc=5)
 

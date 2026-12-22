@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ritonavir. 3 predicted indications."
 permalink: /news/ritonavir/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Ritonavir News
@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Ritonavir with the latest he
 </div>
 
 ## Related News (50)
+
+### [Impact of HIV/AIDS on household vulnerability and poverty in Viet Nam](https://news.google.com/rss/articles/CBMingFBVV95cUxNN09xMy1Zcm5EU2RobFFMZ1lVM3p5N0hfRDlMMzNEcTJmRmpZZ2FVMW01UHRXNTc5Qy0wVTlHSGs0SlVaVWg3X3JZMnlZQ2xMWXJzVmJzNHpaaVlkQjJoZkR4cWpnRU5wNnJuRGNvSUpiMENXWUJhMkRiLXh6ODdmcUtRQUpYM3V3VXFRUlMtZGU2U1RiLURaTXFMLUk0Zw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
+
+Source: [ReliefWeb](https://news.google.com/rss/articles/CBMingFBVV95cUxNN09xMy1Zcm5EU2RobFFMZ1lVM3p5N0hfRDlMMzNEcTJmRmpZZ2FVMW01UHRXNTc5Qy0wVTlHSGs0SlVaVWg3X3JZMnlZQ2xMWXJzVmJzNHpaaVlkQjJoZkR4cWpnRU5wNnJuRGNvSUpiMENXWUJhMkRiLXh6ODdmcUtRQUpYM3V3VXFRUlMtZGU2U1RiLURaTXFMLUk0Zw?oc=5)
+
+---
 
 ### [Five New Jurisdictions Join National Effort to Expand Hepatitis C Cures - HCI Innovation Group](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMTE1UTMzZy1xNXJMTDVXekY5S0VQTDRsRTZhRk1KVkkybEtLeEpTeFFjSFFwZE9wVDRHdHBxWmtva2JVV1JtUllQWGVWX3pmTzY0Ujc4aTlvbWNkWE1Oakx2S0JVWDZCVi1qZ2JrcmlRVS00VGVhVW9halpUU0psQnl1ODhHRk93REllZ0diTUhjdzZhXzB4b1ZMUFc2aEtJYjNnX2pDQUN6V1RkOVUwWTh3YlljUE5LdlFTT1hDVjluYV9SbTZIdldpN1NnNVE1V3lxVm10MjlXbHEwUGVUV2ZUVzh1UDA?oc=5)
 
@@ -77,6 +87,16 @@ Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBM
 
 ---
 
+### [Ghana AIDS Commission warns of Christmas HIV risk, points to PEP within 72 hours](https://news.google.com/rss/articles/CBMie0FVX3lxTE5mYjZaMWxkV2R2SWFoeERtNThDT3lmM2ZJdUVhTzlIdmFtR2ZPUmoyb2tYNndfTEdvdTJwcWhDWmk5eXFwZ2FOLWZnM3hMR0o1Q3REeHBJd3pfYlhCVnowZE96RGpBSzcxTFdBM00tVVRaUWdtWW9iODRQUQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
+
+Source: [3News](https://news.google.com/rss/articles/CBMie0FVX3lxTE5mYjZaMWxkV2R2SWFoeERtNThDT3lmM2ZJdUVhTzlIdmFtR2ZPUmoyb2tYNndfTEdvdTJwcWhDWmk5eXFwZ2FOLWZnM3hMR0o1Q3REeHBJd3pfYlhCVnowZE96RGpBSzcxTFdBM00tVVRaUWdtWW9iODRQUQ?oc=5)
+
+---
+
 ### [Hepatitis C alarm in Islamabad as 2,576 people test positive, Tarlai records 16.3 percent positivity - Minute Mirror](https://news.google.com/rss/articles/CBMizwFBVV95cUxPMEkzeDRYd2tOdGRKVUR2aWRjUWxYaVBTU05tRDJIeDRyTzNwRDlqY2t2dm9kRFktRWYzamZxcGczOUNYNHFmcTR4VVZYOHlaVVh5QVRHYkVmeEJvODRwQjVseHEtcng5S19tREZUT2xEdENqOHhfNW9DM3E0cndJOEV2ZUVuMW41eUJBY09mYUNjRUZMMU9QSjRDNi1LVmdPZ0VhSmxyeHVVZndEUk9BdUNiRnBqU0hUbk1oc2R5U0w0TWJWblNlQzh2SWN1RTg?oc=5)
 
 2026-12-19 <span class="news-indication-tag">hepatitis c</span>
@@ -84,6 +104,26 @@ Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
 
 Source: [Minute Mirror](https://news.google.com/rss/articles/CBMizwFBVV95cUxPMEkzeDRYd2tOdGRKVUR2aWRjUWxYaVBTU05tRDJIeDRyTzNwRDlqY2t2dm9kRFktRWYzamZxcGczOUNYNHFmcTR4VVZYOHlaVVh5QVRHYkVmeEJvODRwQjVseHEtcng5S19tREZUT2xEdENqOHhfNW9DM3E0cndJOEV2ZUVuMW41eUJBY09mYUNjRUZMMU9QSjRDNi1LVmdPZ0VhSmxyeHVVZndEUk9BdUNiRnBqU0hUbk1oc2R5U0w0TWJWblNlQzh2SWN1RTg?oc=5)
+
+---
+
+### [Advances in HIV/AIDS Research - NIH (.gov)](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsbGVxWFczalFvbFFlRXo0NDlFbURndC1sYXZqXzNzUjFLR1FCV21tTFN0cVFfS3Z6czI4ak1xQWx3eFlmUjRMdVVBaEZYZ09OOU9GcVFaSVg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
+
+Source: [NIH (.gov)](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsbGVxWFczalFvbFFlRXo0NDlFbURndC1sYXZqXzNzUjFLR1FCV21tTFN0cVFfS3Z6czI4ak1xQWx3eFlmUjRMdVVBaEZYZ09OOU9GcVFaSVg?oc=5)
+
+---
+
+### [29 people with HIV infection registered in Montenegro this year](https://news.google.com/rss/articles/CBMikwFBVV95cUxQOXBUUy1yWU4wMkRWVUdfaGN4R2pxcUZUbDRjOEIzSUs4d0s3NWN2Zm1zWENmbmJhNGhtN05tRHhFX0s2T2RQYW9XazdZMG9fcC1veENpVFpfMWhnaWRhNTQtb1BpSk56QUE5SjVHZkYtU2FZZ0RaUkZlMFdrWDg3RmpZYTg2RkpiRDVfN3hUWHQ4cTA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “hiv infection” → original (approved) indication; “HIV infection” → original (approved) indication</span>
+
+Source: [mina.news](https://news.google.com/rss/articles/CBMikwFBVV95cUxQOXBUUy1yWU4wMkRWVUdfaGN4R2pxcUZUbDRjOEIzSUs4d0s3NWN2Zm1zWENmbmJhNGhtN05tRHhFX0s2T2RQYW9XazdZMG9fcC1veENpVFpfMWhnaWRhNTQtb1BpSk56QUE5SjVHZkYtU2FZZ0RaUkZlMFdrWDg3RmpZYTg2RkpiRDVfN3hUWHQ4cTA?oc=5)
 
 ---
 
@@ -504,46 +544,6 @@ Source: [Euronews.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxQazlL
 <span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
-
----
-
-### [More states nix barriers to hepatitis C cure — but many people still don’t get treated - The Miami Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxPR0d4OGRGVjI1U2NxUS13U2xFTmtBdWRjc20wd1Y0SHd1VVJRbmQ3T0w1dDYwcUFlanNEOV9DR2FGWmJuS3ZPUEI3dWRGbl9ONWxHY2JNcUYxbHFSWjlVX1Y2QTlTVWx5bEkxWVZwcm5mclg1Q1JOVjd2QUFydUhTWExvb1lqb1VXUDFCSkVhdmkwNTY4SElpTXZRUnBaOUVOTkYxdlNKS2YwZ0RqTURRRVp1bDUyaWtJOVNNWmZ1TC1ReXpCX3FPQ2ZhcWZoSWMwdzBmUjY2WVRqa0JudWhPYlMzLXZiaTVIQTF0QVZqQ0xfZlVJZE80WEhNXy1aR25HRG9PeDhlVjN0NlppZ2VaOURXeUPSAZoCQVVfeXFMT1VTaE5MMFRLdnVleFV0VkxCMHh6X1BiOXlXRC02T0F1N09lemQ5dFJ0NmNIdk9PV29Qa3VZaHZyYlloNWN2T3ctTkhPV3F5M2RZVEhmcnpSVURLSlM0Nm5SYUdaLVZwdFN1YTJrRUZmemxfM0pTVWo3NmZVODVvcU1rOEpDX0RLcGEyVTA0SVRhT0RveXhLUWJURkJRWFdxNllQTy1UVGlZQTJURUV3QnpDR0Z3RVhSQVhqdWVTWEhsc2lZTkRtd3M5V0QzblpnS2VSWDdOOUV2dEVUMHpUZjNUOVhiOVhVU0lQc3FjTUczV1YxeDBFREN6MUNsM2laVXNxU0pOQVRxOXRONWpwV1BtMG9WV05tNjNR?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hepatitis c</span> <span class="news-indication-tag">hepatitis C</span>
-
-<span class="news-basis">Link: “hepatitis c” → original (approved) indication; “hepatitis C” → original (approved) indication</span>
-
-Source: [The Miami Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxPR0d4OGRGVjI1U2NxUS13U2xFTmtBdWRjc20wd1Y0SHd1VVJRbmQ3T0w1dDYwcUFlanNEOV9DR2FGWmJuS3ZPUEI3dWRGbl9ONWxHY2JNcUYxbHFSWjlVX1Y2QTlTVWx5bEkxWVZwcm5mclg1Q1JOVjd2QUFydUhTWExvb1lqb1VXUDFCSkVhdmkwNTY4SElpTXZRUnBaOUVOTkYxdlNKS2YwZ0RqTURRRVp1bDUyaWtJOVNNWmZ1TC1ReXpCX3FPQ2ZhcWZoSWMwdzBmUjY2WVRqa0JudWhPYlMzLXZiaTVIQTF0QVZqQ0xfZlVJZE80WEhNXy1aR25HRG9PeDhlVjN0NlppZ2VaOURXeUPSAZoCQVVfeXFMT1VTaE5MMFRLdnVleFV0VkxCMHh6X1BiOXlXRC02T0F1N09lemQ5dFJ0NmNIdk9PV29Qa3VZaHZyYlloNWN2T3ctTkhPV3F5M2RZVEhmcnpSVURLSlM0Nm5SYUdaLVZwdFN1YTJrRUZmemxfM0pTVWo3NmZVODVvcU1rOEpDX0RLcGEyVTA0SVRhT0RveXhLUWJURkJRWFdxNllQTy1UVGlZQTJURUV3QnpDR0Z3RVhSQVhqdWVTWEhsc2lZTkRtd3M5V0QzblpnS2VSWDdOOUV2dEVUMHpUZjNUOVhiOVhVU0lQc3FjTUczV1YxeDBFREN6MUNsM2laVXNxU0pOQVRxOXRONWpwV1BtMG9WV05tNjNR?oc=5)
-
----
-
-### [More states nix barriers to hepatitis C cure — but many people still don’t get treated - The Miami Times](https://news.google.com/rss/articles/CBMimgJBVV95cUxPVVNoTkwwVEt2dWV4VXRWTEIweHpfUGI5eVdELTZPQXU3T2V6ZDl0UnQ2Y0h2T09Xb1BrdVlodnJiWWg1Y3ZPdy1OSE9XcXkzZFlUSGZyelJVREtKUzQ2blJhR1otVnB0U3VhMmtFRmZ6bF8zSlNVajc2ZlU4NW9xTWs4SkNfREtwYTJVMDRJVGFPRG95eEtRYlRGQlFYV3E2WVBPLVRUaVlBMlRFRXdCekNHRndFWFJBWGp1ZVNYSGxzaVlORG13czlXRDNuWmdLZVJYN045RXZ0RVQwelRmM1Q5WGI5WFVTSVBzcWNNRzNXVjF4MEVEQ3oxQ2wzaVpVc3FTSk5BVHE5dE41anBXUG0wb1ZXTm02M1HSAZoCQVVfeXFMT1VTaE5MMFRLdnVleFV0VkxCMHh6X1BiOXlXRC02T0F1N09lemQ5dFJ0NmNIdk9PV29Qa3VZaHZyYlloNWN2T3ctTkhPV3F5M2RZVEhmcnpSVURLSlM0Nm5SYUdaLVZwdFN1YTJrRUZmemxfM0pTVWo3NmZVODVvcU1rOEpDX0RLcGEyVTA0SVRhT0RveXhLUWJURkJRWFdxNllQTy1UVGlZQTJURUV3QnpDR0Z3RVhSQVhqdWVTWEhsc2lZTkRtd3M5V0QzblpnS2VSWDdOOUV2dEVUMHpUZjNUOVhiOVhVU0lQc3FjTUczV1YxeDBFREN6MUNsM2laVXNxU0pOQVRxOXRONWpwV1BtMG9WV05tNjNR?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hepatitis c</span> <span class="news-indication-tag">hepatitis C</span>
-
-<span class="news-basis">Link: “hepatitis c” → original (approved) indication; “hepatitis C” → original (approved) indication</span>
-
-Source: [The Miami Times](https://news.google.com/rss/articles/CBMimgJBVV95cUxPVVNoTkwwVEt2dWV4VXRWTEIweHpfUGI5eVdELTZPQXU3T2V6ZDl0UnQ2Y0h2T09Xb1BrdVlodnJiWWg1Y3ZPdy1OSE9XcXkzZFlUSGZyelJVREtKUzQ2blJhR1otVnB0U3VhMmtFRmZ6bF8zSlNVajc2ZlU4NW9xTWs4SkNfREtwYTJVMDRJVGFPRG95eEtRYlRGQlFYV3E2WVBPLVRUaVlBMlRFRXdCekNHRndFWFJBWGp1ZVNYSGxzaVlORG13czlXRDNuWmdLZVJYN045RXZ0RVQwelRmM1Q5WGI5WFVTSVBzcWNNRzNXVjF4MEVEQ3oxQ2wzaVpVc3FTSk5BVHE5dE41anBXUG0wb1ZXTm02M1HSAZoCQVVfeXFMT1VTaE5MMFRLdnVleFV0VkxCMHh6X1BiOXlXRC02T0F1N09lemQ5dFJ0NmNIdk9PV29Qa3VZaHZyYlloNWN2T3ctTkhPV3F5M2RZVEhmcnpSVURLSlM0Nm5SYUdaLVZwdFN1YTJrRUZmemxfM0pTVWo3NmZVODVvcU1rOEpDX0RLcGEyVTA0SVRhT0RveXhLUWJURkJRWFdxNllQTy1UVGlZQTJURUV3QnpDR0Z3RVhSQVhqdWVTWEhsc2lZTkRtd3M5V0QzblpnS2VSWDdOOUV2dEVUMHpUZjNUOVhiOVhVU0lQc3FjTUczV1YxeDBFREN6MUNsM2laVXNxU0pOQVRxOXRONWpwV1BtMG9WV05tNjNR?oc=5)
-
----
-
-### [HIV and Cancer: The Hidden Burden Beyond AIDS](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QZUxLVl9MaVBTYUptcXNIUzJ1NEpaQ0dYSHlzSzFNV2dFRnAtSU1scG9OVTFteGVtLTRVMzdvQU1YSlg2RXh0Mzk0TmltSllVRmVRTU9yaDNLQ1Ut?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QZUxLVl9MaVBTYUptcXNIUzJ1NEpaQ0dYSHlzSzFNV2dFRnAtSU1scG9OVTFteGVtLTRVMzdvQU1YSlg2RXh0Mzk0TmltSllVRmVRTU9yaDNLQ1Ut?oc=5)
-
----
-
-### [Whatever happened to AIDS? - American Council on Science and Health](https://news.google.com/rss/articles/CBMic0FVX3lxTFBUTGtucXJEUlIwU2haTVQwS0R4Z09ZN05nQ1lZbnBlNHk0MGpXajR4RllnZGROMXZkaDdoVkY5Q19IZTBmV0RrVll6YXJpRHFpTmtnTVc2OVJwQUxIWXIxdm9RWkJaQ3BaQmRBWWxsRkVHNlE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
-
-Source: [American Council on Science and Health](https://news.google.com/rss/articles/CBMic0FVX3lxTFBUTGtucXJEUlIwU2haTVQwS0R4Z09ZN05nQ1lZbnBlNHk0MGpXajR4RllnZGROMXZkaDdoVkY5Q19IZTBmV0RrVll6YXJpRHFpTmtnTVc2OVJwQUxIWXIxdm9RWkJaQ3BaQmRBWWxsRkVHNlE?oc=5)
 
 ---
 

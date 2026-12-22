@@ -3,9 +3,9 @@ layout: default
 title: "bundle branch block (obsolete bundle branch block) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bundle branch block (obsolete bundle branch block). 1 articles, 3 related drugs."
+description: "Health news about bundle branch block (obsolete bundle branch block). 1 articles, 6 related drugs."
 permalink: /news/obsolete-bundle-branch-block/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # bundle branch block (obsolete bundle branch block) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about bundle branch block (obsolete bundle branch block)?">
-<strong>bundle branch block (obsolete bundle branch block)</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
+<strong>bundle branch block (obsolete bundle branch block)</strong> currently has <strong>1 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,7 @@ This page brings together the latest health news about “bundle branch block”
 <p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
 <li><a href="{{ '/drugs/amiodarone/' | relative_url }}">Amiodarone</a></li>
+<li><a href="{{ '/drugs/l-valine/' | relative_url }}">L-Valine</a></li>
 <li><a href="{{ '/drugs/valine/' | relative_url }}">Valine</a></li>
 <li><a href="{{ '/drugs/verapamil/' | relative_url }}">Verapamil</a></li>
 </ul>

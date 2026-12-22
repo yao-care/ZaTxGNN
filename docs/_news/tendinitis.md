@@ -3,9 +3,9 @@ layout: default
 title: "tendinitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about tendinitis. 3 articles, 3 related drugs."
+description: "Health news about tendinitis. 3 articles, 4 related drugs."
 permalink: /news/tendinitis/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # tendinitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about tendinitis?">
-<strong>tendinitis</strong> currently has <strong>3 news articles</strong> and 3 related drugs.
+<strong>tendinitis</strong> currently has <strong>3 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">

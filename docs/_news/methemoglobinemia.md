@@ -3,9 +3,9 @@ layout: default
 title: "methemoglobinemia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about methemoglobinemia. 2 articles, 4 related drugs."
+description: "Health news about methemoglobinemia. 2 articles, 7 related drugs."
 permalink: /news/methemoglobinemia/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-22
 ---
 
 # methemoglobinemia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="What news is there about methemoglobinemia?">
-<strong>methemoglobinemia</strong> currently has <strong>2 news articles</strong> and 4 related drugs.
+<strong>methemoglobinemia</strong> currently has <strong>2 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ This page brings together the latest health news about “methemoglobinemia” a
 <strong>Drugs with a related predicted indication</strong>
 <p>The AI-predicted indications of the following drugs include this disease. Predictions have not been clinically validated:</p>
 <ul>
+<li><a href="{{ '/drugs/l-tryptophan/' | relative_url }}">L-Tryptophan</a></li>
 <li><a href="{{ '/drugs/morphine/' | relative_url }}">Morphine</a></li>
 <li><a href="{{ '/drugs/nitrofurantoin/' | relative_url }}">Nitrofurantoin</a></li>
 <li><a href="{{ '/drugs/procaine/' | relative_url }}">Procaine</a></li>

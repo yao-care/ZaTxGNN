@@ -3,9 +3,9 @@ layout: default
 title: "IMNM (immune-mediated necrotizing myopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about IMNM (immune-mediated necrotizing myopathy). 26 articles, 1 related drugs."
+description: "Health news about IMNM (immune-mediated necrotizing myopathy). 32 articles, 1 related drugs."
 permalink: /news/immune-mediated-necrotizing-myopathy/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # IMNM (immune-mediated necrotizing myopathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about IMNM (immune-mediated necrotizing myopathy)?">
-<strong>IMNM (immune-mediated necrotizing myopathy)</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
+<strong>IMNM (immune-mediated necrotizing myopathy)</strong> currently has <strong>32 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,53 @@ This page brings together the latest health news about “IMNM” and lists the 
 </ul>
 </div>
 
-## Related News (26)
+## Related News (32)
 
-### [InvestingPro’s overvalued call on IMNM proved right with a 45% drop By Investing.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ3VQdlNTQ0cxVi15YnNqYXRZYVIzXzNtUm5vTE5Fdk9NNmdBMm5UY01oU3BlUks3NFR3YkxGRzF2ZlNpc2FPZVNscDNLN0NqeDRpZnFTMFVtRGtObkY5U1BfRjBjTXBRSWxveW5rN1NDU2QxMFlCNzVzZGFndTI1QUl1TG12cGRzbjFNMF8zRWtUaThucXRPUFAtMzdGXzJKVC16N1ZiUXJsLTg1eDN5cnoyT0lYYlZ4ZUpWSTVEQkl6Tkhr?oc=5)
+### [IMNM Breaks Below $15.79 Support - Stock Traders Daily](https://news.google.com/rss/articles/CBMivwFBVV95cUxPX0tlSkZuS3Fnd0pYYjNhRTVGUTRMTWRWbUJOcGtXVU5XSnIteWFERFRPSVJBRC1iV0k3WWpjU3pldFlhZ0E1dTdJMDRNa3ZjU3lnakIweUFFZTJQQV9VR2lIMUludl9ZaXpQaWtvbG5YRG1ZVzhWcXVmRVF0M21PR0F0T3RUVkUzUmxMZFlYNkktRXdPT3NzNHIyZHM1NVJhMzBOX2RDcWVhdlRaVEZhVmhzZTk3T0lWNXpKdnc1SQ?oc=5)
 
-2026-12-18
+2026-12-22
 
-Source: [Investing.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ3VQdlNTQ0cxVi15YnNqYXRZYVIzXzNtUm5vTE5Fdk9NNmdBMm5UY01oU3BlUks3NFR3YkxGRzF2ZlNpc2FPZVNscDNLN0NqeDRpZnFTMFVtRGtObkY5U1BfRjBjTXBRSWxveW5rN1NDU2QxMFlCNzVzZGFndTI1QUl1TG12cGRzbjFNMF8zRWtUaThucXRPUFAtMzdGXzJKVC16N1ZiUXJsLTg1eDN5cnoyT0lYYlZ4ZUpWSTVEQkl6Tkhr?oc=5)
+Source: [Stock Traders Daily](https://news.google.com/rss/articles/CBMivwFBVV95cUxPX0tlSkZuS3Fnd0pYYjNhRTVGUTRMTWRWbUJOcGtXVU5XSnIteWFERFRPSVJBRC1iV0k3WWpjU3pldFlhZ0E1dTdJMDRNa3ZjU3lnakIweUFFZTJQQV9VR2lIMUludl9ZaXpQaWtvbG5YRG1ZVzhWcXVmRVF0M21PR0F0T3RUVkUzUmxMZFlYNkktRXdPT3NzNHIyZHM1NVJhMzBOX2RDcWVhdlRaVEZhVmhzZTk3T0lWNXpKdnc1SQ?oc=5)
+
+---
+
+### [IMNM,CABA,PFX,FFIN,ELUT,HYPD,ZBIO,AVBC,ALT,BLCO,FRST,TSLX,ENTX,BLIN,GRNT,SSP,PCF,GAIA,SPMC,GEF-B,APCX,IRIX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTzVKWjN3bnB1aWwzVVBoSXNHT1NiQ2FVZ1hqR3JOTDhIMmhSMXZLdHFsNmRacEVPd2I4THJqS01lVTdRQVEzU1ZPOFhydEtibThtaG1rT3UtelF2SUxTcDFHWFBBWDhldzg0VlVfSjBSQ0NxXzc4cEgtSVlUS2Y2eW9rbXF6R1BvREVabjZNbVpXRE1Id29MdmFjRUhNTGU2Sktvemdmb3Vjc1VHcmo4dnlMOFQ3emhaUlMzMElaNkVnZmd1dU9jUkFDRGt6U0xwMV9hcEdkYzk3Y04yMjlWNg?oc=5)
+
+2026-12-21
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTzVKWjN3bnB1aWwzVVBoSXNHT1NiQ2FVZ1hqR3JOTDhIMmhSMXZLdHFsNmRacEVPd2I4THJqS01lVTdRQVEzU1ZPOFhydEtibThtaG1rT3UtelF2SUxTcDFHWFBBWDhldzg0VlVfSjBSQ0NxXzc4cEgtSVlUS2Y2eW9rbXF6R1BvREVabjZNbVpXRE1Id29MdmFjRUhNTGU2Sktvemdmb3Vjc1VHcmo4dnlMOFQ3emhaUlMzMElaNkVnZmd1dU9jUkFDRGt6U0xwMV9hcEdkYzk3Y04yMjlWNg?oc=5)
+
+---
+
+### [Immunome (IMNM) Could Be 61% Undervalued As IM 1021 Early Data Draws Focus - Yahoo Finance](https://news.google.com/rss/articles/CBMimwFBVV95cUxNYTNOSWg2QnN4bHhKTXpOQVJHSWg4VGNrLURIc1VvdVg5UDBhWnI3cFJ0MERrVjZ2N01BSktwN3hIUkc0MktISXFDelJSNFFyUm1FZTZ3emRkM2FrQTRBWV9hcEl6M3h3NTFqUHRvbFhQUVVmSmY4UndOLVlkRnlCcDdRblloVENiZzQtOFFXSTE1SktpZ2M5aFV1RQ?oc=5)
+
+2026-12-19
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimwFBVV95cUxNYTNOSWg2QnN4bHhKTXpOQVJHSWg4VGNrLURIc1VvdVg5UDBhWnI3cFJ0MERrVjZ2N01BSktwN3hIUkc0MktISXFDelJSNFFyUm1FZTZ3emRkM2FrQTRBWV9hcEl6M3h3NTFqUHRvbFhQUVVmSmY4UndOLVlkRnlCcDdRblloVENiZzQtOFFXSTE1SktpZ2M5aFV1RQ?oc=5)
+
+---
+
+### [IMNM Jan 2027 16.000 call (IMNM270115C00016000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMibkFVX3lxTE0wVXJxSXJJb3J1cWw3NXNMN0VXR3ZZaWxWeGpCNm8yTW9xN1NBSWRIZF9PaVBFTEo3WEVaLVhlcXQzMTRRajVic01MYllfaFdGRTUzZHlnZ3hkMGNBdHdpZGo3ZnNwVHVfT0J1c3Vn?oc=5)
+
+2026-12-19
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMibkFVX3lxTE0wVXJxSXJJb3J1cWw3NXNMN0VXR3ZZaWxWeGpCNm8yTW9xN1NBSWRIZF9PaVBFTEo3WEVaLVhlcXQzMTRRajVic01MYllfaFdGRTUzZHlnZ3hkMGNBdHdpZGo3ZnNwVHVfT0J1c3Vn?oc=5)
+
+---
+
+### [IMNM270115P00037000 interactive stock chart | IMNM Jan 2027 37.000 put stock - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mdVNsZ0RHYWs4OVhnb0MyWDd3MXplS3oxWVprY0xPdlg2ZVFGdkswd1FwRzdGTWRWQ0U2MkRnaFNLalU0dW45YkFwZEVHT19STmFzdGdEQm41UGpxdUJOMk5ONU0?oc=5)
+
+2026-12-19
+
+Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mdVNsZ0RHYWs4OVhnb0MyWDd3MXplS3oxWVprY0xPdlg2ZVFGdkswd1FwRzdGTWRWQ0U2MkRnaFNLalU0dW45YkFwZEVHT19STmFzdGdEQm41UGpxdUJOMk5ONU0?oc=5)
+
+---
+
+### [IMNM Jan 2027 16.000 call (IMNM270115C00016000) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0SlRVS2dMQ2l5d3loTC1WMUtwanpCLTdvYzJDZkcydXN3ZGlHX2lJNl9OYlhsRzlzYzdQVExLU1VQOVVyTG9HeF93S3A1N2tvTE9zWEFMdk05dUxIaWJVR01KS3VqUQ?oc=5)
+
+2026-12-19
+
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0SlRVS2dMQ2l5d3loTC1WMUtwanpCLTdvYzJDZkcydXN3ZGlHX2lJNl9OYlhsRzlzYzdQVExLU1VQOVVyTG9HeF93S3A1N2tvTE9zWEFMdk05dUxIaWJVR01KS3VqUQ?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vaUkzVC1yeG9CV2NaRlVVNXB3ckdNNzZfYVdZQXpleWZ1eFozVGJfMmhBdXR4eXBkSXY3RVh3MTc5ZXBpbHVZc0pZWnJncDV1TDZMa3NqN25Xb2NwYUhjVmxwRXJldw?oc=5)
 
 ---
 
@@ -44,7 +84,15 @@ Source: [Investing.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ3V
 
 2026-12-18
 
-Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOal9HajdwUHRLWkp4SnVicVZZZFlrOWtyUDJXY2NUNURhd2tmNFFfbEVMaGNpTE5tVVNnYWtudGNZRDd6SGo2SmVqa3FOeFpZSEphMElDcF9lUjN6VXN2UTF5MW55OENrRThncW81MllNSWJsR1FUSzl2Y1kwVFQyeE9ZRW9BMnBrWHRqNmhYQUdIVXo3MHZ3ZDVvZDdveTBhYmdQX0U5ek5XZnNDSDh2bGJlYWdxVDVJZVFsLWpMTVRGYTktaldTR0tZMGJndHJsVW05d2Z6dEptNDQ?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcldNc0VMMC1wVnAzMElkaXEyS293b3lPdGltZmVqWUdSTTdSREJsaU1vVEtoeUgzVTNCYVE1dUpEaUFsM3o0S1BTb0gyRkFmVmNjSHBZWXM2OFN4WnNrZkRYeEJCZUN1TGxGWjIxRUJXc0ZUNFdaUzJKdzJEZE9oYm5vNkE0RDdTaUdwMUdDTHdoWmlXUlpfRGhfYWFONF9YR2ZxcXE5WHMxUEJzR2ZoTjA3VzZyUkZ0b3h1VEIyNUczYU5pYW1VR2NPbXItUFVQVWx2b2tvVGw3WDhfc3NaZw?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVm5qU3lmY192OXlKSXFFMVJZTGgwNU5HUDY3ZkNnTnlVTjZaMk9rdWRFcnNtTF9RZlVmbGpJWVlPMTlLTy16RnZrUENlbWYzRVlxRWwtbnpQd0x2WlJNZXN2RWNzZmtoV2FoTHA5Q0N4VDRfZ2FGYi1IZF9Ob1dIODg4T1JMdFN0enI4NnI3Y1VwRUFjUnBfdWJoRmxqLVdNRmdVRWllX2tiMnlOenZrNF83SV92QjJIU2pmUGt1Z0RpUnRYOTB3ODl2a2VNX0p6YTBtMTltUnhON00?oc=5)
+Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOal9HajdwUHRLWkp4SnVicVZZZFlrOWtyUDJXY2NUNURhd2tmNFFfbEVMaGNpTE5tVVNnYWtudGNZRDd6SGo2SmVqa3FOeFpZSEphMElDcF9lUjN6VXN2UTF5MW55OENrRThncW81MllNSWJsR1FUSzl2Y1kwVFQyeE9ZRW9BMnBrWHRqNmhYQUdIVXo3MHZ3ZDVvZDdveTBhYmdQX0U5ek5XZnNDSDh2bGJlYWdxVDVJZVFsLWpMTVRGYTktaldTR0tZMGJndHJsVW05d2Z6dEptNDQ?oc=5)
+
+---
+
+### [InvestingPro’s overvalued call on IMNM proved right with a 45% drop By Investing.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ3VQdlNTQ0cxVi15YnNqYXRZYVIzXzNtUm5vTE5Fdk9NNmdBMm5UY01oU3BlUks3NFR3YkxGRzF2ZlNpc2FPZVNscDNLN0NqeDRpZnFTMFVtRGtObkY5U1BfRjBjTXBRSWxveW5rN1NDU2QxMFlCNzVzZGFndTI1QUl1TG12cGRzbjFNMF8zRWtUaThucXRPUFAtMzdGXzJKVC16N1ZiUXJsLTg1eDN5cnoyT0lYYlZ4ZUpWSTVEQkl6Tkhr?oc=5)
+
+2026-12-18
+
+Source: [Investing.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ3VQdlNTQ0cxVi15YnNqYXRZYVIzXzNtUm5vTE5Fdk9NNmdBMm5UY01oU3BlUks3NFR3YkxGRzF2ZlNpc2FPZVNscDNLN0NqeDRpZnFTMFVtRGtObkY5U1BfRjBjTXBRSWxveW5rN1NDU2QxMFlCNzVzZGFndTI1QUl1TG12cGRzbjFNMF8zRWtUaThucXRPUFAtMzdGXzJKVC16N1ZiUXJsLTg1eDN5cnoyT0lYYlZ4ZUpWSTVEQkl6Tkhr?oc=5)
 
 ---
 

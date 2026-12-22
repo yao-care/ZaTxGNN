@@ -3,9 +3,9 @@ layout: default
 title: "PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia). 1 articles, 26 related drugs."
+description: "Health news about PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia). 1 articles, 33 related drugs."
 permalink: /news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-22
 ---
 
 # PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="What news is there about PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia)?">
-<strong>PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia)</strong> currently has <strong>1 news articles</strong> and 26 related drugs.
+<strong>PH-ILD (pulmonary hypertension owing to lung disease and/or hypoxia)</strong> currently has <strong>1 news articles</strong> and 33 related drugs.
 </p>
 
 <div class="key-takeaway">
