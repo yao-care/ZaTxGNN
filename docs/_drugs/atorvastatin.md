@@ -3,6 +3,7 @@ layout: default
 title: Atorvastatin
 parent: High Evidence (L1-L2)
 nav_order: 50
+drugbank_id: DB01076
 evidence_level: L2
 indication_count: 4
 monitor_inn: "ATORVASTATIN"

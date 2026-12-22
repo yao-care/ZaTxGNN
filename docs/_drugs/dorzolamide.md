@@ -3,6 +3,7 @@ layout: default
 title: Dorzolamide
 parent: Model Prediction Only (L5)
 nav_order: 199
+drugbank_id: DB00869
 evidence_level: L5
 indication_count: 7
 monitor_inn: "Dorzolamide"

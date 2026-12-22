@@ -3,6 +3,7 @@ layout: default
 title: Ipratropium
 parent: Model Prediction Only (L5)
 nav_order: 270
+drugbank_id: DB00332
 evidence_level: L5
 indication_count: 9
 monitor_inn: "Ipratropium"

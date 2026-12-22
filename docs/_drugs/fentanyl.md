@@ -3,6 +3,7 @@ layout: default
 title: Fentanyl
 parent: Model Prediction Only (L5)
 nav_order: 226
+drugbank_id: DB00813
 evidence_level: L5
 indication_count: 2
 monitor_inn: "Fentanyl"

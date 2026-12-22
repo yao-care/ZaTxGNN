@@ -3,6 +3,7 @@ layout: default
 title: Montelukast
 parent: High Evidence (L1-L2)
 nav_order: 331
+drugbank_id: DB00471
 evidence_level: L2
 indication_count: 2
 last_modified_at: 2026-11-24

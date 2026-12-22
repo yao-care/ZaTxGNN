@@ -3,6 +3,7 @@ layout: default
 title: Dexmedetomidine
 parent: Model Prediction Only (L5)
 nav_order: 169
+drugbank_id: DB00633
 evidence_level: L5
 indication_count: 5
 monitor_inn: "Dexmedetomidine"

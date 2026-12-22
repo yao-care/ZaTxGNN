@@ -3,6 +3,7 @@ layout: default
 title: Clindamycin
 parent: Model Prediction Only (L5)
 nav_order: 130
+drugbank_id: DB01190
 evidence_level: L5
 indication_count: 6
 monitor_inn: "Clindamycin"

@@ -3,6 +3,7 @@ layout: default
 title: Phenylephrine
 parent: Moderate Evidence (L3-L4)
 nav_order: 372
+drugbank_id: DB00388
 evidence_level: L4
 indication_count: 2
 last_modified_at: 2026-11-24

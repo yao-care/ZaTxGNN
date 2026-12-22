@@ -3,6 +3,7 @@ layout: default
 title: Trazodone
 parent: Moderate Evidence (L3-L4)
 nav_order: 457
+drugbank_id: DB00656
 evidence_level: L3
 indication_count: 9
 last_modified_at: 2026-11-24

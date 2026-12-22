@@ -3,6 +3,7 @@ layout: default
 title: Cefuroxime
 parent: Model Prediction Only (L5)
 nav_order: 106
+drugbank_id: DB01112
 evidence_level: L5
 indication_count: 8
 monitor_inn: "Cefuroxime"

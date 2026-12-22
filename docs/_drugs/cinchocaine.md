@@ -3,6 +3,7 @@ layout: default
 title: Cinchocaine
 parent: Model Prediction Only (L5)
 nav_order: 121
+drugbank_id: DB00527
 evidence_level: L5
 indication_count: 7
 monitor_inn: "CINCHOCAINE"

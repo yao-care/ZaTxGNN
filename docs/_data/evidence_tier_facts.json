@@ -1,15 +1,15 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
  "high": {
-  "count": 20,
+  "count": 19,
   "by_level": {
-   "L1": 4,
+   "L1": 3,
    "L2": 16
   },
-  "with_current": 20,
+  "with_current": 19,
   "none_current": 0,
   "without_data": 0,
-  "with_reviews": 20,
+  "with_reviews": 19,
   "rows": [
    {
     "t": "Clomipramine",
@@ -43,17 +43,6 @@
     "r": 2,
     "rs": "Removed: \"All five registrations are valid single-ingredient products\"",
     "x": 0
-   },
-   {
-    "t": "Tacrolimus Monohydrate",
-    "u": "/drugs/tacrolimus-monohydrate/",
-    "l": "L1",
-    "i": "seborrheic dermatitis",
-    "lt": 53,
-    "lv": 50,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
    },
    {
     "t": "Atorvastatin",
@@ -243,15 +232,15 @@
   }
  },
  "medium": {
-  "count": 49,
+  "count": 44,
   "by_level": {
-   "L3": 13,
-   "L4": 36
+   "L3": 11,
+   "L4": 33
   },
-  "with_current": 49,
+  "with_current": 44,
   "none_current": 0,
   "without_data": 0,
-  "with_reviews": 45,
+  "with_reviews": 40,
   "rows": [
    {
     "t": "Alprazolam",
@@ -320,17 +309,6 @@
     "x": 0
    },
    {
-    "t": "Montelukast Sodium",
-    "u": "/drugs/montelukast-sodium/",
-    "l": "L3",
-    "i": "bronchitis",
-    "lt": 107,
-    "lv": 92,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
-    "x": null
-   },
-   {
     "t": "Nitroglycerin",
     "u": "/drugs/nitroglycerin/",
     "l": "L3",
@@ -373,17 +351,6 @@
     "r": 2,
     "rs": "Removed: \"All three registrations are valid single-ingredient oral products\"",
     "x": 0
-   },
-   {
-    "t": "Trazodone Hydrochloride",
-    "u": "/drugs/trazodone-hydrochloride/",
-    "l": "L3",
-    "i": "obsessive-compulsive disorder",
-    "lt": 23,
-    "lv": 21,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data for trazodone is not available in the data compiled for this report\"…",
-    "x": null
    },
    {
     "t": "Tryptophan",
@@ -540,17 +507,6 @@
     "x": 0
    },
    {
-    "t": "Losartan Potassium",
-    "u": "/drugs/losartan-potassium/",
-    "l": "L4",
-    "i": "malignant hypertensive renal disease",
-    "lt": 108,
-    "lv": 79,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for losartan are not available in the data compiled for this report\"…",
-    "x": null
-   },
-   {
     "t": "Miconazole",
     "u": "/drugs/miconazole/",
     "l": "L4",
@@ -560,17 +516,6 @@
     "r": 2,
     "rs": "Removed: \"Six of the nine SAHPRA registrations are currently valid and three are cancelled. All are…",
     "x": 0
-   },
-   {
-    "t": "Miconazole Nitrate",
-    "u": "/drugs/miconazole-nitrate/",
-    "l": "L4",
-    "i": "acne (disease)",
-    "lt": 22,
-    "lv": 8,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
-    "x": null
    },
    {
     "t": "Nevirapine",
@@ -670,17 +615,6 @@
     "r": 3,
     "rs": "Corrected: \"(the single SAHPRA registration lists no approved indication text)\"",
     "x": 0
-   },
-   {
-    "t": "Procaine Hydrochloride",
-    "u": "/drugs/procaine-hydrochloride/",
-    "l": "L4",
-    "i": "methemoglobinemia",
-    "lt": 22,
-    "lv": 17,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data for procaine hydrochloride is not available in the data compiled for this…",
-    "x": null
    },
    {
     "t": "Progesterone",
@@ -804,14 +738,14 @@
   }
  },
  "low": {
-  "count": 385,
+  "count": 298,
   "by_level": {
-   "L5": 385
+   "L5": 298
   },
-  "with_current": 379,
+  "with_current": 292,
   "none_current": 5,
   "without_data": 1,
-  "with_reviews": 356,
+  "with_reviews": 287,
   "rows": [
    {
     "t": "Amlodipine",
@@ -825,17 +759,6 @@
     "x": 0
    },
    {
-    "t": "Amlodipine Maleate",
-    "u": "/drugs/amlodipine-maleate/",
-    "l": "L5",
-    "i": "brain stem infarction",
-    "lt": 318,
-    "lv": 287,
-    "r": 3,
-    "rs": "Removed: \"No SAHPRA registrations were found for amlodipine maleate specifically\"",
-    "x": null
-   },
-   {
     "t": "Amoxicillin",
     "u": "/drugs/amoxicillin/",
     "l": "L5",
@@ -845,17 +768,6 @@
     "r": 2,
     "rs": "Removed: \"with 14 valid SAHPRA registrations, all single-ingredient records\"",
     "x": 0
-   },
-   {
-    "t": "Amoxicillin Trihydrate",
-    "u": "/drugs/amoxicillin-trihydrate/",
-    "l": "L5",
-    "i": "hyperamylasemia",
-    "lt": 284,
-    "lv": 217,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Metformin",
@@ -869,17 +781,6 @@
     "x": 0
    },
    {
-    "t": "Metformin Hcl",
-    "u": "/drugs/metformin-hcl/",
-    "l": "L5",
-    "i": "focal stiff limb syndrome",
-    "lt": 224,
-    "lv": 207,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available for this drug in the data compiled for this…",
-    "x": null
-   },
-   {
     "t": "Codeine",
     "u": "/drugs/codeine/",
     "l": "L5",
@@ -889,17 +790,6 @@
     "r": 2,
     "rs": "Removed: \"The data compiled for this report list 20 valid single-ingredient registrations, and the list may…",
     "x": 0
-   },
-   {
-    "t": "Codeine Hcl",
-    "u": "/drugs/codeine-hcl/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 269,
-    "lv": 150,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Lamivudine",
@@ -924,17 +814,6 @@
     "x": 0
    },
    {
-    "t": "Caffeine Anhydrous",
-    "u": "/drugs/caffeine-anhydrous/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 205,
-    "lv": 135,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Quetiapine",
     "u": "/drugs/quetiapine/",
     "l": "L5",
@@ -946,17 +825,6 @@
     "x": 0
    },
    {
-    "t": "Quetiapine Fumarate",
-    "u": "/drugs/quetiapine-fumarate/",
-    "l": "L5",
-    "i": "retinal dystrophy with or without extraocular anomalies",
-    "lt": 152,
-    "lv": 135,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the compiled data\" replaced with a sourced…",
-    "x": null
-   },
-   {
     "t": "Rosuvastatin",
     "u": "/drugs/rosuvastatin/",
     "l": "L5",
@@ -966,17 +834,6 @@
     "r": 2,
     "rs": "Removed: \"All five SAHPRA registrations are valid single-ingredient products, and none are cancelled\"",
     "x": 0
-   },
-   {
-    "t": "Rosuvastatin Calcium",
-    "u": "/drugs/rosuvastatin-calcium/",
-    "l": "L5",
-    "i": "cholesterol-ester transfer protein deficiency",
-    "lt": 139,
-    "lv": 129,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
-    "x": null
    },
    {
     "t": "Perindopril",
@@ -1045,17 +902,6 @@
     "x": 0
    },
    {
-    "t": "Tenofovir Disoproxil Fumarate",
-    "u": "/drugs/tenofovir-disoproxil-fumarate/",
-    "l": "L5",
-    "i": "feline acquired immunodeficiency syndrome",
-    "lt": 137,
-    "lv": 107,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for this drug are not available in the data compiled for this report\"…",
-    "x": null
-   },
-   {
     "t": "Acetylsalicylic Acid",
     "u": "/drugs/acetylsalicylic-acid/",
     "l": "L5",
@@ -1087,17 +933,6 @@
     "r": 3,
     "rs": "Removed: \"Two further registrations are not listed above: Rispevon (tablet) and Mylan Risperidone 0,5…",
     "x": 0
-   },
-   {
-    "t": "Atorvastatin Calcium",
-    "u": "/drugs/atorvastatin-calcium/",
-    "l": "L5",
-    "i": "HIV infectious disease",
-    "lt": 122,
-    "lv": 97,
-    "r": 2,
-    "rs": "Removed: \"SAHPRA registration data was not retrieved, and both the MOA and PI safety data are missing\"",
-    "x": null
    },
    {
     "t": "Etoricoxib",
@@ -1133,17 +968,6 @@
     "x": 0
    },
    {
-    "t": "Diclofenac Sodium",
-    "u": "/drugs/diclofenac-sodium/",
-    "l": "L5",
-    "i": "hypotrichosis simplex of the scalp",
-    "lt": 107,
-    "lv": 86,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
-    "x": null
-   },
-   {
     "t": "Bisoprolol",
     "u": "/drugs/bisoprolol/",
     "l": "L5",
@@ -1153,17 +977,6 @@
     "r": 2,
     "rs": "Removed: \"Nine valid SAHPRA registrations exist, all listed as single-ingredient records (no cancelled…",
     "x": 0
-   },
-   {
-    "t": "Bisoprolol Fumarate",
-    "u": "/drugs/bisoprolol-fumarate/",
-    "l": "L5",
-    "i": "malignant hypertensive renal disease",
-    "lt": 93,
-    "lv": 84,
-    "r": 3,
-    "rs": "Removed: \"No products are listed because the SAHPRA data query returned zero registrations. This should be…",
-    "x": null
    },
    {
     "t": "Ezetimibe",
@@ -1243,17 +1056,6 @@
     "x": 0
    },
    {
-    "t": "Phenylephrine Hcl",
-    "u": "/drugs/phenylephrine-hcl/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 120,
-    "lv": 76,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
-   },
-   {
     "t": "Ciprofloxacin",
     "u": "/drugs/ciprofloxacin/",
     "l": "L5",
@@ -1263,17 +1065,6 @@
     "r": 2,
     "rs": "Removed: \"Ciprofloxacin has 8 valid single-ingredient SAHPRA registrations and no cancelled ones. The five…",
     "x": 0
-   },
-   {
-    "t": "Ciprofloxacin Hydrochloride",
-    "u": "/drugs/ciprofloxacin-hydrochloride/",
-    "l": "L5",
-    "i": "diffuse scleroderma",
-    "lt": 107,
-    "lv": 75,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Tramadol",
@@ -1287,17 +1078,6 @@
     "x": 0
    },
    {
-    "t": "Tramadol Hydrochloride",
-    "u": "/drugs/tramadol-hydrochloride/",
-    "l": "L5",
-    "i": "acromesomelic dysplasia, Hunter-Thompson type",
-    "lt": 82,
-    "lv": 75,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
-    "x": null
-   },
-   {
     "t": "Sodium Citrate",
     "u": "/drugs/sodium-citrate/",
     "l": "L5",
@@ -1307,17 +1087,6 @@
     "r": 2,
     "rs": "Removed: \"The remaining nine registrations include further cough syrups (Tussitot cough, Alcophyllex…",
     "x": 0
-   },
-   {
-    "t": "Sodium Citrate Dihydrate",
-    "u": "/drugs/sodium-citrate-dihydrate/",
-    "l": "L5",
-    "i": "papillary conjunctivitis",
-    "lt": 100,
-    "lv": 69,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Aripiprazole",
@@ -1364,17 +1133,6 @@
     "x": 0
    },
    {
-    "t": "Diphenhydramine Hcl",
-    "u": "/drugs/diphenhydramine-hcl/",
-    "l": "L5",
-    "i": "rosacea conjunctivitis",
-    "lt": 106,
-    "lv": 67,
-    "r": 1,
-    "rs": "Removed: \"Looking at this Evidence Pack, I can see it has significant issues: no TxGNN predictions, a null…",
-    "x": null
-   },
-   {
     "t": "Pantoprazole",
     "u": "/drugs/pantoprazole/",
     "l": "L5",
@@ -1419,17 +1177,6 @@
     "x": 0
    },
    {
-    "t": "Cefuroxime Sodium",
-    "u": "/drugs/cefuroxime-sodium/",
-    "l": "L5",
-    "i": "polyclonal hyperviscosity syndrome",
-    "lt": 88,
-    "lv": 63,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
-    "x": null
-   },
-   {
     "t": "Pseudoephedrine",
     "u": "/drugs/pseudoephedrine/",
     "l": "L5",
@@ -1441,17 +1188,6 @@
     "x": 0
    },
    {
-    "t": "Pseudoephedrine Hcl",
-    "u": "/drugs/pseudoephedrine-hcl/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 124,
-    "lv": 62,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
-   },
-   {
     "t": "Chlorpheniramine",
     "u": "/drugs/chlorpheniramine/",
     "l": "L5",
@@ -1461,17 +1197,6 @@
     "r": 2,
     "rs": "Removed: \"These are 5 of 11 registrations, all currently valid\"",
     "x": 0
-   },
-   {
-    "t": "Chlorpheniramine Maleate",
-    "u": "/drugs/chlorpheniramine-maleate/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 96,
-    "lv": 61,
-    "r": 4,
-    "rs": "Removed: \"As noted above, this is strongly suspected to be a data completeness issue. The following table is…",
-    "x": null
    },
    {
     "t": "Ethinylestradiol",
@@ -1494,17 +1219,6 @@
     "r": 2,
     "rs": "Removed: \"Both records are classed as single-ingredient and valid\"",
     "x": 0
-   },
-   {
-    "t": "Lidocaine Hydrochloride",
-    "u": "/drugs/lidocaine-hydrochloride/",
-    "l": "L5",
-    "i": "punctate epithelial keratoconjunctivitis",
-    "lt": 78,
-    "lv": 57,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for lidocaine hydrochloride are not available in the data compiled for…",
-    "x": null
    },
    {
     "t": "Meloxicam",
@@ -1617,28 +1331,6 @@
     "x": 0
    },
    {
-    "t": "Betamethasone Acetate",
-    "u": "/drugs/betamethasone-acetate/",
-    "l": "L5",
-    "i": "alopecia mucinosa",
-    "lt": 63,
-    "lv": 49,
-    "r": 3,
-    "rs": "Removed: \"or the TFDA package insert\"",
-    "x": null
-   },
-   {
-    "t": "Citalopram Hydrobromide",
-    "u": "/drugs/citalopram-hydrobromide/",
-    "l": "L5",
-    "i": "obsessive-compulsive disorder",
-    "lt": 58,
-    "lv": 49,
-    "r": 4,
-    "rs": "Removed: \"or TFDA\"",
-    "x": null
-   },
-   {
     "t": "Clarithromycin",
     "u": "/drugs/clarithromycin/",
     "l": "L5",
@@ -1670,17 +1362,6 @@
     "r": 1,
     "rs": "\"Detailed mechanism of action data is not currently available for levothyroxine\" replaced with a sourced…",
     "x": 0
-   },
-   {
-    "t": "Levothyroxine Sodium",
-    "u": "/drugs/levothyroxine-sodium/",
-    "l": "L5",
-    "i": "renal hypodysplasia/aplasia",
-    "lt": 49,
-    "lv": 49,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
    },
    {
     "t": "Citric Acid",
@@ -1736,17 +1417,6 @@
     "r": 1,
     "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
     "x": 0
-   },
-   {
-    "t": "Docetaxel Trihydrate",
-    "u": "/drugs/docetaxel-trihydrate/",
-    "l": "L5",
-    "i": "Ewing sarcoma",
-    "lt": 61,
-    "lv": 44,
-    "r": 2,
-    "rs": "Removed: \"as the drug is not currently registered in South Africa under this name. Until local registration…",
-    "x": null
    },
    {
     "t": "Estradiol Valerate",
@@ -1815,17 +1485,6 @@
     "x": 0
    },
    {
-    "t": "Lisinopril Dihydrate",
-    "u": "/drugs/lisinopril-dihydrate/",
-    "l": "L5",
-    "i": "pulmonary hypertension owing to lung disease and/or hypoxia",
-    "lt": 68,
-    "lv": 42,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available for this drug\" replaced with a sourced…",
-    "x": null
-   },
-   {
     "t": "Allopurinol",
     "u": "/drugs/allopurinol/",
     "l": "L5",
@@ -1846,17 +1505,6 @@
     "r": 1,
     "rs": "Removed: \"Thirteen single-ingredient registrations are listed (the list may be partial). for any of them\"",
     "x": 0
-   },
-   {
-    "t": "Thiamine Hydrochloride",
-    "u": "/drugs/thiamine-hydrochloride/",
-    "l": "L5",
-    "i": "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta",
-    "lt": 81,
-    "lv": 40,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Biotin",
@@ -1914,17 +1562,6 @@
     "x": 0
    },
    {
-    "t": "Dexamethasone Phosphate",
-    "u": "/drugs/dexamethasone-phosphate/",
-    "l": "L5",
-    "i": "alopecia mucinosa",
-    "lt": 50,
-    "lv": 37,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the evidence pack\" replaced with a sourced…",
-    "x": null
-   },
-   {
     "t": "Donepezil",
     "u": "/drugs/donepezil/",
     "l": "L5",
@@ -1934,17 +1571,6 @@
     "r": 1,
     "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
     "x": 0
-   },
-   {
-    "t": "Donepezil Hydrochloride",
-    "u": "/drugs/donepezil-hydrochloride/",
-    "l": "L5",
-    "i": "psychogenic movement disorders",
-    "lt": 42,
-    "lv": 37,
-    "r": 5,
-    "rs": "Removed: \"is required given current zero-registration status in South Africa\"",
-    "x": null
    },
    {
     "t": "Alanine",
@@ -1980,17 +1606,6 @@
     "x": 0
    },
    {
-    "t": "Fexofenadine Hydrochloride",
-    "u": "/drugs/fexofenadine-hydrochloride/",
-    "l": "L5",
-    "i": "rosacea conjunctivitis",
-    "lt": 40,
-    "lv": 36,
-    "r": 2,
-    "rs": "Removed: \"No SAHPRA registrations are recorded for Fexofenadine Hydrochloride in the current Evidence Pack…",
-    "x": null
-   },
-   {
     "t": "L-Alanine",
     "u": "/drugs/l-alanine/",
     "l": "L5",
@@ -2022,17 +1637,6 @@
     "r": 3,
     "rs": "Removed: \"Both registrations are valid single-ingredient products\"",
     "x": 0
-   },
-   {
-    "t": "Azithromycin Dihydrate",
-    "u": "/drugs/azithromycin-dihydrate/",
-    "l": "L5",
-    "i": "hyperamylasemia",
-    "lt": 42,
-    "lv": 35,
-    "r": 1,
-    "rs": "Removed: \"This is almost certainly a data collection failure, not the true regulatory situation\"",
-    "x": null
    },
    {
     "t": "Glycine",
@@ -2134,17 +1738,6 @@
     "x": 0
    },
    {
-    "t": "Sertraline Hcl",
-    "u": "/drugs/sertraline-hcl/",
-    "l": "L5",
-    "i": "paranoid personality disorder",
-    "lt": 36,
-    "lv": 32,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
-    "x": null
-   },
-   {
     "t": "Atenolol",
     "u": "/drugs/atenolol/",
     "l": "L5",
@@ -2200,17 +1793,6 @@
     "x": 0
    },
    {
-    "t": "Dexmedetomidine Hydrochloride",
-    "u": "/drugs/dexmedetomidine-hydrochloride/",
-    "l": "L5",
-    "i": "nephrogenic syndrome of inappropriate antidiuresis",
-    "lt": 31,
-    "lv": 30,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
-    "x": null
-   },
-   {
     "t": "Salicylic Acid",
     "u": "/drugs/salicylic-acid/",
     "l": "L5",
@@ -2233,17 +1815,6 @@
     "x": 0
    },
    {
-    "t": "Dorzolamide Hydrochloride",
-    "u": "/drugs/dorzolamide-hydrochloride/",
-    "l": "L5",
-    "i": "hypotrichosis simplex of the scalp",
-    "lt": 34,
-    "lv": 29,
-    "r": 2,
-    "rs": "Removed: \"and there are zero SAHPRA registrations on file. A repurposing evaluation cannot be meaningfully…",
-    "x": null
-   },
-   {
     "t": "Doxylamine",
     "u": "/drugs/doxylamine/",
     "l": "L5",
@@ -2255,17 +1826,6 @@
     "x": 0
    },
    {
-    "t": "Doxylamine Succinate",
-    "u": "/drugs/doxylamine-succinate/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 43,
-    "lv": 29,
-    "r": 3,
-    "rs": "Removed: \"Doxylamine succinate currently has no SAHPRA registrations. Healthcare professionals seeking to use…",
-    "x": null
-   },
-   {
     "t": "Duloxetine",
     "u": "/drugs/duloxetine/",
     "l": "L5",
@@ -2275,17 +1835,6 @@
     "r": 2,
     "rs": "Removed: \"Both registrations are valid single-ingredient products, and none are cancelled\"",
     "x": 0
-   },
-   {
-    "t": "Duloxetine Hydrochloride",
-    "u": "/drugs/duloxetine-hydrochloride/",
-    "l": "L5",
-    "i": "benign paroxysmal torticollis of infancy",
-    "lt": 36,
-    "lv": 29,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
-    "x": null
    },
    {
     "t": "Sacubitril",
@@ -2310,17 +1859,6 @@
     "x": 0
    },
    {
-    "t": "Zolpidem Tartrate",
-    "u": "/drugs/zolpidem-tartrate/",
-    "l": "L5",
-    "i": "benign paroxysmal torticollis of infancy",
-    "lt": 32,
-    "lv": 28,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
-   },
-   {
     "t": "Cyanocobalamin",
     "u": "/drugs/cyanocobalamin/",
     "l": "L5",
@@ -2341,17 +1879,6 @@
     "r": 3,
     "rs": "Corrected: \"Review of the product records, since one listed registration (Seroquel, a tablet) should be…",
     "x": 0
-   },
-   {
-    "t": "Formoterol Fumarate",
-    "u": "/drugs/formoterol-fumarate/",
-    "l": "L5",
-    "i": "respiratory malformation",
-    "lt": 31,
-    "lv": 27,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
    },
    {
     "t": "Isoleucine",
@@ -2387,17 +1914,6 @@
     "x": 0
    },
    {
-    "t": "Moxifloxacin Hydrochloride",
-    "u": "/drugs/moxifloxacin-hydrochloride/",
-    "l": "L5",
-    "i": "hyperamylasemia",
-    "lt": 30,
-    "lv": 27,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
-    "x": null
-   },
-   {
     "t": "Mepyramine",
     "u": "/drugs/mepyramine/",
     "l": "L5",
@@ -2407,17 +1923,6 @@
     "r": 2,
     "rs": "Corrected: \"All eight South African products are multi-purpose cough, cold and teething preparations, not…",
     "x": 0
-   },
-   {
-    "t": "Mepyramine Maleate",
-    "u": "/drugs/mepyramine-maleate/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 56,
-    "lv": 26,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Prednisolone Acetate",
@@ -2442,28 +1947,6 @@
     "x": 0
    },
    {
-    "t": "Triprolidine Hcl",
-    "u": "/drugs/triprolidine-hcl/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 54,
-    "lv": 26,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data for triprolidine is not available in the data compiled for this report\"…",
-    "x": null
-   },
-   {
-    "t": "Bupropion Hydrochloride",
-    "u": "/drugs/bupropion-hydrochloride/",
-    "l": "L5",
-    "i": "attention deficit-hyperactivity disorder",
-    "lt": 30,
-    "lv": 25,
-    "r": 3,
-    "rs": "Removed: \"Important verification note: This result should be independently confirmed against the [SAHPRA…",
-    "x": null
-   },
-   {
     "t": "Ephedrine",
     "u": "/drugs/ephedrine/",
     "l": "L5",
@@ -2473,17 +1956,6 @@
     "r": 2,
     "rs": "Removed: \"Showing 5 of the 12 valid single-ingredient registrations\"",
     "x": 0
-   },
-   {
-    "t": "Ephedrine Hcl",
-    "u": "/drugs/ephedrine-hcl/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 42,
-    "lv": 25,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
    },
    {
     "t": "Magnesium Carbonate",
@@ -2508,17 +1980,6 @@
     "x": 0
    },
    {
-    "t": "Naproxen Sodium",
-    "u": "/drugs/naproxen-sodium/",
-    "l": "L5",
-    "i": "brachydactyly-syndactyly syndrome",
-    "lt": 39,
-    "lv": 25,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data for this drug are not available in the data compiled for this report\"…",
-    "x": null
-   },
-   {
     "t": "Ranitidine",
     "u": "/drugs/ranitidine/",
     "l": "L5",
@@ -2541,17 +2002,6 @@
     "x": 0
    },
    {
-    "t": "Tamsulosin Hcl",
-    "u": "/drugs/tamsulosin-hcl/",
-    "l": "L5",
-    "i": "Ambras type hypertrichosis universalis congenita",
-    "lt": 28,
-    "lv": 25,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data for tamsulosin is not available in the data compiled for this report\"…",
-    "x": null
-   },
-   {
     "t": "Amiodarone",
     "u": "/drugs/amiodarone/",
     "l": "L5",
@@ -2563,17 +2013,6 @@
     "x": 0
    },
    {
-    "t": "Amiodarone Hydrochloride",
-    "u": "/drugs/amiodarone-hydrochloride/",
-    "l": "L5",
-    "i": "catecholaminergic polymorphic ventricular tachycardia",
-    "lt": 28,
-    "lv": 24,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Ampicillin",
     "u": "/drugs/ampicillin/",
     "l": "L5",
@@ -2583,17 +2022,6 @@
     "r": 2,
     "rs": "Removed: \"Seven of the eight SAHPRA registrations are valid and one is cancelled. All are single-ingredient…",
     "x": 0
-   },
-   {
-    "t": "Ampicillin Sodium",
-    "u": "/drugs/ampicillin-sodium/",
-    "l": "L5",
-    "i": "laryngitis",
-    "lt": 64,
-    "lv": 24,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Candesartan Cilexetil",
@@ -2651,17 +2079,6 @@
     "x": 0
    },
    {
-    "t": "Metoclopramide Monohydrate",
-    "u": "/drugs/metoclopramide-monohydrate/",
-    "l": "L5",
-    "i": "gastroduodenitis",
-    "lt": 39,
-    "lv": 24,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
-    "x": null
-   },
-   {
     "t": "Mirtazapine",
     "u": "/drugs/mirtazapine/",
     "l": "L5",
@@ -2682,17 +2099,6 @@
     "r": 2,
     "rs": "Removed: \"and all three registrations in the data compiled for this report are valid single-ingredient…",
     "x": 0
-   },
-   {
-    "t": "Morphine Tartrate",
-    "u": "/drugs/morphine-tartrate/",
-    "l": "L5",
-    "i": "myofascial pain syndrome",
-    "lt": 32,
-    "lv": 24,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
-    "x": null
    },
    {
     "t": "Oxymetazoline",
@@ -2717,17 +2123,6 @@
     "x": 0
    },
    {
-    "t": "Vancomycin Hcl",
-    "u": "/drugs/vancomycin-hcl/",
-    "l": "L5",
-    "i": "diffuse scleroderma",
-    "lt": 30,
-    "lv": 24,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
-    "x": null
-   },
-   {
     "t": "Cefpodoxime",
     "u": "/drugs/cefpodoxime/",
     "l": "L5",
@@ -2750,17 +2145,6 @@
     "x": 0
    },
    {
-    "t": "Dextromethorphan Hydrobromide",
-    "u": "/drugs/dextromethorphan-hydrobromide/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 40,
-    "lv": 23,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
-   },
-   {
     "t": "Imatinib",
     "u": "/drugs/imatinib/",
     "l": "L5",
@@ -2770,17 +2154,6 @@
     "r": 3,
     "rs": "Corrected: \"and is registered in South Africa as a single-ingredient capsule.\"",
     "x": 0
-   },
-   {
-    "t": "Imatinib Mesylate",
-    "u": "/drugs/imatinib-mesylate/",
-    "l": "L5",
-    "i": "heart fibrosarcoma",
-    "lt": 26,
-    "lv": 23,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data was not provided in this Evidence Pack\" replaced with a sourced…",
-    "x": null
    },
    {
     "t": "L-Lysine",
@@ -2827,17 +2200,6 @@
     "x": 0
    },
    {
-    "t": "Benzylpenicillin Sodium",
-    "u": "/drugs/benzylpenicillin-sodium/",
-    "l": "L5",
-    "i": "pericoronitis",
-    "lt": 25,
-    "lv": 22,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Bimatoprost",
     "u": "/drugs/bimatoprost/",
     "l": "L5",
@@ -2858,17 +2220,6 @@
     "r": 3,
     "rs": "Removed: \"Three further valid registrations are not shown: Alcophyllex (G720 (OM)), Diatussin (biotussin)…",
     "x": 0
-   },
-   {
-    "t": "Theophylline Anhydrous",
-    "u": "/drugs/theophylline-anhydrous/",
-    "l": "L5",
-    "i": "thrombotic disease",
-    "lt": 38,
-    "lv": 22,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the compiled data\" replaced with a sourced…",
-    "x": null
    },
    {
     "t": "Carbocisteine",
@@ -2904,17 +2255,6 @@
     "x": 0
    },
    {
-    "t": "Fentanyl Citrate",
-    "u": "/drugs/fentanyl-citrate/",
-    "l": "L5",
-    "i": "nephrogenic syndrome of inappropriate antidiuresis",
-    "lt": 33,
-    "lv": 21,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
-   },
-   {
     "t": "Latanoprost",
     "u": "/drugs/latanoprost/",
     "l": "L5",
@@ -2937,17 +2277,6 @@
     "x": 0
    },
    {
-    "t": "Paroxetine Hydrochloride",
-    "u": "/drugs/paroxetine-hydrochloride/",
-    "l": "L5",
-    "i": "Ohdo syndrome and variants",
-    "lt": 28,
-    "lv": 21,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available for this drug\" replaced with a sourced…",
-    "x": null
-   },
-   {
     "t": "Clindamycin",
     "u": "/drugs/clindamycin/",
     "l": "L5",
@@ -2957,17 +2286,6 @@
     "r": 2,
     "rs": "Removed: \"All five registrations are currently valid\"",
     "x": 0
-   },
-   {
-    "t": "Clindamycin Phosphate",
-    "u": "/drugs/clindamycin-phosphate/",
-    "l": "L5",
-    "i": "punctate epithelial keratoconjunctivitis",
-    "lt": 25,
-    "lv": 20,
-    "r": 3,
-    "rs": "Removed: \"No SAHPRA-registered products were returned for Clindamycin Phosphate in the current Evidence Pack.…",
-    "x": null
    },
    {
     "t": "Mebendazole",
@@ -3014,17 +2332,6 @@
     "x": 0
    },
    {
-    "t": "Fluoxetine Hydrochloride",
-    "u": "/drugs/fluoxetine-hydrochloride/",
-    "l": "L5",
-    "i": "paranoid personality disorder",
-    "lt": 26,
-    "lv": 19,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data were not available for this report\" replaced with a sourced…",
-    "x": null
-   },
-   {
     "t": "L-Methionine",
     "u": "/drugs/l-methionine/",
     "l": "L5",
@@ -3056,17 +2363,6 @@
     "r": 3,
     "rs": "Removed: \"One further registration is held for Sinutab With Codeine (Reg. No. F/5.8/279, tablet)\"",
     "x": 0
-   },
-   {
-    "t": "Phenylpropanolamine Hydrochloride",
-    "u": "/drugs/phenylpropanolamine-hydrochloride/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 38,
-    "lv": 19,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
    },
    {
     "t": "Acetic Acid",
@@ -3111,17 +2407,6 @@
     "r": 2,
     "rs": "Removed: \"The product is a single-ingredient registration with a valid status\"",
     "x": 0
-   },
-   {
-    "t": "Cyclizine Tartrate",
-    "u": "/drugs/cyclizine-tartrate/",
-    "l": "L5",
-    "i": "allergic urticaria",
-    "lt": 31,
-    "lv": 18,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Dabigatran Etexilate",
@@ -3212,17 +2497,6 @@
     "x": 0
    },
    {
-    "t": "Verapamil Hcl",
-    "u": "/drugs/verapamil-hcl/",
-    "l": "L5",
-    "i": "obsolete bundle branch block",
-    "lt": 22,
-    "lv": 18,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report\" replaced with a…",
-    "x": null
-   },
-   {
     "t": "Ipratropium",
     "u": "/drugs/ipratropium/",
     "l": "L5",
@@ -3232,17 +2506,6 @@
     "r": 5,
     "rs": "Corrected: \"(for example, those with tablet or capsule forms)\"",
     "x": 0
-   },
-   {
-    "t": "Ipratropium Bromide",
-    "u": "/drugs/ipratropium-bromide/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 31,
-    "lv": 17,
-    "r": 2,
-    "rs": "Removed: \"No SAHPRA registration records were found for Ipratropium Bromide in the current data pull\"",
-    "x": null
    },
    {
     "t": "L-Serine",
@@ -3267,17 +2530,6 @@
     "x": 0
    },
    {
-    "t": "Pravastatin Sodium",
-    "u": "/drugs/pravastatin-sodium/",
-    "l": "L5",
-    "i": "HIV infectious disease",
-    "lt": 32,
-    "lv": 17,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
-    "x": null
-   },
-   {
     "t": "Quinapril",
     "u": "/drugs/quinapril/",
     "l": "L5",
@@ -3287,17 +2539,6 @@
     "r": 2,
     "rs": "Removed: \"All five registrations are valid and oral tablets. but the data compiled for this report classify…",
     "x": 0
-   },
-   {
-    "t": "Quinapril Hydrochloride",
-    "u": "/drugs/quinapril-hydrochloride/",
-    "l": "L5",
-    "i": "malignant hypertensive renal disease",
-    "lt": 42,
-    "lv": 17,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
    },
    {
     "t": "Serine",
@@ -3333,17 +2574,6 @@
     "x": 0
    },
    {
-    "t": "Warfarin Sodium",
-    "u": "/drugs/warfarin-sodium/",
-    "l": "L5",
-    "i": "heparin cofactor 2 deficiency",
-    "lt": 23,
-    "lv": 17,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
-   },
-   {
     "t": "Captopril",
     "u": "/drugs/captopril/",
     "l": "L5",
@@ -3375,17 +2605,6 @@
     "r": 3,
     "rs": "Removed: \"the available forms are oral tablets and syrup\"",
     "x": 0
-   },
-   {
-    "t": "Loperamide Hydrochloride",
-    "u": "/drugs/loperamide-hydrochloride/",
-    "l": "L5",
-    "i": "acute contagious conjunctivitis",
-    "lt": 22,
-    "lv": 16,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
-    "x": null
    },
    {
     "t": "Magnesium Hydroxide",
@@ -3421,17 +2640,6 @@
     "x": 0
    },
    {
-    "t": "Naphazoline Nitrate",
-    "u": "/drugs/naphazoline-nitrate/",
-    "l": "L5",
-    "i": "hypotrichosis simplex of the scalp",
-    "lt": 18,
-    "lv": 16,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
-    "x": null
-   },
-   {
     "t": "Dexpanthenol",
     "u": "/drugs/dexpanthenol/",
     "l": "L5",
@@ -3454,17 +2662,6 @@
     "x": 0
    },
    {
-    "t": "Dicyclomine Hydrochloride",
-    "u": "/drugs/dicyclomine-hydrochloride/",
-    "l": "L5",
-    "i": "cauda equina syndrome",
-    "lt": 36,
-    "lv": 15,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
-    "x": null
-   },
-   {
     "t": "Levodopa",
     "u": "/drugs/levodopa/",
     "l": "L5",
@@ -3485,17 +2682,6 @@
     "r": 2,
     "rs": "Removed: \"Both registrations are valid single-ingredient oral tablets\"",
     "x": 0
-   },
-   {
-    "t": "Propranolol Hydrochloride",
-    "u": "/drugs/propranolol-hydrochloride/",
-    "l": "L5",
-    "i": "distal myopathy, Tateyama type",
-    "lt": 29,
-    "lv": 15,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available in the data compiled for this report\" replaced…",
-    "x": null
    },
    {
     "t": "Acyclovir",
@@ -3564,17 +2750,6 @@
     "x": 0
    },
    {
-    "t": "Mupirocin Calcium",
-    "u": "/drugs/mupirocin-calcium/",
-    "l": "L5",
-    "i": "pleural empyema (disease)",
-    "lt": 15,
-    "lv": 14,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
-    "x": null
-   },
-   {
     "t": "Olopatadine",
     "u": "/drugs/olopatadine/",
     "l": "L5",
@@ -3586,17 +2761,6 @@
     "x": 0
    },
    {
-    "t": "Clomipramine Hydrochloride",
-    "u": "/drugs/clomipramine-hydrochloride/",
-    "l": "L5",
-    "i": "anxiety disorder",
-    "lt": 20,
-    "lv": 13,
-    "r": 1,
-    "rs": "\"MOA data is listed as unavailable\" replaced with a sourced mechanism-of-action statement",
-    "x": null
-   },
-   {
     "t": "Doxycycline",
     "u": "/drugs/doxycycline/",
     "l": "L5",
@@ -3606,17 +2770,6 @@
     "r": 2,
     "rs": "Removed: \"All three registrations are single-ingredient products and are currently valid\"",
     "x": 0
-   },
-   {
-    "t": "Doxycycline Hcl",
-    "u": "/drugs/doxycycline-hcl/",
-    "l": "L5",
-    "i": "punctate epithelial keratoconjunctivitis",
-    "lt": 28,
-    "lv": 13,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
-    "x": null
    },
    {
     "t": "Fenofibrate",
@@ -3639,17 +2792,6 @@
     "r": 2,
     "rs": "Removed: \"under six SAHPRA registrations\"",
     "x": 0
-   },
-   {
-    "t": "Flucloxacillin Sodium",
-    "u": "/drugs/flucloxacillin-sodium/",
-    "l": "L5",
-    "i": "conjunctivitis",
-    "lt": 21,
-    "lv": 13,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Isotretinoin",
@@ -3685,17 +2827,6 @@
     "x": 0
    },
    {
-    "t": "Phenytoin Sodium",
-    "u": "/drugs/phenytoin-sodium/",
-    "l": "L5",
-    "i": "trigeminal nerve neoplasm",
-    "lt": 14,
-    "lv": 12,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
-   },
-   {
     "t": "Pioglitazone",
     "u": "/drugs/pioglitazone/",
     "l": "L5",
@@ -3705,17 +2836,6 @@
     "r": 2,
     "rs": "Removed: \"Both registrations are valid single-ingredient oral products\"",
     "x": 0
-   },
-   {
-    "t": "Pioglitazone Hydrochloride",
-    "u": "/drugs/pioglitazone-hydrochloride/",
-    "l": "L5",
-    "i": "opsismodysplasia",
-    "lt": 14,
-    "lv": 12,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
    },
    {
     "t": "Stavudine",
@@ -3839,17 +2959,6 @@
     "x": 0
    },
    {
-    "t": "Amiloride Hydrochloride",
-    "u": "/drugs/amiloride-hydrochloride/",
-    "l": "L5",
-    "i": "malignant hypertensive renal disease",
-    "lt": 14,
-    "lv": 10,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Fusidic Acid",
     "u": "/drugs/fusidic-acid/",
     "l": "L5",
@@ -3859,17 +2968,6 @@
     "r": 5,
     "rs": "Corrected: \"and is marketed in South Africa as topical products.\"",
     "x": 0
-   },
-   {
-    "t": "Fusidic Acid Anhydrous",
-    "u": "/drugs/fusidic-acid-anhydrous/",
-    "l": "L5",
-    "i": "exposure keratitis",
-    "lt": 10,
-    "lv": 10,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available\" replaced with a sourced mechanism-of-action…",
-    "x": null
    },
    {
     "t": "Indacaterol",
@@ -4026,17 +3124,6 @@
     "x": 0
    },
    {
-    "t": "Zinc Acetate Dihydrate",
-    "u": "/drugs/zinc-acetate-dihydrate/",
-    "l": "L5",
-    "i": "severe nonproliferative diabetic retinopathy",
-    "lt": 8,
-    "lv": 8,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Adapalene",
     "u": "/drugs/adapalene/",
     "l": "L5",
@@ -4136,17 +3223,6 @@
     "x": 0
    },
    {
-    "t": "Orphenadrine Citrate",
-    "u": "/drugs/orphenadrine-citrate/",
-    "l": "L5",
-    "i": "retinal dystrophy with or without extraocular anomalies",
-    "lt": 9,
-    "lv": 7,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report, so this…",
-    "x": null
-   },
-   {
     "t": "Tetracycline",
     "u": "/drugs/tetracycline/",
     "l": "L5",
@@ -4224,17 +3300,6 @@
     "x": 0
    },
    {
-    "t": "Fenoterol Hydrobromide",
-    "u": "/drugs/fenoterol-hydrobromide/",
-    "l": "L5",
-    "i": "multiple system atrophy",
-    "lt": 13,
-    "lv": 6,
-    "r": 1,
-    "rs": "\"Detailed mechanism-of-action data are not available in the data compiled for this report, so t\" replaced…",
-    "x": null
-   },
-   {
     "t": "Ferrous Fumarate",
     "u": "/drugs/ferrous-fumarate/",
     "l": "L5",
@@ -4268,17 +3333,6 @@
     "x": 0
    },
    {
-    "t": "Leucovorin Calcium",
-    "u": "/drugs/leucovorin-calcium/",
-    "l": "L5",
-    "i": "primary hyperoxaluria",
-    "lt": 6,
-    "lv": 6,
-    "r": 1,
-    "rs": "\"Currently, detailed mechanism of action data is not available for this drug\" replaced with a sourced…",
-    "x": null
-   },
-   {
     "t": "Misoprostol",
     "u": "/drugs/misoprostol/",
     "l": "L5",
@@ -4310,17 +3364,6 @@
     "r": 2,
     "rs": "Removed: \"Two registrations are valid and two are cancelled\"",
     "x": 0
-   },
-   {
-    "t": "Tiotropium Bromide",
-    "u": "/drugs/tiotropium-bromide/",
-    "l": "L5",
-    "i": "respiratory malformation",
-    "lt": 9,
-    "lv": 6,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
-    "x": null
    },
    {
     "t": "Vilanterol",
@@ -4378,17 +3421,6 @@
     "x": 0
    },
    {
-    "t": "Cinchocaine Hydrochloride",
-    "u": "/drugs/cinchocaine-hydrochloride/",
-    "l": "L5",
-    "i": "bronchitis",
-    "lt": 6,
-    "lv": 5,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Digoxin",
     "u": "/drugs/digoxin/",
     "l": "L5",
@@ -4420,17 +3452,6 @@
     "r": 3,
     "rs": "Corrected: \"Route compatibility assessment (only an oral effervescent tablet is currently registered)\"",
     "x": 0
-   },
-   {
-    "t": "Pheniramine Maleate",
-    "u": "/drugs/pheniramine-maleate/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 9,
-    "lv": 5,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data is not available in the data compiled for this report\" replaced with a…",
-    "x": null
    },
    {
     "t": "Sulfanilamide",
@@ -4499,17 +3520,6 @@
     "x": 0
    },
    {
-    "t": "Diphenylpyraline Hydrochloride",
-    "u": "/drugs/diphenylpyraline-hydrochloride/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 8,
-    "lv": 4,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Econazole",
     "u": "/drugs/econazole/",
     "l": "L5",
@@ -4519,17 +3529,6 @@
     "r": 4,
     "rs": "Corrected: \"A cream-only product may therefore be a poor fit for this indication.\"",
     "x": 0
-   },
-   {
-    "t": "Econazole Nitrate",
-    "u": "/drugs/econazole-nitrate/",
-    "l": "L5",
-    "i": "ectothrix infectious disease",
-    "lt": 8,
-    "lv": 4,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Ergocalciferol",
@@ -4642,17 +3641,6 @@
     "x": 0
    },
    {
-    "t": "Dihydrocodeine Tartrate",
-    "u": "/drugs/dihydrocodeine-tartrate/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 4,
-    "lv": 3,
-    "r": 1,
-    "rs": "\"Detailed mechanism of action data are not available in the data compiled for this report\" replaced with a…",
-    "x": null
-   },
-   {
     "t": "Dipyridamole",
     "u": "/drugs/dipyridamole/",
     "l": "L5",
@@ -4717,17 +3705,6 @@
     "r": 2,
     "rs": "Removed: \"Both registrations are single-ingredient products and currently valid\"",
     "x": 0
-   },
-   {
-    "t": "Alfuzosin Hydrochloride",
-    "u": "/drugs/alfuzosin-hydrochloride/",
-    "l": "L5",
-    "i": "Ambras type hypertrichosis universalis congenita",
-    "lt": 4,
-    "lv": 2,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Artemether",

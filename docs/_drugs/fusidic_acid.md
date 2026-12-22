@@ -3,6 +3,7 @@ layout: default
 title: Fusidic Acid
 parent: Model Prediction Only (L5)
 nav_order: 242
+drugbank_id: DB02703
 evidence_level: L5
 indication_count: 10
 monitor_inn: "Fusidic acid"
