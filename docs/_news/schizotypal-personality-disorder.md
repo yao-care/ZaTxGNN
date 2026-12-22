@@ -3,7 +3,7 @@ layout: default
 title: "schizotypal (schizotypal personality disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about schizotypal (schizotypal personality disorder). 1 articles, 13 related drugs."
+description: "Health news about schizotypal (schizotypal personality disorder). 1 articles, 7 related drugs."
 permalink: /news/schizotypal-personality-disorder/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about schizotypal (schizotypal personality disorder)?">
-<strong>schizotypal (schizotypal personality disorder)</strong> currently has <strong>1 news articles</strong> and 13 related drugs.
+<strong>schizotypal (schizotypal personality disorder)</strong> currently has <strong>1 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">

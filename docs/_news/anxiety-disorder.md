@@ -3,7 +3,7 @@ layout: default
 title: "anxiety (anxiety disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about anxiety (anxiety disorder). 50 articles, 5 related drugs."
+description: "Health news about anxiety (anxiety disorder). 50 articles, 4 related drugs."
 permalink: /news/anxiety-disorder/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about anxiety (anxiety disorder)?">
-<strong>anxiety (anxiety disorder)</strong> currently has <strong>50 news articles</strong> and 5 related drugs.
+<strong>anxiety (anxiety disorder)</strong> currently has <strong>50 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,6 +41,14 @@ This page brings together the latest health news about “anxiety” and lists t
 </div>
 
 ## Related News (50)
+
+### [Brain network peripheral pathways show alterations in people with insomnia and anxiety](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ3NnSGpKVktXZ1AtT2l4dXBmLUxwUkEzcERXU3BVN1djN1dGcy1xREN1MnI2Rmk5emtOZHBlZWQ3ZjZlSHFGblRBdk5Rd0NuMjFfMUJPVktXbE5wTHRuQmpCY3NBU0JzRDJsbjh0WWFrZGNuMkVGMHNTVUdyY0VKU1hTdWQtQkIxeXVYbUV3OUNHaDI1Nm9ZWmREazlMejdBMHd4aFdoRjc?oc=5)
+
+2026-12-22
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ3NnSGpKVktXZ1AtT2l4dXBmLUxwUkEzcERXU3BVN1djN1dGcy1xREN1MnI2Rmk5emtOZHBlZWQ3ZjZlSHFGblRBdk5Rd0NuMjFfMUJPVktXbE5wTHRuQmpCY3NBU0JzRDJsbjh0WWFrZGNuMkVGMHNTVUdyY0VKU1hTdWQtQkIxeXVYbUV3OUNHaDI1Nm9ZWmREazlMejdBMHd4aFdoRjc?oc=5)
+
+---
 
 ### [Young people with anxiety disorders have older brains - Mare Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSk8xeXBrZWZIZVluc2NrS1hYWjBmWmFYSFdKZ3JpQ0ZJcHAyNTlQb3lTM0tBdWZ1NVBLOHRJWllMS2hocm9PM3JKZkdULWUtbjJBSlJNd1FHc21qeTNudEVTNTdQOGZfRi1mOTNfREc5MWRMdmZWb2tFTmw4clRHV1l1LXhLaXBjVGU1UTdfUEtseW9Q?oc=5)
 
@@ -431,14 +439,6 @@ Source: [Trend Hunter](https://news.google.com/rss/articles/CBMinwFBVV95cUxOc1dq
 2026-12-05
 
 Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxQMVNSMGhYdW9UbDRENExlTXg3aTJmdTlXTmlJWS0tZGlySno2WHpkWnpmWGVEd0NrcEdBMk9QaEp2WEsxci1IUm1WTEhid1VheG1jWkJKU1hrelVYNDNVQnY2ZTNMWDRLcExNcWcycE9lWnRaSEx3OVJPcmR3bEpmTk82MA?oc=5)
-
----
-
-### [A Video Game Is Being Tested as an Anxiety Treatment for Teens: What to Know - Trend Hunter](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUEVGQVhwTkJ3U3hjakxuUzVWRDA2dndUSU15TU1sUU42MUxkTHBTdlVlUk9vT3pGZkwwMnN3Vy1VRkRWZ2hZWVFiWW5qZU0xOENjVC1id1J6RXlzd0w0eElqMi0xMWhsdEdlbE9hblJWMklaQ2FEZ1ZQcEhJN0xhd0JldkxUcVp2eE5aX3ktRk0tdXQ4NHNtb0RYR2p6Tld1Q0g2dTNvZnc?oc=5)
-
-2026-12-04
-
-Source: [Trend Hunter](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUEVGQVhwTkJ3U3hjakxuUzVWRDA2dndUSU15TU1sUU42MUxkTHBTdlVlUk9vT3pGZkwwMnN3Vy1VRkRWZ2hZWVFiWW5qZU0xOENjVC1id1J6RXlzd0w0eElqMi0xMWhsdEdlbE9hblJWMklaQ2FEZ1ZQcEhJN0xhd0JldkxUcVp2eE5aX3ktRk0tdXQ4NHNtb0RYR2p6Tld1Q0g2dTNvZnc?oc=5)
 
 ---
 

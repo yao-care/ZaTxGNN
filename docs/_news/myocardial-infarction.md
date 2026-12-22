@@ -3,9 +3,9 @@ layout: default
 title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 17 articles, 2 related drugs."
+description: "Health news about heart attack (myocardial infarction). 18 articles, 2 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # heart attack (myocardial infarction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>17 news articles</strong> and 2 related drugs.
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>18 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (17)
+## Related News (18)
+
+### [Five warning signs of a heart attack ahead of three 'deadliest days' of the year](https://news.google.com/rss/articles/CBMijgFBVV95cUxOMC1nSF9pMVEyX01xS2lHZlRlb3VnbDZCeldMd2MzaXp3UTM1My1VMEYyMk5GS1A0aWVRYXhVQktBMG15OF9oWl9sUm9ielNNSFUycm85eXc0WklLQ1ZMa2hRa2lZYmNIOS12RDJuTlRiNmFRR0UzakU3VmY4YTNJZFFYUmRsaVBaclYweWtR?oc=5)
+
+2026-12-22
+
+Source: [UNILAD](https://news.google.com/rss/articles/CBMijgFBVV95cUxOMC1nSF9pMVEyX01xS2lHZlRlb3VnbDZCeldMd2MzaXp3UTM1My1VMEYyMk5GS1A0aWVRYXhVQktBMG15OF9oWl9sUm9ielNNSFUycm85eXc0WklLQ1ZMa2hRa2lZYmNIOS12RDJuTlRiNmFRR0UzakU3VmY4YTNJZFFYUmRsaVBaclYweWtR?oc=5)
+
+---
 
 ### [A 25-year-old suffered a life-threatening heart attack from a torn artery—but doctors avoided a stent - Medical Daily](https://news.google.com/rss/articles/CBMihwFBVV95cUxPU2xkQlhLUnhFN3dsY0lVeHB2RlRRdVVZd2lJUUc0UGZya2N2RjcwWnVmZVUwak5UTmpwWkM1RXBGaFgwQ0RXOUIwc3hpQkEybmNEZHdKMkMwdmxZT1FVcUwwUTdNdllQUXc1b0RVaUJhSmZoRTdYNXFlMlpVVFVUU0ROQjhZOVk?oc=5)
 

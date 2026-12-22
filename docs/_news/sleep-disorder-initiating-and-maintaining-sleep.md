@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "sleeplessness (sleep disorder, initiating and maintaining sleep) News"
+title: "insomnia (sleep disorder, initiating and maintaining sleep) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sleeplessness (sleep disorder, initiating and maintaining sleep). 26 articles, 1 related drugs."
+description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 33 articles, 1 related drugs."
 permalink: /news/sleep-disorder-initiating-and-maintaining-sleep/
 last_modified_at: 2026-12-22
 ---
 
-# sleeplessness (sleep disorder, initiating and maintaining sleep) News
+# insomnia (sleep disorder, initiating and maintaining sleep) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about sleeplessness (sleep disorder, initiating and maintaining sleep)?">
-<strong>sleeplessness (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about insomnia (sleep disorder, initiating and maintaining sleep)?">
+<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>33 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “sleeplessness” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “insomnia” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,13 +30,69 @@ This page brings together the latest health news about “sleeplessness” and l
 </ul>
 </div>
 
-## Related News (26)
+## Related News (33)
+
+### [Can Insomnia Cookies Bake Up More Growth? - QSR Magazine](https://news.google.com/rss/articles/CBMigAFBVV95cUxOMUZjY045MDVVaThWS3g3bHZ5YzR4MmE2cTM2XzA0R3hxLXMweE5yQ25MMFlEblMzRjhISWxiekhRbmFpXzhQLWh1VTA4UFFXay0yRlNxT1JfVTktRW4zcUk2RTRPYldhY3RDRUtNR0hRaXc4YURPM0xNV2JFV0E1TA?oc=5)
+
+2026-12-22
+
+Source: [QSR Magazine](https://news.google.com/rss/articles/CBMigAFBVV95cUxOMUZjY045MDVVaThWS3g3bHZ5YzR4MmE2cTM2XzA0R3hxLXMweE5yQ25MMFlEblMzRjhISWxiekhRbmFpXzhQLWh1VTA4UFFXay0yRlNxT1JfVTktRW4zcUk2RTRPYldhY3RDRUtNR0hRaXc4YURPM0xNV2JFV0E1TA?oc=5)
+
+---
+
+### [“supernal girl, your bed is made of bones” // “on insomnia”](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BaFJMTWVITG1jcEQxVVlSU0lVNzlmelR0YThZbkw2cl9ZdkhsaC1mZF9iOEhPdTBia0ExejZ3WS02bTFma2JFSmNydHBSZEdjYVppeW5wbk05MmotVHc?oc=5)
+
+2026-12-22
+
+Source: [Substack](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BaFJMTWVITG1jcEQxVVlSU0lVNzlmelR0YThZbkw2cl9ZdkhsaC1mZF9iOEhPdTBia0ExejZ3WS02bTFma2JFSmNydHBSZEdjYVppeW5wbk05MmotVHc?oc=5)
+
+---
+
+### [Brain network peripheral pathways show alterations in people with insomnia and anxiety](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ3NnSGpKVktXZ1AtT2l4dXBmLUxwUkEzcERXU3BVN1djN1dGcy1xREN1MnI2Rmk5emtOZHBlZWQ3ZjZlSHFGblRBdk5Rd0NuMjFfMUJPVktXbE5wTHRuQmpCY3NBU0JzRDJsbjh0WWFrZGNuMkVGMHNTVUdyY0VKU1hTdWQtQkIxeXVYbUV3OUNHaDI1Nm9ZWmREazlMejdBMHd4aFdoRjc?oc=5)
+
+2026-12-22
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ3NnSGpKVktXZ1AtT2l4dXBmLUxwUkEzcERXU3BVN1djN1dGcy1xREN1MnI2Rmk5emtOZHBlZWQ3ZjZlSHFGblRBdk5Rd0NuMjFfMUJPVktXbE5wTHRuQmpCY3NBU0JzRDJsbjh0WWFrZGNuMkVGMHNTVUdyY0VKU1hTdWQtQkIxeXVYbUV3OUNHaDI1Nm9ZWmREazlMejdBMHd4aFdoRjc?oc=5)
+
+---
+
+### [Nxera partner Holling launches QUVIVIQ insomnia treatment in Taiwan for adults](https://news.google.com/rss/articles/CBMigwFBVV95cUxOU25GYjM3SFZXLXpNUmhEYkRUTGVoeE56eXMwbDZDWXJhU0RrN2VTa2xpTmxpaHZTYmRZX000NXFUSDVkTEpxQ2R6ZU1GUTVsaUx4ZkZ4WkVGeEJoM0VyaDB4T2FuRktvVnlleTlFcnF0a2tDamRScVRqWXhzNXVNRFhqTQ?oc=5)
+
+2026-12-22
+
+Source: [Pluang](https://news.google.com/rss/articles/CBMigwFBVV95cUxOU25GYjM3SFZXLXpNUmhEYkRUTGVoeE56eXMwbDZDWXJhU0RrN2VTa2xpTmxpaHZTYmRZX000NXFUSDVkTEpxQ2R6ZU1GUTVsaUx4ZkZ4WkVGeEJoM0VyaDB4T2FuRktvVnlleTlFcnF0a2tDamRScVRqWXhzNXVNRFhqTQ?oc=5)
+
+---
+
+### [Nxera Pharma Announces Launch of Daridorexant in Taiwan for the Treatment of Insomnia](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcS1MZ3NHSFZfaWQ4dnItNXo1eVQ4cjhELU0zYkhKVlVCd2lfZ1JMT0JFUk5vS1JqU0tONUcxLWptMzgzUjNYVjcyREQtZm1VbWVYVHFrT3l2UENHbWg2endRZ1Q0Um1EZDhlZTM2aGl0VTRBQzh6RHAtVmlTUUk1OWVJcWl5VzlrY3hka1d6UHA4MDRYSWhDU0tPMHRWS05LNFNZcFJZajlLbVYtRnVCd3dNU09ES3lHRU8xUTczdjhPRHZHajRyOGhDa2RncEExOHMtUEo4R2xkQUZPc2dPN2xZc0dlOXJfbWRmZmRR?oc=5)
+
+2026-12-22
+
+Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcS1MZ3NHSFZfaWQ4dnItNXo1eVQ4cjhELU0zYkhKVlVCd2lfZ1JMT0JFUk5vS1JqU0tONUcxLWptMzgzUjNYVjcyREQtZm1VbWVYVHFrT3l2UENHbWg2endRZ1Q0Um1EZDhlZTM2aGl0VTRBQzh6RHAtVmlTUUk1OWVJcWl5VzlrY3hka1d6UHA4MDRYSWhDU0tPMHRWS05LNFNZcFJZajlLbVYtRnVCd3dNU09ES3lHRU8xUTczdjhPRHZHajRyOGhDa2RncEExOHMtUEo4R2xkQUZPc2dPN2xZc0dlOXJfbWRmZmRR?oc=5)
+
+---
+
+### [Avecho raises $5.5 million to open eight more sites in its cannabidiol insomnia trial](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZDBraGJKZWFtNHVEamllQkVRem81RFZPejdhUVJTMVlFOGtzeEwzNW9GZ3lSR1A4WGgyODRycGlRamMxd1U2TDdiQld1NWtSZ2VzemtPcEZVOHJTRW0wUTJnTEh2eVZSTGxId1Y4QW4zbnNTbl9yTmgyYW1HWWIwbGZ0Mm9KRUs0dlY1RnExYUtIUUlNU3Q2ZzdQcm13OEVuY25KOE1QMEV1NVllR3JEUzBCMG9jNXNaeG1V?oc=5)
+
+2026-12-22
+
+Source: [BiotechDispatch](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZDBraGJKZWFtNHVEamllQkVRem81RFZPejdhUVJTMVlFOGtzeEwzNW9GZ3lSR1A4WGgyODRycGlRamMxd1U2TDdiQld1NWtSZ2VzemtPcEZVOHJTRW0wUTJnTEh2eVZSTGxId1Y4QW4zbnNTbl9yTmgyYW1HWWIwbGZ0Mm9KRUs0dlY1RnExYUtIUUlNU3Q2ZzdQcm13OEVuY25KOE1QMEV1NVllR3JEUzBCMG9jNXNaeG1V?oc=5)
+
+---
 
 ### [Fighter Jon Jones in pain to sleeplessness, UFC reappearance dream shaken](https://news.google.com/rss/articles/CBMirwFBVV95cUxOY1dhVFZBa3hjUnVnRWR6a1QzdnRlcmZBcU1MMFF3TnhOdnZkSjRJRUREZFZBTndna3JvMldjOVJ4VkRBa2wtVkRYZzdMS1hLSDBhNUd1T1dSTzhCNC00cGdneTVRLUVrNWtEMnNFeC1vZnhfYlVwYTFKZHN3OVY3NUdkQXR4dU1XVVVpME41eGd1cmM4UlBGQjg0dWJvVGQ5eVhRWERNRTQyWVRZREVj?oc=5)
 
 2026-12-22
 
 Source: [Laodong.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxOY1dhVFZBa3hjUnVnRWR6a1QzdnRlcmZBcU1MMFF3TnhOdnZkSjRJRUREZFZBTndna3JvMldjOVJ4VkRBa2wtVkRYZzdMS1hLSDBhNUd1T1dSTzhCNC00cGdneTVRLUVrNWtEMnNFeC1vZnhfYlVwYTFKZHN3OVY3NUdkQXR4dU1XVVVpME41eGd1cmM4UlBGQjg0dWJvVGQ5eVhRWERNRTQyWVRZREVj?oc=5)
+
+---
+
+### [Avecho (ASX:AVE): ASX Listed Biotech Widens Its Insomnia Trial - Kalkine Media](https://news.google.com/rss/articles/CBMipAFBVV95cUxQT3Bwb3VPUlU2YTBOOFl6UkpIRlUwVUI5cE92T05qbUVWRlMwR2JwNVZlSVc3NDQzdk5yQmppRkYyTU1iSFB5eHFoejg1QjE3ajRwUVE2Rjlsd0VyN1h2eDRZRTdiM21MM3dqc3lMQy1sUGhJX08ySFBYY2pBTnlEV2w0eENLMkhTQTBjRGw0bGh6cmFvaWV6TGIzVldvcC12RUQ2aA?oc=5)
+
+2026-12-21
+
+Source: [Kalkine Media](https://news.google.com/rss/articles/CBMipAFBVV95cUxQT3Bwb3VPUlU2YTBOOFl6UkpIRlUwVUI5cE92T05qbUVWRlMwR2JwNVZlSVc3NDQzdk5yQmppRkYyTU1iSFB5eHFoejg1QjE3ajRwUVE2Rjlsd0VyN1h2eDRZRTdiM21MM3dqc3lMQy1sUGhJX08ySFBYY2pBTnlEV2w0eENLMkhTQTBjRGw0bGh6cmFvaWV6TGIzVldvcC12RUQ2aA?oc=5)
 
 ---
 

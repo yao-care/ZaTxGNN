@@ -3,9 +3,9 @@ layout: default
 title: "Parkinson's (Parkinson disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Parkinson's (Parkinson disease). 9 articles, 2 related drugs."
+description: "Health news about Parkinson's (Parkinson disease). 10 articles, 2 related drugs."
 permalink: /news/parkinson-disease/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Parkinson's (Parkinson disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Parkinson's (Parkinson disease)?">
-<strong>Parkinson's (Parkinson disease)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
+<strong>Parkinson's (Parkinson disease)</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “Parkinson's” and lis
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Brain models aid search for rare juvenile parkinsonism treatment - Parkinson's News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGNkeFQxbDBLa2JvZTdVRm44UG1XS1pHWWZlN0dWcEtPR2c1TUZPZDRxYXkzblVLZjJiQi1oUE9EN1BvM01ici1PZ0VRVGZQRzUyMGhRTS1FTUp5WWlXdktjNUJudG4xMzZ3MlNjSlNkaTQwU01md1hmNHpKb3Nmb2xmR19IbDVFN2NPZ2gwcmlrUVE5YWE5Y0JiVk9HaTA?oc=5)
+
+2026-12-22
+
+Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGNkeFQxbDBLa2JvZTdVRm44UG1XS1pHWWZlN0dWcEtPR2c1TUZPZDRxYXkzblVLZjJiQi1oUE9EN1BvM01ici1PZ0VRVGZQRzUyMGhRTS1FTUp5WWlXdktjNUJudG4xMzZ3MlNjSlNkaTQwU01md1hmNHpKb3Nmb2xmR19IbDVFN2NPZ2gwcmlrUVE5YWE5Y0JiVk9HaTA?oc=5)
+
+---
 
 ### [Lao Cai Provincial Traditional Medicine Hospital updates its knowledge on the diagnosis and treatment of Parkinson's disease.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaDdjYzhDSzB5OXNsRjIta3FjbWdzSno2ODZpYmFEY2puc0V4eWJScXJSMWVOYVR4VmRkaTZMQ0R2OHg4YnFyT1ZoWkdBck5LQzJERVgyREpTeDFTSmtwYUFXb1p3aE1RT0VibEd0SExPTFZfYjlDNUwxSHQzaTl3aFdES0NjZmVfTzJZNFViTjJ0VmVzVjQ5dTJaMEFrOTdPU0hTYVVva3dpd0ZfZm95YWxRN1Q4RThk?oc=5)
 

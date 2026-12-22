@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Flucloxacillin with the late
 
 ## Related News (50)
 
+### [Inflammatory Arthritis Tied to VTE Risk Across Subtypes](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm1JSUFsQ3hNOWU0dnRaRFdISTctSmNic2Z1Zkx5WnpHSkljX2M5VjFwaUtaWEI1am5nUFl2YUdJRWUxVVJzenM0dGJEOGwtMXZza3AzUExfR1E5WXEwRmZFMVV0aGlPU20yQS1KV1J1eExVZzliTWU1dFRpb3pCOHVsOXFUUGJ5T2VvMkZtZGtfZTdRU3FrZkdzcmRhejBTOGZCN2ZsNVVNaTg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">inflammatory arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “inflammatory arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm1JSUFsQ3hNOWU0dnRaRFdISTctSmNic2Z1Zkx5WnpHSkljX2M5VjFwaUtaWEI1am5nUFl2YUdJRWUxVVJzenM0dGJEOGwtMXZza3AzUExfR1E5WXEwRmZFMVV0aGlPU20yQS1KV1J1eExVZzliTWU1dFRpb3pCOHVsOXFUUGJ5T2VvMkZtZGtfZTdRU3FrZkdzcmRhejBTOGZCN2ZsNVVNaTg?oc=5)
+
+---
+
 ### [Fungal Ulcer in Patient With Rheumatoid Arthritis Preceded Cancer Diagnosis](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3Ixdm00UW4zWjN6X3lwMlB1dkZ6dHdpT3dVMzU2SVJrV2hDdjJ0SGM4d1hBa2JQc01IMFFGNWZmLTVnVklKZzJhZHFpdG8tdEpxMC13OVc3akhGX3JneEhSQUFLa2FBUmY4UGZwUktYVmJ4QnNTU0VZcGxkRTRvRk5NR0RUV21RQWR0dm1NRDRUQ2hoUDM4ZV9vSlhGbnNBNVE?oc=5)
 
 2026-12-22 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">cancer</span>
@@ -531,16 +541,6 @@ Source: [Inshorts](https://news.google.com/rss/articles/CBMirAFBVV95cUxNdk9QQ3Jl
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [ET HealthWorld](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUExFajVLX0hfRk4xc24zMjFUS2pXWlZ4dXcxdDNWeXZJb3N4S1VudjFQMWwtRXhLdm1oR1o4WUlMOENjWU45NXh5Y2M0QUlaa1Eta19LZHRfbTUtZ0tQdk5mbWhxdDR4R1hpaG9sQUc1ZHNJdlIzdURScVREUVhJNHkwbF84WHAxQk9TektWRGZEc3ZucFBuUmxuN0lmNTl2bUZDcEpjU0lnVm9XaklocWVmeEFJSjJMcXhIZDNxWklXSl80Q2Z2ckxxVVJMVk1XMHJRQWVjNno5cER3dFpqakVjWdIB6AFBVV95cUxNc1J6RnNVTkRTeWVKYmF2SkJCQkhwSVNDbEdob0FUSTl3WHJfY08ydVFPNDk2c2lIQjY4U3RncnpRQTJVdGFkLVNQOGFvRE5SUTdGRU1RNDg4R0pLcERwMVQ5UnRzZms5U21QNk5pajBwMkJHSGdDeXNWWTNWaHVKb0FTcmQ4NzVJR09aejJ6XzE3OTNfUjd3MmRCNE1tWThKVjJRUTFiWVZlRHdlOG1JNVRnQnJyUmlVTmFSZ3pKVnVsX05FeC15SC0zYjlDZ2t6cmJJWDBWaUZhZUJINkI1a0VPMVEwTFVU?oc=5)
-
----
-
-### [Deaths involving diabetes and blood clots in the lungs have nearly tripled in 25 years in the US](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG9ra1VEWTV0d182cGF3NElYZzE4LVZxRURKOUpZaFVmNTJQeTNwSGp5OEd3TmZjVHNKMTBPZHZOREtacHYyY2J6cmUtM2JacGE5MEczR21XdWROY0FST0JGT0cwd3VtbXV2VHhXRHRaRmsxWmtEWVY1SGJNUGpMaWgxRXRlbkpNX0JDUlI1TGpqV29RWHlfank3RkY1Skk4QVU1RXh6elRtYlZXN3Ywa3VZbjZfeVh1M19CX29QaVd5emR1Q0xUcGJ2amFnb21wblc5N1laZWlOUQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">blood clots</span>
-
-<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
-
-Source: [Diabetes.co.uk](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG9ra1VEWTV0d182cGF3NElYZzE4LVZxRURKOUpZaFVmNTJQeTNwSGp5OEd3TmZjVHNKMTBPZHZOREtacHYyY2J6cmUtM2JacGE5MEczR21XdWROY0FST0JGT0cwd3VtbXV2VHhXRHRaRmsxWmtEWVY1SGJNUGpMaWgxRXRlbkpNX0JDUlI1TGpqV29RWHlfank3RkY1Skk4QVU1RXh6elRtYlZXN3Ywa3VZbjZfeVh1M19CX29QaVd5emR1Q0xUcGJ2amFnb21wblc5N1laZWlOUQ?oc=5)
 
 ---
 

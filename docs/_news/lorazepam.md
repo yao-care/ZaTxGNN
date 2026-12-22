@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lorazepam. 1 predicted indications."
 permalink: /news/lorazepam/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Lorazepam News
@@ -34,6 +34,16 @@ This page combines the AI-predicted indications for Lorazepam with the latest he
 </div>
 
 ## Related News (50)
+
+### [Brain network peripheral pathways show alterations in people with insomnia and anxiety](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ3NnSGpKVktXZ1AtT2l4dXBmLUxwUkEzcERXU3BVN1djN1dGcy1xREN1MnI2Rmk5emtOZHBlZWQ3ZjZlSHFGblRBdk5Rd0NuMjFfMUJPVktXbE5wTHRuQmpCY3NBU0JzRDJsbjh0WWFrZGNuMkVGMHNTVUdyY0VKU1hTdWQtQkIxeXVYbUV3OUNHaDI1Nm9ZWmREazlMejdBMHd4aFdoRjc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ3NnSGpKVktXZ1AtT2l4dXBmLUxwUkEzcERXU3BVN1djN1dGcy1xREN1MnI2Rmk5emtOZHBlZWQ3ZjZlSHFGblRBdk5Rd0NuMjFfMUJPVktXbE5wTHRuQmpCY3NBU0JzRDJsbjh0WWFrZGNuMkVGMHNTVUdyY0VKU1hTdWQtQkIxeXVYbUV3OUNHaDI1Nm9ZWmREazlMejdBMHd4aFdoRjc?oc=5)
+
+---
 
 ### [Young people with anxiety disorders have older brains - Mare Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSk8xeXBrZWZIZVluc2NrS1hYWjBmWmFYSFdKZ3JpQ0ZJcHAyNTlQb3lTM0tBdWZ1NVBLOHRJWllMS2hocm9PM3JKZkdULWUtbjJBSlJNd1FHc21qeTNudEVTNTdQOGZfRi1mOTNfREc5MWRMdmZWb2tFTmw4clRHV1l1LXhLaXBjVGU1UTdfUEtseW9Q?oc=5)
 
@@ -522,16 +532,6 @@ Source: [Trend Hunter](https://news.google.com/rss/articles/CBMinwFBVV95cUxOc1dq
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [스포츠조선](https://news.google.com/rss/articles/CBMigwFBVV95cUxQMVNSMGhYdW9UbDRENExlTXg3aTJmdTlXTmlJWS0tZGlySno2WHpkWnpmWGVEd0NrcEdBMk9QaEp2WEsxci1IUm1WTEhid1VheG1jWkJKU1hrelVYNDNVQnY2ZTNMWDRLcExNcWcycE9lWnRaSEx3OVJPcmR3bEpmTk82MA?oc=5)
-
----
-
-### [A Video Game Is Being Tested as an Anxiety Treatment for Teens: What to Know - Trend Hunter](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUEVGQVhwTkJ3U3hjakxuUzVWRDA2dndUSU15TU1sUU42MUxkTHBTdlVlUk9vT3pGZkwwMnN3Vy1VRkRWZ2hZWVFiWW5qZU0xOENjVC1id1J6RXlzd0w0eElqMi0xMWhsdEdlbE9hblJWMklaQ2FEZ1ZQcEhJN0xhd0JldkxUcVp2eE5aX3ktRk0tdXQ4NHNtb0RYR2p6Tld1Q0g2dTNvZnc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Trend Hunter](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUEVGQVhwTkJ3U3hjakxuUzVWRDA2dndUSU15TU1sUU42MUxkTHBTdlVlUk9vT3pGZkwwMnN3Vy1VRkRWZ2hZWVFiWW5qZU0xOENjVC1id1J6RXlzd0w0eElqMi0xMWhsdEdlbE9hblJWMklaQ2FEZ1ZQcEhJN0xhd0JldkxUcVp2eE5aX3ktRk0tdXQ4NHNtb0RYR2p6Tld1Q0g2dTNvZnc?oc=5)
 
 ---
 

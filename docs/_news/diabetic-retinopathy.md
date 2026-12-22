@@ -3,7 +3,7 @@ layout: default
 title: "diabetic eye disease (diabetic retinopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetic eye disease (diabetic retinopathy). 9 articles, 3 related drugs."
+description: "Health news about diabetic eye disease (diabetic retinopathy). 9 articles, 2 related drugs."
 permalink: /news/diabetic-retinopathy/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about diabetic eye disease (diabetic retinopathy)?">
-<strong>diabetic eye disease (diabetic retinopathy)</strong> currently has <strong>9 news articles</strong> and 3 related drugs.
+<strong>diabetic eye disease (diabetic retinopathy)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">

@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 
 ## Related News (50)
 
+### [Brain models aid search for rare juvenile parkinsonism treatment - Parkinson's News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGNkeFQxbDBLa2JvZTdVRm44UG1XS1pHWWZlN0dWcEtPR2c1TUZPZDRxYXkzblVLZjJiQi1oUE9EN1BvM01ici1PZ0VRVGZQRzUyMGhRTS1FTUp5WWlXdktjNUJudG4xMzZ3MlNjSlNkaTQwU01md1hmNHpKb3Nmb2xmR19IbDVFN2NPZ2gwcmlrUVE5YWE5Y0JiVk9HaTA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Parkinson's</span> <span class="news-indication-tag">juvenile parkinsonism</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGNkeFQxbDBLa2JvZTdVRm44UG1XS1pHWWZlN0dWcEtPR2c1TUZPZDRxYXkzblVLZjJiQi1oUE9EN1BvM01ici1PZ0VRVGZQRzUyMGhRTS1FTUp5WWlXdktjNUJudG4xMzZ3MlNjSlNkaTQwU01md1hmNHpKb3Nmb2xmR19IbDVFN2NPZ2gwcmlrUVE5YWE5Y0JiVk9HaTA?oc=5)
+
+---
+
 ### [How ADHD Shapes Speech Patterns in Children and Adults](https://news.google.com/rss/articles/CBMingFBVV95cUxNclhCTVhLeG1HOUhoQ1VCcjVqb3ZYY1V4UjJzSG9saVowNWNTX0J2bzIzYzlaa253d0dEVG5pRDkycnJoVUszeXF5OGllLTA5YjFYX0VBV0xQXzk1MUNtdmFHaldDVXR6bERzb2U4b0lhZDRHM2QtR0MtUXg0MFBLcVhvWnVxc3BVNW51bVRPd05DUHFOS2d2anRrYXI3UQ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">ADHD</span>
@@ -531,16 +541,6 @@ Source: [NeurologyLive](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZFA
 <span class="news-basis">Link: “restless legs syndrome” → original (approved) indication</span>
 
 Source: [Webull](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCaGZzSmZTLVZockFrM3hpR1lVa2FtQXl4NlZnUGZjV3c3ejFyd0hsQ0tDSkhmbzBkOENxN3lvaXFpWUh4TU8xY0UtZlgyWHJ3T2xCTF8xdVA?oc=5)
-
----
-
-### [RLStop founder answers common questions about restless legs at night](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkJOaW9NYWQ0dThZZUhYdzZhR25KU2Z2MUdBUEg2emNTSlpPRksyLS1YSWNjQ1ZmU0NkX2hkemxkTk9lNl9qU3VnZmptX0xuQThXVlZiZGhUaTZRSFFmN21HcUhUb2RtWjVXWUNYNlhJQzhVRk9HUVBTTGUzUzFyUDVXRmlPVG9qbXhmRjdvaGlUVGZSWUFfRmhGRQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">restless legs</span>
-
-<span class="news-basis">Link: “restless legs” → original (approved) indication</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkJOaW9NYWQ0dThZZUhYdzZhR25KU2Z2MUdBUEg2emNTSlpPRksyLS1YSWNjQ1ZmU0NkX2hkemxkTk9lNl9qU3VnZmptX0xuQThXVlZiZGhUaTZRSFFmN21HcUhUb2RtWjVXWUNYNlhJQzhVRk9HUVBTTGUzUzFyUDVXRmlPVG9qbXhmRjdvaGlUVGZSWUFfRmhGRQ?oc=5)
 
 ---
 

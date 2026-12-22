@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Sodium?">
-<strong>Sodium</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
+<strong>Sodium</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Sodium with the latest healt
 <p><a href="{{ '/drugs/sodium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (20)
+
+### [Lorundrostat Safety: Monitoring Potassium, Sodium, and Kidney Function - HCP Live](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNl9KSGozQ1YwdEhPN0RqTk9DN1dycm1xYTdaaUNkcW9NQjZBRkRBNktWaV93c3pVelM3eEpnUGEybmVYSDFkNjM3dkNzcWgtRTRmVDdsSUV1NFNydnVoUkJwUFlURExsU3ZLUFBWOE9DclNXV1lOZlVHMS1IUExtaGNybVcxcFlEYWxIYzljQnhCRVJ6blFwd0xBRlY?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Potassium</span> <span class="news-drug-tag">Sodium</span>
+
+<span class="news-basis">Link: “sodium” → the news mentions this drug</span>
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNl9KSGozQ1YwdEhPN0RqTk9DN1dycm1xYTdaaUNkcW9NQjZBRkRBNktWaV93c3pVelM3eEpnUGEybmVYSDFkNjM3dkNzcWgtRTRmVDdsSUV1NFNydnVoUkJwUFlURExsU3ZLUFBWOE9DclNXV1lOZlVHMS1IUExtaGNybVcxcFlEYWxIYzljQnhCRVJ6blFwd0xBRlY?oc=5)
+
+---
+
+### [The ‘old wives tales’ that are science-backed from indigestion to immunity - The Sun](https://news.google.com/rss/articles/CBMioAFBVV95cUxNS2RWRUJoQV95bDdzaWVjRlpKQmZkaEd1WF80SGM1ZW1rUGdBajNhUThUWGtZSXF4UE03dVdwX1RLdVdzZUFfdFlWV1RVY0plVXQxRHdCQnJDWVd3cGZfUlFEaFJ1TXozdkNrYjd5R2lZUjJGaHJJRkFhbmVMcU9EVjhNTmJaMnpEOUVwQUtaZDZ6Rnc4bC1LdTR4OGxKa2pW?oc=5)
+
+2026-12-22 <span class="news-indication-tag">indigestion</span>
+
+<span class="news-basis">Link: “indigestion” → predicted indication “dyspepsia” (L5)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMioAFBVV95cUxNS2RWRUJoQV95bDdzaWVjRlpKQmZkaEd1WF80SGM1ZW1rUGdBajNhUThUWGtZSXF4UE03dVdwX1RLdVdzZUFfdFlWV1RVY0plVXQxRHdCQnJDWVd3cGZfUlFEaFJ1TXozdkNrYjd5R2lZUjJGaHJJRkFhbmVMcU9EVjhNTmJaMnpEOUVwQUtaZDZ6Rnc4bC1LdTR4OGxKa2pW?oc=5)
+
+---
+
+### [Bloated? Yoga instructors reveal 6 poses that get rid of indigestion quickly - Woman & Home](https://news.google.com/rss/articles/CBMic0FVX3lxTFBuQ3RXZmlsU3ZIR1hoSEhZNGVRWWdJSWZtQ3BYMm9GeEZBWlZyTU9yT3FlV0RzQ1hneDhtOXBSNldsdWVGUjVvaXZxU3BjYkwyd1JfczQ1c1pPTTFiQ3RBaXZ6X2ZLQm1ldFdVR1JaRE5ta2s?oc=5)
+
+2026-12-22 <span class="news-indication-tag">indigestion</span>
+
+<span class="news-basis">Link: “indigestion” → predicted indication “dyspepsia” (L5)</span>
+
+Source: [Woman & Home](https://news.google.com/rss/articles/CBMic0FVX3lxTFBuQ3RXZmlsU3ZIR1hoSEhZNGVRWWdJSWZtQ3BYMm9GeEZBWlZyTU9yT3FlV0RzQ1hneDhtOXBSNldsdWVGUjVvaXZxU3BjYkwyd1JfczQ1c1pPTTFiQ3RBaXZ6X2ZLQm1ldFdVR1JaRE5ta2s?oc=5)
+
+---
 
 ### [Doctor explains if papaya really helps with constipation, bloating and indigestion | Health - Hindustan Times](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUjhhcjJRd1dPYXVaRzc4cElnRVhHNVBDR0twRkRlcTFGQlM2TWVKaFpQWGpFZW9QVkctZHEtRGt5Z3JPT0V4R3FGdk1NOGhwT0tsNElDcVFadFlHdElHWncwY2c5T2NNNkpidEVqOHJHSDlWaVplX1ZlbGlQczRHWkdselBrSXNNNlZfVXlaX095MXhWbE41QmJtbVBxUzVRSTN5aDZNVWl0VkR0cG0wR2EzN1FZTWhtSjR0R2IxbEppdkhpaDJETGVqMEU5SjFoelFnR3p2RTg3SlBlV1VYTXJxZ3RRMllWRmfSAeoBQVVfeXFMT1I4YXIyUXdXT2F1Wkc3OHBJZ0VYRzVQQ0dLcEZEZXExRkJTNk1lSmhaUFhqRWVvUFZHLWRxLURreWdyT09FeEdxRnZNTThocE9LbDRJQ3FRWnRZR3RJR1p3MGNnOU9jTTZKYnRFajhyR0g5VmlaZV9WZWxpUHM0R1pHbHpQa0lzTTZWX1V5Wl9PeTF4VmxONUJibW1QcVM1UUkzeWg2TVVpdFZEdHBtMEdhMzdRWU1obUo0dEdiMWxKaXZIaWgyRExlajBFOUoxaHpRZ0d6dkU4N0pQZVdVWE1ycWd0UTJZVkZn?oc=5)
 

@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 
 ## Related News (50)
 
+### [Inflammatory Arthritis Tied to VTE Risk Across Subtypes](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm1JSUFsQ3hNOWU0dnRaRFdISTctSmNic2Z1Zkx5WnpHSkljX2M5VjFwaUtaWEI1am5nUFl2YUdJRWUxVVJzenM0dGJEOGwtMXZza3AzUExfR1E5WXEwRmZFMVV0aGlPU20yQS1KV1J1eExVZzliTWU1dFRpb3pCOHVsOXFUUGJ5T2VvMkZtZGtfZTdRU3FrZkdzcmRhejBTOGZCN2ZsNVVNaTg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">inflammatory arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “inflammatory arthritis” → predicted indication “rheumatoid arthritis” (L5); “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm1JSUFsQ3hNOWU0dnRaRFdISTctSmNic2Z1Zkx5WnpHSkljX2M5VjFwaUtaWEI1am5nUFl2YUdJRWUxVVJzenM0dGJEOGwtMXZza3AzUExfR1E5WXEwRmZFMVV0aGlPU20yQS1KV1J1eExVZzliTWU1dFRpb3pCOHVsOXFUUGJ5T2VvMkZtZGtfZTdRU3FrZkdzcmRhejBTOGZCN2ZsNVVNaTg?oc=5)
+
+---
+
 ### [Fungal Ulcer in Patient With Rheumatoid Arthritis Preceded Cancer Diagnosis](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3Ixdm00UW4zWjN6X3lwMlB1dkZ6dHdpT3dVMzU2SVJrV2hDdjJ0SGM4d1hBa2JQc01IMFFGNWZmLTVnVklKZzJhZHFpdG8tdEpxMC13OVc3akhGX3JneEhSQUFLa2FBUmY4UGZwUktYVmJ4QnNTU0VZcGxkRTRvRk5NR0RUV21RQWR0dm1NRDRUQ2hoUDM4ZV9vSlhGbnNBNVE?oc=5)
 
 2026-12-22 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">cancer</span>
@@ -528,16 +538,6 @@ Source: [Daily Express](https://news.google.com/rss/articles/CBMiigFBVV95cUxOUkt
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5); “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Times Now](https://news.google.com/rss/articles/CBMiigJBVV95cUxQZ3Y2akRjTDRSUmRPWXlDMFNZT2YxZ2NuTTZCRDFvLXY0X05Pdmt4bTdQZlV1NGtZcE9DRm1WUndEVXpZZ3pFel81WlFlQy1aQ1kxcGtUd1p0S0xUVncxb1R4RlNLLWRacEpkUmt5WTJmMkRIck90MjkydGw0djhoWkFBeXM1ekJOMTNTcHNmZi1OLWRHOFNKTXp3cUNkT3hUTFRUcWZkV2U2cXJEM1lhcFYyMnh2dU02dHdyeThvYWJrNlBOOUQ4X3VsTHBLdmxXQ3pHbVhFTGxLdWdoQXJVekRVTGlSMUhudHpYQ2g3eEhjdmw2TG9FdHFuYnQ5ZDBfcUF3c2VDTVVhUdIBjwJBVV95cUxOOHB2M3kyNFpQMWc3NlZJeWFxV0dxaHEtVnVFQnFfSTBCc3pIOWE4UTRPdmczN1UzbUI4VlNZZmUzekpWNkoxMTd5WDd6QUJpRkpEQVRoNjI0UFRwMDRCV2VvbWZMZVpMcnpBYnk5ck5lenNVME5FSGtPX01WSGIxVGdoRzF0T2dNWlpNaENjNjc5bmpPREVMZ05YRE9FRGhFaGVNNmd2T29QMVVjNWp1UUNmbmNJbnR1MVpzWXlmLVdxT0RnZk5pRmJvS3dRTlVuamN1QXdoWlBpNWF3Rk5jRWxKUDlYQ2lqRVlQWGNCaXJQQ3M0ZVZWMlhrVFVCSlpaQWRNZXdaQUpwT1Rhd19n?oc=5)
-
----
-
-### [Boy diagnosed with arthritis at six-years-old spends every month in hospital - Wales Online](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUEUxYnN5OWI1YzJ1TUI3cklLaERlQUh2enFUa3ROQjVuWXF3M2M5aFlBUnFKMjZZZE91ZzVGQWxhLXkxMmZGTFpmVUFRYkpiTVhGa2h6TlVHd2JKd0FiU2U0S1YzRllxdDFTZ201NUlYZnphSHZQb3FJclZ3TEpIQ1NCOGhRak5OMk1CNdIBkgFBVV95cUxNWUlXM3JnWVF6bHVIS2U0dl9GcXRxVG8waHpwdGVmbHd1NWJpNGttOG1MV1oxV1oyUGFsbU5vME9YLTBPdFliUmo1Zm9LbTh0amYwWWNpbmhVeFBNUXFmUC1fYUw2XzZRT3pCYWt1bUVVUjF2bnp3ZjdOWmJuUFVDYlE4MW4tTHdRM2ZZcDY4MGU3dw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Wales Online](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUEUxYnN5OWI1YzJ1TUI3cklLaERlQUh2enFUa3ROQjVuWXF3M2M5aFlBUnFKMjZZZE91ZzVGQWxhLXkxMmZGTFpmVUFRYkpiTVhGa2h6TlVHd2JKd0FiU2U0S1YzRllxdDFTZ201NUlYZnphSHZQb3FJclZ3TEpIQ1NCOGhRak5OMk1CNdIBkgFBVV95cUxNWUlXM3JnWVF6bHVIS2U0dl9GcXRxVG8waHpwdGVmbHd1NWJpNGttOG1MV1oxV1oyUGFsbU5vME9YLTBPdFliUmo1Zm9LbTh0amYwWWNpbmhVeFBNUXFmUC1fYUw2XzZRT3pCYWt1bUVVUjF2bnp3ZjdOWmJuUFVDYlE4MW4tTHdRM2ZZcDY4MGU3dw?oc=5)
 
 ---
 

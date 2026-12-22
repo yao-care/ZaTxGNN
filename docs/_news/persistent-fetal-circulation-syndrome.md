@@ -3,7 +3,7 @@ layout: default
 title: "PPHN (persistent fetal circulation syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about PPHN (persistent fetal circulation syndrome). 2 articles, 2 related drugs."
+description: "Health news about PPHN (persistent fetal circulation syndrome). 2 articles, 1 related drugs."
 permalink: /news/persistent-fetal-circulation-syndrome/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about PPHN (persistent fetal circulation syndrome)?">
-<strong>PPHN (persistent fetal circulation syndrome)</strong> currently has <strong>2 news articles</strong> and 2 related drugs.
+<strong>PPHN (persistent fetal circulation syndrome)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">

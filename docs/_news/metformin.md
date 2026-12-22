@@ -39,6 +39,26 @@ This page combines the AI-predicted indications for Metformin with the latest he
 
 ## Related News (50)
 
+### [WHO, WDF identify progress, gaps in Ghana’s diabetes, hypertension care - Peoples Gazette Nigeria](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQTA4b09seHdfanhBeGx1QnRMTk1oWF9aS2UtV1k5dzEzbzF0NXlTY1h1UXFqWUxGMmJWOE1NOGlJcnpkcGNfWUVfOF81Zk9ka24tYm05TXlZRVgyX0hwaFd5cnRSWHFJc2JVeGVlOG9FY3d3RTYzeFlyejQtS0lmbmVXb3FiNjRNRURTOHhDbXh0MUZvR3c?oc=5)
+
+2026-12-22 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Peoples Gazette Nigeria](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQTA4b09seHdfanhBeGx1QnRMTk1oWF9aS2UtV1k5dzEzbzF0NXlTY1h1UXFqWUxGMmJWOE1NOGlJcnpkcGNfWUVfOF81Zk9ka24tYm05TXlZRVgyX0hwaFd5cnRSWHFJc2JVeGVlOG9FY3d3RTYzeFlyejQtS0lmbmVXb3FiNjRNRURTOHhDbXh0MUZvR3c?oc=5)
+
+---
+
+### [Review Maps Ferroptosis Hypothesis in Diabetic Foot Bone Infection](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRUZ6aWJlX0htSnZIOGhpdl92NnotdXl0aThmTDNvYkRJTHo4VFc5OHhRVVI5T2tBektUcm0wWmx1UFJUMkV2WnBCdWxKZG1EZzB3Wm85OWxham9RaXRmeVhQOUVyVGx0dnpSUUhsVXJpczBHSnpTbUh3Ni1fQjRNNzg3aUpHYkkyOEZYOUVrTzVXRXZDQ2c?oc=5)
+
+2026-12-22 <span class="news-indication-tag">diabetic</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRUZ6aWJlX0htSnZIOGhpdl92NnotdXl0aThmTDNvYkRJTHo4VFc5OHhRVVI5T2tBektUcm0wWmx1UFJUMkV2WnBCdWxKZG1EZzB3Wm85OWxham9RaXRmeVhQOUVyVGx0dnpSUUhsVXJpczBHSnpTbUh3Ni1fQjRNNzg3aUpHYkkyOEZYOUVrTzVXRXZDQ2c?oc=5)
+
+---
+
 ### [Mivocabtagene Autoleucel Gets FDA Priority Review for Stiff Person Syndrome - Neurology Advisor](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdGNBWWtWcVktdGNYdGJfMElRbjl0ZFBWY203SnBEdGhyc0tLYkk5ZWFlSV9xYXZNNUN0WEpPdC1heTdUWTRsSXRBRm13VmdWRlFUQTZOSjRGdVowcXZBcDc2clNQWURES1hUQkRwQkliVDJJT0dCYWQzSko4NFFCaHFOdXZFTHdUVjZmUVhMdFFMWURsd3ZpR2xsMmFDYkI5UkVET1YwSmh0cjVCNlU3Zm9tdw?oc=5)
 
 2026-12-21 <span class="news-indication-tag">stiff person syndrome</span>
@@ -516,26 +536,6 @@ Source: [Britannica](https://news.google.com/rss/articles/CBMinAFBVV95cUxNc3Jud0
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOblhkYnZ3aUl2bHJYWlZ5TzQ1d19MS3hYcFJ6cE5lR0k4a1piVVQ3WERscTZYM29YRndvMXVGNVFCZkl0c0M5ODEwLU13d2FoV3JLbWtrZ2NESDlOeUFtOXNHeVhUeWtlWUpPRUtETlhrcktmRzA0Sm1ETVpqYWozcFJQalo5OXdhVjZyc3dia1pDelhFUEFlVHRfNDFVWGxCUnN6M21hTFJmOG9uR2FoWk9TLXQ2UzMxQUh5bWl2OG5NcnA5dzJHblNTS09SdFZkOWhRcTNhRE5rSEFkUlZ4U1FEVzd0QlV3TGFmejVPOFhkMWJ0?oc=5) · [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxOaVFnMjV2UWNUTzlYN3VmU0FPZVZ2dFNkcHgwV2QwVmFSSXE5b1M2Q1l0VllXZ1lnRDVDV3dYRGZDNWhmaXBxTEIwR0s2ZjYya3ZaZlJ2RzlCcFRDTnVtNl9RbWVjdDJ3elEtQTZjR3dsbVRIMU5QUnlkWEczdVN1Snh2Z3dqcTRKYzg1N1ctemNSVmdraG5GcXB5RmwyTFM1UjNXTENKTGJLN2xJRGdhbU01V3Q0Ni1yMnVHOW9SYmQzYzFKcm5YcW5IQnY4ak5XUnRaLTVLdFVVYWQ1eHUzcDkwUllXcmxTQ05ueVgxczFGTU13cERKbGEtSy1RbTVwdW9fY2VOYXlvNGJTS3c?oc=5)
-
----
-
-### [Deaths involving diabetes and blood clots in the lungs have nearly tripled in 25 years in the US](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG9ra1VEWTV0d182cGF3NElYZzE4LVZxRURKOUpZaFVmNTJQeTNwSGp5OEd3TmZjVHNKMTBPZHZOREtacHYyY2J6cmUtM2JacGE5MEczR21XdWROY0FST0JGT0cwd3VtbXV2VHhXRHRaRmsxWmtEWVY1SGJNUGpMaWgxRXRlbkpNX0JDUlI1TGpqV29RWHlfank3RkY1Skk4QVU1RXh6elRtYlZXN3Ywa3VZbjZfeVh1M19CX29QaVd5emR1Q0xUcGJ2amFnb21wblc5N1laZWlOUQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">blood clots</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Diabetes.co.uk](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG9ra1VEWTV0d182cGF3NElYZzE4LVZxRURKOUpZaFVmNTJQeTNwSGp5OEd3TmZjVHNKMTBPZHZOREtacHYyY2J6cmUtM2JacGE5MEczR21XdWROY0FST0JGT0cwd3VtbXV2VHhXRHRaRmsxWmtEWVY1SGJNUGpMaWgxRXRlbkpNX0JDUlI1TGpqV29RWHlfank3RkY1Skk4QVU1RXh6elRtYlZXN3Ywa3VZbjZfeVh1M19CX29QaVd5emR1Q0xUcGJ2amFnb21wblc5N1laZWlOUQ?oc=5)
-
----
-
-### [CITE Study Finds 32 Percent of Indian Patients With Type 2 Diabetes Have Chronic Kidney Disease - Medical Dialogues](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNV0kyZ1FEZWEwblhuMmRYbFN2SVZ4d0U3Z2hqT1JqLVVEWEMzRUgxcGlELWdNQVdUWUQ2MFNfaGhoRU10UzNqZkFSOUJ1M0dDbmdiM1JjOUNLOExnQnpZS3gxSlBObkl0Y3NGcWlnN0hEb2V4QlZaVkRzTy03MUlCRXpwUXgtNjFHUVpSLUZ1SWtXTW1fZjZxazBvUlhqdHFXalBmVTZROEVIYUkwSnVpdk5hZFB3dHIxOE5tc2Q4TG1zTVFhd21DZ1ptT2JUQTBrOU1BRkpiMXgyOXAxWGM40gHkAUFVX3lxTFBxMk5ZZ1VNYUFIMEw4aVhabjdMRF9xeFVHbUJnV1lDZlR6NDZHV0FINEtyWVRQc1NBbERLMWRfZlZ6Nk1sTFdaZEFjYzdWR0NEd1JOSi04UU92Rjk3cDNfNkpCTThHd0lvM01oVjZTSEYyMWd1emlhUkxMYUpUc0s0MjBTU3NZOTd1Nm9RTmVrRFRPLVNOTFBYbHFiZnRqSVpvWXFNTThPR3pwVzlOSkRXTmY2Z1dQMVBzbEFjZWZncDg4dmZjTmhzRkUzZWt6TDVqTnhFaXF1V3hTUDBNZFRmS1RtQw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNV0kyZ1FEZWEwblhuMmRYbFN2SVZ4d0U3Z2hqT1JqLVVEWEMzRUgxcGlELWdNQVdUWUQ2MFNfaGhoRU10UzNqZkFSOUJ1M0dDbmdiM1JjOUNLOExnQnpZS3gxSlBObkl0Y3NGcWlnN0hEb2V4QlZaVkRzTy03MUlCRXpwUXgtNjFHUVpSLUZ1SWtXTW1fZjZxazBvUlhqdHFXalBmVTZROEVIYUkwSnVpdk5hZFB3dHIxOE5tc2Q4TG1zTVFhd21DZ1ptT2JUQTBrOU1BRkpiMXgyOXAxWGM40gHkAUFVX3lxTFBxMk5ZZ1VNYUFIMEw4aVhabjdMRF9xeFVHbUJnV1lDZlR6NDZHV0FINEtyWVRQc1NBbERLMWRfZlZ6Nk1sTFdaZEFjYzdWR0NEd1JOSi04UU92Rjk3cDNfNkpCTThHd0lvM01oVjZTSEYyMWd1emlhUkxMYUpUc0s0MjBTU3NZOTd1Nm9RTmVrRFRPLVNOTFBYbHFiZnRqSVpvWXFNTThPR3pwVzlOSkRXTmY2Z1dQMVBzbEFjZWZncDg4dmZjTmhzRkUzZWt6TDVqTnhFaXF1V3hTUDBNZFRmS1RtQw?oc=5)
 
 ---
 

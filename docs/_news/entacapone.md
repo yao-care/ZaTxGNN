@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Entacapone. 10 predicted indications."
 permalink: /news/entacapone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Entacapone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Entacapone?">
-<strong>Entacapone</strong> currently has <strong>18 news articles</strong>, with 10 predicted indications.
+<strong>Entacapone</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Entacapone with the latest h
 <p><a href="{{ '/drugs/entacapone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (20)
+
+### [Brain models aid search for rare juvenile parkinsonism treatment - Parkinson's News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGNkeFQxbDBLa2JvZTdVRm44UG1XS1pHWWZlN0dWcEtPR2c1TUZPZDRxYXkzblVLZjJiQi1oUE9EN1BvM01ici1PZ0VRVGZQRzUyMGhRTS1FTUp5WWlXdktjNUJudG4xMzZ3MlNjSlNkaTQwU01md1hmNHpKb3Nmb2xmR19IbDVFN2NPZ2gwcmlrUVE5YWE5Y0JiVk9HaTA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Parkinson's</span> <span class="news-indication-tag">juvenile parkinsonism</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication; “juvenile parkinsonism” → predicted indication “paralysis agitans, juvenile, of Hunt” (L5)</span>
+
+Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGNkeFQxbDBLa2JvZTdVRm44UG1XS1pHWWZlN0dWcEtPR2c1TUZPZDRxYXkzblVLZjJiQi1oUE9EN1BvM01ici1PZ0VRVGZQRzUyMGhRTS1FTUp5WWlXdktjNUJudG4xMzZ3MlNjSlNkaTQwU01md1hmNHpKb3Nmb2xmR19IbDVFN2NPZ2gwcmlrUVE5YWE5Y0JiVk9HaTA?oc=5)
+
+---
 
 ### [New Brain Models Reveal Clues to Rare Juvenile Parkinsonism, Point to Potential Treatment - Mount Sinai](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVHJ0N0tWVmhlTDA1WVJaNjE0Zk44REpxUENuRXBtRkpmMnZ6bU44cmViUWpIOURMMHlNb3lXZWdUSVhZM0dZa2lPMkhFQVdIM3ZsVm8tRjh5eHNtTlhjQkw3cGhYa01vMEF1WVhTbGRBeXpBc1picTZlTDhxSm1qMkt6elhzdjc2SG53S1ZEQTBKeVk1WGNjRE9PY0RHTUlaRy1HYVliUWFCejNCMENZUE93dk9MQ3hzRjhCM1EtYTV6RnBvNDc2UmwyWHBnTXI0?oc=5)
 
@@ -101,6 +111,16 @@ Source: [NeurologyLive](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZFA
 <span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
 
 Source: [Calgary Citizen](https://news.google.com/rss/articles/CBMifEFVX3lxTE93b2hnWWpGR0hmcURPQ2s3Vi1nX0pVWmFvQlVhMnlPbF9WOFFtTklORE9pWVRFdE5jWnY5Z2oxVFlLZERycjFZZ2VhbXZuRmt3NVFxNkJTRGk2RUdvVnRqcGcwVXpMeUZVUFdVT2ZCMDkzT1JjdmVTaVdYdGo?oc=5)
+
+---
+
+### [A Naturally Occurring Molecule Could Help Treat Juvenile Parkinsonism - Technology Networks](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMnpDaXU0b1oweWxyUWhONmExN0lyMVpTY01mdDhiN1Q0b3liNWN0emRKTS1oXzJNX0dWZGYtT1JKYlhrUG8yYzQ5MmVvemU5WjY3aVBHbFRPMWRSbjR5ZFR5Z2Q2emNSTTBJa2loZ05SMThja2tLekFlSGtZYkFPQy1iWGxOcFFBVm1EUGtuY2dTcTVjUThjRkQxX3BtYy1mNGZHbWdjTldNNXpURk9obVBPWTZ2OU5LbjRZUmtfeUZBdE1PYUhLNg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">juvenile parkinsonism</span>
+
+<span class="news-basis">Link: “juvenile parkinsonism” → predicted indication “paralysis agitans, juvenile, of Hunt” (L5)</span>
+
+Source: [Technology Networks](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMnpDaXU0b1oweWxyUWhONmExN0lyMVpTY01mdDhiN1Q0b3liNWN0emRKTS1oXzJNX0dWZGYtT1JKYlhrUG8yYzQ5MmVvemU5WjY3aVBHbFRPMWRSbjR5ZFR5Z2Q2emNSTTBJa2loZ05SMThja2tLekFlSGtZYkFPQy1iWGxOcFFBVm1EUGtuY2dTcTVjUThjRkQxX3BtYy1mNGZHbWdjTldNNXpURk9obVBPWTZ2OU5LbjRZUmtfeUZBdE1PYUhLNg?oc=5)
 
 ---
 

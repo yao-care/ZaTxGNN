@@ -3,7 +3,7 @@ layout: default
 title: "stiff person syndrome (classic stiff person syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about stiff person syndrome (classic stiff person syndrome). 5 articles, 13 related drugs."
+description: "Health news about stiff person syndrome (classic stiff person syndrome). 5 articles, 11 related drugs."
 permalink: /news/classic-stiff-person-syndrome/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about stiff person syndrome (classic stiff person syndrome)?">
-<strong>stiff person syndrome (classic stiff person syndrome)</strong> currently has <strong>5 news articles</strong> and 13 related drugs.
+<strong>stiff person syndrome (classic stiff person syndrome)</strong> currently has <strong>5 news articles</strong> and 11 related drugs.
 </p>
 
 <div class="key-takeaway">

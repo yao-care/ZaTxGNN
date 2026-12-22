@@ -3,7 +3,7 @@ layout: default
 title: "silent stroke (mri defined brain infarct) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about silent stroke (mri defined brain infarct). 1 articles, 2 related drugs."
+description: "Health news about silent stroke (mri defined brain infarct). 1 articles, 1 related drugs."
 permalink: /news/mri-defined-brain-infarct/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about silent stroke (mri defined brain infarct)?">
-<strong>silent stroke (mri defined brain infarct)</strong> currently has <strong>1 news articles</strong> and 2 related drugs.
+<strong>silent stroke (mri defined brain infarct)</strong> currently has <strong>1 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">

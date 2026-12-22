@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 
 ## Related News (50)
 
+### [Brain network peripheral pathways show alterations in people with insomnia and anxiety](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ3NnSGpKVktXZ1AtT2l4dXBmLUxwUkEzcERXU3BVN1djN1dGcy1xREN1MnI2Rmk5emtOZHBlZWQ3ZjZlSHFGblRBdk5Rd0NuMjFfMUJPVktXbE5wTHRuQmpCY3NBU0JzRDJsbjh0WWFrZGNuMkVGMHNTVUdyY0VKU1hTdWQtQkIxeXVYbUV3OUNHaDI1Nm9ZWmREazlMejdBMHd4aFdoRjc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">insomnia</span>
+
+<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ3NnSGpKVktXZ1AtT2l4dXBmLUxwUkEzcERXU3BVN1djN1dGcy1xREN1MnI2Rmk5emtOZHBlZWQ3ZjZlSHFGblRBdk5Rd0NuMjFfMUJPVktXbE5wTHRuQmpCY3NBU0JzRDJsbjh0WWFrZGNuMkVGMHNTVUdyY0VKU1hTdWQtQkIxeXVYbUV3OUNHaDI1Nm9ZWmREazlMejdBMHd4aFdoRjc?oc=5)
+
+---
+
 ### [How ADHD Shapes Speech Patterns in Children and Adults](https://news.google.com/rss/articles/CBMingFBVV95cUxNclhCTVhLeG1HOUhoQ1VCcjVqb3ZYY1V4UjJzSG9saVowNWNTX0J2bzIzYzlaa253d0dEVG5pRDkycnJoVUszeXF5OGllLTA5YjFYX0VBV0xQXzk1MUNtdmFHaldDVXR6bERzb2U4b0lhZDRHM2QtR0MtUXg0MFBLcVhvWnVxc3BVNW51bVRPd05DUHFOS2d2anRrYXI3UQ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">ADHD</span>
@@ -529,16 +539,6 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMidkFVX3lxTE1sRUJ
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
 
 Source: [The Straits Times](https://news.google.com/rss/articles/CBMivwFBVV95cUxOdEtDLWpJeWdTdWNCaFBNd2ZiRnc5V0E0UnZkVGlSNl9yTzFkQmhQTFdveEk1MVN3TE9xQTVQVGszd19EVTFmcmczXzR6c1FCU3k2amhkSEFWdXdYVU9BQzIwSEpGZ01RMGs4cHNfei1GTDBYd2Q1OXJHTzhaWFg0ZzFhc0t5YXEzYV9FSV9qTTAtRDJEVEI5QzZGcW5QZmdhdnhxSXNDRTluT1FBMENjTWk0MjU5SkNHckxfTlgxcw?oc=5)
-
----
-
-### [Managing Food Allergy Anxiety: The Calm Connect Coach Model](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZW5fUDFONkQ5MmFfcDFIVHZ2NmF3c3kxM0M5elBQSWh0ekt1YWtManF2VzJ1VGRSY2htTHRUZ3g3QV9UVzdXZ3l3LTMtNDg0TDhsdmppUllkQThnVEVzWWlETFRDREVlS2dQRVJMbzRsRTlDemxQUEwwTDRFbVQtU2xXLUxWMjdlNnZjd1B3?oc=5)
-
-2026-12-12 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZW5fUDFONkQ5MmFfcDFIVHZ2NmF3c3kxM0M5elBQSWh0ekt1YWtManF2VzJ1VGRSY2htTHRUZ3g3QV9UVzdXZ3l3LTMtNDg0TDhsdmppUllkQThnVEVzWWlETFRDREVlS2dQRVJMbzRsRTlDemxQUEwwTDRFbVQtU2xXLUxWMjdlNnZjd1B3?oc=5)
 
 ---
 

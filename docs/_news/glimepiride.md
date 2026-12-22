@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Glimepiride with the latest 
 
 ## Related News (50)
 
+### [WHO, WDF identify progress, gaps in Ghana’s diabetes, hypertension care - Peoples Gazette Nigeria](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQTA4b09seHdfanhBeGx1QnRMTk1oWF9aS2UtV1k5dzEzbzF0NXlTY1h1UXFqWUxGMmJWOE1NOGlJcnpkcGNfWUVfOF81Zk9ka24tYm05TXlZRVgyX0hwaFd5cnRSWHFJc2JVeGVlOG9FY3d3RTYzeFlyejQtS0lmbmVXb3FiNjRNRURTOHhDbXh0MUZvR3c?oc=5)
+
+2026-12-22 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Peoples Gazette Nigeria](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQTA4b09seHdfanhBeGx1QnRMTk1oWF9aS2UtV1k5dzEzbzF0NXlTY1h1UXFqWUxGMmJWOE1NOGlJcnpkcGNfWUVfOF81Zk9ka24tYm05TXlZRVgyX0hwaFd5cnRSWHFJc2JVeGVlOG9FY3d3RTYzeFlyejQtS0lmbmVXb3FiNjRNRURTOHhDbXh0MUZvR3c?oc=5)
+
+---
+
+### [Review Maps Ferroptosis Hypothesis in Diabetic Foot Bone Infection](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRUZ6aWJlX0htSnZIOGhpdl92NnotdXl0aThmTDNvYkRJTHo4VFc5OHhRVVI5T2tBektUcm0wWmx1UFJUMkV2WnBCdWxKZG1EZzB3Wm85OWxham9RaXRmeVhQOUVyVGx0dnpSUUhsVXJpczBHSnpTbUh3Ni1fQjRNNzg3aUpHYkkyOEZYOUVrTzVXRXZDQ2c?oc=5)
+
+2026-12-22 <span class="news-indication-tag">diabetic</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRUZ6aWJlX0htSnZIOGhpdl92NnotdXl0aThmTDNvYkRJTHo4VFc5OHhRVVI5T2tBektUcm0wWmx1UFJUMkV2WnBCdWxKZG1EZzB3Wm85OWxham9RaXRmeVhQOUVyVGx0dnpSUUhsVXJpczBHSnpTbUh3Ni1fQjRNNzg3aUpHYkkyOEZYOUVrTzVXRXZDQ2c?oc=5)
+
+---
+
 ### [Mivocabtagene Autoleucel Gets FDA Priority Review for Stiff Person Syndrome - Neurology Advisor](https://news.google.com/rss/articles/CBMiswFBVV95cUxQdGNBWWtWcVktdGNYdGJfMElRbjl0ZFBWY203SnBEdGhyc0tLYkk5ZWFlSV9xYXZNNUN0WEpPdC1heTdUWTRsSXRBRm13VmdWRlFUQTZOSjRGdVowcXZBcDc2clNQWURES1hUQkRwQkliVDJJT0dCYWQzSko4NFFCaHFOdXZFTHdUVjZmUVhMdFFMWURsd3ZpR2xsMmFDYkI5UkVET1YwSmh0cjVCNlU3Zm9tdw?oc=5)
 
 2026-12-21 <span class="news-indication-tag">stiff person syndrome</span>
@@ -520,26 +540,6 @@ Source: [Diabetes.co.uk](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNV0kyZ1FEZWEwblhuMmRYbFN2SVZ4d0U3Z2hqT1JqLVVEWEMzRUgxcGlELWdNQVdUWUQ2MFNfaGhoRU10UzNqZkFSOUJ1M0dDbmdiM1JjOUNLOExnQnpZS3gxSlBObkl0Y3NGcWlnN0hEb2V4QlZaVkRzTy03MUlCRXpwUXgtNjFHUVpSLUZ1SWtXTW1fZjZxazBvUlhqdHFXalBmVTZROEVIYUkwSnVpdk5hZFB3dHIxOE5tc2Q4TG1zTVFhd21DZ1ptT2JUQTBrOU1BRkpiMXgyOXAxWGM40gHkAUFVX3lxTFBxMk5ZZ1VNYUFIMEw4aVhabjdMRF9xeFVHbUJnV1lDZlR6NDZHV0FINEtyWVRQc1NBbERLMWRfZlZ6Nk1sTFdaZEFjYzdWR0NEd1JOSi04UU92Rjk3cDNfNkpCTThHd0lvM01oVjZTSEYyMWd1emlhUkxMYUpUc0s0MjBTU3NZOTd1Nm9RTmVrRFRPLVNOTFBYbHFiZnRqSVpvWXFNTThPR3pwVzlOSkRXTmY2Z1dQMVBzbEFjZWZncDg4dmZjTmhzRkUzZWt6TDVqTnhFaXF1V3hTUDBNZFRmS1RtQw?oc=5)
-
----
-
-### [Diabetic retinopathy is affecting younger people, with a risk of vision loss if detected late.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQamhBWTJXcFBfNGktVkdMazBoQTN1VFQ2bFY5MlJLald2SHFJbHotV1ZsRGZlWWUyaU02MXdNUG45Tm5iNkc3eVFFQ2dZMFNqUEI3S0V4RHgtN2UyOVJnVF9rWk13WHhONS1zcFV1OUQzNkpkeUJ6UTcxMWw5TzVSemstWXpGX2VNSVFoOFNJb05IWktCQnRyQ0M2YUY4LTdFWk4w?oc=5)
-
-2026-12-09 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic retinopathy</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQamhBWTJXcFBfNGktVkdMazBoQTN1VFQ2bFY5MlJLald2SHFJbHotV1ZsRGZlWWUyaU02MXdNUG45Tm5iNkc3eVFFQ2dZMFNqUEI3S0V4RHgtN2UyOVJnVF9rWk13WHhONS1zcFV1OUQzNkpkeUJ6UTcxMWw5TzVSemstWXpGX2VNSVFoOFNJb05IWktCQnRyQ0M2YUY4LTdFWk4w?oc=5)
-
----
-
-### [Diabetes drug could hold promise for treating autoimmune disorder - Hugo News](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQUh4ZjBUWlBLQTZ5V2NuYU5yY0RVel9HcktSd1FMcV9WN3hZU0lZcWtlckhWeXdXck5uLXktMUJEY0ZRX0QxVXJiTHpKbWVQalUtbi1lbGpOaU0xQ1lTUEQ5U1Y2a1F3enNIc3pvU1ljcVZTZ0RMbmRGdEFwSVY5NlJCcmQ2TTRQMHJSR0YxMlJUOVFSM3c?oc=5)
-
-2026-12-09 <span class="news-indication-tag">diabetes</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [Hugo News](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQUh4ZjBUWlBLQTZ5V2NuYU5yY0RVel9HcktSd1FMcV9WN3hZU0lZcWtlckhWeXdXck5uLXktMUJEY0ZRX0QxVXJiTHpKbWVQalUtbi1lbGpOaU0xQ1lTUEQ5U1Y2a1F3enNIc3pvU1ljcVZTZ0RMbmRGdEFwSVY5NlJCcmQ2TTRQMHJSR0YxMlJUOVFSM3c?oc=5)
 
 ---
 

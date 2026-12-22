@@ -3,7 +3,7 @@ layout: default
 title: "severe allergic reaction (anaphylaxis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about severe allergic reaction (anaphylaxis). 26 articles, 7 related drugs."
+description: "Health news about severe allergic reaction (anaphylaxis). 26 articles, 5 related drugs."
 permalink: /news/anaphylaxis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about severe allergic reaction (anaphylaxis)?">
-<strong>severe allergic reaction (anaphylaxis)</strong> currently has <strong>26 news articles</strong> and 7 related drugs.
+<strong>severe allergic reaction (anaphylaxis)</strong> currently has <strong>26 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">

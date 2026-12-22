@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Zolpidem. 2 predicted indications."
 permalink: /news/zolpidem/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Zolpidem News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Zolpidem?">
-<strong>Zolpidem</strong> currently has <strong>6 news articles</strong>, with 2 predicted indications.
+<strong>Zolpidem</strong> currently has <strong>7 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Zolpidem with the latest hea
 <p><a href="{{ '/drugs/zolpidem/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Melatonin and Zolpidem Before Surgery May Improve Sleep, Reduce Pain, and Opioid Use After Surgery - Anesthesiology News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPUEtEWGVpTVJGNFEwTDNQZ3JoRTY3NUNyaGFDY1BCSVFndnl4WDJ3QUI2VHA4TGlmTF9UT3FZZWZVTzJYYk9hbWZVdzJDR18zbDQ4QmNMa0FLWmlJNUJ6WFVnTHd0Q2ZqZkstVl9CT0dwRVB3ZWNqazEtdThJZlJvYWNVQVR2Z3p5QmtlTGZtU1FiRWhCdUJJZkRuSW9XWkhpanQwNVg0YjF6ei1rTGtfY3pXUktZMEVFR0lEcVFhNDlmT1dBM2NPRVA3QQ?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Zolpidem</span>
+
+<span class="news-basis">Link: “zolpidem” → the news mentions this drug</span>
+
+Source: [Anesthesiology News](https://news.google.com/rss/articles/CBMiywFBVV95cUxPUEtEWGVpTVJGNFEwTDNQZ3JoRTY3NUNyaGFDY1BCSVFndnl4WDJ3QUI2VHA4TGlmTF9UT3FZZWZVTzJYYk9hbWZVdzJDR18zbDQ4QmNMa0FLWmlJNUJ6WFVnTHd0Q2ZqZkstVl9CT0dwRVB3ZWNqazEtdThJZlJvYWNVQVR2Z3p5QmtlTGZtU1FiRWhCdUJJZkRuSW9XWkhpanQwNVg0YjF6ei1rTGtfY3pXUktZMEVFR0lEcVFhNDlmT1dBM2NPRVA3QQ?oc=5)
+
+---
 
 ### ['Severe agoraphobia left me unable to open my front door - now I run my own business’ - Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
 

@@ -1,6 +1,6 @@
 ---
 layout: id_redirect
-permalink: /news/atorvastatin-calcium/
+permalink: /news/nicotinic-acid/
 sitemap: false
 search_exclude: true
 nav_exclude: true

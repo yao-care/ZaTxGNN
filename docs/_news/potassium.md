@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Potassium. 5 predicted indications."
 permalink: /news/potassium/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-22
 ---
 
 # Potassium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="What news is there about Potassium?">
-<strong>Potassium</strong> currently has <strong>2 news articles</strong>, with 5 predicted indications.
+<strong>Potassium</strong> currently has <strong>3 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Potassium with the latest he
 <p><a href="{{ '/drugs/potassium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Lorundrostat Safety: Monitoring Potassium, Sodium, and Kidney Function - HCP Live](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNl9KSGozQ1YwdEhPN0RqTk9DN1dycm1xYTdaaUNkcW9NQjZBRkRBNktWaV93c3pVelM3eEpnUGEybmVYSDFkNjM3dkNzcWgtRTRmVDdsSUV1NFNydnVoUkJwUFlURExsU3ZLUFBWOE9DclNXV1lOZlVHMS1IUExtaGNybVcxcFlEYWxIYzljQnhCRVJ6blFwd0xBRlY?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Potassium</span> <span class="news-drug-tag">Sodium</span>
+
+<span class="news-basis">Link: “potassium” → the news mentions this drug</span>
+
+Source: [HCP Live](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNl9KSGozQ1YwdEhPN0RqTk9DN1dycm1xYTdaaUNkcW9NQjZBRkRBNktWaV93c3pVelM3eEpnUGEybmVYSDFkNjM3dkNzcWgtRTRmVDdsSUV1NFNydnVoUkJwUFlURExsU3ZLUFBWOE9DclNXV1lOZlVHMS1IUExtaGNybVcxcFlEYWxIYzljQnhCRVJ6blFwd0xBRlY?oc=5)
+
+---
 
 ### [Toxic Multinodular Goiter Complicated by Atrial Fibrillation and Acute Heart Failure: Preoperative Management With Thiamazole and Potassium Iodide](https://news.google.com/rss/articles/CBMikgJBVV95cUxQZ1NmZVF2RTlPcXhEcFBZQ2FXY3hOdUZKX2lvdjhFRV9IZlhsM2g4WFhyQk5leWlPRnRyLVVMZWVuY09lTXRmTHV6WmppbW1YUnlNVE1kejMxSjBIdTIzTEY1OVlCdVExd3VmWnFFMkY3cmwyQVp0S1VVQWIyMzA3dGR0UWNfMHJwYVhUTHZvcGFfR3lFVzFBZTloUWI4VDVhdGtSQXI0TG9uSzl2dlhlQURFclIwTXFjZEhSaHdRdTFzYUR3bWxNT1BDNHNxMlozVGYwcElIR0MxVDhFQUxYWC1oTFFQLVNRR180aFl5cGlscWdDOTgxMXZkb2d2bFEtcFRkY0FxOVl0OUhsaHZWbm53?oc=5)
 

@@ -1,6 +1,6 @@
 ---
 layout: id_redirect
-permalink: /news/rosuvastatin-calcium/
+permalink: /news/pseudoephedrine-hydrochloride/
 sitemap: false
 search_exclude: true
 nav_exclude: true

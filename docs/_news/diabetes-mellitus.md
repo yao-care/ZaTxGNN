@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about diabetes (diabetes mellitus). 50 articles, 5 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # diabetes (diabetes mellitus) News
@@ -34,6 +34,22 @@ This page brings together the latest health news about “diabetes” and lists 
 </div>
 
 ## Related News (50)
+
+### [WHO, WDF identify progress, gaps in Ghana’s diabetes, hypertension care - Peoples Gazette Nigeria](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQTA4b09seHdfanhBeGx1QnRMTk1oWF9aS2UtV1k5dzEzbzF0NXlTY1h1UXFqWUxGMmJWOE1NOGlJcnpkcGNfWUVfOF81Zk9ka24tYm05TXlZRVgyX0hwaFd5cnRSWHFJc2JVeGVlOG9FY3d3RTYzeFlyejQtS0lmbmVXb3FiNjRNRURTOHhDbXh0MUZvR3c?oc=5)
+
+2026-12-22
+
+Source: [Peoples Gazette Nigeria](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQTA4b09seHdfanhBeGx1QnRMTk1oWF9aS2UtV1k5dzEzbzF0NXlTY1h1UXFqWUxGMmJWOE1NOGlJcnpkcGNfWUVfOF81Zk9ka24tYm05TXlZRVgyX0hwaFd5cnRSWHFJc2JVeGVlOG9FY3d3RTYzeFlyejQtS0lmbmVXb3FiNjRNRURTOHhDbXh0MUZvR3c?oc=5)
+
+---
+
+### [Review Maps Ferroptosis Hypothesis in Diabetic Foot Bone Infection](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRUZ6aWJlX0htSnZIOGhpdl92NnotdXl0aThmTDNvYkRJTHo4VFc5OHhRVVI5T2tBektUcm0wWmx1UFJUMkV2WnBCdWxKZG1EZzB3Wm85OWxham9RaXRmeVhQOUVyVGx0dnpSUUhsVXJpczBHSnpTbUh3Ni1fQjRNNzg3aUpHYkkyOEZYOUVrTzVXRXZDQ2c?oc=5)
+
+2026-12-22
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRUZ6aWJlX0htSnZIOGhpdl92NnotdXl0aThmTDNvYkRJTHo4VFc5OHhRVVI5T2tBektUcm0wWmx1UFJUMkV2WnBCdWxKZG1EZzB3Wm85OWxham9RaXRmeVhQOUVyVGx0dnpSUUhsVXJpczBHSnpTbUh3Ni1fQjRNNzg3aUpHYkkyOEZYOUVrTzVXRXZDQ2c?oc=5)
+
+---
 
 ### [Diabetes Drug Offers New Hope for Cardiovascular Protection - خبرگزاری آنا](https://news.google.com/rss/articles/CBMikgFBVV95cUxNbTR2R2NZaHNMVlZtbUJEVTFCZUpkZGNES19uZzdlYkhuby16U3BFcl93TTJhZVZYMTlpZHlITEc0N3pCaEFOeDVNTGFiRnlzSXQtdS1wOFN6YnJaNnhVdEx3NWZ4N0dzNldRZjlTVU42Vm9xZU01VVR6MzROOXo1MmIxUXFENmVEQnBCSGJYSjkxQQ?oc=5)
 
@@ -416,22 +432,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxNV
 2026-12-08
 
 Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS1JHc2p1bFBzdmdkN3FqRVBnbTdXUVJsQjZZTTFZSGgxUVhTdVpETWg2Yy1obm4tS0IySFZoS2djZjRhbjFPenNENmtWVUI3aDBsUDZZdTRGZFpvTzdPT2p0aGRqeE9xcHFNVHB5Vl9JZk9GZU10NmpWSjJnd3JtV3RxbFA5ek5mcmF4NnNXaERoTzRHaUxaX3FJVldNRnZZZFpQTk1IZFA2ZVF4eVdGYzd5OXpKNl9ON2ZFZ05TdUN6Umc?oc=5)
-
----
-
-### [Can Physical Activity Affect Microvascular Complications? - Diabetes In Control](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRkNneTlsTDBja0JsaW5jN25Pb040OVBlSzY1TzI5bjhyU2NqV1lLQmRrU0JyM1FaYm44a05ZOGN3TktvcGEwU0xxZFJ1SmhvN291Uk5nLWFGR0hDaTZsT0I0YnhKclNOMnRxekVRVDFIcG1Iak1fN3JTa0lNaG9td2RPbks5NlBkdXVIMQ?oc=5)
-
-2026-12-08
-
-Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRkNneTlsTDBja0JsaW5jN25Pb040OVBlSzY1TzI5bjhyU2NqV1lLQmRrU0JyM1FaYm44a05ZOGN3TktvcGEwU0xxZFJ1SmhvN291Uk5nLWFGR0hDaTZsT0I0YnhKclNOMnRxekVRVDFIcG1Iak1fN3JTa0lNaG9td2RPbks5NlBkdXVIMQ?oc=5)
-
----
-
-### [Diabetes Complications: 3 Bathroom Items That Raise the Risks of Ear Infections, Burns and Foot Ulcers](https://news.google.com/rss/articles/CBMiigFBVV95cUxPX0tBRzB2TTdoNFJZdktCdlR2VkJUdzI4NS1Semd5V0lkTmpsNHpibHIxSy1lT0E3SFgyc25CX09pV3FVRmw3dWFqcWJ6bDB1cWpCc1lsdFl0OG5BelgxTW1uMlM4UXFvWTAtbzlqZW1SUnJ3bFhZcTRXSWVKUGFJLTdxMFRqcFJMTHc?oc=5)
-
-2026-12-08
-
-Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPX0tBRzB2TTdoNFJZdktCdlR2VkJUdzI4NS1Semd5V0lkTmpsNHpibHIxSy1lT0E3SFgyc25CX09pV3FVRmw3dWFqcWJ6bDB1cWpCc1lsdFl0OG5BelgxTW1uMlM4UXFvWTAtbzlqZW1SUnJ3bFhZcTRXSWVKUGFJLTdxMFRqcFJMTHc?oc=5)
 
 ---
 

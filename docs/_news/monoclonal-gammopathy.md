@@ -3,7 +3,7 @@ layout: default
 title: "MGUS (monoclonal gammopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about MGUS (monoclonal gammopathy). 2 articles, 13 related drugs."
+description: "Health news about MGUS (monoclonal gammopathy). 2 articles, 8 related drugs."
 permalink: /news/monoclonal-gammopathy/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about MGUS (monoclonal gammopathy)?">
-<strong>MGUS (monoclonal gammopathy)</strong> currently has <strong>2 news articles</strong> and 13 related drugs.
+<strong>MGUS (monoclonal gammopathy)</strong> currently has <strong>2 news articles</strong> and 8 related drugs.
 </p>
 
 <div class="key-takeaway">

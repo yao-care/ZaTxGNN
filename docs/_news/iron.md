@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>24 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>26 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (26)
 
 ### [Ferroportin Inhibition for MDS Iron Overload Treatment - Pharmacy Practice News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLU9RVV9tcUxCeVAwRXJ0R3RQY01DMGhSYUtGUWdRSVZPVnhHaWRhNHlXVUdLSnZLXzhTZDFta0NiVE5LMGtuM0tnWVByOHR1OFFxSm11X0VRRUUwckVqeUtTcnNnLVNabGtHZHBRUEMwaXJhdG9ORzRjN3FfcEp6SDVQZXNBd1lvUk9aWnRWUS1YWkUzWExqQmwtOUJGUTFuc242QUZ5bnlmbmRSLWZFLXFOUXQxaXRxVjFyRF9vQ3FIc3BmN1k0N2lvOHgtZWxh?oc=5)
 
@@ -119,6 +119,16 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMidkFVX3lxTE5UU2pkbH
 
 ---
 
+### [Revenue of the Iron Deficiency Injectable Market Expected to Surpass $25.69 Billion by 2030 Driven by Increasing Demand - EIN News](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdkprelpzTTdtZEp6TTI1YUp1ZUtZN3RGX0VuV3FTTHBLZkZSN0F2dkxIcUJ3S3Rja0ZreE0zaUZjeUgtTndiS0dlTTJIRDJIMlpTcWs2UkVMUTlsY1l0QUY3VU1NU0RTOXJZT0lxMkp6eXJ3NkpmQmJHRjlQTkFOOFZ6QVRad1F0emk0WWxsa0VJSXc0MENxUE00MTdQTzROVVpOQmhxN2ZZMjBHNnV4Y3Byc2x6YllOVUJTclJWSWVGZmUydWV4dFdKRldsM0Rndy1kck9BU2dyZHF6c2E1R3JaYXBTQjlMQTZKYXB0Rl80UQ?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [EIN News](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdkprelpzTTdtZEp6TTI1YUp1ZUtZN3RGX0VuV3FTTHBLZkZSN0F2dkxIcUJ3S3Rja0ZreE0zaUZjeUgtTndiS0dlTTJIRDJIMlpTcWs2UkVMUTlsY1l0QUY3VU1NU0RTOXJZT0lxMkp6eXJ3NkpmQmJHRjlQTkFOOFZ6QVRad1F0emk0WWxsa0VJSXc0MENxUE00MTdQTzROVVpOQmhxN2ZZMjBHNnV4Y3Byc2x6YllOVUJTclJWSWVGZmUydWV4dFdKRldsM0Rndy1kck9BU2dyZHF6c2E1R3JaYXBTQjlMQTZKYXB0Rl80UQ?oc=5)
+
+---
+
 ### [Forecast Indicates Global Iron Chelation Therapy Market Will Exceed $3.68 Billion by 2030 - EIN News](https://news.google.com/rss/articles/CBMiygFBVV95cUxOS01kOXdnZlRydHJzMjFRTmlMc1ZPR3ExMEZ6cklWaXBNLTczd0gtNHpWd3VCcDQweHo5TXc3RGlwRFBCaWJoYVhZcWRsMHdjYWJCSklPNGdwVjg0V2tKWU5YcFdkc3NITTNoT2syMHhyTDc1Y0pINVNCcC01bURJajF4WDU2V1BLeGVDODNpdGhfY0ZWZzVWLUZ2N29fcms0empuSjNHSENIc1BjVnMzOTdoZjVvd3gwV2xvU2Z6a2x4SmdGNVA5ZWFn?oc=5)
 
 2026-12-17 <span class="news-drug-tag">Iron</span>
@@ -126,6 +136,16 @@ Source: [The Mirror](https://news.google.com/rss/articles/CBMidkFVX3lxTE5UU2pkbH
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [EIN News](https://news.google.com/rss/articles/CBMiygFBVV95cUxOS01kOXdnZlRydHJzMjFRTmlMc1ZPR3ExMEZ6cklWaXBNLTczd0gtNHpWd3VCcDQweHo5TXc3RGlwRFBCaWJoYVhZcWRsMHdjYWJCSklPNGdwVjg0V2tKWU5YcFdkc3NITTNoT2syMHhyTDc1Y0pINVNCcC01bURJajF4WDU2V1BLeGVDODNpdGhfY0ZWZzVWLUZ2N29fcms0empuSjNHSENIc1BjVnMzOTdoZjVvd3gwV2xvU2Z6a2x4SmdGNVA5ZWFn?oc=5)
+
+---
+
+### [One Case Links Iron Repletion With Mood Remission, but Cannot Prove Cause](https://news.google.com/rss/articles/CBMingFBVV95cUxNTXlQTkFGdzI1d0dXaFZjcFBua3JaY3JiYVltV2o3cVZBdTlZTjBSek1QWThoOXFGM0JKaDhHQXlKZDNIN1I0cG9nanhISVRrN3JuTXV2MTJ2OXRnanJ4M0FqY3l2MEltMEUzQ2dqWlNRM0dGUkRiTUpESzItendQZVZXRFhYN0RTYmlJcXBzXzNqWlppQ3F6bi1uc1pDdw?oc=5)
+
+2026-12-17 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxNTXlQTkFGdzI1d0dXaFZjcFBua3JaY3JiYVltV2o3cVZBdTlZTjBSek1QWThoOXFGM0JKaDhHQXlKZDNIN1I0cG9nanhISVRrN3JuTXV2MTJ2OXRnanJ4M0FqY3l2MEltMEUzQ2dqWlNRM0dGUkRiTUpESzItendQZVZXRFhYN0RTYmlJcXBzXzNqWlppQ3F6bi1uc1pDdw?oc=5)
 
 ---
 

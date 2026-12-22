@@ -3,7 +3,7 @@ layout: default
 title: "degenerative disc disease (cervical disc degenerative disorder) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about degenerative disc disease (cervical disc degenerative disorder). 2 articles, 7 related drugs."
+description: "Health news about degenerative disc disease (cervical disc degenerative disorder). 2 articles, 4 related drugs."
 permalink: /news/cervical-disc-degenerative-disorder/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about degenerative disc disease (cervical disc degenerative disorder)?">
-<strong>degenerative disc disease (cervical disc degenerative disorder)</strong> currently has <strong>2 news articles</strong> and 7 related drugs.
+<strong>degenerative disc disease (cervical disc degenerative disorder)</strong> currently has <strong>2 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
