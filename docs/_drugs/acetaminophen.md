@@ -47,8 +47,8 @@ All candidates produced by the TxGNN model for Acetaminophen (score ≥ 0.99) th
 | New predicted indications | None (all traceable model candidates are known uses) |
 | Known uses among model candidates | 0 |
 | Evidence level | Not applicable |
-| South Africa Market Status | Marketed (valid licences: 388 of 560; 13 of the valid not confirmed by SAHPRA) |
-| Number of SAHPRA Registrations | 560 (valid: 388, of which 13 not confirmed by SAHPRA) |
+| South Africa Market Status | Marketed (valid licences: 387 of 560; 13 of the valid not confirmed by SAHPRA) |
+| Number of SAHPRA Registrations | 560 (valid: 387, of which 13 not confirmed by SAHPRA) |
 
 ## Known uses among the model's candidates
 

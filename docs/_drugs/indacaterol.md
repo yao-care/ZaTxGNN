@@ -50,8 +50,8 @@ Indacaterol is an ultra-long-acting inhaled beta-2 agonist (a bronchodilator) us
 | Predicted New Indication | Nephrogenic syndrome of inappropriate antidiuresis |
 | TxGNN Prediction Score | 0.9954 |
 | Evidence Level | L5 (model prediction only) |
-| South Africa Market Status | Marketed (valid licences: 12 of 12) |
-| Number of SAHPRA Registrations | 12 (valid: 12) |
+| South Africa Market Status | Marketed (valid licences: 10 of 12) |
+| Number of SAHPRA Registrations | 12 (valid: 10) |
 | Recommended Decision | Hold |
 
 ---

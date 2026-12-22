@@ -8,7 +8,7 @@ indication_count: 5
 monitor_inn: "Dexmedetomidine"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "migraine disorder", "migraine with brainstem aura", "headache disorder", "trigeminal autonomic cephalalgia"]
 last_modified_at: 2026-11-24
-description: "Dexmedetomidine: predicted new indication nephrogenic syndrome of inappropriate antidiuresis (evidence level L5). In South Africa: 31 SAHPRA registrations (31 valid)"
+description: "Dexmedetomidine: predicted new indication nephrogenic syndrome of inappropriate antidiuresis (evidence level L5). In South Africa: 31 SAHPRA registrations (30 valid)"
 ---
 
 # Dexmedetomidine
@@ -57,8 +57,8 @@ The TxGNN model predicts it may be relevant to **nephrogenic syndrome of inappro
 | Predicted New Indication | nephrogenic syndrome of inappropriate antidiuresis |
 | TxGNN Prediction Score | 0.9960 |
 | Evidence Level | L5 |
-| South Africa Market Status | Marketed (valid licences: 31 of 31) |
-| Number of SAHPRA Registrations | 31 (valid: 31) |
+| South Africa Market Status | Marketed (valid licences: 30 of 31) |
+| Number of SAHPRA Registrations | 31 (valid: 30) |
 | Recommended Decision | Hold |
 
 ---
@@ -91,9 +91,9 @@ Currently no related literature available for nephrogenic syndrome of inappropri
 |------|------|------|------|
 | 34/2.9/0239 | Precedex concentrated solution vial 2ml | injection | Valid |
 | 50/2.9/1064 | Demodinex | injection | Valid |
-| 51/2.9/0984 | Demetev | infusion | Valid |
 | 54/2.9/0218 | Dexisun | infusion | Valid |
 | 54/2.9/0696 | Sedmedex 100 Μg/Ml | injection | Valid |
+| 48/2.9/0969 | Sedalpha 100 Μg/Ml | injection | Valid |
 
 Showing 5 of 31 registrations (valid registrations first).
 

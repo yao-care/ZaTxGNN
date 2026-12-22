@@ -48,8 +48,8 @@ Clarithromycin is a macrolide antibiotic. The TxGNN model (deep learning) predic
 | Predicted New Indication | Polyclonal hyperviscosity syndrome |
 | TxGNN Prediction Score | 0.9935 |
 | Evidence Level | L5 |
-| South Africa Market Status | Marketed (valid licences: 51 of 56) |
-| Number of SAHPRA Registrations | 56 (valid: 51) |
+| South Africa Market Status | Marketed (valid licences: 49 of 56) |
+| Number of SAHPRA Registrations | 56 (valid: 49) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

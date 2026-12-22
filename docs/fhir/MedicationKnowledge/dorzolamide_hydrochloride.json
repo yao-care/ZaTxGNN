@@ -1,0 +1,35 @@
+{
+  "resourceType": "MedicationKnowledge",
+  "id": "dorzolamide_hydrochloride",
+  "meta": {
+    "profile": [
+      "http://hl7.org/fhir/StructureDefinition/MedicationKnowledge"
+    ],
+    "lastUpdated": "2026-03-09T14:21:52.558769+00:00"
+  },
+  "code": {
+    "coding": [
+      {
+        "system": "https://www.drugbank.ca",
+        "code": "dorzolamide_hydrochloride",
+        "display": "Dorzolamide Hydrochloride"
+      }
+    ],
+    "text": "Dorzolamide Hydrochloride"
+  },
+  "status": "active",
+  "manufacturer": {
+    "display": "Various"
+  },
+  "jurisdiction": [
+    {
+      "coding": [
+        {
+          "system": "urn:iso:std:iso:3166",
+          "code": "ZA",
+          "display": "South Africa"
+        }
+      ]
+    }
+  ]
+}

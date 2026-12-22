@@ -3,7 +3,7 @@ layout: default
 title: Moderate Evidence (L3-L4)
 nav_order: 22
 permalink: /evidence-medium/
-description: "38 medicines at evidence level L3–L4 on this site (South Africa), e.g. Alprazolam, Calcipotriol, Clobetasol, with the main predicted new indication, local registrations (SAHPRA / MPR) and review-log entries for each."
+description: "49 medicines at evidence level L3–L4 on this site (South Africa), e.g. Alprazolam, Calcipotriol, Clobetasol, with the main predicted new indication, local registrations (SAHPRA / MPR) and review-log entries for each."
 ---
 
 # Moderate Evidence (L3-L4)

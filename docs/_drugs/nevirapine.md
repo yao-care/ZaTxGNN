@@ -51,8 +51,8 @@ The TxGNN model predicts it may be effective for **simian immunodeficiency virus
 | Predicted New Indication | Simian immunodeficiency virus infection |
 | TxGNN Prediction Score | 0.9985 |
 | Evidence Level | L4 |
-| South Africa Market Status | Marketed (valid licences: 20 of 38; 3 of the valid not confirmed by SAHPRA) |
-| Number of SAHPRA Registrations | 38 (valid: 20, of which 3 not confirmed by SAHPRA) |
+| South Africa Market Status | Marketed (valid licences: 19 of 38; 3 of the valid not confirmed by SAHPRA) |
+| Number of SAHPRA Registrations | 38 (valid: 19, of which 3 not confirmed by SAHPRA) |
 | Recommended Decision | Hold |
 
 ---

@@ -3,7 +3,7 @@ layout: default
 title: High Evidence (L1-L2)
 nav_order: 21
 permalink: /evidence-high/
-description: "19 medicines at evidence level L1–L2 on this site (South Africa), e.g. Clomipramine, Potassium, Tacrolimus, with the main predicted new indication, local registrations (SAHPRA / MPR) and review-log entries for each."
+description: "20 medicines at evidence level L1–L2 on this site (South Africa), e.g. Clomipramine, Potassium, Tacrolimus, with the main predicted new indication, local registrations (SAHPRA / MPR) and review-log entries for each."
 ---
 
 # High Evidence (L1-L2)

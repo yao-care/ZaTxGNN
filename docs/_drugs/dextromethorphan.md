@@ -8,7 +8,7 @@ indication_count: 5
 monitor_inn: "DEXTROMETHORPHAN"
 predicted_indications: ["nasal cavity disease", "faucial diphtheria", "trigeminal autonomic cephalalgia", "cervical disc degenerative disorder", "allergic urticaria"]
 last_modified_at: 2026-11-24
-description: "Dextromethorphan: predicted new indication nasal cavity disease (evidence level L5). In South Africa: 40 SAHPRA registrations (24 valid)"
+description: "Dextromethorphan: predicted new indication nasal cavity disease (evidence level L5). In South Africa: 40 SAHPRA registrations (23 valid)"
 ---
 
 # Dextromethorphan
@@ -50,8 +50,8 @@ Dextromethorphan is an antitussive used in cough and cold products in South Afri
 | Predicted New Indication | nasal cavity disease |
 | TxGNN Prediction Score | 0.9998 |
 | Evidence Level | L5 |
-| South Africa Market Status | Marketed (valid licences: 24 of 40; 2 of the valid not confirmed by SAHPRA) |
-| Number of SAHPRA Registrations | 40 (valid: 24, of which 2 not confirmed by SAHPRA) |
+| South Africa Market Status | Marketed (valid licences: 23 of 40; 2 of the valid not confirmed by SAHPRA) |
+| Number of SAHPRA Registrations | 40 (valid: 23, of which 2 not confirmed by SAHPRA) |
 | Recommended Decision | Hold |
 
 ---

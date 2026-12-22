@@ -49,8 +49,8 @@ The TxGNN model predicts it may be effective for **feline acquired immunodeficie
 | Predicted New Indication | Feline acquired immunodeficiency syndrome |
 | TxGNN Prediction Score | 0.9992 |
 | Evidence Level | L5 |
-| South Africa Market Status | Marketed (valid licences: 51 of 60; 1 of the valid not confirmed by SAHPRA) |
-| Number of SAHPRA Registrations | 60 (valid: 51, of which 1 not confirmed by SAHPRA) |
+| South Africa Market Status | Marketed (valid licences: 50 of 60; 1 of the valid not confirmed by SAHPRA) |
+| Number of SAHPRA Registrations | 60 (valid: 50, of which 1 not confirmed by SAHPRA) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

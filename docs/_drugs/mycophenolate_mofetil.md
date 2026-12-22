@@ -57,8 +57,8 @@ The TxGNN model predicts it may be effective for **HIV infectious disease**, wit
 | Predicted New Indication | HIV infectious disease |
 | TxGNN Prediction Score | 0.9986 |
 | Evidence Level | L2 (as assigned in the compiled data; see the note under Clinical Trial Evidence) |
-| South Africa Market Status | Marketed (valid licences: 23 of 29; 1 of the valid not confirmed by SAHPRA) |
-| Number of SAHPRA Registrations | 29 (valid: 23, of which 1 not confirmed by SAHPRA) |
+| South Africa Market Status | Marketed (valid licences: 22 of 29; 1 of the valid not confirmed by SAHPRA) |
+| Number of SAHPRA Registrations | 29 (valid: 22, of which 1 not confirmed by SAHPRA) |
 | Recommended Decision | Hold |
 
 ---

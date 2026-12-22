@@ -7,7 +7,7 @@
   "title": "ZaTxGNN FHIR Server",
   "status": "active",
   "experimental": true,
-  "date": "2026-11-19",
+  "date": "2026-12-22",
   "publisher": "ZaTxGNN",
   "contact": [
     {
@@ -19,7 +19,7 @@
       ]
     }
   ],
-  "description": "ZaTxGNN drug repurposing prediction data exposed as FHIR resources. Contains 395 drugs and 1845 predicted indications.",
+  "description": "ZaTxGNN drug repurposing prediction data exposed as FHIR resources. Contains 506 drugs and 2493 predicted indications.",
   "jurisdiction": [
     {
       "coding": [
@@ -76,15 +76,15 @@
       "extension": [
         {
           "url": "MedicationKnowledge",
-          "valueInteger": 395
+          "valueInteger": 506
         },
         {
           "url": "ClinicalUseDefinition",
-          "valueInteger": 1845
+          "valueInteger": 2493
         },
         {
           "url": "countedAt",
-          "valueDate": "2026-11-19"
+          "valueDate": "2026-12-22"
         }
       ]
     }

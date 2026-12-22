@@ -8,7 +8,7 @@ indication_count: 2
 monitor_inn: "Fentanyl"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "Tourette syndrome"]
 last_modified_at: 2026-11-24
-description: "Fentanyl: predicted new indication nephrogenic syndrome of inappropriate antidiuresis (evidence level L5). In South Africa: 33 SAHPRA registrations (24 valid)"
+description: "Fentanyl: predicted new indication nephrogenic syndrome of inappropriate antidiuresis (evidence level L5). In South Africa: 33 SAHPRA registrations (21 valid)"
 ---
 
 # Fentanyl
@@ -51,8 +51,8 @@ The TxGNN model predicts it may be relevant to **nephrogenic syndrome of inappro
 | Predicted New Indication | nephrogenic syndrome of inappropriate antidiuresis |
 | TxGNN Prediction Score | 0.9946 |
 | Evidence Level | L5 |
-| South Africa Market Status | Marketed (valid licences: 24 of 33; 2 of the valid not confirmed by SAHPRA) |
-| Number of SAHPRA Registrations | 33 (valid: 24, of which 2 not confirmed by SAHPRA) |
+| South Africa Market Status | Marketed (valid licences: 21 of 33; 2 of the valid not confirmed by SAHPRA) |
+| Number of SAHPRA Registrations | 33 (valid: 21, of which 2 not confirmed by SAHPRA) |
 | Recommended Decision | Hold |
 
 ---

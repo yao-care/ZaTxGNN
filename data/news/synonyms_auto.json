@@ -1,6 +1,6 @@
 {
   "description": "新聞比對用的預測適應症在地同義詞，由 scripts/build_news_synonyms.py 產生（頁面中文名＋claude CLI，過程式檢查）；人工維護的在 synonyms.json。",
-  "generated": "2026-12-02",
+  "generated": "2026-12-22",
   "synonyms": {
     "acne keloid": {
       "terms": [
@@ -1448,6 +1448,18 @@
         "falciparum malaria": "llm"
       }
     },
+    "plummer-vinson syndrome": {
+      "terms": [
+        "Paterson-Kelly syndrome",
+        "Paterson-Brown-Kelly syndrome",
+        "sideropenic dysphagia"
+      ],
+      "sources": {
+        "Paterson-Kelly syndrome": "llm",
+        "Paterson-Brown-Kelly syndrome": "llm",
+        "sideropenic dysphagia": "llm"
+      }
+    },
     "pneumocystosis": {
       "terms": [
         "pneumocystis pneumonia"
@@ -2877,6 +2889,7 @@
     "worth syndrome": "2026-12-02",
     "wound myiasis": "2026-12-02",
     "xanthogranulomatous pyelonephritis": "2026-12-02",
-    "zinc, elevated plasma": "2026-12-02"
+    "zinc, elevated plasma": "2026-12-02",
+    "plummer-vinson syndrome": "2026-12-22"
   }
 }

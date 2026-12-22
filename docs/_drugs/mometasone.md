@@ -54,8 +54,8 @@ Mometasone is a potent corticosteroid, marketed in South Africa as topical produ
 | Predicted New Indication | Primary cutaneous T-cell lymphoma |
 | TxGNN Prediction Score | 0.9936 |
 | Evidence Level | L5 |
-| South Africa Market Status | Marketed (valid licences: 46 of 50) |
-| Number of SAHPRA Registrations | 50 (valid: 46) |
+| South Africa Market Status | Marketed (valid licences: 44 of 50) |
+| Number of SAHPRA Registrations | 50 (valid: 44) |
 | Recommended Decision | Hold |
 
 ## Why is This Prediction Reasonable?

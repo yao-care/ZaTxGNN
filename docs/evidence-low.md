@@ -3,7 +3,7 @@ layout: default
 title: Model Prediction Only (L5)
 nav_order: 23
 permalink: /evidence-low/
-description: "287 medicines at evidence level L5 on this site (South Africa), e.g. Amlodipine, Amoxicillin, Metformin, with the main predicted new indication, local registrations (SAHPRA / MPR) and review-log entries for each."
+description: "385 medicines at evidence level L5 on this site (South Africa), e.g. Amlodipine, Amlodipine Maleate, Amoxicillin, with the main predicted new indication, local registrations (SAHPRA / MPR) and review-log entries for each."
 ---
 
 # Model Prediction Only (L5)

@@ -1,0 +1,21 @@
+{
+  "_note": "證據包的 DL 預測對到別的藥或已有同 DrugBank ID 的公開頁，check_dl_coverage 不檢查（每筆附理由）",
+  "exclusions": {
+    "amlodipine_besylate": "同一 DrugBank ID（DB00381）在本批已開 amlodipine_maleate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "ampicillin_trihydrate": "同一 DrugBank ID（DB00415）在本批已開 ampicillin_sodium 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "betamethasone_dipropionate": "同一 DrugBank ID（DB00443）在本批已開 betamethasone_acetate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "codeine_phosphate": "同一 DrugBank ID（DB00318）在本批已開 codeine_hcl 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "diclofenac_potassium": "同一 DrugBank ID（DB00586）在本批已開 diclofenac_sodium 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "diphenhydramine_hydrochloride": "同一 DrugBank ID（DB01075）在本批已開 diphenhydramine_hcl 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "metformin_hydrochloride": "同一 DrugBank ID（DB00331）在本批已開 metformin_hcl 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "metoclopramide_hydrochloride": "同一 DrugBank ID（DB01233）在本批已開 metoclopramide_monohydrate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "phenylephrine_hydrochloride": "同一 DrugBank ID（DB00388）在本批已開 phenylephrine_hcl 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "pseudoephedrine_hydrochloride": "同一 DrugBank ID（DB00852）在本批已開 pseudoephedrine_hcl 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "sodium_acetate_trihydrate": "同一 DrugBank ID（DB09395）在本批已開 sodium 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "sodium_lactate": "同一 DrugBank ID（DB09395）在本批已開 sodium 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "tamsulosin_hydrochloride": "同一 DrugBank ID（DB00706）在本批已開 tamsulosin_hcl 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "triprolidine_hydrochloride": "同一 DrugBank ID（DB00427）在本批已開 triprolidine_hcl 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "vancomycin_hydrochloride": "同一 DrugBank ID（DB00512）在本批已開 vancomycin_hcl 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "verapamil_hydrochloride": "同一 DrugBank ID（DB00661）在本批已開 verapamil_hcl 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21"
+  }
+}
