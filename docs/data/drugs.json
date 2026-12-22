@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-22",
-  "total_count": 415,
+  "total_count": 414,
   "source": "ZaTxGNN",
   "drugs": [
     {
@@ -1562,16 +1562,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/ferrous-gluconate/"
-    },
-    {
-      "slug": "ferrous-sulfate",
-      "name": "Ferrous Sulfate",
-      "evidence_level": "L5",
-      "indication_count": 4,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/ferrous-sulfate/"
     },
     {
       "slug": "ferrous-sulfate-anhydrous",

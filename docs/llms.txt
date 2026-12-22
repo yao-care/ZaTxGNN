@@ -13,7 +13,7 @@
 ## Site data
 
 - Drug dataset: Medicine Price Registry (search API) — https://medicineprices.org.za/api/v2/search; registration status: SAHPRA medapps export — https://medapps.sahpra.org.za:6006/DateSearch/ExportData
-- Evidence levels of the 415 drug reports: L1 3 · L2 16 · L3 11 · L4 33 · L5 298 · N/A 54 (N/A = Known Uses Only (No New Predictions))
+- Evidence levels of the 414 drug reports: L1 3 · L2 16 · L3 11 · L4 33 · L5 297 · N/A 54 (N/A = Known Uses Only (No New Predictions))
 <!-- site-data:end -->
 
 ## Key pages

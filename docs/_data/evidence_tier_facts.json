@@ -738,11 +738,11 @@
   }
  },
  "low": {
-  "count": 298,
+  "count": 297,
   "by_level": {
-   "L5": 298
+   "L5": 297
   },
-  "with_current": 292,
+  "with_current": 291,
   "none_current": 5,
   "without_data": 1,
   "with_reviews": 287,
@@ -3771,17 +3771,6 @@
     "r": 2,
     "rs": "Removed: \"This single registration is valid, but it is a combination-type product name (2.5 mg/2.5 mg) listed…",
     "x": 0
-   },
-   {
-    "t": "Ferrous Sulfate",
-    "u": "/drugs/ferrous-sulfate/",
-    "l": "L5",
-    "i": "vitamin B12- and folate-independent constitutional megaloblastic anemia",
-    "lt": 3,
-    "lv": 2,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Ferrous Sulfate Anhydrous",
