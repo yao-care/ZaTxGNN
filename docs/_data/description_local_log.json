@@ -411,6 +411,11 @@
       "original": "Approved use: Not recorded in the local data",
       "date": "2026-11-19"
     },
+    "econazole_nitrate": {
+      "tail": "In South Africa: 8 SAHPRA registrations (4 valid)",
+      "original": "Approved use: Not recorded in the local data",
+      "date": "2026-12-22"
+    },
     "ephedrine": {
       "tail": "In South Africa: 42 SAHPRA registrations (25 valid)",
       "original": "Approved use: Not recorded in the local data",
@@ -3299,6 +3304,13 @@
       "date": "2026-12-21",
       "from": "\"Triprolidine: predicted new indication Nasal cavity disease (evidence level L5). In South Africa: 54 SAHPRA registrations (27 valid)\"",
       "to": "\"Triprolidine: predicted new indication Nasal cavity disease (evidence level L5). In South Africa: 54 SAHPRA registrations (26 valid)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/econazole_nitrate.md",
+      "date": "2026-12-22",
+      "from": "\"Econazole Nitrate: predicted new indication Ectothrix infectious disease (evidence level L5). Approved use: Not recorded in the local data\"",
+      "to": "\"Econazole Nitrate: predicted new indication Ectothrix infectious disease (evidence level L5). In South Africa: 8 SAHPRA registrations (4 valid)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]
