@@ -1,10 +1,10 @@
 {
   "resourceType": "ClinicalUseDefinition",
-  "id": "DB01592-plummer-vinson-syndrome",
+  "id": "DB13257-plummer-vinson-syndrome",
   "type": "indication",
   "subject": [
     {
-      "reference": "MedicationKnowledge/DB01592"
+      "reference": "MedicationKnowledge/DB13257"
     }
   ],
   "indication": {

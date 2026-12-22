@@ -19,7 +19,7 @@
       ]
     }
   ],
-  "description": "ZaTxGNN drug repurposing prediction data exposed as FHIR resources. Contains 395 drugs and 1844 predicted indications.",
+  "description": "ZaTxGNN drug repurposing prediction data exposed as FHIR resources. Contains 395 drugs and 1846 predicted indications.",
   "jurisdiction": [
     {
       "coding": [
@@ -80,7 +80,7 @@
         },
         {
           "url": "ClinicalUseDefinition",
-          "valueInteger": 1844
+          "valueInteger": 1846
         },
         {
           "url": "countedAt",
