@@ -24,18 +24,18 @@ Drug repurposing predictions for South Africa SAHPRA-approved drugs using the Tx
 | **Unique Drugs** | 455 |
 | **Unique Indications** | 17,081 |
 | **DDI Data** | 160,235 |
-| **FHIR Resources** | 395 MK / 1,845 CUD |
+| **FHIR Resources** | 506 MK / 2,493 CUD |
 
 ### Evidence Level Distribution
 
 | Evidence Level | Report Count | Description |
 |---------|-------|------|
-| **L1** | 3 | Multiple Phase 3 RCTs |
+| **L1** | 4 | Multiple Phase 3 RCTs |
 | **L2** | 16 | Single RCT or multiple Phase 2 |
-| **L3** | 10 | Observational studies |
-| **L4** | 28 | Preclinical / mechanistic studies |
-| **L5** | 287 | Computational prediction only |
-| **N/A** | 51 | Known uses only (no new prediction) |
+| **L3** | 13 | Observational studies |
+| **L4** | 36 | Preclinical / mechanistic studies |
+| **L5** | 385 | Computational prediction only |
+| **N/A** | 52 | Known uses only (no new prediction) |
 
 ### By Source
 
