@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Duloxetine. 10 predicted indications."
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Duloxetine News
@@ -64,6 +64,16 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiswFBVV95cUxNV0V
 
 ---
 
+### [Anxiety-Related Complaints in Adolescents With Atopic Dermatitis During the COVID-19 Pandemic: A Descriptive Cross-Sectional Report](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzckMxRjcwNTBYSE9DOVZEMTBxNVhxNkF5WFhrTDhzOXRBN05weUVIUXBLS0lUemc2MDlScEt4Qmk5MTczVzlzUk5Hb1pLZWVCbWxSYWJfSE0xTTVEMUN3R2FVR0tKZXdJemQ4UUtKcHdJb1dlcmFSdDZoZkhCQTdCelFlNTFNX1ROYUNrdTlNR1d4S3JLVWtvT0tnWVRMaVgzX2d6RjBVcnhPUHU0NWQwREFLS19qSHF5MFp1Qy1JYVQzRzk2cEJ3VTgzaFhWSGNHZTYyelhVQi1YM2lxM0pDbXlUcUFOODNVbHJHMkU2U0ZOeUFGSk9IUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzckMxRjcwNTBYSE9DOVZEMTBxNVhxNkF5WFhrTDhzOXRBN05weUVIUXBLS0lUemc2MDlScEt4Qmk5MTczVzlzUk5Hb1pLZWVCbWxSYWJfSE0xTTVEMUN3R2FVR0tKZXdJemQ4UUtKcHdJb1dlcmFSdDZoZkhCQTdCelFlNTFNX1ROYUNrdTlNR1d4S3JLVWtvT0tnWVRMaVgzX2d6RjBVcnhPUHU0NWQwREFLS19qSHF5MFp1Qy1JYVQzRzk2cEJ3VTgzaFhWSGNHZTYyelhVQi1YM2lxM0pDbXlUcUFOODNVbHJHMkU2U0ZOeUFGSk9IUQ?oc=5) · [Cureus](https://news.google.com/rss/articles/CBMilwJBVV95cUxQN01mTWVhQnFlV0VzVGpvVVROd1ZtZ1hHTHVKcEJKamMxWUdKajJUcW56ak44S3B2eDFIWUV1MkFIUk5BWXpURGg5a1lhcFFMY3NRZHVHUmhtdllxOFBfN3RWS3VwTU13M1Z0NWg2XzN6RTZEYW5xLWlEX2JXMHg1MEt3SVFzbkdEZ0Rvc1hDZkQybFhtLUxPOGlxaTJhc3hnVW1VbFZQM2ZCbzM2WWZKemFBUzItWDdrSXFMbHBsNzFWV19oM0dQa1BVbDBGSk15WkVCTENYRTFLTjFhamNtQldQUXBCN0ZyelNNT1pXdDBFdGJNTGxoUW9uWXh3X1FldnkxbFFEZ0JOOXV0YWR2cV9TN3N1UkE?oc=5)
+
+---
+
 ### [Young people with anxiety disorders have older brains - Mare Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSk8xeXBrZWZIZVluc2NrS1hYWjBmWmFYSFdKZ3JpQ0ZJcHAyNTlQb3lTM0tBdWZ1NVBLOHRJWllMS2hocm9PM3JKZkdULWUtbjJBSlJNd1FHc21qeTNudEVTNTdQOGZfRi1mOTNfREc5MWRMdmZWb2tFTmw4clRHV1l1LXhLaXBjVGU1UTdfUEtseW9Q?oc=5)
 
 2026-12-21 <span class="news-indication-tag">anxiety</span>
@@ -71,6 +81,26 @@ Source: [CancerNetwork](https://news.google.com/rss/articles/CBMiswFBVV95cUxNV0V
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Mare Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSk8xeXBrZWZIZVluc2NrS1hYWjBmWmFYSFdKZ3JpQ0ZJcHAyNTlQb3lTM0tBdWZ1NVBLOHRJWllMS2hocm9PM3JKZkdULWUtbjJBSlJNd1FHc21qeTNudEVTNTdQOGZfRi1mOTNfREc5MWRMdmZWb2tFTmw4clRHV1l1LXhLaXBjVGU1UTdfUEtseW9Q?oc=5)
+
+---
+
+### [Nightmares and mental health: When bad dreams point to anxiety, trauma or depression | Exclusive](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQak5QNVVodHM4bmZ5clNEUjNReXVvbEtmdVdJUWRJc3Z4d1Ixd01vbnBQV1F6cUFBV1hILXZDc3dOX1hWbUZfYTZJLWJSLVlDbHpaSUxsbUktUEVVMk5nTHI4Z01jbDNDN2s5WDdqUnR3VXlfdkREU0RPLUZQWVU2ZXVOTm9rVi00Vkpab2thYzhWS2tRYUJCZlc5Y09oWkJ1M3lGTE1ZZErSAa4BQVVfeXFMTlJlTDRyd2kyM2xwR091b0QweHlPcjdEYzdYUGMwMlJJa0lZcWZLR19BemhmZk1pN1BsRHZKcXJZeG1PTThfdzNKTFI3Ukw5akRvNXJtWWlic3FXcjJPeWd1TjB4c2YwMmVHSHpTNjVWb0FlYjRZOXBuVjFiM1lhdnUxbHozMEhWcXMxaFAtWmF2c2hVNDNBZ1dzbFY5OVJLOW5FM3JXeUV2bmVfdm13?oc=5)
+
+2026-12-21 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication; “anxiety” → original (approved) indication</span>
+
+Source: [News9live](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQak5QNVVodHM4bmZ5clNEUjNReXVvbEtmdVdJUWRJc3Z4d1Ixd01vbnBQV1F6cUFBV1hILXZDc3dOX1hWbUZfYTZJLWJSLVlDbHpaSUxsbUktUEVVMk5nTHI4Z01jbDNDN2s5WDdqUnR3VXlfdkREU0RPLUZQWVU2ZXVOTm9rVi00Vkpab2thYzhWS2tRYUJCZlc5Y09oWkJ1M3lGTE1ZZErSAa4BQVVfeXFMTlJlTDRyd2kyM2xwR091b0QweHlPcjdEYzdYUGMwMlJJa0lZcWZLR19BemhmZk1pN1BsRHZKcXJZeG1PTThfdzNKTFI3Ukw5akRvNXJtWWlic3FXcjJPeWd1TjB4c2YwMmVHSHpTNjVWb0FlYjRZOXBuVjFiM1lhdnUxbHozMEhWcXMxaFAtWmF2c2hVNDNBZ1dzbFY5OVJLOW5FM3JXeUV2bmVfdm13?oc=5)
+
+---
+
+### [For depression — to the family doctor, just like with a common cold: the Rada wants to simplify access to antidepressants - Судово-юридична газета](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVk1DcjNWa1psTnNhbGpXVnRDSkE1TjJROEcxME1zTldrNjI1eXlQZUxPOHhpRkRaYUhYSEtZLU1pTldfTTM5MlNQXzBCYTJhc1Q4WldVX090d2Ixa0pWVWVDd1JpUVJiM2xOYjdVbE00RXRMd2Q5QVlmc2oxNzVZZjhnMzl0aUV5TG1ySml1XzdzMVZMRjd0aFlXUThKSUcyUXFlSXN5TWtMRFFuazV5V2ZLTUdpdGRLa0dxWE5pT0ZWRFhlQWlEX183TlpBUWhTUm1WRWxLcHpRTzI2cHljQ1M1TllSQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVk1DcjNWa1psTnNhbGpXVnRDSkE1TjJROEcxME1zTldrNjI1eXlQZUxPOHhpRkRaYUhYSEtZLU1pTldfTTM5MlNQXzBCYTJhc1Q4WldVX090d2Ixa0pWVWVDd1JpUVJiM2xOYjdVbE00RXRMd2Q5QVlmc2oxNzVZZjhnMzl0aUV5TG1ySml1XzdzMVZMRjd0aFlXUThKSUcyUXFlSXN5TWtMRFFuazV5V2ZLTUdpdGRLa0dxWE5pT0ZWRFhlQWlEX183TlpBUWhTUm1WRWxLcHpRTzI2cHljQ1M1TllSQQ?oc=5)
 
 ---
 
@@ -511,36 +541,6 @@ Source: [IMDb](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SXzdOMXJRMnN4
 <span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
 
 Source: [BroadwayWorld](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUTFvVUExUDY4VEozS0MxNDJ6bXFUNG5XZ1dNUUdYUkFsMXM5VTRaZjdad3RrYi1ObE01M3dzODlBSE1SaDRwOG5VbjJ5ZkViV29SQlNIRG1uSnRRZkQtckphTXZ1Y0VwRmk4a3AtU1k3MUN3QnRyNGRIVTQyYXNPTWhvRmJrOVNNbHZrWFlZeWxkQzJrRHdjQjZ3X01IVHlwYnJKY3NGdktzTHBoTV9qdS14X1pLZUJLYzJHNXg1bUxpMmRYTGdNblZxMVN3TGoxa1lWeVZ2dmFIdVBkdTdoak50RWZSeDdVR0ZlR05tc1JSV2tBN2J5WVByNA?oc=5)
-
----
-
-### [GH’s Maurice Benard Stopped Mid-Sentence Over Two Words About Anxiety - General Hospital Tea](https://news.google.com/rss/articles/CBMiogFBVV95cUxQR2xTRHBieFJtcU82eTR6bnB2THFUT2drTjhmajMzYjNoOXgxX0VRMFBTWWRwZWJ4THV5OHRTZXZjTWQwN2RJUDBEYWRKeG56b1FhUV8zNW5rdWpSSnluOFJLdFhJXzc1MWRNV3M4V3ZOUmVwV1F3Z3pJYURhVGZRWVZnd29Zbm9aa05PbTA2QWtGS0JCWDdLRzdPQ2ZCSl9DRlE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [General Hospital Tea](https://news.google.com/rss/articles/CBMiogFBVV95cUxQR2xTRHBieFJtcU82eTR6bnB2THFUT2drTjhmajMzYjNoOXgxX0VRMFBTWWRwZWJ4THV5OHRTZXZjTWQwN2RJUDBEYWRKeG56b1FhUV8zNW5rdWpSSnluOFJLdFhJXzc1MWRNV3M4V3ZOUmVwV1F3Z3pJYURhVGZRWVZnd29Zbm9aa05PbTA2QWtGS0JCWDdLRzdPQ2ZCSl9DRlE?oc=5)
-
----
-
-### [Three Brain Biotypes May Help Explain ADHD and Anxiety Overlap - Technology Networks](https://news.google.com/rss/articles/CBMivwFBVV95cUxPZF8yR3BUZDNLMVJxTmdFWW5aLVVPeG94SGlGWFBvTExVay1pYndMd0xEMFdIUllQVURWT1ZiNE9yaEdIRGlkU0xIdDVnTkl4cEwxdjdYV3NjUVl5bWdHU1FDRXNNOE94ZklfZ20wSGZKYjJ2ZmwwaWZvWV9UUmhReHY3MkZuYnRvM3hjbHVFc0pvT002T0N4a0g5VmFscms5YlB5M1VyckRVeUpwVndWUTBnd1J2b01fZk1YRzJVYw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Technology Networks](https://news.google.com/rss/articles/CBMivwFBVV95cUxPZF8yR3BUZDNLMVJxTmdFWW5aLVVPeG94SGlGWFBvTExVay1pYndMd0xEMFdIUllQVURWT1ZiNE9yaEdIRGlkU0xIdDVnTkl4cEwxdjdYV3NjUVl5bWdHU1FDRXNNOE94ZklfZ20wSGZKYjJ2ZmwwaWZvWV9UUmhReHY3MkZuYnRvM3hjbHVFc0pvT002T0N4a0g5VmFscms5YlB5M1VyckRVeUpwVndWUTBnd1J2b01fZk1YRzJVYw?oc=5)
-
----
-
-### [Asylum staff at risk of anxiety and depression from traumatic cases](https://news.google.com/rss/articles/CBMitwFBVV95cUxPWmducnFPVHNtRm9LRDV6WEVSY1IxRExYWmM4VWxtc2JJX1ltRFVPUWMtRFlCYV9fNWgybHdmT1JwUGtLZ0ljQkxGTk9TbWVzSVE5blVZeHM2UlpqZng1b2p5dEE5SWkzUTVHaUhfTnJlb2VSRzVBdzhxR0NGOXR5WVpDNzFyR2dRMHRQeXAxMjB1Tzdaa3NQTzFGLTM1UHNPR2tTb1Y2NVRTMFFQYUd4NkhkM0FUTTQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication; “anxiety” → original (approved) indication</span>
-
-Source: [BreakingNews.ie](https://news.google.com/rss/articles/CBMitwFBVV95cUxPWmducnFPVHNtRm9LRDV6WEVSY1IxRExYWmM4VWxtc2JJX1ltRFVPUWMtRFlCYV9fNWgybHdmT1JwUGtLZ0ljQkxGTk9TbWVzSVE5blVZeHM2UlpqZng1b2p5dEE5SWkzUTVHaUhfTnJlb2VSRzVBdzhxR0NGOXR5WVpDNzFyR2dRMHRQeXAxMjB1Tzdaa3NQTzFGLTM1UHNPR2tTb1Y2NVRTMFFQYUd4NkhkM0FUTTQ?oc=5)
 
 ---
 

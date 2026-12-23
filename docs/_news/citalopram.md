@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Citalopram. 5 predicted indications."
 permalink: /news/citalopram/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Citalopram News
@@ -49,6 +49,16 @@ Source: [PsyPost](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ3NnSGpKV
 
 ---
 
+### [Anxiety-Related Complaints in Adolescents With Atopic Dermatitis During the COVID-19 Pandemic: A Descriptive Cross-Sectional Report](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzckMxRjcwNTBYSE9DOVZEMTBxNVhxNkF5WFhrTDhzOXRBN05weUVIUXBLS0lUemc2MDlScEt4Qmk5MTczVzlzUk5Hb1pLZWVCbWxSYWJfSE0xTTVEMUN3R2FVR0tKZXdJemQ4UUtKcHdJb1dlcmFSdDZoZkhCQTdCelFlNTFNX1ROYUNrdTlNR1d4S3JLVWtvT0tnWVRMaVgzX2d6RjBVcnhPUHU0NWQwREFLS19qSHF5MFp1Qy1JYVQzRzk2cEJ3VTgzaFhWSGNHZTYyelhVQi1YM2lxM0pDbXlUcUFOODNVbHJHMkU2U0ZOeUFGSk9IUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeXh3anUzckMxRjcwNTBYSE9DOVZEMTBxNVhxNkF5WFhrTDhzOXRBN05weUVIUXBLS0lUemc2MDlScEt4Qmk5MTczVzlzUk5Hb1pLZWVCbWxSYWJfSE0xTTVEMUN3R2FVR0tKZXdJemQ4UUtKcHdJb1dlcmFSdDZoZkhCQTdCelFlNTFNX1ROYUNrdTlNR1d4S3JLVWtvT0tnWVRMaVgzX2d6RjBVcnhPUHU0NWQwREFLS19qSHF5MFp1Qy1JYVQzRzk2cEJ3VTgzaFhWSGNHZTYyelhVQi1YM2lxM0pDbXlUcUFOODNVbHJHMkU2U0ZOeUFGSk9IUQ?oc=5) · [Cureus](https://news.google.com/rss/articles/CBMilwJBVV95cUxQN01mTWVhQnFlV0VzVGpvVVROd1ZtZ1hHTHVKcEJKamMxWUdKajJUcW56ak44S3B2eDFIWUV1MkFIUk5BWXpURGg5a1lhcFFMY3NRZHVHUmhtdllxOFBfN3RWS3VwTU13M1Z0NWg2XzN6RTZEYW5xLWlEX2JXMHg1MEt3SVFzbkdEZ0Rvc1hDZkQybFhtLUxPOGlxaTJhc3hnVW1VbFZQM2ZCbzM2WWZKemFBUzItWDdrSXFMbHBsNzFWV19oM0dQa1BVbDBGSk15WkVCTENYRTFLTjFhamNtQldQUXBCN0ZyelNNT1pXdDBFdGJNTGxoUW9uWXh3X1FldnkxbFFEZ0JOOXV0YWR2cV9TN3N1UkE?oc=5)
+
+---
+
 ### [Young people with anxiety disorders have older brains - Mare Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSk8xeXBrZWZIZVluc2NrS1hYWjBmWmFYSFdKZ3JpQ0ZJcHAyNTlQb3lTM0tBdWZ1NVBLOHRJWllMS2hocm9PM3JKZkdULWUtbjJBSlJNd1FHc21qeTNudEVTNTdQOGZfRi1mOTNfREc5MWRMdmZWb2tFTmw4clRHV1l1LXhLaXBjVGU1UTdfUEtseW9Q?oc=5)
 
 2026-12-21 <span class="news-indication-tag">anxiety</span>
@@ -56,6 +66,16 @@ Source: [PsyPost](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ3NnSGpKV
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Mare Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSk8xeXBrZWZIZVluc2NrS1hYWjBmWmFYSFdKZ3JpQ0ZJcHAyNTlQb3lTM0tBdWZ1NVBLOHRJWllMS2hocm9PM3JKZkdULWUtbjJBSlJNd1FHc21qeTNudEVTNTdQOGZfRi1mOTNfREc5MWRMdmZWb2tFTmw4clRHV1l1LXhLaXBjVGU1UTdfUEtseW9Q?oc=5)
+
+---
+
+### [Nightmares and mental health: When bad dreams point to anxiety, trauma or depression | Exclusive](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQak5QNVVodHM4bmZ5clNEUjNReXVvbEtmdVdJUWRJc3Z4d1Ixd01vbnBQV1F6cUFBV1hILXZDc3dOX1hWbUZfYTZJLWJSLVlDbHpaSUxsbUktUEVVMk5nTHI4Z01jbDNDN2s5WDdqUnR3VXlfdkREU0RPLUZQWVU2ZXVOTm9rVi00Vkpab2thYzhWS2tRYUJCZlc5Y09oWkJ1M3lGTE1ZZErSAa4BQVVfeXFMTlJlTDRyd2kyM2xwR091b0QweHlPcjdEYzdYUGMwMlJJa0lZcWZLR19BemhmZk1pN1BsRHZKcXJZeG1PTThfdzNKTFI3Ukw5akRvNXJtWWlic3FXcjJPeWd1TjB4c2YwMmVHSHpTNjVWb0FlYjRZOXBuVjFiM1lhdnUxbHozMEhWcXMxaFAtWmF2c2hVNDNBZ1dzbFY5OVJLOW5FM3JXeUV2bmVfdm13?oc=5)
+
+2026-12-21 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [News9live](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQak5QNVVodHM4bmZ5clNEUjNReXVvbEtmdVdJUWRJc3Z4d1Ixd01vbnBQV1F6cUFBV1hILXZDc3dOX1hWbUZfYTZJLWJSLVlDbHpaSUxsbUktUEVVMk5nTHI4Z01jbDNDN2s5WDdqUnR3VXlfdkREU0RPLUZQWVU2ZXVOTm9rVi00Vkpab2thYzhWS2tRYUJCZlc5Y09oWkJ1M3lGTE1ZZErSAa4BQVVfeXFMTlJlTDRyd2kyM2xwR091b0QweHlPcjdEYzdYUGMwMlJJa0lZcWZLR19BemhmZk1pN1BsRHZKcXJZeG1PTThfdzNKTFI3Ukw5akRvNXJtWWlic3FXcjJPeWd1TjB4c2YwMmVHSHpTNjVWb0FlYjRZOXBuVjFiM1lhdnUxbHozMEhWcXMxaFAtWmF2c2hVNDNBZ1dzbFY5OVJLOW5FM3JXeUV2bmVfdm13?oc=5)
 
 ---
 
@@ -516,26 +536,6 @@ Source: [The New York Times](https://news.google.com/rss/articles/CBMilAFBVV95cU
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Trend Hunter](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZFN4ektuOENNajIwTkVuOFBiZGNZRjE4b2psaGNnU2xYVVhHY1Q2amk5U3V6SmI1NlJhQlZPdUYwUHFZN054a0N4TU1raTZsdm5rMXFFZlJKZE0wdk1hVzJ6RFNvNmlJTng5bHFOZ0o4WVNPb0JlYkctX3g2bmpaRnBMdkhKbWZuR1JlVTV4a05WQVhZS2pnV2ZXTktLQkk?oc=5)
-
----
-
-### [Jung Hyung-don Leaves ‘Please Take Care of My Refrigerator’ Due to Anxiety Disorder... ‘It Was Originally Ahn Jung-hwan’s’](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jcU1EUFNIQzJNUWN3UWpZNmZPTEtTUGp3UDBURTZpek9Fa1lwQXdSYklGbGZXMlFfRThZVW1NNnBkVEdDSWhCd2lPbnFCaUZ2a3BHNGtRY2dnUFJHLXhtTDZsTQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">anxiety disorder</span>
-
-<span class="news-basis">Link: “anxiety disorder” → original (approved) indication</span>
-
-Source: [매일경제](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jcU1EUFNIQzJNUWN3UWpZNmZPTEtTUGp3UDBURTZpek9Fa1lwQXdSYklGbGZXMlFfRThZVW1NNnBkVEdDSWhCd2lPbnFCaUZ2a3BHNGtRY2dnUFJHLXhtTDZsTQ?oc=5)
-
----
-
-### [Forget Range Anxiety. EV Drivers Are Apparently Facing 'Hot Dog Anxiety’](https://news.google.com/rss/articles/CBMigAFBVV95cUxNeEN2MlM5OFBxdDdXck5fVFJDS013YktJMXJpbXpJMl9FcHJaamp0YTg1QnMwOW5idFFDbHpHRDByZEhrdUxKMjQ3U3htOWNHQ1BZMzhPdXdBamdCeGpTdHhGcG5uUDhyN0VobUNCSkphUzdPTmlLRElGVTdkYnk3Rw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [InsideEVs](https://news.google.com/rss/articles/CBMigAFBVV95cUxNeEN2MlM5OFBxdDdXck5fVFJDS013YktJMXJpbXpJMl9FcHJaamp0YTg1QnMwOW5idFFDbHpHRDByZEhrdUxKMjQ3U3htOWNHQ1BZMzhPdXdBamdCeGpTdHhGcG5uUDhyN0VobUNCSkphUzdPTmlLRElGVTdkYnk3Rw?oc=5)
 
 ---
 

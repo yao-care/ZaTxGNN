@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Azithromycin. 10 predicted indications."
 permalink: /news/azithromycin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Azithromycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Azithromycin?">
-<strong>Azithromycin</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
+<strong>Azithromycin</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Azithromycin with the latest
 <p><a href="{{ '/drugs/azithromycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
 
 ### [Frankie Valli Died From Pneumonia After Respiratory Failure](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DY3E1ZEZ2LWlaMERpNXV6WWozNDdWZ0Q1M19yV1N3OEZWQnJMWEhsRHkyVnhaRUJPX1BxLXY2U1EyVjM2Yk5fM3dmQTBkYnNPWGp2UjRVS1BOSEkzT1UwbkhQQQ?oc=5)
 
@@ -71,6 +71,16 @@ Source: [OzarksFirst.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxNa
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [stupidDOPE](https://news.google.com/rss/articles/CBMibEFVX3lxTE1vYzhDZ3E4NVZlLWZCWUdVakNUbDNkZDE4bGRlSUZyZVRJSHhYb2JCWGpTdnhCa2pFQmVNWkZiS2pRSE01emVVU1M2NWwtRVlvUG1vdmh0TmFKeVdJSk5vNXNHS2JlbHdmX2RIdw?oc=5)
+
+---
+
+### [Predictors of plastic bronchitis in pediatric patients with severe Mycoplasma pneumoniae pneumonia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQVFodUcxLUl5ZzE2dUtGOHJKODBrSmFzRExJaS11c0hHMW0ya1VHQ095Mks1aWNvbzVHUERFWl9sTzFYTVhDLXJwU09wVk11SU9yM2hCcHRKSmlUVnVnRll1alZSWmVpTjB2SkdJcDF6MUlmVll0eUJZM1hIWGJqb2Y0S3YyU21fcjN1eUZrdUhYZWhuanlpZnZVOXN6MFc4RVNYanVUbFVtZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQVFodUcxLUl5ZzE2dUtGOHJKODBrSmFzRExJaS11c0hHMW0ya1VHQ095Mks1aWNvbzVHUERFWl9sTzFYTVhDLXJwU09wVk11SU9yM2hCcHRKSmlUVnVnRll1alZSWmVpTjB2SkdJcDF6MUlmVll0eUJZM1hIWGJqb2Y0S3YyU21fcjN1eUZrdUhYZWhuanlpZnZVOXN6MFc4RVNYanVUbFVtZw?oc=5)
 
 ---
 

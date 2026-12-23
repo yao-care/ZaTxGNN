@@ -3,9 +3,9 @@ layout: default
 title: "blood cancer (hematopoietic and lymphoid system neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 41 articles, 1 related drugs."
+description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 43 articles, 1 related drugs."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # blood cancer (hematopoietic and lymphoid system neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (hematopoietic and lymphoid system neoplasm)?">
-<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>41 news articles</strong> and 1 related drugs.
+<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>43 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (41)
+## Related News (43)
+
+### [Novant Health Forsyth Medical Center employee makes lasting impact on blood cancer patients - FOX8 WGHP](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVHRSV0xBeE1mZWFEY1JOX21rTnFlTGJBRzhTdWdHandqcVJudy1mMF9JSmtSZE9ZSTJrLUY4OUhoLTNMeXZFMHBYQnp2RkpBeVRYMjkxeGtyZUpfRXQ5SmZ2WU81Unl2aU8wcjJtVzdsRktidzZSampPNnkxbW10RTM0aHVoM3NOSVFDZ0lpWUhPZ0NDZHI2S19keXhmYlNUbzJDd2NRc0tzVXdCRElNUHdEdmlCWFpBOUlwVXNQSDlRREFHQXJyQVR2M2ZWeFpxT2JRbk1n0gHbAUFVX3lxTE5hZGYyUzAxc1VEYTdOTWx6ZEhuQjhyYl9iNXJ2NWtfbzhDMi04NFJNQmZtN1JHNUdZdkJJcjMtakk5Vm5vZWhuYlVIUHVQcHBJOHBHRERjOGE5Vk1tYWhBVEo2Z2dnRW1iZTBQdENkcXJkOUNJdUxxbFEzaXZTb25xVml1OWVQc3VqdTNmRUJaak12U3BlR1pEMVZkUVZSVzNSbjhzQzJFamMzektEWVIxcjNwaS1ZZHI1WTlsS0s0blFzbmU1anU2R0RRY214UW5NTVVJQjBYaGdmYw?oc=5)
+
+2026-12-22
+
+Source: [FOX8 WGHP](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVHRSV0xBeE1mZWFEY1JOX21rTnFlTGJBRzhTdWdHandqcVJudy1mMF9JSmtSZE9ZSTJrLUY4OUhoLTNMeXZFMHBYQnp2RkpBeVRYMjkxeGtyZUpfRXQ5SmZ2WU81Unl2aU8wcjJtVzdsRktidzZSampPNnkxbW10RTM0aHVoM3NOSVFDZ0lpWUhPZ0NDZHI2S19keXhmYlNUbzJDd2NRc0tzVXdCRElNUHdEdmlCWFpBOUlwVXNQSDlRREFHQXJyQVR2M2ZWeFpxT2JRbk1n0gHbAUFVX3lxTE5hZGYyUzAxc1VEYTdOTWx6ZEhuQjhyYl9iNXJ2NWtfbzhDMi04NFJNQmZtN1JHNUdZdkJJcjMtakk5Vm5vZWhuYlVIUHVQcHBJOHBHRERjOGE5Vk1tYWhBVEo2Z2dnRW1iZTBQdENkcXJkOUNJdUxxbFEzaXZTb25xVml1OWVQc3VqdTNmRUJaak12U3BlR1pEMVZkUVZSVzNSbjhzQzJFamMzektEWVIxcjNwaS1ZZHI1WTlsS0s0blFzbmU1anU2R0RRY214UW5NTVVJQjBYaGdmYw?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMijgFBVV95cUxPWWpLUzg5OWl5R1FiSHRBa29ZNk1uOEU1bEdNQ3pfeko3N3VaVzFWRm16WDlsbmJyZWRpcXlqNVpRYXUyZHF4bTU4NmxOUzI2dEtvU1U4QmZEejcwYXgxTFQ4NGxjMFhFNmRxQkJIQk5NdUlkTDlzdDhPbjh0WWRzeWV0ZGh2TElwSGd2WUtR?oc=5) · [FOX8 WGHP](https://news.google.com/rss/articles/CBMixAFBVV95cUxQT1JaUmRfdEo0dnUyeF8zcGNEZXVib3QwMmdDamowdXNrWkF5UWluOTlPQ2F5TFdsQjNqV0xndGRSakFyWllpbVNoUW1oeDE2TElBS2xtNXdKbXF5TnlQX0dEb1lZaWlVai1hLU5jbm1qc3VHSnM4dFI3VG1hOXhDWGpFQkQ0SnA3eDRZVTdLX1ZteGFJM3hzejJQZmxNWGctR3VMSi0tekRtVVNzRzRJTDF3UFk4T0lUQjRaX1NzSDg5ajdk?oc=5)
+
+---
+
+### [Gilead shares gain as FDA approves CAR-T therapy for blood cancer By Reuters](https://news.google.com/rss/articles/CBMizgFBVV95cUxNN3l0bi1Fd3lMWE1jdkQ1ckVaLU5Yam9aLXhYcjRxSlR2V04tLTZjTzNOS2ZfRGZEUGZfcEwyUTloUUtVdFVlY0oyZTFGcThzRXRLYlFHa1F3VGM4ZEtOaHhDTzhiZDR4dVVFSWtrLU5neEctRzNVOEozV2owRWZqX3ZDdERDcUIzeXJ6NF9DV1NMMlZaT3FlVWhIWWgyQW5qUEVpSWxIVWdHWTc0emF5a2ZHVnR0U1RJeGx3YVpFNFItUFFOUnEtY3BqcXNLUQ?oc=5)
+
+2026-12-22
+
+Source: [Investing.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxNN3l0bi1Fd3lMWE1jdkQ1ckVaLU5Yam9aLXhYcjRxSlR2V04tLTZjTzNOS2ZfRGZEUGZfcEwyUTloUUtVdFVlY0oyZTFGcThzRXRLYlFHa1F3VGM4ZEtOaHhDTzhiZDR4dVVFSWtrLU5neEctRzNVOEozV2owRWZqX3ZDdERDcUIzeXJ6NF9DV1NMMlZaT3FlVWhIWWgyQW5qUEVpSWxIVWdHWTc0emF5a2ZHVnR0U1RJeGx3YVpFNFItUFFOUnEtY3BqcXNLUQ?oc=5) · [Reuters](https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0hHUTRKOGdvb25HelhhOTluTmlkUkxSVWk0UkE5X1U0QU1GQ1VHblJOSUh6dnN0YXZvQ3lHckVIRDhlWEs4LXdzc25maGRSeHBQV2lGN3hYR2h5dEU5UnRmN1AxZkYzclJBM20xM3hDblRlZkJnMjliYVQxSTBQQVNkSzU4eVZwYTE2UVVmbENpSDBucVJ5T2FaR0E1aTlCODludQ?oc=5)
+
+---
 
 ### [“Battling blood cancer” Heo Ji-woong’s recent update, graying hair… “Let’s live long” in tears](https://news.google.com/rss/articles/CBMid0FVX3lxTE11ZTV5TFlpZy1EUmhXNmN2TUEzc1BlUHpKNkxYamFqY1JBTUt4VE5aaVNKX2pWN1RRR0tubmd1eEFhSmJnR3lLSG45SFZGNjBtYVYtdmI2UVhYS21IR0tLOUQtcDBXMkxzNjFha2hHa1lsbldqU3hj?oc=5)
 

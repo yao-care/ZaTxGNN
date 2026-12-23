@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Pramipexole. 10 predicted indications."
 permalink: /news/pramipexole/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Pramipexole News
@@ -161,6 +161,16 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KaHp5d
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxQR2JqVVBBOFBCWVdNVVpKUFVjVC1RMUJmTGJUVWNzVXlxWlFnUU5Pby1uZkg3UmRETWdEMFVWa3ZmUDdrSGx0emRtbDdMamxUWTV1TkNsR1N1em16QUJxREdXRWYzOExuNGdfUVNFWF9Tdlk1R1ZEWWNOQ2VZMG5fc3FlUC1PNjRNaFpGMQ?oc=5)
+
+---
+
+### [Global experts publish updated consensus statement on ADHD - DD News](https://news.google.com/rss/articles/CBMijAFBVV95cUxNb3puTkpWak9qaUFfZmV1NnlZa0lyczZHTjhzT2F4SW5jWUtGejJsZWJJNVM2MGlITUF4cHR5MUYyMEVTVE4zcVpoSTdVTlczMXQ2c1g3OEtmUkxzV1pBZ1NIaFBLUVk1ZjYySHdiU21ENkxia2Nya3NPVTIzS1kyUXhsd1lLZG5tLXRjTA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
+
+Source: [DD News](https://news.google.com/rss/articles/CBMijAFBVV95cUxNb3puTkpWak9qaUFfZmV1NnlZa0lyczZHTjhzT2F4SW5jWUtGejJsZWJJNVM2MGlITUF4cHR5MUYyMEVTVE4zcVpoSTdVTlczMXQ2c1g3OEtmUkxzV1pBZ1NIaFBLUVk1ZjYySHdiU21ENkxia2Nya3NPVTIzS1kyUXhsd1lLZG5tLXRjTA?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Psyche](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm12TXpHMG
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ1BvUkVqMkU3VTlCcDJOMVdhZ09MSVFZMDZiM05TZGdwbW9DNjNmbGtuSjNEVE1RMzZCYjNLWHlZZUpmS2ZWVzNLWnRVT0tXbjA3SXVLZ1QtS01NalN5bFowVWxtaGpzMzIyc0NSSWc0UUNxcUxyRHJLdGhoS0tORzhscDVVcC15YnIwa1Y1MndqZFlUTVRMdFYyZnpnNUhhZ3h2SEZicFJnOVZPQzZZbWVZeDRFTURLT3FrTU9hNjhJakZaQjlj?oc=5)
-
----
-
-### [New approaches to treatments for schizophrenia considered in the 2026 Hodge Public Lecture - Cardiff University](https://news.google.com/rss/articles/CBMizwFBVV95cUxPb3kxZEE4WndiSEVFWXZwQUNYV0NtNzZTM3ZxVTNwS2QyeFNqSDFKWTBVdmwwUWlfQzRUVk1IaGpTT2hWdUVIWTlFdnc2Z2J1X0JvN2p2VjlRdEs5N2dqMkgyNXJJX1RXYzhfVXVnYVJxMzhQQTlOQVJ3ZEstMThBVS1IOVBWeTdsS0VMenFZSFJhdWloa3R0SHdtaDZ2Wjg1VFpVRUJMcVVaT1NURThIX3Z2RTFDeFFBSkdVX0IwOHRpc2tlWm9scEdROHZ5RVk?oc=5)
-
-2026-12-17 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Cardiff University](https://news.google.com/rss/articles/CBMizwFBVV95cUxPb3kxZEE4WndiSEVFWXZwQUNYV0NtNzZTM3ZxVTNwS2QyeFNqSDFKWTBVdmwwUWlfQzRUVk1IaGpTT2hWdUVIWTlFdnc2Z2J1X0JvN2p2VjlRdEs5N2dqMkgyNXJJX1RXYzhfVXVnYVJxMzhQQTlOQVJ3ZEstMThBVS1IOVBWeTdsS0VMenFZSFJhdWloa3R0SHdtaDZ2Wjg1VFpVRUJMcVVaT1NURThIX3Z2RTFDeFFBSkdVX0IwOHRpc2tlWm9scEdROHZ5RVk?oc=5)
 
 ---
 

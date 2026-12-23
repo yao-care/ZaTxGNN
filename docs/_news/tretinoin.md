@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tretinoin. 9 predicted indications."
 permalink: /news/tretinoin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Tretinoin News
@@ -42,6 +42,46 @@ This page combines the AI-predicted indications for Tretinoin with the latest he
 </div>
 
 ## Related News (50)
+
+### [Four-year-old goose Ppabu diagnosed with arthritis after honeymoon begins](https://news.google.com/rss/articles/CBMickFVX3lxTE5CdlE2MWZXODFNM2ZNWnZqQndzSzg3dzJlQzA5VWhldWdmN3NINlM3ZnoxcGhOS1cwdWgxUk84OGs1OHRqVFdPT29haEJLdlhXNzd6RWtVYW0tRGdOTHFmc3VlVGNLQ0VXejVNeHhrLVpOZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTE5CdlE2MWZXODFNM2ZNWnZqQndzSzg3dzJlQzA5VWhldWdmN3NINlM3ZnoxcGhOS1cwdWgxUk84OGs1OHRqVFdPT29haEJLdlhXNzd6RWtVYW0tRGdOTHFmc3VlVGNLQ0VXejVNeHhrLVpOZw?oc=5)
+
+---
+
+### [Wealthy Dutch People Loved Pointy Shoes but Their Feet Paid the Price With Arthritis - ZME Science](https://news.google.com/rss/articles/CBMizgFBVV95cUxOS09SZ01HSDd4LUZTUEM0WjY5TFBQd25tSUxuQ241U3huaDEyaUJod3ZoWFl5VWRXYmEwQXdzdDgtcng1eHh1NnFRSWU3MTZsTWVEcVYtRmpMZTFja0xXYU1UbVIzdkp5cFFwUnNaNUpwUE9aLWtBMlRiLUlTQUpjNjROQlQ4ZEV3eFZGWWhpN1NaZFV4QzIxYWJiZkhIUU1iVkhwSE56NXhraWVQTVo2VzZ1SnlYRDJmaW8xVzZzM0hWaTU4d25tdjNnOWk5UQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [ZME Science](https://news.google.com/rss/articles/CBMizgFBVV95cUxOS09SZ01HSDd4LUZTUEM0WjY5TFBQd25tSUxuQ241U3huaDEyaUJod3ZoWFl5VWRXYmEwQXdzdDgtcng1eHh1NnFRSWU3MTZsTWVEcVYtRmpMZTFja0xXYU1UbVIzdkp5cFFwUnNaNUpwUE9aLWtBMlRiLUlTQUpjNjROQlQ4ZEV3eFZGWWhpN1NaZFV4QzIxYWJiZkhIUU1iVkhwSE56NXhraWVQTVo2VzZ1SnlYRDJmaW8xVzZzM0hWaTU4d25tdjNnOWk5UQ?oc=5)
+
+---
+
+### [Childhood abuse associated with arthritis in Canadian adults decades later - Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUkxzNHgwMjFmRHEwbjVtVEJvVnBJVV9fWGRjbzJEX3ZHOWFPOXFkajdWWUMzckRULVVTWlFRY0RGU0pwQlgybEFjRkJoajVvSVlXWmNxa1dtNGNzbE9qNmpQVXpOTFB2blFBUG51VFVRQVIydXdSLVktdzVEOXVFcEJoMTJ5cTh4d2VHSk5n?oc=5)
+
+2026-12-22 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUkxzNHgwMjFmRHEwbjVtVEJvVnBJVV9fWGRjbzJEX3ZHOWFPOXFkajdWWUMzckRULVVTWlFRY0RGU0pwQlgybEFjRkJoajVvSVlXWmNxa1dtNGNzbE9qNmpQVXpOTFB2blFBUG51VFVRQVIydXdSLVktdzVEOXVFcEJoMTJ5cTh4d2VHSk5n?oc=5)
+
+---
+
+### [Childhood abuse raises risk of arthritis, study suggests - The Telegraph](https://news.google.com/rss/articles/CBMiogFBVV95cUxNNWV4VVNSdHBNS3ZELXo1QXRUbzBLdnFGWkdrU2xyS1RIMjdzOF82OVlhRW8tc092OHNjTzJRVEVsLVV4OVp3NDYxbGx5Z18waEEzOVI2bkhnYTJjbHFKcmx2WlNkU3pnQkdwN3llOVR6enNRdzNLal9OYmNVMWFSU05oN2R3dWJrUVlabnN5ZWFQd0JBWkxJS1VQNnBUVHQweXc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [The Telegraph](https://news.google.com/rss/articles/CBMiogFBVV95cUxNNWV4VVNSdHBNS3ZELXo1QXRUbzBLdnFGWkdrU2xyS1RIMjdzOF82OVlhRW8tc092OHNjTzJRVEVsLVV4OVp3NDYxbGx5Z18waEEzOVI2bkhnYTJjbHFKcmx2WlNkU3pnQkdwN3llOVR6enNRdzNLal9OYmNVMWFSU05oN2R3dWJrUVlabnN5ZWFQd0JBWkxJS1VQNnBUVHQweXc?oc=5)
+
+---
 
 ### [Inflammatory Arthritis Tied to VTE Risk Across Subtypes](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm1JSUFsQ3hNOWU0dnRaRFdISTctSmNic2Z1Zkx5WnpHSkljX2M5VjFwaUtaWEI1am5nUFl2YUdJRWUxVVJzenM0dGJEOGwtMXZza3AzUExfR1E5WXEwRmZFMVV0aGlPU20yQS1KV1J1eExVZzliTWU1dFRpb3pCOHVsOXFUUGJ5T2VvMkZtZGtfZTdRU3FrZkdzcmRhejBTOGZCN2ZsNVVNaTg?oc=5)
 
@@ -500,46 +540,6 @@ Source: [Black Hills Pioneer](https://news.google.com/rss/articles/CBMiogJBVV95c
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdERpT0pCZl9LY1Ztc2VPUmlnM0Q0SEJ6WGc0S2FVNmN1OUhmRFRUUEdmZkxtQ0VBX3g0czRVZEhqYjJyYmVWNENucG9QT1o4TGxaWlY2VWZaMW1GUHl6QjJTaFpFWFR3Yml6U2JZZVlrRGcxQ0MxVWVwUkc2eXFzYmtickdyVjZ1UUtSZEtBMXJZcW1W?oc=5)
-
----
-
-### [Supreme Court Upholds War Injury Pension For Army Veteran With Arthritis](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYXZCR1g0cEQ1dmxGYkxkdFdFLXE2OW12eEIyLTdpWkZXR245dFBLWjVQTjhkNEFIRzdrU0NrQ1M5MUlTTVZBNVpNX2Rxei1GM0FtbXZ5NUQ5NDFabkl0eUc1d0dJbEh4Rm1iendmQ3BMSG5VZW1henJncWpjRW15WEpUVU1ySUxnVUNoaUZTSzgyNFVJRExHa1JsOXlqankxZTRuZlNZellFdW5QM0pwa3dBb3Jka0UyNVNtZEVnd0jSAcYBQVVfeXFMTm04aXFyLU1tbWZ6WS1JTTdua2kwaGZ3R2pNV08xSnlwakpralhEd2U1R1FFb09YdHdWVDJvamM3WnhTNHRrckFtclhDYzhtRHlkN2g3QzlMVVM0U3JkTWh2bk4wVlA0aVphUnB2NDFZdllaR2VCOHFOaG9neU9FeHFTMWtQT284RlJETmtQeER1ZEpGT1gyellnQUx3VGpqaE1zaWVfa3U0SzdSYkpKXzFTc0w1WkI2YzFiNW9DNUdxNHlfbFV3?oc=5)
-
-2026-12-09 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [LawBeat](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYXZCR1g0cEQ1dmxGYkxkdFdFLXE2OW12eEIyLTdpWkZXR245dFBLWjVQTjhkNEFIRzdrU0NrQ1M5MUlTTVZBNVpNX2Rxei1GM0FtbXZ5NUQ5NDFabkl0eUc1d0dJbEh4Rm1iendmQ3BMSG5VZW1henJncWpjRW15WEpUVU1ySUxnVUNoaUZTSzgyNFVJRExHa1JsOXlqankxZTRuZlNZellFdW5QM0pwa3dBb3Jka0UyNVNtZEVnd0jSAcYBQVVfeXFMTm04aXFyLU1tbWZ6WS1JTTdua2kwaGZ3R2pNV08xSnlwakpralhEd2U1R1FFb09YdHdWVDJvamM3WnhTNHRrckFtclhDYzhtRHlkN2g3QzlMVVM0U3JkTWh2bk4wVlA0aVphUnB2NDFZdllaR2VCOHFOaG9neU9FeHFTMWtQT284RlJETmtQeER1ZEpGT1gyellnQUx3VGpqaE1zaWVfa3U0SzdSYkpKXzFTc0w1WkI2YzFiNW9DNUdxNHlfbFV3?oc=5)
-
----
-
-### [Arthritis isn't just for older adults: Warning signs younger people shouldn't ignore](https://news.google.com/rss/articles/CBMizgJBVV95cUxQR29TSElvSjlhQXVSM21xZFRkdW8wM0RtakhmS2piT0hJV25ENElkVnE4WjNyMjhNdDZpalVIMHF2cjBTSXhVc0dhS2ozVHVKdlIyaFMwd0F3VmxkbmNlOEV4OGQ1R21rdjJZWEVjbF9ZTzZ0b2pQcmFUdDdqQ3JqSURYUlh6cVRFa3VqZ1c5bzBCZTB2eWtIeWh2N1pFNDV6TFpDRFBiN3ViUHhQQ0RIRDdVMFZYczI0em85SHI4TUNPOVV5emtBSEIzSnpHQTdQOGFqdVQtRXdjWTJKNjczWExlS1JmQzZSZnVMQjg5a0FXNG5qalluVXN2OVhoMll2WFlSSjRDRTdsOUt1eVZuT2Rmd20tSUJtakhUb3pRM1I3LXpiMGZlTFRjOEQ3TGl4aG10WDBxaEZ2QkxUNnFDa0ZxeUhySnVMZ3hqbzBn?oc=5)
-
-2026-12-08 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [WKYC](https://news.google.com/rss/articles/CBMizgJBVV95cUxQR29TSElvSjlhQXVSM21xZFRkdW8wM0RtakhmS2piT0hJV25ENElkVnE4WjNyMjhNdDZpalVIMHF2cjBTSXhVc0dhS2ozVHVKdlIyaFMwd0F3VmxkbmNlOEV4OGQ1R21rdjJZWEVjbF9ZTzZ0b2pQcmFUdDdqQ3JqSURYUlh6cVRFa3VqZ1c5bzBCZTB2eWtIeWh2N1pFNDV6TFpDRFBiN3ViUHhQQ0RIRDdVMFZYczI0em85SHI4TUNPOVV5emtBSEIzSnpHQTdQOGFqdVQtRXdjWTJKNjczWExlS1JmQzZSZnVMQjg5a0FXNG5qalluVXN2OVhoMll2WFlSSjRDRTdsOUt1eVZuT2Rmd20tSUJtakhUb3pRM1I3LXpiMGZlTFRjOEQ3TGl4aG10WDBxaEZ2QkxUNnFDa0ZxeUhySnVMZ3hqbzBn?oc=5)
-
----
-
-### [Charlotte Jingle Bell Run to support Arthritis Foundation this weekend](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYTZLeVNsZmNfOTU3MF9fcWtTRFZNSVdnQWJmRE93d2lsTWhJaE9GaUdJQl94VEE1OXpoQ1dnU3cxd1J4TzIwUzBrbDg5cVF5dW85T2pab2Q2b0hZN2NJd1lVV0hmelk5RFBLc2hMRWNuTlFFcVZDd25BVW1UNnBER3dPUEFPODAtQ2oxZGFVd0lfUHBOM2g5aElzUS10aEY5aFE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [WBTV](https://news.google.com/rss/articles/CBMiogFBVV95cUxQYTZLeVNsZmNfOTU3MF9fcWtTRFZNSVdnQWJmRE93d2lsTWhJaE9GaUdJQl94VEE1OXpoQ1dnU3cxd1J4TzIwUzBrbDg5cVF5dW85T2pab2Q2b0hZN2NJd1lVV0hmelk5RFBLc2hMRWNuTlFFcVZDd25BVW1UNnBER3dPUEFPODAtQ2oxZGFVd0lfUHBOM2g5aElzUS10aEY5aFE?oc=5)
-
----
-
-### [Apollo Hospitals and JointGlow Launch RADIANT, Bringing Low-Dose Radiotherapy for Arthritis to India - Press Trust of India](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWE9mYks2d0ozU1N5QzZXN25iU3BIMnZvUThzYnlhNzdBYzJVdDVzT1h5dGNwV3IwODgzN2RzTnFqSjNWWDRfakdIX0puWlMzT0lTa0M0bTRERXNRbnpCTHNvRVlhN1ZSay02QWpvVEpNT19oVnZYS09USjJJLVBfMnBNNEQtS3F2UHBVNnRqV0s1UlkyM1VNNHR2cmdSMVRxZDJXbUo3MHBjX1dSei1HY1h6LVN4OVFsYnFxVUNlUThxalM0OS1FYTRWQjRLM3B1Q3pjMTBXMkhDZHpLY3c?oc=5)
-
-2026-12-08 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Press Trust of India](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWE9mYks2d0ozU1N5QzZXN25iU3BIMnZvUThzYnlhNzdBYzJVdDVzT1h5dGNwV3IwODgzN2RzTnFqSjNWWDRfakdIX0puWlMzT0lTa0M0bTRERXNRbnpCTHNvRVlhN1ZSay02QWpvVEpNT19oVnZYS09USjJJLVBfMnBNNEQtS3F2UHBVNnRqV0s1UlkyM1VNNHR2cmdSMVRxZDJXbUo3MHBjX1dSei1HY1h6LVN4OVFsYnFxVUNlUThxalM0OS1FYTRWQjRLM3B1Q3pjMTBXMkhDZHpLY3c?oc=5)
 
 ---
 

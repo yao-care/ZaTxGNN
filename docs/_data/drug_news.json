@@ -120,12 +120,12 @@
     {
       "url": "/news/amlodipine/",
       "title": "Amlodipine News",
-      "count": 35
+      "count": 38
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
-      "title": "bleed on the brain (intracerebral hemorrhage) News",
-      "count": 32
+      "title": "brain bleed (intracerebral hemorrhage) News",
+      "count": 35
     },
     {
       "url": "/news/mri-defined-brain-infarct/",
@@ -329,12 +329,12 @@
     {
       "url": "/news/azithromycin/",
       "title": "Azithromycin News",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/pneumonia/",
       "title": "pneumonia News",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/monoclonal-gammopathy/",
@@ -448,7 +448,7 @@
     {
       "url": "/news/budesonide/",
       "title": "Budesonide News",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/rhinitis/",
@@ -461,13 +461,13 @@
       "count": 8
     },
     {
-      "url": "/news/asthma/",
-      "title": "asthma News",
-      "count": 5
-    },
-    {
       "url": "/news/bronchitis/",
       "title": "bronchitis News",
+      "count": 6
+    },
+    {
+      "url": "/news/asthma/",
+      "title": "asthma News",
       "count": 5
     },
     {
@@ -635,12 +635,12 @@
     {
       "url": "/news/cefazolin/",
       "title": "Cefazolin News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/bronchitis/",
       "title": "bronchitis News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/chronic-otitis-media/",
@@ -792,12 +792,12 @@
     {
       "url": "/news/cinchocaine/",
       "title": "Cinchocaine News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/bronchitis/",
       "title": "bronchitis News",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/ciprofloxacin/": [
@@ -865,13 +865,13 @@
       "count": 50
     },
     {
-      "url": "/news/anxiety-disorder/",
-      "title": "anxiety (anxiety disorder) News",
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
       "count": 50
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "url": "/news/anxiety-disorder/",
+      "title": "anxiety (anxiety disorder) News",
       "count": 50
     },
     {
@@ -1390,7 +1390,7 @@
     {
       "url": "/news/depression/",
       "title": "depression News",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/agoraphobia/",
@@ -1979,12 +1979,12 @@
     {
       "url": "/news/l-serine/",
       "title": "L-Serine News",
-      "count": 12
+      "count": 15
     },
     {
       "url": "/news/intestinal-obstruction/",
       "title": "bowel obstruction (intestinal obstruction) News",
-      "count": 12
+      "count": 15
     }
   ],
   "/drugs/l-tryptophan/": [
@@ -2318,12 +2318,12 @@
     {
       "url": "/news/montelukast/",
       "title": "Montelukast News",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/bronchitis/",
       "title": "bronchitis News",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/morphine/": [
@@ -2367,12 +2367,12 @@
     {
       "url": "/news/moxifloxacin/",
       "title": "Moxifloxacin News",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/hematopoietic-and-lymphoid-system-neoplasm/",
       "title": "blood cancer (hematopoietic and lymphoid system neoplasm) News",
-      "count": 41
+      "count": 43
     },
     {
       "url": "/news/monoclonal-gammopathy/",
@@ -2804,8 +2804,8 @@
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
-      "title": "bleed on the brain (intracerebral hemorrhage) News",
-      "count": 32
+      "title": "brain bleed (intracerebral hemorrhage) News",
+      "count": 35
     },
     {
       "url": "/news/prinzmetal-angina/",
@@ -2961,7 +2961,7 @@
     {
       "url": "/news/salbutamol/",
       "title": "Salbutamol News",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/anaphylaxis/",
@@ -2969,14 +2969,14 @@
       "count": 26
     },
     {
-      "url": "/news/pharyngitis/",
-      "title": "sore throat (pharyngitis) News",
+      "url": "/news/common-cold/",
+      "title": "common cold News",
       "count": 9
     },
     {
-      "url": "/news/common-cold/",
-      "title": "common cold News",
-      "count": 8
+      "url": "/news/pharyngitis/",
+      "title": "sore throat (pharyngitis) News",
+      "count": 9
     },
     {
       "url": "/news/anorectal-stricture/",
@@ -3022,12 +3022,12 @@
     {
       "url": "/news/serine/",
       "title": "Serine News",
-      "count": 12
+      "count": 15
     },
     {
       "url": "/news/intestinal-obstruction/",
       "title": "bowel obstruction (intestinal obstruction) News",
-      "count": 12
+      "count": 15
     }
   ],
   "/drugs/sertraline/": [
@@ -3169,12 +3169,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Telmisartan News",
-      "count": 34
+      "count": 37
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
-      "title": "bleed on the brain (intracerebral hemorrhage) News",
-      "count": 32
+      "title": "brain bleed (intracerebral hemorrhage) News",
+      "count": 35
     },
     {
       "url": "/news/prinzmetal-angina/",
@@ -3264,12 +3264,12 @@
     {
       "url": "/news/tocilizumab/",
       "title": "Tocilizumab News",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/ankylosing-spondylitis/",
       "title": "axial spondyloarthritis (ankylosing spondylitis) News",
-      "count": 11
+      "count": 13
     }
   ],
   "/drugs/tramadol/": [
