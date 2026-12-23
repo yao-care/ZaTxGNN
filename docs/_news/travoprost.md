@@ -264,6 +264,16 @@ Source: [Montclair Local News](https://news.google.com/rss/articles/CBMitgFBVV95
 
 ---
 
+### [Spontaneous Coronary Artery Dissection Can Mimic a Panic Attack in Women, Heart Attack Symptoms Explained](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFZiSFJIcDBvaFRYT3hNQXV0aFViWUkweHdIWjlheXhFQ1h3bktoMU9KZXIzdEJhc1cySEJQMk92eGdIVXNNcUhyQUVlY19VRlE4eDhOMFBkODNKVXRUTFM1QmR5ai1PVVNnR1BRNzlGUzdhbHczSWJLaTltRm5yRTlUS0RtbFlOREE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">spontaneous coronary artery dissection</span>
+
+<span class="news-basis">Link: “spontaneous coronary artery dissection” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFZiSFJIcDBvaFRYT3hNQXV0aFViWUkweHdIWjlheXhFQ1h3bktoMU9KZXIzdEJhc1cySEJQMk92eGdIVXNNcUhyQUVlY19VRlE4eDhOMFBkODNKVXRUTFM1QmR5ai1PVVNnR1BRNzlGUzdhbHczSWJLaTltRm5yRTlUS0RtbFlOREE?oc=5)
+
+---
+
 ### [NJ Assembly advances Fantasia-backed bill to strengthen screening for pregnancy-related hypertension, endometriosis - WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5)
 
 2026-12-19 <span class="news-indication-tag">hypertension</span>
@@ -531,16 +541,6 @@ Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMimwFBVV9
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVHkzeXVxZG95cjhxOFRKMTE5U2FCVjNjZk9KcWtPakhqSkU4T3hyOVd6amhvOUtIdlpoS1VDMENNYnFLNGpCTElhOE9hUnNQU2J6WFB3elJpcjROQWdicGlGdFhfcTBxUUI5RC03c1IxbmRRQnpkbE0wa2daaHBLSWt5SEQ5Q3NHMy1RQnJFQ1dyRm1Walo5YWdQZUFvQTYxdEZSYUxEaF8yU01WdVFPSWM5WjdnS1hubmVlQjhrMHZKLTYxWFBZVXJOUFR6YmFRY2tOZzBwRFczT2ltRkZwazBjWDFNXzdkTGJCeGNkZVNkSHVDU2pn?oc=5)
-
----
-
-### [Association between caregiving duration and hypertension among family caregivers: the TMM CommCohort study](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0el80OEdkVTVJcS1EVjFOZUVyMzBwSHBfdTJRY0FIelR3Q2xOaVBPQ1FseUpoMXNkN3lQb1NUM1V4aS1xU1cwZ0c2bngxY3UwTllQUjFjeW1rSlZtUW9Z?oc=5)
-
-2026-12-15 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0el80OEdkVTVJcS1EVjFOZUVyMzBwSHBfdTJRY0FIelR3Q2xOaVBPQ1FseUpoMXNkN3lQb1NUM1V4aS1xU1cwZ0c2bngxY3UwTllQUjFjeW1rSlZtUW9Z?oc=5)
 
 ---
 

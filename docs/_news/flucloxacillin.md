@@ -44,6 +44,46 @@ This page combines the AI-predicted indications for Flucloxacillin with the late
 
 ## Related News (50)
 
+### [MIND Diet Plus Sesame Cake Tested for Rheumatoid Arthritis Inflammation - Dr. Axe](https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXpjZFM3OEF1NU1TWmZ1TkpLcWxNTU5IWE5waXdCUUhFRklCTXk2LVY0UFl5clNzS0p0V1ZXWWZIME9mY200TFNGVVRIQVE2NXRqWHA2N2xXaHh2VkhNUW9rWmZZbWk5UEFzdGliWS12aGtLbFZrR2Z3WHYwcnJVMjVJZ24tazRoQlptVEo2ZmRsTHJhaWdwNDlmMUpCeEJVWGlJNVdheTJnUGNwWXNzUmNR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Dr. Axe](https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXpjZFM3OEF1NU1TWmZ1TkpLcWxNTU5IWE5waXdCUUhFRklCTXk2LVY0UFl5clNzS0p0V1ZXWWZIME9mY200TFNGVVRIQVE2NXRqWHA2N2xXaHh2VkhNUW9rWmZZbWk5UEFzdGliWS12aGtLbFZrR2Z3WHYwcnJVMjVJZ24tazRoQlptVEo2ZmRsTHJhaWdwNDlmMUpCeEJVWGlJNVdheTJnUGNwWXNzUmNR?oc=5)
+
+---
+
+### [Tofacitinib Linked to Early Bone Marker Shifts in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMW9XTVlDUGhOU1F4bTJjQW42ZjByMVRyLWZ2ZVQ0V19Hb0U0MnhmWmlJb2JBY25meC1JeTNKY2FXLTFzeXl4TnNXY2pmVm1yd3FhZ2ZsYnFCN2JkV3Z5NUJUNXhrVjRFalE1Z08zNXJtcWFfNEw1VVJ6SkVPeHlzSGJyclpYejVZc19OQmJ2eS13NURuWVVxUGVqWQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMW9XTVlDUGhOU1F4bTJjQW42ZjByMVRyLWZ2ZVQ0V19Hb0U0MnhmWmlJb2JBY25meC1JeTNKY2FXLTFzeXl4TnNXY2pmVm1yd3FhZ2ZsYnFCN2JkV3Z5NUJUNXhrVjRFalE1Z08zNXJtcWFfNEw1VVJ6SkVPeHlzSGJyclpYejVZc19OQmJ2eS13NURuWVVxUGVqWQ?oc=5)
+
+---
+
+### [AI-based analysis of Ki-67 positivity and cell density in therapy-refractory rheumatoid arthritis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wZ0t2VXJOaHc0Q0Y0WTdwNEFMcC1LMlhHVGlTSWI3X1gzYnIwaXk1OWM1RjZUekszRGZQbElsemRjSGxBTVc5REEwOFRxYjhGM2NsZmlNc0cyN2hmaU1r?oc=5)
+
+2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wZ0t2VXJOaHc0Q0Y0WTdwNEFMcC1LMlhHVGlTSWI3X1gzYnIwaXk1OWM1RjZUekszRGZQbElsemRjSGxBTVc5REEwOFRxYjhGM2NsZmlNc0cyN2hmaU1r?oc=5)
+
+---
+
+### [Childhood adversity linked to rheumatoid arthritis in later life among 44,000 Canadians - Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRVBZV0dMNXZOcm12SkRUUFJETEFfT2dmRjFHMTgzWkpILXByYVVHMUxkT2xzbmRISzdFRHAxTExQUzFhMGRwbVJ5T3QxMzcxeVlrcC1VYnlhU09xa0NxM0pyeC1LbS1DSG1xdUlwb2taLU14ajV0MXlDSVlzQ1NhWEVPdE96QzdVTVhVT00tOHkxRE1VZ2c?oc=5)
+
+2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRVBZV0dMNXZOcm12SkRUUFJETEFfT2dmRjFHMTgzWkpILXByYVVHMUxkT2xzbmRISzdFRHAxTExQUzFhMGRwbVJ5T3QxMzcxeVlrcC1VYnlhU09xa0NxM0pyeC1LbS1DSG1xdUlwb2taLU14ajV0MXlDSVlzQ1NhWEVPdE96QzdVTVhVT00tOHkxRE1VZ2c?oc=5)
+
+---
+
 ### [Childhood Adversity Linked to Later-Life Rheumatoid Arthritis in Canadians - Mirage News](https://news.google.com/rss/articles/CBMiggFBVV95cUxNSmItbFE1V3loekt0dFl0OFE3dGItam9hanliNkc0NHJ4M09aaUNhRkNKWHRZRFYydlNTenN4V1VueHBaVHVRcDg5WVlQTVg1eDRhQ2pWaTRRY0lRdFJGR0JBUUFFR3RhTy1QSWd6NG1wY1BScmRwLVd3WS1OZVY3eFdn?oc=5)
 
 2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
@@ -501,46 +541,6 @@ Source: [WDBO](https://news.google.com/rss/articles/CBMilAFBVV95cUxNZjg4bW95VWhq
 <span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
 
 Source: [Touchdown Alabama](https://news.google.com/rss/articles/CBMivwFBVV95cUxObTlBa1ZjanFyRXBTZkpFMzV5TlZGcTFHaDFfcjVTam1nejZJdmM0S2gtWnFRdlktTUtIMWZjR01qeU9hME00eHlHVzl5cXBlemFGMFBnOUdVLUZXVldETGJJRmNBYzNEOXpla0RPNGdZVnp2SUt0T08tM3BKdnUwVGtsTnh4bjAyRjNiRnZ6R1pQTzRibjFBeThvakRwancyMmpFZ2FWYXBWQko0ZWFZTlNNaFNBQ2ZNc1hTWWF5UQ?oc=5)
-
----
-
-### [Uttarakhand HC directs govt to rehabilitate leprosy-affected families in Haridwar within a week](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYl8yWUUzSHhzYU9yajNnb3oxX2JJZ2xEMFc3ZHJLVEpFWmc5QTRSTG9ibmtnWE51bUl5ajVLeE4tY2lyUklDR21HYkhacVlJVnI5RExwUkRxdHp0UjRlQ2FvZERUa2M4WjVSZWdrY1B1akUwbWV0ckYxTUtaX3l6aWd6RV9rNnFSZjNTS3pBejNCaFZKM0ZMU0ZaeTVZbXhHR0x6ZmxBc1BWTGdFajNnbVhUN1dPTU5XRHg0eW5uLXZfNzA?oc=5)
-
-2026-12-10 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [thesamaja.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYl8yWUUzSHhzYU9yajNnb3oxX2JJZ2xEMFc3ZHJLVEpFWmc5QTRSTG9ibmtnWE51bUl5ajVLeE4tY2lyUklDR21HYkhacVlJVnI5RExwUkRxdHp0UjRlQ2FvZERUa2M4WjVSZWdrY1B1akUwbWV0ckYxTUtaX3l6aWd6RV9rNnFSZjNTS3pBejNCaFZKM0ZMU0ZaeTVZbXhHR0x6ZmxBc1BWTGdFajNnbVhUN1dPTU5XRHg0eW5uLXZfNzA?oc=5)
-
----
-
-### [Jalen Hurts makes visit to Eagles facility amid recovery from blood clots](https://news.google.com/rss/articles/CBMiywFBVV95cUxNemo4dkJ5Z2V2Z2UyTzMtOENPcG9CWXR3bTFIcXNBb1dkSlE0amM0dUlKN0Y3aUxRcTMxekpFb2w0RXZkY3NDY2NDN3RrTm1BR1djQkRuNHpDdEQ5ZUMtWlBKb1o4N0Vpak9makkwcDdWU1dvVWIxdFRTdy1tLTFNWDlzaUJCbXowbVFtVHdpOEwtQ0JYWEpQenktbVI2dXFENU5TTXlLUGttWTJVRk0tNnZJXzJLaGUzWlJsQWxMTGRDYm1WMTM4cmFLcw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">blood clots</span>
-
-<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
-
-Source: [Yardbarker](https://news.google.com/rss/articles/CBMiywFBVV95cUxNemo4dkJ5Z2V2Z2UyTzMtOENPcG9CWXR3bTFIcXNBb1dkSlE0amM0dUlKN0Y3aUxRcTMxekpFb2w0RXZkY3NDY2NDN3RrTm1BR1djQkRuNHpDdEQ5ZUMtWlBKb1o4N0Vpak9makkwcDdWU1dvVWIxdFRTdy1tLTFNWDlzaUJCbXowbVFtVHdpOEwtQ0JYWEpQenktbVI2dXFENU5TTXlLUGttWTJVRk0tNnZJXzJLaGUzWlJsQWxMTGRDYm1WMTM4cmFLcw?oc=5)
-
----
-
-### [Preventing blood clots amid holiday travel](https://news.google.com/rss/articles/CBMigwFBVV95cUxNQjh4U1pQSFBRQTh4TEVoZWdHd1pfbEFVOEtIUWM3dXdQa3hGTkRUdmdCaXNNVVNBbW1RY3FHOVpLcVpocGh5WUFfenQ5WDhUcVg3bmI0ZU1qZGQ2Z0J5UVNuVDhOWXhwRmpzMTQycUJRWmdHU0o3NF9NbXg2cjdTUEJsb9IBiAFBVV95cUxOQXliajJWYjlfNWE1aEhXS0pVLVlUYmdOTzFXVVdySndidW1DMWJwUTBva25zMnB0NG5hNGJ0bVB1WlFNc3I3bnNkZmtyS29UNUpyLXh1RWwyNDg4ZWEwaFNSaXR6dy1UNXBSTE91TGE4TEdMSmhZTHZmVUJzN2VYTkxFQjJLeVFX?oc=5)
-
-2026-12-10 <span class="news-indication-tag">blood clots</span>
-
-<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
-
-Source: [PIX11](https://news.google.com/rss/articles/CBMigwFBVV95cUxNQjh4U1pQSFBRQTh4TEVoZWdHd1pfbEFVOEtIUWM3dXdQa3hGTkRUdmdCaXNNVVNBbW1RY3FHOVpLcVpocGh5WUFfenQ5WDhUcVg3bmI0ZU1qZGQ2Z0J5UVNuVDhOWXhwRmpzMTQycUJRWmdHU0o3NF9NbXg2cjdTUEJsb9IBiAFBVV95cUxOQXliajJWYjlfNWE1aEhXS0pVLVlUYmdOTzFXVVdySndidW1DMWJwUTBva25zMnB0NG5hNGJ0bVB1WlFNc3I3bnNkZmtyS29UNUpyLXh1RWwyNDg4ZWEwaFNSaXR6dy1UNXBSTE91TGE4TEdMSmhZTHZmVUJzN2VYTkxFQjJLeVFX?oc=5)
-
----
-
-### [Delhi launches leprosy survey, makes case reporting mandatory](https://news.google.com/rss/articles/CBMirAFBVV95cUxNdk9QQ3JlOWJtNEktVnZmRTFHRFR5dURZR3BuRXdmb2l1WFJZdVRSa2wzcWdCb2Z5ZzBGZW1nT1JhSkRPNF9zc1ZSNEQ1RzVIU0dxZzkzV1YtS2RqUkhWN2RjTllZMHRsREFtYTJjUFBmTEJLQ0daY3Q3QWRWQXBFdWd2SzZUNjFjZlhYRndIYjJOc0tZd2xHMS03dVdaMHBQSVRyejJDVWs1cmZJ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [Inshorts](https://news.google.com/rss/articles/CBMirAFBVV95cUxNdk9QQ3JlOWJtNEktVnZmRTFHRFR5dURZR3BuRXdmb2l1WFJZdVRSa2wzcWdCb2Z5ZzBGZW1nT1JhSkRPNF9zc1ZSNEQ1RzVIU0dxZzkzV1YtS2RqUkhWN2RjTllZMHRsREFtYTJjUFBmTEJLQ0daY3Q3QWRWQXBFdWd2SzZUNjFjZlhYRndIYjJOc0tZd2xHMS03dVdaMHBQSVRyejJDVWs1cmZJ?oc=5)
 
 ---
 

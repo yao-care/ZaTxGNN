@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Warfarin?">
-<strong>Warfarin</strong> currently has <strong>47 news articles</strong>, with 7 predicted indications.
+<strong>Warfarin</strong> currently has <strong>50 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,47 @@ This page combines the AI-predicted indications for Warfarin with the latest hea
 <p><a href="{{ '/drugs/warfarin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (47)
+## Related News (50)
+
+### [MIND Diet Plus Sesame Cake Tested for Rheumatoid Arthritis Inflammation - Dr. Axe](https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXpjZFM3OEF1NU1TWmZ1TkpLcWxNTU5IWE5waXdCUUhFRklCTXk2LVY0UFl5clNzS0p0V1ZXWWZIME9mY200TFNGVVRIQVE2NXRqWHA2N2xXaHh2VkhNUW9rWmZZbWk5UEFzdGliWS12aGtLbFZrR2Z3WHYwcnJVMjVJZ24tazRoQlptVEo2ZmRsTHJhaWdwNDlmMUpCeEJVWGlJNVdheTJnUGNwWXNzUmNR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Dr. Axe](https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXpjZFM3OEF1NU1TWmZ1TkpLcWxNTU5IWE5waXdCUUhFRklCTXk2LVY0UFl5clNzS0p0V1ZXWWZIME9mY200TFNGVVRIQVE2NXRqWHA2N2xXaHh2VkhNUW9rWmZZbWk5UEFzdGliWS12aGtLbFZrR2Z3WHYwcnJVMjVJZ24tazRoQlptVEo2ZmRsTHJhaWdwNDlmMUpCeEJVWGlJNVdheTJnUGNwWXNzUmNR?oc=5)
+
+---
+
+### [Tofacitinib Linked to Early Bone Marker Shifts in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMW9XTVlDUGhOU1F4bTJjQW42ZjByMVRyLWZ2ZVQ0V19Hb0U0MnhmWmlJb2JBY25meC1JeTNKY2FXLTFzeXl4TnNXY2pmVm1yd3FhZ2ZsYnFCN2JkV3Z5NUJUNXhrVjRFalE1Z08zNXJtcWFfNEw1VVJ6SkVPeHlzSGJyclpYejVZc19OQmJ2eS13NURuWVVxUGVqWQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMW9XTVlDUGhOU1F4bTJjQW42ZjByMVRyLWZ2ZVQ0V19Hb0U0MnhmWmlJb2JBY25meC1JeTNKY2FXLTFzeXl4TnNXY2pmVm1yd3FhZ2ZsYnFCN2JkV3Z5NUJUNXhrVjRFalE1Z08zNXJtcWFfNEw1VVJ6SkVPeHlzSGJyclpYejVZc19OQmJ2eS13NURuWVVxUGVqWQ?oc=5)
+
+---
+
+### [AI-based analysis of Ki-67 positivity and cell density in therapy-refractory rheumatoid arthritis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wZ0t2VXJOaHc0Q0Y0WTdwNEFMcC1LMlhHVGlTSWI3X1gzYnIwaXk1OWM1RjZUekszRGZQbElsemRjSGxBTVc5REEwOFRxYjhGM2NsZmlNc0cyN2hmaU1r?oc=5)
+
+2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wZ0t2VXJOaHc0Q0Y0WTdwNEFMcC1LMlhHVGlTSWI3X1gzYnIwaXk1OWM1RjZUekszRGZQbElsemRjSGxBTVc5REEwOFRxYjhGM2NsZmlNc0cyN2hmaU1r?oc=5)
+
+---
+
+### [Childhood adversity linked to rheumatoid arthritis in later life among 44,000 Canadians - Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRVBZV0dMNXZOcm12SkRUUFJETEFfT2dmRjFHMTgzWkpILXByYVVHMUxkT2xzbmRISzdFRHAxTExQUzFhMGRwbVJ5T3QxMzcxeVlrcC1VYnlhU09xa0NxM0pyeC1LbS1DSG1xdUlwb2taLU14ajV0MXlDSVlzQ1NhWEVPdE96QzdVTVhVT00tOHkxRE1VZ2c?oc=5)
+
+2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRVBZV0dMNXZOcm12SkRUUFJETEFfT2dmRjFHMTgzWkpILXByYVVHMUxkT2xzbmRISzdFRHAxTExQUzFhMGRwbVJ5T3QxMzcxeVlrcC1VYnlhU09xa0NxM0pyeC1LbS1DSG1xdUlwb2taLU14ajV0MXlDSVlzQ1NhWEVPdE96QzdVTVhVT00tOHkxRE1VZ2c?oc=5)
+
+---
 
 ### [Childhood Adversity Linked to Later-Life Rheumatoid Arthritis in Canadians - Mirage News](https://news.google.com/rss/articles/CBMiggFBVV95cUxNSmItbFE1V3loekt0dFl0OFE3dGItam9hanliNkc0NHJ4M09aaUNhRkNKWHRZRFYydlNTenN4V1VueHBaVHVRcDg5WVlQTVg1eDRhQ2pWaTRRY0lRdFJGR0JBUUFFR3RhTy1QSWd6NG1wY1BScmRwLVd3WS1OZVY3eFdn?oc=5)
 
@@ -498,16 +538,6 @@ Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KeXR2ejR
 <span class="news-basis">Link: “blood clots” → original (approved) indication</span>
 
 Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9BMER5aG05c1luMUZHTjl6NnRsNzJVNGVtMjB0SXRyY2dhOXNHR1pVbDhxZzRDQi04MGt5b3lTR3oybHNtSnJxVmpMRHRnU25zcmY2VGpFaHhJMnJaVGFfSEdYT1c3N2NyOFc2RW9mTQ?oc=5)
-
----
-
-### [Bilateral Segmental Pulmonary Embolism With Marked Troponin Elevation and Preserved Right Ventricular Function in a 19-Year-Old With Rhinovirus-Positive Illness](https://news.google.com/rss/articles/CBMipgJBVV95cUxPMXZOd0ttRDV3Z3UybkgyQ0RoeFltb2lKakV0RW44OVluRFF2QXRyUjJpNEx2M01PX0FkdmZ1akcwNzNVdk1rb1NyMXBNQ1FNR1M1MkhyVTE2REtUdWp3SGhsdTViaTBQanFnRllYSmRaYVoxNFRvemdBbkVVaGZOR0wzWkV2Zk50NjJ0YTRTZzVDZjVoWHdZX0c1TUdhZnRPVzdmMVVXbjk3MU1ZSjNPTUg1MURkTzRYWHQtTFdOdXpHeUNRZFhmYlMweXhmZ0VwMjBFRlVoclN4NHluSkNYd095V2NPYkhubGo4MUhhVkcxajBySUwwc1d1MDBLd0h3UVF3Y0o3TmFZR3RPcElmYWhFdXlKYVM0U0ZpMm9yNm9ZZkVEX0E?oc=5)
-
-2026-11-30 <span class="news-indication-tag">pulmonary embolism</span>
-
-<span class="news-basis">Link: “pulmonary embolism” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMipgJBVV95cUxPMXZOd0ttRDV3Z3UybkgyQ0RoeFltb2lKakV0RW44OVluRFF2QXRyUjJpNEx2M01PX0FkdmZ1akcwNzNVdk1rb1NyMXBNQ1FNR1M1MkhyVTE2REtUdWp3SGhsdTViaTBQanFnRllYSmRaYVoxNFRvemdBbkVVaGZOR0wzWkV2Zk50NjJ0YTRTZzVDZjVoWHdZX0c1TUdhZnRPVzdmMVVXbjk3MU1ZSjNPTUg1MURkTzRYWHQtTFdOdXpHeUNRZFhmYlMweXhmZ0VwMjBFRlVoclN4NHluSkNYd095V2NPYkhubGo4MUhhVkcxajBySUwwc1d1MDBLd0h3UVF3Y0o3TmFZR3RPcElmYWhFdXlKYVM0U0ZpMm9yNm9ZZkVEX0E?oc=5)
 
 ---
 

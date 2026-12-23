@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cocaine. 10 predicted indications."
 permalink: /news/cocaine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Cocaine News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Cocaine with the latest heal
 </div>
 
 ## Related News (50)
+
+### [Tennessee Woman Calls Out CVS Pharmacist for Eating Peanut Butter M&M’s Before She Suffered an Alleged Severe Allergic Reaction: ‘You’re Going to Be Fine’ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiogJBVV95cUxOYllvWThwRVpnX1p4cFdMMlhLbl9kZkpOR2lNU19aWm0zeVFldEN5Mm1JbWNDQk5kV0tDRFhuVEI0SDMySGJ1eDVqeldmS3VPdGVxYUN5M0VoMTAzV04wUlhBSUR6a25tZXZ6SE5qbVo5a0ROdnpSbS1ZQzhLYnFDNW00RWhma2l3VU4xUVhLcnBfNVV5VC1xTHBzN2ZlQWtaUTV4TzB2eHJQN09oR2dLVjZJeFdtak1PZFNnS0h3SVNTZFNKT3ZHR0VWS3FGYjVKRy1rdUxLQjRSU2NXR2RvZHVqVk5DMF9iSkxZZHNpUVhwN1pUX19TdlpVaHNZVkhfVmFqRXJsOEJoY0FNWnFMQzNJbHNLSVR1RDdLUDh3RGVsQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L4)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiogJBVV95cUxOYllvWThwRVpnX1p4cFdMMlhLbl9kZkpOR2lNU19aWm0zeVFldEN5Mm1JbWNDQk5kV0tDRFhuVEI0SDMySGJ1eDVqeldmS3VPdGVxYUN5M0VoMTAzV04wUlhBSUR6a25tZXZ6SE5qbVo5a0ROdnpSbS1ZQzhLYnFDNW00RWhma2l3VU4xUVhLcnBfNVV5VC1xTHBzN2ZlQWtaUTV4TzB2eHJQN09oR2dLVjZJeFdtak1PZFNnS0h3SVNTZFNKT3ZHR0VWS3FGYjVKRy1rdUxLQjRSU2NXR2RvZHVqVk5DMF9iSkxZZHNpUVhwN1pUX19TdlpVaHNZVkhfVmFqRXJsOEJoY0FNWnFMQzNJbHNLSVR1RDdLUDh3RGVsQQ?oc=5) · [The Nerd Stash](https://news.google.com/rss/articles/CBMihAJBVV95cUxPbFhTM2YtTm4weFNNTEhWNWFnTVo3MDBFdjFwcjhUOVpOWmVpWGx4NHNMRmhPWUdGNF8xSWJSSXVmTDYycXFFLXg0c1BaVUZYdDZnUGh4eHZVNXVEVGgzU0RXTTlBUlp0cXp2eTZMU1U4dXZPT0NNYV9Sb3dGRTg5Ul9PWU0zUTRyY2NOdTE4VUdYc3ZudnZMZS11M1Qzbm9IYlgxSWJQYUhDQVRYYThSZFdQZ0hIbWxRVF9wM2hPZG1uaFJNYy1PSEhpS2QzR21weXVtOFZOZndaSGprcHlna1hXN3l0Z3ZCUHVtWUF1bEtCUVF3MnZYbThCczlmd2hxVENTVw?oc=5)
+
+---
+
+### [Woman suffers severe allergic reaction near Lakeside Drive, Macon MO - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSWhYODFFSTNoUHIwMGFVeTY1ZUx6RFRYRlJ0NkZ3dk9kWU91dDdIWXpGZkJlWmRrTFRFamNpa1FYYnZITTU2cjlwaFJ1cTFhOEh3WWV3bF9oaW1BaFQ2Z01pM3Q0djZnX214Q1YxblF6bzFpR3JpMUVYaHduRUJQR1NKQkhJdkk3eVJvd0Z1dVVETk1KUmhJQVBfQmwzaU5sWVZKcnUybUVVNDNUS2tCZ2lMeHA5Sy1CcGgwT3dES0lhUDQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">severe allergic reaction</span>
+
+<span class="news-basis">Link: “severe allergic reaction” → predicted indication “anaphylaxis” (L4)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSWhYODFFSTNoUHIwMGFVeTY1ZUx6RFRYRlJ0NkZ3dk9kWU91dDdIWXpGZkJlWmRrTFRFamNpa1FYYnZITTU2cjlwaFJ1cTFhOEh3WWV3bF9oaW1BaFQ2Z01pM3Q0djZnX214Q1YxblF6bzFpR3JpMUVYaHduRUJQR1NKQkhJdkk3eVJvd0Z1dVVETk1KUmhJQVBfQmwzaU5sWVZKcnUybUVVNDNUS2tCZ2lMeHA5Sy1CcGgwT3dES0lhUDQ?oc=5)
+
+---
 
 ### [Person has severe allergic reaction in Cupertino, Cupertino CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLUJUTnRmaFUzQ3l3SGloWkQzZHMtMjZPYTJVd2lzbDRDeXAweGFubGh6Y1pHWDl6OEVhWkxCSkZvckFpcGhVOGc1S05JRzE2MmhLeEYycUFiV1JDcFVKQzlFVk5xX2N0R1o4a0lzLTBSZkMzLU8xcm9hZ3pTRjFsbGpuLUdZc3NMTFlmMkVtVVJMUVVDcEVBd3Fzc2hwcng2WHBvWnAwb0sxYml4YVJLVm5vWk1yRG00TUFaeU00RmFwTGNzZ2RnNzNpNndzVWl6LTBJ?oc=5)
 
@@ -521,26 +541,6 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOR3ZF
 <span class="news-basis">Link: “rhinitis” → predicted indication “rhinitis” (L4)</span>
 
 Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1keXdTRjRCVlJ2cldLTEd2VnlBRHZLWm5zQV9fZXVMbWdFbjFId0x6bFc1SHZZeFhLdGhET3dWd2ZZa095bkJxRXExSzM0c04ycUtXQk9jR18?oc=5)
-
----
-
-### [Fatal Anaphylactic Shock After Pizza: The Case of Michelle Valentino - Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUldSeDlQYVVvNFJkV1k4Q0syWUliSHRFbnBMMUI2LXlrMWpSQWp6MV8yRUJmQmtGdHVsOGRBMjZMdDZhV01fRjZZT1d5czFESnRJZjM3TEQtbUxRMHk0a2ZuTW9lSnRkYWRKVE1vN3N6VmxhZXRYOFd5SEdDT083d0RuX0p6d242dXpydW1JcVgyU205Ti00dE9SM19fUnZrSTFWNDBjLWI0bXFP0gGyAUFVX3lxTE5HaVlEVmpSOW01MlozMFpfM19GRGlHMDZESjl4Uk15bVBlWDZ4QThXR0tMQnMyeWt3ckpYeGpLODYwMnh5TGRnV3pRRTJ0cE1PclZILTl3eG1NRnlfdFplUjB5WUMyS09pTkl6Z3ZmRnk4VHk4NVVxU1dPX3FBN1hBbjBCcDV5RjA1elY1d3pzaVhtalpERGRvd2xkSlpHd1BkelowVXlnRHBkUndaZ2NFSmc?oc=5)
-
-2026-11-29 <span class="news-indication-tag">anaphylactic shock</span>
-
-<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L4)</span>
-
-Source: [Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUldSeDlQYVVvNFJkV1k4Q0syWUliSHRFbnBMMUI2LXlrMWpSQWp6MV8yRUJmQmtGdHVsOGRBMjZMdDZhV01fRjZZT1d5czFESnRJZjM3TEQtbUxRMHk0a2ZuTW9lSnRkYWRKVE1vN3N6VmxhZXRYOFd5SEdDT083d0RuX0p6d242dXpydW1JcVgyU205Ti00dE9SM19fUnZrSTFWNDBjLWI0bXFP0gGyAUFVX3lxTE5HaVlEVmpSOW01MlozMFpfM19GRGlHMDZESjl4Uk15bVBlWDZ4QThXR0tMQnMyeWt3ckpYeGpLODYwMnh5TGRnV3pRRTJ0cE1PclZILTl3eG1NRnlfdFplUjB5WUMyS09pTkl6Z3ZmRnk4VHk4NVVxU1dPX3FBN1hBbjBCcDV5RjA1elY1d3pzaVhtalpERGRvd2xkSlpHd1BkelowVXlnRHBkUndaZ2NFSmc?oc=5)
-
----
-
-### [CareFlight responds to a child suffering from an anaphylaxis reaction – Cattai](https://news.google.com/rss/articles/CBMitwFBVV95cUxNak81NC0zY2E4U2JTZndYbGxLSndaci16YzN6N2hnQ2dOS29xUDhZUWxmSlQ1T3BxRGJUXzV0dUJXN1pjUGk2OC1lN21ram56Skx1Y2FJbnN3cTRiRkhlUW1ZLTI0bjVXYTBQT050MUdXLXVuVHp6YmhMY3FqNkx3cjJ0QXU3R3EwbVB4UTRkTmF6WXp0eDhUVFQteHNOeXJHYThrLVVzZEJqMjhzOHJtTkMzSnMxdlk?oc=5)
-
-2026-11-27 <span class="news-indication-tag">anaphylaxis</span>
-
-<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L4)</span>
-
-Source: [CareFlight](https://news.google.com/rss/articles/CBMitwFBVV95cUxNak81NC0zY2E4U2JTZndYbGxLSndaci16YzN6N2hnQ2dOS29xUDhZUWxmSlQ1T3BxRGJUXzV0dUJXN1pjUGk2OC1lN21ram56Skx1Y2FJbnN3cTRiRkhlUW1ZLTI0bjVXYTBQT050MUdXLXVuVHp6YmhMY3FqNkx3cjJ0QXU3R3EwbVB4UTRkTmF6WXp0eDhUVFQteHNOeXJHYThrLVVzZEJqMjhzOHJtTkMzSnMxdlk?oc=5)
 
 ---
 

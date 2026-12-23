@@ -41,6 +41,56 @@ This page combines the AI-predicted indications for Azathioprine with the latest
 
 ## Related News (50)
 
+### [MIND Diet Plus Sesame Cake Tested for Rheumatoid Arthritis Inflammation - Dr. Axe](https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXpjZFM3OEF1NU1TWmZ1TkpLcWxNTU5IWE5waXdCUUhFRklCTXk2LVY0UFl5clNzS0p0V1ZXWWZIME9mY200TFNGVVRIQVE2NXRqWHA2N2xXaHh2VkhNUW9rWmZZbWk5UEFzdGliWS12aGtLbFZrR2Z3WHYwcnJVMjVJZ24tazRoQlptVEo2ZmRsTHJhaWdwNDlmMUpCeEJVWGlJNVdheTJnUGNwWXNzUmNR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Dr. Axe](https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXpjZFM3OEF1NU1TWmZ1TkpLcWxNTU5IWE5waXdCUUhFRklCTXk2LVY0UFl5clNzS0p0V1ZXWWZIME9mY200TFNGVVRIQVE2NXRqWHA2N2xXaHh2VkhNUW9rWmZZbWk5UEFzdGliWS12aGtLbFZrR2Z3WHYwcnJVMjVJZ24tazRoQlptVEo2ZmRsTHJhaWdwNDlmMUpCeEJVWGlJNVdheTJnUGNwWXNzUmNR?oc=5)
+
+---
+
+### [Tofacitinib Linked to Early Bone Marker Shifts in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMW9XTVlDUGhOU1F4bTJjQW42ZjByMVRyLWZ2ZVQ0V19Hb0U0MnhmWmlJb2JBY25meC1JeTNKY2FXLTFzeXl4TnNXY2pmVm1yd3FhZ2ZsYnFCN2JkV3Z5NUJUNXhrVjRFalE1Z08zNXJtcWFfNEw1VVJ6SkVPeHlzSGJyclpYejVZc19OQmJ2eS13NURuWVVxUGVqWQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMW9XTVlDUGhOU1F4bTJjQW42ZjByMVRyLWZ2ZVQ0V19Hb0U0MnhmWmlJb2JBY25meC1JeTNKY2FXLTFzeXl4TnNXY2pmVm1yd3FhZ2ZsYnFCN2JkV3Z5NUJUNXhrVjRFalE1Z08zNXJtcWFfNEw1VVJ6SkVPeHlzSGJyclpYejVZc19OQmJ2eS13NURuWVVxUGVqWQ?oc=5)
+
+---
+
+### [AI-based analysis of Ki-67 positivity and cell density in therapy-refractory rheumatoid arthritis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wZ0t2VXJOaHc0Q0Y0WTdwNEFMcC1LMlhHVGlTSWI3X1gzYnIwaXk1OWM1RjZUekszRGZQbElsemRjSGxBTVc5REEwOFRxYjhGM2NsZmlNc0cyN2hmaU1r?oc=5)
+
+2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wZ0t2VXJOaHc0Q0Y0WTdwNEFMcC1LMlhHVGlTSWI3X1gzYnIwaXk1OWM1RjZUekszRGZQbElsemRjSGxBTVc5REEwOFRxYjhGM2NsZmlNc0cyN2hmaU1r?oc=5)
+
+---
+
+### [Scientists Grow Human Cartilage on a Chip To Test Arthritis Treatments - Technology Networks](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQ0VVcDJ0RjVaVzVaRUFuSVZHYXo5bEFoaWh5WGZzYVpGN1hFb3VBYU5Kb0NrVU5sWG9wbVdBMFdCdnN4WDJYV1VEamdFbjdBNlNQRmR5ckNKNUdWeE1LcGRMM3hlRnlhQnJZN3J2RGI3Z212ekRaeTNoaXo4WV9OUDU0MmZTZjJwei1zSkNoWVNlNGN1Y2pEQmliSUFiTzNLaFc1ZzFHYTh2U1BZNU9Ub3Q4VjAxSTFuZ1pDdFhKMlFtQzJveDRWQW1TdVo?oc=5)
+
+2026-12-23 <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Technology Networks](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQ0VVcDJ0RjVaVzVaRUFuSVZHYXo5bEFoaWh5WGZzYVpGN1hFb3VBYU5Kb0NrVU5sWG9wbVdBMFdCdnN4WDJYV1VEamdFbjdBNlNQRmR5ckNKNUdWeE1LcGRMM3hlRnlhQnJZN3J2RGI3Z212ekRaeTNoaXo4WV9OUDU0MmZTZjJwei1zSkNoWVNlNGN1Y2pEQmliSUFiTzNLaFc1ZzFHYTh2U1BZNU9Ub3Q4VjAxSTFuZ1pDdFhKMlFtQzJveDRWQW1TdVo?oc=5)
+
+---
+
+### [Childhood adversity linked to rheumatoid arthritis in later life among 44,000 Canadians - Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRVBZV0dMNXZOcm12SkRUUFJETEFfT2dmRjFHMTgzWkpILXByYVVHMUxkT2xzbmRISzdFRHAxTExQUzFhMGRwbVJ5T3QxMzcxeVlrcC1VYnlhU09xa0NxM0pyeC1LbS1DSG1xdUlwb2taLU14ajV0MXlDSVlzQ1NhWEVPdE96QzdVTVhVT00tOHkxRE1VZ2c?oc=5)
+
+2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMilgFBVV95cUxPRVBZV0dMNXZOcm12SkRUUFJETEFfT2dmRjFHMTgzWkpILXByYVVHMUxkT2xzbmRISzdFRHAxTExQUzFhMGRwbVJ5T3QxMzcxeVlrcC1VYnlhU09xa0NxM0pyeC1LbS1DSG1xdUlwb2taLU14ajV0MXlDSVlzQ1NhWEVPdE96QzdVTVhVT00tOHkxRE1VZ2c?oc=5)
+
+---
+
 ### [Childhood Adversity Linked to Later-Life Rheumatoid Arthritis in Canadians - Mirage News](https://news.google.com/rss/articles/CBMiggFBVV95cUxNSmItbFE1V3loekt0dFl0OFE3dGItam9hanliNkc0NHJ4M09aaUNhRkNKWHRZRFYydlNTenN4V1VueHBaVHVRcDg5WVlQTVg1eDRhQ2pWaTRRY0lRdFJGR0JBUUFFR3RhTy1QSWd6NG1wY1BScmRwLVd3WS1OZVY3eFdn?oc=5)
 
 2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
@@ -488,56 +538,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Forbes](https://news.google.com/rss/articles/CBMifEFVX3lxTFBva08wR2VDYmNOTzhuMUx0RFZrT0ZMZWlxRVEwUGw3SXM0QXpJa0VacmtGclBlRGtKNFl5YmtPdHY0ZHVYUk1BRkc0ZWxScWQxSUx1OTltSFE3djFQa0dVOHVsTHdSZF96ZlN5VktOeXh6d0ZjTmZxS3NYRzQ?oc=5)
-
----
-
-### [Study finds a mixed signal for GLP-1 drugs in psoriatic arthritis: less joint pain and swelling, but more recorded psoriasis - Medical Daily](https://news.google.com/rss/articles/CBMimAFBVV95cUxPUVU5X0E3ejZlQzBxRmlodkNNeU9RR2g2ZTN5R3BodkN1dG1tVlhsQURwczlhcmhUb0pLaE1obFpnZmdGcTBmbERaLThvOURZLURuV3RhSVhsZ0N5NHljMi1IV2lzTzBIWWNmMERWU0xNdGV2WHZQSmpYcXpISHBSUEhVR0J3REtQN0NuUjcwZVFIcktLVGlaSA?oc=5)
-
-2026-12-11 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMimAFBVV95cUxPUVU5X0E3ejZlQzBxRmlodkNNeU9RR2g2ZTN5R3BodkN1dG1tVlhsQURwczlhcmhUb0pLaE1obFpnZmdGcTBmbERaLThvOURZLURuV3RhSVhsZ0N5NHljMi1IV2lzTzBIWWNmMERWU0xNdGV2WHZQSmpYcXpISHBSUEhVR0J3REtQN0NuUjcwZVFIcktLVGlaSA?oc=5)
-
----
-
-### [Chargers' Trade of Daiyan Henley to Broncos Falls Through Over Knee Arthritis](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMC05bUtQVXVNeWswSExlX0xSYy1UT2t1OE9Hb1FaZ3BYRnpWWGFuZnRIRWF1XzJmWHJpSERjaUtKZFJpYWp4a0I4YkdDQ0Z6MHZrMG5KTVMxOTNsTFZUMS1mOXVNbTVYYVlUbGJpcnpOVzlzOUN1dFA3ZHE1bV9HV0o5Y2Y1a3FGNEQtU1RKaGJuRGgzS2laU193QkROVTNzM3pLNWR6Qy11VUE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMC05bUtQVXVNeWswSExlX0xSYy1UT2t1OE9Hb1FaZ3BYRnpWWGFuZnRIRWF1XzJmWHJpSERjaUtKZFJpYWp4a0I4YkdDQ0Z6MHZrMG5KTVMxOTNsTFZUMS1mOXVNbTVYYVlUbGJpcnpOVzlzOUN1dFA3ZHE1bV9HV0o5Y2Y1a3FGNEQtU1RKaGJuRGgzS2laU193QkROVTNzM3pLNWR6Qy11VUE?oc=5)
-
----
-
-### [Dr. Damianka Yordanova to Fakti: Psoriatic arthritis can be successfully treated if detected early](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNmpSM2lZSzRyZDJVbW1FZS1LQW85bUxCcWhrM2pmTENzZjNmcjcxeWJwTGFESTRGTUlMQ0s0N1hsa2g5cnp2M1NtTVB5Q093T2c1NmdYZENvNVBIZ1FIakZ0aktrSjJCLVR0OGhEOTcwRTE2S29tcDFqQWlsaGU1MGkzMTJLV1oyMEhDTTNDLXdieWVQclRWX3lhLUZxd3dhSEp3WmU0bFBwTFZDWjA4b2lDU1hzMERVZlJaZU5lN0I2OGRYUFVkcVJoLVZUUzNv?oc=5)
-
-2026-12-11 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [Fakti.bg](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNmpSM2lZSzRyZDJVbW1FZS1LQW85bUxCcWhrM2pmTENzZjNmcjcxeWJwTGFESTRGTUlMQ0s0N1hsa2g5cnp2M1NtTVB5Q093T2c1NmdYZENvNVBIZ1FIakZ0aktrSjJCLVR0OGhEOTcwRTE2S29tcDFqQWlsaGU1MGkzMTJLV1oyMEhDTTNDLXdieWVQclRWX3lhLUZxd3dhSEp3WmU0bFBwTFZDWjA4b2lDU1hzMERVZlJaZU5lN0I2OGRYUFVkcVJoLVZUUzNv?oc=5)
-
----
-
-### [Growth in the Systemic Juvenile Idiopathic Arthritis Market Driven by Increased Investment and Innovation](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSndLbmExWkJ1NTV6dnhBT3FxSUU1cTFWeWlFRm1RSnlRY3dfS1g5dUtrZzF5UXV5eldsaFE0UDRRRnNHV3NWaXhFM3EwZGxIQWRYWm5IbWlTaWRxRUJ1Z0FUTDdnNnF2T0JFZm9lS0hoTjBVQW5nZVFFbW8zajJ2M04xME4yTml4X2g5X1k5bWRpY0FJQjZ0eGV4TQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">juvenile idiopathic arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSndLbmExWkJ1NTV6dnhBT3FxSUU1cTFWeWlFRm1RSnlRY3dfS1g5dUtrZzF5UXV5eldsaFE0UDRRRnNHV3NWaXhFM3EwZGxIQWRYWm5IbWlTaWRxRUJ1Z0FUTDdnNnF2T0JFZm9lS0hoTjBVQW5nZVFFbW8zajJ2M04xME4yTml4X2g5X1k5bWRpY0FJQjZ0eGV4TQ?oc=5)
-
----
-
-### [CBD + THC Reduces Arthritis Pain in Clinical Trial](https://news.google.com/rss/articles/CBMiugFBVV95cUxOMWE2U1V3cVhhV2hHbjdnbUU2VDhLNE5HUnNaTWMwS3pYV2ZVd3hhaEFldmxMbFhJcnZKeWhiV2ZVR01DZFFScDlzaG5hRVhLTk1yb1ZOSGJTMC1KVUdHcGN3WU51cWl4QklGLWI4eEN4LU9iRUNGbjR4azRKUEVnYXJxQS1PMW1NSTFhVURlY0xldjh2RFM2Y3hneDE0bVZkYjhEQ0VSOTRvdUpSU2FvTTIxZU5ZS2Z4dGc?oc=5)
-
-2026-12-10 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [NORML](https://news.google.com/rss/articles/CBMiugFBVV95cUxOMWE2U1V3cVhhV2hHbjdnbUU2VDhLNE5HUnNaTWMwS3pYV2ZVd3hhaEFldmxMbFhJcnZKeWhiV2ZVR01DZFFScDlzaG5hRVhLTk1yb1ZOSGJTMC1KVUdHcGN3WU51cWl4QklGLWI4eEN4LU9iRUNGbjR4azRKUEVnYXJxQS1PMW1NSTFhVURlY0xldjh2RFM2Y3hneDE0bVZkYjhEQ0VSOTRvdUpSU2FvTTIxZU5ZS2Z4dGc?oc=5)
 
 ---
 

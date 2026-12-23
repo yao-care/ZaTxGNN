@@ -219,6 +219,16 @@ Source: [The Pharmacist](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZD
 
 ---
 
+### [Spontaneous Coronary Artery Dissection Can Mimic a Panic Attack in Women, Heart Attack Symptoms Explained](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFZiSFJIcDBvaFRYT3hNQXV0aFViWUkweHdIWjlheXhFQ1h3bktoMU9KZXIzdEJhc1cySEJQMk92eGdIVXNNcUhyQUVlY19VRlE4eDhOMFBkODNKVXRUTFM1QmR5ai1PVVNnR1BRNzlGUzdhbHczSWJLaTltRm5yRTlUS0RtbFlOREE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">spontaneous coronary artery dissection</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFZiSFJIcDBvaFRYT3hNQXV0aFViWUkweHdIWjlheXhFQ1h3bktoMU9KZXIzdEJhc1cySEJQMk92eGdIVXNNcUhyQUVlY19VRlE4eDhOMFBkODNKVXRUTFM1QmR5ai1PVVNnR1BRNzlGUzdhbHczSWJLaTltRm5yRTlUS0RtbFlOREE?oc=5)
+
+---
+
 ### [NJ Assembly advances Fantasia-backed bill to strengthen screening for pregnancy-related hypertension, endometriosis - WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5)
 
 2026-12-19 <span class="news-indication-tag">hypertension</span>
@@ -526,16 +536,6 @@ Source: [FemTech World](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTmU
 <span class="news-basis">Link: “myocardial infarction” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQlEyWExDUlV2NGZQVDdFWk5DaERvYzNIMTZlLVlnNkdQZ2EzTkU3Y3ZDcVVEa1BlS1NNSHYwb2ZDNWY3WkZ3YWNaRzI4dW80anRVUjVOX2twNENReThiNlZWVmlzSzY0dHA2THIzQXlaWTB4Rk9SQWhzTnRCY2haOFUtaGpISDh5cHBnOWxTWUJRU05FanotNFBPZVNZaEpGaGYzV0t3NVJGcWJ0QjBYRzhiakk1a05fUy1vMElmTE81YUUxZ2VMbmgxc1h2eDkxWG1aUXNVZllJSE9CdHNXTk5IZTZpZzc5LVBTNTA2YlM?oc=5)
-
----
-
-### [Left Coronary Cusp Thrombus With Non-ST-Segment Elevation Myocardial Infarction and Fatal Pericardial Effusion in a HeartMate 3 Recipient](https://news.google.com/rss/articles/CBMihwJBVV95cUxPZlBkYXl3RUhDSEJVOE8zZUlVN3JwUGRnQzRZa0FRZkxJMm80Q1BCZGJVb3VWSUZ3dzVfTE4td1I0MnBEbnpON3lVMXdlTjRjTU5rMjFkY25ldUlVMEtZeVRSb2pMemU0YUFQMFdtMjNOdmRPWlR2cnVHQ0lJNGN0SWx0MDA3SzBOYW95V1IyVHF1VUoxX1hVVFRldVE0Y0YyY1p2U0VjZnJURWJUSkctWVZEdVdFSk9acWlkeXFRNTVfTDN4bFQtcl9IdTR3OExLR2c1WXRlajVnTTlSeGlMQTJDYWMzVmVtNWZXQVhxVGRSYmRQc19lLUNGVDFzR1VCUWQtTVpJZw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">myocardial infarction</span>
-
-<span class="news-basis">Link: “myocardial infarction” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMihwJBVV95cUxPZlBkYXl3RUhDSEJVOE8zZUlVN3JwUGRnQzRZa0FRZkxJMm80Q1BCZGJVb3VWSUZ3dzVfTE4td1I0MnBEbnpON3lVMXdlTjRjTU5rMjFkY25ldUlVMEtZeVRSb2pMemU0YUFQMFdtMjNOdmRPWlR2cnVHQ0lJNGN0SWx0MDA3SzBOYW95V1IyVHF1VUoxX1hVVFRldVE0Y0YyY1p2U0VjZnJURWJUSkctWVZEdVdFSk9acWlkeXFRNTVfTDN4bFQtcl9IdTR3OExLR2c1WXRlajVnTTlSeGlMQTJDYWMzVmVtNWZXQVhxVGRSYmRQc19lLUNGVDFzR1VCUWQtTVpJZw?oc=5)
 
 ---
 
