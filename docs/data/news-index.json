@@ -1,7 +1,1230 @@
 {
-  "generated": "2026-12-23T10:17:39.684765+00:00",
-  "count": 1961,
+  "generated": "2026-12-23T17:29:59.105551+00:00",
+  "count": 1989,
   "news": [
+    {
+      "id": "548bc0d8747a",
+      "title": "Ewing sarcoma cancer concerns in Riverside County - FOX 11 Los Angeles",
+      "published": "2026-12-23T16:49:45+00:00",
+      "sources": [
+        {
+          "name": "FOX 11 Los Angeles",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE92Q1ZkNGVodHZFbHJvSW1uRng2T3kwd1d5NmVfNVpudUw0dDg5bTlFY3hsbXFCZDBUT2g3bE1HclJpQl9VWHdLQ0lveWVXNS1wMzNxeFpRUE41T1J10gFiQVVfeXFMTjJjTFZxdC0zWk9XaU9fM1Vfam93Yk5ZSGdrb3RhdFpNMkd4V1ZFa0VZSjZVT3FzSzRWVFplT0hzU0tqbzM2NWhzblNCUTFxemRUaG5odzYwTkp2d3ZZLUZ4TkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "ewing sarcoma",
+          "keyword": "ewing sarcoma",
+          "related_drugs": [
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c042760cb4d3",
+      "title": "Murrieta and Menifee urge Ewing sarcoma cancer probe amid questions into Ladera Ranch cluster - FOX 11 Los Angeles",
+      "published": "2026-12-23T16:39:18+00:00",
+      "sources": [
+        {
+          "name": "FOX 11 Los Angeles",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ0V1Q1FGNE54LXMxRzJBbmJhaENwbGVORnJ0LUN6dmdmcDdiS09xWXhiSGY2LVh3emh4d0txZDFVeElyQ1BvaFpjejVJUFdsR0pqWUpIYVU1SHNhRnlWclZkc01rMDBqbW5aNFNaekZBRFZGYkNTTVJTaE5yWGl2QzJWaGcxUVB2MEl30gGQAUFVX3lxTE9LRjdLMTN1N2FIbXR5ZXctZkdZVTQwTF95Y1N1N09Bd1FDSE9DalF3YmVCS2JTcFl3ejZ0blBQMzBMT3g4TFhpcC1rNXdWVkloX1pwYkQ2RnpqN3BrRklBR3FjWXg5NkZMZVoyUmNuVm0yTDlmNDNVcUxHel9CUlRzdFlUYnlNQ2JYbDZHTUMyYQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "ewing sarcoma",
+          "keyword": "ewing sarcoma",
+          "related_drugs": [
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "918c3f44707e",
+      "title": "Riverside County group seeks investigation after Ladera Ranch cancer cluster confirmed - ABC7 Los Angeles",
+      "published": "2026-12-23T15:58:45+00:00",
+      "sources": [
+        {
+          "name": "ABC7 Los Angeles",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcklGOXUtWVVNcUYyUW8tVkJhTmNFN1BLcDBLbmY4REFHek11OEo1NDNoQkxaOHdBT0pMY1FXbmlvdmpveUZrVDZEYlhVeG9feVMxMmpEMVIyQklhRFo0c1gtMXRzWVdSa1VJbGVLQ0FXcDFEX19LNk5XVW1JSnMtQ084azdDakplenBDXzVWNWVsTzZBX25jaE0yeWxaSzNLQjdBaTk0TnlzcFJSNlh1MlNRT29PcDNSWFNkb01BcXVHT3REVkNB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "feb48fb08505",
+      "title": "Review Links Kidney Disease Features With Carotid Plaque in Diabetes",
+      "published": "2026-12-23T14:31:01+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM2J2NDlnVk16NWxFel9qbG5sZ05PMUk2dS1CZGtKNFJidDBsU01nb25MWkxFMDItNVhKd3VYQl96QlJ0QlFYRzhWc0t3VWlwbzRWbF9aQlgyNV9mQ21vdzRzaDZ5T19wb2kxVEZUV1BWV2ZUdmxsaTNpcmNxaGlEeEI3N2o1czU1LXVFRnA3dUtLam5kQ2h6Mw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "77c26c42ab45",
+      "title": "2026 in diabetic macular edema: 11 developments retina specialists should know | Eye Care Network - Modern Retina - Ophthalmology Times",
+      "published": "2026-12-23T12:03:46+00:00",
+      "sources": [
+        {
+          "name": "Ophthalmology Times",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd04xekU3YXh0ckpKWmZzZXRrRzZ0SnJwdnhsZnE0Y3dpT3RPZGxSbUF2Rl9Uc1FZTDdjNVhhUGdWY2VOcGhnc25IWjQzd1NlYkNmS1RDUGVQcnRVdHN6SDZiNUN5UWZBTEJXMGVZeml4aGVDR3FyOVhhS05MQ0R4R0haczVPN0tZNzBVVFp6bjhYWjFKV0JPd0RGdHZZRjQxb1JwMDY5WVlMN01FMHVCamZ5RTU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetic",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c78da1110f68",
+      "title": "Murrieta-Menifee Families Push for Cancer Cluster Probe",
+      "published": "2026-12-23T01:50:58+00:00",
+      "sources": [
+        {
+          "name": "Hoodline",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYmkzcGxLRFhsU0dmcUMtNFNDQ0ozNVdXT0xSTy1LbzAzM0dzRnZWQ29pRU5YS0FodDZ5b1plVlBubmlIUjVKWVE2NGFxSGVmZzE4X2VLdUpJc1NiOHl4TDRRZlI4NXJrak04a0lFYWlNenhWdlI5N09UX2dWQ3E1R2NKcG1PektNRlZYdGJGV3NBQ0NDRmUtWFY3N3RLQkROeFdTM2xR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a36eaf4214ba",
+      "title": "California Confirms Rare Childhood Cancer Cluster in Ladera Ranch, Cause Remains Unknown",
+      "published": "2026-12-22T22:20:20+00:00",
+      "sources": [
+        {
+          "name": "SSBCrack",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ3ozcVg1a19pYWxUTHVVRTRhdjNJZE4zUU42cmR4ZEIwN0Zsa2gxYVhlRkpZMk5vdDR4UG5ZMnB3d0RvQUI3WURZamZDcWxwWWkxaGNVdTFSa3RQaW1jckV5THo5Z3ZEdl96c0dNeHY1QUg1V2RQMDE2ZURNRklvbHoyU1JueFNleFlBUVZfd1NHaUZXZmM5SHAxNGRkR2xIVk51eEhkdHE3WE10VXpmb0lzUEo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d5a6c5290c48",
+      "title": "Rare bone cancer cluster confirmed in wealthy town, leaving state officials baffled - Fox News",
+      "published": "2026-12-22T20:34:45+00:00",
+      "sources": [
+        {
+          "name": "Fox News",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3RLNjFmbnA5U3hTNFpGOTZtTnVWX0hiYmhGZTU5Z2RMV0JIT1NIU2xFMldzdVkwMDZncnJEM21qVHZGemNKRnR6VVZ0LUFtenlFcW95WTJfLWQ2SGRYbVFNUGU3S0FCZTJmOWVqZE9lX2I0eGNxYXhtTnBkRHh0alpXNDVuWnpCVklpcXJHNnlKMno0NS0zZ1VrT3ZBWEd6UE0xY2FOVUl6SllXYkhj0gG0AUFVX3lxTFBicTVBb3RDblpoWXFkaHhLelc1N1BXYURDWlRJX3c2WUI0RlNERTViRDI2NXI3V3owNnRhNHlNMi1ESHY2MVRiWFVoZ1NEd0hvZVJyVlBRNElHSFFQLUF1ajJXa0tZN3VsSXpMV0FXT01JNTMxdm51QUJVWlUyMmlrN1dHMmsxdktqbGplZUN4d3NaSFZsODIxYTVndFFKUWxiNkdfaVN0VzdoaUZmdV90Ukpzag?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3c938596833a",
+      "title": "Diabetic Retinopathy Drugs in Development 2026: Pipeline",
+      "published": "2026-12-22T19:59:31+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUUNGcmdnQ2Q3Nk5vVXdZNWtKaURSQ3AzbDRzaEFVS0o3OHRtcmw4anBjNnRqcU1uY0FnYTdkUkV6cHE4UHh5XzF0QU44dTZIa0NxN3N1WVY0NTRaMC0zMExsMnU4LTB3S05YSm9ZMl8zWGdPNjJuRUR6bklST2tFQVNtVUVtZkt2WkxzMDktRDlmUlRJUFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetic",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "diabetic retinopathy",
+          "related_drugs": [
+            {
+              "slug": "ginseng",
+              "name": "Ginseng",
+              "url": "/drugs/ginseng/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "33baea6ecd67",
+      "title": "Cal DOGE Director Jenny Rae Le Roux Exposes New Child Cancer Cluster in California - California Globe",
+      "published": "2026-12-22T18:03:14+00:00",
+      "sources": [
+        {
+          "name": "California Globe",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ290RElXRHc0QTI0MlJ5cXNtTEo1eDVkN01scUdKMWlkTHR0WWViaFItWHFFRmFYUVpraEhfaVlvdGVhRHNGOF8tQWlwZXJjMG5PZ01YOFpTTlBRa2pEaEVEWjJjRXBnN2M2S2k3R1B6MVJ2bzJ0ZGx1MlZWQnZsU3FvWXZTUGR5anNkYjRIaXBieURpMFJuaGhSVmR2SHZta0FJc2V1NWM0eGo1aDBrY0c0Q2M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "136c17b6f1eb",
+      "title": "Sequencing dry eye treatment around cataract and refractive surgery - Ophthalmology Times",
+      "published": "2026-12-22T14:15:00+00:00",
+      "sources": [
+        {
+          "name": "Ophthalmology Times",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1kxdnJjcUY3TldXS1FIb05zaHRiSnpvNEZjRzRlTDlxazdOU2Jra1hUYV94cUROa1NXQVJueGVvWmZzei1vYndqbWpVd213ZXVDc3lJekpfdG55TXZsa0ctVHU2RGJxR1FNa2pqZjNZOU90NklzWlVOOVZHX0VhUDhZUVJ1OVV5OGMyb205eGROdzQ5dnY5MGZHRC1naF9vXzR5UzcxT19MSkU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "64db340c723d",
+      "title": "Why California Health Officials Confirmed a Rare Ewing Sarcoma Cancer Cluster Among Children in Ladera Ranch",
+      "published": "2026-12-22T13:18:21+00:00",
+      "sources": [
+        {
+          "name": "Engineerine",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zTENrOWczeU9mbVNlRlJFeHBpRDFRcW1HYXRBSldkMUxWLS1NcllNTXJzRnFobTVBOFp5eHk4UG5UTk0xdVBiRDVZZnpDcWxpaE9PcktwaVFCcTJUQ094R1phSmdBSXR2bFk3NkpnS21IemVaZ2MzUkhlV3o3UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "ewing sarcoma",
+          "keyword": "ewing sarcoma",
+          "related_drugs": [
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3344bab0fe74",
+      "title": "Diabetes-Associated Ophthalmic Treatment Market to Reach USD",
+      "published": "2026-12-22T12:11:42+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQWVjczNuVGlqZ0o1VkFjTzBfT19DSTZpcWpxYThJVDBLUVl5QUY1QXlsU1REZU5JOW1xUXpnZi1haUVSaWEyMFJBRnZlQkxnOGYyMUpQdVNNZS1hSE80RWdpQlB3QUl3cFhDUElJNnVSYkJpVVprRVRxQ0ZocHRHSTBNLVdoeWVFRG5vdHltakNHRDBVdC1kU2p1QXI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f40eab040e5e",
+      "title": "Absci Corporation reports phase 2a data for pattern hair loss",
+      "published": "2026-12-22T11:30:14+00:00",
+      "sources": [
+        {
+          "name": "PMLiVE",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPXzJQOHVSMDRmWVgxQmt3RUJsdXQ3YzQ4V1hlTi1iazcxODdxRmVYMnJPNlhqQ08yWVk0dnNENk1BZjh4NEVjZW03clJsdWc0d3lkNEdTbER0S0xPcW5MUXE2aUplZ3VfUC1ETlNEdWZqQUppYjFJeWQ2RGlBeUxqQmtESFVVSU0xSjI5SDBwcVFqb3VIdWpZbA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "114351715d05",
+      "title": "BMU holds seminar on diabetic retinopathy - New Age BD",
+      "published": "2026-12-22T11:20:00+00:00",
+      "sources": [
+        {
+          "name": "New Age BD",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVEppMFROdHpkdkZ1eEpCYmRFN1YtRmVMVnhURkFTZmVGdzhac2dlb3pCYWpZbm8xRXB5WWdBWW1Ka2NOQ3FEaUpCN0Q0aHh3aFloQVBKLUdLNnpCNWZsWjIwa05QVlRXWm5wakg1Y2NILWQ1aC1JbEFOb1JjYV9kWUw4VmljV3cwczNVZ1ZZMUNiV0k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetic",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "diabetic retinopathy",
+          "related_drugs": [
+            {
+              "slug": "ginseng",
+              "name": "Ginseng",
+              "url": "/drugs/ginseng/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03e62386ea85",
+      "title": "Diabetic Kidney Disease Is Not One Disease: South Korean Team Proposes Four-Step Precision Model",
+      "published": "2026-12-22T08:25:29+00:00",
+      "sources": [
+        {
+          "name": "스포츠조선",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWFk4dkxjTkRFb2hPTE1hMnoyXzJ0d3AzNzZlMHRGWF96dU9KZGNPeXBkMlhHMkltU0xIUkVIWjBPTEJIa2FyX2hOV1I4OURxUWhHb0FJQzVnNmZTay1Xb2hwTWxJVzhfNjlHOHNxbkVRdlVQajdmZnRfcVdsekNLbg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetic",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "diabetic nephropathy",
+          "keyword": "diabetic kidney disease",
+          "related_drugs": [
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "sacubitril",
+              "name": "Sacubitril",
+              "url": "/drugs/sacubitril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c8e5a1734564",
+      "title": "Ewing sarcoma: Information and resources for families - CHOC - Children's Health Hub",
+      "published": "2026-12-22T08:12:59+00:00",
+      "sources": [
+        {
+          "name": "CHOC - Children's Health Hub",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZGZLN0JYZVFBMGlOSnhzQTA4Ym1ESGFsV0Etc1JHaEs5TTFBeVRoZEVURnBHaVMwMDZoUTYzX2FjWF9YY0JGTDZsbTlxc2h6MkcyeFJQQUJJdmExQURHaW13RkkzOU84Y0htaC12SUhkd2ZmTGxYZUtNRkRNY0dCazZ0Yw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ewing sarcoma",
+          "keyword": "ewing sarcoma",
+          "related_drugs": [
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "71852f90c3cf",
+      "title": "CA parents make emotional plea for solution to rare cancer cluster affecting children",
+      "published": "2026-12-22T08:01:30+00:00",
+      "sources": [
+        {
+          "name": "NewsNation",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRjdsaFRvWnJXdU02dTZTcmhuSGl6Z2hTdUJiOGdwaGxIcVhHRHZUOTMzM3NBaXlTU2dVbVlpRGswMFljYlJLU0k4UmJGZ3Q1bVBxa2RXU2dNclZOMVJnVC1GN29YMXZscVdNZjlHdXpYSFplTlBkeE44R3lBVXFmc0dnTzJNQnN6ZmExV0JrSlljVFNrdWItY9IBngFBVV95cUxPNUwteC1pR1F2VW00dnRNTWVlZE1fTzhoWm1pNW1uNUdoblZpNkh2MXg5b2w2b0NUcWhac253MzFlTWZ1Sm5jZHlVZDRLc0JpUEUtTk5pQmNyTFRRc21aZXFlT01NSUszcG1NTTBEQVJKYW51UnAwRkEzRjE5b2g4QmdkX25vWm1md01MV2ROTDJQWkthNi1qcW8weEpPdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ce70046e7ebf",
+      "title": "SNUH researchers propose precision medicine approach to diabetic kidney disease - Korea Biomedical Review",
+      "published": "2026-12-22T07:48:03+00:00",
+      "sources": [
+        {
+          "name": "Korea Biomedical Review",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15cVY4LU51dnhoN2Nsci1xclJmRG9Gb2dCOFEzc1k5ZGtpclVlX05HM19feEd1WnNSSngtSjk1RTJGelBEejVXbHhUUkEyVGJBMUZCRW53WFpFSXRNWk1HcUtZd0ZaT0tzbW5qaFFB0gFyQVVfeXFMTklVZ280WFNNbnhGVWZCcE1IMlcwNUkwNGVhQmkwMTR2YWxmNFYxWnl0NjB0SEhUdVJVN0k2Vl9PWEs2ZmtQRFNxNlM0MktyTXg5MUVDTTA4YkdiWlpGUkRuaUo4OUhEU09wcTU2OC1Yd0tR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetic",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "diabetic nephropathy",
+          "keyword": "diabetic kidney disease",
+          "related_drugs": [
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "sacubitril",
+              "name": "Sacubitril",
+              "url": "/drugs/sacubitril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1e4a47a5952",
+      "title": "Why Is the Stem Cell Therapy for Diabetes and Related Conditions",
+      "published": "2026-12-22T06:49:58+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc1J6d2pfNnEyZnVnYzZGTUhfNnROZnNlQkVwaVdYZTk2UWxTZmpfZWdLb0NHOTcxTUp2T1Z2WTF1bVhYVVJxdHJwZHc0YWw2WlV5aVNhQnBkd0ZrdVY3RVF2MzAweEhXWVZVZ2F2NTN0bWFyTEtDcWFtdFVWUVpISmNvSDEyaVIxQkFldVlKcC13Y2lGTHBWbUpLUXhYdkpfVmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2ba0b3591eeb",
+      "title": "Kidney Cancer Gene Overlap Tracks Loss of Normal Tubular Cells",
+      "published": "2026-12-22T06:46:33+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWVN0cVZ4NURZamZPcDV1cFdtNGpmSGxwUU5tUDdiOUlXWWFsZlVDNHlqSWhLUTJkSUMyNEZrWmxleWJyY1k0ZWloWGJPa3N0VlhYaWhjZXBDUlZ5c0hTNXgzRWR3Y1pzNXBEaHRzeFdGZmwtdWJUNUtocDlORWY3M0VZRjVKcFFNRTRMX3JjMnI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a9d3aa4d8fa3",
+      "title": "'Diabetes causes kidney failure — but only half the time': Seoul researchers call for precision medicine approach",
+      "published": "2026-12-22T02:29:17+00:00",
+      "sources": [
+        {
+          "name": "헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LR0JHMmFPZ2t3cjNFalNObHRPaURhdjBpT0wzcmJZN2hncXBMYmYxZDgyNVpVdGVyT3BGc2k0SjFiYTh6Tng2LWI0WlluWmpaSTJwTTN3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "8ad090296f24",
+      "title": "Kidney Disease in Diabetic Patients Has Different Causes in About Half of Cases, Study Finds",
+      "published": "2026-12-22T01:18:28+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcGZCM0RGUHRjaWZ3NkotUlV6THA0bDVuSkRGRHFxYmNLdHg0cTI0LVVQN3dlTy05c08wejN6MHpEYVpLNXNMTnpxblJ2NGpFcnBoNmV6UFlXOTQzNXlpWHhjMi1kZk5ocFVwTXJtdXhybXdPOWRXMTFVWmYzWEhOZ0VUdzFxNGhNMlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetic",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f0691975c96f",
+      "title": "Cross-Sectional Study Finds Thicker Central Macula in Diabetes",
+      "published": "2026-12-21T23:56:25+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeUhudTJzMm45MUJoR2dOVG9iWWptVDFhZ2hGOV9JX0JPemt1WFhBdFExanhSTmMxVENRM3I3S1BaOHI2STR2RHZqNndOdFlUSmRObEYzS2pZdGZCVDRwbjFuUklJT3BzX3EzdU9ZekJSYjdNdUpYMlRwOUhoNFUwS1Vtd1pXb3FpMy11QzdHX3Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "45251aa1f518",
+      "title": "Diabetic Kidney Disease Pipeline Analysis 2026: Phase III",
+      "published": "2026-12-21T20:09:29+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0xHU3YtTGdwNTJCSVhmRWhlMXEyVFZvXzJ1S05ybjBod2V5WWo2c2J6TzZYcE43QUloLUtucHRyZExIZHY5ak1WVnpEUFlzQVZTdk9EQ1FTZE1KVFJzNmhFNXB0TjMzYkx3cEhHWGE5MzJiTXR6c3dhaFQtTWpIQkhRUmhwOTVfV25hZldLNkg5X3FlUTFJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetic",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "diabetic nephropathy",
+          "keyword": "diabetic kidney disease",
+          "related_drugs": [
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "sacubitril",
+              "name": "Sacubitril",
+              "url": "/drugs/sacubitril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "72dc3bfd178e",
+      "title": "Diabetes complications and metabolic target achievement in a Turkish primary care centre: a cross-sectional study",
+      "published": "2026-12-21T11:58:48+00:00",
+      "sources": [
+        {
+          "name": "Nature",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mYURzOTdYelVVYTBmUlVIbC1ZbW40aTg2cnhWSEU4TXNmWm1SYWhEd0ZXa0h2RjJUaVZJMUR4NTlMbjl5dDVWYWxvN0RyNGw0Zmt5YWREWWoyT1NpTmM0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4cc526520f04",
+      "title": "Baiyunshan's Wanglaoji Pharmaceutical Wins China NMPA Approval for Pediatric Functional Dyspepsia Clinical Trial of Baoji Oral Liquid - BigGo Finance",
+      "published": "2026-12-21T11:35:00+00:00",
+      "sources": [
+        {
+          "name": "BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1UWlZR2lieDdiZ2ZLQ2MydnItR2U3RTYxYWl3TDBOYjA5amI5X0VWUk54N25zVmR3X3k3eDh4aUVWNG05dThlM3VqZ2dDR3loNkFSZERjS292XzlVQVFUc3NLS1RpTF90cVBqQ1J4RWliWGRKMUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dyspepsia",
+          "keyword": "dyspepsia",
+          "related_drugs": [
+            {
+              "slug": "biotin",
+              "name": "Biotin",
+              "url": "/drugs/biotin/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adbcb42c59eb",
+      "title": "Why dry eyes get worse in winter: How heaters, cold winds, screen time and smog affect your eyes",
+      "published": "2026-12-21T04:10:07+00:00",
+      "sources": [
+        {
+          "name": "Firstpost",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLXdENWVXeXhyS21kZkpFYmFLZHZtY1JkZFY4N1VGc0tudnF4S1BMYlVPb3ZlaUwzNlpEWWlTeDc0eS11bnBSQ3BTNWx1a1VRNFVGVV9qVGU3Wk1LSHM5Z3FSR3RZbElRaXNJOExkY1VYTWNYc3k0bmZPa0dGWnZkbnUweGRtWWY4N1htOVdvQmRHbng3V1VMZG9yNzRnYXpXYlNaMzhRcnR6NlYwYXN5RThscXVkOXBHbVN4VW9ZN3FXY0JwT0RjLUhmdUhGNTVsWG9hbzJHMGt3aUdwWFHSAeMBQVVfeXFMUDJlSVhwTFdtNG0xTWFJRXdEOTFLVUtYUzVGbGR4N3lTWFd1UWx1N3pKRVpUX2NkRWRFUkFWM0xteDJoMENnYURheHdhdGY3VF9HMm10ellyX2ZHUFNmM19sR0JjcTk5ZlhreWVoWFJ3OHFJbUplZWFuaVFiRWNELWFQTkNoaGt5Zi04TkFTN0pjZC1BdWVkcExZWVJFRXNqaHFQZHk5akRmbHotZW1haXU4UG9vdWpaTU5BLWU0NWJGUUQyZjVMUWp5ZVhnRU9UVk9PM0Q5MXpNOTJLSVE5Y013Wjg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eyes",
+          "related_drugs": [
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f59cda3015cd",
+      "title": "Spike in early menopause worries Ugandan medics",
+      "published": "2026-12-21T03:50:40+00:00",
+      "sources": [
+        {
+          "name": "NewVision.co.ug",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUGZVWURqOU5LSVdKWjFRaC1USXFrZ2tLV3liRFB0ci11bjNCLWN6UFUwNDBBcjRtS0R5UzRfV0hjTE9nOHptU0YybC1qVThCdG5VSE5qaHNtaUFkT3hYd3lRZWFTdmJmYXNyMzlKTDFQV1pvUEF6elA1ZHNabHdyeDk3V1g5NkZuMDFuV2RhRHFSQXJqWXY4U1hkOHNGQkdZbEJtb2lhTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "primary ovarian failure",
+          "keyword": "early menopause",
+          "related_drugs": [
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "dienogest",
+              "name": "Dienogest",
+              "url": "/drugs/dienogest/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c4d9391bae62",
+      "title": "SGLT2 Inhibitors or GLP-1 Drugs: Which Is Safer for Diabetic Retinopathy in CKD? - Medical Dialogues",
+      "published": "2026-12-18T14:30:45+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ3RCWE9DdjR2ekRmSlhNTnctVlRHQ3p2VjZaQnd2UFBxV2FfbUwxQ29zNFBaZGdRZEJfN2l0RUw0bHcxOTJ1QzdRS09XdTZHMGowcnQtY2JSX2RBaUZpdzMzX3JtUDZ1aUlwWEw2SFJFR0JJeFZSaGVFeEpUU0Vienp6bFM3MHVreXdHeHpLdEhVM0VNQWVyVGtURlFESU1lUVZCOUFwM1g0UHVQbmVFa0FVamhiZ05ZanlENkNTbDR6RGlKYWZ1dtIBzgFBVV95cUxPOWhhZnlWRTdnc0kxaC1HVm04OEN2ZHdFM3ZsTW5KREVnS2ZaRGZLUnJoRW5EVThuUHJ3aWY2bmkwTS1BaWlYUktzcGx3VTBRd2t6a1lKNGVLLXgxeGozMzFQa0lLaHR2M1IxSzUxQ0h3TDRjVnpCSW0xdmt1M2duSUlxWmxzV0dsNzl3Z19ZdXlwVzhHS1NGOFFKanRhaEZPNUVrLWIwd2N3X2ZRQl9UYXlHOUtidVZDQ0JCVkxfWWMtZENrRWJrM1ViQXRTdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetic",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "diabetic retinopathy",
+          "related_drugs": [
+            {
+              "slug": "ginseng",
+              "name": "Ginseng",
+              "url": "/drugs/ginseng/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1739dcc4ac6",
+      "title": "Long-Term Smoking Cessation Linked to Reduced Risk of Diabetic Microvascular Complications: JAMA - Medical Dialogues",
+      "published": "2026-12-18T02:15:04+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYi13c3NESzNwMXNOUDZ6Zi00eEJHZUdGR0xMZVNROXdQRGtjSm1WSU1ZZmFzWXFlQjhZWWhrWXpMaTQ4TTZIb1N2ZDRJNGRIdmp2Z2FGbHVCN2VrSnp6VmJqa25ja3JyWTZURm84SEduRTc1eUp0Q2NfaldZRFJuaGxGYVF4dUdELV9IYlIyelN3b1Y2UDgzQWVwUjB5bmRWMkZjcGhjU3gyYXJyaWc0a2p1TVJWNkpZLWxLRE1GUTRXM2ZHckFGSU03TGdOR2RjaEJMR29xMnh3ZG5OM1pyVkZQRnRjRmNhczlKMHBrVdIB9AFBVV95cUxORXh1bk5JWGtscUZZdzVQanlNSTFVR1BFZkZUOGl4cjRtR0ZTTEdacjVoRlRCOXZrWjE0aG9hUXBHbmpYSEYyZ2VjbV9KZy1zRU1NZDBmRFl5TzFvSnNna3N2blV3X3pWS2QyYTk4aTc3X21Fa0lGUGktbC14MEx0ZU9zMWJxZklwYUVtYjlULVpRWkZPX0wyR0c2X0J3c25wX1Byc2l3Q0FYM0cwTzQwOEFsT0lwLTFUYl9RQW9KVXg1bXVQaENqRnF4YUoyeE9OaTlRY0JQUWFsTHlmam1XVTFVRXJBcDhMbTZJckdHMEQxVm9L?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetic",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3d8228e78d51",
+      "title": "Could a daily pill become the GLP-1 of hair loss? This US firm eyes an early 2028 market launch - Business Today",
+      "published": "2026-12-17T07:48:42+00:00",
+      "sources": [
+        {
+          "name": "Business Today",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMlJEZW9nYlRQWWZPaHlmYjUxdThoMEdGdEdSTFQxazFRNHp4MGg5YXN4WEdFMkhhd0RGWHhqSFJ6T1JKYmNoNzNRMk9UVmw3VEk2SUJ1cXhPMmZ0QlNJMEtoS0VHbzZPcGdHREVYdVlhQ1FZWXBPUUdZcFJzZWhvRVRtVWlaTU1MUFlDT0RHdmhEUFg0QzBvcHVmSFdSaFkxaTIxVzJ1cGUzZXpiak45QjQzYVpEYmJZTHFFX2l1QkRxRW5aSm5SdnE5dGJyQTNIN01oT3lVd0d6VS1yWTFBM3JhY3Q0UDRJ0gHuAUFVX3lxTFBScFJlOVo0WFJmZ1RrUFUtWi1aMWZNcTJPVzN5anpwVmFhQXZ4VTJNQWFNQk1iWTFqYzRTa18xWHlsQ2xZRmtDeUxDY3R2c2VWUkhRakFZWnRlcTl6RnI5Z21CMnM1SWgyZm5WUFdkUGNMY3VDWmZvSE1WUlFoQWNXREdtd1IzdWpoT0hzRzZ0S2dDS3Y1cFJMc0JVRzc1Q3hVM1BRQ0lyU2taZ3hORkZBbUFqX1YxenhneWxXWDNhUl9yYk5zdTRGdW9tWVJVdnRxLUwwOTVPQ2FEMVRwWVNrcEgwSmJOZV90ZEU0aEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e99c7a00627f",
+      "title": "Veradermics Advances Daily Hair Loss Pill in Clinical Trials",
+      "published": "2026-12-17T03:33:48+00:00",
+      "sources": [
+        {
+          "name": "BeritaJejaring.co.id",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSLWdnVGdQY2gtQlgycGdIVG1VSFJDbjBCOHV1a0N6Z3QzYXFYRTZDdXIxdDBVMzA3U29BbGVUQ0VPaTdOY0htVlY5TEV5eE8wMFhqeHlsV3dpUnJfMnQzaUdtX1VpZ3U1NUtQQm5RQkpMTTA?oc=5"
+        },
+        {
+          "name": "cwibc.co.id",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9abkpxQ05IckdYT19CVkRjRVVpbUZQTzBza0ZrMVpSakQyRW1PNXN6OTdsZ0JlaFZGTnFoTjhGdFVsQktuUG9lNFRReTlOR2k1OEZBRC1DRWNSbFEwNXdXVGF4Mks1ekE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a61a3fdd53ef",
+      "title": "Veradermics Advances Daily Hair Loss Pill With Extended Release",
+      "published": "2026-12-17T03:34:14+00:00",
+      "sources": [
+        {
+          "name": "Peradaban.id",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zaHN2RWhCTTk2NzVhQlJPal9yMWw1aV9mZkc0b2tzTmlzQU5SOUdSRG1TM3hrdFhHV0VqTlpzcXNzTHprd05xWDRPUGJ4UnRNNUZVeGtnQUZ5Y2pXMW5N?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f42122e4d8a1",
+      "title": "Veradermics Advances Daily Pill for Pattern Hair Loss",
+      "published": "2026-12-17T03:19:10+00:00",
+      "sources": [
+        {
+          "name": "Demokratis.co.id",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OTF9MUG9uMkV0WGNCYzVRc1FfYkdvb3NmbVZveGtfcGw2MG5DejcxMUxzT1p0SGNfY21NaGsyUDVhcnR4Z0M2eTZNV3Y1ajB0bnRFX0RlZmNsNUViY01MUm9LZHA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3e318185cb80",
+      "title": "Daily hair loss pill could attract ‘GLP-1’ buzz without side effects, drugmaker says - Fox News",
+      "published": "2026-12-16T21:31:02+00:00",
+      "sources": [
+        {
+          "name": "Fox News",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNzA5dHlmWTFGRVY0M2hBaGZ0LXBYaXpOcnNON3ZaSmtlSHlzNzdfZENXTU1jMjhHd1VwOTRWbk9HcThZTUpMSS1QMUQwOVYtZktMNzVxT3V6VlZUTTg5ajctaExXVEhnbDBhUWtsLU95eWVCUVVTNnN3OGl4MFFESG80S0F6WDNuOTdOXzVFckVYWWlGalZPbW45ckhNaHdfWmFBWkEyOEdwOGVKVWhBcm9B0gG3AUFVX3lxTFBXYTVEY01TbnZ1dS1aV0prWU9WR1QxVUlXS2ctaDl5dWh3cThmclFoaTB6b01WX3dBbU52UFRLT3YzUUZsd1N4VjlCazlra0pxcTBibWU3UTcwR290UjAyQ3lqMk1wNlBJQ1phMDFEbURhM0dYcFp6TTB0Vld5cjlrZ2VzVkVwQ21OMjQxRGxvNTAtVGNadV9KeXRBaThvSlBHeXA2RHRTZnFTTWJsZy1FMUotRkFhWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4992af174fc3",
+      "title": "Inflammation Markers Track Mortality in Diabetic Kidney Disease, but Evidence Is Weak",
+      "published": "2026-12-16T17:36:23+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdnNhdFU2aGpIR1ZzSzRMaFZSWGRkOExwaG9HQUd2Znc1blFIRWVVSkg5a0g2cGh0ZmNpUXRmMUEzaFR1S0hrNkJLRnpSNmRwWElVWHNmVTY0OWdWa1hESTAtQkNGa2c3eDhuaktWMkZmejA1UmpqcWZ6QUEtbjk1NE1nR2ZiamI0UG15Z3ByUjVqbzhTQ1VXMnBjM1QyekFZOHU1SmU0RHFuYi1WZlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetic",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "diabetic nephropathy",
+          "keyword": "diabetic kidney disease",
+          "related_drugs": [
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "sacubitril",
+              "name": "Sacubitril",
+              "url": "/drugs/sacubitril/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "c110505466f6",
       "title": "Childhood Adversity Linked to Later-Life Rheumatoid Arthritis in Canadians - Mirage News",
@@ -13053,186 +14276,6 @@
       ]
     },
     {
-      "id": "3d8228e78d51",
-      "title": "Could a daily pill become the GLP-1 of hair loss? This US firm eyes an early 2028 market launch - Business Today",
-      "published": "2026-12-17T07:48:42+00:00",
-      "sources": [
-        {
-          "name": "Business Today",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMlJEZW9nYlRQWWZPaHlmYjUxdThoMEdGdEdSTFQxazFRNHp4MGg5YXN4WEdFMkhhd0RGWHhqSFJ6T1JKYmNoNzNRMk9UVmw3VEk2SUJ1cXhPMmZ0QlNJMEtoS0VHbzZPcGdHREVYdVlhQ1FZWXBPUUdZcFJzZWhvRVRtVWlaTU1MUFlDT0RHdmhEUFg0QzBvcHVmSFdSaFkxaTIxVzJ1cGUzZXpiak45QjQzYVpEYmJZTHFFX2l1QkRxRW5aSm5SdnE5dGJyQTNIN01oT3lVd0d6VS1yWTFBM3JhY3Q0UDRJ0gHuAUFVX3lxTFBScFJlOVo0WFJmZ1RrUFUtWi1aMWZNcTJPVzN5anpwVmFhQXZ4VTJNQWFNQk1iWTFqYzRTa18xWHlsQ2xZRmtDeUxDY3R2c2VWUkhRakFZWnRlcTl6RnI5Z21CMnM1SWgyZm5WUFdkUGNMY3VDWmZvSE1WUlFoQWNXREdtd1IzdWpoT0hzRzZ0S2dDS3Y1cFJMc0JVRzc1Q3hVM1BRQ0lyU2taZ3hORkZBbUFqX1YxenhneWxXWDNhUl9yYk5zdTRGdW9tWVJVdnRxLUwwOTVPQ2FEMVRwWVNrcEgwSmJOZV90ZEU0aEE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hair loss",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a61a3fdd53ef",
-      "title": "Veradermics Advances Daily Hair Loss Pill With Extended Release",
-      "published": "2026-12-17T03:34:14+00:00",
-      "sources": [
-        {
-          "name": "Peradaban.id",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zaHN2RWhCTTk2NzVhQlJPal9yMWw1aV9mZkc0b2tzTmlzQU5SOUdSRG1TM3hrdFhHV0VqTlpzcXNzTHprd05xWDRPUGJ4UnRNNUZVeGtnQUZ5Y2pXMW5N?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hair loss",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0db74ed363d0",
-      "title": "Veradermics Advances Daily Hair Loss Pill in Clinical Trials",
-      "published": "2026-12-17T03:33:48+00:00",
-      "sources": [
-        {
-          "name": "cwibc.co.id",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9abkpxQ05IckdYT19CVkRjRVVpbUZQTzBza0ZrMVpSakQyRW1PNXN6OTdsZ0JlaFZGTnFoTjhGdFVsQktuUG9lNFRReTlOR2k1OEZBRC1DRWNSbFEwNXdXVGF4Mks1ekE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hair loss",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f42122e4d8a1",
-      "title": "Veradermics Advances Daily Pill for Pattern Hair Loss",
-      "published": "2026-12-17T03:19:10+00:00",
-      "sources": [
-        {
-          "name": "Demokratis.co.id",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OTF9MUG9uMkV0WGNCYzVRc1FfYkdvb3NmbVZveGtfcGw2MG5DejcxMUxzT1p0SGNfY21NaGsyUDVhcnR4Z0M2eTZNV3Y1ajB0bnRFX0RlZmNsNUViY01MUm9LZHA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hair loss",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "192a46979103",
       "title": "Patient with fibromyalgia transported from hospital to home, Concord NC - NewsBreak: Local News & Alerts",
       "published": "2026-12-17T03:18:23+00:00",
@@ -13287,51 +14330,6 @@
               "slug": "docetaxel",
               "name": "Docetaxel",
               "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3e318185cb80",
-      "title": "Daily hair loss pill could attract ‘GLP-1’ buzz without side effects, drugmaker says - Fox News",
-      "published": "2026-12-16T21:31:02+00:00",
-      "sources": [
-        {
-          "name": "Fox News",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNzA5dHlmWTFGRVY0M2hBaGZ0LXBYaXpOcnNON3ZaSmtlSHlzNzdfZENXTU1jMjhHd1VwOTRWbk9HcThZTUpMSS1QMUQwOVYtZktMNzVxT3V6VlZUTTg5ajctaExXVEhnbDBhUWtsLU95eWVCUVVTNnN3OGl4MFFESG80S0F6WDNuOTdOXzVFckVYWWlGalZPbW45ckhNaHdfWmFBWkEyOEdwOGVKVWhBcm9B0gG3AUFVX3lxTFBXYTVEY01TbnZ1dS1aV0prWU9WR1QxVUlXS2ctaDl5dWh3cThmclFoaTB6b01WX3dBbU52UFRLT3YzUUZsd1N4VjlCazlra0pxcTBibWU3UTcwR290UjAyQ3lqMk1wNlBJQ1phMDFEbURhM0dYcFp6TTB0Vld5cjlrZ2VzVkVwQ21OMjQxRGxvNTAtVGNadV9KeXRBaThvSlBHeXA2RHRTZnFTTWJsZy1FMUotRkFhWQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hair loss",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
             }
           ]
         }
@@ -15031,51 +16029,6 @@
       ]
     },
     {
-      "id": "e99c7a00627f",
-      "title": "Veradermics Advances Daily Hair Loss Pill in Clinical Trials",
-      "published": "2026-12-17T05:14:44+00:00",
-      "sources": [
-        {
-          "name": "BeritaJejaring.co.id",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSLWdnVGdQY2gtQlgycGdIVG1VSFJDbjBCOHV1a0N6Z3QzYXFYRTZDdXIxdDBVMzA3U29BbGVUQ0VPaTdOY0htVlY5TEV5eE8wMFhqeHlsV3dpUnJfMnQzaUdtX1VpZ3U1NUtQQm5RQkpMTTA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hair loss",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "5dbafada5328",
       "title": "OTC Dry Eye Drops Market Analysis Report Examining Demand Patterns and Competitive Landscape - EIN News",
       "published": "2026-12-17T00:00:00+00:00",
@@ -15376,37 +16329,6 @@
       ]
     },
     {
-      "id": "c4d9391bae62",
-      "title": "SGLT2 Inhibitors or GLP-1 Drugs: Which Is Safer for Diabetic Retinopathy in CKD? - Medical Dialogues",
-      "published": "2026-12-18T14:30:45+00:00",
-      "sources": [
-        {
-          "name": "Medical Dialogues",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ3RCWE9DdjR2ekRmSlhNTnctVlRHQ3p2VjZaQnd2UFBxV2FfbUwxQ29zNFBaZGdRZEJfN2l0RUw0bHcxOTJ1QzdRS09XdTZHMGowcnQtY2JSX2RBaUZpdzMzX3JtUDZ1aUlwWEw2SFJFR0JJeFZSaGVFeEpUU0Vienp6bFM3MHVreXdHeHpLdEhVM0VNQWVyVGtURlFESU1lUVZCOUFwM1g0UHVQbmVFa0FVamhiZ05ZanlENkNTbDR6RGlKYWZ1dtIBzgFBVV95cUxPOWhhZnlWRTdnc0kxaC1HVm04OEN2ZHdFM3ZsTW5KREVnS2ZaRGZLUnJoRW5EVThuUHJ3aWY2bmkwTS1BaWlYUktzcGx3VTBRd2t6a1lKNGVLLXgxeGozMzFQa0lLaHR2M1IxSzUxQ0h3TDRjVnpCSW0xdmt1M2duSUlxWmxzV0dsNzl3Z19ZdXlwVzhHS1NGOFFKanRhaEZPNUVrLWIwd2N3X2ZRQl9UYXlHOUtidVZDQ0JCVkxfWWMtZENrRWJrM1ViQXRTdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetic",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "diabetic retinopathy",
-          "keyword": "diabetic retinopathy",
-          "related_drugs": [
-            {
-              "slug": "ginseng",
-              "name": "Ginseng",
-              "url": "/drugs/ginseng/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "b0f12e760cbc",
       "title": "Person with congestive heart failure and chest pain, Mashpee MA - NewsBreak: Local News & Alerts",
       "published": "2026-12-18T12:22:47+00:00",
@@ -15428,25 +16350,6 @@
               "url": "/drugs/dorzolamide/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "a1739dcc4ac6",
-      "title": "Long-Term Smoking Cessation Linked to Reduced Risk of Diabetic Microvascular Complications: JAMA - Medical Dialogues",
-      "published": "2026-12-18T02:15:04+00:00",
-      "sources": [
-        {
-          "name": "Medical Dialogues",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYi13c3NESzNwMXNOUDZ6Zi00eEJHZUdGR0xMZVNROXdQRGtjSm1WSU1ZZmFzWXFlQjhZWWhrWXpMaTQ4TTZIb1N2ZDRJNGRIdmp2Z2FGbHVCN2VrSnp6VmJqa25ja3JyWTZURm84SEduRTc1eUp0Q2NfaldZRFJuaGxGYVF4dUdELV9IYlIyelN3b1Y2UDgzQWVwUjB5bmRWMkZjcGhjU3gyYXJyaWc0a2p1TVJWNkpZLWxLRE1GUTRXM2ZHckFGSU03TGdOR2RjaEJMR29xMnh3ZG5OM1pyVkZQRnRjRmNhczlKMHBrVdIB9AFBVV95cUxORXh1bk5JWGtscUZZdzVQanlNSTFVR1BFZkZUOGl4cjRtR0ZTTEdacjVoRlRCOXZrWjE0aG9hUXBHbmpYSEYyZ2VjbV9KZy1zRU1NZDBmRFl5TzFvSnNna3N2blV3X3pWS2QyYTk4aTc3X21Fa0lGUGktbC14MEx0ZU9zMWJxZklwYUVtYjlULVpRWkZPX0wyR0c2X0J3c25wX1Byc2l3Q0FYM0cwTzQwOEFsT0lwLTFUYl9RQW9KVXg1bXVQaENqRnF4YUoyeE9OaTlRY0JQUWFsTHlmam1XVTFVRXJBcDhMbTZJckdHMEQxVm9L?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetic",
-          "related_drugs": []
         }
       ]
     },
@@ -15794,42 +16697,6 @@
           "name": "diabetes mellitus",
           "keyword": "diabetes",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "4992af174fc3",
-      "title": "Inflammation Markers Track Mortality in Diabetic Kidney Disease, but Evidence Is Weak",
-      "published": "2026-12-16T17:36:23+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdnNhdFU2aGpIR1ZzSzRMaFZSWGRkOExwaG9HQUd2Znc1blFIRWVVSkg5a0g2cGh0ZmNpUXRmMUEzaFR1S0hrNkJLRnpSNmRwWElVWHNmVTY0OWdWa1hESTAtQkNGa2c3eDhuaktWMkZmejA1UmpqcWZ6QUEtbjk1NE1nR2ZiamI0UG15Z3ByUjVqbzhTQ1VXMnBjM1QyekFZOHU1SmU0RHFuYi1WZlE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetic",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "diabetic nephropathy",
-          "keyword": "diabetic kidney disease",
-          "related_drugs": [
-            {
-              "slug": "nitrofurantoin",
-              "name": "Nitrofurantoin",
-              "url": "/drugs/nitrofurantoin/"
-            },
-            {
-              "slug": "sacubitril",
-              "name": "Sacubitril",
-              "url": "/drugs/sacubitril/"
-            }
-          ]
         }
       ]
     },

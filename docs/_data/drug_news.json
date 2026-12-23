@@ -424,12 +424,12 @@
     {
       "url": "/news/biotin/",
       "title": "Biotin News",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/dyspepsia/",
       "title": "indigestion (dyspepsia) News",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/bisoprolol/": [
@@ -1035,12 +1035,12 @@
     {
       "url": "/news/cysteine/",
       "title": "Cysteine News",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/dry-eye-syndrome/",
-      "title": "dry eyes (dry eye syndrome) News",
-      "count": 12
+      "title": "dry eye (dry eye syndrome) News",
+      "count": 14
     },
     {
       "url": "/news/pharyngitis/",
@@ -1069,12 +1069,12 @@
     {
       "url": "/news/desogestrel/",
       "title": "Desogestrel News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/primary-ovarian-failure/",
       "title": "early menopause (primary ovarian failure) News",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/desvenlafaxine/": [
@@ -1178,12 +1178,12 @@
     {
       "url": "/news/dienogest/",
       "title": "Dienogest News",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/primary-ovarian-failure/",
       "title": "early menopause (primary ovarian failure) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/isolated-growth-hormone-deficiency/",
@@ -1273,7 +1273,7 @@
     {
       "url": "/news/ewing-sarcoma/",
       "title": "Ewing's sarcoma (ewing sarcoma) News",
-      "count": 5
+      "count": 9
     }
   ],
   "/drugs/dolutegravir/": [
@@ -1711,12 +1711,12 @@
     {
       "url": "/news/ginseng/",
       "title": "Ginseng News",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "diabetic eye disease (diabetic retinopathy) News",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/hemorrhagic-disease-of-newborn/",
@@ -1926,12 +1926,12 @@
     {
       "url": "/news/l-cysteine/",
       "title": "L-Cysteine News",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/dry-eye-syndrome/",
-      "title": "dry eyes (dry eye syndrome) News",
-      "count": 12
+      "title": "dry eye (dry eye syndrome) News",
+      "count": 14
     },
     {
       "url": "/news/pharyngitis/",
@@ -2421,14 +2421,14 @@
       "count": 25
     },
     {
-      "url": "/news/gout/",
-      "title": "hyperuricemia (gout) News",
+      "url": "/news/diabetic-nephropathy/",
+      "title": "diabetic kidney disease (diabetic nephropathy) News",
       "count": 17
     },
     {
-      "url": "/news/diabetic-nephropathy/",
-      "title": "diabetic kidney disease (diabetic nephropathy) News",
-      "count": 14
+      "url": "/news/gout/",
+      "title": "hyperuricemia (gout) News",
+      "count": 17
     },
     {
       "url": "/news/sclerosing-cholangitis/",
@@ -2563,12 +2563,12 @@
     {
       "url": "/news/phenol/",
       "title": "Phenol News",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/dry-eye-syndrome/",
-      "title": "dry eyes (dry eye syndrome) News",
-      "count": 12
+      "title": "dry eye (dry eye syndrome) News",
+      "count": 14
     }
   ],
   "/drugs/phenoxymethylpenicillin/": [
@@ -2944,7 +2944,7 @@
     {
       "url": "/news/sacubitril/",
       "title": "Sacubitril News",
-      "count": 39
+      "count": 42
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2954,7 +2954,7 @@
     {
       "url": "/news/diabetic-nephropathy/",
       "title": "diabetic kidney disease (diabetic nephropathy) News",
-      "count": 14
+      "count": 17
     }
   ],
   "/drugs/salbutamol/": [
@@ -3087,12 +3087,12 @@
     {
       "url": "/news/sodium/",
       "title": "Sodium News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/dyspepsia/",
       "title": "indigestion (dyspepsia) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/sclerosing-cholangitis/",
