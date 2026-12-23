@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Nitrofurantoin. 10 predicted indications."
 permalink: /news/nitrofurantoin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nitrofurantoin News
@@ -30,19 +30,39 @@ This page combines the AI-predicted indications for Nitrofurantoin with the late
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
 <li>autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome</li>
 <li>brain small vessel disease 1 with or without ocular anomalies</li>
-<li class="indication-matched">diabetic nephropathy<span class="indication-tag">📰 diabetic kidney disease</span></li>
+<li class="indication-matched">diabetic nephropathy<span class="indication-tag">📰 diabetic nephropathy</span></li>
 <li>brachydactyly-syndactyly syndrome</li>
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
 <li class="indication-matched">sclerosing cholangitis<span class="indication-tag">📰 sclerosing cholangitis</span></li>
 <li>methemoglobinemia, alpha type</li>
 <li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
-<li class="indication-matched">methemoglobinemia<span class="indication-tag">📰 methemoglobinemia</span></li>
+<li>methemoglobinemia</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/nitrofurantoin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [Childhood Adversity Linked to Later-Life Rheumatoid Arthritis in Canadians - Mirage News](https://news.google.com/rss/articles/CBMiggFBVV95cUxNSmItbFE1V3loekt0dFl0OFE3dGItam9hanliNkc0NHJ4M09aaUNhRkNKWHRZRFYydlNTenN4V1VueHBaVHVRcDg5WVlQTVg1eDRhQ2pWaTRRY0lRdFJGR0JBUUFFR3RhTy1QSWd6NG1wY1BScmRwLVd3WS1OZVY3eFdn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMiggFBVV95cUxNSmItbFE1V3loekt0dFl0OFE3dGItam9hanliNkc0NHJ4M09aaUNhRkNKWHRZRFYydlNTenN4V1VueHBaVHVRcDg5WVlQTVg1eDRhQ2pWaTRRY0lRdFJGR0JBUUFFR3RhTy1QSWd6NG1wY1BScmRwLVd3WS1OZVY3eFdn?oc=5)
+
+---
+
+### [Oral Vancomycin Therapy in Adults With Primary Sclerosing Cholangitis: A Single-Center Experience](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ2FuRW1RMVJmbGphTEtLa2g5MnVkRU1VOW9BYmhOem0yTERqR1lIOWlKZE4tOVV0UXdHcUczOEc5VDdRdkVXeGRwaFoySkVwVWNpZFlHMFFXYXpsMVhGWmR2c29mTEhYXzFFMFR3WE5memx1Y09jWHFlWFdIcWJLRXItbnlkaXBoVzl3ZDJVX210YVpLR0k2UzBSUkg1OXZsQUQ1ekQxbHlkbktWNzllZS00M09iUklQU3Eyc3lRaG1Ta2tlUW5LRkhpUWRucE15?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Vancomycin</span> <span class="news-indication-tag">sclerosing cholangitis</span>
+
+<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ2FuRW1RMVJmbGphTEtLa2g5MnVkRU1VOW9BYmhOem0yTERqR1lIOWlKZE4tOVV0UXdHcUczOEc5VDdRdkVXeGRwaFoySkVwVWNpZFlHMFFXYXpsMVhGWmR2c29mTEhYXzFFMFR3WE5memx1Y09jWHFlWFdIcWJLRXItbnlkaXBoVzl3ZDJVX210YVpLR0k2UzBSUkg1OXZsQUQ1ekQxbHlkbktWNzllZS00M09iUklQU3Eyc3lRaG1Ta2tlUW5LRkhpUWRucE15?oc=5)
+
+---
 
 ### [Inflammatory Arthritis Tied to VTE Risk Across Subtypes](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm1JSUFsQ3hNOWU0dnRaRFdISTctSmNic2Z1Zkx5WnpHSkljX2M5VjFwaUtaWEI1am5nUFl2YUdJRWUxVVJzenM0dGJEOGwtMXZza3AzUExfR1E5WXEwRmZFMVV0aGlPU20yQS1KV1J1eExVZzliTWU1dFRpb3pCOHVsOXFUUGJ5T2VvMkZtZGtfZTdRU3FrZkdzcmRhejBTOGZCN2ZsNVVNaTg?oc=5)
 
@@ -521,26 +541,6 @@ Source: [Investing.com Canada](https://news.google.com/rss/articles/CBMixgFBVV95
 <span class="news-basis">Link: “diabetic nephropathy” → predicted indication “diabetic nephropathy” (L5)</span>
 
 Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSW1lTnRldHRadmpXdm9UcXV1clNHRUhzTGtoeTY2bDJMendrSUotakZPcEFDRklVM0lDWEdQYVJhd2M2SHZqSS1QZkJpa2YtTDhsaWdzdW5Jcm5KaVBtQU9qMHBtVG1SMDIwR2cyTEpjS2RmVVNRVFF4NUtpMnRqTFp1SF9zOUF3WVZGdjVybEFyT1ZEUElWZlptTVBlVTFSS0Vpcm45LXU1bkU1QjJOWm9tTF9tNTh5NWxXRmhfWXd5cmJ0ZkhDOWVOMDZTVWhWd05MUk9BV1JRaVFHcl9taDJxLUtXTWg5bDBjZWFSaHjSAfYBQVVfeXFMTlp2dWQzZnJIUFVNbFVJdEd2Skw0cTlxYnRuZDVvQmRyd1k3ZV9aRkd4QXV3M0tVanpzeVFoaFV0aF9ldW1NWkdLMUl1QXZTZzdXQXpCb0FfUkxmVUFuZlhRSFlRSElTOERFQVNjMTdlN3RCRXhIQlozaG03VWZWeEJWTHRVUjJYa2lCYjY1a3BDandJNDJwSDU5Y1Z4M2lQQXhaaTVFN0tURmhhcmFxMnl2bVotZGgzRmJVZFVWTUVXbzBBZFlXRFBTSWtBejZlX21NWHVXVktVQUg3Q3hsNGtRSUhtNmxjaUJrSUcxcDR4UXpRX3hn?oc=5)
-
----
-
-### [Editorial reviewing 28 diabetic kidney disease articles finds no treatment trials](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMHlkYmRHM0hVdlRLUzBQSENZMUdiOGFDNU1maXRkU0I1QnZ1Z2pYZDlkT2FsS2J5MXdqRjlQenptZDlJX2pVbnE5X3E1QTNsT2F6djNsUUVfaE9ZQ2FOVGdTdVhtcGN2X3NjNTlGNUJUNU9iNzFuU0Vnenl0VzJGU3dsejROOThPTWp1MndHcHNvS1pJUS0wY2p6NVF0UEJ4LVZXZnBKV1VGdw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic kidney disease</span>
-
-<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMHlkYmRHM0hVdlRLUzBQSENZMUdiOGFDNU1maXRkU0I1QnZ1Z2pYZDlkT2FsS2J5MXdqRjlQenptZDlJX2pVbnE5X3E1QTNsT2F6djNsUUVfaE9ZQ2FOVGdTdVhtcGN2X3NjNTlGNUJUNU9iNzFuU0Vnenl0VzJGU3dsejROOThPTWp1MndHcHNvS1pJUS0wY2p6NVF0UEJ4LVZXZnBKV1VGdw?oc=5)
-
----
-
-### [A Pediatric Case Series of Favism-Induced Methemoglobinemia and Acute Hemolysis Highlighting Emergency Department Recognition and Management Challenges](https://news.google.com/rss/articles/CBMimgJBVV95cUxOeFdlejRqUVRaeEh6SzZiRjUxYnVXQm9remRpOTdjeUF4R1ZwcDlqZjBrdXR6RWhkNlp1Mkk1UXdZZUxJazJmMW1WSHE3b01tdjBObHJFeXV6c1VkQjg3c0l5bl94R2VvYWxpY3BydVd1dE9hY1dKR1VwT2IyaXgxd0JkaVpXRXBLeWIyeC1GSkNwQUoxR0F2TzFQS29BdE5RNGptWGxTNmJxczBUc210UnlpQ2RtNEJaLUZkVTFzblVjQmlzazJDZi0xTTMzZnFNUTdZYW0xUS1DcG9LV1RHeU5RMTJjMUt3eEpjN0d5bXdpOWVoUUlLZ0V3YzZTMTlxWTJDUzQtaEhpOHhXM2Z2YkdEWmZqMXY3V0E?oc=5)
-
-2026-12-06 <span class="news-indication-tag">methemoglobinemia</span>
-
-<span class="news-basis">Link: “methemoglobinemia” → predicted indication “methemoglobinemia” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMimgJBVV95cUxOeFdlejRqUVRaeEh6SzZiRjUxYnVXQm9remRpOTdjeUF4R1ZwcDlqZjBrdXR6RWhkNlp1Mkk1UXdZZUxJazJmMW1WSHE3b01tdjBObHJFeXV6c1VkQjg3c0l5bl94R2VvYWxpY3BydVd1dE9hY1dKR1VwT2IyaXgxd0JkaVpXRXBLeWIyeC1GSkNwQUoxR0F2TzFQS29BdE5RNGptWGxTNmJxczBUc210UnlpQ2RtNEJaLUZkVTFzblVjQmlzazJDZi0xTTMzZnFNUTdZYW0xUS1DcG9LV1RHeU5RMTJjMUt3eEpjN0d5bXdpOWVoUUlLZ0V3YzZTMTlxWTJDUzQtaEhpOHhXM2Z2YkdEWmZqMXY3V0E?oc=5)
 
 ---
 

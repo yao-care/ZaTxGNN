@@ -1,7 +1,1720 @@
 {
-  "generated": "2026-12-23T02:31:28.596126+00:00",
-  "count": 1926,
+  "generated": "2026-12-23T10:17:39.684765+00:00",
+  "count": 1961,
   "news": [
+    {
+      "id": "c110505466f6",
+      "title": "Childhood Adversity Linked to Later-Life Rheumatoid Arthritis in Canadians - Mirage News",
+      "published": "2026-12-23T10:04:00+00:00",
+      "sources": [
+        {
+          "name": "Mirage News",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSmItbFE1V3loekt0dFl0OFE3dGItam9hanliNkc0NHJ4M09aaUNhRkNKWHRZRFYydlNTenN4V1VueHBaVHVRcDg5WVlQTVg1eDRhQ2pWaTRRY0lRdFJGR0JBUUFFR3RhTy1QSWd6NG1wY1BScmRwLVd3WS1OZVY3eFdn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "rheumatoid arthritis",
+          "keyword": "rheumatoid arthritis",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            },
+            {
+              "slug": "sacubitril",
+              "name": "Sacubitril",
+              "url": "/drugs/sacubitril/"
+            },
+            {
+              "slug": "warfarin",
+              "name": "Warfarin",
+              "url": "/drugs/warfarin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "be9c3e7ddd3d",
+      "title": "Safety Reports Show Higher Abscess Reporting Odds for Bevacizumab and Tocilizumab",
+      "published": "2026-12-23T09:25:12+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcjlSRzhmYVZzWnB4MEdVUW1OUTRNRTRGUnpNVXFnRmtJeDUzY2o3N0h5b1d3UXd4Zk1uU3ZjUWUzTTBLVGR4U0lLaUZaVlNQNTFMckNQVGRqRW10TjNLZlB4VWZNRnc4V2lGV2wyZTY4WTJycVVPaTRwVVhSNE5zdnNJbHFXQzhSSDJkRWVSMEY3aTJOLUtMUkNxMGt0SDI0TXF6Q2VXOFVqdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "tocilizumab",
+          "name": "Tocilizumab",
+          "slug": "tocilizumab",
+          "url": "/drugs/tocilizumab/"
+        }
+      ]
+    },
+    {
+      "id": "224ad07a4c32",
+      "title": "Sapphire the Helston hedgehog’s battle with stubborn ringworm",
+      "published": "2026-12-23T09:22:20+00:00",
+      "sources": [
+        {
+          "name": "CornishStuff",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbG15bDF5SlB5NV9YR1ZJTEhSMFk0WmFRVnhGYk9tQU45ZkRrSGVaVldYN1hJaTFUWGNZUE85ZUZCbndQajNORmJDMzAtS1pYWWhmbHJFQl9ZZ0haWGtSblFhV2ktWThDN3NFd0pIQ1BGXy1INzNOUG5vZDdOYzFuSlNpQXVxeDlmQzdIX09wZVNOWGx0cXFGcVln?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tinea corporis",
+          "keyword": "ringworm",
+          "related_drugs": [
+            {
+              "slug": "lidocaine",
+              "name": "Lidocaine",
+              "url": "/drugs/lidocaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4c494651cdce",
+      "title": "Transcriptomic study flags three genes linked to pulmonary arterial hypertension",
+      "published": "2026-12-23T09:09:44+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb0M0Z21LWmk3R0U4Qm56NHl5Nm1OcmFHWWxwczRGdGVCcktnUktXSG01UUxOTmlONUE1SFRPVmVLTHpLaVdxSVQ3VzNYNGM4anJUczZ2TXNkZU5yT0lTc2dRQVVqNTIxOFp3djFzd0x4ZHdfelJFWmdwLWI2ZzMwWDFCVmpUdTNWWU5CNGZDZFNTVUVGWFl1V2NVX3JISnlmVnI2blh6Yk8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f3a4393ec69c",
+      "title": "Ex-Lakers Star Shannon Brown Has Schizophrenia, Monica Reveals in Urgent Plea as Family Searches for Him - International Business Times UK",
+      "published": "2026-12-23T08:35:49+00:00",
+      "sources": [
+        {
+          "name": "International Business Times UK",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQczdnSkFOcUw1eS1YRlNNQXRoN3Mwd0NKczg1aTk1SUU3S3FKVEJGV3NJam9sRV9vbmM5TWwtcnNHUk9oSzNTaUE4amt5OFR5WWtnQldZdjhZM2J4Q3o1d090QlJfWVE0cFZtaDFFczdTcGd3R0dYbXdpanZyejlpS2xn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd32ef272ca2",
+      "title": "Who Is Shannon Brown's Ex-Wife? All About Monica As She Reveals His Schizophrenia Diagnosis",
+      "published": "2026-12-23T05:29:03+00:00",
+      "sources": [
+        {
+          "name": "BollywoodShaadis",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdDNFTW5DQVpIeXN6OHF5YWxzTzJGRllRUUltaElDbEtCVWlHQTVleGdxc0lrdVpMWUlOSDAxRGw5ZTZ1aHQ4MXhjS3ZxNGUtc1lsTzcyRS1TS3pCRXNjMnJrQXRPLWl0bENkbFJFY08ybXV2T2FhQnIzRnA0T0hhcW5PYkJrd2hHazNfU3VNT24xdk9KMFNrOUwtRGlaT3FoX1HSAacBQVVfeXFMTTNsTkNHNDF4U0NKTDNnTURJNWVPM3lwS2pMZnh2WmlmMm5WejlBdDF1ajF4MldVcl9ETWRtT19Kd0FoQTQ5QlB2aXRkRURyUUpMWTZGcWZIZlhONWFET2p4UUdaWExDMHM4UTNtNXRQLU9NM2haazlXaVhEVWdwUUdLNFc3WUR6cFAwa2xjdmlOTVlMR3RrclFvdUdlVWN4aFFMMGVHY1U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "15f6f410d4ab",
+      "title": "Where Is Shannon Brown? Monica Reveals Ex-Husband's Schizophrenia Diagnosis Amid Desperate Search",
+      "published": "2026-12-23T05:00:08+00:00",
+      "sources": [
+        {
+          "name": "BollywoodShaadis",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZE54UUQwR0xsS0Zlc0lWMHR2S3dLck1MdkdMZ2taUWRPM294TVFVUEpmXzdNeWlCaFBfcUxIZ0pVcklybmczSW0zOHR4azJWak5KSjR1RERTS29ESzFiQk51ZkI2NzFMNHd1ZThPMlI5dXVqN29ldFpKMjExTlVYM2d0OV_SAYoBQVVfeXFMUHBIcGtjWXRKa0lKdlkzcWl6RjZmZ3UxdUJ2RjV5dWlrSWhKU1QzT1BlSm1EMEtZRllOSG82bHZUU2xVaUxhZDVZSVZUNUpwZXpzbm5LSkNvNUhIaExaMXgyOWxGQUNMLUJsenBiUTNQMDJhM3VVeUV4Wlc4UmcxajhmSU9FZmtuMmln?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d9e2fe0ea2f6",
+      "title": "Experimental mRNA Drug Eased Psychosis-Like Behavior in Mice After GRIA3 Mutation Discovery - Medical Daily",
+      "published": "2026-12-23T03:48:37+00:00",
+      "sources": [
+        {
+          "name": "Medical Daily",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDZneDMxY09wWTROSlVyTmRmVHZZWVlFNXNCcGZoWHFfSG1CaDdmVGtST2c2TU5wY2dlVENhbzRsNVhWYk1RblJrMkctRFlwMDJyZkk1LWNqNndFTnBwbG54MElMOHA5M2JiOEtqNUZHUGRMeW45aHBaQmNiUDE5a3VqbjFtNndxaWc1R01mSm9PZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "psychosis",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d0d3b08ac340",
+      "title": "Former NBA star Shannon Brown spirals on Instagram Live as ex-wife Monica reveals schizophrenia diagnosis and seeks help",
+      "published": "2026-12-23T02:51:27+00:00",
+      "sources": [
+        {
+          "name": "Dailyhunt",
+          "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPYzlvM3lBT2VBcW1mZXdxNWc3YWVyTkstTzNNU3pFZjNvUW1SV1RpMTRxUmp6T2R5LVU5SE95cTI3YU1kZzhGU1oxYVo1UHFXQTJTalE4OXBfVHdJejJKQ2ZCU1M5YUFTUDg1UUVfNWVjeXpTMU9TYVhBamdrZU0xbEtRLV85c0hYNjdlbEJqenFVbDU5TmN3MGhfREViZ0tzd1FTUHJNMFJER2JjSVRheW5zZnZCU296ODgzMWpTcW5lNGVLNFItSnNlZWRLT3l6UnFxQkN2bmlWdk5Ub0hQZXRLQl8xRjBkMWlJc2xzNDRPbkhQVkRua2w0ZHdiVURKZ0prcnd0WjluV3NQMklLNmZGRWtsWnNKNF9oN1JkNjFONHZRejR3V05HQzBtMjQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7292d902cf92",
+      "title": "Restless Legs Syndrome: People feel exhausted but their legs still want to \"run\" even when they need to rest.",
+      "published": "2026-12-23T02:42:04+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDk2VUk0d3FSUTdqUnd6M1JUZGhHajNWWTQ2Q0tMNGVtSm9qempuMDlUZlJSVy1CS0lZUnBkR1UyRkhDN0c5VkJRUkEtZjE4a3ZzdnIxMkxjSThlV2ZGS0RPRGRMbVowT1RVUXNucFlEOURqR1huOUI0emNUYm92SFlUcklLMWVqcWNGOW5PYS1VWUdjM0hOZGF1a0JjZzBaVk4taGZCZXZGVGloaU93SU1tYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "restless legs syndrome",
+          "related_drugs": [
+            {
+              "slug": "clonazepam",
+              "name": "Clonazepam",
+              "url": "/drugs/clonazepam/"
+            },
+            {
+              "slug": "l-tryptophan",
+              "name": "L-Tryptophan",
+              "url": "/drugs/l-tryptophan/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9ccb96fb8379",
+      "title": "Childhood abuse linked to higher arthritis risk in adulthood",
+      "published": "2026-12-23T02:36:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeHQwWWlzU19qU0dndFRrLUNCQUdxeDNXUXdUc19QaG43dzJjRjg0dWtpN2Y5NWFVbzkya1JiVlBYak5EMkNOeUNGbUppUGdTUnFDNEhtb196Zmo4cFMwTFhmREpaUjhRNXRMTmk3Rzc4TUcwbEFYUkJpV05WVW1SWnBEcVNNNEtKSzFKcnFCWUF2U1BsR05LZ01kQzRNQlFyck16RDNmWGNUUVFy?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "60e9db13ec49",
+      "title": "Monica says ex Shannon Brown has schizophrenia amid viral video",
+      "published": "2026-12-23T02:23:00+00:00",
+      "sources": [
+        {
+          "name": "ClutchPoints",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd1ViekRSb25LTkt3UjJPYzd1bERDLWNQYmVXeU01MVBQbHZITmJNamRTU3IzbnZueDRyazZHZzEyTmoxUm1LTFZVWEljdVU1Q3F5Y001Y282cHNBd0NQUVozS0dOZkRXZEdENERaUUlSX2Y4TFFxOHY4WDdhWHdfWFZlTHBpcGJMZ1o5b3dFX3pGaEk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7cf15ca13123",
+      "title": "'Unwell' former Lakers star missing as ex-wife reveals schizophrenia - Daily Mail",
+      "published": "2026-12-23T01:53:00+00:00",
+      "sources": [
+        {
+          "name": "Daily Mail",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORWdfVnJ0X19uY3NTY2haUTdFSUdjeGRuUWJkbXJoaXp0bUZtSFc0aFlWRDVsQ1dJLXhXcl9OQjN6VEtVNUE1d0RrdDliNDJqLXhBenJJRnRKLUVFd2ZCdlNUOXVKcGpfS0JnRHNOZm1tZ1oxZWhxNkRLR3Awa2N3M3VSYTg1TXZPZzJ0ekxwdUN2RmtkY2h5QjFhVFNaaXZ4YUVqT2NWT1BzTnJmWGU2Mw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fbf1be8224e4",
+      "title": "Monica Says Ex-Husband Shannon Brown Has Schizophrenia After Wild IG Live Rant",
+      "published": "2026-12-23T00:52:07+00:00",
+      "sources": [
+        {
+          "name": "BlackSportsOnline",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSUk1T0FxMThyaExwcDh6M0pVdGdEbTVfRU9xQUhEdFZ3dE4zRWZlN09OWjAtRjJqMmdzempQWGhaWUYxWmFwLWw0d291Y3JMZ1NnclRaY1RFSW1aUFFJcDgzRl9lQUdGOUdHSlBfeDFoZmtLM05zUlQ1dDV0VlJtajJJNzFIZVcyZVN0TTdKcFpFZ2RDVkphbmFNV0hvSDZrandLUWd4MWVWZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "71406406fe57",
+      "title": "Singer Monica Says Ex-Husband Shannon Brown Has Schizophrenia After Shocking Viral Video",
+      "published": "2026-12-22T22:57:27+00:00",
+      "sources": [
+        {
+          "name": "TMZ",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY2JuczFXbG9iVkJ3TE0tUnZiT1l1cjc1NURuQjg3eUtlR0phMENLWExUeGl6Y0hJckp0akwzT2lPTHdybUtzYjNhUkRzVDh2cjVBcGVWc1JOSFppVzhqUHJVWlNyM2x1dTM4dHRXV0wyU0JZUHJ4bmhwdkNVLVBOLUZWZ0RySE1uT24tekN0QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a3f9367b8cba",
+      "title": "Monica Reveals Shannon Brown Schizophrenia Diagnosis - HOT 97",
+      "published": "2026-12-22T22:36:59+00:00",
+      "sources": [
+        {
+          "name": "HOT 97",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbDJvTG9fSlBhcUc5UkJqVVJjZXFhMUdvalBZNVg4SUNsb0UySlNXM0tnRGlZTGdMbkRxcWtNVHpfckhLbEhsS2d4bm40dF95a2EzcmhYRF80NEVsRC1ReVZ0eFJCT2ZFaEd3Qk9peWxacVhuOVZhdUZiWmRRX1p5cUdVZ0s2LTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0f3be55de255",
+      "title": "Ex-Laker’s schizophrenia diagnosis disclosed by ex-wife after troubling video surfaces - New York Post",
+      "published": "2026-12-22T22:23:00+00:00",
+      "sources": [
+        {
+          "name": "New York Post",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSTByeS0tT1Q3enByOXRIbHBfeDB5ZUtaSThhbTVvdTJGTlM2QUVUNWlVQUNNcktYRVRiUFNSWkpMUURFTzBZOVh4UDFOUFVlVFBsZ0EzNmJUZWcyOXdzV0ZobFpVaUtIWDlvQUFtWEd1ZXRCeHVTZWpOWERlWlFuTG1wOUVQTEZlYm50VnhadTYyUVNMZE5wUEZmVDNBVk5GLU9SY2NLXzJkVUlKbFJZbXBXYU0xb2Jr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "26cedea5c438",
+      "title": "CalciMedica to Host Virtual KOL Event on January 6, 2027: Auxora for Chronic Thromboembolic Pulmonary Hypertension - The Manila Times",
+      "published": "2026-12-22T21:18:09+00:00",
+      "sources": [
+        {
+          "name": "The Manila Times",
+          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNLWNwZlJjRHdYVDFsQ25zbEgyanNxellOR01EejcwQU12RWFrMzdOVzdKd1BkaTlYRTRZRm8zR1hXbUJsOXdLMnNLcUZ0emtTZDIyczlqU2hYNGpDVnU5RHhHal8tWm50UlB0eFVDU0hjcjhTX2FyanRMOWZDVy1vYl9wa2FiOGpHSkZoTm1RX1E5V0dfanlPZWhHQjJCWWVSZk03OFFMUlgwN0hySGc4eEs0ZTF0dF8teDJNN2NmeDhlWWtBaGxrVVAtMWI4Wm5VOE00X3NKMldydGRINGlFR2pIV3NnVWNaZ3B1NkEtOFh3MjRqVlBYR01lYW0zUU1PUng2bDlCQTdOSGJxbkI4QVkyVDfSAZoCQVVfeXFMUFRLTzdvN0xzZ2xYN2YzSGRoTFVxMWNtSUtmT3NxT2plWFhRSHRncVVHcGozdmEydjNtWm5IZ1NhNjVoVlFPTjEwejVMRGdiWG9zaUhIM2hSMXVVb2dVRVRhMHNlQjdtWlpUZ0pxVWFremtXWDY2ekE0ejRRV0ZBaFZHNTlYQW5ZdUdPYTA5SW9HMUlWaGhRX05iTzV6RV9VNFFZNGdxUVBOQU53MElPbWp0Nm5BMlhSZl8xNG83SGNaMEVLM2FrQ3ZTTUNRYXVaOFItWFBEc0paQlJoV3dYOFlnZ2pmV3cxT3BBS1J0THExME9CcWRHTFM2cmR6VUcxcmhDeTNfamhIRHZIX2pSQUF3R3FhQjN6UXRn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b4af7d98bd6c",
+      "title": "Monica Reveals Shannon Brown Has Schizophrenia, Alleges Years of Abuse After Explosive Rant - That Grape Juice",
+      "published": "2026-12-22T21:15:50+00:00",
+      "sources": [
+        {
+          "name": "That Grape Juice",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPai1JV3c1MzRwNVJuc2RqTHpkd3NEdE0wV0owa1dPMk5ydFh5Z2J1eE9iaWZzT2p3MHFHeWtFYzB0ZGd6YV9VTS1MMFBvNnFlZVVXcTk2X0hwRlFIdzE1Z2YyX0ttYUQ5ZXo0TjlSdEh0YWVaUUNZT3M1TmRIZG9YeEMzS1ZJVWJiTEEtS3FkWEFNc09NbzdYRTdmX3VIQlNFSy1aZ3F6MVVWSU4ySzgxWDdLSWJUZzRDRnRRVlkxWWlVSGFl?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3dd6fcd1a7bf",
+      "title": "Monica Asks Public To Pray For Shannon Brown & Says He's Diagnosed With Schizophrenia Amid His Recent Concerning Messages - The Shade Room",
+      "published": "2026-12-22T19:22:15+00:00",
+      "sources": [
+        {
+          "name": "The Shade Room",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNDVZSXJ6bUpaMmpGSzFUNi1xT1Q1OXZHV196aWNHRzgxc195YWo0TmR6V1k2NVBOanZUQk9ESm5VQnVJWDRyUmV1X0FHTU1nVzJwYjdNVkVJYnZqQnFzeVlwR21rQjVqNmgwdXFFRDdPbUZSVXY2TjY1YzB3Ynd5dk1LR0hLYmg1QWZYdWxVby0yMXRCUUtseW9vQlozdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7e2f5c1439f8",
+      "title": "Oral Vancomycin Therapy in Adults With Primary Sclerosing Cholangitis: A Single-Center Experience",
+      "published": "2026-12-22T18:21:27+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ2FuRW1RMVJmbGphTEtLa2g5MnVkRU1VOW9BYmhOem0yTERqR1lIOWlKZE4tOVV0UXdHcUczOEc5VDdRdkVXeGRwaFoySkVwVWNpZFlHMFFXYXpsMVhGWmR2c29mTEhYXzFFMFR3WE5memx1Y09jWHFlWFdIcWJLRXItbnlkaXBoVzl3ZDJVX210YVpLR0k2UzBSUkg1OXZsQUQ1ekQxbHlkbktWNzllZS00M09iUklQU3Eyc3lRaG1Ta2tlUW5LRkhpUWRucE15?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "vancomycin",
+          "name": "Vancomycin",
+          "slug": "vancomycin",
+          "url": "/drugs/vancomycin/"
+        },
+        {
+          "type": "indication",
+          "name": "sclerosing cholangitis",
+          "keyword": "sclerosing cholangitis",
+          "related_drugs": [
+            {
+              "slug": "framycetin",
+              "name": "Framycetin",
+              "url": "/drugs/framycetin/"
+            },
+            {
+              "slug": "histidine",
+              "name": "Histidine",
+              "url": "/drugs/histidine/"
+            },
+            {
+              "slug": "l-histidine",
+              "name": "L-Histidine",
+              "url": "/drugs/l-histidine/"
+            },
+            {
+              "slug": "l-phenylalanine",
+              "name": "L-Phenylalanine",
+              "url": "/drugs/l-phenylalanine/"
+            },
+            {
+              "slug": "l-valine",
+              "name": "L-Valine",
+              "url": "/drugs/l-valine/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "phenylalanine",
+              "name": "Phenylalanine",
+              "url": "/drugs/phenylalanine/"
+            },
+            {
+              "slug": "selenium",
+              "name": "Selenium",
+              "url": "/drugs/selenium/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
+            },
+            {
+              "slug": "valine",
+              "name": "Valine",
+              "url": "/drugs/valine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bd83de9a6bff",
+      "title": "You Might Be Iron Deficient and Not Know It - Time Magazine",
+      "published": "2026-12-22T18:18:10+00:00",
+      "sources": [
+        {
+          "name": "Time Magazine",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1HTGlyWk0waVhrRU1yWVIyZTRpRWFSVnMtbmUyb1ZPT0hvaklTZnl2Z0pwbHVVeEVjQnVrUTlmdElNNFZKczNaVGhBOW1pbHBLTks3Z1dZcFdkMjlRVUxqRjVjdTBrOXE5MndEN3R0SVc3WWlBSTd5ZnVhdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "iron",
+          "name": "Iron",
+          "slug": "iron",
+          "url": "/drugs/iron/"
+        }
+      ]
+    },
+    {
+      "id": "31677b033f94",
+      "title": "Experimental mRNA Therapy Shows Promise in Preclinical Schizophrenia Study - Technology Networks",
+      "published": "2026-12-22T17:09:34+00:00",
+      "sources": [
+        {
+          "name": "Technology Networks",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWFJwdExtRTk5VE5SNXdyUjcxNVRwNXEyY2ZCTlItX01TaDVjUndWSVMzUkU5UmdiMmdGNHZoSVplTU9xSjM5X3MwbGIxX2VmYk1tQVR1LUxPS0pKbDloU1NsYzZfSGNuM3g5MXNOTGpualo1UUlWQ2pyWFZJU3JYemRFZlRmQnNsUnJJd3NObUQ4TkRVbFg3Z2dZcjd3eUQ5aTVXajNqQ0x3bHNhZHhjMndMWGpEQ3p1bXlLeU56eE16MVV6ci1mNFJvdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f808dacc1c05",
+      "title": "Frankie Valli's cause of death is pneumonia due to respiratory failure, rep confirms - NewsBreak: Local News & Alerts",
+      "published": "2026-12-22T17:01:10+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRlpyaFM3SnA4cUZmVFVXdkdRX3l1cEhSdlFvNlBUcTZyRFI0WFZDd1AwbjQ1a1VrSXIwSXFEWERtQmdXYzNibU1DVERzaTdXclI0RjJGU0tKUXc2LVRwcUJtenVuSWZ6TEVza0ljbEtEcVlrYUZ5cmRFLUt2SjFpZ19WN3Z1YU56RFc3RVdjV3Rhb1E4MUxhMWNNQmVYSlZwM3ZENGpmaGV4TDlBQ2RncDhhZUMtcUdrTUdPX3dTeHhtX3AyQlhfY2xoT215QkxPSFRFODc5V3E5QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "respiratory failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a7a9d15664e3",
+      "title": "Teen in psychosis threatening self and others, Lima OH - NewsBreak: Local News & Alerts",
+      "published": "2026-12-22T16:35:01+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWWVwSUpXNHJXSFRSX3ZPZE9NNW9kOVAyVHpzV2I3SzdwZVN2RWx3aXRGb211YXNVNXRoUXRKQlJwazVVal9DaUZiamNmUVZCR09pYlJLTzUxdW1hVERucVQ1b3V2dzMtUXJteTNlN2FkT1FxMFZRd3hybjNsdDNPNHQ0WkNPdGZZVUp4TEZ1SmsycExySjFYSGVVR1g5RTE2U1BwcEdPVWdtTVU4TEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "psychosis",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "db4c6a1be828",
+      "title": "Cullinan Shares Slide 15% Despite Durable Lupus, Arthritis Remissions in Early CLN-978 Data - BigGo Finance",
+      "published": "2026-12-22T15:55:00+00:00",
+      "sources": [
+        {
+          "name": "BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Nb3FnMnJ4anJIZWtieHIxU01Hbkg1YkdvRDFjOFpjSkVPVjlrRWdwUS1HdXFZbFRLZHdYYVVoYzR6R29KU3dwRGVCTHVLZWNBb3VubGxrTU94N3dTekRFTW03Y1VOZ2Q1SV9XWDBQdmZXZkhGNmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e72f83957f0e",
+      "title": "Inflammatory Arthritis Tied to VTE Risk Across Subtypes",
+      "published": "2026-12-22T14:59:46+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm1JSUFsQ3hNOWU0dnRaRFdISTctSmNic2Z1Zkx5WnpHSkljX2M5VjFwaUtaWEI1am5nUFl2YUdJRWUxVVJzenM0dGJEOGwtMXZza3AzUExfR1E5WXEwRmZFMVV0aGlPU20yQS1KV1J1eExVZzliTWU1dFRpb3pCOHVsOXFUUGJ5T2VvMkZtZGtfZTdRU3FrZkdzcmRhejBTOGZCN2ZsNVVNaTg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "rheumatoid arthritis",
+          "keyword": "inflammatory arthritis",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            },
+            {
+              "slug": "sacubitril",
+              "name": "Sacubitril",
+              "url": "/drugs/sacubitril/"
+            },
+            {
+              "slug": "warfarin",
+              "name": "Warfarin",
+              "url": "/drugs/warfarin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0173e5726920",
+      "title": "Frankie Valli’s cause of death revealed as ‘pneumonia due to respiratory failure’ - KLBJ-AM - Austin, TX",
+      "published": "2026-12-22T12:28:04+00:00",
+      "sources": [
+        {
+          "name": "KLBJ-AM - Austin, TX",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ2lLOVB5VWFxenhTdlphczdYemQ0Vm51Q25vclVIRE8xeS0xTWNZZGhNbkk1T3dtU1BhZ1VRV3JZclhnb2pCdkE0XzZyNVZYMmQ5aHFuSERlV2picFQ2TDB4dDB2dEVMQUdnaFBrY3l4V1J1Y0ZNRU40VnZid2dzMjAxc1BJZVBBclZpVXFTUU13Nks4MG8wQ3pHWHc1NXFFeTMtUjNsT3ZWOTFPaER3dDA3M3lyWG1IQW9rUlZFSmo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "respiratory failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baa8c55ff16c",
+      "title": "Christmas toy alert as 320,000 toxic squishies & NeeDoh lookalikes that ‘can cause respiratory failure’ are seized in UK - The Sun",
+      "published": "2026-12-22T11:49:00+00:00",
+      "sources": [
+        {
+          "name": "The Sun",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VRk9nOWNsY2MxT3BaWGJqdnA4c2tTdk9LM3kzWnl6YTM4X0hsTi16LWRpTHlFV1VsNV9pcWdmZkZfUUFmd01ackU2aXhvU1VzSkVycUxxb3F6VDVsWDg1VzhBd2prbXVXd1BQLXB4UzZHVTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "respiratory failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "91046ed8f495",
+      "title": "Postpartum psychosis: Warning signs, risk factors and when to seek urgent help - K24 Digital",
+      "published": "2026-12-22T10:18:32+00:00",
+      "sources": [
+        {
+          "name": "K24 Digital",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdHFFTmt0SE9iVGJldXhPT3diMmI4LUl2cllaeEUzOHNlN3NqWnhnUFBwR2NCLTkxc3VvRHpKQzRHM2k5TUUxYjZhY0ZEREl6NFNEM2swbG52ZEVmSmYyVlBUQk1rZl9BVVZIbjk3dUQ4MHFjcF9JQjRMUmgwRm9wemwzNFVmZFBraFZsQ2s5WHFxb2pGSW1mVGVueDQ2N2U0MmNvS2N6UW9IVC02dlJzUTV2UDRjOWlkcUFIWnRjdjBEUEU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "psychosis",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1af21ce25d71",
+      "title": "Schizophrenia Biomarker Project Testing Agent to Enhance Cognition - Psychiatry Online",
+      "published": "2026-12-22T09:42:04+00:00",
+      "sources": [
+        {
+          "name": "Psychiatry Online",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9McDl0cXJ5LWVIMDFHM2ZZZEx3bzd6RnhYOFUtWFc3QXdBVy1TQmVjcnpEd2ZmSWxsbFlyZkdUUjV3MW9kTktrcmtYcGY4WUw3V3V4WHc2UEtIeE1oajFnQ1pPRkpQeU9OcUd0TzN1Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizophrenia",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e59a203fe0c0",
+      "title": "Frankie Valli, the legendary frontman of The Four Seasons, died from pneumonia due to respiratory failure, his representative has confirmed. The singer passed away on December 20 at the age of 92, following a hospital admission... - NewsBreak: Local News & Alerts",
+      "published": "2026-12-22T09:14:41+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxNR29DNDdsQ3pXOXItN2MtU0lqZGFmNzFKOXluZzFwUzNmZHhFcWlWVkpjRHJNX1lrdEx1TWpKVWg3WjhYRUsxWXdldE1CLTVDcUFUZzdGb19tVTZrdlIyMXBtWFh5TTU5c2FqSkdYbkUycVM3cl8wUUVGX1V3blY5Q2tScGNJUDdzZ0w4ZWpyR3FZRlJtbGRPTEg2YWJncGwycWZPcmxzWGRySnFiMEdiYlNNcHhST1lYNDVZZ2YyTjJGVWhhRHFHNEozS1FNOGFweEJmVW85N2x5aWhQaTltNzNKbk5mcHFMaGlqLTJoWFREblRlVXZTQm9jYS10OC1Nb1Z3V1EteE0zUUVwcUlFdWE0MUhselMzRlRHOF9ObHlyVlNNQTBTOVEtU0pNSC1qbF9nVy0zbUZKNzlnS2k5RUh0bUpEUlpFcVF5ME5GLUpSM29iODJRNGZpQjRteTE0bWFsZzZWazAtYkZhbEItT1lRRVFDeDY2YXdnU2wyNThXMTFvOWtSQW1jT2ZLaWN0Qnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "respiratory failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5e366ae5503e",
+      "title": "Laugharne writer publishes book on psychosis and nine psychiatric detentions - The Western Telegraph",
+      "published": "2026-12-22T06:00:00+00:00",
+      "sources": [
+        {
+          "name": "The Western Telegraph",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMDEzS2QyaFNmcEN0a1U3bVVQNzIzZVY0ZGtTSEY1QmVaTDBydU5CcXlFTUNkZ2JLTkg3R1Z3M1cwS0ltUHdRTjI1alVrVjl5RVRKanNKb0F0UlJzWmRDMmdNd1loNXJmZGlhNDRfdnJqcmlKMmF5RlRVN2ZjMk4zNTVTR3VMano0S1VwWTZfNkdEeE1ud0o4ZUNGbUhCUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "psychosis",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bebe6807020c",
+      "title": "Frankie Valli Died From Pneumonia After Respiratory Failure",
+      "published": "2026-12-22T03:05:59+00:00",
+      "sources": [
+        {
+          "name": "Peradaban.id",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DY3E1ZEZ2LWlaMERpNXV6WWozNDdWZ0Q1M19yV1N3OEZWQnJMWEhsRHkyVnhaRUJPX1BxLXY2U1EyVjM2Yk5fM3dmQTBkYnNPWGp2UjRVS1BOSEkzT1UwbkhQQQ?oc=5"
+        },
+        {
+          "name": "gadget.qoo10.co.id",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSmJrek5KV3EwRE8weWNIdU9fWUQ4T0Z3ak9QNTV0RlhHNjA5NFluNXh3ZE9sZHVLYThKaWZCdkE0Mjc1SGZ0MUxwSU5NQi15UnVQbEUtSDZVV0dOZnRmZ2pxVXhYNzI0ODFQQ1FVYTVCTURBZWwtb2xvNE16T3BqSWdUbEZyR0RnUDJFdw?oc=5"
+        },
+        {
+          "name": "Limapagi",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BMHNVRlllWmZNcW5lVnRReEFJUGZZRlVSdk0zUjRGQmFDbTJYOVVQYzlWdFhDSy1iNUZpLWVpSFFOd1VZYy1lOU4xSGhnTUVSN3V2cWJoZmJWbWtBeERwX0FR?oc=5"
+        },
+        {
+          "name": "cwibc.co.id",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PckdzejBHZlNSM2NYU1NoMDJmc1FIdC1Qc0lTWXM2a2VQalp4MmdtYzZDaDVvcFVYcGRKZG9aZW5hWktyZ3paRDZFM0MzU3B3Qlo0anloZlVQeUVjMXVmTzBB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "respiratory failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c817696512a1",
+      "title": "Improvement in Gas Exchange in Mild Pulmonary Hypertension Associated With Chronic Obstructive Pulmonary Disease Following Transition From Macitentan to Tadalafil: A Case Report",
+      "published": "2026-12-22T00:46:26+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "tadalafil",
+          "name": "Tadalafil",
+          "slug": "tadalafil",
+          "url": "/drugs/tadalafil/"
+        },
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "74380719f8a5",
+      "title": "2 approved drugs effective in PAH with congenital heart disease - Pulmonary Hypertension News",
+      "published": "2026-12-21T20:31:03+00:00",
+      "sources": [
+        {
+          "name": "Pulmonary Hypertension News",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWi15Rm5Ray14YWJTRUEzV3VTb0NpVmJRdVdwUkppWUJ6bERkR3NXcERaZkE0MnNRcjZqSkNIUXpramE0Z3dEVWJBblZuQnFrSTc1TThwc0xkaVJwNFR6Nkc3WmNXZnVvdC1KUzJKMWppUUxzNW5kLU5LQWlqTTcwRFl1MG9DWmtsSHRhdFRlZVZ3REdnVHM2ZF9tYkVGSlVa?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4c3fdb6d5818",
+      "title": "Case Report Links Salmonellosis to Intestinal Hyperammonemia in a Horse",
+      "published": "2026-12-21T15:55:17+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObktYWjhic0R3YTEwR1JCbkgtYmNzQndqY0ZtaU5mckMwRGhkZXdHYzVMdGY5OTNlV0FyWTBRNVdzR2Zrdk5DVm45bkZFSTdLWXhCbW1JYzU0bkM0b0pQeDRhSFJ3S3hvT2tTQkxPMHFNSTczdnVyaW54YWJzZmRBWVpCYnRaeEFRaTVVRE9aZExtRWxpVVBpZ2tFRlA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonellosis",
+          "related_drugs": [
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9284b38d41c1",
+      "title": "Children With Allergic Rhinitis Had Higher Atopic Dermatitis Prevalence",
+      "published": "2026-12-21T09:04:37+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "allergic rhinitis",
+          "keyword": "allergic rhinitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "rhinitis",
+          "keyword": "rhinitis",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a31d5e7b9378",
+      "title": "Ringworm is no joke, but this is one of those pet-care moments where the whole household gets involved. Foster life means fast learning and plenty of \"wait, what do we do now?\" - NewsBreak: Local News & Alerts",
+      "published": "2026-12-21T08:36:43+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQNXBGRVFwUVE3SzB3OVJkejAxQnZDMmt1Y05mcXNMRTFod3ZyQU14NWpKZ2ZIMk55SjdPVjlvMWpYb1JLelpZUFZsb2k4Y3VnRm1waVRRVnFsOWFGVFFBTlIxSXdteVZ6WngwQWt6ZDZuWTJjWlg2dWxPUHNsMXd0YTc4dHNPUWlQZ2ctSmdpendXaW42QXh6R205VXByU1JQak1Uamp5ZFBFRktwTXFVOUpLOTVmNV91eFJCaFg1VjVNTGl1NW80VHJXOFZJN2tWTHFwd1k4dkhnenhESDBTa3h4MFVRZkRGRHZqQTFmbTEtckpwRFo2ejM1OVI0NHUxa1Y3dVBmZ2pCcmZjcjFkV3lEdlhsOTVKckR2Wk1YYVFrcXhXNFZRRFNBY0g4OW5RdktmMHJHeXNwaWVtbGJtbUQ5MkduVW1CMWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tinea corporis",
+          "keyword": "ringworm",
+          "related_drugs": [
+            {
+              "slug": "lidocaine",
+              "name": "Lidocaine",
+              "url": "/drugs/lidocaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0f21d965e7c2",
+      "title": "Schizoid (1980)",
+      "published": "2026-12-21T03:22:28+00:00",
+      "sources": [
+        {
+          "name": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRjhCdTFTOHhUN1hFVkZ6Wk9aODR4UkxRNU1aMHY2ZEF6b29faEJUVGxCZWpFQjA2UWFFdlVvaVdCTzdvVG9CczBRSHVNb3A5U3JxMjAtcmpvZkl1UnNNZFpmS3JWTE5EdnZwMU1R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizoid personality disorder",
+          "keyword": "schizoid",
+          "related_drugs": [
+            {
+              "slug": "citalopram",
+              "name": "Citalopram",
+              "url": "/drugs/citalopram/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "desvenlafaxine",
+              "name": "Desvenlafaxine",
+              "url": "/drugs/desvenlafaxine/"
+            },
+            {
+              "slug": "duloxetine",
+              "name": "Duloxetine",
+              "url": "/drugs/duloxetine/"
+            },
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "sertraline",
+              "name": "Sertraline",
+              "url": "/drugs/sertraline/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "545ab69c3f5c",
+      "title": "Under New Criteria, Many Women Are Iron Deficient - The People's Pharmacy",
+      "published": "2026-12-18T14:12:58+00:00",
+      "sources": [
+        {
+          "name": "The People's Pharmacy",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcjlIY3hXc2ptNEZ4MjA4MlIyS0hPai1FVEVmYUpwWDBmNFljRDJXekQySklRT0pvVU5FNVd5Q1N6MF9aMWd3Q1VTRzhXanl4SUxveEp0bE1YaUhRaUI3TzhYLTdwalNBYWxQV0RzMzYwZ0YzOVQzS1htZjJQMWNIZFMzblUzY2dyV2FFVnFndHdJcWM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "iron",
+          "name": "Iron",
+          "slug": "iron",
+          "url": "/drugs/iron/"
+        }
+      ]
+    },
+    {
+      "id": "2e00ae803783",
+      "title": "Emerging Nonsteroidal Options for Seborrheic Dermatitis - Dermatology Times",
+      "published": "2026-12-18T13:11:43+00:00",
+      "sources": [
+        {
+          "name": "Dermatology Times",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcF9mNGZnSkZkTGR5U0xVNEhURTQxcUVKR05McnhCcldPajJKVE9IUWhCUXkwLXUzYjhWMVRBSW5yMC1MUjlnM1BZUGwwQkEyLTNSdWlfXy1iS1kwTEgtUmNwNGk4bmhMWEJWQ202clNtTmljV2hPcEZFS0pWQzF1N0NrcGpUcHBDeTVPYkpyRjNULWxEeGtRcQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "seborrheic dermatitis",
+          "related_drugs": [
+            {
+              "slug": "tacrolimus",
+              "name": "Tacrolimus",
+              "url": "/drugs/tacrolimus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c55bf7b6e1c0",
+      "title": "Long-Term Control and Real-World Seborrheic Dermatitis Care - Dermatology Times",
+      "published": "2026-12-18T13:06:43+00:00",
+      "sources": [
+        {
+          "name": "Dermatology Times",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUVlKdnJUa3VaTjBrV3VMbjJMTy1JeThfTVpaOTIyTTlUQXl1Y1JrbUFzaU1vMmVnZzh1clNWWmdBUHZQeHZUYkhyM3pXVTBOdERudUx0QUJSUlpNTERNREpMRWpqd3dVSWhZTm1NTFk4aWFsZVdFTERsSXhhd2hsQ3lpcWc4LUp6Y0dNNy1LRUEyamVKbEVaYVZwYWpuUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "seborrheic dermatitis",
+          "keyword": "seborrheic dermatitis",
+          "related_drugs": [
+            {
+              "slug": "tacrolimus",
+              "name": "Tacrolimus",
+              "url": "/drugs/tacrolimus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "433c8b78bb42",
+      "title": "Why the Allergic Rhinitis Market Is Expected to Grow Significantly by 2036: Key Drivers, Trends, and Opportunities",
+      "published": "2026-12-17T17:16:37+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdk41ZjFVNVoxTXVSX0lNOGVaTG0yeGlDeTlQSnRJUlg5b1BDTklXVExadGZoRjZaeXo4RU1MSXZGWnM4cU5aTVdPY2NQSV9DN3VhRi1ZdXgzWkdCbTdGTGJpLXpvaVhOQ0VMa1IzbDA3b2Z4anEwXzlPRzA2QlRNZ29ma2lxRmliNjFKNWdxUmNydw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "allergic rhinitis",
+          "keyword": "allergic rhinitis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "rhinitis",
+          "keyword": "rhinitis",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a997e1fb4a7f",
+      "title": "Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome",
+      "published": "2026-12-17T16:49:33+00:00",
+      "sources": [
+        {
+          "name": "Webull",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCaGZzSmZTLVZockFrM3hpR1lVa2FtQXl4NlZnUGZjV3c3ejFyd0hsQ0tDSkhmbzBkOENxN3lvaXFpWUh4TU8xY0UtZlgyWHJ3T2xCTF8xdVA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "restless legs syndrome",
+          "keyword": "restless legs syndrome",
+          "related_drugs": [
+            {
+              "slug": "clonazepam",
+              "name": "Clonazepam",
+              "url": "/drugs/clonazepam/"
+            },
+            {
+              "slug": "l-tryptophan",
+              "name": "L-Tryptophan",
+              "url": "/drugs/l-tryptophan/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "tryptophan",
+              "name": "Tryptophan",
+              "url": "/drugs/tryptophan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c4bed7529de7",
+      "title": "Itchiness, dandruff, and hair loss: 8 signs you aren't washing your hair enough",
+      "published": "2026-12-17T16:20:00+00:00",
+      "sources": [
+        {
+          "name": "www.unian.info",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb0J1VzJORDUtZlVLVi1VUjl2SlpFQXRCWFpsWXN3ZlJrcmpCYURuTTNMV0FQM3N3MHUxSVBGQTZsdTJsbjlQaGpLVWM3QzFfbVpxZHVPbU5oRUpXamRyZnI1emNNbU5xYlZGTTNkSlM1N3lsM0I5WFBBR1ZHdTNjeVgxc2ZROXR6ZExTdlJYVlVVQVc4OE9oU2p5TUlFdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "f8dcb636d351",
       "title": "‘Our lives have turned upside down’: Family seeks alternative cancer care in Idaho, faces state intervention - Idaho News 6",
@@ -2342,93 +4055,6 @@
       ]
     },
     {
-      "id": "e72f83957f0e",
-      "title": "Inflammatory Arthritis Tied to VTE Risk Across Subtypes",
-      "published": "2026-12-22T14:59:46+00:00",
-      "sources": [
-        {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm1JSUFsQ3hNOWU0dnRaRFdISTctSmNic2Z1Zkx5WnpHSkljX2M5VjFwaUtaWEI1am5nUFl2YUdJRWUxVVJzenM0dGJEOGwtMXZza3AzUExfR1E5WXEwRmZFMVV0aGlPU20yQS1KV1J1eExVZzliTWU1dFRpb3pCOHVsOXFUUGJ5T2VvMkZtZGtfZTdRU3FrZkdzcmRhejBTOGZCN2ZsNVVNaTg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "rheumatoid arthritis",
-          "keyword": "inflammatory arthritis",
-          "related_drugs": [
-            {
-              "slug": "amiodarone",
-              "name": "Amiodarone",
-              "url": "/drugs/amiodarone/"
-            },
-            {
-              "slug": "cefpodoxime",
-              "name": "Cefpodoxime",
-              "url": "/drugs/cefpodoxime/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "flucloxacillin",
-              "name": "Flucloxacillin",
-              "url": "/drugs/flucloxacillin/"
-            },
-            {
-              "slug": "nitrofurantoin",
-              "name": "Nitrofurantoin",
-              "url": "/drugs/nitrofurantoin/"
-            },
-            {
-              "slug": "rivaroxaban",
-              "name": "Rivaroxaban",
-              "url": "/drugs/rivaroxaban/"
-            },
-            {
-              "slug": "sacubitril",
-              "name": "Sacubitril",
-              "url": "/drugs/sacubitril/"
-            },
-            {
-              "slug": "warfarin",
-              "name": "Warfarin",
-              "url": "/drugs/warfarin/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "osteoarthritis",
-          "keyword": "arthritis",
-          "related_drugs": [
-            {
-              "slug": "azathioprine",
-              "name": "Azathioprine",
-              "url": "/drugs/azathioprine/"
-            },
-            {
-              "slug": "cefpodoxime",
-              "name": "Cefpodoxime",
-              "url": "/drugs/cefpodoxime/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "tretinoin",
-              "name": "Tretinoin",
-              "url": "/drugs/tretinoin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "ab41aa3f9d8d",
       "title": "Long-Term Melatonin Use Linked To Higher Heart Failure Risk, Study Finds - Blavity News",
       "published": "2026-12-22T13:26:36+00:00",
@@ -4257,59 +5883,6 @@
       ]
     },
     {
-      "id": "c817696512a1",
-      "title": "Improvement in Gas Exchange in Mild Pulmonary Hypertension Associated With Chronic Obstructive Pulmonary Disease Following Transition From Macitentan to Tadalafil: A Case Report",
-      "published": "2026-12-22T00:46:26+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "tadalafil",
-          "name": "Tadalafil",
-          "slug": "tadalafil",
-          "url": "/drugs/tadalafil/"
-        },
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hypertension",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "pulmonary hypertension",
-          "keyword": "pulmonary hypertension",
-          "related_drugs": [
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "nitroglycerin",
-              "name": "Nitroglycerin",
-              "url": "/drugs/nitroglycerin/"
-            },
-            {
-              "slug": "roxithromycin",
-              "name": "Roxithromycin",
-              "url": "/drugs/roxithromycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "50aa68dbd5a7",
       "title": "IMNM,CABA,PFX,FFIN,ELUT,HYPD,ZBIO,AVBC,ALT,BLCO,FRST,TSLX,ENTX,BLIN,GRNT,SSP,PCF,GAIA,SPMC,GEF-B,APCX,IRIX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada",
       "published": "2026-12-21T23:49:52+00:00",
@@ -5619,49 +7192,6 @@
       ]
     },
     {
-      "id": "bebe6807020c",
-      "title": "Frankie Valli Died From Pneumonia After Respiratory Failure",
-      "published": "2026-12-22T02:55:23+00:00",
-      "sources": [
-        {
-          "name": "Peradaban.id",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DY3E1ZEZ2LWlaMERpNXV6WWozNDdWZ0Q1M19yV1N3OEZWQnJMWEhsRHkyVnhaRUJPX1BxLXY2U1EyVjM2Yk5fM3dmQTBkYnNPWGp2UjRVS1BOSEkzT1UwbkhQQQ?oc=5"
-        },
-        {
-          "name": "Limapagi",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BMHNVRlllWmZNcW5lVnRReEFJUGZZRlVSdk0zUjRGQmFDbTJYOVVQYzlWdFhDSy1iNUZpLWVpSFFOd1VZYy1lOU4xSGhnTUVSN3V2cWJoZmJWbWtBeERwX0FR?oc=5"
-        },
-        {
-          "name": "cwibc.co.id",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PckdzejBHZlNSM2NYU1NoMDJmc1FIdC1Qc0lTWXM2a2VQalp4MmdtYzZDaDVvcFVYcGRKZG9aZW5hWktyZ3paRDZFM0MzU3B3Qlo0anloZlVQeUVjMXVmTzBB?oc=5"
-        },
-        {
-          "name": "bsinews.id",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HUVpRTDk0RHRsMkxQQTNDeW9zUUlPaHczSGJrcjdWZm44cnV5UDk2X01ib1ExWmtmR0IybU5Odkp1YkFxOTRiUFUzTW5WclBKV1pPcUd6VHdYN0NDT2xGNFpXMWJ0RmM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pneumonia",
-          "keyword": "pneumonia",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "respiratory failure",
-          "keyword": "respiratory failure",
-          "related_drugs": [
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "cf667b1fa0a9",
       "title": "Fighter Jon Jones in pain to sleeplessness, UFC reappearance dream shaken",
       "published": "2026-12-22T02:35:12+00:00",
@@ -6098,31 +7628,6 @@
       ]
     },
     {
-      "id": "4c3fdb6d5818",
-      "title": "Case Report Links Salmonellosis to Intestinal Hyperammonemia in a Horse",
-      "published": "2026-12-21T15:55:17+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObktYWjhic0R3YTEwR1JCbkgtYmNzQndqY0ZtaU5mckMwRGhkZXdHYzVMdGY5OTNlV0FyWTBRNVdzR2Zrdk5DVm45bkZFSTdLWXhCbW1JYzU0bkM0b0pQeDRhSFJ3S3hvT2tTQkxPMHFNSTczdnVyaW54YWJzZmRBWVpCYnRaeEFRaTVVRE9aZExtRWxpVVBpZ2tFRlA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonellosis",
-          "related_drugs": [
-            {
-              "slug": "vancomycin",
-              "name": "Vancomycin",
-              "url": "/drugs/vancomycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "1f9ce3594d3d",
       "title": "Schizophrenic man who stabbed parents and younger special needs brother to death jailed - Irish Mirror",
       "published": "2026-12-21T15:12:48+00:00",
@@ -6238,37 +7743,6 @@
       ]
     },
     {
-      "id": "9284b38d41c1",
-      "title": "Children With Allergic Rhinitis Had Higher Atopic Dermatitis Prevalence",
-      "published": "2026-12-21T09:04:37+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaURUWmVid3E5TEdjWk5oeUEzWF9KNmxhUGN2QURQaldwRzVGSFdSWEY1RW1IX2tualBXQXVUVUVTelNYOVUtU0k2QnZhaERMUldHZFB6Rnd6Q0FobkgxSHNzQ3VvaVpQQ043Q3NvQXpxYjBndjJ0VzEzQlFkZjFvQlRTa0cwWVBrODBpVGVwWUcyOC0tMkREbWJPbWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "allergic rhinitis",
-          "keyword": "allergic rhinitis",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "rhinitis",
-          "keyword": "rhinitis",
-          "related_drugs": [
-            {
-              "slug": "cocaine",
-              "name": "Cocaine",
-              "url": "/drugs/cocaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "7b61426046e6",
       "title": "Mivocabtagene Autoleucel Gets FDA Priority Review for Stiff Person Syndrome - Neurology Advisor",
       "published": "2026-12-21T05:00:00+00:00",
@@ -6308,61 +7782,6 @@
               "slug": "vildagliptin",
               "name": "Vildagliptin",
               "url": "/drugs/vildagliptin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0f21d965e7c2",
-      "title": "Schizoid (1980)",
-      "published": "2026-12-21T03:22:28+00:00",
-      "sources": [
-        {
-          "name": "IMDb",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRjhCdTFTOHhUN1hFVkZ6Wk9aODR4UkxRNU1aMHY2ZEF6b29faEJUVGxCZWpFQjA2UWFFdlVvaVdCTzdvVG9CczBRSHVNb3A5U3JxMjAtcmpvZkl1UnNNZFpmS3JWTE5EdnZwMU1R?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizoid personality disorder",
-          "keyword": "schizoid",
-          "related_drugs": [
-            {
-              "slug": "citalopram",
-              "name": "Citalopram",
-              "url": "/drugs/citalopram/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "desvenlafaxine",
-              "name": "Desvenlafaxine",
-              "url": "/drugs/desvenlafaxine/"
-            },
-            {
-              "slug": "duloxetine",
-              "name": "Duloxetine",
-              "url": "/drugs/duloxetine/"
-            },
-            {
-              "slug": "fluoxetine",
-              "name": "Fluoxetine",
-              "url": "/drugs/fluoxetine/"
-            },
-            {
-              "slug": "sertraline",
-              "name": "Sertraline",
-              "url": "/drugs/sertraline/"
-            },
-            {
-              "slug": "trazodone",
-              "name": "Trazodone",
-              "url": "/drugs/trazodone/"
             }
           ]
         }
@@ -6443,56 +7862,6 @@
               "slug": "ropinirole",
               "name": "Ropinirole",
               "url": "/drugs/ropinirole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2e00ae803783",
-      "title": "Emerging Nonsteroidal Options for Seborrheic Dermatitis - Dermatology Times",
-      "published": "2026-12-18T13:11:43+00:00",
-      "sources": [
-        {
-          "name": "Dermatology Times",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcF9mNGZnSkZkTGR5U0xVNEhURTQxcUVKR05McnhCcldPajJKVE9IUWhCUXkwLXUzYjhWMVRBSW5yMC1MUjlnM1BZUGwwQkEyLTNSdWlfXy1iS1kwTEgtUmNwNGk4bmhMWEJWQ202clNtTmljV2hPcEZFS0pWQzF1N0NrcGpUcHBDeTVPYkpyRjNULWxEeGtRcQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "seborrheic dermatitis",
-          "keyword": "seborrheic dermatitis",
-          "related_drugs": [
-            {
-              "slug": "tacrolimus",
-              "name": "Tacrolimus",
-              "url": "/drugs/tacrolimus/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c55bf7b6e1c0",
-      "title": "Long-Term Control and Real-World Seborrheic Dermatitis Care - Dermatology Times",
-      "published": "2026-12-18T13:06:43+00:00",
-      "sources": [
-        {
-          "name": "Dermatology Times",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUVlKdnJUa3VaTjBrV3VMbjJMTy1JeThfTVpaOTIyTTlUQXl1Y1JrbUFzaU1vMmVnZzh1clNWWmdBUHZQeHZUYkhyM3pXVTBOdERudUx0QUJSUlpNTERNREpMRWpqd3dVSWhZTm1NTFk4aWFsZVdFTERsSXhhd2hsQ3lpcWc4LUp6Y0dNNy1LRUEyamVKbEVaYVZwYWpuUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "seborrheic dermatitis",
-          "keyword": "seborrheic dermatitis",
-          "related_drugs": [
-            {
-              "slug": "tacrolimus",
-              "name": "Tacrolimus",
-              "url": "/drugs/tacrolimus/"
             }
           ]
         }
@@ -6698,77 +8067,6 @@
               "slug": "vildagliptin",
               "name": "Vildagliptin",
               "url": "/drugs/vildagliptin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "433c8b78bb42",
-      "title": "Why the Allergic Rhinitis Market Is Expected to Grow Significantly by 2036: Key Drivers, Trends, and Opportunities",
-      "published": "2026-12-17T17:16:37+00:00",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdk41ZjFVNVoxTXVSX0lNOGVaTG0yeGlDeTlQSnRJUlg5b1BDTklXVExadGZoRjZaeXo4RU1MSXZGWnM4cU5aTVdPY2NQSV9DN3VhRi1ZdXgzWkdCbTdGTGJpLXpvaVhOQ0VMa1IzbDA3b2Z4anEwXzlPRzA2QlRNZ29ma2lxRmliNjFKNWdxUmNydw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "allergic rhinitis",
-          "keyword": "allergic rhinitis",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "rhinitis",
-          "keyword": "rhinitis",
-          "related_drugs": [
-            {
-              "slug": "cocaine",
-              "name": "Cocaine",
-              "url": "/drugs/cocaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a997e1fb4a7f",
-      "title": "Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome",
-      "published": "2026-12-17T16:49:33+00:00",
-      "sources": [
-        {
-          "name": "Webull",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCaGZzSmZTLVZockFrM3hpR1lVa2FtQXl4NlZnUGZjV3c3ejFyd0hsQ0tDSkhmbzBkOENxN3lvaXFpWUh4TU8xY0UtZlgyWHJ3T2xCTF8xdVA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "restless legs syndrome",
-          "keyword": "restless legs syndrome",
-          "related_drugs": [
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "l-tryptophan",
-              "name": "L-Tryptophan",
-              "url": "/drugs/l-tryptophan/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "tryptophan",
-              "name": "Tryptophan",
-              "url": "/drugs/tryptophan/"
             }
           ]
         }
@@ -13073,41 +14371,6 @@
               "slug": "tamsulosin",
               "name": "Tamsulosin",
               "url": "/drugs/tamsulosin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1af21ce25d71",
-      "title": "Schizophrenia Biomarker Project Testing Agent to Enhance Cognition - Psychiatry Online",
-      "published": "2026-12-20T12:37:57+00:00",
-      "sources": [
-        {
-          "name": "Psychiatry Online",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9McDl0cXJ5LWVIMDFHM2ZZZEx3bzd6RnhYOFUtWFc3QXdBVy1TQmVjcnpEd2ZmSWxsbFlyZkdUUjV3MW9kTktrcmtYcGY4WUw3V3V4WHc2UEtIeE1oajFnQ1pPRkpQeU9OcUd0TzN1Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "schizophrenia",
-          "related_drugs": [
-            {
-              "slug": "orphenadrine",
-              "name": "Orphenadrine",
-              "url": "/drugs/orphenadrine/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
             }
           ]
         }

@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 <li>faciodigitogenital syndrome</li>
 <li>polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis</li>
 <li>retinal dystrophy with or without extraocular anomalies</li>
-<li class="indication-matched">schizophrenia<span class="indication-tag">📰 schizophrenic</span></li>
+<li class="indication-matched">schizophrenia<span class="indication-tag">📰 schizophrenia</span></li>
 <li>myopia X-linked</li>
 <li>congenital disorder of glycosylation with defective fucosylation</li>
 <li>atypical glycine encephalopathy</li>
@@ -44,6 +44,156 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 
 ## Related News (50)
 
+### [Ex-Lakers Star Shannon Brown Has Schizophrenia, Monica Reveals in Urgent Plea as Family Searches for Him - International Business Times UK](https://news.google.com/rss/articles/CBMiggFBVV95cUxQczdnSkFOcUw1eS1YRlNNQXRoN3Mwd0NKczg1aTk1SUU3S3FKVEJGV3NJam9sRV9vbmM5TWwtcnNHUk9oSzNTaUE4amt5OFR5WWtnQldZdjhZM2J4Q3o1d090QlJfWVE0cFZtaDFFczdTcGd3R0dYbXdpanZyejlpS2xn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [International Business Times UK](https://news.google.com/rss/articles/CBMiggFBVV95cUxQczdnSkFOcUw1eS1YRlNNQXRoN3Mwd0NKczg1aTk1SUU3S3FKVEJGV3NJam9sRV9vbmM5TWwtcnNHUk9oSzNTaUE4amt5OFR5WWtnQldZdjhZM2J4Q3o1d090QlJfWVE0cFZtaDFFczdTcGd3R0dYbXdpanZyejlpS2xn?oc=5)
+
+---
+
+### [Who Is Shannon Brown's Ex-Wife? All About Monica As She Reveals His Schizophrenia Diagnosis](https://news.google.com/rss/articles/CBMiogFBVV95cUxNdDNFTW5DQVpIeXN6OHF5YWxzTzJGRllRUUltaElDbEtCVWlHQTVleGdxc0lrdVpMWUlOSDAxRGw5ZTZ1aHQ4MXhjS3ZxNGUtc1lsTzcyRS1TS3pCRXNjMnJrQXRPLWl0bENkbFJFY08ybXV2T2FhQnIzRnA0T0hhcW5PYkJrd2hHazNfU3VNT24xdk9KMFNrOUwtRGlaT3FoX1HSAacBQVVfeXFMTTNsTkNHNDF4U0NKTDNnTURJNWVPM3lwS2pMZnh2WmlmMm5WejlBdDF1ajF4MldVcl9ETWRtT19Kd0FoQTQ5QlB2aXRkRURyUUpMWTZGcWZIZlhONWFET2p4UUdaWExDMHM4UTNtNXRQLU9NM2haazlXaVhEVWdwUUdLNFc3WUR6cFAwa2xjdmlOTVlMR3RrclFvdUdlVWN4aFFMMGVHY1U?oc=5)
+
+2026-12-23 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [BollywoodShaadis](https://news.google.com/rss/articles/CBMiogFBVV95cUxNdDNFTW5DQVpIeXN6OHF5YWxzTzJGRllRUUltaElDbEtCVWlHQTVleGdxc0lrdVpMWUlOSDAxRGw5ZTZ1aHQ4MXhjS3ZxNGUtc1lsTzcyRS1TS3pCRXNjMnJrQXRPLWl0bENkbFJFY08ybXV2T2FhQnIzRnA0T0hhcW5PYkJrd2hHazNfU3VNT24xdk9KMFNrOUwtRGlaT3FoX1HSAacBQVVfeXFMTTNsTkNHNDF4U0NKTDNnTURJNWVPM3lwS2pMZnh2WmlmMm5WejlBdDF1ajF4MldVcl9ETWRtT19Kd0FoQTQ5QlB2aXRkRURyUUpMWTZGcWZIZlhONWFET2p4UUdaWExDMHM4UTNtNXRQLU9NM2haazlXaVhEVWdwUUdLNFc3WUR6cFAwa2xjdmlOTVlMR3RrclFvdUdlVWN4aFFMMGVHY1U?oc=5)
+
+---
+
+### [Where Is Shannon Brown? Monica Reveals Ex-Husband's Schizophrenia Diagnosis Amid Desperate Search](https://news.google.com/rss/articles/CBMihAFBVV95cUxQZE54UUQwR0xsS0Zlc0lWMHR2S3dLck1MdkdMZ2taUWRPM294TVFVUEpmXzdNeWlCaFBfcUxIZ0pVcklybmczSW0zOHR4azJWak5KSjR1RERTS29ESzFiQk51ZkI2NzFMNHd1ZThPMlI5dXVqN29ldFpKMjExTlVYM2d0OV_SAYoBQVVfeXFMUHBIcGtjWXRKa0lKdlkzcWl6RjZmZ3UxdUJ2RjV5dWlrSWhKU1QzT1BlSm1EMEtZRllOSG82bHZUU2xVaUxhZDVZSVZUNUpwZXpzbm5LSkNvNUhIaExaMXgyOWxGQUNMLUJsenBiUTNQMDJhM3VVeUV4Wlc4UmcxajhmSU9FZmtuMmln?oc=5)
+
+2026-12-23 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [BollywoodShaadis](https://news.google.com/rss/articles/CBMihAFBVV95cUxQZE54UUQwR0xsS0Zlc0lWMHR2S3dLck1MdkdMZ2taUWRPM294TVFVUEpmXzdNeWlCaFBfcUxIZ0pVcklybmczSW0zOHR4azJWak5KSjR1RERTS29ESzFiQk51ZkI2NzFMNHd1ZThPMlI5dXVqN29ldFpKMjExTlVYM2d0OV_SAYoBQVVfeXFMUHBIcGtjWXRKa0lKdlkzcWl6RjZmZ3UxdUJ2RjV5dWlrSWhKU1QzT1BlSm1EMEtZRllOSG82bHZUU2xVaUxhZDVZSVZUNUpwZXpzbm5LSkNvNUhIaExaMXgyOWxGQUNMLUJsenBiUTNQMDJhM3VVeUV4Wlc4UmcxajhmSU9FZmtuMmln?oc=5)
+
+---
+
+### [Experimental mRNA Drug Eased Psychosis-Like Behavior in Mice After GRIA3 Mutation Discovery - Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDZneDMxY09wWTROSlVyTmRmVHZZWVlFNXNCcGZoWHFfSG1CaDdmVGtST2c2TU5wY2dlVENhbzRsNVhWYk1RblJrMkctRFlwMDJyZkk1LWNqNndFTnBwbG54MElMOHA5M2JiOEtqNUZHUGRMeW45aHBaQmNiUDE5a3VqbjFtNndxaWc1R01mSm9PZw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDZneDMxY09wWTROSlVyTmRmVHZZWVlFNXNCcGZoWHFfSG1CaDdmVGtST2c2TU5wY2dlVENhbzRsNVhWYk1RblJrMkctRFlwMDJyZkk1LWNqNndFTnBwbG54MElMOHA5M2JiOEtqNUZHUGRMeW45aHBaQmNiUDE5a3VqbjFtNndxaWc1R01mSm9PZw?oc=5)
+
+---
+
+### [Former NBA star Shannon Brown spirals on Instagram Live as ex-wife Monica reveals schizophrenia diagnosis and seeks help](https://news.google.com/rss/articles/CBMirwJBVV95cUxPYzlvM3lBT2VBcW1mZXdxNWc3YWVyTkstTzNNU3pFZjNvUW1SV1RpMTRxUmp6T2R5LVU5SE95cTI3YU1kZzhGU1oxYVo1UHFXQTJTalE4OXBfVHdJejJKQ2ZCU1M5YUFTUDg1UUVfNWVjeXpTMU9TYVhBamdrZU0xbEtRLV85c0hYNjdlbEJqenFVbDU5TmN3MGhfREViZ0tzd1FTUHJNMFJER2JjSVRheW5zZnZCU296ODgzMWpTcW5lNGVLNFItSnNlZWRLT3l6UnFxQkN2bmlWdk5Ub0hQZXRLQl8xRjBkMWlJc2xzNDRPbkhQVkRua2w0ZHdiVURKZ0prcnd0WjluV3NQMklLNmZGRWtsWnNKNF9oN1JkNjFONHZRejR3V05HQzBtMjQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Dailyhunt](https://news.google.com/rss/articles/CBMirwJBVV95cUxPYzlvM3lBT2VBcW1mZXdxNWc3YWVyTkstTzNNU3pFZjNvUW1SV1RpMTRxUmp6T2R5LVU5SE95cTI3YU1kZzhGU1oxYVo1UHFXQTJTalE4OXBfVHdJejJKQ2ZCU1M5YUFTUDg1UUVfNWVjeXpTMU9TYVhBamdrZU0xbEtRLV85c0hYNjdlbEJqenFVbDU5TmN3MGhfREViZ0tzd1FTUHJNMFJER2JjSVRheW5zZnZCU296ODgzMWpTcW5lNGVLNFItSnNlZWRLT3l6UnFxQkN2bmlWdk5Ub0hQZXRLQl8xRjBkMWlJc2xzNDRPbkhQVkRua2w0ZHdiVURKZ0prcnd0WjluV3NQMklLNmZGRWtsWnNKNF9oN1JkNjFONHZRejR3V05HQzBtMjQ?oc=5)
+
+---
+
+### [Restless Legs Syndrome: People feel exhausted but their legs still want to "run" even when they need to rest.](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDk2VUk0d3FSUTdqUnd6M1JUZGhHajNWWTQ2Q0tMNGVtSm9qempuMDlUZlJSVy1CS0lZUnBkR1UyRkhDN0c5VkJRUkEtZjE4a3ZzdnIxMkxjSThlV2ZGS0RPRGRMbVowT1RVUXNucFlEOURqR1huOUI0emNUYm92SFlUcklLMWVqcWNGOW5PYS1VWUdjM0hOZGF1a0JjZzBaVk4taGZCZXZGVGloaU93SU1tYw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">restless legs syndrome</span>
+
+<span class="news-basis">Link: “restless legs syndrome” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDk2VUk0d3FSUTdqUnd6M1JUZGhHajNWWTQ2Q0tMNGVtSm9qempuMDlUZlJSVy1CS0lZUnBkR1UyRkhDN0c5VkJRUkEtZjE4a3ZzdnIxMkxjSThlV2ZGS0RPRGRMbVowT1RVUXNucFlEOURqR1huOUI0emNUYm92SFlUcklLMWVqcWNGOW5PYS1VWUdjM0hOZGF1a0JjZzBaVk4taGZCZXZGVGloaU93SU1tYw?oc=5)
+
+---
+
+### [Monica says ex Shannon Brown has schizophrenia amid viral video](https://news.google.com/rss/articles/CBMikwFBVV95cUxOd1ViekRSb25LTkt3UjJPYzd1bERDLWNQYmVXeU01MVBQbHZITmJNamRTU3IzbnZueDRyazZHZzEyTmoxUm1LTFZVWEljdVU1Q3F5Y001Y282cHNBd0NQUVozS0dOZkRXZEdENERaUUlSX2Y4TFFxOHY4WDdhWHdfWFZlTHBpcGJMZ1o5b3dFX3pGaEk?oc=5)
+
+2026-12-23 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [ClutchPoints](https://news.google.com/rss/articles/CBMikwFBVV95cUxOd1ViekRSb25LTkt3UjJPYzd1bERDLWNQYmVXeU01MVBQbHZITmJNamRTU3IzbnZueDRyazZHZzEyTmoxUm1LTFZVWEljdVU1Q3F5Y001Y282cHNBd0NQUVozS0dOZkRXZEdENERaUUlSX2Y4TFFxOHY4WDdhWHdfWFZlTHBpcGJMZ1o5b3dFX3pGaEk?oc=5)
+
+---
+
+### ['Unwell' former Lakers star missing as ex-wife reveals schizophrenia - Daily Mail](https://news.google.com/rss/articles/CBMisAFBVV95cUxORWdfVnJ0X19uY3NTY2haUTdFSUdjeGRuUWJkbXJoaXp0bUZtSFc0aFlWRDVsQ1dJLXhXcl9OQjN6VEtVNUE1d0RrdDliNDJqLXhBenJJRnRKLUVFd2ZCdlNUOXVKcGpfS0JnRHNOZm1tZ1oxZWhxNkRLR3Awa2N3M3VSYTg1TXZPZzJ0ekxwdUN2RmtkY2h5QjFhVFNaaXZ4YUVqT2NWT1BzTnJmWGU2Mw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMisAFBVV95cUxORWdfVnJ0X19uY3NTY2haUTdFSUdjeGRuUWJkbXJoaXp0bUZtSFc0aFlWRDVsQ1dJLXhXcl9OQjN6VEtVNUE1d0RrdDliNDJqLXhBenJJRnRKLUVFd2ZCdlNUOXVKcGpfS0JnRHNOZm1tZ1oxZWhxNkRLR3Awa2N3M3VSYTg1TXZPZzJ0ekxwdUN2RmtkY2h5QjFhVFNaaXZ4YUVqT2NWT1BzTnJmWGU2Mw?oc=5)
+
+---
+
+### [Monica Says Ex-Husband Shannon Brown Has Schizophrenia After Wild IG Live Rant](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSUk1T0FxMThyaExwcDh6M0pVdGdEbTVfRU9xQUhEdFZ3dE4zRWZlN09OWjAtRjJqMmdzempQWGhaWUYxWmFwLWw0d291Y3JMZ1NnclRaY1RFSW1aUFFJcDgzRl9lQUdGOUdHSlBfeDFoZmtLM05zUlQ1dDV0VlJtajJJNzFIZVcyZVN0TTdKcFpFZ2RDVkphbmFNV0hvSDZrandLUWd4MWVWZw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [BlackSportsOnline](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSUk1T0FxMThyaExwcDh6M0pVdGdEbTVfRU9xQUhEdFZ3dE4zRWZlN09OWjAtRjJqMmdzempQWGhaWUYxWmFwLWw0d291Y3JMZ1NnclRaY1RFSW1aUFFJcDgzRl9lQUdGOUdHSlBfeDFoZmtLM05zUlQ1dDV0VlJtajJJNzFIZVcyZVN0TTdKcFpFZ2RDVkphbmFNV0hvSDZrandLUWd4MWVWZw?oc=5)
+
+---
+
+### [Singer Monica Says Ex-Husband Shannon Brown Has Schizophrenia After Shocking Viral Video](https://news.google.com/rss/articles/CBMijwFBVV95cUxPY2JuczFXbG9iVkJ3TE0tUnZiT1l1cjc1NURuQjg3eUtlR0phMENLWExUeGl6Y0hJckp0akwzT2lPTHdybUtzYjNhUkRzVDh2cjVBcGVWc1JOSFppVzhqUHJVWlNyM2x1dTM4dHRXV0wyU0JZUHJ4bmhwdkNVLVBOLUZWZ0RySE1uT24tekN0QQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [TMZ](https://news.google.com/rss/articles/CBMijwFBVV95cUxPY2JuczFXbG9iVkJ3TE0tUnZiT1l1cjc1NURuQjg3eUtlR0phMENLWExUeGl6Y0hJckp0akwzT2lPTHdybUtzYjNhUkRzVDh2cjVBcGVWc1JOSFppVzhqUHJVWlNyM2x1dTM4dHRXV0wyU0JZUHJ4bmhwdkNVLVBOLUZWZ0RySE1uT24tekN0QQ?oc=5)
+
+---
+
+### [Monica Reveals Shannon Brown Schizophrenia Diagnosis - HOT 97](https://news.google.com/rss/articles/CBMihwFBVV95cUxNbDJvTG9fSlBhcUc5UkJqVVJjZXFhMUdvalBZNVg4SUNsb0UySlNXM0tnRGlZTGdMbkRxcWtNVHpfckhLbEhsS2d4bm40dF95a2EzcmhYRF80NEVsRC1ReVZ0eFJCT2ZFaEd3Qk9peWxacVhuOVZhdUZiWmRRX1p5cUdVZ0s2LTQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [HOT 97](https://news.google.com/rss/articles/CBMihwFBVV95cUxNbDJvTG9fSlBhcUc5UkJqVVJjZXFhMUdvalBZNVg4SUNsb0UySlNXM0tnRGlZTGdMbkRxcWtNVHpfckhLbEhsS2d4bm40dF95a2EzcmhYRF80NEVsRC1ReVZ0eFJCT2ZFaEd3Qk9peWxacVhuOVZhdUZiWmRRX1p5cUdVZ0s2LTQ?oc=5)
+
+---
+
+### [Ex-Laker’s schizophrenia diagnosis disclosed by ex-wife after troubling video surfaces - New York Post](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSTByeS0tT1Q3enByOXRIbHBfeDB5ZUtaSThhbTVvdTJGTlM2QUVUNWlVQUNNcktYRVRiUFNSWkpMUURFTzBZOVh4UDFOUFVlVFBsZ0EzNmJUZWcyOXdzV0ZobFpVaUtIWDlvQUFtWEd1ZXRCeHVTZWpOWERlWlFuTG1wOUVQTEZlYm50VnhadTYyUVNMZE5wUEZmVDNBVk5GLU9SY2NLXzJkVUlKbFJZbXBXYU0xb2Jr?oc=5)
+
+2026-12-22 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [New York Post](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSTByeS0tT1Q3enByOXRIbHBfeDB5ZUtaSThhbTVvdTJGTlM2QUVUNWlVQUNNcktYRVRiUFNSWkpMUURFTzBZOVh4UDFOUFVlVFBsZ0EzNmJUZWcyOXdzV0ZobFpVaUtIWDlvQUFtWEd1ZXRCeHVTZWpOWERlWlFuTG1wOUVQTEZlYm50VnhadTYyUVNMZE5wUEZmVDNBVk5GLU9SY2NLXzJkVUlKbFJZbXBXYU0xb2Jr?oc=5)
+
+---
+
+### [Monica Reveals Shannon Brown Has Schizophrenia, Alleges Years of Abuse After Explosive Rant - That Grape Juice](https://news.google.com/rss/articles/CBMixAFBVV95cUxPai1JV3c1MzRwNVJuc2RqTHpkd3NEdE0wV0owa1dPMk5ydFh5Z2J1eE9iaWZzT2p3MHFHeWtFYzB0ZGd6YV9VTS1MMFBvNnFlZVVXcTk2X0hwRlFIdzE1Z2YyX0ttYUQ5ZXo0TjlSdEh0YWVaUUNZT3M1TmRIZG9YeEMzS1ZJVWJiTEEtS3FkWEFNc09NbzdYRTdmX3VIQlNFSy1aZ3F6MVVWSU4ySzgxWDdLSWJUZzRDRnRRVlkxWWlVSGFl?oc=5)
+
+2026-12-22 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [That Grape Juice](https://news.google.com/rss/articles/CBMixAFBVV95cUxPai1JV3c1MzRwNVJuc2RqTHpkd3NEdE0wV0owa1dPMk5ydFh5Z2J1eE9iaWZzT2p3MHFHeWtFYzB0ZGd6YV9VTS1MMFBvNnFlZVVXcTk2X0hwRlFIdzE1Z2YyX0ttYUQ5ZXo0TjlSdEh0YWVaUUNZT3M1TmRIZG9YeEMzS1ZJVWJiTEEtS3FkWEFNc09NbzdYRTdmX3VIQlNFSy1aZ3F6MVVWSU4ySzgxWDdLSWJUZzRDRnRRVlkxWWlVSGFl?oc=5)
+
+---
+
+### [Monica Asks Public To Pray For Shannon Brown & Says He's Diagnosed With Schizophrenia Amid His Recent Concerning Messages - The Shade Room](https://news.google.com/rss/articles/CBMingFBVV95cUxPNDVZSXJ6bUpaMmpGSzFUNi1xT1Q1OXZHV196aWNHRzgxc195YWo0TmR6V1k2NVBOanZUQk9ESm5VQnVJWDRyUmV1X0FHTU1nVzJwYjdNVkVJYnZqQnFzeVlwR21rQjVqNmgwdXFFRDdPbUZSVXY2TjY1YzB3Ynd5dk1LR0hLYmg1QWZYdWxVby0yMXRCUUtseW9vQlozdw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [The Shade Room](https://news.google.com/rss/articles/CBMingFBVV95cUxPNDVZSXJ6bUpaMmpGSzFUNi1xT1Q1OXZHV196aWNHRzgxc195YWo0TmR6V1k2NVBOanZUQk9ESm5VQnVJWDRyUmV1X0FHTU1nVzJwYjdNVkVJYnZqQnFzeVlwR21rQjVqNmgwdXFFRDdPbUZSVXY2TjY1YzB3Ynd5dk1LR0hLYmg1QWZYdWxVby0yMXRCUUtseW9vQlozdw?oc=5)
+
+---
+
+### [Experimental mRNA Therapy Shows Promise in Preclinical Schizophrenia Study - Technology Networks](https://news.google.com/rss/articles/CBMiywFBVV95cUxQWFJwdExtRTk5VE5SNXdyUjcxNVRwNXEyY2ZCTlItX01TaDVjUndWSVMzUkU5UmdiMmdGNHZoSVplTU9xSjM5X3MwbGIxX2VmYk1tQVR1LUxPS0pKbDloU1NsYzZfSGNuM3g5MXNOTGpualo1UUlWQ2pyWFZJU3JYemRFZlRmQnNsUnJJd3NObUQ4TkRVbFg3Z2dZcjd3eUQ5aTVXajNqQ0x3bHNhZHhjMndMWGpEQ3p1bXlLeU56eE16MVV6ci1mNFJvdw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Technology Networks](https://news.google.com/rss/articles/CBMiywFBVV95cUxQWFJwdExtRTk5VE5SNXdyUjcxNVRwNXEyY2ZCTlItX01TaDVjUndWSVMzUkU5UmdiMmdGNHZoSVplTU9xSjM5X3MwbGIxX2VmYk1tQVR1LUxPS0pKbDloU1NsYzZfSGNuM3g5MXNOTGpualo1UUlWQ2pyWFZJU3JYemRFZlRmQnNsUnJJd3NObUQ4TkRVbFg3Z2dZcjd3eUQ5aTVXajNqQ0x3bHNhZHhjMndMWGpEQ3p1bXlLeU56eE16MVV6ci1mNFJvdw?oc=5)
+
+---
+
 ### [Brain models aid search for rare juvenile parkinsonism treatment - Parkinson's News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGNkeFQxbDBLa2JvZTdVRm44UG1XS1pHWWZlN0dWcEtPR2c1TUZPZDRxYXkzblVLZjJiQi1oUE9EN1BvM01ici1PZ0VRVGZQRzUyMGhRTS1FTUp5WWlXdktjNUJudG4xMzZ3MlNjSlNkaTQwU01md1hmNHpKb3Nmb2xmR19IbDVFN2NPZ2gwcmlrUVE5YWE5Y0JiVk9HaTA?oc=5)
 
 2026-12-22 <span class="news-indication-tag">Parkinson's</span> <span class="news-indication-tag">juvenile parkinsonism</span>
@@ -51,6 +201,16 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 <span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
 
 Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGNkeFQxbDBLa2JvZTdVRm44UG1XS1pHWWZlN0dWcEtPR2c1TUZPZDRxYXkzblVLZjJiQi1oUE9EN1BvM01ici1PZ0VRVGZQRzUyMGhRTS1FTUp5WWlXdktjNUJudG4xMzZ3MlNjSlNkaTQwU01md1hmNHpKb3Nmb2xmR19IbDVFN2NPZ2gwcmlrUVE5YWE5Y0JiVk9HaTA?oc=5)
+
+---
+
+### [Teen in psychosis threatening self and others, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirgFBVV95cUxPWWVwSUpXNHJXSFRSX3ZPZE9NNW9kOVAyVHpzV2I3SzdwZVN2RWx3aXRGb211YXNVNXRoUXRKQlJwazVVal9DaUZiamNmUVZCR09pYlJLTzUxdW1hVERucVQ1b3V2dzMtUXJteTNlN2FkT1FxMFZRd3hybjNsdDNPNHQ0WkNPdGZZVUp4TEZ1SmsycExySjFYSGVVR1g5RTE2U1BwcEdPVWdtTVU4TEE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirgFBVV95cUxPWWVwSUpXNHJXSFRSX3ZPZE9NNW9kOVAyVHpzV2I3SzdwZVN2RWx3aXRGb211YXNVNXRoUXRKQlJwazVVal9DaUZiamNmUVZCR09pYlJLTzUxdW1hVERucVQ1b3V2dzMtUXJteTNlN2FkT1FxMFZRd3hybjNsdDNPNHQ0WkNPdGZZVUp4TEZ1SmsycExySjFYSGVVR1g5RTE2U1BwcEdPVWdtTVU4TEE?oc=5)
 
 ---
 
@@ -94,6 +254,26 @@ Source: [PsyPost](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPM3VjeWU0c
 
 ---
 
+### [Postpartum psychosis: Warning signs, risk factors and when to seek urgent help - K24 Digital](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdHFFTmt0SE9iVGJldXhPT3diMmI4LUl2cllaeEUzOHNlN3NqWnhnUFBwR2NCLTkxc3VvRHpKQzRHM2k5TUUxYjZhY0ZEREl6NFNEM2swbG52ZEVmSmYyVlBUQk1rZl9BVVZIbjk3dUQ4MHFjcF9JQjRMUmgwRm9wemwzNFVmZFBraFZsQ2s5WHFxb2pGSW1mVGVueDQ2N2U0MmNvS2N6UW9IVC02dlJzUTV2UDRjOWlkcUFIWnRjdjBEUEU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [K24 Digital](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdHFFTmt0SE9iVGJldXhPT3diMmI4LUl2cllaeEUzOHNlN3NqWnhnUFBwR2NCLTkxc3VvRHpKQzRHM2k5TUUxYjZhY0ZEREl6NFNEM2swbG52ZEVmSmYyVlBUQk1rZl9BVVZIbjk3dUQ4MHFjcF9JQjRMUmgwRm9wemwzNFVmZFBraFZsQ2s5WHFxb2pGSW1mVGVueDQ2N2U0MmNvS2N6UW9IVC02dlJzUTV2UDRjOWlkcUFIWnRjdjBEUEU?oc=5)
+
+---
+
+### [Schizophrenia Biomarker Project Testing Agent to Enhance Cognition - Psychiatry Online](https://news.google.com/rss/articles/CBMib0FVX3lxTE9McDl0cXJ5LWVIMDFHM2ZZZEx3bzd6RnhYOFUtWFc3QXdBVy1TQmVjcnpEd2ZmSWxsbFlyZkdUUjV3MW9kTktrcmtYcGY4WUw3V3V4WHc2UEtIeE1oajFnQ1pPRkpQeU9OcUd0TzN1Zw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">schizophrenia</span>
+
+<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Psychiatry Online](https://news.google.com/rss/articles/CBMib0FVX3lxTE9McDl0cXJ5LWVIMDFHM2ZZZEx3bzd6RnhYOFUtWFc3QXdBVy1TQmVjcnpEd2ZmSWxsbFlyZkdUUjV3MW9kTktrcmtYcGY4WUw3V3V4WHc2UEtIeE1oajFnQ1pPRkpQeU9OcUd0TzN1Zw?oc=5)
+
+---
+
 ### [Two Scholars Describe ADHD-Affirmative Collaboration as a Research Method](https://news.google.com/rss/articles/CBMinwFBVV95cUxQbi1JN1pGVDJOMktJT3BTMFFiZTdEMGlqbENZRURqb3B3R3hxRkV3NnFCbTBtM1pWZEJlaEVXbHpmamFnendUYV9vMHZvRC1NUmNCcl9kT2E3TFgxUUtzQ21OcGl6STB5a19ycmllWXphREl6VldOVy1ZY0ZCanhHdmtnQjNndkl6R1AzU1k0VjhVSmhLV0Jma2xHcjY0blE?oc=5)
 
 2026-12-22 <span class="news-indication-tag">ADHD</span>
@@ -111,6 +291,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQb
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMTU1ZnJoSnlDYklGRWhXMkFrOFFISUQyekN4Vl92TVpETHlLQ1NRV0w5aTFhaS1NVmU2ZzVkWVJYNGkzWFJzY0hLbFpLQktEdXRGQi1oVDk3SXpFZVJjUjM0b2lzSmhJUDMtcGNzTS1hejFpYW5OdThMM3ExQmpKNjd6a094aEhYLXc?oc=5)
+
+---
+
+### [Laugharne writer publishes book on psychosis and nine psychiatric detentions - The Western Telegraph](https://news.google.com/rss/articles/CBMingFBVV95cUxOMDEzS2QyaFNmcEN0a1U3bVVQNzIzZVY0ZGtTSEY1QmVaTDBydU5CcXlFTUNkZ2JLTkg3R1Z3M1cwS0ltUHdRTjI1alVrVjl5RVRKanNKb0F0UlJzWmRDMmdNd1loNXJmZGlhNDRfdnJqcmlKMmF5RlRVN2ZjMk4zNTVTR3VMano0S1VwWTZfNkdEeE1ud0o4ZUNGbUhCUQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [The Western Telegraph](https://news.google.com/rss/articles/CBMingFBVV95cUxOMDEzS2QyaFNmcEN0a1U3bVVQNzIzZVY0ZGtTSEY1QmVaTDBydU5CcXlFTUNkZ2JLTkg3R1Z3M1cwS0ltUHdRTjI1alVrVjl5RVRKanNKb0F0UlJzWmRDMmdNd1loNXJmZGlhNDRfdnJqcmlKMmF5RlRVN2ZjMk4zNTVTR3VMano0S1VwWTZfNkdEeE1ud0o4ZUNGbUhCUQ?oc=5)
 
 ---
 
@@ -221,16 +411,6 @@ Source: [Irish Mirror](https://news.google.com/rss/articles/CBMimwFBVV95cUxOT19j
 <span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxOTmFCb1V5MWFTWUxBNFB4empOUGtDdWxBQ2o0X1NVbmhsQXFNMXFZc1RoTExWSnlMdlZ0ejFMajFpY2hVNnppc1E3ZWJVM3AtYThlNDVMcTJ2OWxnX3hzVG9rSnk5QlJQRmhTc2ZJZ0pnbGRkYVBvZDJjbExZd3pZOC1oWVU1ZzRtNXVLY0RyUk8zbEpOYlVnYVVGS1pMX2FtQ1Vz?oc=5)
-
----
-
-### [Schizophrenia Biomarker Project Testing Agent to Enhance Cognition - Psychiatry Online](https://news.google.com/rss/articles/CBMib0FVX3lxTE9McDl0cXJ5LWVIMDFHM2ZZZEx3bzd6RnhYOFUtWFc3QXdBVy1TQmVjcnpEd2ZmSWxsbFlyZkdUUjV3MW9kTktrcmtYcGY4WUw3V3V4WHc2UEtIeE1oajFnQ1pPRkpQeU9OcUd0TzN1Zw?oc=5)
-
-2026-12-20 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Psychiatry Online](https://news.google.com/rss/articles/CBMib0FVX3lxTE9McDl0cXJ5LWVIMDFHM2ZZZEx3bzd6RnhYOFUtWFc3QXdBVy1TQmVjcnpEd2ZmSWxsbFlyZkdUUjV3MW9kTktrcmtYcGY4WUw3V3V4WHc2UEtIeE1oajFnQ1pPRkpQeU9OcUd0TzN1Zw?oc=5)
 
 ---
 
@@ -361,186 +541,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQTDRtbGVGcDBnZ04taVp6eDlXbTBBeXpLSVZud21OaVphaG9Scm1SMG1uamwtYUl3bkd5VjBOb1ZhMWVQd1RhbFVySk11Wm52TUFNQkdqMTl3b1M2NjRpVmNTT283Yk52U2ZIUGdqZ1BCcGg5aDgyNFN1UURObHBVWlhsbE9BdHVPd3BRZ2g1ZzhHSjhKQ0F2Q3NtcWp4YW8?oc=5)
-
----
-
-### ['Don't send me to prison': 31-year-old woman with schizophrenia begs UK court for mercy after accidentall - The Times of India](https://news.google.com/rss/articles/CBMi3gJBVV95cUxOcmVXd0haM1ZYZW1sX0NUNktYTjBZQjFOWGUtZ1lPMzhFa0lEVVZTV1VSNk5CUENqd0NJYVl5c28tcloxWFRiaGxrU2otVTkyQkNlNzRUa0Z1SV9uREl2bndiVFBCQy1TZEI3akY2dUhnQ1JhU3p6SjZlS1YtNDk3LUhsY1NFZTluWHdLMHBfRnN3THJ5TU1pdVR5S1R6UUZfcktTemF5TnNOOC0wNGlyUjJqOW9xVXpVSFJ1cy1ySjhyZ3JaQmtTTjZHaHRBSmdlUGZRR2JKd2FsQk54d2dzT2ZYRU5RczJRbDBUTllqeUkwNXEzZzRrRVJvcmU4ZkpqQjktbGdiSjlqN3VSSGFGTHRWMWdoS1lwamZaOGxDMUlJY09PclVEYzI0VGpBN2NDdG1wTFZERGxDdHBIdkJRN05UaVdmUkswRE9yTEl6VHh5ZjYwYl9faEdyWVNRUdIB4wJBVV95cUxNYnBHVHpiTWViRnIxWE5KTHIwTWE0OW9CUWZ6R0JaM182TEtPUkdEanZ1QjZJZk14dEJITGJSLThTRUMwYkFzRUduMm1aYWFuSC0wMkNGRnQ4dVVLX0dQWTNJR3AxY2kwc250UUdPUVFiQkZmcmhxellMVkQwUlhDUExGcXplMEVsSE5CR0dEVXlYUUwxdDVxcEdBbHc3YkcxemFFMXJQZGJvNlg3cXBTdjltRk1PQWF0Umd3ZGppSTdoeFVQbHFzZnpoQVluRGhKTjJHcU5vVzFWV1JJLXpxNEVTbmFGbFdDcWFBQlNEbHQ0a2xReklENFZJVWt5eTdWdlpQajRfY0JaYXJwYzBOQ0h1RERmYVVaUGpVQVVnRUI5UVEyMktOaE8wQ1JvdkJKSXVuWW1OTmNOdHJJM3pOS0lqdkRzSFNkNWl1akhUZmtweFRTLVc3NkNBVTZLdlgxNFJV?oc=5)
-
-2026-12-18 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMi3gJBVV95cUxOcmVXd0haM1ZYZW1sX0NUNktYTjBZQjFOWGUtZ1lPMzhFa0lEVVZTV1VSNk5CUENqd0NJYVl5c28tcloxWFRiaGxrU2otVTkyQkNlNzRUa0Z1SV9uREl2bndiVFBCQy1TZEI3akY2dUhnQ1JhU3p6SjZlS1YtNDk3LUhsY1NFZTluWHdLMHBfRnN3THJ5TU1pdVR5S1R6UUZfcktTemF5TnNOOC0wNGlyUjJqOW9xVXpVSFJ1cy1ySjhyZ3JaQmtTTjZHaHRBSmdlUGZRR2JKd2FsQk54d2dzT2ZYRU5RczJRbDBUTllqeUkwNXEzZzRrRVJvcmU4ZkpqQjktbGdiSjlqN3VSSGFGTHRWMWdoS1lwamZaOGxDMUlJY09PclVEYzI0VGpBN2NDdG1wTFZERGxDdHBIdkJRN05UaVdmUkswRE9yTEl6VHh5ZjYwYl9faEdyWVNRUdIB4wJBVV95cUxNYnBHVHpiTWViRnIxWE5KTHIwTWE0OW9CUWZ6R0JaM182TEtPUkdEanZ1QjZJZk14dEJITGJSLThTRUMwYkFzRUduMm1aYWFuSC0wMkNGRnQ4dVVLX0dQWTNJR3AxY2kwc250UUdPUVFiQkZmcmhxellMVkQwUlhDUExGcXplMEVsSE5CR0dEVXlYUUwxdDVxcEdBbHc3YkcxemFFMXJQZGJvNlg3cXBTdjltRk1PQWF0Umd3ZGppSTdoeFVQbHFzZnpoQVluRGhKTjJHcU5vVzFWV1JJLXpxNEVTbmFGbFdDcWFBQlNEbHQ0a2xReklENFZJVWt5eTdWdlpQajRfY0JaYXJwYzBOQ0h1RERmYVVaUGpVQVVnRUI5UVEyMktOaE8wQ1JvdkJKSXVuWW1OTmNOdHJJM3pOS0lqdkRzSFNkNWl1akhUZmtweFRTLVc3NkNBVTZLdlgxNFJV?oc=5)
-
----
-
-### [Why Photography Works Well for an ADHD Brain](https://news.google.com/rss/articles/CBMijgFBVV95cUxQUVMxdVg1RDNTRlkxNFRmSng2aUtoZGhfRllvSzJTbE1kOURIQnNlVU9ia3YwWVdtSkR1R2RVU2dPXzlSa254N1h4V01CTmtyV2xnYl8tX1JqMVJFMVpabTk3NlMyRXdIblVFSzVnbmpqWmN0Ry1ZbjJrWUpXR2JpVEdiUEpCZENQRU1JNnNn?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Fstoppers](https://news.google.com/rss/articles/CBMijgFBVV95cUxQUVMxdVg1RDNTRlkxNFRmSng2aUtoZGhfRllvSzJTbE1kOURIQnNlVU9ia3YwWVdtSkR1R2RVU2dPXzlSa254N1h4V01CTmtyV2xnYl8tX1JqMVJFMVpabTk3NlMyRXdIblVFSzVnbmpqWmN0Ry1ZbjJrWUpXR2JpVEdiUEpCZENQRU1JNnNn?oc=5)
-
----
-
-### [US-approved nerve stimulator may not actually help children with ADHD - New Scientist](https://news.google.com/rss/articles/CBMitgFBVV95cUxOM0RIeHhONnBXMXg3ZF9vODN6MnloRmFmOWYyNW05dlo4dWt1ZVhMZzFEZ0lBYVdRb1o5OVhqYkxFczRtSFJPcERlMlJwQzFGaUtTRU9hYUstcFMxUWRBczJNcWtEVmNFNUxxYTBEZnhVYWdVMGlwLUVMN3VXU3IwUjV0a0MwakNqV2tBcksyZFZaM2hpRl9IMGk4SFBBUnM0aHdvRlZaUVZ2elpiNXdGcDRSOFZTZw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [New Scientist](https://news.google.com/rss/articles/CBMitgFBVV95cUxOM0RIeHhONnBXMXg3ZF9vODN6MnloRmFmOWYyNW05dlo4dWt1ZVhMZzFEZ0lBYVdRb1o5OVhqYkxFczRtSFJPcERlMlJwQzFGaUtTRU9hYUstcFMxUWRBczJNcWtEVmNFNUxxYTBEZnhVYWdVMGlwLUVMN3VXU3IwUjV0a0MwakNqV2tBcksyZFZaM2hpRl9IMGk4SFBBUnM0aHdvRlZaUVZ2elpiNXdGcDRSOFZTZw?oc=5)
-
----
-
-### [Why More Women Are Being Diagnosed With ADHD During Menopause - HuffPost UK](https://news.google.com/rss/articles/CBMikAFBVV95cUxPUnJUd3AyMkh2OHpGcUxTczZDREgtOEJ6TFViNWNWS2FsMzFvekdnWTZ5Y200Yk1JbUczQmFaWFBTM1pZcks5Y3owX0x6N0t5VHdoR1RpSkduRWVOU2p4WTg2a2R4ankyenpBTDdXakJnMVAxdXpNMUtaNTBNYWxwUHZ2TGZEWHFaLVBfY0xUNFE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [HuffPost UK](https://news.google.com/rss/articles/CBMikAFBVV95cUxPUnJUd3AyMkh2OHpGcUxTczZDREgtOEJ6TFViNWNWS2FsMzFvekdnWTZ5Y200Yk1JbUczQmFaWFBTM1pZcks5Y3owX0x6N0t5VHdoR1RpSkduRWVOU2p4WTg2a2R4ankyenpBTDdXakJnMVAxdXpNMUtaNTBNYWxwUHZ2TGZEWHFaLVBfY0xUNFE?oc=5)
-
----
-
-### [Attorneys question Wayne County triple murder suspect's competency, point to schizophrenia](https://news.google.com/rss/articles/CBMizAFBVV95cUxNWTV3TlpaUmhaSUNEdXQ4SWtpMWVBOVAtN09BRnZqRC03di1wb0k5WHdBRmNuc3RmenBYd0JVV2MzdEdLVGU2YlZZMVlfWUdORmRGNmJqRDc1MWpzZDFFMlZjRnpMeVZPMGR5cHhPaXFYWXhYSFBYN0ZmSjJHUGQ2X0V1U3BzNEdDOTA0UTAtWGpDRzRpMkRkNHpJdzNETnR3OUQ1a2NhdU5LbzJtek5CdlNvRUwyRzZZUzhDMUpKNXZwY0RzampWbnJJU0w?oc=5)
-
-2026-12-18 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [kjzz.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxNWTV3TlpaUmhaSUNEdXQ4SWtpMWVBOVAtN09BRnZqRC03di1wb0k5WHdBRmNuc3RmenBYd0JVV2MzdEdLVGU2YlZZMVlfWUdORmRGNmJqRDc1MWpzZDFFMlZjRnpMeVZPMGR5cHhPaXFYWXhYSFBYN0ZmSjJHUGQ2X0V1U3BzNEdDOTA0UTAtWGpDRzRpMkRkNHpJdzNETnR3OUQ1a2NhdU5LbzJtek5CdlNvRUwyRzZZUzhDMUpKNXZwY0RzampWbnJJU0w?oc=5)
-
----
-
-### [Weibo Study Links ADHD Explanations to Likes, Work Difficulties to Reposts](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOEFLSWRMZFFKSUJuTjliZGFQd2ZtNHM2YkN3b0pZd29WYmtpLUtHblMycW92bG9LUDR5M2NSZFVfZTFQbnJHRjRpWTl4SWxNekxvMkZlVXdhS0k5M3VIVVFFbnljQUtPcEUyNGNyZWdwV1dqT1Z2Rk5XcUtJUmQyOXVTNGRPQ2tKUnBIUHRvRloxaDk4ck1HcXJ2QnhqMHc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOEFLSWRMZFFKSUJuTjliZGFQd2ZtNHM2YkN3b0pZd29WYmtpLUtHblMycW92bG9LUDR5M2NSZFVfZTFQbnJHRjRpWTl4SWxNekxvMkZlVXdhS0k5M3VIVVFFbnljQUtPcEUyNGNyZWdwV1dqT1Z2Rk5XcUtJUmQyOXVTNGRPQ2tKUnBIUHRvRloxaDk4ck1HcXJ2QnhqMHc?oc=5)
-
----
-
-### [‘I don’t think it’s a superpower’: Sue Perkins, 57, speaks openly about her ADHD – and what makes a difference - Women's Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxQOWtXelJYYllHSlNyb0J2cUhuT2o1bV9rT3FjM1BMR3lOUjR0d1VCR1NXNThtZ2RwaGctR0ZsZzRXY1hpWFVUMTdzRUdCczN5MXF4RzZDc1R3SFdacUdPYXNmdDZXbkFkRTR5Rkd2RVFUd2hIMW9RSmdJMlJoY0hDalRUY0pvZEJsYUhBZTg1dlJjazdJOEJ4Y1RmVzloczVnS2cw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Women's Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxQOWtXelJYYllHSlNyb0J2cUhuT2o1bV9rT3FjM1BMR3lOUjR0d1VCR1NXNThtZ2RwaGctR0ZsZzRXY1hpWFVUMTdzRUdCczN5MXF4RzZDc1R3SFdacUdPYXNmdDZXbkFkRTR5Rkd2RVFUd2hIMW9RSmdJMlJoY0hDalRUY0pvZEJsYUhBZTg1dlJjazdJOEJ4Y1RmVzloczVnS2cw?oc=5)
-
----
-
-### [Yunyun Syndrome!? Rhythm Psychosis Surpasses 200,000 Units Sold Worldwide - Noisy Pixel](https://news.google.com/rss/articles/CBMijAFBVV95cUxNOElMV1ljVHk3azA2WTJENm5fTlZ4UjlBMFdKRHh4clhYZFBtOExlckcwN0pmcXIyZUdrd1dhNDZma1hzTUgzMG5CTnpBQzVBbWNZcnlZX1RpMHFrZVd4NFh3WDhVN2VOYnNVS050Z19hZFJ3U0lxUVJDck5paU03X2prc0FLQnRnNkkwYQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">psychosis</span>
-
-<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Noisy Pixel](https://news.google.com/rss/articles/CBMijAFBVV95cUxNOElMV1ljVHk3azA2WTJENm5fTlZ4UjlBMFdKRHh4clhYZFBtOExlckcwN0pmcXIyZUdrd1dhNDZma1hzTUgzMG5CTnpBQzVBbWNZcnlZX1RpMHFrZVd4NFh3WDhVN2VOYnNVS050Z19hZFJ3U0lxUVJDck5paU03X2prc0FLQnRnNkkwYQ?oc=5)
-
----
-
-### [Great ADHD Myth among most complained about TV shows of 2026 - Wales Online](https://news.google.com/rss/articles/CBMihAFBVV95cUxONUdlWkd3dHRFTURod1RCT1EtdE82UnFKSy14T0VQWjJhZDFJWE03cGF6WTZYa0ltT3c2YTdBRjNGanhqUVhfSWwwMFcyZkNMSm9CcFBKSkItbl9aNVIwTzdxMzlTZGtoY01zWERsN3Iydm5vaWFzdXNpdkx3YnJoOGNZQlPSAYoBQVVfeXFMUElZYlVTVnFMWWxXMVcwM1o5X1FrVU5uS0YxOXlqVDNTT1hPa1Q5RUljYk4yYjMxX3FDd3JKUDNlei1KOWQ4aEp3b2Q5WVUwNHN1aGVIdHlxcm9ld1dXQUNiYWZUbllMMzVVV1RRbG5jUmZZOGM4aVNnQk04S0NDV1dnamVuTTY3WlVn?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Wales Online](https://news.google.com/rss/articles/CBMihAFBVV95cUxONUdlWkd3dHRFTURod1RCT1EtdE82UnFKSy14T0VQWjJhZDFJWE03cGF6WTZYa0ltT3c2YTdBRjNGanhqUVhfSWwwMFcyZkNMSm9CcFBKSkItbl9aNVIwTzdxMzlTZGtoY01zWERsN3Iydm5vaWFzdXNpdkx3YnJoOGNZQlPSAYoBQVVfeXFMUElZYlVTVnFMWWxXMVcwM1o5X1FrVU5uS0YxOXlqVDNTT1hPa1Q5RUljYk4yYjMxX3FDd3JKUDNlei1KOWQ4aEp3b2Q5WVUwNHN1aGVIdHlxcm9ld1dXQUNiYWZUbllMMzVVV1RRbG5jUmZZOGM4aVNnQk04S0NDV1dnamVuTTY3WlVn?oc=5)
-
----
-
-### [George Conway flags a disturbing 'manifestation of Trump’s psychosis'](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pSE5Ub3FsLVdNeDNGS1BZdERmSnFoOWx4d1RmZXhPWjJhdlhidi14czFGLTdfdVRCUmdOaXoyQVFWZ3BSU0NKbkpkRUU3Z1N0Z2xBeVo5OS1OS2JYYmc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">psychosis</span>
-
-<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [AlterNet](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pSE5Ub3FsLVdNeDNGS1BZdERmSnFoOWx4d1RmZXhPWjJhdlhidi14czFGLTdfdVRCUmdOaXoyQVFWZ3BSU0NKbkpkRUU3Z1N0Z2xBeVo5OS1OS2JYYmc?oc=5)
-
----
-
-### [Professionals Describe Gaps in Children’s ADHD Care Pathways](https://news.google.com/rss/articles/CBMijAFBVV95cUxNYU9JbGo5WU5Bbms2ek1sWWxXRktpQWsxZ1hsQnNKZjhGM01kRGtZejNrSDBReFREMFR0YzVqT1J1UlVRRDJCZ3ZtVnJxcHFnd0twaGYzZmkxYzJzdVRaak1FMU1QeVFKX2NMQ3lyUGhCRVZSWGRwcGRhWnBtMENBV25la1ZrWnZFWm8yTg?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxNYU9JbGo5WU5Bbms2ek1sWWxXRktpQWsxZ1hsQnNKZjhGM01kRGtZejNrSDBReFREMFR0YzVqT1J1UlVRRDJCZ3ZtVnJxcHFnd0twaGYzZmkxYzJzdVRaak1FMU1QeVFKX2NMQ3lyUGhCRVZSWGRwcGRhWnBtMENBV25la1ZrWnZFWm8yTg?oc=5)
-
----
-
-### [Can You Have Autism Or ADHD And Not Know It? Experts Explain Masking](https://news.google.com/rss/articles/CBMiugFBVV95cUxPTnlBei04S0tyaWpMZkpKaEJFenJwSVg5ZW9aVU5KbTN2bVVncGhmZ1BlYjlfdTNGUlZJVElOM3NJaG5ibGxxVUlRenBpVjBBa0I5NG1DQ1lfWkk1R2pjRXlvbV9KS0xMSjNZdWhHbXAzeUVlMzZjQlZiNUlXcV85QWMwcFNNRDhCZWktTExjbHFiblJKdTRSTGVwd3ZjbnBjZ0ZnVmVBNnU3U3VIZnNycks4U3cyQWptY2c?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [NDTV](https://news.google.com/rss/articles/CBMiugFBVV95cUxPTnlBei04S0tyaWpMZkpKaEJFenJwSVg5ZW9aVU5KbTN2bVVncGhmZ1BlYjlfdTNGUlZJVElOM3NJaG5ibGxxVUlRenBpVjBBa0I5NG1DQ1lfWkk1R2pjRXlvbV9KS0xMSjNZdWhHbXAzeUVlMzZjQlZiNUlXcV85QWMwcFNNRDhCZWktTExjbHFiblJKdTRSTGVwd3ZjbnBjZ0ZnVmVBNnU3U3VIZnNycks4U3cyQWptY2c?oc=5)
-
----
-
-### [Schizophrenic woman begs not to be jailed for TV licence blunder - The Telegraph](https://news.google.com/rss/articles/CBMipwFBVV95cUxQSHRfX1FDVlVGOUFjc2daR25IbFNTSGQybWZ2eWY2d0wzRzJwMjM4b1BsS1NPYjdVbFUybVFqRldPWDFjSkp5WUstMi1EY1BIX1U4TGZKSVpJekE0OE0xUlY1WTBBdFhSVHcxaEJQQkxvM1lpU0o0TXRZRE1Fc0trN3NNQ19mcGhna0RlRnVISGRiSklHYkdmbFc3OG5qZkQ2N3lTSjItRQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">schizophrenic</span>
-
-<span class="news-basis">Link: “schizophrenic” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [The Telegraph](https://news.google.com/rss/articles/CBMipwFBVV95cUxQSHRfX1FDVlVGOUFjc2daR25IbFNTSGQybWZ2eWY2d0wzRzJwMjM4b1BsS1NPYjdVbFUybVFqRldPWDFjSkp5WUstMi1EY1BIX1U4TGZKSVpJekE0OE0xUlY1WTBBdFhSVHcxaEJQQkxvM1lpU0o0TXRZRE1Fc0trN3NNQ19mcGhna0RlRnVISGRiSklHYkdmbFc3OG5qZkQ2N3lTSjItRQ?oc=5)
-
----
-
-### [Arayhu Approval Offers New Liquid Atomoxetine Option for ADHD - Neurology Advisor](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYkMwWnJZeTlfWXVRVGN2ajIwNGF3VjREenUwMzk4bElUMDFRamFMS0tFeFZGN3o1NjBsbkwwRW9QN2lKamZHS0pEd3MwVHNLbG4wZGxTUWZ2U1FJYzJWcGFfUy1PRnl3Z1J6RENJV0NFZUI1cmVxTUk2UnhlSW15ZGk5SUtnZG9QMy14UGpERVoyckU?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYkMwWnJZeTlfWXVRVGN2ajIwNGF3VjREenUwMzk4bElUMDFRamFMS0tFeFZGN3o1NjBsbkwwRW9QN2lKamZHS0pEd3MwVHNLbG4wZGxTUWZ2U1FJYzJWcGFfUy1PRnl3Z1J6RENJV0NFZUI1cmVxTUk2UnhlSW15ZGk5SUtnZG9QMy14UGpERVoyckU?oc=5)
-
----
-
-### [First-in-Class ADHD Therapy Simtriyo Now Available in the US - Neurology Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWl1S21vVlFLTVRTRmZ0Y0llZy1lTGJfYmJRWEFwS3FzNGZmaG4xcm5LSDZReTI2QVBLUkdCR3ZfTGktTG9YX2o2ZDZzbWVHR3pqcDg1NVBqd1JaZjVieDhZZzhOM2gzdjlveU5WT24xUEVyVDJpYkgyWXVoakRKZWdxb2hnS3FjS21abWxCcDhoZGtwY0R3?oc=5)
-
----
-
-### [Lao Cai Provincial Traditional Medicine Hospital updates its knowledge on the diagnosis and treatment of Parkinson's disease.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaDdjYzhDSzB5OXNsRjIta3FjbWdzSno2ODZpYmFEY2puc0V4eWJScXJSMWVOYVR4VmRkaTZMQ0R2OHg4YnFyT1ZoWkdBck5LQzJERVgyREpTeDFTSmtwYUFXb1p3aE1RT0VibEd0SExPTFZfYjlDNUwxSHQzaTl3aFdES0NjZmVfTzJZNFViTjJ0VmVzVjQ5dTJaMEFrOTdPU0hTYVVva3dpd0ZfZm95YWxRN1Q4RThk?oc=5)
-
-2026-12-18 <span class="news-indication-tag">Parkinson's</span>
-
-<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaDdjYzhDSzB5OXNsRjIta3FjbWdzSno2ODZpYmFEY2puc0V4eWJScXJSMWVOYVR4VmRkaTZMQ0R2OHg4YnFyT1ZoWkdBck5LQzJERVgyREpTeDFTSmtwYUFXb1p3aE1RT0VibEd0SExPTFZfYjlDNUwxSHQzaTl3aFdES0NjZmVfTzJZNFViTjJ0VmVzVjQ5dTJaMEFrOTdPU0hTYVVva3dpd0ZfZm95YWxRN1Q4RThk?oc=5)
-
----
-
-### [2 dudes jump white guy for being schizophrenic thinking they was talking shit #fight #fights - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWFdlSzVsQi1KaHlsS3J1Sk1rVDJVSUpQYnBVd2hkdmptOHhXZFowUXNITXVReHJNRUtKWHZBc0FrZEhlQWhRTmIwUmRxMzhkNXN3WGRlamNmUGRPanBPdGo1cTVGOWdzNGxUeEJvMk9wXzBYSjVQZTFWR0hlc1U3X1RaNkNjMEZjUlRxUXYtYmJaNF9zS0hwQ3NmTXlXX3kxOXEyOURBSjJsczY1TEtIdUliMjQzRGhVbHpCNEVnSzNzbVdrcU1EM2ZhRjE4ZjNCektfNU5NV2IyUFQtbTgzcQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">schizophrenic</span>
-
-<span class="news-basis">Link: “schizophrenic” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWFdlSzVsQi1KaHlsS3J1Sk1rVDJVSUpQYnBVd2hkdmptOHhXZFowUXNITXVReHJNRUtKWHZBc0FrZEhlQWhRTmIwUmRxMzhkNXN3WGRlamNmUGRPanBPdGo1cTVGOWdzNGxUeEJvMk9wXzBYSjVQZTFWR0hlc1U3X1RaNkNjMEZjUlRxUXYtYmJaNF9zS0hwQ3NmTXlXX3kxOXEyOURBSjJsczY1TEtIdUliMjQzRGhVbHpCNEVnSzNzbVdrcU1EM2ZhRjE4ZjNCektfNU5NV2IyUFQtbTgzcQ?oc=5)
-
----
-
-### [Peter LeWitt, MD, on 5-Year InfusON Data for Continuous Subcutaneous Apomorphine Infusion in Parkinson Disease](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZFAzZTJUUjJEa3M3eHNyNlBHTVVtbkdTaHdmeHRxUVJybTFkWVBDb0pXUzJGS015UVZIdFlBMWdLZ3praTZ4amM5a2dleFlOcFh6SWZBenZkSEZTYUVaMGFNcnA3RTk5dWhxMFNxZkwza1hqbC1zRFkxNHR4akZ0aFFXdWEwRXJBc2lqMFl4dzJJVDdR?oc=5)
-
-2026-12-17 <span class="news-indication-tag">parkinson disease</span>
-
-<span class="news-basis">Link: “parkinson disease” → original (approved) indication</span>
-
-Source: [NeurologyLive](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZFAzZTJUUjJEa3M3eHNyNlBHTVVtbkdTaHdmeHRxUVJybTFkWVBDb0pXUzJGS015UVZIdFlBMWdLZ3praTZ4amM5a2dleFlOcFh6SWZBenZkSEZTYUVaMGFNcnA3RTk5dWhxMFNxZkwza1hqbC1zRFkxNHR4akZ0aFFXdWEwRXJBc2lqMFl4dzJJVDdR?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sodium. 10 predicted indications."
 permalink: /news/sodium/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Sodium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Sodium?">
-<strong>Sodium</strong> currently has <strong>20 news articles</strong>, with 10 predicted indications.
+<strong>Sodium</strong> currently has <strong>21 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Sodium with the latest healt
 <p><a href="{{ '/drugs/sodium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (20)
+## Related News (21)
 
 ### [Lorundrostat Safety: Monitoring Potassium, Sodium, and Kidney Function - HCP Live](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNl9KSGozQ1YwdEhPN0RqTk9DN1dycm1xYTdaaUNkcW9NQjZBRkRBNktWaV93c3pVelM3eEpnUGEybmVYSDFkNjM3dkNzcWgtRTRmVDdsSUV1NFNydnVoUkJwUFlURExsU3ZLUFBWOE9DclNXV1lOZlVHMS1IUExtaGNybVcxcFlEYWxIYzljQnhCRVJ6blFwd0xBRlY?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Sodium with the latest healt
 <span class="news-basis">Link: “sodium” → the news mentions this drug</span>
 
 Source: [HCP Live](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNl9KSGozQ1YwdEhPN0RqTk9DN1dycm1xYTdaaUNkcW9NQjZBRkRBNktWaV93c3pVelM3eEpnUGEybmVYSDFkNjM3dkNzcWgtRTRmVDdsSUV1NFNydnVoUkJwUFlURExsU3ZLUFBWOE9DclNXV1lOZlVHMS1IUExtaGNybVcxcFlEYWxIYzljQnhCRVJ6blFwd0xBRlY?oc=5)
+
+---
+
+### [Oral Vancomycin Therapy in Adults With Primary Sclerosing Cholangitis: A Single-Center Experience](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ2FuRW1RMVJmbGphTEtLa2g5MnVkRU1VOW9BYmhOem0yTERqR1lIOWlKZE4tOVV0UXdHcUczOEc5VDdRdkVXeGRwaFoySkVwVWNpZFlHMFFXYXpsMVhGWmR2c29mTEhYXzFFMFR3WE5memx1Y09jWHFlWFdIcWJLRXItbnlkaXBoVzl3ZDJVX210YVpLR0k2UzBSUkg1OXZsQUQ1ekQxbHlkbktWNzllZS00M09iUklQU3Eyc3lRaG1Ta2tlUW5LRkhpUWRucE15?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Vancomycin</span> <span class="news-indication-tag">sclerosing cholangitis</span>
+
+<span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ2FuRW1RMVJmbGphTEtLa2g5MnVkRU1VOW9BYmhOem0yTERqR1lIOWlKZE4tOVV0UXdHcUczOEc5VDdRdkVXeGRwaFoySkVwVWNpZFlHMFFXYXpsMVhGWmR2c29mTEhYXzFFMFR3WE5memx1Y09jWHFlWFdIcWJLRXItbnlkaXBoVzl3ZDJVX210YVpLR0k2UzBSUkg1OXZsQUQ1ekQxbHlkbktWNzllZS00M09iUklQU3Eyc3lRaG1Ta2tlUW5LRkhpUWRucE15?oc=5)
 
 ---
 

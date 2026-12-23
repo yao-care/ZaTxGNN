@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flucloxacillin. 10 predicted indications."
 permalink: /news/flucloxacillin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Flucloxacillin News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Flucloxacillin with the late
 </div>
 
 ## Related News (50)
+
+### [Childhood Adversity Linked to Later-Life Rheumatoid Arthritis in Canadians - Mirage News](https://news.google.com/rss/articles/CBMiggFBVV95cUxNSmItbFE1V3loekt0dFl0OFE3dGItam9hanliNkc0NHJ4M09aaUNhRkNKWHRZRFYydlNTenN4V1VueHBaVHVRcDg5WVlQTVg1eDRhQ2pWaTRRY0lRdFJGR0JBUUFFR3RhTy1QSWd6NG1wY1BScmRwLVd3WS1OZVY3eFdn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Mirage News](https://news.google.com/rss/articles/CBMiggFBVV95cUxNSmItbFE1V3loekt0dFl0OFE3dGItam9hanliNkc0NHJ4M09aaUNhRkNKWHRZRFYydlNTenN4V1VueHBaVHVRcDg5WVlQTVg1eDRhQ2pWaTRRY0lRdFJGR0JBUUFFR3RhTy1QSWd6NG1wY1BScmRwLVd3WS1OZVY3eFdn?oc=5)
+
+---
 
 ### [Inflammatory Arthritis Tied to VTE Risk Across Subtypes](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm1JSUFsQ3hNOWU0dnRaRFdISTctSmNic2Z1Zkx5WnpHSkljX2M5VjFwaUtaWEI1am5nUFl2YUdJRWUxVVJzenM0dGJEOGwtMXZza3AzUExfR1E5WXEwRmZFMVV0aGlPU20yQS1KV1J1eExVZzliTWU1dFRpb3pCOHVsOXFUUGJ5T2VvMkZtZGtfZTdRU3FrZkdzcmRhejBTOGZCN2ZsNVVNaTg?oc=5)
 
@@ -531,16 +541,6 @@ Source: [PIX11](https://news.google.com/rss/articles/CBMigwFBVV95cUxNQjh4U1pQSFB
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [Inshorts](https://news.google.com/rss/articles/CBMirAFBVV95cUxNdk9QQ3JlOWJtNEktVnZmRTFHRFR5dURZR3BuRXdmb2l1WFJZdVRSa2wzcWdCb2Z5ZzBGZW1nT1JhSkRPNF9zc1ZSNEQ1RzVIU0dxZzkzV1YtS2RqUkhWN2RjTllZMHRsREFtYTJjUFBmTEJLQ0daY3Q3QWRWQXBFdWd2SzZUNjFjZlhYRndIYjJOc0tZd2xHMS03dVdaMHBQSVRyejJDVWs1cmZJ?oc=5)
-
----
-
-### [Delhi govt makes reporting of leprosy cases mandatory, launches active case searches - ET HealthWorld](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUExFajVLX0hfRk4xc24zMjFUS2pXWlZ4dXcxdDNWeXZJb3N4S1VudjFQMWwtRXhLdm1oR1o4WUlMOENjWU45NXh5Y2M0QUlaa1Eta19LZHRfbTUtZ0tQdk5mbWhxdDR4R1hpaG9sQUc1ZHNJdlIzdURScVREUVhJNHkwbF84WHAxQk9TektWRGZEc3ZucFBuUmxuN0lmNTl2bUZDcEpjU0lnVm9XaklocWVmeEFJSjJMcXhIZDNxWklXSl80Q2Z2ckxxVVJMVk1XMHJRQWVjNno5cER3dFpqakVjWdIB6AFBVV95cUxNc1J6RnNVTkRTeWVKYmF2SkJCQkhwSVNDbEdob0FUSTl3WHJfY08ydVFPNDk2c2lIQjY4U3RncnpRQTJVdGFkLVNQOGFvRE5SUTdGRU1RNDg4R0pLcERwMVQ5UnRzZms5U21QNk5pajBwMkJHSGdDeXNWWTNWaHVKb0FTcmQ4NzVJR09aejJ6XzE3OTNfUjd3MmRCNE1tWThKVjJRUTFiWVZlRHdlOG1JNVRnQnJyUmlVTmFSZ3pKVnVsX05FeC15SC0zYjlDZ2t6cmJJWDBWaUZhZUJINkI1a0VPMVEwTFVU?oc=5)
-
-2026-12-10 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [ET HealthWorld](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUExFajVLX0hfRk4xc24zMjFUS2pXWlZ4dXcxdDNWeXZJb3N4S1VudjFQMWwtRXhLdm1oR1o4WUlMOENjWU45NXh5Y2M0QUlaa1Eta19LZHRfbTUtZ0tQdk5mbWhxdDR4R1hpaG9sQUc1ZHNJdlIzdURScVREUVhJNHkwbF84WHAxQk9TektWRGZEc3ZucFBuUmxuN0lmNTl2bUZDcEpjU0lnVm9XaklocWVmeEFJSjJMcXhIZDNxWklXSl80Q2Z2ckxxVVJMVk1XMHJRQWVjNno5cER3dFpqakVjWdIB6AFBVV95cUxNc1J6RnNVTkRTeWVKYmF2SkJCQkhwSVNDbEdob0FUSTl3WHJfY08ydVFPNDk2c2lIQjY4U3RncnpRQTJVdGFkLVNQOGFvRE5SUTdGRU1RNDg4R0pLcERwMVQ5UnRzZms5U21QNk5pajBwMkJHSGdDeXNWWTNWaHVKb0FTcmQ4NzVJR09aejJ6XzE3OTNfUjd3MmRCNE1tWThKVjJRUTFiWVZlRHdlOG1JNVRnQnJyUmlVTmFSZ3pKVnVsX05FeC15SC0zYjlDZ2t6cmJJWDBWaUZhZUJINkI1a0VPMVEwTFVU?oc=5)
 
 ---
 
