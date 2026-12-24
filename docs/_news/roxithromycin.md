@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Roxithromycin. 8 predicted indications."
 permalink: /news/roxithromycin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Roxithromycin News
@@ -41,6 +41,46 @@ This page combines the AI-predicted indications for Roxithromycin with the lates
 </div>
 
 ## Related News (50)
+
+### [London researchers identify lung-vessel growth mechanism in pulmonary hypertension study - London Daily News](https://news.google.com/rss/articles/CBMiugFBVV95cUxPck9QM3p5UHgzaVhpUDVlNEt5SjRVWTJGdDltS2gtWmhzRGxlRE5JRmZaSW5ZV3hJaTJQVm5HTHdkeVl0NEYxcVhzQU5fZUZldTE4MHFHRzB1RnhkZFUyY3lIakpMYW5TdnMzYWI5RHpiYzRwTmpETklFdGQ5elJlZGhXckJIQlVlNDA2TkZuU19SYTB4V2V6bEh5YzBMbnlwa2JzSk5KWS0wLUgxU0VlZzhHblhBZ0pGVWc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [London Daily News](https://news.google.com/rss/articles/CBMiugFBVV95cUxPck9QM3p5UHgzaVhpUDVlNEt5SjRVWTJGdDltS2gtWmhzRGxlRE5JRmZaSW5ZV3hJaTJQVm5HTHdkeVl0NEYxcVhzQU5fZUZldTE4MHFHRzB1RnhkZFUyY3lIakpMYW5TdnMzYWI5RHpiYzRwTmpETklFdGQ5elJlZGhXckJIQlVlNDA2TkZuU19SYTB4V2V6bEh5YzBMbnlwa2JzSk5KWS0wLUgxU0VlZzhHblhBZ0pGVWc?oc=5)
+
+---
+
+### [Researchers discovered a cause of pulmonary hypertension, and a possible treatment with an existing drug](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FVnpvMDRycUtwSmNYcTZtZHVzUlI5R1pwcFI5N2RYaGM2RFFoXzJDSW9OSmtPbW1zTXVWd0htUHZMQzZqWTZMWWl0NTUyeXNoYUV2aWpPeDRLeFl6?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FVnpvMDRycUtwSmNYcTZtZHVzUlI5R1pwcFI5N2RYaGM2RFFoXzJDSW9OSmtPbW1zTXVWd0htUHZMQzZqWTZMWWl0NTUyeXNoYUV2aWpPeDRLeFl6?oc=5)
+
+---
+
+### [My end-of-year wrap-up: Chronic illness edition - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMilAFBVV95cUxPM0J0RmVtYk4tWDJKNnNxeVdVajVPVDMzeV9hLTNDZWwtVl9hWDZnRmJiMHNIZFR4ekdBTi1kMmVHdFdSM19fU0xzVm5KSk5VR3FEM1lIckpwMmpLZGxLT3hMbHN0XzNuSXNrUkk2WmNZSGNXakxFczJJdnJJTEF3T0xVUXJhUVV3UmZBdWNGcWhaZnJK?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMilAFBVV95cUxPM0J0RmVtYk4tWDJKNnNxeVdVajVPVDMzeV9hLTNDZWwtVl9hWDZnRmJiMHNIZFR4ekdBTi1kMmVHdFdSM19fU0xzVm5KSk5VR3FEM1lIckpwMmpLZGxLT3hMbHN0XzNuSXNrUkk2WmNZSGNXakxFczJJdnJJTEF3T0xVUXJhUVV3UmZBdWNGcWhaZnJK?oc=5)
+
+---
+
+### [Study reveals how estrogen supports blood vessel growth in pulmonary hypertension - Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxQRFRtb2ZhSzhkYzkxUUNMS09ubWRvTjJ4U2hqUjBvRWRzZTZsdTFidkRGQ2J0MEZ0WmlGQWNXS0E1Q2d4ZzN5VHk4LUg1SEEwd1hTT1lCOVZMUV91TVBsbHRFUkhBSzFUeUgtUGczTDM4T0JHT08ydzh4NFBjSTFtTDJ2R2NZeTg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [Medical Xpress](https://news.google.com/rss/articles/CBMihwFBVV95cUxQRFRtb2ZhSzhkYzkxUUNMS09ubWRvTjJ4U2hqUjBvRWRzZTZsdTFidkRGQ2J0MEZ0WmlGQWNXS0E1Q2d4ZzN5VHk4LUg1SEEwd1hTT1lCOVZMUV91TVBsbHRFUkhBSzFUeUgtUGczTDM4T0JHT08ydzh4NFBjSTFtTDJ2R2NZeTg?oc=5)
+
+---
 
 ### [CalciMedica to Host Virtual KOL Event on January 6, 2027: Auxora for Chronic Thromboembolic Pulmonary Hypertension - The Manila Times](https://news.google.com/rss/articles/CBMilAJBVV95cUxNLWNwZlJjRHdYVDFsQ25zbEgyanNxellOR01EejcwQU12RWFrMzdOVzdKd1BkaTlYRTRZRm8zR1hXbUJsOXdLMnNLcUZ0emtTZDIyczlqU2hYNGpDVnU5RHhHal8tWm50UlB0eFVDU0hjcjhTX2FyanRMOWZDVy1vYl9wa2FiOGpHSkZoTm1RX1E5V0dfanlPZWhHQjJCWWVSZk03OFFMUlgwN0hySGc4eEs0ZTF0dF8teDJNN2NmeDhlWWtBaGxrVVAtMWI4Wm5VOE00X3NKMldydGRINGlFR2pIV3NnVWNaZ3B1NkEtOFh3MjRqVlBYR01lYW0zUU1PUng2bDlCQTdOSGJxbkI4QVkyVDfSAZoCQVVfeXFMUFRLTzdvN0xzZ2xYN2YzSGRoTFVxMWNtSUtmT3NxT2plWFhRSHRncVVHcGozdmEydjNtWm5IZ1NhNjVoVlFPTjEwejVMRGdiWG9zaUhIM2hSMXVVb2dVRVRhMHNlQjdtWlpUZ0pxVWFremtXWDY2ekE0ejRRV0ZBaFZHNTlYQW5ZdUdPYTA5SW9HMUlWaGhRX05iTzV6RV9VNFFZNGdxUVBOQU53MElPbWp0Nm5BMlhSZl8xNG83SGNaMEVLM2FrQ3ZTTUNRYXVaOFItWFBEc0paQlJoV3dYOFlnZ2pmV3cxT3BBS1J0THExME9CcWRHTFM2cmR6VUcxcmhDeTNfamhIRHZIX2pSQUF3R3FhQjN6UXRn?oc=5)
 
@@ -499,46 +539,6 @@ Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMio
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE13X0pnNGFWTXpOUTYtT0dhZGM3Z2s1RXhxWjVIcXMzamJuMTlOTElxWWxTYnlGa19keExFbThhX2VMNHJyRk5oZHlKTGtUbl8zRy1aSHM3Q2o4V21mQW1mVXZVYUwyd09PUjJiaVltY1JndDFIamtWWE1R?oc=5)
-
----
-
-### [TRPM6 variant rs3750425 linked to pulmonary hypertension risk in exploratory study](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYkVYVGVZLUNTX21JeW1LRlRlWmJnb3haRE1lYjdBbU1OOVVCSHQ4WmduS3V3c0lWSm9memY2T2xKbVgxemlrYmtKTkVGdlZVaGlXSEFJY1VYaHNwTnEtNXpoYjJZNXcxNWxjMEZzbXlKLWIxV2FybVFEOTVhSHFGS3BYcWZXNjZxZW5xdldxMFk4QXFyemQ4dWduV3RGV2xCYzhlcDZ1WWdXdDQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYkVYVGVZLUNTX21JeW1LRlRlWmJnb3haRE1lYjdBbU1OOVVCSHQ4WmduS3V3c0lWSm9memY2T2xKbVgxemlrYmtKTkVGdlZVaGlXSEFJY1VYaHNwTnEtNXpoYjJZNXcxNWxjMEZzbXlKLWIxV2FybVFEOTVhSHFGS3BYcWZXNjZxZW5xdldxMFk4QXFyemQ4dWduV3RGV2xCYzhlcDZ1WWdXdDQ?oc=5)
-
----
-
-### [Lincoln dig reveals remains of a medieval leprosy hospital](https://news.google.com/rss/articles/CBMivgFBVV95cUxQWDRRWS1KeDhJb29JWmwxYmpCMkM2bFJjclhBcFVQci1vbjMxU1haenlxZHNNR0IxSFZfbGlzN3ZXZS1MTi1fU0ZEaTBVem92TjBzTVhSZVZ0T0hsYnNxemlXWlQzMXVmSFN2ek1sWlVTQ1pTMXNNbjA3bWIwZWdaeXdsdnlLOE5LY0psTS1YXzJrWlJGX3d6ZXZfSXhjdGhFU2k2YVk1RVBaaEc4QkVDVGJsMDQ0cU5VbVBOd2JR?oc=5)
-
-2026-12-06 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [KarloBag.eu](https://news.google.com/rss/articles/CBMivgFBVV95cUxQWDRRWS1KeDhJb29JWmwxYmpCMkM2bFJjclhBcFVQci1vbjMxU1haenlxZHNNR0IxSFZfbGlzN3ZXZS1MTi1fU0ZEaTBVem92TjBzTVhSZVZ0T0hsYnNxemlXWlQzMXVmSFN2ek1sWlVTQ1pTMXNNbjA3bWIwZWdaeXdsdnlLOE5LY0psTS1YXzJrWlJGX3d6ZXZfSXhjdGhFU2k2YVk1RVBaaEc4QkVDVGJsMDQ0cU5VbVBOd2JR?oc=5)
-
----
-
-### [Reported cases of leprosy, 2024 | Global Health - Our World in Data](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOUhVeFA4N0llTlR5djdyemM1ampfQTk2MFc1V1RodHVmZUZnQnVUMktXTGdQTTJNU3J6bXJmTWRWZjA5VmVxV1gwQWVicEpVbUVQYnhpSkJiNmQ0NF9wZ3VQS29SdHhGcXM3OFNYSUtWOTc0VEUxVHh1TjNGY294NXppTWFiMTdacDJHWnhuQmRZcTVJem4yWVBXNUJMd1VNcXp1bXZEN3NmcGVfYnhhcURXa2gzS2ZGZ3E4SnNsTndaTno1c0JQOVA5V29jbGJZYkVEUVVn?oc=5)
-
-2026-12-06 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [Our World in Data](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOUhVeFA4N0llTlR5djdyemM1ampfQTk2MFc1V1RodHVmZUZnQnVUMktXTGdQTTJNU3J6bXJmTWRWZjA5VmVxV1gwQWVicEpVbUVQYnhpSkJiNmQ0NF9wZ3VQS29SdHhGcXM3OFNYSUtWOTc0VEUxVHh1TjNGY294NXppTWFiMTdacDJHWnhuQmRZcTVJem4yWVBXNUJMd1VNcXp1bXZEN3NmcGVfYnhhcURXa2gzS2ZGZ3E4SnNsTndaTno1c0JQOVA5V29jbGJZYkVEUVVn?oc=5)
-
----
-
-### [Leprosy-Affected Adults in Pakistan Report Greater Confidence After Storytelling Programme](https://news.google.com/rss/articles/CBMitgFBVV95cUxOVW9maXQwTXdxaVdaSDlnZld0Mko5ZDBWbkJLSVdTei10OE5HUTkxRlJvWnZkQmt1ZmthWTlGWF8xQWRXandNVWdQcVlPQVJvWlJfX3Utb2JPa2p4bFEzczA0VE1NbzRBV184M3FsSDcxa05fQjZTSTVWVVFraFYtWS1hV0JTZjFrNzRYTlFLT2V1amt4c3dYOXpaYUpWNEZGWWNjaE44WWh3YmxhSHFlbnJ5M1dEUQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitgFBVV95cUxOVW9maXQwTXdxaVdaSDlnZld0Mko5ZDBWbkJLSVdTei10OE5HUTkxRlJvWnZkQmt1ZmthWTlGWF8xQWRXandNVWdQcVlPQVJvWlJfX3Utb2JPa2p4bFEzczA0VE1NbzRBV184M3FsSDcxa05fQjZTSTVWVVFraFYtWS1hV0JTZjFrNzRYTlFLT2V1amt4c3dYOXpaYUpWNEZGWWNjaE44WWh3YmxhSHFlbnJ5M1dEUQ?oc=5)
 
 ---
 

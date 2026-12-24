@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Rivaroxaban with the latest 
 
 ## Related News (50)
 
+### [Computational Analysis Links Macrophages to Rheumatoid Arthritis Genetic Risk](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVGZaNUY0Z0l0Skh5M182VzE3bk11V0NlNHgyRnE1bkFVMGZfWmZGTmNwam1oY1poX3R4clZOMjBJdzJJNmZiZjJXVjI0RmRKTy1BYnhDWmtZd1hidFdKek9FdlFObnMzY3J4NnJBRm9SWlFTME1lYjdxbjRXYzFYWllfeVV4cTdmZVAtRWpOc3dFTUtLeHg2REpYTVNyVGsyc01WWA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVGZaNUY0Z0l0Skh5M182VzE3bk11V0NlNHgyRnE1bkFVMGZfWmZGTmNwam1oY1poX3R4clZOMjBJdzJJNmZiZjJXVjI0RmRKTy1BYnhDWmtZd1hidFdKek9FdlFObnMzY3J4NnJBRm9SWlFTME1lYjdxbjRXYzFYWllfeVV4cTdmZVAtRWpOc3dFTUtLeHg2REpYTVNyVGsyc01WWA?oc=5)
+
+---
+
 ### [Patients in Remission Still Reported Fear of Exercise in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdVREUlppeldTUnFyZS1UMkZOR2prS3U4UTRmNEg1ZnZHWXlobllqMEdvbVUzeVBsNHBEOFAyR2p3QTNMREN2czNmTy02dllybnZzaDV6dVowU3BvTmdjMXNxYXdJSUQyVlJ1Q2VNcklQb0dGcWw5MC01TTdtYXF4T3NOMTduMHRSS2JRTHBNRkRzcDVZLWRzZHRMZkRBb0dDaUxadA?oc=5)
 
 2026-12-24 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
@@ -535,16 +545,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNODVv
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMitgFBVV95cUxPejVWeHYxMEVkRXRhZUFHVWZUektOYkxnejBxOTNreGktN1dnTnlpemdQaU9ocUx1eVAtcjZBSXg0U1lERXVIQmlQSFlYU0ZxNHE0TWk4djJ1OFJTakFTSjJVazhtRVVNb1A3dGtDOUs0NUhYTTdPWHNrMF9kMjBjU0lOa01TajEwNXA3Qmdxb0RuUUFaRUk2TXRVQnJ2QXdRekFzb0lUeFVzUnZmb1RyVENUODVMQQ?oc=5)
-
----
-
-### [Researchers Map Rheumatoid Arthritis Origins for Prevention](https://news.google.com/rss/articles/CBMimAFBVV95cUxQa1pqWnkzdlBYaUo5V09CeW5WZnhRbk40S3J1T3FKc3A1anJSRFk2TURXNGI5VE1tb1pQOHpBbXhsaGMtRG1EdTVIZ1o2b2Noazd3cFF3REZpelNFWTkyNENLdHdMWjREN09pZHF4V1dtZExtTHpYRzI3c1pWcHlNbjlTUF9KV19aUHUzY1JBbUJZYm9NaW1Ldg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMimAFBVV95cUxQa1pqWnkzdlBYaUo5V09CeW5WZnhRbk40S3J1T3FKc3A1anJSRFk2TURXNGI5VE1tb1pQOHpBbXhsaGMtRG1EdTVIZ1o2b2Noazd3cFF3REZpelNFWTkyNENLdHdMWjREN09pZHF4V1dtZExtTHpYRzI3c1pWcHlNbjlTUF9KV19aUHUzY1JBbUJZYm9NaW1Ldg?oc=5)
 
 ---
 

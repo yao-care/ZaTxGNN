@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Pramipexole with the latest 
 <li>polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis</li>
 <li>congenital disorder of glycosylation with defective fucosylation</li>
 <li>retinal dystrophy with or without extraocular anomalies</li>
-<li class="indication-matched">schizophrenia<span class="indication-tag">📰 schizophrenia</span></li>
+<li class="indication-matched">schizophrenia<span class="indication-tag">📰 schizophrenic</span></li>
 <li>atypical glycine encephalopathy</li>
 </ul></li>
 </ul>
@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Pramipexole with the latest 
 
 ## Related News (50)
 
+### [What is Postpartum Psychosis?](https://news.google.com/rss/articles/CBMicEFVX3lxTE44aHVKSmNwNW5JbE5WaW9jSUIyRkVzNWpURjNPOWdfeWNieEQ0RDlFVFJvN1JNellFVlQzNVVhSkFGcDRhYURPVDBydGF6VmhScm1rdmhkdVM4RS1Hb0ltemxQWjU1bXpQSE04Sm5helLSAXZBVV95cUxNLVJVeU1oUktIam1BcmlhR05ERlJ3WW9XY3ZDaS01THp1dVRqbmpSU214VWNUZi15MDVNYkh2dVB3cEZWUmFGdFFkS1NJY21hX2l4RkdLSS1zZlJNUk1HS3dka056eEwzckdLazRsZTNERlZWM1p3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [PIX11](https://news.google.com/rss/articles/CBMicEFVX3lxTE44aHVKSmNwNW5JbE5WaW9jSUIyRkVzNWpURjNPOWdfeWNieEQ0RDlFVFJvN1JNellFVlQzNVVhSkFGcDRhYURPVDBydGF6VmhScm1rdmhkdVM4RS1Hb0ltemxQWjU1bXpQSE04Sm5helLSAXZBVV95cUxNLVJVeU1oUktIam1BcmlhR05ERlJ3WW9XY3ZDaS01THp1dVRqbmpSU214VWNUZi15MDVNYkh2dVB3cEZWUmFGdFFkS1NJY21hX2l4RkdLSS1zZlJNUk1HS3dka056eEwzckdLazRsZTNERlZWM1p3?oc=5)
+
+---
+
 ### [Vyvanse: Why Popular ADHD Medication Is Called The 'Divorce Drug' - Health and Me](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWDJwNVh0ZlZ2d1Q1bHhyT2lTUUx5TUpEbGxWVWpHSmt0WmY4U1VENTM0U3FMVlhGdGVZQ0pFUFJZQ2hLallGUy1wRVBoTkpQUmI0X0NHZVRPdVRzQzByUGo2Mm1PbkhFd0RzdWViUHA1Qk1YU29PSXQ4bXVBVlJKdklwWnpjZklPbXBuS2N1aGt2VnFuMi1UblllYjFQaEZzd18tT3lVMHZtcW5PN0RrS0JRZzVsMTVyUnVXMG5WeTBTQQ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">ADHD</span>
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Pramipexole with the latest 
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L4)</span>
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWDJwNVh0ZlZ2d1Q1bHhyT2lTUUx5TUpEbGxWVWpHSmt0WmY4U1VENTM0U3FMVlhGdGVZQ0pFUFJZQ2hLallGUy1wRVBoTkpQUmI0X0NHZVRPdVRzQzByUGo2Mm1PbkhFd0RzdWViUHA1Qk1YU29PSXQ4bXVBVlJKdklwWnpjZklPbXBuS2N1aGt2VnFuMi1UblllYjFQaEZzd18tT3lVMHZtcW5PN0RrS0JRZzVsMTVyUnVXMG5WeTBTQQ?oc=5)
+
+---
+
+### [Can Black Mold Really Cause Rage Or Psychosis? What Doctors Say - Blavity News](https://news.google.com/rss/articles/CBMifEFVX3lxTE8tVHFVQnpUbENLRGVhZDhIcFN3ZVFZTG1sR2FNbzhNWWRoMkMwYnhjYklzQmhobzBhZUpTRU14SzVNR0pmSklPcHdsdG1wVlBCUTZuZ3o5QXNQdnFxaHNsa0ZTdEJNal9ZZGRoQjJydVM0T19yZklSQ1RXVnI?oc=5)
+
+2026-12-23 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Blavity News](https://news.google.com/rss/articles/CBMifEFVX3lxTE8tVHFVQnpUbENLRGVhZDhIcFN3ZVFZTG1sR2FNbzhNWWRoMkMwYnhjYklzQmhobzBhZUpTRU14SzVNR0pmSklPcHdsdG1wVlBCUTZuZ3o5QXNQdnFxaHNsa0ZTdEJNal9ZZGRoQjJydVM0T19yZklSQ1RXVnI?oc=5)
 
 ---
 
@@ -134,6 +154,16 @@ Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRENZ
 
 ---
 
+### [Drug-related psychosis prevalent across Ireland, data suggests - The Christian Institute](https://news.google.com/rss/articles/CBMinAFBVV95cUxNWUJ2OUlZeWRndi1xYVFWYVZwRWVSSUE5b0g2VlJfazhMdERkZzdxWE1xR3dPcE5JODJqdU11d3Bmdks5TTFUeHZkcnNDVDdQZVZuVU5WMGpJNndvOWxuSW5yckNvdkNqd25INVNHR3NibHZ6YVNhdTI1RnA3LXVwcWN0QkRWODh4OTlnU0FsaW90SEJrOGZ3dTdiVTE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [The Christian Institute](https://news.google.com/rss/articles/CBMinAFBVV95cUxNWUJ2OUlZeWRndi1xYVFWYVZwRWVSSUE5b0g2VlJfazhMdERkZzdxWE1xR3dPcE5JODJqdU11d3Bmdks5TTFUeHZkcnNDVDdQZVZuVU5WMGpJNndvOWxuSW5yckNvdkNqd25INVNHR3NibHZ6YVNhdTI1RnA3LXVwcWN0QkRWODh4OTlnU0FsaW90SEJrOGZ3dTdiVTE?oc=5)
+
+---
+
 ### [Brain recordings reveal a double hit behind listening struggles in children with ADHD](https://news.google.com/rss/articles/CBMirwFBVV95cUxQa3dwenEwSEdYWVZjZk1kSTZsbU41QXV4bFlkb0h6ZENfWUJVMVpzYXdNZmYxVl9ReXFJUXdaaHpJZWpMVWI0dnRmc2RUQ2VCQ0w0dmJUSG9rSEJHVGdGbHdoclRhbVRnaDB6MzlXbjNnNi16QU8wdE45Q1ZyTkxTZXhEQ1BSRnRfZDlJMUUzbkxlejZxS2piMHo2eFdERWozTEhaQU8wZXVNOU5yYzJZ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">ADHD</span>
@@ -161,6 +191,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMihwFBVV95cUxNNXNoRlhTdldDR2lXM3R5bGdNRmZDSXNHMVNDWTkyMVI4cnJZV3RqVmdQSFlUWkY4SlJxdm1oc05ZUmVEdmJoZGwzR3luOE9YR19obUU5Q3g4MnFYblh6cUd2X0dpY1l6eVdRVE43T21tel9CNWtSUFVPMGNhd3BwVW44WW1DV00?oc=5)
+
+---
+
+### [Med Op-Ed: Gaps in Care for Psychosis, Autism, and Opioid Use Disorder](https://news.google.com/rss/articles/CBMirwFBVV95cUxNaTFKQVZYdXFuekNFblhTWkxSOGtOSjlycnRFaGQwVTRPaWZEQXVtWnpXZkU1dXFoLTduTjJZQWZncUxJdEV5OVNDdDVBZS0zTVNBRVo2Xzg5VWRqWkVmaG94Rkd3a0RlTDQ5SDZMSW8yNHV5WGpSSTI4RGxvU2lRb1hjUkF1ZmtLWkp6Sm1DdWRiS2JhanhUelZmYVVBbVNaT29MU3lxVkt2OWVLT2lJ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMirwFBVV95cUxNaTFKQVZYdXFuekNFblhTWkxSOGtOSjlycnRFaGQwVTRPaWZEQXVtWnpXZkU1dXFoLTduTjJZQWZncUxJdEV5OVNDdDVBZS0zTVNBRVo2Xzg5VWRqWkVmaG94Rkd3a0RlTDQ5SDZMSW8yNHV5WGpSSTI4RGxvU2lRb1hjUkF1ZmtLWkp6Sm1DdWRiS2JhanhUelZmYVVBbVNaT29MU3lxVkt2OWVLT2lJ?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WdGttZHY1Tk
 <span class="news-basis">Link: “schizophrenic” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [Irish Mirror](https://news.google.com/rss/articles/CBMimwFBVV95cUxOT19jN2thUVpkNDhiWXBkaGFtejBDY1pWZlZfZ2VTS3p5aGJfNU9vOTFYSm1FRmFKS24xNUM3cGhzT0FBRjNRbDNlLUMzZ0djRGpZOGVlOGFIdmpwOEhacktyYjl1WFFxdWhPRlM3UzVic0s1cDYyREJtMFJqZU1yTWt6RWJXdTkzQkF2Wmt0UWRfMFROTXlsZm4wQdIBoAFBVV95cUxQVXV2LW1qT0x6U1NKSjNnLVZZRnF5dUpnR3pRR3pJa09VTXEzanFHcTI5Ym5JaW8xTFR0dUpVblZqMWZIX1ppMGluM1lXcWlMVUN3TENsTGcyZjRoRm9IZUhtRVlzOVk2Z2FNM1Q0TVFnRXl1YTl6LURHRWtuaktzd0lxSnBqWUpuRGpzNHJWLXRobWhUOXl6OGJNcENBTmo4?oc=5)
-
----
-
-### [Speech-Turn Model Outperforms Averaged Embeddings in Chilean Psychosis Study](https://news.google.com/rss/articles/CBMiowFBVV95cUxOTmFCb1V5MWFTWUxBNFB4empOUGtDdWxBQ2o0X1NVbmhsQXFNMXFZc1RoTExWSnlMdlZ0ejFMajFpY2hVNnppc1E3ZWJVM3AtYThlNDVMcTJ2OWxnX3hzVG9rSnk5QlJQRmhTc2ZJZ0pnbGRkYVBvZDJjbExZd3pZOC1oWVU1ZzRtNXVLY0RyUk8zbEpOYlVnYVVGS1pMX2FtQ1Vz?oc=5)
-
-2026-12-21 <span class="news-indication-tag">psychosis</span>
-
-<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxOTmFCb1V5MWFTWUxBNFB4empOUGtDdWxBQ2o0X1NVbmhsQXFNMXFZc1RoTExWSnlMdlZ0ejFMajFpY2hVNnppc1E3ZWJVM3AtYThlNDVMcTJ2OWxnX3hzVG9rSnk5QlJQRmhTc2ZJZ0pnbGRkYVBvZDJjbExZd3pZOC1oWVU1ZzRtNXVLY0RyUk8zbEpOYlVnYVVGS1pMX2FtQ1Vz?oc=5)
-
----
-
-### [Bilateral Self-Enucleation in a Patient With Suspected Substance-Induced Psychosis: A Case Report](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVkNWZzUwQjJHdGtfXzNkZHNIcTBib21Ec3NUYWRYU3dlMWJNcVExM1dSbDZjX29VNzlyQmtqTmFtTGNjQ1NOT1ROejVRcUVtMEZrVVNRenJqb3lDSFVaR3RlTHh0cmtaSzNZS1kzR1d0bjZsNHNSbTctMGE1aUxRa3FGckpkSUR4dHdBN0lMREM4U29HdERpWjBlWFYta0YwODBzRFlONWZFdlR3LXlfZjg2SVNuQzE4NTFGb1pQb3lLLUZER3FiY2RaSlJQdTlf?oc=5)
-
-2026-12-20 <span class="news-indication-tag">psychosis</span>
-
-<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVkNWZzUwQjJHdGtfXzNkZHNIcTBib21Ec3NUYWRYU3dlMWJNcVExM1dSbDZjX29VNzlyQmtqTmFtTGNjQ1NOT1ROejVRcUVtMEZrVVNRenJqb3lDSFVaR3RlTHh0cmtaSzNZS1kzR1d0bjZsNHNSbTctMGE1aUxRa3FGckpkSUR4dHdBN0lMREM4U29HdERpWjBlWFYta0YwODBzRFlONWZFdlR3LXlfZjg2SVNuQzE4NTFGb1pQb3lLLUZER3FiY2RaSlJQdTlf?oc=5)
-
----
-
-### [Resident in psychosis causing disturbance at sober home, Scottsdale AZ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOMVZrTGJnQnp0bl8ycDFrc2dHNklYd3lGLVRFTXVVNVVNbHNzMkwwQzh5MEVEZmNPZDFqdkxubmp6NFN0Qi1VSzV2LUhiOG9hSF9QeDZIeXFwSmxxSFJ5U2YxMXhzNDhqaUUxdTZhV014RUFSWHZRc1pnUi1Fbll2QWw2MkwzcnJzS0JkSzVtMU5fbXJTcE0ybzFWcEhpRWR6ZDYxeTVqLTB6bW40YXNRSGZDSVFqUXVES0pLZ3pRenFVRzNQUmc?oc=5)
-
-2026-12-20 <span class="news-indication-tag">psychosis</span>
-
-<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOMVZrTGJnQnp0bl8ycDFrc2dHNklYd3lGLVRFTXVVNVVNbHNzMkwwQzh5MEVEZmNPZDFqdkxubmp6NFN0Qi1VSzV2LUhiOG9hSF9QeDZIeXFwSmxxSFJ5U2YxMXhzNDhqaUUxdTZhV014RUFSWHZRc1pnUi1Fbll2QWw2MkwzcnJzS0JkSzVtMU5fbXJTcE0ybzFWcEhpRWR6ZDYxeTVqLTB6bW40YXNRSGZDSVFqUXVES0pLZ3pRenFVRzNQUmc?oc=5)
-
----
-
-### [Man with schizophrenia off meds sees hallucinations at hotel, Gastonia NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPcnExeWxnWVZmdU5iRUc1Q3BKQkNrNW5iS0RHSkJxSmpMVWZiR05SQjhOQ09UN3RVQXdpYU9NR2wxWHhxb0NRWTViaVhqb0xvUG9fQ0hHWTZFdlRLc3EwUkF4RnVBYzBNV0dpOFlfWjNjUHU3Tm9zd1k3SWdNakpsTFdIMjZZWDQzZjB4SjNoWlJqVWg3VVVYcmhJYnpUelpWTlF0VUw0a2VNOXhlX29aSV90OHdZblFqNGt0R21sbkx4YmplLXR0bWZ3?oc=5)
-
-2026-12-20 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPcnExeWxnWVZmdU5iRUc1Q3BKQkNrNW5iS0RHSkJxSmpMVWZiR05SQjhOQ09UN3RVQXdpYU9NR2wxWHhxb0NRWTViaVhqb0xvUG9fQ0hHWTZFdlRLc3EwUkF4RnVBYzBNV0dpOFlfWjNjUHU3Tm9zd1k3SWdNakpsTFdIMjZZWDQzZjB4SjNoWlJqVWg3VVVYcmhJYnpUelpWTlF0VUw0a2VNOXhlX29aSV90OHdZblFqNGt0R21sbkx4YmplLXR0bWZ3?oc=5)
 
 ---
 

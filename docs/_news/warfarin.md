@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Warfarin with the latest hea
 
 ## Related News (50)
 
+### [Computational Analysis Links Macrophages to Rheumatoid Arthritis Genetic Risk](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVGZaNUY0Z0l0Skh5M182VzE3bk11V0NlNHgyRnE1bkFVMGZfWmZGTmNwam1oY1poX3R4clZOMjBJdzJJNmZiZjJXVjI0RmRKTy1BYnhDWmtZd1hidFdKek9FdlFObnMzY3J4NnJBRm9SWlFTME1lYjdxbjRXYzFYWllfeVV4cTdmZVAtRWpOc3dFTUtLeHg2REpYTVNyVGsyc01WWA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVGZaNUY0Z0l0Skh5M182VzE3bk11V0NlNHgyRnE1bkFVMGZfWmZGTmNwam1oY1poX3R4clZOMjBJdzJJNmZiZjJXVjI0RmRKTy1BYnhDWmtZd1hidFdKek9FdlFObnMzY3J4NnJBRm9SWlFTME1lYjdxbjRXYzFYWllfeVV4cTdmZVAtRWpOc3dFTUtLeHg2REpYTVNyVGsyc01WWA?oc=5)
+
+---
+
 ### [Patients in Remission Still Reported Fear of Exercise in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdVREUlppeldTUnFyZS1UMkZOR2prS3U4UTRmNEg1ZnZHWXlobllqMEdvbVUzeVBsNHBEOFAyR2p3QTNMREN2czNmTy02dllybnZzaDV6dVowU3BvTmdjMXNxYXdJSUQyVlJ1Q2VNcklQb0dGcWw5MC01TTdtYXF4T3NOMTduMHRSS2JRTHBNRkRzcDVZLWRzZHRMZkRBb0dDaUxadA?oc=5)
 
 2026-12-24 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
@@ -528,16 +538,6 @@ Source: [SciTechDaily](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTGZn
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeDQxdzZ3UlVTRm41Q1pEYmZCNUZLOThHQzdJUkN1cHAwZ3ZHSEZRNTBCcTlNSmhYNXRNRm03TzRKVUZKVmJUay1RNFlmNDNGYTRDcVRWX1JkUzhURnkzbXBBemNIWFVuTXRSMGtTRFFKTjNUTE1JUlVob1VjM3E0TTROeTd4ZTZzaTMwcTZGOUtIcXdWblBhaFpGTWk2eFE?oc=5)
-
----
-
-### [A Recent Study Links "Keto-Friendly" Sweeteners to Blood Clots. Doctors Explain Which to Avoid - Men's Journal](https://news.google.com/rss/articles/CBMiekFVX3lxTE5kdlpSVkJiVWo2bVV4VGVmT1B5WlBFWUxSOU9MdnJ6S3BUcW5zRU8tanBJY0piT1ZhMTgtSmxxczJaTjVHWjZnaXpsTHR5VFVKWW5DRXdTUm05eThQdWJMOF96bHU2blp0ekgwdGllRlpjVFBOQ0QyQmFB?oc=5)
-
-2026-12-01 <span class="news-indication-tag">blood clots</span>
-
-<span class="news-basis">Link: “blood clots” → original (approved) indication</span>
-
-Source: [Men's Journal](https://news.google.com/rss/articles/CBMiekFVX3lxTE5kdlpSVkJiVWo2bVV4VGVmT1B5WlBFWUxSOU9MdnJ6S3BUcW5zRU8tanBJY0piT1ZhMTgtSmxxczJaTjVHWjZnaXpsTHR5VFVKWW5DRXdTUm05eThQdWJMOF96bHU2blp0ekgwdGllRlpjVFBOQ0QyQmFB?oc=5)
 
 ---
 

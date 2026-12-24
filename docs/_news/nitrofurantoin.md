@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Nitrofurantoin with the late
 
 ## Related News (50)
 
+### [Computational Analysis Links Macrophages to Rheumatoid Arthritis Genetic Risk](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVGZaNUY0Z0l0Skh5M182VzE3bk11V0NlNHgyRnE1bkFVMGZfWmZGTmNwam1oY1poX3R4clZOMjBJdzJJNmZiZjJXVjI0RmRKTy1BYnhDWmtZd1hidFdKek9FdlFObnMzY3J4NnJBRm9SWlFTME1lYjdxbjRXYzFYWllfeVV4cTdmZVAtRWpOc3dFTUtLeHg2REpYTVNyVGsyc01WWA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVGZaNUY0Z0l0Skh5M182VzE3bk11V0NlNHgyRnE1bkFVMGZfWmZGTmNwam1oY1poX3R4clZOMjBJdzJJNmZiZjJXVjI0RmRKTy1BYnhDWmtZd1hidFdKek9FdlFObnMzY3J4NnJBRm9SWlFTME1lYjdxbjRXYzFYWllfeVV4cTdmZVAtRWpOc3dFTUtLeHg2REpYTVNyVGsyc01WWA?oc=5)
+
+---
+
 ### [Patients in Remission Still Reported Fear of Exercise in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdVREUlppeldTUnFyZS1UMkZOR2prS3U4UTRmNEg1ZnZHWXlobllqMEdvbVUzeVBsNHBEOFAyR2p3QTNMREN2czNmTy02dllybnZzaDV6dVowU3BvTmdjMXNxYXdJSUQyVlJ1Q2VNcklQb0dGcWw5MC01TTdtYXF4T3NOMTduMHRSS2JRTHBNRkRzcDVZLWRzZHRMZkRBb0dDaUxadA?oc=5)
 
 2026-12-24 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
@@ -531,16 +541,6 @@ Source: [IndexBox](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaWpyeTh0
 <span class="news-basis">Link: “sclerosing cholangitis” → predicted indication “sclerosing cholangitis” (L5)</span>
 
 Source: [CASRAI](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRXZoN3RFZXd2X3BrMHMtLUVBUXRzQjdlZ1k4TC1KX2hFSG82bWwtRjZJclU1SFdTc3NZTmkwdFY3cTRaMXYtc0Y2Q0QtM0VyeE5XOWlrTS1YR1hQR3dpSjl3X2FfcHlEZzBoMTFJUTBwdV85TDZxWnE2cmI5S2VPZzc3eTJoSmk4MV9SMnNsTUQ4eVpDc001TjJFZ0k?oc=5)
-
----
-
-### [Proteinuric Versus Non-proteinuric Diabetic Kidney Disease in Type 2 Diabetes: Prevalence, Risk Stratification, and Treatments](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOblhkYnZ3aUl2bHJYWlZ5TzQ1d19MS3hYcFJ6cE5lR0k4a1piVVQ3WERscTZYM29YRndvMXVGNVFCZkl0c0M5ODEwLU13d2FoV3JLbWtrZ2NESDlOeUFtOXNHeVhUeWtlWUpPRUtETlhrcktmRzA0Sm1ETVpqYWozcFJQalo5OXdhVjZyc3dia1pDelhFUEFlVHRfNDFVWGxCUnN6M21hTFJmOG9uR2FoWk9TLXQ2UzMxQUh5bWl2OG5NcnA5dzJHblNTS09SdFZkOWhRcTNhRE5rSEFkUlZ4U1FEVzd0QlV3TGFmejVPOFhkMWJ0?oc=5)
-
-2026-12-10 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">diabetic kidney disease</span>
-
-<span class="news-basis">Link: “diabetic kidney disease” → predicted indication “diabetic nephropathy” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOblhkYnZ3aUl2bHJYWlZ5TzQ1d19MS3hYcFJ6cE5lR0k4a1piVVQ3WERscTZYM29YRndvMXVGNVFCZkl0c0M5ODEwLU13d2FoV3JLbWtrZ2NESDlOeUFtOXNHeVhUeWtlWUpPRUtETlhrcktmRzA0Sm1ETVpqYWozcFJQalo5OXdhVjZyc3dia1pDelhFUEFlVHRfNDFVWGxCUnN6M21hTFJmOG9uR2FoWk9TLXQ2UzMxQUh5bWl2OG5NcnA5dzJHblNTS09SdFZkOWhRcTNhRE5rSEFkUlZ4U1FEVzd0QlV3TGFmejVPOFhkMWJ0?oc=5) · [Cureus](https://news.google.com/rss/articles/CBMijgJBVV95cUxOaVFnMjV2UWNUTzlYN3VmU0FPZVZ2dFNkcHgwV2QwVmFSSXE5b1M2Q1l0VllXZ1lnRDVDV3dYRGZDNWhmaXBxTEIwR0s2ZjYya3ZaZlJ2RzlCcFRDTnVtNl9RbWVjdDJ3elEtQTZjR3dsbVRIMU5QUnlkWEczdVN1Snh2Z3dqcTRKYzg1N1ctemNSVmdraG5GcXB5RmwyTFM1UjNXTENKTGJLN2xJRGdhbU01V3Q0Ni1yMnVHOW9SYmQzYzFKcm5YcW5IQnY4ak5XUnRaLTVLdFVVYWQ1eHUzcDkwUllXcmxTQ05ueVgxczFGTU13cERKbGEtSy1RbTVwdW9fY2VOYXlvNGJTS3c?oc=5)
 
 ---
 

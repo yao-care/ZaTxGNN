@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 <li>congenital hypotrichosis milia</li>
 <li class="indication-matched">alopecia<span class="indication-tag">📰 hair loss</span></li>
 <li>diffuse alopecia areata</li>
-<li class="indication-matched">congestive heart failure<span class="indication-tag">📰 heart failure</span></li>
+<li class="indication-matched">congestive heart failure<span class="indication-tag">📰 congestive heart failure</span></li>
 <li>acute pulmonary heart disease</li>
 <li class="indication-matched">respiratory failure<span class="indication-tag">📰 respiratory failure</span></li>
 </ul></li>
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 </div>
 
 ## Related News (50)
+
+### [Adult patient with respiratory failure transferred to ICU, Roxboro NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQYlV2U2lYd2YyS3lYMGZDQTVHMjh2U2NmSW1UY3FhMG1VT25HQUVXREl2V1pndVg1VU81UHpRSUtGZnUzeVBtSWU2OTJoUE5GME90M2NScWNHY1lROXFrR3M1ZFU5RktMTUZyVEtfRkpKTjNJRzRxRTc4NEpwUUYxbkhfU25zUVk5UEFkUU4tdGtEWk84WmRFdW9vVWdsRHJZX1dWN0o4VGY4ekRWQUE3M0lVTzVkRFdtYVZwaHFDdXJ5NTB0N2JyZHFIOA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQYlV2U2lYd2YyS3lYMGZDQTVHMjh2U2NmSW1UY3FhMG1VT25HQUVXREl2V1pndVg1VU81UHpRSUtGZnUzeVBtSWU2OTJoUE5GME90M2NScWNHY1lROXFrR3M1ZFU5RktMTUZyVEtfRkpKTjNJRzRxRTc4NEpwUUYxbkhfU25zUVk5UEFkUU4tdGtEWk84WmRFdW9vVWdsRHJZX1dWN0o4VGY4ekRWQUE3M0lVTzVkRFdtYVZwaHFDdXJ5NTB0N2JyZHFIOA?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVWx1ZUFPenBnZmdYa25pQUtOb3QxNmduaVRicHYzeWg4Z1o0ZGJhU19xc0JwUkZDOWRZdnVWcGlSSnMwLWoySU1rdURfQkQyZGktMkJfZFJyRmxtc1dqWC03cW9lVWF4UHhRdWlyUVVsakNENHNVZ3BGV2x2WTVFZ0I1emtOMDdManUtMnJyS1h0MHZUVzBpQ09ZdWlsaW52SHhzSm41NTI3elFDWG95V0RxOGNtTGFFbGVQTkFiQXlkeF91VUVzX3Y4ZXNheTh5dzlMaFhtVXRJM1U0VGdn?oc=5)
+
+---
 
 ### [Correlation Between Cerebral Oximetry and Peripheral Oxygenation Measures in Mechanically Ventilated Adults With Cardiovascular Disease and Acute Hypoxemic Respiratory Failure](https://news.google.com/rss/articles/CBMiugJBVV95cUxNT2sxaGVSNnR5NEl3YW1jWVlLTHpRZHlld1RmT2c4UXAtUWRTLVlYNnlmOEJDVC1JWDNodGJzN2ZxWUFDMDJLbm04LV9pZ0R4UlBjMnA2OVV3ZF82TlJSOHZaTWVDSkU3NmM5M0gyWHFiLTU0aVVsY1pyQ252TVRqZUJyMnNOU2lSLVBhZW1IS0NELXVrNzdxUXdXb3JzMkdjelB2QUpnbjNEOGtPcGZvdVMzRU10UW93MTVwVWwwUjBIYW5NTGVrMDBzb3hsd1VjWFlUb1RDdXFUMGYwWndhN1MzX1Z4b290eG9ib2R0V2lqOWUxeEpEbzNHaXBIaFlZYml1TjFNeUk1NHlMdThrV2ZsZ2Z4NXJqNmRQZmk2NHVWWkdmTlBPcWV5M1pfZVh4eWhXZm4tdmhZdw?oc=5)
 
@@ -528,16 +538,6 @@ Source: [Demokratis.co.id](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9O
 <span class="news-basis">Link: “congestive heart failure” → predicted indication “congestive heart failure” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNelNQdjBkZWl2VlJDYzlVSUFRZGZTVUhrNEJDZTd3NWtfMmJTWGJBelpNZjQ5dkdCbE92OVZqbGRjUC04Z2dEWkF3amVkMVY3U3hQSGdpTkZmZ01YQkI4QUZTLWZuV2xValNkaDJXVUdtLW1JUDVldVFac3BudzZpVnVyM0tVLXRqN2VZYXNWS3BfNXRYM200SDZMekUwVkZLRHA1WDMtTmxqeTRJUjFmc3BWQ2pVc2NkV0ZoNTl3WmlVTnBlam8zWEwxYzFPNWtrNmdwcA?oc=5)
-
----
-
-### [63-year-old woman with heart failure needs EMS, Williamstown NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUENaOWpibWU1bEswbE9SZ2gyQXc0RUdNeFdEdHJKS1FPejd6T2xBS1pnMWZKVWNIWnh0OGl2Zm1uM3pGT3VaODctZXZZcktSbUltNzNDWWhGLUV1b0I1UEdLQ0k5SGVtWF92MjRuLXMtZk9CSjBOVkgwVnktdFBCaVN2U3JwczRKVkJCbE5jWExjb0NrMXhmNmY3YWkwQlktaTJuY3ZRcjA3UVJRZWRKemtNNW5DOHZ6R1lpcFZlT191Zw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUENaOWpibWU1bEswbE9SZ2gyQXc0RUdNeFdEdHJKS1FPejd6T2xBS1pnMWZKVWNIWnh0OGl2Zm1uM3pGT3VaODctZXZZcktSbUltNzNDWWhGLUV1b0I1UEdLQ0k5SGVtWF92MjRuLXMtZk9CSjBOVkgwVnktdFBCaVN2U3JwczRKVkJCbE5jWExjb0NrMXhmNmY3YWkwQlktaTJuY3ZRcjA3UVJRZWRKemtNNW5DOHZ6R1lpcFZlT191Zw?oc=5)
 
 ---
 

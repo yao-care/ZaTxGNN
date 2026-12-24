@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "osteoporosis News"
+title: "bone loss (osteoporosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about osteoporosis. 10 articles, 1 related drugs."
+description: "Health news about bone loss (osteoporosis). 13 articles, 1 related drugs."
 permalink: /news/osteoporosis/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
-# osteoporosis News
+# bone loss (osteoporosis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about osteoporosis?">
-<strong>osteoporosis</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about bone loss (osteoporosis)?">
+<strong>bone loss (osteoporosis)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “osteoporosis” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “bone loss” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “osteoporosis” and li
 </ul>
 </div>
 
-## Related News (10)
+## Related News (13)
+
+### [Herbal Extract Reduced Bone Loss in an Ovarian-Removal Mouse Study](https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEU0MnFaUFlLdnYweGFiazhQdTgxOXpQVnpzcVUzOW82LWVfM0V5d00tRkp0d2lMRVg2dDQwZUJjOTNPNGgtUlM2dmRoRExfUTl4SXIwV0J1NUhiZnZsMDhROXhxdjBDcHh6U0xXNXFVWVlNaWs1UmppQURaUjN5bEt4a3hZSTFPajNvbDZfZ3ZVTUVxTGc?oc=5)
+
+2026-12-24
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEU0MnFaUFlLdnYweGFiazhQdTgxOXpQVnpzcVUzOW82LWVfM0V5d00tRkp0d2lMRVg2dDQwZUJjOTNPNGgtUlM2dmRoRExfUTl4SXIwV0J1NUhiZnZsMDhROXhxdjBDcHh6U0xXNXFVWVlNaWs1UmppQURaUjN5bEt4a3hZSTFPajNvbDZfZ3ZVTUVxTGc?oc=5)
+
+---
+
+### [Unrecognized Bone Fragility and Gaps in Osteoporosis Management: A National Health and Nutrition Examination Survey Analysis](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWTdVVEtvQlV1RE81dFRYbWhxM3RIOXJiOHR5V2FiWHdVRDgyRkZKdGxCNkp6dV9HalVLdXNDdUlqUlprWVB5b1p6d1pHQTFrRURqbUplZU5mM2pOMTAyaDd6NXdTTzFwZ0FTWFQxeVgyQndpeW5LX1NFWWROak0wUFlCWlY4TTc5ZmxZemxPUndMSk01UTI3dW9BQ09ST0IxcTVTMlJEVGVQLTZOZHE5Rjc2VHhsWkdxWVFVVkZSWDU2WjJ3alE2UXpreVBmQ2JpNER4aF9UNkZXcld2VzRxbHhPUUh2aHJFMG40VWgzaXg5Y2I4?oc=5)
+
+2026-12-23
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWTdVVEtvQlV1RE81dFRYbWhxM3RIOXJiOHR5V2FiWHdVRDgyRkZKdGxCNkp6dV9HalVLdXNDdUlqUlprWVB5b1p6d1pHQTFrRURqbUplZU5mM2pOMTAyaDd6NXdTTzFwZ0FTWFQxeVgyQndpeW5LX1NFWWROak0wUFlCWlY4TTc5ZmxZemxPUndMSk01UTI3dW9BQ09ST0IxcTVTMlJEVGVQLTZOZHE5Rjc2VHhsWkdxWVFVVkZSWDU2WjJ3alE2UXpreVBmQ2JpNER4aF9UNkZXcld2VzRxbHhPUUh2aHJFMG40VWgzaXg5Y2I4?oc=5)
+
+---
+
+### [Wnt1 Boosts Trabecular Bone Mass in an Osteoporosis Mouse Study](https://news.google.com/rss/articles/CBMikgFBVV95cUxPRTFMeHc0QTR1cWR5NjVZZWxaVE9QNEV6aE8zMnE0Tms4eXhkUmt3Wm5OQ2Y3QUpMSDRLc1RoMkpZSHdxbVNsOWhZZG1FWWtjSHItRkc4Q3ljNEpSZklQamExdDJwWUVwU0NRSTl6SW9UU0NWM0dQV0lzMTIySDdFa2RYNEVVUlNiZ01IZUNHM1ctUQ?oc=5)
+
+2026-12-23
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxPRTFMeHc0QTR1cWR5NjVZZWxaVE9QNEV6aE8zMnE0Tms4eXhkUmt3Wm5OQ2Y3QUpMSDRLc1RoMkpZSHdxbVNsOWhZZG1FWWtjSHItRkc4Q3ljNEpSZklQamExdDJwWUVwU0NRSTl6SW9UU0NWM0dQV0lzMTIySDdFa2RYNEVVUlNiZ01IZUNHM1ctUQ?oc=5)
+
+---
 
 ### [GLP-1s may increase risk of osteoporosis and gout, new research finds - NBC 5 Dallas-Fort Worth](https://news.google.com/rss/articles/CBMie0FVX3lxTFBETG1XcTl0TjhHanVuQk5WY1NMQm90WmR6cjhlYm1DcHZVeXlTdDVFZDZKeFd3MmRCVk1Xc29mdG5jN0U2ZEZ1b28yR20tYmpyQi1JeUJOd3J0SWtnU2E5Q1dLQUJ1ZmdxRTdkbHB1dVA1eDlUWXo0UHFFb9IBgwFBVV95cUxNQXZBTVVERUFHb21waVBhMkdFaExPNEs2bUE4OUhrOEQzaHM2ZUJvdmhvRXFWTVI2OFd5d3hwZnphRzctRVZfLTdFTDR6emV0T1ZmZnd4WEliVVluVjV1NkIxaHNiT1dOa2NGUUNUZDRyWnlkZ2FISU1qdkZ6Q05TR0puOA?oc=5)
 

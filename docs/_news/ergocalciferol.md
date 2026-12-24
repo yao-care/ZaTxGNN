@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ergocalciferol. 5 predicted indications."
 permalink: /news/ergocalciferol/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Ergocalciferol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Ergocalciferol?">
-<strong>Ergocalciferol</strong> currently has <strong>11 news articles</strong>, with 5 predicted indications.
+<strong>Ergocalciferol</strong> currently has <strong>14 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,37 @@ This page combines the AI-predicted indications for Ergocalciferol with the late
 <p><a href="{{ '/drugs/ergocalciferol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (14)
+
+### [Herbal Extract Reduced Bone Loss in an Ovarian-Removal Mouse Study](https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEU0MnFaUFlLdnYweGFiazhQdTgxOXpQVnpzcVUzOW82LWVfM0V5d00tRkp0d2lMRVg2dDQwZUJjOTNPNGgtUlM2dmRoRExfUTl4SXIwV0J1NUhiZnZsMDhROXhxdjBDcHh6U0xXNXFVWVlNaWs1UmppQURaUjN5bEt4a3hZSTFPajNvbDZfZ3ZVTUVxTGc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">bone loss</span>
+
+<span class="news-basis">Link: “bone loss” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEU0MnFaUFlLdnYweGFiazhQdTgxOXpQVnpzcVUzOW82LWVfM0V5d00tRkp0d2lMRVg2dDQwZUJjOTNPNGgtUlM2dmRoRExfUTl4SXIwV0J1NUhiZnZsMDhROXhxdjBDcHh6U0xXNXFVWVlNaWs1UmppQURaUjN5bEt4a3hZSTFPajNvbDZfZ3ZVTUVxTGc?oc=5)
+
+---
+
+### [Unrecognized Bone Fragility and Gaps in Osteoporosis Management: A National Health and Nutrition Examination Survey Analysis](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWTdVVEtvQlV1RE81dFRYbWhxM3RIOXJiOHR5V2FiWHdVRDgyRkZKdGxCNkp6dV9HalVLdXNDdUlqUlprWVB5b1p6d1pHQTFrRURqbUplZU5mM2pOMTAyaDd6NXdTTzFwZ0FTWFQxeVgyQndpeW5LX1NFWWROak0wUFlCWlY4TTc5ZmxZemxPUndMSk01UTI3dW9BQ09ST0IxcTVTMlJEVGVQLTZOZHE5Rjc2VHhsWkdxWVFVVkZSWDU2WjJ3alE2UXpreVBmQ2JpNER4aF9UNkZXcld2VzRxbHhPUUh2aHJFMG40VWgzaXg5Y2I4?oc=5)
+
+2026-12-23 <span class="news-indication-tag">osteoporosis</span>
+
+<span class="news-basis">Link: “osteoporosis” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWTdVVEtvQlV1RE81dFRYbWhxM3RIOXJiOHR5V2FiWHdVRDgyRkZKdGxCNkp6dV9HalVLdXNDdUlqUlprWVB5b1p6d1pHQTFrRURqbUplZU5mM2pOMTAyaDd6NXdTTzFwZ0FTWFQxeVgyQndpeW5LX1NFWWROak0wUFlCWlY4TTc5ZmxZemxPUndMSk01UTI3dW9BQ09ST0IxcTVTMlJEVGVQLTZOZHE5Rjc2VHhsWkdxWVFVVkZSWDU2WjJ3alE2UXpreVBmQ2JpNER4aF9UNkZXcld2VzRxbHhPUUh2aHJFMG40VWgzaXg5Y2I4?oc=5)
+
+---
+
+### [Wnt1 Boosts Trabecular Bone Mass in an Osteoporosis Mouse Study](https://news.google.com/rss/articles/CBMikgFBVV95cUxPRTFMeHc0QTR1cWR5NjVZZWxaVE9QNEV6aE8zMnE0Tms4eXhkUmt3Wm5OQ2Y3QUpMSDRLc1RoMkpZSHdxbVNsOWhZZG1FWWtjSHItRkc4Q3ljNEpSZklQamExdDJwWUVwU0NRSTl6SW9UU0NWM0dQV0lzMTIySDdFa2RYNEVVUlNiZ01IZUNHM1ctUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">osteoporosis</span>
+
+<span class="news-basis">Link: “osteoporosis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxPRTFMeHc0QTR1cWR5NjVZZWxaVE9QNEV6aE8zMnE0Tms4eXhkUmt3Wm5OQ2Y3QUpMSDRLc1RoMkpZSHdxbVNsOWhZZG1FWWtjSHItRkc4Q3ljNEpSZklQamExdDJwWUVwU0NRSTl6SW9UU0NWM0dQV0lzMTIySDdFa2RYNEVVUlNiZ01IZUNHM1ctUQ?oc=5)
+
+---
 
 ### [GLP-1s may increase risk of osteoporosis and gout, new research finds - NBC 5 Dallas-Fort Worth](https://news.google.com/rss/articles/CBMie0FVX3lxTFBETG1XcTl0TjhHanVuQk5WY1NMQm90WmR6cjhlYm1DcHZVeXlTdDVFZDZKeFd3MmRCVk1Xc29mdG5jN0U2ZEZ1b28yR20tYmpyQi1JeUJOd3J0SWtnU2E5Q1dLQUJ1ZmdxRTdkbHB1dVA1eDlUWXo0UHFFb9IBgwFBVV95cUxNQXZBTVVERUFHb21waVBhMkdFaExPNEs2bUE4OUhrOEQzaHM2ZUJvdmhvRXFWTVI2OFd5d3hwZnphRzctRVZfLTdFTDR6emV0T1ZmZnd4WEliVVluVjV1NkIxaHNiT1dOa2NGUUNUZDRyWnlkZ2FISU1qdkZ6Q05TR0puOA?oc=5)
 
