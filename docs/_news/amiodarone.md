@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amiodarone. 9 predicted indications."
 permalink: /news/amiodarone/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Amiodarone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Amiodarone?">
-<strong>Amiodarone</strong> currently has <strong>49 news articles</strong>, with 9 predicted indications.
+<strong>Amiodarone</strong> currently has <strong>50 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Amiodarone with the latest h
 <p><a href="{{ '/drugs/amiodarone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [Patients in Remission Still Reported Fear of Exercise in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdVREUlppeldTUnFyZS1UMkZOR2prS3U4UTRmNEg1ZnZHWXlobllqMEdvbVUzeVBsNHBEOFAyR2p3QTNMREN2czNmTy02dllybnZzaDV6dVowU3BvTmdjMXNxYXdJSUQyVlJ1Q2VNcklQb0dGcWw5MC01TTdtYXF4T3NOMTduMHRSS2JRTHBNRkRzcDVZLWRzZHRMZkRBb0dDaUxadA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdVREUlppeldTUnFyZS1UMkZOR2prS3U4UTRmNEg1ZnZHWXlobllqMEdvbVUzeVBsNHBEOFAyR2p3QTNMREN2czNmTy02dllybnZzaDV6dVowU3BvTmdjMXNxYXdJSUQyVlJ1Q2VNcklQb0dGcWw5MC01TTdtYXF4T3NOMTduMHRSS2JRTHBNRkRzcDVZLWRzZHRMZkRBb0dDaUxadA?oc=5)
+
+---
 
 ### [MIND Diet Plus Sesame Cake Tested for Rheumatoid Arthritis Inflammation - Dr. Axe](https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXpjZFM3OEF1NU1TWmZ1TkpLcWxNTU5IWE5waXdCUUhFRklCTXk2LVY0UFl5clNzS0p0V1ZXWWZIME9mY200TFNGVVRIQVE2NXRqWHA2N2xXaHh2VkhNUW9rWmZZbWk5UEFzdGliWS12aGtLbFZrR2Z3WHYwcnJVMjVJZ24tazRoQlptVEo2ZmRsTHJhaWdwNDlmMUpCeEJVWGlJNVdheTJnUGNwWXNzUmNR?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rivaroxaban. 4 predicted indications."
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Rivaroxaban News
@@ -37,6 +37,16 @@ This page combines the AI-predicted indications for Rivaroxaban with the latest 
 </div>
 
 ## Related News (50)
+
+### [Patients in Remission Still Reported Fear of Exercise in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdVREUlppeldTUnFyZS1UMkZOR2prS3U4UTRmNEg1ZnZHWXlobllqMEdvbVUzeVBsNHBEOFAyR2p3QTNMREN2czNmTy02dllybnZzaDV6dVowU3BvTmdjMXNxYXdJSUQyVlJ1Q2VNcklQb0dGcWw5MC01TTdtYXF4T3NOMTduMHRSS2JRTHBNRkRzcDVZLWRzZHRMZkRBb0dDaUxadA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdVREUlppeldTUnFyZS1UMkZOR2prS3U4UTRmNEg1ZnZHWXlobllqMEdvbVUzeVBsNHBEOFAyR2p3QTNMREN2czNmTy02dllybnZzaDV6dVowU3BvTmdjMXNxYXdJSUQyVlJ1Q2VNcklQb0dGcWw5MC01TTdtYXF4T3NOMTduMHRSS2JRTHBNRkRzcDVZLWRzZHRMZkRBb0dDaUxadA?oc=5)
+
+---
 
 ### [MIND Diet Plus Sesame Cake Tested for Rheumatoid Arthritis Inflammation - Dr. Axe](https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXpjZFM3OEF1NU1TWmZ1TkpLcWxNTU5IWE5waXdCUUhFRklCTXk2LVY0UFl5clNzS0p0V1ZXWWZIME9mY200TFNGVVRIQVE2NXRqWHA2N2xXaHh2VkhNUW9rWmZZbWk5UEFzdGliWS12aGtLbFZrR2Z3WHYwcnJVMjVJZ24tazRoQlptVEo2ZmRsTHJhaWdwNDlmMUpCeEJVWGlJNVdheTJnUGNwWXNzUmNR?oc=5)
 
@@ -535,16 +545,6 @@ Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMitgFBVV95cUx
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMimAFBVV95cUxQa1pqWnkzdlBYaUo5V09CeW5WZnhRbk40S3J1T3FKc3A1anJSRFk2TURXNGI5VE1tb1pQOHpBbXhsaGMtRG1EdTVIZ1o2b2Noazd3cFF3REZpelNFWTkyNENLdHdMWjREN09pZHF4V1dtZExtTHpYRzI3c1pWcHlNbjlTUF9KV19aUHUzY1JBbUJZYm9NaW1Ldg?oc=5)
-
----
-
-### [Scientists Are Uncovering the Hidden Origins of Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTGZnc0RlSzNGMlNvNUVKd0ZXR19LREZkekpqNkJXRXZFWXRfbU50RXNHSUI2bXNOM1lIZVU1ZGpHTExaWU0yY1VwbVRoT0QwSGlYWHA1ZjNRY1FFb21kSnpLZUxoZ21wRUY3OHdEY3RyaFZtR2ZMdkRaMVZ0MGVVNXJvNndCa1VNR1c0WHpGaW83cVVPSjhDUTRR?oc=5)
-
-2026-12-02 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [SciTechDaily](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTGZnc0RlSzNGMlNvNUVKd0ZXR19LREZkekpqNkJXRXZFWXRfbU50RXNHSUI2bXNOM1lIZVU1ZGpHTExaWU0yY1VwbVRoT0QwSGlYWHA1ZjNRY1FFb21kSnpLZUxoZ21wRUY3OHdEY3RyaFZtR2ZMdkRaMVZ0MGVVNXJvNndCa1VNR1c0WHpGaW83cVVPSjhDUTRR?oc=5)
 
 ---
 

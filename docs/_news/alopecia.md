@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "hair loss (alopecia) News"
+title: "baldness (alopecia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hair loss (alopecia). 50 articles, 5 related drugs."
+description: "Health news about baldness (alopecia). 50 articles, 5 related drugs."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
-# hair loss (alopecia) News
+# baldness (alopecia) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about hair loss (alopecia)?">
-<strong>hair loss (alopecia)</strong> currently has <strong>50 news articles</strong> and 5 related drugs.
+<p class="key-answer" data-question="What news is there about baldness (alopecia)?">
+<strong>baldness (alopecia)</strong> currently has <strong>50 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “hair loss” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “baldness” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -35,6 +35,14 @@ This page brings together the latest health news about “hair loss” and lists
 </div>
 
 ## Related News (50)
+
+### [RuneScape: Dragonwilds outlines January plans for new side quests and the end of hat baldness - Massively Overpowered](https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1FrbUw0UFc1VVVTR25hVmNkVjlodmNVajJHRE1aMzI2YURUcDIyRmg5ZVJ3MlplRGd6NWloYUFtUzJJblhKNjUwQ1JvTVgxYnhINUpNa2lUX0R3dXVDandBbEFWTFB6aWxJR2EyT1NyZ1F4aERlSzNEdXQ0d1l3eDRvZmlCZEZPSnZmeFJDem9Td3plU0lpUEZ3SVRvZGZXOEZoeUJsRzF2RGx1emdjQ0VWNVk5S2hKM2NrVzBsa3VyOVNzdk9N?oc=5)
+
+2026-12-23
+
+Source: [Massively Overpowered](https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1FrbUw0UFc1VVVTR25hVmNkVjlodmNVajJHRE1aMzI2YURUcDIyRmg5ZVJ3MlplRGd6NWloYUFtUzJJblhKNjUwQ1JvTVgxYnhINUpNa2lUX0R3dXVDandBbEFWTFB6aWxJR2EyT1NyZ1F4aERlSzNEdXQ0d1l3eDRvZmlCZEZPSnZmeFJDem9Td3plU0lpUEZ3SVRvZGZXOEZoeUJsRzF2RGx1emdjQ0VWNVk5S2hKM2NrVzBsa3VyOVNzdk9N?oc=5)
+
+---
 
 ### [Scientists invent electric comb that reverses hair loss ‘nearly 100%’ - The Independent](https://news.google.com/rss/articles/CBMihwFBVV95cUxPLTV0Q2xwN0tpWDFiZTA2U01SQTc5WFl3dmwxVG11d0MtV0ZpbzRmTmdKNHhobVNVa0RRbHdDSjdOVXZjdWdoU1VUcHY4N0tFM0plNE5zWUlVRHhxcDRtRWxHSktfSXZPYjVxcEpHYUlwTGZjVHBzMnRyS2gxN0JjQ2FyRWEwVTg?oc=5)
 
@@ -425,14 +433,6 @@ Source: [The State](https://news.google.com/rss/articles/CBMiekFVX3lxTE1Cel9qc0I
 2026-12-10
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMm84aDU2UTZhbmhhVTF5cGVTY0NXWFFVYmZpS3kxWlllaHBlczluUjdpTlpPTWpJU0RrVnp3Yjd5Y1FKLVNaQ2VZMG45a0NIN0dmYWZ0ZGIwbkVQLUZwdW9URlJ2b0JtUGlLOGtUV1pHVkxvQTFqekFSaVpnUG1OX0N5QnVfdHRUaDlwMWk2ZzVfZXB2OVFqQWNidkVkYUdtNThnQllIY1hSR0lPV0NaalROTQ?oc=5)
-
----
-
-### [South Africa makes global top 35 for male pattern baldness - Briefly News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPd3FabENlcV9FZzhjSDFLTlhwSEIxREt0aUt5X0QyOE1LWHB1YjByYlhkN3ZqRGlyeUZZaFVtOHpKOFR3Tnd5bmsyQ3JjM1NuUkVMQU1TZ0UteVFvRkZ0U09hV0xKcVkwc0xITHZQS1ZGdGlNWmpLQVJ3VnhyVjFsQzhmT0NDMmpzSUZySkVXVVliVlRVT0pIRzhZdXF1eVhCcUdScmxiSVVzVHF2?oc=5)
-
-2026-12-07
-
-Source: [Briefly News](https://news.google.com/rss/articles/CBMirAFBVV95cUxPd3FabENlcV9FZzhjSDFLTlhwSEIxREt0aUt5X0QyOE1LWHB1YjByYlhkN3ZqRGlyeUZZaFVtOHpKOFR3Tnd5bmsyQ3JjM1NuUkVMQU1TZ0UteVFvRkZ0U09hV0xKcVkwc0xITHZQS1ZGdGlNWmpLQVJ3VnhyVjFsQzhmT0NDMmpzSUZySkVXVVliVlRVT0pIRzhZdXF1eVhCcUdScmxiSVVzVHF2?oc=5)
 
 ---
 

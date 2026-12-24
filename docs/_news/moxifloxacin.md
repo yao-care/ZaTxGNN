@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Moxifloxacin. 9 predicted indications."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Moxifloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Moxifloxacin?">
-<strong>Moxifloxacin</strong> currently has <strong>45 news articles</strong>, with 9 predicted indications.
+<strong>Moxifloxacin</strong> currently has <strong>50 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ This page combines the AI-predicted indications for Moxifloxacin with the latest
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (50)
+
+### [When youth suddenly faces blood cancer](https://news.google.com/rss/articles/CBMiogFBVV95cUxNNWFGVGZHci1NLWwteGtvQ3R4MGpsM2hKYm1nUDJxY080a3k1bVBMUnB5WGZIa2pMUmZmV0d0bjh1cTZVUW55aGpReWx1VXZWTExkdUp1WWtITEk5NmFtT0tkOFdaZTBDSExmc3BHMTFrRnVGWDBMNVpKbjBESGhLQ25wd0cweXlsZHlIMHdibEZZeDhqaVRMWW82eTJmXzVXQ2c?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNNWFGVGZHci1NLWwteGtvQ3R4MGpsM2hKYm1nUDJxY080a3k1bVBMUnB5WGZIa2pMUmZmV0d0bjh1cTZVUW55aGpReWx1VXZWTExkdUp1WWtITEk5NmFtT0tkOFdaZTBDSExmc3BHMTFrRnVGWDBMNVpKbjBESGhLQ25wd0cweXlsZHlIMHdibEZZeDhqaVRMWW82eTJmXzVXQ2c?oc=5)
+
+---
+
+### [FDA approves Gilead CAR-T blood cancer therapy priced at $618,000 - Новости GxP](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZkFsS1pJcllmZl9mbDhkY0RTV3pqRFYteHU2ckVzZ3paQ2t3OEdlT3pfM0RQOGRKVGd6eU5JV0pSclhfTUh5N0xCVnA0Tnp3LTk4Z01jODJoZ2RTY1A5LThFSHRNUlNicE8wWXlBdENaZjZCdVczZ0JDM1NJVGRMNmRfLVc5YUVDZUN2aENHcEdUU0xmV3JiNDQ1c9IBmwFBVV95cUxNZkFsS1pJcllmZl9mbDhkY0RTV3pqRFYteHU2ckVzZ3paQ2t3OEdlT3pfM0RQOGRKVGd6eU5JV0pSclhfTUh5N0xCVnA0Tnp3LTk4Z01jODJoZ2RTY1A5LThFSHRNUlNicE8wWXlBdENaZjZCdVczZ0JDM1NJVGRMNmRfLVc5YUVDZUN2aENHcEdUU0xmV3JiNDQ1cw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [Новости GxP](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZkFsS1pJcllmZl9mbDhkY0RTV3pqRFYteHU2ckVzZ3paQ2t3OEdlT3pfM0RQOGRKVGd6eU5JV0pSclhfTUh5N0xCVnA0Tnp3LTk4Z01jODJoZ2RTY1A5LThFSHRNUlNicE8wWXlBdENaZjZCdVczZ0JDM1NJVGRMNmRfLVc5YUVDZUN2aENHcEdUU0xmV3JiNDQ1c9IBmwFBVV95cUxNZkFsS1pJcllmZl9mbDhkY0RTV3pqRFYteHU2ckVzZ3paQ2t3OEdlT3pfM0RQOGRKVGd6eU5JV0pSclhfTUh5N0xCVnA0Tnp3LTk4Z01jODJoZ2RTY1A5LThFSHRNUlNicE8wWXlBdENaZjZCdVczZ0JDM1NJVGRMNmRfLVc5YUVDZUN2aENHcEdUU0xmV3JiNDQ1cw?oc=5)
+
+---
+
+### [A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race](https://news.google.com/rss/articles/CBMidkFVX3lxTE1KZ1Q2RHNUcWV3SzFYQXJQdUt0b2lGTDEtVHU5WFdUdGxoY2lpaGcyMjlfN0k4a1QxZk5mamRjay1rYkVkcmpUWVNtRDMtVHl3SU5tX1Q0NlJvMEMwQ1BDUGp1UmxpSDhGRlZ0NFFvQzd0c1I2WHfSAXtBVV95cUxPcVF3OHh3eEw2Vk4xY2t5OHlRMENPLXFlMzNOZnpJR2VMY0lNa2lScHRZRnoySTl0Zlc3bWU0R2hTbE5PWHA5RWdzcGZNMDl0b1A2Y1RoNXhaYUhla2Vvdkd5ZktjR3MyYS1Xek1VSlBWZDJWcTlKZ1BPMTQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [CNBC](https://news.google.com/rss/articles/CBMidkFVX3lxTE1KZ1Q2RHNUcWV3SzFYQXJQdUt0b2lGTDEtVHU5WFdUdGxoY2lpaGcyMjlfN0k4a1QxZk5mamRjay1rYkVkcmpUWVNtRDMtVHl3SU5tX1Q0NlJvMEMwQ1BDUGp1UmxpSDhGRlZ0NFFvQzd0c1I2WHfSAXtBVV95cUxPcVF3OHh3eEw2Vk4xY2t5OHlRMENPLXFlMzNOZnpJR2VMY0lNa2lScHRZRnoySTl0Zlc3bWU0R2hTbE5PWHA5RWdzcGZNMDl0b1A2Y1RoNXhaYUhla2Vvdkd5ZktjR3MyYS1Xek1VSlBWZDJWcTlKZ1BPMTQ?oc=5)
+
+---
+
+### [Gilead’s CAR T-cell therapy Zenddmya secures FDA approval in blood cancer - Pharmaceutical Technology](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzgxR1ZtU0dWWW5kbDBmS2FxaTI5N2tXZ01DdmhFMUsyMk5UMjBZRVBFUE5UWndjV2VBbGdjMTB1UW80b2pVSmY3b3JaT1dCTlNqMmkybEx3aWk3SUZBN1piY0JVV0ZWb0FxalBHOGlkRmNqMDNSbHh2aFlCa01ud2VtWQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [Pharmaceutical Technology](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzgxR1ZtU0dWWW5kbDBmS2FxaTI5N2tXZ01DdmhFMUsyMk5UMjBZRVBFUE5UWndjV2VBbGdjMTB1UW80b2pVSmY3b3JaT1dCTlNqMmkybEx3aWk3SUZBN1piY0JVV0ZWb0FxalBHOGlkRmNqMDNSbHh2aFlCa01ud2VtWQ?oc=5)
+
+---
+
+### [US FDA clears new CAR-T therapy for blood cancer after 95% response in Phase 2 trial. How it works](https://news.google.com/rss/articles/CBMizAFBVV95cUxQR0ptOXV5Y05MMmZRYzdkX3B0VW4wV0lONFdpRkRMQ3RRMXJ3T1FhS0pKYW5xcDdDM2dEN0h4NThKTENpTEVfMDc1VjNXLU9pZTZwYXNjaXNyWHhpWVJuYkljVWNTa2l3LTZZT1VucDgtRkh2aTRVY0hYNDZtbEQxbUJNd2xvallWTk5ySVhVYTNpNlNjcEEyeXVIU3UyUEVET3BFQzJiS0drV1BtSlAyUDQ2RHY5Y29uTEltdVQxTHo0ckpReXhyclNPazjSAdIBQVVfeXFMTkwtdlRtTHhyNmpnTzJ4dDhObGkwV2NjWE8ta1d4cElGbkc3OXZRclp0SW1WMnNQWndQZGZMM3FEdE1ZZlBWbUl3enIxMmhsRlYyU1lnVFFvSm5lcHk5UnhyNWU3TnBRdHJEb0UxT0dmTDI4NlRDYkd6YjEtRzNEdFMweHY2aEMwdzVOWTdaZUdDUVBDMlh2Z3lFM1JxQW9BUjdkRHBxVVdJRVh5YUM4blFsQ0dZbEdNMmxQck03RFJQZWR1bkFpTkZmS0lhMG5GN0V3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [ThePrint](https://news.google.com/rss/articles/CBMizAFBVV95cUxQR0ptOXV5Y05MMmZRYzdkX3B0VW4wV0lONFdpRkRMQ3RRMXJ3T1FhS0pKYW5xcDdDM2dEN0h4NThKTENpTEVfMDc1VjNXLU9pZTZwYXNjaXNyWHhpWVJuYkljVWNTa2l3LTZZT1VucDgtRkh2aTRVY0hYNDZtbEQxbUJNd2xvallWTk5ySVhVYTNpNlNjcEEyeXVIU3UyUEVET3BFQzJiS0drV1BtSlAyUDQ2RHY5Y29uTEltdVQxTHo0ckpReXhyclNPazjSAdIBQVVfeXFMTkwtdlRtTHhyNmpnTzJ4dDhObGkwV2NjWE8ta1d4cElGbkc3OXZRclp0SW1WMnNQWndQZGZMM3FEdE1ZZlBWbUl3enIxMmhsRlYyU1lnVFFvSm5lcHk5UnhyNWU3TnBRdHJEb0UxT0dmTDI4NlRDYkd6YjEtRzNEdFMweHY2aEMwdzVOWTdaZUdDUVBDMlh2Z3lFM1JxQW9BUjdkRHBxVVdJRVh5YUM4blFsQ0dZbEdNMmxQck03RFJQZWR1bkFpTkZmS0lhMG5GN0V3?oc=5)
+
+---
 
 ### [Novant Health Forsyth Medical Center employee makes lasting impact on blood cancer patients - FOX8 WGHP](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVHRSV0xBeE1mZWFEY1JOX21rTnFlTGJBRzhTdWdHandqcVJudy1mMF9JSmtSZE9ZSTJrLUY4OUhoLTNMeXZFMHBYQnp2RkpBeVRYMjkxeGtyZUpfRXQ5SmZ2WU81Unl2aU8wcjJtVzdsRktidzZSampPNnkxbW10RTM0aHVoM3NOSVFDZ0lpWUhPZ0NDZHI2S19keXhmYlNUbzJDd2NRc0tzVXdCRElNUHdEdmlCWFpBOUlwVXNQSDlRREFHQXJyQVR2M2ZWeFpxT2JRbk1n0gHbAUFVX3lxTE5hZGYyUzAxc1VEYTdOTWx6ZEhuQjhyYl9iNXJ2NWtfbzhDMi04NFJNQmZtN1JHNUdZdkJJcjMtakk5Vm5vZWhuYlVIUHVQcHBJOHBHRERjOGE5Vk1tYWhBVEo2Z2dnRW1iZTBQdENkcXJkOUNJdUxxbFEzaXZTb25xVml1OWVQc3VqdTNmRUJaak12U3BlR1pEMVZkUVZSVzNSbjhzQzJFamMzektEWVIxcjNwaS1ZZHI1WTlsS0s0blFzbmU1anU2R0RRY214UW5NTVVJQjBYaGdmYw?oc=5)
 

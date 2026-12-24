@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Budesonide. 10 predicted indications."
 permalink: /news/budesonide/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Budesonide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Budesonide?">
-<strong>Budesonide</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
+<strong>Budesonide</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
 
 ### [59-year-old male with infected skin tag on right leg, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNanRkMFVwX0pvc0s0dkRQdEZENHNsbmxBTmpRZ1h1MkFhdFpiVGVfYkJFWjJHRGwxaktSN0l1MkRrVVVKU2NCZ0RHVTI0dUJPWEY1SjR5cEVnRHpvcWZiMG1ESWFnWnppUkZfaVJIaUZJTlRDQ0NadTVjRkpVaFhwbGhkMU5hRzlnbFVWcTNqcFdycFNBbThDcWRzWUZ3VXd3NXZSM1VmOFkzcF9WNUJoazVDNnNvQ1Y1S0VwQ1QtUWlmODYzM0ltdA?oc=5)
 
@@ -101,6 +101,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOa
 <span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
 
 Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQVFodUcxLUl5ZzE2dUtGOHJKODBrSmFzRExJaS11c0hHMW0ya1VHQ095Mks1aWNvbzVHUERFWl9sTzFYTVhDLXJwU09wVk11SU9yM2hCcHRKSmlUVnVnRll1alZSWmVpTjB2SkdJcDF6MUlmVll0eUJZM1hIWGJqb2Y0S3YyU21fcjN1eUZrdUhYZWhuanlpZnZVOXN6MFc4RVNYanVUbFVtZw?oc=5)
+
+---
+
+### [Pediatric Asthma Reports Show Disproportionate Allergy Signals for Omalizumab](https://news.google.com/rss/articles/CBMipAFBVV95cUxPbTdSWG53QmtUTk5rTy01SmpaOTJTcTZab0xPX2JvM1pXc3dHaVFTMnRCQ3FEajg0OHpDWnRuTkRpVktyOTBtZEwyLXJ6SG9JckRfZmtnOWZXUHlNQURCdW9MMkF0d3gyVDZNZ3BEcnRKNEdKZkZpSm1DMjZsblBOb1NTM3ZWMDN1cF81ckYyRWlTMnpLMklaNzc4YjJFQ0dYVVhiTA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxPbTdSWG53QmtUTk5rTy01SmpaOTJTcTZab0xPX2JvM1pXc3dHaVFTMnRCQ3FEajg0OHpDWnRuTkRpVktyOTBtZEwyLXJ6SG9JckRfZmtnOWZXUHlNQURCdW9MMkF0d3gyVDZNZ3BEcnRKNEdKZkZpSm1DMjZsblBOb1NTM3ZWMDN1cF81ckYyRWlTMnpLMklaNzc4YjJFQ0dYVVhiTA?oc=5)
 
 ---
 
