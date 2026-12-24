@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ritonavir. 3 predicted indications."
 permalink: /news/ritonavir/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Ritonavir News
@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Ritonavir with the latest he
 </div>
 
 ## Related News (50)
+
+### [Advanced Human Immunodeficiency Virus Infection Presenting With Subacute Behavioral and Cognitive Decline](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMXZ6SEJ0RkhlZDRKZWptZW9WRjVubGVMYVJOSFZPYkJfcmhWYWQ5V0lRYlBUZ01RTHlvdmc0SDV2MG9ZNDlkRWtTLXpnNktNalJBZTFOU09NdkowRllJSW9laXFrLWtHVHY4MmhpWVRpZl8td3k2dmthSEdKTUk0eXF4MTR2SUd5ckJId0VTbHFQcVFTc2wyZUxMaGwzUEpVcEQ0RWMzSUNVZGlfdUpzVlNJWWJ4WDFna1B2QkNjb0pZU1BYeTVKYlJMZ3VWejBNWGVrcHdsWExiRnFj?oc=5)
+
+2026-12-24 <span class="news-indication-tag">human immunodeficiency virus</span>
+
+<span class="news-basis">Link: “human immunodeficiency virus” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMXZ6SEJ0RkhlZDRKZWptZW9WRjVubGVMYVJOSFZPYkJfcmhWYWQ5V0lRYlBUZ01RTHlvdmc0SDV2MG9ZNDlkRWtTLXpnNktNalJBZTFOU09NdkowRllJSW9laXFrLWtHVHY4MmhpWVRpZl8td3k2dmthSEdKTUk0eXF4MTR2SUd5ckJId0VTbHFQcVFTc2wyZUxMaGwzUEpVcEQ0RWMzSUNVZGlfdUpzVlNJWWJ4WDFna1B2QkNjb0pZU1BYeTVKYlJMZ3VWejBNWGVrcHdsWExiRnFj?oc=5)
+
+---
 
 ### [Impact of HIV/AIDS on household vulnerability and poverty in Viet Nam](https://news.google.com/rss/articles/CBMingFBVV95cUxNN09xMy1Zcm5EU2RobFFMZ1lVM3p5N0hfRDlMMzNEcTJmRmpZZ2FVMW01UHRXNTc5Qy0wVTlHSGs0SlVaVWg3X3JZMnlZQ2xMWXJzVmJzNHpaaVlkQjJoZkR4cWpnRU5wNnJuRGNvSUpiMENXWUJhMkRiLXh6ODdmcUtRQUpYM3V3VXFRUlMtZGU2U1RiLURaTXFMLUk0Zw?oc=5)
 
@@ -534,16 +544,6 @@ Source: [Nilepost](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZUVaZHRi
 <span class="news-basis">Link: “AIDS” → original (approved) indication</span>
 
 Source: [Euronews.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxQazlLMmxjYWZzalp2WXhKRE9ndjlDd3hrZzlqb0pFaGM5MHpkWElZMmhpRnBtMXBQRFRvcUhCcm93dnBoMEZ3VlltTjVrSjFTMC1GV0FkSXNWZFR4b3RmYTdyNWtQSWNaM20zVEJRNGFwTDlVZlV5T2lJWUNLaFM1dzJQY0Q0N0ZrbzNiZzh0T0s3VjFMSkQyaVF6MEgtbWc4MU9fdzlEbmt4ZkVkMWdKUzlQNHNxNFV0dWZNaE9iSzE0QV9Z?oc=5)
-
----
-
-### [Lower Nitric Oxide Linked to Liver Cancer After Antiviral Hepatitis C Cure](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">hepatitis c</span>
-
-<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
 
 ---
 

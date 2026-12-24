@@ -364,6 +364,16 @@ Source: [Parkinson's News Today](https://news.google.com/rss/articles/CBMinwFBVV
 
 ---
 
+### [Measuring Gene Expression in Parkinson's Patients With Depression](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSm9QNHZzOUJxR2hLOXNNd1RObTc1Sk1Kak1xdldoSzViQ3ozYmZiR2RfUlIyWEJuRVVVQlE5ZzJ4WHdrc2VYT3BUdUI2Ml84SUV0M2x1eThlMkRFMmhvX2o5RnRvNUR3S3E5ZlpmWU5pV2ZvN1VCQ3hRVDk5aTJNYjl1Q1dqUzJBZW9iYlRWNEdhemh3dWlvTTZWMkhVMGtFOU5OX2ZLTktkd9IBrwFBVV95cUxQdGhjUHo3QTNSNk5fNWVZMFRxYll5ZUNydUxYdklYbzd5QWg3UjFpY2Y1emEzdDZxNnhwV2w4S2ZJOWlrMkpYRjc4SmNESGlxNWgwOXltZ0tvTzdRUEg3enZBMXFLNkFjQTJ0alFGY3hIMnU3VWJKQ2NaRXJDblZLT0lyRHlVX2RFOTRscTBqQUJNZ1VCSjVHYl8xQUg4REc0RUV1U0lNTWtyUl91cWlZ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [Labroots](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSm9QNHZzOUJxR2hLOXNNd1RObTc1Sk1Kak1xdldoSzViQ3ozYmZiR2RfUlIyWEJuRVVVQlE5ZzJ4WHdrc2VYT3BUdUI2Ml84SUV0M2x1eThlMkRFMmhvX2o5RnRvNUR3S3E5ZlpmWU5pV2ZvN1VCQ3hRVDk5aTJNYjl1Q1dqUzJBZW9iYlRWNEdhemh3dWlvTTZWMkhVMGtFOU5OX2ZLTktkd9IBrwFBVV95cUxQdGhjUHo3QTNSNk5fNWVZMFRxYll5ZUNydUxYdklYbzd5QWg3UjFpY2Y1emEzdDZxNnhwV2w4S2ZJOWlrMkpYRjc4SmNESGlxNWgwOXltZ0tvTzdRUEg3enZBMXFLNkFjQTJ0alFGY3hIMnU3VWJKQ2NaRXJDblZLT0lyRHlVX2RFOTRscTBqQUJNZ1VCSjVHYl8xQUg4REc0RUV1U0lNTWtyUl91cWlZ?oc=5)
+
+---
+
 ### [Teen in psychosis threatening self and others, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMirgFBVV95cUxPWWVwSUpXNHJXSFRSX3ZPZE9NNW9kOVAyVHpzV2I3SzdwZVN2RWx3aXRGb211YXNVNXRoUXRKQlJwazVVal9DaUZiamNmUVZCR09pYlJLTzUxdW1hVERucVQ1b3V2dzMtUXJteTNlN2FkT1FxMFZRd3hybjNsdDNPNHQ0WkNPdGZZVUp4TEZ1SmsycExySjFYSGVVR1g5RTE2U1BwcEdPVWdtTVU4TEE?oc=5)
 
 2026-12-22 <span class="news-indication-tag">psychosis</span>
@@ -531,16 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxQR
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [DD News](https://news.google.com/rss/articles/CBMijAFBVV95cUxNb3puTkpWak9qaUFfZmV1NnlZa0lyczZHTjhzT2F4SW5jWUtGejJsZWJJNVM2MGlITUF4cHR5MUYyMEVTVE4zcVpoSTdVTlczMXQ2c1g3OEtmUkxzV1pBZ1NIaFBLUVk1ZjYySHdiU21ENkxia2Nya3NPVTIzS1kyUXhsd1lLZG5tLXRjTA?oc=5)
-
----
-
-### [Woman with schizophrenia shows bizarre behavior at home, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPYXY0Z0xIel9hTmRtUEd0R0lkQzVnSnhLcEhCX0UycGVpTC15blhRLWlHczMwZVNQRXVlenhPd1dFOWNGS0RId1ZxSS1WOGxDaVhjc1lZU2hCZXNvQ3VrNUtjSjhWdFA2M1loYVFfazRnbzFfYTJ4V0o2YjM1d2VvbS1wZVhkQk53YjF1Zmt4Ukh2NGZKMWtwVGJpNUZXRmtUXy1fNmFqZ1NmeW1ZY0x2SHE1QXlaMGtGZVA4bXBEbmRmUHhnQzR2R0NEN1c?oc=5)
-
-2026-12-21 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPYXY0Z0xIel9hTmRtUEd0R0lkQzVnSnhLcEhCX0UycGVpTC15blhRLWlHczMwZVNQRXVlenhPd1dFOWNGS0RId1ZxSS1WOGxDaVhjc1lZU2hCZXNvQ3VrNUtjSjhWdFA2M1loYVFfazRnbzFfYTJ4V0o2YjM1d2VvbS1wZVhkQk53YjF1Zmt4Ukh2NGZKMWtwVGJpNUZXRmtUXy1fNmFqZ1NmeW1ZY0x2SHE1QXlaMGtGZVA4bXBEbmRmUHhnQzR2R0NEN1c?oc=5)
 
 ---
 
