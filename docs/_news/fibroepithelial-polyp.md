@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "skin tags (fibroepithelial polyp) News"
+title: "skin tag (fibroepithelial polyp) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about skin tags (fibroepithelial polyp). 2 articles, 1 related drugs."
+description: "Health news about skin tag (fibroepithelial polyp). 4 articles, 1 related drugs."
 permalink: /news/fibroepithelial-polyp/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-23
 ---
 
-# skin tags (fibroepithelial polyp) News
+# skin tag (fibroepithelial polyp) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about skin tags (fibroepithelial polyp)?">
-<strong>skin tags (fibroepithelial polyp)</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<p class="key-answer" data-question="What news is there about skin tag (fibroepithelial polyp)?">
+<strong>skin tag (fibroepithelial polyp)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “skin tags” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “skin tag” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “skin tags” and lists
 </ul>
 </div>
 
-## Related News (2)
+## Related News (4)
+
+### [59-year-old male with infected skin tag on right leg, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNanRkMFVwX0pvc0s0dkRQdEZENHNsbmxBTmpRZ1h1MkFhdFpiVGVfYkJFWjJHRGwxaktSN0l1MkRrVVVKU2NCZ0RHVTI0dUJPWEY1SjR5cEVnRHpvcWZiMG1ESWFnWnppUkZfaVJIaUZJTlRDQ0NadTVjRkpVaFhwbGhkMU5hRzlnbFVWcTNqcFdycFNBbThDcWRzWUZ3VXd3NXZSM1VmOFkzcF9WNUJoazVDNnNvQ1Y1S0VwQ1QtUWlmODYzM0ltdA?oc=5)
+
+2026-12-22
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNanRkMFVwX0pvc0s0dkRQdEZENHNsbmxBTmpRZ1h1MkFhdFpiVGVfYkJFWjJHRGwxaktSN0l1MkRrVVVKU2NCZ0RHVTI0dUJPWEY1SjR5cEVnRHpvcWZiMG1ESWFnWnppUkZfaVJIaUZJTlRDQ0NadTVjRkpVaFhwbGhkMU5hRzlnbFVWcTNqcFdycFNBbThDcWRzWUZ3VXd3NXZSM1VmOFkzcF9WNUJoazVDNnNvQ1Y1S0VwQ1QtUWlmODYzM0ltdA?oc=5)
+
+---
+
+### ["Thought it was a skin tag": Nick Ferrari reveals how a routine This Morning visit led to his skin cancer diagnosis - Soap Central](https://news.google.com/rss/articles/CBMizAFBVV95cUxNM1I1T0NUSVhzYzY3UjBFQ1BaaWoxdUlQSHVKUUFmTWNYM0NGenFIdGJOeGxOUW1HYUZaWGtRQnZpTndwT0JETk4xNGY1WUEyRUtuOGVwbXNVcjJ1c05saVFRTS0xeldGankzazFNNzJBc0F4R0ktYWRuT3R6MFpUbGMwOG1KVnBVZ0ZSWWpVUGhWYUxYNENhYVAzSzlSbWFkMzZGYmZCNWU3TmJ5VENzc2ZiRHp0UGF5T3lGNUgza3A1aVpGTHplemFrU2k?oc=5)
+
+2026-12-22
+
+Source: [Soap Central](https://news.google.com/rss/articles/CBMizAFBVV95cUxNM1I1T0NUSVhzYzY3UjBFQ1BaaWoxdUlQSHVKUUFmTWNYM0NGenFIdGJOeGxOUW1HYUZaWGtRQnZpTndwT0JETk4xNGY1WUEyRUtuOGVwbXNVcjJ1c05saVFRTS0xeldGankzazFNNzJBc0F4R0ktYWRuT3R6MFpUbGMwOG1KVnBVZ0ZSWWpVUGhWYUxYNENhYVAzSzlSbWFkMzZGYmZCNWU3TmJ5VENzc2ZiRHp0UGF5T3lGNUgza3A1aVpGTHplemFrU2k?oc=5)
+
+---
 
 ### [People’s Pharmacy: Reader says coconut oil helped deal with wart, skin tags - The Spokesman](https://news.google.com/rss/articles/CBMingFBVV95cUxQckNSZkVudG1VcUVOWFFwN1JBQnJOc0RMSmFTWEdSa05ya2pBazNsTEtkS2pYOG54WC14Tkc5cktkZ2N5VkxxOHc4cGRZNHlndHZxbmgzbVF3dlFFR0l6N1JGYWRxb2s3bFJzR2hSajA3c3NXOWlwSDJQTWM1d1JzR18wZlJUNWJpSy1IV2ptQ1hOUFRiUjdMOUZJLUw1Zw?oc=5)
 

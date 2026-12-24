@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tocilizumab. 5 predicted indications."
 permalink: /news/tocilizumab/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-24
 ---
 
 # Tocilizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Tocilizumab?">
-<strong>Tocilizumab</strong> currently has <strong>11 news articles</strong>, with 5 predicted indications.
+<strong>Tocilizumab</strong> currently has <strong>15 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,47 @@ This page combines the AI-predicted indications for Tocilizumab with the latest 
 <p><a href="{{ '/drugs/tocilizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (15)
+
+### [Safety Reports Show Higher Abscess Reporting Odds for Bevacizumab and Tocilizumab](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcjlSRzhmYVZzWnB4MEdVUW1OUTRNRTRGUnpNVXFnRmtJeDUzY2o3N0h5b1d3UXd4Zk1uU3ZjUWUzTTBLVGR4U0lLaUZaVlNQNTFMckNQVGRqRW10TjNLZlB4VWZNRnc4V2lGV2wyZTY4WTJycVVPaTRwVVhSNE5zdnNJbHFXQzhSSDJkRWVSMEY3aTJOLUtMUkNxMGt0SDI0TXF6Q2VXOFVqdw?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Tocilizumab</span>
+
+<span class="news-basis">Link: “tocilizumab” → the news mentions this drug</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcjlSRzhmYVZzWnB4MEdVUW1OUTRNRTRGUnpNVXFnRmtJeDUzY2o3N0h5b1d3UXd4Zk1uU3ZjUWUzTTBLVGR4U0lLaUZaVlNQNTFMckNQVGRqRW10TjNLZlB4VWZNRnc4V2lGV2wyZTY4WTJycVVPaTRwVVhSNE5zdnNJbHFXQzhSSDJkRWVSMEY3aTJOLUtMUkNxMGt0SDI0TXF6Q2VXOFVqdw?oc=5)
+
+---
+
+### [Recurrent Prosthetic Aortic Valve Dehiscence and Suspected Inflammatory Aortopathy in Longstanding Ankylosing Spondylitis: A Case Report](https://news.google.com/rss/articles/CBMihAJBVV95cUxOV05yX2J3aTNxbndRMzNsMUZ3bDFQcW9SUzBSTkw1VTg2T2tPZjRVSkgxWG5famJPNGtfcS1IMjVtRDVaNWRjTm8waXI4ekJxOHU1THlLdG1pR0h4TDdXcWlUaW54cDc3M1ZqNWk5ay00NEZkU1lCVHU4XzZmRHJjZzdjd1QwcU53c2ZReUZGVzM5QU84aDNIdGV5WENwXzBQcVcwNnBESUtjUm5mYW05NVVydzR3LUNpM2o4dG56MEZKTkR6Nk05TEFTN0FQZkN6ajcybTNpVzhpeG8yY25tM2pUMnNBUTZRbFJCa0ZUTzhqc0hTYjZmOVJ6bkc0Qm9TbGxIQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">ankylosing spondylitis</span>
+
+<span class="news-basis">Link: “ankylosing spondylitis” → predicted indication “ankylosing spondylitis” (L3)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMihAJBVV95cUxOV05yX2J3aTNxbndRMzNsMUZ3bDFQcW9SUzBSTkw1VTg2T2tPZjRVSkgxWG5famJPNGtfcS1IMjVtRDVaNWRjTm8waXI4ekJxOHU1THlLdG1pR0h4TDdXcWlUaW54cDc3M1ZqNWk5ay00NEZkU1lCVHU4XzZmRHJjZzdjd1QwcU53c2ZReUZGVzM5QU84aDNIdGV5WENwXzBQcVcwNnBESUtjUm5mYW05NVVydzR3LUNpM2o4dG56MEZKTkR6Nk05TEFTN0FQZkN6ajcybTNpVzhpeG8yY25tM2pUMnNBUTZRbFJCa0ZUTzhqc0hTYjZmOVJ6bkc0Qm9TbGxIQQ?oc=5)
+
+---
+
+### [Patient-Reported Priorities Persist Despite Low Disease Activity in Axial Spondyloarthritis: Insights Beyond Composite Disease Activity Measures](https://news.google.com/rss/articles/CBMipwJBVV95cUxPamRqTFNDSWtFQVM2eTZIbURJZTBpUzlQVG5weF8wX3A3VkpvRjFPLVpmdnpITmlxYk94RGd6bWh1UGgzUnZTZDlEajRyYUY3QzRQOVFrQ2NNQ3RfV1FNV0oxa1V5RWJ2RVNDQXNqeHc5OEFsUzN6UHVfeVFZblZLd0tZV05hM2c5dExjcDA2dDdwVWZmVG1sYzZuMDBiVmdIOXRnOTdGX0dBbEhGUFI4UmJNdHo4U3FKM1kzQjIwMDB1WWFOdW1MUmRUc2FFWWgzUENfZ2Z4c0NZdGRSTnBQd3Rtd2JYZ1pqTnNmLU5SVTlrdC0zbC1JaXRVWDJzelkwb1dmTjZWM0dieloxVjc5dExGTFBpaGdJeXVjWU43ci03Y0JPTGIw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">axial spondyloarthritis</span>
+
+<span class="news-basis">Link: “axial spondyloarthritis” → predicted indication “ankylosing spondylitis” (L3)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMipwJBVV95cUxPamRqTFNDSWtFQVM2eTZIbURJZTBpUzlQVG5weF8wX3A3VkpvRjFPLVpmdnpITmlxYk94RGd6bWh1UGgzUnZTZDlEajRyYUY3QzRQOVFrQ2NNQ3RfV1FNV0oxa1V5RWJ2RVNDQXNqeHc5OEFsUzN6UHVfeVFZblZLd0tZV05hM2c5dExjcDA2dDdwVWZmVG1sYzZuMDBiVmdIOXRnOTdGX0dBbEhGUFI4UmJNdHo4U3FKM1kzQjIwMDB1WWFOdW1MUmRUc2FFWWgzUENfZ2Z4c0NZdGRSTnBQd3Rtd2JYZ1pqTnNmLU5SVTlrdC0zbC1JaXRVWDJzelkwb1dmTjZWM0dieloxVjc5dExGTFBpaGdJeXVjWU43ci03Y0JPTGIw?oc=5)
+
+---
+
+### [Digital Exercises Tailored to Axial Spondyloarthritis Show Promise](https://news.google.com/rss/articles/CBMiswFBVV95cUxONkdOWEJnTXVyVERFSEw1c3c5a2NLRHNweUl5MVU3dGgzY0Y3aGZ4RmVIZDBJaXlvSnJDVE96TnlUUjVaLTM2SXR3cC1HeFZVQXU2bGRuMUtCdERkcmp2M1gxV1hEdm9NX0N3UzRGMllWTHZzRldod0xWYXJsb2daUTJIZjdwdUdLRmtnNE85bGFOaXRPSV9IQzB4Vi1uejBQNXZpZG4tUXJRNWFhNzJvSnEzVQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">axial spondyloarthritis</span>
+
+<span class="news-basis">Link: “axial spondyloarthritis” → predicted indication “ankylosing spondylitis” (L3)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMiswFBVV95cUxONkdOWEJnTXVyVERFSEw1c3c5a2NLRHNweUl5MVU3dGgzY0Y3aGZ4RmVIZDBJaXlvSnJDVE96TnlUUjVaLTM2SXR3cC1HeFZVQXU2bGRuMUtCdERkcmp2M1gxV1hEdm9NX0N3UzRGMllWTHZzRldod0xWYXJsb2daUTJIZjdwdUdLRmtnNE85bGFOaXRPSV9IQzB4Vi1uejBQNXZpZG4tUXJRNWFhNzJvSnEzVQ?oc=5)
+
+---
 
 ### [Back Pain That Eases With Movement May Signal Ankylosing Spondylitis - Seoul Economic Daily](https://news.google.com/rss/articles/CBMioAFBVV95cUxPbC1FVV9WSjk4RUZkVS00ZDc1YmVMRlpkOHowUEllYXpxXzFHbUtpNEI2YklWOU5sV2RiekR1WS01bWVqZzRTVXd2d1FuZUMtZGNycTVpdzNRZWFRYXlXczV4VnNjOERSSExkVDFoSHUzMmx3cjh6QUZDNFc5dXl2YzZzcnBlSkplUWZ4Q0tBRmU1ZE1Ka2V6VjRKOEhIX1g3?oc=5)
 

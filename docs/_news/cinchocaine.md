@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Cinchocaine. 7 predicted indications."
 permalink: /news/cinchocaine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Cinchocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Cinchocaine?">
-<strong>Cinchocaine</strong> currently has <strong>5 news articles</strong>, with 7 predicted indications.
+<strong>Cinchocaine</strong> currently has <strong>6 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Cinchocaine with the latest 
 <p><a href="{{ '/drugs/cinchocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [Bronchitis symptoms and when to worry about a cough - Her World Singapore](https://news.google.com/rss/articles/CBMisgFBVV95cUxNb2RGMUV1NTJUNUFvSjZQOS1TLWVNVVY4Z3lYUHBxZlRmU01VQUJ0QjgtN3pGc2RJZl93bEExeVV4MlF0b01HNWtMSlozWXZOU1Bmb3ZHdlB6Ry1ldGt1Tjg3NEdMVTFEcEktRElaRmd2NjhCN1ZRVlJIZDBZRHhFQUNWNzFFTnJmVU14X2ZuMEpXVEQyR2x6RllieUpqR2laZ29vSVpaeDFvSWxBWEZkMlRB?oc=5)
 
@@ -58,6 +58,16 @@ Source: [Her World Singapore](https://news.google.com/rss/articles/CBMisgFBVV95c
 <span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
 
 Source: [GeneOnline](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUW5LYzg5VE1QRU5tUU1DYkhac010cnkxOWh6NjdTVF95ZUV6TDBSUzQyMTQ3N2NfQXBaazgyQ0pWRGhCRmNyX2tyUElNSENLc2dSbXpING9aSlI1aDN6ajdlOU9aTFU1czlfN3FWcE5QZGstNlFYaDV2aEYxSTRCbFZfbXZTSGRVQXItU21GV2VrMWtvbFJrRFRiaFBLZmpwN0lRLTBYTmdJYnV0alVLUktZRTk4TUNscnd3ZVVrMzR3NlE?oc=5)
+
+---
+
+### [Predictors of plastic bronchitis in pediatric patients with severe Mycoplasma pneumoniae pneumonia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQVFodUcxLUl5ZzE2dUtGOHJKODBrSmFzRExJaS11c0hHMW0ya1VHQ095Mks1aWNvbzVHUERFWl9sTzFYTVhDLXJwU09wVk11SU9yM2hCcHRKSmlUVnVnRll1alZSWmVpTjB2SkdJcDF6MUlmVll0eUJZM1hIWGJqb2Y0S3YyU21fcjN1eUZrdUhYZWhuanlpZnZVOXN6MFc4RVNYanVUbFVtZw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
+
+Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQVFodUcxLUl5ZzE2dUtGOHJKODBrSmFzRExJaS11c0hHMW0ya1VHQ095Mks1aWNvbzVHUERFWl9sTzFYTVhDLXJwU09wVk11SU9yM2hCcHRKSmlUVnVnRll1alZSWmVpTjB2SkdJcDF6MUlmVll0eUJZM1hIWGJqb2Y0S3YyU21fcjN1eUZrdUhYZWhuanlpZnZVOXN6MFc4RVNYanVUbFVtZw?oc=5)
 
 ---
 

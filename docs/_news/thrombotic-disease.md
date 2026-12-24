@@ -3,9 +3,9 @@ layout: default
 title: "blood clots (thrombotic disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood clots (thrombotic disease). 20 articles, 4 related drugs."
+description: "Health news about blood clots (thrombotic disease). 23 articles, 4 related drugs."
 permalink: /news/thrombotic-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # blood clots (thrombotic disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about blood clots (thrombotic disease)?">
-<strong>blood clots (thrombotic disease)</strong> currently has <strong>20 news articles</strong> and 4 related drugs.
+<strong>blood clots (thrombotic disease)</strong> currently has <strong>23 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,39 @@ This page brings together the latest health news about “blood clots” and lis
 </ul>
 </div>
 
-## Related News (20)
+## Related News (23)
+
+### ['Blood clots developed after Moderna shot…': Witness makes explosive COVID vaccine injury claim - The Economic Times](https://news.google.com/rss/articles/CBMigwJBVV95cUxNSHZVVnVFRkEzN0tPQ3B0eldsQ19QMWRMenRhY3A2MHdiZ1JHcUdjSXAwNV84TlM3U2FaLTZVSkZxOUdFRXptdGR3eGZaeC1hcVE0a1hYemNVU2ZXVGw2MXJGbU1BbEVDaHBDVXFzaFNDOWtSMmxIaDVvckhPNlI4c05vcFM0MXhhSThaaW5sbmh6WV9zc0ZILWgxc3BSQTg3dVI2VUVWY09tSVhPVVA4c08zU3NrMEQxQi1DdmVGdllJUmkybEdNVmtkWk5tRXZxRUJqbEpWbHRhckh5VU55TTR4RTE2cEpfUl9Ya3A1YWRBWjlEdHlEbm1MUFNLemp1MEdR0gGIAkFVX3lxTE9rYzUwcVd5Z041TF9aNlBvaVNFdll0T2t5c3FsdTNjR2FPelVTR01fY1dYWFMtaUNLdDVnR2RsQVJKQnFkVlRIVEZLS3hMeHJ5VGtlSXloWE9WM2ZhQlBST1A3VTdDeENXR2VDdjA1bUZCaUpXTTg0WlFsRzdEZGJwOEw5aG9tYlowcVhKX3p1MnNHM2FQSVhuVGhKVmVreGhydVpSUzNFUEZFelQzSjJuQllOTVp3TWhubFhLQklFMnN5QWJjdFpLV2tzdXYyTlJnY1lXeGVpSDdxWUROSFpWR2FFU1JXOHJ0LXdPUGFxS0xGRkdFazFMNlhxdzU4NTZ3QkJOcWVRdA?oc=5)
+
+2026-12-23
+
+Source: [The Economic Times](https://news.google.com/rss/articles/CBMigwJBVV95cUxNSHZVVnVFRkEzN0tPQ3B0eldsQ19QMWRMenRhY3A2MHdiZ1JHcUdjSXAwNV84TlM3U2FaLTZVSkZxOUdFRXptdGR3eGZaeC1hcVE0a1hYemNVU2ZXVGw2MXJGbU1BbEVDaHBDVXFzaFNDOWtSMmxIaDVvckhPNlI4c05vcFM0MXhhSThaaW5sbmh6WV9zc0ZILWgxc3BSQTg3dVI2VUVWY09tSVhPVVA4c08zU3NrMEQxQi1DdmVGdllJUmkybEdNVmtkWk5tRXZxRUJqbEpWbHRhckh5VU55TTR4RTE2cEpfUl9Ya3A1YWRBWjlEdHlEbm1MUFNLemp1MEdR0gGIAkFVX3lxTE9rYzUwcVd5Z041TF9aNlBvaVNFdll0T2t5c3FsdTNjR2FPelVTR01fY1dYWFMtaUNLdDVnR2RsQVJKQnFkVlRIVEZLS3hMeHJ5VGtlSXloWE9WM2ZhQlBST1A3VTdDeENXR2VDdjA1bUZCaUpXTTg0WlFsRzdEZGJwOEw5aG9tYlowcVhKX3p1MnNHM2FQSVhuVGhKVmVreGhydVpSUzNFUEZFelQzSjJuQllOTVp3TWhubFhLQklFMnN5QWJjdFpLV2tzdXYyTlJnY1lXeGVpSDdxWUROSFpWR2FFU1JXOHJ0LXdPUGFxS0xGRkdFazFMNlhxdzU4NTZ3QkJOcWVRdA?oc=5)
+
+---
+
+### [Center for Vein Restoration to spotlight blood clots and new vein treatments at national conference - PR Newswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVkdvSmRpV2VLRHFpWDh1dG52cjdKWW5ORHh3WWVZTE1QYzhHYXFQVnRSRElFLWlIbVNzMDg2OWxjUTc3VjBralRMVnUxWFVqZ0ZyZ3dJOVFxSkR5UmtCb3E1MGJQTDN3d1pkR3k0aHpRUV80akIzQ0hOOFVtRmoxMElVWG04Z0dqRDZRODRhNjY4Y2xLWFpGMVN5aHVhTkZHZWIzRUg2UEdLTHpzMUhoS3NYX3NrM0c0VVd0WnB6dFhjMVJQbllFdjB1YWlfVzJ4ZWVpOTRWZExKS2pMZUhKUktfdW9YTjNiUTFn?oc=5)
+
+2026-12-23
+
+Source: [PR Newswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVkdvSmRpV2VLRHFpWDh1dG52cjdKWW5ORHh3WWVZTE1QYzhHYXFQVnRSRElFLWlIbVNzMDg2OWxjUTc3VjBralRMVnUxWFVqZ0ZyZ3dJOVFxSkR5UmtCb3E1MGJQTDN3d1pkR3k0aHpRUV80akIzQ0hOOFVtRmoxMElVWG04Z0dqRDZRODRhNjY4Y2xLWFpGMVN5aHVhTkZHZWIzRUg2UEdLTHpzMUhoS3NYX3NrM0c0VVd0WnB6dFhjMVJQbllFdjB1YWlfVzJ4ZWVpOTRWZExKS2pMZUhKUktfdW9YTjNiUTFn?oc=5)
+
+---
+
+### [39-year-old man with possible blood clots and hip sore, Gettysburg PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxPejJqc3lkUHI4Qy1mSWdBTzZ6ZVlFQUJpNXJDdGtCNFVaRzU1eEZLQ0R2VmZnUDIxZmxqNDFMSldhRG5yMzdaa2tEd29tRkZ6ZkNJUWRCbXZyMFZkVkxOZVVXMUktb25zVWlnTjQyM2o5SjkzdXdkV2tsSjhidnFsUHEyUjhFVlJlTzR2UjAzQ2xkQTZwUkYxSEtTZWJNdXNPXzdOX3YxY25LMTlYZkhZZGtBbXppclNKZ2RuRjlqeGR2cEY3RldoMHd2SQ?oc=5)
+
+2026-12-22
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxPejJqc3lkUHI4Qy1mSWdBTzZ6ZVlFQUJpNXJDdGtCNFVaRzU1eEZLQ0R2VmZnUDIxZmxqNDFMSldhRG5yMzdaa2tEd29tRkZ6ZkNJUWRCbXZyMFZkVkxOZVVXMUktb25zVWlnTjQyM2o5SjkzdXdkV2tsSjhidnFsUHEyUjhFVlJlTzR2UjAzQ2xkQTZwUkYxSEtTZWJNdXNPXzdOX3YxY25LMTlYZkhZZGtBbXppclNKZ2RuRjlqeGR2cEY3RldoMHd2SQ?oc=5)
+
+---
+
+### [Eagles coach defends handling of Jalen Hurts' blood clots diagnosis - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTTlNNlhoNDNFMUwtZDhrR1ZVWHByRDU4TXZ6cUFlbnlxVUxRbFdmWTdrdmdNVzl2bmkxV0JCY2FSUHNRd2FSdThQRktpaUxNc2NkYjNieGdIRmZFblhhbks0clZJaGFjd3hCNGtsc1N3dy1nU2YtUXNmcW1jTkhTY0RfcjhHblB2MElhekhoa255cXg2RFHSAZsBQVVfeXFMUHdZSWNmRHhfeEpNek55eDFrdzY1MnJMcC1PWjcxVmg4R3dLbDdhTTlDcWgyenl0ZnJhYkdnX2xuRzYyNkJBX3A5a3FyN2QyY1BXZFhhWGZWMkNGcG9mTU9HMWp6dnUxLXBNaXZsaW11VzNBTnppQUFkVURMRXpETnpQSzFQX09xUDZ0cEJBbHQ1OE5iUmRqQkh3N2c?oc=5)
+
+2026-12-21
+
+Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTTlNNlhoNDNFMUwtZDhrR1ZVWHByRDU4TXZ6cUFlbnlxVUxRbFdmWTdrdmdNVzl2bmkxV0JCY2FSUHNRd2FSdThQRktpaUxNc2NkYjNieGdIRmZFblhhbks0clZJaGFjd3hCNGtsc1N3dy1nU2YtUXNmcW1jTkhTY0RfcjhHblB2MElhekhoa255cXg2RFHSAZsBQVVfeXFMUHdZSWNmRHhfeEpNek55eDFrdzY1MnJMcC1PWjcxVmg4R3dLbDdhTTlDcWgyenl0ZnJhYkdnX2xuRzYyNkJBX3A5a3FyN2QyY1BXZFhhWGZWMkNGcG9mTU9HMWp6dnUxLXBNaXZsaW11VzNBTnppQUFkVURMRXpETnpQSzFQX09xUDZ0cEJBbHQ1OE5iUmRqQkh3N2c?oc=5)
+
+---
 
 ### [75-year-old woman with blood clots in catheter at apartment, Brookings SD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZFB1ODhxWVJGX3Z6dVl1Y1BmSXU0N1Zlb3JWdWhKOEtkaGhHamhFbUdyb1JpYzlPbnUwNGlZNDZFT1Byb2d3ZEFRZ1RTR1dhYUVYb3BDQzREN195c0c1R3FseUtJVG0wUl96c1VJQ1ZoLUY4d1RWUDZqc2k3MzZobThfZUxFVWhPUVhXLVNINkJOXzE2V2VESnVQMHRDdTZPNGpvV2tydzVOUjVQSERKeFp3OE1xZjFPcVdKbldITXRJUWhxWDFOVU9R?oc=5)
 
@@ -71,14 +103,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 2026-12-18
 
 Source: [The Quintessential Gentleman](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNTcySlFVNEtOODNBR3U2ZUkyampYdkw2Tlppc2FpOWpuNHVhc2MzcmtleHNfbnh0bjgxUS1FZmdqN2I0eHlmREJJajlNN1Nhc0dHWDRGdkNBOU9lbGotNnFuZTljMHA0N25KQWVYajlKemJfSU83b0tXdE85alJHNFE3WlB5QzUyQXdCcTNVUm1GdGNaMGVxbVVWREh0c0lSRU5sZWk2Y05tR3M5bjVJWUlKTDdMYzVaZ1BjXzlUTVRoNGtQTVBNZGl2X3g?oc=5)
-
----
-
-### [Eagles coach defends handling of Jalen Hurts' blood clots diagnosis - ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTTlNNlhoNDNFMUwtZDhrR1ZVWHByRDU4TXZ6cUFlbnlxVUxRbFdmWTdrdmdNVzl2bmkxV0JCY2FSUHNRd2FSdThQRktpaUxNc2NkYjNieGdIRmZFblhhbks0clZJaGFjd3hCNGtsc1N3dy1nU2YtUXNmcW1jTkhTY0RfcjhHblB2MElhekhoa255cXg2RFHSAZsBQVVfeXFMUHdZSWNmRHhfeEpNek55eDFrdzY1MnJMcC1PWjcxVmg4R3dLbDdhTTlDcWgyenl0ZnJhYkdnX2xuRzYyNkJBX3A5a3FyN2QyY1BXZFhhWGZWMkNGcG9mTU9HMWp6dnUxLXBNaXZsaW11VzNBTnppQUFkVURMRXpETnpQSzFQX09xUDZ0cEJBbHQ1OE5iUmRqQkh3N2c?oc=5)
-
-2026-12-18
-
-Source: [ABC News - Breaking News, Latest News and Videos](https://news.google.com/rss/articles/CBMilgFBVV95cUxNTTlNNlhoNDNFMUwtZDhrR1ZVWHByRDU4TXZ6cUFlbnlxVUxRbFdmWTdrdmdNVzl2bmkxV0JCY2FSUHNRd2FSdThQRktpaUxNc2NkYjNieGdIRmZFblhhbks0clZJaGFjd3hCNGtsc1N3dy1nU2YtUXNmcW1jTkhTY0RfcjhHblB2MElhekhoa255cXg2RFHSAZsBQVVfeXFMUHdZSWNmRHhfeEpNek55eDFrdzY1MnJMcC1PWjcxVmg4R3dLbDdhTTlDcWgyenl0ZnJhYkdnX2xuRzYyNkJBX3A5a3FyN2QyY1BXZFhhWGZWMkNGcG9mTU9HMWp6dnUxLXBNaXZsaW11VzNBTnppQUFkVURMRXpETnpQSzFQX09xUDZ0cEJBbHQ1OE5iUmRqQkh3N2c?oc=5)
 
 ---
 

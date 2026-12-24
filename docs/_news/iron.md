@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Iron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>26 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>28 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (26)
+## Related News (28)
+
+### [You Might Be Iron Deficient and Not Know It - Time Magazine](https://news.google.com/rss/articles/CBMie0FVX3lxTE1HTGlyWk0waVhrRU1yWVIyZTRpRWFSVnMtbmUyb1ZPT0hvaklTZnl2Z0pwbHVVeEVjQnVrUTlmdElNNFZKczNaVGhBOW1pbHBLTks3Z1dZcFdkMjlRVUxqRjVjdTBrOXE5MndEN3R0SVc3WWlBSTd5ZnVhdw?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Time Magazine](https://news.google.com/rss/articles/CBMie0FVX3lxTE1HTGlyWk0waVhrRU1yWVIyZTRpRWFSVnMtbmUyb1ZPT0hvaklTZnl2Z0pwbHVVeEVjQnVrUTlmdElNNFZKczNaVGhBOW1pbHBLTks3Z1dZcFdkMjlRVUxqRjVjdTBrOXE5MndEN3R0SVc3WWlBSTd5ZnVhdw?oc=5)
+
+---
 
 ### [Ferroportin Inhibition for MDS Iron Overload Treatment - Pharmacy Practice News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLU9RVV9tcUxCeVAwRXJ0R3RQY01DMGhSYUtGUWdRSVZPVnhHaWRhNHlXVUdLSnZLXzhTZDFta0NiVE5LMGtuM0tnWVByOHR1OFFxSm11X0VRRUUwckVqeUtTcnNnLVNabGtHZHBRUEMwaXJhdG9ORzRjN3FfcEp6SDVQZXNBd1lvUk9aWnRWUS1YWkUzWExqQmwtOUJGUTFuc242QUZ5bnlmbmRSLWZFLXFOUXQxaXRxVjFyRF9vQ3FIc3BmN1k0N2lvOHgtZWxh?oc=5)
 
@@ -106,6 +116,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbGpWdGQ4V0
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdkNWdDEyUUxnazA0X1dBd0NxdTViS1A0OGxKVm5oZ1g5Rm04dGd5bVpQSXNuZ3JrdHVtMXg0TGJVem9GUjF0TXFwdkZYbGhRQi1KazZVNXVsM0JaRDhJRDJoelB0bDhoc2ZYbDd3R3VHVm1lbnNnWUc2WVA2NFBGM3BBcWppQXhuU2pWWEwzZzB2TGdmdHdiZFRR?oc=5)
+
+---
+
+### [Under New Criteria, Many Women Are Iron Deficient - The People's Pharmacy](https://news.google.com/rss/articles/CBMikwFBVV95cUxPcjlIY3hXc2ptNEZ4MjA4MlIyS0hPai1FVEVmYUpwWDBmNFljRDJXekQySklRT0pvVU5FNVd5Q1N6MF9aMWd3Q1VTRzhXanl4SUxveEp0bE1YaUhRaUI3TzhYLTdwalNBYWxQV0RzMzYwZ0YzOVQzS1htZjJQMWNIZFMzblUzY2dyV2FFVnFndHdJcWM?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [The People's Pharmacy](https://news.google.com/rss/articles/CBMikwFBVV95cUxPcjlIY3hXc2ptNEZ4MjA4MlIyS0hPai1FVEVmYUpwWDBmNFljRDJXekQySklRT0pvVU5FNVd5Q1N6MF9aMWd3Q1VTRzhXanl4SUxveEp0bE1YaUhRaUI3TzhYLTdwalNBYWxQV0RzMzYwZ0YzOVQzS1htZjJQMWNIZFMzblUzY2dyV2FFVnFndHdJcWM?oc=5)
 
 ---
 

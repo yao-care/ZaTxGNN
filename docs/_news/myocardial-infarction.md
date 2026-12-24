@@ -3,9 +3,9 @@ layout: default
 title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 18 articles, 2 related drugs."
+description: "Health news about heart attack (myocardial infarction). 19 articles, 2 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # heart attack (myocardial infarction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>18 news articles</strong> and 2 related drugs.
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>19 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (18)
+## Related News (19)
 
 ### [Five warning signs of a heart attack ahead of three 'deadliest days' of the year](https://news.google.com/rss/articles/CBMijgFBVV95cUxOMC1nSF9pMVEyX01xS2lHZlRlb3VnbDZCeldMd2MzaXp3UTM1My1VMEYyMk5GS1A0aWVRYXhVQktBMG15OF9oWl9sUm9ielNNSFUycm85eXc0WklLQ1ZMa2hRa2lZYmNIOS12RDJuTlRiNmFRR0UzakU3VmY4YTNJZFFYUmRsaVBaclYweWtR?oc=5)
 
 2026-12-22
 
 Source: [UNILAD](https://news.google.com/rss/articles/CBMijgFBVV95cUxOMC1nSF9pMVEyX01xS2lHZlRlb3VnbDZCeldMd2MzaXp3UTM1My1VMEYyMk5GS1A0aWVRYXhVQktBMG15OF9oWl9sUm9ielNNSFUycm85eXc0WklLQ1ZMa2hRa2lZYmNIOS12RDJuTlRiNmFRR0UzakU3VmY4YTNJZFFYUmRsaVBaclYweWtR?oc=5)
+
+---
+
+### [Spontaneous Coronary Artery Dissection Can Mimic a Panic Attack in Women, Heart Attack Symptoms Explained](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFZiSFJIcDBvaFRYT3hNQXV0aFViWUkweHdIWjlheXhFQ1h3bktoMU9KZXIzdEJhc1cySEJQMk92eGdIVXNNcUhyQUVlY19VRlE4eDhOMFBkODNKVXRUTFM1QmR5ai1PVVNnR1BRNzlGUzdhbHczSWJLaTltRm5yRTlUS0RtbFlOREE?oc=5)
+
+2026-12-19
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFZiSFJIcDBvaFRYT3hNQXV0aFViWUkweHdIWjlheXhFQ1h3bktoMU9KZXIzdEJhc1cySEJQMk92eGdIVXNNcUhyQUVlY19VRlE4eDhOMFBkODNKVXRUTFM1QmR5ai1PVVNnR1BRNzlGUzdhbHczSWJLaTltRm5yRTlUS0RtbFlOREE?oc=5)
 
 ---
 
