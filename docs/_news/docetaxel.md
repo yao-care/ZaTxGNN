@@ -51,6 +51,16 @@ Source: [New York Post](https://news.google.com/rss/articles/CBMipwFBVV95cUxNLTR
 
 ---
 
+### [Herbert Wertheim Cancer Institute and AAOM Oral Oncology Symposium 2027](https://news.google.com/rss/articles/CBMid0FVX3lxTFBKYS1ULVZseEo1Rk1qTkg5ek5lOXJlSTBlUVplQVp2YVI1bGNnSGNYdzUyVUViU1NOUlRYVnlrYW9MalNSUW1HUkFweXVhM05FbUZGT0pRWjBFUy1jQ01iYmtLdHFSN2p3TWloVllMdExzUk9HeEhV?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTFBKYS1ULVZseEo1Rk1qTkg5ek5lOXJlSTBlUVplQVp2YVI1bGNnSGNYdzUyVUViU1NOUlRYVnlrYW9MalNSUW1HUkFweXVhM05FbUZGT0pRWjBFUy1jQ01iYmtLdHFSN2p3TWloVllMdExzUk9HeEhV?oc=5)
+
+---
+
 ### [Eosinophil-Rich Primary Cutaneous Anaplastic Large Cell Lymphoma With a CD8+ Phenotype Mimicking Pyoderma Gangrenosum: A Diagnostic Challenge Due to Obscured CD30+ Tumor Cells](https://news.google.com/rss/articles/CBMitgJBVV95cUxNQ3ZRckdkNVpLSHBNRzVZWnh6ZEhiNTQyRlJ5cENnNWIwRzFBZ1NuZFVFWjQ0RnhReVFwN2hlLTFzdi1JNUJEcm84M21GbW9xNG9rODV2cE9Icm0tbzFjLW95WWJ2S2l2b1NKc3o3ckV4MEl1ZmoyWUdoM2R3YXdJMFpfZkx5X3ZobzFrZnRuOFM5MEQzb1d4SUg1TE5aU093bkEzdWpGYTl5QnRwYmxnTHFWWmRDTXlmT0h6aVlYeUZFVHNJaFMxQlZvWjVqZDNrSDIzTmxpdDlCSDFZNm5ZUGE0OXpENXhuaC1OZTFiZ2ZuSTVDRHRfOVA5dUY1NUdBODVPWTA1WTNQRGN0YUFsSzdxQnBOdThQbGhwUU9ocHFEb0lzQWtRU09PckQ5TFkyODJnSE53?oc=5)
 
 2026-12-24 <span class="news-indication-tag">tumor</span>
@@ -528,16 +538,6 @@ Source: [Soap Central](https://news.google.com/rss/articles/CBMizAFBVV95cUxNM1I1
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
 
 Source: [BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMidEFVX3lxTE5HNjZjQWR1QmFKZ1FvSlp2bjh4X1ctdk1sRWRBWEpKMlJoemFVbWVWRGlkbWNkVmgzXzFXN1VWbVNfVWtLVF80NzdwRXBWVW83SUg3QTk1Qlh1SUlac0lQeWRmRTlodXRkZVJjVnY2UVlxTEJ0?oc=5) · [Demokratis.co.id](https://news.google.com/rss/articles/CBMib0FVX3lxTFBOS2Z1XzhUYjMtSUxKLVZQZVJ4SFFUNGlRaEpZOUJEdXVOUWdkODJoYTRZNWNJczF1akY5LXdLTTdRV1dwbU03VWJ5Z0tPdmZyQkJySmJaVjhTUFdobnVMM1BxWW9WMERrVHF2NUY1MA?oc=5)
-
----
-
-### [Ewing sarcoma: Information and resources for families - CHOC - Children's Health Hub](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZGZLN0JYZVFBMGlOSnhzQTA4Ym1ESGFsV0Etc1JHaEs5TTFBeVRoZEVURnBHaVMwMDZoUTYzX2FjWF9YY0JGTDZsbTlxc2h6MkcyeFJQQUJJdmExQURHaW13RkkzOU84Y0htaC12SUhkd2ZmTGxYZUtNRkRNY0dCazZ0Yw?oc=5)
-
-2026-12-22 <span class="news-indication-tag">ewing sarcoma</span>
-
-<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [CHOC - Children's Health Hub](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZGZLN0JYZVFBMGlOSnhzQTA4Ym1ESGFsV0Etc1JHaEs5TTFBeVRoZEVURnBHaVMwMDZoUTYzX2FjWF9YY0JGTDZsbTlxc2h6MkcyeFJQQUJJdmExQURHaW13RkkzOU84Y0htaC12SUhkd2ZmTGxYZUtNRkRNY0dCazZ0Yw?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 19 articles, 2 related drugs."
+description: "Health news about heart attack (myocardial infarction). 20 articles, 2 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # heart attack (myocardial infarction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>19 news articles</strong> and 2 related drugs.
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>20 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (19)
+## Related News (20)
+
+### [I was haunted by a phobia so bad I risked heart attack & paralysis rather than face it…now I'm cured after 11 treatments - The Sun](https://news.google.com/rss/articles/CBMijAFBVV95cUxNb19BNldZeHVUb3pYYXlINWVRcVJUN1pOYVpJZE5ueW44M3FHNjlrU0VFMVprejBlTW80ekhFV2I0NFlvbzJtYzcyWGR6a1k2N3FJMnJMQU5vTTd5RE8ydUMtb3k3YlRrMEVlSVlxODVzRDl3SkhoYklCRFg2VzdLSWtXUG4zNGRiMXpydw?oc=5)
+
+2026-12-23
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMijAFBVV95cUxNb19BNldZeHVUb3pYYXlINWVRcVJUN1pOYVpJZE5ueW44M3FHNjlrU0VFMVprejBlTW80ekhFV2I0NFlvbzJtYzcyWGR6a1k2N3FJMnJMQU5vTTd5RE8ydUMtb3k3YlRrMEVlSVlxODVzRDl3SkhoYklCRFg2VzdLSWtXUG4zNGRiMXpydw?oc=5)
+
+---
 
 ### [Five warning signs of a heart attack ahead of three 'deadliest days' of the year](https://news.google.com/rss/articles/CBMijgFBVV95cUxOMC1nSF9pMVEyX01xS2lHZlRlb3VnbDZCeldMd2MzaXp3UTM1My1VMEYyMk5GS1A0aWVRYXhVQktBMG15OF9oWl9sUm9ielNNSFUycm85eXc0WklLQ1ZMa2hRa2lZYmNIOS12RDJuTlRiNmFRR0UzakU3VmY4YTNJZFFYUmRsaVBaclYweWtR?oc=5)
 

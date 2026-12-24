@@ -281,7 +281,7 @@
     {
       "url": "/news/myocardial-infarction/",
       "title": "heart attack (myocardial infarction) News",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
@@ -346,7 +346,7 @@
     {
       "url": "/news/bacitracin/",
       "title": "Bacitracin News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/chagas-cardiomyopathy/",
@@ -356,7 +356,7 @@
     {
       "url": "/news/otitis-externa/",
       "title": "swimmer's ear (otitis externa) News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/infection-related-hemolytic-uremic-syndrome/",
@@ -380,12 +380,17 @@
     {
       "url": "/news/benzylpenicillin/",
       "title": "Benzylpenicillin News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/ulcerative-stomatitis/",
       "title": "mouth ulcers (ulcerative stomatitis) News",
       "count": 3
+    },
+    {
+      "url": "/news/chemotherapy-induced-oral-mucositis/",
+      "title": "oral mucositis (chemotherapy-induced oral mucositis) News",
+      "count": 2
     },
     {
       "url": "/news/gingival-recession/",
@@ -395,11 +400,6 @@
     {
       "url": "/news/canker-sore/",
       "title": "mouth ulcer (canker sore) News",
-      "count": 1
-    },
-    {
-      "url": "/news/chemotherapy-induced-oral-mucositis/",
-      "title": "oral mucositis (chemotherapy-induced oral mucositis) News",
       "count": 1
     }
   ],
@@ -1166,7 +1166,7 @@
     {
       "url": "/news/diclofenac/",
       "title": "Diclofenac News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/juvenile-idiopathic-arthritis/",
@@ -1358,7 +1358,7 @@
     {
       "url": "/news/doxycycline/",
       "title": "Doxycycline News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/chagas-cardiomyopathy/",
@@ -1368,7 +1368,7 @@
     {
       "url": "/news/otitis-externa/",
       "title": "swimmer's ear (otitis externa) News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/infection-related-hemolytic-uremic-syndrome/",
@@ -1548,7 +1548,7 @@
     {
       "url": "/news/famciclovir/",
       "title": "Famciclovir News",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/chickenpox/",
@@ -1563,7 +1563,7 @@
     {
       "url": "/news/malignant-pleural-mesothelioma/",
       "title": "pleural mesothelioma (malignant pleural mesothelioma) News",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/felodipine/": [
@@ -1655,12 +1655,12 @@
     {
       "url": "/news/fluoxetine/",
       "title": "Fluoxetine News",
-      "count": 31
+      "count": 37
     },
     {
       "url": "/news/phobic-disorder/",
       "title": "phobia (phobic disorder) News",
-      "count": 23
+      "count": 29
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -2260,7 +2260,7 @@
     {
       "url": "/news/myocardial-infarction/",
       "title": "heart attack (myocardial infarction) News",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/trichotillomania/",
@@ -2517,7 +2517,7 @@
     {
       "url": "/news/oxytetracycline/",
       "title": "Oxytetracycline News",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/chagas-cardiomyopathy/",
@@ -2532,7 +2532,7 @@
     {
       "url": "/news/otitis-externa/",
       "title": "swimmer's ear (otitis externa) News",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/perindopril/": [
@@ -3249,7 +3249,7 @@
     {
       "url": "/news/tobramycin/",
       "title": "Tobramycin News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/chagas-cardiomyopathy/",
@@ -3259,7 +3259,7 @@
     {
       "url": "/news/otitis-externa/",
       "title": "swimmer's ear (otitis externa) News",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/infection-related-hemolytic-uremic-syndrome/",
@@ -3344,12 +3344,12 @@
     {
       "url": "/news/trazodone/",
       "title": "Trazodone News",
-      "count": 32
+      "count": 38
     },
     {
       "url": "/news/phobic-disorder/",
       "title": "phobia (phobic disorder) News",
-      "count": 23
+      "count": 29
     },
     {
       "url": "/news/agoraphobia/",

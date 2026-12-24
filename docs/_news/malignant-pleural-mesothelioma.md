@@ -3,9 +3,9 @@ layout: default
 title: "pleural mesothelioma (malignant pleural mesothelioma) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about pleural mesothelioma (malignant pleural mesothelioma). 3 articles, 1 related drugs."
+description: "Health news about pleural mesothelioma (malignant pleural mesothelioma). 4 articles, 1 related drugs."
 permalink: /news/malignant-pleural-mesothelioma/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-24
 ---
 
 # pleural mesothelioma (malignant pleural mesothelioma) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="What news is there about pleural mesothelioma (malignant pleural mesothelioma)?">
-<strong>pleural mesothelioma (malignant pleural mesothelioma)</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>pleural mesothelioma (malignant pleural mesothelioma)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about â€œpleural mesotheliomaâ€
 </ul>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Pleural Mesothelioma: How Asbestos Exposure Affects the Lining of the Lungs - Out South Florida](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcDl1LVpwdEdrTG93Q0lWWE4wOUp4QUlCLWQxQzloeFRLalBzN05lSktOa0F0MGlWN1NhLUNaWnFsMTNUSFlPLTJhRlNvd1JlVTkxeGt1NXlCcGw5aEJuVDJVckh5dE91akN5SjhRbGhyNzdnY0JaZ2RfZHdBY0JPeDNNaktLaU9RTFh2d0JIOHRoUWFBUndnaFhOUFE1cVU5d1NQYmY0VWFDaW45S3c?oc=5)
+
+2026-12-23
+
+Source: [Out South Florida](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcDl1LVpwdEdrTG93Q0lWWE4wOUp4QUlCLWQxQzloeFRLalBzN05lSktOa0F0MGlWN1NhLUNaWnFsMTNUSFlPLTJhRlNvd1JlVTkxeGt1NXlCcGw5aEJuVDJVckh5dE91akN5SjhRbGhyNzdnY0JaZ2RfZHdBY0JPeDNNaktLaU9RTFh2d0JIOHRoUWFBUndnaFhOUFE1cVU5d1NQYmY0VWFDaW45S3c?oc=5)
+
+---
 
 ### [Pleural Mesothelioma Treatment Varies Between China and the USA](https://news.google.com/rss/articles/CBMirAFBVV95cUxNQkQ4WVVvT0RIY1F5Q00wcUtIalpJMFdqbXlVZS1DNlFaRTFob2s1TnJFaUppNDg1cUtnUE80dHV5X1diN0JxNkgwemJWUzRLYWRCNm9aV0hiOGxnT2ZuV05hdnRCTkZzUHJBaEd3Xzctd0d1V2NtaERHV0dHYUhVUHo2QmFVbkllUmhVb2RIclNVUUxGTU9kSE03R3hqRjVqZUxpcG9XSW9kT2Zw?oc=5)
 
