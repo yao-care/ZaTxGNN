@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "diabetic (diabetes mellitus) News"
+title: "diabetes (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetic (diabetes mellitus). 50 articles, 5 related drugs."
+description: "Health news about diabetes (diabetes mellitus). 50 articles, 5 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
-# diabetic (diabetes mellitus) News
+# diabetes (diabetes mellitus) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about diabetic (diabetes mellitus)?">
-<strong>diabetic (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 5 related drugs.
+<p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
+<strong>diabetes (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “diabetic” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “diabetes” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -34,6 +34,14 @@ This page brings together the latest health news about “diabetic” and lists 
 </div>
 
 ## Related News (50)
+
+### [Delicious dishes for Tet (Lunar New Year) that people with cardiovascular disease and diabetes should eat in moderation.](https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2VkUzN0NGM2cEd0NGZxZVYxcEV1OTJfekdRVXhrZWxhMjBJc0ZvZ1h2cW9BaVViTE94bVBpYjNQMDgxUFE1bGIxM0VMZ3BkX3c4VFlJSDQzSXRsTTV4YVBJeUlYdmF0UFV3UDluRHdIMTMyZktpbWd4UC1YRno5RE8wNmtvc08tNGxyOA?oc=5)
+
+2026-12-25
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2VkUzN0NGM2cEd0NGZxZVYxcEV1OTJfekdRVXhrZWxhMjBJc0ZvZ1h2cW9BaVViTE94bVBpYjNQMDgxUFE1bGIxM0VMZ3BkX3c4VFlJSDQzSXRsTTV4YVBJeUlYdmF0UFV3UDluRHdIMTMyZktpbWd4UC1YRno5RE8wNmtvc08tNGxyOA?oc=5)
+
+---
 
 ### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
 
@@ -91,11 +99,11 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxNQWVjcz
 
 ---
 
-### [BMU holds seminar on diabetic retinopathy - New Age BD](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVEppMFROdHpkdkZ1eEpCYmRFN1YtRmVMVnhURkFTZmVGdzhac2dlb3pCYWpZbm8xRXB5WWdBWW1Ka2NOQ3FEaUpCN0Q0aHh3aFloQVBKLUdLNnpCNWZsWjIwa05QVlRXWm5wakg1Y2NILWQ1aC1JbEFOb1JjYV9kWUw4VmljV3cwczNVZ1ZZMUNiV0k?oc=5)
+### [BMU holds seminar on diabetic retinopathy - New Age BD](https://news.google.com/rss/articles/CBMilgFBVV95cUxPUmdjNDdsMVczdW9TUnlDYTRzWnJPUUdVN0h3Q1RmSnQ3aUd1MW00ZjNFU2ZuVkZvNzFzVE5yRmhUVUlxT1JLVm05UE15OEhsbEgtYkxDcHp5WVhrc3BmZ04zTWc5bGk2a1M2TUZtSzZ1LVVET0lKaS14S01wYXFjbzNmSXFPRXYtd3dnZDl4cktPZTRkaVE?oc=5)
 
 2026-12-22
 
-Source: [New Age BD](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVEppMFROdHpkdkZ1eEpCYmRFN1YtRmVMVnhURkFTZmVGdzhac2dlb3pCYWpZbm8xRXB5WWdBWW1Ka2NOQ3FEaUpCN0Q0aHh3aFloQVBKLUdLNnpCNWZsWjIwa05QVlRXWm5wakg1Y2NILWQ1aC1JbEFOb1JjYV9kWUw4VmljV3cwczNVZ1ZZMUNiV0k?oc=5)
+Source: [New Age BD](https://news.google.com/rss/articles/CBMilgFBVV95cUxPUmdjNDdsMVczdW9TUnlDYTRzWnJPUUdVN0h3Q1RmSnQ3aUd1MW00ZjNFU2ZuVkZvNzFzVE5yRmhUVUlxT1JLVm05UE15OEhsbEgtYkxDcHp5WVhrc3BmZ04zTWc5bGk2a1M2TUZtSzZ1LVVET0lKaS14S01wYXFjbzNmSXFPRXYtd3dnZDl4cktPZTRkaVE?oc=5) · [New Age BD](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVEppMFROdHpkdkZ1eEpCYmRFN1YtRmVMVnhURkFTZmVGdzhac2dlb3pCYWpZbm8xRXB5WWdBWW1Ka2NOQ3FEaUpCN0Q0aHh3aFloQVBKLUdLNnpCNWZsWjIwa05QVlRXWm5wakg1Y2NILWQ1aC1JbEFOb1JjYV9kWUw4VmljV3cwczNVZ1ZZMUNiV0k?oc=5)
 
 ---
 
@@ -424,14 +432,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxNN
 2026-12-12
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNFJxUzJKMTM0Wk5mU1V4bTVYdTEzMW9Fd19EdEZvaVF3aWpCcTRkelByUVBFbjdHRHRscXljbWY5Q0V6MHBjVHlJVDN5aTdvVWpHVnFYcmp5dTBiWTRNQTA0elNpNzhfTXNUM01DLWVCYzFLeW9sYXoyTkZDMkxfbTN6ZHp3XzZ3ckRXbDk0X3llWF9hajYyejdRaTZpYm5DNHc?oc=5)
-
----
-
-### [Going keto works well in diabetic mice—with a risk of kidney stones, however - Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxPeDZrNVpFRW5LR1NzOXhtTy13OWFMak5jVlM3ZEQ3WHZWN1hxczFZTUVLUFVhUnQtUkROcENZRmk5U2I2X1l6c1ktZXBWaWJGQ0p0QjVjal9QVGxwdUhudkNWSXpBMEZ5ZkZTdmZjT3JNdHhMNVFWNFJTMHZXYWI1R0h3?oc=5)
-
-2026-12-11
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxPeDZrNVpFRW5LR1NzOXhtTy13OWFMak5jVlM3ZEQ3WHZWN1hxczFZTUVLUFVhUnQtUkROcENZRmk5U2I2X1l6c1ktZXBWaWJGQ0p0QjVjal9QVGxwdUhudkNWSXpBMEZ5ZkZTdmZjT3JNdHhMNVFWNFJTMHZXYWI1R0h3?oc=5)
 
 ---
 

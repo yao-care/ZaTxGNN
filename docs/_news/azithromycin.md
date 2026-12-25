@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Azithromycin?">
-<strong>Azithromycin</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
+<strong>Azithromycin</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Azithromycin with the latest
 <p><a href="{{ '/drugs/azithromycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (29)
+
+### [Discrepancies in Respiratory Infection Surveillance - Il Mattino](https://news.google.com/rss/articles/CBMilwFBVV95cUxOejhQQ3NGT0tMUkVjQ0F6bnJKWXJDZHVLNl9nc3JuR0lmSzJlTEVVVzJUNUxXeVkzOXhyalptNkFoMXRNTzNUczNZR1VIR0J2a1ZpWE9vckNkLUlTT2g5elppWE9qenFZS29kZU4xYmlOUUswRTJNR3hoUUhiRnZYRll3ZENIakx3NFdEMERPdS1Ccm8tbmFj0gGcAUFVX3lxTE5ORDFzN1NsbERpWDdNaTVPcW9PS3I5azdoRTFYelRINlEwUGhPQ0hqd3haV2h2Y3VMR3N5d1ItRFN4c0lfNzBaWE5jZmFqdFZOS2gtbVdhQ2ljTE9pN2dHcUVIZGpUYzY0X2E1QThOOHhNVG4zQVNETk80TVBiVUlJZ294WnBCSFJJaU5yY1dyZm1IdFhjQlRLcnRTbQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">respiratory infection</span>
+
+<span class="news-basis">Link: “respiratory infection” → original (approved) indication</span>
+
+Source: [Il Mattino](https://news.google.com/rss/articles/CBMilwFBVV95cUxOejhQQ3NGT0tMUkVjQ0F6bnJKWXJDZHVLNl9nc3JuR0lmSzJlTEVVVzJUNUxXeVkzOXhyalptNkFoMXRNTzNUczNZR1VIR0J2a1ZpWE9vckNkLUlTT2g5elppWE9qenFZS29kZU4xYmlOUUswRTJNR3hoUUhiRnZYRll3ZENIakx3NFdEMERPdS1Ccm8tbmFj0gGcAUFVX3lxTE5ORDFzN1NsbERpWDdNaTVPcW9PS3I5azdoRTFYelRINlEwUGhPQ0hqd3haV2h2Y3VMR3N5d1ItRFN4c0lfNzBaWE5jZmFqdFZOS2gtbVdhQ2ljTE9pN2dHcUVIZGpUYzY0X2E1QThOOHhNVG4zQVNETk80TVBiVUlJZ294WnBCSFJJaU5yY1dyZm1IdFhjQlRLcnRTbQ?oc=5)
+
+---
 
 ### [Vaccine for People Foundation joins hands with health partners to drive Pneumonia prevention - Bangkok Post](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVjlzTUE5ZWc4b244elE3ZGw5RzV2Mnh3bmwyZEc5czJ1X2xqVk5FcXZzaHdoNk5RRTlMdzJOclJTWnlNX3lpUFBQRWloT3hUZzVNQkktcEFoeEhVWnozVWFtbzNGX1hpX1ZBNzNLckJTc3hGQldvZU5xRGRHUTBqQlR4bVdFRE9sUV9WUFRzREltS1lBdklBTktpY193OUx5czdDd2IwZGxVcWlJbHhOMzRKUl9VVzhjOVlJV0dBaG1kS0VWdnhsSnhEajhid0s0REYxVk1qYw?oc=5)
 

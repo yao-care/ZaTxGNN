@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about diabetic eye disease (diabetic retinopathy). 12 articles, 2 related drugs."
 permalink: /news/diabetic-retinopathy/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # diabetic eye disease (diabetic retinopathy) News
@@ -48,11 +48,11 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxQUUNGcm
 
 ---
 
-### [BMU holds seminar on diabetic retinopathy - New Age BD](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVEppMFROdHpkdkZ1eEpCYmRFN1YtRmVMVnhURkFTZmVGdzhac2dlb3pCYWpZbm8xRXB5WWdBWW1Ka2NOQ3FEaUpCN0Q0aHh3aFloQVBKLUdLNnpCNWZsWjIwa05QVlRXWm5wakg1Y2NILWQ1aC1JbEFOb1JjYV9kWUw4VmljV3cwczNVZ1ZZMUNiV0k?oc=5)
+### [BMU holds seminar on diabetic retinopathy - New Age BD](https://news.google.com/rss/articles/CBMilgFBVV95cUxPUmdjNDdsMVczdW9TUnlDYTRzWnJPUUdVN0h3Q1RmSnQ3aUd1MW00ZjNFU2ZuVkZvNzFzVE5yRmhUVUlxT1JLVm05UE15OEhsbEgtYkxDcHp5WVhrc3BmZ04zTWc5bGk2a1M2TUZtSzZ1LVVET0lKaS14S01wYXFjbzNmSXFPRXYtd3dnZDl4cktPZTRkaVE?oc=5)
 
 2026-12-22
 
-Source: [New Age BD](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVEppMFROdHpkdkZ1eEpCYmRFN1YtRmVMVnhURkFTZmVGdzhac2dlb3pCYWpZbm8xRXB5WWdBWW1Ka2NOQ3FEaUpCN0Q0aHh3aFloQVBKLUdLNnpCNWZsWjIwa05QVlRXWm5wakg1Y2NILWQ1aC1JbEFOb1JjYV9kWUw4VmljV3cwczNVZ1ZZMUNiV0k?oc=5)
+Source: [New Age BD](https://news.google.com/rss/articles/CBMilgFBVV95cUxPUmdjNDdsMVczdW9TUnlDYTRzWnJPUUdVN0h3Q1RmSnQ3aUd1MW00ZjNFU2ZuVkZvNzFzVE5yRmhUVUlxT1JLVm05UE15OEhsbEgtYkxDcHp5WVhrc3BmZ04zTWc5bGk2a1M2TUZtSzZ1LVVET0lKaS14S01wYXFjbzNmSXFPRXYtd3dnZDl4cktPZTRkaVE?oc=5) · [New Age BD](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVEppMFROdHpkdkZ1eEpCYmRFN1YtRmVMVnhURkFTZmVGdzhac2dlb3pCYWpZbm8xRXB5WWdBWW1Ka2NOQ3FEaUpCN0Q0aHh3aFloQVBKLUdLNnpCNWZsWjIwa05QVlRXWm5wakg1Y2NILWQ1aC1JbEFOb1JjYV9kWUw4VmljV3cwczNVZ1ZZMUNiV0k?oc=5)
 
 ---
 

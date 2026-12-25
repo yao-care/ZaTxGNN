@@ -62,6 +62,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPSnV4U2
 
 ---
 
+### [Taking a cold shower can trigger an anaphylactic reaction in people with cold urticaria.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
+
+2026-12-25 <span class="news-indication-tag">anaphylactic reaction</span> <span class="news-indication-tag">cold urticaria</span>
+
+<span class="news-basis">Link: “anaphylactic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
+
+---
+
 ### [Like common cold, Covid-19 may keep playing cat-and-mouse game - The Times of India](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbjB2dXUyc1g3WmtSNFkwWUFPSHoyMlJ5UjBrUUpmWVctd2xxazhWYTM5ODliTE56UkI5bnpILUNKcnRNbGNobFJ4cVU3di1QV0NzU3Rfc2M5dEZGemRQU3pYU05KSnltc1BKWEU2TnkxdW9pdnpIRkhKMVF1bmUzUXZfV1NMYXlRVVNyY2RiTWMxeVVMVmhQV0ZpaVNTYlhQMlpxWXdNeTVlUV9xbVRMY3liRTNra3ctVGczVVpkV1VqVWNXTnlIVUxkVWxNSUctNlVOSjNaMFBsQjIwUTBGTi1wY2FTbmFJWWphM04xWDd5SmxHc2xfdGtB?oc=5)
 
 2026-12-24 <span class="news-indication-tag">common cold</span>
@@ -529,16 +539,6 @@ Source: [Mass General Brigham](https://news.google.com/rss/articles/CBMigAFBVV95
 <span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMHFpTUV5UHl2M1ZfV0NpRW9PV283Tk5VSDl0X3hPT1JSelFianJUbVVBaDNYekhnYTZoVGdIeUxkMnZBaEdKNmFmNlg0d1VxQlpONHZ3NDMxM2tQSFhHUDdULWtmU2M1UENKRGE2R1ZyT0c4LWpLMll0LWxHNXFsYUJOOGVqM3c?oc=5)
-
----
-
-### [The 2026 Mystery Illness Is Likely Just a Nasty Common Cold](https://news.google.com/rss/articles/CBMijwFBVV95cUxOSEJYTmx3bmozUDhaRHlXeURWdXNhSUw0X3RUdV9EUEJyMW1zMDNUdDNrbnhqbjkzR3ZSUnNSdjZKaTAtQXoteTFaNkZnVEduMThIZzA1QmZIMnBPYzhMT2FpR2tjN3Jvby1sNTRKLTlCQTNFbGtHN2NHcXBUdFotME5KUHdhM3JicDBJTFFERQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">common cold</span>
-
-<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
-
-Source: [SSBCrack](https://news.google.com/rss/articles/CBMijwFBVV95cUxOSEJYTmx3bmozUDhaRHlXeURWdXNhSUw0X3RUdV9EUEJyMW1zMDNUdDNrbnhqbjkzR3ZSUnNSdjZKaTAtQXoteTFaNkZnVEduMThIZzA1QmZIMnBPYzhMT2FpR2tjN3Jvby1sNTRKLTlCQTNFbGtHN2NHcXBUdFotME5KUHdhM3JicDBJTFFERQ?oc=5)
 
 ---
 

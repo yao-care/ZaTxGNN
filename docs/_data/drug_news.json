@@ -329,12 +329,12 @@
     {
       "url": "/news/azithromycin/",
       "title": "Azithromycin News",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/pneumonia/",
-      "title": "pneumonia News",
-      "count": 25
+      "title": "respiratory infection (pneumonia) News",
+      "count": 26
     },
     {
       "url": "/news/monoclonal-gammopathy/",
@@ -456,13 +456,13 @@
       "count": 11
     },
     {
-      "url": "/news/asthma/",
-      "title": "asthma News",
+      "url": "/news/allergic-rhinitis/",
+      "title": "nasal allergy (allergic rhinitis) News",
       "count": 8
     },
     {
-      "url": "/news/allergic-rhinitis/",
-      "title": "nasal allergy (allergic rhinitis) News",
+      "url": "/news/asthma/",
+      "title": "asthma News",
       "count": 8
     },
     {
@@ -937,8 +937,8 @@
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "anaphylactic shock (anaphylaxis) News",
-      "count": 31
+      "title": "anaphylactic reaction (anaphylaxis) News",
+      "count": 32
     },
     {
       "url": "/news/rhinitis/",
@@ -996,12 +996,12 @@
     {
       "url": "/news/cyclizine/",
       "title": "Cyclizine News",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/cold-urticaria/",
       "title": "cold allergy (cold urticaria) News",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
@@ -1217,12 +1217,12 @@
     {
       "url": "/news/dihydrocodeine/",
       "title": "Dihydrocodeine News",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/cold-urticaria/",
       "title": "cold allergy (cold urticaria) News",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
@@ -1440,7 +1440,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
+      "title": "diabetes (diabetes mellitus) News",
       "count": 50
     },
     {
@@ -1732,7 +1732,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
+      "title": "diabetes (diabetes mellitus) News",
       "count": 50
     },
     {
@@ -1812,12 +1812,12 @@
     {
       "url": "/news/indacaterol/",
       "title": "Indacaterol News",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "anaphylactic shock (anaphylaxis) News",
-      "count": 31
+      "title": "anaphylactic reaction (anaphylaxis) News",
+      "count": 32
     },
     {
       "url": "/news/myositis/",
@@ -1834,12 +1834,12 @@
     {
       "url": "/news/ipratropium/",
       "title": "Ipratropium News",
-      "count": 41
+      "count": 42
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "anaphylactic shock (anaphylaxis) News",
-      "count": 31
+      "title": "anaphylactic reaction (anaphylaxis) News",
+      "count": 32
     },
     {
       "url": "/news/pharyngitis/",
@@ -2237,7 +2237,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
+      "title": "diabetes (diabetes mellitus) News",
       "count": 50
     },
     {
@@ -2280,13 +2280,13 @@
       "count": 6
     },
     {
-      "url": "/news/pneumocystosis/",
-      "title": "pneumocystis pneumonia (pneumocystosis) News",
+      "url": "/news/cryptococcal-meningitis/",
+      "title": "cryptococcal meningitis News",
       "count": 3
     },
     {
-      "url": "/news/cryptococcal-meningitis/",
-      "title": "cryptococcal meningitis News",
+      "url": "/news/pneumocystosis/",
+      "title": "pneumocystis pneumonia (pneumocystosis) News",
       "count": 3
     }
   ],
@@ -2731,8 +2731,8 @@
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "anaphylactic shock (anaphylaxis) News",
-      "count": 31
+      "title": "anaphylactic reaction (anaphylaxis) News",
+      "count": 32
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -2965,8 +2965,8 @@
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "anaphylactic shock (anaphylaxis) News",
-      "count": 31
+      "title": "anaphylactic reaction (anaphylaxis) News",
+      "count": 32
     },
     {
       "url": "/news/common-cold/",
@@ -3543,7 +3543,7 @@
     },
     {
       "url": "/news/diabetes-mellitus/",
-      "title": "diabetic (diabetes mellitus) News",
+      "title": "diabetes (diabetes mellitus) News",
       "count": 50
     },
     {
