@@ -3,9 +3,9 @@ layout: default
 title: "hepatitis b (hepatitis B) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis b (hepatitis B). 8 articles, 1 related drugs."
+description: "Health news about hepatitis b (hepatitis B). 9 articles, 1 related drugs."
 permalink: /news/hepatitis-b/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-25
 ---
 
 # hepatitis b (hepatitis B) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis b (hepatitis B)?">
-<strong>hepatitis b (hepatitis B)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
+<strong>hepatitis b (hepatitis B)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “hepatitis b” and lis
 </ul>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Clinical association of miR-4791 and FGL1 expression in hepatitis B infection and preliminary regulatory evidence in HepG2 cells](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zYlZvVlk3UmgzX0hkOEthamtXODNDRktnRlIyTUFYSm5ISWtBS3BWckExU1BwTGhjVV9lS2g0WHFSRTRWRkdfcHdPSjVUa2xsbzRMRE5QRXlYbGI3cFZj?oc=5)
+
+2026-12-21
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zYlZvVlk3UmgzX0hkOEthamtXODNDRktnRlIyTUFYSm5ISWtBS3BWckExU1BwTGhjVV9lS2g0WHFSRTRWRkdfcHdPSjVUa2xsbzRMRE5QRXlYbGI3cFZj?oc=5)
+
+---
 
 ### [Many people require liver transplants because they underestimate the risks of hepatitis B.](https://news.google.com/rss/articles/CBMihAFBVV95cUxNR2FhVjN2T2xqdFkya2xLNDBwcDROVXZFMkNPeHF3aUxWY3RiVkdtc2hXUExVek9HQ0Jhakp1eFlLT0dldmNFNWtxNmdUYXk4V3Z2UmI2c2Y4V3c0YkRjY0QtWnVxSzBYX3lIMnNZa0Rnazc5dEVpWms4ZFpITFdGWTRKTF8?oc=5)
 

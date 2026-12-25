@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ritonavir. 3 predicted indications."
 permalink: /news/ritonavir/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Ritonavir News
@@ -47,6 +47,26 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMXZ6SEJ0Rk
 
 ---
 
+### [Abbott Launches Next-Generation Alinity Anti-HCV Assay to Enable Early Detection of Hepatitis C Antibodies](https://news.google.com/rss/articles/CBMihwNBVV95cUxOaUNqQ2dxU3h4S1g1UkEwbXd3b2tJaVJsWU15NEo4RWhmOXVlOVM1ZDhtQ3B4Ylk4TzhhV0ZyN0FpWUNxSjdmaXZINkxjYm5pUnNzM3NmNUNLY3V6aU5EaTN0bVZpVlZvMEhHaXlsQzBORUFMd2NSWjZQbkFUSmIybHBneUFacThJcXpDMTlIMkZnVFJUaXFETzhIVnZwcTBOQjhUbW4td1g4SlJhVS1hbUlSeDNhT0locUxtWDctZlhpMmc3R3NXMTM2UDhOR3RTYU50Y29Kbmd1SG5PUUE0Mk9nVjdQVTloY0g2ZGtSQ0JkYUthUm1hZkZtcnFZLW5yVXlYX3ZScjVwOXlYMnhUSEdHTjNVc2tvOXhlZmN2OVpCeDhzZTZ2V1UtZW1JamVyN3RFX0RMdHFjbDhWZ0J5MGJCU0RXVEdFTm90eEFlZnh1ZjgxNUxYRC1TMDdya1JHRzM2MmFmYXc4ajdZdmZ2R1dHMjktUnpBbWlXdWxnUE4zS0Z2S3dF?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hepatitis c</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
+
+Source: [Dailyhunt](https://news.google.com/rss/articles/CBMihwNBVV95cUxOaUNqQ2dxU3h4S1g1UkEwbXd3b2tJaVJsWU15NEo4RWhmOXVlOVM1ZDhtQ3B4Ylk4TzhhV0ZyN0FpWUNxSjdmaXZINkxjYm5pUnNzM3NmNUNLY3V6aU5EaTN0bVZpVlZvMEhHaXlsQzBORUFMd2NSWjZQbkFUSmIybHBneUFacThJcXpDMTlIMkZnVFJUaXFETzhIVnZwcTBOQjhUbW4td1g4SlJhVS1hbUlSeDNhT0locUxtWDctZlhpMmc3R3NXMTM2UDhOR3RTYU50Y29Kbmd1SG5PUUE0Mk9nVjdQVTloY0g2ZGtSQ0JkYUthUm1hZkZtcnFZLW5yVXlYX3ZScjVwOXlYMnhUSEdHTjNVc2tvOXhlZmN2OVpCeDhzZTZ2V1UtZW1JamVyN3RFX0RMdHFjbDhWZ0J5MGJCU0RXVEdFTm90eEFlZnh1ZjgxNUxYRC1TMDdya1JHRzM2MmFmYXc4ajdZdmZ2R1dHMjktUnpBbWlXdWxnUE4zS0Z2S3dF?oc=5)
+
+---
+
+### [Hepatitis C, finger amputation, and hand paresis: man challenged mobilization, but the court sided with the Territorial Recruitment Center - Судово-юридична газета](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS3kwS3JPV2lBbUtaRFM0WnBTRWNleGJWSEhjTlVQdUdQSXc3aDdpZFNrM1dWOERNSDBaNF9qWUlPWHdFa2hyRjJwN0twN1prTDRMakgwX25TV0JSRnRFTXFXcmp4TlA4cHR5V2p2U0RPdGZlc0dFaWNJdF96bnQ0bFFHNkNMeHE3S1RPdmV3aTl3MEJrbmpscHdMOGZld3FGYUlvRG5BWVFkVHNjQWlpc0FfemZHSEFDWGFGYWNrNVRvMFVRVTgzUk1QVlE0b2hnTGt0WkdHSnRqeWJUVnl5UQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hepatitis c</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS3kwS3JPV2lBbUtaRFM0WnBTRWNleGJWSEhjTlVQdUdQSXc3aDdpZFNrM1dWOERNSDBaNF9qWUlPWHdFa2hyRjJwN0twN1prTDRMakgwX25TV0JSRnRFTXFXcmp4TlA4cHR5V2p2U0RPdGZlc0dFaWNJdF96bnQ0bFFHNkNMeHE3S1RPdmV3aTl3MEJrbmpscHdMOGZld3FGYUlvRG5BWVFkVHNjQWlpc0FfemZHSEFDWGFGYWNrNVRvMFVRVTgzUk1QVlE0b2hnTGt0WkdHSnRqeWJUVnl5UQ?oc=5)
+
+---
+
 ### [Impact of HIV/AIDS on household vulnerability and poverty in Viet Nam](https://news.google.com/rss/articles/CBMingFBVV95cUxNN09xMy1Zcm5EU2RobFFMZ1lVM3p5N0hfRDlMMzNEcTJmRmpZZ2FVMW01UHRXNTc5Qy0wVTlHSGs0SlVaVWg3X3JZMnlZQ2xMWXJzVmJzNHpaaVlkQjJoZkR4cWpnRU5wNnJuRGNvSUpiMENXWUJhMkRiLXh6ODdmcUtRQUpYM3V3VXFRUlMtZGU2U1RiLURaTXFMLUk0Zw?oc=5)
 
 2026-12-22 <span class="news-indication-tag">AIDS</span>
@@ -54,6 +74,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMXZ6SEJ0Rk
 <span class="news-basis">Link: “AIDS” → original (approved) indication</span>
 
 Source: [ReliefWeb](https://news.google.com/rss/articles/CBMingFBVV95cUxNN09xMy1Zcm5EU2RobFFMZ1lVM3p5N0hfRDlMMzNEcTJmRmpZZ2FVMW01UHRXNTc5Qy0wVTlHSGs0SlVaVWg3X3JZMnlZQ2xMWXJzVmJzNHpaaVlkQjJoZkR4cWpnRU5wNnJuRGNvSUpiMENXWUJhMkRiLXh6ODdmcUtRQUpYM3V3VXFRUlMtZGU2U1RiLURaTXFMLUk0Zw?oc=5)
+
+---
+
+### [Mavyret Weight Loss: Does This Hepatitis C Drug Cause It?](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ2k1WGVKdHRhR1dXVEZieDZrUWpTOXRMd2U2RjBOLVZJSF9UNnUwb1V6dmVJcnRtVTRwR29wT0JCT09hVklYU3ZQa0xpWGZuQUR1VFk0OFFuSFlTVEdHRUQ4c2ZfeVNGX2VmR1NGRDdBYnF0NldLOURBYTZFcXdEZVJ1VVhYZXhWZXVWbEstbEVLb3YwdGdZ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hepatitis c</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
+
+Source: [NTNU](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ2k1WGVKdHRhR1dXVEZieDZrUWpTOXRMd2U2RjBOLVZJSF9UNnUwb1V6dmVJcnRtVTRwR29wT0JCT09hVklYU3ZQa0xpWGZuQUR1VFk0OFFuSFlTVEdHRUQ4c2ZfeVNGX2VmR1NGRDdBYnF0NldLOURBYTZFcXdEZVJ1VVhYZXhWZXVWbEstbEVLb3YwdGdZ?oc=5)
 
 ---
 
@@ -514,36 +544,6 @@ Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBM
 <span class="news-basis">Link: “AIDS” → original (approved) indication</span>
 
 Source: [Ghana News Agency](https://news.google.com/rss/articles/CBMinAFBVV95cUxNcnljWFU3bVYtNTRIbDJfQlJSazM4SnBLMjBFT1VHQlZYMmFYWk5YSWZlMjNnanE5eHN5UnFDa0FiNWUtY045ZHhERlltSnFjLTltN0dVQVVibkYtQ2RLNnp0QzdJWko4SGpvbE9LVHJxUWVyYjdlTHNxbjBiT2k5elJIQ25qVGpLcnZEcGdBYWZtT2t4U0swTUd0V2Y?oc=5)
-
----
-
-### [HIV and AIDS: What to know about testing, prevention, treatment and care](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaE0xREJNaGlIN2F2cHlpeW5OUVprM25CaER2TktUeDc1cU1XdkowZ2ZtT0tnUl9kbUZSZkdLVTRuU01YbmdfbUgybWR6QkpvenlYN29nRTZHSGJoX0FhaFhnMVZhNWlSZk1EOEpDR2NBZ05SUGpJc1RHNmFQay1hak9EWU5lVVdwUlUzZVJUZVczdFlqaW9xU1JUV3ViaWNPUkNrUUJCc3V2U1U?oc=5)
-
-2026-12-04 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
-
-Source: [Inquirer.net](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaE0xREJNaGlIN2F2cHlpeW5OUVprM25CaER2TktUeDc1cU1XdkowZ2ZtT0tnUl9kbUZSZkdLVTRuU01YbmdfbUgybWR6QkpvenlYN29nRTZHSGJoX0FhaFhnMVZhNWlSZk1EOEpDR2NBZ05SUGpJc1RHNmFQay1hak9EWU5lVVdwUlUzZVJUZVczdFlqaW9xU1JUV3ViaWNPUkNrUUJCc3V2U1U?oc=5)
-
----
-
-### [Ending HIV/AIDS Begins With Ending Gender-Based Violence](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZUVaZHRiN0lRVGdHeHg4QVM1SG9iMTBieklmSFlFNmRYQ1c1c3RrOEtqaXNVRUhpUS1Zd2ZqaFNLZ0l4LXppS1N1aGxIY245NlNBZEpaQUw1SlZ3aHUwWENDMXg0ZV9ZN1VfOHdLYnhTQ3ZBSXNVQ0FfMjhXb3dhem9NZmNkU0RaWHNzaVFlTnUxZjZWTEh0NzQ1aw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
-
-Source: [Nilepost](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZUVaZHRiN0lRVGdHeHg4QVM1SG9iMTBieklmSFlFNmRYQ1c1c3RrOEtqaXNVRUhpUS1Zd2ZqaFNLZ0l4LXppS1N1aGxIY245NlNBZEpaQUw1SlZ3aHUwWENDMXg0ZV9ZN1VfOHdLYnhTQ3ZBSXNVQ0FfMjhXb3dhem9NZmNkU0RaWHNzaVFlTnUxZjZWTEh0NzQ1aw?oc=5)
-
----
-
-### [World AIDS Day: Why are we seeing rising numbers in Eastern Europe?](https://news.google.com/rss/articles/CBMixAFBVV95cUxQazlLMmxjYWZzalp2WXhKRE9ndjlDd3hrZzlqb0pFaGM5MHpkWElZMmhpRnBtMXBQRFRvcUhCcm93dnBoMEZ3VlltTjVrSjFTMC1GV0FkSXNWZFR4b3RmYTdyNWtQSWNaM20zVEJRNGFwTDlVZlV5T2lJWUNLaFM1dzJQY0Q0N0ZrbzNiZzh0T0s3VjFMSkQyaVF6MEgtbWc4MU9fdzlEbmt4ZkVkMWdKUzlQNHNxNFV0dWZNaE9iSzE0QV9Z?oc=5)
-
-2026-12-02 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
-
-Source: [Euronews.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxQazlLMmxjYWZzalp2WXhKRE9ndjlDd3hrZzlqb0pFaGM5MHpkWElZMmhpRnBtMXBQRFRvcUhCcm93dnBoMEZ3VlltTjVrSjFTMC1GV0FkSXNWZFR4b3RmYTdyNWtQSWNaM20zVEJRNGFwTDlVZlV5T2lJWUNLaFM1dzJQY0Q0N0ZrbzNiZzh0T0s3VjFMSkQyaVF6MEgtbWc4MU9fdzlEbmt4ZkVkMWdKUzlQNHNxNFV0dWZNaE9iSzE0QV9Z?oc=5)
 
 ---
 

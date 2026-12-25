@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salbutamol. 8 predicted indications."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Salbutamol News
@@ -34,13 +34,43 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 <li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anaphylaxis</span></li>
 <li class="indication-matched">common cold<span class="indication-tag">📰 common cold</span></li>
 <li>atopic conjunctivitis</li>
-<li class="indication-matched">anorectal stricture<span class="indication-tag">📰 anal stenosis</span></li>
+<li>anorectal stricture</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [Northern Vietnam experiences severe cold: Doctors at Bach Mai Hospital warn that stroke can easily be mistaken for a common cold.](https://news.google.com/rss/articles/CBMingFBVV95cUxOR05pY21PaklZQ3FmWV80bG5YTWZBM1M4bDJ0MW1IQ2xYcEpkbTBOb2dvMFZ3Ylg2M1BoM3JYN2VMOG1ZM1RleUxUM1lERU5OUU9Bc3VUMEM4R0FPQzRhSi0wbWhPZWNDaHprNVRaZEd0S2NWeEFnRnFsUjNiYnZJUUxsN3p5cUw2ZWxNTUNXWHVkRW54azRaQkdIbnFJQQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxOR05pY21PaklZQ3FmWV80bG5YTWZBM1M4bDJ0MW1IQ2xYcEpkbTBOb2dvMFZ3Ylg2M1BoM3JYN2VMOG1ZM1RleUxUM1lERU5OUU9Bc3VUMEM4R0FPQzRhSi0wbWhPZWNDaHprNVRaZEd0S2NWeEFnRnFsUjNiYnZJUUxsN3p5cUw2ZWxNTUNXWHVkRW54azRaQkdIbnFJQQ?oc=5)
+
+---
+
+### [Early recognition of acute rhinosinusitis is crucial to avoid confusing it with the common cold.](https://news.google.com/rss/articles/CBMimwFBVV95cUxPSnV4U2pSMGgzNmNlelNsX0dmU3dxRncxd3dNMUMzcEpwQ2Yxd2ZhV3lKdmJkc0EzaUNjamFjVUYyQjA1MmROOUNiay0zb05CWnE5d3NtQkZsNm9YTER5SG5BMWFTeDVtZ0lpT0pZTThza2tLc2N2aVRCNmJrc0U1RkRXNXJCU2R1VDA1ZzRqcGNxNDZmYnJKR3ZvNA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPSnV4U2pSMGgzNmNlelNsX0dmU3dxRncxd3dNMUMzcEpwQ2Yxd2ZhV3lKdmJkc0EzaUNjamFjVUYyQjA1MmROOUNiay0zb05CWnE5d3NtQkZsNm9YTER5SG5BMWFTeDVtZ0lpT0pZTThza2tLc2N2aVRCNmJrc0U1RkRXNXJCU2R1VDA1ZzRqcGNxNDZmYnJKR3ZvNA?oc=5)
+
+---
+
+### [Like common cold, Covid-19 may keep playing cat-and-mouse game - The Times of India](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbjB2dXUyc1g3WmtSNFkwWUFPSHoyMlJ5UjBrUUpmWVctd2xxazhWYTM5ODliTE56UkI5bnpILUNKcnRNbGNobFJ4cVU3di1QV0NzU3Rfc2M5dEZGemRQU3pYU05KSnltc1BKWEU2TnkxdW9pdnpIRkhKMVF1bmUzUXZfV1NMYXlRVVNyY2RiTWMxeVVMVmhQV0ZpaVNTYlhQMlpxWXdNeTVlUV9xbVRMY3liRTNra3ctVGczVVpkV1VqVWNXTnlIVUxkVWxNSUctNlVOSjNaMFBsQjIwUTBGTi1wY2FTbmFJWWphM04xWDd5SmxHc2xfdGtB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbjB2dXUyc1g3WmtSNFkwWUFPSHoyMlJ5UjBrUUpmWVctd2xxazhWYTM5ODliTE56UkI5bnpILUNKcnRNbGNobFJ4cVU3di1QV0NzU3Rfc2M5dEZGemRQU3pYU05KSnltc1BKWEU2TnkxdW9pdnpIRkhKMVF1bmUzUXZfV1NMYXlRVVNyY2RiTWMxeVVMVmhQV0ZpaVNTYlhQMlpxWXdNeTVlUV9xbVRMY3liRTNra3ctVGczVVpkV1VqVWNXTnlIVUxkVWxNSUctNlVOSjNaMFBsQjIwUTBGTi1wY2FTbmFJWWphM04xWDd5SmxHc2xfdGtB?oc=5)
+
+---
 
 ### [Severe cold weather can cause acronecrosis of the extremities and anaphylactic shock in people with autoimmune diseases.](https://news.google.com/rss/articles/CBMingFBVV95cUxQU1ZqRWN4Q1hKNC1rdEhQclctd3ZfNks1REp6ZF9VQTUxaml2LV9RcUVTQldnV0hEaHVENDJZeTgwNzZjVnN4dlc1UzN1VFd4TUllazRrWVVpamFWOW96SVhaTFdwQnNsY1pMRXY2SUo0Q2FreUViaUNKTmdsb0ppQmRxRnB0bHduYnlsNlJUYUdNUE02a2tiOG5rckxidw?oc=5)
 
@@ -509,36 +539,6 @@ Source: [SSBCrack](https://news.google.com/rss/articles/CBMijwFBVV95cUxOSEJYTmx3
 <span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
 
 Source: [Laura Smith, MPP | Thornhill](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOcjlWWW4tQzYyVG9QQVRYa2FYQ1dpaG5fbmc1MW90S0R4dEgyN0tiaGU4RFRCVnhWSXBJSWlVc1A3QmpWbnRIUVBnallJSGN3eXc1Y29XRlphYkVGd1JVMmttdjYxclVreFdhd2p2ZUVaQk9JOF9aeXUwOTJqT0JUdUJMVWR3V1JzLWdZSXJXSG5PYWVUcEFJN3Y4R191SWxfRWtaM1R3VDJua1BEWjBaNFlVcGFuLVR3eTgyLUV6cUdmZVJWSkQ5Qld4bno1bnMyT2dXTlM1dkx0bkRzeUdpV3pBd3pTTURndnkyS3Q4cGlBOGZJQnNiVzY2WQ?oc=5)
-
----
-
-### [Postoperative Anal Stenosis Outcomes Linked to Specific Traditional Chinese Medicine Syndromes](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ2U2WU1uSWRHazlKR2s1MUlCc25hWHBHR29KRHZ4V3dTRVlqMDFZYUpaV1d4dzBOY2FhMFlEYUJHcEI4eEsxbDZPaWdGR2lPUEE0MTlfRnJ1Yml6cEY5UXpPTGpWTnV6ZklHRF83OXhmVmQ1ZVhMZjNLU1k0SDVtamQtZWJfZV9pWWRUcmFfSFc2NnJWUFlxWFVlbm1CLUE1V3lUMzlUX05iSTdDWVJ6eklBb2Y5S01ua2Nj?oc=5)
-
-2026-11-30 <span class="news-indication-tag">anal stenosis</span>
-
-<span class="news-basis">Link: “anal stenosis” → predicted indication “anorectal stricture” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ2U2WU1uSWRHazlKR2s1MUlCc25hWHBHR29KRHZ4V3dTRVlqMDFZYUpaV1d4dzBOY2FhMFlEYUJHcEI4eEsxbDZPaWdGR2lPUEE0MTlfRnJ1Yml6cEY5UXpPTGpWTnV6ZklHRF83OXhmVmQ1ZVhMZjNLU1k0SDVtamQtZWJfZV9pWWRUcmFfSFc2NnJWUFlxWFVlbm1CLUE1V3lUMzlUX05iSTdDWVJ6eklBb2Y5S01ua2Nj?oc=5)
-
----
-
-### [Fatal Anaphylactic Shock After Pizza: The Case of Michelle Valentino - Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUldSeDlQYVVvNFJkV1k4Q0syWUliSHRFbnBMMUI2LXlrMWpSQWp6MV8yRUJmQmtGdHVsOGRBMjZMdDZhV01fRjZZT1d5czFESnRJZjM3TEQtbUxRMHk0a2ZuTW9lSnRkYWRKVE1vN3N6VmxhZXRYOFd5SEdDT083d0RuX0p6d242dXpydW1JcVgyU205Ti00dE9SM19fUnZrSTFWNDBjLWI0bXFP0gGyAUFVX3lxTE5HaVlEVmpSOW01MlozMFpfM19GRGlHMDZESjl4Uk15bVBlWDZ4QThXR0tMQnMyeWt3ckpYeGpLODYwMnh5TGRnV3pRRTJ0cE1PclZILTl3eG1NRnlfdFplUjB5WUMyS09pTkl6Z3ZmRnk4VHk4NVVxU1dPX3FBN1hBbjBCcDV5RjA1elY1d3pzaVhtalpERGRvd2xkSlpHd1BkelowVXlnRHBkUndaZ2NFSmc?oc=5)
-
-2026-11-29 <span class="news-indication-tag">anaphylactic shock</span>
-
-<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
-
-Source: [Il Mattino](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUldSeDlQYVVvNFJkV1k4Q0syWUliSHRFbnBMMUI2LXlrMWpSQWp6MV8yRUJmQmtGdHVsOGRBMjZMdDZhV01fRjZZT1d5czFESnRJZjM3TEQtbUxRMHk0a2ZuTW9lSnRkYWRKVE1vN3N6VmxhZXRYOFd5SEdDT083d0RuX0p6d242dXpydW1JcVgyU205Ti00dE9SM19fUnZrSTFWNDBjLWI0bXFP0gGyAUFVX3lxTE5HaVlEVmpSOW01MlozMFpfM19GRGlHMDZESjl4Uk15bVBlWDZ4QThXR0tMQnMyeWt3ckpYeGpLODYwMnh5TGRnV3pRRTJ0cE1PclZILTl3eG1NRnlfdFplUjB5WUMyS09pTkl6Z3ZmRnk4VHk4NVVxU1dPX3FBN1hBbjBCcDV5RjA1elY1d3pzaVhtalpERGRvd2xkSlpHd1BkelowVXlnRHBkUndaZ2NFSmc?oc=5)
-
----
-
-### [CareFlight responds to a child suffering from an anaphylaxis reaction – Cattai](https://news.google.com/rss/articles/CBMitwFBVV95cUxNak81NC0zY2E4U2JTZndYbGxLSndaci16YzN6N2hnQ2dOS29xUDhZUWxmSlQ1T3BxRGJUXzV0dUJXN1pjUGk2OC1lN21ram56Skx1Y2FJbnN3cTRiRkhlUW1ZLTI0bjVXYTBQT050MUdXLXVuVHp6YmhMY3FqNkx3cjJ0QXU3R3EwbVB4UTRkTmF6WXp0eDhUVFQteHNOeXJHYThrLVVzZEJqMjhzOHJtTkMzSnMxdlk?oc=5)
-
-2026-11-27 <span class="news-indication-tag">anaphylaxis</span>
-
-<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
-
-Source: [CareFlight](https://news.google.com/rss/articles/CBMitwFBVV95cUxNak81NC0zY2E4U2JTZndYbGxLSndaci16YzN6N2hnQ2dOS29xUDhZUWxmSlQ1T3BxRGJUXzV0dUJXN1pjUGk2OC1lN21ram56Skx1Y2FJbnN3cTRiRkhlUW1ZLTI0bjVXYTBQT050MUdXLXVuVHp6YmhMY3FqNkx3cjJ0QXU3R3EwbVB4UTRkTmF6WXp0eDhUVFQteHNOeXJHYThrLVVzZEJqMjhzOHJtTkMzSnMxdlk?oc=5)
 
 ---
 
