@@ -3,9 +3,9 @@ layout: default
 title: "overweight (obesity) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about overweight (obesity). 7 articles, 1 related drugs."
+description: "Health news about overweight (obesity). 8 articles, 1 related drugs."
 permalink: /news/obesity/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # overweight (obesity) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about overweight (obesity)?">
-<strong>overweight (obesity)</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
+<strong>overweight (obesity)</strong> currently has <strong>8 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “overweight” and list
 </ul>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Skill Checkup: A 56-Year-Old Woman With T2D and Obesity - Medscape Reference](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUVltRmhpRlNqM1pqeFE0Z1FONU9NeEhpLTdmYmdBY2k3WEJlbk1GVHlJQ1RObTJDWEhXTUNUZElYSTlHM0NaeGllVGMybHpKeTVXRWlVYnAwMTc4RXlWQmVUcmtvNkxBTTE2WmdBMW02U2xsN0dXRnc3c285Wlh2emZSUFA2bjU5TkFuVGZrSGdHZzNTamFOc1M1ZmlyNG5SOFJkZDhkd2NXUVZpeV9ETA?oc=5)
+
+2026-12-23
+
+Source: [Medscape Reference](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUVltRmhpRlNqM1pqeFE0Z1FONU9NeEhpLTdmYmdBY2k3WEJlbk1GVHlJQ1RObTJDWEhXTUNUZElYSTlHM0NaeGllVGMybHpKeTVXRWlVYnAwMTc4RXlWQmVUcmtvNkxBTTE2WmdBMW02U2xsN0dXRnc3c285Wlh2emZSUFA2bjU5TkFuVGZrSGdHZzNTamFOc1M1ZmlyNG5SOFJkZDhkd2NXUVZpeV9ETA?oc=5)
+
+---
 
 ### [AbbVie (NYSE:ABBV) Signs $150M Raynovent Obesity Deal](https://news.google.com/rss/articles/CBMingFBVV95cUxORUtkYmhTLTNwUWc4MW8tbjFOWXdodGMxVjFUREIweEljOE9YRW9sUTJvczdxY2VJVHNRRlNGdEVZOHA2cTkyNWNPYWtoZGE4SXlITU1mWS1HUDZrS2RNWDI5ejBqZF83bnpSN1htc21UMzNZeDJWRnFEU0d6OFc3WDdPN3M0bFU1WVlFMkoyRzhSNmh4a2VYbWlxeTczZw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sibutramine. 4 predicted indications."
 permalink: /news/sibutramine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Sibutramine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="What news is there about Sibutramine?">
-<strong>Sibutramine</strong> currently has <strong>7 news articles</strong>, with 4 predicted indications.
+<strong>Sibutramine</strong> currently has <strong>8 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Sibutramine with the latest 
 <p><a href="{{ '/drugs/sibutramine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (8)
+
+### [Skill Checkup: A 56-Year-Old Woman With T2D and Obesity - Medscape Reference](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUVltRmhpRlNqM1pqeFE0Z1FONU9NeEhpLTdmYmdBY2k3WEJlbk1GVHlJQ1RObTJDWEhXTUNUZElYSTlHM0NaeGllVGMybHpKeTVXRWlVYnAwMTc4RXlWQmVUcmtvNkxBTTE2WmdBMW02U2xsN0dXRnc3c285Wlh2emZSUFA2bjU5TkFuVGZrSGdHZzNTamFOc1M1ZmlyNG5SOFJkZDhkd2NXUVZpeV9ETA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">obesity</span>
+
+<span class="news-basis">Link: “obesity” → original (approved) indication</span>
+
+Source: [Medscape Reference](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUVltRmhpRlNqM1pqeFE0Z1FONU9NeEhpLTdmYmdBY2k3WEJlbk1GVHlJQ1RObTJDWEhXTUNUZElYSTlHM0NaeGllVGMybHpKeTVXRWlVYnAwMTc4RXlWQmVUcmtvNkxBTTE2WmdBMW02U2xsN0dXRnc3c285Wlh2emZSUFA2bjU5TkFuVGZrSGdHZzNTamFOc1M1ZmlyNG5SOFJkZDhkd2NXUVZpeV9ETA?oc=5)
+
+---
 
 ### [AbbVie (NYSE:ABBV) Signs $150M Raynovent Obesity Deal](https://news.google.com/rss/articles/CBMingFBVV95cUxORUtkYmhTLTNwUWc4MW8tbjFOWXdodGMxVjFUREIweEljOE9YRW9sUTJvczdxY2VJVHNRRlNGdEVZOHA2cTkyNWNPYWtoZGE4SXlITU1mWS1HUDZrS2RNWDI5ejBqZF83bnpSN1htc21UMzNZeDJWRnFEU0d6OFc3WDdPN3M0bFU1WVlFMkoyRzhSNmh4a2VYbWlxeTczZw?oc=5)
 

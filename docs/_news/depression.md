@@ -3,7 +3,7 @@ layout: default
 title: "depression News"
 parent: Health News
 nav_exclude: true
-description: "Health news about depression. 26 articles, 1 related drugs."
+description: "Health news about depression. 27 articles, 1 related drugs."
 permalink: /news/depression/
 last_modified_at: 2026-12-24
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about depression?">
-<strong>depression</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
+<strong>depression</strong> currently has <strong>27 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “depression” and list
 </ul>
 </div>
 
-## Related News (26)
+## Related News (27)
 
 ### [Higher Triglyceride-Glucose Index Linked to Depression, Anxiety in Patients With Lupus](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbkIxOGdrbWdtYjQ0VEUyNVo2M0NrWHp5NjQxdWJIT2s4bzJFY3FqRHV5RDZtbXVkeUVwOEUwSm90R2tZU1pJSWlUaW92TVpjRmhlNHVPamM4TWZra1FrdnR4eWZaWVMwTEw4eFNZYVc5Sk11Z0FwZi1HdWNuUzR0SGFjYy1HajVjNW9KVTZFU2J6aVdOWndZNHRBaXFySHRIa2k0QVk1V2JMc2NjQ1VGYzUzSFdqYldHTzFyOEJoUzU1ZXNnZ3o5RnBRa3ZmRkR3bDQ1YndFTFJwSlE?oc=5)
 
@@ -45,6 +45,14 @@ Source: [HealthDay](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbkIxOGd
 2026-12-23
 
 Source: [WJLA](https://news.google.com/rss/articles/CBMingJBVV95cUxOTnpCdFlGMGJxanBma2s5aTY2SHNldXUzcXhzWldmNVUxb2U5NXoyVUZ2R19pVGJTbnVzMG5iUlZNM2IxZ0hsd3RYdTU2N1dQNUpsb0tMdWNyUEZxeVNIQzNsWXFqeUd2dDhPNVZmTXc3cEdYcHhyZGdNMlAxWU9PTXJsNUZIdkpva0Npaml6RDlXdS1XdHFUTGhLYnpTQWRoc3RqekVaTzBzTlV1cGprclgzenUyNDZKY19Qc1A1SG5CclhicjZSOE9UdnRValhOTTR4YkwwWWlUVmhRNXdzNklrZXpITTVxb2FBb2dHeTB0enFTQ19OT2dReXRfOFUyTnNnLWRZTnV4Uml4YjV0aEVBc1ctS2x4S3pRRTVR?oc=5)
+
+---
+
+### [Measuring Gene Expression in Parkinson's Patients With Depression](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSm9QNHZzOUJxR2hLOXNNd1RObTc1Sk1Kak1xdldoSzViQ3ozYmZiR2RfUlIyWEJuRVVVQlE5ZzJ4WHdrc2VYT3BUdUI2Ml84SUV0M2x1eThlMkRFMmhvX2o5RnRvNUR3S3E5ZlpmWU5pV2ZvN1VCQ3hRVDk5aTJNYjl1Q1dqUzJBZW9iYlRWNEdhemh3dWlvTTZWMkhVMGtFOU5OX2ZLTktkd9IBrwFBVV95cUxQdGhjUHo3QTNSNk5fNWVZMFRxYll5ZUNydUxYdklYbzd5QWg3UjFpY2Y1emEzdDZxNnhwV2w4S2ZJOWlrMkpYRjc4SmNESGlxNWgwOXltZ0tvTzdRUEg3enZBMXFLNkFjQTJ0alFGY3hIMnU3VWJKQ2NaRXJDblZLT0lyRHlVX2RFOTRscTBqQUJNZ1VCSjVHYl8xQUg4REc0RUV1U0lNTWtyUl91cWlZ?oc=5)
+
+2026-12-22
+
+Source: [Labroots](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSm9QNHZzOUJxR2hLOXNNd1RObTc1Sk1Kak1xdldoSzViQ3ozYmZiR2RfUlIyWEJuRVVVQlE5ZzJ4WHdrc2VYT3BUdUI2Ml84SUV0M2x1eThlMkRFMmhvX2o5RnRvNUR3S3E5ZlpmWU5pV2ZvN1VCQ3hRVDk5aTJNYjl1Q1dqUzJBZW9iYlRWNEdhemh3dWlvTTZWMkhVMGtFOU5OX2ZLTktkd9IBrwFBVV95cUxQdGhjUHo3QTNSNk5fNWVZMFRxYll5ZUNydUxYdklYbzd5QWg3UjFpY2Y1emEzdDZxNnhwV2w4S2ZJOWlrMkpYRjc4SmNESGlxNWgwOXltZ0tvTzdRUEg3enZBMXFLNkFjQTJ0alFGY3hIMnU3VWJKQ2NaRXJDblZLT0lyRHlVX2RFOTRscTBqQUJNZ1VCSjVHYl8xQUg4REc0RUV1U0lNTWtyUl91cWlZ?oc=5)
 
 ---
 

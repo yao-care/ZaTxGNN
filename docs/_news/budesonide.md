@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Budesonide. 10 predicted indications."
 permalink: /news/budesonide/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Budesonide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Budesonide?">
-<strong>Budesonide</strong> currently has <strong>28 news articles</strong>, with 10 predicted indications.
+<strong>Budesonide</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (29)
 
 ### [59-year-old male with infected skin tag on right leg, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNanRkMFVwX0pvc0s0dkRQdEZENHNsbmxBTmpRZ1h1MkFhdFpiVGVfYkJFWjJHRGwxaktSN0l1MkRrVVVKU2NCZ0RHVTI0dUJPWEY1SjR5cEVnRHpvcWZiMG1ESWFnWnppUkZfaVJIaUZJTlRDQ0NadTVjRkpVaFhwbGhkMU5hRzlnbFVWcTNqcFdycFNBbThDcWRzWUZ3VXd3NXZSM1VmOFkzcF9WNUJoazVDNnNvQ1Y1S0VwQ1QtUWlmODYzM0ltdA?oc=5)
 
@@ -131,6 +131,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “asthma” → original (approved) indication</span>
 
 Source: [Gloucestershire Live](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM25iOXpEUzljT2FMMXB6MDAtSjJCUFhOZ3ZmczMtQWw3bzhIZXl2RzZwOHM1NG1yZVAtUE0xMGtLWFpUYzJ4UFR6U2NiMF9EMVJBeGIyWUhOUllhRFVRU0d2ZjZzSEZhdllHU01nZllQeUtxb0xMa1JhT0VmRXlJSzNkVEN2N2VZSlBZRmNsQm8yMHBaa3FBTlBYaEtPLXNE0gGgAUFVX3lxTE4zbmI5ekRTOWNPYUwxcHowMC1KMkJQWE5ndmZzMy1BbDdvOEhleXZHNnA4czU0bXJlUC1QTTEwa0tYWlRjMnhQVHpTY2IwX0QxUkF4YjJZSE5SWWFEVVFTR3ZmNnNIRmF2WUdTTWdmWVB5S3FvTExrUmFPRWZFeUlLM2RUQ3Y3ZVlKUFlGY2xCbzIwcFprcUFOUFhoS08tc0Q?oc=5)
+
+---
+
+### [New study looks at managing multiple conditions for people living with severe asthma - European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYzN2djd5RWV1aFdicGlvVEpMSHJONFdTY28xeHVSdTl6cXhwcy13VHdWSld6TmVyaHpVeEVKVk1IUmNxWlFWc1NTdGI1WUtaQjJ4dXVUREZPUUsxN1lEc2FPM09sVHZFbEhHVW96TnE5eUVtU0sxdm5kREhkTE1VLTFaMEEzSk1NYWhGNXVDa2UwSUsxT05IR1QxcHlEVWJ2NG5MT1hvS1djYnZjdWZHV2J4Ny04SUw2VzhyUEw0QjA3aTZENlE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">asthma</span>
+
+<span class="news-basis">Link: “asthma” → original (approved) indication</span>
+
+Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYzN2djd5RWV1aFdicGlvVEpMSHJONFdTY28xeHVSdTl6cXhwcy13VHdWSld6TmVyaHpVeEVKVk1IUmNxWlFWc1NTdGI1WUtaQjJ4dXVUREZPUUsxN1lEc2FPM09sVHZFbEhHVW96TnE5eUVtU0sxdm5kREhkTE1VLTFaMEEzSk1NYWhGNXVDa2UwSUsxT05IR1QxcHlEVWJ2NG5MT1hvS1djYnZjdWZHV2J4Ny04SUw2VzhyUEw0QjA3aTZENlE?oc=5)
 
 ---
 

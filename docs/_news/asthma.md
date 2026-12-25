@@ -3,9 +3,9 @@ layout: default
 title: "asthma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about asthma. 6 articles, 1 related drugs."
+description: "Health news about asthma. 7 articles, 1 related drugs."
 permalink: /news/asthma/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # asthma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about asthma?">
-<strong>asthma</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>asthma</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “asthma” and lists th
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
 
 ### [Pediatric Asthma Reports Show Disproportionate Allergy Signals for Omalizumab](https://news.google.com/rss/articles/CBMipAFBVV95cUxPbTdSWG53QmtUTk5rTy01SmpaOTJTcTZab0xPX2JvM1pXc3dHaVFTMnRCQ3FEajg0OHpDWnRuTkRpVktyOTBtZEwyLXJ6SG9JckRfZmtnOWZXUHlNQURCdW9MMkF0d3gyVDZNZ3BEcnRKNEdKZkZpSm1DMjZsblBOb1NTM3ZWMDN1cF81ckYyRWlTMnpLMklaNzc4YjJFQ0dYVVhiTA?oc=5)
 
@@ -45,6 +45,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxPb
 2026-12-18
 
 Source: [Gloucestershire Live](https://news.google.com/rss/articles/CBMioAFBVV95cUxOM25iOXpEUzljT2FMMXB6MDAtSjJCUFhOZ3ZmczMtQWw3bzhIZXl2RzZwOHM1NG1yZVAtUE0xMGtLWFpUYzJ4UFR6U2NiMF9EMVJBeGIyWUhOUllhRFVRU0d2ZjZzSEZhdllHU01nZllQeUtxb0xMa1JhT0VmRXlJSzNkVEN2N2VZSlBZRmNsQm8yMHBaa3FBTlBYaEtPLXNE0gGgAUFVX3lxTE4zbmI5ekRTOWNPYUwxcHowMC1KMkJQWE5ndmZzMy1BbDdvOEhleXZHNnA4czU0bXJlUC1QTTEwa0tYWlRjMnhQVHpTY2IwX0QxUkF4YjJZSE5SWWFEVVFTR3ZmNnNIRmF2WUdTTWdmWVB5S3FvTExrUmFPRWZFeUlLM2RUQ3Y3ZVlKUFlGY2xCbzIwcFprcUFOUFhoS08tc0Q?oc=5)
+
+---
+
+### [New study looks at managing multiple conditions for people living with severe asthma - European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYzN2djd5RWV1aFdicGlvVEpMSHJONFdTY28xeHVSdTl6cXhwcy13VHdWSld6TmVyaHpVeEVKVk1IUmNxWlFWc1NTdGI1WUtaQjJ4dXVUREZPUUsxN1lEc2FPM09sVHZFbEhHVW96TnE5eUVtU0sxdm5kREhkTE1VLTFaMEEzSk1NYWhGNXVDa2UwSUsxT05IR1QxcHlEVWJ2NG5MT1hvS1djYnZjdWZHV2J4Ny04SUw2VzhyUEw0QjA3aTZENlE?oc=5)
+
+2026-12-18
+
+Source: [European Lung Foundation | ELF](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYzN2djd5RWV1aFdicGlvVEpMSHJONFdTY28xeHVSdTl6cXhwcy13VHdWSld6TmVyaHpVeEVKVk1IUmNxWlFWc1NTdGI1WUtaQjJ4dXVUREZPUUsxN1lEc2FPM09sVHZFbEhHVW96TnE5eUVtU0sxdm5kREhkTE1VLTFaMEEzSk1NYWhGNXVDa2UwSUsxT05IR1QxcHlEVWJ2NG5MT1hvS1djYnZjdWZHV2J4Ny04SUw2VzhyUEw0QjA3aTZENlE?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "diabetes (diabetes mellitus) News"
+title: "diabetic (diabetes mellitus) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about diabetes (diabetes mellitus). 50 articles, 5 related drugs."
+description: "Health news about diabetic (diabetes mellitus). 50 articles, 5 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
-# diabetes (diabetes mellitus) News
+# diabetic (diabetes mellitus) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 5 related drugs.
+<p class="key-answer" data-question="What news is there about diabetic (diabetes mellitus)?">
+<strong>diabetic (diabetes mellitus)</strong> currently has <strong>50 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “diabetes” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “diabetic” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -34,6 +34,22 @@ This page brings together the latest health news about “diabetes” and lists 
 </div>
 
 ## Related News (50)
+
+### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
+
+2026-12-24
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
+
+---
+
+### [Partnership advances diabetic eye screening](https://news.google.com/rss/articles/CBMizgFBVV95cUxQTGZkX3RCYUxlcEpXekFsQkVVd1Bmb3p6bDd6aGJqSWNpLVh2YWFNbDZjeDlYZm5CMnR6d0NvQll1NVdCbTlGMC0xb1A1aEZCZUZ2ZTBVS3dzdUVlbkRmbjg2Z002UEhGSEFBQXZ1eTUzME1qTUtEUU80ZGtvUi0xYUtTQmRIMXRQU1UzMGJWZ0diRTh5dWR3NU9VYmN2Q3FST0ZnVUYxMFlFcUlCcVNBbVczNUNuZUtzVi1uV2x5a2hJQ245RndYa1FqS2wzUQ?oc=5)
+
+2026-12-24
+
+Source: [Times-Georgian](https://news.google.com/rss/articles/CBMizgFBVV95cUxQTGZkX3RCYUxlcEpXekFsQkVVd1Bmb3p6bDd6aGJqSWNpLVh2YWFNbDZjeDlYZm5CMnR6d0NvQll1NVdCbTlGMC0xb1A1aEZCZUZ2ZTBVS3dzdUVlbkRmbjg2Z002UEhGSEFBQXZ1eTUzME1qTUtEUU80ZGtvUi0xYUtTQmRIMXRQU1UzMGJWZ0diRTh5dWR3NU9VYmN2Q3FST0ZnVUYxMFlFcUlCcVNBbVczNUNuZUtzVi1uV2x5a2hJQ245RndYa1FqS2wzUQ?oc=5)
+
+---
 
 ### [Review Links Kidney Disease Features With Carotid Plaque in Diabetes](https://news.google.com/rss/articles/CBMimAFBVV95cUxQM2J2NDlnVk16NWxFel9qbG5sZ05PMUk2dS1CZGtKNFJidDBsU01nb25MWkxFMDItNVhKd3VYQl96QlJ0QlFYRzhWc0t3VWlwbzRWbF9aQlgyNV9mQ21vdzRzaDZ5T19wb2kxVEZUV1BWV2ZUdmxsaTNpcmNxaGlEeEI3N2o1czU1LXVFRnA3dUtLam5kQ2h6Mw?oc=5)
 
@@ -144,6 +160,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxQe
 2026-12-21
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0xHU3YtTGdwNTJCSVhmRWhlMXEyVFZvXzJ1S05ybjBod2V5WWo2c2J6TzZYcE43QUloLUtucHRyZExIZHY5ak1WVnpEUFlzQVZTdk9EQ1FTZE1KVFJzNmhFNXB0TjMzYkx3cEhHWGE5MzJiTXR6c3dhaFQtTWpIQkhRUmhwOTVfV25hZldLNkg5X3FlUTFJ?oc=5)
+
+---
+
+### [FibroBiologics Eyes February for Diabetic Foot Ulcer Data](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTZURFd3UXl0cWQ4MTZWTUVKazcxYTFaUXd5cFhEbllqek9UVlNVTzI2cWR5WVl0U2g1SU15ZTNJRE55RXdhVm5RcjV1RE43c1JpU0VhSkFGQzlqV05FU1QyUVNNQlRrVF9zaXFaNzJDMmp2elRoSk5JRWV2WEFqR0J0V0w0NWhrX2diXzZR?oc=5)
+
+2026-12-21
+
+Source: [StockTitan](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVTZURFd3UXl0cWQ4MTZWTUVKazcxYTFaUXd5cFhEbllqek9UVlNVTzI2cWR5WVl0U2g1SU15ZTNJRE55RXdhVm5RcjV1RE43c1JpU0VhSkFGQzlqV05FU1QyUVNNQlRrVF9zaXFaNzJDMmp2elRoSk5JRWV2WEFqR0J0V0w0NWhrX2diXzZR?oc=5)
 
 ---
 
@@ -408,30 +432,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQN
 2026-12-11
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMiggFBVV95cUxPeDZrNVpFRW5LR1NzOXhtTy13OWFMak5jVlM3ZEQ3WHZWN1hxczFZTUVLUFVhUnQtUkROcENZRmk5U2I2X1l6c1ktZXBWaWJGQ0p0QjVjal9QVGxwdUhudkNWSXpBMEZ5ZkZTdmZjT3JNdHhMNVFWNFJTMHZXYWI1R0h3?oc=5)
-
----
-
-### [Going keto works well in diabetic mice—with a risk of kidney stones, however - Université de Montréal](https://news.google.com/rss/articles/CBMixwFBVV95cUxNNkE2em1pdzdwbXR5N2tzMlZpS3FKYjg2bmlZWGJlcEJsWUM1SldtaERyRmtjVzYtU2tZQzRES25IelpNa1N5QXZ0VlFnbXE5UTg4Nk1KdXdwNmxwelhyUUJ3NVRNWEl4SkRVOVhJM3V6eVh5NkJRNlNWVnRBeUF4b0d0S01hX1JaRzFSVFk3aHFJZlBvcnJydURtVDhwTFFmR0VzUVJXci1rekpqT3lvS2JGcGRUcmNHRVhhNGMyVnVxdVdkNkxn?oc=5)
-
-2026-12-10
-
-Source: [Université de Montréal](https://news.google.com/rss/articles/CBMixwFBVV95cUxNNkE2em1pdzdwbXR5N2tzMlZpS3FKYjg2bmlZWGJlcEJsWUM1SldtaERyRmtjVzYtU2tZQzRES25IelpNa1N5QXZ0VlFnbXE5UTg4Nk1KdXdwNmxwelhyUUJ3NVRNWEl4SkRVOVhJM3V6eVh5NkJRNlNWVnRBeUF4b0d0S01hX1JaRzFSVFk3aHFJZlBvcnJydURtVDhwTFFmR0VzUVJXci1rekpqT3lvS2JGcGRUcmNHRVhhNGMyVnVxdVdkNkxn?oc=5)
-
----
-
-### [Young PGI Retina Specialist Wins First Prize for Innovative Indian Solution to Prevent Diabetic Blindness - :: India News Calling ::](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTDRTdE1PQUpCWjJaUUFoOFhFVTBnenB5bm9UQ1JjdW05dTNQNWR4MS1yeU9rMlZRakRlbjRLaEk2Z3dTUWZSOG5ObUZoNlV6djhycFVTZzZXM3NLTEFXMUFudFVyOUVHRWVjR3F4dEdkQXMzbHpLZDFqZldkbjVINnk2Y2VpcTJlU0ctTkl1MEVyVmlKOXQtbHpxaTlhMGRlbDl1eEZ2YS1sMU82Nm1DSEw0UkxUamxLV003YXVJSmNmRzFEVVgxeWFHV2JfcUxsb2RSMGltYjZyTXZjTDNwSnQyNi1HcEc4ZURMU05samhnNFdoVFJCV1hR?oc=5)
-
-2026-12-10
-
-Source: [:: India News Calling ::](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTDRTdE1PQUpCWjJaUUFoOFhFVTBnenB5bm9UQ1JjdW05dTNQNWR4MS1yeU9rMlZRakRlbjRLaEk2Z3dTUWZSOG5ObUZoNlV6djhycFVTZzZXM3NLTEFXMUFudFVyOUVHRWVjR3F4dEdkQXMzbHpLZDFqZldkbjVINnk2Y2VpcTJlU0ctTkl1MEVyVmlKOXQtbHpxaTlhMGRlbDl1eEZ2YS1sMU82Nm1DSEw0UkxUamxLV003YXVJSmNmRzFEVVgxeWFHV2JfcUxsb2RSMGltYjZyTXZjTDNwSnQyNi1HcEc4ZURMU05samhnNFdoVFJCV1hR?oc=5)
-
----
-
-### [Migratory Polyarthritis With Suspected Bilateral Pyelonephritis and Acute Kidney Injury in a Patient With Poorly Controlled Diabetes: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMinwJBVV95cUxQRnk2dkpfS081aVB0Zm9UWmV4Q2hnbDk1OUNGU2FpR2hzcnRERzFVbmQ1bXdnZVJzUDItQ3VBSXR0bkxVX3NmbTQ4cXBjdm5WRUJlQ2dSb3JoV0VKYTRORWJoSG0tcWRCOC02NU5MWW56ZzllbHR2M0RXVE9BTkhmTUE2T0d1a3hXRFJWLWhSVnVTeHhmanNBS2NYQUo3N0h0S3o5eVkxUUo5MWNBWWdPMTlnRTJ5V01RcUYwelhZT3huMXFnOUhYcTVrQ1VXUFM3OVFVeURJZlZxNWl3dUJ4Tlp5ZDJKNEVLQWlMWG9YMUtPeThJZ2IwS3FRdXJHZXNsQVl4S0hKdFoxVEcwRTFuZDNMc3RibnlqQ1lORHpVSQ?oc=5)
-
-2026-12-10
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxQRnk2dkpfS081aVB0Zm9UWmV4Q2hnbDk1OUNGU2FpR2hzcnRERzFVbmQ1bXdnZVJzUDItQ3VBSXR0bkxVX3NmbTQ4cXBjdm5WRUJlQ2dSb3JoV0VKYTRORWJoSG0tcWRCOC02NU5MWW56ZzllbHR2M0RXVE9BTkhmTUE2T0d1a3hXRFJWLWhSVnVTeHhmanNBS2NYQUo3N0h0S3o5eVkxUUo5MWNBWWdPMTlnRTJ5V01RcUYwelhZT3huMXFnOUhYcTVrQ1VXUFM3OVFVeURJZlZxNWl3dUJ4Tlp5ZDJKNEVLQWlMWG9YMUtPeThJZ2IwS3FRdXJHZXNsQVl4S0hKdFoxVEcwRTFuZDNMc3RibnlqQ1lORHpVSQ?oc=5)
 
 ---
 

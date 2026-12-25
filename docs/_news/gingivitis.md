@@ -3,9 +3,9 @@ layout: default
 title: "gingivitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about gingivitis. 2 articles, 1 related drugs."
+description: "Health news about gingivitis. 3 articles, 1 related drugs."
 permalink: /news/gingivitis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # gingivitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about gingivitis?">
-<strong>gingivitis</strong> currently has <strong>2 news articles</strong> and 1 related drugs.
+<strong>gingivitis</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “gingivitis” and list
 </ul>
 </div>
 
-## Related News (2)
+## Related News (3)
+
+### [Public Data Analysis Finds SLTM-High Plasma Cells in Gingivitis](https://news.google.com/rss/articles/CBMikgFBVV95cUxNN1g5cXlNZGdwX19WLU5wZGxwVGczdFRBVE5QbmlpX3ZaTDZucmI0UmgxWXl2R2RTRU9YLUtPUjFMX0xiX1JOcVlxdk9fM0RhR3BwSDdDdVpCVjE5QmdTWHV6Uzg5RDAybmx1WEJYbXpJdUpUTzV0cHh0YjltVG84ZmN6SGsweEx1dWFUVTdjTXFrZw?oc=5)
+
+2026-12-21
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxNN1g5cXlNZGdwX19WLU5wZGxwVGczdFRBVE5QbmlpX3ZaTDZucmI0UmgxWXl2R2RTRU9YLUtPUjFMX0xiX1JOcVlxdk9fM0RhR3BwSDdDdVpCVjE5QmdTWHV6Uzg5RDAybmx1WEJYbXpJdUpUTzV0cHh0YjltVG84ZmN6SGsweEx1dWFUVTdjTXFrZw?oc=5)
+
+---
 
 ### [The Link Between Toothbrushing Habits and Gingivitis Risk](https://news.google.com/rss/articles/CBMilAFBVV95cUxNeExXU05BeXZwOUdoaHVWTU9GMDJ6WFY2U0NsQmN4Yktkalg3RmdRNnRVV0VTaTRRRXdIRTZ1aUcteGRHZDZkeE9Yc01LRnJMVldqV2hCWEJrM1ZLZlJZV1BDbTdzYTA5UG96QlF2MmVNWU52blpoVFh3WXpYQTI3YnN2QjA3dzZDdGZYd0hLUWhUeFp0?oc=5)
 
