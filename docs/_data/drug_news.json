@@ -74,7 +74,7 @@
     {
       "url": "/news/disorder-of-phenylalanine-metabolism/",
       "title": "phenylketonuria (disorder of phenylalanine metabolism) News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/amiloride/": [
@@ -329,12 +329,12 @@
     {
       "url": "/news/azithromycin/",
       "title": "Azithromycin News",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/pneumonia/",
       "title": "pneumonia News",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/monoclonal-gammopathy/",
@@ -1655,12 +1655,12 @@
     {
       "url": "/news/fluoxetine/",
       "title": "Fluoxetine News",
-      "count": 37
+      "count": 39
     },
     {
       "url": "/news/phobic-disorder/",
       "title": "phobia (phobic disorder) News",
-      "count": 29
+      "count": 31
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -1887,12 +1887,12 @@
     {
       "url": "/news/itraconazole/",
       "title": "Itraconazole News",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pneumocystosis/",
       "title": "pneumocystis pneumonia (pneumocystosis) News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/ivermectin/": [
@@ -2277,17 +2277,17 @@
     {
       "url": "/news/metronidazole/",
       "title": "Metronidazole News",
-      "count": 5
+      "count": 6
+    },
+    {
+      "url": "/news/pneumocystosis/",
+      "title": "pneumocystis pneumonia (pneumocystosis) News",
+      "count": 3
     },
     {
       "url": "/news/cryptococcal-meningitis/",
       "title": "cryptococcal meningitis News",
       "count": 3
-    },
-    {
-      "url": "/news/pneumocystosis/",
-      "title": "pneumocystis pneumonia (pneumocystosis) News",
-      "count": 2
     }
   ],
   "/drugs/moclobemide/": [
@@ -2703,7 +2703,7 @@
     {
       "url": "/news/prednisolone/",
       "title": "Prednisolone News",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/alopecia-areata/",
@@ -3344,12 +3344,12 @@
     {
       "url": "/news/trazodone/",
       "title": "Trazodone News",
-      "count": 38
+      "count": 40
     },
     {
       "url": "/news/phobic-disorder/",
       "title": "phobia (phobic disorder) News",
-      "count": 29
+      "count": 31
     },
     {
       "url": "/news/agoraphobia/",

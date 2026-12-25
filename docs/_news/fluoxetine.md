@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluoxetine. 8 predicted indications."
 permalink: /news/fluoxetine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Fluoxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Fluoxetine?">
-<strong>Fluoxetine</strong> currently has <strong>37 news articles</strong>, with 8 predicted indications.
+<strong>Fluoxetine</strong> currently has <strong>39 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Fluoxetine with the latest h
 <p><a href="{{ '/drugs/fluoxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (39)
 
 ### [A Mathematics Clinic turns phobia into fascination - Ghana News Agency](https://news.google.com/rss/articles/CBMihAFBVV95cUxObWdFRTJ5Ni03eno2VVdZQmh3TVQzOS12QlFYRkZXdnhSWDItNG1UbXZFTG1XZ2oyZElwMkZYYURhY3JfVThtbm10ZXBEd0xQeHQ5QTFrcUZnLVEyMXJYRTUydHcwcnpBMjlkNXpDMVA0Uno3SW9JdjJ1RGdXOHNCR20wWmI?oc=5)
 
@@ -49,6 +49,16 @@ This page combines the AI-predicted indications for Fluoxetine with the latest h
 <span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
 
 Source: [Ghana News Agency](https://news.google.com/rss/articles/CBMihAFBVV95cUxObWdFRTJ5Ni03eno2VVdZQmh3TVQzOS12QlFYRkZXdnhSWDItNG1UbXZFTG1XZ2oyZElwMkZYYURhY3JfVThtbm10ZXBEd0xQeHQ5QTFrcUZnLVEyMXJYRTUydHcwcnpBMjlkNXpDMVA0Uno3SW9JdjJ1RGdXOHNCR20wWmI?oc=5)
+
+---
+
+### [Hayeks Snake Phobia Therapy(720P_HD) - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMilwFBVV95cUxPeGhVLTNlVXE4VE9HX2J0T2pvMjlqWlJoZ0dsMFFFYTlxWW1mNkhJR2ZyRGxhOFZjNmdfby01dWtzM0NldGk0amtYcHBBZFN3dFFWQ0RxRm5TdHRTMXpWN1VuSmNRaG5iczl2Q1pBbE8wM3BHRWFyVW16eWxjcDZVMnFZVnpQUnk2bHFpVFUyUkVBc0ZYUldn?oc=5)
+
+2026-12-23 <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMilwFBVV95cUxPeGhVLTNlVXE4VE9HX2J0T2pvMjlqWlJoZ0dsMFFFYTlxWW1mNkhJR2ZyRGxhOFZjNmdfby01dWtzM0NldGk0amtYcHBBZFN3dFFWQ0RxRm5TdHRTMXpWN1VuSmNRaG5iczl2Q1pBbE8wM3BHRWFyVW16eWxjcDZVMnFZVnpQUnk2bHFpVFUyUkVBc0ZYUldn?oc=5)
 
 ---
 
@@ -99,6 +109,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
 
 Source: [Thick Accent](https://news.google.com/rss/articles/CBMivAFBVV95cUxOZGFhSkdyMjI0QnFMTUZZS250SklZay1uTHVrMjd5bk1EMFFvdUVGNE82VzFGQlNYaDdMMzJkUmRlaFp0NEt0OEJHQzh1NGpXelIzZHpFd3lKMnVOTjVoRnIyS085RFZhQjdLNWdrRjFyX25CRXhpYVdScmtIajdaLU82d1g2alA4eW01QTZXV3RhT0RsYmtNbWFWcWJMZWw1cmpZUExKRk84RFRBRTZ4am5ZejZxWGNVX1FCdA?oc=5)
+
+---
+
+### [Measuring the Quality of Engineering Education and Mathematics Phobia](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQSHRvc0tnRzFxa25NcUhISWpxQmVKMllpOUpLSXJiaGxQMjN0VDJXaFhOQXZVcGh5Q3hVdGprUF9Pa2lQWTZ4OHlwby1yVTRSb0J5WVBISjNMcUFBZjhmS051RHo4eDU5RlBYSzJndkdxbUYzZmdRWG15VWNqaV9mTHRIZ1ZxeFg1NlBJdTYyTll3ZlZZQlYxUm9qSmdxWGh5VXFod09kb0FwZFdFWEJiLUVKRmRjbVVyMERwOWJkbTJBR0dEYzRWaTd3cGNmV2ljLW03U0dreGRUS0llNkhwOE1pV21HVzdhR0hOakUxZERoUmlHS1VRM2c2bjQxbXZjNjd0dGJRZDhpYThDdGRBWFB4WHlHYUNnT2k4c2Q0Zjk0aXU3aWVPdFZHbTlMS1hnajZhZjJac2ZGVUgzZlBuVEUzRUhwMUJr?oc=5)
+
+2026-12-22 <span class="news-indication-tag">phobia</span>
+
+<span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
+
+Source: [TechPana](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQSHRvc0tnRzFxa25NcUhISWpxQmVKMllpOUpLSXJiaGxQMjN0VDJXaFhOQXZVcGh5Q3hVdGprUF9Pa2lQWTZ4OHlwby1yVTRSb0J5WVBISjNMcUFBZjhmS051RHo4eDU5RlBYSzJndkdxbUYzZmdRWG15VWNqaV9mTHRIZ1ZxeFg1NlBJdTYyTll3ZlZZQlYxUm9qSmdxWGh5VXFod09kb0FwZFdFWEJiLUVKRmRjbVVyMERwOWJkbTJBR0dEYzRWaTd3cGNmV2ljLW03U0dreGRUS0llNkhwOE1pV21HVzdhR0hOakUxZERoUmlHS1VRM2c2bjQxbXZjNjd0dGJRZDhpYThDdGRBWFB4WHlHYUNnT2k4c2Q0Zjk0aXU3aWVPdFZHbTlMS1hnajZhZjJac2ZGVUgzZlBuVEUzRUhwMUJr?oc=5)
 
 ---
 

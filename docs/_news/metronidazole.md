@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metronidazole. 10 predicted indications."
 permalink: /news/metronidazole/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Metronidazole News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Metronidazole?">
-<strong>Metronidazole</strong> currently has <strong>5 news articles</strong>, with 10 predicted indications.
+<strong>Metronidazole</strong> currently has <strong>6 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Metronidazole with the lates
 <p><a href="{{ '/drugs/metronidazole/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
 
 ### [Good Syndrome Diagnosed Following Probable Pneumocystis Pneumonia Two Years After Thymectomy During Maintenance Prednisolone Therapy for Pure Red Cell Aplasia: A Case Report](https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaGw0eGZpeWxtcUV2RV9UNTFZazZtdnlGU3doLUIxN3Z5WElXcDN4TVJiS2xrZGg1c0wzSGVkQXV5T0hPUE1Dd2MzdlhRWWFLY1p5VFRNODNEbUpQT1JvcjEyd3ZtWWM4OFJnN3FKWV96VFczSTBCdkJKMExPZ1paX19TN3pGdEFRZmhWUWlIaUhGQjBDdEtZblBfa2JQa0xyaDZEb21jN2pNTzdEOWU4YjRlX09fUWxaal9XUVB1NUtHSDdBQzhqai1kM1QwYXlVRE4xeDRtTnFjVmpyU3VLQ0g5bWVoellJY0dMcV9ZWndIZ0RMa2tVNUt6ZnJxLWJreUJrVTJnR2pFc1hGeFhyRHdHUWlaTV9oUGhqcHdLMFpGYzd2ODhWdnp0NUI0YUJB?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Metronidazole with the lates
 <span class="news-basis">Link: “pneumocystis pneumonia” → predicted indication “pneumocystosis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaGw0eGZpeWxtcUV2RV9UNTFZazZtdnlGU3doLUIxN3Z5WElXcDN4TVJiS2xrZGg1c0wzSGVkQXV5T0hPUE1Dd2MzdlhRWWFLY1p5VFRNODNEbUpQT1JvcjEyd3ZtWWM4OFJnN3FKWV96VFczSTBCdkJKMExPZ1paX19TN3pGdEFRZmhWUWlIaUhGQjBDdEtZblBfa2JQa0xyaDZEb21jN2pNTzdEOWU4YjRlX09fUWxaal9XUVB1NUtHSDdBQzhqai1kM1QwYXlVRE4xeDRtTnFjVmpyU3VLQ0g5bWVoellJY0dMcV9ZWndIZ0RMa2tVNUt6ZnJxLWJreUJrVTJnR2pFc1hGeFhyRHdHUWlaTV9oUGhqcHdLMFpGYzd2ODhWdnp0NUI0YUJB?oc=5)
+
+---
+
+### [Good Syndrome Diagnosed Following Probable Pneumocystis Pneumonia Two Years After Thymectomy During Maintenance Prednisolone Therapy for Pure Red Cell Aplasia: A Case Report](https://news.google.com/rss/articles/CBMizwJBVV95cUxOaTlwLWppdTEzV2pGemlldGd4MEM0bFRnaHFHVWhSUF93Mmwwd1l1YVJxQXh6SjBxckpPaWNHWWhkMGlMbFBMaXFnb09PQ3RDd2ZzNkZyNVZWa3FXR3ZtX1NWc2JRY3kwREdhOTU5aWdSaFZzekRfdnZHY2VQcEhOcXYwZ2dyRy10YWVCMFNJdlRDQnpLUFliZGdiWXZVSnA2bEdmZ2NGbHBhc0hZbTZ0OWlxbVYwZ0lVN1I0a25Nc1FQeTBjdGVneGpvRXF5YUNUWnczanowd1VMemhJbkk4T3k4b0N5RnJob1pNbEU1T1Itdy1XR2xzSWRVZUZEanFubk1VVHpIMEZvc01BWWJpcHhuTzVhSUd0OGVSSnAwMEZCMVZjZ0pqbFA1Z0RTeXotRzZGdnNtOHpZY0lBb1VjeTV3ck5Gb1dUUzJjcnpWQQ?oc=5)
+
+2026-12-23 <span class="news-drug-tag">Prednisolone</span> <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">pneumocystis pneumonia</span>
+
+<span class="news-basis">Link: “pneumocystis pneumonia” → predicted indication “pneumocystosis” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMizwJBVV95cUxOaTlwLWppdTEzV2pGemlldGd4MEM0bFRnaHFHVWhSUF93Mmwwd1l1YVJxQXh6SjBxckpPaWNHWWhkMGlMbFBMaXFnb09PQ3RDd2ZzNkZyNVZWa3FXR3ZtX1NWc2JRY3kwREdhOTU5aWdSaFZzekRfdnZHY2VQcEhOcXYwZ2dyRy10YWVCMFNJdlRDQnpLUFliZGdiWXZVSnA2bEdmZ2NGbHBhc0hZbTZ0OWlxbVYwZ0lVN1I0a25Nc1FQeTBjdGVneGpvRXF5YUNUWnczanowd1VMemhJbkk4T3k4b0N5RnJob1pNbEU1T1Itdy1XR2xzSWRVZUZEanFubk1VVHpIMEZvc01BWWJpcHhuTzVhSUd0OGVSSnAwMEZCMVZjZ0pqbFA1Z0RTeXotRzZGdnNtOHpZY0lBb1VjeTV3ck5Gb1dUUzJjcnpWQQ?oc=5)
 
 ---
 
