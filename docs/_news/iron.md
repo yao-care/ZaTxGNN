@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Iron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>28 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>29 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (28)
+## Related News (29)
 
 ### [You Might Be Iron Deficient and Not Know It - Time Magazine](https://news.google.com/rss/articles/CBMie0FVX3lxTE1HTGlyWk0waVhrRU1yWVIyZTRpRWFSVnMtbmUyb1ZPT0hvaklTZnl2Z0pwbHVVeEVjQnVrUTlmdElNNFZKczNaVGhBOW1pbHBLTks3Z1dZcFdkMjlRVUxqRjVjdTBrOXE5MndEN3R0SVc3WWlBSTd5ZnVhdw?oc=5)
 
@@ -96,6 +96,16 @@ Source: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTE
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [Laodong.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxQLWFfZVFna01jcEJQMC1xYlJxQzRQcENXd2hnMnNlRktfTmRjLU5tNGY2YmxpVGhpM0xNX0czbmV6QjFyWVYxYU5DX2lDcG1lNkQ5OWRIWnVfd0g2aE9PdnVCN1FrZWl5ZnZjcER0bk01X3Y5aVJaa2pGVi1mek84Ni0xR09aVlZlVDlJVExsLTNVejVyS1d0WGt4MDY0dlVsYmJVNV9n?oc=5)
+
+---
+
+### [A Cleveland Clinic Dermatologist Says Hair Shedding May Be the First Sign of Low Iron - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVnlVR01CSDBZMWpwWmw3dk9rNmVvS2lDQkFsLW1HYkVCV2s3XzJHZzJQM3h2Y3ZIa0thY016clZxNWxSNE1NeUIyUmNVWmt3V0NSNm5IU0szdVpOUHlkRG1TZ3EzVE9Lb09ScU15MUxiV292NnFGU2ZmOXZBSHpYbktNVjQzUGlobjh6cU9xYUVWQ3dQbGlnM3FFR0E3bTMzUU5oTHZGWU1sMkk3NXpiQkVFVmNqclBCV1NUeDYxVXZQcFppZWNwR0hfaV83RHhoMUNYdUI0WUx1bjE3MHY1eVJ3SEJjZw?oc=5)
+
+2026-12-20 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVnlVR01CSDBZMWpwWmw3dk9rNmVvS2lDQkFsLW1HYkVCV2s3XzJHZzJQM3h2Y3ZIa0thY016clZxNWxSNE1NeUIyUmNVWmt3V0NSNm5IU0szdVpOUHlkRG1TZ3EzVE9Lb09ScU15MUxiV292NnFGU2ZmOXZBSHpYbktNVjQzUGlobjh6cU9xYUVWQ3dQbGlnM3FFR0E3bTMzUU5oTHZGWU1sMkk3NXpiQkVFVmNqclBCV1NUeDYxVXZQcFppZWNwR0hfaV83RHhoMUNYdUI0WUx1bjE3MHY1eVJ3SEJjZw?oc=5)
 
 ---
 

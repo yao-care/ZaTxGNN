@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>32 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>33 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (32)
+## Related News (33)
+
+### [Atlantic Biologicals Corp. Updates Safety Labeling for Cepacol Extra Strength Sore Throat Lozenges](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTjJnTDh4MU91eFpVaW5CWVRtLWNGMkR3Sm1uU1lOOEFwM2otMlZiZU11a1JGc09oN0N0SkVJckw5VDJscDRxZmlIcUJySzRvT2g3bENCZTdIWVl3amdaZGk5NGZHWUt3SkZWNmhQeXV1cVlYaF9GOEZCeGo3d2hKZF9DOGF2STdTN2VIODB3WDBfcFVxaTJLRlV2NG1NN2NCTUhNb2RCQjJCeUJVVHZqeS02dkppckluSzN1WEJHUnlqT28?oc=5)
+
+2026-12-24 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTjJnTDh4MU91eFpVaW5CWVRtLWNGMkR3Sm1uU1lOOEFwM2otMlZiZU11a1JGc09oN0N0SkVJckw5VDJscDRxZmlIcUJySzRvT2g3bENCZTdIWVl3amdaZGk5NGZHWUt3SkZWNmhQeXV1cVlYaF9GOEZCeGo3d2hKZF9DOGF2STdTN2VIODB3WDBfcFVxaTJLRlV2NG1NN2NCTUhNb2RCQjJCeUJVVHZqeS02dkppckluSzN1WEJHUnlqT28?oc=5)
+
+---
 
 ### ['Blood clots developed after Moderna shot…': Witness makes explosive COVID vaccine injury claim - The Economic Times](https://news.google.com/rss/articles/CBMigwJBVV95cUxNSHZVVnVFRkEzN0tPQ3B0eldsQ19QMWRMenRhY3A2MHdiZ1JHcUdjSXAwNV84TlM3U2FaLTZVSkZxOUdFRXptdGR3eGZaeC1hcVE0a1hYemNVU2ZXVGw2MXJGbU1BbEVDaHBDVXFzaFNDOWtSMmxIaDVvckhPNlI4c05vcFM0MXhhSThaaW5sbmh6WV9zc0ZILWgxc3BSQTg3dVI2VUVWY09tSVhPVVA4c08zU3NrMEQxQi1DdmVGdllJUmkybEdNVmtkWk5tRXZxRUJqbEpWbHRhckh5VU55TTR4RTE2cEpfUl9Ya3A1YWRBWjlEdHlEbm1MUFNLemp1MEdR0gGIAkFVX3lxTE9rYzUwcVd5Z041TF9aNlBvaVNFdll0T2t5c3FsdTNjR2FPelVTR01fY1dYWFMtaUNLdDVnR2RsQVJKQnFkVlRIVEZLS3hMeHJ5VGtlSXloWE9WM2ZhQlBST1A3VTdDeENXR2VDdjA1bUZCaUpXTTg0WlFsRzdEZGJwOEw5aG9tYlowcVhKX3p1MnNHM2FQSVhuVGhKVmVreGhydVpSUzNFUEZFelQzSjJuQllOTVp3TWhubFhLQklFMnN5QWJjdFpLV2tzdXYyTlJnY1lXeGVpSDdxWUROSFpWR2FFU1JXOHJ0LXdPUGFxS0xGRkdFazFMNlhxdzU4NTZ3QkJOcWVRdA?oc=5)
 

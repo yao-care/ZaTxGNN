@@ -51,6 +51,16 @@ Source: [Hickory Daily Record](https://news.google.com/rss/articles/CBMioAFBVV95
 
 ---
 
+### [Health Talk: Winter Hair Loss May Stem From Events Three Months Earlier](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZbHVhNV9HTVRSVTVfand5RV9TMUhCWHJ0ZjliUkFsNXFTSTFPV1pILVRQMU12blduLXdHRHBJOXlZQ2Z0V1ZCNXU5NEkyTkNwM1ZSY3BYYlE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZbHVhNV9HTVRSVTVfand5RV9TMUhCWHJ0ZjliUkFsNXFTSTFPV1pILVRQMU12blduLXdHRHBJOXlZQ2Z0V1ZCNXU5NEkyTkNwM1ZSY3BYYlE?oc=5)
+
+---
+
 ### [Adult patient with respiratory failure transferred to ICU, Roxboro NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQYlV2U2lYd2YyS3lYMGZDQTVHMjh2U2NmSW1UY3FhMG1VT25HQUVXREl2V1pndVg1VU81UHpRSUtGZnUzeVBtSWU2OTJoUE5GME90M2NScWNHY1lROXFrR3M1ZFU5RktMTUZyVEtfRkpKTjNJRzRxRTc4NEpwUUYxbkhfU25zUVk5UEFkUU4tdGtEWk84WmRFdW9vVWdsRHJZX1dWN0o4VGY4ekRWQUE3M0lVTzVkRFdtYVZwaHFDdXJ5NTB0N2JyZHFIOA?oc=5)
 
 2026-12-23 <span class="news-indication-tag">respiratory failure</span>
@@ -528,16 +538,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DMWVmNk
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Business Today](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMlJEZW9nYlRQWWZPaHlmYjUxdThoMEdGdEdSTFQxazFRNHp4MGg5YXN4WEdFMkhhd0RGWHhqSFJ6T1JKYmNoNzNRMk9UVmw3VEk2SUJ1cXhPMmZ0QlNJMEtoS0VHbzZPcGdHREVYdVlhQ1FZWXBPUUdZcFJzZWhvRVRtVWlaTU1MUFlDT0RHdmhEUFg0QzBvcHVmSFdSaFkxaTIxVzJ1cGUzZXpiak45QjQzYVpEYmJZTHFFX2l1QkRxRW5aSm5SdnE5dGJyQTNIN01oT3lVd0d6VS1yWTFBM3JhY3Q0UDRJ0gHuAUFVX3lxTFBScFJlOVo0WFJmZ1RrUFUtWi1aMWZNcTJPVzN5anpwVmFhQXZ4VTJNQWFNQk1iWTFqYzRTa18xWHlsQ2xZRmtDeUxDY3R2c2VWUkhRakFZWnRlcTl6RnI5Z21CMnM1SWgyZm5WUFdkUGNMY3VDWmZvSE1WUlFoQWNXREdtd1IzdWpoT0hzRzZ0S2dDS3Y1cFJMc0JVRzc1Q3hVM1BRQ0lyU2taZ3hORkZBbUFqX1YxenhneWxXWDNhUl9yYk5zdTRGdW9tWVJVdnRxLUwwOTVPQ2FEMVRwWVNrcEgwSmJOZV90ZEU0aEE?oc=5)
-
----
-
-### [Veradermics Advances Daily Hair Loss Pill With Extended Release](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zaHN2RWhCTTk2NzVhQlJPal9yMWw1aV9mZkc0b2tzTmlzQU5SOUdSRG1TM3hrdFhHV0VqTlpzcXNzTHprd05xWDRPUGJ4UnRNNUZVeGtnQUZ5Y2pXMW5N?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Peradaban.id](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zaHN2RWhCTTk2NzVhQlJPal9yMWw1aV9mZkc0b2tzTmlzQU5SOUdSRG1TM3hrdFhHV0VqTlpzcXNzTHprd05xWDRPUGJ4UnRNNUZVeGtnQUZ5Y2pXMW5N?oc=5)
 
 ---
 

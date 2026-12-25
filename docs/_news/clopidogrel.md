@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clopidogrel. 7 predicted indications."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Clopidogrel News
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 <li>migraine with brainstem aura</li>
 <li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
 <li class="indication-matched">osteoarthritis<span class="indication-tag">📰 arthritis</span></li>
-<li>tendinitis</li>
+<li class="indication-matched">tendinitis<span class="indication-tag">📰 tendinitis</span></li>
 <li>idiopathic granulomatous myositis</li>
 <li>myositis fibrosa</li>
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
@@ -291,6 +291,18 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdm1JSUFs
 
 ---
 
+### [Michigan State basketball's Coen Carr scored 11 of his 17 points against Gonzags in the second half, a sign the senior's knee tendinitis is healing. See link below ⬇️
+
+📸 Griffin C. Hooper, Getty Images](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYUxfY3Z2WUtkTF9aVEZzNmkxdExLa1ZuV2lZckl6TEVoN3Z2d3lFRlZfaGM5cnJCQnd5VXE1VEpiSkVPQVVMWjNvNWc0ZFQzbUtrRGR2MS1VZ1lmcnZKZDBYOWNhZFhrM29mMl9ScFFtLUl0dUhBOFM0SUg0NWw2SXljbVRtck9aYVg3OG9zcmtMbTg4aENVNnFHLWpYVlZxMDZmTGkzR3hCMG1faFlzZGRQM01uNXVYMG84TUFKVXBTcmdBZTE0VHl6aWZaQ1VDT1BJZE5XdXNLUTdPeWNJNQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">tendinitis</span>
+
+<span class="news-basis">Link: “tendinitis” → predicted indication “tendinitis” (L5)</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYUxfY3Z2WUtkTF9aVEZzNmkxdExLa1ZuV2lZckl6TEVoN3Z2d3lFRlZfaGM5cnJCQnd5VXE1VEpiSkVPQVVMWjNvNWc0ZFQzbUtrRGR2MS1VZ1lmcnZKZDBYOWNhZFhrM29mMl9ScFFtLUl0dUhBOFM0SUg0NWw2SXljbVRtck9aYVg3OG9zcmtMbTg4aENVNnFHLWpYVlZxMDZmTGkzR3hCMG1faFlzZGRQM01uNXVYMG84TUFKVXBTcmdBZTE0VHl6aWZaQ1VDT1BJZE5XdXNLUTdPeWNJNQ?oc=5)
+
+---
+
 ### [Fungal Ulcer in Patient With Rheumatoid Arthritis Preceded Cancer Diagnosis](https://news.google.com/rss/articles/CBMiogFBVV95cUxQS3Ixdm00UW4zWjN6X3lwMlB1dkZ6dHdpT3dVMzU2SVJrV2hDdjJ0SGM4d1hBa2JQc01IMFFGNWZmLTVnVklKZzJhZHFpdG8tdEpxMC13OVc3akhGX3JneEhSQUFLa2FBUmY4UGZwUktYVmJ4QnNTU0VZcGxkRTRvRk5NR0RUV21RQWR0dm1NRDRUQ2hoUDM4ZV9vSlhGbnNBNVE?oc=5)
 
 2026-12-22 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">cancer</span>
@@ -528,16 +540,6 @@ Source: [MDLinx](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHBTbWN5Zz
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxNN3dzNGU5SXA2VGJaOEZfMkV3dU43eVZIS3p6VnNJb3pfLU9RX3E4UEFUc2dHYk40d3ZOeGVCQ0NWUlJNbjkzN1R0V0NYUkZtSEY4TklNdEdHeHVSMFhZU2xZd050azNwZjlDZjdkVnplQzZRSXIwaDVZMzBaM3R0djNDdTQxclhQT2lYdVp1bUdCbHUzZTAtZDBQMlNZbi1Lc3g0M0ktUk9XUHhveDNhclRYYlM5VUlUcGpPZHlhUTNhaDRn?oc=5)
-
----
-
-### [Slate Medicines: Passing On The VIP Pass In Migraine Prevention (NASDAQ:SLTE) - Seeking Alpha](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYzhSUk1xNVF4dWtkcWo0NXV2Q1NfOWRkc1MwYkVoaExtOFZoZTViNmVlM3ZmLXdsVkRXeURyeTlKdURzY3d5b2ZZUWtRblh2cE9NblFSLUZaVVFWVTNwZE95T1hHcGxMSUptc0FHbVNfX2xTb1ExOVlxcU1jM1JJS3poMFpLZHdYV0JucG5TcVJCWFBLRjAtam9ocHU4OWVQVlk0WUxR?oc=5)
-
-2026-12-17 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Seeking Alpha](https://news.google.com/rss/articles/CBMipgFBVV95cUxQYzhSUk1xNVF4dWtkcWo0NXV2Q1NfOWRkc1MwYkVoaExtOFZoZTViNmVlM3ZmLXdsVkRXeURyeTlKdURzY3d5b2ZZUWtRblh2cE9NblFSLUZaVVFWVTNwZE95T1hHcGxMSUptc0FHbVNfX2xTb1ExOVlxcU1jM1JJS3poMFpLZHdYV0JucG5TcVJCWFBLRjAtam9ocHU4OWVQVlk0WUxR?oc=5)
 
 ---
 

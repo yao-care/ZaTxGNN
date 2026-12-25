@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ipratropium. 9 predicted indications."
 permalink: /news/ipratropium/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Ipratropium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Ipratropium?">
-<strong>Ipratropium</strong> currently has <strong>40 news articles</strong>, with 9 predicted indications.
+<strong>Ipratropium</strong> currently has <strong>41 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ipratropium with the latest 
 <p><a href="{{ '/drugs/ipratropium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (41)
+
+### [Atlantic Biologicals Corp. Updates Safety Labeling for Cepacol Extra Strength Sore Throat Lozenges](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTjJnTDh4MU91eFpVaW5CWVRtLWNGMkR3Sm1uU1lOOEFwM2otMlZiZU11a1JGc09oN0N0SkVJckw5VDJscDRxZmlIcUJySzRvT2g3bENCZTdIWVl3amdaZGk5NGZHWUt3SkZWNmhQeXV1cVlYaF9GOEZCeGo3d2hKZF9DOGF2STdTN2VIODB3WDBfcFVxaTJLRlV2NG1NN2NCTUhNb2RCQjJCeUJVVHZqeS02dkppckluSzN1WEJHUnlqT28?oc=5)
+
+2026-12-24 <span class="news-indication-tag">sore throat</span>
+
+<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTjJnTDh4MU91eFpVaW5CWVRtLWNGMkR3Sm1uU1lOOEFwM2otMlZiZU11a1JGc09oN0N0SkVJckw5VDJscDRxZmlIcUJySzRvT2g3bENCZTdIWVl3amdaZGk5NGZHWUt3SkZWNmhQeXV1cVlYaF9GOEZCeGo3d2hKZF9DOGF2STdTN2VIODB3WDBfcFVxaTJLRlV2NG1NN2NCTUhNb2RCQjJCeUJVVHZqeS02dkppckluSzN1WEJHUnlqT28?oc=5)
+
+---
 
 ### [Severe cold weather can cause acronecrosis of the extremities and anaphylactic shock in people with autoimmune diseases.](https://news.google.com/rss/articles/CBMingFBVV95cUxQU1ZqRWN4Q1hKNC1rdEhQclctd3ZfNks1REp6ZF9VQTUxaml2LV9RcUVTQldnV0hEaHVENDJZeTgwNzZjVnN4dlc1UzN1VFd4TUllazRrWVVpamFWOW96SVhaTFdwQnNsY1pMRXY2SUo0Q2FreUViaUNKTmdsb0ppQmRxRnB0bHduYnlsNlJUYUdNUE02a2tiOG5rckxidw?oc=5)
 

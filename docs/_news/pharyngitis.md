@@ -3,9 +3,9 @@ layout: default
 title: "sore throat (pharyngitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about sore throat (pharyngitis). 9 articles, 13 related drugs."
+description: "Health news about sore throat (pharyngitis). 10 articles, 13 related drugs."
 permalink: /news/pharyngitis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # sore throat (pharyngitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about sore throat (pharyngitis)?">
-<strong>sore throat (pharyngitis)</strong> currently has <strong>9 news articles</strong> and 13 related drugs.
+<strong>sore throat (pharyngitis)</strong> currently has <strong>10 news articles</strong> and 13 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,15 @@ This page brings together the latest health news about “sore throat” and lis
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Atlantic Biologicals Corp. Updates Safety Labeling for Cepacol Extra Strength Sore Throat Lozenges](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTjJnTDh4MU91eFpVaW5CWVRtLWNGMkR3Sm1uU1lOOEFwM2otMlZiZU11a1JGc09oN0N0SkVJckw5VDJscDRxZmlIcUJySzRvT2g3bENCZTdIWVl3amdaZGk5NGZHWUt3SkZWNmhQeXV1cVlYaF9GOEZCeGo3d2hKZF9DOGF2STdTN2VIODB3WDBfcFVxaTJLRlV2NG1NN2NCTUhNb2RCQjJCeUJVVHZqeS02dkppckluSzN1WEJHUnlqT28?oc=5)
+
+2026-12-24
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTjJnTDh4MU91eFpVaW5CWVRtLWNGMkR3Sm1uU1lOOEFwM2otMlZiZU11a1JGc09oN0N0SkVJckw5VDJscDRxZmlIcUJySzRvT2g3bENCZTdIWVl3amdaZGk5NGZHWUt3SkZWNmhQeXV1cVlYaF9GOEZCeGo3d2hKZF9DOGF2STdTN2VIODB3WDBfcFVxaTJLRlV2NG1NN2NCTUhNb2RCQjJCeUJVVHZqeS02dkppckluSzN1WEJHUnlqT28?oc=5)
+
+---
 
 ### [Mum, 53, told she has six months to live after complaining of sore throat - Manchester Evening News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcWlZTEg0NFN5bS1CWjJzWnF3NC1nM3dKSURYWWpkVkxJZkNLYWNsUWcwN3dXQWdyMjdTaWh6a1duVE93bmdLajNtd1FsbkRhd0NYYXQ2Vjg1bDZETTNoajZhWnczTUk2NEhrUVlhSjVoRHdJOE5qN1RqN3ZSVkFxLTRWa2E4dGY4UmRZ0gGQAUFVX3lxTE5hcGdDV3lDQ1p1MXA1YlVLNEh4MS1PVk9PSW0ybWprMnM1ZlFabmJBQU9BUWd1dXRoZy0yVDBkNXN2cXBBYTd6aWdQc2RQVmpVQ01BME1lVVVmTlB4SVJvNjluOGR5VW1rM0VudjdPSS1YSHc0aXljdW41MDJ4N1dadnBJUDJGNFN5eWpGbzF5Rg?oc=5)
 

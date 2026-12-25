@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tyrosine. 10 predicted indications."
 permalink: /news/tyrosine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Tyrosine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Tyrosine with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Pooled Case Reports Map 54 Hyperthyroidism-Associated Brain Clots](https://news.google.com/rss/articles/CBMilAFBVV95cUxNanFCck5LT0h2RWdfUjlhdnRva3ltQ3hsb09MczIwcUJLTENzb3VKS1dLZUdfQnpvcm9aZ0oxREp3Z3VCSnRWV0c4aDdIWjlQRXNULTBVY0pBQlhHWElnMThXbkc1UXJhVGdOVklTWDBiYURrVXNHX0lKQzVoWHVvZVIwNXhQVEVjdEdpZmNFb2RyOHhl?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hyperthyroidism</span>
+
+<span class="news-basis">Link: “hyperthyroidism” → predicted indication “hyperthyroidism” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxNanFCck5LT0h2RWdfUjlhdnRva3ltQ3hsb09MczIwcUJLTENzb3VKS1dLZUdfQnpvcm9aZ0oxREp3Z3VCSnRWV0c4aDdIWjlQRXNULTBVY0pBQlhHWElnMThXbkc1UXJhVGdOVklTWDBiYURrVXNHX0lKQzVoWHVvZVIwNXhQVEVjdEdpZmNFb2RyOHhl?oc=5)
+
+---
 
 ### [RCN Technologies Projects 417% Public-Sector POTS Replacement Bookings Growth in 2026 - The Tennessean](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSzF5OWhWNnkwaVg5UVZEbFMzb1ZCdktEREF6QWNMTDQyekhxYkcwRW01WVZTcG1fUVcxSGZzYW5meXlDUUJKOE1ncENNNDFTRF9RRDNaZzI1aEtpaWpMNzZoRUJLdmJHUm9RTTJ5WFVZeW9WbGFXQzZNLTRHYWhpV1BSS1huVkNBb1M1R2ZNOTFJaXJZamFTQU9PTV9sY3k0S0RENDNjUlB4QWJuOUJPMlo5TmdWNk4zR2R2VU5ZODMtMnlaMHk1cVcxMHNlTjMyVWZMcDN3?oc=5)
 
@@ -531,16 +541,6 @@ Source: [HR News](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMHgwdDdmV
 <span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
 
 Source: [https://3dprinting.com/](https://news.google.com/rss/articles/CBMiggFBVV95cUxPb0dIWThpWkV0ZnRPc2E2RlRDRno1ODMtR0hNc0M5S0NMalZpa1FBbnVQYXFwOF9zM3FhaGozb243R3gxS3VWVF9QVnZvbzBuLTNjQU5seTN2dHhXbFhJNk5PbjFYMWdGOHd4NXVqUVIyUjN6RWxIeHc0UVVjeDNQZHJn?oc=5)
-
----
-
-### [Spruce Up Your Pots! - Eugene Weekly](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYRndObjVzdUxQZ2lZaVNNZzlla3A2NkYxTjR4RjhSYkVlMHlVd0M5R0JBc282WHpIcWdYTHFUZkN3Wlk0ZncxTjVyRmMwUm40a2N0STdkSnhKVldXSWlYRGd2aXFLdTQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
-
-Source: [Eugene Weekly](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYRndObjVzdUxQZ2lZaVNNZzlla3A2NkYxTjR4RjhSYkVlMHlVd0M5R0JBc282WHpIcWdYTHFUZkN3Wlk0ZncxTjVyRmMwUm40a2N0STdkSnhKVldXSWlYRGd2aXFLdTQ?oc=5)
 
 ---
 

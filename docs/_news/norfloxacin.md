@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Norfloxacin. 10 predicted indications."
 permalink: /news/norfloxacin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-25
 ---
 
 # Norfloxacin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="What news is there about Norfloxacin?">
-<strong>Norfloxacin</strong> currently has <strong>14 news articles</strong>, with 10 predicted indications.
+<strong>Norfloxacin</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ This page combines the AI-predicted indications for Norfloxacin with the latest 
 <p><a href="{{ '/drugs/norfloxacin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (14)
+## Related News (17)
+
+### [Health Ministry warns of cholera, typhoid and road accident risks this festive season - The Eastleigh Voice](https://news.google.com/rss/articles/CBMixgFBVV95cUxQNVlLWTRINEhkVmV0QTRLSFN5RnlaeWYwek5Cb08tMnliUzB2Rlk4cFF4amNaTjBFSV9iSXpVT1RjOTBUSUxEb1U5enRmajBKU1R2RzJLMGd0bEFUMmVvLWV6QWpTWFN6UkpiRGFCbjFmdzdFb1lydTBmOUFzeFA1eHdnT25tZ3RIUUNWR1RrRmVxRzZ6ZTVsQUFhc2xFWEtjYnR5X2VXZEVvQ1doQklXWm1ONkltcWV3eWtzUV9UUkZycG0xUXc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">typhoid</span>
+
+<span class="news-basis">Link: “typhoid” → original (approved) indication</span>
+
+Source: [The Eastleigh Voice](https://news.google.com/rss/articles/CBMixgFBVV95cUxQNVlLWTRINEhkVmV0QTRLSFN5RnlaeWYwek5Cb08tMnliUzB2Rlk4cFF4amNaTjBFSV9iSXpVT1RjOTBUSUxEb1U5enRmajBKU1R2RzJLMGd0bEFUMmVvLWV6QWpTWFN6UkpiRGFCbjFmdzdFb1lydTBmOUFzeFA1eHdnT25tZ3RIUUNWR1RrRmVxRzZ6ZTVsQUFhc2xFWEtjYnR5X2VXZEVvQ1doQklXWm1ONkltcWV3eWtzUV9UUkZycG0xUXc?oc=5)
+
+---
+
+### [𝐇𝐞𝐚𝐥𝐭𝐡 𝐌𝐢𝐧𝐢𝐬𝐭𝐫𝐲 𝐢𝐬𝐬𝐮𝐞𝐬 𝐟𝐞𝐬𝐭𝐢𝐯𝐞 𝐬𝐞𝐚𝐬𝐨𝐧 𝐬𝐚𝐟𝐞𝐭𝐲 𝐠𝐮𝐢𝐝𝐞𝐥𝐢𝐧𝐞𝐬 𝐚𝐦𝐢𝐝 𝐭𝐫𝐚𝐯𝐞𝐥 𝐬𝐮𝐫𝐠𝐞
+
+The Ministry of Health has urged Kenyans to observe public health and road safety measures during the Christmas and New Year festivities to prevent disease outbreaks and road accidents and avoidable deaths.
+
+The Ministry warned that increased travel, overcrowding in public markets, heightened demand for food and increased waste generation during the festive season could heighten the risk of cholera, typhoid and other foodborne and waterborne diseases.
+
+In a statement issued today, Principal Secretary for Public Health and Professional Standards Mary Muthoni Muriuki said the public had a shared responsibility to safeguard lives and maintain a clean and healthy environment during the celebrations.
+
+She noted that ongoing preparedness against the Ebola virus disease further underscored the need for proper hand hygiene and adherence to public health measures, particularly in crowded public spaces.
+
+She directed coun](https://news.google.com/rss/articles/CBMiiglBVV95cUxOMGZadzVONEUyX3FHYWJLTTZQejBKVEtldHk1aWlaYlkyajFtekVWQXduZlY3dVVSWDE1Q0tjNkYzQVl5QTFjN01Pa1VDZUlfZnpqbTRzZ1c5NW04TmM2VERDLS1USzVKSXVYeDZzQ3d3MDRCR3p4eEZFakQwUUU1LVpzVDdnSGlnRU1NVmVwQ3RiSmRjRWVmdUZFb1JsZUxJLXU5OURPcTNydFF0R0lza0ZCckloMGNrdzdjdDRpRXllVk92UkJ5LU52SnVRVVBiU19maE5QWDV4S1hLME81VVpMSjUzbGd4U2J6bi0xMENZa0dHWV9TemZIUGUwaWlfUmNiTjJwZVRnRy1NSnlfQ3NHNGJnckZ1bXFIUmlVWXlhSElFYWwyWFB1SkIyRi1DRF9YSDI0czh4NmFKZUV6cUpTSnlUR0IzVVhPcGhHSGVmT3hmY3lLTU9Kb0ZWMlVYTnhCSnRjdmc0S0RhRF96RnI3enZfMzc1MW5JZ2U4b3AtX2hyRXd4QjhlbDRCNUlVUmlJaXIzUTlaYzNlTHlOU2t4Yl9nSVl3bEF6WUN0T1pZaXc1amI0ZFFHNlVTZXFlOHl1ZjhsT0pXcW1CME1QOERDNkJHQW9XRHZGUUUtX2VYX1J4cXBTZjUzS1Q2enpRWTV2TnZ6Q0RndXNWU1FZdWJGOU9mallod3JiUzlaVmY0Mmd0MExaajdmOVQ0X2NCYlNtNU02OHBjSURyUE5uOEM3bEh4RHF5SVRva1RraHNYYVlaU0NRenRMU2xEbFNhUFdsS3lFTUlXQ2MxQnZqTWRsbXMzMFhrdlV6ZDNMWXlZaGJRXzM3bUlES2FGVVVwNVhBWmdManV1dUJ3RmhsRkF6aXpvYjdrRHZJZXVKVDFoa1NFSXYwMFpfcGVOSXRCVVNJbmpSbmkwWmkyM094LThoQU9TWEpBd2djaFZtY3poeW9VZ1EzQWtzdHdLMzdEOUF6c0h0dTlEMFJtQVhlUDlzYW41LWJxWWtZNldyNGJFeHhCS2lkQ2xyOXJTYy1Db25zaHVfbHlKNG1wMXV1RWtvR3hxc2ZTa3B5TFZCSlFSVHhUaEpaaXo2WENhRTgxa3RhcTNLODJZb3FlNlpmM3lhS1F0elM0c25ITnE2MHRSeThaM0s1clEtc3ZkRmZELWlfSWI0ZHBFb2NHcW1aV3hrY0dGcEV1WHMweTdXLWtTTHRGMGlCZGtydlNxU183VDdnbDQ1Ny1fNGI0bkpnLVJkWHAydm1ZVThROWdKMnVXNXhnTUFaVGNIYUJUMUtvR3dhcWJFWFBnN3Ztd1RLZkxHTnA1MmQxdnRNalFpdUVPems5RC1INk52Nm9KWUFiUERIUVl0TFYtdnlESkxsUG55bWJraXpnQ0YyYzU1Qlo3YS1KdzdSTTZCQzVRSUgxT1hfc3JqQ1lvdVhHbkZBWGVlUl9kX0JoM21TTGNxTUNsREptOVQ2NEk0QTJPR1MxX2ZLYmhMd2ZNTGVrT0FFbVo5eThqc1hBN3Z6QUhYMmxpUVpEa2pjSVd3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">typhoid</span>
+
+<span class="news-basis">Link: “typhoid” → original (approved) indication</span>
+
+Source: [Facebook](https://news.google.com/rss/articles/CBMiiglBVV95cUxOMGZadzVONEUyX3FHYWJLTTZQejBKVEtldHk1aWlaYlkyajFtekVWQXduZlY3dVVSWDE1Q0tjNkYzQVl5QTFjN01Pa1VDZUlfZnpqbTRzZ1c5NW04TmM2VERDLS1USzVKSXVYeDZzQ3d3MDRCR3p4eEZFakQwUUU1LVpzVDdnSGlnRU1NVmVwQ3RiSmRjRWVmdUZFb1JsZUxJLXU5OURPcTNydFF0R0lza0ZCckloMGNrdzdjdDRpRXllVk92UkJ5LU52SnVRVVBiU19maE5QWDV4S1hLME81VVpMSjUzbGd4U2J6bi0xMENZa0dHWV9TemZIUGUwaWlfUmNiTjJwZVRnRy1NSnlfQ3NHNGJnckZ1bXFIUmlVWXlhSElFYWwyWFB1SkIyRi1DRF9YSDI0czh4NmFKZUV6cUpTSnlUR0IzVVhPcGhHSGVmT3hmY3lLTU9Kb0ZWMlVYTnhCSnRjdmc0S0RhRF96RnI3enZfMzc1MW5JZ2U4b3AtX2hyRXd4QjhlbDRCNUlVUmlJaXIzUTlaYzNlTHlOU2t4Yl9nSVl3bEF6WUN0T1pZaXc1amI0ZFFHNlVTZXFlOHl1ZjhsT0pXcW1CME1QOERDNkJHQW9XRHZGUUUtX2VYX1J4cXBTZjUzS1Q2enpRWTV2TnZ6Q0RndXNWU1FZdWJGOU9mallod3JiUzlaVmY0Mmd0MExaajdmOVQ0X2NCYlNtNU02OHBjSURyUE5uOEM3bEh4RHF5SVRva1RraHNYYVlaU0NRenRMU2xEbFNhUFdsS3lFTUlXQ2MxQnZqTWRsbXMzMFhrdlV6ZDNMWXlZaGJRXzM3bUlES2FGVVVwNVhBWmdManV1dUJ3RmhsRkF6aXpvYjdrRHZJZXVKVDFoa1NFSXYwMFpfcGVOSXRCVVNJbmpSbmkwWmkyM094LThoQU9TWEpBd2djaFZtY3poeW9VZ1EzQWtzdHdLMzdEOUF6c0h0dTlEMFJtQVhlUDlzYW41LWJxWWtZNldyNGJFeHhCS2lkQ2xyOXJTYy1Db25zaHVfbHlKNG1wMXV1RWtvR3hxc2ZTa3B5TFZCSlFSVHhUaEpaaXo2WENhRTgxa3RhcTNLODJZb3FlNlpmM3lhS1F0elM0c25ITnE2MHRSeThaM0s1clEtc3ZkRmZELWlfSWI0ZHBFb2NHcW1aV3hrY0dGcEV1WHMweTdXLWtTTHRGMGlCZGtydlNxU183VDdnbDQ1Ny1fNGI0bkpnLVJkWHAydm1ZVThROWdKMnVXNXhnTUFaVGNIYUJUMUtvR3dhcWJFWFBnN3Ztd1RLZkxHTnA1MmQxdnRNalFpdUVPems5RC1INk52Nm9KWUFiUERIUVl0TFYtdnlESkxsUG55bWJraXpnQ0YyYzU1Qlo3YS1KdzdSTTZCQzVRSUgxT1hfc3JqQ1lvdVhHbkZBWGVlUl9kX0JoM21TTGNxTUNsREptOVQ2NEk0QTJPR1MxX2ZLYmhMd2ZNTGVrT0FFbVo5eThqc1hBN3Z6QUhYMmxpUVpEa2pjSVd3?oc=5)
+
+---
+
+### [Minister alarmed as typhoid fever cases in Oti region hit 22,000](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWjRiX1JuUjJzOGhkcWswNHpCMUVFdWFkVzZZTklVeGMtM0JWdkVOQ3FCLU5jVmtSalVULUd6TTNuVEZZVl8wS0JyOFZRLXJ4ZERpd2FVMnNia2k3V1VSVTIxT2g2T1p3TEoxZGxPbjVFcm5sdXpIdnhIaXZsS0UxaW8tUGh4LWg2dlk0SGdOclpNZlY4Rjc0aGd2R21VTy16SjlJYU4zMUxfckdMQ1ZwWUN6dDI2SkxORXhrWFExOUtjSTYyUmg4?oc=5)
+
+2026-12-21 <span class="news-indication-tag">typhoid fever</span>
+
+<span class="news-basis">Link: “typhoid fever” → original (approved) indication</span>
+
+Source: [GhanaWeb](https://news.google.com/rss/articles/CBMixwFBVV95cUxNWjRiX1JuUjJzOGhkcWswNHpCMUVFdWFkVzZZTklVeGMtM0JWdkVOQ3FCLU5jVmtSalVULUd6TTNuVEZZVl8wS0JyOFZRLXJ4ZERpd2FVMnNia2k3V1VSVTIxT2g2T1p3TEoxZGxPbjVFcm5sdXpIdnhIaXZsS0UxaW8tUGh4LWg2dlk0SGdOclpNZlY4Rjc0aGd2R21VTy16SjlJYU4zMUxfckdMQ1ZwWUN6dDI2SkxORXhrWFExOUtjSTYyUmg4?oc=5)
+
+---
 
 ### [97pc children vaccinated against typhoid in Bangladesh: UNICEF - New Age BD](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWHNpWUl1clpVTXNRRF9MbmRRVXl0dURwNU1odTB3RUEtLXU0LWs2UWpDdTJGYi1LMDRHZGwwMlJ0OFhJWGJnVDAwQ3dOaXNpMnFFcnpCSkxlSnNUazFyaWR2UklxWDN1aDNVV0tqTlFJTURBTW8zSVRiOTI1TmZWQkd1S2RIV0ZXZ0pmN013cUhNeWc?oc=5)
 
