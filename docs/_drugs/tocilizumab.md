@@ -98,6 +98,31 @@ No SANCTR or PACTR registrations were identified in the data compiled for this r
 
 ---
 
+<!-- review:begin za-lt-20261225-tocilizumab-1 -->
+
+## Registered Clinical Trials in South Africa
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Tocilizumab is an intervention and at least one trial site is in South Africa. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in South Africa? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in South Africa | Period |
+|------|------|------|------|------|------|------|
+| [NCT01331837](https://clinicaltrials.gov/study/NCT01331837) | A Study of Tocilizumab in Comparison to Etanercept in Participants With Rheumatoid Arthritis and Cardiovascular Disease Risk Factors | Phase 4 | Completed | 3080 | Groote Schuur Hospital; Rheumatology Unit · Chris Hani Baragwanath Hospital; Rheumatology Department · Charlotte Maxeke Academic Hospital and 1 more | 2011-08-02 – 2016-03-25 |
+| [NCT04381936](https://clinicaltrials.gov/study/NCT04381936) | Randomised Evaluation of COVID-19 Therapy | Phase 3 | Recruiting | 70000 | Wits Health Consortium | 2020-03-19 – 2038-09-30 |
+| [NCT00720798](https://clinicaltrials.gov/study/NCT00720798) | An Extension Study of Tocilizumab (Myeloma Receptor Antibody [MRA]) in Patients Completing Treatment in Tocilizumab Core Studies | Phase 3 | Completed | 2067 | Cape Town · Diepkloof · Durban and 3 more | 2005-09 – 2013-04 |
+| [NCT01194414](https://clinicaltrials.gov/study/NCT01194414) | A Study to Compare Subcutaneous Versus Intravenous Administration of RoActemra/Actemra (Tocilizumab) in Participants With Moderate to Severe Active Rh… | Phase 3 | Completed | 1262 | Cape Town · Durban · Parktown and 2 more | 2010-09 – 2013-08 |
+| [NCT00106574](https://clinicaltrials.gov/study/NCT00106574) | A Study to Assess the Effect of Tocilizumab + DMARD Therapy on Signs and Symptoms in Patients With Moderate to Severe Active Rheumatoid Arthritis | Phase 3 | Completed | 1220 | Durban · Pretoria · Radiokop | 2005-04 – 2007-12 |
+| [NCT00106535](https://clinicaltrials.gov/study/NCT00106535) | A Study to Assess the Effect of Tocilizumab + Methotrexate on Prevention of Structural Joint Damage in Patients With Moderate to Severe Active Rheumat… | Phase 3 | Completed | 1196 | Cape Town · Diepkloof | 2005-01 – 2012-07 |
+| [NCT01007435](https://clinicaltrials.gov/study/NCT01007435) | A Study of Tocilizumab as Monotherapy and in Combination With Methotrexate Versus Methotrexate in Patients With Early Moderate to Severe Rheumatoid Ar… | Phase 3 | Completed | 1162 | Netcare Private Hospital · St Augustines Hospital; Rheumatology · Greenacres Hospital and 2 more | 2009-10-31 – 2014-01-28 |
+| [NCT00109408](https://clinicaltrials.gov/study/NCT00109408) | A Study to Assess the Safety and Efficacy of Tocilizumab in Patients With Active Rheumatoid Arthritis | Phase 3 | Completed | 673 | Cape Town · Diepkloof · Pinelands and 1 more | 2005-07 – 2007-12 |
+| [NCT01232569](https://clinicaltrials.gov/study/NCT01232569) | A Study of RoActemra/Actemra (Tocilizumab) Given Subcutaneously in Combination With Traditional DMARDs in Patients With Moderate to Severe Active Rheu… | Phase 3 | Completed | 656 | Durban · Pinelands · Pretoria | 2011-03 – 2013-11 |
+| [NCT04372186](https://clinicaltrials.gov/study/NCT04372186) | A Study to Evaluate the Efficacy and Safety of Tocilizumab in Hospitalized Participants With COVID-19 Pneumonia | Phase 3 | Completed | 377 | George Provincial Hospital | 2020-05-14 – 2020-09-22 |
+| [NCT01209702](https://clinicaltrials.gov/study/NCT01209702) | A Study of RoActemra/Actemra (Tocilizumab) in Patients With Ankylosing Spondylitis Who Have Failed Treatment With NSAIDs | Phase 3 | Terminated | 306 | Cape Town · Durban · Pretoria and 1 more | 2010-09 – 2011-12 |
+| [NCT01209689](https://clinicaltrials.gov/study/NCT01209689) | A Study of Tocilizumab (RoActemra/Actemra) in Patients With Ankylosing Spondylitis Who Have Had an Inadequate Response to Previous Tumor Necrosis Fact… | Phase 3 | Terminated | 113 | Cape Town · Durban · Pinelands and 2 more | 2010-10 – 2011-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]South Africa AND AREA[StudyType]INTERVENTIONAL) — 15 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end za-lt-20261225-tocilizumab-1 -->
+
 ## South Africa Market Information
 
 <!-- licenses:begin -->
@@ -114,6 +139,25 @@ No SANCTR or PACTR registrations were identified in the data compiled for this r
 Essential Medicines List (EML) status was not available in the data compiled for this report.
 
 ---
+
+<!-- review:begin za-lf-20261225-tocilizumab-1 -->
+
+## South Africa Registration Facts
+
+This table is generated by programme from the South African registration data used in this report. For Tocilizumab the data hold 4 registrations, of which 4 are current and 0 are no longer on the register. The counts below cover current registrations only, and the text in the Item column is copied from the source data without rewriting.
+
+| Category | Item (as recorded by SAHPRA) | Current registrations |
+|------|------|------|
+| Dosage form | infusion | 3 |
+| Dosage form | vial | 1 |
+| Pharmacological classification | 30.1 Antibodies | 4 |
+| Formulation | Combination product | 3 |
+| Formulation | Single-ingredient product | 1 |
+| Registration holder | Roche Products (Pty) Ltd | 4 |
+
+Source: SAHPRA registration data (medapps export, with the Medicine Price Registry where noted) as used in this report, counted over 4 current registrations. The programme recounts this table whenever the registration data change. Accessed 2026-12-25.
+
+<!-- review:end za-lf-20261225-tocilizumab-1 -->
 
 ## Safety Considerations
 
@@ -146,11 +190,13 @@ The biological rationale is plausible, but the two Phase 3 RCTs in ankylosing sp
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against SAHPRA registration data (the SAHPRA medicine register export). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data were not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Avtozma (tocilizumab) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=581c288f-8015-40ef-a4c3-683c96db193d) |
+| 2026-12-25 | Registration facts for South Africa (counted over 4 current registrations) | Added a sourced section | [SAHPRA registered health products (medapps export)](https://www.sahpra.org.za/registered-health-products/) |
+| 2026-12-25 | Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

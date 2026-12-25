@@ -78,6 +78,31 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin za-lt-20261225-leucovorin-1 -->
+
+## Registered Clinical Trials in South Africa
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Leucovorin is an intervention and at least one trial site is in South Africa. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in South Africa? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in South Africa | Period |
+|------|------|------|------|------|------|------|
+| [NCT00217737](https://clinicaltrials.gov/study/NCT00217737) | Oxaliplatin, Leucovorin, and Fluorouracil With or Without Bevacizumab in Treating Patients Who Have Undergone Surgery for Stage II Colon Cancer | Phase 3 | Completed | 2431 | University Of Pretoria | 2005-09-06 – 2026-05-26 |
+| [NCT00069095](https://clinicaltrials.gov/study/NCT00069095) | A Study of Capecitabine (Xeloda) and Bevacizumab as a First-line Therapy in Patients With Metastatic Colorectal Cancer | Phase 3 | Completed | 2035 | Cape Town · Pretoria · Sandton | 2003-07 – 2009-04 |
+| [NCT00002551](https://clinicaltrials.gov/study/NCT00002551) | SWOG-9304 Chemotherapy Plus Radiation Therapy in Treating Patients With Rectal Cancer That Has Been Surgically Removed | Phase 3 | Completed | 1917 | Pretoria Academic Hospital | 1994-03 – 2008-10 |
+| [NCT00069121](https://clinicaltrials.gov/study/NCT00069121) | A Study of Xeloda (Capecitabine) Plus Oxaliplatin in Patients With Colon Cancer | Phase 3 | Completed | 1886 | Panorama Medical Clinic; Oncology Unit · Hopelands Cancer Centre; Oncology · Hopelands Cancer Centre ST. ANNES HOSPITAL; DEPT. OF ONCOLOGY and 2 more | 2003-04-18 – 2011-04-21 |
+| [NCT00384176](https://clinicaltrials.gov/study/NCT00384176) | First Line Metastatic Colorectal Cancer Therapy in Combination With FOLFOX | Phase 2/3 | Completed | 1814 | Research Site | 2006-08-30 – 2015-08-19 |
+| [NCT00003594](https://clinicaltrials.gov/study/NCT00003594) | Combination Chemotherapy in Treating Patients With Advanced Colorectal Cancer | Phase 3 | Completed | 1691 | Medical Oncology Centre of Rosebank · Pretoria Academic Hospitals | 1998-10 – 2004-10 |
+| [NCT00561470](https://clinicaltrials.gov/study/NCT00561470) | Aflibercept Versus Placebo in Combination With Irinotecan and 5-FU in the Treatment of Patients With Metastatic Colorectal Cancer After Failure of an… | Phase 3 | Completed | 1226 | Sanofi-Aventis Investigational Site Number 710004 · Sanofi-Aventis Investigational Site Number 710005 · Sanofi-Aventis Investigational Site Number 710008 and 4 more | 2007-11 – 2012-06 |
+| [NCT00002593](https://clinicaltrials.gov/study/NCT00002593) | S9415 Chemotherapy in Patients With Stage II or III Colon Cancer That Has Been Surgically Removed | Phase 3 | Completed | 1135 | Pretoria Academic Hospital | 1994-12 – 2005-03 |
+| [NCT04949256](https://clinicaltrials.gov/study/NCT04949256) | Efficacy and Safety of Pembrolizumab (MK-3475) Plus Lenvatinib (E7080/MK-7902) Plus Chemotherapy in Participants With Metastatic Esophageal Carcinoma… | Phase 3 | Terminated | 863 | Wits Clinical Research ( Site 9502) · The Oncology Centre ( Site 9505) | 2021-07-28 – 2026-05-20 |
+| [NCT04607421](https://clinicaltrials.gov/study/NCT04607421) | A Study of Encorafenib Plus Cetuximab With or Without Chemotherapy in People With Previously Untreated Metastatic Colorectal Cancer | Phase 3 | Active Not Recruiting | 841 | Cancercare Rondebosch Oncology · Cancercare Langenhoven Drive Oncology Centre · Wits Health Consortium (Pty) Ltd | 2020-12-21 – 2027-07-29 |
+| [NCT00457691](https://clinicaltrials.gov/study/NCT00457691) | Study Of FOLFIRI Chemotherapy With Or Without Sunitinib In Patients With Metastatic Colorectal Cancer | Phase 3 | Completed | 768 | Pfizer Investigational Site | 2007-06 – 2010-03 |
+| [NCT00069108](https://clinicaltrials.gov/study/NCT00069108) | A Study of Xeloda (Capecitabine) in Patients With Metastatic Colorectal Cancer | Phase 3 | Completed | 627 | Cape Town · Durban · Pietermaritzburg and 2 more | 2003-07 – 2006-08 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]South Africa AND AREA[StudyType]INTERVENTIONAL) — 17 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end za-lt-20261225-leucovorin-1 -->
+
 ## South Africa Market Information
 
 <!-- licenses:begin -->
@@ -97,6 +122,27 @@ Showing 5 of 6 registrations (valid registrations first).
 This is a single-ingredient product with a valid registration. Essential Medicines List (EML) status was not available in the data compiled for this report.
 
 ---
+
+<!-- review:begin za-lf-20261225-leucovorin-1 -->
+
+## South Africa Registration Facts
+
+This table is generated by programme from the South African registration data used in this report. For Leucovorin the data hold 6 registrations, of which 6 are current and 0 are no longer on the register. The counts below cover current registrations only, and the text in the Item column is copied from the source data without rewriting.
+
+| Category | Item (as recorded by SAHPRA) | Current registrations |
+|------|------|------|
+| Dosage form | injection | 5 |
+| Dosage form | solution | 1 |
+| Pharmacological classification | 8.3 Erythropoietics (haematinics) | 5 |
+| Formulation | Combination product | 4 |
+| Formulation | Single-ingredient product | 2 |
+| Registration holder | Teva Pharmaceuticals (Pty) Ltd | 3 |
+| Registration holder | Pfizer Laboratories (Pty) Ltd | 1 |
+| Registration holder | Pharmaplan (Pty) Ltd | 1 |
+
+Source: SAHPRA registration data (medapps export, with the Medicine Price Registry where noted) as used in this report, counted over 6 current registrations. The programme recounts this table whenever the registration data change. Accessed 2026-12-25.
+
+<!-- review:end za-lf-20261225-leucovorin-1 -->
 
 ## Cytotoxicity
 
@@ -130,11 +176,13 @@ The prediction rests on a model score alone. No trials or publications address p
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against SAHPRA registration data (the SAHPRA medicine register export). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Vykoura (leucovorin calcium) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d122b875-435e-4e00-b945-7a0546df95c2) |
+| 2026-12-25 | Registration facts for South Africa (counted over 6 current registrations) | Added a sourced section | [SAHPRA registered health products (medapps export)](https://www.sahpra.org.za/registered-health-products/) |
+| 2026-12-25 | Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

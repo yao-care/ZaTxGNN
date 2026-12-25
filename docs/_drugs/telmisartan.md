@@ -132,6 +132,29 @@ For cerebral artery occlusion, all retrieved studies are animal studies. For pul
 
 ---
 
+<!-- review:begin za-lt-20261225-telmisartan-1 -->
+
+## Registered Clinical Trials in South Africa
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Telmisartan is an intervention and at least one trial site is in South Africa. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in South Africa? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in South Africa | Period |
+|------|------|------|------|------|------|------|
+| [NCT00153101](https://clinicaltrials.gov/study/NCT00153101) | Effectiveness and Safety of Ramipril Alone Compared With Telmisartan Alone and in Combination With Ramipril in Patients at High Risk for Cardiovascula… | Phase 4 | Completed | 31546 | 502.373.1553 Boehringer Ingelheim Investigational Site · 502.373.1552 Boehringer Ingelheim Investigational Site · 502.373.1550 Boehringer Ingelheim Investigational Site and 12 more | 2001-11 |
+| [NCT00240474](https://clinicaltrials.gov/study/NCT00240474) | A Comparison of Telmisartan + Hydrochlorothiazide With Amlodipine + Hydrochlorothiazide in the Control of Blood Pressure in Older Patients With Predom… | Phase 4 | Completed | 1000 | Boehringer Ingelheim Investigational Site | 2002-12 – 2004-03 |
+| [NCT00274612](https://clinicaltrials.gov/study/NCT00274612) | Prospective Randomised Investigation of the Safety and Efficacy of Micardis® vs Ramipril Using ABPM | Phase 4 | Completed | 801 | Boehringer Ingelheim Investigational Site · Health Emporium · 1 Military Hospital | 2002-10 – 2003-11 |
+| [NCT00316095](https://clinicaltrials.gov/study/NCT00316095) | Combination of Telmisartan and Simvastatin in the Treatment of Hypertension and Hypercholesterolemia | Phase 3 | Completed | 1695 | Boehringer Ingelheim Investigational Site | 2006-04 – 2007-08 |
+| [NCT00281580](https://clinicaltrials.gov/study/NCT00281580) | Telmisartan (Micardis) and Amlodipine (Norvasc) - Factorial Design Study for the Treatment of Hypertension | Phase 3 | Completed | 1461 | 1235.1.314 Boehringer Ingelheim Investigational Site · 1235.1.302 Boehringer Ingelheim Investigational Site · 1235.1.306 Boehringer Ingelheim Investigational Site and 11 more | 2006-04 |
+| [NCT00558428](https://clinicaltrials.gov/study/NCT00558428) | Telmisartan/Amlodipine (80/5) vs. Telmisartan/Amlodipine (40/5) vs. Amlodipine 10 or 5 in Resistant Hypertension | Phase 3 | Completed | 1098 | 1235.5.27003 Boehringer Ingelheim Investigational Site · 1235.5.27006 Boehringer Ingelheim Investigational Site · 1235.5.27009 Boehringer Ingelheim Investigational Site and 6 more | 2007-10 |
+| [NCT00614380](https://clinicaltrials.gov/study/NCT00614380) | Open Label Study Telmisartan and Amlodipine in Hypertension | Phase 3 | Completed | 976 | 1235.7.27003 Boehringer Ingelheim Investigational Site · 1235.7.27006 Boehringer Ingelheim Investigational Site · 1235.7.27009 Boehringer Ingelheim Investigational Site and 7 more | 2008-01 |
+| [NCT00239369](https://clinicaltrials.gov/study/NCT00239369) | Telmisartan80/HCTZ25 Versus Telmisartan80/HCTZ12.5 in Hypertension Not Responding to Telmisartan80/HCTZ12.5 | Phase 3 | Completed | 713 | Boehringer Ingelheim Investigational Site | 2005-10 – 2006-08 |
+| [NCT00877929](https://clinicaltrials.gov/study/NCT00877929) | Telmisartan Fixed Dose Combination vs Amlodipine in Hypertensive Patients With Type 2 Diabetes Mellitus | Phase 3 | Completed | 706 | 1235.21.27005 Boehringer Ingelheim Investigational Site · 1235.21.27007 Boehringer Ingelheim Investigational Site · 1235.21.27004 Boehringer Ingelheim Investigational Site and 4 more | 2009-02 |
+| [NCT00267943](https://clinicaltrials.gov/study/NCT00267943) | Open-label Follow-up Trial of Fixed Dose Combination of Telmisartan + Hydrochlorothiazide in Hypertensive Patients | Phase 3 | Completed | 639 | Boehringer Ingelheim Investigational Site | 2006-01 – 2007-01 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]South Africa AND AREA[StudyType]INTERVENTIONAL) — 10 trials found, 10 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end za-lt-20261225-telmisartan-1 -->
+
 ## South Africa Market Information
 
 Telmisartan is marketed in South Africa. Approved indication text and manufacturer details were not available in the data compiled for this report. Essential Medicines List (EML) status could not be determined from the available data.
@@ -163,6 +186,35 @@ Showing 5 of 135 registrations (valid registrations first).
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin za-lf-20261225-telmisartan-1 -->
+
+## South Africa Registration Facts
+
+This table is generated by programme from the South African registration data used in this report. For Telmisartan the data hold 135 registrations, of which 127 are current and 8 are no longer on the register. The counts below cover current registrations only, and the text in the Item column is copied from the source data without rewriting.
+
+| Category | Item (as recorded by SAHPRA) | Current registrations |
+|------|------|------|
+| Dosage form | tablet | 103 |
+| Dosage form | Fct | 15 |
+| Dosage form | Tabs | 4 |
+| Dosage form | uncoated tablet | 3 |
+| Dosage form | solution | 2 |
+| Pharmacological classification | 7.1.3 Other hypotensives | 50 |
+| Pharmacological classification | Not Indicated | 4 |
+| Pharmacological classification | 5.3 Cholinomimetics (cholinergics) | 2 |
+| Formulation | Combination product | 75 |
+| Formulation | Single-ingredient product | 52 |
+| Registration holder | Ingelheim Pharmaceuticals (Pty) Ltd û Ferndale | 12 |
+| Registration holder | Innovata Pharmaceuticals | 12 |
+| Registration holder | Pharma Dynamics (Pty) Ltd | 8 |
+| Registration holder | Sandoz South Africa (Pty) Ltd | 8 |
+| Registration holder | Cipla Medpro (Pty) Ltd | 8 |
+| Registration holder | Other items: 18 | 71 |
+
+Source: SAHPRA registration data (medapps export, with the Medicine Price Registry where noted) as used in this report, counted over 127 current registrations. The programme recounts this table whenever the registration data change. Accessed 2026-12-25.
+
+<!-- review:end za-lf-20261225-telmisartan-1 -->
 
 ## Safety Considerations
 
@@ -208,6 +260,8 @@ Below is the review log for this page: statements checked against SAHPRA registr
 | 2026-11-05 | Removed: "with 17 valid registrations (all valid, none cancelled)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-05 | Removed: "The remaining 12 registrations include fixed-dose combinations with hydrochlorothiazide or amlodipine (e.g. Telpres Plus, Stytem, Co-pritor," | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: telmisartan prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=56a72ddf-c2a2-45ce-91b1-1fcfbff52c10) |
+| 2026-12-25 | Registration facts for South Africa (counted over 127 current registrations) | Added a sourced section | [SAHPRA registered health products (medapps export)](https://www.sahpra.org.za/registered-health-products/) |
+| 2026-12-25 | Registered clinical trials in South Africa: 10 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -90,6 +90,31 @@ Currently no related literature available.
 
 ---
 
+<!-- review:begin za-lt-20261225-metformin-1 -->
+
+## Registered Clinical Trials in South Africa
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Metformin is an intervention and at least one trial site is in South Africa. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in South Africa? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in South Africa | Period |
+|------|------|------|------|------|------|------|
+| [NCT01528254](https://clinicaltrials.gov/study/NCT01528254) | VERIFY:A Study to Compare Combination Regimen With Vildagliptin & Metformin Versus Metformin in Treatment-naïve Patients With Type 2 Diabetes Mellitus | Phase 4 | Completed | 2004 | Novartis Investigative Site | 2012-03-30 – 2019-04-04 |
+| [NCT01864174](https://clinicaltrials.gov/study/NCT01864174) | Phase 4: Investigational Study to Evaluate Metformin XR Monotherapy Versus Metformin IR Monotherapy in Subjects With Type 2 Diabetes | Phase 4 | Completed | 1736 | Local Institution | 2013-06-20 – 2016-06-01 |
+| [NCT00469092](https://clinicaltrials.gov/study/NCT00469092) | Comparison of Biphasic Insulin Aspart 30 Versus Insulin Glargine Both in Combination With Metformin and Glimepiride in Subjects With Type 2 Diabetes | Phase 4 | Completed | 480 | Novo Nordisk Investigational Site | 2007-05 – 2008-04 |
+| [NCT01068652](https://clinicaltrials.gov/study/NCT01068652) | Effect of Different Insulin Administrations, All in Combination With Metformin, on Glycaemic Control in Subjects With Type 2 Diabetes Inadequately Con… | Phase 4 | Completed | 403 | Novo Nordisk Investigational Site | 2010-03 – 2012-05 |
+| [NCT01917656](https://clinicaltrials.gov/study/NCT01917656) | Efficacy and Safety of Liraglutide Versus Sulphonylurea Both in Combination With Metformin During Ramadan in Subjects With Type 2 Diabetes | Phase 4 | Completed | 343 | Novo Nordisk Investigational Site | 2014-01-09 – 2014-09-04 |
+| [NCT00624364](https://clinicaltrials.gov/study/NCT00624364) | Efficacy and Safety of Biphasic Insulin Aspart 30 With Metformin in Type 2 Diabetes | Phase 4 | Completed | 140 | Novo Nordisk Investigational Site | 2004-05 – 2005-05 |
+| [NCT00856284](https://clinicaltrials.gov/study/NCT00856284) | Efficacy and Safety of Alogliptin Plus Metformin Compared to Glipizide Plus Metformin in Patients With Type 2 Diabetes Mellitus | Phase 3 | Completed | 2639 | Port Elizabeth · Johannesburg · Pretoria and 3 more | 2009-03 – 2012-10 |
+| [NCT01606007](https://clinicaltrials.gov/study/NCT01606007) | Safety and Efficacy of Combination Saxagliptin & Dapagliflozin Added to Metformin to Treat Subjects With Type 2 Diabetes | Phase 3 | Completed | 1282 | Local Institution | 2012-07 – 2014-01 |
+| [NCT00660907](https://clinicaltrials.gov/study/NCT00660907) | Efficacy and Safety of Dapagliflozin in Combination With Metformin in Type 2 Diabetes Patients | Phase 3 | Completed | 1217 | Research Site | 2008-03 – 2013-01 |
+| [NCT01809327](https://clinicaltrials.gov/study/NCT01809327) | A Study to Evaluate the Effectiveness, Safety, and Tolerability of Canagliflozin in Combination With Metformin in the Treatment of Patients With Type… | Phase 3 | Completed | 1186 | Cape Town · Durban · Halfway and 3 more | 2013-06-04 – 2014-12-02 |
+| [NCT02058147](https://clinicaltrials.gov/study/NCT02058147) | Efficacy and Safety of Insulin Glargine/ Lixisenatide Fixed Ratio Combination Compared to Insulin Glargine Alone and Lixisenatide Alone on Top of Metf… | Phase 3 | Completed | 1170 | Investigational Site Number 710002 · Investigational Site Number 710003 · Investigational Site Number 710005 and 4 more | 2014-02 – 2015-06 |
+| [NCT00318461](https://clinicaltrials.gov/study/NCT00318461) | To Compare the Effect of Liraglutide When Given Together With Metformin With the Effect of Metformin Given Alone and With the Effect of Glimepiride an… | Phase 3 | Completed | 1091 | Novo Nordisk Investigational Site | 2006-05 – 2008-11 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]South Africa AND AREA[StudyType]INTERVENTIONAL) — 35 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end za-lt-20261225-metformin-1 -->
+
 ## South Africa Market Information
 
 Metformin is marketed in South Africa. The approved indication text was not available for these registrations. Essential Medicines List (EML) status was not available in the data compiled for this report. Five main registrations are shown below.
@@ -117,6 +142,34 @@ Showing 5 of 224 registrations (valid registrations first).
 The remaining registrations include fixed-dose combinations with other antidiabetic agents (for example Janumet, Synjardy, Xigduo XR and Amaryl Combi).
 
 ---
+
+<!-- review:begin za-lf-20261225-metformin-1 -->
+
+## South Africa Registration Facts
+
+This table is generated by programme from the South African registration data used in this report. For Metformin the data hold 224 registrations, of which 207 are current and 17 are no longer on the register. The counts below cover current registrations only, and the text in the Item column is copied from the source data without rewriting.
+
+| Category | Item (as recorded by SAHPRA) | Current registrations |
+|------|------|------|
+| Dosage form | tablet | 177 |
+| Dosage form | Fct | 16 |
+| Dosage form | Ert | 2 |
+| Dosage form | Srt | 1 |
+| Pharmacological classification | 21.2 Oral hypoglycaemics | 76 |
+| Pharmacological classification | 21.1 Insulin preparations | 2 |
+| Pharmacological classification | A 2102, ORAL HYPOGLYCAEMICS | 1 |
+| Formulation | Single-ingredient product | 122 |
+| Formulation | Combination product | 85 |
+| Registration holder | Zydus Healthcare (Pty) Ltd | 14 |
+| Registration holder | Merck (Pty) Ltd | 13 |
+| Registration holder | Cipla Medpro (Pty) Ltd | 12 |
+| Registration holder | Austell Pharmaceuticals (Pty) Ltd | 12 |
+| Registration holder | Unimed Healthcare (Pty) Ltd | 11 |
+| Registration holder | Other items: 32 | 138 |
+
+Source: SAHPRA registration data (medapps export, with the Medicine Price Registry where noted) as used in this report, counted over 207 current registrations. The programme recounts this table whenever the registration data change. Accessed 2026-12-25.
+
+<!-- review:end za-lf-20261225-metformin-1 -->
 
 ## Safety Considerations
 
@@ -154,6 +207,8 @@ Below is the review log for this page: statements checked against SAHPRA registr
 |------|------|------|------|
 | 2026-11-05 | Removed: "with 16 valid SAHPRA registrations (all single-entity records, none cancelled)" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Metformin Hydrochloride Er (metformin hydrochloride) prescribing information, Leading Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3dca884d-ec44-496f-9eeb-31fd8fa3f574) |
+| 2026-12-25 | Registration facts for South Africa (counted over 207 current registrations) | Added a sourced section | [SAHPRA registered health products (medapps export)](https://www.sahpra.org.za/registered-health-products/) |
+| 2026-12-25 | Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

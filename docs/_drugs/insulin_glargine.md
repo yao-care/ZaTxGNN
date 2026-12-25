@@ -83,6 +83,31 @@ For reference, the only literature retrieved among the top-ten predictions relat
 | [32871938](https://pubmed.ncbi.nlm.nih.gov/32871938/) | 2020 | Case report | Medicine | MODY5 treated with a GLP-1 receptor agonist |
 | [25818213](https://pubmed.ncbi.nlm.nih.gov/25818213/) | 2015 | Cohort (veterinary) | J Vet Intern Med | Pancreatic enzymes and ultrasound findings in diabetic cats |
 
+<!-- review:begin za-lt-20261225-insulin_glargine-1 -->
+
+## Registered Clinical Trials in South Africa
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Insulin Glargine is an intervention and at least one trial site is in South Africa. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in South Africa? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in South Africa | Period |
+|------|------|------|------|------|------|------|
+| [NCT01215955](https://clinicaltrials.gov/study/NCT01215955) | Study of Insulin Lispro in Participants With Inadequately Controlled Type 2 Diabetes | Phase 4 | Completed | 1117 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2010-12 – 2013-01 |
+| [NCT00191282](https://clinicaltrials.gov/study/NCT00191282) | Hyperglycemia and Cardiovascular Outcomes With Type 2 Diabetes | Phase 4 | Completed | 1116 | For additional information regarding investigative sites for this trial, please call 1-877-CTLILLY (1-877-285-4559, 1-317-651-4559), Monday-Friday, 9:00 AM to 5:00 PM Eastern Time (UTC/GMT - 5 hours, EST) or speak with your personal physician | 2002-10 – 2007-10 |
+| [NCT03687827](https://clinicaltrials.gov/study/NCT03687827) | A Research Study to Compare the Effect of Insulin Degludec and Insulin Glargine on Blood Sugar Levels in People With Type 2 Diabetes - the SWITCH PRO… | Phase 4 | Completed | 498 | Novo Nordisk Investigational Site | 2018-10-02 – 2019-12-27 |
+| [NCT00469092](https://clinicaltrials.gov/study/NCT00469092) | Comparison of Biphasic Insulin Aspart 30 Versus Insulin Glargine Both in Combination With Metformin and Glimepiride in Subjects With Type 2 Diabetes | Phase 4 | Completed | 480 | Novo Nordisk Investigational Site | 2007-05 – 2008-04 |
+| [NCT03760991](https://clinicaltrials.gov/study/NCT03760991) | Evaluation of the Efficacy and Safety of Insulin Glargine 300 U/mL in Patients With Type 2 Diabetes Mellitus Uncontrolled on Other Kinds of Insulin | Phase 4 | Completed | 372 | Investigational site South Africa | 2018-12-18 – 2020-09-23 |
+| [NCT01204593](https://clinicaltrials.gov/study/NCT01204593) | baSal BoluS Therapy in patIenTs With TypE 1 Diabetes Mellitus | Phase 4 | Completed | 206 | Investigational Site Number 12468 · Investigational Site Number 710004 · Investigational Site Number 12466 and 9 more | 2010-11 – 2013-01 |
+| [NCT00069784](https://clinicaltrials.gov/study/NCT00069784) | The ORIGIN Trial (Outcome Reduction With Initial Glargine Intervention) | Phase 3 | Completed | 12537 | Sanofi-Aventis Administrative Office | 2003-08 – 2011-12 |
+| [NCT01959529](https://clinicaltrials.gov/study/NCT01959529) | A Trial Comparing Cardiovascular Safety of Insulin Degludec Versus Insulin Glargine in Subjects With Type 2 Diabetes at High Risk of Cardiovascular Ev… | Phase 3 | Completed | 7637 | Novo Nordisk Investigational Site | 2013-10-29 – 2016-10-16 |
+| [NCT03689374](https://clinicaltrials.gov/study/NCT03689374) | A Research Study to Compare Semaglutide to Insulin Aspart, When Taken Together With Metformin and Insulin Glargine, in People With Type 2 Diabetes | Phase 3 | Completed | 2274 | Novo Nordisk Investigational Site | 2018-10-01 – 2021-02-22 |
+| [NCT01435616](https://clinicaltrials.gov/study/NCT01435616) | A Study in Patients With Type 2 Diabetes Mellitus | Phase 3 | Completed | 1538 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2011-11 – 2014-01 |
+| [NCT02058147](https://clinicaltrials.gov/study/NCT02058147) | Efficacy and Safety of Insulin Glargine/ Lixisenatide Fixed Ratio Combination Compared to Insulin Glargine Alone and Lixisenatide Alone on Top of Metf… | Phase 3 | Completed | 1170 | Investigational Site Number 710002 · Investigational Site Number 710003 · Investigational Site Number 710005 and 4 more | 2014-02 – 2015-06 |
+| [NCT01454284](https://clinicaltrials.gov/study/NCT01454284) | A Study in Participants With Type I Diabetes Mellitus | Phase 3 | Completed | 1114 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2012-01 – 2014-02 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]South Africa AND AREA[StudyType]INTERVENTIONAL) — 43 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end za-lt-20261225-insulin_glargine-1 -->
+
 ## South Africa Market Information
 
 <!-- licenses:begin -->
@@ -106,6 +131,28 @@ Essential Medicines List (EML) status is not available in the data compiled for 
 > **Review correction (2026-11-05)**: Originally stated: "All three registrations are valid single-ingredient products. Essential Medicines List (EML) status is not available in the data compiled for this report." Removed: the number or status of registrations stated here did not match the SAHPRA registration data as of 2026-11-05, after registrations were matched by ingredient. The Quick Overview and the table under South Africa Market Information show the current figures. Source: [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/).
 
 <!-- review:end za-lic-20261105-insulin_glargine-1 -->
+
+<!-- review:begin za-lf-20261225-insulin_glargine-1 -->
+
+## South Africa Registration Facts
+
+This table is generated by programme from the South African registration data used in this report. For Insulin Glargine the data hold 15 registrations, of which 7 are current and 8 are no longer on the register. The counts below cover current registrations only, and the text in the Item column is copied from the source data without rewriting.
+
+| Category | Item (as recorded by SAHPRA) | Current registrations |
+|------|------|------|
+| Dosage form | injection | 4 |
+| Dosage form | penset | 2 |
+| Dosage form | solution | 1 |
+| Pharmacological classification | 21.1 Insulin preparations | 4 |
+| Pharmacological classification | 32.16 Others | 2 |
+| Formulation | Combination product | 7 |
+| Registration holder | Sanofi-Aventis South Africa (Pty) Ltd | 5 |
+| Registration holder | Eli Lilly (S.A.) (Pty) Ltd | 1 |
+| Registration holder | Abex Pharmaceutica (Pty) Ltd | 1 |
+
+Source: SAHPRA registration data (medapps export, with the Medicine Price Registry where noted) as used in this report, counted over 7 current registrations. The programme recounts this table whenever the registration data change. Accessed 2026-12-25.
+
+<!-- review:end za-lf-20261225-insulin_glargine-1 -->
 
 ## Safety Considerations
 
@@ -141,6 +188,8 @@ Below is the review log for this page: statements checked against SAHPRA registr
 |------|------|------|------|
 | 2026-11-05 | Removed: "All three registrations are valid single-ingredient products" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Langlara (insulin glargine-aldy) prescribing information, Lanexa Biologics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5328761e-59d3-ca7a-e063-6394a90ae810) |
+| 2026-12-25 | Registration facts for South Africa (counted over 7 current registrations) | Added a sourced section | [SAHPRA registered health products (medapps export)](https://www.sahpra.org.za/registered-health-products/) |
+| 2026-12-25 | Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

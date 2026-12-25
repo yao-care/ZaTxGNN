@@ -88,6 +88,31 @@ Additional literature relates to the SIV prediction (for example [PMID 30381490]
 
 ---
 
+<!-- review:begin za-lt-20261225-dolutegravir-1 -->
+
+## Registered Clinical Trials in South Africa
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Dolutegravir is an intervention and at least one trial site is in South Africa. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in South Africa? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in South Africa | Period |
+|------|------|------|------|------|------|------|
+| [NCT03017872](https://clinicaltrials.gov/study/NCT03017872) | Dolutegravir and Darunavir Evaluation in Adults Failing Therapy | Phase 4 | Unknown | 831 | Desmond Tutu HIV Foundation · Clinical HIV Research Unit (CHRU), Wits Health Consotium (Pty) Ltd · Perinatal HIV Research Unit (PHRU), Chris Hani Baragwanath Hospital | 2017-11-23 – 2023-10-31 |
+| [NCT02519777](https://clinicaltrials.gov/study/NCT02519777) | Integrase and Maraviroc Intensification in Neurocognitive Dysfunction (InMIND) | Phase 4 | Completed | 191 | Wits Helen Joseph Hospital CRS (Wits HJH CRS) · Durban International Clinical Research Site CRS · Famcru Crs | 2016-04-21 – 2021-01-05 |
+| [NCT03675815](https://clinicaltrials.gov/study/NCT03675815) | Body Composition Sub-study of the D2EFT Trial | Phase 4 | Completed | 155 | Perinatal HIV Research Unit, Chris Hani Baragwanath Hospital · Clinical HIV Research Unit, Helen Joseph Hospital · Desmond Tutu HIV Foundation | 2019-12-05 – 2024-01-15 |
+| [NCT06485154](https://clinicaltrials.gov/study/NCT06485154) | Post-Injectable Cabotegravir Antiretroviral Salvage Strategy Options Trial | Phase 4 | Recruiting | 100 | Ezintsha, a division of Wits Health Consortium · Africa Health Research Institute (AHRI) · Desmond Tutu Health Foundation | 2024-06-01 – 2026-08-31 |
+| [NCT05630638](https://clinicaltrials.gov/study/NCT05630638) | Doravirine Dose Optimisation in Pregnancy | Phase 4 | Recruiting | 76 | Desmond Tutu Health Foundation | 2023-10-10 – 2028-07 |
+| [NCT04746547](https://clinicaltrials.gov/study/NCT04746547) | Pharmacokinetics of Twice or Once Daily DTG (50mg) in Children With HIV and TB | Phase 4 | Recruiting | 60 | Victoria Mxenge Hospital | 2021-08-19 – 2027-12-31 |
+| [NCT04166474](https://clinicaltrials.gov/study/NCT04166474) | Drug Interactions Between Dolutegravir and Escalating Doses of Rifampicin | Phase 4 | Completed | 36 | Desmond Tutu Health Foundation | 2021-11-18 – 2024-02-07 |
+| [NCT06250504](https://clinicaltrials.gov/study/NCT06250504) | Long-Acting HIV Pre-Exposure Prophylaxis Integrated With Sexual and Reproductive Health - cRCT | Phase 3 | Recruiting | 2052 | Africa Health Research Institute | 2024-02-27 – 2026-10 |
+| [NCT03122262](https://clinicaltrials.gov/study/NCT03122262) | ADVANCE Study of DTG + TAF + FTC vs DTG + TDF + FTC and EFV + TDF+FTC in First-line Antiretroviral Therapy | Phase 3 | Completed | 1110 | Shandukani Research Centre · Charlotte Maxeke Johannesburg Academic Hospital · Sunnyside Office Park and 1 more | 2017-01-16 – 2022-07-29 |
+| [NCT02259127](https://clinicaltrials.gov/study/NCT02259127) | ODYSSEY (PENTA 20) | Phase 2/3 | Completed | 792 | King Edward VIII Hospital · Africa Health Research Institute (AHRI) · PHRU Klerksdorp and 2 more | 2016-09-20 – 2023-12-07 |
+| [NCT02831673](https://clinicaltrials.gov/study/NCT02831673) | An Efficacy, Safety, and Tolerability Study Comparing Dolutegravir Plus Lamivudine With Dolutegravir Plus Tenofovir/Emtricitabine in Treatment naïve H… | Phase 3 | Completed | 719 | GSK Investigational Site | 2016-07-21 – 2022-08-15 |
+| [NCT03048422](https://clinicaltrials.gov/study/NCT03048422) | Evaluating the Efficacy and Safety of Dolutegravir-Containing Versus Efavirenz-Containing Antiretroviral Therapy Regimens in HIV-1-Infected Pregnant W… | Phase 3 | Completed | 643 | Soweto IMPAACT CRS · Wits RHI Shandukani Research Centre CRS · Umlazi CRS and 1 more | 2018-01-19 – 2020-10-03 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]South Africa AND AREA[StudyType]INTERVENTIONAL) — 32 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end za-lt-20261225-dolutegravir-1 -->
+
 ## South Africa Market Information
 
 Approved indication text and Essential Medicines List status are not available in the data compiled for this report; please verify against the Professional Information (PI) and the current EML.
@@ -119,6 +144,33 @@ Showing 5 of 103 registrations (valid registrations first).
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin za-lf-20261225-dolutegravir-1 -->
+
+## South Africa Registration Facts
+
+This table is generated by programme from the South African registration data used in this report. For Dolutegravir the data hold 103 registrations, of which 99 are current and 4 are no longer on the register. The counts below cover current registrations only, and the text in the Item column is copied from the source data without rewriting.
+
+| Category | Item (as recorded by SAHPRA) | Current registrations |
+|------|------|------|
+| Dosage form | tablet | 58 |
+| Dosage form | Fct | 33 |
+| Dosage form | Odt | 2 |
+| Dosage form | dispersible tablet | 2 |
+| Dosage form | effervescent tablet | 1 |
+| Pharmacological classification | 20.2.8 Antiviral agents and | 53 |
+| Formulation | Combination product | 62 |
+| Formulation | Single-ingredient product | 37 |
+| Registration holder | Viatris Healthcare (Pty) Ltd | 18 |
+| Registration holder | Cipla Medpro Manufacturing (Pty) Ltd | 10 |
+| Registration holder | Hetero Drugs South Africa (Pty) Ltd | 8 |
+| Registration holder | Macleods Pharmaceuticals SA (Pty) Ltd | 7 |
+| Registration holder | Cipla Medpro (Pty) Ltd | 6 |
+| Registration holder | Other items: 19 | 48 |
+
+Source: SAHPRA registration data (medapps export, with the Medicine Price Registry where noted) as used in this report, counted over 99 current registrations. The programme recounts this table whenever the registration data change. Accessed 2026-12-25.
+
+<!-- review:end za-lf-20261225-dolutegravir-1 -->
 
 ## Safety Considerations
 
@@ -158,6 +210,8 @@ Below is the review log for this page: statements checked against SAHPRA registr
 | 2026-11-05 | Removed: "Dolutegravir has 20 valid single-ingredient SAHPRA registrations and no cancelled registrations" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-05 | Removed: "*Showing 5 of 20 registrations. Others include a paediatric effervescent tablet (Damicava Paed).*" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tivicay (dolutegravir sodium) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=63df5af3-b8ac-4e76-9830-2dbb340af922) |
+| 2026-12-25 | Registration facts for South Africa (counted over 99 current registrations) | Added a sourced section | [SAHPRA registered health products (medapps export)](https://www.sahpra.org.za/registered-health-products/) |
+| 2026-12-25 | Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

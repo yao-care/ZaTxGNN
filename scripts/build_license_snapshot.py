@@ -36,6 +36,13 @@ def _slt():
     return m if hasattr(m, "rows_of") else None
 
 
+# 2026-12-25：在地事實表（scripts/build_local_facts_table.py）要用的分布也存進快照的 drugs[<頁>].local，
+# 這樣建表與 gate 都不需要 data/。要數哪些欄、怎麼算「現行有效」都在那支薄殼。
+_lfs = importlib.util.spec_from_file_location("za_blft", ROOT / "scripts" / "build_local_facts_table.py")
+BLFT = importlib.util.module_from_spec(_lfs)
+_lfs.loader.exec_module(BLFT)
+
+
 def bundle_for(stem):
     for key in (stem, stem.replace("-", "_"), stem.replace("_", "-")):
         f = ROOT / "data/bundles" / key / "drug_bundle.json"
@@ -60,7 +67,7 @@ def build(ws, tag=""):
             continue
         tf = b.get(C.BUNDLE_KEY) or {}
         fc = fs.get(key) or fs.get(page.stem) or fs.get(page.stem.replace("-", "_"))
-        e = {"bundle": key, "facts": fc, "own": C.own_ids(tf)}
+        e = {"bundle": key, "facts": fc, "own": C.own_ids(tf), "local": BLFT.local(tf.get("records") or [])}
         if S is not None:
             r, total = S.rows_of(tf, fc)
             e["rows"], e["total"] = r[:20], total
@@ -116,4 +123,9 @@ if __name__ == "__main__":
         _r = subprocess.run([sys.executable, str(ROOT / "scripts" / "rewrite_license_counts.py")])
         if _r.returncode:
             print(f"  ✗ scripts/rewrite_license_counts.py 失敗（exit {_r.returncode}）", file=sys.stderr)
+            sys.exit(1)
+        # 2026-12-25：快照的 local 區塊一變，在地事實表要跟著重算（之後由排程的 apply_drug_reviews.py 套回頁面）
+        _r = subprocess.run([sys.executable, str(ROOT / "scripts" / "build_local_facts_table.py"), "--refresh"])
+        if _r.returncode:
+            print(f"  ✗ scripts/build_local_facts_table.py --refresh 失敗（exit {_r.returncode}）", file=sys.stderr)
             sys.exit(1)

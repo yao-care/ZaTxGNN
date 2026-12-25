@@ -90,6 +90,31 @@ Currently no related clinical trials registered.
 
 ---
 
+<!-- review:begin za-lt-20261225-prednisone-1 -->
+
+## Registered Clinical Trials in South Africa
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Prednisone is an intervention and at least one trial site is in South Africa. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in South Africa? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in South Africa | Period |
+|------|------|------|------|------|------|------|
+| [NCT00717470](https://clinicaltrials.gov/study/NCT00717470) | A Study in Kidney Transplant Subjects to Investigate the Optimal Suppression of Immunity to Help Prevent Kidney Rejection | Phase 4 | Completed | 1252 | Cape Town · Johannesburg | 2008-05-14 – 2010-03-02 |
+| [NCT00744497](https://clinicaltrials.gov/study/NCT00744497) | Randomized Study Comparing Docetaxel Plus Dasatinib to Docetaxel Plus Placebo in Castration-resistant Prostate Cancer | Phase 3 | Completed | 1930 | Local Institution | 2008-10 – 2015-07 |
+| [NCT01193244](https://clinicaltrials.gov/study/NCT01193244) | Study Comparing Orteronel Plus Prednisone in Participants With Chemotherapy-Naive Metastatic Castration-Resistant Prostate Cancer | Phase 3 | Completed | 1560 | Cape Town · Durban · George and 1 more | 2010-10-01 – 2016-04-07 |
+| [NCT06925737](https://clinicaltrials.gov/study/NCT06925737) | A Clinical Study of Ifinatamab Deruxtecan (I-DXd) in People With Metastatic Prostate Cancer (MK-2400-001) | Phase 3 | Recruiting | 1440 | Cancercare Rondebosch Oncology ( Site 0771) · Wits Clinical Research ( Site 0776) · Wilgers Oncology Centre ( Site 0775) and 2 more | 2025-05-13 – 2031-01-06 |
+| [NCT01287741](https://clinicaltrials.gov/study/NCT01287741) | A Study of Obinutuzumab in Combination With CHOP Chemotherapy Versus Rituximab With CHOP in Participants With CD20-Positive Diffuse Large B-Cell Lymph… | Phase 3 | Terminated | 1418 | Constantiaberg Medical Clinic; Dept. of Haematology & Bone Marrow Translant · Mary Potter Oncology Centre · Medical Oncology Centre of Rosebank; Oncology and 2 more | 2011-07-26 – 2018-01-31 |
+| [NCT06136650](https://clinicaltrials.gov/study/NCT06136650) | A Study of Opevesostat (MK-5684) Versus Alternative Next-generation Hormonal Agent (NHA) in Metastatic Castration-resistant Prostate Cancer (mCRPC) Po… | Phase 3 | Recruiting | 1314 | CANCERCARE LANGENHOVEN DRIVE ONCOLOGY CENTRE-Clinical Trials Unit ( Site 1230) · Wits Clinical Research ( Site 1234) · Wilgers Oncology Centre ( Site 1232) and 3 more | 2023-12-18 – 2030-12-02 |
+| [NCT00519285](https://clinicaltrials.gov/study/NCT00519285) | Aflibercept in Combination With Docetaxel in Metastatic Androgen Independent Prostate Cancer | Phase 3 | Completed | 1224 | Sanofi-Aventis Administrative Office | 2007-08 – 2012-04 |
+| [NCT01715285](https://clinicaltrials.gov/study/NCT01715285) | A Study of Abiraterone Acetate Plus Low-Dose Prednisone Plus Androgen Deprivation Therapy (ADT) Versus ADT Alone in Newly Diagnosed Participants With… | Phase 3 | Completed | 1209 | George · Port Elizabeth · Pretoria and 1 more | 2013-02-12 – 2022-02-13 |
+| [NCT01308580](https://clinicaltrials.gov/study/NCT01308580) | Cabazitaxel at 20 mg/m² Compared to 25 mg/m² With Prednisone for the Treatment of Metastatic Castration Resistant Prostate Cancer | Phase 3 | Completed | 1200 | Investigational Site Number 710003 · Investigational Site Number 710002 · Investigational Site Number 710005 and 2 more | 2011-04 – 2015-08 |
+| [NCT06191744](https://clinicaltrials.gov/study/NCT06191744) | Study of Subcutaneous Epcoritamab in Combination With Intravenous Rituximab and Oral Lenalidomide (R2) to Assess Adverse Events and Change in Disease… | Phase 3 | Active Not Recruiting | 1095 | Wits Clinical Research /ID# 260958 · Alberts Cellular Therapy /ID# 260514 · Haemalife Inc. /ID# 260513 | 2024-02-05 – 2037-11 |
+| [NCT00988208](https://clinicaltrials.gov/study/NCT00988208) | Study to Evaluate Safety and Effectiveness of Lenalidomide in Combination With Docetaxel and Prednisone for Patients With Castrate-Resistant Prostate… | Phase 3 | Completed | 1059 | Groote Schuur Hospital · The Oncology Centre Durban · Westridge Medical Centre and 3 more | 2009-11-11 – 2016-11-28 |
+| [NCT06717347](https://clinicaltrials.gov/study/NCT06717347) | A Study to Evaluate Zilovertamab Vedotin (MK-2140) Combination With Rituximab Plus Cyclophosphamide, Doxorubicin, and Prednisone (R-CHP) Versus Rituxi… | Phase 3 | Recruiting | 1046 | LIFE GROENKLOOF-Mary Potter Cancer Centre ( Site 2506) · Netcare Pretoria East Hospital ( Site 2502) · Haemalife ( Site 2501) and 1 more | 2025-01-27 – 2032-03-29 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]South Africa AND AREA[StudyType]INTERVENTIONAL) — 38 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end za-lt-20261225-prednisone-1 -->
+
 ## South Africa Market Information
 
 <!-- licenses:begin -->
@@ -115,6 +140,31 @@ Essential Medicines List (EML) status was not available in the data compiled for
 <!-- review:end za-lic-20261105-prednisone-1 -->
 
 ---
+
+<!-- review:begin za-lf-20261225-prednisone-1 -->
+
+## South Africa Registration Facts
+
+This table is generated by programme from the South African registration data used in this report. For Prednisone the data hold 11 registrations, of which 9 are current and 2 are no longer on the register. The counts below cover current registrations only, and the text in the Item column is copied from the source data without rewriting.
+
+| Category | Item (as recorded by SAHPRA) | Current registrations |
+|------|------|------|
+| Dosage form | tablet | 7 |
+| Pharmacological classification | A 210501, CORTICOSTEROIDS AND ANALOGUES | 4 |
+| Pharmacological classification | 21.5.1 Corticosteroids and analogues | 3 |
+| Pharmacological classification | A 0301, ANTIRHEUMATICS (ANTI-INFLAMMATORY AGENTS) | 1 |
+| Formulation | Single-ingredient product | 6 |
+| Formulation | Combination product | 3 |
+| Registration holder | Pharmacare Limited û Woodmead | 3 |
+| Registration holder | Ranbaxy Pharmaceutical (Pty) Ltd | 1 |
+| Registration holder | Adcock Ingram Limited | 1 |
+| Registration holder | Gulf Drug Company (Pty) Ltd | 1 |
+| Registration holder | Resmed Healthcare | 1 |
+| Registration holder | Other items: 2 | 2 |
+
+Source: SAHPRA registration data (medapps export, with the Medicine Price Registry where noted) as used in this report, counted over 9 current registrations. The programme recounts this table whenever the registration data change. Accessed 2026-12-25.
+
+<!-- review:end za-lf-20261225-prednisone-1 -->
 
 ## Safety Considerations
 
@@ -173,6 +223,8 @@ Below is the review log for this page: statements checked against SAHPRA registr
 |------|------|------|------|
 | 2026-11-05 | Removed: "Both registrations are valid single-ingredient oral products" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Prednisone Delayed Release (prednisone) prescribing information, Dr. Reddys Laboratories Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=01bdc479-1f1f-af94-837c-12e7e861321a) |
+| 2026-12-25 | Registration facts for South Africa (counted over 9 current registrations) | Added a sourced section | [SAHPRA registered health products (medapps export)](https://www.sahpra.org.za/registered-health-products/) |
+| 2026-12-25 | Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

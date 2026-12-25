@@ -90,6 +90,29 @@ No SANCTR or PACTR identifiers were available in the compiled data.
 
 No randomised, double-blind citalopram trial in OCD was identified among the retrieved publications.
 
+<!-- review:begin za-lt-20261225-citalopram-1 -->
+
+## Registered Clinical Trials in South Africa
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Citalopram is an intervention and at least one trial site is in South Africa. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in South Africa? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in South Africa | Period |
+|------|------|------|------|------|------|------|
+| [NCT00693849](https://clinicaltrials.gov/study/NCT00693849) | International Study to Predict Optimised Treatment - in Depression | Phase 4 | Unknown | 2688 | Brain Health Lab | 2008-09 – 2019-12 |
+| [NCT02497287](https://clinicaltrials.gov/study/NCT02497287) | A Long-term, Safety and Efficacy Study of Intranasal Esketamine in Treatment-resistant Depression | Phase 3 | Completed | 802 | Cape Town · Garsfontein · Pretoria | 2015-09-30 – 2017-10-28 |
+| [NCT00351910](https://clinicaltrials.gov/study/NCT00351910) | Efficacy of Seroquel SR in Combination With an Antidepressant in Treatment of Major Depressive Disorder | Phase 3 | Completed | 494 | Research Site | 2006-05 – 2007-04 |
+| [NCT00351169](https://clinicaltrials.gov/study/NCT00351169) | Efficacy of Seroquel SR in Combination With an Antidepressant in Treatment of Major Depressive Disorder | Phase 3 | Completed | 450 | Research Site | 2006-05 – 2007-06 |
+| [NCT02422186](https://clinicaltrials.gov/study/NCT02422186) | A Study to Evaluate the Efficacy, Safety, and Tolerability of Intranasal Esketamine Plus an Oral Antidepressant in Elderly Participants With Treatment… | Phase 3 | Completed | 139 | Cape Town · Garsfontein · Pretoria | 2015-08-20 – 2017-08-10 |
+| [NCT01111565](https://clinicaltrials.gov/study/NCT01111565) | Study to Evaluate the Efficacy, Safety and Tolerability of an Oral Aripiprazole/Escitalopram Combination Therapy in Participants With Major Depressive… | Phase 3 | Terminated | 137 | Study Site 1 · Study Site 2 · Durban and 1 more | 2010-10-04 – 2011-09-01 |
+| [NCT01369095](https://clinicaltrials.gov/study/NCT01369095) | Efficacy and Safety of Fixed Doses of BMS 820836 in the Treatment of Patients With Treatment Resistant Major Depression | Phase 2 | Completed | 976 | Local Institution | 2011-07 – 2013-05 |
+| [NCT01034995](https://clinicaltrials.gov/study/NCT01034995) | A Trial Evaluating the Efficacy and Tolerability of SSR125543 in Outpatients With Major Depressive Disorder | Phase 2 | Completed | 580 | Sanofi-Aventis Investigational Site Number 710005 · Sanofi-Aventis Investigational Site Number 710001 · Sanofi-Aventis Investigational Site Number 710006 and 3 more | 2010-02 – 2011-03 |
+| [NCT00822744](https://clinicaltrials.gov/study/NCT00822744) | An Eight-week Study of SSR411298 as Treatment for Major Depressive Disorder in Elderly Patients | Phase 2 | Completed | 527 | Sanofi-Aventis Administrative Office | 2008-12 – 2010-02 |
+| [NCT06705478](https://clinicaltrials.gov/study/NCT06705478) | Pramipexole Versus Escitalopram to Treat Major Depressive Disorder (MDD) and Comorbid MDD With Mild Neurocognitive Disorder (MND) in Persons With HIV | Phase 2 | Suspended | 186 | Durban International CRS | 2026-04-23 – 2028-11-17 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]South Africa AND AREA[StudyType]INTERVENTIONAL) — 10 trials found, 10 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end za-lt-20261225-citalopram-1 -->
+
 ## South Africa Market Information
 
 <!-- licenses:begin -->
@@ -113,6 +136,29 @@ Essential Medicines List (EML) status was not available in the compiled data.
 > **Review correction (2026-11-05)**: Originally stated: "All 4 registrations are valid single-ingredient products; none are cancelled. Essential Medicines List (EML) status was not available in the compiled data." Removed: it said the registrations were cancelled, not registered, or not valid, which did not match the SAHPRA registration data as of 2026-11-05. The Quick Overview and the table under South Africa Market Information show the current figures. Source: [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/).
 
 <!-- review:end za-lic-20261105-citalopram-1 -->
+
+<!-- review:begin za-lf-20261225-citalopram-1 -->
+
+## South Africa Registration Facts
+
+This table is generated by programme from the South African registration data used in this report. For Citalopram the data hold 58 registrations, of which 49 are current and 9 are no longer on the register. The counts below cover current registrations only, and the text in the Item column is copied from the source data without rewriting.
+
+| Category | Item (as recorded by SAHPRA) | Current registrations |
+|------|------|------|
+| Dosage form | tablet | 48 |
+| Dosage form | Fct | 1 |
+| Pharmacological classification | 1.2 Psychoanaleptics (antidepressants) | 41 |
+| Formulation | Single-ingredient product | 49 |
+| Registration holder | Hetero Drugs South Africa (Pty) Ltd | 8 |
+| Registration holder | Trinity Pharma (Pty) Ltd | 5 |
+| Registration holder | Aurogen South Africa (Pty) Ltd | 5 |
+| Registration holder | Adcock Ingram Limited | 3 |
+| Registration holder | Oethmaan Biosims (Pty) Ltd | 3 |
+| Registration holder | Other items: 13 | 25 |
+
+Source: SAHPRA registration data (medapps export, with the Medicine Price Registry where noted) as used in this report, counted over 49 current registrations. The programme recounts this table whenever the registration data change. Accessed 2026-12-25.
+
+<!-- review:end za-lf-20261225-citalopram-1 -->
 
 ## Safety Considerations
 
@@ -165,6 +211,8 @@ Below is the review log for this page: statements checked against SAHPRA registr
 | 2026-11-05 | Removed: "All 4 registrations are valid single-ingredient products; none are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-12 | Removed: "for the 4 registered products" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-20 | "Detailed mechanism of action data are not available in the data compiled for this report. The rationale therefore rests on the known SSRI class mechanism: citalopram selectively blocks serotonin reuptake, and OCD is well recognised as responsive to serotonergic medication (see the review by Zohar et al., PMID 12607204)" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Celexa (citalopram) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4259d9b1-de34-43a4-85a8-41dd214e9177) |
+| 2026-12-25 | Registration facts for South Africa (counted over 49 current registrations) | Added a sourced section | [SAHPRA registered health products (medapps export)](https://www.sahpra.org.za/registered-health-products/) |
+| 2026-12-25 | Registered clinical trials in South Africa: 10 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

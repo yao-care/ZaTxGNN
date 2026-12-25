@@ -253,3 +253,37 @@ adapter sync_tables 補回的程式表與原頁一字不差（AI 寫的段落說
 - 量測（2026-12-02 本機：搜尋跑一輪 60 詞＋既有來源）：新聞 149 則、對到 59 則；新聞頁 藥物 72、適應症 21；關鍵字 589 個（有預測藥物 567、有原適應症藥物 44；太寬的詞 6 個）。新聞頁由每小時排程產生，本機產生的頁沒有提交。gate exit 0。
 - 異常追蹤（2026-12-03 用戶決定「每個 repo 固定一個 issue」）：news-monitor.yml 最後一步 `scripts/news_health.py`（`if: always()`，不論前面成敗都跑）。異常＝本次有步驟失敗，或某個新聞來源（data/news/*.json 裡有 fetched_at 與筆數的檔，例如 google_rss、google_search、本站 *_news）連續 3 次排程收 0 則或沒更新（google_search 全部查詢失敗也算 0 則；單次 0 則可能剛好沒新聞，不算）。異常時重開本 repo 唯一的 `news-health` issue（標題「新聞排程異常追蹤（自動）」）並留言，同樣的異常不重複留言；恢復時留言並關閉。issue 不另開，歷次重開與留言就是反覆發生的紀錄；各來源連續次數存在 issue 內文的隱藏註解，不寫進 repo。google_search.py 連線失敗或回錯誤頁（feedparser 不丟例外）改算查詢失敗。
 - 來源修正（2026-12-03，用戶要求檢查 CH、FR 的 google_rss 0 則與 Tw 的慈濟嘉義來源）：`scripts/process_news.py`（30 站同一份）以前只讀來源檔的 `news` 欄，存在 `articles`／`items`（Ca／Hk／Sg 是 `{"articles": {"all": [...]}}`）的來源（多站的 google_rss.json、Ca／Hk／Sg／Eu／Th 的在地新聞）一直沒被讀到；改由 `source_items()` 轉成統一格式（日期解析不了用來源檔 fetched_at），已是統一格式的不動。`scripts/news_health.py` 來源檔從 repo 移除後不再追蹤。
+
+## 在地試驗表與程式產生的在地事實表（2026-12-25，照 ThTxGNN 試點）
+
+用戶 2026-12-25 決定：沒有在地仿單全文庫的那批站（量測見母 repo `.claude/LOCAL_SOURCES_20261225.md`）差異化做兩樣，
+**共用程式放母 repo、各站只放薄殼**（`.claude/local_trials_lib.py`、`.claude/local_facts_table_lib.py`，由 sync_site_tools.py 同步到 `tools/txgnn/.claude/`）。
+兩個區塊都走既有的查核紀錄機制（`docs/_data/drug_reviews.json` 的 `action: section`，由 `scripts/apply_drug_reviews.py` 套用），不直接改 `docs/_drugs/*.md`。
+
+### A. 在地試驗表「## Registered Clinical Trials in South Africa」（`scripts/build_local_trials.py`）
+
+- 來源：ClinicalTrials.gov API v2，`AREA[LocationCountry]South Africa AND AREA[StudyType]INTERVENTIONAL AND AREA[InterventionName]"<藥>"`，逐藥查
+  （整國一次撈再本機比對重現不了 CTG 伺服器端的模糊比對，2026-12-25 以 Th 回歸測試確認，不要改成整國撈）。
+- 只收「本藥確實是介入」而且「至少一個試驗機構在南非」的試驗；**「Trial sites in South Africa」欄是 30 站不會相同的在地文字**
+  （例 Perinatal HIV Research Unit-Chris Hani Baragwanath Hospital、Desmond Tutu Health Foundation）。
+  試驗名稱與機構名照登錄原文、不翻譯；每頁最多 12 列，依期別與收案數排序。
+- 索引 `docs/_data/local_trials_index.json`（每頁的查詢藥名、NCT 清單、查詢日）進 git，gate 不連網也驗得了；
+  空清單＝南非沒有登記試驗，這種頁不加區塊、也不列待查。
+- 跟既有「Clinical Trial Evidence」兩張都留：那一節是「本藥 × 本頁預測適應症」（不分國別），這張是「本藥在南非有沒有登記試驗」。
+- 2026-12-25 全量：公開頁 414 ＝ 有在地試驗 200（表格共 1,093 列）＋ 南非沒有試驗 214。
+
+### B. 在地事實表「## South Africa Registration Facts」（`scripts/build_local_facts_table.py`）
+
+- **不需要新來源**：資料全部來自 `snapshots/za_licenses.json.gz` 的 `drugs[<頁>].local`（`scripts/build_license_snapshot.py` 產生快照時
+  依證據包紀錄數出來的劑型、治療分類、單方／複方、持證商分布，只數現行有效）。快照一變，排程會自動 `--refresh` 重算。
+  SAHPRA／MPR 來源裡的佔位字（`#N/A`、`-`、`none` 等）由薄殼的 `clean()` 當空值，不進分布。
+- 2026-12-25 全量：公開頁 414 ＝ 有事實表 403 ＋ 沒有可列的在地事實 11（9 頁現行有效 0 項；
+  `nicotinic_acid`、`paracetamol` 不在目前的快照裡——既存缺口，下次重建快照會自動補，gate 屆時會要求補表）。
+
+### gate（`scripts/check_seo_docs.py` 最後兩項）
+
+試驗表：每一列的 country＝本站國別且有本國機構、表＝依紀錄重算、索引與表一致（有試驗卻沒有表或相反）、同頁不得兩個同名標題。
+事實表：表＝依紀錄重算、紀錄的 local＝依快照重算、快照有事實卻沒有表、同頁不得兩個同名標題。沒有索引／快照時只比頁面與紀錄。
+
+資料更新後：`python3 scripts/build_local_trials.py`（重查 CTG；`--resume` 可續跑，`--check-online` 只複查索引）、
+`python3 scripts/build_local_facts_table.py --refresh`，最後都要跑 `python3 scripts/apply_drug_reviews.py`。

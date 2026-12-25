@@ -79,6 +79,31 @@ Currently no related clinical trials registered for rheumatoid arthritis.
 | [29621248](https://pubmed.ncbi.nlm.nih.gov/29621248/) | 2018 | Cohort | PloS one | Adherence to rivaroxaban vs apixaban in non-valvular atrial fibrillation. Not relevant to rheumatoid arthritis. |
 | [41918541](https://pubmed.ncbi.nlm.nih.gov/41918541/) | 2026 | Case report | Cureus | An 88-year-old woman with rheumatoid arthritis on oral steroids had recurrent embolic events despite anticoagulation for atrial fibrillation. It is a comorbidity report, not evidence of efficacy. |
 
+<!-- review:begin za-lt-20261225-rivaroxaban-1 -->
+
+## Registered Clinical Trials in South Africa
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Rivaroxaban is an intervention and at least one trial site is in South Africa. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in South Africa? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in South Africa | Period |
+|------|------|------|------|------|------|------|
+| [NCT01776424](https://clinicaltrials.gov/study/NCT01776424) | Rivaroxaban for the Prevention of Major Cardiovascular Events in Coronary or Peripheral Artery Disease | Phase 3 | Completed | 27395 | Pinelands · Port Elizabeth · Bloemfontein and 5 more | 2013-02-28 – 2021-06-15 |
+| [NCT00403767](https://clinicaltrials.gov/study/NCT00403767) | An Efficacy and Safety Study of Rivaroxaban With Warfarin for the Prevention of Stroke and Non-Central Nervous System Systemic Embolism in Patients Wi… | Phase 3 | Completed | 14269 | Bloemfontein Free State · Bloemfontein Orange Free State · Cape Town and 10 more | 2006-12 – 2010-09 |
+| [NCT02111564](https://clinicaltrials.gov/study/NCT02111564) | A Study of Rivaroxaban (JNJ-39039039) on the Venous Thromboembolic Risk in Post-Hospital Discharge Patients | Phase 3 | Completed | 12024 | Bellville · Bloemfontein · Cape Town and 11 more | 2014-01-07 – 2018-05-03 |
+| [NCT00571649](https://clinicaltrials.gov/study/NCT00571649) | Venous Thromboembolic Event (VTE) Prophylaxis in Medically Ill Patients | Phase 3 | Completed | 8101 | Bloemfontein · Johannesburg · Kempton Park and 7 more | 2007-12 – 2010-11 |
+| [NCT02313909](https://clinicaltrials.gov/study/NCT02313909) | Rivaroxaban Versus Aspirin in Secondary Prevention of Stroke and Prevention of Systemic Embolism in Patients With Recent Embolic Stroke of Undetermine… | Phase 3 | Terminated | 7213 | Cape Town · Somerset West · Durban | 2014-12-23 – 2018-02-15 |
+| [NCT04324463](https://clinicaltrials.gov/study/NCT04324463) | Anti-Coronavirus Therapies to Prevent Progression of Coronavirus Disease 2019 (COVID-19) Trial | Phase 3 | Completed | 6667 | Tiervlei Trial Centre · University of Cape Town- Groote Schuur Hospital · TASK Eden | 2020-04-21 – 2022-12-30 |
+| [NCT01877915](https://clinicaltrials.gov/study/NCT01877915) | A Study to Assess the Effectiveness and Safety of Rivaroxaban in Reducing the Risk of Death, Myocardial Infarction or Stroke in Participants With Hear… | Phase 3 | Completed | 5081 | Bloemfontein · Cape Town · Centurion and 4 more | 2013-09-10 – 2018-04-19 |
+| [NCT00439777](https://clinicaltrials.gov/study/NCT00439777) | Oral Direct Factor Xa Inhibitor Rivaroxaban in Patients With Acute Symptomatic Pulmonary Embolism - The EINSTEIN PE Study | Phase 3 | Completed | 4833 | Johannesburg · Pretoria · Roodepoort and 3 more | 2007-03 – 2011-12 |
+| [NCT02832544](https://clinicaltrials.gov/study/NCT02832544) | INVestIgation of rheumatiC AF Treatment Using Vitamin K Antagonists, Rivaroxaban or Aspirin Studies, Non-Inferiority | Phase 3 | Completed | 4565 | Nelson Mandela Academic Hospital · Charlotte Maxeke Academic Hospital · Sefako Makgatho Health Sciences University and 5 more | 2016-08-22 – 2022-08-18 |
+| [NCT00329628](https://clinicaltrials.gov/study/NCT00329628) | Rivaroxaban (10mg) Given Once Daily in Patients Undergoing Total Hip Replacement Compared to Enoxaparin | Phase 3 | Completed | 4541 | Pretoria · Somerset West · Worcester | 2006-02 – 2007-03 |
+| [NCT00440193](https://clinicaltrials.gov/study/NCT00440193) | Oral Direct Factor Xa Inhibitor Rivaroxaban in Patients With Acute Symptomatic Deep Vein Thrombosis - The EINSTEIN DVT Study | Phase 3 | Completed | 3449 | Cape Town · Johannesburg · Pretoria and 2 more | 2007-03 – 2010-04 |
+| [NCT02064439](https://clinicaltrials.gov/study/NCT02064439) | Reduced-dosed Rivaroxaban in the Long-term Prevention of Recurrent Symptomatic VTE(Venous Thromboembolism) | Phase 3 | Completed | 3365 | Johannesburg · Pretoria · Pretoria West and 3 more | 2014-03-05 – 2016-11-04 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]South Africa AND AREA[StudyType]INTERVENTIONAL) — 20 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end za-lt-20261225-rivaroxaban-1 -->
+
 ## South Africa Market Information
 
 <!-- licenses:begin -->
@@ -96,6 +121,29 @@ Showing 5 of 119 registrations (valid registrations first).
 <!-- licenses:end -->
 
 Essential Medicines List (EML) status could not be determined from the data compiled for this report.
+
+<!-- review:begin za-lf-20261225-rivaroxaban-1 -->
+
+## South Africa Registration Facts
+
+This table is generated by programme from the South African registration data used in this report. For Rivaroxaban the data hold 119 registrations, of which 109 are current and 10 are no longer on the register. The counts below cover current registrations only, and the text in the Item column is copied from the source data without rewriting.
+
+| Category | Item (as recorded by SAHPRA) | Current registrations |
+|------|------|------|
+| Dosage form | tablet | 64 |
+| Dosage form | Fct | 45 |
+| Pharmacological classification | 8.2 Anticoagulants | 27 |
+| Formulation | Single-ingredient product | 109 |
+| Registration holder | Hetero Drugs South Africa (Pty) Ltd | 12 |
+| Registration holder | Viatris South Africa (Pty) Ltd | 9 |
+| Registration holder | Cipla Medpro (Pty) Ltd | 8 |
+| Registration holder | Sandoz South Africa (Pty) Ltd | 6 |
+| Registration holder | Austell Pharmaceuticals (Pty) Ltd | 6 |
+| Registration holder | Other items: 16 | 66 |
+
+Source: SAHPRA registration data (medapps export, with the Medicine Price Registry where noted) as used in this report, counted over 109 current registrations. The programme recounts this table whenever the registration data change. Accessed 2026-12-25.
+
+<!-- review:end za-lf-20261225-rivaroxaban-1 -->
 
 ## Safety Considerations
 
@@ -144,6 +192,8 @@ Below is the review log for this page: statements checked against SAHPRA registr
 |------|------|------|------|
 | 2026-11-20 | "The data compiled for this report contain no detailed mechanism-of-action entry, so this description is based on the drug's known class" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt (revised 2026-11-20; earlier version kept in the record) | [DailyMed: Xarelto (rivaroxaban) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610) |
 | 2026-11-24 | Corrected: "(the approved indication text in both SAHPRA registrations is empty)" | Corrected | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
+| 2026-12-25 | Registration facts for South Africa (counted over 109 current registrations) | Added a sourced section | [SAHPRA registered health products (medapps export)](https://www.sahpra.org.za/registered-health-products/) |
+| 2026-12-25 | Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

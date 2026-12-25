@@ -72,6 +72,29 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin za-lt-20261225-duloxetine-1 -->
+
+## Registered Clinical Trials in South Africa
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Duloxetine is an intervention and at least one trial site is in South Africa. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in South Africa? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in South Africa | Period |
+|------|------|------|------|------|------|------|
+| [NCT00422162](https://clinicaltrials.gov/study/NCT00422162) | A Study Evaluating Duloxetine in Patients Hospitalized for Severe Depression | Phase 4 | Completed | 339 | For additional information regarding investigative sites for this trial contact 1-877-CTLILLY (1-877-285-4559 or 1-317-615-4559), Mon-Fri, 9AM to 5PM Eastern Time (UTC/GMT-5 hours, EST) or speak with your personal physician | 2007-02 – 2008-08 |
+| [NCT00244296](https://clinicaltrials.gov/study/NCT00244296) | To Determine How Effective Duloxetine is in Treating Women 65 Years and Older With Symptoms of Stress Urinary Incontinence, or With a Combination of S… | Phase 4 | Completed | 276 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2005-10 – 2007-01 |
+| [NCT02497287](https://clinicaltrials.gov/study/NCT02497287) | A Long-term, Safety and Efficacy Study of Intranasal Esketamine in Treatment-resistant Depression | Phase 3 | Completed | 802 | Cape Town · Garsfontein · Pretoria | 2015-09-30 – 2017-10-28 |
+| [NCT00351910](https://clinicaltrials.gov/study/NCT00351910) | Efficacy of Seroquel SR in Combination With an Antidepressant in Treatment of Major Depressive Disorder | Phase 3 | Completed | 494 | Research Site | 2006-05 – 2007-04 |
+| [NCT00122824](https://clinicaltrials.gov/study/NCT00122824) | Duloxetine Compared With Placebo in Patients With Generalized Anxiety Disorder | Phase 3 | Completed | 480 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559) or 1-317-615-4559 Mon-Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST) or speak with your personal physician. | 2004-06 – 2005-09 |
+| [NCT00849901](https://clinicaltrials.gov/study/NCT00849901) | A Study in the Treatment of Children and Adolescents With Major Depressive Disorder | Phase 3 | Completed | 337 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2009-03 – 2011-10 |
+| [NCT01226511](https://clinicaltrials.gov/study/NCT01226511) | A Study in Pediatric Participants With Generalized Anxiety Disorder | Phase 3 | Completed | 281 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2011-06 – 2013-06 |
+| [NCT02422186](https://clinicaltrials.gov/study/NCT02422186) | A Study to Evaluate the Efficacy, Safety, and Tolerability of Intranasal Esketamine Plus an Oral Antidepressant in Elderly Participants With Treatment… | Phase 3 | Completed | 139 | Cape Town · Garsfontein · Pretoria | 2015-08-20 – 2017-08-10 |
+| [NCT01369095](https://clinicaltrials.gov/study/NCT01369095) | Efficacy and Safety of Fixed Doses of BMS 820836 in the Treatment of Patients With Treatment Resistant Major Depression | Phase 2 | Completed | 976 | Local Institution | 2011-07 – 2013-05 |
+| [NCT01309945](https://clinicaltrials.gov/study/NCT01309945) | Efficacy and Safety of Flexibly Dosed BMS-820836 in the Treatment of Patients With Treatment Resistant Major Depression | Phase 2 | Completed | 889 | Local Institution | 2011-04 – 2013-01 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]South Africa AND AREA[StudyType]INTERVENTIONAL) — 10 trials found, 10 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end za-lt-20261225-duloxetine-1 -->
+
 ## South Africa Market Information
 
 <!-- licenses:begin -->
@@ -95,6 +118,30 @@ No Essential Medicines List (EML) information was available.
 > **Review correction (2026-11-05)**: Originally stated: "Both registrations are valid single-ingredient products, and none are cancelled. No Essential Medicines List (EML) information was available." Removed: it said the registrations were cancelled, not registered, or not valid, which did not match the SAHPRA registration data as of 2026-11-05. The Quick Overview and the table under South Africa Market Information show the current figures. Source: [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/).
 
 <!-- review:end za-lic-20261105-duloxetine-1 -->
+
+<!-- review:begin za-lf-20261225-duloxetine-1 -->
+
+## South Africa Registration Facts
+
+This table is generated by programme from the South African registration data used in this report. For Duloxetine the data hold 36 registrations, of which 29 are current and 7 are no longer on the register. The counts below cover current registrations only, and the text in the Item column is copied from the source data without rewriting.
+
+| Category | Item (as recorded by SAHPRA) | Current registrations |
+|------|------|------|
+| Dosage form | capsule | 25 |
+| Dosage form | Src | 2 |
+| Dosage form | Caps | 2 |
+| Pharmacological classification | 1.2 Psychoanaleptics (antidepressants) | 10 |
+| Formulation | Single-ingredient product | 29 |
+| Registration holder | Dr ReddyÆs Laboratories (Pty) Ltd | 4 |
+| Registration holder | Pharmacare Limited û Woodmead | 2 |
+| Registration holder | Pharma Dynamics (Pty) Ltd | 2 |
+| Registration holder | Aurogen South Africa (Pty) Ltd | 2 |
+| Registration holder | Viatris Healthcare (Pty) Ltd | 2 |
+| Registration holder | Other items: 8 | 14 |
+
+Source: SAHPRA registration data (medapps export, with the Medicine Price Registry where noted) as used in this report, counted over 29 current registrations. The programme recounts this table whenever the registration data change. Accessed 2026-12-25.
+
+<!-- review:end za-lf-20261225-duloxetine-1 -->
 
 ## Safety Considerations
 
@@ -159,6 +206,8 @@ Below is the review log for this page: statements checked against SAHPRA registr
 |------|------|------|------|
 | 2026-11-05 | Removed: "Both registrations are valid single-ingredient products, and none are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Duloxetine Delayed-Release (duloxetine hydrochloride) prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00628e5e-4c5b-2573-e063-6294a90a0e3b) |
+| 2026-12-25 | Registration facts for South Africa (counted over 29 current registrations) | Added a sourced section | [SAHPRA registered health products (medapps export)](https://www.sahpra.org.za/registered-health-products/) |
+| 2026-12-25 | Registered clinical trials in South Africa: 10 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

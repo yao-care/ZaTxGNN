@@ -21,13 +21,14 @@
   "items_current": 12243
  },
  "reviews": {
-  "records": 876,
-  "pages": 441,
-  "public_pages_with_records": 353,
+  "records": 1479,
+  "pages": 501,
+  "public_pages_with_records": 413,
   "by_action": {
    "annotate": 1,
    "correct": 512,
-   "mechanism": 363
+   "mechanism": 363,
+   "section": 603
   }
  },
  "fhir": {
@@ -41,7 +42,7 @@
    "l": "N/A",
    "lt": 560,
    "lv": 387,
-   "r": 1,
+   "r": 3,
    "i": ""
   },
   {
@@ -50,7 +51,7 @@
    "l": "L5",
    "lt": 318,
    "lv": 287,
-   "r": 3,
+   "r": 5,
    "i": "brain stem infarction"
   },
   {
@@ -59,7 +60,7 @@
    "l": "L5",
    "lt": 284,
    "lv": 217,
-   "r": 2,
+   "r": 4,
    "i": "hyperamylasemia"
   },
   {
@@ -68,7 +69,7 @@
    "l": "L4",
    "lt": 255,
    "lv": 216,
-   "r": 3,
+   "r": 5,
    "i": "malignant hypertensive renal disease"
   },
   {
@@ -77,7 +78,7 @@
    "l": "L5",
    "lt": 224,
    "lv": 207,
-   "r": 2,
+   "r": 4,
    "i": "focal stiff limb syndrome"
   },
   {
@@ -86,7 +87,7 @@
    "l": "N/A",
    "lt": 251,
    "lv": 168,
-   "r": 1,
+   "r": 3,
    "i": ""
   },
   {
@@ -95,7 +96,7 @@
    "l": "L5",
    "lt": 269,
    "lv": 150,
-   "r": 2,
+   "r": 3,
    "i": "nasal cavity disease"
   },
   {
@@ -104,7 +105,7 @@
    "l": "L4",
    "lt": 179,
    "lv": 148,
-   "r": 2,
+   "r": 4,
    "i": "simian immunodeficiency virus infection"
   }
  ],
@@ -124,7 +125,7 @@
    "l": "N/A",
    "lt": 1,
    "lv": 0,
-   "r": 1,
+   "r": 2,
    "i": ""
   },
   {
@@ -169,7 +170,7 @@
    "l": "N/A",
    "lt": 1,
    "lv": 0,
-   "r": 0,
+   "r": 1,
    "i": ""
   },
   {
@@ -190,16 +191,7 @@
    "l": "L4",
    "lt": 54,
    "lv": 35,
-   "r": 6,
-   "i": "gastroparesis (disease)"
-  },
-  {
-   "t": "Alanine",
-   "u": "/drugs/alanine/",
-   "l": "L5",
-   "lt": 55,
-   "lv": 36,
-   "r": 5,
+   "r": 7,
    "i": "gastroparesis (disease)"
   },
   {
@@ -208,17 +200,8 @@
    "l": "L5",
    "lt": 10,
    "lv": 10,
-   "r": 5,
+   "r": 7,
    "i": "exposure keratitis"
-  },
-  {
-   "t": "Ipratropium",
-   "u": "/drugs/ipratropium/",
-   "l": "L5",
-   "lt": 31,
-   "lv": 17,
-   "r": 5,
-   "i": "nasal cavity disease"
   },
   {
    "t": "Acyclovir",
@@ -226,8 +209,17 @@
    "l": "L5",
    "lt": 14,
    "lv": 14,
-   "r": 4,
+   "r": 6,
    "i": "punctate epithelial keratoconjunctivitis"
+  },
+  {
+   "t": "Alanine",
+   "u": "/drugs/alanine/",
+   "l": "L5",
+   "lt": 55,
+   "lv": 36,
+   "r": 6,
+   "i": "gastroparesis (disease)"
   },
   {
    "t": "Clavulanic Acid",
@@ -235,8 +227,17 @@
    "l": "L5",
    "lt": 140,
    "lv": 115,
-   "r": 4,
+   "r": 6,
    "i": "Ureaplasma urethritis"
+  },
+  {
+   "t": "Emtricitabine",
+   "u": "/drugs/emtricitabine/",
+   "l": "L5",
+   "lt": 86,
+   "lv": 77,
+   "r": 6,
+   "i": "feline acquired immunodeficiency syndrome"
   }
  ],
  "example": {
@@ -245,203 +246,179 @@
   "l": "L1",
   "lt": 53,
   "lv": 50,
-  "r": 2,
+  "r": 4,
   "i": "seborrheic dermatitis"
  },
  "recent_reviews": [
   {
-   "t": "Sulfadoxine",
-   "u": "/drugs/sulfadoxine/",
-   "s": "“…is registered in South Africa as Fansidar tablets…” → used with pyrimethamine against malaria; SAHPRA data…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Pramocaine",
-   "u": "/drugs/pramocaine/",
-   "s": "“the only registered South African product is a suppository” → dosage form in the SAHPRA data is a suppository",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Potassium",
-   "u": "/drugs/potassium/",
-   "s": "“…registered in South Africa mainly as a component…” → appears in the SAHPRA data mainly as a component…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Norelgestromin",
-   "u": "/drugs/norelgestromin/",
-   "s": "“…(Evra), registered in South Africa…” → status statement removed",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Insulin Glulisine",
-   "u": "/drugs/insulin-glulisine/",
-   "s": "“…currently marketed in South Africa” → status statement removed",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Insulin Detemir",
-   "u": "/drugs/insulin-detemir/",
-   "s": "“…registered and marketed in South Africa” → status statement removed",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Dexmedetomidine",
-   "u": "/drugs/dexmedetomidine/",
-   "s": "“…show no cancelled registrations” → registrations include single-ingredient products; pointer",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Cupric Chloride Dihydrate",
-   "u": "/drugs/cupric-chloride-dihydrate/",
-   "s": "“…registered in South Africa only as part of a combination…” → appears in the SAHPRA data as part of a…",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Zinc Acetate",
-   "u": "/drugs/zinc-acetate/",
-   "s": "Corrected: \"the registered forms are parenteral, and an oral\"",
-   "d": "2026-11-24"
+   "t": "Zolpidem",
+   "u": "/drugs/zolpidem/",
+   "s": "Registered clinical trials in South Africa: 1 (filtered from ClinicalTrials.gov by trial-site country)",
+   "d": "2026-12-25"
   },
   {
    "t": "Zidovudine",
    "u": "/drugs/zidovudine/",
-   "s": "Removed: \"Verification of the \"Simayla Simvastatin 40\" entry in the registration list\"",
-   "d": "2026-11-24"
+   "s": "Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Warfarin",
+   "u": "/drugs/warfarin/",
+   "s": "Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country)",
+   "d": "2026-12-25"
   },
   {
    "t": "Vitamin E",
    "u": "/drugs/vitamin-e/",
-   "s": "Corrected: \"as the registered South African products are all parenteral\"",
-   "d": "2026-11-24"
+   "s": "Registered clinical trials in South Africa: 1 (filtered from ClinicalTrials.gov by trial-site country)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vitamin A",
+   "u": "/drugs/vitamin-a/",
+   "s": "Registered clinical trials in South Africa: 1 (filtered from ClinicalTrials.gov by trial-site country)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vildagliptin",
+   "u": "/drugs/vildagliptin/",
+   "s": "Registered clinical trials in South Africa: 1 (filtered from ClinicalTrials.gov by trial-site country)",
+   "d": "2026-12-25"
   },
   {
    "t": "Vilanterol",
    "u": "/drugs/vilanterol/",
-   "s": "Corrected: \"contraindications) for both registered products,\"",
-   "d": "2026-11-24"
+   "s": "Registered clinical trials in South Africa: 7 (filtered from ClinicalTrials.gov by trial-site country)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vancomycin",
+   "u": "/drugs/vancomycin/",
+   "s": "Registered clinical trials in South Africa: 8 (filtered from ClinicalTrials.gov by trial-site country)",
+   "d": "2026-12-25"
   },
   {
    "t": "Valsartan",
    "u": "/drugs/valsartan/",
-   "s": "Corrected: \"approved indications for the 20 registrations\"",
-   "d": "2026-11-24"
+   "s": "Registered clinical trials in South Africa: 6 (filtered from ClinicalTrials.gov by trial-site country)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Valproic Acid",
-   "u": "/drugs/valproic-acid/",
-   "s": "Corrected: \"Indication text for the three SAHPRA registrations\"",
-   "d": "2026-11-24"
+   "t": "Umeclidinium",
+   "u": "/drugs/umeclidinium/",
+   "s": "Registered clinical trials in South Africa: 4 (filtered from ClinicalTrials.gov by trial-site country)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Triamcinolone",
-   "u": "/drugs/triamcinolone/",
-   "s": "Corrected: \"(paste, nasal spray, cream, ointment)\"",
-   "d": "2026-11-24"
+   "t": "Trimethoprim",
+   "u": "/drugs/trimethoprim/",
+   "s": "Registered clinical trials in South Africa: 2 (filtered from ClinicalTrials.gov by trial-site country)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Tretinoin",
-   "u": "/drugs/tretinoin/",
-   "s": "Corrected: \"since the registered products are topical only\"",
-   "d": "2026-11-24"
+   "t": "Tocilizumab",
+   "u": "/drugs/tocilizumab/",
+   "s": "Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Tetracycline",
-   "u": "/drugs/tetracycline/",
-   "s": "Corrected: \"since the only registered product is an oral tablet\"",
-   "d": "2026-11-24"
+   "t": "Tobramycin",
+   "u": "/drugs/tobramycin/",
+   "s": "Registered clinical trials in South Africa: 2 (filtered from ClinicalTrials.gov by trial-site country)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Tiotropium",
+   "u": "/drugs/tiotropium/",
+   "s": "Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Thrombin",
+   "u": "/drugs/thrombin/",
+   "s": "Registered clinical trials in South Africa: 1 (filtered from ClinicalTrials.gov by trial-site country)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Theophylline",
+   "u": "/drugs/theophylline/",
+   "s": "Registered clinical trials in South Africa: 1 (filtered from ClinicalTrials.gov by trial-site country)",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Tenofovir Disoproxil",
+   "u": "/drugs/tenofovir-disoproxil/",
+   "s": "Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country)",
+   "d": "2026-12-25"
   },
   {
    "t": "Tenofovir Alafenamide",
    "u": "/drugs/tenofovir-alafenamide/",
-   "s": "Corrected: \"in South Africa it is registered as a single-ingredient product.\"",
-   "d": "2026-11-24"
+   "s": "Registered clinical trials in South Africa: 6 (filtered from ClinicalTrials.gov by trial-site country)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Sodium Chloride",
-   "u": "/drugs/sodium-chloride/",
-   "s": "Removed: \"Only part of the licence list is held in the data; the list may be incomplete.\"",
-   "d": "2026-11-24"
+   "t": "Tenofovir",
+   "u": "/drugs/tenofovir/",
+   "s": "Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Selenium",
-   "u": "/drugs/selenium/",
-   "s": "Corrected: \"In South Africa it is registered only in parenteral nutrition (TPN) products,\"",
-   "d": "2026-11-24"
+   "t": "Temozolomide",
+   "u": "/drugs/temozolomide/",
+   "s": "Registered clinical trials in South Africa: 4 (filtered from ClinicalTrials.gov by trial-site country)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Salicylic Acid",
-   "u": "/drugs/salicylic-acid/",
-   "s": "Corrected: \"since the registered products are topical skin preparations (lotion and ointment) only\"",
-   "d": "2026-11-24"
+   "t": "Telmisartan",
+   "u": "/drugs/telmisartan/",
+   "s": "Registered clinical trials in South Africa: 10 (filtered from ClinicalTrials.gov by trial-site country)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Salbutamol",
-   "u": "/drugs/salbutamol/",
-   "s": "Corrected: \"All of these are oral or inhaled products.\"",
-   "d": "2026-11-24"
+   "t": "Tazobactam",
+   "u": "/drugs/tazobactam/",
+   "s": "Registered clinical trials in South Africa: 7 (filtered from ClinicalTrials.gov by trial-site country)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Sacubitril",
-   "u": "/drugs/sacubitril/",
-   "s": "Corrected: \"that is registered in South Africa as a single-ingredient tablet,\"",
-   "d": "2026-11-24"
+   "t": "Tamsulosin",
+   "u": "/drugs/tamsulosin/",
+   "s": "Registered clinical trials in South Africa: 3 (filtered from ClinicalTrials.gov by trial-site country)",
+   "d": "2026-12-25"
   },
   {
-   "t": "Rivaroxaban",
-   "u": "/drugs/rivaroxaban/",
-   "s": "Corrected: \"(the approved indication text in both SAHPRA registrations is empty)\"",
-   "d": "2026-11-24"
+   "t": "Tadalafil",
+   "u": "/drugs/tadalafil/",
+   "s": "Registered clinical trials in South Africa: 3 (filtered from ClinicalTrials.gov by trial-site country)",
+   "d": "2026-12-25"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Sulfadoxine",
-   "u": "/drugs/sulfadoxine/",
-   "s": "“…is registered in South Africa as Fansidar tablets…” → used with pyrimethamine against malaria; SAHPRA data…",
-   "d": "2026-12-01"
+   "t": "Norgestimate",
+   "u": "/drugs/norgestimate/",
+   "s": "Corrected: neither registration is current (not on SAHPRA register; discontinued in MPR)",
+   "d": "2026-11-17"
   },
   {
-   "t": "Pramocaine",
-   "u": "/drugs/pramocaine/",
-   "s": "“the only registered South African product is a suppository” → dosage form in the SAHPRA data is a suppository",
-   "d": "2026-12-01"
+   "t": "Metoprolol",
+   "u": "/drugs/metoprolol/",
+   "s": "Removed: \"currently valid\"",
+   "d": "2026-11-05"
   },
   {
-   "t": "Potassium",
-   "u": "/drugs/potassium/",
-   "s": "“…registered in South Africa mainly as a component…” → appears in the SAHPRA data mainly as a component…",
-   "d": "2026-12-01"
+   "t": "Ginseng",
+   "u": "/drugs/ginseng/",
+   "s": "Removed: \"Both registrations are currently valid and are recorded as single-ingredient products. The second…",
+   "d": "2026-11-05"
   },
   {
-   "t": "Norelgestromin",
-   "u": "/drugs/norelgestromin/",
-   "s": "“…(Evra), registered in South Africa…” → status statement removed",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Insulin Glulisine",
-   "u": "/drugs/insulin-glulisine/",
-   "s": "“…currently marketed in South Africa” → status statement removed",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Insulin Detemir",
-   "u": "/drugs/insulin-detemir/",
-   "s": "“…registered and marketed in South Africa” → status statement removed",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Dexmedetomidine",
-   "u": "/drugs/dexmedetomidine/",
-   "s": "“…show no cancelled registrations” → registrations include single-ingredient products; pointer",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Cupric Chloride Dihydrate",
-   "u": "/drugs/cupric-chloride-dihydrate/",
-   "s": "“…registered in South Africa only as part of a combination…” → appears in the SAHPRA data as part of a…",
-   "d": "2026-12-01"
+   "t": "Calcium Acetate",
+   "u": "/drugs/calcium-acetate/",
+   "s": "Removed: \"Both registrations are valid single-ingredient products\"",
+   "d": "2026-11-05"
   }
  ],
  "files": {

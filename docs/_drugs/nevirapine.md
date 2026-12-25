@@ -90,6 +90,31 @@ The literature below was retrieved for this prediction. Most of it is in vitro o
 
 ---
 
+<!-- review:begin za-lt-20261225-nevirapine-1 -->
+
+## Registered Clinical Trials in South Africa
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Nevirapine is an intervention and at least one trial site is in South Africa. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in South Africa? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in South Africa | Period |
+|------|------|------|------|------|------|------|
+| [NCT01637558](https://clinicaltrials.gov/study/NCT01637558) | Optimal Dosing of 1st Line Antituberculosis and Antiretroviral Drugs in Children (a Pharmacokinetic Study) | Phase 4 | Completed | 200 | Red Cross Childrens Hospital · KIDCRU, Tygerberg Hospital, Department of Paediatrics and Child Health, Stellenbosch University, South Africa. · Desmond Tutu Centre | 2012-11 – 2017-07-31 |
+| [NCT02431975](https://clinicaltrials.gov/study/NCT02431975) | Latency and Early Neonatal Provision of Antiretroviral Drugs Clinical Trial | Phase 4 | Completed | 73 | Rahima Moosa Mother and Child Hospital | 2015-08 – 2020-04-30 |
+| [NCT00144157](https://clinicaltrials.gov/study/NCT00144157) | Open Label Study of NVP+CBV Treatment in Women Who Have Received sdNVP for the pMTCT of HIV | Phase 4 | Completed | 53 | Boehringer Ingelheim Investigational Site | 2003-06 – 2006-07 |
+| [NCT01061151](https://clinicaltrials.gov/study/NCT01061151) | Evaluating Strategies to Reduce Mother-to-Child Transmission of HIV Infection in Resource-Limited Countries | Phase 3 | Completed | 3747 | Soweto IMPAACT CRS · Shandukani Research CRS · Durban Paediatric HIV CRS and 2 more | 2011-03-01 – 2016-09-30 |
+| [NCT00074581](https://clinicaltrials.gov/study/NCT00074581) | Preventing Sexual Transmission of HIV With Anti-HIV Drugs | Phase 3 | Completed | 3526 | Soweto HPTN CRS · Wits Helen Joseph Hospital CRS (Wits HJH CRS) | 2005-02 – 2015-05 |
+| [NCT00074412](https://clinicaltrials.gov/study/NCT00074412) | Using Nevirapine to Prevent Mother-to-Child HIV Transmission During Breastfeeding | Phase 3 | Completed | 2026 | CAPRISA Umlazi CRS | 2007-01 – 2011-11 |
+| [NCT00099359](https://clinicaltrials.gov/study/NCT00099359) | Trial of Three Neonatal Antiretroviral Regimens for Prevention of Intrapartum HIV Transmission | Phase 3 | Completed | 1735 | Tygerberg Hospital · Chris Hani Baragwanath Hospital | 2004-02 – 2011-02 |
+| [NCT00561925](https://clinicaltrials.gov/study/NCT00561925) | VERxVE Study on Efficacy and Safety of Nevirapine XR in Comparison to Nevirapine IR With Truvada in Naive HIV+ Patients | Phase 3 | Completed | 1068 | 1100.1486.2707 Boehringer Ingelheim Investigational Site · 1100.1486.2712 Boehringer Ingelheim Investigational Site · 1100.1486.2703 Boehringer Ingelheim Investigational Site and 7 more | 2007-11 |
+| [NCT00089505](https://clinicaltrials.gov/study/NCT00089505) | NNRTI vs PI Regimens for HIV Infected Women After They Have Taken Nevirapine to Prevent Mother-To-Child HIV Transmission | Phase 3 | Completed | 745 | University of KwaZulu Natal · Chris Hani Baragwanath Hospital, Johannesburg · University of Witwatersrand | 2006-11 – 2011-02 |
+| [NCT00144183](https://clinicaltrials.gov/study/NCT00144183) | A Study of Single Dose Nevirapine (NVP) Combined With Combivir® for the Prevention of Mother to Child Transmission (pMTCT) - Treatment Options Preserv… | Phase 3 | Completed | 407 | Boehringer Ingelheim Investigational Site | 2003-01 – 2007-01 |
+| [NCT00004581](https://clinicaltrials.gov/study/NCT00004581) | A Study to Compare Two Anti-HIV Drug Combinations in HIV-Infected Patients Who Have Previously Received Anti-HIV Treatment | Phase 3 | Completed | 300 | Miller · Cyrildene | – |
+| [NCT00117728](https://clinicaltrials.gov/study/NCT00117728) | Pediatric Nevirapine Resistance Study | Phase 3 | Unknown | 250 | Coronation Hospital | 2005-04 – 2010-09 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]South Africa AND AREA[StudyType]INTERVENTIONAL) — 19 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end za-lt-20261225-nevirapine-1 -->
+
 ## South Africa Market Information
 
 The registration records contain no approved indication text, and the data compiled for this report do not show Essential Medicines List (EML) status.
@@ -115,6 +140,30 @@ Showing 5 of 38 registrations (valid registrations first).
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin za-lf-20261225-nevirapine-1 -->
+
+## South Africa Registration Facts
+
+This table is generated by programme from the South African registration data used in this report. For Nevirapine the data hold 38 registrations, of which 19 are current and 19 are no longer on the register. The counts below cover current registrations only, and the text in the Item column is copied from the source data without rewriting.
+
+| Category | Item (as recorded by SAHPRA) | Current registrations |
+|------|------|------|
+| Dosage form | tablet | 17 |
+| Dosage form | suspension | 2 |
+| Pharmacological classification | 20.2.8 Antiviral agents and | 16 |
+| Formulation | Single-ingredient product | 10 |
+| Formulation | Combination product | 9 |
+| Registration holder | Pharmacare Limited û Woodmead | 4 |
+| Registration holder | Viatris Healthcare (Pty) Ltd | 2 |
+| Registration holder | ACINO PHARMA (PTY) LTD | 2 |
+| Registration holder | Adcock Ingram Limited | 1 |
+| Registration holder | Hetero Drugs South Africa (Pty) Ltd | 1 |
+| Registration holder | Other items: 6 | 6 |
+
+Source: SAHPRA registration data (medapps export, with the Medicine Price Registry where noted) as used in this report, counted over 19 current registrations. The programme recounts this table whenever the registration data change. Accessed 2026-12-25.
+
+<!-- review:end za-lf-20261225-nevirapine-1 -->
 
 ## Safety Considerations
 
@@ -152,6 +201,8 @@ Below is the review log for this page: statements checked against SAHPRA registr
 |------|------|------|------|
 | 2026-11-05 | Removed: "All four registrations are valid, single-ingredient oral tablets" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-19 | "Detailed mechanism of action data are not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: nevirapine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f6c3eed-2a5d-46ed-9a7c-59715f338a15) |
+| 2026-12-25 | Registration facts for South Africa (counted over 19 current registrations) | Added a sourced section | [SAHPRA registered health products (medapps export)](https://www.sahpra.org.za/registered-health-products/) |
+| 2026-12-25 | Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

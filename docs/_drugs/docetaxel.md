@@ -89,6 +89,31 @@ In Ewing sarcoma, docetaxel has been used mainly in combination with gemcitabine
 | [28221727](https://pubmed.ncbi.nlm.nih.gov/28221727/) | 2017 | Single-centre experience | Pediatr Blood Cancer | Docetaxel, bevacizumab and gemcitabine in very high-risk sarcomas of adolescents and young adults |
 | [26154614](https://pubmed.ncbi.nlm.nih.gov/26154614/) | 2015 | Preclinical | Pediatr Blood Cancer | Cabazitaxel and docetaxel tested in the Pediatric Preclinical Testing Program |
 
+<!-- review:begin za-lt-20261225-docetaxel-1 -->
+
+## Registered Clinical Trials in South Africa
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Docetaxel is an intervention and at least one trial site is in South Africa. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in South Africa? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in South Africa | Period |
+|------|------|------|------|------|------|------|
+| [NCT01358877](https://clinicaltrials.gov/study/NCT01358877) | A Study of Pertuzumab in Addition to Chemotherapy and Trastuzumab as Adjuvant Therapy in Participants With Human Epidermal Growth Receptor 2 (HER2)-Po… | Phase 3 | Completed | 4804 | National Hospital · Wits Donald Gordon Clinical Trial Centre · Steve Biko Academic Hospital | 2011-11-08 – 2024-11-28 |
+| [NCT00625898](https://clinicaltrials.gov/study/NCT00625898) | BETH Study: Treatment of HER2 Positive Breast Cancer With Chemotherapy Plus Trastuzumab vs Chemotherapy Plus Trastuzumab Plus Bevacizumab | Phase 3 | Terminated | 3509 | Department of Oncotherapy National Hospital · Hopelands Cancer Centre · Johannesburg Hospital | 2008-04 – 2014-07 |
+| [NCT00312208](https://clinicaltrials.gov/study/NCT00312208) | Docetaxel in Breast Cancer | Phase 3 | Completed | 3299 | Sanofi-Aventis | 2001-11 – 2013-10 |
+| [NCT00021255](https://clinicaltrials.gov/study/NCT00021255) | Combination Chemotherapy With or Without Trastuzumab in Treating Women With Breast Cancer | Phase 3 | Completed | 3222 | Sanofi-Aventis Administrative Office | 2001-04 – 2014-12 |
+| [NCT00174655](https://clinicaltrials.gov/study/NCT00174655) | BIG 02/98 Docetaxel - Breast Cancer | Phase 3 | Completed | 2887 | Sanofi-Aventis | 1998-06 – 2011-09 |
+| [NCT00744497](https://clinicaltrials.gov/study/NCT00744497) | Randomized Study Comparing Docetaxel Plus Dasatinib to Docetaxel Plus Placebo in Castration-resistant Prostate Cancer | Phase 3 | Completed | 1930 | Local Institution | 2008-10 – 2015-07 |
+| [NCT00324805](https://clinicaltrials.gov/study/NCT00324805) | Chemotherapy With or Without Bevacizumab in Treating Patients With Stage IB, Stage II, or Stage IIIA Non-small Cell Lung Cancer That Was Removed By Su… | Phase 3 | Completed | 1501 | University Of Pretoria | 2007-07-19 – 2025-01-31 |
+| [NCT00617669](https://clinicaltrials.gov/study/NCT00617669) | A Phase III Trial of ZD4054 (Zibotentan) (Endothelin A Antagonist) and Docetaxel in Metastatic Hormone Resistant Prostate Cancer | Phase 3 | Completed | 1494 | Research Site | 2008-01 – 2011-07 |
+| [NCT00688740](https://clinicaltrials.gov/study/NCT00688740) | Docetaxel in Node Positive Adjuvant Breast Cancer | Phase 3 | Completed | 1491 | Sanofi-Aventis Administrative Office | 1997-06 – 2010-01 |
+| [NCT06925737](https://clinicaltrials.gov/study/NCT06925737) | A Clinical Study of Ifinatamab Deruxtecan (I-DXd) in People With Metastatic Prostate Cancer (MK-2400-001) | Phase 3 | Recruiting | 1440 | Cancercare Rondebosch Oncology ( Site 0771) · Wits Clinical Research ( Site 0776) · Wilgers Oncology Centre ( Site 0775) and 2 more | 2025-05-13 – 2031-01-06 |
+| [NCT03740165](https://clinicaltrials.gov/study/NCT03740165) | Study of Chemotherapy With Pembrolizumab (MK-3475) Followed by Maintenance With Olaparib (MK-7339) for the First-Line Treatment of Women With BRCA Non… | Phase 3 | Completed | 1367 | Cancer Care Langenhoven Drive Oncology Centre ( Site 1701) · Groote Schuur Hospital ( Site 1704) · Wits Clinical Research ( Site 1702) and 9 more | 2018-12-18 – 2026-06-16 |
+| [NCT00805194](https://clinicaltrials.gov/study/NCT00805194) | LUME-Lung 1: BIBF 1120 Plus Docetaxel as Compared to Placebo Plus Docetaxel in 2nd Line Non Small Cell Lung Cancer | Phase 3 | Completed | 1314 | GVI oncology Medi Clinic · Parklands Hospital · WCR CMJAH Clinical Trial Site and 4 more | 2008-12-03 – 2017-11-13 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]South Africa AND AREA[StudyType]INTERVENTIONAL) — 38 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end za-lt-20261225-docetaxel-1 -->
+
 ## South Africa Market Information
 
 <!-- licenses:begin -->
@@ -104,6 +129,32 @@ In Ewing sarcoma, docetaxel has been used mainly in combination with gemcitabine
 Showing 5 of 61 registrations (valid registrations first).
 
 <!-- licenses:end -->
+
+<!-- review:begin za-lf-20261225-docetaxel-1 -->
+
+## South Africa Registration Facts
+
+This table is generated by programme from the South African registration data used in this report. For Docetaxel the data hold 61 registrations, of which 44 are current and 17 are no longer on the register. The counts below cover current registrations only, and the text in the Item column is copied from the source data without rewriting.
+
+| Category | Item (as recorded by SAHPRA) | Current registrations |
+|------|------|------|
+| Dosage form | infusion | 23 |
+| Dosage form | solution | 10 |
+| Dosage form | vial | 8 |
+| Dosage form | injection | 3 |
+| Pharmacological classification | 26. Cytostatic agents | 20 |
+| Formulation | Single-ingredient product | 25 |
+| Formulation | Combination product | 19 |
+| Registration holder | Hetero Drugs South Africa (Pty) Ltd | 6 |
+| Registration holder | Aurogen South Africa (Pty) Ltd | 6 |
+| Registration holder | Eurolab (Pty) Ltd | 5 |
+| Registration holder | Zydus Healthcare (Pty) Ltd | 4 |
+| Registration holder | Accord Healthcare (Pty) Ltd | 4 |
+| Registration holder | Other items: 8 | 17 |
+
+Source: SAHPRA registration data (medapps export, with the Medicine Price Registry where noted) as used in this report, counted over 44 current registrations. The programme recounts this table whenever the registration data change. Accessed 2026-12-25.
+
+<!-- review:end za-lf-20261225-docetaxel-1 -->
 
 ## Cytotoxicity
 
@@ -141,11 +192,13 @@ Completed Phase 2 trials and publications study docetaxel-containing regimens di
 
 ## Review Log
 
-Below is the review log for this page. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database; model predictions, evidence levels, and conclusions were not rewritten.
+Below is the review log for this page: statements checked against SAHPRA registration data (the SAHPRA medicine register export). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten. A statement that mechanism-of-action data were not available was replaced with an excerpt from the cited official prescribing information or database.
 
 | Review date | Item | Action | Source |
 |------|------|------|------|
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Beizray (docetaxel) prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8fb7d980-d6c7-468b-a9f0-adff16101a4b) |
+| 2026-12-25 | Registration facts for South Africa (counted over 44 current registrations) | Added a sourced section | [SAHPRA registered health products (medapps export)](https://www.sahpra.org.za/registered-health-products/) |
+| 2026-12-25 | Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

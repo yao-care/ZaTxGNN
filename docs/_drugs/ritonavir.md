@@ -83,6 +83,31 @@ For context, the closely related SIV prediction (rank 2) has preclinical publica
 | [22737073](https://pubmed.ncbi.nlm.nih.gov/22737073/) | 2012 | Animal study | PLoS Pathog | Intensified multidrug ART gave long-term viral suppression in SIV-infected macaques; ritonavir's role not confirmed |
 | [16973590](https://pubmed.ncbi.nlm.nih.gov/16973590/) | 2006 | Animal study | J Virol | Rapid viral decay in SIV-infected macaques on quadruple ART; ritonavir's role not confirmed |
 
+<!-- review:begin za-lt-20261225-ritonavir-1 -->
+
+## Registered Clinical Trials in South Africa
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Ritonavir is an intervention and at least one trial site is in South Africa. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in South Africa? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in South Africa | Period |
+|------|------|------|------|------|------|------|
+| [NCT00342355](https://clinicaltrials.gov/study/NCT00342355) | Antiretroviral Therapy for Advanced HIV Disease in South Africa | Phase 4 | Completed | 1771 | South African Military Health Services (SAMHS) · Umtata Sickbay · 3 Military Hospital and 4 more | 2004-01 – 2008-08 |
+| [NCT03017872](https://clinicaltrials.gov/study/NCT03017872) | Dolutegravir and Darunavir Evaluation in Adults Failing Therapy | Phase 4 | Unknown | 831 | Desmond Tutu HIV Foundation · Clinical HIV Research Unit (CHRU), Wits Health Consotium (Pty) Ltd · Perinatal HIV Research Unit (PHRU), Chris Hani Baragwanath Hospital | 2017-11-23 – 2023-10-31 |
+| [NCT00931463](https://clinicaltrials.gov/study/NCT00931463) | A Trial of 2 Options for Second Line Combination Antiretroviral Therapy Following Virological Failure of a Standard Non-nucleoside Reverse Transcripta… | Phase 4 | Completed | 558 | Josha Research · Desmond Tutu HIV Foundation · Chris Hani Baragwanath Hospital | 2009-09 – 2013-08 |
+| [NCT06337032](https://clinicaltrials.gov/study/NCT06337032) | A Study to Provide Continued Access to Study Drug to Children and Adolescents Who Have Completed Clinical Studies Involving Gilead HIV Treatments | Phase 4 | Recruiting | 350 | University of Stellenbosch · Enhancing Care Foundation · WITS RHI Research Centre and 4 more | 2024-08-27 – 2034-03 |
+| [NCT00055120](https://clinicaltrials.gov/study/NCT00055120) | When to Start Anti-HIV Drugs in Patients With Opportunistic Infections | Phase 4 | Completed | 283 | University of Witwatersrand | 2003-03 – 2007-08 |
+| [NCT01513122](https://clinicaltrials.gov/study/NCT01513122) | Bone and Body Comp: A Sub Study of the SECOND-LINE Study | Phase 4 | Completed | 210 | JOSHA Research · Desmond Tutu HIV Foundation · Chris Hani Baragwanath Hospital | 2010-02 – 2013-08 |
+| [NCT01637558](https://clinicaltrials.gov/study/NCT01637558) | Optimal Dosing of 1st Line Antituberculosis and Antiretroviral Drugs in Children (a Pharmacokinetic Study) | Phase 4 | Completed | 200 | Red Cross Childrens Hospital · KIDCRU, Tygerberg Hospital, Department of Paediatrics and Child Health, Stellenbosch University, South Africa. · Desmond Tutu Centre | 2012-11 – 2017-07-31 |
+| [NCT03675815](https://clinicaltrials.gov/study/NCT03675815) | Body Composition Sub-study of the D2EFT Trial | Phase 4 | Completed | 155 | Perinatal HIV Research Unit, Chris Hani Baragwanath Hospital · Clinical HIV Research Unit, Helen Joseph Hospital · Desmond Tutu HIV Foundation | 2019-12-05 – 2024-01-15 |
+| [NCT01691794](https://clinicaltrials.gov/study/NCT01691794) | Safety Sudy of Atazanavir Boosted With Ritonavir in the Treatment of HIV Infection in Pediatric Patients | Phase 4 | Completed | 108 | Local Institution | 2012-11-30 – 2017-02-20 |
+| [NCT02348177](https://clinicaltrials.gov/study/NCT02348177) | Pharmacokinetics of Lopinavir/Ritonavir Superboosting in Infants and Young Children Co-infected With HIV and TB | Phase 4 | Completed | 96 | The Children's Infectious Disease Clinical Research Unit; University of Stellenbosch · Enhancing Care Foundation; Wendworth Hospital · Perinatal HIV Research Unit and 2 more | 2013-01 – 2016-12 |
+| [NCT04381936](https://clinicaltrials.gov/study/NCT04381936) | Randomised Evaluation of COVID-19 Therapy | Phase 3 | Recruiting | 70000 | Wits Health Consortium | 2020-03-19 – 2038-09-30 |
+| [NCT01061151](https://clinicaltrials.gov/study/NCT01061151) | Evaluating Strategies to Reduce Mother-to-Child Transmission of HIV Infection in Resource-Limited Countries | Phase 3 | Completed | 3747 | Soweto IMPAACT CRS · Shandukani Research CRS · Durban Paediatric HIV CRS and 2 more | 2011-03-01 – 2016-09-30 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]South Africa AND AREA[StudyType]INTERVENTIONAL) — 53 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end za-lt-20261225-ritonavir-1 -->
+
 ## South Africa Market Information
 
 No approved-indication text is available in the data compiled for this report. Essential Medicines List status is not stated in the data.
@@ -112,6 +137,33 @@ No approved-indication text is available in the data compiled for this report. E
 Showing 5 of 60 registrations (valid registrations first).
 
 <!-- licenses:end -->
+
+<!-- review:begin za-lf-20261225-ritonavir-1 -->
+
+## South Africa Registration Facts
+
+This table is generated by programme from the South African registration data used in this report. For Ritonavir the data hold 60 registrations, of which 50 are current and 10 are no longer on the register. The counts below cover current registrations only, and the text in the Item column is copied from the source data without rewriting.
+
+| Category | Item (as recorded by SAHPRA) | Current registrations |
+|------|------|------|
+| Dosage form | tablet | 33 |
+| Dosage form | Fct | 7 |
+| Dosage form | sachet | 4 |
+| Dosage form | capsule | 4 |
+| Dosage form | syrup | 1 |
+| Pharmacological classification | 20.2.8 Antiviral agents and | 27 |
+| Formulation | Combination product | 42 |
+| Formulation | Single-ingredient product | 8 |
+| Registration holder | Hetero Drugs South Africa (Pty) Ltd | 13 |
+| Registration holder | Viatris Healthcare (Pty) Ltd | 9 |
+| Registration holder | Abbvie (Pty) Ltd | 5 |
+| Registration holder | Cipla Medpro Manufacturing (Pty) Ltd | 3 |
+| Registration holder | Pharmacare Limited û Woodmead | 2 |
+| Registration holder | Other items: 13 | 17 |
+
+Source: SAHPRA registration data (medapps export, with the Medicine Price Registry where noted) as used in this report, counted over 50 current registrations. The programme recounts this table whenever the registration data change. Accessed 2026-12-25.
+
+<!-- review:end za-lf-20261225-ritonavir-1 -->
 
 ## Safety Considerations
 
@@ -145,6 +197,8 @@ Below is the review log for this page: statements checked against SAHPRA registr
 | 2026-11-05 | Removed: "All 9 registrations are valid single-ingredient licences" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-05 | Removed: "Four further registrations (Emcovir, Paxlovid, Quadrimune, Lopimune 40/10 Oral Pellets) are also valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Norvir (ritonavir) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2849298e-de6e-47bb-8194-56e075b33fc3) |
+| 2026-12-25 | Registration facts for South Africa (counted over 50 current registrations) | Added a sourced section | [SAHPRA registered health products (medapps export)](https://www.sahpra.org.za/registered-health-products/) |
+| 2026-12-25 | Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -91,6 +91,26 @@ No literature was found for benign paroxysmal torticollis of infancy. The litera
 | [11920152](https://pubmed.ncbi.nlm.nih.gov/11920152/) | 2002 | Review (other drug class) | Mol Psychiatry | Substituted benzamides in dysthymia; contextual only, not olanzapine |
 | [34727399](https://pubmed.ncbi.nlm.nih.gov/34727399/) | 2021 | Systematic review (other drug) | Hum Psychopharmacol | Amisulpride for depressive symptoms; contextual only, not olanzapine |
 
+<!-- review:begin za-lt-20261225-olanzapine-1 -->
+
+## Registered Clinical Trials in South Africa
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Olanzapine is an intervention and at least one trial site is in South Africa. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in South Africa? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in South Africa | Period |
+|------|------|------|------|------|------|------|
+| [NCT00088465](https://clinicaltrials.gov/study/NCT00088465) | Open-Label Study of Intramuscular Olanzapine Depot in Patients With Schizophrenia or Schizoaffective Disorder | Phase 3 | Completed | 931 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2004-08 – 2010-12 |
+| [NCT00958568](https://clinicaltrials.gov/study/NCT00958568) | A Study in Relapse Prevention of Treatment-Resistant Depression | Phase 3 | Completed | 892 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2009-08 – 2012-03 |
+| [NCT00490971](https://clinicaltrials.gov/study/NCT00490971) | A Study to Evaluate the Effectiveness and Safety of Extended-Release (ER) Paliperidone Compared With Placebo in Delaying the Recurrence of Symptoms in… | Phase 3 | Completed | 768 | Cape Town · Durban Kn · Johannesburg and 1 more | 2006-05 – 2010-04 |
+| [NCT00391222](https://clinicaltrials.gov/study/NCT00391222) | A Study to Evaluate the Efficacy and Safety of Risperidone for the Prevention of Mood Episodes in the Treatment of Patients With Bipolar I Disorder | Phase 3 | Completed | 585 | Bloemfontein · Cape Town · Durban and 1 more | 2006-11 – 2009-04 |
+| [NCT00645099](https://clinicaltrials.gov/study/NCT00645099) | A 6 Month Study to Compare the Metabolic Effects of Paliperidone ER and Olanzapine in Patients With Schizophrenia | Phase 3 | Completed | 462 | Cape Town · Johannesburg | 2007-10 – 2009-04 |
+| [NCT00520923](https://clinicaltrials.gov/study/NCT00520923) | A Study for Participants With Schizophrenia | Phase 2 | Completed | 669 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2007-09 – 2008-10 |
+| [NCT00728195](https://clinicaltrials.gov/study/NCT00728195) | An Efficacy and Safety Study of 3 Fixed Doses of JNJ-37822681 in Participants With Schizophrenia | Phase 2 | Completed | 498 | Cape Town · Centurion Gauteng · Pretoria | 2008-11 – 2010-02 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]South Africa AND AREA[StudyType]INTERVENTIONAL) — 7 trials found, 7 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end za-lt-20261225-olanzapine-1 -->
+
 ## South Africa Market Information
 
 <!-- licenses:begin -->
@@ -114,6 +134,35 @@ Essential Medicines List (EML) status is not covered in the data compiled for th
 > **Review correction (2026-11-05)**: Originally stated: "All 4 registrations are valid single-ingredient products. Essential Medicines List (EML) status is not covered in the data compiled for this report." Removed: the number or status of registrations stated here did not match the SAHPRA registration data as of 2026-11-05, after registrations were matched by ingredient. The Quick Overview and the table under South Africa Market Information show the current figures. Source: [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/).
 
 <!-- review:end za-lic-20261105-olanzapine-1 -->
+
+<!-- review:begin za-lf-20261225-olanzapine-1 -->
+
+## South Africa Registration Facts
+
+This table is generated by programme from the South African registration data used in this report. For Olanzapine the data hold 89 registrations, of which 80 are current and 9 are no longer on the register. The counts below cover current registrations only, and the text in the Item column is copied from the source data without rewriting.
+
+| Category | Item (as recorded by SAHPRA) | Current registrations |
+|------|------|------|
+| Dosage form | tablet | 57 |
+| Dosage form | Fct | 9 |
+| Dosage form | Mlt | 5 |
+| Dosage form | Odt | 5 |
+| Dosage form | injection | 2 |
+| Dosage form | effervescent tablet | 1 |
+| Dosage form | tablets | 1 |
+| Pharmacological classification | 2.6.5 Miscellaneous structures | 51 |
+| Formulation | Single-ingredient product | 79 |
+| Formulation | Combination product | 1 |
+| Registration holder | Pharmacare Limited û Woodmead | 8 |
+| Registration holder | Ascendis Pharma (Pty) Ltd | 8 |
+| Registration holder | Jubilant Pharma SA (Pty) Ltd | 7 |
+| Registration holder | Macleods Pharmaceuticals SA (Pty) Ltd | 7 |
+| Registration holder | Equity Pharmaceutical (Pty) Ltd | 6 |
+| Registration holder | Other items: 12 | 37 |
+
+Source: SAHPRA registration data (medapps export, with the Medicine Price Registry where noted) as used in this report, counted over 80 current registrations. The programme recounts this table whenever the registration data change. Accessed 2026-12-25.
+
+<!-- review:end za-lf-20261225-olanzapine-1 -->
 
 ## Safety Considerations
 
@@ -153,6 +202,8 @@ Below is the review log for this page: statements checked against SAHPRA registr
 |------|------|------|------|
 | 2026-11-05 | Removed: "All 4 registrations are valid single-ingredient products" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Weltruza (olanzapine) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a23e99c7-fb76-46d2-95af-e03d5a4d1f2c) |
+| 2026-12-25 | Registration facts for South Africa (counted over 80 current registrations) | Added a sourced section | [SAHPRA registered health products (medapps export)](https://www.sahpra.org.za/registered-health-products/) |
+| 2026-12-25 | Registered clinical trials in South Africa: 7 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

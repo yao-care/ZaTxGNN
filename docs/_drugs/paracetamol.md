@@ -44,6 +44,22 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 | South Africa Market Status | Marketed (valid licences: 386 of 559; 13 of the valid not confirmed by SAHPRA) |
 | Number of SAHPRA Registrations | 559 (valid: 386, of which 13 not confirmed by SAHPRA) |
 
+<!-- review:begin za-lt-20261225-paracetamol-1 -->
+
+## Registered Clinical Trials in South Africa
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Paracetamol is an intervention and at least one trial site is in South Africa. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in South Africa? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in South Africa | Period |
+|------|------|------|------|------|------|------|
+| [NCT04963296](https://clinicaltrials.gov/study/NCT04963296) | A Study to Evaluate the Efficacy and Safety of Obinutuzumab in Participants With Systemic Lupus Erythematosus | Phase 3 | Active Not Recruiting | 303 | Panorama Medical Center · Emmed Research · Clinical Trials Network Helderberg and 1 more | 2021-10-26 – 2028-03-13 |
+| [NCT04532931](https://clinicaltrials.gov/study/NCT04532931) | Four Different Experimental Drug Regimens to Standard of Care for the Treatment of Symptomatic Outpatients With COVID-19 | Phase 2 | Completed | 192 | Ezintsha, Wits Reproductive Health & HIV Institute University of the Witwatersrand | 2020-09-03 – 2021-08-23 |
+| [NCT05039619](https://clinicaltrials.gov/study/NCT05039619) | A Study to Evaluate the Efficacy, Safety, and Pharmacokinetics of Obinutuzumab in Adolescents With Active Class III or IV Lupus Nephritis and the Safe… | Phase 2 | Recruiting | 40 | Red Cross War Memorial Children?s Hospital · Groote Schuur Hospital · Panaroma Medical Center | 2022-05-12 – 2030-06-14 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]South Africa AND AREA[StudyType]INTERVENTIONAL) — 3 trials found, 3 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end za-lt-20261225-paracetamol-1 -->
+
 ## South Africa Market Information
 
 The examples below are single-ingredient registrations recorded as valid.
@@ -63,6 +79,18 @@ Paracetamol is also registered in combination products. Those registrations shou
 ## Safety Considerations
 
 Please refer to the SAHPRA-approved Professional Information (PI) for safety information. Report adverse drug reactions to SAHPRA.
+
+<!-- review:begin log -->
+
+## Review Log
+
+Below is the review log for this page: statements checked against SAHPRA registration data (the SAHPRA medicine register export). Corrections are limited to basic factual statements; model predictions, evidence levels, and conclusions were not rewritten.
+
+| Review date | Item | Action | Source |
+|------|------|------|------|
+| 2026-12-25 | Registered clinical trials in South Africa: 3 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
 
 ## Disclaimer
 

@@ -83,6 +83,31 @@ None of these publications addresses respiratory malformation treated with tiotr
 | [40850565](https://pubmed.ncbi.nlm.nih.gov/40850565/) | 2025 | Preclinical | Chem Biol Interact | Cholinergic mechanisms of ventilatory dysfunction in mice exposed to a nerve agent |
 | [33787023](https://pubmed.ncbi.nlm.nih.gov/33787023/) | 2021 | Case report | Rev Fac Cien Med Univ Nac Cordoba | COVID-19 in a young patient with pectus excavatum, a chest-wall deformity with altered lung function |
 
+<!-- review:begin za-lt-20261225-tiotropium-1 -->
+
+## Registered Clinical Trials in South Africa
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Tiotropium is an intervention and at least one trial site is in South Africa. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in South Africa? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in South Africa | Period |
+|------|------|------|------|------|------|------|
+| [NCT00975195](https://clinicaltrials.gov/study/NCT00975195) | Inhaled Corticosteroid Withdrawal in Patients With Chronic Obstructive Pulmonary Disease | Phase 4 | Completed | 2488 | 352.2046.27002 Boehringer Ingelheim Investigational Site · 352.2046.27001 Boehringer Ingelheim Investigational Site · 352.2046.27003 Boehringer Ingelheim Investigational Site and 4 more | 2009-02 – 2013-07 |
+| [NCT00239421](https://clinicaltrials.gov/study/NCT00239421) | A Six-week Study Comparing the Efficacy and Safety of Tiotropium Plus Formoterol to Salmeterol Plus Fluticasone in Chronic Obstructive Pulmonary Disea… | Phase 4 | Completed | 605 | Tiervlei Trial Centre · Boehringer Ingelheim Investigational Site · UCT Lung Institute and 2 more | 2003-11 – 2004-09 |
+| [NCT00152984](https://clinicaltrials.gov/study/NCT00152984) | Efficacy and Safety of Tiotropium in Patients With COPD and Concomitant Diagnosis of Asthma | Phase 4 | Completed | 472 | Boehringer Ingelheim Investigational Site | 2004-12 – 2006-04 |
+| [NCT00239499](https://clinicaltrials.gov/study/NCT00239499) | Pilot Study Comparing Tiotropium (Spiriva) to Salmeterol (Serevent) Plus Fluticasone (Flixotide) in Chronic Obstructive Pulmonary Disease (COPD) | Phase 4 | Completed | 107 | Tijger Trial Centre · Boehringer Ingelheim Investigational Site · UCT Lung Institute and 5 more | 2003-09 – 2004-08 |
+| [NCT01126437](https://clinicaltrials.gov/study/NCT01126437) | Comparison of Tiotropium in the HandiHaler Versus the Respimat in Chronic Obstructive Pulmonary Disease | Phase 3 | Completed | 17183 | 205.452.27002 Boehringer Ingelheim Investigational Site · 205.452.27010 Boehringer Ingelheim Investigational Site · 205.452.27001 Boehringer Ingelheim Investigational Site and 11 more | 2010-05 – 2013-05 |
+| [NCT02296138](https://clinicaltrials.gov/study/NCT02296138) | Comparing the Efficacy of Tiotropium + Olodaterol (5/5 µg) Fixed Dose Combination (FDC) Over Tiotropium 5µg in Reducing Moderate to Severe Exacerbatio… | Phase 3 | Completed | 7903 | 1237.19.27001 Boehringer Ingelheim Investigational Site · 1237.19.27002 Boehringer Ingelheim Investigational Site · 1237.19.27003 Boehringer Ingelheim Investigational Site and 7 more | 2015-01-13 – 2017-03-29 |
+| [NCT00144339](https://clinicaltrials.gov/study/NCT00144339) | Evaluation of the Long- Term Effects of Spiriva on Lung Function in COPD Patients | Phase 3 | Completed | 5993 | 205.235.2908 · 205.235.2910 · 205.235.2912 and 8 more | 2002-12 |
+| [NCT00387088](https://clinicaltrials.gov/study/NCT00387088) | Tiotropium / Respimat One Year Study in COPD. | Phase 3 | Completed | 3991 | 205.372.27002 Boehringer Ingelheim Investigational Site · 205.372.27001 Boehringer Ingelheim Investigational Site · 205.372.27004 Boehringer Ingelheim Investigational Site and 5 more | 2006-09 |
+| [NCT00845728](https://clinicaltrials.gov/study/NCT00845728) | Exacerbation Study | Phase 3 | Completed | 3439 | Novartis Investigative Site | 2009-03 – 2012-07 |
+| [NCT01431287](https://clinicaltrials.gov/study/NCT01431287) | Tiotropium +Olodaterol Fixed Dose Combination (FDC) Versus Tiotropium and Olodaterol in Chronic Obstructive Pulmonary Disease (COPD) | Phase 3 | Completed | 2539 | 1237.6.27002 Boehringer Ingelheim Investigational Site · 1237.6.27001 Boehringer Ingelheim Investigational Site · 1237.6.27003 Boehringer Ingelheim Investigational Site and 2 more | 2011-09 – 2013-11 |
+| [NCT01120691](https://clinicaltrials.gov/study/NCT01120691) | Effect of QVA149 Versus NVA237 and Tiotropium on Chronic Obstructive Pulmonary Disorder (COPD) Exacerbations | Phase 3 | Completed | 2224 | Novartis Investigative Site | 2010-04 – 2012-07 |
+| [NCT01202188](https://clinicaltrials.gov/study/NCT01202188) | A Study to Assess the Efficacy, Safety and Tolerability of Once-daily (q.d.) QVA149 in Patients With Moderate to Severe Chronic Obstructive Pulmonary… | Phase 3 | Completed | 2144 | Novartis Investigative Site | 2010-09 – 2012-03 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]South Africa AND AREA[StudyType]INTERVENTIONAL) — 29 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end za-lt-20261225-tiotropium-1 -->
+
 ## South Africa Market Information
 
 Tiotropium is marketed in South Africa. The indication text is not recorded in the local data for any of them.
@@ -108,6 +133,26 @@ Showing 5 of 9 registrations (valid registrations first).
 <!-- licenses:end -->
 
 Essential Medicines List status is not available in the data compiled for this report.
+
+<!-- review:begin za-lf-20261225-tiotropium-1 -->
+
+## South Africa Registration Facts
+
+This table is generated by programme from the South African registration data used in this report. For Tiotropium the data hold 9 registrations, of which 6 are current and 3 are no longer on the register. The counts below cover current registrations only, and the text in the Item column is copied from the source data without rewriting.
+
+| Category | Item (as recorded by SAHPRA) | Current registrations |
+|------|------|------|
+| Dosage form | capsule | 4 |
+| Dosage form | Kit | 2 |
+| Pharmacological classification | 10.2.1 Inhalants | 3 |
+| Formulation | Single-ingredient product | 6 |
+| Registration holder | Cipla Medpro (Pty) Ltd | 3 |
+| Registration holder | Ingelheim Pharmaceuticals (Pty) Ltd û Ferndale | 2 |
+| Registration holder | Activo Health (Pty) Ltd | 1 |
+
+Source: SAHPRA registration data (medapps export, with the Medicine Price Registry where noted) as used in this report, counted over 6 current registrations. The programme recounts this table whenever the registration data change. Accessed 2026-12-25.
+
+<!-- review:end za-lf-20261225-tiotropium-1 -->
 
 ## Safety Considerations
 
@@ -159,6 +204,8 @@ Below is the review log for this page: statements checked against SAHPRA registr
 |------|------|------|------|
 | 2026-11-05 | Removed: "Two registrations are valid and two are cancelled" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Spiriva Handihaler (tiotropium bromide) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=820839ef-e53d-47e8-a3b9-d911ff92e6a9) |
+| 2026-12-25 | Registration facts for South Africa (counted over 6 current registrations) | Added a sourced section | [SAHPRA registered health products (medapps export)](https://www.sahpra.org.za/registered-health-products/) |
+| 2026-12-25 | Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

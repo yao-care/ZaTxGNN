@@ -81,6 +81,31 @@ There is no literature for the top-ranked prediction (feline AIDS). The table be
 | [11435599](https://pubmed.ncbi.nlm.nih.gov/11435599/) | 2001 | In vitro study (related retrovirus) | J Virol | Susceptibility of human foamy virus to dideoxynucleosides. Only zidovudine was as effective as against HIV-1. |
 | [9021177](https://pubmed.ncbi.nlm.nih.gov/9021177/) | 1997 | In vitro study (different compound) | Antimicrob Agents Chemother | Concerns the macrolide SRR-SB3, not stavudine. Limited relevance. |
 
+<!-- review:begin za-lt-20261225-stavudine-1 -->
+
+## Registered Clinical Trials in South Africa
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Stavudine is an intervention and at least one trial site is in South Africa. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in South Africa? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in South Africa | Period |
+|------|------|------|------|------|------|------|
+| [NCT00342355](https://clinicaltrials.gov/study/NCT00342355) | Antiretroviral Therapy for Advanced HIV Disease in South Africa | Phase 4 | Completed | 1771 | South African Military Health Services (SAMHS) · Umtata Sickbay · 3 Military Hospital and 4 more | 2004-01 – 2008-08 |
+| [NCT00055120](https://clinicaltrials.gov/study/NCT00055120) | When to Start Anti-HIV Drugs in Patients With Opportunistic Infections | Phase 4 | Completed | 283 | University of Witwatersrand | 2003-03 – 2007-08 |
+| [NCT01601899](https://clinicaltrials.gov/study/NCT01601899) | Differences Between Stavudine and Tenofovir Each Combined With Lamivudine and Efavirenz in SA HIV-infected Patients | Phase 4 | Terminated | 60 | Themba Lethu Clinic, Helen Joseph Hospital, Auckland Park | 2008-10 – 2010-12 |
+| [NCT00074581](https://clinicaltrials.gov/study/NCT00074581) | Preventing Sexual Transmission of HIV With Anti-HIV Drugs | Phase 3 | Completed | 3526 | Soweto HPTN CRS · Wits Helen Joseph Hospital CRS (Wits HJH CRS) | 2005-02 – 2015-05 |
+| [NCT02670772](https://clinicaltrials.gov/study/NCT02670772) | Dose Optimisation of Stavudine for the Treatment of HIV Infection | Phase 3 | Completed | 1077 | Charlotte Maxeke Johannesburg Academic Hospital | 2012-07 – 2015-12 |
+| [NCT00116298](https://clinicaltrials.gov/study/NCT00116298) | Rollover Study for Zerit (Stavudine) ER Studies (-096, -099) | Phase 3 | Completed | 900 | Local Institution | 2001-01 – 2005-01 |
+| [NCT00050895](https://clinicaltrials.gov/study/NCT00050895) | Comparing the Safety, Effectiveness, and Tolerability of Three Anti-HIV Drug Regimens for Treatment-Naive Patients | Phase 3 | Completed | 775 | Durban Adult HIV CRS | 2006-03 |
+| [NCT00005918](https://clinicaltrials.gov/study/NCT00005918) | Effectiveness and Safety of Two Forms of Stavudine in HIV-Infected Patients | Phase 3 | Completed | 730 | Tygerberg Hosp · Chris Hani Baragwanath Hosp · Innovir Institute / Saffer House and 2 more | 2000-06 – 2002-04 |
+| [NCT00004583](https://clinicaltrials.gov/study/NCT00004583) | A Phase III Study Comparing Two Different Anti-HIV Drug Combinations in HIV-Positive Patients Without Previous Anti-HIV Drug Therapy | Phase 3 | Completed | 660 | Miller · Cyrildene · Wits Medical School | 1999-03 |
+| [NCT01146873](https://clinicaltrials.gov/study/NCT01146873) | Treatment Options for Protease Inhibitor-exposed Children | Phase 3 | Completed | 300 | Rahima Moosa Mother and Child Hospital | 2010-07 – 2014-12 |
+| [NCT00036452](https://clinicaltrials.gov/study/NCT00036452) | A Study to Compare Anti-HIV Drugs Given Twice a Day or Once a Day, With or Without Direct Observation | Phase 2 | Completed | 402 | Wits HIV CRS | 2006-01 |
+| [NCT00017992](https://clinicaltrials.gov/study/NCT00017992) | Emtricitabine Given Once A Day With Other Anti-HIV Drugs in Children With HIV | Phase 2 | Unknown | 100 | Perinatal HIV Research UNIT · Infectious Diseases Clinincal Trial Unit | – |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]South Africa AND AREA[StudyType]INTERVENTIONAL) — 14 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end za-lt-20261225-stavudine-1 -->
+
 ## South Africa Market Information
 
 <!-- licenses:begin -->
@@ -104,6 +129,26 @@ The data compiled for this report do not state Essential Medicines List (EML) st
 > **Review correction (2026-11-05)**: Originally stated: "Both registrations are currently valid, and both are oral tablets. The data compiled for this report do not state Essential Medicines List (EML) status." Removed: the number or status of registrations stated here did not match the SAHPRA registration data as of 2026-11-05, after registrations were matched by ingredient. The Quick Overview and the table under South Africa Market Information show the current figures. Source: [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/).
 
 <!-- review:end za-lic-20261105-stavudine-1 -->
+
+<!-- review:begin za-lf-20261225-stavudine-1 -->
+
+## South Africa Registration Facts
+
+This table is generated by programme from the South African registration data used in this report. For Stavudine the data hold 35 registrations, of which 12 are current and 23 are no longer on the register. The counts below cover current registrations only, and the text in the Item column is copied from the source data without rewriting.
+
+| Category | Item (as recorded by SAHPRA) | Current registrations |
+|------|------|------|
+| Dosage form | capsule | 6 |
+| Dosage form | tablet | 5 |
+| Dosage form | solution | 1 |
+| Pharmacological classification | 20.2.8 Antiviral agents and | 8 |
+| Formulation | Single-ingredient product | 7 |
+| Formulation | Combination product | 5 |
+| Registration holder | Pharmacare Limited û Woodmead | 8 |
+
+Source: SAHPRA registration data (medapps export, with the Medicine Price Registry where noted) as used in this report, counted over 12 current registrations. The programme recounts this table whenever the registration data change. Accessed 2026-12-25.
+
+<!-- review:end za-lf-20261225-stavudine-1 -->
 
 ## Safety Considerations
 
@@ -150,6 +195,8 @@ Below is the review log for this page: statements checked against SAHPRA registr
 |------|------|------|------|
 | 2026-11-05 | Removed: "Both registrations are currently valid, and both are oral tablets" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available for this drug" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL991 (stavudine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL991) |
+| 2026-12-25 | Registration facts for South Africa (counted over 12 current registrations) | Added a sourced section | [SAHPRA registered health products (medapps export)](https://www.sahpra.org.za/registered-health-products/) |
+| 2026-12-25 | Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

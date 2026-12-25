@@ -84,6 +84,31 @@ Currently no related clinical trials registered for feline acquired immunodefici
 
 ---
 
+<!-- review:begin za-lt-20261225-rilpivirine-1 -->
+
+## Registered Clinical Trials in South Africa
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Rilpivirine is an intervention and at least one trial site is in South Africa. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in South Africa? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in South Africa | Period |
+|------|------|------|------|------|------|------|
+| [NCT03299049](https://clinicaltrials.gov/study/NCT03299049) | Efficacy, Safety and Tolerability Study of Long-acting Cabotegravir Plus Long-acting Rilpivirine (CAB LA + RPV LA) in Human-immunodeficiency Virus-1 (… | Phase 3 | Active Not Recruiting | 1049 | GSK Investigational Site | 2017-10-27 – 2029-12-31 |
+| [NCT02938520](https://clinicaltrials.gov/study/NCT02938520) | Study to Evaluate the Efficacy, Safety, and Tolerability of Long-acting Intramuscular Cabotegravir and Rilpivirine for Maintenance of Virologic Suppre… | Phase 3 | Active Not Recruiting | 631 | GSK Investigational Site | 2016-10-27 – 2029-12-31 |
+| [NCT02951052](https://clinicaltrials.gov/study/NCT02951052) | Study Evaluating the Efficacy, Safety, and Tolerability of Switching to Long-acting Cabotegravir Plus Long-acting Rilpivirine From Current Antiretrovi… | Phase 3 | Active Not Recruiting | 618 | GSK Investigational Site | 2016-10-28 – 2029-12-31 |
+| [NCT05546242](https://clinicaltrials.gov/study/NCT05546242) | Improving HIV-1 Control in Africa With Long Acting Antiretrovirals | Phase 3 | Completed | 540 | Desmond Tutu Health Foundation · CAPRISA | 2022-12-08 – 2026-03-20 |
+| [NCT01266902](https://clinicaltrials.gov/study/NCT01266902) | A Trial With TMC278-TIDP6-C222 for Continued TMC278 Access in Patients Infected With Human Immunodeficiency Virus-1 | Phase 3 | Completed | 482 | Bloemfontein · Dundee · Durban and 4 more | 2011-02 – 2020-02 |
+| [NCT05154747](https://clinicaltrials.gov/study/NCT05154747) | Long-Acting Treatment in Adolescents (LATA) | Phase 3 | Unknown | 476 | Enhancing Care Foundation King Edward VIII Hospital | 2023-06-22 – 2026-03 |
+| [NCT01709084](https://clinicaltrials.gov/study/NCT01709084) | A Clinical Trial Comparing the Efficacy of Tenofovir Disoproxil Fumarate/Emtricitabine/Rilpivirine (TDF/FTC/RPV) Versus TDF/FTC/Efavirenz (TDF/FTC/EFV… | Phase 3 | Completed | 426 | Bloemfontein · Johannesburg · Soweto and 2 more | 2013-10-02 – 2020-07-02 |
+| [NCT05896748](https://clinicaltrials.gov/study/NCT05896748) | Study to Assess the Effects of Cabotegravir (CAB) and Rilpivirine (RPV) Long-Acting (LA) Injections Following Sub-cutaneous (SC) Administration Compar… | Phase 3 | Completed | 94 | GSK Investigational Site | 2022-11-08 – 2023-09-14 |
+| [NCT03497676](https://clinicaltrials.gov/study/NCT03497676) | More Options for Children and Adolescents (MOCHA): Oral and Long-Acting Injectable Cabotegravir and Rilpivirine in HIV-Infected Children and Adolescen… | Phase 1/2 | Completed | 168 | Famcru Crs · Wits RHI Shandukani Research Centre CRS · Soweto CRS, Site 8052 and 1 more | 2019-04-03 – 2025-04-22 |
+| [NCT02165202](https://clinicaltrials.gov/study/NCT02165202) | Phase II Safety and Acceptability of an Investigational Injectable Product, TMC278LA, for Pre-Exposure Prophylaxis | Phase 2 | Completed | 136 | Emavundleni Clinical Research Site | 2014-10 – 2017-03-09 |
+| [NCT00799864](https://clinicaltrials.gov/study/NCT00799864) | A Study to Evaluate the Pharmacokinetics, Safety, Tolerability, and Antiviral Activity of Rilpivirine (TMC278) in Human Immunodeficiency Virus Infecte… | Phase 2 | Completed | 54 | Bloemfontein · Dundee · Middelburg and 3 more | 2011-01 – 2022-08 |
+| [NCT02494986](https://clinicaltrials.gov/study/NCT02494986) | A Roll-over Study With Rilpivirine for Human Immunodeficiency Virus Type 1 (HIV-1) Infected Participants Who Participated in Rilpivirine Pediatric Stu… | Phase 2 | Completed | 48 | Bloemfontein · Dundee | 2015-07-06 – 2026-08-18 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]South Africa AND AREA[StudyType]INTERVENTIONAL) — 13 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end za-lt-20261225-rilpivirine-1 -->
+
 ## South Africa Market Information
 
 <!-- licenses:begin -->
@@ -109,6 +134,28 @@ Essential Medicines List (EML) inclusion status was not available in the data co
 <!-- review:end za-lic-20261105-rilpivirine-1 -->
 
 ---
+
+<!-- review:begin za-lf-20261225-rilpivirine-1 -->
+
+## South Africa Registration Facts
+
+This table is generated by programme from the South African registration data used in this report. For Rilpivirine the data hold 10 registrations, of which 10 are current and 0 are no longer on the register. The counts below cover current registrations only, and the text in the Item column is copied from the source data without rewriting.
+
+| Category | Item (as recorded by SAHPRA) | Current registrations |
+|------|------|------|
+| Dosage form | tablet | 5 |
+| Dosage form | Fct | 3 |
+| Pharmacological classification | 20.2.8 Antiviral agents and | 2 |
+| Formulation | Combination product | 7 |
+| Formulation | Single-ingredient product | 3 |
+| Registration holder | Janssen Pharmaceutica (Pty) Ltd | 3 |
+| Registration holder | Viatris Healthcare (Pty) Ltd | 3 |
+| Registration holder | Cipla Medpro Manufacturing (Pty) Ltd | 2 |
+| Registration holder | Cipla Medpro (Pty) Ltd | 2 |
+
+Source: SAHPRA registration data (medapps export, with the Medicine Price Registry where noted) as used in this report, counted over 10 current registrations. The programme recounts this table whenever the registration data change. Accessed 2026-12-25.
+
+<!-- review:end za-lf-20261225-rilpivirine-1 -->
 
 ## Safety Considerations
 
@@ -149,6 +196,8 @@ Below is the review log for this page: statements checked against SAHPRA registr
 |------|------|------|------|
 | 2026-11-05 | Removed: "All three registrations are valid single-ingredient products" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Edurant (rilpivirine hydrochloride) prescribing information, Janssen Products, LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=03880372-2c68-45c6-a53a-f420c49541d6) |
+| 2026-12-25 | Registration facts for South Africa (counted over 10 current registrations) | Added a sourced section | [SAHPRA registered health products (medapps export)](https://www.sahpra.org.za/registered-health-products/) |
+| 2026-12-25 | Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

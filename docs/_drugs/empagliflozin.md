@@ -74,6 +74,31 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin za-lt-20261225-empagliflozin-1 -->
+
+## Registered Clinical Trials in South Africa
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Empagliflozin is an intervention and at least one trial site is in South Africa. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in South Africa? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in South Africa | Period |
+|------|------|------|------|------|------|------|
+| [NCT04381936](https://clinicaltrials.gov/study/NCT04381936) | Randomised Evaluation of COVID-19 Therapy | Phase 3 | Recruiting | 70000 | Wits Health Consortium | 2020-03-19 – 2038-09-30 |
+| [NCT07064473](https://clinicaltrials.gov/study/NCT07064473) | EASi-PROTKT™ - A Study to Test Vicadrostat (BI 690517) Taken Together With Empagliflozin in People With Type 2 Diabetes, High Blood Pressure, and Card… | Phase 3 | Recruiting | 11800 | Lakeview Hospital · Iatros International · TREAD Research and 23 more | 2025-07-22 – 2029-12-21 |
+| [NCT01131676](https://clinicaltrials.gov/study/NCT01131676) | BI 10773 (Empagliflozin) Cardiovascular Outcome Event Trial in Type 2 Diabetes Mellitus Patients (EMPA-REG OUTCOME). | Phase 3 | Completed | 7064 | 1245.25.76007 Boehringer Ingelheim Investigational Site · 1245.25.76002 Boehringer Ingelheim Investigational Site · 1245.25.76009 Boehringer Ingelheim Investigational Site and 18 more | 2010-07 – 2015-04 |
+| [NCT06424288](https://clinicaltrials.gov/study/NCT06424288) | A Study to Test Whether Vicadrostat in Combination With Empagliflozin Helps People With Heart Failure | Phase 3 | Recruiting | 6712 | Iatros International · Josha Research Centre · TREAD Research and 5 more | 2024-06-17 – 2028-05-22 |
+| [NCT03057951](https://clinicaltrials.gov/study/NCT03057951) | EMPagliflozin outcomE tRial in Patients With chrOnic heaRt Failure With Preserved Ejection Fraction (EMPEROR-Preserved) | Phase 3 | Completed | 5988 | Cardiology Clinical Research · Iatros International · Universitas Hospital Cardiology Research and 10 more | 2017-03-02 – 2021-04-26 |
+| [NCT01167881](https://clinicaltrials.gov/study/NCT01167881) | Efficacy and Safety of Empagliflozin (BI 10773) With Metformin in Patients With Type 2 Diabetes | Phase 3 | Completed | 1549 | 1245.28.76019 Boehringer Ingelheim Investigational Site · 1245.28.76018 Boehringer Ingelheim Investigational Site · 1245.28.76016 Boehringer Ingelheim Investigational Site and 7 more | 2010-08 – 2015-08 |
+| [NCT02580591](https://clinicaltrials.gov/study/NCT02580591) | Empagliflozin as Adjunctive to Insulin Therapy Over 26 Weeks in Patients With T1DM (EASE-3) | Phase 3 | Completed | 977 | LCS Clinical Research Unit · TREAD Research · Dr Hilton Kaplan and 3 more | 2015-12-22 – 2017-09-20 |
+| [NCT01164501](https://clinicaltrials.gov/study/NCT01164501) | Efficacy and Safety of Empagliflozin (BI 10773) in Patients With Type 2 Diabetes and Renal Impairment | Phase 3 | Completed | 741 | 1245.36.76021 Boehringer Ingelheim Investigational Site · 1245.36.76020 Boehringer Ingelheim Investigational Site · 1245.36.76022 Boehringer Ingelheim Investigational Site | 2010-07 – 2012-07 |
+| [NCT01649297](https://clinicaltrials.gov/study/NCT01649297) | A 16 Weeks Study on Efficacy and Safety of Two Doses of Empagliflozin (BI 10773) (Once Daily Versus Twice Daily) in Patients With Type 2 Diabetes Mell… | Phase 2 | Completed | 983 | 1276.10.27004 Boehringer Ingelheim Investigational Site · 1276.10.27003 Boehringer Ingelheim Investigational Site · 1276.10.27006 Boehringer Ingelheim Investigational Site and 3 more | 2012-10 – 2013-12 |
+| [NCT05182840](https://clinicaltrials.gov/study/NCT05182840) | A Study to Test Whether Different Doses of BI 690517 Alone or in Combination With Empagliflozin Improve Kidney Function in People With Chronic Kidney… | Phase 2 | Completed | 714 | Iatros International · Synexus Helderberg Clinical Research Centre · TREAD Research and 5 more | 2022-01-11 – 2023-07-10 |
+| [NCT03152552](https://clinicaltrials.gov/study/NCT03152552) | A Dose Finding Study to Assess the Effect of LIK066 Compared to Placebo or Empagliflozin in Patients With Type 2 Diabetes Mellitus and Heart Failure | Phase 2 | Terminated | 125 | Novartis Investigative Site | 2017-07-25 – 2018-06-06 |
+| [NCT02121483](https://clinicaltrials.gov/study/NCT02121483) | Pharmacokinetic Single Dose Trial of Empagliflozin in Children and Adolescents With Type 2 Diabetes Mellitus | Phase 1 | Completed | 27 | 1245.87.27003 Boehringer Ingelheim Investigational Site · 1245.87.27002 Boehringer Ingelheim Investigational Site | 2014-06 – 2016-02 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]South Africa AND AREA[StudyType]INTERVENTIONAL) — 12 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end za-lt-20261225-empagliflozin-1 -->
+
 ## South Africa Market Information
 
 <!-- licenses:begin -->
@@ -97,6 +122,32 @@ Essential Medicines List (EML) inclusion status is not available in the data com
 > **Review correction (2026-11-05)**: Originally stated: "Essential Medicines List (EML) inclusion status is not available in the data compiled for this report. All three registrations are valid and oral tablets. The Synjardy registration is listed in the records as a single-ingredient entry, but the product name suggests a fixed-dose combination. It should therefore not be used to describe empagliflozin alone." Removed: it described the products as single-ingredient or combination products in a way that did not match the SAHPRA registration data as of 2026-11-05. The Quick Overview and the table under South Africa Market Information show the current figures. Source: [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/).
 
 <!-- review:end za-lic-20261105-empagliflozin-1 -->
+
+<!-- review:begin za-lf-20261225-empagliflozin-1 -->
+
+## South Africa Registration Facts
+
+This table is generated by programme from the South African registration data used in this report. For Empagliflozin the data hold 36 registrations, of which 36 are current and 0 are no longer on the register. The counts below cover current registrations only, and the text in the Item column is copied from the source data without rewriting.
+
+| Category | Item (as recorded by SAHPRA) | Current registrations |
+|------|------|------|
+| Dosage form | tablet | 29 |
+| Dosage form | Fct | 4 |
+| Dosage form | tablaet | 1 |
+| Pharmacological classification | 21.2 Oral hypoglycaemics | 4 |
+| Pharmacological classification | 20.2 Other than antibiotics | 2 |
+| Formulation | Single-ingredient product | 30 |
+| Formulation | Combination product | 6 |
+| Registration holder | Ingelheim Pharmaceuticals (Pty) Ltd û Ferndale | 10 |
+| Registration holder | Zydus Healthcare (Pty) Ltd | 4 |
+| Registration holder | Hetero Drugs South Africa (Pty) Ltd | 4 |
+| Registration holder | Cipla Medpro (Pty) Ltd | 2 |
+| Registration holder | Unicorn Pharmaceuticals (Pty) Ltd | 2 |
+| Registration holder | Other items: 7 | 14 |
+
+Source: SAHPRA registration data (medapps export, with the Medicine Price Registry where noted) as used in this report, counted over 36 current registrations. The programme recounts this table whenever the registration data change. Accessed 2026-12-25.
+
+<!-- review:end za-lf-20261225-empagliflozin-1 -->
 
 ## Safety Considerations
 
@@ -133,6 +184,8 @@ Below is the review log for this page: statements checked against SAHPRA registr
 |------|------|------|------|
 | 2026-11-05 | Removed: "All three registrations are valid and oral tablets. The Synjardy registration is listed in the records as a single-ingredient entry, but the" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Jardiance (empagliflozin) prescribing information, Boehringer Ingelheim Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=faf3dd6a-9cd0-39c2-0d2e-232cb3f67565) |
+| 2026-12-25 | Registration facts for South Africa (counted over 36 current registrations) | Added a sourced section | [SAHPRA registered health products (medapps export)](https://www.sahpra.org.za/registered-health-products/) |
+| 2026-12-25 | Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -70,6 +70,31 @@ Currently no related clinical trials registered.
 
 Currently no related literature available for focal stiff limb syndrome. The only publication retrieved for the wider prediction list (PMID 12720536, a 2003 endosonography study of suspected insulinomas, linked to pancreatic agenesis) does not address glimepiride or the predicted disease and is not relevant evidence.
 
+<!-- review:begin za-lt-20261225-glimepiride-1 -->
+
+## Registered Clinical Trials in South Africa
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Glimepiride is an intervention and at least one trial site is in South Africa. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in South Africa? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in South Africa | Period |
+|------|------|------|------|------|------|------|
+| [NCT00469092](https://clinicaltrials.gov/study/NCT00469092) | Comparison of Biphasic Insulin Aspart 30 Versus Insulin Glargine Both in Combination With Metformin and Glimepiride in Subjects With Type 2 Diabetes | Phase 4 | Completed | 480 | Novo Nordisk Investigational Site | 2007-05 – 2008-04 |
+| [NCT01243424](https://clinicaltrials.gov/study/NCT01243424) | CAROLINA: Cardiovascular Outcome Study of Linagliptin Versus Glimepiride in Patients With Type 2 Diabetes | Phase 3 | Completed | 6103 | Dr. P. Patel · Dr. E. L. Janari · Dr. Vawda and 7 more | 2010-11-11 – 2018-08-21 |
+| [NCT01481116](https://clinicaltrials.gov/study/NCT01481116) | Efficacy and Safety of TAK-875 Compared to Glimepiride When Used With Metformin in Participants With Type 2 Diabetes | Phase 3 | Terminated | 2454 | Port Elizabeth · Bloemfontein · Johannesburg and 9 more | 2012-01 – 2014-04 |
+| [NCT00622284](https://clinicaltrials.gov/study/NCT00622284) | Efficacy and Safety of BI 1356 in Combination With Metformin in Patients With Type 2 Diabetes | Phase 3 | Completed | 1560 | 1218.20.27007 Boehringer Ingelheim Investigational Site · 1218.20.27002 Boehringer Ingelheim Investigational Site · 1218.20.27006 Boehringer Ingelheim Investigational Site and 3 more | 2008-02 |
+| [NCT01167881](https://clinicaltrials.gov/study/NCT01167881) | Efficacy and Safety of Empagliflozin (BI 10773) With Metformin in Patients With Type 2 Diabetes | Phase 3 | Completed | 1549 | 1245.28.76019 Boehringer Ingelheim Investigational Site · 1245.28.76018 Boehringer Ingelheim Investigational Site · 1245.28.76016 Boehringer Ingelheim Investigational Site and 7 more | 2010-08 – 2015-08 |
+| [NCT00318461](https://clinicaltrials.gov/study/NCT00318461) | To Compare the Effect of Liraglutide When Given Together With Metformin With the Effect of Metformin Given Alone and With the Effect of Glimepiride an… | Phase 3 | Completed | 1091 | Novo Nordisk Investigational Site | 2006-05 – 2008-11 |
+| [NCT00838903](https://clinicaltrials.gov/study/NCT00838903) | Efficacy and Safety of Albiglutide in Treatment of Type 2 Diabetes | Phase 3 | Completed | 1049 | GSK Investigational Site | 2009-02 – 2013-04 |
+| [NCT00318422](https://clinicaltrials.gov/study/NCT00318422) | Effect of Liraglutide on Blood Glucose Control in Subjects With Type 2 Diabetes | Phase 3 | Completed | 1041 | Novo Nordisk Investigational Site | 2006-05 – 2007-05 |
+| [NCT00331851](https://clinicaltrials.gov/study/NCT00331851) | Effect of Liraglutide on Blood Glucose Control in Subjects With Type 2 Diabetes | Phase 3 | Completed | 584 | Novo Nordisk Investigational Site | 2006-05 – 2007-04 |
+| [NCT01459809](https://clinicaltrials.gov/study/NCT01459809) | Efficacy and Safety Comparison of Metformin/Glimepiride Combination Versus Each Compound Alone in New Diagnosed Type 2 Diabetes Patients | Phase 3 | Completed | 538 | Investigational Site Number 710-002 · Investigational Site Number 710-001 | 2012-02 – 2014-01 |
+| [NCT01494987](https://clinicaltrials.gov/study/NCT01494987) | Ranolazine When Added to Glimepiride in Subjects With Type 2 Diabetes Mellitus | Phase 3 | Completed | 431 | Newkwa Medical Centre · Drs. Naiker and Naicker Inc. · Centre for Diabetes and Endocrinology Suite 1 and 7 more | 2012-01 – 2013-08 |
+| [NCT01769378](https://clinicaltrials.gov/study/NCT01769378) | Study of How Dulaglutide Compares to Placebo in Participants With Type 2 Diabetes Who Are Also on Sulfonylurea Therapy (AWARD-8) | Phase 3 | Completed | 300 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2013-01 – 2014-12 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]South Africa AND AREA[StudyType]INTERVENTIONAL) — 12 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end za-lt-20261225-glimepiride-1 -->
+
 ## South Africa Market Information
 
 <!-- licenses:begin -->
@@ -93,6 +118,28 @@ Essential Medicines List status is not available in the compiled data.
 > **Review correction (2026-11-05)**: Originally stated: "All three registrations are valid. Essential Medicines List status is not available in the compiled data. The third product, Amaryl Combi, is named as a combination product; its licence is not used here to describe the single-ingredient drug." Removed: it said the registrations were cancelled, not registered, or not valid, which did not match the SAHPRA registration data as of 2026-11-05. The Quick Overview and the table under South Africa Market Information show the current figures. Source: [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/).
 
 <!-- review:end za-lic-20261105-glimepiride-1 -->
+
+<!-- review:begin za-lf-20261225-glimepiride-1 -->
+
+## South Africa Registration Facts
+
+This table is generated by programme from the South African registration data used in this report. For Glimepiride the data hold 46 registrations, of which 31 are current and 15 are no longer on the register. The counts below cover current registrations only, and the text in the Item column is copied from the source data without rewriting.
+
+| Category | Item (as recorded by SAHPRA) | Current registrations |
+|------|------|------|
+| Dosage form | tablet | 31 |
+| Pharmacological classification | 21.2 Oral hypoglycaemics | 25 |
+| Formulation | Single-ingredient product | 31 |
+| Registration holder | Zydus Healthcare (Pty) Ltd | 6 |
+| Registration holder | Austell Pharmaceuticals (Pty) Ltd | 4 |
+| Registration holder | Accord Healthcare (Pty) Ltd | 3 |
+| Registration holder | Oethmaan Biosims (Pty) Ltd | 3 |
+| Registration holder | Viatris Healthcare (Pty) Ltd | 3 |
+| Registration holder | Other items: 2 | 6 |
+
+Source: SAHPRA registration data (medapps export, with the Medicine Price Registry where noted) as used in this report, counted over 31 current registrations. The programme recounts this table whenever the registration data change. Accessed 2026-12-25.
+
+<!-- review:end za-lf-20261225-glimepiride-1 -->
 
 ## Safety Considerations
 
@@ -140,6 +187,8 @@ Below is the review log for this page: statements checked against SAHPRA registr
 | 2026-11-05 | Removed: "All three registrations are valid. The third product, Amaryl Combi, is named as a combination product; its licence is not used here to descr" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-06 | Removed: "for all three registrations" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Glimepiride 3 Mg (glimepiride) prescribing information, Lifsa Drugs LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51157849-7990-4a8b-ae50-eda1baf93cfa) |
+| 2026-12-25 | Registration facts for South Africa (counted over 31 current registrations) | Added a sourced section | [SAHPRA registered health products (medapps export)](https://www.sahpra.org.za/registered-health-products/) |
+| 2026-12-25 | Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

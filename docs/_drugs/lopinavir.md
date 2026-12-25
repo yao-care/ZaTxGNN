@@ -78,6 +78,31 @@ No literature is available for the top-ranked indication. The three publications
 | [17350308](https://pubmed.ncbi.nlm.nih.gov/17350308/) | 2007 | Preclinical (SHIV model construction) | Microbes and Infection | Built a SHIV carrying the HIV-1 protease gene, intended as a tool for testing protease inhibitors in vivo; replication was blocked by a protease inhibitor in cell culture |
 | [12951220](https://pubmed.ncbi.nlm.nih.gov/12951220/) | 2003 | Preclinical (nonhuman primate) | Journal of Virological Methods | Oral AZT + 3TC + lopinavir/ritonavir in SHIV 89.6P-infected macaques, assessing effects on the CD8 subset |
 
+<!-- review:begin za-lt-20261225-lopinavir-1 -->
+
+## Registered Clinical Trials in South Africa
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Lopinavir is an intervention and at least one trial site is in South Africa. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in South Africa? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in South Africa | Period |
+|------|------|------|------|------|------|------|
+| [NCT00342355](https://clinicaltrials.gov/study/NCT00342355) | Antiretroviral Therapy for Advanced HIV Disease in South Africa | Phase 4 | Completed | 1771 | South African Military Health Services (SAMHS) · Umtata Sickbay · 3 Military Hospital and 4 more | 2004-01 – 2008-08 |
+| [NCT00931463](https://clinicaltrials.gov/study/NCT00931463) | A Trial of 2 Options for Second Line Combination Antiretroviral Therapy Following Virological Failure of a Standard Non-nucleoside Reverse Transcripta… | Phase 4 | Completed | 558 | Josha Research · Desmond Tutu HIV Foundation · Chris Hani Baragwanath Hospital | 2009-09 – 2013-08 |
+| [NCT06337032](https://clinicaltrials.gov/study/NCT06337032) | A Study to Provide Continued Access to Study Drug to Children and Adolescents Who Have Completed Clinical Studies Involving Gilead HIV Treatments | Phase 4 | Recruiting | 350 | University of Stellenbosch · Enhancing Care Foundation · WITS RHI Research Centre and 4 more | 2024-08-27 – 2034-03 |
+| [NCT00055120](https://clinicaltrials.gov/study/NCT00055120) | When to Start Anti-HIV Drugs in Patients With Opportunistic Infections | Phase 4 | Completed | 283 | University of Witwatersrand | 2003-03 – 2007-08 |
+| [NCT01513122](https://clinicaltrials.gov/study/NCT01513122) | Bone and Body Comp: A Sub Study of the SECOND-LINE Study | Phase 4 | Completed | 210 | JOSHA Research · Desmond Tutu HIV Foundation · Chris Hani Baragwanath Hospital | 2010-02 – 2013-08 |
+| [NCT01637558](https://clinicaltrials.gov/study/NCT01637558) | Optimal Dosing of 1st Line Antituberculosis and Antiretroviral Drugs in Children (a Pharmacokinetic Study) | Phase 4 | Completed | 200 | Red Cross Childrens Hospital · KIDCRU, Tygerberg Hospital, Department of Paediatrics and Child Health, Stellenbosch University, South Africa. · Desmond Tutu Centre | 2012-11 – 2017-07-31 |
+| [NCT02348177](https://clinicaltrials.gov/study/NCT02348177) | Pharmacokinetics of Lopinavir/Ritonavir Superboosting in Infants and Young Children Co-infected With HIV and TB | Phase 4 | Completed | 96 | The Children's Infectious Disease Clinical Research Unit; University of Stellenbosch · Enhancing Care Foundation; Wendworth Hospital · Perinatal HIV Research Unit and 2 more | 2013-01 – 2016-12 |
+| [NCT04381936](https://clinicaltrials.gov/study/NCT04381936) | Randomised Evaluation of COVID-19 Therapy | Phase 3 | Recruiting | 70000 | Wits Health Consortium | 2020-03-19 – 2038-09-30 |
+| [NCT01061151](https://clinicaltrials.gov/study/NCT01061151) | Evaluating Strategies to Reduce Mother-to-Child Transmission of HIV Infection in Resource-Limited Countries | Phase 3 | Completed | 3747 | Soweto IMPAACT CRS · Shandukani Research CRS · Durban Paediatric HIV CRS and 2 more | 2011-03-01 – 2016-09-30 |
+| [NCT00074581](https://clinicaltrials.gov/study/NCT00074581) | Preventing Sexual Transmission of HIV With Anti-HIV Drugs | Phase 3 | Completed | 3526 | Soweto HPTN CRS · Wits Helen Joseph Hospital CRS (Wits HJH CRS) | 2005-02 – 2015-05 |
+| [NCT00640263](https://clinicaltrials.gov/study/NCT00640263) | Comparison of Efficacy and Safety of Infant Peri-exposure Prophylaxis With Lopinavir/Ritonavir Versus Lamivudine to Prevent HIV-1 Transmission by Brea… | Phase 3 | Completed | 1500 | East London Hospital Complex | 2009-12 – 2014-02 |
+| [NCT00050895](https://clinicaltrials.gov/study/NCT00050895) | Comparing the Safety, Effectiveness, and Tolerability of Three Anti-HIV Drug Regimens for Treatment-Naive Patients | Phase 3 | Completed | 775 | Durban Adult HIV CRS | 2006-03 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]South Africa AND AREA[StudyType]INTERVENTIONAL) — 32 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end za-lt-20261225-lopinavir-1 -->
+
 ## South Africa Market Information
 
 No approved indication text or manufacturer details were available in the data compiled for this report. Essential Medicines List (EML) status was not available in the data.
@@ -101,6 +126,31 @@ No approved indication text or manufacturer details were available in the data c
 Showing 5 of 29 registrations (valid registrations first).
 
 <!-- licenses:end -->
+
+<!-- review:begin za-lf-20261225-lopinavir-1 -->
+
+## South Africa Registration Facts
+
+This table is generated by programme from the South African registration data used in this report. For Lopinavir the data hold 29 registrations, of which 24 are current and 5 are no longer on the register. The counts below cover current registrations only, and the text in the Item column is copied from the source data without rewriting.
+
+| Category | Item (as recorded by SAHPRA) | Current registrations |
+|------|------|------|
+| Dosage form | tablet | 17 |
+| Dosage form | capsule | 3 |
+| Dosage form | sachet | 3 |
+| Dosage form | syrup | 1 |
+| Pharmacological classification | 20.2.8 Antiviral agents and | 19 |
+| Formulation | Combination product | 24 |
+| Registration holder | Viatris Healthcare (Pty) Ltd | 4 |
+| Registration holder | Abbvie (Pty) Ltd | 3 |
+| Registration holder | Cipla Medpro Manufacturing (Pty) Ltd | 2 |
+| Registration holder | Pharmacare Limited û Woodmead | 2 |
+| Registration holder | Novagen Pharma (Pty) Ltd | 2 |
+| Registration holder | Other items: 7 | 10 |
+
+Source: SAHPRA registration data (medapps export, with the Medicine Price Registry where noted) as used in this report, counted over 24 current registrations. The programme recounts this table whenever the registration data change. Accessed 2026-12-25.
+
+<!-- review:end za-lf-20261225-lopinavir-1 -->
 
 ## Safety Considerations
 
@@ -144,6 +194,8 @@ Below is the review log for this page: statements checked against SAHPRA registr
 |------|------|------|------|
 | 2026-11-05 | Removed: "Lopinavir has 3 valid single-ingredient registrations with SAHPRA" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-19 | "Detailed mechanism of action data is not available in the data compiled for this report" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [ChEMBL CHEMBL729 (lopinavir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL729) |
+| 2026-12-25 | Registration facts for South Africa (counted over 24 current registrations) | Added a sourced section | [SAHPRA registered health products (medapps export)](https://www.sahpra.org.za/registered-health-products/) |
+| 2026-12-25 | Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -66,6 +66,31 @@ Currently no related clinical trials registered.
 
 Currently no related literature available.
 
+<!-- review:begin za-lt-20261225-insulin_degludec-1 -->
+
+## Registered Clinical Trials in South Africa
+
+This table lists interventional clinical trials registered on ClinicalTrials.gov in which Insulin Degludec is an intervention and at least one trial site is in South Africa. It is not the same as the "Clinical Trial Evidence" section on this page, which covers trials of the indications predicted by the model and is not restricted by country; this table answers a different question: has this drug been studied in registered trials in South Africa? Trial titles and site names are copied from the registry record and are not rewritten. Registration of a trial is not evidence of efficacy and does not change the evidence level or the recommendation on this page.
+
+| Registry ID | Trial title | Phase | Status | Enrolment | Trial sites in South Africa | Period |
+|------|------|------|------|------|------|------|
+| [NCT03687827](https://clinicaltrials.gov/study/NCT03687827) | A Research Study to Compare the Effect of Insulin Degludec and Insulin Glargine on Blood Sugar Levels in People With Type 2 Diabetes - the SWITCH PRO… | Phase 4 | Completed | 498 | Novo Nordisk Investigational Site | 2018-10-02 – 2019-12-27 |
+| [NCT01959529](https://clinicaltrials.gov/study/NCT01959529) | A Trial Comparing Cardiovascular Safety of Insulin Degludec Versus Insulin Glargine in Subjects With Type 2 Diabetes at High Risk of Cardiovascular Ev… | Phase 3 | Completed | 7637 | Novo Nordisk Investigational Site | 2013-10-29 – 2016-10-16 |
+| [NCT01336023](https://clinicaltrials.gov/study/NCT01336023) | Dual Action of Liraglutide and Insulin Degludec in Type 2 Diabetes: A Trial Comparing the Efficacy and Safety of Insulin Degludec/Liraglutide, Insulin… | Phase 3 | Completed | 1663 | Novo Nordisk Investigational Site | 2011-05-23 – 2012-11-22 |
+| [NCT02501161](https://clinicaltrials.gov/study/NCT02501161) | A 104 Week Clinical Trial Comparing Long Term Glycaemic Control of Insulin Degludec/Liraglutide (IDegLira) Versus Insulin Glargine Therapy in Subjects… | Phase 3 | Completed | 1012 | Novo Nordisk Investigational Site | 2016-01-31 – 2018-10-03 |
+| [NCT00972283](https://clinicaltrials.gov/study/NCT00972283) | Comparison of NN1250 With Insulin Glargine Plus Insulin Aspart With/Without Metformin and With/Without Pioglitazone in Type 2 Diabetes | Phase 3 | Completed | 1006 | Novo Nordisk Investigational Site | 2009-09-01 – 2010-10-28 |
+| [NCT01849289](https://clinicaltrials.gov/study/NCT01849289) | A Trial Comparing Efficacy and Safety of Insulin Degludec and Insulin Glargine in Insulin naïve Subjects With Type 2 Diabetes | Phase 3 | Completed | 833 | Novo Nordisk Investigational Site | 2013-06-02 – 2014-05-15 |
+| [NCT01006291](https://clinicaltrials.gov/study/NCT01006291) | Comparison of NN1250 With Insulin Glargine in Type 2 Diabetes | Phase 3 | Completed | 687 | Novo Nordisk Investigational Site | 2009-11 – 2010-09 |
+| [NCT00982228](https://clinicaltrials.gov/study/NCT00982228) | Comparison of NN1250 Plus Insulin Aspart With Insulin Glargine Plus Insulin Aspart in Type 1 Diabetes | Phase 3 | Completed | 629 | Novo Nordisk Investigational Site | 2009-09-01 – 2010-11-08 |
+| [NCT01952145](https://clinicaltrials.gov/study/NCT01952145) | A Trial Comparing the Efficacy and Safety of Insulin Degludec/Liraglutide Versus Insulin Glargine in Subjects With Type 2 Diabetes Mellitus | Phase 3 | Completed | 557 | Novo Nordisk Investigational Site | 2013-09-20 – 2014-11-04 |
+| [NCT04770532](https://clinicaltrials.gov/study/NCT04770532) | A Research Study to Compare Two Types of Insulin, a New Weekly Insulin, Insulin Icodec and an Available Daily Insulin, Insulin Degludec, in People Wit… | Phase 3 | Completed | 526 | Greenacres Hospital · Medi-Clinic Bloemfontein · Hemant Makan and 3 more | 2021-03-05 – 2022-03-01 |
+| [NCT01045447](https://clinicaltrials.gov/study/NCT01045447) | Comparison of NN5401 With Insulin Glargine, Both in Combination With Oral Antidiabetic Drugs, in Subjects With Type 2 Diabetes | Phase 3 | Completed | 465 | Novo Nordisk Investigational Site | 2010-01 – 2010-10 |
+| [NCT01068665](https://clinicaltrials.gov/study/NCT01068665) | Comparison of NN1250 With Insulin Glargine in Subjects With Type 2 Diabetes | Phase 3 | Completed | 460 | Novo Nordisk Investigational Site | 2010-03 – 2010-11 |
+
+Source: ClinicalTrials.gov (filter AREA[LocationCountry]South Africa AND AREA[StudyType]INTERVENTIONAL) — 20 trials found, 12 shown in the table, ordered by phase and enrolment. Accessed 2026-12-25.
+
+<!-- review:end za-lt-20261225-insulin_degludec-1 -->
+
 ## South Africa Market Information
 
 <!-- licenses:begin -->
@@ -86,6 +111,24 @@ Xultophy and Ryzodeg are products with more than one active ingredient in their 
 > **Review correction (2026-11-05)**: Originally stated: "Xultophy and Ryzodeg are products with more than one active ingredient in their names, so their licences should not be used to describe how single-ingredient insulin degludec is approved. All three registrations are currently valid." Removed: the number or status of registrations stated here did not match the SAHPRA registration data as of 2026-11-05, after registrations were matched by ingredient. The Quick Overview and the table under South Africa Market Information show the current figures. Source: [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/).
 
 <!-- review:end za-lic-20261105-insulin_degludec-1 -->
+
+<!-- review:begin za-lf-20261225-insulin_degludec-1 -->
+
+## South Africa Registration Facts
+
+This table is generated by programme from the South African registration data used in this report. For Insulin Degludec the data hold 4 registrations, of which 3 are current and 1 are no longer on the register. The counts below cover current registrations only, and the text in the Item column is copied from the source data without rewriting.
+
+| Category | Item (as recorded by SAHPRA) | Current registrations |
+|------|------|------|
+| Dosage form | injection | 2 |
+| Dosage form | penfill cartridge | 1 |
+| Pharmacological classification | 21.1 Insulin preparations | 3 |
+| Formulation | Combination product | 3 |
+| Registration holder | Novo Nordisk (Pty) Ltd û (Rivonia) | 3 |
+
+Source: SAHPRA registration data (medapps export, with the Medicine Price Registry where noted) as used in this report, counted over 3 current registrations. The programme recounts this table whenever the registration data change. Accessed 2026-12-25.
+
+<!-- review:end za-lf-20261225-insulin_degludec-1 -->
 
 ## Safety Considerations
 
@@ -119,6 +162,8 @@ Below is the review log for this page: statements checked against SAHPRA registr
 |------|------|------|------|
 | 2026-11-05 | Removed: "All three registrations are currently valid" | Corrected (revised 2026-11-24; earlier version kept in the record) | [SAHPRA medicine register (medapps export)](https://medapps.sahpra.org.za:6006/DateSearch/ExportData); [SAHPRA](https://www.sahpra.org.za/) |
 | 2026-11-19 | "Currently, detailed mechanism of action data is not available" replaced with a sourced mechanism-of-action statement | Statement that mechanism-of-action data were not available replaced with a sourced excerpt | [DailyMed: Tresiba (insulin degludec) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e8ccd2f4-6ba9-4839-87f8-4742dc9b1c17) |
+| 2026-12-25 | Registration facts for South Africa (counted over 3 current registrations) | Added a sourced section | [SAHPRA registered health products (medapps export)](https://www.sahpra.org.za/registered-health-products/) |
+| 2026-12-25 | Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country) | Added a sourced section | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 
