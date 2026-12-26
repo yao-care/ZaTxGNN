@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ramipril. 9 predicted indications."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Ramipril News
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Ramipril with the latest hea
 <li>Braddock syndrome</li>
 <li>brain stem infarction</li>
 <li>Prinzmetal angina</li>
-<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 intracerebral hemorrhage</span></li>
+<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 brain haemorrhage</span></li>
 <li>ABri amyloidosis</li>
 <li>cerebral artery occlusion</li>
 </ul></li>
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Ramipril with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Bradenton man recovering from brain bleed after attack, sister says - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxORHg3SXYzT3MyV1hPTzBoT0FkUE9uaFMtTjJaa1otSmJwWUJKMVRZbTdpTmdxVWFQWFRFZDBIVnVlQ1gtbkVVUEY1UHBNQlJBdmgxSGw0SHQyalh2OTdrVG5mZm1GTE1PX0V6eWFYQlJrZ1E2NHJjclNOTUxDcXVSY0Z6ZlQ0bHFqbDRqbU1fZnJ5YnlDeGIzeXhQN2pzX1RPbXJ4M2FwLThTbkNIUXk4d1l0ZDMxWThaTGFJelY1NmtUdEk?oc=5)
+
+2026-12-24 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxORHg3SXYzT3MyV1hPTzBoT0FkUE9uaFMtTjJaa1otSmJwWUJKMVRZbTdpTmdxVWFQWFRFZDBIVnVlQ1gtbkVVUEY1UHBNQlJBdmgxSGw0SHQyalh2OTdrVG5mZm1GTE1PX0V6eWFYQlJrZ1E2NHJjclNOTUxDcXVSY0Z6ZlQ0bHFqbDRqbU1fZnJ5YnlDeGIzeXhQN2pzX1RPbXJ4M2FwLThTbkNIUXk4d1l0ZDMxWThaTGFJelY1NmtUdEk?oc=5) · [ABC7 WWSB](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV0ZGN0hMRkdzc0hUOHNJU3UyWjhfLWRyd2tZNjNaQm9Eb3B5MWhURmN6U3RmbWhBRXpPemhjM0ZyMVR0Q1I0RnZtXzF1WHUxbUJfVVl2TWVnUUQ2N0VXd1hRNS00SGJBaVZhSmtuUU9rMU1wZG5jR0F5VncxOEJFdjZoUVhEUmgtS2pMRkFLQXdXYUdHR1JObDJoM01DVkk4eDZwdWh2MVYwdw?oc=5) · [ABC7 WWSB](https://news.google.com/rss/articles/CBMiogFBVV95cUxNVG5kNGRZN1gwTmc4VHlpZTYxakZ0bjBFOUExSXMwdzZCUDZQNUFPaXQ3M2xMdWlRald2OUNqMUVhOUV5c3FJTEp3YU14WDVaMkwyR3R1THdjZlN4OU51a1BJUE05WXdOQ1RTVktYcG8teE1wakJYczdTcUMxRDQ5NU5xOTgtbFBLbk9fZExsckJ5TWMyY3R3alVBSHloOEFKTFHSAbYBQVVfeXFMTmVUYllkTU5QLXJPUTdPSnVMNFc2MC1nM2xpZE5LMkQxV3JBNG9OU0dScWdBMVg3TzhOUXVwd0ZueFNLcHV3SVRxb21UdzN4dWpfUHQ2a2s3QTFoeW5SUnRYMGV3ZDhZSEFNYVNNOHR0NUZoR1BjUXp2T0U5WFV4ZjZ0YkdMNkZDMFpmQzl0LXhFZS02d1Y2dnpIZS1iVWVELW1RVDM5MzRHSGJQdGl0eDZrR0ZQYnc?oc=5)
+
+---
 
 ### [Beta-Blockers Linked to Higher Risk of Microvascular Complications in Hypertension: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeGpuYmlSazNZQUZBcTAtWi1rcVV0RlZtaVBnWklOWFZ1bzRRUV9SNDVKY2wtTWhOdEtlWV9UTjVyNzQ3azlaTEFfMDBYV1daY3ZuYnI5d0ViaDBIZTZ5VWNrTXdiNDQ1M2VZMFhqZHBQNWNGYTJCWW1vR2RlUDZiY1FjMU5IOUNWS2NQanlkQjN3dUVRQlBCUVVnZ0t4SUFHazN3YkljdnlmN2pEQU1GWndGTHV5aWxIektBM0lxaHN0VmM4TzlyZVVEMzFvMUQxS1o4MjBDT0xQVlAw0gHiAUFVX3lxTFB4Mk9YMlJKYk1kWkVvQnhpSXZSakp1dVlUbmtiVXJpenlwV09hMU92cDd6OE00WWNaX2M2SzRHY1pTbUFSSEtNclBReFkzbXN2R3JsWkhiWTFWYnp5dXB4ZHFVS2d0RlJIdFpHQUZoanFRNTZ6VE82QVFxYV9jaXBjWkppV0w2M2VLcXVrYS16WDZXMWx4aTdUY3JsTkVKa1B0a0FLalZDSDItbzZ6eVg5MkFReDZwMVAwek5qaW1laXQxcFJUQnVzV3h3VUxvV1RxeGh5akVVcmU5ZmFPQ2RPNkE?oc=5)
 
@@ -63,6 +73,16 @@ Source: [London Daily News](https://news.google.com/rss/articles/CBMiugFBVV95cUx
 
 ---
 
+### [Female having seizure at Medical Drive with brain bleed history, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNcjJpMHVRVi1mY2xQZEpnS2FUUVFQdGZwRDd5Qkh1eVRaVEZjemEwa1JNOXFBQ2tlcmZRalE3MDlwRkFyTHpTQ0xuSERmdEFJaTVTRzRQTUpPYTBZOENucTdQVjNxdDdoN29saE5nU25xcnc1QkdIcm4wWFQyR290VUtqR2JjOHQwZm53VTFFbkxxQ1phcVkwUWpHRUhIbW9qTVl6aF84SEl0QUMtMDBZT3g5YjdybkJQZ1ZnVHMxSUFLQVdBRlRMeXFaZTZZZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNcjJpMHVRVi1mY2xQZEpnS2FUUVFQdGZwRDd5Qkh1eVRaVEZjemEwa1JNOXFBQ2tlcmZRalE3MDlwRkFyTHpTQ0xuSERmdEFJaTVTRzRQTUpPYTBZOENucTdQVjNxdDdoN29saE5nU25xcnc1QkdIcm4wWFQyR290VUtqR2JjOHQwZm53VTFFbkxxQ1phcVkwUWpHRUhIbW9qTVl6aF84SEl0QUMtMDBZT3g5YjdybkJQZ1ZnVHMxSUFLQVdBRlRMeXFaZTZZZw?oc=5)
+
+---
+
 ### [Researchers discovered a cause of pulmonary hypertension, and a possible treatment with an existing drug](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FVnpvMDRycUtwSmNYcTZtZHVzUlI5R1pwcFI5N2RYaGM2RFFoXzJDSW9OSmtPbW1zTXVWd0htUHZMQzZqWTZMWWl0NTUyeXNoYUV2aWpPeDRLeFl6?oc=5)
 
 2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
@@ -73,6 +93,16 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FVnpvM
 
 ---
 
+### [Patient with brain bleed transported from ER to BI/Monitor, Cambridge MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS3BXOWZLN2NHS0xJeTdIckwzanNYZkQ2cDhoc2ROWS05NGxjTkp1ME1sb1JJSVM3YlpKakQtV1dWSUlOcWNBNUpPeF9FTDRCak83bjlZUzdVbHVGdXFLaHppb1IxS3UwOVIwd3ppUUlSaWhhQVhRUnd5Q3dWV2RiSTVhYVJ4RUF5RGxOakFBMmdYQjBHaG96QXRmQl9QOUhqTXNmakxiM0wwdnZ5OHpUQWcySzFVNVh1STVWc2M5aU51eGRYdmtmVQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS3BXOWZLN2NHS0xJeTdIckwzanNYZkQ2cDhoc2ROWS05NGxjTkp1ME1sb1JJSVM3YlpKakQtV1dWSUlOcWNBNUpPeF9FTDRCak83bjlZUzdVbHVGdXFLaHppb1IxS3UwOVIwd3ppUUlSaWhhQVhRUnd5Q3dWV2RiSTVhYVJ4RUF5RGxOakFBMmdYQjBHaG96QXRmQl9QOUhqTXNmakxiM0wwdnZ5OHpUQWcySzFVNVh1STVWc2M5aU51eGRYdmtmVQ?oc=5)
+
+---
+
 ### [My end-of-year wrap-up: Chronic illness edition - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMilAFBVV95cUxPM0J0RmVtYk4tWDJKNnNxeVdVajVPVDMzeV9hLTNDZWwtVl9hWDZnRmJiMHNIZFR4ekdBTi1kMmVHdFdSM19fU0xzVm5KSk5VR3FEM1lIckpwMmpLZGxLT3hMbHN0XzNuSXNrUkk2WmNZSGNXakxFczJJdnJJTEF3T0xVUXJhUVV3UmZBdWNGcWhaZnJK?oc=5)
 
 2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
@@ -80,6 +110,16 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FVnpvM
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMilAFBVV95cUxPM0J0RmVtYk4tWDJKNnNxeVdVajVPVDMzeV9hLTNDZWwtVl9hWDZnRmJiMHNIZFR4ekdBTi1kMmVHdFdSM19fU0xzVm5KSk5VR3FEM1lIckpwMmpLZGxLT3hMbHN0XzNuSXNrUkk2WmNZSGNXakxFczJJdnJJTEF3T0xVUXJhUVV3UmZBdWNGcWhaZnJK?oc=5)
+
+---
+
+### [Person with brain bleed after fall near Krafft Rd, Port Huron MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxPUzFSa2VsRGZjUWZNdTBVQTJ6aHhoSG9oaGJHRF9YbjUzdXd2LWtoUzE3eTVseThUTkVTbzdaUUNLdzlmVXNpYXlWWUMzU1BNMkZFLUhkWEhYLVg5aG5EMUw3STV5UDVQbUlVSHZvTHJPdzRPb0E3emp2X0lyRVBYNzVMeVBkaHp6azA2T3pwZTBUeUpEa3BqODVHRU42TVJDdkwzaFBTMm1jMnhIRDRhdmhkaWpFZ0NMd2RLOGRR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxPUzFSa2VsRGZjUWZNdTBVQTJ6aHhoSG9oaGJHRF9YbjUzdXd2LWtoUzE3eTVseThUTkVTbzdaUUNLdzlmVXNpYXlWWUMzU1BNMkZFLUhkWEhYLVg5aG5EMUw3STV5UDVQbUlVSHZvTHJPdzRPb0E3emp2X0lyRVBYNzVMeVBkaHp6azA2T3pwZTBUeUpEa3BqODVHRU42TVJDdkwzaFBTMm1jMnhIRDRhdmhkaWpFZ0NMd2RLOGRR?oc=5)
 
 ---
 
@@ -516,46 +556,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMi1AFBVV95cU
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMGJ3ZzNaWXpDNTFlaUxzVWRkQXo2X0U1WEw2cTJCUU9JZzlYcUxZbWdHSUVIZkxKZzVmSkswalFmT3c2SU1SdUNlMnBzUGZ4dWdEVDRUWW5RbWVYbk9lVW5jR3NCZUIxNEE0OTFfd2VkaWlkSHdvdlFjUEtDU0pvZTZKN1RQRERLX2NQOW8ycWRRNk5ZVGNOOV9ZYkZhdDNHSEM2ejJfOGhzeHB3V2JLZXBPR01nQ1FZaW9ZMWJZbTFhY0NBX1pHb1U1Um15V2xWblFkbXRGQmlSWW04NnVPYW5nNU1jWGU2V01qeWFpRmhMbEszUlo3QVFsYnZiYUNPdVpmMS1BTkN1a0d3R1FSTldEaEZLNElDRUlnRkZTdUtXV2ZiN3JRckkwNnVFZjE0aTJzeFU3bDh0YVlHSVRRaDBwekF4OUE0RW9iMURpcEYwdFlxcVVLMnZmSlptTmR4b3E2TjVQcmloMll3?oc=5)
-
----
-
-### [Pulmonary Hypertension Review Finds Immune Effects Depend on Context](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
-
----
-
-### [2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSEd4MTJnX0lCa0RNMVRmRExSd3lNY3lqYTZMS0FXd2c1d1RCTXZhYmwtMjl0Mmp2aEhCY1FLdDhBcFhISmZOYzlrRDRSb1JYdVZwcUxaT3RRam9veGVhbFFJRG1KWmlXUFY4ZVMzZ25weEIyQ0xpZU83anlSTmpfbF9NYWRJNkd4VUF3ZU94YTJVZ0htdGlWWmRFR0syNXdDcWtTdWtVNTNJTkxteTE5bllONUpfaFUzRzNFNg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">intracerebral hemorrhage</span>
-
-<span class="news-basis">Link: “intracerebral hemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [professional.heart.org](https://news.google.com/rss/articles/CBMivAFBVV95cUxOSEd4MTJnX0lCa0RNMVRmRExSd3lNY3lqYTZMS0FXd2c1d1RCTXZhYmwtMjl0Mmp2aEhCY1FLdDhBcFhISmZOYzlrRDRSb1JYdVZwcUxaT3RRam9veGVhbFFJRG1KWmlXUFY4ZVMzZ25weEIyQ0xpZU83anlSTmpfbF9NYWRJNkd4VUF3ZU94YTJVZ0htdGlWWmRFR0syNXdDcWtTdWtVNTNJTkxteTE5bllONUpfaFUzRzNFNg?oc=5)
-
----
-
-### [Alaunos Therapeutics gets UBS Buy rating on big pulmonary hypertension opportunity - Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0FYSHpoY0hYMmRMdG5YYW54TjZkMVNYLXhHQmF1eFdQUzNLM3FhUVZJWlYxOHJ1M041V0c5VDg4RXI3dGNJUXlRVHZ3ZTdia0FYZ2Y0NEdPaElfMG1tUVpDOEk3bTd6clJjS09NT2NLWlBIS3doSXFQdlpvanZPM2ttQzFVcFBJUWdxYzlYdmhPV015Q0g4R093?oc=5)
-
----
-
-### [Alaunos Therapeutics gets UBS Buy rating on big pulmonary hypertension opportunity - Proactive financial news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbEs4bFktNGpxMGFac3E3aHpLVE1seHdteGVzWGVIZGlwd0JOTkF6eDBya0F6aTlqYll1RGtBNWtXSENRVzdteEdXMmtfX25fVjFuWGllRmFvLTRfSFdpQkdVZ295Wk4yVXBoS3ZQSjBqbm8xelRQNHdDYjhXQlV5RlJ2VHhNY09FaVZoSTZjbjRLNm16a0RrTlhvLU9uaGJEdEs4VUxWZE9NUlZNS1ZsbVgyajlHQzRQd1JKWEF1N0l1Z0k0UkFvN05fNzkzZDdlbHhhdmJVTm1pSms3Yms1VkViWl9kTlND?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Proactive financial news](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbEs4bFktNGpxMGFac3E3aHpLVE1seHdteGVzWGVIZGlwd0JOTkF6eDBya0F6aTlqYll1RGtBNWtXSENRVzdteEdXMmtfX25fVjFuWGllRmFvLTRfSFdpQkdVZ295Wk4yVXBoS3ZQSjBqbm8xelRQNHdDYjhXQlV5RlJ2VHhNY09FaVZoSTZjbjRLNm16a0RrTlhvLU9uaGJEdEs4VUxWZE9NUlZNS1ZsbVgyajlHQzRQd1JKWEF1N0l1Z0k0UkFvN05fNzkzZDdlbHhhdmJVTm1pSms3Yms1VkViWl9kTlND?oc=5)
 
 ---
 

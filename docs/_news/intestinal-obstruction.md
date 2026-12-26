@@ -3,9 +3,9 @@ layout: default
 title: "bowel obstruction (intestinal obstruction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bowel obstruction (intestinal obstruction). 15 articles, 2 related drugs."
+description: "Health news about bowel obstruction (intestinal obstruction). 18 articles, 2 related drugs."
 permalink: /news/intestinal-obstruction/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # bowel obstruction (intestinal obstruction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about bowel obstruction (intestinal obstruction)?">
-<strong>bowel obstruction (intestinal obstruction)</strong> currently has <strong>15 news articles</strong> and 2 related drugs.
+<strong>bowel obstruction (intestinal obstruction)</strong> currently has <strong>18 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,31 @@ This page brings together the latest health news about “bowel obstruction” a
 </ul>
 </div>
 
-## Related News (15)
+## Related News (18)
+
+### [Woman with possible bowel obstruction and urinary retention, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxORVdvakc0Rjk4Zm9PXzNmZ3F2UG56VFVWeXBmLURCVUM2YnhVV0l3Wmxha1JxXzVTSVp1QmpVeG5ERHB6ZHBfYXpxZzA2R3NqRktzQmFSSnZySEk0YVBFQ20yV3ppLUp4UUlzbXZMclFKZlJUQUdvcHBGUmlKTVZURnB3M092WWJVaWxFVXJIeXIyODN2SVh0TmlmaE5ldWpiR1ZONHNZY21KQTloMXhOdGtiU29pQzBtZUN5UmQzcGozTHVocEpncjZpM1JzYkh6X3c?oc=5)
+
+2026-12-25
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxORVdvakc0Rjk4Zm9PXzNmZ3F2UG56VFVWeXBmLURCVUM2YnhVV0l3Wmxha1JxXzVTSVp1QmpVeG5ERHB6ZHBfYXpxZzA2R3NqRktzQmFSSnZySEk0YVBFQ20yV3ppLUp4UUlzbXZMclFKZlJUQUdvcHBGUmlKTVZURnB3M092WWJVaWxFVXJIeXIyODN2SVh0TmlmaE5ldWpiR1ZONHNZY21KQTloMXhOdGtiU29pQzBtZUN5UmQzcGozTHVocEpncjZpM1JzYkh6X3c?oc=5)
+
+---
+
+### [88-year-old transported for small bowel obstruction, Petoskey MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxQalRiTXNkMHo4VDQ0RWNVbTg5N09GWm9LMzY5NGlpZi1zZUZLeEFxVjZPaTBTNTdnZDNwcWtBMEM0UURobTJLc0UyNUdIR2pwdlEyQ1Z4c0FmTXRJRF9jd3A0SnY1aTNSUkFRaWVoelJzVUtadkZISUl3OTQxU0t1cFBMdFRkYkF0MmduN0xjOElUVnA0N3pmMFNvNEd4emhJTlhJMi1MZm40S2lxUGc5d0NlRkRlVGY3dnZ1ZmVB?oc=5)
+
+2026-12-23
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxQalRiTXNkMHo4VDQ0RWNVbTg5N09GWm9LMzY5NGlpZi1zZUZLeEFxVjZPaTBTNTdnZDNwcWtBMEM0UURobTJLc0UyNUdIR2pwdlEyQ1Z4c0FmTXRJRF9jd3A0SnY1aTNSUkFRaWVoelJzVUtadkZISUl3OTQxU0t1cFBMdFRkYkF0MmduN0xjOElUVnA0N3pmMFNvNEd4emhJTlhJMi1MZm40S2lxUGc5d0NlRkRlVGY3dnZ1ZmVB?oc=5)
+
+---
+
+### [70-year-old male with chest pain and bowel obstruction, Bay Pines FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQU0Q2LWtOMzdLQmVKR3U2S2ZzZUM4UWs1ajZwVkZCWE5hYlk4eGdXcDZWTUwxbXVRRkpxWHduS1NvdE93VnBoM0JTNFhkOHN6bkFlQU5tVTRsSmMxY3ZXNjFZcFFpQUdqWkhIeUhVVFA5MjhPZWt1T1hzeEdLLUUyWlJDU0RvTDYtaDd3bFh6SEpHd3JZTDVjWlBZa3BCT1VBVUU4dnlGUkhKRDNQZjVPanZCM0NjRWU2anJMN0lWRW9EOF90ZXk0?oc=5)
+
+2026-12-23
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQU0Q2LWtOMzdLQmVKR3U2S2ZzZUM4UWs1ajZwVkZCWE5hYlk4eGdXcDZWTUwxbXVRRkpxWHduS1NvdE93VnBoM0JTNFhkOHN6bkFlQU5tVTRsSmMxY3ZXNjFZcFFpQUdqWkhIeUhVVFA5MjhPZWt1T1hzeEdLLUUyWlJDU0RvTDYtaDd3bFh6SEpHd3JZTDVjWlBZa3BCT1VBVUU4dnlGUkhKRDNQZjVPanZCM0NjRWU2anJMN0lWRW9EOF90ZXk0?oc=5)
+
+---
 
 ### [Early versus delayed surgery versus expectant management for adhesive small bowel obstruction: a systematic review and network meta-analysis](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYU4zXzBkVjFtV1RFcDl4YlREY24zVXhIS29hS1dnWnZZVGRrT2Fjc2VidXIzT0pfZHRUakt1aHFFYWdWRlY0TTVqRDhXMkZFaVJlR1NYdFd0UzgzV1JmTUNNQ0w0UTdEelRrTWZ5ZndfU1R4UVNkbWVNUHpVV1ZRUU5VaGgyTHJzR3JYeEtOUENreG12NmRhMG1qTTJMLVdOQ0lySzVxSkpNUQ?oc=5)
 

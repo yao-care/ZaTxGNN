@@ -3,9 +3,9 @@ layout: default
 title: "blood cancer (hematopoietic and lymphoid system neoplasm) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 48 articles, 1 related drugs."
+description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 50 articles, 1 related drugs."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # blood cancer (hematopoietic and lymphoid system neoplasm) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about blood cancer (hematopoietic and lymphoid system neoplasm)?">
-<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>48 news articles</strong> and 1 related drugs.
+<strong>blood cancer (hematopoietic and lymphoid system neoplasm)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ This page brings together the latest health news about “blood cancer” and li
 </ul>
 </div>
 
-## Related News (48)
+## Related News (50)
+
+### [What Is Johnson & Johnson (JNJ) Signaling With Its New Blood Cancer Data? - Yahoo Finance](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSy1pQUxiSk0xeDBManNyZmxLdjYtWHhkTndqQU1FS0RrUWlHdGZISlAzbFVjM2N1cENxRHJNQ0xBd3gyVzk4OTJNZFNVeEtNWnZQSlRlaXBQejdkbXQyZXQwQjVjWkNUem1zWVB1aEY4WW9YLThKTmxDZnVmS0dDTnBJQWhFTFJ3VlRMV3JBTFRJTTlpWmVTb1lfcGE?oc=5)
+
+2026-12-25
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSy1pQUxiSk0xeDBManNyZmxLdjYtWHhkTndqQU1FS0RrUWlHdGZISlAzbFVjM2N1cENxRHJNQ0xBd3gyVzk4OTJNZFNVeEtNWnZQSlRlaXBQejdkbXQyZXQwQjVjWkNUem1zWVB1aEY4WW9YLThKTmxDZnVmS0dDTnBJQWhFTFJ3VlRMV3JBTFRJTTlpWmVTb1lfcGE?oc=5)
+
+---
+
+### [Hirai, the former KT Rolster and current South Korea head coach, reveals blood cancer battle in documentary - Sheep Esports](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWllwbmQ2blFhSm9hcnl6YWNzVWNCNGZoaU4xN0VSV0FfNGtYVXFXdTFJY0prUFVXclBOS3NWVWdSTTg0N2kyWWJvMEMxZ2gtd2lGSGRob2doQmNjcGE3Ulp5U2FxYjBsWWFVbUJlU2FibW1Lak1KOHdRZGdpbzlKQnBFQU95amE3N3pDam1rVE9lbGEwdHU4RmJaT1FDcGs0YVNyN0RNejFqYkFqZFZMb1Z1dThfTGRSZkI2eTQ0SGpQVVlTWnRINncwN2p5NUg3WXFR?oc=5)
+
+2026-12-24
+
+Source: [Sheep Esports](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWllwbmQ2blFhSm9hcnl6YWNzVWNCNGZoaU4xN0VSV0FfNGtYVXFXdTFJY0prUFVXclBOS3NWVWdSTTg0N2kyWWJvMEMxZ2gtd2lGSGRob2doQmNjcGE3Ulp5U2FxYjBsWWFVbUJlU2FibW1Lak1KOHdRZGdpbzlKQnBFQU95amE3N3pDam1rVE9lbGEwdHU4RmJaT1FDcGs0YVNyN0RNejFqYkFqZFZMb1Z1dThfTGRSZkI2eTQ0SGpQVVlTWnRINncwN2p5NUg3WXFR?oc=5)
+
+---
+
+### [Kang Dong-hoon discloses blood cancer battle after Asian Games gold - Inven Global](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZDBDejFYZTVIeHBpNGVtRTJsOWs1Q2lNOVpSQ3lLREJMalRaQk9rLUFqMFVTbU5fSHRBVDVlYXZQcEpNZUdsQXg2WHltY3Fma2ZfLUQteE9rRm1hSEFJM3hCSlRCUkVvcmJKZDVESTZmajR1UnVCN0kyUFlURk8zd3ZncEg2SEJSWkNCZVM2ZjNWTDU3TDh1TEFQZVA2Q2NERklmaFFad2lRMHJLX3hZ?oc=5)
+
+2026-12-24
+
+Source: [Inven Global](https://news.google.com/rss/articles/CBMirwFBVV95cUxPZDBDejFYZTVIeHBpNGVtRTJsOWs1Q2lNOVpSQ3lLREJMalRaQk9rLUFqMFVTbU5fSHRBVDVlYXZQcEpNZUdsQXg2WHltY3Fma2ZfLUQteE9rRm1hSEFJM3hCSlRCUkVvcmJKZDVESTZmajR1UnVCN0kyUFlURk8zd3ZncEg2SEJSWkNCZVM2ZjNWTDU3TDh1TEFQZVA2Q2NERklmaFFad2lRMHJLX3hZ?oc=5)
+
+---
+
+### [A Current Affair: Parents who lost son to blood cancer fight to bring life-saving trials home](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVmw2T1ZrbzJGdFRhanBMTC1tMVVZUEZZcWxKeGp0UVNlUkJfeHE0T2xiTHRMLThxbFNMN19tOXA0Y1dhZExOMEZVa1dmTjFuSWt5RzNld0ViUy16QUZicVh0QTI5dDJnV3JoNUZ5RTdkTkpxLUpWU29zYnhzb3d6U1lMTUZ6dnJtb1V6YXdQaWRGSFYxM3Noa3gzMG1zWGJBVzZZTzFPSFFDMHFnN3l6Zmt0OUJXeHNrSkh2dXhNS0ZIT3h0cXNsZ1R1R1ZzOUFuaTAxUDB5ZWp1ZEU?oc=5)
+
+2026-12-24
+
+Source: [Nine.com.au](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVmw2T1ZrbzJGdFRhanBMTC1tMVVZUEZZcWxKeGp0UVNlUkJfeHE0T2xiTHRMLThxbFNMN19tOXA0Y1dhZExOMEZVa1dmTjFuSWt5RzNld0ViUy16QUZicVh0QTI5dDJnV3JoNUZ5RTdkTkpxLUpWU29zYnhzb3d6U1lMTUZ6dnJtb1V6YXdQaWRGSFYxM3Noa3gzMG1zWGJBVzZZTzFPSFFDMHFnN3l6Zmt0OUJXeHNrSkh2dXhNS0ZIT3h0cXNsZ1R1R1ZzOUFuaTAxUDB5ZWp1ZEU?oc=5)
+
+---
 
 ### [When youth suddenly faces blood cancer](https://news.google.com/rss/articles/CBMiogFBVV95cUxNNWFGVGZHci1NLWwteGtvQ3R4MGpsM2hKYm1nUDJxY080a3k1bVBMUnB5WGZIa2pMUmZmV0d0bjh1cTZVUW55aGpReWx1VXZWTExkdUp1WWtITEk5NmFtT0tkOFdaZTBDSExmc3BHMTFrRnVGWDBMNVpKbjBESGhLQ25wd0cweXlsZHlIMHdibEZZeDhqaVRMWW82eTJmXzVXQ2c?oc=5)
 
@@ -415,22 +447,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tZUw0ZG1
 2026-12-02
 
 Source: [PR Newswire](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRGtPNUtvQmoycm14OFBOY0FlaTcyZ2E4NTJ3QUg1eU5TUkpTUlRDaTBXdTBDQTFKN2RQVXNzMHVtMExEVUM3Mm83WXdzUlZYaHFxcUdwLS0wRXdFbkZzdGNRcnU0cUQwZWZrQzhNTFRJUU9EXzFMY1VHT2JyYUFIN0RhQjVYMDZYWEltd1dQeXc0YjBxOVZYRHRTZm81c3o0SlFUcTNZb1p5TEM2UG5vbk1UUlBodGI4c01VeVRkZy1kaFFXTzBDMW5zbVIxZVVtdXJIUXNNLUdKbmRHSGhZOF9IUWg2eXFsakNoVHZB?oc=5)
-
----
-
-### [Ascend gives nearly $14,500 to Blood Cancer United - Tullahoma News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVGxZMVFtM3JMM3FyYkFaQ0dIWkQ1dWRJZGtaamNCWlMwUVhrT3RvRmljRC1kQWVvQkxxQlhqeF9zeDNCQWdzUHYzOXlBb09HM2I2RTRBTTExdWRBVExTdDN0SjNXU2ZhTmhlT0J1WU0yZVdtaXhRZmtnQk5vcXlKcmhfamZNMmpwanFpTXFJOUxGb211LTlVRThQUThKelotME9IYTJxeDdFQQ?oc=5)
-
-2026-12-02
-
-Source: [Tullahoma News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVGxZMVFtM3JMM3FyYkFaQ0dIWkQ1dWRJZGtaamNCWlMwUVhrT3RvRmljRC1kQWVvQkxxQlhqeF9zeDNCQWdzUHYzOXlBb09HM2I2RTRBTTExdWRBVExTdDN0SjNXU2ZhTmhlT0J1WU0yZVdtaXhRZmtnQk5vcXlKcmhfamZNMmpwanFpTXFJOUxGb211LTlVRThQUThKelotME9IYTJxeDdFQQ?oc=5)
-
----
-
-### [Rutgers Cancer Institute and RWJBarnabas Health Share New Discoveries in Blood Cancer Research at the 68th American Society of Hematology Annual Meeting and Exposition | Newswise](https://news.google.com/rss/articles/CBMiwwJBVV95cUxQd0F5Y3ZsQS13MXU3TDFpSEtNQ1F6WkhfS2xsS0ZoNU5wbTBvVTl1dVBhTjlfNFlFSVJkQVlHTVdHN2JEOW9aYTY1TTNienktMVlpUmFJemU5dTFWYllPcHNHYmV4elM0MWo1dXV6UVVqYXNUNUdVMlZCaFlVdEx5UmZ0ZHZuU3BQTFlvYVRLeXdRY3hwZWpVZUVyWUlKUl85clZENjJmXzJZd2lhSUZaQ19ZWkl0QkN5SUNSTnFIQ1ZZc013SE1FenlBZm5MVURYeHVtVUgtTDdTVmhIeUlYWEEzTTNXX3RjbG5wVXdXYmNON2dFWk1mb2VrTGtweWtNVEIyZ2JSQ2tyMTFsdzdzZ3N6aWxSZTdKX2dmMEJ4R25EeDJGdFp5T2NZc3dCQXpiaFVSZGRxU1lTTVJ3bTdsbEJONNIBwwJBVV95cUxQd0F5Y3ZsQS13MXU3TDFpSEtNQ1F6WkhfS2xsS0ZoNU5wbTBvVTl1dVBhTjlfNFlFSVJkQVlHTVdHN2JEOW9aYTY1TTNienktMVlpUmFJemU5dTFWYllPcHNHYmV4elM0MWo1dXV6UVVqYXNUNUdVMlZCaFlVdEx5UmZ0ZHZuU3BQTFlvYVRLeXdRY3hwZWpVZUVyWUlKUl85clZENjJmXzJZd2lhSUZaQ19ZWkl0QkN5SUNSTnFIQ1ZZc013SE1FenlBZm5MVURYeHVtVUgtTDdTVmhIeUlYWEEzTTNXX3RjbG5wVXdXYmNON2dFWk1mb2VrTGtweWtNVEIyZ2JSQ2tyMTFsdzdzZ3N6aWxSZTdKX2dmMEJ4R25EeDJGdFp5T2NZc3dCQXpiaFVSZGRxU1lTTVJ3bTdsbEJONA?oc=5)
-
-2026-12-02
-
-Source: [Newswise](https://news.google.com/rss/articles/CBMiwwJBVV95cUxQd0F5Y3ZsQS13MXU3TDFpSEtNQ1F6WkhfS2xsS0ZoNU5wbTBvVTl1dVBhTjlfNFlFSVJkQVlHTVdHN2JEOW9aYTY1TTNienktMVlpUmFJemU5dTFWYllPcHNHYmV4elM0MWo1dXV6UVVqYXNUNUdVMlZCaFlVdEx5UmZ0ZHZuU3BQTFlvYVRLeXdRY3hwZWpVZUVyWUlKUl85clZENjJmXzJZd2lhSUZaQ19ZWkl0QkN5SUNSTnFIQ1ZZc013SE1FenlBZm5MVURYeHVtVUgtTDdTVmhIeUlYWEEzTTNXX3RjbG5wVXdXYmNON2dFWk1mb2VrTGtweWtNVEIyZ2JSQ2tyMTFsdzdzZ3N6aWxSZTdKX2dmMEJ4R25EeDJGdFp5T2NZc3dCQXpiaFVSZGRxU1lTTVJ3bTdsbEJONNIBwwJBVV95cUxQd0F5Y3ZsQS13MXU3TDFpSEtNQ1F6WkhfS2xsS0ZoNU5wbTBvVTl1dVBhTjlfNFlFSVJkQVlHTVdHN2JEOW9aYTY1TTNienktMVlpUmFJemU5dTFWYllPcHNHYmV4elM0MWo1dXV6UVVqYXNUNUdVMlZCaFlVdEx5UmZ0ZHZuU3BQTFlvYVRLeXdRY3hwZWpVZUVyWUlKUl85clZENjJmXzJZd2lhSUZaQ19ZWkl0QkN5SUNSTnFIQ1ZZc013SE1FenlBZm5MVURYeHVtVUgtTDdTVmhIeUlYWEEzTTNXX3RjbG5wVXdXYmNON2dFWk1mb2VrTGtweWtNVEIyZ2JSQ2tyMTFsdzdzZ3N6aWxSZTdKX2dmMEJ4R25EeDJGdFp5T2NZc3dCQXpiaFVSZGRxU1lTTVJ3bTdsbEJONA?oc=5) · [PR Newswire](https://news.google.com/rss/articles/CBMixgJBVV95cUxQbjRBTHRYb2h2R1dBU2YzUHhlVnc5cE1POTlNeDZvSmlzMkZCenp3UktuY0gxWEI1UTItaUZiSWNaay1xMFJuclE5ZW1CcHNGcWdzV1A1NmxlUFRsY0FzMkMwVm4zQng5cEtPZ2tLaGt6NVc3MTJ6Y0tabDNjbU5TN1oxRnFlNG1Ob0dobm5xUDl2dFd0N2tjWlh6ZGlnNDZpcEJ0eDVnTDNfX1lXbEZ2eW5RdTd4V195Nm5CSFpKUGd6YWV0VGg5VVh0bjFZTjN2eUlGRk9wd016U25fMFlGQnQyQzhjdXdVSTl6YU1LU0dWa29CWFRVcmxhVFA1dUliT1FjRFlfaUozRC1qTWdDNHBPaUNTcmtkZkxxOGlxb0dCek1oS01UejQxVTZOT0xkc1pvTE5NSW9mMzF0THB1V2ZNOVNrdw?oc=5)
 
 ---
 

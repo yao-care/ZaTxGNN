@@ -3,9 +3,9 @@ layout: default
 title: "brain bleed (intracerebral hemorrhage) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about brain bleed (intracerebral hemorrhage). 35 articles, 3 related drugs."
+description: "Health news about brain bleed (intracerebral hemorrhage). 39 articles, 3 related drugs."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # brain bleed (intracerebral hemorrhage) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about brain bleed (intracerebral hemorrhage)?">
-<strong>brain bleed (intracerebral hemorrhage)</strong> currently has <strong>35 news articles</strong> and 3 related drugs.
+<strong>brain bleed (intracerebral hemorrhage)</strong> currently has <strong>39 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,39 @@ This page brings together the latest health news about “brain bleed” and lis
 </ul>
 </div>
 
-## Related News (35)
+## Related News (39)
+
+### [Bradenton man recovering from brain bleed after attack, sister says - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxORHg3SXYzT3MyV1hPTzBoT0FkUE9uaFMtTjJaa1otSmJwWUJKMVRZbTdpTmdxVWFQWFRFZDBIVnVlQ1gtbkVVUEY1UHBNQlJBdmgxSGw0SHQyalh2OTdrVG5mZm1GTE1PX0V6eWFYQlJrZ1E2NHJjclNOTUxDcXVSY0Z6ZlQ0bHFqbDRqbU1fZnJ5YnlDeGIzeXhQN2pzX1RPbXJ4M2FwLThTbkNIUXk4d1l0ZDMxWThaTGFJelY1NmtUdEk?oc=5)
+
+2026-12-24
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxORHg3SXYzT3MyV1hPTzBoT0FkUE9uaFMtTjJaa1otSmJwWUJKMVRZbTdpTmdxVWFQWFRFZDBIVnVlQ1gtbkVVUEY1UHBNQlJBdmgxSGw0SHQyalh2OTdrVG5mZm1GTE1PX0V6eWFYQlJrZ1E2NHJjclNOTUxDcXVSY0Z6ZlQ0bHFqbDRqbU1fZnJ5YnlDeGIzeXhQN2pzX1RPbXJ4M2FwLThTbkNIUXk4d1l0ZDMxWThaTGFJelY1NmtUdEk?oc=5) · [ABC7 WWSB](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV0ZGN0hMRkdzc0hUOHNJU3UyWjhfLWRyd2tZNjNaQm9Eb3B5MWhURmN6U3RmbWhBRXpPemhjM0ZyMVR0Q1I0RnZtXzF1WHUxbUJfVVl2TWVnUUQ2N0VXd1hRNS00SGJBaVZhSmtuUU9rMU1wZG5jR0F5VncxOEJFdjZoUVhEUmgtS2pMRkFLQXdXYUdHR1JObDJoM01DVkk4eDZwdWh2MVYwdw?oc=5) · [ABC7 WWSB](https://news.google.com/rss/articles/CBMiogFBVV95cUxNVG5kNGRZN1gwTmc4VHlpZTYxakZ0bjBFOUExSXMwdzZCUDZQNUFPaXQ3M2xMdWlRald2OUNqMUVhOUV5c3FJTEp3YU14WDVaMkwyR3R1THdjZlN4OU51a1BJUE05WXdOQ1RTVktYcG8teE1wakJYczdTcUMxRDQ5NU5xOTgtbFBLbk9fZExsckJ5TWMyY3R3alVBSHloOEFKTFHSAbYBQVVfeXFMTmVUYllkTU5QLXJPUTdPSnVMNFc2MC1nM2xpZE5LMkQxV3JBNG9OU0dScWdBMVg3TzhOUXVwd0ZueFNLcHV3SVRxb21UdzN4dWpfUHQ2a2s3QTFoeW5SUnRYMGV3ZDhZSEFNYVNNOHR0NUZoR1BjUXp2T0U5WFV4ZjZ0YkdMNkZDMFpmQzl0LXhFZS02d1Y2dnpIZS1iVWVELW1RVDM5MzRHSGJQdGl0eDZrR0ZQYnc?oc=5)
+
+---
+
+### [Female having seizure at Medical Drive with brain bleed history, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNcjJpMHVRVi1mY2xQZEpnS2FUUVFQdGZwRDd5Qkh1eVRaVEZjemEwa1JNOXFBQ2tlcmZRalE3MDlwRkFyTHpTQ0xuSERmdEFJaTVTRzRQTUpPYTBZOENucTdQVjNxdDdoN29saE5nU25xcnc1QkdIcm4wWFQyR290VUtqR2JjOHQwZm53VTFFbkxxQ1phcVkwUWpHRUhIbW9qTVl6aF84SEl0QUMtMDBZT3g5YjdybkJQZ1ZnVHMxSUFLQVdBRlRMeXFaZTZZZw?oc=5)
+
+2026-12-24
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNcjJpMHVRVi1mY2xQZEpnS2FUUVFQdGZwRDd5Qkh1eVRaVEZjemEwa1JNOXFBQ2tlcmZRalE3MDlwRkFyTHpTQ0xuSERmdEFJaTVTRzRQTUpPYTBZOENucTdQVjNxdDdoN29saE5nU25xcnc1QkdIcm4wWFQyR290VUtqR2JjOHQwZm53VTFFbkxxQ1phcVkwUWpHRUhIbW9qTVl6aF84SEl0QUMtMDBZT3g5YjdybkJQZ1ZnVHMxSUFLQVdBRlRMeXFaZTZZZw?oc=5)
+
+---
+
+### [Patient with brain bleed transported from ER to BI/Monitor, Cambridge MA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS3BXOWZLN2NHS0xJeTdIckwzanNYZkQ2cDhoc2ROWS05NGxjTkp1ME1sb1JJSVM3YlpKakQtV1dWSUlOcWNBNUpPeF9FTDRCak83bjlZUzdVbHVGdXFLaHppb1IxS3UwOVIwd3ppUUlSaWhhQVhRUnd5Q3dWV2RiSTVhYVJ4RUF5RGxOakFBMmdYQjBHaG96QXRmQl9QOUhqTXNmakxiM0wwdnZ5OHpUQWcySzFVNVh1STVWc2M5aU51eGRYdmtmVQ?oc=5)
+
+2026-12-23
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS3BXOWZLN2NHS0xJeTdIckwzanNYZkQ2cDhoc2ROWS05NGxjTkp1ME1sb1JJSVM3YlpKakQtV1dWSUlOcWNBNUpPeF9FTDRCak83bjlZUzdVbHVGdXFLaHppb1IxS3UwOVIwd3ppUUlSaWhhQVhRUnd5Q3dWV2RiSTVhYVJ4RUF5RGxOakFBMmdYQjBHaG96QXRmQl9QOUhqTXNmakxiM0wwdnZ5OHpUQWcySzFVNVh1STVWc2M5aU51eGRYdmtmVQ?oc=5)
+
+---
+
+### [Person with brain bleed after fall near Krafft Rd, Port Huron MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxPUzFSa2VsRGZjUWZNdTBVQTJ6aHhoSG9oaGJHRF9YbjUzdXd2LWtoUzE3eTVseThUTkVTbzdaUUNLdzlmVXNpYXlWWUMzU1BNMkZFLUhkWEhYLVg5aG5EMUw3STV5UDVQbUlVSHZvTHJPdzRPb0E3emp2X0lyRVBYNzVMeVBkaHp6azA2T3pwZTBUeUpEa3BqODVHRU42TVJDdkwzaFBTMm1jMnhIRDRhdmhkaWpFZ0NMd2RLOGRR?oc=5)
+
+2026-12-23
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxPUzFSa2VsRGZjUWZNdTBVQTJ6aHhoSG9oaGJHRF9YbjUzdXd2LWtoUzE3eTVseThUTkVTbzdaUUNLdzlmVXNpYXlWWUMzU1BNMkZFLUhkWEhYLVg5aG5EMUw3STV5UDVQbUlVSHZvTHJPdzRPb0E3emp2X0lyRVBYNzVMeVBkaHp6azA2T3pwZTBUeUpEa3BqODVHRU42TVJDdkwzaFBTMm1jMnhIRDRhdmhkaWpFZ0NMd2RLOGRR?oc=5)
+
+---
 
 ### [This Common Nutrient Shortfall May Raise Brain Bleed Risk By 74%](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTUVHR09wSlp2LXdFaDhPTWZOVEdyNzJyT0gwMXk0SU5wYzQ4cnAybGluSHQxMzlYMFdEU01vZ3JlRy1qTlRMaWtxZWpESFVYWHdyUUx0Q21jTTltSEYyTDM4ZFh6aVh2Y0V5WF96bm1rbDYzMjVxR1dxSEppRW9hUTUxR3A2cXVjZF8xV29NZ2l5VC1JRHVGandDSU9SUzNWQjNpcTFmTm8tLUVEVnhvajlDcmJwY0FM?oc=5)
 

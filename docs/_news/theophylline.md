@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>33 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>36 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,37 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (33)
+## Related News (36)
+
+### [Two-time Super Bowl champ with Chiefs almost QUIT football after blood clots - The Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxOY2QyQXlPcnM1Z09iLWNDa0h6WjJNYU82YzFwWU5tQ3lBRl9WZTVkOUtNNldvZXptNGE4blZIU0F3WlUxMmVVTnVQN0tTLWdkaVVVbWxGZ3pna1c5bTlNQ1dEcGdpR09nX0ZfeXU2bHFHZ19rdmxXXzU0MzRKcXFrdDJHU0VvWTRMcktPc2dOV0N6dGg2aDU4?oc=5)
+
+2026-12-25 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxOY2QyQXlPcnM1Z09iLWNDa0h6WjJNYU82YzFwWU5tQ3lBRl9WZTVkOUtNNldvZXptNGE4blZIU0F3WlUxMmVVTnVQN0tTLWdkaVVVbWxGZ3pna1c5bTlNQ1dEcGdpR09nX0ZfeXU2bHFHZ19rdmxXXzU0MzRKcXFrdDJHU0VvWTRMcktPc2dOV0N6dGg2aDU4?oc=5)
+
+---
+
+### [Larry Poindexter died from blood clots and trauma complications after car collision, TMZ reports](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vYmVEZnlSYzBzOEVoY2NwRTdzUW9nWE52bzlPajgzWHpiek9LdDhqZVNuVzM5Z2RSZmU2SDBOclRLRFN4blVDMEtNQ0JGVnl6?oc=5)
+
+2026-12-25 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [Digg](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vYmVEZnlSYzBzOEVoY2NwRTdzUW9nWE52bzlPajgzWHpiek9LdDhqZVNuVzM5Z2RSZmU2SDBOclRLRFN4blVDMEtNQ0JGVnl6?oc=5)
+
+---
+
+### ['Blood clots developed after Moderna shot…': Witness makes explosive COVID vaccine injury claim - The Economic Times](https://news.google.com/rss/articles/CBMigwJBVV95cUxQWThyVG9adFlFcUFGbDJKdDNIZnRoU1I2SWI0aXNJMGgzcS13NktONm5OQW04a2RucDd6SHQwa3ZxRFN4RE80R1pDeXIyT2hzUFpXeVVlN1BwRjFKVTk1cWFrMnQ4eklpNmxDenpMdW81SU50dUNuOF9Ia01qWFJkQURGMjUteWg0Rm5OSnZlNWVMRlgtWWVFVUlFUHhqU0x5bUZoeWdfSjlrSUpQTkZDTGJDUHVieFVYTEFGbkFmWXhiYXFyWmlBQ0JxQUVkTzRTd0c0MUxpRVI4dlptVEZCcXBnNUliV3lGTFU2cVdzV1QtaE53V0thUjRNY2p3SzBFMVFZ0gGIAkFVX3lxTE93LV9YV250amVPR3RSSFNlbkZ4VlR5a0ZranVQLUc1bDRpTHRpLUVYZjk1Q3FxZlJjX0RRbEJOb2FWb28yX2tJNTkxVUhzRFJzUFNBR0hPUGhkSkUwOXRDTzNaNVROU2xvZE5UQ1phTHhJNmJvT0hZdTNuVG5FR2tKSm9oRWk1MzM4aFMtWGRUTlhjWXNHbng5TWlwTEVkX08zV3VxNVFQaUNGbFE5RU5GOXl5UGVFRThDTFlKYjk3OWZHXzZUMGQtRWZpcHgyVDhEQUV4dW1KeUpEMVBfOFVjMmpxTmNLMndQV2dLS25LaUE0MXBYRWFHZm1ETFRfbDRUczRfV3pWSA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [The Economic Times](https://news.google.com/rss/articles/CBMigwJBVV95cUxQWThyVG9adFlFcUFGbDJKdDNIZnRoU1I2SWI0aXNJMGgzcS13NktONm5OQW04a2RucDd6SHQwa3ZxRFN4RE80R1pDeXIyT2hzUFpXeVVlN1BwRjFKVTk1cWFrMnQ4eklpNmxDenpMdW81SU50dUNuOF9Ia01qWFJkQURGMjUteWg0Rm5OSnZlNWVMRlgtWWVFVUlFUHhqU0x5bUZoeWdfSjlrSUpQTkZDTGJDUHVieFVYTEFGbkFmWXhiYXFyWmlBQ0JxQUVkTzRTd0c0MUxpRVI4dlptVEZCcXBnNUliV3lGTFU2cVdzV1QtaE53V0thUjRNY2p3SzBFMVFZ0gGIAkFVX3lxTE93LV9YV250amVPR3RSSFNlbkZ4VlR5a0ZranVQLUc1bDRpTHRpLUVYZjk1Q3FxZlJjX0RRbEJOb2FWb28yX2tJNTkxVUhzRFJzUFNBR0hPUGhkSkUwOXRDTzNaNVROU2xvZE5UQ1phTHhJNmJvT0hZdTNuVG5FR2tKSm9oRWk1MzM4aFMtWGRUTlhjWXNHbng5TWlwTEVkX08zV3VxNVFQaUNGbFE5RU5GOXl5UGVFRThDTFlKYjk3OWZHXzZUMGQtRWZpcHgyVDhEQUV4dW1KeUpEMVBfOFVjMmpxTmNLMndQV2dLS25LaUE0MXBYRWFHZm1ETFRfbDRUczRfV3pWSA?oc=5) · [The Economic Times](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tXy1kRmFWZmIwOFc2bl9WOTkwa2V1djBYTnJ4UmhUQlhCb2ZNVTRLLWxQUGNsMVFCYUVZeWMxemtvMEpvUXlCS2oxaW50bWd5SVJIMTdlRzJDZUoyWHBZX3pB?oc=5)
+
+---
 
 ### [Atlantic Biologicals Corp. Updates Safety Labeling for Cepacol Extra Strength Sore Throat Lozenges](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTjJnTDh4MU91eFpVaW5CWVRtLWNGMkR3Sm1uU1lOOEFwM2otMlZiZU11a1JGc09oN0N0SkVJckw5VDJscDRxZmlIcUJySzRvT2g3bENCZTdIWVl3amdaZGk5NGZHWUt3SkZWNmhQeXV1cVlYaF9GOEZCeGo3d2hKZF9DOGF2STdTN2VIODB3WDBfcFVxaTJLRlV2NG1NN2NCTUhNb2RCQjJCeUJVVHZqeS02dkppckluSzN1WEJHUnlqT28?oc=5)
 

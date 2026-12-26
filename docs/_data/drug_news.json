@@ -98,7 +98,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "inflammatory arthritis (rheumatoid arthritis) News",
-      "count": 31
+      "count": 34
     },
     {
       "url": "/news/gout/",
@@ -120,12 +120,12 @@
     {
       "url": "/news/amlodipine/",
       "title": "Amlodipine News",
-      "count": 38
+      "count": 42
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/mri-defined-brain-infarct/",
@@ -329,12 +329,12 @@
     {
       "url": "/news/azithromycin/",
       "title": "Azithromycin News",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/pneumonia/",
       "title": "respiratory infection (pneumonia) News",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/monoclonal-gammopathy/",
@@ -492,12 +492,12 @@
     {
       "url": "/news/caffeine/",
       "title": "Caffeine News",
-      "count": 38
+      "count": 41
     },
     {
       "url": "/news/thrombotic-disease/",
       "title": "blood clots (thrombotic disease) News",
-      "count": 23
+      "count": 26
     },
     {
       "url": "/news/neuralgia/",
@@ -662,7 +662,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "inflammatory arthritis (rheumatoid arthritis) News",
-      "count": 31
+      "count": 34
     }
   ],
   "/drugs/ceftriaxone/": [
@@ -921,7 +921,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "inflammatory arthritis (rheumatoid arthritis) News",
-      "count": 31
+      "count": 34
     },
     {
       "url": "/news/tendinitis/",
@@ -1390,7 +1390,7 @@
     {
       "url": "/news/depression/",
       "title": "depression News",
-      "count": 28
+      "count": 31
     },
     {
       "url": "/news/agoraphobia/",
@@ -1626,19 +1626,19 @@
       "count": 50
     },
     {
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "inflammatory arthritis (rheumatoid arthritis) News",
+      "count": 34
+    },
+    {
       "url": "/news/leprosy/",
       "title": "leprosy News",
       "count": 34
     },
     {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "inflammatory arthritis (rheumatoid arthritis) News",
-      "count": 31
-    },
-    {
       "url": "/news/thrombotic-disease/",
       "title": "blood clots (thrombotic disease) News",
-      "count": 23
+      "count": 26
     },
     {
       "url": "/news/prinzmetal-angina/",
@@ -1979,12 +1979,12 @@
     {
       "url": "/news/l-serine/",
       "title": "L-Serine News",
-      "count": 15
+      "count": 18
     },
     {
       "url": "/news/intestinal-obstruction/",
       "title": "bowel obstruction (intestinal obstruction) News",
-      "count": 15
+      "count": 18
     }
   ],
   "/drugs/l-tryptophan/": [
@@ -2372,7 +2372,7 @@
     {
       "url": "/news/hematopoietic-and-lymphoid-system-neoplasm/",
       "title": "blood cancer (hematopoietic and lymphoid system neoplasm) News",
-      "count": 48
+      "count": 50
     },
     {
       "url": "/news/monoclonal-gammopathy/",
@@ -2418,7 +2418,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "inflammatory arthritis (rheumatoid arthritis) News",
-      "count": 31
+      "count": 34
     },
     {
       "url": "/news/diabetic-nephropathy/",
@@ -2677,13 +2677,13 @@
       "count": 50
     },
     {
-      "url": "/news/schizophrenia/",
-      "title": "psychosis (schizophrenia) News",
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
       "count": 50
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "url": "/news/schizophrenia/",
+      "title": "psychosis (schizophrenia) News",
       "count": 50
     }
   ],
@@ -2805,7 +2805,7 @@
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/prinzmetal-angina/",
@@ -2871,7 +2871,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "inflammatory arthritis (rheumatoid arthritis) News",
-      "count": 31
+      "count": 34
     },
     {
       "url": "/news/gout/",
@@ -2891,13 +2891,13 @@
       "count": 50
     },
     {
-      "url": "/news/schizophrenia/",
-      "title": "psychosis (schizophrenia) News",
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
       "count": 50
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "url": "/news/schizophrenia/",
+      "title": "psychosis (schizophrenia) News",
       "count": 50
     },
     {
@@ -2944,12 +2944,12 @@
     {
       "url": "/news/sacubitril/",
       "title": "Sacubitril News",
-      "count": 48
+      "count": 50
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "inflammatory arthritis (rheumatoid arthritis) News",
-      "count": 31
+      "count": 34
     },
     {
       "url": "/news/diabetic-nephropathy/",
@@ -3022,12 +3022,12 @@
     {
       "url": "/news/serine/",
       "title": "Serine News",
-      "count": 15
+      "count": 18
     },
     {
       "url": "/news/intestinal-obstruction/",
       "title": "bowel obstruction (intestinal obstruction) News",
-      "count": 15
+      "count": 18
     }
   ],
   "/drugs/sertraline/": [
@@ -3169,12 +3169,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Telmisartan News",
-      "count": 37
+      "count": 41
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 35
+      "count": 39
     },
     {
       "url": "/news/prinzmetal-angina/",
@@ -3225,12 +3225,12 @@
     {
       "url": "/news/theophylline/",
       "title": "Theophylline News",
-      "count": 33
+      "count": 36
     },
     {
       "url": "/news/thrombotic-disease/",
       "title": "blood clots (thrombotic disease) News",
-      "count": 23
+      "count": 26
     },
     {
       "url": "/news/pharyngitis/",
@@ -3271,12 +3271,12 @@
     {
       "url": "/news/tocilizumab/",
       "title": "Tocilizumab News",
-      "count": 15
+      "count": 18
     },
     {
       "url": "/news/ankylosing-spondylitis/",
       "title": "axial spondyloarthritis (ankylosing spondylitis) News",
-      "count": 14
+      "count": 16
     }
   ],
   "/drugs/tramadol/": [
@@ -3561,12 +3561,12 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "inflammatory arthritis (rheumatoid arthritis) News",
-      "count": 31
+      "count": 34
     },
     {
       "url": "/news/thrombotic-disease/",
       "title": "blood clots (thrombotic disease) News",
-      "count": 23
+      "count": 26
     },
     {
       "url": "/news/pulmonary-embolism/",

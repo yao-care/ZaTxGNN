@@ -3,9 +3,9 @@ layout: default
 title: "respiratory infection (pneumonia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about respiratory infection (pneumonia). 26 articles, 2 related drugs."
+description: "Health news about respiratory infection (pneumonia). 27 articles, 2 related drugs."
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # respiratory infection (pneumonia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about respiratory infection (pneumonia)?">
-<strong>respiratory infection (pneumonia)</strong> currently has <strong>26 news articles</strong> and 2 related drugs.
+<strong>respiratory infection (pneumonia)</strong> currently has <strong>27 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about â€œrespiratory infectionâ
 </ul>
 </div>
 
-## Related News (26)
+## Related News (27)
+
+### [Pneumonia: symptoms, causes, treatment and when to get emergency help - Head Topics](https://news.google.com/rss/articles/CBMilgFBVV95cUxQM2tSbnZWVmNJWGFfemYyTi04LXFqS0VZZ3pYM0pBRUo4WmZXQy04QnJtTm5XaVJQWW1IY2J1N2t0VVhma2dzdUMxb0hDZDlnMXROUjVXamlXcWdPNEJCb2docTRnODBUOVdOWGZaVnlqMnVzQ3d2a2NDR05QaGFpT0l6WGJIZi16Y2wwS25oV05GQWJUREE?oc=5)
+
+2026-12-25
+
+Source: [Head Topics](https://news.google.com/rss/articles/CBMilgFBVV95cUxQM2tSbnZWVmNJWGFfemYyTi04LXFqS0VZZ3pYM0pBRUo4WmZXQy04QnJtTm5XaVJQWW1IY2J1N2t0VVhma2dzdUMxb0hDZDlnMXROUjVXamlXcWdPNEJCb2docTRnODBUOVdOWGZaVnlqMnVzQ3d2a2NDR05QaGFpT0l6WGJIZi16Y2wwS25oV05GQWJUREE?oc=5)
+
+---
 
 ### [Discrepancies in Respiratory Infection Surveillance - Il Mattino](https://news.google.com/rss/articles/CBMilwFBVV95cUxOejhQQ3NGT0tMUkVjQ0F6bnJKWXJDZHVLNl9nc3JuR0lmSzJlTEVVVzJUNUxXeVkzOXhyalptNkFoMXRNTzNUczNZR1VIR0J2a1ZpWE9vckNkLUlTT2g5elppWE9qenFZS29kZU4xYmlOUUswRTJNR3hoUUhiRnZYRll3ZENIakx3NFdEMERPdS1Ccm8tbmFj0gGcAUFVX3lxTE5ORDFzN1NsbERpWDdNaTVPcW9PS3I5azdoRTFYelRINlEwUGhPQ0hqd3haV2h2Y3VMR3N5d1ItRFN4c0lfNzBaWE5jZmFqdFZOS2gtbVdhQ2ljTE9pN2dHcUVIZGpUYzY0X2E1QThOOHhNVG4zQVNETk80TVBiVUlJZ294WnBCSFJJaU5yY1dyZm1IdFhjQlRLcnRTbQ?oc=5)
 
