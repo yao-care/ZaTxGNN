@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Allopurinol. 10 predicted indications."
 permalink: /news/allopurinol/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Allopurinol News
@@ -81,6 +81,16 @@ Source: [SBS 뉴스](https://news.google.com/rss/articles/CBMibkFVX3lxTE01MXoxU2
 <span class="news-basis">Link: “phenylketonuria” → predicted indication “disorder of phenylalanine metabolism” (L5)</span>
 
 Source: [jiji press](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdjMyeFd6S2EwakxDc01GalBQVzB1LVVkcTdCRUNYb1pfNHJ2TkZfMEduazhZTDhETlVFQnA5TjFRdTloWVVaSXJsVzdsQnpzS0JwMmRPT3lwWDBsT0RWcTB2Z21LWmhQN1JVZTdDc3RNUXV1b2IxTjNmOTJBUmZNYXdaQUtwZk5VM0VlaTBzMTFNeWtWU0hQUk1UcUtMeVM1a0VB?oc=5)
+
+---
+
+### [How can newborn screening help prevent health problems caused by phenylketonuria?](https://news.google.com/rss/articles/CBMitgFBVV95cUxNYW1UMjJxRGtZb1k4Mk1rOHk5dFVsSkNWQlJycXZKYWVNMks1bWJnWTR1bVBhZmJQNWstQ2tFYU43QXhWRWZYeEJnRkZMYmtKUDg5bGt0clNONXpwdmlHSlY1MzlWZVM0RnhlTG9NeGlQY0VGOWNobldNN2F2OTJSRWFoMWk3bk1XSDY1bVRZQk8wNU8tSHlTelJNaVI3anFncm4tTWx5dG9rT1EzOENrU08tbjdtZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">phenylketonuria</span>
+
+<span class="news-basis">Link: “phenylketonuria” → predicted indication “disorder of phenylalanine metabolism” (L5)</span>
+
+Source: [Britannica](https://news.google.com/rss/articles/CBMitgFBVV95cUxNYW1UMjJxRGtZb1k4Mk1rOHk5dFVsSkNWQlJycXZKYWVNMks1bWJnWTR1bVBhZmJQNWstQ2tFYU43QXhWRWZYeEJnRkZMYmtKUDg5bGt0clNONXpwdmlHSlY1MzlWZVM0RnhlTG9NeGlQY0VGOWNobldNN2F2OTJSRWFoMWk3bk1XSDY1bVRZQk8wNU8tSHlTelJNaVI3anFncm4tTWx5dG9rT1EzOENrU08tbjdtZw?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV9
 <span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
 
 Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMiYEFVX3lxTE90RElmaGZoSjFVZ0Z2ZzR2WmJydkd2S1lyVGZSeUNfUkFQOWxqbEhKWWRhVVpNN2pqRWZsTEJ3THVsOXF5ME5ERWV0dlFBU09NYmo4enYybWFKNTBRR3hGNg?oc=5) · [Yahoo Finance](https://news.google.com/rss/articles/CBMiYEFVX3lxTE85eHFPOUVPTER0TjFJbzlJVVlLMkRsZURsSzI4bE83YURQQS14b1ZiY3ZDdEdsaENjVDNIcWp4elNoMHljZGhaUW1zTVR4alNraFFSemhjN2lheW0tNmJIZA?oc=5)
-
----
-
-### [IMNM Dec 2026 27.000 put (IMNM261218P00027000) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZkFVX3lxTE81QUhhNDc4YVdLbThoazVnMWh6QktUNGdSVFJiYWJwYnNKUW1XTGIyTGMzUThXUXBlX2Z0VUptQUxvTXUxLVdva2ZjYjNNVjlOT0dOdEtVRXNIZ1YxeE9ablZOUHVWQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">IMNM</span>
-
-<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
-
-Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZkFVX3lxTE81QUhhNDc4YVdLbThoazVnMWh6QktUNGdSVFJiYWJwYnNKUW1XTGIyTGMzUThXUXBlX2Z0VUptQUxvTXUxLVdva2ZjYjNNVjlOT0dOdEtVRXNIZ1YxeE9ablZOUHVWQQ?oc=5)
 
 ---
 

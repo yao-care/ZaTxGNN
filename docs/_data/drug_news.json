@@ -74,7 +74,7 @@
     {
       "url": "/news/disorder-of-phenylalanine-metabolism/",
       "title": "phenylketonuria (disorder of phenylalanine metabolism) News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/amiloride/": [
@@ -941,14 +941,14 @@
       "count": 32
     },
     {
-      "url": "/news/rhinitis/",
-      "title": "rhinitis News",
+      "url": "/news/pharyngitis/",
+      "title": "sore throat (pharyngitis) News",
       "count": 11
     },
     {
-      "url": "/news/pharyngitis/",
-      "title": "sore throat (pharyngitis) News",
-      "count": 10
+      "url": "/news/rhinitis/",
+      "title": "rhinitis News",
+      "count": 11
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -1013,12 +1013,12 @@
     {
       "url": "/news/cycloserine/",
       "title": "Cycloserine News",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/pharyngitis/",
       "title": "sore throat (pharyngitis) News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -1035,7 +1035,7 @@
     {
       "url": "/news/cysteine/",
       "title": "Cysteine News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/dry-eye-syndrome/",
@@ -1045,7 +1045,7 @@
     {
       "url": "/news/pharyngitis/",
       "title": "sore throat (pharyngitis) News",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/darunavir/": [
@@ -1834,7 +1834,7 @@
     {
       "url": "/news/ipratropium/",
       "title": "Ipratropium News",
-      "count": 42
+      "count": 43
     },
     {
       "url": "/news/anaphylaxis/",
@@ -1844,7 +1844,7 @@
     {
       "url": "/news/pharyngitis/",
       "title": "sore throat (pharyngitis) News",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/irbesartan/": [
@@ -1926,7 +1926,7 @@
     {
       "url": "/news/l-cysteine/",
       "title": "L-Cysteine News",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/dry-eye-syndrome/",
@@ -1936,7 +1936,7 @@
     {
       "url": "/news/pharyngitis/",
       "title": "sore throat (pharyngitis) News",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/l-histidine/": [
@@ -2280,13 +2280,13 @@
       "count": 6
     },
     {
-      "url": "/news/cryptococcal-meningitis/",
-      "title": "cryptococcal meningitis News",
+      "url": "/news/pneumocystosis/",
+      "title": "pneumocystis pneumonia (pneumocystosis) News",
       "count": 3
     },
     {
-      "url": "/news/pneumocystosis/",
-      "title": "pneumocystis pneumonia (pneumocystosis) News",
+      "url": "/news/cryptococcal-meningitis/",
+      "title": "cryptococcal meningitis News",
       "count": 3
     }
   ],
@@ -2611,17 +2611,17 @@
     {
       "url": "/news/phenylpropanolamine/",
       "title": "Phenylpropanolamine News",
-      "count": 24
+      "count": 25
+    },
+    {
+      "url": "/news/pharyngitis/",
+      "title": "sore throat (pharyngitis) News",
+      "count": 11
     },
     {
       "url": "/news/rhinitis/",
       "title": "rhinitis News",
       "count": 11
-    },
-    {
-      "url": "/news/pharyngitis/",
-      "title": "sore throat (pharyngitis) News",
-      "count": 10
     },
     {
       "url": "/news/allergic-rhinitis/",
@@ -2976,7 +2976,7 @@
     {
       "url": "/news/pharyngitis/",
       "title": "sore throat (pharyngitis) News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/anorectal-stricture/",
@@ -2988,7 +2988,7 @@
     {
       "url": "/news/salicylamide/",
       "title": "Salicylamide News",
-      "count": 39
+      "count": 40
     },
     {
       "url": "/news/lung-disease/",
@@ -2998,7 +2998,7 @@
     {
       "url": "/news/pharyngitis/",
       "title": "sore throat (pharyngitis) News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
@@ -3225,7 +3225,7 @@
     {
       "url": "/news/theophylline/",
       "title": "Theophylline News",
-      "count": 36
+      "count": 37
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -3235,7 +3235,7 @@
     {
       "url": "/news/pharyngitis/",
       "title": "sore throat (pharyngitis) News",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/thiamine/": [
@@ -3317,7 +3317,7 @@
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
@@ -3400,12 +3400,12 @@
     {
       "url": "/news/triprolidine/",
       "title": "Triprolidine News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/pharyngitis/",
       "title": "sore throat (pharyngitis) News",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/tryptophan/": [

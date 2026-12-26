@@ -37,6 +37,26 @@ This page combines the AI-predicted indications for Carbamazepine with the lates
 
 ## Related News (50)
 
+### [Top 10 Oncology Nursing Topics of 2026 - Oncology Nursing News](https://news.google.com/rss/articles/CBMif0FVX3lxTFBEc253UE1ydkhhaXVVT2V1allBTXA5ZDQwSUd0eDdjZ3AwZUJMQjQ1LVdFaG9XZUtxa0Q3UGxKeHFXXzZOM056WE1zYzR2bVAxcjAzYmo0cUd5b3Jtc0lkaXdmVHZiaExOdDRaRm9OOXdUNlpfcUd6WjhuQzFNLTg?oc=5)
+
+2026-12-26 <span class="news-indication-tag">oncology</span>
+
+<span class="news-basis">Link: “oncology” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
+
+Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMif0FVX3lxTFBEc253UE1ydkhhaXVVT2V1allBTXA5ZDQwSUd0eDdjZ3AwZUJMQjQ1LVdFaG9XZUtxa0Q3UGxKeHFXXzZOM056WE1zYzR2bVAxcjAzYmo0cUd5b3Jtc0lkaXdmVHZiaExOdDRaRm9OOXdUNlpfcUd6WjhuQzFNLTg?oc=5)
+
+---
+
+### [Omnia Korani: A Rewarding Experience During the ESO Basic Principles in Oncology Course in Porto](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RNUh4dGJ3SnJaYVZXTlNFWkdCTDRNSFF5WTNjMEd1LVlpa1JPR1RIUWxpTkxWV2lXN2U4cnBkdGJhYmxKX2dnTE1tRFNQSWZ4TTdXMXhnblpSZC12?oc=5)
+
+2026-12-25 <span class="news-indication-tag">oncology</span>
+
+<span class="news-basis">Link: “oncology” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RNUh4dGJ3SnJaYVZXTlNFWkdCTDRNSFF5WTNjMEd1LVlpa1JPR1RIUWxpTkxWV2lXN2U4cnBkdGJhYmxKX2dnTE1tRFNQSWZ4TTdXMXhnblpSZC12?oc=5)
+
+---
+
 ### [What Is Johnson & Johnson (JNJ) Signaling With Its New Blood Cancer Data? - Yahoo Finance](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSy1pQUxiSk0xeDBManNyZmxLdjYtWHhkTndqQU1FS0RrUWlHdGZISlAzbFVjM2N1cENxRHJNQ0xBd3gyVzk4OTJNZFNVeEtNWnZQSlRlaXBQejdkbXQyZXQwQjVjWkNUem1zWVB1aEY4WW9YLThKTmxDZnVmS0dDTnBJQWhFTFJ3VlRMV3JBTFRJTTlpWmVTb1lfcGE?oc=5)
 
 2026-12-25 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
@@ -357,6 +377,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxNQ3ZRckdkNV
 
 ---
 
+### [Taking on the challenge of developing oral cancer vaccines](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBc2Q5ck5vT2ZVMTFwWmliamVyU2xveEpEOUpmUGp6OXFXY0pZTnR4cExmMVBkSlFXNHltMUNjQlpLT01LOThmdERNWUQxSlhxUU5hZEJTcURiSVRP?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBc2Q5ck5vT2ZVMTFwWmliamVyU2xveEpEOUpmUGp6OXFXY0pZTnR4cExmMVBkSlFXNHltMUNjQlpLT01LOThmdERNWUQxSlhxUU5hZEJTcURiSVRP?oc=5)
+
+---
+
 ### [Cancer Pain Management Helped Dallas Man Live Life on His Own Terms - North Dallas Gazette](https://news.google.com/rss/articles/CBMirwFBVV95cUxPY2ZZSExlSXE3ZDBGdngybTFxTWFQZVVDZUxETndwal9RR2x0YlZxVUhpRmVlQ3BiM09uMjItNGFNbXZOaWlLRDE1WXJTVG5ockdXT1JlV1lGYWdidXI3d19IWTlIZVpSd3h1Y0MzUzQtUktobDhaVy1aMWNFcFdJTkxXazJIeEhrNmxQQk44UGxsLXJzYUQzaGh2dmRCQmozU0R2YUpLTU4tcXpvbGxn?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cancer</span>
@@ -504,36 +534,6 @@ Source: [Oninvest](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNc29EVHE1
 <span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
 
 Source: [International Business Times UK](https://news.google.com/rss/articles/CBMiggFBVV95cUxPNjI5bnZkMjEtYXNFSG9INkFZeXdzb2ZxUm5WZjgtMkVyblhsMWRMTDVHZnJ5aDZmcGRGMFdvcjVZQWF3UjVJVFA3Zy1TVXlZQnhYWWozUk93Nm5wRVdFdXdVaERGT1BGR0w0eEZWaXVVbDZtaTVaMFptbDBMSUV2SGRB?oc=5)
-
----
-
-### [Gilead’s CAR T-cell therapy Zenddmya secures FDA approval in blood cancer - Pharmaceutical Technology](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzgxR1ZtU0dWWW5kbDBmS2FxaTI5N2tXZ01DdmhFMUsyMk5UMjBZRVBFUE5UWndjV2VBbGdjMTB1UW80b2pVSmY3b3JaT1dCTlNqMmkybEx3aWk3SUZBN1piY0JVV0ZWb0FxalBHOGlkRmNqMDNSbHh2aFlCa01ud2VtWQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
-
-Source: [Pharmaceutical Technology](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzgxR1ZtU0dWWW5kbDBmS2FxaTI5N2tXZ01DdmhFMUsyMk5UMjBZRVBFUE5UWndjV2VBbGdjMTB1UW80b2pVSmY3b3JaT1dCTlNqMmkybEx3aWk3SUZBN1piY0JVV0ZWb0FxalBHOGlkRmNqMDNSbHh2aFlCa01ud2VtWQ?oc=5)
-
----
-
-### [US FDA clears new CAR-T therapy for blood cancer after 95% response in Phase 2 trial. How it works](https://news.google.com/rss/articles/CBMizAFBVV95cUxQR0ptOXV5Y05MMmZRYzdkX3B0VW4wV0lONFdpRkRMQ3RRMXJ3T1FhS0pKYW5xcDdDM2dEN0h4NThKTENpTEVfMDc1VjNXLU9pZTZwYXNjaXNyWHhpWVJuYkljVWNTa2l3LTZZT1VucDgtRkh2aTRVY0hYNDZtbEQxbUJNd2xvallWTk5ySVhVYTNpNlNjcEEyeXVIU3UyUEVET3BFQzJiS0drV1BtSlAyUDQ2RHY5Y29uTEltdVQxTHo0ckpReXhyclNPazjSAdIBQVVfeXFMTkwtdlRtTHhyNmpnTzJ4dDhObGkwV2NjWE8ta1d4cElGbkc3OXZRclp0SW1WMnNQWndQZGZMM3FEdE1ZZlBWbUl3enIxMmhsRlYyU1lnVFFvSm5lcHk5UnhyNWU3TnBRdHJEb0UxT0dmTDI4NlRDYkd6YjEtRzNEdFMweHY2aEMwdzVOWTdaZUdDUVBDMlh2Z3lFM1JxQW9BUjdkRHBxVVdJRVh5YUM4blFsQ0dZbEdNMmxQck03RFJQZWR1bkFpTkZmS0lhMG5GN0V3?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
-
-Source: [ThePrint](https://news.google.com/rss/articles/CBMizAFBVV95cUxQR0ptOXV5Y05MMmZRYzdkX3B0VW4wV0lONFdpRkRMQ3RRMXJ3T1FhS0pKYW5xcDdDM2dEN0h4NThKTENpTEVfMDc1VjNXLU9pZTZwYXNjaXNyWHhpWVJuYkljVWNTa2l3LTZZT1VucDgtRkh2aTRVY0hYNDZtbEQxbUJNd2xvallWTk5ySVhVYTNpNlNjcEEyeXVIU3UyUEVET3BFQzJiS0drV1BtSlAyUDQ2RHY5Y29uTEltdVQxTHo0ckpReXhyclNPazjSAdIBQVVfeXFMTkwtdlRtTHhyNmpnTzJ4dDhObGkwV2NjWE8ta1d4cElGbkc3OXZRclp0SW1WMnNQWndQZGZMM3FEdE1ZZlBWbUl3enIxMmhsRlYyU1lnVFFvSm5lcHk5UnhyNWU3TnBRdHJEb0UxT0dmTDI4NlRDYkd6YjEtRzNEdFMweHY2aEMwdzVOWTdaZUdDUVBDMlh2Z3lFM1JxQW9BUjdkRHBxVVdJRVh5YUM4blFsQ0dZbEdNMmxQck03RFJQZWR1bkFpTkZmS0lhMG5GN0V3?oc=5)
-
----
-
-### [Mother hails ‘best Christmas present ever’ as son, 11, is free from rare cancer - Radio News Hub](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcWFYNkhId0h0VWdRN0s2QnNfMGxxbEV4eURkVU15aUozblF5cDRZblVCMXUyQnFRQ055Wm5kZGtmTk1vSklITUJ1aks3b05GYzZzUTdBRzJ5STR1X3IzTzVCQlNKWTMzQkVQQktCYUpNY3NWSnpNcmhyTjZYYmdCOUU0YnN3ckVmSk9GeVRldnlWLTYtMzZMYklvSHRhQWR0RHpMMU5fQm1Kb1Bla1Q0RzBpSzN6SmplSUVndXRVNk1kM0JX?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
-
-Source: [Radio News Hub](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcWFYNkhId0h0VWdRN0s2QnNfMGxxbEV4eURkVU15aUozblF5cDRZblVCMXUyQnFRQ055Wm5kZGtmTk1vSklITUJ1aks3b05GYzZzUTdBRzJ5STR1X3IzTzVCQlNKWTMzQkVQQktCYUpNY3NWSnpNcmhyTjZYYmdCOUU0YnN3ckVmSk9GeVRldnlWLTYtMzZMYklvSHRhQWR0RHpMMU5fQm1Kb1Bla1Q0RzBpSzN6SmplSUVndXRVNk1kM0JX?oc=5)
 
 ---
 
