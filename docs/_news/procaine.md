@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Procaine with the latest hea
 <li>methemoglobinemia</li>
 <li>methemoglobinemia, alpha type</li>
 <li>Tourette syndrome</li>
-<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anaphylaxis</span></li>
+<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anaphylactic shock</span></li>
 <li>methemoglobin reductase deficiency</li>
 <li class="indication-matched">hyperthyroidism<span class="indication-tag">📰 hyperthyroidism</span></li>
 <li class="indication-matched">fibromyalgia<span class="indication-tag">📰 fibromyalgia</span></li>
@@ -121,6 +121,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
 
 Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE9MVzZwRWliM2drZmtFY214ckVLT1ZMU3E2S3YyV1pZdkItOWlUNndHUUZLVUNpdkVvYUxJQzRQc3FUbmN5d3hONUNNbzdqSUdxVFJaN3hkT2FzNHgyTjJ0ZFowYVQ1N09NUWExU1Vn0gFyQVVfeXFMTy1nc0pLQmZkN0M2WmR4YUliYndLNnVMYnFGSjdRT2dPV3pZdjlZMDExbF9IVmY4MXBRVmUxOThYaklNOHYxaFNWVm5IUEJlY2dtdjJOTGJrQTRNbzc1cER6RldtWE5OWTNuVmJidDJFZ3l3?oc=5)
+
+---
+
+### [Tonix’s TONMYA Fibromyalgia Treatment Expands Medicare Coverage to 48 Million Lives - citybuzz -](https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ3RZRlVacmVjVE1nUFdHWlpuSEhPZEdhMnNDVFp3dE5sNXpaeFF6WWJQN0hzRHNvU2lZMzk5YXg2VWRfR1hfdDJiaUZnbzByVFQtVDBBX2hzakVMZXlZb1JEVnVLMC03UW5EVDVqSGo3bzNVbDA5QjNUZm9mRzVUdkVMU2ZiVzJ4SG5NRjV0N0NjcTh3QnZVNTJoeDFWY3dybnpITUJidVppeFJJVjNvQUpFX2p3dk9kMkE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">fibromyalgia</span>
+
+<span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
+
+Source: [citybuzz -](https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ3RZRlVacmVjVE1nUFdHWlpuSEhPZEdhMnNDVFp3dE5sNXpaeFF6WWJQN0hzRHNvU2lZMzk5YXg2VWRfR1hfdDJiaUZnbzByVFQtVDBBX2hzakVMZXlZb1JEVnVLMC03UW5EVDVqSGo3bzNVbDA5QjNUZm9mRzVUdkVMU2ZiVzJ4SG5NRjV0N0NjcTh3QnZVNTJoeDFWY3dybnpITUJidVppeFJJVjNvQUpFX2p3dk9kMkE?oc=5)
 
 ---
 
@@ -533,16 +543,6 @@ Source: [The Bolton News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNV
 <span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2AJBVV95cUxQUnRxWEtrQl9WckQ5YVJnMV9PQWpGT2l0YmZSMWl5Rkh4NVdNWFR1cVI0UEwteXpRdEp5T0NTVzR3Y19IeTB4RkNEUU1WblZFclhHTEJXdURzX1ZTX0VnYThfUDBvTTZSVk1aRkFLT2Zwa2w1ZTBKbkU4Ukg5QkpxbkZYd3ZKaUdyZzc0eWlxb2FQVjVQWkZDVDNDRkZpdHZMUnlPdDBTcmlNaWREWmE1X0pwdkI4M0tKYVdibVJJb2FDbDhidWRzUXN1S3l1aUxUc0lRWGZ0QkhoWGYwY1NTLUxIRVNoUlpFeGlwOFZRMEFwY1ZWY01aM1l1ZHB6MjZTWEJwM0dOTlN0ek9mVkxQd2wyTXB5LWUtNFhfWE1lWVJlbGFldVRidlY0T3VSeFYtdlc1TThZeHBWVWcySXdRX21Ya2d0TzhxTE9JVFlFN1ZldkFBQmppYg?oc=5)
-
----
-
-### [Coil Embolization for Bilateral Internal Thoracic Artery Bleeding After Brief Chest Compressions During Cardiac Arrest Following Suspected Protamine-Associated Anaphylaxis: A Case Report](https://news.google.com/rss/articles/CBMixwJBVV95cUxNNnpJeE92ODhtYzJHbjJQbHgwUE9oRkE3bEZycU5Ua0pxa1JyQnFHWm8zbDVreHVVNnQ3OXFvanlvV1plLUtCdVhoamd6UHNacTBwNlYzQkNMRUNzcnZpdWYxZVBjalNETUJPdE5Da3JSajNLMXpubXRIWlNQdzREdm85R1VQSnFReWdnQW8xZ0d0Y0dSemliWG1vdGhFcFRrd0tHSFhZcE9CVnRuWDNSWVVGcXNDX01HbDZyQVlvUTNST25hVFVncHkyRXY4OTg3STJ3bF9tV0RfSS01b3paV2FNaVB3X1BDSFh2YVJnNTF1amUteEVLRTk5TlFIVmo5RkplUTY5YzBJVFI4c2JPU2pubGVKRGxHbjc0Wk1VWmFxZGJKajdheFlkMmZUb3cwT2ZnOHVONThIUVpQMnZzRVRLeWxZVW8?oc=5)
-
-2026-12-11 <span class="news-indication-tag">anaphylaxis</span>
-
-<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMixwJBVV95cUxNNnpJeE92ODhtYzJHbjJQbHgwUE9oRkE3bEZycU5Ua0pxa1JyQnFHWm8zbDVreHVVNnQ3OXFvanlvV1plLUtCdVhoamd6UHNacTBwNlYzQkNMRUNzcnZpdWYxZVBjalNETUJPdE5Da3JSajNLMXpubXRIWlNQdzREdm85R1VQSnFReWdnQW8xZ0d0Y0dSemliWG1vdGhFcFRrd0tHSFhZcE9CVnRuWDNSWVVGcXNDX01HbDZyQVlvUTNST25hVFVncHkyRXY4OTg3STJ3bF9tV0RfSS01b3paV2FNaVB3X1BDSFh2YVJnNTF1amUteEVLRTk5TlFIVmo5RkplUTY5YzBJVFI4c2JPU2pubGVKRGxHbjc0Wk1VWmFxZGJKajdheFlkMmZUb3cwT2ZnOHVONThIUVpQMnZzRVRLeWxZVW8?oc=5)
 
 ---
 

@@ -30,18 +30,38 @@ This page combines the AI-predicted indications for Amiodarone with the latest h
 <li>catecholaminergic polymorphic ventricular tachycardia</li>
 <li>incessant infant ventricular tachycardia</li>
 <li class="indication-matched">obsolete bundle branch block<span class="indication-tag">📰 bundle branch block</span></li>
-<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid</span></li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 inflammatory arthritis</span></li>
 <li>brachydactyly-syndactyly syndrome</li>
 <li>heparin cofactor 2 deficiency</li>
-<li class="indication-matched">trichotillomania<span class="indication-tag">📰 trichotillomania</span></li>
+<li>trichotillomania</li>
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
-<li class="indication-matched">gout<span class="indication-tag">📰 gouty arthritis</span></li>
+<li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/amiodarone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [A favorite dish during Tet (Lunar New Year) can easily trigger gout attacks in people with the condition.](https://news.google.com/rss/articles/CBMijwFBVV95cUxPaG9jbktUR0RxZHFpdGU1cGlZaVdEZTVJZjdRR1JjSGdfTXBnWUsxeUVrNkcxOGNwczFLY2lxeW5Nc0JEb2FGWk80NDNQaFdPV195VHl2ay1YOEJ2bk9jUVdkNXFoWVAzMXpkQnJQRXBXdTBYWGNEZk5jSWlDVjB5U09wQjVzS21DbnJlaTRJMA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPaG9jbktUR0RxZHFpdGU1cGlZaVdEZTVJZjdRR1JjSGdfTXBnWUsxeUVrNkcxOGNwczFLY2lxeW5Nc0JEb2FGWk80NDNQaFdPV195VHl2ay1YOEJ2bk9jUVdkNXFoWVAzMXpkQnJQRXBXdTBYWGNEZk5jSWlDVjB5U09wQjVzS21DbnJlaTRJMA?oc=5)
+
+---
+
+### [The drinking session caused the 40-year-old man to suffer an acute gout attack and impaired kidney function.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPaWFZdmpaOXpiTi1jeE1LaS1iXzBNV0Jua0lFQUFzblFLMENjSVpXSkl6emVZYnVsYXMtN0JZY1Z1WFRDUlo1OHFxNm1MM3diRVR6bW1OR1Z3NUIxZUl1a2hXaGwySEt6NDJ0X2Vhc0FDb3RKZ1VsVFNaMDBvVGwxYldUMmFsaS1vZ2pYVThuYVdlUGVWdTdrcFd2bzJubWs?oc=5)
+
+2026-12-25 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPaWFZdmpaOXpiTi1jeE1LaS1iXzBNV0Jua0lFQUFzblFLMENjSVpXSkl6emVZYnVsYXMtN0JZY1Z1WFRDUlo1OHFxNm1MM3diRVR6bW1OR1Z3NUIxZUl1a2hXaGwySEt6NDJ0X2Vhc0FDb3RKZ1VsVFNaMDBvVGwxYldUMmFsaS1vZ2pYVThuYVdlUGVWdTdrcFd2bzJubWs?oc=5)
+
+---
 
 ### [Disease Activity and Treatment Discontinuation According to Biologic Class in Rheumatoid Arthritis: A Cross-Sectional Study From a Moroccan Tertiary Center](https://news.google.com/rss/articles/CBMingJBVV95cUxOeVpaUE8yQS0zeW83UEFqNl9wWVBwbVhvT1dwczUxclN3TTgwSUZyQWJ1VDBqdS1CTzc1a0FLdHpERWRNMWNFNmhKczlxeVNSaG15aE5TaXJTVHY3dEYwNGJQSEw0bU5ZUWM4Wm9nT0NrVXlCVkFld3Nvcjk4X0ZNVkxLaDBiRm9NWlBDM2hyRWtxQnpTcDY3NDVkZkduM0VkMm1HQ0hvc3BHUVVlbXFDVDhuSWdSYTBhV180VllHRnhBUVdvVmthWUMzeXR1d3UzcHBLUE1lM0pobUc3M0ViYWN3WUh5YXV2V3lNTnMxMlpqOWdjdnhKV3BjQWNnbW1QcnBBZlYwVmdnekk5SkFIaGVneGowNDN2UV9CN1Zn?oc=5)
 
@@ -50,6 +70,16 @@ This page combines the AI-predicted indications for Amiodarone with the latest h
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxOeVpaUE8yQS0zeW83UEFqNl9wWVBwbVhvT1dwczUxclN3TTgwSUZyQWJ1VDBqdS1CTzc1a0FLdHpERWRNMWNFNmhKczlxeVNSaG15aE5TaXJTVHY3dEYwNGJQSEw0bU5ZUWM4Wm9nT0NrVXlCVkFld3Nvcjk4X0ZNVkxLaDBiRm9NWlBDM2hyRWtxQnpTcDY3NDVkZkduM0VkMm1HQ0hvc3BHUVVlbXFDVDhuSWdSYTBhV180VllHRnhBUVdvVmthWUMzeXR1d3UzcHBLUE1lM0pobUc3M0ViYWN3WUh5YXV2V3lNTnMxMlpqOWdjdnhKV3BjQWNnbW1QcnBBZlYwVmdnekk5SkFIaGVneGowNDN2UV9CN1Zn?oc=5)
+
+---
+
+### [Top 5 youngest athletes who made headlines in 2026: Lamine Yamal, Max Dowman and Gout Gout lead the list - Sports Tiger](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTzlmbmVCWFNnVEpITGRaUk1ObkgzR1NMVEFFdkJRSElCUXBWQUpaNUhKczFWLW8wTlBNWlRmR0JGLWJnbFNrYVlaeDA4QS1GOHVqYi1BR3BCU051ZHRKb01ObUVtSWxlRHVOb0RxM2E3RnNMN2RMSFlfT2M4SS0wTnhtVlA5ZU1FQnRoWDlhdmdab3Bs?oc=5)
+
+2026-12-24 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Sports Tiger](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTzlmbmVCWFNnVEpITGRaUk1ObkgzR1NMVEFFdkJRSElCUXBWQUpaNUhKczFWLW8wTlBNWlRmR0JGLWJnbFNrYVlaeDA4QS1GOHVqYi1BR3BCU051ZHRKb01ObUVtSWxlRHVOb0RxM2E3RnNMN2RMSFlfT2M4SS0wTnhtVlA5ZU1FQnRoWDlhdmdab3Bs?oc=5)
 
 ---
 
@@ -80,6 +110,16 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMivAFBVV95cUxNWFk0
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxQVGZaNUY0Z0l0Skh5M182VzE3bk11V0NlNHgyRnE1bkFVMGZfWmZGTmNwam1oY1poX3R4clZOMjBJdzJJNmZiZjJXVjI0RmRKTy1BYnhDWmtZd1hidFdKek9FdlFObnMzY3J4NnJBRm9SWlFTME1lYjdxbjRXYzFYWllfeVV4cTdmZVAtRWpOc3dFTUtLeHg2REpYTVNyVGsyc01WWA?oc=5)
+
+---
+
+### [Black beans and foods suitable for people with gout](https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0VTQll3VGxYWmN4T3ZibG1xSi1mc01PTUpPTGxHOVF3aGpnUmpLSHR2eTFlZlZXblZQTk9ReFZtcHNQcDh4bFdPSGFjMXBJRzlNd1lWMERYYVN6RkRMTGw0Y25VeV9XNWwwSVpsenhsLVg3TmJjV1dxakI2RktpeEgwNTFOMlprWW12OUdvRHpjZHJLb2pBb1JQR1pHX2d6?oc=5)
+
+2026-12-24 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0VTQll3VGxYWmN4T3ZibG1xSi1mc01PTUpPTGxHOVF3aGpnUmpLSHR2eTFlZlZXblZQTk9ReFZtcHNQcDh4bFdPSGFjMXBJRzlNd1lWMERYYVN6RkRMTGw0Y25VeV9XNWwwSVpsenhsLVg3TmJjV1dxakI2RktpeEgwNTFOMlprWW12OUdvRHpjZHJLb2pBb1JQR1pHX2d6?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ Source: [Gilmore Health News](https://news.google.com/rss/articles/CBMitAJBVV95c
 <span class="news-basis">Link: “inflammatory arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitAFBVV95cUxOR0JTX0FiRWNyTm9tWkRkVU9UczdLck1TMHFCWlY3eFBpdlFkYU1wdGxXa2hIOTlRYl9CRHJHNGdBeERGZm1UNS11ejRrT3hBdmNzcVlvWUNUM29PN2FnVUlCSVZpcXl0MG1OYWpWUDd0TDdScUxyMlc1cnBURUtzQXdFaEt5NFhoWmtoNkd0eVRRZGNYZ2g4aUNBTHI1QkZhV3lfYl9WVEJseTk1Rnc2WEdtc0w?oc=5)
-
----
-
-### [Joint Pain Is Not Always Rheumatoid, Rheumatology Professor Says - Seoul Economic Daily](https://news.google.com/rss/articles/CBMiowFBVV95cUxOS2JselZEMERhRUVqT2M1M0g3RTZUNEtPR1V3TWFaVGJta1U5djlDS2tWWWwtNmhRLVROajIxMWF0aXloV3c2TF8tT2FyY0ltY2U5OEZScUh3RUJlZFhOSnpDa0JMRzl1S1NLSjVpcVRXSlVTR1ZfelNDc2NpbzRTX1dlZFBfQm9EZ0pYODhBNFI4OS1PZmNoVms4N3JITGxKT1BZ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">rheumatoid</span>
-
-<span class="news-basis">Link: “rheumatoid” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMiowFBVV95cUxOS2JselZEMERhRUVqT2M1M0g3RTZUNEtPR1V3TWFaVGJta1U5djlDS2tWWWwtNmhRLVROajIxMWF0aXloV3c2TF8tT2FyY0ltY2U5OEZScUh3RUJlZFhOSnpDa0JMRzl1S1NLSjVpcVRXSlVTR1ZfelNDc2NpbzRTX1dlZFBfQm9EZ0pYODhBNFI4OS1PZmNoVms4N3JITGxKT1BZ?oc=5)
-
----
-
-### [New consensus establishes perioperative standards for gouty arthritis surgery](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNODVvMndTSFlpeE5UVmdsMEFiX1g2NzR4c25rTWllWVRrYzA5LS1RZElRWl9zMS1DaUE0OG03N3AzMmJiX0NIRWpCaFh4QkFlOV9uSDJHdVBIbWc0UlRnWXVmNjJkUkI0MU5abXlGR09Vc3RpSTYtU084dmFmWDhKVU0tWG4teVJZYVJUZmhWYW5GZnJGODlteGNfcVRhYU5VMXFldVJwX1BfOEVBaXVGeEtTRkFhY25Ga2pOeUFVaXJ0NEE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">gouty arthritis</span>
-
-<span class="news-basis">Link: “gouty arthritis” → predicted indication “gout” (L5)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNODVvMndTSFlpeE5UVmdsMEFiX1g2NzR4c25rTWllWVRrYzA5LS1RZElRWl9zMS1DaUE0OG03N3AzMmJiX0NIRWpCaFh4QkFlOV9uSDJHdVBIbWc0UlRnWXVmNjJkUkI0MU5abXlGR09Vc3RpSTYtU084dmFmWDhKVU0tWG4teVJZYVJUZmhWYW5GZnJGODlteGNfcVRhYU5VMXFldVJwX1BfOEVBaXVGeEtTRkFhY25Ga2pOeUFVaXJ0NEE?oc=5)
-
----
-
-### [Trichotillomania Linked to Higher Hospital Use](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZEdzU0STZIM2o5dHZfekhmQkxkOENoVTY3Ynp6MGZ6WVlqRmpkYVMzakFEQUpPZUhlSFN5a04tcVRYbzh4d0NsVG9fODZyb284VW03WmY2MjNYU3QtTEhZSXhpQXNuLUZEQjdPSTNRaWkwS2QxWFZRZ2JYdnZjRXowUkRVWW5aN3BCdXkzdlNRXzRBRnduaw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">trichotillomania</span>
-
-<span class="news-basis">Link: “trichotillomania” → predicted indication “trichotillomania” (L5)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWml5MGZEdzU0STZIM2o5dHZfekhmQkxkOENoVTY3Ynp6MGZ6WVlqRmpkYVMzakFEQUpPZUhlSFN5a04tcVRYbzh4d0NsVG9fODZyb284VW03WmY2MjNYU3QtTEhZSXhpQXNuLUZEQjdPSTNRaWkwS2QxWFZRZ2JYdnZjRXowUkRVWW5aN3BCdXkzdlNRXzRBRnduaw?oc=5)
-
----
-
-### [Study Ties Trichotillomania Hair-Pulling Diagnosis to 2.3 Times Likelier Hospital and ER Use - Tech Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTGZuZ1lzUWN6Ukk0dUdFRnhMOWEzTnh5Um9hMjlxWFA0dEZlZk9MdXQ1RWxfUjZYX2YwR2xpS2N5dVdBLWZPWjRTY0J3VGl3MUxFWG5xdU1EOG54dU1OdV9xZDJCVmtxREFMTnFzMGhfZ1dFY0QzV1lPMHFWbGtlSVhpdDY0SGNrTkhJY0RNRGktYXVES3JjRUFyT3NGMnkzRE1IcVF1OXJKdFZKWEhibTNacXJOMU1GQ2VqUVAyTmtrY0k5blVXV2Zhem05UVRkMU13?oc=5)
-
-2026-12-03 <span class="news-indication-tag">trichotillomania</span>
-
-<span class="news-basis">Link: “trichotillomania” → predicted indication “trichotillomania” (L5)</span>
-
-Source: [Tech Times](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU01kTGZuZ1lzUWN6Ukk0dUdFRnhMOWEzTnh5Um9hMjlxWFA0dEZlZk9MdXQ1RWxfUjZYX2YwR2xpS2N5dVdBLWZPWjRTY0J3VGl3MUxFWG5xdU1EOG54dU1OdV9xZDJCVmtxREFMTnFzMGhfZ1dFY0QzV1lPMHFWbGtlSVhpdDY0SGNrTkhJY0RNRGktYXVES3JjRUFyT3NGMnkzRE1IcVF1OXJKdFZKWEhibTNacXJOMU1GQ2VqUVAyTmtrY0k5blVXV2Zhem05UVRkMU13?oc=5)
 
 ---
 

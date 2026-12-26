@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about diabetes (diabetes mellitus). 50 articles, 5 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # diabetes (diabetes mellitus) News
@@ -34,6 +34,14 @@ This page brings together the latest health news about “diabetes” and lists 
 </div>
 
 ## Related News (50)
+
+### [GLP-1s Linked to Fewer Heart Failure Events in Cancer Survivors - Diabetes In Control](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWdEblFscjUzd3BsTFNSVUVlWGxXQlJOcDhTYmJCRGVQN1Q5Z1dadWh6WE5kNnlLdENnM0gxZTJaaTlHSi13Y2dMR004Z1JCNlU0V3d0WlF6Vi1sYmVKUWdxVklvRDZBeGZRcGJQTU9OaXB0RElCMVByWXpLU0dxZGwxZmdteHVVWTlrSGhjeEQ4dw?oc=5)
+
+2026-12-26
+
+Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWdEblFscjUzd3BsTFNSVUVlWGxXQlJOcDhTYmJCRGVQN1Q5Z1dadWh6WE5kNnlLdENnM0gxZTJaaTlHSi13Y2dMR004Z1JCNlU0V3d0WlF6Vi1sYmVKUWdxVklvRDZBeGZRcGJQTU9OaXB0RElCMVByWXpLU0dxZGwxZmdteHVVWTlrSGhjeEQ4dw?oc=5)
+
+---
 
 ### [Delicious dishes for Tet (Lunar New Year) that people with cardiovascular disease and diabetes should eat in moderation.](https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2VkUzN0NGM2cEd0NGZxZVYxcEV1OTJfekdRVXhrZWxhMjBJc0ZvZ1h2cW9BaVViTE94bVBpYjNQMDgxUFE1bGIxM0VMZ3BkX3c4VFlJSDQzSXRsTTV4YVBJeUlYdmF0UFV3UDluRHdIMTMyZktpbWd4UC1YRno5RE8wNmtvc08tNGxyOA?oc=5)
 
@@ -424,14 +432,6 @@ Source: [India Today](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSnQ5d
 2026-12-12
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNHN3dndXbjJxdXJLX1p4VjQ3cUN1bFNFclpMWFdINkgtU1BrNEJsM3BCU1AwUTVLd3NIS3lYajRWOGpkOUljdTB3TEdzRWQ3OTVsbmdMMkphS2ZkSURWM2JxMVY5LVBmZ2xBYUhWd19ERUhoaUlxZ3NTVWg1OF8zaUg3RDk0YU9ORUFWMXdJZjRCWF80c3B4SVlEVjA?oc=5)
-
----
-
-### [Polyphenol Review Finds Promise, but Human Diabetes Evidence Remains Limited](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNFJxUzJKMTM0Wk5mU1V4bTVYdTEzMW9Fd19EdEZvaVF3aWpCcTRkelByUVBFbjdHRHRscXljbWY5Q0V6MHBjVHlJVDN5aTdvVWpHVnFYcmp5dTBiWTRNQTA0elNpNzhfTXNUM01DLWVCYzFLeW9sYXoyTkZDMkxfbTN6ZHp3XzZ3ckRXbDk0X3llWF9hajYyejdRaTZpYm5DNHc?oc=5)
-
-2026-12-12
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxQNFJxUzJKMTM0Wk5mU1V4bTVYdTEzMW9Fd19EdEZvaVF3aWpCcTRkelByUVBFbjdHRHRscXljbWY5Q0V6MHBjVHlJVDN5aTdvVWpHVnFYcmp5dTBiWTRNQTA0elNpNzhfTXNUM01DLWVCYzFLeW9sYXoyTkZDMkxfbTN6ZHp3XzZ3ckRXbDk0X3llWF9hajYyejdRaTZpYm5DNHc?oc=5)
 
 ---
 

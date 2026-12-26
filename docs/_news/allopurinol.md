@@ -44,6 +44,46 @@ This page combines the AI-predicted indications for Allopurinol with the latest 
 
 ## Related News (50)
 
+### [A favorite dish during Tet (Lunar New Year) can easily trigger gout attacks in people with the condition.](https://news.google.com/rss/articles/CBMijwFBVV95cUxPaG9jbktUR0RxZHFpdGU1cGlZaVdEZTVJZjdRR1JjSGdfTXBnWUsxeUVrNkcxOGNwczFLY2lxeW5Nc0JEb2FGWk80NDNQaFdPV195VHl2ay1YOEJ2bk9jUVdkNXFoWVAzMXpkQnJQRXBXdTBYWGNEZk5jSWlDVjB5U09wQjVzS21DbnJlaTRJMA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPaG9jbktUR0RxZHFpdGU1cGlZaVdEZTVJZjdRR1JjSGdfTXBnWUsxeUVrNkcxOGNwczFLY2lxeW5Nc0JEb2FGWk80NDNQaFdPV195VHl2ay1YOEJ2bk9jUVdkNXFoWVAzMXpkQnJQRXBXdTBYWGNEZk5jSWlDVjB5U09wQjVzS21DbnJlaTRJMA?oc=5)
+
+---
+
+### [The drinking session caused the 40-year-old man to suffer an acute gout attack and impaired kidney function.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPaWFZdmpaOXpiTi1jeE1LaS1iXzBNV0Jua0lFQUFzblFLMENjSVpXSkl6emVZYnVsYXMtN0JZY1Z1WFRDUlo1OHFxNm1MM3diRVR6bW1OR1Z3NUIxZUl1a2hXaGwySEt6NDJ0X2Vhc0FDb3RKZ1VsVFNaMDBvVGwxYldUMmFsaS1vZ2pYVThuYVdlUGVWdTdrcFd2bzJubWs?oc=5)
+
+2026-12-25 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPaWFZdmpaOXpiTi1jeE1LaS1iXzBNV0Jua0lFQUFzblFLMENjSVpXSkl6emVZYnVsYXMtN0JZY1Z1WFRDUlo1OHFxNm1MM3diRVR6bW1OR1Z3NUIxZUl1a2hXaGwySEt6NDJ0X2Vhc0FDb3RKZ1VsVFNaMDBvVGwxYldUMmFsaS1vZ2pYVThuYVdlUGVWdTdrcFd2bzJubWs?oc=5)
+
+---
+
+### [Top 5 youngest athletes who made headlines in 2026: Lamine Yamal, Max Dowman and Gout Gout lead the list - Sports Tiger](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTzlmbmVCWFNnVEpITGRaUk1ObkgzR1NMVEFFdkJRSElCUXBWQUpaNUhKczFWLW8wTlBNWlRmR0JGLWJnbFNrYVlaeDA4QS1GOHVqYi1BR3BCU051ZHRKb01ObUVtSWxlRHVOb0RxM2E3RnNMN2RMSFlfT2M4SS0wTnhtVlA5ZU1FQnRoWDlhdmdab3Bs?oc=5)
+
+2026-12-24 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [Sports Tiger](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTzlmbmVCWFNnVEpITGRaUk1ObkgzR1NMVEFFdkJRSElCUXBWQUpaNUhKczFWLW8wTlBNWlRmR0JGLWJnbFNrYVlaeDA4QS1GOHVqYi1BR3BCU051ZHRKb01ObUVtSWxlRHVOb0RxM2E3RnNMN2RMSFlfT2M4SS0wTnhtVlA5ZU1FQnRoWDlhdmdab3Bs?oc=5)
+
+---
+
+### [Black beans and foods suitable for people with gout](https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0VTQll3VGxYWmN4T3ZibG1xSi1mc01PTUpPTGxHOVF3aGpnUmpLSHR2eTFlZlZXblZQTk9ReFZtcHNQcDh4bFdPSGFjMXBJRzlNd1lWMERYYVN6RkRMTGw0Y25VeV9XNWwwSVpsenhsLVg3TmJjV1dxakI2RktpeEgwNTFOMlprWW12OUdvRHpjZHJLb2pBb1JQR1pHX2d6?oc=5)
+
+2026-12-24 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [Laodong.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0VTQll3VGxYWmN4T3ZibG1xSi1mc01PTUpPTGxHOVF3aGpnUmpLSHR2eTFlZlZXblZQTk9ReFZtcHNQcDh4bFdPSGFjMXBJRzlNd1lWMERYYVN6RkRMTGw0Y25VeV9XNWwwSVpsenhsLVg3TmJjV1dxakI2RktpeEgwNTFOMlprWW12OUdvRHpjZHJLb2pBb1JQR1pHX2d6?oc=5)
+
+---
+
 ### [IMNM Breaks Below $15.79 Support - Stock Traders Daily](https://news.google.com/rss/articles/CBMivwFBVV95cUxPX0tlSkZuS3Fnd0pYYjNhRTVGUTRMTWRWbUJOcGtXVU5XSnIteWFERFRPSVJBRC1iV0k3WWpjU3pldFlhZ0E1dTdJMDRNa3ZjU3lnakIweUFFZTJQQV9VR2lIMUludl9ZaXpQaWtvbG5YRG1ZVzhWcXVmRVF0M21PR0F0T3RUVkUzUmxMZFlYNkktRXdPT3NzNHIyZHM1NVJhMzBOX2RDcWVhdlRaVEZhVmhzZTk3T0lWNXpKdnc1SQ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">IMNM</span>
@@ -501,46 +541,6 @@ Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiUkFVX3l
 <span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
 
 Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMibkFVX3lxTE1xQ3l1SXVmZDBKZnZrZW5DTEd2c01NMlp5M3I0VDM3cFBrZlZOZVU0NVh5VlNJOGFjWDZYaWRzdTRmem1CSjEzekt5TnZJWUZPaHVQWTFkTUhaZ0JfNlJhRGVpVy05aDFUQlJKRUN3?oc=5)
-
----
-
-### [What Is Immunome's (NASDAQ:IMNM) IM-1340 and How Is Its First-in-Human Phase 1 Trial Designed?](https://news.google.com/rss/articles/CBMixwFBVV95cUxPeVJoWjdYamoteE1Vb3lTNWRzVllkTXA5VXZYMG1LQXhtUGhQVW8xc1d1N0lmVGo5MHBRM1J2OGUyS3VURENEOXFSd0tHZnZZUkhuWnZxNXZCaFU2dWtmUnlhajFpUUxPbTUxRks5ODdqNXRZUm4zWTQ5d2ZEWGlQN04xTGFNNGlGazNUdVpoQzJpMFBNQmlpanNsdW9tUGhNT0QtLUxFcDNrbzJtMzE2dGxtcHh6YWlQVTQ4QXlSblVuTThjWUlB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">IMNM</span>
-
-<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
-
-Source: [Kalkine](https://news.google.com/rss/articles/CBMixwFBVV95cUxPeVJoWjdYamoteE1Vb3lTNWRzVllkTXA5VXZYMG1LQXhtUGhQVW8xc1d1N0lmVGo5MHBRM1J2OGUyS3VURENEOXFSd0tHZnZZUkhuWnZxNXZCaFU2dWtmUnlhajFpUUxPbTUxRks5ODdqNXRZUm4zWTQ5d2ZEWGlQN04xTGFNNGlGazNUdVpoQzJpMFBNQmlpanNsdW9tUGhNT0QtLUxFcDNrbzJtMzE2dGxtcHh6YWlQVTQ4QXlSblVuTThjWUlB?oc=5)
-
----
-
-### [IMNM270416C00015000 Gráfico interactivo de acciones | IMNM Apr 2027 15.000 call Acciones](https://news.google.com/rss/articles/CBMiZEFVX3lxTE10TGhBaXJqNE1jTmJOcDk4LS1fNUQ3S2cybmVDRGlwMERRb0ZhaTQtWjVWSlRnbUtsMnU5dFc1YXNXRlR6NzZWZ0txT1NSc3J3YjZtZDlfZWNlQkxKM2twV2EyVDU?oc=5)
-
-2026-12-03 <span class="news-indication-tag">IMNM</span>
-
-<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMiZEFVX3lxTE10TGhBaXJqNE1jTmJOcDk4LS1fNUQ3S2cybmVDRGlwMERRb0ZhaTQtWjVWSlRnbUtsMnU5dFc1YXNXRlR6NzZWZ0txT1NSc3J3YjZtZDlfZWNlQkxKM2twV2EyVDU?oc=5)
-
----
-
-### [IMNM,CABA,PFX,FFIN,ELUT,ZBIO,HYPD,AVBC,BLCO,ALT,VSNT,FRST,LAKE,TSLX,ENTX,BLIN,GRNT,SSP,GAIA,GEF-B,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQN1RwRENEMUdWMWRQLUNHSXBVREdLTGJ3eGxlODdJc2RySzhVS1BJa0w2NFhfMDljSG5BcnVCTnRFY1hCV092S1RKOXgtUzR1NktjY1F3Y3hIUExXSFBJS3RybVRSMHA4eS12ZlBGc2xuOUowXzEzVFBrUDVjZjF6QTAzb1pIcTdOUHRNcHVqTGFiMEhsbkN3MmFJaFktdVBQdHZJTTFkMHk2eDZvTHJLZ1NvRkw3cnpVNHhRNE14bTAyNVNrX3hxQk9zcGg4RFdNRGdkUWNBWjhQWFk?oc=5)
-
-2026-12-02 <span class="news-indication-tag">IMNM</span>
-
-<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
-
-Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQN1RwRENEMUdWMWRQLUNHSXBVREdLTGJ3eGxlODdJc2RySzhVS1BJa0w2NFhfMDljSG5BcnVCTnRFY1hCV092S1RKOXgtUzR1NktjY1F3Y3hIUExXSFBJS3RybVRSMHA4eS12ZlBGc2xuOUowXzEzVFBrUDVjZjF6QTAzb1pIcTdOUHRNcHVqTGFiMEhsbkN3MmFJaFktdVBQdHZJTTFkMHk2eDZvTHJLZ1NvRkw3cnpVNHhRNE14bTAyNVNrX3hxQk9zcGg4RFdNRGdkUWNBWjhQWFk?oc=5)
-
----
-
-### [IMNM261218P00029000 Interactive Stock Chart | IMNM Dec 2026 29.000 put Stock - Yahoo Finance](https://news.google.com/rss/articles/CBMiYEFVX3lxTE90RElmaGZoSjFVZ0Z2ZzR2WmJydkd2S1lyVGZSeUNfUkFQOWxqbEhKWWRhVVpNN2pqRWZsTEJ3THVsOXF5ME5ERWV0dlFBU09NYmo4enYybWFKNTBRR3hGNg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">IMNM</span>
-
-<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
-
-Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMiYEFVX3lxTE90RElmaGZoSjFVZ0Z2ZzR2WmJydkd2S1lyVGZSeUNfUkFQOWxqbEhKWWRhVVpNN2pqRWZsTEJ3THVsOXF5ME5ERWV0dlFBU09NYmo4enYybWFKNTBRR3hGNg?oc=5) · [Yahoo Finance](https://news.google.com/rss/articles/CBMiYEFVX3lxTE85eHFPOUVPTER0TjFJbzlJVVlLMkRsZURsSzI4bE83YURQQS14b1ZiY3ZDdEdsaENjVDNIcWp4elNoMHljZGhaUW1zTVR4alNraFFSemhjN2lheW0tNmJIZA?oc=5)
 
 ---
 

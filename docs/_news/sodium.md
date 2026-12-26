@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sodium. 10 predicted indications."
 permalink: /news/sodium/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Sodium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Sodium?">
-<strong>Sodium</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
+<strong>Sodium</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Sodium with the latest healt
 <p><a href="{{ '/drugs/sodium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (24)
 
 ### [Herbal Formulas May Improve Short-Term Dyspepsia Response, Review Finds](https://news.google.com/rss/articles/CBMimwFBVV95cUxQby10dTJnVzdOSVF6b0ZYSGxfaUZ4TnRqWEVXbzNZXzNsVTFzeUoyaFAtSTdOUk00TTQtR0NIVUljZG8tUVR6QTkyLUdlaS1KeWs1VktmM2NYci04SlJHSENJSnpDeXpSQXJJMlFqNXBYLXBIZHc1WTdSQnNCdWJ1eTZkNFJaaGY2ZUo2Y0Y1Q21JeWNBTWR6Zlo1OA?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Sodium with the latest healt
 <span class="news-basis">Link: “dyspepsia” → predicted indication “dyspepsia” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQby10dTJnVzdOSVF6b0ZYSGxfaUZ4TnRqWEVXbzNZXzNsVTFzeUoyaFAtSTdOUk00TTQtR0NIVUljZG8tUVR6QTkyLUdlaS1KeWs1VktmM2NYci04SlJHSENJSnpDeXpSQXJJMlFqNXBYLXBIZHc1WTdSQnNCdWJ1eTZkNFJaaGY2ZUo2Y0Y1Q21JeWNBTWR6Zlo1OA?oc=5)
+
+---
+
+### [Gastro, gonorrhoea and the bugs that made NSW sick in 2026](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHlmOVczRW5mQjRKNERnazJSZWRWUW5YZk0tbFhQbExsS0QtT3h4Qnl3N3FXend3bEhfZkdvc1JjMjZCYjJGTWhGR0h3RUkxcGFuQWQtNUpoeFFXVDAyV0EyUEJUUktGVUZyZnA3OWxGeXY2VEpDODYtM01WLTNGaDc1SkQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">gonorrhoea</span>
+
+<span class="news-basis">Link: “gonorrhoea” → predicted indication “gonococcal urethritis” (L5)</span>
+
+Source: [HMRI](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHlmOVczRW5mQjRKNERnazJSZWRWUW5YZk0tbFhQbExsS0QtT3h4Qnl3N3FXend3bEhfZkdvc1JjMjZCYjJGTWhGR0h3RUkxcGFuQWQtNUpoeFFXVDAyV0EyUEJUUktGVUZyZnA3OWxGeXY2VEpDODYtM01WLTNGaDc1SkQ?oc=5)
 
 ---
 

@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Docetaxel with the latest he
 
 ## Related News (50)
 
+### [GLP-1s Linked to Fewer Heart Failure Events in Cancer Survivors - Diabetes In Control](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWdEblFscjUzd3BsTFNSVUVlWGxXQlJOcDhTYmJCRGVQN1Q5Z1dadWh6WE5kNnlLdENnM0gxZTJaaTlHSi13Y2dMR004Z1JCNlU0V3d0WlF6Vi1sYmVKUWdxVklvRDZBeGZRcGJQTU9OaXB0RElCMVByWXpLU0dxZGwxZmdteHVVWTlrSGhjeEQ4dw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWdEblFscjUzd3BsTFNSVUVlWGxXQlJOcDhTYmJCRGVQN1Q5Z1dadWh6WE5kNnlLdENnM0gxZTJaaTlHSi13Y2dMR004Z1JCNlU0V3d0WlF6Vi1sYmVKUWdxVklvRDZBeGZRcGJQTU9OaXB0RElCMVByWXpLU0dxZGwxZmdteHVVWTlrSGhjeEQ4dw?oc=5)
+
+---
+
 ### [Top 10 Oncology Nursing Topics of 2026 - Oncology Nursing News](https://news.google.com/rss/articles/CBMif0FVX3lxTFBEc253UE1ydkhhaXVVT2V1allBTXA5ZDQwSUd0eDdjZ3AwZUJMQjQ1LVdFaG9XZUtxa0Q3UGxKeHFXXzZOM056WE1zYzR2bVAxcjAzYmo0cUd5b3Jtc0lkaXdmVHZiaExOdDRaRm9OOXdUNlpfcUd6WjhuQzFNLTg?oc=5)
 
 2026-12-26 <span class="news-indication-tag">oncology</span>
@@ -381,6 +391,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxNQ3ZRckdkNV
 
 ---
 
+### [Human Papillomavirus (HPV) is widely known for its connection with cervical cancer, but its health impact goes far](https://news.google.com/rss/articles/CBMilAFBVV95cUxQZVU5M2lMdk1QMHhyQTMxVnZuMS02b21ERDVvaEd3Yjd3VFJGanVEMm5UYkQtRmk3Z0ZVNmhySzhmNEJHVEg3VXQ2d2NBd0ZFX0lpSkk5eFRFYXJ3OW1ieGhna3Z5NERabmlxOEtXOWpoNkVfRENZMHoyRUlOVG1QQUhMalhvZ01FdzBXbkZvM1BucXZq?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [theopenpress.in](https://news.google.com/rss/articles/CBMilAFBVV95cUxQZVU5M2lMdk1QMHhyQTMxVnZuMS02b21ERDVvaEd3Yjd3VFJGanVEMm5UYkQtRmk3Z0ZVNmhySzhmNEJHVEg3VXQ2d2NBd0ZFX0lpSkk5eFRFYXJ3OW1ieGhna3Z5NERabmlxOEtXOWpoNkVfRENZMHoyRUlOVG1QQUhMalhvZ01FdzBXbkZvM1BucXZq?oc=5)
+
+---
+
 ### [Taking on the challenge of developing oral cancer vaccines](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBc2Q5ck5vT2ZVMTFwWmliamVyU2xveEpEOUpmUGp6OXFXY0pZTnR4cExmMVBkSlFXNHltMUNjQlpLT01LOThmdERNWUQxSlhxUU5hZEJTcURiSVRP?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cancer</span>
@@ -388,6 +408,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxNQ3ZRckdkNV
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBc2Q5ck5vT2ZVMTFwWmliamVyU2xveEpEOUpmUGp6OXFXY0pZTnR4cExmMVBkSlFXNHltMUNjQlpLT01LOThmdERNWUQxSlhxUU5hZEJTcURiSVRP?oc=5)
+
+---
+
+### [HPV isn’t just a cervical cancer virus: Doctors explain what else the virus can affect - The Times of India](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPLU1oZlNZZHVwNXMyZDB1eHVNMHhTMzFLanFjTmZZalJTUmtEWVgyenhIVDJhaWVrZ3gwMDU0RUNfM3lpdHN1ZFN3YXpudVZBVi1jaFRkSmJYR09CMTZyWTdCVmNfc1AtS1M3RXIxNE0teDRPRkZYczd6WHltWnVpNG91WGtJZDhyaHJELTJWVDNwM2FQSXVtOWpxVEJGTGxtazY0R3RyWmlIanVrSDBVLXRsTThLTUJFaGdhb21tem5BQjBQVVhwcnFYN1ZxVzBDQWlMVXBIM3RwN3JxRWdSNDR3NUpfaFlY?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [The Times of India](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPLU1oZlNZZHVwNXMyZDB1eHVNMHhTMzFLanFjTmZZalJTUmtEWVgyenhIVDJhaWVrZ3gwMDU0RUNfM3lpdHN1ZFN3YXpudVZBVi1jaFRkSmJYR09CMTZyWTdCVmNfc1AtS1M3RXIxNE0teDRPRkZYczd6WHltWnVpNG91WGtJZDhyaHJELTJWVDNwM2FQSXVtOWpxVEJGTGxtazY0R3RyWmlIanVrSDBVLXRsTThLTUJFaGdhb21tem5BQjBQVVhwcnFYN1ZxVzBDQWlMVXBIM3RwN3JxRWdSNDR3NUpfaFlY?oc=5)
 
 ---
 
@@ -508,36 +538,6 @@ Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNNWFGVG
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
 
 Source: [Новости GxP](https://news.google.com/rss/articles/CBMimwFBVV95cUxNZkFsS1pJcllmZl9mbDhkY0RTV3pqRFYteHU2ckVzZ3paQ2t3OEdlT3pfM0RQOGRKVGd6eU5JV0pSclhfTUh5N0xCVnA0Tnp3LTk4Z01jODJoZ2RTY1A5LThFSHRNUlNicE8wWXlBdENaZjZCdVczZ0JDM1NJVGRMNmRfLVc5YUVDZUN2aENHcEdUU0xmV3JiNDQ1c9IBmwFBVV95cUxNZkFsS1pJcllmZl9mbDhkY0RTV3pqRFYteHU2ckVzZ3paQ2t3OEdlT3pfM0RQOGRKVGd6eU5JV0pSclhfTUh5N0xCVnA0Tnp3LTk4Z01jODJoZ2RTY1A5LThFSHRNUlNicE8wWXlBdENaZjZCdVczZ0JDM1NJVGRMNmRfLVc5YUVDZUN2aENHcEdUU0xmV3JiNDQ1cw?oc=5)
-
----
-
-### [A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race](https://news.google.com/rss/articles/CBMidkFVX3lxTE1KZ1Q2RHNUcWV3SzFYQXJQdUt0b2lGTDEtVHU5WFdUdGxoY2lpaGcyMjlfN0k4a1QxZk5mamRjay1rYkVkcmpUWVNtRDMtVHl3SU5tX1Q0NlJvMEMwQ1BDUGp1UmxpSDhGRlZ0NFFvQzd0c1I2WHfSAXtBVV95cUxPcVF3OHh3eEw2Vk4xY2t5OHlRMENPLXFlMzNOZnpJR2VMY0lNa2lScHRZRnoySTl0Zlc3bWU0R2hTbE5PWHA5RWdzcGZNMDl0b1A2Y1RoNXhaYUhla2Vvdkd5ZktjR3MyYS1Xek1VSlBWZDJWcTlKZ1BPMTQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [CNBC](https://news.google.com/rss/articles/CBMidkFVX3lxTE1KZ1Q2RHNUcWV3SzFYQXJQdUt0b2lGTDEtVHU5WFdUdGxoY2lpaGcyMjlfN0k4a1QxZk5mamRjay1rYkVkcmpUWVNtRDMtVHl3SU5tX1Q0NlJvMEMwQ1BDUGp1UmxpSDhGRlZ0NFFvQzd0c1I2WHfSAXtBVV95cUxPcVF3OHh3eEw2Vk4xY2t5OHlRMENPLXFlMzNOZnpJR2VMY0lNa2lScHRZRnoySTl0Zlc3bWU0R2hTbE5PWHA5RWdzcGZNMDl0b1A2Y1RoNXhaYUhla2Vvdkd5ZktjR3MyYS1Xek1VSlBWZDJWcTlKZ1BPMTQ?oc=5)
-
----
-
-### [BTIG lowered its price target for Cullinan Oncology to $31 following data on CLN-978](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNc29EVHE1dGdiM2wtcjFHUm0tLU5XV3p2VFpoaWo2QzQtWTN3QzFUaW5uR2ZmRE9mWHJHNkxvVU84ZFN3Ni00emhnOUloaWlfbTl0RjRQRkM0TmRqcTRkazRyZV9yYmVsSURqZEJ1UXpqMFNZLWxUTlZWMGFsem1FaEJtTy1vU3ZURzNtLXJpdWZzVlFUYm91eUtYNHk4SFA4UGJlbWh4Y3RUSTB5VWFncEYwVUhvd211RGVzaDN0ckE4WGxPazhJcUZWUG5oRWUzbjNURk8xbEpXOWZSNk1oOEU5MkcyUQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [Oninvest](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNc29EVHE1dGdiM2wtcjFHUm0tLU5XV3p2VFpoaWo2QzQtWTN3QzFUaW5uR2ZmRE9mWHJHNkxvVU84ZFN3Ni00emhnOUloaWlfbTl0RjRQRkM0TmRqcTRkazRyZV9yYmVsSURqZEJ1UXpqMFNZLWxUTlZWMGFsem1FaEJtTy1vU3ZURzNtLXJpdWZzVlFUYm91eUtYNHk4SFA4UGJlbWh4Y3RUSTB5VWFncEYwVUhvd211RGVzaDN0ckE4WGxPazhJcUZWUG5oRWUzbjNURk8xbEpXOWZSNk1oOEU5MkcyUQ?oc=5)
-
----
-
-### [Nick Ferrari Credits ITV Make-Up Artists for Spotting Growing Skin Mark, Cancer Removed the Next Day - International Business Times UK](https://news.google.com/rss/articles/CBMiggFBVV95cUxPNjI5bnZkMjEtYXNFSG9INkFZeXdzb2ZxUm5WZjgtMkVyblhsMWRMTDVHZnJ5aDZmcGRGMFdvcjVZQWF3UjVJVFA3Zy1TVXlZQnhYWWozUk93Nm5wRVdFdXdVaERGT1BGR0w0eEZWaXVVbDZtaTVaMFptbDBMSUV2SGRB?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [International Business Times UK](https://news.google.com/rss/articles/CBMiggFBVV95cUxPNjI5bnZkMjEtYXNFSG9INkFZeXdzb2ZxUm5WZjgtMkVyblhsMWRMTDVHZnJ5aDZmcGRGMFdvcjVZQWF3UjVJVFA3Zy1TVXlZQnhYWWozUk93Nm5wRVdFdXdVaERGT1BGR0w0eEZWaXVVbDZtaTVaMFptbDBMSUV2SGRB?oc=5)
 
 ---
 

@@ -53,6 +53,16 @@ Source: [DD News](https://news.google.com/rss/articles/CBMijAFBVV95cUxNb3puTkpWa
 
 ---
 
+### [Exploring Diet Manipulation for Migraine Relief](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaV84QmtpeUw3bVdYa0IwaXRHTGZrb3NfbElBR0g0UXNUS2FyVHBDcDhjWkFMR2FQUEQ0X3pwRUtKNTc4aEFoeTJwQmM4WVAzTGY1UnJUaGJtVUl0SDVYOGg3RnAwNUl6QXNvWEQxeU9idGJMbmd4MFFFTVhRc0w4c0xjWGowdzFveUVsOXBCTWJpSExnMmRINQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMimAFBVV95cUxNaV84QmtpeUw3bVdYa0IwaXRHTGZrb3NfbElBR0g0UXNUS2FyVHBDcDhjWkFMR2FQUEQ0X3pwRUtKNTc4aEFoeTJwQmM4WVAzTGY1UnJUaGJtVUl0SDVYOGg3RnAwNUl6QXNvWEQxeU9idGJMbmd4MFFFTVhRc0w4c0xjWGowdzFveUVsOXBCTWJpSExnMmRINQ?oc=5)
+
+---
+
 ### [Can a weekend workshop ease ADHD relationship strain? A new clinical trial suggests it takes more](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVVpSZUM5MUh6SjZ2YWJOS1ZUdndPRno3YUZqUnk4UWMyX0IxeVUxb0J3M0hJUlZLQUFRM0hjWFNtbTdScHZkcUMzaDdSRjliSXVHd3U4NlBFOC1RVXNtZE5VaTlBekJRYlZyck9ENkk4TjlCTHZYVmNyTjR5MVpqSVQ4QVJtN2lvUFRjUkd3TG9EODdYS1VjYkF0Wkp5cVFrQ1NLMmJYbjl5S2xaenBRMnlENjZMaHVGd0UzOWtR?oc=5)
 
 2026-12-24 <span class="news-indication-tag">ADHD</span>
@@ -180,6 +190,16 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPMTU1
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [PsyPost](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVW4tUU5VaGVFU2xZa0xwMWFOUEJYZFBpTDJiNlJGbFZQTkRXREdXT2tBWDhBZTQ2QnNpaTdfSTlTSU5jaFltT2JuaUt2bm5pZ3RTYTRwb09ja1B0VmVKbEhqdy1vWVVlV1FNcWlFcE9lY054RTM5d0JlV0JsczBKM2lNaFQ3SWxNYjZ5VVJzYnRIOUtodWZmTw?oc=5)
+
+---
+
+### [Migraine Impact, Not Vestibular Diagnosis, Linked to Illness Perception](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNDUtVkV5R2hMaUZraVNtR1VRbmRSanRId3NfUDJBQ3FXV051bFdMSU9GRVpqNjd1cUIyd0lGNVhGUW95TzdkS3lZVllkb2NqVW5XMmJ1WFV5NDVhUVdyY3owd3I3WXhuY20wLV8ySkhuaW5jR1ZocDhrQ0JoRy1fazRyUlF6YkFrVnNNbkJWR0FJWjdrREhRN1dR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNDUtVkV5R2hMaUZraVNtR1VRbmRSanRId3NfUDJBQ3FXV051bFdMSU9GRVpqNjd1cUIyd0lGNVhGUW95TzdkS3lZVllkb2NqVW5XMmJ1WFV5NDVhUVdyY3owd3I3WXhuY20wLV8ySkhuaW5jR1ZocDhrQ0JoRy1fazRyUlF6YkFrVnNNbkJWR0FJWjdrREhRN1dR?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [CBS News](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZzMtVmZO
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [WUSA9](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOd0dtdHg0V0ZrOV9xZW9aRzVvRHY1YTVOZkdQRUFCNUxJa3I4dHlhaVF6ZHE0MG96dmlNQUFZSklEWmdEZHZtanJxWmhSZ2VTZ0JPUVpvcktIamQyLVFhbEZXVzNBaUVYX09ValhJZUs5QkxCbzBOUFE1WEkyYUZyZ2J4MkEzcTJaX21YNFQzUVE2RG1wcXlKcE50WWpOcmlaLW5VWFU0S3JZT21IX1JOYnUxVFpVQnQ1TmpvUTRxTVJTanphdGVqM3Q0YmRtaW5FakRVRWQ3ckRiTzQ?oc=5)
-
----
-
-### [Researchers: Exercise beneficial for ADHD as add-on treatment](https://news.google.com/rss/articles/CBMijgFBVV95cUxQeU1ETHNYcWEtR1FrUDJXSWpPZ1VtLU9uVExJMWd2cHNURUZ6UU42bFljYmpuM1k5cWM0MTB2elVEcFBMd1FSTDU1NTNJWVFkVmtfX2dWS2xkeE11RF9ZWHFCOGNOMk1jNERJV0tmcTBhbTdYbXo2X09lLWVOUzNXNm9rRmNtWGJtdDFoYl9n?oc=5)
-
-2026-12-14 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [WBAL-TV](https://news.google.com/rss/articles/CBMijgFBVV95cUxQeU1ETHNYcWEtR1FrUDJXSWpPZ1VtLU9uVExJMWd2cHNURUZ6UU42bFljYmpuM1k5cWM0MTB2elVEcFBMd1FSTDU1NTNJWVFkVmtfX2dWS2xkeE11RF9ZWHFCOGNOMk1jNERJV0tmcTBhbTdYbXo2X09lLWVOUzNXNm9rRmNtWGJtdDFoYl9n?oc=5)
-
----
-
-### [More adults diagnosed with ADHD later in life, CDC data shows](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSjVBSlZwZWhVc1dlZ2xGeVZDTmJvRWpPLWROR080RmVoVXlSazZFd01zVnQ1eUNheHNtMERwSkpLX0VfTUhSMDFCYUlSM2FNSlRxX2RZOWlmazcwZW55WnFURGxlMjhRSDRmcXJhUG1rd2dsYkdzZDFkZ0VEQlhQSUo3cy1NRFpoT0RidVp2WDRhVmEtRG5yX1VfTFZCWHZwVjZXbjlQc3pDR2hqcXF4NkE3MGZqTzFDSFZMYUlRUzE3cEMyNmtWUVRSQUtZNk1JQkFZX3p3?oc=5)
-
-2026-12-14 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [cbs19.tv](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSjVBSlZwZWhVc1dlZ2xGeVZDTmJvRWpPLWROR080RmVoVXlSazZFd01zVnQ1eUNheHNtMERwSkpLX0VfTUhSMDFCYUlSM2FNSlRxX2RZOWlmazcwZW55WnFURGxlMjhRSDRmcXJhUG1rd2dsYkdzZDFkZ0VEQlhQSUo3cy1NRFpoT0RidVp2WDRhVmEtRG5yX1VfTFZCWHZwVjZXbjlQc3pDR2hqcXF4NkE3MGZqTzFDSFZMYUlRUzE3cEMyNmtWUVRSQUtZNk1JQkFZX3p3?oc=5)
 
 ---
 

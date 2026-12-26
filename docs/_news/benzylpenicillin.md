@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Benzylpenicillin. 7 predicted indications."
 permalink: /news/benzylpenicillin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Benzylpenicillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Benzylpenicillin?">
-<strong>Benzylpenicillin</strong> currently has <strong>8 news articles</strong>, with 7 predicted indications.
+<strong>Benzylpenicillin</strong> currently has <strong>9 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Benzylpenicillin with the la
 <p><a href="{{ '/drugs/benzylpenicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (8)
+## Related News (9)
+
+### [Can receding gums grow back? What dentists say and the habits that may protect your gums - Yahoo Health](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPT1o2NFNFeGRGMWFodC1ZajVud2w4ZFM3RndYc2FRLVRzVVQ2ekxEa1ZhSXFHYmE3bnlDRjBWUFBpcUxtUUpJRGl4eTJ4QWFQTkJBVmFPVUFzdW0xbnhxekF4dFZ6a3hsa0RLblEySmdlaWZQazRCZlZUTW85RlcwUTB0dDlIM1VHQ19pV01VMWVKSVFyeXNBN1hLb3BVcnNLYlB4bVpmTnlndjhIem8xekJQcVFKQ0tjVEJtZ1huUW5GTGxoVkt1YU5nV09zdTRlMGlEbjZnN0Z2WTRvcnQ3UE54MVo3Nks0WWhDV1hB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">receding gums</span>
+
+<span class="news-basis">Link: “receding gums” → predicted indication “gingival recession” (L5)</span>
+
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPT1o2NFNFeGRGMWFodC1ZajVud2w4ZFM3RndYc2FRLVRzVVQ2ekxEa1ZhSXFHYmE3bnlDRjBWUFBpcUxtUUpJRGl4eTJ4QWFQTkJBVmFPVUFzdW0xbnhxekF4dFZ6a3hsa0RLblEySmdlaWZQazRCZlZUTW85RlcwUTB0dDlIM1VHQ19pV01VMWVKSVFyeXNBN1hLb3BVcnNLYlB4bVpmTnlndjhIem8xekJQcVFKQ0tjVEJtZ1huUW5GTGxoVkt1YU5nV09zdTRlMGlEbjZnN0Z2WTRvcnQ3UE54MVo3Nks0WWhDV1hB?oc=5)
+
+---
 
 ### [Severe Oral Mucositis Linked to Worse Quality of Life in Brazilian Study](https://news.google.com/rss/articles/CBMingFBVV95cUxPWVdxa2phV3ZYZDZCdWU1UUtPZWUxYTQyOWMtTlBoY2RuMk9lSmNKU0ZwX2dCSWp1VGpwQXoycHR2ZmdQaTdNWE81dFRpakhIQlZ1TnkxV1ZKUVpBamtIY0NtcGRpNjNtTXI4YzVHQllmcGRlVTVrVFBHRTBjMGhxY0VkQkNoeWJSam4xM1BhTHdJZ1ZReEhTaGRyeGRGdw?oc=5)
 

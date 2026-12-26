@@ -3,7 +3,7 @@ layout: default
 title: "depression News"
 parent: Health News
 nav_exclude: true
-description: "Health news about depression. 32 articles, 1 related drugs."
+description: "Health news about depression. 33 articles, 1 related drugs."
 permalink: /news/depression/
 last_modified_at: 2026-12-26
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about depression?">
-<strong>depression</strong> currently has <strong>32 news articles</strong> and 1 related drugs.
+<strong>depression</strong> currently has <strong>33 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “depression” and list
 </ul>
 </div>
 
-## Related News (32)
+## Related News (33)
 
 ### [How social media affects mental health and whether scrolling can lead to depression - Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOENISjMxUnQyemF0YlF3RHlXVmFhTkVTeVlpNmxkYVl5V2FmY01CTkxQSDg2NHFlNVNQWEpuckRab19NRktScHR4TjRYbzkzVno5OUp4blUzbm82WjdPenNBTGx5ZlRHYmd4Uk93LWhneWptcGtGSE1Lbmx6Y2NoaHNLbjIzQlJWSFVCT3VKLXRfd0ZndzRCMVhhSnpJanJSZWRQT1k2UjUzQdIBqAFBVV95cUxObzVHUmI4YzRna3pxSEZUUEdRd0xfUVdVY1EzZGFjSE9XZmd0YnZmc3BGdXp3cDJfeFZ0T3dPVGUyRFNPcW1paFNfaWhWdXViY2E2dGVwbVNSdzlFT0xrc1JBUGRCMGwzcTQ3b01IWEc0MWVqV0szR2s5a1NZaUt2bDhneHRKZXVNVVdOUHJYOVJ5c2NLcFZpVFV3QUpPdUQ4N3B0QTZ0RnI?oc=5)
 
@@ -61,6 +61,14 @@ Source: [ThinkPol](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNamFuZVFk
 2026-12-24
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxPTC0zd0ExUldvRlNLNkgtbU1CUGdqeVYxa2czMEhWdmJXOGo4ZEVRNDF6YmFWOGNDZXRycDZ5ejZmbzNaTFVyaU13M2NyY3cydFJrelI4dTM4SXZJSnUxVDVWX3hCbVdESjdnWERRaFp3a1p5bzRrTFV4aUpOSTI5SUNxbkFaOEJXNmtFTjV3?oc=5)
+
+---
+
+### [Two years after rejecting MDMA, FDA grants priority review to Compass’ psilocybin treatment for depression - Drug Discovery & Development](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdFk1ZEdGQmhYR0JpRTVxTDU3UXpVRW94b2NFTGxTbjZXUkpGLVV0NTQtWDFJbDFuNXZLVTBNVTkzSUptVi1uRFBDdFN3WVp6cEtQcE83RW9ScHZMUkViMkptbl9HX1FDcVZyQmQ2NFNZaThRQjl6cDY0eUhFU1RKSnEzT1F1aDdsSFhj?oc=5)
+
+2026-12-23
+
+Source: [Drug Discovery & Development](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdFk1ZEdGQmhYR0JpRTVxTDU3UXpVRW94b2NFTGxTbjZXUkpGLVV0NTQtWDFJbDFuNXZLVTBNVTkzSUptVi1uRFBDdFN3WVp6cEtQcE83RW9ScHZMUkViMkptbl9HX1FDcVZyQmQ2NFNZaThRQjl6cDY0eUhFU1RKSnEzT1F1aDdsSFhj?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Artemether?">
-<strong>Artemether</strong> currently has <strong>23 news articles</strong>, with 8 predicted indications.
+<strong>Artemether</strong> currently has <strong>22 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Artemether with the latest h
 <p><a href="{{ '/drugs/artemether/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (23)
+## Related News (22)
 
 ### [Hereditary Angioedema: Trial Supports New Oral Rescue Treatment - Medical Dialogues](https://news.google.com/rss/articles/CBMisAFBVV95cUxOM21jWmxsOVE2TG1HbUpnc2FtU2FJb3puUkVWby1OdjlfaXN3ZW01eTBsTVBCLWxEQk1ydW1xWHlHX3ZCQXBEelJPUUxrUmNBNmU0V05seTQ4QURtbUZKSnhiLXlLZGd0bGx6LTVXczk2WnFBYWpXTWxIRzBaZ0ZvbFZOSzVnMDdRY01wV2QzNXpwOThxeW5OUWVSX0VHQTZDVE1UUjZwd3VTSTBlVFV1QtIBtgFBVV95cUxPd216RXc0RHRLVE5pbWQ2bUlpc2dESHRFTTBCVzRHV0VPb0VENEx4dkFJOWZtTU9FVENpVllaZU9OWTZ5ZVExX29oNm5qNk9vZTAzTWk5NUdISWNqd1ZpWXFfcmRvYXdOVHdIT0E5NmFpaGJDSTNSMHJfQ1ZvaDFfMlhZQXo4M3RrTlMxNWdUQXRGUWxsLUhUT2RYSTZIMjlYWlUwekk5dkIyUFJWQ2JzUHhEdGVHUQ?oc=5)
 
@@ -259,16 +259,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY
 <span class="news-basis">Link: “angioedema” → predicted indication “angioedema” (L5); “hereditary angioedema” → predicted indication “hereditary angioedema” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPcTZ2eWlHZHpoUm5JS0UxNHBkYTlrMWx3Y0J0cGZJNUpWZGMtVWZQYjJldndMYnJuZXJpbmNFR3pFZ0F3Z1lzLUNUNDlnLXIzTWVVRWJPZ05YNnVpeGZZNXR0TThkVk1pZWxsTkcwQ1pMRW4wZEZQTUFPb2NRM3JMTnBTSHZRT1lBRUJ5T0ZZVld1M2dnNkQ4QU1B?oc=5)
-
----
-
-### [CORRECTING and REPLACING NICE Recommends EKTERLY®▼ (sebetralstat) the First Oral, On-Demand Treatment Option for Hereditary Angioedema (HAE) Attacks - Yahoo Finance](https://news.google.com/rss/articles/CBMipgFBVV95cUxPVmV4dkxERm5hbWZrbkVYSGNGenFweDRQUEJQMTNqMVZKWUsyOHJqb3I5SGhtZFI0OURCbmlCYUpxS2ZrRUpabkJaakk2QXA2eUpGVVpwdVUxbHpWNDRvMy1DTmNmaHVlN1R6U1FUWVRzMWhtWmJjeENQd21mbFJZZ21JYkNqZjhGVXA4Q092OFZIWkpHRi1BVkhTc1l0WXJmRWoyb1VR?oc=5)
-
-2026-11-26 <span class="news-indication-tag">angioedema</span> <span class="news-indication-tag">hereditary angioedema</span>
-
-<span class="news-basis">Link: “angioedema” → predicted indication “angioedema” (L5); “hereditary angioedema” → predicted indication “hereditary angioedema” (L5)</span>
-
-Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMipgFBVV95cUxPVmV4dkxERm5hbWZrbkVYSGNGenFweDRQUEJQMTNqMVZKWUsyOHJqb3I5SGhtZFI0OURCbmlCYUpxS2ZrRUpabkJaakk2QXA2eUpGVVpwdVUxbHpWNDRvMy1DTmNmaHVlN1R6U1FUWVRzMWhtWmJjeENQd21mbFJZZ21JYkNqZjhGVXA4Q092OFZIWkpHRi1BVkhTc1l0WXJmRWoyb1VR?oc=5)
 
 ---
 

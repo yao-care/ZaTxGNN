@@ -3,9 +3,9 @@ layout: default
 title: "gingivitis News"
 parent: Health News
 nav_exclude: true
-description: "Health news about gingivitis. 3 articles, 1 related drugs."
+description: "Health news about gingivitis. 5 articles, 1 related drugs."
 permalink: /news/gingivitis/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # gingivitis News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about gingivitis?">
-<strong>gingivitis</strong> currently has <strong>3 news articles</strong> and 1 related drugs.
+<strong>gingivitis</strong> currently has <strong>5 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “gingivitis” and list
 </ul>
 </div>
 
-## Related News (3)
+## Related News (5)
+
+### [How to Catch Early-Onset Gingivitis in Cats](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdi0tWHBFVUJ0VFItV1YxOHVMVERnM25mVXJaWTdsc2t2dmYzRE1iMU9BZWxGQ2hiTGVXcUlPWUpCNXlhY2lzM2JhNXZWMnVlMV8yUGlTQ1dHWjY1ZEFkdkNVTm5POHdfb2NJZnJRUW5qV2luVmlwdHVIdVEyTW5JbUlyWQ?oc=5)
+
+2026-12-24
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdi0tWHBFVUJ0VFItV1YxOHVMVERnM25mVXJaWTdsc2t2dmYzRE1iMU9BZWxGQ2hiTGVXcUlPWUpCNXlhY2lzM2JhNXZWMnVlMV8yUGlTQ1dHWjY1ZEFkdkNVTm5POHdfb2NJZnJRUW5qV2luVmlwdHVIdVEyTW5JbUlyWQ?oc=5)
+
+---
+
+### [Immune and remodeling signatures in plaque-induced gingivitis and periodontitis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WNmpVcElfOElmOHZZbkM3OWFHUnFxaTRsaFRBX3lCaFNjMi1SWlB2VnAyeUtPRDU0eDhOMTl5VmUxYlIwMTN2ZDZLNkJzQ0c3VmhJdDFvaVpmQ28tZ3lr?oc=5)
+
+2026-12-23
+
+Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WNmpVcElfOElmOHZZbkM3OWFHUnFxaTRsaFRBX3lCaFNjMi1SWlB2VnAyeUtPRDU0eDhOMTl5VmUxYlIwMTN2ZDZLNkJzQ0c3VmhJdDFvaVpmQ28tZ3lr?oc=5)
+
+---
 
 ### [Public Data Analysis Finds SLTM-High Plasma Cells in Gingivitis](https://news.google.com/rss/articles/CBMikgFBVV95cUxNN1g5cXlNZGdwX19WLU5wZGxwVGczdFRBVE5QbmlpX3ZaTDZucmI0UmgxWXl2R2RTRU9YLUtPUjFMX0xiX1JOcVlxdk9fM0RhR3BwSDdDdVpCVjE5QmdTWHV6Uzg5RDAybmx1WEJYbXpJdUpUTzV0cHh0YjltVG84ZmN6SGsweEx1dWFUVTdjTXFrZw?oc=5)
 

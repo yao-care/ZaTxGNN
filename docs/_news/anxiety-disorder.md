@@ -42,6 +42,14 @@ This page brings together the latest health news about “anxiety” and lists t
 
 ## Related News (50)
 
+### [Continuous Anxiety Score Links to Panoramic Errors Did Not Survive Correction](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOEl3QW0xNzhMQ094N1lrUzhoaWszMWtQcUdCTHd6SExBbVpyRWxxa2E5OTB0aThaTmVYaXh1cE1xMXNKaXRqcjloS0g0NVFhaHJYQldac2t3RFVZWUxnbjZrNTkySFlOR1BzY3R3T0E1YmJGUEljNTdNaGVxQlZRVy1ycTJoX0lFTDVMc0RJRmpfVGJUOXhrYV9GT2JoMloybks5Mw?oc=5)
+
+2026-12-26
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOEl3QW0xNzhMQ094N1lrUzhoaWszMWtQcUdCTHd6SExBbVpyRWxxa2E5OTB0aThaTmVYaXh1cE1xMXNKaXRqcjloS0g0NVFhaHJYQldac2t3RFVZWUxnbjZrNTkySFlOR1BzY3R3T0E1YmJGUEljNTdNaGVxQlZRVy1ycTJoX0lFTDVMc0RJRmpfVGJUOXhrYV9GT2JoMloybks5Mw?oc=5)
+
+---
+
 ### [‘We have to take it SERIOUSLY’: Anxiety grows amid rising tensions with Cuba as U.S. warship spotted - MS NOW](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaVIwRlVfWUdCZTF1THZOZFV6bVlvczVQaEtvMk5ORjF3QXpXemx2UWtDSHdtdjNQbVhySTRGV290cE5GcElqVEtXaTRyZlY4LUhZZ3JmdHowY2hsWjdRN1RYam5Ra21PS0dScXpid1hyN3RWX0FrdWp0aktISkN6WmFnQjhtR2tKTURjdGtJamVKRHRRWWM4VnZwZ3VlbExsQzY0dWozUkFXaW9jUkg2Z0lsT3A4ZHJ5TWhWa0tOQTYxcERoUTFCTWh1TFR3cURid25xZjk1U3Y0cFNHUUM0ZQ?oc=5)
 
 2026-12-26
@@ -431,14 +439,6 @@ Source: [KTLA](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHpGOUhqcmhi
 2026-12-12
 
 Source: [NME](https://news.google.com/rss/articles/CBMipgFBVV95cUxPM1JCTUtPc2x2cVBwNGg1QjZlcEg1UVItYUJoek41MjZpclJfODFWNVZqVDNyRW5mdDlIeXFlNXBlNVRSaElCNlo0cE1ENlpBREVibTRpS1lJMXB4ZVd5MDAwemdlQWpCNWFIZUpnLTZLUXhTZ1hqbE80N2V1OU1idGtja2JOU1Z1ZXBSRlhOOEN0aFBGZDBPVm96YUVpaU9BOWhLbnBR?oc=5)
-
----
-
-### [Evidence for Magnesium Supplements' Sleep, Anxiety Claims Doesn't Match the Hype - MedPage Today](https://news.google.com/rss/articles/CBMidkFVX3lxTE1sRUJBOW1jTE5NNXJXbElLN2luSlBhY3R6ZmhJR0RLcjZiaVhmQm5JRWZhOVBxeHA5dDRwcURpWUpIbmlPUWtjQUVwYndlbWpyZEtuZEVHejNmNENjU0FGRlZDcWI5eFROYlFIU3AtelQ2UzdwSVE?oc=5)
-
-2026-12-12
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMidkFVX3lxTE1sRUJBOW1jTE5NNXJXbElLN2luSlBhY3R6ZmhJR0RLcjZiaVhmQm5JRWZhOVBxeHA5dDRwcURpWUpIbmlPUWtjQUVwYndlbWpyZEtuZEVHejNmNENjU0FGRlZDcWI5eFROYlFIU3AtelQ2UzdwSVE?oc=5)
 
 ---
 

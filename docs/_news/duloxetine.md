@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 
 ## Related News (50)
 
+### [Continuous Anxiety Score Links to Panoramic Errors Did Not Survive Correction](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOEl3QW0xNzhMQ094N1lrUzhoaWszMWtQcUdCTHd6SExBbVpyRWxxa2E5OTB0aThaTmVYaXh1cE1xMXNKaXRqcjloS0g0NVFhaHJYQldac2t3RFVZWUxnbjZrNTkySFlOR1BzY3R3T0E1YmJGUEljNTdNaGVxQlZRVy1ycTJoX0lFTDVMc0RJRmpfVGJUOXhrYV9GT2JoMloybks5Mw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOEl3QW0xNzhMQ094N1lrUzhoaWszMWtQcUdCTHd6SExBbVpyRWxxa2E5OTB0aThaTmVYaXh1cE1xMXNKaXRqcjloS0g0NVFhaHJYQldac2t3RFVZWUxnbjZrNTkySFlOR1BzY3R3T0E1YmJGUEljNTdNaGVxQlZRVy1ycTJoX0lFTDVMc0RJRmpfVGJUOXhrYV9GT2JoMloybks5Mw?oc=5)
+
+---
+
 ### [‘We have to take it SERIOUSLY’: Anxiety grows amid rising tensions with Cuba as U.S. warship spotted - MS NOW](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaVIwRlVfWUdCZTF1THZOZFV6bVlvczVQaEtvMk5ORjF3QXpXemx2UWtDSHdtdjNQbVhySTRGV290cE5GcElqVEtXaTRyZlY4LUhZZ3JmdHowY2hsWjdRN1RYam5Ra21PS0dScXpid1hyN3RWX0FrdWp0aktISkN6WmFnQjhtR2tKTURjdGtJamVKRHRRWWM4VnZwZ3VlbExsQzY0dWozUkFXaW9jUkg2Z0lsT3A4ZHJ5TWhWa0tOQTYxcERoUTFCTWh1TFR3cURid25xZjk1U3Y0cFNHUUM0ZQ?oc=5)
 
 2026-12-26 <span class="news-indication-tag">anxiety</span>
@@ -261,6 +271,16 @@ Source: [The Tablet](https://news.google.com/rss/articles/CBMioAFBVV95cUxPemdNVm
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Monocle](https://news.google.com/rss/articles/CBMinAFBVV95cUxNbThKYlQzSjllWFJ0MnIzNF80N1VMOTg2RWRhcmtJSk1rQ2tYRUlva2NheXMzZkk5YlNFTk1kdVRCbzZXZU9RM0JiUVJkdmFzVVJ6bG5GM0NXNnJ4bGk1d050LUlueVBtNTZSSDl1alBGdzdCVHpMbDZjRzJFb3d6emhXaFdsdWc0WW05dVAwMGdSZnk1NzgtNkN1d0s?oc=5)
+
+---
+
+### [Two years after rejecting MDMA, FDA grants priority review to Compass’ psilocybin treatment for depression - Drug Discovery & Development](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdFk1ZEdGQmhYR0JpRTVxTDU3UXpVRW94b2NFTGxTbjZXUkpGLVV0NTQtWDFJbDFuNXZLVTBNVTkzSUptVi1uRFBDdFN3WVp6cEtQcE83RW9ScHZMUkViMkptbl9HX1FDcVZyQmQ2NFNZaThRQjl6cDY0eUhFU1RKSnEzT1F1aDdsSFhj?oc=5)
+
+2026-12-23 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Drug Discovery & Development](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdFk1ZEdGQmhYR0JpRTVxTDU3UXpVRW94b2NFTGxTbjZXUkpGLVV0NTQtWDFJbDFuNXZLVTBNVTkzSUptVi1uRFBDdFN3WVp6cEtQcE83RW9ScHZMUkViMkptbl9HX1FDcVZyQmQ2NFNZaThRQjl6cDY0eUhFU1RKSnEzT1F1aDdsSFhj?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxPa
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [GreenevilleSun.com](https://news.google.com/rss/articles/CBMilAJBVV95cUxNVWEtY2JmUmlNemR2b2hsdTN4Mmh5MGMwOWFfNjRtaHBtMzIxekJaaWxOQ0Q1eUd2OUxTMFBib1JfRUktNU5lbFBGX2xJSml1cy1GWmtWd3lOV19DSDBsUGdIYzl6cFlFLTcySE5RTHFOdGRVczdFV1hKZHdCVk1nVTlXaDFhS1BXT1g2aU9YQ09iZDBBVFJ6clZmV2l5am80Vjh3MzM4Sk9tQ1FQTW1vRDhkMXk2SndfVVVoMnFxR0dCMHNZa1AzdTl1Q0diVS1aQ3RyRmh0TTV5TU9NaEZCUy14VWhQbXlva1B3UXVPY3lUeDhZZDg2YnBWdEk4VXNaV0wtM09wd05NdTJVbEh3NXRJWVg?oc=5)
-
----
-
-### [Genetic predisposition to depression and insomnia linked to more reported COVID-19 symptoms - Medical Xpress](https://news.google.com/rss/articles/CBMimAFBVV95cUxNMlpkTjZZanpBMXpYYmFJdUlUaTREQ0VoaVZkUmxLSm82eDRQYzdNZHVzTVozWjNEZXRHWC1aMmE2Nm1RTXNPTkV0bVpoV0xNQmxxSWdQTnEzM0FnTHpESERnUzczbG1ZaC1hbm1DNXZzOFllMFowbll5b0Fsbl9kdXZYZGplN0ZkT0ZWOEJyV21EeDNBdGk1OA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">insomnia</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMimAFBVV95cUxNMlpkTjZZanpBMXpYYmFJdUlUaTREQ0VoaVZkUmxLSm82eDRQYzdNZHVzTVozWjNEZXRHWC1aMmE2Nm1RTXNPTkV0bVpoV0xNQmxxSWdQTnEzM0FnTHpESERnUzczbG1ZaC1hbm1DNXZzOFllMFowbll5b0Fsbl9kdXZYZGplN0ZkT0ZWOEJyV21EeDNBdGk1OA?oc=5)
-
----
-
-### [How Early Trauma Predicts Treatment-Resistant Depression - Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcHBRcDZCcG9JUjZmZGpHZ1hfeVdkdU8wVnREYS1IOFVybG5rNU4yYUtYdjhkNXdRaGt4SkY1eFdCYUhMak1xVm9nTFIweWZFQ19rczM4Zl9WNVJtc0FQZHlQX2dSdllBWFFfT1F5ZmkwNWdYMzRkcWtYVko2S3RTV0lLbzgySy1wMTNMQjRITF9Sc3VRZWdJZmFBZGI?oc=5)
-
-2026-12-15 <span class="news-indication-tag">depression</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication</span>
-
-Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcHBRcDZCcG9JUjZmZGpHZ1hfeVdkdU8wVnREYS1IOFVybG5rNU4yYUtYdjhkNXdRaGt4SkY1eFdCYUhMak1xVm9nTFIweWZFQ19rczM4Zl9WNVJtc0FQZHlQX2dSdllBWFFfT1F5ZmkwNWdYMzRkcWtYVko2S3RTV0lLbzgySy1wMTNMQjRITF9Sc3VRZWdJZmFBZGI?oc=5)
 
 ---
 

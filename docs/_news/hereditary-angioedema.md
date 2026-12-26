@@ -3,7 +3,7 @@ layout: default
 title: "hereditary angioedema News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hereditary angioedema. 13 articles, 1 related drugs."
+description: "Health news about hereditary angioedema. 12 articles, 1 related drugs."
 permalink: /news/hereditary-angioedema/
 last_modified_at: 2026-12-26
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about hereditary angioedema?">
-<strong>hereditary angioedema</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
+<strong>hereditary angioedema</strong> currently has <strong>12 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “hereditary angioedema�
 </ul>
 </div>
 
-## Related News (13)
+## Related News (12)
 
 ### [Hereditary Angioedema: Trial Supports New Oral Rescue Treatment - Medical Dialogues](https://news.google.com/rss/articles/CBMisAFBVV95cUxOM21jWmxsOVE2TG1HbUpnc2FtU2FJb3puUkVWby1OdjlfaXN3ZW01eTBsTVBCLWxEQk1ydW1xWHlHX3ZCQXBEelJPUUxrUmNBNmU0V05seTQ4QURtbUZKSnhiLXlLZGd0bGx6LTVXczk2WnFBYWpXTWxIRzBaZ0ZvbFZOSzVnMDdRY01wV2QzNXpwOThxeW5OUWVSX0VHQTZDVE1UUjZwd3VTSTBlVFV1QtIBtgFBVV95cUxPd216RXc0RHRLVE5pbWQ2bUlpc2dESHRFTTBCVzRHV0VPb0VENEx4dkFJOWZtTU9FVENpVllaZU9OWTZ5ZVExX29oNm5qNk9vZTAzTWk5NUdISWNqd1ZpWXFfcmRvYXdOVHdIT0E5NmFpaGJDSTNSMHJfQ1ZvaDFfMlhZQXo4M3RrTlMxNWdUQXRGUWxsLUhUT2RYSTZIMjlYWlUwekk5dkIyUFJWQ2JzUHhEdGVHUQ?oc=5)
 
@@ -125,14 +125,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY
 2026-11-29
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPcTZ2eWlHZHpoUm5JS0UxNHBkYTlrMWx3Y0J0cGZJNUpWZGMtVWZQYjJldndMYnJuZXJpbmNFR3pFZ0F3Z1lzLUNUNDlnLXIzTWVVRWJPZ05YNnVpeGZZNXR0TThkVk1pZWxsTkcwQ1pMRW4wZEZQTUFPb2NRM3JMTnBTSHZRT1lBRUJ5T0ZZVld1M2dnNkQ4QU1B?oc=5)
-
----
-
-### [CORRECTING and REPLACING NICE Recommends EKTERLY®▼ (sebetralstat) the First Oral, On-Demand Treatment Option for Hereditary Angioedema (HAE) Attacks - Yahoo Finance](https://news.google.com/rss/articles/CBMipgFBVV95cUxPVmV4dkxERm5hbWZrbkVYSGNGenFweDRQUEJQMTNqMVZKWUsyOHJqb3I5SGhtZFI0OURCbmlCYUpxS2ZrRUpabkJaakk2QXA2eUpGVVpwdVUxbHpWNDRvMy1DTmNmaHVlN1R6U1FUWVRzMWhtWmJjeENQd21mbFJZZ21JYkNqZjhGVXA4Q092OFZIWkpHRi1BVkhTc1l0WXJmRWoyb1VR?oc=5)
-
-2026-11-26
-
-Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMipgFBVV95cUxPVmV4dkxERm5hbWZrbkVYSGNGenFweDRQUEJQMTNqMVZKWUsyOHJqb3I5SGhtZFI0OURCbmlCYUpxS2ZrRUpabkJaakk2QXA2eUpGVVpwdVUxbHpWNDRvMy1DTmNmaHVlN1R6U1FUWVRzMWhtWmJjeENQd21mbFJZZ21JYkNqZjhGVXA4Q092OFZIWkpHRi1BVkhTc1l0WXJmRWoyb1VR?oc=5)
 
 ---
 

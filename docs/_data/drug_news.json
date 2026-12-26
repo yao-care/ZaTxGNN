@@ -69,7 +69,7 @@
     {
       "url": "/news/gout/",
       "title": "hyperuricemia (gout) News",
-      "count": 17
+      "count": 21
     },
     {
       "url": "/news/disorder-of-phenylalanine-metabolism/",
@@ -103,7 +103,7 @@
     {
       "url": "/news/gout/",
       "title": "hyperuricemia (gout) News",
-      "count": 17
+      "count": 21
     },
     {
       "url": "/news/trichotillomania/",
@@ -154,7 +154,7 @@
     {
       "url": "/news/ampicillin/",
       "title": "Ampicillin News",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
@@ -162,14 +162,14 @@
       "count": 6
     },
     {
+      "url": "/news/gingivitis/",
+      "title": "gingivitis News",
+      "count": 5
+    },
+    {
       "url": "/news/laryngitis/",
       "title": "laryngitis News",
       "count": 4
-    },
-    {
-      "url": "/news/gingivitis/",
-      "title": "gingivitis News",
-      "count": 3
     },
     {
       "url": "/news/bacterial-arthritis/",
@@ -203,12 +203,12 @@
     {
       "url": "/news/apixaban/",
       "title": "Apixaban News",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 43
+      "count": 45
     }
   ],
   "/drugs/aripiprazole/": [
@@ -232,17 +232,17 @@
     {
       "url": "/news/artemether/",
       "title": "Artemether News",
-      "count": 23
+      "count": 22
     },
     {
       "url": "/news/angioedema/",
       "title": "angioedema News",
-      "count": 22
+      "count": 21
     },
     {
       "url": "/news/hereditary-angioedema/",
       "title": "hereditary angioedema News",
-      "count": 13
+      "count": 12
     },
     {
       "url": "/news/conjunctivitis/",
@@ -305,12 +305,12 @@
     {
       "url": "/news/atropine/",
       "title": "Atropine News",
-      "count": 44
+      "count": 46
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 43
+      "count": 45
     }
   ],
   "/drugs/azathioprine/": [
@@ -380,7 +380,12 @@
     {
       "url": "/news/benzylpenicillin/",
       "title": "Benzylpenicillin News",
-      "count": 8
+      "count": 9
+    },
+    {
+      "url": "/news/gingival-recession/",
+      "title": "receding gums (gingival recession) News",
+      "count": 3
     },
     {
       "url": "/news/ulcerative-stomatitis/",
@@ -390,11 +395,6 @@
     {
       "url": "/news/chemotherapy-induced-oral-mucositis/",
       "title": "oral mucositis (chemotherapy-induced oral mucositis) News",
-      "count": 2
-    },
-    {
-      "url": "/news/gingival-recession/",
-      "title": "receding gums (gingival recession) News",
       "count": 2
     },
     {
@@ -565,7 +565,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -611,12 +611,12 @@
     {
       "url": "/news/carbocisteine/",
       "title": "Carbocisteine News",
-      "count": 17
+      "count": 21
     },
     {
       "url": "/news/gout/",
       "title": "hyperuricemia (gout) News",
-      "count": 17
+      "count": 21
     }
   ],
   "/drugs/carvedilol/": [
@@ -720,7 +720,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -916,7 +916,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1103,12 +1103,12 @@
     {
       "url": "/news/dexmedetomidine/",
       "title": "Dexmedetomidine News",
-      "count": 46
+      "count": 48
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
@@ -1159,7 +1159,7 @@
     {
       "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
       "title": "insomnia (sleep disorder, initiating and maintaining sleep) News",
-      "count": 33
+      "count": 34
     }
   ],
   "/drugs/diclofenac/": [
@@ -1178,7 +1178,7 @@
     {
       "url": "/news/dienogest/",
       "title": "Dienogest News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/primary-ovarian-failure/",
@@ -1188,7 +1188,7 @@
     {
       "url": "/news/isolated-growth-hormone-deficiency/",
       "title": "growth hormone deficiency (isolated growth hormone deficiency) News",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/blepharophimosis-epicanthus-inversus-ptosis/",
@@ -1346,7 +1346,7 @@
     {
       "url": "/news/congestive-heart-failure/",
       "title": "heart failure (congestive heart failure) News",
-      "count": 31
+      "count": 33
     },
     {
       "url": "/news/respiratory-failure/",
@@ -1390,7 +1390,7 @@
     {
       "url": "/news/depression/",
       "title": "depression News",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/agoraphobia/",
@@ -1531,7 +1531,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1694,17 +1694,17 @@
     {
       "url": "/news/framycetin/",
       "title": "Framycetin News",
-      "count": 9
+      "count": 10
+    },
+    {
+      "url": "/news/gonococcal-urethritis/",
+      "title": "gonorrhoea (gonococcal urethritis) News",
+      "count": 5
     },
     {
       "url": "/news/sclerosing-cholangitis/",
       "title": "sclerosing cholangitis News",
       "count": 5
-    },
-    {
-      "url": "/news/gonococcal-urethritis/",
-      "title": "gonorrhoea (gonococcal urethritis) News",
-      "count": 4
     }
   ],
   "/drugs/ginseng/": [
@@ -2335,7 +2335,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 43
+      "count": 45
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -2421,13 +2421,13 @@
       "count": 34
     },
     {
-      "url": "/news/diabetic-nephropathy/",
-      "title": "diabetic kidney disease (diabetic nephropathy) News",
-      "count": 17
-    },
-    {
       "url": "/news/gout/",
       "title": "hyperuricemia (gout) News",
+      "count": 21
+    },
+    {
+      "url": "/news/diabetic-nephropathy/",
+      "title": "diabetic kidney disease (diabetic nephropathy) News",
       "count": 17
     },
     {
@@ -2742,7 +2742,7 @@
     {
       "url": "/news/fibromyalgia/",
       "title": "fibromyalgia News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/hyperthyroidism/",
@@ -2876,7 +2876,7 @@
     {
       "url": "/news/gout/",
       "title": "hyperuricemia (gout) News",
-      "count": 17
+      "count": 21
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -3087,7 +3087,7 @@
     {
       "url": "/news/sodium/",
       "title": "Sodium News",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/dyspepsia/",
@@ -3095,26 +3095,26 @@
       "count": 13
     },
     {
-      "url": "/news/sclerosing-cholangitis/",
-      "title": "sclerosing cholangitis News",
+      "url": "/news/gonococcal-urethritis/",
+      "title": "gonorrhoea (gonococcal urethritis) News",
       "count": 5
     },
     {
-      "url": "/news/gonococcal-urethritis/",
-      "title": "gonorrhoea (gonococcal urethritis) News",
-      "count": 4
+      "url": "/news/sclerosing-cholangitis/",
+      "title": "sclerosing cholangitis News",
+      "count": 5
     }
   ],
   "/drugs/sulfadoxine/": [
     {
       "url": "/news/sulfadoxine/",
       "title": "Sulfadoxine News",
-      "count": 17
+      "count": 21
     },
     {
       "url": "/news/gout/",
       "title": "hyperuricemia (gout) News",
-      "count": 17
+      "count": 21
     }
   ],
   "/drugs/sulfanilamide/": [
