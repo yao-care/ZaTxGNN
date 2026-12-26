@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Procaine. 10 predicted indications."
 permalink: /news/procaine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Procaine News
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Procaine with the latest hea
 <li>methemoglobinemia</li>
 <li>methemoglobinemia, alpha type</li>
 <li>Tourette syndrome</li>
-<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anaphylactic shock</span></li>
+<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anaphylaxis</span></li>
 <li>methemoglobin reductase deficiency</li>
 <li class="indication-matched">hyperthyroidism<span class="indication-tag">📰 hyperthyroidism</span></li>
 <li class="indication-matched">fibromyalgia<span class="indication-tag">📰 fibromyalgia</span></li>
@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Procaine with the latest hea
 
 ## Related News (50)
 
+### [Person suffers anaphylactic shock near Carver Blvd, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZlJsZEJndmkyV2pmbWo1SDBHTDhfUV9RQkhtWWpRVHhvaldrR1F2V0VjTGhtRTFUc2s5bDBMRWRfT3hnMXdzbzVQS2pNSW9oVnFIdHJsSlNHTWc1ay1yVXMydHhNZ2daYmNRY1ZGamxpRlZjWjlraTFfcFp3NWpiaDE1TTFaWWxOamEtQzZQcWpDblZSUlBWSWZFRnc2bUgzYTNra2NJNjFIdktLY0ZqS0pFSmY2dUdpSWJSODB0WGc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZlJsZEJndmkyV2pmbWo1SDBHTDhfUV9RQkhtWWpRVHhvaldrR1F2V0VjTGhtRTFUc2s5bDBMRWRfT3hnMXdzbzVQS2pNSW9oVnFIdHJsSlNHTWc1ay1yVXMydHhNZ2daYmNRY1ZGamxpRlZjWjlraTFfcFp3NWpiaDE1TTFaWWxOamEtQzZQcWpDblZSUlBWSWZFRnc2bUgzYTNra2NJNjFIdktLY0ZqS0pFSmY2dUdpSWJSODB0WGc?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVHhNN2R5VmVjaVhIeGVxdXQwSjB2eHBzdU5RUlVocXlCbXJFdXFXb0ZKNE9WTlVJckttbDlFU05oLVBRODVuQ3VtbFJjcEM4LVAyWGhjV01VVnR3MEgyTm5KNFRsREQxZmZhU2d2RVhNZnFoc0RYN3FGb3hUUmxJY3BRM3BSbU1DdVFybmZ2S1VkX19wZVdhWDY0MlRMd2pJaHhRM2czeHV0R1VlWlRCOW9VS0RsZjRPZTE2S2ZPMnY?oc=5)
+
+---
+
+### [79-year-old man with hemorrhage and anaphylaxis reaction, Shelton CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNVA4ZlRYT1hSSmFrUWNfVWFTUTJ0RVR4Z0l3YnZkUy1RbFF6bElzQ3BUaVhoeFBWbGgwTklIcjQ1WWloM2tMWXdBSElrMTFRLUhXOWN6NENsRzJrMEtuOG1ZMWlDVTJHTThmbGRYRVI2c2FoNU43UWoxeTUtdjkxQ3lOZDEtX25WYS02OTZJNjlFaEV0cmpEV0ZaNVhaRDF4Qjc3OUh1Q282di1sX2FLdXBYVUxIcjRPNTNfeVFYVjE0Qnc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNVA4ZlRYT1hSSmFrUWNfVWFTUTJ0RVR4Z0l3YnZkUy1RbFF6bElzQ3BUaVhoeFBWbGgwTklIcjQ1WWloM2tMWXdBSElrMTFRLUhXOWN6NENsRzJrMEtuOG1ZMWlDVTJHTThmbGRYRVI2c2FoNU43UWoxeTUtdjkxQ3lOZDEtX25WYS02OTZJNjlFaEV0cmpEV0ZaNVhaRDF4Qjc3OUh1Q282di1sX2FLdXBYVUxIcjRPNTNfeVFYVjE0Qnc?oc=5)
+
+---
+
 ### [Taking a cold shower can trigger an anaphylactic reaction in people with cold urticaria.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
 
 2026-12-25 <span class="news-indication-tag">anaphylactic reaction</span> <span class="news-indication-tag">cold urticaria</span>
@@ -51,6 +71,66 @@ This page combines the AI-predicted indications for Procaine with the latest hea
 <span class="news-basis">Link: “anaphylactic reaction” → predicted indication “anaphylaxis” (L5)</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2pTZUVqMlpyRy13emFUelJUaVBOcUc0TFN2cUlHQVcteGhIVDctRnRjVUhUc0JjTzNsS0lMUWVfcDJNNDVGZFdVQ2RLUDMxYTlvaC1CQWtjeHJSVGc4NVViZW9lX0plLWMtWUNsRFdwTHQ4dmdlME9QMHNYZ0lkWTJvYUNwSGNGbERLME5CQjhZZ2d3S2Z3?oc=5)
+
+---
+
+### [Man treated for anaphylaxis after nut allergy reaction, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQUUdMWHlZVmRiQXNBNGk5eVRYdlBjYWZweURIb0FqWEJQd1gza3NtaTNPVzY5XzBkVTJUcllmcXBYT2ZGWWE0YzZaTW44WUdJazd3NTd1UGlKV0lEQWdRb2wyX2Y4Rk1VcFRBZFpwcWhqYzBPVTNDNzFxcUZwRDdqM19PR0ZCUVB4eDJZTkgzdjF6UEg5RXZLYXVSZUNjNk4xcUZBblltWFVKc1A5SG5WeE1rdVQ3TVFoRjNhREd3ajl3a3lKTHd0QjFB?oc=5)
+
+2026-12-25 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQUUdMWHlZVmRiQXNBNGk5eVRYdlBjYWZweURIb0FqWEJQd1gza3NtaTNPVzY5XzBkVTJUcllmcXBYT2ZGWWE0YzZaTW44WUdJazd3NTd1UGlKV0lEQWdRb2wyX2Y4Rk1VcFRBZFpwcWhqYzBPVTNDNzFxcUZwRDdqM19PR0ZCUVB4eDJZTkgzdjF6UEg5RXZLYXVSZUNjNk4xcUZBblltWFVKc1A5SG5WeE1rdVQ3TVFoRjNhREd3ajl3a3lKTHd0QjFB?oc=5)
+
+---
+
+### [Person suffers anaphylactic reaction at Monroe Street center, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxOM0wyR2JCTjVoUHpyT2c1eVBPRk1aU2JVaFBxMzhCMHJPbDhMLWVPQURac1BIbVlfNHBsNHBTZHRKMXFtZXBOUGpXS3VBaThTRGVqSVNPN2FHcFdkb0lCVEFFVE5lWU5LNG9pSkluR3h2VzVMa05VWDRTWVZaMVhUY0l6dHJjMEpzVjdWYW03aFdmRjM3ZmhtUXp0R050ZjF2UEF4MUVtTVpLcWl0Y0ZtODN2YjV4NmppZGpLazkzdHM0SmFHZXJJ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">anaphylactic reaction</span>
+
+<span class="news-basis">Link: “anaphylactic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxOM0wyR2JCTjVoUHpyT2c1eVBPRk1aU2JVaFBxMzhCMHJPbDhMLWVPQURac1BIbVlfNHBsNHBTZHRKMXFtZXBOUGpXS3VBaThTRGVqSVNPN2FHcFdkb0lCVEFFVE5lWU5LNG9pSkluR3h2VzVMa05VWDRTWVZaMVhUY0l6dHJjMEpzVjdWYW03aFdmRjM3ZmhtUXp0R050ZjF2UEF4MUVtTVpLcWl0Y0ZtODN2YjV4NmppZGpLazkzdHM0SmFHZXJJ?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPeVRzLTRqTGRfNEFyTktCU0RKU0lVVWg1YUJDWVYxUS1rMTZVVXlJRDZzODhLTWJvNlAzZTNiaGIzVXlnZURIbUdPV1VhMEJxY3ZWR1h6OTVpM3FGWmJBTW5UMzloRDFzSWxaQXk0bFluT1Jxekt4RlNhZTBEVkVXbWNyQnpSbTk5YzhQdE82anlXbEJzY1ByakZGSEpOT2FPLXJhRDBJNUZOUzVVNjBKbUpILUxaQ25fY0JGSkpwR19mbEJIYzJKNHRn?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxNMm1kbDZKdm5UeVJwbmVCQmNsckpUNVl6UndHUU9teV9Wa0xTZkZMVXJMcW0tR01jUmVBZUpUUzZBT3dJcTZlRXdjZWxNSHd2SmZNYjhtMTBNYjZ2OGMzS2tqZmMxdHpJVU5scmlVRVNITW1nM0pZWWZTT0k3aGV3VUR4TmdKM3FaYXo5VGxieHdHajNMYUU3S1B1WktoVER1TXd3QXFtY21mQ1l5Y016TGFaNjRWNzN3MEtMWEF3?oc=5)
+
+---
+
+### [Bee sting during a combat mission caused anaphylactic shock: military serviceman's parents sue for 15 million after being granted 2 million - Судово-юридична газета](https://news.google.com/rss/articles/CBMijwJBVV95cUxPME1QYVhwSmIyby1KckJXamtIWGNsaDdBaEpldi1KTXExaUZsYjJiR1k4V3RHNkc5RFB2NTF3QTIxamFuQXVMaExUY1pwOHFoQUNCN1hCSHNjbENDeF9xXzNWUWhaX1VBNDZ3UkNwZ1RkcHM5V0dZdjJSeTVHdnZPbm9BQTV0ek11N0hNczA2NnZSbEtVRzUyMUVDOFJWeHU1OEczZ1pVTTJLVWQ3M1czTURCSG44dHEtbHc4LXZGckxjOXZ1bWxpVm9uNnRXRl9USVFYY1dWRjZ2ZEFuY2I1SVZiTDlEM1U5aVB4bHpmY1MyaGdrb05CRDVJeW5CYzhoNDJNN1pvUUFmVTNzbV9R?oc=5)
+
+2026-12-24 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMijwJBVV95cUxPME1QYVhwSmIyby1KckJXamtIWGNsaDdBaEpldi1KTXExaUZsYjJiR1k4V3RHNkc5RFB2NTF3QTIxamFuQXVMaExUY1pwOHFoQUNCN1hCSHNjbENDeF9xXzNWUWhaX1VBNDZ3UkNwZ1RkcHM5V0dZdjJSeTVHdnZPbm9BQTV0ek11N0hNczA2NnZSbEtVRzUyMUVDOFJWeHU1OEczZ1pVTTJLVWQ3M1czTURCSG44dHEtbHc4LXZGckxjOXZ1bWxpVm9uNnRXRl9USVFYY1dWRjZ2ZEFuY2I1SVZiTDlEM1U5aVB4bHpmY1MyaGdrb05CRDVJeW5CYzhoNDJNN1pvUUFmVTNzbV9R?oc=5)
+
+---
+
+### [Woman has anaphylactic reaction after marijuana smoke exposure, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVHJHcXVkZko2bzJrQmlBSnFfMkd1eVdvazdaZjBBZkpGQktOemJrLTVfeU90VDVYWGw2SDJIYVhFeHpOejNHcWE5anRkQ2ZkbGw4TVhZN1ZvaWRmTnlCeXk4MUNiOFJWTmZtZFJjRWY4WWFvWG51U1VsZk5lYmRlLU5EVmNzeldwZEUySjVYejk4RjhoNVZELWlfa3J5RW96M1JvbmxpUGVGWkQ0cFluTl9qbXN6M25CanhxYWVpYW9uMDlTdV9EX2xnaWZjMnMxVW9PQlhn?oc=5)
+
+2026-12-24 <span class="news-indication-tag">anaphylactic reaction</span>
+
+<span class="news-basis">Link: “anaphylactic reaction” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVHJHcXVkZko2bzJrQmlBSnFfMkd1eVdvazdaZjBBZkpGQktOemJrLTVfeU90VDVYWGw2SDJIYVhFeHpOejNHcWE5anRkQ2ZkbGw4TVhZN1ZvaWRmTnlCeXk4MUNiOFJWTmZtZFJjRWY4WWFvWG51U1VsZk5lYmRlLU5EVmNzeldwZEUySjVYejk4RjhoNVZELWlfa3J5RW96M1JvbmxpUGVGWkQ0cFluTl9qbXN6M25CanhxYWVpYW9uMDlTdV9EX2xnaWZjMnMxVW9PQlhn?oc=5)
+
+---
+
+### [Korea to expand EMTs’ authority to administer epinephrine for anaphylaxis - Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE9MVzZwRWliM2drZmtFY214ckVLT1ZMU3E2S3YyV1pZdkItOWlUNndHUUZLVUNpdkVvYUxJQzRQc3FUbmN5d3hONUNNbzdqSUdxVFJaN3hkT2FzNHgyTjJ0ZFowYVQ1N09NUWExU1Vn0gFyQVVfeXFMTy1nc0pLQmZkN0M2WmR4YUliYndLNnVMYnFGSjdRT2dPV3pZdjlZMDExbF9IVmY4MXBRVmUxOThYaklNOHYxaFNWVm5IUEJlY2dtdjJOTGJrQTRNbzc1cER6RldtWE5OWTNuVmJidDJFZ3l3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">anaphylaxis</span>
+
+<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE9MVzZwRWliM2drZmtFY214ckVLT1ZMU3E2S3YyV1pZdkItOWlUNndHUUZLVUNpdkVvYUxJQzRQc3FUbmN5d3hONUNNbzdqSUdxVFJaN3hkT2FzNHgyTjJ0ZFowYVQ1N09NUWExU1Vn0gFyQVVfeXFMTy1nc0pLQmZkN0M2WmR4YUliYndLNnVMYnFGSjdRT2dPV3pZdjlZMDExbF9IVmY4MXBRVmUxOThYaklNOHYxaFNWVm5IUEJlY2dtdjJOTGJrQTRNbzc1cER6RldtWE5OWTNuVmJidDJFZ3l3?oc=5)
+
+---
+
+### [Person experiencing anaphylactic shock at mission ministry, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxPbTVka0dtbERVazQ2UnNnNTBCT3JlZUN2c3ljLVZlMnlfcUhWS196TTNRdjZ6UXZUVTN5NlhEeDdBU2FlT1VwZnJvRWdISWpjbkJfaWZJdGNzMFo5MmJYamx6MzZ4d3hGSGFobGxOR0xNWGpnUmpYUGJ2OHRVbHVIcDFKcm5DN0kzVHI5Njk4R0R4dlFZMkVvQXNITGJzeUxGVWZneDVqQ0R2RjFuNWhkM1BCY3BFQjBzdzhKbmJDZ0xqZkYtUjh6cVdJMA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">anaphylactic shock</span>
+
+<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxPbTVka0dtbERVazQ2UnNnNTBCT3JlZUN2c3ljLVZlMnlfcUhWS196TTNRdjZ6UXZUVTN5NlhEeDdBU2FlT1VwZnJvRWdISWpjbkJfaWZJdGNzMFo5MmJYamx6MzZ4d3hGSGFobGxOR0xNWGpnUmpYUGJ2OHRVbHVIcDFKcm5DN0kzVHI5Njk4R0R4dlFZMkVvQXNITGJzeUxGVWZneDVqQ0R2RjFuNWhkM1BCY3BFQjBzdzhKbmJDZ0xqZkYtUjh6cVdJMA?oc=5)
 
 ---
 
@@ -463,86 +543,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMixwJBVV95cUxNNnpJeE92ODhtYzJHbjJQbHgwUE9oRkE3bEZycU5Ua0pxa1JyQnFHWm8zbDVreHVVNnQ3OXFvanlvV1plLUtCdVhoamd6UHNacTBwNlYzQkNMRUNzcnZpdWYxZVBjalNETUJPdE5Da3JSajNLMXpubXRIWlNQdzREdm85R1VQSnFReWdnQW8xZ0d0Y0dSemliWG1vdGhFcFRrd0tHSFhZcE9CVnRuWDNSWVVGcXNDX01HbDZyQVlvUTNST25hVFVncHkyRXY4OTg3STJ3bF9tV0RfSS01b3paV2FNaVB3X1BDSFh2YVJnNTF1amUteEVLRTk5TlFIVmo5RkplUTY5YzBJVFI4c2JPU2pubGVKRGxHbjc0Wk1VWmFxZGJKajdheFlkMmZUb3cwT2ZnOHVONThIUVpQMnZzRVRLeWxZVW8?oc=5)
-
----
-
-### [Ontario bill proposes reviewing allergy regulations at summer camps after teen died of anaphylaxis - Frequency News](https://news.google.com/rss/articles/CBMizgFBVV95cUxQWVJWY2lheWVFTjg5ZWp2ZmRXeVJ4dEk5bUkyeEplR0tOSEZQRFViNFh2a2I4M09hRzhXd3R4MzJpX29rbDNKVFo0UDBLVVlCWGlxMXpZUmp5T3VIa3c1LWdwNG9zUGpyR0hnc3otQ2xqaEVNZHJsSkFtTDU4UUR0RWhhOXpUd2RtdUphU3hDQ0xkc09tS25WdGVoREJCTU45NUtzVmV6SmlGdWxLR3dYSjRsVFFjbGp2Yi1WcDRERXVNREZTR2FsRUJqY18yZw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">anaphylaxis</span>
-
-<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
-
-Source: [Frequency News](https://news.google.com/rss/articles/CBMizgFBVV95cUxQWVJWY2lheWVFTjg5ZWp2ZmRXeVJ4dEk5bUkyeEplR0tOSEZQRFViNFh2a2I4M09hRzhXd3R4MzJpX29rbDNKVFo0UDBLVVlCWGlxMXpZUmp5T3VIa3c1LWdwNG9zUGpyR0hnc3otQ2xqaEVNZHJsSkFtTDU4UUR0RWhhOXpUd2RtdUphU3hDQ0xkc09tS25WdGVoREJCTU45NUtzVmV6SmlGdWxLR3dYSjRsVFFjbGp2Yi1WcDRERXVNREZTR2FsRUJqY18yZw?oc=5)
-
----
-
-### [Mike Evans May Skip Rest of Season's Practices With Achilles Tendinitis](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yM1JJbWhwSTVJWXE4QXVUOFh1QWVYT3gtUTJVZ0RZNzFrZlVOaGZUTlA4T2FGRC02RXpEeVB5Q3MtaFhmYVVmYzN3bVB0SWM?oc=5)
-
-2026-12-11 <span class="news-indication-tag">tendinitis</span>
-
-<span class="news-basis">Link: “tendinitis” → predicted indication “tendinitis” (L5)</span>
-
-Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yM1JJbWhwSTVJWXE4QXVUOFh1QWVYT3gtUTJVZ0RZNzFrZlVOaGZUTlA4T2FGRC02RXpEeVB5Q3MtaFhmYVVmYzN3bVB0SWM?oc=5)
-
----
-
-### [Overview of the Tourette Syndrome Market: Key Industry Trends and Future Prospects](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNTg0UUVnMGRfcjVCX3JiZ0ZpaHhzYURtNDlwR2VDdXQ4RGVTR2hWVHNiUjZlSll2UWprMjNIWGdLYVFTNXJnQ1JRUk9JSEZDUnNLclBPMWdyem5PNFdsOVVmeV9zQm9ZdXNkdXZJa0FLdmliZHZ5SHRNZUdwTXpvR3luT2V2eUxyRU9mWDl1YkQzemd3bXdzbzlRZGU?oc=5)
-
-2026-12-11 <span class="news-indication-tag">tourette syndrome</span>
-
-<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNTg0UUVnMGRfcjVCX3JiZ0ZpaHhzYURtNDlwR2VDdXQ4RGVTR2hWVHNiUjZlSll2UWprMjNIWGdLYVFTNXJnQ1JRUk9JSEZDUnNLclBPMWdyem5PNFdsOVVmeV9zQm9ZdXNkdXZJa0FLdmliZHZ5SHRNZUdwTXpvR3luT2V2eUxyRU9mWDl1YkQzemd3bXdzbzlRZGU?oc=5)
-
----
-
-### [Alaska Airlines Sued After Crew Calls Pasta Salad Nut-Free, Boy and Woman Go Into Anaphylaxis](https://news.google.com/rss/articles/CBMivwFBVV95cUxNcEVhU1BCV0xCVVVnaThZdXY4VVdXdTE1Yy1qZUlMUjFvbFNqb3prM2JvbHc5QlJGRHN6dW1tOW1qLUU0MHBRV2ZwVGR0SUxTa0o5aFhLdmpkYWltX2VpZUFrSVBRdWxPMDRuVEw3SzFNdUFEY0NRRFVZWld1QmVjX213VU03aFBkS3I0aHJqTVYwOWJSQzhnb3dPVDRaakdqWmN3cW1oZHhMbl9OeVNBblppMTZRWXF2bC1SSFl4OA?oc=5)
-
-2026-12-11 <span class="news-indication-tag">anaphylaxis</span>
-
-<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
-
-Source: [Hoodline](https://news.google.com/rss/articles/CBMivwFBVV95cUxNcEVhU1BCV0xCVVVnaThZdXY4VVdXdTE1Yy1qZUlMUjFvbFNqb3prM2JvbHc5QlJGRHN6dW1tOW1qLUU0MHBRV2ZwVGR0SUxTa0o5aFhLdmpkYWltX2VpZUFrSVBRdWxPMDRuVEw3SzFNdUFEY0NRRFVZWld1QmVjX213VU03aFBkS3I0aHJqTVYwOWJSQzhnb3dPVDRaakdqWmN3cW1oZHhMbl9OeVNBblppMTZRWXF2bC1SSFl4OA?oc=5)
-
----
-
-### [Lawsuit: Alaska Airlines crew called pasta salad nut-free before 2 passengers went into anaphylaxis](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPLWZyZGdvWmZzbnNaVnAtNEwwalR0d2dNRHYtLVVMYmx3dnQ0bms3aHZqS1hFSDZEWVR5MkJ0YXlua1M2SFBDTmdEN0ZmR1EzR2o3a3VLN2pNVzdJWEpESFZIWmp3aXZtV0M2eWI4bjlqbWJrS0VOQXZJZzZvNlFSY294NF9kZWFUeVJabzZlN1hvd2swbEJsUkZpZi15clN5b2o1dnl6Sm42ZnVUcUQ4ZHMwb01sTVk0eXdmVkpLcmdmM1g0dHpJcXU3RXJaSk00cG10STVGOWRYazdFNXg2bDJUOElCTE1QalVJTndsOWkyNkljd2hkMnJRVl93RGM?oc=5)
-
-2026-12-10 <span class="news-indication-tag">anaphylaxis</span>
-
-<span class="news-basis">Link: “anaphylaxis” → predicted indication “anaphylaxis” (L5)</span>
-
-Source: [KING5.com](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPLWZyZGdvWmZzbnNaVnAtNEwwalR0d2dNRHYtLVVMYmx3dnQ0bms3aHZqS1hFSDZEWVR5MkJ0YXlua1M2SFBDTmdEN0ZmR1EzR2o3a3VLN2pNVzdJWEpESFZIWmp3aXZtV0M2eWI4bjlqbWJrS0VOQXZJZzZvNlFSY294NF9kZWFUeVJabzZlN1hvd2swbEJsUkZpZi15clN5b2o1dnl6Sm42ZnVUcUQ4ZHMwb01sTVk0eXdmVkpLcmdmM1g0dHpJcXU3RXJaSk00cG10STVGOWRYazdFNXg2bDJUOElCTE1QalVJTndsOWkyNkljd2hkMnJRVl93RGM?oc=5)
-
----
-
-### [Did Greg Dickerson have epilepsy? What he said about his seizures and Tourette syndrome](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NkY2hrNWJ0SHNxWExkdDB1ekZPWEJFcjFnRnp0V3R5NjlrdGdTUm9iS0hCc0ZOenR3NXpEcXllTlRRMm9uYUF1a0lKS3d2bUV1ektEVEdyVldrM0dDeXRWSFRXNXRqSXhTTk9XalFpN2R5b05pZzA0ZmhzNm9nZW1kM3M3c2pNTENsWV9JUENkeHRCb3JHNTM0eU1QRlBuYjFhMFJnblljQzFS?oc=5)
-
-2026-12-10 <span class="news-indication-tag">epilepsy</span> <span class="news-indication-tag">tourette syndrome</span>
-
-<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [Nacionale](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NkY2hrNWJ0SHNxWExkdDB1ekZPWEJFcjFnRnp0V3R5NjlrdGdTUm9iS0hCc0ZOenR3NXpEcXllTlRRMm9uYUF1a0lKS3d2bUV1ektEVEdyVldrM0dDeXRWSFRXNXRqSXhTTk9XalFpN2R5b05pZzA0ZmhzNm9nZW1kM3M3c2pNTENsWV9JUENkeHRCb3JHNTM0eU1QRlBuYjFhMFJnblljQzFS?oc=5)
-
----
-
-### [Can GTA 6 makeup send Lucia into anaphylactic shock? Viral Fade gameplay clip shows face rashes and comical swelling](https://news.google.com/rss/articles/CBMikAJBVV95cUxQZTFtMF9BZktVQy1jWHdnTlBSMEE2SmtyMlFpRVRKM25MaFRLeWQtcnVhRUFWOU5zU242eFBmT0k2d29xNjg2YWhqc1prWUJaRHhsVjNtYlV3OE1lRExvakhTaXhQNkZRM0NYMUVhM3Y0QTVmWnJMNHJ5Um9uUXhqRUpzbzhZNDJjNkJzLVplRVpJUDN6MTQ5Rk1pQ1RtVk50MUtlMmI0aEtsbF9FeFgyajRuMU9BUmZlQzJkQ0ppYzZzQ1lldzBqSENEeVRGaEM2MzhNU00wQVZFTklQMU1aLXBYU245NWlDclVFbUxBRWNGcWExU2JtZmlocEozdE5lSUlIbEtyUEkwTWxwZGN4WNIBlgJBVV95cUxQYVBqbG5HVUZROFJFSWY3N3F3bmpjTWl1U0UwUEhKeHQxYVEtekR4aXpGYnBnamcwS1BjZElYS1lrcjN1UzhtM05SWnNETS1ld1VBQ252YTdaWnZZZ2ZXc1pJbWdaWmhKeUZfak1PNktOWFo0cEJDUVkta29aNWJkNzRiM1ZJc1FWYkl4czMzN2lYSGR1MndmTUZsTkVDWC1pQnRNMGh0cVlwZjN6TldoOEpkSGVGeURaQXZLOFZqNTNfUTd1blhuTjF2UHJYWUxDY21NOURmcWdqUGZ6MGxUVlNXTktvZE1GWXNaa21QcUR4S0oyQ1kyVmZldzVlalpxdHdvVU10VjFzRHVEMkJYb3JqMk9mUQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">anaphylactic shock</span>
-
-<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
-
-Source: [Indiatimes](https://news.google.com/rss/articles/CBMikAJBVV95cUxQZTFtMF9BZktVQy1jWHdnTlBSMEE2SmtyMlFpRVRKM25MaFRLeWQtcnVhRUFWOU5zU242eFBmT0k2d29xNjg2YWhqc1prWUJaRHhsVjNtYlV3OE1lRExvakhTaXhQNkZRM0NYMUVhM3Y0QTVmWnJMNHJ5Um9uUXhqRUpzbzhZNDJjNkJzLVplRVpJUDN6MTQ5Rk1pQ1RtVk50MUtlMmI0aEtsbF9FeFgyajRuMU9BUmZlQzJkQ0ppYzZzQ1lldzBqSENEeVRGaEM2MzhNU00wQVZFTklQMU1aLXBYU245NWlDclVFbUxBRWNGcWExU2JtZmlocEozdE5lSUlIbEtyUEkwTWxwZGN4WNIBlgJBVV95cUxQYVBqbG5HVUZROFJFSWY3N3F3bmpjTWl1U0UwUEhKeHQxYVEtekR4aXpGYnBnamcwS1BjZElYS1lrcjN1UzhtM05SWnNETS1ld1VBQ252YTdaWnZZZ2ZXc1pJbWdaWmhKeUZfak1PNktOWFo0cEJDUVkta29aNWJkNzRiM1ZJc1FWYkl4czMzN2lYSGR1MndmTUZsTkVDWC1pQnRNMGh0cVlwZjN6TldoOEpkSGVGeURaQXZLOFZqNTNfUTd1blhuTjF2UHJYWUxDY21NOURmcWdqUGZ6MGxUVlNXTktvZE1GWXNaa21QcUR4S0oyQ1kyVmZldzVlalpxdHdvVU10VjFzRHVEMkJYb3JqMk9mUQ?oc=5)
-
----
-
-### [Deep Brain Stimulation Reduces Tics in Severe Tourette Syndrome](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUGtNYm1tZ3UxZXUwOHlHckFuVGFZd2kxUHYzekdFek9xcjRwV3pLOTNTSWt3MnlZc1gycEI5eFh1MU0zVlVRR1NhTXBKdlRYSlE3bmVzQjhib2o3R1JwTGRnS0dWTEYtSUJwdW9fQ1lhX01pX00zZ2dWZVdUTHdCdmFuMFJYb2ROWWJiTUVJWHJGTTUyX19VbHR0MEdRMHQ1eFRHNTJGWldoQQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">tourette syndrome</span>
-
-<span class="news-basis">Link: “tourette syndrome” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUGtNYm1tZ3UxZXUwOHlHckFuVGFZd2kxUHYzekdFek9xcjRwV3pLOTNTSWt3MnlZc1gycEI5eFh1MU0zVlVRR1NhTXBKdlRYSlE3bmVzQjhib2o3R1JwTGRnS0dWTEYtSUJwdW9fQ1lhX01pX00zZ2dWZVdUTHdCdmFuMFJYb2ROWWJiTUVJWHJGTTUyX19VbHR0MEdRMHQ1eFRHNTJGWldoQQ?oc=5)
 
 ---
 

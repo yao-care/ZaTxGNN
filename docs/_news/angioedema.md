@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about angioedema. 22 articles, 1 related drugs."
 permalink: /news/angioedema/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # angioedema News
@@ -31,6 +31,14 @@ This page brings together the latest health news about “angioedema” and list
 </div>
 
 ## Related News (22)
+
+### [Hereditary Angioedema: Trial Supports New Oral Rescue Treatment - Medical Dialogues](https://news.google.com/rss/articles/CBMisAFBVV95cUxOM21jWmxsOVE2TG1HbUpnc2FtU2FJb3puUkVWby1OdjlfaXN3ZW01eTBsTVBCLWxEQk1ydW1xWHlHX3ZCQXBEelJPUUxrUmNBNmU0V05seTQ4QURtbUZKSnhiLXlLZGd0bGx6LTVXczk2WnFBYWpXTWxIRzBaZ0ZvbFZOSzVnMDdRY01wV2QzNXpwOThxeW5OUWVSX0VHQTZDVE1UUjZwd3VTSTBlVFV1QtIBtgFBVV95cUxPd216RXc0RHRLVE5pbWQ2bUlpc2dESHRFTTBCVzRHV0VPb0VENEx4dkFJOWZtTU9FVENpVllaZU9OWTZ5ZVExX29oNm5qNk9vZTAzTWk5NUdISWNqd1ZpWXFfcmRvYXdOVHdIT0E5NmFpaGJDSTNSMHJfQ1ZvaDFfMlhZQXo4M3RrTlMxNWdUQXRGUWxsLUhUT2RYSTZIMjlYWlUwekk5dkIyUFJWQ2JzUHhEdGVHUQ?oc=5)
+
+2026-12-24
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMisAFBVV95cUxOM21jWmxsOVE2TG1HbUpnc2FtU2FJb3puUkVWby1OdjlfaXN3ZW01eTBsTVBCLWxEQk1ydW1xWHlHX3ZCQXBEelJPUUxrUmNBNmU0V05seTQ4QURtbUZKSnhiLXlLZGd0bGx6LTVXczk2WnFBYWpXTWxIRzBaZ0ZvbFZOSzVnMDdRY01wV2QzNXpwOThxeW5OUWVSX0VHQTZDVE1UUjZwd3VTSTBlVFV1QtIBtgFBVV95cUxPd216RXc0RHRLVE5pbWQ2bUlpc2dESHRFTTBCVzRHV0VPb0VENEx4dkFJOWZtTU9FVENpVllaZU9OWTZ5ZVExX29oNm5qNk9vZTAzTWk5NUdISWNqd1ZpWXFfcmRvYXdOVHdIT0E5NmFpaGJDSTNSMHJfQ1ZvaDFfMlhZQXo4M3RrTlMxNWdUQXRGUWxsLUhUT2RYSTZIMjlYWlUwekk5dkIyUFJWQ2JzUHhEdGVHUQ?oc=5)
+
+---
 
 ### [New US patient survey finds lasting benefits with use of approved HAE drug - Angioedema News](https://news.google.com/rss/articles/CBMipgFBVV95cUxPLVpTc2JwamM4clEtZzNIYTg1eFl1ZU5sTGhPYVFfWmQwTlFKaGljZUhNMEJvdS16QWFuZndXQVo5MmJGR3ZLWGw1eko3UWszMGNaM3UyTkxFTEEtd0NKNloxNktFdzhVQVgwQWwyQXVxU0ZlbTF0TEVxN3pmNjgteUFmZ3Q0OVJaS1ludnlhZGdfVEFHNzkyVEU0N01pSXRpNGVTR2V3?oc=5)
 
@@ -197,14 +205,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPcTZ2eW
 2026-11-26
 
 Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMipgFBVV95cUxPVmV4dkxERm5hbWZrbkVYSGNGenFweDRQUEJQMTNqMVZKWUsyOHJqb3I5SGhtZFI0OURCbmlCYUpxS2ZrRUpabkJaakk2QXA2eUpGVVpwdVUxbHpWNDRvMy1DTmNmaHVlN1R6U1FUWVRzMWhtWmJjeENQd21mbFJZZ21JYkNqZjhGVXA4Q092OFZIWkpHRi1BVkhTc1l0WXJmRWoyb1VR?oc=5)
-
----
-
-### [First on-demand pill for hereditary angioedema attacks recommended for NHS use - Pharmaceutical Technology](https://news.google.com/rss/articles/CBMixAFBVV95cUxOd0RTRjFhTDd0TGVvdUMwMzJJeEE2dlNCNEZ1TDl6b0M2Ukh2Y09IZDNMbVJoMXBtRWtSclQ3MEpKZ0ZvNnlMaUlIa3JMMktCN2dod3RyNkM1RXdEOHh4eW9GTW5QaDNBRHdWNjFtYXJrbDc1RUlZMmd3b0RBYzhLbV9oWkQyMmZKcXBMT3FCdl9zQWRSbVA1VTBlWTVVbGVqUnh3Wk9fTDN3ZDVCNWJubjdYTGFFUWVsV0Z3Sk1WSWxpYU9G?oc=5)
-
-2026-11-26
-
-Source: [Pharmaceutical Technology](https://news.google.com/rss/articles/CBMixAFBVV95cUxOd0RTRjFhTDd0TGVvdUMwMzJJeEE2dlNCNEZ1TDl6b0M2Ukh2Y09IZDNMbVJoMXBtRWtSclQ3MEpKZ0ZvNnlMaUlIa3JMMktCN2dod3RyNkM1RXdEOHh4eW9GTW5QaDNBRHdWNjFtYXJrbDc1RUlZMmd3b0RBYzhLbV9oWkQyMmZKcXBMT3FCdl9zQWRSbVA1VTBlWTVVbGVqUnh3Wk9fTDN3ZDVCNWJubjdYTGFFUWVsV0Z3Sk1WSWxpYU9G?oc=5)
 
 ---
 

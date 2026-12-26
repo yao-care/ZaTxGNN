@@ -203,12 +203,12 @@
     {
       "url": "/news/apixaban/",
       "title": "Apixaban News",
-      "count": 44
+      "count": 43
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 44
+      "count": 43
     }
   ],
   "/drugs/aripiprazole/": [
@@ -305,12 +305,12 @@
     {
       "url": "/news/atropine/",
       "title": "Atropine News",
-      "count": 45
+      "count": 44
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 44
+      "count": 43
     }
   ],
   "/drugs/azathioprine/": [
@@ -565,7 +565,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 44
+      "count": 43
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -720,7 +720,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 44
+      "count": 43
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -877,7 +877,7 @@
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/schizoid-personality-disorder/",
@@ -916,7 +916,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 44
+      "count": 43
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -937,8 +937,8 @@
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "anaphylactic reaction (anaphylaxis) News",
-      "count": 32
+      "title": "anaphylactic shock (anaphylaxis) News",
+      "count": 40
     },
     {
       "url": "/news/pharyngitis/",
@@ -1081,12 +1081,12 @@
     {
       "url": "/news/desvenlafaxine/",
       "title": "Desvenlafaxine News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/schizoid-personality-disorder/",
@@ -1103,12 +1103,12 @@
     {
       "url": "/news/dexmedetomidine/",
       "title": "Dexmedetomidine News",
-      "count": 47
+      "count": 46
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 44
+      "count": 43
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
@@ -1390,12 +1390,12 @@
     {
       "url": "/news/depression/",
       "title": "depression News",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/schizoid-personality-disorder/",
@@ -1531,7 +1531,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 44
+      "count": 43
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1781,12 +1781,12 @@
     {
       "url": "/news/hydrocortisone/",
       "title": "Hydrocortisone News",
-      "count": 13
+      "count": 20
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "alopecia areata News",
-      "count": 13
+      "count": 20
     }
   ],
   "/drugs/ibuprofen/": [
@@ -1812,12 +1812,12 @@
     {
       "url": "/news/indacaterol/",
       "title": "Indacaterol News",
-      "count": 48
+      "count": 50
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "anaphylactic reaction (anaphylaxis) News",
-      "count": 32
+      "title": "anaphylactic shock (anaphylaxis) News",
+      "count": 40
     },
     {
       "url": "/news/myositis/",
@@ -1834,12 +1834,12 @@
     {
       "url": "/news/ipratropium/",
       "title": "Ipratropium News",
-      "count": 43
+      "count": 50
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "anaphylactic reaction (anaphylaxis) News",
-      "count": 32
+      "title": "anaphylactic shock (anaphylaxis) News",
+      "count": 40
     },
     {
       "url": "/news/pharyngitis/",
@@ -2294,12 +2294,12 @@
     {
       "url": "/news/moclobemide/",
       "title": "Moclobemide News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/mometasone/": [
@@ -2335,7 +2335,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 44
+      "count": 43
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -2493,12 +2493,12 @@
     {
       "url": "/news/olanzapine/",
       "title": "Olanzapine News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/orphenadrine/": [
@@ -2703,24 +2703,24 @@
     {
       "url": "/news/prednisolone/",
       "title": "Prednisolone News",
-      "count": 15
+      "count": 22
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "alopecia areata News",
-      "count": 13
+      "count": 20
     }
   ],
   "/drugs/prednisone/": [
     {
       "url": "/news/prednisone/",
       "title": "Prednisone News",
-      "count": 13
+      "count": 20
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "alopecia areata News",
-      "count": 13
+      "count": 20
     }
   ],
   "/drugs/procaine/": [
@@ -2731,8 +2731,8 @@
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "anaphylactic reaction (anaphylaxis) News",
-      "count": 32
+      "title": "anaphylactic shock (anaphylaxis) News",
+      "count": 40
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -2965,8 +2965,8 @@
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "anaphylactic reaction (anaphylaxis) News",
-      "count": 32
+      "title": "anaphylactic shock (anaphylaxis) News",
+      "count": 40
     },
     {
       "url": "/news/common-cold/",
@@ -3056,12 +3056,12 @@
     {
       "url": "/news/sibutramine/",
       "title": "Sibutramine News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/obesity/",
       "title": "overweight (obesity) News",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/sildenafil/": [
@@ -3317,7 +3317,7 @@
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
@@ -3344,7 +3344,7 @@
     {
       "url": "/news/trazodone/",
       "title": "Trazodone News",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/phobic-disorder/",
@@ -3354,7 +3354,7 @@
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/schizoid-personality-disorder/",
@@ -3595,12 +3595,12 @@
     {
       "url": "/news/zolpidem/",
       "title": "Zolpidem News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/agoraphobia/",
       "title": "agoraphobia News",
-      "count": 6
+      "count": 7
     }
   ]
 }

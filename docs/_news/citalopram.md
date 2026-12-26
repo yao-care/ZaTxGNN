@@ -39,6 +39,36 @@ This page combines the AI-predicted indications for Citalopram with the latest h
 
 ## Related News (50)
 
+### [‘We have to take it SERIOUSLY’: Anxiety grows amid rising tensions with Cuba as U.S. warship spotted - MS NOW](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaVIwRlVfWUdCZTF1THZOZFV6bVlvczVQaEtvMk5ORjF3QXpXemx2UWtDSHdtdjNQbVhySTRGV290cE5GcElqVEtXaTRyZlY4LUhZZ3JmdHowY2hsWjdRN1RYam5Ra21PS0dScXpid1hyN3RWX0FrdWp0aktISkN6WmFnQjhtR2tKTURjdGtJamVKRHRRWWM4VnZwZ3VlbExsQzY0dWozUkFXaW9jUkg2Z0lsT3A4ZHJ5TWhWa0tOQTYxcERoUTFCTWh1TFR3cURid25xZjk1U3Y0cFNHUUM0ZQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [MS NOW](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaVIwRlVfWUdCZTF1THZOZFV6bVlvczVQaEtvMk5ORjF3QXpXemx2UWtDSHdtdjNQbVhySTRGV290cE5GcElqVEtXaTRyZlY4LUhZZ3JmdHowY2hsWjdRN1RYam5Ra21PS0dScXpid1hyN3RWX0FrdWp0aktISkN6WmFnQjhtR2tKTURjdGtJamVKRHRRWWM4VnZwZ3VlbExsQzY0dWozUkFXaW9jUkg2Z0lsT3A4ZHJ5TWhWa0tOQTYxcERoUTFCTWh1TFR3cURid25xZjk1U3Y0cFNHUUM0ZQ?oc=5)
+
+---
+
+### [Nonprofit leader hikes 62 miles to expand anxiety treatment for young adults - Valley News](https://news.google.com/rss/articles/CBMibkFVX3lxTE9XekpOaWctQndmTm0tY3hxM3plQ2hSeWJvaFlUcXJ0Sk5nRzVaYnVfWjh3VlFkUlVsWWpBbTBycEtZQW9HV2tENTloLVZjVHFLZTgyZldsN3pBdUdJcHRtWXUza2hXVnVSaER4QkJB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Valley News](https://news.google.com/rss/articles/CBMibkFVX3lxTE9XekpOaWctQndmTm0tY3hxM3plQ2hSeWJvaFlUcXJ0Sk5nRzVaYnVfWjh3VlFkUlVsWWpBbTBycEtZQW9HV2tENTloLVZjVHFLZTgyZldsN3pBdUdJcHRtWXUza2hXVnVSaER4QkJB?oc=5)
+
+---
+
+### [Little Mix singer Perrie Edwards opens up about living with anxiety in powerful Instagram post](https://news.google.com/rss/articles/CBMickFVX3lxTE1HYXN4WkVMRGR1TGZpX0dDb3hDWXpOa0tmOWJkeEt6TklCeFlaczNqVFFseVNzV0xLdXZWWXVjT3l6cG1WN2tsZXF1R2FiWE1DREZQMS1HQWhIb0REWWlNZWxHb0syX3h0d0lia3ZEalJ6UQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Mashable](https://news.google.com/rss/articles/CBMickFVX3lxTE1HYXN4WkVMRGR1TGZpX0dDb3hDWXpOa0tmOWJkeEt6TklCeFlaczNqVFFseVNzV0xLdXZWWXVjT3l6cG1WN2tsZXF1R2FiWE1DREZQMS1HQWhIb0REWWlNZWxHb0syX3h0d0lia3ZEalJ6UQ?oc=5)
+
+---
+
 ### [It's a time of collective career anxiety. Some employees are turning to 'loud working'](https://news.google.com/rss/articles/CBMiugFBVV95cUxQNDRmQ29wYlJqd0RjbnVwSE5qNFJ4WFhWRkFvSjByaWhvZ1FjN2I3TElUcGRqam1oUkdOM2t5VC1GNUdYX1B4SWdTN3dxRDdTLUtDWVFXUEZYYXkxdm52R2hNQm13enNoWVN4S3Fwd1BWTmt0WFpqQzk3Wk1xR0U4dmRoeER5Tlc4Z3p5YndENndLanNXNDdLMk5CX0tEaXVsSGtEUUttdGQzbVIyODctZFExeW1XejJSdFE?oc=5)
 
 2026-12-25 <span class="news-indication-tag">anxiety</span>
@@ -106,6 +136,16 @@ Source: [Cancer Nursing Today](https://news.google.com/rss/articles/CBMitAFBVV95
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Nikkei Asia](https://news.google.com/rss/articles/CBMivgFBVV95cUxPRklMYm93QnhMNk9OX2c4NkhhdnJISk44XzB0eHFPTDZkYmhhbVNNOG9HekliM2lteVdnTWxkM2tUMEQ2VlgyNjd4QlNfZVVWT1lnUHdGcXF6bW5oeEg4Um4xOEdkQXQ4ZnA2dEZOSE4wZjh1cXQyZG5mdzNhT0RMcGpqNlpFMnYteGFjWFIxME5oQ3BpdWRTVEl3Y2Z2RHVOZTY1RUprSm9zRFgzMGZfdDhpWGVMdWdxWDRFZ0F3?oc=5)
+
+---
+
+### [New school environment might help Arizona child-anxiety crisis - Your Valley](https://news.google.com/rss/articles/CBMivwFBVV95cUxNRjdKWi1kN3ZYMWhEbWJhM0lCQXlGcG5TWklaM0piMkNUVVlkNVFTZVU4TkpwZWxwaDlUWkw0ZTJQUEE2ekg2VzJyMkhOQVYydGVzZ0tENlZTZmxIVldzbTl0Z2dZbkFRaFFwWlBmLS1FWVU2TkVuV1hQMk9oYlAxbldabVdCMjJMT2dqdUxJd3FuY29zcWRuVERXajZJVW45UUtBRmx4OHB1MXhqSi1NcnBYSHdhN0t0MTFLeUU4NA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Your Valley](https://news.google.com/rss/articles/CBMivwFBVV95cUxNRjdKWi1kN3ZYMWhEbWJhM0lCQXlGcG5TWklaM0piMkNUVVlkNVFTZVU4TkpwZWxwaDlUWkw0ZTJQUEE2ekg2VzJyMkhOQVYydGVzZ0tENlZTZmxIVldzbTl0Z2dZbkFRaFFwWlBmLS1FWVU2TkVuV1hQMk9oYlAxbldabVdCMjJMT2dqdUxJd3FuY29zcWRuVERXajZJVW45UUtBRmx4OHB1MXhqSi1NcnBYSHdhN0t0MTFLeUU4NA?oc=5)
 
 ---
 
@@ -496,46 +536,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxQV
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [KTLA](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHpGOUhqcmhib3FPYnd2YVVwWkQ1TUlqdWtqQVhMYUVsbUR6OFVSY3JnVFlqWkYwMTRwMXlQS0puR1hHOENTek5XdWFsR1lvUDB2My0zMV9IcGozbkR0V2hmYU00anVydkM5bC14Mm9mMEdxUTNFR1lCYUJvbVJ5YkpUbVp6bzBUQkEza0dB0gGTAUFVX3lxTFBVZ09oSktmd29rdFQ2UzV6STVfQ0VKbEdNZ0ViblhLeDZTSlNadE9sWnNtNUswN1g0bFRQMHh1aFo2bmZYbnl1ZGl0N3A5R29sdHUwYi11UDQ4TVBpUXA2U0FxUmM2WmozRXR5aDNkNnRHMzlzYXVTR0FYa1BEZDVkNEVVVF9uQ19MVm5yeENrRE1lRQ?oc=5)
-
----
-
-### [Gotye sues Doechii for $10million over alleged unauthorised sample on ‘Anxiety’](https://news.google.com/rss/articles/CBMipgFBVV95cUxPM1JCTUtPc2x2cVBwNGg1QjZlcEg1UVItYUJoek41MjZpclJfODFWNVZqVDNyRW5mdDlIeXFlNXBlNVRSaElCNlo0cE1ENlpBREVibTRpS1lJMXB4ZVd5MDAwemdlQWpCNWFIZUpnLTZLUXhTZ1hqbE80N2V1OU1idGtja2JOU1Z1ZXBSRlhOOEN0aFBGZDBPVm96YUVpaU9BOWhLbnBR?oc=5)
-
-2026-12-12 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [NME](https://news.google.com/rss/articles/CBMipgFBVV95cUxPM1JCTUtPc2x2cVBwNGg1QjZlcEg1UVItYUJoek41MjZpclJfODFWNVZqVDNyRW5mdDlIeXFlNXBlNVRSaElCNlo0cE1ENlpBREVibTRpS1lJMXB4ZVd5MDAwemdlQWpCNWFIZUpnLTZLUXhTZ1hqbE80N2V1OU1idGtja2JOU1Z1ZXBSRlhOOEN0aFBGZDBPVm96YUVpaU9BOWhLbnBR?oc=5)
-
----
-
-### [Evidence for Magnesium Supplements' Sleep, Anxiety Claims Doesn't Match the Hype - MedPage Today](https://news.google.com/rss/articles/CBMidkFVX3lxTE1sRUJBOW1jTE5NNXJXbElLN2luSlBhY3R6ZmhJR0RLcjZiaVhmQm5JRWZhOVBxeHA5dDRwcURpWUpIbmlPUWtjQUVwYndlbWpyZEtuZEVHejNmNENjU0FGRlZDcWI5eFROYlFIU3AtelQ2UzdwSVE?oc=5)
-
-2026-12-12 <span class="news-drug-tag">Magnesium</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMidkFVX3lxTE1sRUJBOW1jTE5NNXJXbElLN2luSlBhY3R6ZmhJR0RLcjZiaVhmQm5JRWZhOVBxeHA5dDRwcURpWUpIbmlPUWtjQUVwYndlbWpyZEtuZEVHejNmNENjU0FGRlZDcWI5eFROYlFIU3AtelQ2UzdwSVE?oc=5)
-
----
-
-### [Gotye sues Doechii for US$10 million over ‘unpaid’ sample in hit song Anxiety - The Straits Times](https://news.google.com/rss/articles/CBMivwFBVV95cUxOdEtDLWpJeWdTdWNCaFBNd2ZiRnc5V0E0UnZkVGlSNl9yTzFkQmhQTFdveEk1MVN3TE9xQTVQVGszd19EVTFmcmczXzR6c1FCU3k2amhkSEFWdXdYVU9BQzIwSEpGZ01RMGs4cHNfei1GTDBYd2Q1OXJHTzhaWFg0ZzFhc0t5YXEzYV9FSV9qTTAtRDJEVEI5QzZGcW5QZmdhdnhxSXNDRTluT1FBMENjTWk0MjU5SkNHckxfTlgxcw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [The Straits Times](https://news.google.com/rss/articles/CBMivwFBVV95cUxOdEtDLWpJeWdTdWNCaFBNd2ZiRnc5V0E0UnZkVGlSNl9yTzFkQmhQTFdveEk1MVN3TE9xQTVQVGszd19EVTFmcmczXzR6c1FCU3k2amhkSEFWdXdYVU9BQzIwSEpGZ01RMGs4cHNfei1GTDBYd2Q1OXJHTzhaWFg0ZzFhc0t5YXEzYV9FSV9qTTAtRDJEVEI5QzZGcW5QZmdhdnhxSXNDRTluT1FBMENjTWk0MjU5SkNHckxfTlgxcw?oc=5)
-
----
-
-### [Managing Food Allergy Anxiety: The Calm Connect Coach Model](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZW5fUDFONkQ5MmFfcDFIVHZ2NmF3c3kxM0M5elBQSWh0ekt1YWtManF2VzJ1VGRSY2htTHRUZ3g3QV9UVzdXZ3l3LTMtNDg0TDhsdmppUllkQThnVEVzWWlETFRDREVlS2dQRVJMbzRsRTlDemxQUEwwTDRFbVQtU2xXLUxWMjdlNnZjd1B3?oc=5)
-
-2026-12-12 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZW5fUDFONkQ5MmFfcDFIVHZ2NmF3c3kxM0M5elBQSWh0ekt1YWtManF2VzJ1VGRSY2htTHRUZ3g3QV9UVzdXZ3l3LTMtNDg0TDhsdmppUllkQThnVEVzWWlETFRDREVlS2dQRVJMbzRsRTlDemxQUEwwTDRFbVQtU2xXLUxWMjdlNnZjd1B3?oc=5)
 
 ---
 
