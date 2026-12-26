@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenytoin. 3 predicted indications."
 permalink: /news/phenytoin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-26
 ---
 
 # Phenytoin News
@@ -69,7 +69,7 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxQNkJ1Nk5lNz
 
 ### [Accepting the ‘Suicide Disease’ with love and hope - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQdHdZUW5yY2sxaGg2UG9CMDdxbGxYQnNRVnM1TDFmVUZvcDVVMERqTUVsN3NLSkdqcXRKSVV2VGpnZFdNN0RtZ09XNmk0R0hPVF9UeExPWEJtUWxtUTB5SmkycmVhNDFFYWRHcHBSVnp4NXVjSVJzNzd3MDJyV3lOVEZjeVd3NlZYTjZqbXl2T1JxX09tY0RESnZwYkx5NVJLcFA1YjBTNHMxUm5tV3p4T25SNGo4eWktWjVpRE5sRjdtQk0yUTdmc0Zn?oc=5)
 
-2026-12-19 <span class="news-indication-tag">suicide disease</span>
+2026-12-20 <span class="news-indication-tag">suicide disease</span>
 
 <span class="news-basis">Link: “suicide disease” → predicted indication “trigeminal neuralgia” (L5)</span>
 

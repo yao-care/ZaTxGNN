@@ -1,7 +1,1388 @@
 {
-  "generated": "2026-12-25T19:58:40.734129+00:00",
-  "count": 2176,
+  "generated": "2026-12-26T00:11:54.397487+00:00",
+  "count": 2202,
   "news": [
+    {
+      "id": "0f8ffdab911c",
+      "title": "Exercise Linked to Better Function in Knee Osteoarthritis Review",
+      "published": "2026-12-25T22:24:40+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOUtSY0stRzh3U1lUb0t2ZkRpei00ODhodnA0Wk9lM2lhZm1Bcmx5TmtibnlqTUZCQjV0RnZyMjRfNU5EVU54enFYTVdmWTZ0U2RkbEo0dEU4NXB3SDg5bzRDQ3dqMjVRdVhzS0FFVWZNRGdPdzVnVWhoUmNFRWFuRDlSVXZVOEJyTWFMZ3k0b2JwQmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "81ffd5ea7c1f",
+      "title": "Marcus Rijken Announces Official Launch of Global Oncology Program at the Netherlands Cancer Institute",
+      "published": "2026-12-25T19:32:46+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zaE5UZGRST2hsZ3h6VGRIMXlyby1tbHJUNjdaSkpFbHYwV2dnRlpYc1g2ZVYyOVNESE40WkZCdm9lQ0EyeFI0d2NlR0pLeEZyTVJDZHlSMW5MRWs2TFo4UklKRzFjRldUMXExTlFVb2VPb0U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "123563cc0ffd",
+      "title": "Christmas in Oncology: A Season of Hope, Compassion, and Togetherness",
+      "published": "2026-12-25T19:06:11+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZdUxMM3A5Y3VhQmw5S01PTldLWkNSYUpLZGNUQmoxdHh1ZEJpRFlST3J1ZzZjRk9SVkhvSlFWWG1hMDNZT3czRlFFMXo1R3Y5SHhXc0EzOWk0VUw5LUVkRTlB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncology",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1c97f8ca57f",
+      "title": "Christmas in Cancer Research: Two Nobel Prize-Winning Discoveries That Changed Oncology",
+      "published": "2026-12-25T18:18:23+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lRGFPbTc0aXRWeGFJakd6Q2ZCbFVqYWJ4RWUxYUFxWEtNbk00SHZHWFVKaHhmaGRLSjNua1JxbGZqNDMyaVI2V09FMzRzY19lbUJyenBac1RfcDROUl9Sc21PODl4X0h6ZzBMaUJ4OA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10b7c794f0f4",
+      "title": "Cristiane D Bergerot: JCO Oncology Advances Highlights 3 Years of Growth and Scientific Progress",
+      "published": "2026-12-25T16:46:41+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGeThQRXhEUFZzS0JUV2ZCb1lSX3lwYUQ2NU5xZE1pNnlySnowUHYtV1cwX3A2eHJDLTRCc1Z5WW1UdXJqb1lrYTcyRUZobWlWZFVKcmtzT0hsVUZlZ052MHBRRHFsSDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncology",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "56c4f5f7d12c",
+      "title": "Karan Sood: Not Every Molecular Alteration Is Actionable in Precision Oncology",
+      "published": "2026-12-25T12:40:29+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10V3k3c2V3X1R0T2gyWE11UjMzSWg0cWdrbFBPd3FFLURSc21ONDVBWmI5S1RaZ3JTbHFXZmVzUFAyN0pnU2RNcE9rUWF3V1dvRHZqRjJHUXc3clhBXzRQWFRVWkNuY3BCWkNfZGxNV3M4V2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncology",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e62e3b3b1e4c",
+      "title": "Side-Effect Conversations Help Patients Stay on Endocrine Therapy - Oncology Nursing News",
+      "published": "2026-12-25T12:06:27+00:00",
+      "sources": [
+        {
+          "name": "Oncology Nursing News",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd1F0bkRWNWliOGtGcXNuYWtfOTF1ZGlOZUxPcDQyeDFjSG5aY0RBSTc3ZWdTWFdFSTBVNjhNUzVJUWRGdFhpOXZ5d2RBSWUxc002MzItYzRtbk1aYkMyTjdUN1FDTHlsalFMU2tkcl8zZFJnZzZRUlVBcm52ME5DYnY3RzNPazdjQUhPV1JFamRHTE91LW02XzdCYTRXaFhJWDFr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncology",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adad0adbbb00",
+      "title": "osteoarthritis drug pipeline 2026 - Startup Fortune",
+      "published": "2026-12-25T08:58:19+00:00",
+      "sources": [
+        {
+          "name": "Startup Fortune",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44NzhFUnFVMVk0a0lFWURiUklsN0lNOFFkV2g5RzJJaGU1ajg5bXNsM1lRNnBaZUw1SC1EUWhQOWpSWEdkVy0tanFidG5rVm9COVBUSUxJOF9hOFJWdm9XRWt2ajJkX2ZCU1oxbldqY2xQM0U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b98861f217e1",
+      "title": "ESO Multidisciplinary Masterclass in Oncology – Summer Edition 2027",
+      "published": "2026-12-25T06:50:38+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fZ203cVZOSW9YQ3d2OVpPR3d5eFBPOVlMNkVPb3d3blpYNV9ic3ZyYmJDS3hQZ05MQncxdmRwNVF3TGdRT2lMcGVZNDdPYkU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncology",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5aca2c91b643",
+      "title": "Arch Support Insoles Cost More but Do Not Improve Midfoot Osteoarthritis Pain and May Increase Hip Pain",
+      "published": "2026-12-25T06:00:00+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNHNaQlcwVWZ1S0pVQ0JSNURQU1RRQU9YdTdmQUlfSnU4djJ2WGtBZmNTbGNTc3lBNmlxem5UZUl5NUxUWFVudlVJaW9FblBLd2I1OGhHSW9UUFc5VEpFRk8zNWV0cVdJV2dua25WdXFyY2pJWDBrYzNnd2MtWUNXLWg5SFJEQmNua2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7cc460a94c2d",
+      "title": "Joshua Budhu: When It Comes to Steroids in Neuro-Oncology, Less Is Often More",
+      "published": "2026-12-24T22:06:09+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBORFZ1RTBOWHJkRVZLNWxWbE4yYTJ4dlZpNTJabkYtVkdSOXZGUjh3UFg0TlNQZ0xoNmRfdVB5OTR6ekNoQ2hERGhVZjZXMzFlblM0T2xWNGpwSUZoMUdOWTlIVVZCUVlVSEtjWF9OdjJ2UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncology",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d36ac7a930b9",
+      "title": "Mateusz Bilski: 3 Radiotherapy Studies in Gynaecological Oncology at ESGO 2027 in London",
+      "published": "2026-12-24T21:55:31+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03aE4wMWR6ZXJpUHh1eEJMcWx3aF9CN01rdVAtR05pZkszdzhLQlJPOGItZ0hDT1pKZTRkQVJNS3Q3SUVKN2lkME9OeDlhUHR3NHVUYUVyNENYVzFxcjdiakM0cVBEdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncology",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e06c4392c247",
+      "title": "BridgeBio Oncology Therapeutics, Inc. Market Cap – NASDAQ:BBOT",
+      "published": "2026-12-24T20:52:36+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXUFFid2IxUDFFYzMzSWp3X21sTXJRWEVhejVNSVprVkRkTDlENVVPNk51aUV2WXJqa2NKcWZjaHYydmw4Mnc4N0xlaXFCaXJxVy1ucnBCR2pDR2hjclQyVUF5dzhJUmlKQXVtdXBkWDE2MDYyVEJDWktB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncology",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a7bdb9b7b18f",
+      "title": "Urgent warning to Brits taking ibuprofen - 'could be fatal'",
+      "published": "2026-12-24T17:29:06+00:00",
+      "sources": [
+        {
+          "name": "AOL.co.uk",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUS05VlQxRVJocmNRamlibVBrYmtucExrcU9BMU9hdmtlWW5zazBvTHczS3lxVUhyakRyMjdwVjJBMzZOTHhyQXdnQkVGYjhyNzFtLUdHdHA2dmdiWllOWUVVNDJ5VFloRnJxLVpnY180NmdJU2pfQUltVEM2eTRaQnBYdVVDOGo0MTJF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "ibuprofen",
+          "name": "Ibuprofen",
+          "slug": "ibuprofen",
+          "url": "/drugs/ibuprofen/"
+        }
+      ]
+    },
+    {
+      "id": "00cfffdf8bf7",
+      "title": "Smaller surgery helps MU Health Care doctors treat back, nerve pain with fewer side effect",
+      "published": "2026-12-24T12:03:26+00:00",
+      "sources": [
+        {
+          "name": "KRCG",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZWtMSFhMaXRHV0NGV0xsTzhQSzZqcW01TXhfaHlpUW9DZWg5YjRWTm1raVRXNmNiQVBTei1TQWt4TXotbnlzLTRDd2c0a2p2TVIzNUxjaExIRGdUOGZGVVVMa1NQZUtfVWFnU0xjVnVNbU56c2NtNS1iSld0dE05dVZZSldXdnBZZUdxSXBmMXBld1VXN1JNVmtkV014Vk9JbTFMMWV3SzBpdmdYMUY0cjBFRXdQcGYwM2NuWlZCR0daaXVDUndaa0lxRU01UGREVEZOTw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neuralgia",
+          "keyword": "nerve pain",
+          "related_drugs": [
+            {
+              "slug": "caffeine",
+              "name": "Caffeine",
+              "url": "/drugs/caffeine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bbf4417973fc",
+      "title": "Russia’s Sechenov University unveils intra-articular drug delivery system for osteoarthritis - Новости GxP",
+      "published": "2026-12-24T10:01:10+00:00",
+      "sources": [
+        {
+          "name": "Новости GxP",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLXcxWW1LUXZ3cXhsenBYUWlpUGpQV3VrMWFRUUFVQ1ZBcUJLaE5EcWhobFVLSW94MzFwZ3lSSlFiZURJc1VfdVlRaEJvOXpycW96XzB6SFNNS3BoVHV0UE8wWXZOa1I2eS1vNzNjVkhtR0ZwblRLMHk3WXN3VkJuSEgzOVM4Z2VUUXFPVlVBd1VtNng4aENrYnhNSk01LWZlQTZVd0JJVlNWbkJsMHBoQ1lpV1dxQjVscDN5UmZmUXTSAcABQVVfeXFMTS13MVltS1F2d3F4bHpwWFFpaVBqUFd1azFhUVFBVUNWQXFCS2hORHFoaGxVS0lveDMxcGd5UkpRYmVESXNVX3VZUWhCbzl6cnFvel8wekhTTUtwaFR1dFBPMFl2TmtSNnktbzczY1ZIbUdGcG5USzB5N1lzd1ZCbkhIMzlTOGdlVFFxT1ZVQXdVbTZ4OGhDa2J4TUpNNS1mZUE2VXdCSVZTVm5CbDBwaENZaVdXcUI1bHAzeVJmZlF0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a6ebc20739df",
+      "title": "South Korea Sees 15% More Knee Osteoarthritis Patients in Spring",
+      "published": "2026-12-24T08:54:43+00:00",
+      "sources": [
+        {
+          "name": "스포츠조선",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUXlwUGVUcmRCcHJJZUstaUJMamNRMFVRMjl6YWtkaGtLaWM0TlM1T3ZLdVNrUk82NXBlZ1dfczJadkN3b1BoYzluYU1fY0V2MVcySDlxdWFaY2xoZDhwNzJuLXJxcVdNRHU1SGVka00yZ3RmSl94dmR5OXB4MmdtWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da7ae5e72dfb",
+      "title": "Herbert Wertheim Cancer Institute and AAOM Oral Oncology Symposium 2027",
+      "published": "2026-12-24T08:21:30+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKYS1ULVZseEo1Rk1qTkg5ek5lOXJlSTBlUVplQVp2YVI1bGNnSGNYdzUyVUViU1NOUlRYVnlrYW9MalNSUW1HUkFweXVhM05FbUZGT0pRWjBFUy1jQ01iYmtLdHFSN2p3TWloVllMdExzUk9HeEhV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9a34eb7ef359",
+      "title": "Hydrogel System Releases Diclofenac in Lab Tests and Shifts Macrophage Markers",
+      "published": "2026-12-24T06:20:38+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT1JvM3dCZU4wbUtQYW5sQTV4Y3ZkbGpDLUdMQnIzSzNCM25VSmZVQmFnc3FqMml6QmVza2R4TUZsbF9ETEt3d0dXM3hKWWRzNS0yOXZ2SnBqSnFmdmFvam9UbndXcjdNM2NuSW1LamRiNmpoT2xZMUpPQ0E4U1N0b3Y0bHRMdFNGUjRrNTcycUdTVHlaOUE0UkRVaFFCMGlfbTVCSmdn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "diclofenac",
+          "name": "Diclofenac",
+          "slug": "diclofenac",
+          "url": "/drugs/diclofenac/"
+        }
+      ]
+    },
+    {
+      "id": "3f0d25b9e5e2",
+      "title": "Cancer Pain Management Helped Dallas Man Live Life on His Own Terms - North Dallas Gazette",
+      "published": "2026-12-24T04:15:48+00:00",
+      "sources": [
+        {
+          "name": "North Dallas Gazette",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY2ZZSExlSXE3ZDBGdngybTFxTWFQZVVDZUxETndwal9RR2x0YlZxVUhpRmVlQ3BiM09uMjItNGFNbXZOaWlLRDE1WXJTVG5ockdXT1JlV1lGYWdidXI3d19IWTlIZVpSd3h1Y0MzUzQtUktobDhaVy1aMWNFcFdJTkxXazJIeEhrNmxQQk44UGxsLXJzYUQzaGh2dmRCQmozU0R2YUpLTU4tcXpvbGxn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "56fc1d39057d",
+      "title": "Bausch + Lomb stock gains FDA clearance for ELIOS glaucoma system - AD HOC NEWS",
+      "published": "2026-12-24T00:55:48+00:00",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc1pWdTlnZHVOMUtHZkp4UExVeTNJWk9CQ1dodFJtbHNEREdjSHljUUVVV28yVm9iRE9NMFdkUm03SkI3ZUxxdHE0cHAtRzhrdzVFeWlkUGw1YTJnXzRMOGIwSVNsbTBiTTJBclV0UDJyVTZMRXBsQVlRRVYxQUJ6NnlLd2dYT0s4Tk5jaEFGelFGczNXMXkxbE5SdE1RenNxTDB0YzZwbVNqUDdLN1N4M3JCZkM3dXBxQ1VvMFJCSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ff809d45fd9a",
+      "title": "Exercise May Be the Best First-Line Treatment for Osteoarthritis, Experts Say",
+      "published": "2026-12-23T19:30:16+00:00",
+      "sources": [
+        {
+          "name": "SSBCrack",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkpQVFZ1S1hWY0VjZVRaVm95cTdsSEZEUE9JUjZuUjV1eHZmcU9kSVhPWXdmcWdKRG5Dcm5EaVBUM0dfa3dvTE9hSURvNTJmaTVacGp5V210OG9rOG1UY3diWGJQVC1MNEZ6b05jRkFsV0lpWkoyeGdYdWNUajRkMHpMaV80VlRubTc2emIyYkpvUEtTSzN6SEIyQ21fV25aLXVFUmV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "22e68ba7b2ac",
+      "title": "2026 glaucoma highlights: Top expert videos and stories - Optometry Times",
+      "published": "2026-12-23T19:04:15+00:00",
+      "sources": [
+        {
+          "name": "Optometry Times",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVVua2JERWF5UUpTOTZRa0pZWVY0YXdJSWdxaHl5WHBJbGZidXRRT0hiblY3SGVJUHhFSkhSZ3ZQNG51RVZwOGU1ZEtuamJTTzdKbXp0N3RiUXRaSFdsOXFkUHpGRVZMTE1GczVJZHphb2NSY0hyQUY0TXV5ZkxHNmJZeVNLTlRx?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ee6305b27309",
+      "title": "A Mathematics Clinic turns phobia into fascination - Ghana News Agency",
+      "published": "2026-12-23T17:55:35+00:00",
+      "sources": [
+        {
+          "name": "Ghana News Agency",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObWdFRTJ5Ni03eno2VVdZQmh3TVQzOS12QlFYRkZXdnhSWDItNG1UbXZFTG1XZ2oyZElwMkZYYURhY3JfVThtbm10ZXBEd0xQeHQ5QTFrcUZnLVEyMXJYRTUydHcwcnpBMjlkNXpDMVA0Uno3SW9JdjJ1RGdXOHNCR20wWmI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1854f6176d6",
+      "title": "Hayeks Snake Phobia Therapy(720P_HD) - NewsBreak: Local News & Alerts",
+      "published": "2026-12-23T17:39:28+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeGhVLTNlVXE4VE9HX2J0T2pvMjlqWlJoZ0dsMFFFYTlxWW1mNkhJR2ZyRGxhOFZjNmdfby01dWtzM0NldGk0amtYcHBBZFN3dFFWQ0RxRm5TdHRTMXpWN1VuSmNRaG5iczl2Q1pBbE8wM3BHRWFyVW16eWxjcDZVMnFZVnpQUnk2bHFpVFUyUkVBc0ZYUldn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01940d86db18",
+      "title": "I was haunted by a phobia so bad I risked heart attack & paralysis rather than face it…now I'm cured after 11 treatments - The Sun",
+      "published": "2026-12-23T14:54:00+00:00",
+      "sources": [
+        {
+          "name": "The Sun",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb19BNldZeHVUb3pYYXlINWVRcVJUN1pOYVpJZE5ueW44M3FHNjlrU0VFMVprejBlTW80ekhFV2I0NFlvbzJtYzcyWGR6a1k2N3FJMnJMQU5vTTd5RE8ydUMtb3k3YlRrMEVlSVlxODVzRDl3SkhoYklCRFg2VzdLSWtXUG4zNGRiMXpydw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "heart attack",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6f93e5ff3658",
+      "title": "People's Pharmacy: For the best bet on vitamin D, take magnesium and K2 too - The Crescent",
+      "published": "2026-12-23T14:00:00+00:00",
+      "sources": [
+        {
+          "name": "The Crescent-News",
+          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQbVk0TkNpVThpSlNmM3JGR002alVmUHdWc015elNZX1c3U3U5VDdpWndzUTNKd0NIQS1zQnRiQS1PaEdkZUtHV0t4VUIya0FEa3R3TjBSbkc4SnJhSmxXWmlNdFhkSW41SHBDZFdsYnFCRklQRkM5VHFtd212S3h1Wmh6ZHl4N2E4STRNMHFzNGp6amQwNlhlVGNSakNEbFNOMENwSlZsTGxSbVdYMGRkUWd1aXpDV3FwdVhYcDdIRW5semxfcUFJYjZMSE8zQlRDWkgxc3F0MTR1ajN2NE9NRTZlTmFLRkdtYkF5N01ZTXFNbDQydWM3QW92eE9CRGdMMERPb1FtZ0VLYy1fYnpjd0F2RQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "magnesium",
+          "name": "Magnesium",
+          "slug": "magnesium",
+          "url": "/drugs/magnesium/"
+        }
+      ]
+    },
+    {
+      "id": "cc18dcba8ada",
+      "title": "Statins linked to lower glaucoma risk and less treatment escalation - Ophthalmology Times",
+      "published": "2026-12-23T11:06:48+00:00",
+      "sources": [
+        {
+          "name": "Ophthalmology Times",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHNZTFNfV1hRNGNqZ1YtQk1hX2tmZTNWZHhJSWtRamc2NXNpWVF3NXcxYlU5SS0yME5mN3QwQi02M0ZudXdGOGEyNzJYamlRb1BORW8xNExTRU81M1k1YnJXQ2J1SHMtLWdzVUw1TVh6SEpoWU81Zm1zeXlUbnhERFpWNWhPNGZkekpydDBjR1d3LW5qNXZIU2NpUloydnRRaS1IdHlOWklLcmM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a99d7465d4db",
+      "title": "Jailed actor Darshan seeks more time for MRI scan, cites phobia",
+      "published": "2026-12-23T09:48:52+00:00",
+      "sources": [
+        {
+          "name": "ThePrint",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTGQwRGN5NWJSZUNjSFVXWUJfTG9BNXpkUG9tNDNpYzA0aW5Pb2ZuYkVqMThNeGNFV1JuYmdGWXUyUU11cWdLZlJ6dDV3d0hzWVdQQVNQYV9Ya2RKMWR0b0hmRWdMNGFHZE8tXzlfbGZnOFZzOFlSYU5kaV9KZGNyeEUxLU0tSTR1V0dBZ0t1MjYzbWFhTGt0Y2NyVFhGZ9IBowFBVV95cUxPX3NkY0RQbzFGMTNVSEVJbmk0VjlEZ1BFcUdCRDlfOEd5QlRhbVVLcWNPazZsU0dieGhLWFlRdHZXN1MxVjZSa0g2QlVUUklaQ3BnTHZsMWxyVWk3clNpWEUwbzFpX2VRVVoxQ2JIV1A5RHlQdWhDODVwdG1zQWpmVkF0Nm5jZTFrRzRDdUZ2UXFuZHJLdEE4NzZ3ZndubnRITko4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c51724c17340",
+      "title": "Persistent Ear Itching Reveals Ear Mites in 63-Year-Old Man, Raising Otitis Externa Risk",
+      "published": "2026-12-23T01:00:47+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcHFTWlBndlFvZjJobnF4NkQzaWl3Vmg0M1Vvc2tJRHM2UjdTTlA2eE9wSDRMYXFjaWJvb2MxcTFuTUlBTGF2Qjh3T3BJdlU4RmcyNTRydUVnSExrVVQtWWJfVUp6cGxLenV6WGw4ejR1dzE0N09pV3RmcjdULXdnWDFlS0ZqVzBid0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "otitis externa",
+          "keyword": "otitis externa",
+          "related_drugs": [
+            {
+              "slug": "bacitracin",
+              "name": "Bacitracin",
+              "url": "/drugs/bacitracin/"
+            },
+            {
+              "slug": "doxycycline",
+              "name": "Doxycycline",
+              "url": "/drugs/doxycycline/"
+            },
+            {
+              "slug": "oxytetracycline",
+              "name": "Oxytetracycline",
+              "url": "/drugs/oxytetracycline/"
+            },
+            {
+              "slug": "tobramycin",
+              "name": "Tobramycin",
+              "url": "/drugs/tobramycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5d218c84e9ba",
+      "title": "Nike Phobia Collection Brings Aztec Monster to Chivas Third Kit For 27/28 Season - Thick Accent",
+      "published": "2026-12-22T17:38:00+00:00",
+      "sources": [
+        {
+          "name": "Thick Accent",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZGFhSkdyMjI0QnFMTUZZS250SklZay1uTHVrMjd5bk1EMFFvdUVGNE82VzFGQlNYaDdMMzJkUmRlaFp0NEt0OEJHQzh1NGpXelIzZHpFd3lKMnVOTjVoRnIyS085RFZhQjdLNWdrRjFyX25CRXhpYVdScmtIajdaLU82d1g2alA4eW01QTZXV3RhT0RsYmtNbWFWcWJMZWw1cmpZUExKRk84RFRBRTZ4am5ZejZxWGNVX1FCdA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c749905a40e7",
+      "title": "Conventional SLT tops direct SLT on 6-month success in glaucoma eyes - Glance by Eyes On Eyecare",
+      "published": "2026-12-22T16:15:06+00:00",
+      "sources": [
+        {
+          "name": "Glance by Eyes On Eyecare",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGZwOFZUNWJ6WFY5Q05sRUVCLUFmY0RDRjR4T19DOHJsZUdNUVhnNjJLTG5fSjlhVFlsYWRKNmhNWldCWUU0X1pUeEgxMmRWcUZuZ09JdHptNFZwd0toUXcwU1AwVERYbU1la0NLVlNidmJmTFVzOHFvZjNER2NqRE41SXBmT3ByZERJa2pIZEZNNjJJUktfY21fcUdHYXVJNFNYSzFqcEQwcmZMUlhNNFVWdmN0UXIzYlYxZlFB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c07e28e30f2d",
+      "title": "Measuring the Quality of Engineering Education and Mathematics Phobia",
+      "published": "2026-12-22T14:51:49+00:00",
+      "sources": [
+        {
+          "name": "TechPana",
+          "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQSHRvc0tnRzFxa25NcUhISWpxQmVKMllpOUpLSXJiaGxQMjN0VDJXaFhOQXZVcGh5Q3hVdGprUF9Pa2lQWTZ4OHlwby1yVTRSb0J5WVBISjNMcUFBZjhmS051RHo4eDU5RlBYSzJndkdxbUYzZmdRWG15VWNqaV9mTHRIZ1ZxeFg1NlBJdTYyTll3ZlZZQlYxUm9qSmdxWGh5VXFod09kb0FwZFdFWEJiLUVKRmRjbVVyMERwOWJkbTJBR0dEYzRWaTd3cGNmV2ljLW03U0dreGRUS0llNkhwOE1pV21HVzdhR0hOakUxZERoUmlHS1VRM2c2bjQxbXZjNjd0dGJRZDhpYThDdGRBWFB4WHlHYUNnT2k4c2Q0Zjk0aXU3aWVPdFZHbTlMS1hnajZhZjJac2ZGVUgzZlBuVEUzRUhwMUJr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df748ea7e342",
+      "title": "John Muir Health and Jovive Psychiatry Offer TMS Treatment for Depression and OCD - Contra Costa News",
+      "published": "2026-12-22T13:12:16+00:00",
+      "sources": [
+        {
+          "name": "Contra Costa News",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM3pDZEtIRWVZWFhMa01wR3dwRlB2dk5YRzA3dGpjM1pEZGoybWowdXdYcEZRdDFMVW02dmVzcGdWbm1UZFNNMFZfeHl4c0ZpWnU4ZDFOODg3TlpQXzJsd1FCdUdibmtOQUt5bHAzYnRHeHlkUFdNSEtjYUNXcHVRMW52VmNFSXdkbTZpX09LaU1OSFNvODJ3OWRrNVdBSW54SnIxbW5KdUZpVHlRSEhjUjk4cS1hY1h3TEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depression",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9df75cba47fe",
+      "title": "Bausch + Lomb Receives FDA Clearance for Elios System for Implant-Free Glaucoma Intervention",
+      "published": "2026-12-22T01:52:30+00:00",
+      "sources": [
+        {
+          "name": "Eyewire+",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOckUwTUNSelBTZGdNOXA0VFZLRnY0WmQya0lrUVhFTFY5dWhaRkFXU2kyREhiOFotUGJPZWFNWFdOdWE2WjRwZXlnS2U1N2ZRYU1ySzNHVGlScGZETGxJZXp5TkhsMU9KNnJQUFY2M3F0bHBZRHB0V1ZIcGRxTHJIcFJFTjBYdUR3WFZ4M3BQU0JHRkRuOU9EU3IteHBBYjBoVjJERmVBc2NucDF1ZHJtRjI1ams2eWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f0691975c96f",
+      "title": "Cross-Sectional Study Finds Thicker Central Macula in Diabetes",
+      "published": "2026-12-21T23:56:25+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeUhudTJzMm45MUJoR2dOVG9iWWptVDFhZ2hGOV9JX0JPemt1WFhBdFExanhSTmMxVENRM3I3S1BaOHI2STR2RHZqNndOdFlUSmRObEYzS2pZdGZCVDRwbjFuUklJT3BzX3EzdU9ZekJSYjdNdUpYMlRwOUhoNFUwS1Vtd1pXb3FpMy11QzdHX3Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0695d0ea4a96",
+      "title": "FDA clears ELIOS, Bausch + Lomb's excimer laser for glaucoma - Glance by Eyes On Eyecare",
+      "published": "2026-12-21T22:38:19+00:00",
+      "sources": [
+        {
+          "name": "Glance by Eyes On Eyecare",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNemllV3NuY21ZbVJQc1hvcXVxS2Nzc1hMSW52ZTlDaThTMDI2aDJueFFMcERZdVVENTlzWnpSX0MxdXQtNlBhd3NRMEhuOEpVWWc5OUVFT2o3OC1ONHh5ZmxlTUI3bWJLRFdqbGpWSDU0V1J3Xy1pdGhWNWl6Vmk3M3BqemU3dG1IWlFQS1hzS1dSeDVpM2hHelg1Z2tQd0UwbmdkcFYyQndXeDBE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "70794b9254e5",
+      "title": "FDA grants clearance to Bausch + Lomb's ELIOS for glaucoma surgery - Optometry Times",
+      "published": "2026-12-21T15:01:46+00:00",
+      "sources": [
+        {
+          "name": "Optometry Times",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSFNjMGc3cmttRUlmNVFmYXdSSG9JVFBEc0E1VEtFN2xXcllCM1hLNFhoYlM2UlBibkpoT00yV0RUZzRHWm95WTdMbFZSV0hjeENfYXRGV2NBVmxteEpMeDdXenNlUDlWTG43NDc3ZHNCbm04bV9FeG5NV0RNNnNTVGdfTzBoMUdZYVpfLUdhVlNUaXRiSDk3Tw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ee78f406bfbb",
+      "title": "FDA clears Bausch + Lomb’s ELIOS laser for glaucoma surgery - Ophthalmology Times",
+      "published": "2026-12-21T12:51:40+00:00",
+      "sources": [
+        {
+          "name": "Ophthalmology Times",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlJtck42aldyNy1sTEllOTljT1gzcnBudkZZWGxvbWQ3MTJhTDNEVXJzbS16LU1zbmpIN0p4dmF0TDBKZUZCbVk1Z1FnX25oWWJHb2N3TXdXOFNZUHhIcER3VWVhT2c3bFZQWEZaWDFiRGw3QVdvQm1aRng5SWxFM3JORXlHRVhRMExqNnZieW5VbUwyNVFUSTFpOTFlaENvVFZ2M1prSDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0bc81ecba716",
+      "title": "Bausch + Lomb Receives U.S. FDA 510(k) Clearance for the ELIOS™ System for Treatment of Glaucoma - Business Wire",
+      "published": "2026-12-21T12:00:00+00:00",
+      "sources": [
+        {
+          "name": "Business Wire",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaktFN3c2Q3ViR2NxZWJGenoyN18tUU50N3ViWW9MYUVkTmExR0ZLMXF5a1VFWXRIQ1FYVUZ1ZnJDMXRuZEdqLTZFdk84WkYtTjhVQXhpMXZvZHp1SUIzVGI4SlVqTXFoRXZSczRmbUE3VmVSOFNlX1FieDAyMjA0UTJ1eGZDQzZaREp6TnlOa3VzMGZJcjdOUFNJa2dPZWcxSTdjV2tVTGVaekpJWHQ5ZFVvei0zX1UwQ3JLX3ZqR3FjcnpualgxbUdyNjBPYXpaOEpzVVpYNzcxXzVtb29hZ0Jn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "93523f36580d",
+      "title": "TachoSil-Assisted Vascular Transposition in Microvascular Decompression for Trigeminal Neuralgia Associated With Vertebrobasilar Dolichoectasia: A Retrospective Case Series",
+      "published": "2026-12-21T06:01:14+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNYVdGdGItdTZMcUFmSDFoblVnLXhSaVZfckl1TkNnZ2hyS084cG44UExwbVljNXhSa0JtT1pidkw4dE5tZi1kSm51SWgwSjhqei15NlRra1h6cVM5MFhXQ2kzdVZLUHRfS1gzNmhNUi16aHdiZTdmaGdVaFJMZExsYVRxVmZPWFVnYndwbHF5ODFfN1BLdDNGY0kyRE8zSE1xUnZWZjFBdGxadzlodjctd2J0Wm9LTGpobENLeUpGUkFUMGMzR3NDVnVBSEZlM216MGtwMVVuaEotVTBYOE9fZjFxallpcGh0enNrMDFJcGdqaGJkbTBGSURfQi1CUXRtSDlsLU16VjZsbG9qUW1WY1NiMDdocUY5TWdQZFF4UVlKaWFkOWFSNnJqTGRiUkg5c3dRMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neuralgia",
+          "keyword": "neuralgia",
+          "related_drugs": [
+            {
+              "slug": "caffeine",
+              "name": "Caffeine",
+              "url": "/drugs/caffeine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "trigeminal neuralgia",
+          "keyword": "trigeminal neuralgia",
+          "related_drugs": [
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "phenobarbital",
+              "name": "Phenobarbital",
+              "url": "/drugs/phenobarbital/"
+            },
+            {
+              "slug": "phenytoin",
+              "name": "Phenytoin",
+              "url": "/drugs/phenytoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "23a59ea5195b",
+      "title": "Phoenix Woman Finds Relief From Trigeminal Neuralgia Pain",
+      "published": "2026-12-20T13:56:54+00:00",
+      "sources": [
+        {
+          "name": "Hoodline",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWFVDN3JRSG9BYVZIOGpqY0FKMERtS0ktd0NjTVJkdFJQbzBxcGJ3c0dQMXhha1FHcUdzRi1LelBZaHRfZXlpd3VlTmxJYjNUOXloSUhYQzE0Zk02NFJmSlZEbVV1eGJYUGtoVmVnVW40TG4tNmtMTEpsNkRkbThkcjJSV3BTWXpGaENDUllGZTF6a2xsclk4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neuralgia",
+          "keyword": "neuralgia",
+          "related_drugs": [
+            {
+              "slug": "caffeine",
+              "name": "Caffeine",
+              "url": "/drugs/caffeine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "trigeminal neuralgia",
+          "keyword": "trigeminal neuralgia",
+          "related_drugs": [
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "phenobarbital",
+              "name": "Phenobarbital",
+              "url": "/drugs/phenobarbital/"
+            },
+            {
+              "slug": "phenytoin",
+              "name": "Phenytoin",
+              "url": "/drugs/phenytoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ec5798be3ea",
+      "title": "Short-Term Pain Relief After Combined Arachnoid Dissection and Internal Neurolysis for Trigeminal Neuralgia Without Neurovascular Compression: A Case Report",
+      "published": "2026-12-20T13:16:13+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQNkJ1Nk5lNzJBVHRtWmFGZUpGWVpNNE4zdzlUbGtfRmlZcEM3QjVqcUp4ZjNIWlY2c0QzUVpXbmdZMlpZZ2F2MlhyY1FHSnFoSWZBSm5rY0p2R3NoVUJjS1RsUjNETjYzd3lwZTBlY1pjbjg3amZiRmd5ZTg4UTVBNjFmbFFlNzgwSXFZbWR0cUJwMUxSNHhxbTFmenRKTzFrWlJPV2MzMGgyZEVCY2EwX09hZEg2MHl0TVBrQ1dUTHczR2NPR2N4V3ZmeVFROEgzcFpuVHpIcE9QVjFuWWdVeDVfa0lteVZBMFZIQWJ5UjFYVG9nazkzOElZWTA5N1BFTktQOV95TUhGZlpyTlJ1Mm9QLVVxRUNKX1MxVVVjbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neuralgia",
+          "keyword": "neuralgia",
+          "related_drugs": [
+            {
+              "slug": "caffeine",
+              "name": "Caffeine",
+              "url": "/drugs/caffeine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "trigeminal neuralgia",
+          "keyword": "trigeminal neuralgia",
+          "related_drugs": [
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "phenobarbital",
+              "name": "Phenobarbital",
+              "url": "/drugs/phenobarbital/"
+            },
+            {
+              "slug": "phenytoin",
+              "name": "Phenytoin",
+              "url": "/drugs/phenytoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6a54f58d638f",
+      "title": "Why must people with phenylketonuria avoid the sweetener aspartame?",
+      "published": "2026-12-20T07:35:17+00:00",
+      "sources": [
+        {
+          "name": "Britannica",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS3FqZW81Zi1fUUdxUmNjNGdzbkQxRHRlMGU4TWw0N0FVZ3EzdE93Vm9mZWt6SV9lbEN5NGdRUldFTVVqYWphRE5zYk9wVHFHbDR4dFY3eDNxYVpyVVhSMVpFU3pUMUFqN0RBU0U1M1pYT194TmdaZ1h0NFhmaUpqTmVob1BIa0NPaFdhakxsV0ZPMS1iUUEySDNkR0Z5bFdwVGJF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "disorder of phenylalanine metabolism",
+          "keyword": "phenylketonuria",
+          "related_drugs": [
+            {
+              "slug": "allopurinol",
+              "name": "Allopurinol",
+              "url": "/drugs/allopurinol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "688af9233c7c",
+      "title": "Accepting the ‘Suicide Disease’ with love and hope - NewsBreak: Local News & Alerts",
+      "published": "2026-12-20T05:23:18+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdHdZUW5yY2sxaGg2UG9CMDdxbGxYQnNRVnM1TDFmVUZvcDVVMERqTUVsN3NLSkdqcXRKSVV2VGpnZFdNN0RtZ09XNmk0R0hPVF9UeExPWEJtUWxtUTB5SmkycmVhNDFFYWRHcHBSVnp4NXVjSVJzNzd3MDJyV3lOVEZjeVd3NlZYTjZqbXl2T1JxX09tY0RESnZwYkx5NVJLcFA1YjBTNHMxUm5tV3p4T25SNGo4eWktWjVpRE5sRjdtQk0yUTdmc0Zn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "trigeminal neuralgia",
+          "keyword": "suicide disease",
+          "related_drugs": [
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "phenobarbital",
+              "name": "Phenobarbital",
+              "url": "/drugs/phenobarbital/"
+            },
+            {
+              "slug": "phenytoin",
+              "name": "Phenytoin",
+              "url": "/drugs/phenytoin/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "7272ae9de287",
       "title": "Delicious dishes for Tet (Lunar New Year) that people with cardiovascular disease and diabetes should eat in moderation.",
@@ -1775,25 +3156,6 @@
       ]
     },
     {
-      "id": "c749905a40e7",
-      "title": "Conventional SLT tops direct SLT on 6-month success in glaucoma eyes - Glance by Eyes On Eyecare",
-      "published": "2026-12-22T16:15:06+00:00",
-      "sources": [
-        {
-          "name": "Glance by Eyes On Eyecare",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGZwOFZUNWJ6WFY5Q05sRUVCLUFmY0RDRjR4T19DOHJsZUdNUVhnNjJLTG5fSjlhVFlsYWRKNmhNWldCWUU0X1pUeEgxMmRWcUZuZ09JdHptNFZwd0toUXcwU1AwVERYbU1la0NLVlNidmJmTFVzOHFvZjNER2NqRE41SXBmT3ByZERJa2pIZEZNNjJJUktfY21fcUdHYXVJNFNYSzFqcEQwcmZMUlhNNFVWdmN0UXIzYlYxZlFB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "glaucoma",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "7df9210c3437",
       "title": "𝐇𝐞𝐚𝐥𝐭𝐡 𝐌𝐢𝐧𝐢𝐬𝐭𝐫𝐲 𝐢𝐬𝐬𝐮𝐞𝐬 𝐟𝐞𝐬𝐭𝐢𝐯𝐞 𝐬𝐞𝐚𝐬𝐨𝐧 𝐬𝐚𝐟𝐞𝐭𝐲 𝐠𝐮𝐢𝐝𝐞𝐥𝐢𝐧𝐞𝐬 𝐚𝐦𝐢𝐝 𝐭𝐫𝐚𝐯𝐞𝐥 𝐬𝐮𝐫𝐠𝐞\n\nThe Ministry of Health has urged Kenyans to observe public health and road safety measures during the Christmas and New Year festivities to prevent disease outbreaks and road accidents and avoidable deaths.\n\nThe Ministry warned that increased travel, overcrowding in public markets, heightened demand for food and increased waste generation during the festive season could heighten the risk of cholera, typhoid and other foodborne and waterborne diseases.\n\nIn a statement issued today, Principal Secretary for Public Health and Professional Standards Mary Muthoni Muriuki said the public had a shared responsibility to safeguard lives and maintain a clean and healthy environment during the celebrations.\n\nShe noted that ongoing preparedness against the Ebola virus disease further underscored the need for proper hand hygiene and adherence to public health measures, particularly in crowded public spaces.\n\nShe directed coun",
       "published": "2026-12-22T16:07:46+00:00",
@@ -1994,53 +3356,6 @@
       ]
     },
     {
-      "id": "93523f36580d",
-      "title": "TachoSil-Assisted Vascular Transposition in Microvascular Decompression for Trigeminal Neuralgia Associated With Vertebrobasilar Dolichoectasia: A Retrospective Case Series",
-      "published": "2026-12-21T06:01:14+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNYVdGdGItdTZMcUFmSDFoblVnLXhSaVZfckl1TkNnZ2hyS084cG44UExwbVljNXhSa0JtT1pidkw4dE5tZi1kSm51SWgwSjhqei15NlRra1h6cVM5MFhXQ2kzdVZLUHRfS1gzNmhNUi16aHdiZTdmaGdVaFJMZExsYVRxVmZPWFVnYndwbHF5ODFfN1BLdDNGY0kyRE8zSE1xUnZWZjFBdGxadzlodjctd2J0Wm9LTGpobENLeUpGUkFUMGMzR3NDVnVBSEZlM216MGtwMVVuaEotVTBYOE9fZjFxallpcGh0enNrMDFJcGdqaGJkbTBGSURfQi1CUXRtSDlsLU16VjZsbG9qUW1WY1NiMDdocUY5TWdQZFF4UVlKaWFkOWFSNnJqTGRiUkg5c3dRMA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "neuralgia",
-          "keyword": "neuralgia",
-          "related_drugs": [
-            {
-              "slug": "caffeine",
-              "name": "Caffeine",
-              "url": "/drugs/caffeine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "trigeminal neuralgia",
-          "keyword": "trigeminal neuralgia",
-          "related_drugs": [
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "phenobarbital",
-              "name": "Phenobarbital",
-              "url": "/drugs/phenobarbital/"
-            },
-            {
-              "slug": "phenytoin",
-              "name": "Phenytoin",
-              "url": "/drugs/phenytoin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "7b61426046e6",
       "title": "Mivocabtagene Autoleucel Gets FDA Priority Review for Stiff Person Syndrome - Neurology Advisor",
       "published": "2026-12-21T05:00:00+00:00",
@@ -2080,100 +3395,6 @@
               "slug": "vildagliptin",
               "name": "Vildagliptin",
               "url": "/drugs/vildagliptin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "23a59ea5195b",
-      "title": "Phoenix Woman Finds Relief From Trigeminal Neuralgia Pain",
-      "published": "2026-12-20T13:56:54+00:00",
-      "sources": [
-        {
-          "name": "Hoodline",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWFVDN3JRSG9BYVZIOGpqY0FKMERtS0ktd0NjTVJkdFJQbzBxcGJ3c0dQMXhha1FHcUdzRi1LelBZaHRfZXlpd3VlTmxJYjNUOXloSUhYQzE0Zk02NFJmSlZEbVV1eGJYUGtoVmVnVW40TG4tNmtMTEpsNkRkbThkcjJSV3BTWXpGaENDUllGZTF6a2xsclk4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "neuralgia",
-          "keyword": "neuralgia",
-          "related_drugs": [
-            {
-              "slug": "caffeine",
-              "name": "Caffeine",
-              "url": "/drugs/caffeine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "trigeminal neuralgia",
-          "keyword": "trigeminal neuralgia",
-          "related_drugs": [
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "phenobarbital",
-              "name": "Phenobarbital",
-              "url": "/drugs/phenobarbital/"
-            },
-            {
-              "slug": "phenytoin",
-              "name": "Phenytoin",
-              "url": "/drugs/phenytoin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1ec5798be3ea",
-      "title": "Short-Term Pain Relief After Combined Arachnoid Dissection and Internal Neurolysis for Trigeminal Neuralgia Without Neurovascular Compression: A Case Report",
-      "published": "2026-12-20T13:16:13+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQNkJ1Nk5lNzJBVHRtWmFGZUpGWVpNNE4zdzlUbGtfRmlZcEM3QjVqcUp4ZjNIWlY2c0QzUVpXbmdZMlpZZ2F2MlhyY1FHSnFoSWZBSm5rY0p2R3NoVUJjS1RsUjNETjYzd3lwZTBlY1pjbjg3amZiRmd5ZTg4UTVBNjFmbFFlNzgwSXFZbWR0cUJwMUxSNHhxbTFmenRKTzFrWlJPV2MzMGgyZEVCY2EwX09hZEg2MHl0TVBrQ1dUTHczR2NPR2N4V3ZmeVFROEgzcFpuVHpIcE9QVjFuWWdVeDVfa0lteVZBMFZIQWJ5UjFYVG9nazkzOElZWTA5N1BFTktQOV95TUhGZlpyTlJ1Mm9QLVVxRUNKX1MxVVVjbw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "neuralgia",
-          "keyword": "neuralgia",
-          "related_drugs": [
-            {
-              "slug": "caffeine",
-              "name": "Caffeine",
-              "url": "/drugs/caffeine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "trigeminal neuralgia",
-          "keyword": "trigeminal neuralgia",
-          "related_drugs": [
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "phenobarbital",
-              "name": "Phenobarbital",
-              "url": "/drugs/phenobarbital/"
-            },
-            {
-              "slug": "phenytoin",
-              "name": "Phenytoin",
-              "url": "/drugs/phenytoin/"
             }
           ]
         }
@@ -2257,66 +3478,6 @@
       ]
     },
     {
-      "id": "ee6305b27309",
-      "title": "A Mathematics Clinic turns phobia into fascination - Ghana News Agency",
-      "published": "2026-12-23T17:55:35+00:00",
-      "sources": [
-        {
-          "name": "Ghana News Agency",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObWdFRTJ5Ni03eno2VVdZQmh3TVQzOS12QlFYRkZXdnhSWDItNG1UbXZFTG1XZ2oyZElwMkZYYURhY3JfVThtbm10ZXBEd0xQeHQ5QTFrcUZnLVEyMXJYRTUydHcwcnpBMjlkNXpDMVA0Uno3SW9JdjJ1RGdXOHNCR20wWmI?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phobic disorder",
-          "keyword": "phobia",
-          "related_drugs": [
-            {
-              "slug": "fluoxetine",
-              "name": "Fluoxetine",
-              "url": "/drugs/fluoxetine/"
-            },
-            {
-              "slug": "trazodone",
-              "name": "Trazodone",
-              "url": "/drugs/trazodone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a1854f6176d6",
-      "title": "Hayeks Snake Phobia Therapy(720P_HD) - NewsBreak: Local News & Alerts",
-      "published": "2026-12-23T17:39:28+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeGhVLTNlVXE4VE9HX2J0T2pvMjlqWlJoZ0dsMFFFYTlxWW1mNkhJR2ZyRGxhOFZjNmdfby01dWtzM0NldGk0amtYcHBBZFN3dFFWQ0RxRm5TdHRTMXpWN1VuSmNRaG5iczl2Q1pBbE8wM3BHRWFyVW16eWxjcDZVMnFZVnpQUnk2bHFpVFUyUkVBc0ZYUldn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phobic disorder",
-          "keyword": "phobia",
-          "related_drugs": [
-            {
-              "slug": "fluoxetine",
-              "name": "Fluoxetine",
-              "url": "/drugs/fluoxetine/"
-            },
-            {
-              "slug": "trazodone",
-              "name": "Trazodone",
-              "url": "/drugs/trazodone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "36186c46587f",
       "title": "I was haunted by phobia so bad I risked death rather than face it…now I'm cured",
       "published": "2026-12-23T17:09:55+00:00",
@@ -2327,42 +3488,6 @@
         }
       ],
       "keywords": [
-        {
-          "type": "indication",
-          "name": "phobic disorder",
-          "keyword": "phobia",
-          "related_drugs": [
-            {
-              "slug": "fluoxetine",
-              "name": "Fluoxetine",
-              "url": "/drugs/fluoxetine/"
-            },
-            {
-              "slug": "trazodone",
-              "name": "Trazodone",
-              "url": "/drugs/trazodone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "01940d86db18",
-      "title": "I was haunted by a phobia so bad I risked heart attack & paralysis rather than face it…now I'm cured after 11 treatments - The Sun",
-      "published": "2026-12-23T14:54:00+00:00",
-      "sources": [
-        {
-          "name": "The Sun",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb19BNldZeHVUb3pYYXlINWVRcVJUN1pOYVpJZE5ueW44M3FHNjlrU0VFMVprejBlTW80ekhFV2I0NFlvbzJtYzcyWGR6a1k2N3FJMnJMQU5vTTd5RE8ydUMtb3k3YlRrMEVlSVlxODVzRDl3SkhoYklCRFg2VzdLSWtXUG4zNGRiMXpydw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myocardial infarction",
-          "keyword": "heart attack",
-          "related_drugs": []
-        },
         {
           "type": "indication",
           "name": "phobic disorder",
@@ -2439,36 +3564,6 @@
               "slug": "metronidazole",
               "name": "Metronidazole",
               "url": "/drugs/metronidazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a99d7465d4db",
-      "title": "Jailed actor Darshan seeks more time for MRI scan, cites phobia",
-      "published": "2026-12-23T09:48:52+00:00",
-      "sources": [
-        {
-          "name": "ThePrint",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTGQwRGN5NWJSZUNjSFVXWUJfTG9BNXpkUG9tNDNpYzA0aW5Pb2ZuYkVqMThNeGNFV1JuYmdGWXUyUU11cWdLZlJ6dDV3d0hzWVdQQVNQYV9Ya2RKMWR0b0hmRWdMNGFHZE8tXzlfbGZnOFZzOFlSYU5kaV9KZGNyeEUxLU0tSTR1V0dBZ0t1MjYzbWFhTGt0Y2NyVFhGZ9IBowFBVV95cUxPX3NkY0RQbzFGMTNVSEVJbmk0VjlEZ1BFcUdCRDlfOEd5QlRhbVVLcWNPazZsU0dieGhLWFlRdHZXN1MxVjZSa0g2QlVUUklaQ3BnTHZsMWxyVWk3clNpWEUwbzFpX2VRVVoxQ2JIV1A5RHlQdWhDODVwdG1zQWpmVkF0Nm5jZTFrRzRDdUZ2UXFuZHJLdEE4NzZ3ZndubnRITko4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phobic disorder",
-          "keyword": "phobia",
-          "related_drugs": [
-            {
-              "slug": "fluoxetine",
-              "name": "Fluoxetine",
-              "url": "/drugs/fluoxetine/"
-            },
-            {
-              "slug": "trazodone",
-              "name": "Trazodone",
-              "url": "/drugs/trazodone/"
             }
           ]
         }
@@ -2565,36 +3660,6 @@
       ]
     },
     {
-      "id": "5d218c84e9ba",
-      "title": "Nike Phobia Collection Brings Aztec Monster to Chivas Third Kit For 27/28 Season - Thick Accent",
-      "published": "2026-12-22T17:38:00+00:00",
-      "sources": [
-        {
-          "name": "Thick Accent",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZGFhSkdyMjI0QnFMTUZZS250SklZay1uTHVrMjd5bk1EMFFvdUVGNE82VzFGQlNYaDdMMzJkUmRlaFp0NEt0OEJHQzh1NGpXelIzZHpFd3lKMnVOTjVoRnIyS085RFZhQjdLNWdrRjFyX25CRXhpYVdScmtIajdaLU82d1g2alA4eW01QTZXV3RhT0RsYmtNbWFWcWJMZWw1cmpZUExKRk84RFRBRTZ4am5ZejZxWGNVX1FCdA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phobic disorder",
-          "keyword": "phobia",
-          "related_drugs": [
-            {
-              "slug": "fluoxetine",
-              "name": "Fluoxetine",
-              "url": "/drugs/fluoxetine/"
-            },
-            {
-              "slug": "trazodone",
-              "name": "Trazodone",
-              "url": "/drugs/trazodone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "e9367951761e",
       "title": "Volrustomig Development Is Discontinued Across HNSCC, Cervical Cancer, and Mesothelioma",
       "published": "2026-12-22T16:56:44+00:00",
@@ -2624,36 +3689,6 @@
               "slug": "docetaxel",
               "name": "Docetaxel",
               "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c07e28e30f2d",
-      "title": "Measuring the Quality of Engineering Education and Mathematics Phobia",
-      "published": "2026-12-22T14:51:49+00:00",
-      "sources": [
-        {
-          "name": "TechPana",
-          "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQSHRvc0tnRzFxa25NcUhISWpxQmVKMllpOUpLSXJiaGxQMjN0VDJXaFhOQXZVcGh5Q3hVdGprUF9Pa2lQWTZ4OHlwby1yVTRSb0J5WVBISjNMcUFBZjhmS051RHo4eDU5RlBYSzJndkdxbUYzZmdRWG15VWNqaV9mTHRIZ1ZxeFg1NlBJdTYyTll3ZlZZQlYxUm9qSmdxWGh5VXFod09kb0FwZFdFWEJiLUVKRmRjbVVyMERwOWJkbTJBR0dEYzRWaTd3cGNmV2ljLW03U0dreGRUS0llNkhwOE1pV21HVzdhR0hOakUxZERoUmlHS1VRM2c2bjQxbXZjNjd0dGJRZDhpYThDdGRBWFB4WHlHYUNnT2k4c2Q0Zjk0aXU3aWVPdFZHbTlMS1hnajZhZjJac2ZGVUgzZlBuVEUzRUhwMUJr?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phobic disorder",
-          "keyword": "phobia",
-          "related_drugs": [
-            {
-              "slug": "fluoxetine",
-              "name": "Fluoxetine",
-              "url": "/drugs/fluoxetine/"
-            },
-            {
-              "slug": "trazodone",
-              "name": "Trazodone",
-              "url": "/drugs/trazodone/"
             }
           ]
         }
@@ -2749,31 +3784,6 @@
               "slug": "clomipramine",
               "name": "Clomipramine",
               "url": "/drugs/clomipramine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6a54f58d638f",
-      "title": "Why must people with phenylketonuria avoid the sweetener aspartame?",
-      "published": "2026-12-20T07:35:17+00:00",
-      "sources": [
-        {
-          "name": "Britannica",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS3FqZW81Zi1fUUdxUmNjNGdzbkQxRHRlMGU4TWw0N0FVZ3EzdE93Vm9mZWt6SV9lbEN5NGdRUldFTVVqYWphRE5zYk9wVHFHbDR4dFY3eDNxYVpyVVhSMVpFU3pUMUFqN0RBU0U1M1pYT194TmdaZ1h0NFhmaUpqTmVob1BIa0NPaFdhakxsV0ZPMS1iUUEySDNkR0Z5bFdwVGJF?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "disorder of phenylalanine metabolism",
-          "keyword": "phenylketonuria",
-          "related_drugs": [
-            {
-              "slug": "allopurinol",
-              "name": "Allopurinol",
-              "url": "/drugs/allopurinol/"
             }
           ]
         }
@@ -3393,181 +4403,6 @@
       ]
     },
     {
-      "id": "bbf4417973fc",
-      "title": "Russia’s Sechenov University unveils intra-articular drug delivery system for osteoarthritis - Новости GxP",
-      "published": "2026-12-24T10:01:10+00:00",
-      "sources": [
-        {
-          "name": "Новости GxP",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLXcxWW1LUXZ3cXhsenBYUWlpUGpQV3VrMWFRUUFVQ1ZBcUJLaE5EcWhobFVLSW94MzFwZ3lSSlFiZURJc1VfdVlRaEJvOXpycW96XzB6SFNNS3BoVHV0UE8wWXZOa1I2eS1vNzNjVkhtR0ZwblRLMHk3WXN3VkJuSEgzOVM4Z2VUUXFPVlVBd1VtNng4aENrYnhNSk01LWZlQTZVd0JJVlNWbkJsMHBoQ1lpV1dxQjVscDN5UmZmUXTSAcABQVVfeXFMTS13MVltS1F2d3F4bHpwWFFpaVBqUFd1azFhUVFBVUNWQXFCS2hORHFoaGxVS0lveDMxcGd5UkpRYmVESXNVX3VZUWhCbzl6cnFvel8wekhTTUtwaFR1dFBPMFl2TmtSNnktbzczY1ZIbUdGcG5USzB5N1lzd1ZCbkhIMzlTOGdlVFFxT1ZVQXdVbTZ4OGhDa2J4TUpNNS1mZUE2VXdCSVZTVm5CbDBwaENZaVdXcUI1bHAzeVJmZlF0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "osteoarthritis",
-          "keyword": "osteoarthritis",
-          "related_drugs": [
-            {
-              "slug": "azathioprine",
-              "name": "Azathioprine",
-              "url": "/drugs/azathioprine/"
-            },
-            {
-              "slug": "cefpodoxime",
-              "name": "Cefpodoxime",
-              "url": "/drugs/cefpodoxime/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "tretinoin",
-              "name": "Tretinoin",
-              "url": "/drugs/tretinoin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a6ebc20739df",
-      "title": "South Korea Sees 15% More Knee Osteoarthritis Patients in Spring",
-      "published": "2026-12-24T08:54:43+00:00",
-      "sources": [
-        {
-          "name": "스포츠조선",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUXlwUGVUcmRCcHJJZUstaUJMamNRMFVRMjl6YWtkaGtLaWM0TlM1T3ZLdVNrUk82NXBlZ1dfczJadkN3b1BoYzluYU1fY0V2MVcySDlxdWFaY2xoZDhwNzJuLXJxcVdNRHU1SGVka00yZ3RmSl94dmR5OXB4MmdtWQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "osteoarthritis",
-          "keyword": "osteoarthritis",
-          "related_drugs": [
-            {
-              "slug": "azathioprine",
-              "name": "Azathioprine",
-              "url": "/drugs/azathioprine/"
-            },
-            {
-              "slug": "cefpodoxime",
-              "name": "Cefpodoxime",
-              "url": "/drugs/cefpodoxime/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "tretinoin",
-              "name": "Tretinoin",
-              "url": "/drugs/tretinoin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "da7ae5e72dfb",
-      "title": "Herbert Wertheim Cancer Institute and AAOM Oral Oncology Symposium 2027",
-      "published": "2026-12-24T08:21:30+00:00",
-      "sources": [
-        {
-          "name": "Oncodaily",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKYS1ULVZseEo1Rk1qTkg5ek5lOXJlSTBlUVplQVp2YVI1bGNnSGNYdzUyVUViU1NOUlRYVnlrYW9MalNSUW1HUkFweXVhM05FbUZGT0pRWjBFUy1jQ01iYmtLdHFSN2p3TWloVllMdExzUk9HeEhV?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9a34eb7ef359",
-      "title": "Hydrogel System Releases Diclofenac in Lab Tests and Shifts Macrophage Markers",
-      "published": "2026-12-24T06:20:38+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT1JvM3dCZU4wbUtQYW5sQTV4Y3ZkbGpDLUdMQnIzSzNCM25VSmZVQmFnc3FqMml6QmVza2R4TUZsbF9ETEt3d0dXM3hKWWRzNS0yOXZ2SnBqSnFmdmFvam9UbndXcjdNM2NuSW1LamRiNmpoT2xZMUpPQ0E4U1N0b3Y0bHRMdFNGUjRrNTcycUdTVHlaOUE0UkRVaFFCMGlfbTVCSmdn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "diclofenac",
-          "name": "Diclofenac",
-          "slug": "diclofenac",
-          "url": "/drugs/diclofenac/"
-        }
-      ]
-    },
-    {
-      "id": "ff809d45fd9a",
-      "title": "Exercise May Be the Best First-Line Treatment for Osteoarthritis, Experts Say",
-      "published": "2026-12-23T19:30:16+00:00",
-      "sources": [
-        {
-          "name": "SSBCrack",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYkpQVFZ1S1hWY0VjZVRaVm95cTdsSEZEUE9JUjZuUjV1eHZmcU9kSVhPWXdmcWdKRG5Dcm5EaVBUM0dfa3dvTE9hSURvNTJmaTVacGp5V210OG9rOG1UY3diWGJQVC1MNEZ6b05jRkFsV0lpWkoyeGdYdWNUajRkMHpMaV80VlRubTc2emIyYkpvUEtTSzN6SEIyQ21fV25aLXVFUmV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "osteoarthritis",
-          "keyword": "osteoarthritis",
-          "related_drugs": [
-            {
-              "slug": "azathioprine",
-              "name": "Azathioprine",
-              "url": "/drugs/azathioprine/"
-            },
-            {
-              "slug": "cefpodoxime",
-              "name": "Cefpodoxime",
-              "url": "/drugs/cefpodoxime/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "tretinoin",
-              "name": "Tretinoin",
-              "url": "/drugs/tretinoin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a9c2cdaf8349",
       "title": "People's Pharmacy: For the best bet on vitamin D, take magnesium and K2 too - The Crescent",
       "published": "2026-12-23T14:00:00+00:00",
@@ -3665,46 +4500,6 @@
               "slug": "tretinoin",
               "name": "Tretinoin",
               "url": "/drugs/tretinoin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c51724c17340",
-      "title": "Persistent Ear Itching Reveals Ear Mites in 63-Year-Old Man, Raising Otitis Externa Risk",
-      "published": "2026-12-23T01:00:47+00:00",
-      "sources": [
-        {
-          "name": "헬스조선",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcHFTWlBndlFvZjJobnF4NkQzaWl3Vmg0M1Vvc2tJRHM2UjdTTlA2eE9wSDRMYXFjaWJvb2MxcTFuTUlBTGF2Qjh3T3BJdlU4RmcyNTRydUVnSExrVVQtWWJfVUp6cGxLenV6WGw4ejR1dzE0N09pV3RmcjdULXdnWDFlS0ZqVzBid0E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "otitis externa",
-          "keyword": "otitis externa",
-          "related_drugs": [
-            {
-              "slug": "bacitracin",
-              "name": "Bacitracin",
-              "url": "/drugs/bacitracin/"
-            },
-            {
-              "slug": "doxycycline",
-              "name": "Doxycycline",
-              "url": "/drugs/doxycycline/"
-            },
-            {
-              "slug": "oxytetracycline",
-              "name": "Oxytetracycline",
-              "url": "/drugs/oxytetracycline/"
-            },
-            {
-              "slug": "tobramycin",
-              "name": "Tobramycin",
-              "url": "/drugs/tobramycin/"
             }
           ]
         }
@@ -9271,25 +10066,6 @@
         {
           "name": "openPR.com",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc1J6d2pfNnEyZnVnYzZGTUhfNnROZnNlQkVwaVdYZTk2UWxTZmpfZWdLb0NHOTcxTUp2T1Z2WTF1bVhYVVJxdHJwZHc0YWw2WlV5aVNhQnBkd0ZrdVY3RVF2MzAweEhXWVZVZ2F2NTN0bWFyTEtDcWFtdFVWUVpISmNvSDEyaVIxQkFldVlKcC13Y2lGTHBWbUpLUXhYdkpfVmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "f0691975c96f",
-      "title": "Cross-Sectional Study Finds Thicker Central Macula in Diabetes",
-      "published": "2026-12-21T23:56:25+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeUhudTJzMm45MUJoR2dOVG9iWWptVDFhZ2hGOV9JX0JPemt1WFhBdFExanhSTmMxVENRM3I3S1BaOHI2STR2RHZqNndOdFlUSmRObEYzS2pZdGZCVDRwbjFuUklJT3BzX3EzdU9ZekJSYjdNdUpYMlRwOUhoNFUwS1Vtd1pXb3FpMy11QzdHX3Y?oc=5"
         }
       ],
       "keywords": [
@@ -19419,41 +20195,6 @@
               "slug": "docetaxel",
               "name": "Docetaxel",
               "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "688af9233c7c",
-      "title": "Accepting the ‘Suicide Disease’ with love and hope - NewsBreak: Local News & Alerts",
-      "published": "2026-12-19T22:23:18+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdHdZUW5yY2sxaGg2UG9CMDdxbGxYQnNRVnM1TDFmVUZvcDVVMERqTUVsN3NLSkdqcXRKSVV2VGpnZFdNN0RtZ09XNmk0R0hPVF9UeExPWEJtUWxtUTB5SmkycmVhNDFFYWRHcHBSVnp4NXVjSVJzNzd3MDJyV3lOVEZjeVd3NlZYTjZqbXl2T1JxX09tY0RESnZwYkx5NVJLcFA1YjBTNHMxUm5tV3p4T25SNGo4eWktWjVpRE5sRjdtQk0yUTdmc0Zn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "trigeminal neuralgia",
-          "keyword": "suicide disease",
-          "related_drugs": [
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "phenobarbital",
-              "name": "Phenobarbital",
-              "url": "/drugs/phenobarbital/"
-            },
-            {
-              "slug": "phenytoin",
-              "name": "Phenytoin",
-              "url": "/drugs/phenytoin/"
             }
           ]
         }

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about suicide disease (trigeminal neuralgia). 7 articles, 4 related drugs."
 permalink: /news/trigeminal-neuralgia/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # suicide disease (trigeminal neuralgia) News
@@ -60,7 +60,7 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMinwJBVV95cUxQNkJ1Nk5lNz
 
 ### [Accepting the ‘Suicide Disease’ with love and hope - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQdHdZUW5yY2sxaGg2UG9CMDdxbGxYQnNRVnM1TDFmVUZvcDVVMERqTUVsN3NLSkdqcXRKSVV2VGpnZFdNN0RtZ09XNmk0R0hPVF9UeExPWEJtUWxtUTB5SmkycmVhNDFFYWRHcHBSVnp4NXVjSVJzNzd3MDJyV3lOVEZjeVd3NlZYTjZqbXl2T1JxX09tY0RESnZwYkx5NVJLcFA1YjBTNHMxUm5tV3p4T25SNGo4eWktWjVpRE5sRjdtQk0yUTdmc0Zn?oc=5)
 
-2026-12-19
+2026-12-20
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQdHdZUW5yY2sxaGg2UG9CMDdxbGxYQnNRVnM1TDFmVUZvcDVVMERqTUVsN3NLSkdqcXRKSVV2VGpnZFdNN0RtZ09XNmk0R0hPVF9UeExPWEJtUWxtUTB5SmkycmVhNDFFYWRHcHBSVnp4NXVjSVJzNzd3MDJyV3lOVEZjeVd3NlZYTjZqbXl2T1JxX09tY0RESnZwYkx5NVJLcFA1YjBTNHMxUm5tV3p4T25SNGo4eWktWjVpRE5sRjdtQk0yUTdmc0Zn?oc=5)
 

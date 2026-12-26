@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Duloxetine. 10 predicted indications."
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Duloxetine News
@@ -181,6 +181,16 @@ Source: [Labroots](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSm9QNHZz
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [PsyPost](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ3NnSGpKVktXZ1AtT2l4dXBmLUxwUkEzcERXU3BVN1djN1dGcy1xREN1MnI2Rmk5emtOZHBlZWQ3ZjZlSHFGblRBdk5Rd0NuMjFfMUJPVktXbE5wTHRuQmpCY3NBU0JzRDJsbjh0WWFrZGNuMkVGMHNTVUdyY0VKU1hTdWQtQkIxeXVYbUV3OUNHaDI1Nm9ZWmREazlMejdBMHd4aFdoRjc?oc=5)
+
+---
+
+### [John Muir Health and Jovive Psychiatry Offer TMS Treatment for Depression and OCD - Contra Costa News](https://news.google.com/rss/articles/CBMiugFBVV95cUxNM3pDZEtIRWVZWFhMa01wR3dwRlB2dk5YRzA3dGpjM1pEZGoybWowdXdYcEZRdDFMVW02dmVzcGdWbm1UZFNNMFZfeHl4c0ZpWnU4ZDFOODg3TlpQXzJsd1FCdUdibmtOQUt5bHAzYnRHeHlkUFdNSEtjYUNXcHVRMW52VmNFSXdkbTZpX09LaU1OSFNvODJ3OWRrNVdBSW54SnIxbW5KdUZpVHlRSEhjUjk4cS1hY1h3TEE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [Contra Costa News](https://news.google.com/rss/articles/CBMiugFBVV95cUxNM3pDZEtIRWVZWFhMa01wR3dwRlB2dk5YRzA3dGpjM1pEZGoybWowdXdYcEZRdDFMVW02dmVzcGdWbm1UZFNNMFZfeHl4c0ZpWnU4ZDFOODg3TlpQXzJsd1FCdUdibmtOQUt5bHAzYnRHeHlkUFdNSEtjYUNXcHVRMW52VmNFSXdkbTZpX09LaU1OSFNvODJ3OWRrNVdBSW54SnIxbW5KdUZpVHlRSEhjUjk4cS1hY1h3TEE?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMihwFBVV95cUxPc
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEdqS0R6NzFBWTEwRVp2NFgtRHZ4VkZ4OEJSX182Z1RselBLaFcwblZITWtUNWgxNlZXV0ZiNFkxM0ZrXzFaSzFMbkRSRzYxWE1uM0tEbFc0d29pcmgwaUFQdjQ0Sm5RN3ZmQlAyMjEwMko3cVd5TE1sYVZRSEhCVHQzZ0Yzd2g5VWhVdFl4N3V5RFRkUzRfZlJzZWY3QmtvbC05MTdMYjI?oc=5)
-
----
-
-### [Wildfire Exposure Linked to Depression, PTSD and Anxiety Across 85 Studies](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcTJtUlZPbVhxaDNMX0VxUXpScHR1ZlhDaXhXWHpiS296bWFjcHZZZy1Na3hvbnVjVTduLUFCbjZBeE0zYXg2d29PcUV1RVlqMUFBbS1MSTl6Z3RmQWpUSXlHVzZZQlVDd3lPWnRQSEFWT3ZIOXBiU3JlajN0dmhWTlJhRXZuN054WTgydzBBMnBuT0ZjcE1SWVpHbEQ1bGs?oc=5)
-
-2026-12-12 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication; “anxiety” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcTJtUlZPbVhxaDNMX0VxUXpScHR1ZlhDaXhXWHpiS296bWFjcHZZZy1Na3hvbnVjVTduLUFCbjZBeE0zYXg2d29PcUV1RVlqMUFBbS1MSTl6Z3RmQWpUSXlHVzZZQlVDd3lPWnRQSEFWT3ZIOXBiU3JlajN0dmhWTlJhRXZuN054WTgydzBBMnBuT0ZjcE1SWVpHbEQ1bGs?oc=5)
 
 ---
 

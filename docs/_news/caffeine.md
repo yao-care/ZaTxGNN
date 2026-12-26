@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Caffeine. 8 predicted indications."
 permalink: /news/caffeine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Caffeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Caffeine?">
-<strong>Caffeine</strong> currently has <strong>37 news articles</strong>, with 8 predicted indications.
+<strong>Caffeine</strong> currently has <strong>38 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (38)
+
+### [Smaller surgery helps MU Health Care doctors treat back, nerve pain with fewer side effect](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZWtMSFhMaXRHV0NGV0xsTzhQSzZqcW01TXhfaHlpUW9DZWg5YjRWTm1raVRXNmNiQVBTei1TQWt4TXotbnlzLTRDd2c0a2p2TVIzNUxjaExIRGdUOGZGVVVMa1NQZUtfVWFnU0xjVnVNbU56c2NtNS1iSld0dE05dVZZSldXdnBZZUdxSXBmMXBld1VXN1JNVmtkV014Vk9JbTFMMWV3SzBpdmdYMUY0cjBFRXdQcGYwM2NuWlZCR0daaXVDUndaa0lxRU01UGREVEZOTw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">nerve pain</span>
+
+<span class="news-basis">Link: “nerve pain” → predicted indication “neuralgia” (L5)</span>
+
+Source: [KRCG](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZWtMSFhMaXRHV0NGV0xsTzhQSzZqcW01TXhfaHlpUW9DZWg5YjRWTm1raVRXNmNiQVBTei1TQWt4TXotbnlzLTRDd2c0a2p2TVIzNUxjaExIRGdUOGZGVVVMa1NQZUtfVWFnU0xjVnVNbU56c2NtNS1iSld0dE05dVZZSldXdnBZZUdxSXBmMXBld1VXN1JNVmtkV014Vk9JbTFMMWV3SzBpdmdYMUY0cjBFRXdQcGYwM2NuWlZCR0daaXVDUndaa0lxRU01UGREVEZOTw?oc=5)
+
+---
 
 ### ['Blood clots developed after Moderna shot…': Witness makes explosive COVID vaccine injury claim - The Economic Times](https://news.google.com/rss/articles/CBMigwJBVV95cUxNSHZVVnVFRkEzN0tPQ3B0eldsQ19QMWRMenRhY3A2MHdiZ1JHcUdjSXAwNV84TlM3U2FaLTZVSkZxOUdFRXptdGR3eGZaeC1hcVE0a1hYemNVU2ZXVGw2MXJGbU1BbEVDaHBDVXFzaFNDOWtSMmxIaDVvckhPNlI4c05vcFM0MXhhSThaaW5sbmh6WV9zc0ZILWgxc3BSQTg3dVI2VUVWY09tSVhPVVA4c08zU3NrMEQxQi1DdmVGdllJUmkybEdNVmtkWk5tRXZxRUJqbEpWbHRhckh5VU55TTR4RTE2cEpfUl9Ya3A1YWRBWjlEdHlEbm1MUFNLemp1MEdR0gGIAkFVX3lxTE9rYzUwcVd5Z041TF9aNlBvaVNFdll0T2t5c3FsdTNjR2FPelVTR01fY1dYWFMtaUNLdDVnR2RsQVJKQnFkVlRIVEZLS3hMeHJ5VGtlSXloWE9WM2ZhQlBST1A3VTdDeENXR2VDdjA1bUZCaUpXTTg0WlFsRzdEZGJwOEw5aG9tYlowcVhKX3p1MnNHM2FQSVhuVGhKVmVreGhydVpSUzNFUEZFelQzSjJuQllOTVp3TWhubFhLQklFMnN5QWJjdFpLV2tzdXYyTlJnY1lXeGVpSDdxWUROSFpWR2FFU1JXOHJ0LXdPUGFxS0xGRkdFazFMNlhxdzU4NTZ3QkJOcWVRdA?oc=5)
 

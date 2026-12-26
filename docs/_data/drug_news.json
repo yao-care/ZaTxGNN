@@ -492,7 +492,7 @@
     {
       "url": "/news/caffeine/",
       "title": "Caffeine News",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -502,7 +502,7 @@
     {
       "url": "/news/neuralgia/",
       "title": "nerve pain (neuralgia) News",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
@@ -598,7 +598,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "oncology (cancer) News",
       "count": 50
     },
     {
@@ -849,7 +849,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "oncology (cancer) News",
       "count": 50
     },
     {
@@ -1267,7 +1267,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "oncology (cancer) News",
       "count": 50
     },
     {
@@ -1390,7 +1390,7 @@
     {
       "url": "/news/depression/",
       "title": "depression News",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/agoraphobia/",
@@ -1793,7 +1793,7 @@
     {
       "url": "/news/ibuprofen/",
       "title": "Ibuprofen News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/imatinib/": [
@@ -2226,7 +2226,7 @@
     {
       "url": "/news/magnesium/",
       "title": "Magnesium News",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/metformin/": [
@@ -3317,7 +3317,7 @@
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 20
+      "count": 28
     },
     {
       "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
