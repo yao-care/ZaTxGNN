@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenol. 8 predicted indications."
 permalink: /news/phenol/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Phenol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Phenol?">
-<strong>Phenol</strong> currently has <strong>15 news articles</strong>, with 8 predicted indications.
+<strong>Phenol</strong> currently has <strong>16 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Phenol with the latest healt
 <p><a href="{{ '/drugs/phenol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [Seborrhoeic Dermatitis Linked to Higher Odds of Rosacea and Dry Eye](https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5)
+
+---
+
+### [Sequencing dry eye treatment around cataract and refractive surgery - Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1kxdnJjcUY3TldXS1FIb05zaHRiSnpvNEZjRzRlTDlxazdOU2Jra1hUYV94cUROa1NXQVJueGVvWmZzei1vYndqbWpVd213ZXVDc3lJekpfdG55TXZsa0ctVHU2RGJxR1FNa2pqZjNZOU90NklzWlVOOVZHX0VhUDhZUVJ1OVV5OGMyb205eGROdzQ5dnY5MGZHRC1naF9vXzR5UzcxT19MSkU?oc=5)
+
+2026-12-24 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1kxdnJjcUY3TldXS1FIb05zaHRiSnpvNEZjRzRlTDlxazdOU2Jra1hUYV94cUROa1NXQVJueGVvWmZzei1vYndqbWpVd213ZXVDc3lJekpfdG55TXZsa0ctVHU2RGJxR1FNa2pqZjNZOU90NklzWlVOOVZHX0VhUDhZUVJ1OVV5OGMyb205eGROdzQ5dnY5MGZHRC1naF9vXzR5UzcxT19MSkU?oc=5)
+
+---
 
 ### [Cambium Bio (ASX:CMB): What Is Planned for Elate Ocular in Dry Eye?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMU40bDl2aWJIT0lSUjdrMGRicXhVRU5PSjVCeTByamVhZXM0anAtQWJoMGJZNWhQLUJpV1AwYzNveGJkSWhvcHdBeVdJSlBiclVsRk9jY3lZLUUzbG5RZmxSQzQxVHd5SGx5aTZaYW1tZjh2bExLYmV5djhtSUV5eVh3TGhDNHc4a0dDU3JFRTQ1a0tEcjNkVkE4VGtYeWJ3b2JFWGhmRmdFRlk?oc=5)
 
@@ -49,16 +69,6 @@ This page combines the AI-predicted indications for Phenol with the latest healt
 <span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
 
 Source: [Kalkine](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMU40bDl2aWJIT0lSUjdrMGRicXhVRU5PSjVCeTByamVhZXM0anAtQWJoMGJZNWhQLUJpV1AwYzNveGJkSWhvcHdBeVdJSlBiclVsRk9jY3lZLUUzbG5RZmxSQzQxVHd5SGx5aTZaYW1tZjh2bExLYmV5djhtSUV5eVh3TGhDNHc4a0dDU3JFRTQ1a0tEcjNkVkE4VGtYeWJ3b2JFWGhmRmdFRlk?oc=5)
-
----
-
-### [Sequencing dry eye treatment around cataract and refractive surgery - Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1kxdnJjcUY3TldXS1FIb05zaHRiSnpvNEZjRzRlTDlxazdOU2Jra1hUYV94cUROa1NXQVJueGVvWmZzei1vYndqbWpVd213ZXVDc3lJekpfdG55TXZsa0ctVHU2RGJxR1FNa2pqZjNZOU90NklzWlVOOVZHX0VhUDhZUVJ1OVV5OGMyb205eGROdzQ5dnY5MGZHRC1naF9vXzR5UzcxT19MSkU?oc=5)
-
-2026-12-22 <span class="news-indication-tag">dry eye</span>
-
-<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
-
-Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS1kxdnJjcUY3TldXS1FIb05zaHRiSnpvNEZjRzRlTDlxazdOU2Jra1hUYV94cUROa1NXQVJueGVvWmZzei1vYndqbWpVd213ZXVDc3lJekpfdG55TXZsa0ctVHU2RGJxR1FNa2pqZjNZOU90NklzWlVOOVZHX0VhUDhZUVJ1OVV5OGMyb205eGROdzQ5dnY5MGZHRC1naF9vXzR5UzcxT19MSkU?oc=5)
 
 ---
 

@@ -61,6 +61,26 @@ Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMif0FVX3l
 
 ---
 
+### [California Confirms Ladera Ranch Ewing Sarcoma Cancer Cluster](https://news.google.com/rss/articles/CBMioAFBVV95cUxQOTJuY2VLa3Vwd2ZvaUN6UWsxdUU3SF9vZDdaYi1SMC1iTHllM2dtcXVSc09wT2NiS2VpSnJ6aDJrR3lLd3JwT1dxMFE0dWhoNTNhNXVZRjVxOW5yYXR3ZTR2aG1vUEx2SkxiWEU5VmFUZTRMTTAtQVREcWlLZkE4Y2lncHVmZGNrRkJETjdlRjlwb2h0eEdtMjBJMGU2RUNa?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2); “ewing sarcoma” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMioAFBVV95cUxQOTJuY2VLa3Vwd2ZvaUN6UWsxdUU3SF9vZDdaYi1SMC1iTHllM2dtcXVSc09wT2NiS2VpSnJ6aDJrR3lLd3JwT1dxMFE0dWhoNTNhNXVZRjVxOW5yYXR3ZTR2aG1vUEx2SkxiWEU5VmFUZTRMTTAtQVREcWlLZkE4Y2lncHVmZGNrRkJETjdlRjlwb2h0eEdtMjBJMGU2RUNa?oc=5)
+
+---
+
+### [California Confirms Rare Childhood Cancer Cluster in Ladera Ranch](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHNTdRT2xoZ2pYNjZ5TDVnMEFvOWZBZHk1WmRCQU9IZEFMemJMWmhVaEU0bUZoWFlTZFRkQ2NaNjU4NzZ5eTlOdEJGd0hHdHNlQ0xxZVRWNUdhMHJsR0l6OQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Peradaban.id](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHNTdRT2xoZ2pYNjZ5TDVnMEFvOWZBZHk1WmRCQU9IZEFMemJMWmhVaEU0bUZoWFlTZFRkQ2NaNjU4NzZ5eTlOdEJGd0hHdHNlQ0xxZVRWNUdhMHJsR0l6OQ?oc=5) · [cwibc.co.id](https://news.google.com/rss/articles/CBMiakFVX3lxTE9lYmV2U2Vwal9tRkw1S0dXN1dSNGlwUWFsY1g2bEhVSFFCSkJHRHdBUW1CQ0NjV2o3ZVhoSzEzNmFfbjlVa2NYbFlwRllQZnExaGtsaHp5SmNJN05ZczAwR0NCLVRLWXZBVEE?oc=5)
+
+---
+
 ### [Omnia Korani: A Rewarding Experience During the ESO Basic Principles in Oncology Course in Porto](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RNUh4dGJ3SnJaYVZXTlNFWkdCTDRNSFF5WTNjMEd1LVlpa1JPR1RIUWxpTkxWV2lXN2U4cnBkdGJhYmxKX2dnTE1tRFNQSWZ4TTdXMXhnblpSZC12?oc=5)
 
 2026-12-25 <span class="news-indication-tag">oncology</span>
@@ -211,6 +231,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OR2hNeGx
 
 ---
 
+### [California Confirms Ladera Ranch Cancer Cluster. Origin May Never Be Found, Researchers Say - Science, Public Health Policy & the Law](https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ0ZoVHlQNVp5eXlURHE1c2pvT0pLWlZsRUZlbUJSajZIWUozWldNX0t6eUtsM3R0ZHk5U3RUbFRURnNBSGJzUnFBbTEwM0dxT2FBQ3hDYUhBSG9MWWpNWGlwLTFNelM5bG14bnZRVmVLd2diLVc0bkxQV1EyUU9UTzFqS0hLaUtMTXpJQmdXODIybk0wSnFZbG0yLTBpUS1lUEFPeFBZNmNaSzJ5X1J1SVdxSVdnU2VlSFJrVjdXQjMxZ2ZWVGk0?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Science, Public Health Policy & the Law](https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ0ZoVHlQNVp5eXlURHE1c2pvT0pLWlZsRUZlbUJSajZIWUozWldNX0t6eUtsM3R0ZHk5U3RUbFRURnNBSGJzUnFBbTEwM0dxT2FBQ3hDYUhBSG9MWWpNWGlwLTFNelM5bG14bnZRVmVLd2diLVc0bkxQV1EyUU9UTzFqS0hLaUtMTXpJQmdXODIybk0wSnFZbG0yLTBpUS1lUEFPeFBZNmNaSzJ5X1J1SVdxSVdnU2VlSFJrVjdXQjMxZ2ZWVGk0?oc=5)
+
+---
+
 ### [Joshua Budhu: When It Comes to Steroids in Neuro-Oncology, Less Is Often More](https://news.google.com/rss/articles/CBMickFVX3lxTFBORFZ1RTBOWHJkRVZLNWxWbE4yYTJ4dlZpNTJabkYtVkdSOXZGUjh3UFg0TlNQZ0xoNmRfdVB5OTR6ekNoQ2hERGhVZjZXMzFlblM0T2xWNGpwSUZoMUdOWTlIVVZCUVlVSEtjWF9OdjJ2UQ?oc=5)
 
 2026-12-24 <span class="news-indication-tag">oncology</span>
@@ -261,6 +291,26 @@ Source: [WSLS](https://news.google.com/rss/articles/CBMikAFBVV95cUxQM3Q2NEl1WDRF
 
 ---
 
+### [Officials call for state investigation into Riverside County Ewing sarcoma cases - San Gabriel Valley Tribune](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZmhZcG1XWUhLUkhwek11SVFLbE1FeE1TX1JaUFN4bHV0MjFRQmhuRi1vanRjQXZkWS10eGhQTWtrSDg4bmRjaGoxVHR2YWVhLVhPanZnQU9JSDNoSVZjbWRNRjc2SFlOZ3Ayek1hdllGUTlRZm9Qa1NpY2UwWmVVQ2xtdWhaLWtlenZqUjhTNFNhSF9qaGs2Q0llLUJfZmg1LXRyMDExT3dqajRrMDQ2WEs3UElvd29ickJz?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [San Gabriel Valley Tribune](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZmhZcG1XWUhLUkhwek11SVFLbE1FeE1TX1JaUFN4bHV0MjFRQmhuRi1vanRjQXZkWS10eGhQTWtrSDg4bmRjaGoxVHR2YWVhLVhPanZnQU9JSDNoSVZjbWRNRjc2SFlOZ3Ayek1hdllGUTlRZm9Qa1NpY2UwWmVVQ2xtdWhaLWtlenZqUjhTNFNhSF9qaGs2Q0llLUJfZmg1LXRyMDExT3dqajRrMDQ2WEs3UElvd29ickJz?oc=5) · [San Bernardino Sun](https://news.google.com/rss/articles/CBMitAFBVV95cUxQNTdVZk9HazRpVm9UbFRFR2xFN21rb3lZLTVEc2Nzbm0xU1ZJcTd0VFI5d003WTdKWV9haERFZ1dMRFdicTA4c2VEZW0xWHhmazNuTHNsR1JLYjEybFRod2ZjYkNCNnhZYXc2aHU2WGpOeEpIQWJpeFF0ME5KWkJNQmZ6MS1CdDlnTHFKRTVhS2VQRUtQaERVS1RwbE94Uzg3eUpGOTZoWGZDb2pQNDdzWnUwb20?oc=5)
+
+---
+
+### [California identifies an Ewing sarcoma cluster in Ladera Ranch - Azat TV](https://news.google.com/rss/articles/CBMid0FVX3lxTE5oQlYwbjNCSXRDTE9XX0dXZkhXXzloaERUbUhXcklxcTFBZmZIRXRGTVJ2YUJpWlRFaFRUX1Q2Q0RpQnliN0llbXVsM2VqUkJqbndXVmlmTUFfWmpxRkdqR0pSNkNnd3FXU0F5VGRhOW9mRWxlR244?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Azat TV](https://news.google.com/rss/articles/CBMid0FVX3lxTE5oQlYwbjNCSXRDTE9XX0dXZkhXXzloaERUbUhXcklxcTFBZmZIRXRGTVJ2YUJpWlRFaFRUX1Q2Q0RpQnliN0llbXVsM2VqUkJqbndXVmlmTUFfWmpxRkdqR0pSNkNnd3FXU0F5VGRhOW9mRWxlR244?oc=5)
+
+---
+
 ### [Immunotherapy After Solid Organ Transplantation: Balancing Tumor Control and Graft Preservation - JIPO](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SeWlzRzhuTF94NjduUTROLUs4ZWxxTWpQZmRJTzZfYUZaTXlLYWNIaUNtMi12ZDBDQXFSanQxRkRmOU9vNW5Fd0JCYVEwNzRyRzFyYUx2OVZ5bjk4ekx4Z1dZMzMzdw?oc=5)
 
 2026-12-24 <span class="news-indication-tag">tumor</span>
@@ -281,6 +331,16 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ia0VHXzI
 
 ---
 
+### [Alexander Goodwin's Kansas City Cancer Journey, 10 Years Later](https://news.google.com/rss/articles/CBMiowFBVV95cUxOS3lUY21DcW9HZ004YkNHZER5djdnQ0M1eWZXTEo2ajh4WEd5UW04bUpkb3lMaEp6bkFFVGoyUm4xU3kwUnE1NG1Dc05IWVplTGFPSlU0Y1dxOF9FTWo2c1diRzd2cVQwZkk3M3FQendxN2ZNRjJ0bUVvNWpuOHk0WmlxaVJuY1BKcFFrQk5NUmN5NGp0eTdPRDhUU1AydjI0TmRz?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Hoodline](https://news.google.com/rss/articles/CBMiowFBVV95cUxOS3lUY21DcW9HZ004YkNHZER5djdnQ0M1eWZXTEo2ajh4WEd5UW04bUpkb3lMaEp6bkFFVGoyUm4xU3kwUnE1NG1Dc05IWVplTGFPSlU0Y1dxOF9FTWo2c1diRzd2cVQwZkk3M3FQendxN2ZNRjJ0bUVvNWpuOHk0WmlxaVJuY1BKcFFrQk5NUmN5NGp0eTdPRDhUU1AydjI0TmRz?oc=5)
+
+---
+
 ### [Q&A: The challenge of developing oral cancer vaccines - Medical Xpress](https://news.google.com/rss/articles/CBMidkFVX3lxTE1tMnpPVWRJajNaVWp5NjB3OEtLVnExY3VwZXUtOW53bTFyZk9pMWFiV21WOFB3aXQ4TmZMd2RZa3M2bS1LcnpXNy1pV1otSjdCLVJNZWpSWTRmR2g0Tjl1SWdKSG4wTUlEV3lITjNOai1XczMzbWc?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cancer</span>
@@ -298,6 +358,16 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMidkFVX3lxTE1tMn
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
 
 Source: [Sheep Esports](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWllwbmQ2blFhSm9hcnl6YWNzVWNCNGZoaU4xN0VSV0FfNGtYVXFXdTFJY0prUFVXclBOS3NWVWdSTTg0N2kyWWJvMEMxZ2gtd2lGSGRob2doQmNjcGE3Ulp5U2FxYjBsWWFVbUJlU2FibW1Lak1KOHdRZGdpbzlKQnBFQU95amE3N3pDam1rVE9lbGEwdHU4RmJaT1FDcGs0YVNyN0RNejFqYkFqZFZMb1Z1dThfTGRSZkI2eTQ0SGpQVVlTWnRINncwN2p5NUg3WXFR?oc=5)
+
+---
+
+### [Health Officials Confirm Childhood Cancer Cluster in California Suburb](https://news.google.com/rss/articles/CBMiugFBVV95cUxQU0ZtQzMydVZGR3cxX1B5Rlo4S0NBaThaUjFsUzZQNHlXemhUM0ZtQkFXakdSZ1RQUGFQMEowY1NCS2w2bWFRV1VMVEpJeU5qRkZQSWwweDY4R0pLVkVobEkxR3ZDaEY5RGJuV2p5elh3SGh0RTIxb1UzQzgzbkxGbERuamJuejFlWHN4Zk5zOXlhaEdzOUNIa3BCMjlpN1BqdUdWNmNEYi15YmRYbC1EUFVHTEpwWVFVd0E?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [Gizmodo](https://news.google.com/rss/articles/CBMiugFBVV95cUxQU0ZtQzMydVZGR3cxX1B5Rlo4S0NBaThaUjFsUzZQNHlXemhUM0ZtQkFXakdSZ1RQUGFQMEowY1NCS2w2bWFRV1VMVEpJeU5qRkZQSWwweDY4R0pLVkVobEkxR3ZDaEY5RGJuV2p5elh3SGh0RTIxb1UzQzgzbkxGbERuamJuejFlWHN4Zk5zOXlhaEdzOUNIa3BCMjlpN1BqdUdWNmNEYi15YmRYbC1EUFVHTEpwWVFVd0E?oc=5)
 
 ---
 
@@ -451,6 +521,16 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5maGlqY
 
 ---
 
+### [Families raise concerns over Ewing sarcoma cases in Riverside County - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPN1VTWkhvWThTRDZvWDBuQzkwWFl3cnNSUmdEaDJpbFowZFViVjR6Nzlhc1BMeDRMd3F2MmFXWU9VUFhSMnc3SG5KY2VrQ1lZVDVydm1qWm92Tmk2bzFMb2FEdThhV0pqeXNfS21uSl82ZUpNcC1XdU9Od3I3Qkt5ZDk1cGljVzhVYTFLZFpieThkY0dMazQ1LVA2ODRoLUktRTU0OUZxTTNjSF9SaFkzaXN4dW1tX0llTUx0bnRSU05WNlJoUnVqTmZlYTBaUTc2a1NB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ewing sarcoma</span>
+
+<span class="news-basis">Link: “ewing sarcoma” → predicted indication “Ewing sarcoma” (L2)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPN1VTWkhvWThTRDZvWDBuQzkwWFl3cnNSUmdEaDJpbFowZFViVjR6Nzlhc1BMeDRMd3F2MmFXWU9VUFhSMnc3SG5KY2VrQ1lZVDVydm1qWm92Tmk2bzFMb2FEdThhV0pqeXNfS21uSl82ZUpNcC1XdU9Od3I3Qkt5ZDk1cGljVzhVYTFLZFpieThkY0dMazQ1LVA2ODRoLUktRTU0OUZxTTNjSF9SaFkzaXN4dW1tX0llTUx0bnRSU05WNlJoUnVqTmZlYTBaUTc2a1NB?oc=5)
+
+---
+
 ### [New vaccine shows promis results against stomach cancer - Göteborgs universitet](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcEhXU3NTSEx6cUk5UXRaZ0hOUFhEY2JCdzJQbVZmS0RBZWJJaDF1Q0xUeDV1ajhjWU9aQXdqSXQzRGlrenhrTFFWczhrblJ1T1owczhwTDZZbno0eENsZXJNUmp2cXozT2pBYk5PVzAzZFV4Z2xXbExnRlFONGQ0MFp0M3ZEejRo?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cancer</span>
@@ -458,86 +538,6 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5maGlqY
 <span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
 
 Source: [Göteborgs universitet](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcEhXU3NTSEx6cUk5UXRaZ0hOUFhEY2JCdzJQbVZmS0RBZWJJaDF1Q0xUeDV1ajhjWU9aQXdqSXQzRGlrenhrTFFWczhrblJ1T1owczhwTDZZbno0eENsZXJNUmp2cXozT2pBYk5PVzAzZFV4Z2xXbExnRlFONGQ0MFp0M3ZEejRo?oc=5)
-
----
-
-### [Citius Oncology Posts $9.2 Million FY2026 Revenue and $52.8 Million Net Loss](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdUdWUWlKdHIwU3ZuU3RvcW5mMG1ma09UckR1MWhsSU1OQXR1MGwtTTBGWUZ2RDFMYmZweEpjM01uTHh5MTQ1Y2tfcjdNc3BpNk5BUEtxejRjbzFtekxaZDZISzhlWUQ5Qm1LUkNqVkxKU0dFVEpaTFdhaFJHVHh6eXJ0VzVEd0tQTjZIN0pwOFhnNmNZbjMyYzdQb1BwOER5OWY1ME44YjF4OUIxSVRkNmlEaUtiNnlvWTdqcDV2RWhQMmlfX0hLQzczMDV1OTJhc2c?oc=5)
-
-2026-12-23 <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdUdWUWlKdHIwU3ZuU3RvcW5mMG1ma09UckR1MWhsSU1OQXR1MGwtTTBGWUZ2RDFMYmZweEpjM01uTHh5MTQ1Y2tfcjdNc3BpNk5BUEtxejRjbzFtekxaZDZISzhlWUQ5Qm1LUkNqVkxKU0dFVEpaTFdhaFJHVHh6eXJ0VzVEd0tQTjZIN0pwOFhnNmNZbjMyYzdQb1BwOER5OWY1ME44YjF4OUIxSVRkNmlEaUtiNnlvWTdqcDV2RWhQMmlfX0hLQzczMDV1OTJhc2c?oc=5)
-
----
-
-### [Former Premier League goalkeeper Russell Hoult dies aged 54 after cancer battle - Manchester Evening News](https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlNweW0zblhGVk5Cck1oM2lPbDZmMGJDUjUxMmNVRjlFcFI5bzdPWndGaGM1TmN1S0dSVnNqemp0LXlyY19HbXBJejhDalY0S1VsNE9YWkwwYngwYTZUSkI2UldCa3lRczFfdjhSYU5iZXJaWDQ1MWY4Tm04M3hpeHA5NFhKSWlwWnB3cWtYbDB5bnFVTDcxQ0M4dzlsUnBTVUsxT9IBqgFBVV95cUxPellDQUZ0MWJhY19udXJxNGxnTG5aT3ZKTVFUWFZGNnBHazBkMW5tclN1VlVBQ1hNYmhtTTkyTTVpZ216RWZtZXlYb3RvaUFZeXE0T21EUFNseVNkN0xicjY3eVpCdWhMcU9aQUdGZ1dnSFBSWjRlejJzemJEbEFoOEJPaDItZlpKdEpXU3ZDaW5kb0NhVTcwYWVTUHd1ZzdCVVJ0SGY0c1VCUQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [Manchester Evening News](https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlNweW0zblhGVk5Cck1oM2lPbDZmMGJDUjUxMmNVRjlFcFI5bzdPWndGaGM1TmN1S0dSVnNqemp0LXlyY19HbXBJejhDalY0S1VsNE9YWkwwYngwYTZUSkI2UldCa3lRczFfdjhSYU5iZXJaWDQ1MWY4Tm04M3hpeHA5NFhKSWlwWnB3cWtYbDB5bnFVTDcxQ0M4dzlsUnBTVUsxT9IBqgFBVV95cUxPellDQUZ0MWJhY19udXJxNGxnTG5aT3ZKTVFUWFZGNnBHazBkMW5tclN1VlVBQ1hNYmhtTTkyTTVpZ216RWZtZXlYb3RvaUFZeXE0T21EUFNseVNkN0xicjY3eVpCdWhMcU9aQUdGZ1dnSFBSWjRlejJzemJEbEFoOEJPaDItZlpKdEpXU3ZDaW5kb0NhVTcwYWVTUHd1ZzdCVVJ0SGY0c1VCUQ?oc=5)
-
----
-
-### [Ewing sarcoma cancer concerns in Riverside County - FOX 11 Los Angeles](https://news.google.com/rss/articles/CBMiXEFVX3lxTE92Q1ZkNGVodHZFbHJvSW1uRng2T3kwd1d5NmVfNVpudUw0dDg5bTlFY3hsbXFCZDBUT2g3bE1HclJpQl9VWHdLQ0lveWVXNS1wMzNxeFpRUE41T1J10gFiQVVfeXFMTjJjTFZxdC0zWk9XaU9fM1Vfam93Yk5ZSGdrb3RhdFpNMkd4V1ZFa0VZSjZVT3FzSzRWVFplT0hzU0tqbzM2NWhzblNCUTFxemRUaG5odzYwTkp2d3ZZLUZ4TkE?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ewing sarcoma</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2); “ewing sarcoma” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [FOX 11 Los Angeles](https://news.google.com/rss/articles/CBMiXEFVX3lxTE92Q1ZkNGVodHZFbHJvSW1uRng2T3kwd1d5NmVfNVpudUw0dDg5bTlFY3hsbXFCZDBUT2g3bE1HclJpQl9VWHdLQ0lveWVXNS1wMzNxeFpRUE41T1J10gFiQVVfeXFMTjJjTFZxdC0zWk9XaU9fM1Vfam93Yk5ZSGdrb3RhdFpNMkd4V1ZFa0VZSjZVT3FzSzRWVFplT0hzU0tqbzM2NWhzblNCUTFxemRUaG5odzYwTkp2d3ZZLUZ4TkE?oc=5)
-
----
-
-### [Murrieta and Menifee urge Ewing sarcoma cancer probe amid questions into Ladera Ranch cluster - FOX 11 Los Angeles](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ0V1Q1FGNE54LXMxRzJBbmJhaENwbGVORnJ0LUN6dmdmcDdiS09xWXhiSGY2LVh3emh4d0txZDFVeElyQ1BvaFpjejVJUFdsR0pqWUpIYVU1SHNhRnlWclZkc01rMDBqbW5aNFNaekZBRFZGYkNTTVJTaE5yWGl2QzJWaGcxUVB2MEl30gGQAUFVX3lxTE9LRjdLMTN1N2FIbXR5ZXctZkdZVTQwTF95Y1N1N09Bd1FDSE9DalF3YmVCS2JTcFl3ejZ0blBQMzBMT3g4TFhpcC1rNXdWVkloX1pwYkQ2RnpqN3BrRklBR3FjWXg5NkZMZVoyUmNuVm0yTDlmNDNVcUxHel9CUlRzdFlUYnlNQ2JYbDZHTUMyYQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ewing sarcoma</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2); “ewing sarcoma” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [FOX 11 Los Angeles](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ0V1Q1FGNE54LXMxRzJBbmJhaENwbGVORnJ0LUN6dmdmcDdiS09xWXhiSGY2LVh3emh4d0txZDFVeElyQ1BvaFpjejVJUFdsR0pqWUpIYVU1SHNhRnlWclZkc01rMDBqbW5aNFNaekZBRFZGYkNTTVJTaE5yWGl2QzJWaGcxUVB2MEl30gGQAUFVX3lxTE9LRjdLMTN1N2FIbXR5ZXctZkdZVTQwTF95Y1N1N09Bd1FDSE9DalF3YmVCS2JTcFl3ejZ0blBQMzBMT3g4TFhpcC1rNXdWVkloX1pwYkQ2RnpqN3BrRklBR3FjWXg5NkZMZVoyUmNuVm0yTDlmNDNVcUxHel9CUlRzdFlUYnlNQ2JYbDZHTUMyYQ?oc=5)
-
----
-
-### [Riverside County group seeks investigation after Ladera Ranch cancer cluster confirmed - ABC7 Los Angeles](https://news.google.com/rss/articles/CBMixwFBVV95cUxNcklGOXUtWVVNcUYyUW8tVkJhTmNFN1BLcDBLbmY4REFHek11OEo1NDNoQkxaOHdBT0pMY1FXbmlvdmpveUZrVDZEYlhVeG9feVMxMmpEMVIyQklhRFo0c1gtMXRzWVdSa1VJbGVLQ0FXcDFEX19LNk5XVW1JSnMtQ084azdDakplenBDXzVWNWVsTzZBX25jaE0yeWxaSzNLQjdBaTk0TnlzcFJSNlh1MlNRT29PcDNSWFNkb01BcXVHT3REVkNB?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [ABC7 Los Angeles](https://news.google.com/rss/articles/CBMixwFBVV95cUxNcklGOXUtWVVNcUYyUW8tVkJhTmNFN1BLcDBLbmY4REFHek11OEo1NDNoQkxaOHdBT0pMY1FXbmlvdmpveUZrVDZEYlhVeG9feVMxMmpEMVIyQklhRFo0c1gtMXRzWVdSa1VJbGVLQ0FXcDFEX19LNk5XVW1JSnMtQ084azdDakplenBDXzVWNWVsTzZBX25jaE0yeWxaSzNLQjdBaTk0TnlzcFJSNlh1MlNRT29PcDNSWFNkb01BcXVHT3REVkNB?oc=5)
-
----
-
-### [Ontario man pays almost $1 million for cancer treatment in U.S. after province denies funding - National Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxNX19zaXRXLWZjazdvRGNRQjdONmE5U3BVUEFvTTZsUVF3ajNrRDZ2RFR1ZDg4QU9JUm5VUW16ZHBPdXA4b0k2X0lkRUQ0MWk0UktDMGhvN1pLd0RpRGNuRjAtUXlNMlE5U1g2TFZWMWJnUHBxZERZWG9EV1ZpazNCUDFvdlFqRFVhYXVGQTlFeEVPS29DUnRtVjItdw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [National Post](https://news.google.com/rss/articles/CBMimwFBVV95cUxNX19zaXRXLWZjazdvRGNRQjdONmE5U3BVUEFvTTZsUVF3ajNrRDZ2RFR1ZDg4QU9JUm5VUW16ZHBPdXA4b0k2X0lkRUQ0MWk0UktDMGhvN1pLd0RpRGNuRjAtUXlNMlE5U1g2TFZWMWJnUHBxZERZWG9EV1ZpazNCUDFvdlFqRFVhYXVGQTlFeEVPS29DUnRtVjItdw?oc=5)
-
----
-
-### [Doctor reveals common night-time symptom could be an early warning sign of cancer - The News International](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNWw5bDRCelVsM2VnTmNZMHNMejR1NEk3S3VHZFFjY3ljUk5UZFk5UlhoSkNjTFd4b3VEUXdnNWdrYW0xWS1wcmw3YW95WkpuYzNJaDhFWHBSbWVxNDNiM1pFSFl2dkZsQi1FV1EwRWpHTW9tS0RoQWo0NlFLOHp2ZmZDT0REWWxaXzJlbnZlcHJiRkFHUl90Q3E5d3hYUWJ3SHRtS0dPSjFwc0pMa2ZNYnRjVHZjdUc5bm5DampWcU7SAbwBQVVfeXFMTjZLM25xUHVNY0dDR0cwT2JPaHNhTW1jVF9PWkRNVmxtWEEteXFkNzM0blotN0xKbWRGbWRmMEpFR3I4UVVTZklkQnRuaWhQTFdvbUdHZ0hMNlFmUW9uWm9udjlzcWJPZ0JRai05VHA4ZTZWdVBFTEFSLXdqTEFqX21PcnhfdFo3ZW45aWRvTlNHWHlMaGtKem5INXBmTTZxQ1VRalRfRHl2ZDREd0l3M2ZJSVVVd1FhNzZuV0U?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [The News International](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNWw5bDRCelVsM2VnTmNZMHNMejR1NEk3S3VHZFFjY3ljUk5UZFk5UlhoSkNjTFd4b3VEUXdnNWdrYW0xWS1wcmw3YW95WkpuYzNJaDhFWHBSbWVxNDNiM1pFSFl2dkZsQi1FV1EwRWpHTW9tS0RoQWo0NlFLOHp2ZmZDT0REWWxaXzJlbnZlcHJiRkFHUl90Q3E5d3hYUWJ3SHRtS0dPSjFwc0pMa2ZNYnRjVHZjdUc5bm5DampWcU7SAbwBQVVfeXFMTjZLM25xUHVNY0dDR0cwT2JPaHNhTW1jVF9PWkRNVmxtWEEteXFkNzM0blotN0xKbWRGbWRmMEpFR3I4UVVTZklkQnRuaWhQTFdvbUdHZ0hMNlFmUW9uWm9udjlzcWJPZ0JRai05VHA4ZTZWdVBFTEFSLXdqTEFqX21PcnhfdFo3ZW45aWRvTlNHWHlMaGtKem5INXBmTTZxQ1VRalRfRHl2ZDREd0l3M2ZJSVVVd1FhNzZuV0U?oc=5)
-
----
-
-### [When youth suddenly faces blood cancer](https://news.google.com/rss/articles/CBMiogFBVV95cUxNNWFGVGZHci1NLWwteGtvQ3R4MGpsM2hKYm1nUDJxY080a3k1bVBMUnB5WGZIa2pMUmZmV0d0bjh1cTZVUW55aGpReWx1VXZWTExkdUp1WWtITEk5NmFtT0tkOFdaZTBDSExmc3BHMTFrRnVGWDBMNVpKbjBESGhLQ25wd0cweXlsZHlIMHdibEZZeDhqaVRMWW82eTJmXzVXQ2c?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “Ewing sarcoma” (L2)</span>
-
-Source: [Laodong.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNNWFGVGZHci1NLWwteGtvQ3R4MGpsM2hKYm1nUDJxY080a3k1bVBMUnB5WGZIa2pMUmZmV0d0bjh1cTZVUW55aGpReWx1VXZWTExkdUp1WWtITEk5NmFtT0tkOFdaZTBDSExmc3BHMTFrRnVGWDBMNVpKbjBESGhLQ25wd0cweXlsZHlIMHdibEZZeDhqaVRMWW82eTJmXzVXQ2c?oc=5)
 
 ---
 

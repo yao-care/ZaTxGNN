@@ -47,12 +47,12 @@
     {
       "url": "/news/alfuzosin/",
       "title": "Alfuzosin News",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/persistent-fetal-circulation-syndrome/",
       "title": "PPHN (persistent fetal circulation syndrome) News",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/allopurinol/": [
@@ -346,16 +346,16 @@
     {
       "url": "/news/bacitracin/",
       "title": "Bacitracin News",
-      "count": 10
-    },
-    {
-      "url": "/news/chagas-cardiomyopathy/",
-      "title": "Chagas disease (chagas cardiomyopathy) News",
-      "count": 5
+      "count": 9
     },
     {
       "url": "/news/otitis-externa/",
       "title": "swimmer's ear (otitis externa) News",
+      "count": 4
+    },
+    {
+      "url": "/news/chagas-cardiomyopathy/",
+      "title": "Chagas disease (chagas cardiomyopathy) News",
       "count": 4
     },
     {
@@ -424,12 +424,12 @@
     {
       "url": "/news/biotin/",
       "title": "Biotin News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/dyspepsia/",
       "title": "indigestion (dyspepsia) News",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/bisoprolol/": [
@@ -693,12 +693,12 @@
     {
       "url": "/news/chloramphenicol/",
       "title": "Chloramphenicol News",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/chagas-cardiomyopathy/",
       "title": "Chagas disease (chagas cardiomyopathy) News",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/infection-related-hemolytic-uremic-syndrome/",
@@ -1035,12 +1035,12 @@
     {
       "url": "/news/cysteine/",
       "title": "Cysteine News",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "dry eye (dry eye syndrome) News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/pharyngitis/",
@@ -1273,7 +1273,7 @@
     {
       "url": "/news/ewing-sarcoma/",
       "title": "Ewing's sarcoma (ewing sarcoma) News",
-      "count": 9
+      "count": 13
     }
   ],
   "/drugs/dolutegravir/": [
@@ -1358,16 +1358,16 @@
     {
       "url": "/news/doxycycline/",
       "title": "Doxycycline News",
-      "count": 12
-    },
-    {
-      "url": "/news/chagas-cardiomyopathy/",
-      "title": "Chagas disease (chagas cardiomyopathy) News",
-      "count": 5
+      "count": 11
     },
     {
       "url": "/news/otitis-externa/",
       "title": "swimmer's ear (otitis externa) News",
+      "count": 4
+    },
+    {
+      "url": "/news/chagas-cardiomyopathy/",
+      "title": "Chagas disease (chagas cardiomyopathy) News",
       "count": 4
     },
     {
@@ -1633,7 +1633,7 @@
     {
       "url": "/news/leprosy/",
       "title": "leprosy News",
-      "count": 34
+      "count": 33
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -1926,12 +1926,12 @@
     {
       "url": "/news/l-cysteine/",
       "title": "L-Cysteine News",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "dry eye (dry eye syndrome) News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/pharyngitis/",
@@ -2464,12 +2464,12 @@
     {
       "url": "/news/norfloxacin/",
       "title": "Norfloxacin News",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/typhoid-fever/",
-      "title": "typhoid (typhoid fever) News",
-      "count": 15
+      "title": "enteric fever (typhoid fever) News",
+      "count": 16
     },
     {
       "url": "/news/monoclonal-gammopathy/",
@@ -2517,7 +2517,7 @@
     {
       "url": "/news/oxytetracycline/",
       "title": "Oxytetracycline News",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
@@ -2525,13 +2525,13 @@
       "count": 6
     },
     {
-      "url": "/news/chagas-cardiomyopathy/",
-      "title": "Chagas disease (chagas cardiomyopathy) News",
-      "count": 5
-    },
-    {
       "url": "/news/otitis-externa/",
       "title": "swimmer's ear (otitis externa) News",
+      "count": 4
+    },
+    {
+      "url": "/news/chagas-cardiomyopathy/",
+      "title": "Chagas disease (chagas cardiomyopathy) News",
       "count": 4
     }
   ],
@@ -2563,12 +2563,12 @@
     {
       "url": "/news/phenol/",
       "title": "Phenol News",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "dry eye (dry eye syndrome) News",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/phenoxymethylpenicillin/": [
@@ -2932,7 +2932,7 @@
     {
       "url": "/news/leprosy/",
       "title": "leprosy News",
-      "count": 34
+      "count": 33
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -3087,12 +3087,12 @@
     {
       "url": "/news/sodium/",
       "title": "Sodium News",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/dyspepsia/",
       "title": "indigestion (dyspepsia) News",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/gonococcal-urethritis/",
@@ -3249,16 +3249,16 @@
     {
       "url": "/news/tobramycin/",
       "title": "Tobramycin News",
-      "count": 10
-    },
-    {
-      "url": "/news/chagas-cardiomyopathy/",
-      "title": "Chagas disease (chagas cardiomyopathy) News",
-      "count": 5
+      "count": 9
     },
     {
       "url": "/news/otitis-externa/",
       "title": "swimmer's ear (otitis externa) News",
+      "count": 4
+    },
+    {
+      "url": "/news/chagas-cardiomyopathy/",
+      "title": "Chagas disease (chagas cardiomyopathy) News",
       "count": 4
     },
     {
@@ -3495,12 +3495,12 @@
     {
       "url": "/news/vancomycin/",
       "title": "Vancomycin News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/typhoid-fever/",
-      "title": "typhoid (typhoid fever) News",
-      "count": 15
+      "title": "enteric fever (typhoid fever) News",
+      "count": 16
     },
     {
       "url": "/news/salmonellosis/",

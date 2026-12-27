@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Folic Acid. 1 predicted indications."
 permalink: /news/folic-acid/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Folic Acid News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Folic Acid?">
-<strong>Folic Acid</strong> currently has <strong>2 news articles</strong>, with 1 predicted indications.
+<strong>Folic Acid</strong> currently has <strong>3 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Folic Acid with the latest h
 
 </div>
 
-## Related News (2)
+## Related News (3)
 
 ### [Mince pies that won't contain folic acid after the UK law change - Wales Online](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWVJlbHRoV3ZFdVdsSXYwdVBZckE2UXNiZlRhNHFzSllvNHFySlN6Q0NMRURZQ2VILUNObjNORFNKUDN4RU93WlFMdFJBS2hSQlN3X3RfbzFwckJ5Si1rWV9QR0lWeHptd1ZRX3VTeENCbDNIVVVpV29jWWlhQUotOVU0c0RYOWxO0gGOAUFVX3lxTE01N3ZZSWZRR25ONzZDZ2Q4LTNtOGRId21ZcE1WaElNQllCbGVwN3kwZ29yaVYxMXRRM2M0VHVkYURyWjZBVFUwdUJJYm96anF5MjBjb3o5TWtxWDJvUU14Y3ZoM3RJeG94cEdHVmlnVDItaDVDVjF0TnhzdHQyY2czOWxJTGJ4QWdiLTExekE?oc=5)
 
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Folic Acid with the latest h
 <span class="news-basis">Link: “folic acid” → the news mentions this drug</span>
 
 Source: [Wales Online](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWVJlbHRoV3ZFdVdsSXYwdVBZckE2UXNiZlRhNHFzSllvNHFySlN6Q0NMRURZQ2VILUNObjNORFNKUDN4RU93WlFMdFJBS2hSQlN3X3RfbzFwckJ5Si1rWV9QR0lWeHptd1ZRX3VTeENCbDNIVVVpV29jWWlhQUotOVU0c0RYOWxO0gGOAUFVX3lxTE01N3ZZSWZRR25ONzZDZ2Q4LTNtOGRId21ZcE1WaElNQllCbGVwN3kwZ29yaVYxMXRRM2M0VHVkYURyWjZBVFUwdUJJYm96anF5MjBjb3o5TWtxWDJvUU14Y3ZoM3RJeG94cEdHVmlnVDItaDVDVjF0TnhzdHQyY2czOWxJTGJ4QWdiLTExekE?oc=5)
+
+---
+
+### [New flour rules mean extra changes to UK bread, pasta and cake besides folic acid - Wales Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxPOWJHd0JULXpRYll3SncycFB0MVR3dXMxamJ1VUVSMTI0THBnWnJELU1yQmJhaDNLeVZ4Y055akVsbVV3WWtmRTR2RnZIcUdJdVJYdzVQb0RoMVRKdkh2Ym1VaXFSMEVhWng5VnE5YzIxZ2V3ZGlqcHpTMGFOVVdTaTdQTHlPaXJqc3NNRHh3TmlSOGto0gGaAUFVX3lxTE9QY2VNY2xJUUkwZVFCcVlrck05T3RxOTlnVzhndmtjT1RHWk5UNDY5VXBmdGR4MHRjZV8wV1R3RW5OMFE0UjVkUkt2bDcwOEF1dWRVQjM1Nk9EWVNheHpob2c4cWFmUF9rWHpxeXBuQVNnaHNSdklnMllGb01ha3JfLUJQR0lzZkhkQmdRT01LbDhacEdQa1pMNlE?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Folic Acid</span>
+
+<span class="news-basis">Link: “folic acid” → the news mentions this drug</span>
+
+Source: [Wales Online](https://news.google.com/rss/articles/CBMilAFBVV95cUxPOWJHd0JULXpRYll3SncycFB0MVR3dXMxamJ1VUVSMTI0THBnWnJELU1yQmJhaDNLeVZ4Y055akVsbVV3WWtmRTR2RnZIcUdJdVJYdzVQb0RoMVRKdkh2Ym1VaXFSMEVhWng5VnE5YzIxZ2V3ZGlqcHpTMGFOVVdTaTdQTHlPaXJqc3NNRHh3TmlSOGto0gGaAUFVX3lxTE9QY2VNY2xJUUkwZVFCcVlrck05T3RxOTlnVzhndmtjT1RHWk5UNDY5VXBmdGR4MHRjZV8wV1R3RW5OMFE0UjVkUkt2bDcwOEF1dWRVQjM1Nk9EWVNheHpob2c4cWFmUF9rWHpxeXBuQVNnaHNSdklnMllGb01ha3JfLUJQR0lzZkhkQmdRT01LbDhacEdQa1pMNlE?oc=5)
 
 ---
 

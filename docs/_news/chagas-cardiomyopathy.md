@@ -3,9 +3,9 @@ layout: default
 title: "Chagas disease (chagas cardiomyopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Chagas disease (chagas cardiomyopathy). 5 articles, 7 related drugs."
+description: "Health news about Chagas disease (chagas cardiomyopathy). 4 articles, 7 related drugs."
 permalink: /news/chagas-cardiomyopathy/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # Chagas disease (chagas cardiomyopathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Chagas disease (chagas cardiomyopathy)?">
-<strong>Chagas disease (chagas cardiomyopathy)</strong> currently has <strong>5 news articles</strong> and 7 related drugs.
+<strong>Chagas disease (chagas cardiomyopathy)</strong> currently has <strong>4 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ This page brings together the latest health news about “Chagas disease” and 
 </ul>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [ABC Transporters Identified as Potential Factors in Chagas Disease Drug Resistance](https://news.google.com/rss/articles/CBMirwFBVV95cUxQUTM5UlVpS1l3cHVyRXBYYTE0UzRmMkhGTHVVdDRNYndtdU5iQXlwS0N3N1paRFVTUVQ4d2Q1dm54MmpjV0VOQVFNSUFpZmVTaVNKOXVKR0tuUkFoaVg5LUhCakhpUFZxcFQ1dm5iYm94M04xc2NMSE5Tekowd1RtSUVpOHF4XzNuOTZEV2t6eEJ4bjlMWmliS3JQYUZmQldYeGpOUjI0SG8taUNWUG5Z?oc=5)
 
@@ -65,14 +65,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUXhy
 2026-12-03
 
 Source: [Chemistry World](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ2xySDRpZUVCc2RyOGtoZW5XMjFRLXR0d2JuLUhxbXJzMjVmUnJEMXFEbjZKMVo0RmpHVWVaRFdzb21lODdtTWlZQWxrdmtndWp4MHM3bnFjQ0h1ZGFxZjNOX295LVF2VWRVRERPbC03dGVHYi0zQ1JvNjdwNmVPREJPS0ZUV1IwWFF3TmNKQkI3UnB5ZXdaVWRRZw?oc=5)
-
----
-
-### [Collection of genomic and transcriptomic resources for Rhodnius kissing bugs, vectors of Chagas disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GNHd6d2RwMG4wTTAyVU9qdGlJc0E0Yl9Od3czdGpqOXU5MHVQQ2tFMDQyYXVEM2hEakpJd2ozVHNjakdmU1NqVlVOeVJSejllRmZ0NktMcFZDVmdlV0h3?oc=5)
-
-2026-11-27
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GNHd6d2RwMG4wTTAyVU9qdGlJc0E0Yl9Od3czdGpqOXU5MHVQQ2tFMDQyYXVEM2hEakpJd2ozVHNjakdmU1NqVlVOeVJSejllRmZ0NktMcFZDVmdlV0h3?oc=5)
 
 ---
 
