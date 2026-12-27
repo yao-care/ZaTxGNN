@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ramipril. 9 predicted indications."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Ramipril News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Ramipril with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Pregnant woman with high blood pressure and nausea en route to hospital, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZlE2R2tmR01Ic29mMENELXpBQ2Z5WDRTZHFnMHFzQWZFeW5hZm15c3BCWkpHMzdWS1JtM3FpRkcwalEyRXlEUlNxSkdhajJfYkxYamFVaEQtakxjR180MHJ6TTQzbzl4WUd1RmRTdnYwR3g4VjFWWUE5ZjdzNDF2X3o3TWt0VUtsVlFWODRtMnpQMmVsUmRHV05NbGs5UERRRnlvTGVPbzVvY0lCTWcyNW1ybmN1R3BreXpXbXpVLUI0NnFqcjE2QVVpbmY4Z240ZjFLTUZ4eFhGRVhyQWJIcQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZlE2R2tmR01Ic29mMENELXpBQ2Z5WDRTZHFnMHFzQWZFeW5hZm15c3BCWkpHMzdWS1JtM3FpRkcwalEyRXlEUlNxSkdhajJfYkxYamFVaEQtakxjR180MHJ6TTQzbzl4WUd1RmRTdnYwR3g4VjFWWUE5ZjdzNDF2X3o3TWt0VUtsVlFWODRtMnpQMmVsUmRHV05NbGs5UERRRnlvTGVPbzVvY0lCTWcyNW1ybmN1R3BreXpXbXpVLUI0NnFqcjE2QVVpbmY4Z240ZjFLTUZ4eFhGRVhyQWJIcQ?oc=5)
+
+---
 
 ### [Bradenton man recovering from brain bleed after attack, sister says - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwwFBVV95cUxORHg3SXYzT3MyV1hPTzBoT0FkUE9uaFMtTjJaa1otSmJwWUJKMVRZbTdpTmdxVWFQWFRFZDBIVnVlQ1gtbkVVUEY1UHBNQlJBdmgxSGw0SHQyalh2OTdrVG5mZm1GTE1PX0V6eWFYQlJrZ1E2NHJjclNOTUxDcXVSY0Z6ZlQ0bHFqbDRqbU1fZnJ5YnlDeGIzeXhQN2pzX1RPbXJ4M2FwLThTbkNIUXk4d1l0ZDMxWThaTGFJelY1NmtUdEk?oc=5)
 
@@ -546,16 +556,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQmt4
 <span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPN1pCTmV3c3c4UDlVdUI1b0FBeEY0Q2phZFlURGFIemVFQ3p1dE50SDBfU0ZaT1BJQm1mM0JVMFcxUzAyNkkxQzlZdlZYLUUxcFpPSHhPaVc4LTU2dFhXMlp0QlhabnhrVjlidnFWNW5nelZZLW54R0tVdWxDRjdlVklXUnJmR0kwWGpMMTd4TzNLb0RXSUVjN25sd3NVamFsZlZUa3FhbVVFQ1I5NU5LNlExQVVSSDJCVE91allGVnp5ZUxUMHQ1bE8xamJzdnF4S3c0S9IB2gFBVV95cUxNaGdxc1AycjdKNWFlUFE0SVdvZm1tVXdpVzZRbkd3QldOYUZDcnN4TUY4U2pNM1RrNXdVSlJ1YnhjcEdRTXdWemRyejd5VWpQaTRtOHR2enN6ZlAxSTNiV1lMaEcybERiSTNHa3NrQXdib3lFRExUb3NjbHdLMUY5aE5HYTJvOEVpR0Joa1pWaktjU3k4YUZWU1JoVnZLVEhtay1YcTktMHFDaWF1VVJiNWJyVnZNY1dxTkhsaC16SkdZOGpFNXFKcXdyOHdxd2htN2NvelAyYXhOdw?oc=5)
-
----
-
-### [Prognostic Significance of Early Blood Pressure Variability Patterns Following Mechanical Thrombectomy for Acute Ischemic Stroke: A Systematic Review and Meta-Analysis With Time-Window and Hypertension-Related Analyses](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMGJ3ZzNaWXpDNTFlaUxzVWRkQXo2X0U1WEw2cTJCUU9JZzlYcUxZbWdHSUVIZkxKZzVmSkswalFmT3c2SU1SdUNlMnBzUGZ4dWdEVDRUWW5RbWVYbk9lVW5jR3NCZUIxNEE0OTFfd2VkaWlkSHdvdlFjUEtDU0pvZTZKN1RQRERLX2NQOW8ycWRRNk5ZVGNOOV9ZYkZhdDNHSEM2ejJfOGhzeHB3V2JLZXBPR01nQ1FZaW9ZMWJZbTFhY0NBX1pHb1U1Um15V2xWblFkbXRGQmlSWW04NnVPYW5nNU1jWGU2V01qeWFpRmhMbEszUlo3QVFsYnZiYUNPdVpmMS1BTkN1a0d3R1FSTldEaEZLNElDRUlnRkZTdUtXV2ZiN3JRckkwNnVFZjE0aTJzeFU3bDh0YVlHSVRRaDBwekF4OUE0RW9iMURpcEYwdFlxcVVLMnZmSlptTmR4b3E2TjVQcmloMll3?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi8gJBVV95cUxQbzFwREwtMGJ3ZzNaWXpDNTFlaUxzVWRkQXo2X0U1WEw2cTJCUU9JZzlYcUxZbWdHSUVIZkxKZzVmSkswalFmT3c2SU1SdUNlMnBzUGZ4dWdEVDRUWW5RbWVYbk9lVW5jR3NCZUIxNEE0OTFfd2VkaWlkSHdvdlFjUEtDU0pvZTZKN1RQRERLX2NQOW8ycWRRNk5ZVGNOOV9ZYkZhdDNHSEM2ejJfOGhzeHB3V2JLZXBPR01nQ1FZaW9ZMWJZbTFhY0NBX1pHb1U1Um15V2xWblFkbXRGQmlSWW04NnVPYW5nNU1jWGU2V01qeWFpRmhMbEszUlo3QVFsYnZiYUNPdVpmMS1BTkN1a0d3R1FSTldEaEZLNElDRUlnRkZTdUtXV2ZiN3JRckkwNnVFZjE0aTJzeFU3bDh0YVlHSVRRaDBwekF4OUE0RW9iMURpcEYwdFlxcVVLMnZmSlptTmR4b3E2TjVQcmloMll3?oc=5)
 
 ---
 

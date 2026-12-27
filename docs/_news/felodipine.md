@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Felodipine. 5 predicted indications."
 permalink: /news/felodipine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Felodipine News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Felodipine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Pregnant woman with high blood pressure and nausea en route to hospital, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZlE2R2tmR01Ic29mMENELXpBQ2Z5WDRTZHFnMHFzQWZFeW5hZm15c3BCWkpHMzdWS1JtM3FpRkcwalEyRXlEUlNxSkdhajJfYkxYamFVaEQtakxjR180MHJ6TTQzbzl4WUd1RmRTdnYwR3g4VjFWWUE5ZjdzNDF2X3o3TWt0VUtsVlFWODRtMnpQMmVsUmRHV05NbGs5UERRRnlvTGVPbzVvY0lCTWcyNW1ybmN1R3BreXpXbXpVLUI0NnFqcjE2QVVpbmY4Z240ZjFLTUZ4eFhGRVhyQWJIcQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZlE2R2tmR01Ic29mMENELXpBQ2Z5WDRTZHFnMHFzQWZFeW5hZm15c3BCWkpHMzdWS1JtM3FpRkcwalEyRXlEUlNxSkdhajJfYkxYamFVaEQtakxjR180MHJ6TTQzbzl4WUd1RmRTdnYwR3g4VjFWWUE5ZjdzNDF2X3o3TWt0VUtsVlFWODRtMnpQMmVsUmRHV05NbGs5UERRRnlvTGVPbzVvY0lCTWcyNW1ybmN1R3BreXpXbXpVLUI0NnFqcjE2QVVpbmY4Z240ZjFLTUZ4eFhGRVhyQWJIcQ?oc=5)
+
+---
 
 ### [Beta-Blockers Linked to Higher Risk of Microvascular Complications in Hypertension: Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeGpuYmlSazNZQUZBcTAtWi1rcVV0RlZtaVBnWklOWFZ1bzRRUV9SNDVKY2wtTWhOdEtlWV9UTjVyNzQ3azlaTEFfMDBYV1daY3ZuYnI5d0ViaDBIZTZ5VWNrTXdiNDQ1M2VZMFhqZHBQNWNGYTJCWW1vR2RlUDZiY1FjMU5IOUNWS2NQanlkQjN3dUVRQlBCUVVnZ0t4SUFHazN3YkljdnlmN2pEQU1GWndGTHV5aWxIektBM0lxaHN0VmM4TzlyZVVEMzFvMUQxS1o4MjBDT0xQVlAw0gHiAUFVX3lxTFB4Mk9YMlJKYk1kWkVvQnhpSXZSakp1dVlUbmtiVXJpenlwV09hMU92cDd6OE00WWNaX2M2SzRHY1pTbUFSSEtNclBReFkzbXN2R3JsWkhiWTFWYnp5dXB4ZHFVS2d0RlJIdFpHQUZoanFRNTZ6VE82QVFxYV9jaXBjWkppV0w2M2VLcXVrYS16WDZXMWx4aTdUY3JsTkVKa1B0a0FLalZDSDItbzZ6eVg5MkFReDZwMVAwek5qaW1laXQxcFJUQnVzV3h3VUxvV1RxeGh5akVVcmU5ZmFPQ2RPNkE?oc=5)
 
@@ -526,16 +536,6 @@ Source: [StreetInsider](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM05
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQNTljTkdJMzhzS1dVYU1pVGRrWUcxMDBsVWpRNVhoOXlEYWJDTC0yUjVOTGJSV1J4R0JtTm1OOS1ZQ0JsUkJCS1oxeW80ZkdpVFg0LW1JM3otOWlWNS0zeHhvWDVqUldTSjc2X21GX18tU09Zc2FEa3Jtdnhlb0dXYTlvWFBiU08tTjNBLVZhZVRkZ01LMFQxeEVPTUdHUUJDWG9r?oc=5)
-
----
-
-### [Chronic hypertension and leptomeningeal collateral circulation in acute ischemic stroke](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5)
-
-2026-12-08 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE01amF3ck9SRklsWEEyR3BmSUYtdTRuWGgtOHpVaEVoUXpWRlNqYk02RENoeUhpcTR5WUtmSVk4ak1qOXhPdlNPVGJuNEwtZ2RUdUJvMkFoend0VldwaWtj?oc=5)
 
 ---
 

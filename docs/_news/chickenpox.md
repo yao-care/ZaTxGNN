@@ -3,9 +3,9 @@ layout: default
 title: "chickenpox News"
 parent: Health News
 nav_exclude: true
-description: "Health news about chickenpox. 35 articles, 2 related drugs."
+description: "Health news about chickenpox. 41 articles, 2 related drugs."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # chickenpox News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about chickenpox?">
-<strong>chickenpox</strong> currently has <strong>35 news articles</strong> and 2 related drugs.
+<strong>chickenpox</strong> currently has <strong>41 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “chickenpox” and list
 </ul>
 </div>
 
-## Related News (35)
+## Related News (41)
+
+### [Chickenpox cases rise as state pushes vaccine requirement removal - Mid Florida Newspapers](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZEp0ZklwX1NWY2FaR1l5dk9mclhuUkt1dzZTWllRck9XQzRRWVlIckQ4ZHpsSTJjOVU2a1FXT0E0cERhdXlhbWJuR1ZCQk92OFl1bWlwMVJTRzByMWlvcEZUZlNWT2wwTDk3MlZPcXNXMmszUE9WeDR3WXltMzZSeVhMd0tOZ1JtMnA4MjhlbG90dm1NZGQzdThMRmJvSHgyX0hOcW1SdjBLY0tPMWVUSUlVUWpjNGpyYlozMWE2NWxTcXlHSzRPUFBiX29jN1BHMVFlYVVaWkJmOGQzRzZRYk16SUx6U3ZzUlFZRGVCLWV6OF9YdTFPV2loRm1kS0E?oc=5)
+
+2026-12-26
+
+Source: [Mid Florida Newspapers](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZEp0ZklwX1NWY2FaR1l5dk9mclhuUkt1dzZTWllRck9XQzRRWVlIckQ4ZHpsSTJjOVU2a1FXT0E0cERhdXlhbWJuR1ZCQk92OFl1bWlwMVJTRzByMWlvcEZUZlNWT2wwTDk3MlZPcXNXMmszUE9WeDR3WXltMzZSeVhMd0tOZ1JtMnA4MjhlbG90dm1NZGQzdThMRmJvSHgyX0hOcW1SdjBLY0tPMWVUSUlVUWpjNGpyYlozMWE2NWxTcXlHSzRPUFBiX29jN1BHMVFlYVVaWkJmOGQzRzZRYk16SUx6U3ZzUlFZRGVCLWV6OF9YdTFPV2loRm1kS0E?oc=5)
+
+---
 
 ### [Flu, RSV, COVID-19, chickenpox cases up amid holiday travel](https://news.google.com/rss/articles/CBMie0FVX3lxTE42Z2FNc3ZaVnJqQmtQUl9UNWNCZ2dSNVJnWkpiclRoY2ZQdTJlRG9URm96b0hiVmNJbWFCV1pjNFZIcDhDTW9lR0hscTJqZFlQM3h4RTBZeWdyUHNCYWVtaldETlZJRFJNTEdTUXVTVmlzNjVSMEVkRTl0UQ?oc=5)
 
@@ -88,11 +96,51 @@ Source: [ABC7 WWSB](https://news.google.com/rss/articles/CBMiugFBVV95cUxNQnpwNG5
 
 ---
 
+### [Chickenpox On The Rise As FL Officials Push To End Vaccine Requirements](https://news.google.com/rss/articles/CBMilAFBVV95cUxQT01nTnFZLVVNZ2liel9hMUpXMU9pejg0dFlTS1ZUbi16bEIxVTNLLWg5YTlDSTNfTVBXZm1lZUhnZS04OUwyeDhRTVJtVFk3ckFVaXozZ0FVZFJWOVpGdXlUYTFQNExseWpGeE5DM21NQy1XOHkwdmF0azRYNzhjc1lDSkRzdlVsYWhCNXlaY2dyLXU40gG3AUFVX3lxTE8xa3ZtMjhXM2ZKdElON2xCOHoxdHN4ZVFJSFNXSUtrdzd2VmdXMjJtV0R5dFE4dHBHTjRlSUhZcW9XaWM5TWFaMUFsMUtIN1ROaTNpaXRfSm5aeHF0Tm1XS19GaVh3NzlfU0d5M2d4bEVQeVNGSEVDN19wY001WVFtbl9iemI0Rld3M042YWQ4MGY1SXlTNHJ0am9kSHVqc1lMdERtNWRnNm9oOW9XRk5KN2p6TXd3UQ?oc=5)
+
+2026-12-23
+
+Source: [Patch](https://news.google.com/rss/articles/CBMilAFBVV95cUxQT01nTnFZLVVNZ2liel9hMUpXMU9pejg0dFlTS1ZUbi16bEIxVTNLLWg5YTlDSTNfTVBXZm1lZUhnZS04OUwyeDhRTVJtVFk3ckFVaXozZ0FVZFJWOVpGdXlUYTFQNExseWpGeE5DM21NQy1XOHkwdmF0azRYNzhjc1lDSkRzdlVsYWhCNXlaY2dyLXU40gG3AUFVX3lxTE8xa3ZtMjhXM2ZKdElON2xCOHoxdHN4ZVFJSFNXSUtrdzd2VmdXMjJtV0R5dFE4dHBHTjRlSUhZcW9XaWM5TWFaMUFsMUtIN1ROaTNpaXRfSm5aeHF0Tm1XS19GaVh3NzlfU0d5M2d4bEVQeVNGSEVDN19wY001WVFtbl9iemI0Rld3M042YWQ4MGY1SXlTNHJ0am9kSHVqc1lMdERtNWRnNm9oOW9XRk5KN2p6TXd3UQ?oc=5)
+
+---
+
+### [Florida Chickenpox Cases Rise 14% as State Moves to Repeal Vaccine Requirement](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVGdBRndQckVwNFVsWGlCeEVhVGpUa19qVXVkMTRkNXpISk5ndzZzQXpHM2RZZGxoZm80TXA3RXAybEFMSXJlQW90Y29kaTRBZGExeEsxYmtCcXNWVkVsRzcweDdnWER6QWtVaHZ3Und5NE1KMGp0MGptNzVwbkpMWThpdE8yZnNpQlJIUTBqc2ZzRy1WdTJuNGxydW1DMDQ2QktlQmluVQ?oc=5)
+
+2026-12-23
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVGdBRndQckVwNFVsWGlCeEVhVGpUa19qVXVkMTRkNXpISk5ndzZzQXpHM2RZZGxoZm80TXA3RXAybEFMSXJlQW90Y29kaTRBZGExeEsxYmtCcXNWVkVsRzcweDdnWER6QWtVaHZ3Und5NE1KMGp0MGptNzVwbkpMWThpdE8yZnNpQlJIUTBqc2ZzRy1WdTJuNGxydW1DMDQ2QktlQmluVQ?oc=5)
+
+---
+
 ### [Chickenpox cases rise in Florida](https://news.google.com/rss/articles/CBMivgFBVV95cUxOLTRkX3ZlX1FqUk9SaWZsdUVUVWJhQ1IzZFRpdXM2cHBOenJTVV9RQ0RKTGRvUTFJUnRrYUpMRElaUEpwVUU2MnZwMTE2YWNRTjdrb2FRZjlBSWVPVUdNdDJLbGMyMEhqTE9lUHB3Qm9jdkF0VWFWZjNSLVdxelFaTkE2X2pKd01RMVRGSkR6cHo5WVVzd2ExSTYzanlPSGltTGVFYUVrNWw1QVNXY1gxMHNlZ3BDNG1fVzR6Nnd3?oc=5)
 
 2026-12-23
 
 Source: [yoursun.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxOLTRkX3ZlX1FqUk9SaWZsdUVUVWJhQ1IzZFRpdXM2cHBOenJTVV9RQ0RKTGRvUTFJUnRrYUpMRElaUEpwVUU2MnZwMTE2YWNRTjdrb2FRZjlBSWVPVUdNdDJLbGMyMEhqTE9lUHB3Qm9jdkF0VWFWZjNSLVdxelFaTkE2X2pKd01RMVRGSkR6cHo5WVVzd2ExSTYzanlPSGltTGVFYUVrNWw1QVNXY1gxMHNlZ3BDNG1fVzR6Nnd3?oc=5)
+
+---
+
+### [Chickenpox cases rise in Florida as state pushes to remove vaccine requirement](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN21xVnNqOFBJNURGS2VfR1lsV1U2NDhlVUhOQTc2QWRTeUg2bEFHSmZJZzREbTBPdnMtcUo3Rmh1bzlNd1RPZF9jMlVkSnlQcG82dzRoMkh6Q0I2VXBGbUFqY1RYVjdFQU54RTdJYm14YjIwQkI5Mmk3eE84ZzVHQnZxc3RTWUJa?oc=5)
+
+2026-12-22
+
+Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN21xVnNqOFBJNURGS2VfR1lsV1U2NDhlVUhOQTc2QWRTeUg2bEFHSmZJZzREbTBPdnMtcUo3Rmh1bzlNd1RPZF9jMlVkSnlQcG82dzRoMkh6Q0I2VXBGbUFqY1RYVjdFQU54RTdJYm14YjIwQkI5Mmk3eE84ZzVHQnZxc3RTWUJa?oc=5)
+
+---
+
+### [Chickenpox cases rise as state pushes vaccine requirement removal - NBC 6 South Florida](https://news.google.com/rss/articles/CBMirwFBVV95cUxQMEJEcFJxUHFJeEVuYU1pQy02WmltekdHQU5TM1BwSFRsbDlNZ0lNTXpJc1cxbzlGQURNZmJnM1Vpa29ZWXhVT2FhZ2ppbkFWT0hpZk92QVFYVk92d0tPNHdSVEd2dzJDX0pFZnYyUEkwX0wzdDVFNTVQd3NpaXBNZEZhX0xrLU83TjZiV19XOHZtR21WVGx3MUdGRTR0TnoyWjJpcFVPQnNQRDFGQk840gG3AUFVX3lxTE9iM0tWVkV3cEQ5cDk5YW9sM09pQlNjbGhvS2huRng4UE1MTjBXWGs2MUNtYl9CRzhnWklyWWk0ZU5wQlNCQ1BqM00tMURVdlVEMHNuZFM5MzRCaHhmczBsNzB4c2VDM3dDaEdkYVBRWFVEd2NXQURmSk83NUo2N2lBTEJlcFJOdDVDYTVpb2JKQTE0Qkxka051VE1NMVJwbG92bWNPYzBvVDEyb3FCNWk2MUlvckd5NA?oc=5)
+
+2026-12-22
+
+Source: [NBC 6 South Florida](https://news.google.com/rss/articles/CBMirwFBVV95cUxQMEJEcFJxUHFJeEVuYU1pQy02WmltekdHQU5TM1BwSFRsbDlNZ0lNTXpJc1cxbzlGQURNZmJnM1Vpa29ZWXhVT2FhZ2ppbkFWT0hpZk92QVFYVk92d0tPNHdSVEd2dzJDX0pFZnYyUEkwX0wzdDVFNTVQd3NpaXBNZEZhX0xrLU83TjZiV19XOHZtR21WVGx3MUdGRTR0TnoyWjJpcFVPQnNQRDFGQk840gG3AUFVX3lxTE9iM0tWVkV3cEQ5cDk5YW9sM09pQlNjbGhvS2huRng4UE1MTjBXWGs2MUNtYl9CRzhnWklyWWk0ZU5wQlNCQ1BqM00tMURVdlVEMHNuZFM5MzRCaHhmczBsNzB4c2VDM3dDaEdkYVBRWFVEd2NXQURmSk83NUo2N2lBTEJlcFJOdDVDYTVpb2JKQTE0Qkxka051VE1NMVJwbG92bWNPYzBvVDEyb3FCNWk2MUlvckd5NA?oc=5)
+
+---
+
+### [Miami chickenpox cases surge 50% as Florida pushes to repeal school vaccine requirement - CBS News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPeTluMXI5aHAtTklHQnNFajB6RG85amthSzF2Zk9xaC12WTAwenVsRW9ZbFdlVElXSFJ3UEtyOW1uSkJUM2NHbGlSWFkwbE9CZGhfOExNMU9UNlN2aFJLTU1keGFLTHpLbmVoaUktQ0VmaXJMYjdmN0lac0tuMjh0eks3Skd4aXV1MHRtajV4TDFMZnV0X1pZ?oc=5)
+
+2026-12-22
+
+Source: [CBS News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPeTluMXI5aHAtTklHQnNFajB6RG85amthSzF2Zk9xaC12WTAwenVsRW9ZbFdlVElXSFJ3UEtyOW1uSkJUM2NHbGlSWFkwbE9CZGhfOExNMU9UNlN2aFJLTU1keGFLTHpLbmVoaUktQ0VmaXJMYjdmN0lac0tuMjh0eks3Skd4aXV1MHRtajV4TDFMZnV0X1pZ?oc=5)
 
 ---
 

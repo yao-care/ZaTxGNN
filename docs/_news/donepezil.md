@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Donepezil. 8 predicted indications."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-27
 ---
 
 # Donepezil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Donepezil?">
-<strong>Donepezil</strong> currently has <strong>15 news articles</strong>, with 8 predicted indications.
+<strong>Donepezil</strong> currently has <strong>17 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <p><a href="{{ '/drugs/donepezil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (17)
+
+### [A Review Tracks Seven Decades of Tardive Movement Disorder Research](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ3hTNjk1RVZpM1FxSFEtb0Iwa1o0ZTFWcTdYVWFCRkQ1V2VUU0x1bUhBaDJHbjJJOUE5UkZrc3BPb3dhbzVyVW80aDh2Y0lQUThlazJnZUpVWkctcmF6QlY4elN6VF9UUGdoa0V3ck1Zazk1Rnp5WWJYWEdBN253X3hDekF4Nk0tamZqSG9MUU4tOGVTd1pN?oc=5)
+
+2026-12-24 <span class="news-indication-tag">movement disorder</span>
+
+<span class="news-basis">Link: “movement disorder” → predicted indication “extrapyramidal and movement disease” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ3hTNjk1RVZpM1FxSFEtb0Iwa1o0ZTFWcTdYVWFCRkQ1V2VUU0x1bUhBaDJHbjJJOUE5UkZrc3BPb3dhbzVyVW80aDh2Y0lQUThlazJnZUpVWkctcmF6QlY4elN6VF9UUGdoa0V3ck1Zazk1Rnp5WWJYWEdBN253X3hDekF4Nk0tamZqSG9MUU4tOGVTd1pN?oc=5)
+
+---
+
+### [Tardive Dyskinesia and Psychiatric Care: What To Know - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTjVmZDJ6ZlhBZkNaUlFJSjFNaUZVdHpNUld0TDNrQndNSTQyWlpZcDZDX0FQS2NrNGdBcGRQZUlLcko0ZGpzNGRPbU1rUG1xNDJoRUthTWRHV1RzNFoxYUwxWTNlcHVSb1VkeENvRGluQWtlU1F1MVNseVhJZnFrNlk5VzMxY1JIZ0FRNERGUWhyYlRJRDJBYk5n?oc=5)
+
+2026-12-22 <span class="news-indication-tag">tardive dyskinesia</span>
+
+<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
+
+Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTjVmZDJ6ZlhBZkNaUlFJSjFNaUZVdHpNUld0TDNrQndNSTQyWlpZcDZDX0FQS2NrNGdBcGRQZUlLcko0ZGpzNGRPbU1rUG1xNDJoRUthTWRHV1RzNFoxYUwxWTNlcHVSb1VkeENvRGluQWtlU1F1MVNseVhJZnFrNlk5VzMxY1JIZ0FRNERGUWhyYlRJRDJBYk5n?oc=5)
+
+---
 
 ### [Clinical Reasoning: A 55-Year-Old Woman With a Hyperkinetic Movement Disorder, External Ophthalmoplegia, and Myopathy - Neurology® Journals](https://news.google.com/rss/articles/CBMiakFVX3lxTE5POTZjTlRzUEJmNEdibUNsX1lyenFrdUtTLW1JWjlKclBldHEyS1RjazVUUF9fRklNWUlsclFMcTdCSTZ4YXBSTTBEN254RjNramZXd1V1NjZBcTJENTNWeWRNWWJaQTg4Vnc?oc=5)
 

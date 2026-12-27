@@ -37,6 +37,86 @@ This page combines the AI-predicted indications for Carbamazepine with the lates
 
 ## Related News (50)
 
+### [Ron DePinho Reviews 7 Key Articles Exploring Tumor Biology, Therapeutic Resistance and Precision Oncology](https://news.google.com/rss/articles/CBMidEFVX3lxTE1haWZidVFFZE1FTFRtYTVkMVlBQzVRU3luS3NUcEw5bi01eU9tWnBJWHpyMnhtWUJHUDdWdjFaUkxyNkhjMmdLRUJXX1M5RFVMUnZTcjBNQ0NwTVhBRDVidWYwdlN6Q1MzV2ZpWV8xWFpuRTdp?oc=5)
+
+2026-12-27 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMidEFVX3lxTE1haWZidVFFZE1FTFRtYTVkMVlBQzVRU3luS3NUcEw5bi01eU9tWnBJWHpyMnhtWUJHUDdWdjFaUkxyNkhjMmdLRUJXX1M5RFVMUnZTcjBNQ0NwTVhBRDVidWYwdlN6Q1MzV2ZpWV8xWFpuRTdp?oc=5)
+
+---
+
+### [Glioblastoma Review Maps Immune Niches Across Shifting Tumor Cell States](https://news.google.com/rss/articles/CBMingFBVV95cUxNcnZnNWRrbG9jTmZpZmNFaWtSNVdpcDJBamF3enpJQl9YYV9NX3FvUDJGdnVtMXpoUVZNNmowcmRHTUdoYWlJeDZPc3ZPa0dOOHRoMkNra3RucjNtWmRaOE1BXzlfVXY2OXFvQTFVeEdTSTZ2YXpqaTV4UnpGYmwtaVRQWklXNEM2UDJYNVJnY21EYzJFQjVsRjZLd3JmZw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxNcnZnNWRrbG9jTmZpZmNFaWtSNVdpcDJBamF3enpJQl9YYV9NX3FvUDJGdnVtMXpoUVZNNmowcmRHTUdoYWlJeDZPc3ZPa0dOOHRoMkNra3RucjNtWmRaOE1BXzlfVXY2OXFvQTFVeEdTSTZ2YXpqaTV4UnpGYmwtaVRQWklXNEM2UDJYNVJnY21EYzJFQjVsRjZLd3JmZw?oc=5)
+
+---
+
+### [Chef Jung Ji-sun's Twin Sister Battles Brain Tumor for Second Year](https://news.google.com/rss/articles/CBMijgFBVV95cUxQS1p0MHlKeGQ2RW1yYWFYRDV0VlJyQ2d3U3VHM3FWbWdnZVRXaE0zUFhfMDdFbjJjbnhVWV9nOU9LYS1KaUl1MnlnZE9qOUFkLU1XR3Y1WE01bUFEcUs5eS1nMXBRT21XSlgtOHdDNHlaQm9CUnAyNG1GMXhEek56X2pWT0UxX3RPRkdmR2Z3?oc=5)
+
+2026-12-27 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
+
+Source: [조선일보](https://news.google.com/rss/articles/CBMijgFBVV95cUxQS1p0MHlKeGQ2RW1yYWFYRDV0VlJyQ2d3U3VHM3FWbWdnZVRXaE0zUFhfMDdFbjJjbnhVWV9nOU9LYS1KaUl1MnlnZE9qOUFkLU1XR3Y1WE01bUFEcUs5eS1nMXBRT21XSlgtOHdDNHlaQm9CUnAyNG1GMXhEek56X2pWT0UxX3RPRkdmR2Z3?oc=5)
+
+---
+
+### [Chef Jung Ji-sun shares twin sister’s ongoing brain tumor battle](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdDZHRHQwOE16WklBZFAwWjl5RlhHTzJmVXRkdkFoSGlsNnhpSFFoQXQ0aVk0Mnc0MUhwN0NrUTlvREk2azR0aEotUkEwcTNJaGZJMzE4cVNva1M4ZTh5em1ZeE5ENGhtTndiT3piZUUzU2lHb2tXeFo0SWZib1ktOFpsUlF1LS010gGcAUFVX3lxTFA3WEVwM3RaWVlUTDVsOTNWemItZHlkb0NMbzJIRTlRdjVvcGtOcFprS3VRVkM1QW1tYThwTmF4anVDLWlUNWR4RXBCb1VOV2xBaFd6ZzBUdVlVbmJ3MkZuV2hmWHpJQnBHTkFoeFhaOTREOGc1UEdVcl9NWlVXV3NYV2c2M1JXOFBhVU5tY3JzVk9rXzBjSWxPWDQyeg?oc=5)
+
+2026-12-26 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
+
+Source: [Chosunbiz](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdDZHRHQwOE16WklBZFAwWjl5RlhHTzJmVXRkdkFoSGlsNnhpSFFoQXQ0aVk0Mnc0MUhwN0NrUTlvREk2azR0aEotUkEwcTNJaGZJMzE4cVNva1M4ZTh5em1ZeE5ENGhtTndiT3piZUUzU2lHb2tXeFo0SWZib1ktOFpsUlF1LS010gGcAUFVX3lxTFA3WEVwM3RaWVlUTDVsOTNWemItZHlkb0NMbzJIRTlRdjVvcGtOcFprS3VRVkM1QW1tYThwTmF4anVDLWlUNWR4RXBCb1VOV2xBaFd6ZzBUdVlVbmJ3MkZuV2hmWHpJQnBHTkFoeFhaOTREOGc1UEdVcl9NWlVXV3NYV2c2M1JXOFBhVU5tY3JzVk9rXzBjSWxPWDQyeg?oc=5)
+
+---
+
+### [17-Year-Old Boy Diagnosed with Extremely Rare Cancer After Getting a Headache on Fiji Vacation with Family](https://news.google.com/rss/articles/CBMirAFBVV95cUxPS2JBLWRvUHVHcHlGdURxOUFYcy1GVnhJY0ZtS1lBUmkyS0N3YmlfMDJILWNmX000bktWZGJRZGRodXFCdndkUlM2b1BUbExZdjBBR0Z0aTZlb0k5VHh4aGNLMEJNeUI2SGJZTmFRdHRTUEM4VktBZE9qMmVVSXVMZkdXbVpUQmcxVmlkQ0J1WnpUN0oyQlBQUTNadkhoZ3c3Qm9pbkNITzJzS3pT?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
+
+Source: [People.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxPS2JBLWRvUHVHcHlGdURxOUFYcy1GVnhJY0ZtS1lBUmkyS0N3YmlfMDJILWNmX000bktWZGJRZGRodXFCdndkUlM2b1BUbExZdjBBR0Z0aTZlb0k5VHh4aGNLMEJNeUI2SGJZTmFRdHRTUEM4VktBZE9qMmVVSXVMZkdXbVpUQmcxVmlkQ0J1WnpUN0oyQlBQUTNadkhoZ3c3Qm9pbkNITzJzS3pT?oc=5)
+
+---
+
+### [Rare Prostate Stromal Tumor Remained Unclassified After a Decade](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMTBSSU1QRUY5LTZFa3hWT3FOYWJJcjE1bS14S0pmSm11U05SX2tZVnZOMW5vTVd4NG95YWVfNjdON1AtUy1nSXBSSkQ2LWdnbmlrSEVvZ0kzY2VhVXBCQ3ctNEJ0MXBidm5VX1dwUlNtZVNZZ0NoaFJRWEQ5VVJ4bnBNUVhsMUpSZFZjWGV1Y3JRN3M?oc=5)
+
+2026-12-26 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxQMTBSSU1QRUY5LTZFa3hWT3FOYWJJcjE1bS14S0pmSm11U05SX2tZVnZOMW5vTVd4NG95YWVfNjdON1AtUy1nSXBSSkQ2LWdnbmlrSEVvZ0kzY2VhVXBCQ3ctNEJ0MXBidm5VX1dwUlNtZVNZZ0NoaFJRWEQ5VVJ4bnBNUVhsMUpSZFZjWGV1Y3JRN3M?oc=5)
+
+---
+
+### [Integrated Planning Linked to Better Outcomes in CPA Tumor Surgery](https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFRyNEVybFo1enRJZVZXcFBKS3JvUWlTTHdSVU50bnVMbVB3LTNTcTZXRzJ4Z1FvYm1yVEhKbU5GalNjbXF6WGtqN2doanNyNEdjalZmbWNLaWc3NFp0cGt6X0ZMME1YdlVqelZuYVU4T3U1WDU5bEN0S2VUN0xscXFoZXdWV01kODFxd1UzSTRvajYyWnc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFRyNEVybFo1enRJZVZXcFBKS3JvUWlTTHdSVU50bnVMbVB3LTNTcTZXRzJ4Z1FvYm1yVEhKbU5GalNjbXF6WGtqN2doanNyNEdjalZmbWNLaWc3NFp0cGt6X0ZMME1YdlVqelZuYVU4T3U1WDU5bEN0S2VUN0xscXFoZXdWV01kODFxd1UzSTRvajYyWnc?oc=5)
+
+---
+
+### [Arun Verma: Tumor Whole-Genome Sequencing Directly Changes Treatment in 41% of Solid Cancer](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DQWVWa0l1QlhsekJYS3FNMUI2N1JsVmdGdVFadUQ3SjFpUS1yOEc2eThmZDllYmVWU2FOU0Vra0p5SFVmXzNkNEFHdG5xbnVONGpQMTJFeGdaeWI5bFFZM1RPamQwTU5BWE9yVA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMibEFVX3lxTE5DQWVWa0l1QlhsekJYS3FNMUI2N1JsVmdGdVFadUQ3SjFpUS1yOEc2eThmZDllYmVWU2FOU0Vra0p5SFVmXzNkNEFHdG5xbnVONGpQMTJFeGdaeWI5bFFZM1RPamQwTU5BWE9yVA?oc=5)
+
+---
+
 ### [GLP-1s Linked to Fewer Heart Failure Events in Cancer Survivors - Diabetes In Control](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWdEblFscjUzd3BsTFNSVUVlWGxXQlJOcDhTYmJCRGVQN1Q5Z1dadWh6WE5kNnlLdENnM0gxZTJaaTlHSi13Y2dMR004Z1JCNlU0V3d0WlF6Vi1sYmVKUWdxVklvRDZBeGZRcGJQTU9OaXB0RElCMVByWXpLU0dxZGwxZmdteHVVWTlrSGhjeEQ4dw?oc=5)
 
 2026-12-26 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart failure</span>
@@ -44,6 +124,16 @@ This page combines the AI-predicted indications for Carbamazepine with the lates
 <span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
 
 Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWdEblFscjUzd3BsTFNSVUVlWGxXQlJOcDhTYmJCRGVQN1Q5Z1dadWh6WE5kNnlLdENnM0gxZTJaaTlHSi13Y2dMR004Z1JCNlU0V3d0WlF6Vi1sYmVKUWdxVklvRDZBeGZRcGJQTU9OaXB0RElCMVByWXpLU0dxZGwxZmdteHVVWTlrSGhjeEQ4dw?oc=5)
+
+---
+
+### [Alisa Dietl: Advancing CAR T-Cell Therapy Through Organoid-Based Tumor Models at ImmunÕ 2026](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EOFlKYmFiR2hWMUdtTUhWYXg5dWZyTkxDRG9BQ1BaMndNTy1QQkhBMmw2ZnhYZGFicjhGWnI1djNZTHFRVHkyUzdIQ3BnNmc0SnFKdjJB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Link: “tumor” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
+
+Source: [Oncodaily](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EOFlKYmFiR2hWMUdtTUhWYXg5dWZyTkxDRG9BQ1BaMndNTy1QQkhBMmw2ZnhYZGFicjhGWnI1djNZTHFRVHkyUzdIQ3BnNmc0SnFKdjJB?oc=5)
 
 ---
 
@@ -74,6 +164,16 @@ Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMioAFBVV95cU
 <span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
 
 Source: [Peradaban.id](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHNTdRT2xoZ2pYNjZ5TDVnMEFvOWZBZHk1WmRCQU9IZEFMemJMWmhVaEU0bUZoWFlTZFRkQ2NaNjU4NzZ5eTlOdEJGd0hHdHNlQ0xxZVRWNUdhMHJsR0l6OQ?oc=5) · [cwibc.co.id](https://news.google.com/rss/articles/CBMiakFVX3lxTE9lYmV2U2Vwal9tRkw1S0dXN1dSNGlwUWFsY1g2bEhVSFFCSkJHRHdBUW1CQ0NjV2o3ZVhoSzEzNmFfbjlVa2NYbFlwRllQZnExaGtsaHp5SmNJN05ZczAwR0NCLVRLWXZBVEE?oc=5)
+
+---
+
+### [Cancer Review Proposes Balancing Tumor Metabolism With Host Reserves](https://news.google.com/rss/articles/CBMimAFBVV95cUxQLWo5QXFxb0U0QXRMTFp2aUZyV2EzUERfUXlBZWJZNmNTNUZMSzFlcEpWZ1JBTXdHTjQ1TmN5VzVlNFpoQU9EMDlsOWpEWWtOMy1RZ1puWXo0bm8yNzN6VUpnMGxhSk14ekxUZzBTc19NcjZ0bGg4aHlEd3huMHlRY21SbTh1UGxLVTFKQThVTG9mbkk3VXdSdQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQLWo5QXFxb0U0QXRMTFp2aUZyV2EzUERfUXlBZWJZNmNTNUZMSzFlcEpWZ1JBTXdHTjQ1TmN5VzVlNFpoQU9EMDlsOWpEWWtOMy1RZ1puWXo0bm8yNzN6VUpnMGxhSk14ekxUZzBTc19NcjZ0bGg4aHlEd3huMHlRY21SbTh1UGxLVTFKQThVTG9mbkk3VXdSdQ?oc=5)
 
 ---
 
@@ -434,106 +534,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMid0FVX3lxTFBKYS1ULVZ
 <span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
 
 Source: [Nine.com.au](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVmw2T1ZrbzJGdFRhanBMTC1tMVVZUEZZcWxKeGp0UVNlUkJfeHE0T2xiTHRMLThxbFNMN19tOXA0Y1dhZExOMEZVa1dmTjFuSWt5RzNld0ViUy16QUZicVh0QTI5dDJnV3JoNUZ5RTdkTkpxLUpWU29zYnhzb3d6U1lMTUZ6dnJtb1V6YXdQaWRGSFYxM3Noa3gzMG1zWGJBVzZZTzFPSFFDMHFnN3l6Zmt0OUJXeHNrSkh2dXhNS0ZIT3h0cXNsZ1R1R1ZzOUFuaTAxUDB5ZWp1ZEU?oc=5)
-
----
-
-### [Eosinophil-Rich Primary Cutaneous Anaplastic Large Cell Lymphoma With a CD8+ Phenotype Mimicking Pyoderma Gangrenosum: A Diagnostic Challenge Due to Obscured CD30+ Tumor Cells](https://news.google.com/rss/articles/CBMitgJBVV95cUxNQ3ZRckdkNVpLSHBNRzVZWnh6ZEhiNTQyRlJ5cENnNWIwRzFBZ1NuZFVFWjQ0RnhReVFwN2hlLTFzdi1JNUJEcm84M21GbW9xNG9rODV2cE9Icm0tbzFjLW95WWJ2S2l2b1NKc3o3ckV4MEl1ZmoyWUdoM2R3YXdJMFpfZkx5X3ZobzFrZnRuOFM5MEQzb1d4SUg1TE5aU093bkEzdWpGYTl5QnRwYmxnTHFWWmRDTXlmT0h6aVlYeUZFVHNJaFMxQlZvWjVqZDNrSDIzTmxpdDlCSDFZNm5ZUGE0OXpENXhuaC1OZTFiZ2ZuSTVDRHRfOVA5dUY1NUdBODVPWTA1WTNQRGN0YUFsSzdxQnBOdThQbGhwUU9ocHFEb0lzQWtRU09PckQ5TFkyODJnSE53?oc=5)
-
-2026-12-24 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxNQ3ZRckdkNVpLSHBNRzVZWnh6ZEhiNTQyRlJ5cENnNWIwRzFBZ1NuZFVFWjQ0RnhReVFwN2hlLTFzdi1JNUJEcm84M21GbW9xNG9rODV2cE9Icm0tbzFjLW95WWJ2S2l2b1NKc3o3ckV4MEl1ZmoyWUdoM2R3YXdJMFpfZkx5X3ZobzFrZnRuOFM5MEQzb1d4SUg1TE5aU093bkEzdWpGYTl5QnRwYmxnTHFWWmRDTXlmT0h6aVlYeUZFVHNJaFMxQlZvWjVqZDNrSDIzTmxpdDlCSDFZNm5ZUGE0OXpENXhuaC1OZTFiZ2ZuSTVDRHRfOVA5dUY1NUdBODVPWTA1WTNQRGN0YUFsSzdxQnBOdThQbGhwUU9ocHFEb0lzQWtRU09PckQ5TFkyODJnSE53?oc=5)
-
----
-
-### [Human Papillomavirus (HPV) is widely known for its connection with cervical cancer, but its health impact goes far](https://news.google.com/rss/articles/CBMilAFBVV95cUxQZVU5M2lMdk1QMHhyQTMxVnZuMS02b21ERDVvaEd3Yjd3VFJGanVEMm5UYkQtRmk3Z0ZVNmhySzhmNEJHVEg3VXQ2d2NBd0ZFX0lpSkk5eFRFYXJ3OW1ieGhna3Z5NERabmlxOEtXOWpoNkVfRENZMHoyRUlOVG1QQUhMalhvZ01FdzBXbkZvM1BucXZq?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
-
-Source: [theopenpress.in](https://news.google.com/rss/articles/CBMilAFBVV95cUxQZVU5M2lMdk1QMHhyQTMxVnZuMS02b21ERDVvaEd3Yjd3VFJGanVEMm5UYkQtRmk3Z0ZVNmhySzhmNEJHVEg3VXQ2d2NBd0ZFX0lpSkk5eFRFYXJ3OW1ieGhna3Z5NERabmlxOEtXOWpoNkVfRENZMHoyRUlOVG1QQUhMalhvZ01FdzBXbkZvM1BucXZq?oc=5)
-
----
-
-### [Taking on the challenge of developing oral cancer vaccines](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBc2Q5ck5vT2ZVMTFwWmliamVyU2xveEpEOUpmUGp6OXFXY0pZTnR4cExmMVBkSlFXNHltMUNjQlpLT01LOThmdERNWUQxSlhxUU5hZEJTcURiSVRP?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBc2Q5ck5vT2ZVMTFwWmliamVyU2xveEpEOUpmUGp6OXFXY0pZTnR4cExmMVBkSlFXNHltMUNjQlpLT01LOThmdERNWUQxSlhxUU5hZEJTcURiSVRP?oc=5)
-
----
-
-### [HPV isn’t just a cervical cancer virus: Doctors explain what else the virus can affect - The Times of India](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPLU1oZlNZZHVwNXMyZDB1eHVNMHhTMzFLanFjTmZZalJTUmtEWVgyenhIVDJhaWVrZ3gwMDU0RUNfM3lpdHN1ZFN3YXpudVZBVi1jaFRkSmJYR09CMTZyWTdCVmNfc1AtS1M3RXIxNE0teDRPRkZYczd6WHltWnVpNG91WGtJZDhyaHJELTJWVDNwM2FQSXVtOWpxVEJGTGxtazY0R3RyWmlIanVrSDBVLXRsTThLTUJFaGdhb21tem5BQjBQVVhwcnFYN1ZxVzBDQWlMVXBIM3RwN3JxRWdSNDR3NUpfaFlY?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPLU1oZlNZZHVwNXMyZDB1eHVNMHhTMzFLanFjTmZZalJTUmtEWVgyenhIVDJhaWVrZ3gwMDU0RUNfM3lpdHN1ZFN3YXpudVZBVi1jaFRkSmJYR09CMTZyWTdCVmNfc1AtS1M3RXIxNE0teDRPRkZYczd6WHltWnVpNG91WGtJZDhyaHJELTJWVDNwM2FQSXVtOWpxVEJGTGxtazY0R3RyWmlIanVrSDBVLXRsTThLTUJFaGdhb21tem5BQjBQVVhwcnFYN1ZxVzBDQWlMVXBIM3RwN3JxRWdSNDR3NUpfaFlY?oc=5)
-
----
-
-### [Cancer Pain Management Helped Dallas Man Live Life on His Own Terms - North Dallas Gazette](https://news.google.com/rss/articles/CBMirwFBVV95cUxPY2ZZSExlSXE3ZDBGdngybTFxTWFQZVVDZUxETndwal9RR2x0YlZxVUhpRmVlQ3BiM09uMjItNGFNbXZOaWlLRDE1WXJTVG5ockdXT1JlV1lGYWdidXI3d19IWTlIZVpSd3h1Y0MzUzQtUktobDhaVy1aMWNFcFdJTkxXazJIeEhrNmxQQk44UGxsLXJzYUQzaGh2dmRCQmozU0R2YUpLTU4tcXpvbGxn?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
-
-Source: [North Dallas Gazette](https://news.google.com/rss/articles/CBMirwFBVV95cUxPY2ZZSExlSXE3ZDBGdngybTFxTWFQZVVDZUxETndwal9RR2x0YlZxVUhpRmVlQ3BiM09uMjItNGFNbXZOaWlLRDE1WXJTVG5ockdXT1JlV1lGYWdidXI3d19IWTlIZVpSd3h1Y0MzUzQtUktobDhaVy1aMWNFcFdJTkxXazJIeEhrNmxQQk44UGxsLXJzYUQzaGh2dmRCQmozU0R2YUpLTU4tcXpvbGxn?oc=5)
-
----
-
-### [New vaccine shows promise in protecting against stomach cancer](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5maGlqYTlSMU9IXzFfRGRLa1BHQmhreWs5Q3I0RFZkd09oU3hGSXlGSnZuSXY4eHRnVUkwdklZdDZnVC1wRTVwYWJFbDlXU2dvQWNfRllvdDFFeHJ2?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5maGlqYTlSMU9IXzFfRGRLa1BHQmhreWs5Q3I0RFZkd09oU3hGSXlGSnZuSXY4eHRnVUkwdklZdDZnVC1wRTVwYWJFbDlXU2dvQWNfRllvdDFFeHJ2?oc=5)
-
----
-
-### [New vaccine shows promis results against stomach cancer - Göteborgs universitet](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcEhXU3NTSEx6cUk5UXRaZ0hOUFhEY2JCdzJQbVZmS0RBZWJJaDF1Q0xUeDV1ajhjWU9aQXdqSXQzRGlrenhrTFFWczhrblJ1T1owczhwTDZZbno0eENsZXJNUmp2cXozT2pBYk5PVzAzZFV4Z2xXbExnRlFONGQ0MFp0M3ZEejRo?oc=5)
-
-2026-12-24 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
-
-Source: [Göteborgs universitet](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcEhXU3NTSEx6cUk5UXRaZ0hOUFhEY2JCdzJQbVZmS0RBZWJJaDF1Q0xUeDV1ajhjWU9aQXdqSXQzRGlrenhrTFFWczhrblJ1T1owczhwTDZZbno0eENsZXJNUmp2cXozT2pBYk5PVzAzZFV4Z2xXbExnRlFONGQ0MFp0M3ZEejRo?oc=5)
-
----
-
-### [Citius Oncology Posts $9.2 Million FY2026 Revenue and $52.8 Million Net Loss](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdUdWUWlKdHIwU3ZuU3RvcW5mMG1ma09UckR1MWhsSU1OQXR1MGwtTTBGWUZ2RDFMYmZweEpjM01uTHh5MTQ1Y2tfcjdNc3BpNk5BUEtxejRjbzFtekxaZDZISzhlWUQ5Qm1LUkNqVkxKU0dFVEpaTFdhaFJHVHh6eXJ0VzVEd0tQTjZIN0pwOFhnNmNZbjMyYzdQb1BwOER5OWY1ME44YjF4OUIxSVRkNmlEaUtiNnlvWTdqcDV2RWhQMmlfX0hLQzczMDV1OTJhc2c?oc=5)
-
-2026-12-23 <span class="news-indication-tag">oncology</span>
-
-<span class="news-basis">Link: “oncology” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdUdWUWlKdHIwU3ZuU3RvcW5mMG1ma09UckR1MWhsSU1OQXR1MGwtTTBGWUZ2RDFMYmZweEpjM01uTHh5MTQ1Y2tfcjdNc3BpNk5BUEtxejRjbzFtekxaZDZISzhlWUQ5Qm1LUkNqVkxKU0dFVEpaTFdhaFJHVHh6eXJ0VzVEd0tQTjZIN0pwOFhnNmNZbjMyYzdQb1BwOER5OWY1ME44YjF4OUIxSVRkNmlEaUtiNnlvWTdqcDV2RWhQMmlfX0hLQzczMDV1OTJhc2c?oc=5)
-
----
-
-### [Former Premier League goalkeeper Russell Hoult dies aged 54 after cancer battle - Manchester Evening News](https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlNweW0zblhGVk5Cck1oM2lPbDZmMGJDUjUxMmNVRjlFcFI5bzdPWndGaGM1TmN1S0dSVnNqemp0LXlyY19HbXBJejhDalY0S1VsNE9YWkwwYngwYTZUSkI2UldCa3lRczFfdjhSYU5iZXJaWDQ1MWY4Tm04M3hpeHA5NFhKSWlwWnB3cWtYbDB5bnFVTDcxQ0M4dzlsUnBTVUsxT9IBqgFBVV95cUxPellDQUZ0MWJhY19udXJxNGxnTG5aT3ZKTVFUWFZGNnBHazBkMW5tclN1VlVBQ1hNYmhtTTkyTTVpZ216RWZtZXlYb3RvaUFZeXE0T21EUFNseVNkN0xicjY3eVpCdWhMcU9aQUdGZ1dnSFBSWjRlejJzemJEbEFoOEJPaDItZlpKdEpXU3ZDaW5kb0NhVTcwYWVTUHd1ZzdCVVJ0SGY0c1VCUQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
-
-Source: [Manchester Evening News](https://news.google.com/rss/articles/CBMipAFBVV95cUxOUlNweW0zblhGVk5Cck1oM2lPbDZmMGJDUjUxMmNVRjlFcFI5bzdPWndGaGM1TmN1S0dSVnNqemp0LXlyY19HbXBJejhDalY0S1VsNE9YWkwwYngwYTZUSkI2UldCa3lRczFfdjhSYU5iZXJaWDQ1MWY4Tm04M3hpeHA5NFhKSWlwWnB3cWtYbDB5bnFVTDcxQ0M4dzlsUnBTVUsxT9IBqgFBVV95cUxPellDQUZ0MWJhY19udXJxNGxnTG5aT3ZKTVFUWFZGNnBHazBkMW5tclN1VlVBQ1hNYmhtTTkyTTVpZ216RWZtZXlYb3RvaUFZeXE0T21EUFNseVNkN0xicjY3eVpCdWhMcU9aQUdGZ1dnSFBSWjRlejJzemJEbEFoOEJPaDItZlpKdEpXU3ZDaW5kb0NhVTcwYWVTUHd1ZzdCVVJ0SGY0c1VCUQ?oc=5)
-
----
-
-### [Ewing sarcoma cancer concerns in Riverside County - FOX 11 Los Angeles](https://news.google.com/rss/articles/CBMiXEFVX3lxTE92Q1ZkNGVodHZFbHJvSW1uRng2T3kwd1d5NmVfNVpudUw0dDg5bTlFY3hsbXFCZDBUT2g3bE1HclJpQl9VWHdLQ0lveWVXNS1wMzNxeFpRUE41T1J10gFiQVVfeXFMTjJjTFZxdC0zWk9XaU9fM1Vfam93Yk5ZSGdrb3RhdFpNMkd4V1ZFa0VZSjZVT3FzSzRWVFplT0hzU0tqbzM2NWhzblNCUTFxemRUaG5odzYwTkp2d3ZZLUZ4TkE?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ewing sarcoma</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
-
-Source: [FOX 11 Los Angeles](https://news.google.com/rss/articles/CBMiXEFVX3lxTE92Q1ZkNGVodHZFbHJvSW1uRng2T3kwd1d5NmVfNVpudUw0dDg5bTlFY3hsbXFCZDBUT2g3bE1HclJpQl9VWHdLQ0lveWVXNS1wMzNxeFpRUE41T1J10gFiQVVfeXFMTjJjTFZxdC0zWk9XaU9fM1Vfam93Yk5ZSGdrb3RhdFpNMkd4V1ZFa0VZSjZVT3FzSzRWVFplT0hzU0tqbzM2NWhzblNCUTFxemRUaG5odzYwTkp2d3ZZLUZ4TkE?oc=5)
 
 ---
 

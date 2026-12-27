@@ -25,7 +25,7 @@
     {
       "url": "/news/chickenpox/",
       "title": "chickenpox News",
-      "count": 35
+      "count": 41
     },
     {
       "url": "/news/common-wart/",
@@ -186,12 +186,12 @@
     {
       "url": "/news/amylmetacresol/",
       "title": "Amylmetacresol News",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/uveitis/",
       "title": "uveitis News",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -492,7 +492,7 @@
     {
       "url": "/news/caffeine/",
       "title": "Caffeine News",
-      "count": 41
+      "count": 42
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -508,6 +508,11 @@
       "url": "/news/trigeminal-autonomic-cephalalgia/",
       "title": "cluster headache (trigeminal autonomic cephalalgia) News",
       "count": 4
+    },
+    {
+      "url": "/news/vein-disease/",
+      "title": "vein disease News",
+      "count": 1
     }
   ],
   "/drugs/calcifediol/": [
@@ -598,7 +603,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -725,7 +730,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 17
+      "count": 21
     },
     {
       "url": "/news/trichotillomania/",
@@ -849,7 +854,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -1267,7 +1272,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -1297,17 +1302,17 @@
     {
       "url": "/news/donepezil/",
       "title": "Donepezil News",
-      "count": 15
+      "count": 17
     },
     {
       "url": "/news/lingual-facial-buccal-dyskinesia/",
       "title": "tardive dyskinesia (lingual-facial-buccal dyskinesia) News",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/extrapyramidal-and-movement-disease/",
       "title": "movement disorder (extrapyramidal and movement disease) News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/psychogenic-movement-disorders/",
@@ -1553,7 +1558,7 @@
     {
       "url": "/news/chickenpox/",
       "title": "chickenpox News",
-      "count": 35
+      "count": 41
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -1604,12 +1609,12 @@
     {
       "url": "/news/fentanyl/",
       "title": "Fentanyl News",
-      "count": 18
+      "count": 22
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 17
+      "count": 21
     }
   ],
   "/drugs/finasteride/": [
@@ -2340,7 +2345,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 17
+      "count": 21
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -2737,7 +2742,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 17
+      "count": 21
     },
     {
       "url": "/news/fibromyalgia/",
@@ -3271,12 +3276,12 @@
     {
       "url": "/news/tocilizumab/",
       "title": "Tocilizumab News",
-      "count": 18
+      "count": 17
     },
     {
       "url": "/news/ankylosing-spondylitis/",
       "title": "axial spondyloarthritis (ankylosing spondylitis) News",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/tramadol/": [
@@ -3320,14 +3325,14 @@
       "count": 30
     },
     {
-      "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
-      "title": "SCAD (idiopathic spontaneous coronary artery dissection) News",
+      "url": "/news/vascular-disease/",
+      "title": "vascular disease News",
       "count": 9
     },
     {
-      "url": "/news/vascular-disease/",
-      "title": "vascular disease News",
-      "count": 7
+      "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
+      "title": "SCAD (idiopathic spontaneous coronary artery dissection) News",
+      "count": 9
     },
     {
       "url": "/news/blue-toe-syndrome/",
@@ -3571,7 +3576,7 @@
     {
       "url": "/news/pulmonary-embolism/",
       "title": "pulmonary embolism News",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/zidovudine/": [

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Famciclovir. 9 predicted indications."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Famciclovir News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 </div>
 
 ## Related News (50)
+
+### [Chickenpox cases rise as state pushes vaccine requirement removal - Mid Florida Newspapers](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZEp0ZklwX1NWY2FaR1l5dk9mclhuUkt1dzZTWllRck9XQzRRWVlIckQ4ZHpsSTJjOVU2a1FXT0E0cERhdXlhbWJuR1ZCQk92OFl1bWlwMVJTRzByMWlvcEZUZlNWT2wwTDk3MlZPcXNXMmszUE9WeDR3WXltMzZSeVhMd0tOZ1JtMnA4MjhlbG90dm1NZGQzdThMRmJvSHgyX0hOcW1SdjBLY0tPMWVUSUlVUWpjNGpyYlozMWE2NWxTcXlHSzRPUFBiX29jN1BHMVFlYVVaWkJmOGQzRzZRYk16SUx6U3ZzUlFZRGVCLWV6OF9YdTFPV2loRm1kS0E?oc=5)
+
+2026-12-26 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [Mid Florida Newspapers](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZEp0ZklwX1NWY2FaR1l5dk9mclhuUkt1dzZTWllRck9XQzRRWVlIckQ4ZHpsSTJjOVU2a1FXT0E0cERhdXlhbWJuR1ZCQk92OFl1bWlwMVJTRzByMWlvcEZUZlNWT2wwTDk3MlZPcXNXMmszUE9WeDR3WXltMzZSeVhMd0tOZ1JtMnA4MjhlbG90dm1NZGQzdThMRmJvSHgyX0hOcW1SdjBLY0tPMWVUSUlVUWpjNGpyYlozMWE2NWxTcXlHSzRPUFBiX29jN1BHMVFlYVVaWkJmOGQzRzZRYk16SUx6U3ZzUlFZRGVCLWV6OF9YdTFPV2loRm1kS0E?oc=5)
+
+---
 
 ### [Flu, RSV, COVID-19, chickenpox cases up amid holiday travel](https://news.google.com/rss/articles/CBMie0FVX3lxTE42Z2FNc3ZaVnJqQmtQUl9UNWNCZ2dSNVJnWkpiclRoY2ZQdTJlRG9URm96b0hiVmNJbWFCV1pjNFZIcDhDTW9lR0hscTJqZFlQM3h4RTBZeWdyUHNCYWVtaldETlZJRFJNTEdTUXVTVmlzNjVSMEVkRTl0UQ?oc=5)
 
@@ -103,6 +113,16 @@ Source: [ABC7 WWSB](https://news.google.com/rss/articles/CBMiugFBVV95cUxNQnpwNG5
 
 ---
 
+### [Chickenpox On The Rise As FL Officials Push To End Vaccine Requirements](https://news.google.com/rss/articles/CBMilAFBVV95cUxQT01nTnFZLVVNZ2liel9hMUpXMU9pejg0dFlTS1ZUbi16bEIxVTNLLWg5YTlDSTNfTVBXZm1lZUhnZS04OUwyeDhRTVJtVFk3ckFVaXozZ0FVZFJWOVpGdXlUYTFQNExseWpGeE5DM21NQy1XOHkwdmF0azRYNzhjc1lDSkRzdlVsYWhCNXlaY2dyLXU40gG3AUFVX3lxTE8xa3ZtMjhXM2ZKdElON2xCOHoxdHN4ZVFJSFNXSUtrdzd2VmdXMjJtV0R5dFE4dHBHTjRlSUhZcW9XaWM5TWFaMUFsMUtIN1ROaTNpaXRfSm5aeHF0Tm1XS19GaVh3NzlfU0d5M2d4bEVQeVNGSEVDN19wY001WVFtbl9iemI0Rld3M042YWQ4MGY1SXlTNHJ0am9kSHVqc1lMdERtNWRnNm9oOW9XRk5KN2p6TXd3UQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [Patch](https://news.google.com/rss/articles/CBMilAFBVV95cUxQT01nTnFZLVVNZ2liel9hMUpXMU9pejg0dFlTS1ZUbi16bEIxVTNLLWg5YTlDSTNfTVBXZm1lZUhnZS04OUwyeDhRTVJtVFk3ckFVaXozZ0FVZFJWOVpGdXlUYTFQNExseWpGeE5DM21NQy1XOHkwdmF0azRYNzhjc1lDSkRzdlVsYWhCNXlaY2dyLXU40gG3AUFVX3lxTE8xa3ZtMjhXM2ZKdElON2xCOHoxdHN4ZVFJSFNXSUtrdzd2VmdXMjJtV0R5dFE4dHBHTjRlSUhZcW9XaWM5TWFaMUFsMUtIN1ROaTNpaXRfSm5aeHF0Tm1XS19GaVh3NzlfU0d5M2d4bEVQeVNGSEVDN19wY001WVFtbl9iemI0Rld3M042YWQ4MGY1SXlTNHJ0am9kSHVqc1lMdERtNWRnNm9oOW9XRk5KN2p6TXd3UQ?oc=5)
+
+---
+
 ### [Pleural Mesothelioma: How Asbestos Exposure Affects the Lining of the Lungs - Out South Florida](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcDl1LVpwdEdrTG93Q0lWWE4wOUp4QUlCLWQxQzloeFRLalBzN05lSktOa0F0MGlWN1NhLUNaWnFsMTNUSFlPLTJhRlNvd1JlVTkxeGt1NXlCcGw5aEJuVDJVckh5dE91akN5SjhRbGhyNzdnY0JaZ2RfZHdBY0JPeDNNaktLaU9RTFh2d0JIOHRoUWFBUndnaFhOUFE1cVU5d1NQYmY0VWFDaW45S3c?oc=5)
 
 2026-12-23 <span class="news-indication-tag">pleural mesothelioma</span>
@@ -113,6 +133,16 @@ Source: [Out South Florida](https://news.google.com/rss/articles/CBMirgFBVV95cUx
 
 ---
 
+### [Florida Chickenpox Cases Rise 14% as State Moves to Repeal Vaccine Requirement](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVGdBRndQckVwNFVsWGlCeEVhVGpUa19qVXVkMTRkNXpISk5ndzZzQXpHM2RZZGxoZm80TXA3RXAybEFMSXJlQW90Y29kaTRBZGExeEsxYmtCcXNWVkVsRzcweDdnWER6QWtVaHZ3Und5NE1KMGp0MGptNzVwbkpMWThpdE8yZnNpQlJIUTBqc2ZzRy1WdTJuNGxydW1DMDQ2QktlQmluVQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVGdBRndQckVwNFVsWGlCeEVhVGpUa19qVXVkMTRkNXpISk5ndzZzQXpHM2RZZGxoZm80TXA3RXAybEFMSXJlQW90Y29kaTRBZGExeEsxYmtCcXNWVkVsRzcweDdnWER6QWtVaHZ3Und5NE1KMGp0MGptNzVwbkpMWThpdE8yZnNpQlJIUTBqc2ZzRy1WdTJuNGxydW1DMDQ2QktlQmluVQ?oc=5)
+
+---
+
 ### [Chickenpox cases rise in Florida](https://news.google.com/rss/articles/CBMivgFBVV95cUxOLTRkX3ZlX1FqUk9SaWZsdUVUVWJhQ1IzZFRpdXM2cHBOenJTVV9RQ0RKTGRvUTFJUnRrYUpMRElaUEpwVUU2MnZwMTE2YWNRTjdrb2FRZjlBSWVPVUdNdDJLbGMyMEhqTE9lUHB3Qm9jdkF0VWFWZjNSLVdxelFaTkE2X2pKd01RMVRGSkR6cHo5WVVzd2ExSTYzanlPSGltTGVFYUVrNWw1QVNXY1gxMHNlZ3BDNG1fVzR6Nnd3?oc=5)
 
 2026-12-23 <span class="news-indication-tag">chickenpox</span>
@@ -120,6 +150,36 @@ Source: [Out South Florida](https://news.google.com/rss/articles/CBMirgFBVV95cUx
 <span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
 
 Source: [yoursun.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxOLTRkX3ZlX1FqUk9SaWZsdUVUVWJhQ1IzZFRpdXM2cHBOenJTVV9RQ0RKTGRvUTFJUnRrYUpMRElaUEpwVUU2MnZwMTE2YWNRTjdrb2FRZjlBSWVPVUdNdDJLbGMyMEhqTE9lUHB3Qm9jdkF0VWFWZjNSLVdxelFaTkE2X2pKd01RMVRGSkR6cHo5WVVzd2ExSTYzanlPSGltTGVFYUVrNWw1QVNXY1gxMHNlZ3BDNG1fVzR6Nnd3?oc=5)
+
+---
+
+### [Chickenpox cases rise in Florida as state pushes to remove vaccine requirement](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN21xVnNqOFBJNURGS2VfR1lsV1U2NDhlVUhOQTc2QWRTeUg2bEFHSmZJZzREbTBPdnMtcUo3Rmh1bzlNd1RPZF9jMlVkSnlQcG82dzRoMkh6Q0I2VXBGbUFqY1RYVjdFQU54RTdJYm14YjIwQkI5Mmk3eE84ZzVHQnZxc3RTWUJa?oc=5)
+
+2026-12-22 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN21xVnNqOFBJNURGS2VfR1lsV1U2NDhlVUhOQTc2QWRTeUg2bEFHSmZJZzREbTBPdnMtcUo3Rmh1bzlNd1RPZF9jMlVkSnlQcG82dzRoMkh6Q0I2VXBGbUFqY1RYVjdFQU54RTdJYm14YjIwQkI5Mmk3eE84ZzVHQnZxc3RTWUJa?oc=5)
+
+---
+
+### [Chickenpox cases rise as state pushes vaccine requirement removal - NBC 6 South Florida](https://news.google.com/rss/articles/CBMirwFBVV95cUxQMEJEcFJxUHFJeEVuYU1pQy02WmltekdHQU5TM1BwSFRsbDlNZ0lNTXpJc1cxbzlGQURNZmJnM1Vpa29ZWXhVT2FhZ2ppbkFWT0hpZk92QVFYVk92d0tPNHdSVEd2dzJDX0pFZnYyUEkwX0wzdDVFNTVQd3NpaXBNZEZhX0xrLU83TjZiV19XOHZtR21WVGx3MUdGRTR0TnoyWjJpcFVPQnNQRDFGQk840gG3AUFVX3lxTE9iM0tWVkV3cEQ5cDk5YW9sM09pQlNjbGhvS2huRng4UE1MTjBXWGs2MUNtYl9CRzhnWklyWWk0ZU5wQlNCQ1BqM00tMURVdlVEMHNuZFM5MzRCaHhmczBsNzB4c2VDM3dDaEdkYVBRWFVEd2NXQURmSk83NUo2N2lBTEJlcFJOdDVDYTVpb2JKQTE0Qkxka051VE1NMVJwbG92bWNPYzBvVDEyb3FCNWk2MUlvckd5NA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [NBC 6 South Florida](https://news.google.com/rss/articles/CBMirwFBVV95cUxQMEJEcFJxUHFJeEVuYU1pQy02WmltekdHQU5TM1BwSFRsbDlNZ0lNTXpJc1cxbzlGQURNZmJnM1Vpa29ZWXhVT2FhZ2ppbkFWT0hpZk92QVFYVk92d0tPNHdSVEd2dzJDX0pFZnYyUEkwX0wzdDVFNTVQd3NpaXBNZEZhX0xrLU83TjZiV19XOHZtR21WVGx3MUdGRTR0TnoyWjJpcFVPQnNQRDFGQk840gG3AUFVX3lxTE9iM0tWVkV3cEQ5cDk5YW9sM09pQlNjbGhvS2huRng4UE1MTjBXWGs2MUNtYl9CRzhnWklyWWk0ZU5wQlNCQ1BqM00tMURVdlVEMHNuZFM5MzRCaHhmczBsNzB4c2VDM3dDaEdkYVBRWFVEd2NXQURmSk83NUo2N2lBTEJlcFJOdDVDYTVpb2JKQTE0Qkxka051VE1NMVJwbG92bWNPYzBvVDEyb3FCNWk2MUlvckd5NA?oc=5)
+
+---
+
+### [Miami chickenpox cases surge 50% as Florida pushes to repeal school vaccine requirement - CBS News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPeTluMXI5aHAtTklHQnNFajB6RG85amthSzF2Zk9xaC12WTAwenVsRW9ZbFdlVElXSFJ3UEtyOW1uSkJUM2NHbGlSWFkwbE9CZGhfOExNMU9UNlN2aFJLTU1keGFLTHpLbmVoaUktQ0VmaXJMYjdmN0lac0tuMjh0eks3Skd4aXV1MHRtajV4TDFMZnV0X1pZ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [CBS News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPeTluMXI5aHAtTklHQnNFajB6RG85amthSzF2Zk9xaC12WTAwenVsRW9ZbFdlVElXSFJ3UEtyOW1uSkJUM2NHbGlSWFkwbE9CZGhfOExNMU9UNlN2aFJLTU1keGFLTHpLbmVoaUktQ0VmaXJMYjdmN0lac0tuMjh0eks3Skd4aXV1MHRtajV4TDFMZnV0X1pZ?oc=5)
 
 ---
 
@@ -480,66 +540,6 @@ Source: [Ehlers-Danlos News](https://news.google.com/rss/articles/CBMimwFBVV95cU
 <span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
 
 Source: [The Irish Sun](https://news.google.com/rss/articles/CBMilgFBVV95cUxNUzl0cGZuQUJBRHIyZ2FDbmQ4OU5OVS11Tnc2UXM2QmdDVlR4dXpxQ3B2eGFhV1Z2aXlCUl9KNWt3T29XWllhN3BsamhsOUNzeFhkRzk2V2JFd2ZTQ1Z6R0EybzdZS28xV2JvenVxRzNiOVdqSi1nRjBscXVHemxxZXpjV3ljeXhJY3pWWVV4SnRBM2VGdnc?oc=5)
-
----
-
-### [Chickenpox in adults: Don't underestimate the risk of serious complications.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOMVBJN05UZkNKNEZzTUJWdDkxaHNxaWhSOVFSUUlnNEY5ZmRDeXVJOGczbmcyMkx3dWhMRlhFX3VmNjNCaHctRU0wdU5LQllXeFZNRWVIXy1OQ3BOdjMxTEdkVDdmNU1IenRKcGlRLU9mdU4xTGkxaU5xOWxfcUJZNDJ5REw3T3JuVzFmRTdULXFaWnM?oc=5)
-
-2026-12-03 <span class="news-indication-tag">chickenpox</span>
-
-<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOMVBJN05UZkNKNEZzTUJWdDkxaHNxaWhSOVFSUUlnNEY5ZmRDeXVJOGczbmcyMkx3dWhMRlhFX3VmNjNCaHctRU0wdU5LQllXeFZNRWVIXy1OQ3BOdjMxTEdkVDdmNU1IenRKcGlRLU9mdU4xTGkxaU5xOWxfcUJZNDJ5REw3T3JuVzFmRTdULXFaWnM?oc=5)
-
----
-
-### [Two Months of Hiccups Signaled Fatal Brainstem Inflammation Tied to the Chickenpox Virus - Medical Daily](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZktSNGRKTzZydE9hMU9jQ0ZsSTJVY3k3TVVfZ3JmWHZjd2FkYWRlOXVaZ2VreVBhalpia2xhaV9DcHlxR0YxNzFPZ1Y3S3RUOTQ3TXNZNTNGM0NockFtNEtJcUs3OEFRSkhoWmFUODdpSnNQck92cmFxU3RreW14eWlKckpubW1KWHFESktVVWZ1YzZPZWlxSDhYOA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">chickenpox</span>
-
-<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
-
-Source: [Medical Daily](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZktSNGRKTzZydE9hMU9jQ0ZsSTJVY3k3TVVfZ3JmWHZjd2FkYWRlOXVaZ2VreVBhalpia2xhaV9DcHlxR0YxNzFPZ1Y3S3RUOTQ3TXNZNTNGM0NockFtNEtJcUs3OEFRSkhoWmFUODdpSnNQck92cmFxU3RreW14eWlKckpubW1KWHFESktVVWZ1YzZPZWlxSDhYOA?oc=5)
-
----
-
-### [Chickenpox in adults: Be aware of the risk of dangerous complications.](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOUNiOUNRQXFYY242cGNOWUJ1M2hWUjJwb24wREJiVkl2TFQwYmZ5UUFwMDNLNEpNLURUZmg5c2NJVi1WUXA0My02NjhnOGh4OWRBc0o4V2FHdDBxdWppUENkeHZYX3FZb21JaGxvWHlmSzEyZXN2d0ZzN0xnbnp2OFB3ckd5dVVSMEp3c05n?oc=5)
-
-2026-12-03 <span class="news-indication-tag">chickenpox</span>
-
-<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxQOUNiOUNRQXFYY242cGNOWUJ1M2hWUjJwb24wREJiVkl2TFQwYmZ5UUFwMDNLNEpNLURUZmg5c2NJVi1WUXA0My02NjhnOGh4OWRBc0o4V2FHdDBxdWppUENkeHZYX3FZb21JaGxvWHlmSzEyZXN2d0ZzN0xnbnp2OFB3ckd5dVVSMEp3c05n?oc=5)
-
----
-
-### [VERIFY: What the difference between chickenpox and shingles?](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWUtkcUR2ZFp6RWttUkZjUUVWYkFyYTJTcWtITVNzYnVJSGRSYVJYa0NSX05YbDhQTmd1TVNQTFZkTV81ekM3UUpqekVWeFpFQTdOczg1VVhULXhtUFRrSFF0S1M0cHRwbFppN21UWEtjN2dITjgzV2o4YnhBTHlwSENkWWtOay1GSHFUc3g4Y0Z6UlNaRUE5U0VoYXhjbkN2Wnh6eXYxUkpsRUx4aTNkcFhDdk9ub0JsQlBYU1hjVHl0SU9zTEhDNDZBNnNlQktGVUxxWHBtQ2VKTnlOZFh4Tg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">chickenpox</span>
-
-<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
-
-Source: [rocketcitynow.com](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWUtkcUR2ZFp6RWttUkZjUUVWYkFyYTJTcWtITVNzYnVJSGRSYVJYa0NSX05YbDhQTmd1TVNQTFZkTV81ekM3UUpqekVWeFpFQTdOczg1VVhULXhtUFRrSFF0S1M0cHRwbFppN21UWEtjN2dITjgzV2o4YnhBTHlwSENkWWtOay1GSHFUc3g4Y0Z6UlNaRUE5U0VoYXhjbkN2Wnh6eXYxUkpsRUx4aTNkcFhDdk9ub0JsQlBYU1hjVHl0SU9zTEhDNDZBNnNlQktGVUxxWHBtQ2VKTnlOZFh4Tg?oc=5)
-
----
-
-### [Wellness Wednesday: Health experts urge chickenpox precautions as holidays near](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWlZZWGJORGdpamg1NXNKbkFoTHVpUDNhcGtjeEtCT0RrT1ZaMmRJc2sxdXJYUllpQ1phaEJQMnZJNjQ4YnpETkNFYWswaUdHeUFfMUttaWhOaG5zdWtEcGgydDJEV0lBeXp4ZkJ5VFEtVmFUUzZ2aGFUTjRrd3R2RC1VWDZZR2xadkFHTWVBY1YtZUZYeW5nVGpYWGxYakFXM1RkYmg1dXNOdTJNaG9hNV9YcEEtVm1xYjZiV2dyWTJZb0xtNUV6MDczVUtTdi1oUDE1MUtOamp0VU5JOWRjdUQwdWtmTkN5Qm5meUtaemtfcDB5OWE0V1JKWG1QUQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">chickenpox</span>
-
-<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
-
-Source: [rocketcitynow.com](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWlZZWGJORGdpamg1NXNKbkFoTHVpUDNhcGtjeEtCT0RrT1ZaMmRJc2sxdXJYUllpQ1phaEJQMnZJNjQ4YnpETkNFYWswaUdHeUFfMUttaWhOaG5zdWtEcGgydDJEV0lBeXp4ZkJ5VFEtVmFUUzZ2aGFUTjRrd3R2RC1VWDZZR2xadkFHTWVBY1YtZUZYeW5nVGpYWGxYakFXM1RkYmg1dXNOdTJNaG9hNV9YcEEtVm1xYjZiV2dyWTJZb0xtNUV6MDczVUtTdi1oUDE1MUtOamp0VU5JOWRjdUQwdWtmTkN5Qm5meUtaemtfcDB5OWE0V1JKWG1QUQ?oc=5) · [Yahoo Health](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVkJMSFBaR25fU3lqN3pkaUZjNloxam91NThYRHZsQzR1aWJRUl95MUxQZzVUSll3NDFrbzQ4WHBka0xFQ2J4S2l2eXlFZ0pyMXJFcUlqYnlPMkFJSkJ5LWNZeW1kYTNBM3p5dU1DNVVuOTZDai1SSVQwWDBlUlZKNVVyZm5mVjVQSU1qdUhFa2poVEJYcXNqckp1SDl3OVdoYkhLSTNVQV82NVF3ZjVmcDcxVkE4NHdOU05xZlhn?oc=5)
-
----
-
-### [Limestone County Pediatric Clinic Reports Chickenpox Exposure | Dec. 1, 2026 | News 19 at 6 p.m.](https://news.google.com/rss/articles/CBMivwFBVV95cUxQb0NQYm9ER3FvOWMxSDRWN3FqanB6b09GMy16N2d3U0xnOVdpb0psQXVIeXhUM3l6ODZaUVZ2eEN0RWZRRDh1UjB6aGx1RVJTVW5lZTY3ZGhqUnUzeno1X2JyV3FzMDhLWWxiWF9KS2p4M0JQaGVmaTZEbHBLN2pwQXpYRVJZdzJNVVBVRDNyNGRVSUwtNTVqOGJrVnI0dHl6VDBSSkNDd0E3bmZycHRoc2dqbk5UUWdFcnYzLURjZw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">chickenpox</span>
-
-<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
-
-Source: [WHNT.com](https://news.google.com/rss/articles/CBMivwFBVV95cUxQb0NQYm9ER3FvOWMxSDRWN3FqanB6b09GMy16N2d3U0xnOVdpb0psQXVIeXhUM3l6ODZaUVZ2eEN0RWZRRDh1UjB6aGx1RVJTVW5lZTY3ZGhqUnUzeno1X2JyV3FzMDhLWWxiWF9KS2p4M0JQaGVmaTZEbHBLN2pwQXpYRVJZdzJNVVBVRDNyNGRVSUwtNTVqOGJrVnI0dHl6VDBSSkNDd0E3bmZycHRoc2dqbk5UUWdFcnYzLURjZw?oc=5)
 
 ---
 

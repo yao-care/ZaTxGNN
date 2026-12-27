@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tocilizumab. 5 predicted indications."
 permalink: /news/tocilizumab/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Tocilizumab News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Tocilizumab?">
-<strong>Tocilizumab</strong> currently has <strong>18 news articles</strong>, with 5 predicted indications.
+<strong>Tocilizumab</strong> currently has <strong>17 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Tocilizumab with the latest 
 <ul>
 <li><strong>Evidence level</strong>: L3</li>
 <li><strong>Predicted indications (5)</strong>:<ul>
-<li class="indication-matched">ankylosing spondylitis<span class="indication-tag">📰 axial spondyloarthritis</span></li>
+<li class="indication-matched">ankylosing spondylitis<span class="indication-tag">📰 ankylosing spondylitis</span></li>
 <li>hypermobility of coccyx</li>
 <li>inflammatory spondylopathy</li>
 <li>Kummell disease</li>
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Tocilizumab with the latest 
 <p><a href="{{ '/drugs/tocilizumab/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (17)
 
 ### [Ankylosing Spondylitis Erectile Dysfunction: Causes and Management - View rgnIoaD5p](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUEUzbEp2VUh6ZGFCZHlobjZsVS1yM3gyRTFuVHNWSm5mRlppQWZIaVRNU1k3ZENNemlQS1pXZmQtQ05iSUFUbWc3QVFLZ0xEbXBLdlRWMXFMY0pVMkMtR2VPb3p1QVZubm4zQTIzeWtZMDJfU2FZak9Sa3VuWTJaYkxndnNZX1ZVaUhEc0dKZWhlV2MtZXRn?oc=5)
 
@@ -206,16 +206,6 @@ Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX
 <span class="news-basis">Link: “ankylosing spondylitis” → predicted indication “ankylosing spondylitis” (L3)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdHlTM0pEa1N6YjE1U1UtNjZuSWliTnh6VE9USmJlX3NkeHhpWk1MTWhwUlVwenljZVBjejJqdGVWTHQ3ZEpXSEtYbGlFaVVxclhVVVdGSW4ycWZNRW9lcE1JVHJWQW11OTNUbl9kcFdlOVBxeUFmNVlkVE9DdGtKc2tmdHUzOVdaVG9qRjYtd3ZZZHNaejdCVw?oc=5)
-
----
-
-### [MHRA approves Alfasigma's Jyseleca for axial spondyloarthritis, with NICE review pending - The Pharma Letter](https://news.google.com/rss/articles/CBMiygFBVV95cUxPTTkzcWtFSXJObjFuaE02NWNMYUVKUFRBU2pJVTN5RmpzbDFkUl9pMjE1YUpMV2R2ZGhsTmhHdWFuaGJyRHplTHlFNENmQU5qVkVkanB1VjAtZVFmZ3RHN2hENEJwdGc1dEp6VnJ0cENQNGQzRWhxR1hFWFlObzhnWUtZWkJ4RHlJZkxuSHhXMjhfakZIdXZTQURBcjdsblU0R2R0bFdWSG1jM3AwNThOa1RYRlQ1X211dU8tRVI2S3hUQXdVQ015eUpR?oc=5)
-
-2026-11-27 <span class="news-indication-tag">axial spondyloarthritis</span>
-
-<span class="news-basis">Link: “axial spondyloarthritis” → predicted indication “ankylosing spondylitis” (L3)</span>
-
-Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMiygFBVV95cUxPTTkzcWtFSXJObjFuaE02NWNMYUVKUFRBU2pJVTN5RmpzbDFkUl9pMjE1YUpMV2R2ZGhsTmhHdWFuaGJyRHplTHlFNENmQU5qVkVkanB1VjAtZVFmZ3RHN2hENEJwdGc1dEp6VnJ0cENQNGQzRWhxR1hFWFlObzhnWUtZWkJ4RHlJZkxuSHhXMjhfakZIdXZTQURBcjdsblU0R2R0bFdWSG1jM3AwNThOa1RYRlQ1X211dU8tRVI2S3hUQXdVQ015eUpR?oc=5)
 
 ---
 

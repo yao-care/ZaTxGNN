@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Acyclovir News
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
 <li>punctate epithelial keratoconjunctivitis</li>
-<li class="indication-matched">common wart<span class="indication-tag">📰 warts</span></li>
+<li class="indication-matched">common wart<span class="indication-tag">📰 wart</span></li>
 <li>post-infectious neuralgia</li>
 <li>hepatitis C induced liver cirrhosis</li>
 <li>eosinophilic pustular folliculitis</li>
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 </div>
 
 ## Related News (50)
+
+### [Chickenpox cases rise as state pushes vaccine requirement removal - Mid Florida Newspapers](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZEp0ZklwX1NWY2FaR1l5dk9mclhuUkt1dzZTWllRck9XQzRRWVlIckQ4ZHpsSTJjOVU2a1FXT0E0cERhdXlhbWJuR1ZCQk92OFl1bWlwMVJTRzByMWlvcEZUZlNWT2wwTDk3MlZPcXNXMmszUE9WeDR3WXltMzZSeVhMd0tOZ1JtMnA4MjhlbG90dm1NZGQzdThMRmJvSHgyX0hOcW1SdjBLY0tPMWVUSUlVUWpjNGpyYlozMWE2NWxTcXlHSzRPUFBiX29jN1BHMVFlYVVaWkJmOGQzRzZRYk16SUx6U3ZzUlFZRGVCLWV6OF9YdTFPV2loRm1kS0E?oc=5)
+
+2026-12-26 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
+
+Source: [Mid Florida Newspapers](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZEp0ZklwX1NWY2FaR1l5dk9mclhuUkt1dzZTWllRck9XQzRRWVlIckQ4ZHpsSTJjOVU2a1FXT0E0cERhdXlhbWJuR1ZCQk92OFl1bWlwMVJTRzByMWlvcEZUZlNWT2wwTDk3MlZPcXNXMmszUE9WeDR3WXltMzZSeVhMd0tOZ1JtMnA4MjhlbG90dm1NZGQzdThMRmJvSHgyX0hOcW1SdjBLY0tPMWVUSUlVUWpjNGpyYlozMWE2NWxTcXlHSzRPUFBiX29jN1BHMVFlYVVaWkJmOGQzRzZRYk16SUx6U3ZzUlFZRGVCLWV6OF9YdTFPV2loRm1kS0E?oc=5)
+
+---
 
 ### [Flu, RSV, COVID-19, chickenpox cases up amid holiday travel](https://news.google.com/rss/articles/CBMie0FVX3lxTE42Z2FNc3ZaVnJqQmtQUl9UNWNCZ2dSNVJnWkpiclRoY2ZQdTJlRG9URm96b0hiVmNJbWFCV1pjNFZIcDhDTW9lR0hscTJqZFlQM3h4RTBZeWdyUHNCYWVtaldETlZJRFJNTEdTUXVTVmlzNjVSMEVkRTl0UQ?oc=5)
 
@@ -104,6 +114,26 @@ Source: [ABC7 WWSB](https://news.google.com/rss/articles/CBMiugFBVV95cUxNQnpwNG5
 
 ---
 
+### [Chickenpox On The Rise As FL Officials Push To End Vaccine Requirements](https://news.google.com/rss/articles/CBMilAFBVV95cUxQT01nTnFZLVVNZ2liel9hMUpXMU9pejg0dFlTS1ZUbi16bEIxVTNLLWg5YTlDSTNfTVBXZm1lZUhnZS04OUwyeDhRTVJtVFk3ckFVaXozZ0FVZFJWOVpGdXlUYTFQNExseWpGeE5DM21NQy1XOHkwdmF0azRYNzhjc1lDSkRzdlVsYWhCNXlaY2dyLXU40gG3AUFVX3lxTE8xa3ZtMjhXM2ZKdElON2xCOHoxdHN4ZVFJSFNXSUtrdzd2VmdXMjJtV0R5dFE4dHBHTjRlSUhZcW9XaWM5TWFaMUFsMUtIN1ROaTNpaXRfSm5aeHF0Tm1XS19GaVh3NzlfU0d5M2d4bEVQeVNGSEVDN19wY001WVFtbl9iemI0Rld3M042YWQ4MGY1SXlTNHJ0am9kSHVqc1lMdERtNWRnNm9oOW9XRk5KN2p6TXd3UQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
+
+Source: [Patch](https://news.google.com/rss/articles/CBMilAFBVV95cUxQT01nTnFZLVVNZ2liel9hMUpXMU9pejg0dFlTS1ZUbi16bEIxVTNLLWg5YTlDSTNfTVBXZm1lZUhnZS04OUwyeDhRTVJtVFk3ckFVaXozZ0FVZFJWOVpGdXlUYTFQNExseWpGeE5DM21NQy1XOHkwdmF0azRYNzhjc1lDSkRzdlVsYWhCNXlaY2dyLXU40gG3AUFVX3lxTE8xa3ZtMjhXM2ZKdElON2xCOHoxdHN4ZVFJSFNXSUtrdzd2VmdXMjJtV0R5dFE4dHBHTjRlSUhZcW9XaWM5TWFaMUFsMUtIN1ROaTNpaXRfSm5aeHF0Tm1XS19GaVh3NzlfU0d5M2d4bEVQeVNGSEVDN19wY001WVFtbl9iemI0Rld3M042YWQ4MGY1SXlTNHJ0am9kSHVqc1lMdERtNWRnNm9oOW9XRk5KN2p6TXd3UQ?oc=5)
+
+---
+
+### [Florida Chickenpox Cases Rise 14% as State Moves to Repeal Vaccine Requirement](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVGdBRndQckVwNFVsWGlCeEVhVGpUa19qVXVkMTRkNXpISk5ndzZzQXpHM2RZZGxoZm80TXA3RXAybEFMSXJlQW90Y29kaTRBZGExeEsxYmtCcXNWVkVsRzcweDdnWER6QWtVaHZ3Und5NE1KMGp0MGptNzVwbkpMWThpdE8yZnNpQlJIUTBqc2ZzRy1WdTJuNGxydW1DMDQ2QktlQmluVQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
+
+Source: [SSBCrack](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVGdBRndQckVwNFVsWGlCeEVhVGpUa19qVXVkMTRkNXpISk5ndzZzQXpHM2RZZGxoZm80TXA3RXAybEFMSXJlQW90Y29kaTRBZGExeEsxYmtCcXNWVkVsRzcweDdnWER6QWtVaHZ3Und5NE1KMGp0MGptNzVwbkpMWThpdE8yZnNpQlJIUTBqc2ZzRy1WdTJuNGxydW1DMDQ2QktlQmluVQ?oc=5)
+
+---
+
 ### [Chickenpox cases rise in Florida](https://news.google.com/rss/articles/CBMivgFBVV95cUxOLTRkX3ZlX1FqUk9SaWZsdUVUVWJhQ1IzZFRpdXM2cHBOenJTVV9RQ0RKTGRvUTFJUnRrYUpMRElaUEpwVUU2MnZwMTE2YWNRTjdrb2FRZjlBSWVPVUdNdDJLbGMyMEhqTE9lUHB3Qm9jdkF0VWFWZjNSLVdxelFaTkE2X2pKd01RMVRGSkR6cHo5WVVzd2ExSTYzanlPSGltTGVFYUVrNWw1QVNXY1gxMHNlZ3BDNG1fVzR6Nnd3?oc=5)
 
 2026-12-23 <span class="news-indication-tag">chickenpox</span>
@@ -111,6 +141,36 @@ Source: [ABC7 WWSB](https://news.google.com/rss/articles/CBMiugFBVV95cUxNQnpwNG5
 <span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
 
 Source: [yoursun.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxOLTRkX3ZlX1FqUk9SaWZsdUVUVWJhQ1IzZFRpdXM2cHBOenJTVV9RQ0RKTGRvUTFJUnRrYUpMRElaUEpwVUU2MnZwMTE2YWNRTjdrb2FRZjlBSWVPVUdNdDJLbGMyMEhqTE9lUHB3Qm9jdkF0VWFWZjNSLVdxelFaTkE2X2pKd01RMVRGSkR6cHo5WVVzd2ExSTYzanlPSGltTGVFYUVrNWw1QVNXY1gxMHNlZ3BDNG1fVzR6Nnd3?oc=5)
+
+---
+
+### [Chickenpox cases rise in Florida as state pushes to remove vaccine requirement](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN21xVnNqOFBJNURGS2VfR1lsV1U2NDhlVUhOQTc2QWRTeUg2bEFHSmZJZzREbTBPdnMtcUo3Rmh1bzlNd1RPZF9jMlVkSnlQcG82dzRoMkh6Q0I2VXBGbUFqY1RYVjdFQU54RTdJYm14YjIwQkI5Mmk3eE84ZzVHQnZxc3RTWUJa?oc=5)
+
+2026-12-22 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
+
+Source: [AOL.co.uk](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN21xVnNqOFBJNURGS2VfR1lsV1U2NDhlVUhOQTc2QWRTeUg2bEFHSmZJZzREbTBPdnMtcUo3Rmh1bzlNd1RPZF9jMlVkSnlQcG82dzRoMkh6Q0I2VXBGbUFqY1RYVjdFQU54RTdJYm14YjIwQkI5Mmk3eE84ZzVHQnZxc3RTWUJa?oc=5)
+
+---
+
+### [Chickenpox cases rise as state pushes vaccine requirement removal - NBC 6 South Florida](https://news.google.com/rss/articles/CBMirwFBVV95cUxQMEJEcFJxUHFJeEVuYU1pQy02WmltekdHQU5TM1BwSFRsbDlNZ0lNTXpJc1cxbzlGQURNZmJnM1Vpa29ZWXhVT2FhZ2ppbkFWT0hpZk92QVFYVk92d0tPNHdSVEd2dzJDX0pFZnYyUEkwX0wzdDVFNTVQd3NpaXBNZEZhX0xrLU83TjZiV19XOHZtR21WVGx3MUdGRTR0TnoyWjJpcFVPQnNQRDFGQk840gG3AUFVX3lxTE9iM0tWVkV3cEQ5cDk5YW9sM09pQlNjbGhvS2huRng4UE1MTjBXWGs2MUNtYl9CRzhnWklyWWk0ZU5wQlNCQ1BqM00tMURVdlVEMHNuZFM5MzRCaHhmczBsNzB4c2VDM3dDaEdkYVBRWFVEd2NXQURmSk83NUo2N2lBTEJlcFJOdDVDYTVpb2JKQTE0Qkxka051VE1NMVJwbG92bWNPYzBvVDEyb3FCNWk2MUlvckd5NA?oc=5)
+
+2026-12-22 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
+
+Source: [NBC 6 South Florida](https://news.google.com/rss/articles/CBMirwFBVV95cUxQMEJEcFJxUHFJeEVuYU1pQy02WmltekdHQU5TM1BwSFRsbDlNZ0lNTXpJc1cxbzlGQURNZmJnM1Vpa29ZWXhVT2FhZ2ppbkFWT0hpZk92QVFYVk92d0tPNHdSVEd2dzJDX0pFZnYyUEkwX0wzdDVFNTVQd3NpaXBNZEZhX0xrLU83TjZiV19XOHZtR21WVGx3MUdGRTR0TnoyWjJpcFVPQnNQRDFGQk840gG3AUFVX3lxTE9iM0tWVkV3cEQ5cDk5YW9sM09pQlNjbGhvS2huRng4UE1MTjBXWGs2MUNtYl9CRzhnWklyWWk0ZU5wQlNCQ1BqM00tMURVdlVEMHNuZFM5MzRCaHhmczBsNzB4c2VDM3dDaEdkYVBRWFVEd2NXQURmSk83NUo2N2lBTEJlcFJOdDVDYTVpb2JKQTE0Qkxka051VE1NMVJwbG92bWNPYzBvVDEyb3FCNWk2MUlvckd5NA?oc=5)
+
+---
+
+### [Miami chickenpox cases surge 50% as Florida pushes to repeal school vaccine requirement - CBS News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPeTluMXI5aHAtTklHQnNFajB6RG85amthSzF2Zk9xaC12WTAwenVsRW9ZbFdlVElXSFJ3UEtyOW1uSkJUM2NHbGlSWFkwbE9CZGhfOExNMU9UNlN2aFJLTU1keGFLTHpLbmVoaUktQ0VmaXJMYjdmN0lac0tuMjh0eks3Skd4aXV1MHRtajV4TDFMZnV0X1pZ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
+
+Source: [CBS News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPeTluMXI5aHAtTklHQnNFajB6RG85amthSzF2Zk9xaC12WTAwenVsRW9ZbFdlVElXSFJ3UEtyOW1uSkJUM2NHbGlSWFkwbE9CZGhfOExNMU9UNlN2aFJLTU1keGFLTHpLbmVoaUktQ0VmaXJMYjdmN0lac0tuMjh0eks3Skd4aXV1MHRtajV4TDFMZnV0X1pZ?oc=5)
 
 ---
 
@@ -481,66 +541,6 @@ Source: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Fa3JTaGd
 <span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
 
 Source: [WSB-TV](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGtSZzUzVFNKN05kU1pJREV1RDdQNWg2Yi1NRGs4SFFpeDQwN3NwMUFONGJhWkxlVHU5OWRxNjdRNUphS0U5d19XYWhQMDRLczNHcy1LZGFjeVZOV3VTeFI2RnloakZNNno2bXRSaG1xZWJYaUFWemhCOXJVOE1PUl9ObnowdHNaWGIyTkFHbXNGc1l1TDhiLVg5UjlTS24zdXVxM9IBuAFBVV95cUxPMG1rQXhYemRubDJkNmpfWXlnY1VrdE00M0djeFRpcmE0LWt0WGRqeGJsN2N5YV91Q0NaS0JtNVpsLWM1b2dHWkJmV3k5X01zUzVOck1XbFJDTTY2bWtsb1JhZWt5OE9mZUdpbllibWp6N0w0ZHRuODlhaXc4VmE3TkM1YlUzeWdOWUxPc0hpZ0dCWUtfWUdzZG9QN0MzRWRUa3dKR2tkYjlxQVpuUlpqRWY0bkdZLTRF?oc=5)
-
----
-
-### [Bibb County Jail reports confirmed chickenpox cases at Law Enforcement Center - 41NBC News](https://news.google.com/rss/articles/CBMif0FVX3lxTE9NTmk3aDl3S0wybU14N3o1RVQwYTg4ZVFHajlWX2JPSFNyc2ViSXJ0eFlqNktjajlKUWZZWk5rZGJFVHo0cmJFQmRHcXdwZ1YzLXh6NUdsWXNuT2k2bHQ3WGZnd3JhajdJc1FZYzRBZkNBWlowZ1BMbV9CZWdXb2c?oc=5)
-
-2026-12-09 <span class="news-indication-tag">chickenpox</span>
-
-<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
-
-Source: [41NBC News](https://news.google.com/rss/articles/CBMif0FVX3lxTE9NTmk3aDl3S0wybU14N3o1RVQwYTg4ZVFHajlWX2JPSFNyc2ViSXJ0eFlqNktjajlKUWZZWk5rZGJFVHo0cmJFQmRHcXdwZ1YzLXh6NUdsWXNuT2k2bHQ3WGZnd3JhajdJc1FZYzRBZkNBWlowZ1BMbV9CZWdXb2c?oc=5)
-
----
-
-### [Chickenpox outbreak identified at the Bibb County Jail, sheriff's office says](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcGJHOHlLVHVkNWdLbXY0c2UwNkxabVNZcGlKVWZxRUZrazF4OWdJVld1S0NrX092a0l1MnlkLV9EMDhqRGxCbkhoV1YtY2dkTkE5ZWxFT3VabjB0dnpkd19IY0I1bjBPLTFsaUJpUl9zVXJvaGlBQ3FvX0xHcm9MRDc0WVJzVXM5MVVaVDN2ZHk0YmliVFFTZTZEZDYtYU15M3hNUEw4eVFpa2xmSXVxZ2x1LWxxU3A4b0Yxek0tZmRjSTVCWVFFdzlSTURLaEUtaFZSaHVmNjFsQzNMZXRQQkdTZU96QzBRbFNEag?oc=5)
-
-2026-12-09 <span class="news-indication-tag">chickenpox</span>
-
-<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
-
-Source: [13WMAZ](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcGJHOHlLVHVkNWdLbXY0c2UwNkxabVNZcGlKVWZxRUZrazF4OWdJVld1S0NrX092a0l1MnlkLV9EMDhqRGxCbkhoV1YtY2dkTkE5ZWxFT3VabjB0dnpkd19IY0I1bjBPLTFsaUJpUl9zVXJvaGlBQ3FvX0xHcm9MRDc0WVJzVXM5MVVaVDN2ZHk0YmliVFFTZTZEZDYtYU15M3hNUEw4eVFpa2xmSXVxZ2x1LWxxU3A4b0Yxek0tZmRjSTVCWVFFdzlSTURLaEUtaFZSaHVmNjFsQzNMZXRQQkdTZU96QzBRbFNEag?oc=5)
-
----
-
-### [Potato wart findings bring 20-year growing bans to five Dutch plots - Potato News Today](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSzVscGJ2Y19paUY5a3REc0x0bUhNR3dYeGZDY3pHSnYzVmV3M0hsX2ZROGdMSjdMMmpET1RjZ05WeDQ3TlRySVVkcGZ3RS10NEdMT1Q1UFZWUU5HWjIzOWhPdDhfOEN1cnhTcldxdzN1MmgzVXhaVE4xOHBGOXFSUHRvY3F6V01YbTE2SDdXdko2STFfZVpDR0RGbW83LWJyVFJrWVVoeUhaY05meWpzbA?oc=5)
-
-2026-12-09 <span class="news-indication-tag">wart</span>
-
-<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
-
-Source: [Potato News Today](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSzVscGJ2Y19paUY5a3REc0x0bUhNR3dYeGZDY3pHSnYzVmV3M0hsX2ZROGdMSjdMMmpET1RjZ05WeDQ3TlRySVVkcGZ3RS10NEdMT1Q1UFZWUU5HWjIzOWhPdDhfOEN1cnhTcldxdzN1MmgzVXhaVE4xOHBGOXFSUHRvY3F6V01YbTE2SDdXdko2STFfZVpDR0RGbW83LWJyVFJrWVVoeUhaY05meWpzbA?oc=5)
-
----
-
-### [Potato wart fungus found on five farms in northern provinces](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcEJoSm5YaU05T1luSGFmNmdBVUV3OVFycE5uaDZ2LU5yMWdsZWc5MjRPTmhWaFRJRzBZU2c3NWdoWlpPZ0FHN1NGVlRoQlpESHRPMWdFWEl1NExEbWh2by0ydmRNamJ6Ry1xbjdOQlpLUkRLa1MwRkFtV2NkR2ZxeTRvdDdySzliTFVSWU9kUzVPOG56MHFHS0Fn?oc=5)
-
-2026-12-09 <span class="news-indication-tag">wart</span>
-
-<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
-
-Source: [DutchNews.nl](https://news.google.com/rss/articles/CBMimgFBVV95cUxOcEJoSm5YaU05T1luSGFmNmdBVUV3OVFycE5uaDZ2LU5yMWdsZWc5MjRPTmhWaFRJRzBZU2c3NWdoWlpPZ0FHN1NGVlRoQlpESHRPMWdFWEl1NExEbWh2by0ydmRNamJ6Ry1xbjdOQlpLUkRLa1MwRkFtV2NkR2ZxeTRvdDdySzliTFVSWU9kUzVPOG56MHFHS0Fn?oc=5)
-
----
-
-### [Bibb County Sheriff s Office reports chickenpox cases inside the Law Enforcement Center](https://news.google.com/rss/articles/CBMiiwNBVV95cUxOZm1wN293UkZTLUNZckF4RmZWc2x2aVpoVFJUcGp0SGFPYU1McWhMN0Z4TkpQSHZrdUI5VldZR0toV0ttRWZpTHRUZ1pDZG1CMUVydDE4TzVDYzFjTUlRSXc3ZW5oOGNlQm9hS2VlVmd5cWxJbGYtYkNxeEJENVZ4aXdCRzB1S0RUa1B4djMtakJNaGMyM3poSnVXZXQ1VFE3MnlFOUFiUVpRQWtVSjM5YlVUeFI3RDlRWlRMQmVnWm9kcmNTYVJlX0s0MHJDc2pYUF9kMWgyNjJsREU2ZzRuNGVPVlBWR01qWkVaN2dsNmtEVlBKQnEtVWE4b1hZQWVsZmY2blhsNFJ0OEZMSmcxcl9jN3FTNGU1SjZraDhudTFTV1JkWC02TWk1M211MEJfeGJDSFVfU2JsdWlpdk42Nklmc1RMN3VpV3N0ZHczWHZTN3J2M3BvaU40TnBUTDluLTBPX09BM1poT0pXejRqVlZoR0w1OXp5NDZpVVoxdm5MbjhTWkhhV01Tdw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">chickenpox</span>
-
-<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
-
-Source: [WGXA](https://news.google.com/rss/articles/CBMiiwNBVV95cUxOZm1wN293UkZTLUNZckF4RmZWc2x2aVpoVFJUcGp0SGFPYU1McWhMN0Z4TkpQSHZrdUI5VldZR0toV0ttRWZpTHRUZ1pDZG1CMUVydDE4TzVDYzFjTUlRSXc3ZW5oOGNlQm9hS2VlVmd5cWxJbGYtYkNxeEJENVZ4aXdCRzB1S0RUa1B4djMtakJNaGMyM3poSnVXZXQ1VFE3MnlFOUFiUVpRQWtVSjM5YlVUeFI3RDlRWlRMQmVnWm9kcmNTYVJlX0s0MHJDc2pYUF9kMWgyNjJsREU2ZzRuNGVPVlBWR01qWkVaN2dsNmtEVlBKQnEtVWE4b1hZQWVsZmY2blhsNFJ0OEZMSmcxcl9jN3FTNGU1SjZraDhudTFTV1JkWC02TWk1M211MEJfeGJDSFVfU2JsdWlpdk42Nklmc1RMN3VpV3N0ZHczWHZTN3J2M3BvaU40TnBUTDluLTBPX09BM1poT0pXejRqVlZoR0w1OXp5NDZpVVoxdm5MbjhTWkhhV01Tdw?oc=5)
-
----
-
-### [Children with common warts cleared them about 85 percent of the time under ordinary duct tape and only 60 percent of the time after liquid nitrogen freezing at a pediatric clinic in Washington state](https://news.google.com/rss/articles/CBMieEFVX3lxTE1hbEVGZUtfNzhVMTNhaGU3NmlkTkNsUlpTcTRJcE1DN1UxZGk5ZUF0QWpNYUNsRFAtTFk0SldNcEdMeFFRbERwQ0FMaHMtMXROLUpvdzU0bHRaMHFmTG5DOHEwN1FzVDdYSHVhTFhPM01NbmhtN1VPYQ?oc=5)
-
-2026-12-08 <span class="news-drug-tag">Nitrogen</span> <span class="news-indication-tag">warts</span>
-
-<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
-
-Source: [EcoPortal.net](https://news.google.com/rss/articles/CBMieEFVX3lxTE1hbEVGZUtfNzhVMTNhaGU3NmlkTkNsUlpTcTRJcE1DN1UxZGk5ZUF0QWpNYUNsRFAtTFk0SldNcEdMeFFRbERwQ0FMaHMtMXROLUpvdzU0bHRaMHFmTG5DOHEwN1FzVDdYSHVhTFhPM01NbmhtN1VPYQ?oc=5)
 
 ---
 

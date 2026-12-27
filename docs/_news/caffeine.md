@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Caffeine. 8 predicted indications."
 permalink: /news/caffeine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Caffeine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Caffeine?">
-<strong>Caffeine</strong> currently has <strong>41 news articles</strong>, with 8 predicted indications.
+<strong>Caffeine</strong> currently has <strong>42 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,13 +34,13 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <li>glossodynia</li>
 <li>coccygodynia</li>
 <li class="indication-matched">trigeminal autonomic cephalalgia<span class="indication-tag">📰 cluster headache</span></li>
-<li>vein disease</li>
+<li class="indication-matched">vein disease<span class="indication-tag">📰 vein disease</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (42)
 
 ### [Two-time Super Bowl champ with Chiefs almost QUIT football after blood clots - The Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxOY2QyQXlPcnM1Z09iLWNDa0h6WjJNYU82YzFwWU5tQ3lBRl9WZTVkOUtNNldvZXptNGE4blZIU0F3WlUxMmVVTnVQN0tTLWdkaVVVbWxGZ3pna1c5bTlNQ1dEcGdpR09nX0ZfeXU2bHFHZ19rdmxXXzU0MzRKcXFrdDJHU0VvWTRMcktPc2dOV0N6dGg2aDU4?oc=5)
 
@@ -99,6 +99,16 @@ Source: [The Economic Times](https://news.google.com/rss/articles/CBMigwJBVV95cU
 <span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
 
 Source: [PR Newswire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVkdvSmRpV2VLRHFpWDh1dG52cjdKWW5ORHh3WWVZTE1QYzhHYXFQVnRSRElFLWlIbVNzMDg2OWxjUTc3VjBralRMVnUxWFVqZ0ZyZ3dJOVFxSkR5UmtCb3E1MGJQTDN3d1pkR3k0aHpRUV80akIzQ0hOOFVtRmoxMElVWG04Z0dqRDZRODRhNjY4Y2xLWFpGMVN5aHVhTkZHZWIzRUg2UEdLTHpzMUhoS3NYX3NrM0c0VVd0WnB6dFhjMVJQbllFdjB1YWlfVzJ4ZWVpOTRWZExKS2pMZUhKUktfdW9YTjNiUTFn?oc=5)
+
+---
+
+### [Holy Cross offers specialized treatment for vein disease and urological conditions in Taos - The Taos News](https://news.google.com/rss/articles/CBMihgJBVV95cUxNZFFrVTZHY2FOSzI5eE95OFpQcUtEZG9WbHkyMFBwT29sZENuempKVElLTW81a04yODRmR2xhRk4zQVdJVlBlWERsVzBrQ0hTa05UM1BUT1E0OEFEbWpjaGpYdjNzZjZMeFJvUkRMZlVhOFRfTnZsUHlwOEh6ak10VVBVa3VSWDU2emtZZVdPeGV3Sko4Z1dUdmpVZGZTdFhRMG4zT0JKNUEyTkFiaGFueTdoZ2tPN3VURGRUMzkxOVpIRUp2eFJUZkNUOFJQbVNKOGxNWXFFSzl2cEJpQzB2OVVaYlRtaWhRT2pXd1Z6eHlTR2hkQ3pvVk1mbHNEaEhvUC1RUDln?oc=5)
+
+2026-12-23 <span class="news-indication-tag">vein disease</span>
+
+<span class="news-basis">Link: “vein disease” → predicted indication “vein disease” (L5)</span>
+
+Source: [The Taos News](https://news.google.com/rss/articles/CBMihgJBVV95cUxNZFFrVTZHY2FOSzI5eE95OFpQcUtEZG9WbHkyMFBwT29sZENuempKVElLTW81a04yODRmR2xhRk4zQVdJVlBlWERsVzBrQ0hTa05UM1BUT1E0OEFEbWpjaGpYdjNzZjZMeFJvUkRMZlVhOFRfTnZsUHlwOEh6ak10VVBVa3VSWDU2emtZZVdPeGV3Sko4Z1dUdmpVZGZTdFhRMG4zT0JKNUEyTkFiaGFueTdoZ2tPN3VURGRUMzkxOVpIRUp2eFJUZkNUOFJQbVNKOGxNWXFFSzl2cEJpQzB2OVVaYlRtaWhRT2pXd1Z6eHlTR2hkQ3pvVk1mbHNEaEhvUC1RUDln?oc=5)
 
 ---
 
