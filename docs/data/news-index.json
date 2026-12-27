@@ -1,7 +1,607 @@
 {
-  "generated": "2026-12-26T22:53:28.614254+00:00",
-  "count": 2307,
+  "generated": "2026-12-27T02:41:49.134735+00:00",
+  "count": 2308,
   "news": [
+    {
+      "id": "3f7767635674",
+      "title": "Vaccine for People Foundation joins hands with health partners to drive Pneumonia prevention - Bangkok Post",
+      "published": "2026-12-25T09:27:00+00:00",
+      "sources": [
+        {
+          "name": "Bangkok Post",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVjlzTUE5ZWc4b244elE3ZGw5RzV2Mnh3bmwyZEc5czJ1X2xqVk5FcXZzaHdoNk5RRTlMdzJOclJTWnlNX3lpUFBQRWloT3hUZzVNQkktcEFoeEhVWnozVWFtbzNGX1hpX1ZBNzNLckJTc3hGQldvZU5xRGRHUTBqQlR4bVdFRE9sUV9WUFRzREltS1lBdklBTktpY193OUx5czdDd2IwZGxVcWlJbHhOMzRKUl9VVzhjOVlJV0dBaG1kS0VWdnhsSnhEajhid0s0REYxVk1qYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c896f435b6a9",
+      "title": "Q&A: The challenge of developing oral cancer vaccines - Medical Xpress",
+      "published": "2026-12-24T17:00:04+00:00",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tMnpPVWRJajNaVWp5NjB3OEtLVnExY3VwZXUtOW53bTFyZk9pMWFiV21WOFB3aXQ4TmZMd2RZa3M2bS1LcnpXNy1pV1otSjdCLVJNZWpSWTRmR2g0Tjl1SWdKSG4wTUlEV3lITjNOai1XczMzbWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "51cb1f565955",
+      "title": "Gene therapy shows promise for Phelan-McDermid syndrome",
+      "published": "2026-12-24T12:25:30+00:00",
+      "sources": [
+        {
+          "name": "RegMedNet",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONDBWeWlZUkl3U1BQZFF3SjVWbzR6YkRHdmFaSDJ5VW5UMVBuc080dGI1QUdheGEwSjQxNjlwVFlXaDlFaGc0Zjd2Rm8zOVFFMjZCemVkSlBIbUY5VUhqalFHbnpVVnk2SGp4M011LVlDT1lEUm1kbHVZMWNiX0lGNDhSdVlzTXQ0Rnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phelan-mcdermid syndrome",
+          "keyword": "phelan-mcdermid syndrome",
+          "related_drugs": [
+            {
+              "slug": "aripiprazole",
+              "name": "Aripiprazole",
+              "url": "/drugs/aripiprazole/"
+            },
+            {
+              "slug": "risperidone",
+              "name": "Risperidone",
+              "url": "/drugs/risperidone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "90f0f89081a4",
+      "title": "10 Foods To Eat for a Sore Throat and What To Avoid",
+      "published": "2026-12-24T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Health.com",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzByQUZrdFpSX2Z0RS1XSVpnR1daYVVqZnF0MEFuOUwyYWFqTGhSbXlIQjdyUnZHZUFUVHlLWEFGOVBBLUxWRTNpQndsSFNPbm0weHR6SGhsRVRPSHdtNmRFdWZjYm9leFVUampiZkI2QlB6TW1jQmc3T0dLNFFtOFZlU1Yzbnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pharyngitis",
+          "keyword": "sore throat",
+          "related_drugs": [
+            {
+              "slug": "cocaine",
+              "name": "Cocaine",
+              "url": "/drugs/cocaine/"
+            },
+            {
+              "slug": "cycloserine",
+              "name": "Cycloserine",
+              "url": "/drugs/cycloserine/"
+            },
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            },
+            {
+              "slug": "salicylamide",
+              "name": "Salicylamide",
+              "url": "/drugs/salicylamide/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            },
+            {
+              "slug": "triprolidine",
+              "name": "Triprolidine",
+              "url": "/drugs/triprolidine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6655788a40d3",
+      "title": "Unrecognized Bone Fragility and Gaps in Osteoporosis Management: A National Health and Nutrition Examination Survey Analysis",
+      "published": "2026-12-23T22:26:37+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWTdVVEtvQlV1RE81dFRYbWhxM3RIOXJiOHR5V2FiWHdVRDgyRkZKdGxCNkp6dV9HalVLdXNDdUlqUlprWVB5b1p6d1pHQTFrRURqbUplZU5mM2pOMTAyaDd6NXdTTzFwZ0FTWFQxeVgyQndpeW5LX1NFWWROak0wUFlCWlY4TTc5ZmxZemxPUndMSk01UTI3dW9BQ09ST0IxcTVTMlJEVGVQLTZOZHE5Rjc2VHhsWkdxWVFVVkZSWDU2WjJ3alE2UXpreVBmQ2JpNER4aF9UNkZXcld2VzRxbHhPUUh2aHJFMG40VWgzaXg5Y2I4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoporosis",
+          "keyword": "osteoporosis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ee6305b27309",
+      "title": "A Mathematics Clinic turns phobia into fascination - Ghana News Agency",
+      "published": "2026-12-23T17:55:35+00:00",
+      "sources": [
+        {
+          "name": "Ghana News Agency",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObWdFRTJ5Ni03eno2VVdZQmh3TVQzOS12QlFYRkZXdnhSWDItNG1UbXZFTG1XZ2oyZElwMkZYYURhY3JfVThtbm10ZXBEd0xQeHQ5QTFrcUZnLVEyMXJYRTUydHcwcnpBMjlkNXpDMVA0Uno3SW9JdjJ1RGdXOHNCR20wWmI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1854f6176d6",
+      "title": "Hayeks Snake Phobia Therapy(720P_HD) - NewsBreak: Local News & Alerts",
+      "published": "2026-12-23T17:39:28+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeGhVLTNlVXE4VE9HX2J0T2pvMjlqWlJoZ0dsMFFFYTlxWW1mNkhJR2ZyRGxhOFZjNmdfby01dWtzM0NldGk0amtYcHBBZFN3dFFWQ0RxRm5TdHRTMXpWN1VuSmNRaG5iczl2Q1pBbE8wM3BHRWFyVW16eWxjcDZVMnFZVnpQUnk2bHFpVFUyUkVBc0ZYUldn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3376fe550896",
+      "title": "I was haunted by a phobia so bad I risked heart attack & paralysis rather than face it…now I'm cured after 11 treatments",
+      "published": "2026-12-23T14:54:00+00:00",
+      "sources": [
+        {
+          "name": "www.the-sun.com",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVDliNVptRkRqMXl1ZUV2blBZVC1mS3FUaUdONGZzNzBBb1BUNmZ3NHRWWlpRUXF6ZmlaNjN2R1ViMUY0SVpaNE4xSFJCaHMtejZxLUVlQjB0aUNUMnZQQTFiUTlJY293UVhJbnA4U254T1NBWTFVczRmNGJlWEJNNU42d3o2RDhyY0xv?oc=5"
+        },
+        {
+          "name": "The Sun",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb19BNldZeHVUb3pYYXlINWVRcVJUN1pOYVpJZE5ueW44M3FHNjlrU0VFMVprejBlTW80ekhFV2I0NFlvbzJtYzcyWGR6a1k2N3FJMnJMQU5vTTd5RE8ydUMtb3k3YlRrMEVlSVlxODVzRDl3SkhoYklCRFg2VzdLSWtXUG4zNGRiMXpydw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "heart attack",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobia",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e08138f33aa6",
+      "title": "Good Syndrome Diagnosed Following Probable Pneumocystis Pneumonia Two Years After Thymectomy During Maintenance Prednisolone Therapy for Pure Red Cell Aplasia: A Case Report",
+      "published": "2026-12-23T11:41:36+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaGw0eGZpeWxtcUV2RV9UNTFZazZtdnlGU3doLUIxN3Z5WElXcDN4TVJiS2xrZGg1c0wzSGVkQXV5T0hPUE1Dd2MzdlhRWWFLY1p5VFRNODNEbUpQT1JvcjEyd3ZtWWM4OFJnN3FKWV96VFczSTBCdkJKMExPZ1paX19TN3pGdEFRZmhWUWlIaUhGQjBDdEtZblBfa2JQa0xyaDZEb21jN2pNTzdEOWU4YjRlX09fUWxaal9XUVB1NUtHSDdBQzhqai1kM1QwYXlVRE4xeDRtTnFjVmpyU3VLQ0g5bWVoellJY0dMcV9ZWndIZ0RMa2tVNUt6ZnJxLWJreUJrVTJnR2pFc1hGeFhyRHdHUWlaTV9oUGhqcHdLMFpGYzd2ODhWdnp0NUI0YUJB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "prednisolone",
+          "name": "Prednisolone",
+          "slug": "prednisolone",
+          "url": "/drugs/prednisolone/"
+        },
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pneumocystosis",
+          "keyword": "pneumocystis pneumonia",
+          "related_drugs": [
+            {
+              "slug": "itraconazole",
+              "name": "Itraconazole",
+              "url": "/drugs/itraconazole/"
+            },
+            {
+              "slug": "metronidazole",
+              "name": "Metronidazole",
+              "url": "/drugs/metronidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc661d39f013",
+      "title": "Pleural Mesothelioma: How Asbestos Exposure Affects the Lining of the Lungs - Out South Florida",
+      "published": "2026-12-23T09:10:29+00:00",
+      "sources": [
+        {
+          "name": "Out South Florida",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcDl1LVpwdEdrTG93Q0lWWE4wOUp4QUlCLWQxQzloeFRLalBzN05lSktOa0F0MGlWN1NhLUNaWnFsMTNUSFlPLTJhRlNvd1JlVTkxeGt1NXlCcGw5aEJuVDJVckh5dE91akN5SjhRbGhyNzdnY0JaZ2RfZHdBY0JPeDNNaktLaU9RTFh2d0JIOHRoUWFBUndnaFhOUFE1cVU5d1NQYmY0VWFDaW45S3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malignant pleural mesothelioma",
+          "keyword": "pleural mesothelioma",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "31d7d71bc4dd",
+      "title": "How to Survive Overcoming Phobias - NewsBreak: Local News & Alerts",
+      "published": "2026-12-23T08:34:48+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjNpODU5VjFtVEhTZjU4enNPTDBMc1VfeXl6RGVrSjZ6M25SSy14N0N2cVF1NmZGWDZfdXhsVjNOeWhnUWcxZ0M1eU1abDF6SWNVRGFkNGw1V2huNUVJR3VNUGlhSHBfLUZ6MUMtR093NEc2QkFaNVg5ZHZ2d0Z0d0F3Tk55bmgwQ2I4VmFfUkkwREgycEhnMzhRbUVhNzg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phobic disorder",
+          "keyword": "phobias",
+          "related_drugs": [
+            {
+              "slug": "fluoxetine",
+              "name": "Fluoxetine",
+              "url": "/drugs/fluoxetine/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d80ac88f22e4",
+      "title": "Scientists Discover Protein Switch That Helps Mesothelioma Cancer Grow",
+      "published": "2026-12-23T04:02:38+00:00",
+      "sources": [
+        {
+          "name": "Medtruth",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRHVkMTVwWmduR1h1eEFwTUZXMGpFeUxfa0tGeXB2Q3JVTW9MUmZaTm9SYkg5bnZZME9CeU4wTUpRWlBieTNjZVVxQWoxcG1wN2hWWmlpcnBpampzTWZWWm4zSmxYcTdTYjVFSTZXY1pzMklGdGxNSU1EQ3JJdzR1TGx0dllqNFdDQ0ow?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e9367951761e",
+      "title": "Volrustomig Development Is Discontinued Across HNSCC, Cervical Cancer, and Mesothelioma",
+      "published": "2026-12-22T16:56:44+00:00",
+      "sources": [
+        {
+          "name": "OncLive",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOUdrY25BN29VTmxrSGljQklUUFFRNFoxZTNGOEgtLS0wbEVSNTJZNm1LVUtNOC1LYjc0bHZMT2ZrNHZDWVo1RzUzeU04U1FVYzJITklnczFXSHU0a0dBQ0VvbjBlVGFoeXlZU05ITGdUall4TGk0ZUI2eGhEczNsa3lEXzh2em42ZlRROENGMlgzaFdFYnFNYjR5WUU2MlpSXzRhZDZuc2NBOGlJbjVSY3ZVWUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02aefe003ed1",
+      "title": "AstraZeneca Discontinues Volrustomig Clinical Development Programme, Including Phase III Trials in HNSCC, Cervical Cancer and Mesothelioma",
+      "published": "2026-12-22T14:07:00+00:00",
+      "sources": [
+        {
+          "name": "Minichart",
+          "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPSEhDUEZZeWM2bUVVcld2QTJyVXVPQkt3M09iNHFHWXVSczJzOFpBek5CT1lQTzk2Mi1rQUJTTUlPT1UxYlpWU3VkVWNIdVI2eW0wMy16YXBOWWMzWm1QVkNfTl93QnBZUmdQa3E1SDBmTWwyQzVDdGI2UGZlNHlyWldsZ2Z3UTE5ZUpYODNFY293YUVrSFBIeTdOR3hNRUJSTy1fZHdxYXpxcUpDRE0xelV1VzdIVWkwRHNJTURLaWFJVVRsOGxtYmdfY0pNZGZNVExXWFBSM3oyTWU3SU9YRFVjZ2VxdFJsRF9VMzVyVVMtWVJqY1B3QWRPOUtCSm1oZnVYSmoxTUZDU1F5ODFaQmg2TWJ3MElubDdkRw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2f0f786c42a",
+      "title": "AstraZeneca drops cancer bispecific volrustomig",
+      "published": "2026-12-22T13:31:19+00:00",
+      "sources": [
+        {
+          "name": "pharmaphorum",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTVhSFlEd3VRSy1fc3N2am9yVTZlY1FBdlRwZFdWWVA0NU45anBYNzBLSjdZcXh4V241REVMc2FTV0NPSXlzaGNiYmZoXzVrTHBJOVN0RW9BTno5bFUxTmV2aVQ0RzhPMXUwZ3lITnoyS041RjM2X0h1eEVaWTFURkFrQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b0a05bf630be",
+      "title": "Entera Announces Initiation of Global Phase 3 Registrational Program for EB613 (Oral PTH(1-34)) in Postmenopausal Women with Osteoporosis - Yahoo Finance",
+      "published": "2026-12-22T12:30:00+00:00",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU3VLcGdGR2wtRnVfUXBJM0RYaFNQck9HcE1fN0Q4UUl4Y19aOFEtNENuRnZTRFZMYnZacTlEdEloaFNpaGZkdi0wUG1Zbld1aDZWMGY1UEgyOExCMmtSLXNnV0VJbjQybDV0NW5IUDRZdk1KZU84R1hyTmt4czdSTHlhWTdta1pGZFNxd1dSTWdsUmc5TEZuNWQxbXVGQ3VFZ09J?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoporosis",
+          "keyword": "osteoporosis",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c7b53f86abb8",
+      "title": "Young people with anxiety disorders have older brains - Mare Online",
+      "published": "2026-12-21T16:21:09+00:00",
+      "sources": [
+        {
+          "name": "Mare Online",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSk8xeXBrZWZIZVluc2NrS1hYWjBmWmFYSFdKZ3JpQ0ZJcHAyNTlQb3lTM0tBdWZ1NVBLOHRJWllMS2hocm9PM3JKZkdULWUtbjJBSlJNd1FHc21qeTNudEVTNTdQOGZfRi1mOTNfREc5MWRMdmZWb2tFTmw4clRHV1l1LXhLaXBjVGU1UTdfUEtseW9Q?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "40751907664f",
+      "title": "How can newborn screening help prevent health problems caused by phenylketonuria?",
+      "published": "2026-12-20T08:23:27+00:00",
+      "sources": [
+        {
+          "name": "Britannica",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYW1UMjJxRGtZb1k4Mk1rOHk5dFVsSkNWQlJycXZKYWVNMks1bWJnWTR1bVBhZmJQNWstQ2tFYU43QXhWRWZYeEJnRkZMYmtKUDg5bGt0clNONXpwdmlHSlY1MzlWZVM0RnhlTG9NeGlQY0VGOWNobldNN2F2OTJSRWFoMWk3bk1XSDY1bVRZQk8wNU8tSHlTelJNaVI3anFncm4tTWx5dG9rT1EzOENrU08tbjdtZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "disorder of phenylalanine metabolism",
+          "keyword": "phenylketonuria",
+          "related_drugs": [
+            {
+              "slug": "allopurinol",
+              "name": "Allopurinol",
+              "url": "/drugs/allopurinol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6a54f58d638f",
+      "title": "Why must people with phenylketonuria avoid the sweetener aspartame?",
+      "published": "2026-12-20T07:35:17+00:00",
+      "sources": [
+        {
+          "name": "Britannica",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS3FqZW81Zi1fUUdxUmNjNGdzbkQxRHRlMGU4TWw0N0FVZ3EzdE93Vm9mZWt6SV9lbEN5NGdRUldFTVVqYWphRE5zYk9wVHFHbDR4dFY3eDNxYVpyVVhSMVpFU3pUMUFqN0RBU0U1M1pYT194TmdaZ1h0NFhmaUpqTmVob1BIa0NPaFdhakxsV0ZPMS1iUUEySDNkR0Z5bFdwVGJF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "disorder of phenylalanine metabolism",
+          "keyword": "phenylketonuria",
+          "related_drugs": [
+            {
+              "slug": "allopurinol",
+              "name": "Allopurinol",
+              "url": "/drugs/allopurinol/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "d301fd69ec69",
       "title": "Continuous Anxiety Score Links to Panoramic Errors Did Not Survive Correction",
@@ -3440,31 +4040,6 @@
       ]
     },
     {
-      "id": "c7b53f86abb8",
-      "title": "Young people with anxiety disorders have older brains - Mare Online",
-      "published": "2026-12-21T16:21:09+00:00",
-      "sources": [
-        {
-          "name": "Mare Online",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSk8xeXBrZWZIZVluc2NrS1hYWjBmWmFYSFdKZ3JpQ0ZJcHAyNTlQb3lTM0tBdWZ1NVBLOHRJWllMS2hocm9PM3JKZkdULWUtbjJBSlJNd1FHc21qeTNudEVTNTdQOGZfRi1mOTNfREc5MWRMdmZWb2tFTmw4clRHV1l1LXhLaXBjVGU1UTdfUEtseW9Q?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "anxiety",
-          "related_drugs": [
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "74b0651a0611",
       "title": "The Early Signs of Glaucoma May be Hard to Notice",
       "published": "2026-12-21T15:12:30+00:00",
@@ -4200,71 +4775,6 @@
       ]
     },
     {
-      "id": "90f0f89081a4",
-      "title": "10 Foods To Eat for a Sore Throat and What To Avoid",
-      "published": "2026-12-24T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Health.com",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzByQUZrdFpSX2Z0RS1XSVpnR1daYVVqZnF0MEFuOUwyYWFqTGhSbXlIQjdyUnZHZUFUVHlLWEFGOVBBLUxWRTNpQndsSFNPbm0weHR6SGhsRVRPSHdtNmRFdWZjYm9leFVUampiZkI2QlB6TW1jQmc3T0dLNFFtOFZlU1Yzbnc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pharyngitis",
-          "keyword": "sore throat",
-          "related_drugs": [
-            {
-              "slug": "cocaine",
-              "name": "Cocaine",
-              "url": "/drugs/cocaine/"
-            },
-            {
-              "slug": "cycloserine",
-              "name": "Cycloserine",
-              "url": "/drugs/cycloserine/"
-            },
-            {
-              "slug": "cysteine",
-              "name": "Cysteine",
-              "url": "/drugs/cysteine/"
-            },
-            {
-              "slug": "ipratropium",
-              "name": "Ipratropium",
-              "url": "/drugs/ipratropium/"
-            },
-            {
-              "slug": "l-cysteine",
-              "name": "L-Cysteine",
-              "url": "/drugs/l-cysteine/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            },
-            {
-              "slug": "salicylamide",
-              "name": "Salicylamide",
-              "url": "/drugs/salicylamide/"
-            },
-            {
-              "slug": "theophylline",
-              "name": "Theophylline",
-              "url": "/drugs/theophylline/"
-            },
-            {
-              "slug": "triprolidine",
-              "name": "Triprolidine",
-              "url": "/drugs/triprolidine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "e8dc0d669563",
       "title": "Taking on the challenge of developing oral cancer vaccines",
       "published": "2026-12-24T06:16:20+00:00",
@@ -4378,132 +4888,6 @@
       ]
     },
     {
-      "id": "ee6305b27309",
-      "title": "A Mathematics Clinic turns phobia into fascination - Ghana News Agency",
-      "published": "2026-12-23T17:55:35+00:00",
-      "sources": [
-        {
-          "name": "Ghana News Agency",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObWdFRTJ5Ni03eno2VVdZQmh3TVQzOS12QlFYRkZXdnhSWDItNG1UbXZFTG1XZ2oyZElwMkZYYURhY3JfVThtbm10ZXBEd0xQeHQ5QTFrcUZnLVEyMXJYRTUydHcwcnpBMjlkNXpDMVA0Uno3SW9JdjJ1RGdXOHNCR20wWmI?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phobic disorder",
-          "keyword": "phobia",
-          "related_drugs": [
-            {
-              "slug": "fluoxetine",
-              "name": "Fluoxetine",
-              "url": "/drugs/fluoxetine/"
-            },
-            {
-              "slug": "trazodone",
-              "name": "Trazodone",
-              "url": "/drugs/trazodone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a1854f6176d6",
-      "title": "Hayeks Snake Phobia Therapy(720P_HD) - NewsBreak: Local News & Alerts",
-      "published": "2026-12-23T17:39:28+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeGhVLTNlVXE4VE9HX2J0T2pvMjlqWlJoZ0dsMFFFYTlxWW1mNkhJR2ZyRGxhOFZjNmdfby01dWtzM0NldGk0amtYcHBBZFN3dFFWQ0RxRm5TdHRTMXpWN1VuSmNRaG5iczl2Q1pBbE8wM3BHRWFyVW16eWxjcDZVMnFZVnpQUnk2bHFpVFUyUkVBc0ZYUldn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phobic disorder",
-          "keyword": "phobia",
-          "related_drugs": [
-            {
-              "slug": "fluoxetine",
-              "name": "Fluoxetine",
-              "url": "/drugs/fluoxetine/"
-            },
-            {
-              "slug": "trazodone",
-              "name": "Trazodone",
-              "url": "/drugs/trazodone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "36186c46587f",
-      "title": "I was haunted by phobia so bad I risked death rather than face it…now I'm cured",
-      "published": "2026-12-23T17:09:55+00:00",
-      "sources": [
-        {
-          "name": "www.the-sun.com",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVDliNVptRkRqMXl1ZUV2blBZVC1mS3FUaUdONGZzNzBBb1BUNmZ3NHRWWlpRUXF6ZmlaNjN2R1ViMUY0SVpaNE4xSFJCaHMtejZxLUVlQjB0aUNUMnZQQTFiUTlJY293UVhJbnA4U254T1NBWTFVczRmNGJlWEJNNU42d3o2RDhyY0xv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phobic disorder",
-          "keyword": "phobia",
-          "related_drugs": [
-            {
-              "slug": "fluoxetine",
-              "name": "Fluoxetine",
-              "url": "/drugs/fluoxetine/"
-            },
-            {
-              "slug": "trazodone",
-              "name": "Trazodone",
-              "url": "/drugs/trazodone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "01940d86db18",
-      "title": "I was haunted by a phobia so bad I risked heart attack & paralysis rather than face it…now I'm cured after 11 treatments - The Sun",
-      "published": "2026-12-23T14:54:00+00:00",
-      "sources": [
-        {
-          "name": "The Sun",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb19BNldZeHVUb3pYYXlINWVRcVJUN1pOYVpJZE5ueW44M3FHNjlrU0VFMVprejBlTW80ekhFV2I0NFlvbzJtYzcyWGR6a1k2N3FJMnJMQU5vTTd5RE8ydUMtb3k3YlRrMEVlSVlxODVzRDl3SkhoYklCRFg2VzdLSWtXUG4zNGRiMXpydw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myocardial infarction",
-          "keyword": "heart attack",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "phobic disorder",
-          "keyword": "phobia",
-          "related_drugs": [
-            {
-              "slug": "fluoxetine",
-              "name": "Fluoxetine",
-              "url": "/drugs/fluoxetine/"
-            },
-            {
-              "slug": "trazodone",
-              "name": "Trazodone",
-              "url": "/drugs/trazodone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6f93e5ff3658",
       "title": "People's Pharmacy: For the best bet on vitamin D, take magnesium and K2 too - The Crescent",
       "published": "2026-12-23T14:00:00+00:00",
@@ -4520,49 +4904,6 @@
           "name": "Magnesium",
           "slug": "magnesium",
           "url": "/drugs/magnesium/"
-        }
-      ]
-    },
-    {
-      "id": "e08138f33aa6",
-      "title": "Good Syndrome Diagnosed Following Probable Pneumocystis Pneumonia Two Years After Thymectomy During Maintenance Prednisolone Therapy for Pure Red Cell Aplasia: A Case Report",
-      "published": "2026-12-23T11:41:36+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNX0JOY04zaGw0eGZpeWxtcUV2RV9UNTFZazZtdnlGU3doLUIxN3Z5WElXcDN4TVJiS2xrZGg1c0wzSGVkQXV5T0hPUE1Dd2MzdlhRWWFLY1p5VFRNODNEbUpQT1JvcjEyd3ZtWWM4OFJnN3FKWV96VFczSTBCdkJKMExPZ1paX19TN3pGdEFRZmhWUWlIaUhGQjBDdEtZblBfa2JQa0xyaDZEb21jN2pNTzdEOWU4YjRlX09fUWxaal9XUVB1NUtHSDdBQzhqai1kM1QwYXlVRE4xeDRtTnFjVmpyU3VLQ0g5bWVoellJY0dMcV9ZWndIZ0RMa2tVNUt6ZnJxLWJreUJrVTJnR2pFc1hGeFhyRHdHUWlaTV9oUGhqcHdLMFpGYzd2ODhWdnp0NUI0YUJB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "prednisolone",
-          "name": "Prednisolone",
-          "slug": "prednisolone",
-          "url": "/drugs/prednisolone/"
-        },
-        {
-          "type": "indication",
-          "name": "pneumonia",
-          "keyword": "pneumonia",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "pneumocystosis",
-          "keyword": "pneumocystis pneumonia",
-          "related_drugs": [
-            {
-              "slug": "itraconazole",
-              "name": "Itraconazole",
-              "url": "/drugs/itraconazole/"
-            },
-            {
-              "slug": "metronidazole",
-              "name": "Metronidazole",
-              "url": "/drugs/metronidazole/"
-            }
-          ]
         }
       ]
     },
@@ -4610,96 +4951,6 @@
               "slug": "trazodone",
               "name": "Trazodone",
               "url": "/drugs/trazodone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cc661d39f013",
-      "title": "Pleural Mesothelioma: How Asbestos Exposure Affects the Lining of the Lungs - Out South Florida",
-      "published": "2026-12-23T09:10:29+00:00",
-      "sources": [
-        {
-          "name": "Out South Florida",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcDl1LVpwdEdrTG93Q0lWWE4wOUp4QUlCLWQxQzloeFRLalBzN05lSktOa0F0MGlWN1NhLUNaWnFsMTNUSFlPLTJhRlNvd1JlVTkxeGt1NXlCcGw5aEJuVDJVckh5dE91akN5SjhRbGhyNzdnY0JaZ2RfZHdBY0JPeDNNaktLaU9RTFh2d0JIOHRoUWFBUndnaFhOUFE1cVU5d1NQYmY0VWFDaW45S3c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "malignant pleural mesothelioma",
-          "keyword": "pleural mesothelioma",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "31d7d71bc4dd",
-      "title": "How to Survive Overcoming Phobias - NewsBreak: Local News & Alerts",
-      "published": "2026-12-23T08:34:48+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjNpODU5VjFtVEhTZjU4enNPTDBMc1VfeXl6RGVrSjZ6M25SSy14N0N2cVF1NmZGWDZfdXhsVjNOeWhnUWcxZ0M1eU1abDF6SWNVRGFkNGw1V2huNUVJR3VNUGlhSHBfLUZ6MUMtR093NEc2QkFaNVg5ZHZ2d0Z0d0F3Tk55bmgwQ2I4VmFfUkkwREgycEhnMzhRbUVhNzg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phobic disorder",
-          "keyword": "phobias",
-          "related_drugs": [
-            {
-              "slug": "fluoxetine",
-              "name": "Fluoxetine",
-              "url": "/drugs/fluoxetine/"
-            },
-            {
-              "slug": "trazodone",
-              "name": "Trazodone",
-              "url": "/drugs/trazodone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d80ac88f22e4",
-      "title": "Scientists Discover Protein Switch That Helps Mesothelioma Cancer Grow",
-      "published": "2026-12-23T04:02:38+00:00",
-      "sources": [
-        {
-          "name": "Medtruth",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRHVkMTVwWmduR1h1eEFwTUZXMGpFeUxfa0tGeXB2Q3JVTW9MUmZaTm9SYkg5bnZZME9CeU4wTUpRWlBieTNjZVVxQWoxcG1wN2hWWmlpcnBpampzTWZWWm4zSmxYcTdTYjVFSTZXY1pzMklGdGxNSU1EQ3JJdzR1TGx0dllqNFdDQ0ow?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
             }
           ]
         }
@@ -4776,41 +5027,6 @@
       ]
     },
     {
-      "id": "e9367951761e",
-      "title": "Volrustomig Development Is Discontinued Across HNSCC, Cervical Cancer, and Mesothelioma",
-      "published": "2026-12-22T16:56:44+00:00",
-      "sources": [
-        {
-          "name": "OncLive",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOUdrY25BN29VTmxrSGljQklUUFFRNFoxZTNGOEgtLS0wbEVSNTJZNm1LVUtNOC1LYjc0bHZMT2ZrNHZDWVo1RzUzeU04U1FVYzJITklnczFXSHU0a0dBQ0VvbjBlVGFoeXlZU05ITGdUall4TGk0ZUI2eGhEczNsa3lEXzh2em42ZlRROENGMlgzaFdFYnFNYjR5WUU2MlpSXzRhZDZuc2NBOGlJbjVSY3ZVWUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c749905a40e7",
       "title": "Conventional SLT tops direct SLT on 6-month success in glaucoma eyes - Glance by Eyes On Eyecare",
       "published": "2026-12-22T16:15:06+00:00",
@@ -4845,76 +5061,6 @@
           "name": "glaucoma",
           "keyword": "glaucoma",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "02aefe003ed1",
-      "title": "AstraZeneca Discontinues Volrustomig Clinical Development Programme, Including Phase III Trials in HNSCC, Cervical Cancer and Mesothelioma",
-      "published": "2026-12-22T14:07:00+00:00",
-      "sources": [
-        {
-          "name": "Minichart",
-          "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPSEhDUEZZeWM2bUVVcld2QTJyVXVPQkt3M09iNHFHWXVSczJzOFpBek5CT1lQTzk2Mi1rQUJTTUlPT1UxYlpWU3VkVWNIdVI2eW0wMy16YXBOWWMzWm1QVkNfTl93QnBZUmdQa3E1SDBmTWwyQzVDdGI2UGZlNHlyWldsZ2Z3UTE5ZUpYODNFY293YUVrSFBIeTdOR3hNRUJSTy1fZHdxYXpxcUpDRE0xelV1VzdIVWkwRHNJTURLaWFJVVRsOGxtYmdfY0pNZGZNVExXWFBSM3oyTWU3SU9YRFVjZ2VxdFJsRF9VMzVyVVMtWVJqY1B3QWRPOUtCSm1oZnVYSmoxTUZDU1F5ODFaQmg2TWJ3MElubDdkRw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b2f0f786c42a",
-      "title": "AstraZeneca drops cancer bispecific volrustomig",
-      "published": "2026-12-22T13:31:19+00:00",
-      "sources": [
-        {
-          "name": "pharmaphorum",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTVhSFlEd3VRSy1fc3N2am9yVTZlY1FBdlRwZFdWWVA0NU45anBYNzBLSjdZcXh4V241REVMc2FTV0NPSXlzaGNiYmZoXzVrTHBJOVN0RW9BTno5bFUxTmV2aVQ0RzhPMXUwZ3lITnoyS041RjM2X0h1eEVaWTFURkFrQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
         }
       ]
     },
@@ -4972,56 +5118,6 @@
           "name": "glaucoma",
           "keyword": "glaucoma",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "40751907664f",
-      "title": "How can newborn screening help prevent health problems caused by phenylketonuria?",
-      "published": "2026-12-20T08:23:27+00:00",
-      "sources": [
-        {
-          "name": "Britannica",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYW1UMjJxRGtZb1k4Mk1rOHk5dFVsSkNWQlJycXZKYWVNMks1bWJnWTR1bVBhZmJQNWstQ2tFYU43QXhWRWZYeEJnRkZMYmtKUDg5bGt0clNONXpwdmlHSlY1MzlWZVM0RnhlTG9NeGlQY0VGOWNobldNN2F2OTJSRWFoMWk3bk1XSDY1bVRZQk8wNU8tSHlTelJNaVI3anFncm4tTWx5dG9rT1EzOENrU08tbjdtZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "disorder of phenylalanine metabolism",
-          "keyword": "phenylketonuria",
-          "related_drugs": [
-            {
-              "slug": "allopurinol",
-              "name": "Allopurinol",
-              "url": "/drugs/allopurinol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6a54f58d638f",
-      "title": "Why must people with phenylketonuria avoid the sweetener aspartame?",
-      "published": "2026-12-20T07:35:17+00:00",
-      "sources": [
-        {
-          "name": "Britannica",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS3FqZW81Zi1fUUdxUmNjNGdzbkQxRHRlMGU4TWw0N0FVZ3EzdE93Vm9mZWt6SV9lbEN5NGdRUldFTVVqYWphRE5zYk9wVHFHbDR4dFY3eDNxYVpyVVhSMVpFU3pUMUFqN0RBU0U1M1pYT194TmdaZ1h0NFhmaUpqTmVob1BIa0NPaFdhakxsV0ZPMS1iUUEySDNkR0Z5bFdwVGJF?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "disorder of phenylalanine metabolism",
-          "keyword": "phenylketonuria",
-          "related_drugs": [
-            {
-              "slug": "allopurinol",
-              "name": "Allopurinol",
-              "url": "/drugs/allopurinol/"
-            }
-          ]
         }
       ]
     },
@@ -8886,25 +8982,6 @@
       ]
     },
     {
-      "id": "3f7767635674",
-      "title": "Vaccine for People Foundation joins hands with health partners to drive Pneumonia prevention - Bangkok Post",
-      "published": "2026-12-25T09:27:00+00:00",
-      "sources": [
-        {
-          "name": "Bangkok Post",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVjlzTUE5ZWc4b244elE3ZGw5RzV2Mnh3bmwyZEc5czJ1X2xqVk5FcXZzaHdoNk5RRTlMdzJOclJTWnlNX3lpUFBQRWloT3hUZzVNQkktcEFoeEhVWnozVWFtbzNGX1hpX1ZBNzNLckJTc3hGQldvZU5xRGRHUTBqQlR4bVdFRE9sUV9WUFRzREltS1lBdklBTktpY193OUx5czdDd2IwZGxVcWlJbHhOMzRKUl9VVzhjOVlJV0dBaG1kS0VWdnhsSnhEajhid0s0REYxVk1qYw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pneumonia",
-          "keyword": "pneumonia",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "9513d4fe3411",
       "title": "Herbal Extract Reduced Bone Loss in an Ovarian-Removal Mouse Study",
       "published": "2026-12-24T08:03:56+00:00",
@@ -8919,25 +8996,6 @@
           "type": "indication",
           "name": "osteoporosis",
           "keyword": "bone loss",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "6655788a40d3",
-      "title": "Unrecognized Bone Fragility and Gaps in Osteoporosis Management: A National Health and Nutrition Examination Survey Analysis",
-      "published": "2026-12-23T22:26:37+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWTdVVEtvQlV1RE81dFRYbWhxM3RIOXJiOHR5V2FiWHdVRDgyRkZKdGxCNkp6dV9HalVLdXNDdUlqUlprWVB5b1p6d1pHQTFrRURqbUplZU5mM2pOMTAyaDd6NXdTTzFwZ0FTWFQxeVgyQndpeW5LX1NFWWROak0wUFlCWlY4TTc5ZmxZemxPUndMSk01UTI3dW9BQ09ST0IxcTVTMlJEVGVQLTZOZHE5Rjc2VHhsWkdxWVFVVkZSWDU2WjJ3alE2UXpreVBmQ2JpNER4aF9UNkZXcld2VzRxbHhPUUh2aHJFMG40VWgzaXg5Y2I4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "osteoporosis",
-          "keyword": "osteoporosis",
           "related_drugs": []
         }
       ]
@@ -81118,51 +81176,6 @@
               "slug": "ropinirole",
               "name": "Ropinirole",
               "url": "/drugs/ropinirole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0f79bfaa48d6",
-      "title": "CareFlight responds to a child suffering from an anaphylaxis reaction – Cattai",
-      "published": "2026-11-27T01:53:29+00:00",
-      "sources": [
-        {
-          "name": "CareFlight",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNak81NC0zY2E4U2JTZndYbGxLSndaci16YzN6N2hnQ2dOS29xUDhZUWxmSlQ1T3BxRGJUXzV0dUJXN1pjUGk2OC1lN21ram56Skx1Y2FJbnN3cTRiRkhlUW1ZLTI0bjVXYTBQT050MUdXLXVuVHp6YmhMY3FqNkx3cjJ0QXU3R3EwbVB4UTRkTmF6WXp0eDhUVFQteHNOeXJHYThrLVVzZEJqMjhzOHJtTkMzSnMxdlk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anaphylaxis",
-          "related_drugs": [
-            {
-              "slug": "cocaine",
-              "name": "Cocaine",
-              "url": "/drugs/cocaine/"
-            },
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "ipratropium",
-              "name": "Ipratropium",
-              "url": "/drugs/ipratropium/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
             }
           ]
         }

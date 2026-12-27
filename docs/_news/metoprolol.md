@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metoprolol. 6 predicted indications."
 permalink: /news/metoprolol/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Metoprolol News
@@ -80,13 +80,13 @@ Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMil
 
 ---
 
-### [I was haunted by a phobia so bad I risked heart attack & paralysis rather than face it…now I'm cured after 11 treatments - The Sun](https://news.google.com/rss/articles/CBMijAFBVV95cUxNb19BNldZeHVUb3pYYXlINWVRcVJUN1pOYVpJZE5ueW44M3FHNjlrU0VFMVprejBlTW80ekhFV2I0NFlvbzJtYzcyWGR6a1k2N3FJMnJMQU5vTTd5RE8ydUMtb3k3YlRrMEVlSVlxODVzRDl3SkhoYklCRFg2VzdLSWtXUG4zNGRiMXpydw?oc=5)
+### [I was haunted by a phobia so bad I risked heart attack & paralysis rather than face it…now I'm cured after 11 treatments](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVDliNVptRkRqMXl1ZUV2blBZVC1mS3FUaUdONGZzNzBBb1BUNmZ3NHRWWlpRUXF6ZmlaNjN2R1ViMUY0SVpaNE4xSFJCaHMtejZxLUVlQjB0aUNUMnZQQTFiUTlJY293UVhJbnA4U254T1NBWTFVczRmNGJlWEJNNU42d3o2RDhyY0xv?oc=5)
 
 2026-12-23 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">phobia</span>
 
 <span class="news-basis">Link: “heart attack” → original (approved) indication</span>
 
-Source: [The Sun](https://news.google.com/rss/articles/CBMijAFBVV95cUxNb19BNldZeHVUb3pYYXlINWVRcVJUN1pOYVpJZE5ueW44M3FHNjlrU0VFMVprejBlTW80ekhFV2I0NFlvbzJtYzcyWGR6a1k2N3FJMnJMQU5vTTd5RE8ydUMtb3k3YlRrMEVlSVlxODVzRDl3SkhoYklCRFg2VzdLSWtXUG4zNGRiMXpydw?oc=5)
+Source: [www.the-sun.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVDliNVptRkRqMXl1ZUV2blBZVC1mS3FUaUdONGZzNzBBb1BUNmZ3NHRWWlpRUXF6ZmlaNjN2R1ViMUY0SVpaNE4xSFJCaHMtejZxLUVlQjB0aUNUMnZQQTFiUTlJY293UVhJbnA4U254T1NBWTFVczRmNGJlWEJNNU42d3o2RDhyY0xv?oc=5) · [The Sun](https://news.google.com/rss/articles/CBMijAFBVV95cUxNb19BNldZeHVUb3pYYXlINWVRcVJUN1pOYVpJZE5ueW44M3FHNjlrU0VFMVprejBlTW80ekhFV2I0NFlvbzJtYzcyWGR6a1k2N3FJMnJMQU5vTTd5RE8ydUMtb3k3YlRrMEVlSVlxODVzRDl3SkhoYklCRFg2VzdLSWtXUG4zNGRiMXpydw?oc=5)
 
 ---
 

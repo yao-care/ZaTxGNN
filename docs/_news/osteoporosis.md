@@ -3,9 +3,9 @@ layout: default
 title: "bone loss (osteoporosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bone loss (osteoporosis). 13 articles, 1 related drugs."
+description: "Health news about bone loss (osteoporosis). 14 articles, 1 related drugs."
 permalink: /news/osteoporosis/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # bone loss (osteoporosis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about bone loss (osteoporosis)?">
-<strong>bone loss (osteoporosis)</strong> currently has <strong>13 news articles</strong> and 1 related drugs.
+<strong>bone loss (osteoporosis)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “bone loss” and lists
 </ul>
 </div>
 
-## Related News (13)
+## Related News (14)
 
 ### [Herbal Extract Reduced Bone Loss in an Ovarian-Removal Mouse Study](https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEU0MnFaUFlLdnYweGFiazhQdTgxOXpQVnpzcVUzOW82LWVfM0V5d00tRkp0d2lMRVg2dDQwZUJjOTNPNGgtUlM2dmRoRExfUTl4SXIwV0J1NUhiZnZsMDhROXhxdjBDcHh6U0xXNXFVWVlNaWs1UmppQURaUjN5bEt4a3hZSTFPajNvbDZfZ3ZVTUVxTGc?oc=5)
 
@@ -53,6 +53,14 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWTdVVEtvQl
 2026-12-23
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxPRTFMeHc0QTR1cWR5NjVZZWxaVE9QNEV6aE8zMnE0Tms4eXhkUmt3Wm5OQ2Y3QUpMSDRLc1RoMkpZSHdxbVNsOWhZZG1FWWtjSHItRkc4Q3ljNEpSZklQamExdDJwWUVwU0NRSTl6SW9UU0NWM0dQV0lzMTIySDdFa2RYNEVVUlNiZ01IZUNHM1ctUQ?oc=5)
+
+---
+
+### [Entera Announces Initiation of Global Phase 3 Registrational Program for EB613 (Oral PTH(1-34)) in Postmenopausal Women with Osteoporosis - Yahoo Finance](https://news.google.com/rss/articles/CBMiowFBVV95cUxPU3VLcGdGR2wtRnVfUXBJM0RYaFNQck9HcE1fN0Q4UUl4Y19aOFEtNENuRnZTRFZMYnZacTlEdEloaFNpaGZkdi0wUG1Zbld1aDZWMGY1UEgyOExCMmtSLXNnV0VJbjQybDV0NW5IUDRZdk1KZU84R1hyTmt4czdSTHlhWTdta1pGZFNxd1dSTWdsUmc5TEZuNWQxbXVGQ3VFZ09J?oc=5)
+
+2026-12-22
+
+Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMiowFBVV95cUxPU3VLcGdGR2wtRnVfUXBJM0RYaFNQck9HcE1fN0Q4UUl4Y19aOFEtNENuRnZTRFZMYnZacTlEdEloaFNpaGZkdi0wUG1Zbld1aDZWMGY1UEgyOExCMmtSLXNnV0VJbjQybDV0NW5IUDRZdk1KZU84R1hyTmt4czdSTHlhWTdta1pGZFNxd1dSTWdsUmc5TEZuNWQxbXVGQ3VFZ09J?oc=5)
 
 ---
 

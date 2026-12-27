@@ -215,17 +215,17 @@
     {
       "url": "/news/aripiprazole/",
       "title": "Aripiprazole News",
-      "count": 4
+      "count": 5
+    },
+    {
+      "url": "/news/phelan-mcdermid-syndrome/",
+      "title": "phelan-mcdermid syndrome News",
+      "count": 2
     },
     {
       "url": "/news/trichotillomania/",
       "title": "trichotillomania News",
       "count": 2
-    },
-    {
-      "url": "/news/phelan-mcdermid-syndrome/",
-      "title": "phelan-mcdermid syndrome News",
-      "count": 1
     }
   ],
   "/drugs/artemether/": [
@@ -938,7 +938,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic shock (anaphylaxis) News",
-      "count": 40
+      "count": 39
     },
     {
       "url": "/news/pharyngitis/",
@@ -1509,12 +1509,12 @@
     {
       "url": "/news/ergocalciferol/",
       "title": "Ergocalciferol News",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/osteoporosis/",
       "title": "bone loss (osteoporosis) News",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/renal-tubular-acidosis/",
@@ -1655,12 +1655,12 @@
     {
       "url": "/news/fluoxetine/",
       "title": "Fluoxetine News",
-      "count": 39
+      "count": 38
     },
     {
       "url": "/news/phobic-disorder/",
       "title": "phobia (phobic disorder) News",
-      "count": 31
+      "count": 30
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -1817,7 +1817,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic shock (anaphylaxis) News",
-      "count": 40
+      "count": 39
     },
     {
       "url": "/news/myositis/",
@@ -1839,7 +1839,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic shock (anaphylaxis) News",
-      "count": 40
+      "count": 39
     },
     {
       "url": "/news/pharyngitis/",
@@ -2732,7 +2732,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic shock (anaphylaxis) News",
-      "count": 40
+      "count": 39
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -2822,17 +2822,17 @@
     {
       "url": "/news/risperidone/",
       "title": "Risperidone News",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/phelan-mcdermid-syndrome/",
+      "title": "phelan-mcdermid syndrome News",
+      "count": 2
     },
     {
       "url": "/news/trichotillomania/",
       "title": "trichotillomania News",
       "count": 2
-    },
-    {
-      "url": "/news/phelan-mcdermid-syndrome/",
-      "title": "phelan-mcdermid syndrome News",
-      "count": 1
     }
   ],
   "/drugs/ritonavir/": [
@@ -2966,7 +2966,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "anaphylactic shock (anaphylaxis) News",
-      "count": 40
+      "count": 39
     },
     {
       "url": "/news/common-cold/",
@@ -3344,12 +3344,12 @@
     {
       "url": "/news/trazodone/",
       "title": "Trazodone News",
-      "count": 41
+      "count": 40
     },
     {
       "url": "/news/phobic-disorder/",
       "title": "phobia (phobic disorder) News",
-      "count": 31
+      "count": 30
     },
     {
       "url": "/news/agoraphobia/",
