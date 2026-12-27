@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ropinirole. 10 predicted indications."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Ropinirole News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 </div>
 
 ## Related News (50)
+
+### [Why Every First-Onset Psychosis Needs a Full Workup - Psychiatric Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxNejBFMUVEMFpvVWJNbE42MEVSZ1hRWUMtZTBqbHI4TVRzWUxjbkRhaEMyZGxvQ25wTEJKQkRFRUhVN3B0Y252QjU4eW9UX3BPcUtkU1pnbjZLRE9aQk82YXZZUk5LTTUyODB3MXlVUVNqTk9MQ2lITXNZUE5uMUNEX0pjcmQtTktTcmhmdElYV2lHemJ2X1E?oc=5)
+
+2026-12-25 <span class="news-indication-tag">psychosis</span>
+
+<span class="news-basis">Link: “psychosis” → predicted indication “schizophrenia” (L5)</span>
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxNejBFMUVEMFpvVWJNbE42MEVSZ1hRWUMtZTBqbHI4TVRzWUxjbkRhaEMyZGxvQ25wTEJKQkRFRUhVN3B0Y252QjU4eW9UX3BPcUtkU1pnbjZLRE9aQk82YXZZUk5LTTUyODB3MXlVUVNqTk9MQ2lITXNZUE5uMUNEX0pjcmQtTktTcmhmdElYV2lHemJ2X1E?oc=5)
+
+---
 
 ### [Global experts publish updated consensus statement on ADHD - DD News](https://news.google.com/rss/articles/CBMijAFBVV95cUxNb3puTkpWak9qaUFfZmV1NnlZa0lyczZHTjhzT2F4SW5jWUtGejJsZWJJNVM2MGlITUF4cHR5MUYyMEVTVE4zcVpoSTdVTlczMXQ2c1g3OEtmUkxzV1pBZ1NIaFBLUVk1ZjYySHdiU21ENkxia2Nya3NPVTIzS1kyUXhsd1lLZG5tLXRjTA?oc=5)
 
@@ -531,16 +541,6 @@ Source: [The Western Telegraph](https://news.google.com/rss/articles/CBMingFBVV9
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM0d6RlpDZUlkazBYbXp4QkhkYVJjUW5qSXN1dVd0cmtRbDRNRmsxMmJrNVlNNzVvdl9VNmcxUWtld1J1NDQ3U2lXak5IWDlZZmxQUXFtRVRxUmlRTVJaNTRHT0dDOVFxUUZXMTdxX1NtS2NrN1UzNUxTR1FiQTZKcU9BOEswUkhwd0dOU2NlSUVtbTNodmFNRC1Sd0NCQlkyV1N4RXZGY0ZrUEVaSXY2ajlVal83WFItSVliNVVHTzFodlU?oc=5)
-
----
-
-### [Experimental mRNA therapy targets genetic cause of schizophrenia](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGVwbldFb3NlR3ZVWkNURkJmNERHRm1zNmxqRVNscXczZ3ZZblpDLXJQNUU1WnJoRHpaVFJBc1hZaEN6Y0ZTU2RvbURkMnZiVmRnbWc1YWF2T0lndEQzdk4xQjljbVh6RXZYU2RHai1IdEhmdDVqU1BuUDdCNHBPckNNWHN4S2lCdzc5MjY5em5aR2M3cGZDbWxmVV9JSG9GLUlqRkJrc0otVGdFWHJXdzdB?oc=5)
-
-2026-12-22 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [News-Medical](https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGVwbldFb3NlR3ZVWkNURkJmNERHRm1zNmxqRVNscXczZ3ZZblpDLXJQNUU1WnJoRHpaVFJBc1hZaEN6Y0ZTU2RvbURkMnZiVmRnbWc1YWF2T0lndEQzdk4xQjljbVh6RXZYU2RHai1IdEhmdDVqU1BuUDdCNHBPckNNWHN4S2lCdzc5MjY5em5aR2M3cGZDbWxmVV9JSG9GLUlqRkJrc0otVGdFWHJXdzdB?oc=5)
 
 ---
 

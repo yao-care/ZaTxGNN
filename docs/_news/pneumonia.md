@@ -3,9 +3,9 @@ layout: default
 title: "respiratory infection (pneumonia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about respiratory infection (pneumonia). 27 articles, 2 related drugs."
+description: "Health news about respiratory infection (pneumonia). 28 articles, 2 related drugs."
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # respiratory infection (pneumonia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about respiratory infection (pneumonia)?">
-<strong>respiratory infection (pneumonia)</strong> currently has <strong>27 news articles</strong> and 2 related drugs.
+<strong>respiratory infection (pneumonia)</strong> currently has <strong>28 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about â€œrespiratory infectionâ
 </ul>
 </div>
 
-## Related News (27)
+## Related News (28)
 
 ### [Pneumonia: symptoms, causes, treatment and when to get emergency help - Head Topics](https://news.google.com/rss/articles/CBMilgFBVV95cUxQM2tSbnZWVmNJWGFfemYyTi04LXFqS0VZZ3pYM0pBRUo4WmZXQy04QnJtTm5XaVJQWW1IY2J1N2t0VVhma2dzdUMxb0hDZDlnMXROUjVXamlXcWdPNEJCb2docTRnODBUOVdOWGZaVnlqMnVzQ3d2a2NDR05QaGFpT0l6WGJIZi16Y2wwS25oV05GQWJUREE?oc=5)
 
@@ -53,6 +53,14 @@ Source: [Il Mattino](https://news.google.com/rss/articles/CBMilwFBVV95cUxOejhQQ3
 2026-12-25
 
 Source: [Bangkok Post](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVjlzTUE5ZWc4b244elE3ZGw5RzV2Mnh3bmwyZEc5czJ1X2xqVk5FcXZzaHdoNk5RRTlMdzJOclJTWnlNX3lpUFBQRWloT3hUZzVNQkktcEFoeEhVWnozVWFtbzNGX1hpX1ZBNzNLckJTc3hGQldvZU5xRGRHUTBqQlR4bVdFRE9sUV9WUFRzREltS1lBdklBTktpY193OUx5czdDd2IwZGxVcWlJbHhOMzRKUl9VVzhjOVlJV0dBaG1kS0VWdnhsSnhEajhid0s0REYxVk1qYw?oc=5)
+
+---
+
+### [Pneumonia Tops Direct Causes of Death in Neurodegeneration](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORG5kS1BJRS1RVXZ4Sm1HWmdEUGROcFg1eUZtb0JZVkdhLVhfU3VXQmlfMXZiV0VmbFhfVnB2Z3Mwc2NnWnFqOHRHSDJoVlF6OVRvNW5CUzdtSmNaajdta1pkMjZxbmF5LU1NSEJfYXVEWldlQVp4UGYxcS1udDB0VHpNdDQteTNfSVIzYjlZLTh3S3FEVEVXeUVySDVQT3dlMHN4Q2RvWUs?oc=5)
+
+2026-12-24
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxORG5kS1BJRS1RVXZ4Sm1HWmdEUGROcFg1eUZtb0JZVkdhLVhfU3VXQmlfMXZiV0VmbFhfVnB2Z3Mwc2NnWnFqOHRHSDJoVlF6OVRvNW5CUzdtSmNaajdta1pkMjZxbmF5LU1NSEJfYXVEWldlQVp4UGYxcS1udDB0VHpNdDQteTNfSVIzYjlZLTh3S3FEVEVXeUVySDVQT3dlMHN4Q2RvWUs?oc=5)
 
 ---
 

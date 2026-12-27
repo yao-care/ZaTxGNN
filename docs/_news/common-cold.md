@@ -3,9 +3,9 @@ layout: default
 title: "common cold News"
 parent: Health News
 nav_exclude: true
-description: "Health news about common cold. 12 articles, 2 related drugs."
+description: "Health news about common cold. 13 articles, 2 related drugs."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # common cold News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about common cold?">
-<strong>common cold</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
+<strong>common cold</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “common cold” and lis
 </ul>
 </div>
 
-## Related News (12)
+## Related News (13)
+
+### [Loneliness can worsen common cold symptoms, so call me, k?](https://news.google.com/rss/articles/CBMia0FVX3lxTE5ld2FhVE9FLVc5U1VsTGgzWEtHRVdrNUNWSWtVTHdvVjRhYTI3aHFBbmJrOUtxalFHYTNsVklNZ3luVmxPWDh1UjRtSGIyd3FkV18xZUJTSFBoQWlFNWIyeXM4S2Y3cHp4T3V3?oc=5)
+
+2026-12-26
+
+Source: [Mashable](https://news.google.com/rss/articles/CBMia0FVX3lxTE5ld2FhVE9FLVc5U1VsTGgzWEtHRVdrNUNWSWtVTHdvVjRhYTI3aHFBbmJrOUtxalFHYTNsVklNZ3luVmxPWDh1UjRtSGIyd3FkV18xZUJTSFBoQWlFNWIyeXM4S2Y3cHp4T3V3?oc=5)
+
+---
 
 ### [Northern Vietnam experiences severe cold: Doctors at Bach Mai Hospital warn that stroke can easily be mistaken for a common cold.](https://news.google.com/rss/articles/CBMingFBVV95cUxOR05pY21PaklZQ3FmWV80bG5YTWZBM1M4bDJ0MW1IQ2xYcEpkbTBOb2dvMFZ3Ylg2M1BoM3JYN2VMOG1ZM1RleUxUM1lERU5OUU9Bc3VUMEM4R0FPQzRhSi0wbWhPZWNDaHprNVRaZEd0S2NWeEFnRnFsUjNiYnZJUUxsN3p5cUw2ZWxNTUNXWHVkRW54azRaQkdIbnFJQQ?oc=5)
 

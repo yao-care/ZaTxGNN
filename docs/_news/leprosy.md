@@ -3,7 +3,7 @@ layout: default
 title: "leprosy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about leprosy. 33 articles, 2 related drugs."
+description: "Health news about leprosy. 32 articles, 2 related drugs."
 permalink: /news/leprosy/
 last_modified_at: 2026-12-27
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about leprosy?">
-<strong>leprosy</strong> currently has <strong>33 news articles</strong> and 2 related drugs.
+<strong>leprosy</strong> currently has <strong>32 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “leprosy” and lists t
 </ul>
 </div>
 
-## Related News (33)
+## Related News (32)
 
 ### [Tanzanian Interviews Link Leprosy Distress to Gendered Roles and Support](https://news.google.com/rss/articles/CBMingFBVV95cUxQcDVwTV9GTVpLZ0hkc213UVhQbzJBVEF3TE1LeXEtczRKUHRxTU1hWGt0d1VPQkxZMTlYWGFzbDVKM0J0akdrT2pLLVAyRWczQWoxVEIza0tfczJpV1lnTEpqZy1lOUhianZBQ19LWjJ5YV9UYi1YUmJfaXpJOG1HNjNJT01tb1dzRjR6eExSLWVuc2RXRll2WnhsUFZkUQ?oc=5)
 
@@ -286,14 +286,6 @@ Source: [Pioneer Edge](https://news.google.com/rss/articles/CBMijgFBVV95cUxPNl9f
 2026-12-03
 
 Source: [Education International](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQS3otcklZYmQyMWF1QmNPV2NDdWcxTHJoN1RHQ2Jqai1SdXJfNWdndmFVNGVuS2VmZmpibEJFSXVPOUI0YS14aFNIQTI5ZThnbFdyb1JTNGx0X2NhWXJyV2lGT0owZnhfTHZuQTJCdGJaYm1IUjZ2Q3ZoT0J3TEZ1bHNYX0REUDZuYmktRWE5WG9HdzFpOUxlN0JDeVdWTEpYYnRrS2VRTTJvdWtrTV9PbTRDSVVDbmNDRVVMcGZFUTVUUHBCU25Fa1JFZE5yaTdOaVlBSk1MWUx3anBPMnNTeVQ1cmVSa00?oc=5)
-
----
-
-### [Florida reports 26 leprosy cases in 2026. See the counties affected - The Palm Beach Post](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeWlsbHJvNTZ5SE9vZG9uMFpJYW5JT3UydzlpWXBnaDl5NXA2cHBSYllmbVpwUFdCT3otMWlKUkphWU03TVpZZTV6S2tYUU9JckVybkdzVUd3cDR3QS0zV2tmNk1YWWJKTkNRR2JEQnF6ZE9pRXVGdVZfZUVmRFN4N0hCSi1YWHpVWXpyZU95bG0yUkQ1SHVkMEduNExrOHFwUlRsdg?oc=5)
-
-2026-11-27
-
-Source: [The Palm Beach Post](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeWlsbHJvNTZ5SE9vZG9uMFpJYW5JT3UydzlpWXBnaDl5NXA2cHBSYllmbVpwUFdCT3otMWlKUkphWU03TVpZZTV6S2tYUU9JckVybkdzVUd3cDR3QS0zV2tmNk1YWWJKTkNRR2JEQnF6ZE9pRXVGdVZfZUVmRFN4N0hCSi1YWHpVWXpyZU95bG0yUkQ1SHVkMEduNExrOHFwUlRsdg?oc=5)
 
 ---
 

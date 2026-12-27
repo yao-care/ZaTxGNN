@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ginseng. 10 predicted indications."
 permalink: /news/ginseng/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Ginseng News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Ginseng?">
-<strong>Ginseng</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
+<strong>Ginseng</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Ginseng with the latest heal
 <p><a href="{{ '/drugs/ginseng/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [Recent Advances in the Management of Diabetic Retinopathy: A Comprehensive Review](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTUZ5bzktMnZSTlNDNUo4VjNQcF9rWXN0RWpIcHo0RnM1MGRwMENLZU5MZHpocV9JMW1sQWNfU2k3LXN0LW84NzJPX1dlNFpBTE96MHJpOFM3TEJjTlAxY0VxWlFUYTNWanR6ZVBJTkx2MmljWEZSZjNnUGRtaXJFbTlpZkJLLUNQOVBycHhYeDdNWWlOSkJHTmxBSkcwYkg1X3Q3dUJHMzRUZmN6RDZ0MGJnSnpVak83ZWZJ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic retinopathy</span>
+
+<span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTUZ5bzktMnZSTlNDNUo4VjNQcF9rWXN0RWpIcHo0RnM1MGRwMENLZU5MZHpocV9JMW1sQWNfU2k3LXN0LW84NzJPX1dlNFpBTE96MHJpOFM3TEJjTlAxY0VxWlFUYTNWanR6ZVBJTkx2MmljWEZSZjNnUGRtaXJFbTlpZkJLLUNQOVBycHhYeDdNWWlOSkJHTmxBSkcwYkg1X3Q3dUJHMzRUZmN6RDZ0MGJnSnpVak83ZWZJ?oc=5)
+
+---
 
 ### [Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
 
@@ -70,7 +80,7 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxQUUNGcm
 
 <span class="news-basis">Link: “diabetic retinopathy” → predicted indication “diabetic retinopathy” (L5)</span>
 
-Source: [New Age BD](https://news.google.com/rss/articles/CBMilgFBVV95cUxPUmdjNDdsMVczdW9TUnlDYTRzWnJPUUdVN0h3Q1RmSnQ3aUd1MW00ZjNFU2ZuVkZvNzFzVE5yRmhUVUlxT1JLVm05UE15OEhsbEgtYkxDcHp5WVhrc3BmZ04zTWc5bGk2a1M2TUZtSzZ1LVVET0lKaS14S01wYXFjbzNmSXFPRXYtd3dnZDl4cktPZTRkaVE?oc=5) · [New Age BD](https://news.google.com/rss/articles/CBMikwFBVV95cUxQVEppMFROdHpkdkZ1eEpCYmRFN1YtRmVMVnhURkFTZmVGdzhac2dlb3pCYWpZbm8xRXB5WWdBWW1Ka2NOQ3FEaUpCN0Q0aHh3aFloQVBKLUdLNnpCNWZsWjIwa05QVlRXWm5wakg1Y2NILWQ1aC1JbEFOb1JjYV9kWUw4VmljV3cwczNVZ1ZZMUNiV0k?oc=5)
+Source: [New Age BD](https://news.google.com/rss/articles/CBMilgFBVV95cUxPUmdjNDdsMVczdW9TUnlDYTRzWnJPUUdVN0h3Q1RmSnQ3aUd1MW00ZjNFU2ZuVkZvNzFzVE5yRmhUVUlxT1JLVm05UE15OEhsbEgtYkxDcHp5WVhrc3BmZ04zTWc5bGk2a1M2TUZtSzZ1LVVET0lKaS14S01wYXFjbzNmSXFPRXYtd3dnZDl4cktPZTRkaVE?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "depression News"
 parent: Health News
 nav_exclude: true
-description: "Health news about depression. 33 articles, 1 related drugs."
+description: "Health news about depression. 34 articles, 1 related drugs."
 permalink: /news/depression/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # depression News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about depression?">
-<strong>depression</strong> currently has <strong>33 news articles</strong> and 1 related drugs.
+<strong>depression</strong> currently has <strong>34 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “depression” and list
 </ul>
 </div>
 
-## Related News (33)
+## Related News (34)
 
 ### [How social media affects mental health and whether scrolling can lead to depression - Українські Національні Новини (УНН)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOENISjMxUnQyemF0YlF3RHlXVmFhTkVTeVlpNmxkYVl5V2FmY01CTkxQSDg2NHFlNVNQWEpuckRab19NRktScHR4TjRYbzkzVno5OUp4blUzbm82WjdPenNBTGx5ZlRHYmd4Uk93LWhneWptcGtGSE1Lbmx6Y2NoaHNLbjIzQlJWSFVCT3VKLXRfd0ZndzRCMVhhSnpJanJSZWRQT1k2UjUzQdIBqAFBVV95cUxObzVHUmI4YzRna3pxSEZUUEdRd0xfUVdVY1EzZGFjSE9XZmd0YnZmc3BGdXp3cDJfeFZ0T3dPVGUyRFNPcW1paFNfaWhWdXViY2E2dGVwbVNSdzlFT0xrc1JBUGRCMGwzcTQ3b01IWEc0MWVqV0szR2s5a1NZaUt2bDhneHRKZXVNVVdOUHJYOVJ5c2NLcFZpVFV3QUpPdUQ4N3B0QTZ0RnI?oc=5)
 
@@ -77,6 +77,14 @@ Source: [Drug Discovery & Development](https://news.google.com/rss/articles/CBMi
 2026-12-23
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMy03SFpFUVZpZWI4OUkwYmdZS05WZTlnN1JrSV83eDFqdVFGRzAtYnBVMzFxZmdtTUtFYU4zVEdxMVZka0NqWGQzSjd4SGpaVkpfdnZOUnVGeDIwYWdtbUJHdmhWbEdhb3N0RHpySWx3TEptanlsRmR6NG1aUEEtX2hhdlBHckdfaE5jcw?oc=5) · [HealthDay](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbkIxOGdrbWdtYjQ0VEUyNVo2M0NrWHp5NjQxdWJIT2s4bzJFY3FqRHV5RDZtbXVkeUVwOEUwSm90R2tZU1pJSWlUaW92TVpjRmhlNHVPamM4TWZra1FrdnR4eWZaWVMwTEw4eFNZYVc5Sk11Z0FwZi1HdWNuUzR0SGFjYy1HajVjNW9KVTZFU2J6aVdOWndZNHRBaXFySHRIa2k0QVk1V2JMc2NjQ1VGYzUzSFdqYldHTzFyOEJoUzU1ZXNnZ3o5RnBRa3ZmRkR3bDQ1YndFTFJwSlE?oc=5)
+
+---
+
+### [FDA Path for COMP360 Psilocybin in Depression Treatment - Psychiatric Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2ljRVVuWF9jMWhwc3ZIWGkzZmJfbGxhYzlVMUlPdG1DZTV0N3M1dGFiVHpPMVh6ejBlWWtaRTQ0OVZwV0ZVRi1rdDBWckd1STY4RjBudmRzRjRRbUwtNGN5SE9VbHFod2VHbEw2azA5Z29rVnR5YzRJMzQ1d3RvR2MxZ2lhNk5tWWFBa3R0czJmRjdkY2ZoZ05jOA?oc=5)
+
+2026-12-23
+
+Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2ljRVVuWF9jMWhwc3ZIWGkzZmJfbGxhYzlVMUlPdG1DZTV0N3M1dGFiVHpPMVh6ejBlWWtaRTQ0OVZwV0ZVRi1rdDBWckd1STY4RjBudmRzRjRRbUwtNGN5SE9VbHFod2VHbEw2azA5Z29rVnR5YzRJMzQ1d3RvR2MxZ2lhNk5tWWFBa3R0czJmRjdkY2ZoZ05jOA?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "lewy body dementia News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lewy body dementia. 6 articles, 1 related drugs."
+description: "Health news about lewy body dementia. 7 articles, 1 related drugs."
 permalink: /news/lewy-body-dementia/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-27
 ---
 
 # lewy body dementia News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about lewy body dementia?">
-<strong>lewy body dementia</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
+<strong>lewy body dementia</strong> currently has <strong>7 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “lewy body dementia” 
 </ul>
 </div>
 
-## Related News (6)
+## Related News (7)
+
+### [Thalamic MRI Study Finds Region-Specific Changes in Lewy Body Dementia](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQnRxaE5jTlRKWWo1RXFUR1p0RGp2aHhybTM3MmFOYkF6Nll2MWFkdjJPWWdOYlctZGZKSEZ4Z2dMYUMzVUZRcWxtcEhLUXdKbmdqQjNlMTJCaEU0cGJLLWtJelB1TDRvemc3cGRUNGE2ZFBrMjNoMEZ3WFhJc0ZmYWNUNlpfbVBYdkhpOVdyWkpteDdPLW5TeUVTSQ?oc=5)
+
+2026-12-26
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQnRxaE5jTlRKWWo1RXFUR1p0RGp2aHhybTM3MmFOYkF6Nll2MWFkdjJPWWdOYlctZGZKSEZ4Z2dMYUMzVUZRcWxtcEhLUXdKbmdqQjNlMTJCaEU0cGJLLWtJelB1TDRvemc3cGRUNGE2ZFBrMjNoMEZ3WFhJc0ZmYWNUNlpfbVBYdkhpOVdyWkpteDdPLW5TeUVTSQ?oc=5)
+
+---
 
 ### [Lewy Body Dementia Market Report Analyzes Market Trends, Segment Details, and Business Strategies - EIN News](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNek04T3lXSVdtTlhPMWVLVUpydmNqUGVpLWk0cFBEUnE1OHVIblh6UmV6TGZlMDItQ0xsa3ZLTUUzcE1JaGdrRWdTLU5QY0lBOVhPcVpIV2NGWF9VbXRhdzNyRS1xWkE3N005UTVrMDVLLTlVbDcxMk9YU25uZ2dCMTVwWnpVWlltZ25QVVhZbTZCRW9LRGJxYnZpaG1id2xpQVA5dEVBZmoycmFQZ0xCc0Y1dmJxcVBHWk40d2lWamE4UUpXVzFiTTd3ODF1Z0E0YWg0?oc=5)
 

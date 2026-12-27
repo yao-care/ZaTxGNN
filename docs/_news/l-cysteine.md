@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about L-Cysteine?">
-<strong>L-Cysteine</strong> currently has <strong>27 news articles</strong>, with 7 predicted indications.
+<strong>L-Cysteine</strong> currently has <strong>28 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for L-Cysteine with the latest h
 <p><a href="{{ '/drugs/l-cysteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (28)
+
+### [Grandpa stepped in for the father- daughter dance... and there wasn't a dry eye in the room 🥹🤍 - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQM1JDcTJlc0tRbjVRLXpmWTdfLVFIdDFtZTNvWnhWQkttT01Ocnk2WEo3blV5dUhUZXd2NXJnRUJhYWNsNXZQTVhqcS1wN1ZFaTN3TmRxWFpFcHZmQkNmTzR1QjE1Z0F2UW9xUU1wMnFTVjBBSC13ZGpqMGsxaGVFcHpYRGFCNXlMT0lXZVRaNzNVejFjUVJFX2tUVXpxM25WU055cXZPVzdyTy1haWhkbldEVHNpcGE4aVVJY2NBM0dHTlI2bWgyMnM0OWQtLXE4TW02VnN1U2I2NkU?oc=5)
+
+2026-12-26 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “Dry eye syndrome” (L4)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQM1JDcTJlc0tRbjVRLXpmWTdfLVFIdDFtZTNvWnhWQkttT01Ocnk2WEo3blV5dUhUZXd2NXJnRUJhYWNsNXZQTVhqcS1wN1ZFaTN3TmRxWFpFcHZmQkNmTzR1QjE1Z0F2UW9xUU1wMnFTVjBBSC13ZGpqMGsxaGVFcHpYRGFCNXlMT0lXZVRaNzNVejFjUVJFX2tUVXpxM25WU055cXZPVzdyTy1haWhkbldEVHNpcGE4aVVJY2NBM0dHTlI2bWgyMnM0OWQtLXE4TW02VnN1U2I2NkU?oc=5)
+
+---
 
 ### [Seborrhoeic Dermatitis Linked to Higher Odds of Rosacea and Dry Eye](https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5)
 
