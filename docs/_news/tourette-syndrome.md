@@ -3,9 +3,9 @@ layout: default
 title: "Tourette's (tourette syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Tourette's (tourette syndrome). 21 articles, 4 related drugs."
+description: "Health news about Tourette's (tourette syndrome). 19 articles, 4 related drugs."
 permalink: /news/tourette-syndrome/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Tourette's (tourette syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Tourette's (tourette syndrome)?">
-<strong>Tourette's (tourette syndrome)</strong> currently has <strong>21 news articles</strong> and 4 related drugs.
+<strong>Tourette's (tourette syndrome)</strong> currently has <strong>19 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page brings together the latest health news about “Tourette's” and list
 </ul>
 </div>
 
-## Related News (21)
+## Related News (19)
 
 ### [Culcheth mum launches petition for tics and Tourette's national NHS care pathway - Warrington Guardian](https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5)
 
@@ -184,22 +184,6 @@ Source: [CTV News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnJ4ZF9C
 2026-11-28
 
 Source: [Global News](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNemNZUng3VTJNeFRZcUhyYzJRaWZvdWlfNHdLRUVwQlVOOUNLMy15Sk9pNFlMXzJVZklLUHYxTjlxNy1lZlNZUU0zZWpzMVRLazE3NS1obGNNbXBWbmg2Q3ZSLWJiY2duNW9aSkM5MEpESm14UFVFTFM3MGt6RG05MVBxOEhxRzVwY1NYWk56dTdrZkRndzF0VzAwZENxbnRBOVcwR0IweGFDMXFrY0JVdWJIbVlsUlVPem1CYk5wdVdidw?oc=5)
-
----
-
-### [Tourette Syndrome Patients Find Relief with New Device: ‘Absolutely Life-Changing’ Results](https://news.google.com/rss/articles/CBMidEFVX3lxTFBaRmpJTEZsNVdCNEY0MUZkanJvUUU3bDNyaG96d2x5c0xKdFhjU21ianJMVXRPOUN6eFVLN0dUM2hqN3RCT1lwUi1DUEZFYmZVLXdNN2lBdHUzMXVQNDN5QU5yc3l3UjlwS3AyU0ZwOFp0b2Jr?oc=5)
-
-2026-11-28
-
-Source: [People.com](https://news.google.com/rss/articles/CBMidEFVX3lxTFBaRmpJTEZsNVdCNEY0MUZkanJvUUU3bDNyaG96d2x5c0xKdFhjU21ianJMVXRPOUN6eFVLN0dUM2hqN3RCT1lwUi1DUEZFYmZVLXdNN2lBdHUzMXVQNDN5QU5yc3l3UjlwS3AyU0ZwOFp0b2Jr?oc=5)
-
----
-
-### [Budget hearing delayed as Calgary council debated accommodating speaker with Tourette's - LiveWire Calgary](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcy1KbkxnWHlCei10dXBieTZKU0pPaWxPTzZDSkk2UmpleXE5U3FXRmw5WElSODEtWGd4YngxejNjUEpYYUczTGQ1SEExdGh6Wi1VRzFOTHBCWGZEY3pfWUhTQzRKTU5PQUhDWWhUeTZ3SFJ0bEQyeFZod281QkdmaVJGY0E4b1lvdTlJM3JnYUhEZV9ISHlaaE54TWRUWU1KZ2gxSjFWRTJjeVUyV0hETmQydlllNDkxTks3QldSX2g0ZVhQ?oc=5)
-
-2026-11-27
-
-Source: [LiveWire Calgary](https://news.google.com/rss/articles/CBMixAFBVV95cUxPcy1KbkxnWHlCei10dXBieTZKU0pPaWxPTzZDSkk2UmpleXE5U3FXRmw5WElSODEtWGd4YngxejNjUEpYYUczTGQ1SEExdGh6Wi1VRzFOTHBCWGZEY3pfWUhTQzRKTU5PQUhDWWhUeTZ3SFJ0bEQyeFZod281QkdmaVJGY0E4b1lvdTlJM3JnYUhEZV9ISHlaaE54TWRUWU1KZ2gxSjFWRTJjeVUyV0hETmQydlllNDkxTks3QldSX2g0ZVhQ?oc=5)
 
 ---
 

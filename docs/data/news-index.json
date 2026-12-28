@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T22:25:48.641898+00:00",
-  "count": 2351,
+  "generated": "2026-12-28T02:56:30.026703+00:00",
+  "count": 2348,
   "news": [
     {
       "id": "235243408eb8",
@@ -79600,37 +79600,6 @@
       ]
     },
     {
-      "id": "8e33a99ae218",
-      "title": "Internet-Based Therapy Reduces Anxiety and Depression Symptoms in Children and Adolescents",
-      "published": "2026-11-27T23:17:20+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWVZQUDljcTRfZEhMZ0hLNFhxbVlkMGNGZFNyQ09FelpkUEw1WnNQeW9JX1lMV04xdDJWS1ZTMWgwS1NkSUJndDBzY0NFbjhyMFAzMGMtdzg3cE5NTHNDRTZDX3VSVFJvZHE2SEN2UTBNaEc3MGdMemcxZ004enRZY3RJUGtmWE90a3dYLU9GSDRlMHBsRXlsRzdFUExGNW9iNjVNdDkwRWZLa0ZLaV9PcC14UWlrdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depression",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "anxiety",
-          "related_drugs": [
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "5ea275142216",
       "title": "DEA rule keeps telehealth an option for ADHD patients' prescriptions",
       "published": "2026-12-03T22:23:00+00:00",
@@ -80529,86 +80498,6 @@
           "type": "indication",
           "name": "tourette syndrome",
           "keyword": "tourette syndrome",
-          "related_drugs": [
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "fentanyl",
-              "name": "Fentanyl",
-              "url": "/drugs/fentanyl/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "26d53396bb87",
-      "title": "Tourette Syndrome Patients Find Relief with New Device: ‘Absolutely Life-Changing’ Results",
-      "published": "2026-11-28T01:30:00+00:00",
-      "sources": [
-        {
-          "name": "People.com",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaRmpJTEZsNVdCNEY0MUZkanJvUUU3bDNyaG96d2x5c0xKdFhjU21ianJMVXRPOUN6eFVLN0dUM2hqN3RCT1lwUi1DUEZFYmZVLXdNN2lBdHUzMXVQNDN5QU5yc3l3UjlwS3AyU0ZwOFp0b2Jr?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "tourette syndrome",
-          "related_drugs": [
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "fentanyl",
-              "name": "Fentanyl",
-              "url": "/drugs/fentanyl/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b5b21a813570",
-      "title": "Budget hearing delayed as Calgary council debated accommodating speaker with Tourette's - LiveWire Calgary",
-      "published": "2026-11-27T23:35:00+00:00",
-      "sources": [
-        {
-          "name": "LiveWire Calgary",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcy1KbkxnWHlCei10dXBieTZKU0pPaWxPTzZDSkk2UmpleXE5U3FXRmw5WElSODEtWGd4YngxejNjUEpYYUczTGQ1SEExdGh6Wi1VRzFOTHBCWGZEY3pfWUhTQzRKTU5PQUhDWWhUeTZ3SFJ0bEQyeFZod281QkdmaVJGY0E4b1lvdTlJM3JnYUhEZV9ISHlaaE54TWRUWU1KZ2gxSjFWRTJjeVUyV0hETmQydlllNDkxTks3QldSX2g0ZVhQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette's",
           "related_drugs": [
             {
               "slug": "chlorobutanol",
