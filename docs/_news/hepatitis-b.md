@@ -3,9 +3,9 @@ layout: default
 title: "hepatitis b (hepatitis B) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis b (hepatitis B). 9 articles, 1 related drugs."
+description: "Health news about hepatitis b (hepatitis B). 10 articles, 1 related drugs."
 permalink: /news/hepatitis-b/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # hepatitis b (hepatitis B) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis b (hepatitis B)?">
-<strong>hepatitis b (hepatitis B)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>hepatitis b (hepatitis B)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “hepatitis b” and lis
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [CT and Clinical Model Predicts Microvascular Invasion in Hepatitis B-Related Liver Cancer](https://news.google.com/rss/articles/CBMitAFBVV95cUxQa1VfdV9kOEVRZGtHNUQ3UHJSU0tJNjZJMG9rQVJFQUtybzlxN0VsV0gtY3I1MnZIdzc5bFVxc2pTY1JYY3hOekF3X1owY3BjSXFqTWNIWXI5Y3dfaWV5Y2VCZE9WclFrTjJWUDhwcHJQd3Zlc29FNHhlc2xEM0JTZDRzd3B3N0lLU2dGSDJDcXMtRUhOdDJTbTYxdWRiVzVuUnNoc3hKb3pCRExjblNGUUlaY0Q?oc=5)
+
+2026-12-28
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitAFBVV95cUxQa1VfdV9kOEVRZGtHNUQ3UHJSU0tJNjZJMG9rQVJFQUtybzlxN0VsV0gtY3I1MnZIdzc5bFVxc2pTY1JYY3hOekF3X1owY3BjSXFqTWNIWXI5Y3dfaWV5Y2VCZE9WclFrTjJWUDhwcHJQd3Zlc29FNHhlc2xEM0JTZDRzd3B3N0lLU2dGSDJDcXMtRUhOdDJTbTYxdWRiVzVuUnNoc3hKb3pCRExjblNGUUlaY0Q?oc=5)
+
+---
 
 ### [Clinical association of miR-4791 and FGL1 expression in hepatitis B infection and preliminary regulatory evidence in HepG2 cells](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zYlZvVlk3UmgzX0hkOEthamtXODNDRktnRlIyTUFYSm5ISWtBS3BWckExU1BwTGhjVV9lS2g0WHFSRTRWRkdfcHdPSjVUa2xsbzRMRE5QRXlYbGI3cFZj?oc=5)
 

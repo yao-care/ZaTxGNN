@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Moxifloxacin. 9 predicted indications."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Moxifloxacin News
@@ -42,6 +42,36 @@ This page combines the AI-predicted indications for Moxifloxacin with the latest
 </div>
 
 ## Related News (50)
+
+### [Bulging Eyes Led Doctors to a Woman's Blood Cancer, and She Died Days After Improving - Medical Daily](https://news.google.com/rss/articles/CBMihgFBVV95cUxPNGJWVmFmcE8xOWpmUFM2Um9zbUV0aXU3UGtqSHZaUmlDMVBHaHZCTzFGeEZkYXVLMS0xdEQyZGFOZVdyZTA5MkpYTWdxcTJtWHBzRXR5TVFnZHZ2SjRsRTFkY2oyNEdZSWVVeEZCdDdoV2dPcUs4SmdYc2hOcnpIcVN2S1h5UQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMihgFBVV95cUxPNGJWVmFmcE8xOWpmUFM2Um9zbUV0aXU3UGtqSHZaUmlDMVBHaHZCTzFGeEZkYXVLMS0xdEQyZGFOZVdyZTA5MkpYTWdxcTJtWHBzRXR5TVFnZHZ2SjRsRTFkY2oyNEdZSWVVeEZCdDdoV2dPcUs4SmdYc2hOcnpIcVN2S1h5UQ?oc=5)
+
+---
+
+### [Workload Barriers Limit Training and Support for Blood Cancer Nurses - Cancer Nursing Today](https://news.google.com/rss/articles/CBMirAFBVV95cUxQd1pBb05heTVlcVZTYXJOWXRIdHNjOV9QWHBDVUgzVldoRWlVTVU1Q0NUc2x2dFBlVUpleWNaUXNYMng2LTdWUDJCYVlvTk1paXBvbHlIOXJ5Vm5va3FiX2VYaFgxVmVnSkJUdDFqczg4Z24zeHdLUHRoX3pRX3piNk1UUkVWOHViMG1weHBkYml5Nlh3TmxJaHREbWZIYVM4VTA2b3JCNDNuZ015?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [Cancer Nursing Today](https://news.google.com/rss/articles/CBMirAFBVV95cUxQd1pBb05heTVlcVZTYXJOWXRIdHNjOV9QWHBDVUgzVldoRWlVTVU1Q0NUc2x2dFBlVUpleWNaUXNYMng2LTdWUDJCYVlvTk1paXBvbHlIOXJ5Vm5va3FiX2VYaFgxVmVnSkJUdDFqczg4Z24zeHdLUHRoX3pRX3piNk1UUkVWOHViMG1weHBkYml5Nlh3TmxJaHREbWZIYVM4VTA2b3JCNDNuZ015?oc=5)
+
+---
+
+### [Broadway Veterans Will Run Half Marathon in Memory of Bret Hanna-Shuford for Blood Cancer Research](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc1Y3ZjZGWUtrbS1OV0p4NUo3dW5GTnpZNENGcXFuYThWanBXcmg0S3Y5eVVFeWNLTlV2M3RoMGdhb0M4QkdYLUlWWnNrc0p3SkFEbDRVU3dfd09IZHpScU52bjU0UHQ1WTYxejRYY1Y3N0IwWDRQaWFmbGtoN3RTckxqVWl0NzRQRmEtdVlsM1BoVWVJcG13SERiZU44Mnk4dEdCbGZ3c3FaSnZ1Vk5HeFNIeGRxU01PT0drU3pPNkdxMzlsNHRFS0Nfc0VPcnhGUmR1eTE0eWdLZTNVWkE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [BroadwayWorld](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc1Y3ZjZGWUtrbS1OV0p4NUo3dW5GTnpZNENGcXFuYThWanBXcmg0S3Y5eVVFeWNLTlV2M3RoMGdhb0M4QkdYLUlWWnNrc0p3SkFEbDRVU3dfd09IZHpScU52bjU0UHQ1WTYxejRYY1Y3N0IwWDRQaWFmbGtoN3RTckxqVWl0NzRQRmEtdVlsM1BoVWVJcG13SERiZU44Mnk4dEdCbGZ3c3FaSnZ1Vk5HeFNIeGRxU01PT0drU3pPNkdxMzlsNHRFS0Nfc0VPcnhGUmR1eTE0eWdLZTNVWkE?oc=5)
+
+---
 
 ### [What Is Johnson & Johnson (JNJ) Signaling With Its New Blood Cancer Data? - Yahoo Finance](https://news.google.com/rss/articles/CBMinAFBVV95cUxPSy1pQUxiSk0xeDBManNyZmxLdjYtWHhkTndqQU1FS0RrUWlHdGZISlAzbFVjM2N1cENxRHJNQ0xBd3gyVzk4OTJNZFNVeEtNWnZQSlRlaXBQejdkbXQyZXQwQjVjWkNUem1zWVB1aEY4WW9YLThKTmxDZnVmS0dDTnBJQWhFTFJ3VlRMV3JBTFRJTTlpWmVTb1lfcGE?oc=5)
 
@@ -528,36 +558,6 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTFBheTQ
 <span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
 
 Source: [Rutgers University](https://news.google.com/rss/articles/CBMivgFBVV95cUxON3NuT2s0RF9zOGIwNEJvckd5NUNlWnlXWmFXZFZfRTlKLTJnb0JtcU9LelBkSkt6ampwY2ktcXJVQndwWkJoMkZoVGFXZmZhQll5SjRoZVlVZFRFMU1KNmVFVEJvZXAwOWljb3Q4T3I5ejFXMi1xNmtnb3AyX0p5YVpSaWkxWDZCUGM5RXg3dV81LXM4VDRUbmNRM3lyd3VEc0U0ZlQydXctbUhPcy1EVkg4VFhqV3Nhd2k1OUh3?oc=5)
-
----
-
-### [Ascend Donates Over $14,000 to Blood Cancer United - Williamson Source](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcURlZmdjT1hBaDVXRnBlS0ZNcFRvR3RVODJNWjVvTTJnZzl0ZUhKWmpqbVdtbVNVNnY3TlpmNi03R1laU2JPX0tQMjd5SnpLZVNLM0hxZkRDemxXTllVS3hmRmhaRllDY1NsTzY2UFNGRUtOYV94Q19EdWJJVlFRVlRValc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
-
-Source: [Williamson Source](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcURlZmdjT1hBaDVXRnBlS0ZNcFRvR3RVODJNWjVvTTJnZzl0ZUhKWmpqbVdtbVNVNnY3TlpmNi03R1laU2JPX0tQMjd5SnpLZVNLM0hxZkRDemxXTllVS3hmRmhaRllDY1NsTzY2UFNGRUtOYV94Q19EdWJJVlFRVlRValc?oc=5)
-
----
-
-### [IIIT-Allahabad develops sensor for rapid blood cancer detection - The Times of India](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN3BKUTVxZ1NDVDdqRWJpYnk0MkNfNnV1U3d5ZnZ5MkQyS3RkSGlzNVpHMElra0lEbVJ4dWVoa2NPY2FwTGU1R09SdXJPUHVVVjBXQ1haRVdiRTEydmlnUUItUkFVYzQ4Y1dpTzhwczNrdTM3OXY2WDFYMlBDRUlQOVZLSG9HZGpiNGN0SGFSVXgtaGYtb0V2eDE4UE1ueDFKdnkxVGxKNTVYVngwNE5leWpvQXdZSkJNYzFmRnp4Y3lzd21DTXhpY09fM3NzY1UxSk9VbjNCVdIB3AFBVV95cUxOYmo1bEpVcXo2U0FFSTBZM0xNLWhqaW1HcnV3blVwOGtRN3diRG9IZUZ1ZlFUWXh1YlVjSUdPNGc5Mmplb1I1SWc0czJaUFlhTmFFNkJnRVZoYndFdWkyWkEtZFplUjBxUzhBcU15RHd0cGh0QWNYbnowMXZ0ejBmZFFadjNwU0tyU051QUhEWVFKWTYteS1CNTN6SjZJNDY3YVUyZzVhZHY1enJEYnZaRUJwS0ZmUnpEZnNRUTRHcndXQ20tSmtIdWFwamNiMnFjaVZ5U0tVN2xyNkZh?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
-
-Source: [The Times of India](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN3BKUTVxZ1NDVDdqRWJpYnk0MkNfNnV1U3d5ZnZ5MkQyS3RkSGlzNVpHMElra0lEbVJ4dWVoa2NPY2FwTGU1R09SdXJPUHVVVjBXQ1haRVdiRTEydmlnUUItUkFVYzQ4Y1dpTzhwczNrdTM3OXY2WDFYMlBDRUlQOVZLSG9HZGpiNGN0SGFSVXgtaGYtb0V2eDE4UE1ueDFKdnkxVGxKNTVYVngwNE5leWpvQXdZSkJNYzFmRnp4Y3lzd21DTXhpY09fM3NzY1UxSk9VbjNCVdIB3AFBVV95cUxOYmo1bEpVcXo2U0FFSTBZM0xNLWhqaW1HcnV3blVwOGtRN3diRG9IZUZ1ZlFUWXh1YlVjSUdPNGc5Mmplb1I1SWc0czJaUFlhTmFFNkJnRVZoYndFdWkyWkEtZFplUjBxUzhBcU15RHd0cGh0QWNYbnowMXZ0ejBmZFFadjNwU0tyU051QUhEWVFKWTYteS1CNTN6SjZJNDY3YVUyZzVhZHY1enJEYnZaRUJwS0ZmUnpEZnNRUTRHcndXQ20tSmtIdWFwamNiMnFjaVZ5U0tVN2xyNkZh?oc=5)
-
----
-
-### [Blood Cancer United Previews Clinical Trials and Grants for ASH 2026](https://news.google.com/rss/articles/CBMimAFBVV95cUxNN3dRTVpiY25QeE4yRUM1VjY0aUJFWVQ0anptVkhZRjl6LThZT0lPcnFnWFY0Mk5sZkdveklnckRadGVlSVRBRUtBM0kwbENxQ2RldTgtdEozb0I3QWh0MjJIMk04T1BDMTZwZFg1aS00Zkk0dnpieDZCc3JtLWhBLURGSTFWMUtHZXFOY0R0bkZtSEt4Ri1wQw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNN3dRTVpiY25QeE4yRUM1VjY0aUJFWVQ0anptVkhZRjl6LThZT0lPcnFnWFY0Mk5sZkdveklnckRadGVlSVRBRUtBM0kwbENxQ2RldTgtdEozb0I3QWh0MjJIMk04T1BDMTZwZFg1aS00Zkk0dnpieDZCc3JtLWhBLURGSTFWMUtHZXFOY0R0bkZtSEt4Ri1wQw?oc=5)
 
 ---
 

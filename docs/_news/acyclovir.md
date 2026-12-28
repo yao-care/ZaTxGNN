@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 
 ## Related News (50)
 
+### [The death of a 6-year-old girl from chickenpox in Sharya has become a topic of federal airwaves](https://news.google.com/rss/articles/CBMirwFBVV95cUxPVHhYTHpRQVQxRkQ4ZXNhMnVmb3FLV2JWTmlFUHQtSjVEOHdWMWZvakZhcEFYTWtUQmtWVWdCOTBOdlhWWnFHWkVGTW92cjBkT01Mck5EOTdDUGFsbGx0RDkycGVMY0hVek5ZMzJSTV9ZXzNEa1pkeEhZZllaNENIYjNPQ1dJa2EyR3ZoaFAtUWVrOXBKSllsR3dfTE5rRFRiVm83LVZpblE1SU9HX2Uw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
+
+Source: [eia.media](https://news.google.com/rss/articles/CBMirwFBVV95cUxPVHhYTHpRQVQxRkQ4ZXNhMnVmb3FLV2JWTmlFUHQtSjVEOHdWMWZvakZhcEFYTWtUQmtWVWdCOTBOdlhWWnFHWkVGTW92cjBkT01Mck5EOTdDUGFsbGx0RDkycGVMY0hVek5ZMzJSTV9ZXzNEa1pkeEhZZllaNENIYjNPQ1dJa2EyR3ZoaFAtUWVrOXBKSllsR3dfTE5rRFRiVm83LVZpblE1SU9HX2Uw?oc=5)
+
+---
+
 ### [Chickenpox cases rise as state pushes vaccine requirement removal - Mid Florida Newspapers](https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZEp0ZklwX1NWY2FaR1l5dk9mclhuUkt1dzZTWllRck9XQzRRWVlIckQ4ZHpsSTJjOVU2a1FXT0E0cERhdXlhbWJuR1ZCQk92OFl1bWlwMVJTRzByMWlvcEZUZlNWT2wwTDk3MlZPcXNXMmszUE9WeDR3WXltMzZSeVhMd0tOZ1JtMnA4MjhlbG90dm1NZGQzdThMRmJvSHgyX0hOcW1SdjBLY0tPMWVUSUlVUWpjNGpyYlozMWE2NWxTcXlHSzRPUFBiX29jN1BHMVFlYVVaWkJmOGQzRzZRYk16SUx6U3ZzUlFZRGVCLWV6OF9YdTFPV2loRm1kS0E?oc=5)
 
 2026-12-26 <span class="news-indication-tag">chickenpox</span>
@@ -74,13 +84,13 @@ Source: [EGW.News](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSE5BbHRD
 
 ---
 
-### [Flu, RSV, COVID-19, chickenpox cases up amid holiday travel](https://news.google.com/rss/articles/CBMie0FVX3lxTE42Z2FNc3ZaVnJqQmtQUl9UNWNCZ2dSNVJnWkpiclRoY2ZQdTJlRG9URm96b0hiVmNJbWFCV1pjNFZIcDhDTW9lR0hscTJqZFlQM3h4RTBZeWdyUHNCYWVtaldETlZJRFJNTEdTUXVTVmlzNjVSMEVkRTl0UQ?oc=5)
+### [Flu, RSV, COVID-19, chickenpox cases up amid holiday travel](https://news.google.com/rss/articles/CBMiogFBVV95cUxNU1V2cldsZFprd1dDSW91Q3BRNE9MaWwtWUNCOFFMRjdUX3BFWGd1R3N0bkprdDBnWG9JZWlRLW5zekhxYWN4d1UxU20wQTdja2hCb1J4Rl8tOHYzM2kwV1gzWkVrTklabDRxUFlJa21lMnpxV3o0Q3B1aXJTNGtNaXhiRmhTMENsNlVmVmN3S2dCTm5Xal9oRXROTVF3cU1hWmfSAacBQVVfeXFMTm5HYmpfemZrVUVyY3BPdlo0Zkt2czJFb0IxeGg1ZHUzZWpFVUJSSkVEdGZDQllKbG5JaGM2anNyZjVPTlhmRGlvRTVDVWs2c0hfRllTZkdVSGZyTThmVGlsdnNjcVM4QklGdmo0LWQ2SlNWZndRRUV1NHc0dEp6ZkNzUXN6T3p6Q2ZSRDYxel9rNElUbkFMT2lQMGdBZEVkTC10Tm4tNG8?oc=5)
 
 2026-12-24 <span class="news-indication-tag">chickenpox</span>
 
 <span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
 
-Source: [AOL.com](https://news.google.com/rss/articles/CBMie0FVX3lxTE42Z2FNc3ZaVnJqQmtQUl9UNWNCZ2dSNVJnWkpiclRoY2ZQdTJlRG9URm96b0hiVmNJbWFCV1pjNFZIcDhDTW9lR0hscTJqZFlQM3h4RTBZeWdyUHNCYWVtaldETlZJRFJNTEdTUXVTVmlzNjVSMEVkRTl0UQ?oc=5) · [AOL.co.uk](https://news.google.com/rss/articles/CBMifkFVX3lxTE03cGVWNEc4U1NLamF4ZkVnMEVsalNQY2o4cWptaUxnNmx0NklLT0hNcTM4d0RBNXRvOXc2dHJ2emxRckMzU05XVzYtMVNmcG5nVVZiUnA5OGtfUzgxbVdJajBqaWh2QjhfRzBYLS1lenZWMmd2V2QyNmJHUTl5dw?oc=5) · [WFLA](https://news.google.com/rss/articles/CBMiogFBVV95cUxNU1V2cldsZFprd1dDSW91Q3BRNE9MaWwtWUNCOFFMRjdUX3BFWGd1R3N0bkprdDBnWG9JZWlRLW5zekhxYWN4d1UxU20wQTdja2hCb1J4Rl8tOHYzM2kwV1gzWkVrTklabDRxUFlJa21lMnpxV3o0Q3B1aXJTNGtNaXhiRmhTMENsNlVmVmN3S2dCTm5Xal9oRXROTVF3cU1hWmfSAacBQVVfeXFMTm5HYmpfemZrVUVyY3BPdlo0Zkt2czJFb0IxeGg1ZHUzZWpFVUJSSkVEdGZDQllKbG5JaGM2anNyZjVPTlhmRGlvRTVDVWs2c0hfRllTZkdVSGZyTThmVGlsdnNjcVM4QklGdmo0LWQ2SlNWZndRRUV1NHc0dEp6ZkNzUXN6T3p6Q2ZSRDYxel9rNElUbkFMT2lQMGdBZEVkTC10Tm4tNG8?oc=5)
+Source: [WFLA](https://news.google.com/rss/articles/CBMiogFBVV95cUxNU1V2cldsZFprd1dDSW91Q3BRNE9MaWwtWUNCOFFMRjdUX3BFWGd1R3N0bkprdDBnWG9JZWlRLW5zekhxYWN4d1UxU20wQTdja2hCb1J4Rl8tOHYzM2kwV1gzWkVrTklabDRxUFlJa21lMnpxV3o0Q3B1aXJTNGtNaXhiRmhTMENsNlVmVmN3S2dCTm5Xal9oRXROTVF3cU1hWmfSAacBQVVfeXFMTm5HYmpfemZrVUVyY3BPdlo0Zkt2czJFb0IxeGg1ZHUzZWpFVUJSSkVEdGZDQllKbG5JaGM2anNyZjVPTlhmRGlvRTVDVWs2c0hfRllTZkdVSGZyTThmVGlsdnNjcVM4QklGdmo0LWQ2SlNWZndRRUV1NHc0dEp6ZkNzUXN6T3p6Q2ZSRDYxel9rNElUbkFMT2lQMGdBZEVkTC10Tm4tNG8?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxNY
 <span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
 
 Source: [Farms.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxOYlZLSElIdkJfVm92clVNN2t2NnFfUVFIRU9mZFkyVVJQZ016dk5lTnFMaEtUYjJxczNPWUlsLTRiTHZ0Q2tqeGk4SEl5LWZTVFpVQlFWSHN1WlQ3blI5bEF0ZVVqYTRVdmZaOENHRFR4cTZJWi0yOXpYMGI0dWxVaDdpUHI3bFdZSHNERl9lRlhER0ZoaXlaUDgxeXp5YzBL?oc=5)
-
----
-
-### [Half of long COVID patients improved within 3 years. What about full recovery? - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOamJQLUh4THROeE81UWRiSWdlTlRKakxQdWZmWW5KeUw3QjBJeElZQi1HQXlPdEdUNFYzYk84cmVnY1hUdkx5NFBBMVJFZUdwREViV2Fpb2RDQUlEc2lIOFlmWlV0cmpDTFBfNnhoMmVEVkRleEJPUDlaUnB2UnczS1VPWXFjTUJKX2ZYZ01HaENqNUdoWkk3bWhfMGpuT3J3MFI2ZXlqSHJBQlgwM1FTM0NTWjJyYjk1cHBxWXZidlJ1eGg4WnZFZg?oc=5)
-
-2026-12-11 <span class="news-indication-tag">long COVID</span>
-
-<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOamJQLUh4THROeE81UWRiSWdlTlRKakxQdWZmWW5KeUw3QjBJeElZQi1HQXlPdEdUNFYzYk84cmVnY1hUdkx5NFBBMVJFZUdwREViV2Fpb2RDQUlEc2lIOFlmWlV0cmpDTFBfNnhoMmVEVkRleEJPUDlaUnB2UnczS1VPWXFjTUJKX2ZYZ01HaENqNUdoWkk3bWhfMGpuT3J3MFI2ZXlqSHJBQlgwM1FTM0NTWjJyYjk1cHBxWXZidlJ1eGg4WnZFZg?oc=5)
 
 ---
 

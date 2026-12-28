@@ -89,6 +89,16 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FVnpvM
 
 ---
 
+### [83-year-old male with heart attack symptoms in Gainesville, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMVJuLXFUX3JZN1FETnV4ajFQWTBtNmtvQmFlNER1a1RMQjV0ZWxLcnpfV3ZWUzk1SG5LRjFqMW9mQXgwUWhXQmdXNlJEZGtlclYxZUVhZDhfTUtHVnhJZWo1TGxERDhsb1dGWXVjRURzblE1Y1NKbjRyNG4yU2NVM3BMWjJWRGp6VjVidmRFWThjVmdINWtnZ0JuVlB6UExERE43c1RmNG95LS1ZWmtuS2FXbkZpa25ZMWpBa2VXUkZRM1VLT2ppOVY5OHd4d0w0?oc=5)
+
+2026-12-23 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMVJuLXFUX3JZN1FETnV4ajFQWTBtNmtvQmFlNER1a1RMQjV0ZWxLcnpfV3ZWUzk1SG5LRjFqMW9mQXgwUWhXQmdXNlJEZGtlclYxZUVhZDhfTUtHVnhJZWo1TGxERDhsb1dGWXVjRURzblE1Y1NKbjRyNG4yU2NVM3BMWjJWRGp6VjVidmRFWThjVmdINWtnZ0JuVlB6UExERE43c1RmNG95LS1ZWmtuS2FXbkZpa25ZMWpBa2VXUkZRM1VLT2ppOVY5OHd4d0w0?oc=5)
+
+---
+
 ### [My end-of-year wrap-up: Chronic illness edition - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMilAFBVV95cUxPM0J0RmVtYk4tWDJKNnNxeVdVajVPVDMzeV9hLTNDZWwtVl9hWDZnRmJiMHNIZFR4ekdBTi1kMmVHdFdSM19fU0xzVm5KSk5VR3FEM1lIckpwMmpLZGxLT3hMbHN0XzNuSXNrUkk2WmNZSGNXakxFczJJdnJJTEF3T0xVUXJhUVV3UmZBdWNGcWhaZnJK?oc=5)
 
 2026-12-23 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
@@ -526,16 +536,6 @@ Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMimwFBVV9
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVHkzeXVxZG95cjhxOFRKMTE5U2FCVjNjZk9KcWtPakhqSkU4T3hyOVd6amhvOUtIdlpoS1VDMENNYnFLNGpCTElhOE9hUnNQU2J6WFB3elJpcjROQWdicGlGdFhfcTBxUUI5RC03c1IxbmRRQnpkbE0wa2daaHBLSWt5SEQ5Q3NHMy1RQnJFQ1dyRm1Walo5YWdQZUFvQTYxdEZSYUxEaF8yU01WdVFPSWM5WjdnS1hubmVlQjhrMHZKLTYxWFBZVXJOUFR6YmFRY2tOZzBwRFczT2ltRkZwazBjWDFNXzdkTGJCeGNkZVNkSHVDU2pn?oc=5)
-
----
-
-### [Association between caregiving duration and hypertension among family caregivers: the TMM CommCohort study](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0el80OEdkVTVJcS1EVjFOZUVyMzBwSHBfdTJRY0FIelR3Q2xOaVBPQ1FseUpoMXNkN3lQb1NUM1V4aS1xU1cwZ0c2bngxY3UwTllQUjFjeW1rSlZtUW9Z?oc=5)
-
-2026-12-15 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0el80OEdkVTVJcS1EVjFOZUVyMzBwSHBfdTJRY0FIelR3Q2xOaVBPQ1FseUpoMXNkN3lQb1NUM1V4aS1xU1cwZ0c2bngxY3UwTllQUjFjeW1rSlZtUW9Z?oc=5)
 
 ---
 

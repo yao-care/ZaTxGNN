@@ -25,7 +25,7 @@
     {
       "url": "/news/chickenpox/",
       "title": "chickenpox News",
-      "count": 41
+      "count": 42
     },
     {
       "url": "/news/common-wart/",
@@ -120,12 +120,12 @@
     {
       "url": "/news/amlodipine/",
       "title": "Amlodipine News",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 39
+      "count": 49
     },
     {
       "url": "/news/mri-defined-brain-infarct/",
@@ -281,7 +281,7 @@
     {
       "url": "/news/myocardial-infarction/",
       "title": "heart attack (myocardial infarction) News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
@@ -448,12 +448,17 @@
     {
       "url": "/news/budesonide/",
       "title": "Budesonide News",
-      "count": 31
+      "count": 35
     },
     {
       "url": "/news/rhinitis/",
       "title": "rhinitis News",
       "count": 11
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "bronchitis News",
+      "count": 10
     },
     {
       "url": "/news/allergic-rhinitis/",
@@ -464,11 +469,6 @@
       "url": "/news/asthma/",
       "title": "asthma News",
       "count": 8
-    },
-    {
-      "url": "/news/bronchitis/",
-      "title": "bronchitis News",
-      "count": 6
     },
     {
       "url": "/news/fibroepithelial-polyp/",
@@ -492,12 +492,12 @@
     {
       "url": "/news/caffeine/",
       "title": "Caffeine News",
-      "count": 42
+      "count": 44
     },
     {
       "url": "/news/thrombotic-disease/",
       "title": "blood clots (thrombotic disease) News",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/neuralgia/",
@@ -603,7 +603,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -640,12 +640,12 @@
     {
       "url": "/news/cefazolin/",
       "title": "Cefazolin News",
-      "count": 7
+      "count": 11
     },
     {
       "url": "/news/bronchitis/",
       "title": "bronchitis News",
-      "count": 6
+      "count": 10
     },
     {
       "url": "/news/chronic-otitis-media/",
@@ -797,12 +797,12 @@
     {
       "url": "/news/cinchocaine/",
       "title": "Cinchocaine News",
-      "count": 6
+      "count": 10
     },
     {
       "url": "/news/bronchitis/",
       "title": "bronchitis News",
-      "count": 6
+      "count": 10
     }
   ],
   "/drugs/ciprofloxacin/": [
@@ -854,7 +854,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -994,7 +994,7 @@
     {
       "url": "/news/copper/",
       "title": "Copper News",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/cyclizine/": [
@@ -1272,7 +1272,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "tumor (cancer) News",
+      "title": "carcinoma (cancer) News",
       "count": 50
     },
     {
@@ -1558,7 +1558,7 @@
     {
       "url": "/news/chickenpox/",
       "title": "chickenpox News",
-      "count": 41
+      "count": 42
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -1643,7 +1643,7 @@
     {
       "url": "/news/thrombotic-disease/",
       "title": "blood clots (thrombotic disease) News",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/prinzmetal-angina/",
@@ -1984,12 +1984,12 @@
     {
       "url": "/news/l-serine/",
       "title": "L-Serine News",
-      "count": 18
+      "count": 22
     },
     {
       "url": "/news/intestinal-obstruction/",
       "title": "bowel obstruction (intestinal obstruction) News",
-      "count": 18
+      "count": 22
     }
   ],
   "/drugs/l-tryptophan/": [
@@ -2260,7 +2260,7 @@
     {
       "url": "/news/myocardial-infarction/",
       "title": "heart attack (myocardial infarction) News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/trichotillomania/",
@@ -2325,12 +2325,12 @@
     {
       "url": "/news/montelukast/",
       "title": "Montelukast News",
-      "count": 6
+      "count": 10
     },
     {
       "url": "/news/bronchitis/",
       "title": "bronchitis News",
-      "count": 6
+      "count": 10
     }
   ],
   "/drugs/morphine/": [
@@ -2812,7 +2812,7 @@
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 39
+      "count": 49
     },
     {
       "url": "/news/prinzmetal-angina/",
@@ -3029,12 +3029,12 @@
     {
       "url": "/news/serine/",
       "title": "Serine News",
-      "count": 18
+      "count": 22
     },
     {
       "url": "/news/intestinal-obstruction/",
       "title": "bowel obstruction (intestinal obstruction) News",
-      "count": 18
+      "count": 22
     }
   ],
   "/drugs/sertraline/": [
@@ -3176,12 +3176,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Telmisartan News",
-      "count": 41
+      "count": 50
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "brain bleed (intracerebral hemorrhage) News",
-      "count": 39
+      "count": 49
     },
     {
       "url": "/news/prinzmetal-angina/",
@@ -3198,7 +3198,7 @@
     {
       "url": "/news/tenofovir/",
       "title": "Tenofovir News",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/hiv-infection/",
@@ -3208,7 +3208,7 @@
     {
       "url": "/news/hepatitis-b/",
       "title": "hepatitis b (hepatitis B) News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -3232,12 +3232,12 @@
     {
       "url": "/news/theophylline/",
       "title": "Theophylline News",
-      "count": 38
+      "count": 40
     },
     {
       "url": "/news/thrombotic-disease/",
       "title": "blood clots (thrombotic disease) News",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/pharyngitis/",
@@ -3590,7 +3590,7 @@
     {
       "url": "/news/thrombotic-disease/",
       "title": "blood clots (thrombotic disease) News",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/pulmonary-embolism/",

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Copper. 0 predicted indications."
 permalink: /news/copper/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-28
 ---
 
 # Copper News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="What news is there about Copper?">
-<strong>Copper</strong> currently has <strong>1 news articles</strong>, with 0 predicted indications.
+<strong>Copper</strong> currently has <strong>2 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Copper with the latest healt
 <p><a href="{{ '/drugs/copper/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (1)
+## Related News (2)
+
+### [A copper-based nanozyme helps the immune system fight cancer](https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4Rkp3M3FyLW9rWVN5RVdSci1qT0V0cjN5SjhDMjRmSF8yS01mOVZJc2QyTmpncG1HLXFiRmRtRkxTYy0zbTR2Z3NNUWY3emdzc0N4UUNmc2tYM0o1?oc=5)
+
+2026-12-28 <span class="news-drug-tag">Copper</span> <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “copper” → the news mentions this drug</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4Rkp3M3FyLW9rWVN5RVdSci1qT0V0cjN5SjhDMjRmSF8yS01mOVZJc2QyTmpncG1HLXFiRmRtRkxTYy0zbTR2Z3NNUWY3emdzc0N4UUNmc2tYM0o1?oc=5)
+
+---
 
 ### [RCN Technologies Reports Nearly 300% POTS Link Bookings Growth as Nationwide Copper Retirement Accelerates - Detroit Free Press](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUlE5WDZmcjRHc0Q4OU1ibWdrNFlUcmdVOUdKb3F1M3RtUnlLaWhmUlVQei1XY1p0Y2Y2bmVQM2FyS1FnczFoNm9jMXFKSFhJZnlmTUotclpSdnprWkM3dGNoU0tOSE96ejdLTjdTOERwaFA2ci1BSlV0a29MSzZSaV9JbDNxRzV6cDVjc1gzamxBWkdpV0lPUkxiMGI5bWlEWXpxR0RoMWs2R2NGNU5mekVoUGQwM0x4UVVGRHNXZXJQZjlkZnlKVi1aQ1premd4RkQ5Y3pMREp3b3BRZkQzc081bGNaVmUydi1J?oc=5)
 

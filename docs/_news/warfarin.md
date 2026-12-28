@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Warfarin. 7 predicted indications."
 permalink: /news/warfarin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Warfarin News
@@ -40,6 +40,26 @@ This page combines the AI-predicted indications for Warfarin with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Jalen Hurts Out For Season Due To Blood Clots In Lungs | HQ NFL](https://news.google.com/rss/articles/CBMiuwZBVV95cUxPMi1ZMW9raW41Ml83elBHT05LTVpjTjBSLXZsRDVtMDVUdk1NaUNTbm1INk5vR3VrOWtrZlF5akpBTlVYeHh3NC1Ub2thRmV5dUcyNG11bzRZNjZBX0M5VlpVUXhpOUJzWUEtVF8yUjU3ZFRaQmNYOW9nSHFTZFNvOWYzZHRBeVNkN1lucGVpcHpuN3JsTURwdzJDM2s0d1RUd002QUNIZmdlQWFIWlMxT202d3REY05nakJndkl6N0xJSEtiZFBaVzkxYzMxby1pQlhUeEYxUFBlTXVrN25BNUhfR1FIeEFkc3RDSTlXU2pwUFNnenhqdVZjX0hITzV6RWlyc0VydjdMbDdIbEJWT0N4LVFOS3BMa2lCXzdBSmFQYU5MTmg0QmQ3WlNRaFh2T0ozdU1CUmxRbmtFWnlWS2V4dlo1MS1pVEpPaXk2dnVfMzBwX1FJbkFISkpXZF9wRlVDMUUwX2dCbUR1Z2NiUmR6R1lHQklrVjkyZjBHWXBJcGdnbk5BdjI0aUhqeDY4TDRySWJPY1dTZTFJTkxSVFgxWHB0TjcxcmdfRlRCaXd1OGotOW8xaktYTURCdEpUcXdpZjlXZVNjYWNPMmI1ZVB5ZWtmWjNfamlaYmYycF8wQUxFSkxsSEMzN2o3eEZYZy1jcWI2OENzaGpDQVliYnE3RDRHUklmRUtUZm9QXzhqWGozVXBmZkpnZlhObE13X1hTXzFiSzYwelg5Rm9wdW5xcVFOOUx6VzQxOW1hNkk5SUNzdDlZVEZUVjE2TG9Ea3pRM2c2ZlVqUUdBWGxoQXpyWm5tVWJ4aDJWNjJpcHVMcVhZT0xSNVRoTS1kMzU1Ny12NkhwR0xpWHpCMzBScUotdjNOTS12RHYwN0dseFhIcGxJY0pBTS1Da0pjVzJxQVdqRXY2R2FMVW1TQzlOVXozdF92NUlOdE94UWdjZXo1TWFELWZOcVk4cExabmJveFZ3Vm40V21fNGtSTG9WVkl3S0txYXg3UU9iRklkYmcyQlpNV0FIRzZVXy02XzN4RXJjb2s5Y0ZfX291ZjdfUktPTU9xTjljLXVhcTY4UVFIaHFySXk1TmNaVQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → original (approved) indication</span>
+
+Source: [247Sports](https://news.google.com/rss/articles/CBMiuwZBVV95cUxPMi1ZMW9raW41Ml83elBHT05LTVpjTjBSLXZsRDVtMDVUdk1NaUNTbm1INk5vR3VrOWtrZlF5akpBTlVYeHh3NC1Ub2thRmV5dUcyNG11bzRZNjZBX0M5VlpVUXhpOUJzWUEtVF8yUjU3ZFRaQmNYOW9nSHFTZFNvOWYzZHRBeVNkN1lucGVpcHpuN3JsTURwdzJDM2s0d1RUd002QUNIZmdlQWFIWlMxT202d3REY05nakJndkl6N0xJSEtiZFBaVzkxYzMxby1pQlhUeEYxUFBlTXVrN25BNUhfR1FIeEFkc3RDSTlXU2pwUFNnenhqdVZjX0hITzV6RWlyc0VydjdMbDdIbEJWT0N4LVFOS3BMa2lCXzdBSmFQYU5MTmg0QmQ3WlNRaFh2T0ozdU1CUmxRbmtFWnlWS2V4dlo1MS1pVEpPaXk2dnVfMzBwX1FJbkFISkpXZF9wRlVDMUUwX2dCbUR1Z2NiUmR6R1lHQklrVjkyZjBHWXBJcGdnbk5BdjI0aUhqeDY4TDRySWJPY1dTZTFJTkxSVFgxWHB0TjcxcmdfRlRCaXd1OGotOW8xaktYTURCdEpUcXdpZjlXZVNjYWNPMmI1ZVB5ZWtmWjNfamlaYmYycF8wQUxFSkxsSEMzN2o3eEZYZy1jcWI2OENzaGpDQVliYnE3RDRHUklmRUtUZm9QXzhqWGozVXBmZkpnZlhObE13X1hTXzFiSzYwelg5Rm9wdW5xcVFOOUx6VzQxOW1hNkk5SUNzdDlZVEZUVjE2TG9Ea3pRM2c2ZlVqUUdBWGxoQXpyWm5tVWJ4aDJWNjJpcHVMcVhZT0xSNVRoTS1kMzU1Ny12NkhwR0xpWHpCMzBScUotdjNOTS12RHYwN0dseFhIcGxJY0pBTS1Da0pjVzJxQVdqRXY2R2FMVW1TQzlOVXozdF92NUlOdE94UWdjZXo1TWFELWZOcVk4cExabmJveFZ3Vm40V21fNGtSTG9WVkl3S0txYXg3UU9iRklkYmcyQlpNV0FIRzZVXy02XzN4RXJjb2s5Y0ZfX291ZjdfUktPTU9xTjljLXVhcTY4UVFIaHFySXk1TmNaVQ?oc=5)
+
+---
+
+### ["I'm a three-point shooter now" - Chris Bosh on reinventing his game right before blood clots ended his NBA career - Basketball Network](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUEN1VlVGdG83WHA3NEJNa0RlNmhxZTlhOFI1WHZURk1XM2phaGJwLS1leVk0YzVvdEZfdGhCaXhSTmtYSjRWdVY5dm96Um1BamxXM0RvRkdGWWxaSUZ0LWl5ZUNrYlh1eURFeGhBbDdVSjZ0dmRWZ2dvcWRzQzQtZUNGeWJ4QmNPTE1oM0NkS0o2RlNfM2xtN0lHMWJZRnJKamV5SjlMVy15Umt3V3JqT0hOMldLTFYxSk9nMDNUR2pseVk?oc=5)
+
+2026-12-27 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → original (approved) indication</span>
+
+Source: [Basketball Network](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUEN1VlVGdG83WHA3NEJNa0RlNmhxZTlhOFI1WHZURk1XM2phaGJwLS1leVk0YzVvdEZfdGhCaXhSTmtYSjRWdVY5dm96Um1BamxXM0RvRkdGWWxaSUZ0LWl5ZUNrYlh1eURFeGhBbDdVSjZ0dmRWZ2dvcWRzQzQtZUNGeWJ4QmNPTE1oM0NkS0o2RlNfM2xtN0lHMWJZRnJKamV5SjlMVy15Umt3V3JqT0hOMldLTFYxSk9nMDNUR2pseVk?oc=5)
+
+---
 
 ### [Two-time Super Bowl champ with Chiefs almost QUIT football after blood clots - The Sun](https://news.google.com/rss/articles/CBMilwFBVV95cUxOY2QyQXlPcnM1Z09iLWNDa0h6WjJNYU82YzFwWU5tQ3lBRl9WZTVkOUtNNldvZXptNGE4blZIU0F3WlUxMmVVTnVQN0tTLWdkaVVVbWxGZ3pna1c5bTlNQ1dEcGdpR09nX0ZfeXU2bHFHZ19rdmxXXzU0MzRKcXFrdDJHU0VvWTRMcktPc2dOV0N6dGg2aDU4?oc=5)
 
@@ -518,26 +538,6 @@ Source: [Black Hills Pioneer](https://news.google.com/rss/articles/CBMiogJBVV95c
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdERpT0pCZl9LY1Ztc2VPUmlnM0Q0SEJ6WGc0S2FVNmN1OUhmRFRUUEdmZkxtQ0VBX3g0czRVZEhqYjJyYmVWNENucG9QT1o4TGxaWlY2VWZaMW1GUHl6QjJTaFpFWFR3Yml6U2JZZVlrRGcxQ0MxVWVwUkc2eXFzYmtickdyVjZ1UUtSZEtBMXJZcW1W?oc=5)
-
----
-
-### [Indeterminate Bone Marrow MRI Findings and Elevated Immunoglobulin A (IgA) Preceding Postoperative Pulmonary Embolism: A Diagnostic Challenge](https://news.google.com/rss/articles/CBMiogJBVV95cUxORkN0b0cxYWtzeW9pU203ZWZ3eGtMaGJzV1dwTzhENGpiaDA0bTI3YkFkRWZKUGc1R0xUdlI5Vm5hbDZkQlpGQnZJWFRNU2xtWUlVVGR1bHZKWEFISUhFX3NmemRBUnRGRVZyMjBnQXFKdENKQVFVTk9va2VfMzNfb0U4aEFBdWtPNWZtZmdtVmZzOWt3MHZFSWZTN2FPTzJVMHdNczVEaWRXVFNBZXVfRVl0eHI2QmxGNExYeEpsMkQxZElIMHBLTzhtN3NvTTRrUmc5TV9UX0UzREZTUFBEc3c2TU5IcFhnaWl5OEo4UkxJTE9HbFpaYnhLXzNWY2pEOWswZldJbkNnYktzZVh1OVpwWnR1QnNkcHN1YWd6WUh0Zw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">pulmonary embolism</span>
-
-<span class="news-basis">Link: “pulmonary embolism” → original (approved) indication</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMiogJBVV95cUxORkN0b0cxYWtzeW9pU203ZWZ3eGtMaGJzV1dwTzhENGpiaDA0bTI3YkFkRWZKUGc1R0xUdlI5Vm5hbDZkQlpGQnZJWFRNU2xtWUlVVGR1bHZKWEFISUhFX3NmemRBUnRGRVZyMjBnQXFKdENKQVFVTk9va2VfMzNfb0U4aEFBdWtPNWZtZmdtVmZzOWt3MHZFSWZTN2FPTzJVMHdNczVEaWRXVFNBZXVfRVl0eHI2QmxGNExYeEpsMkQxZElIMHBLTzhtN3NvTTRrUmc5TV9UX0UzREZTUFBEc3c2TU5IcFhnaWl5OEo4UkxJTE9HbFpaYnhLXzNWY2pEOWswZldJbkNnYktzZVh1OVpwWnR1QnNkcHN1YWd6WUh0Zw?oc=5)
-
----
-
-### [No difference seen in MACE risk with TNFi, IL-6Ri in rheumatoid arthritis - Medical Xpress](https://news.google.com/rss/articles/CBMie0FVX3lxTE1kYlQtMGN0TWdXWmFROFZzUW1jTjVseEtBaEV5NExZbVQ2OWhkb0VXdkpUa0VqalhlV1h0dmhxa3E4anZ1bHRuWW1TV24tVlhFWnV2MEFJWFZKNkotWmdoODJ3LXBnYnZnbTl0QzdNQTlNN0U3akJUYTZEOA?oc=5)
-
-2026-12-07 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMie0FVX3lxTE1kYlQtMGN0TWdXWmFROFZzUW1jTjVseEtBaEV5NExZbVQ2OWhkb0VXdkpUa0VqalhlV1h0dmhxa3E4anZ1bHRuWW1TV24tVlhFWnV2MEFJWFZKNkotWmdoODJ3LXBnYnZnbTl0QzdNQTlNN0U3akJUYTZEOA?oc=5) · [HealthDay](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWmwwMWI3bkltbFJlWG5aNXg2OFVmTFZCS3hkaHRBUXB5MG45bGFQTWNpNHFsbncxM3U1cGRRcVBRV1VydTVjeTlFcUxJWlRIWjJoN1JzRjBzSkU5SENnZEhFUlZBeXJvWE9hcnltWXhBWU5xYzQ1cGRKZ1AzcGphSzY2LU5FVjhDMmt5Z2J1YkhxSW1aVktRRTNGR2x5VzUzZm92WXh3WnpVM2haSjBGVHptSlktYWVjb2JBWkRyQUN2R3hKdm9hYU53?oc=5)
 
 ---
 
