@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metoprolol. 6 predicted indications."
 permalink: /news/metoprolol/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Metoprolol News
@@ -39,6 +39,16 @@ This page combines the AI-predicted indications for Metoprolol with the latest h
 </div>
 
 ## Related News (50)
+
+### [Diagnostic Dilemma: Lupus Myocarditis Presenting as Non-ST-Segment Elevation Myocardial Infarction](https://news.google.com/rss/articles/CBMi0gFBVV95cUxObW9ReVhCakh5Q3pCN3ktb0JoY3VzczBHZG9JS2ZFTjlQTFpuWGZEVlhjVUxfVWNydFRZTlhQckxJUHNLaTJkR0NxUUM2Nnd5ZkpQVzdwM19adUIwVnV4NlZjTlN4eWxrdlp6WHpndHlEUHpwZFhfVm8zeDVkSnhNUWRnbGlveG9tRS1zYnVwX2twM1pKU2RjemNSQ1dQS3psWHFzRm1Ca0xBcUtWVG5VLVFwWUhQRDRRbEdJdHRrR2J6NDFlZXk4SC1uQVpzOXhZTEE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">myocardial infarction</span>
+
+<span class="news-basis">Link: “myocardial infarction” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi0gFBVV95cUxObW9ReVhCakh5Q3pCN3ktb0JoY3VzczBHZG9JS2ZFTjlQTFpuWGZEVlhjVUxfVWNydFRZTlhQckxJUHNLaTJkR0NxUUM2Nnd5ZkpQVzdwM19adUIwVnV4NlZjTlN4eWxrdlp6WHpndHlEUHpwZFhfVm8zeDVkSnhNUWRnbGlveG9tRS1zYnVwX2twM1pKU2RjemNSQ1dQS3psWHFzRm1Ca0xBcUtWVG5VLVFwWUhQRDRRbEdJdHRrR2J6NDFlZXk4SC1uQVpzOXhZTEE?oc=5)
+
+---
 
 ### [Pregnant woman with high blood pressure and nausea en route to hospital, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZlE2R2tmR01Ic29mMENELXpBQ2Z5WDRTZHFnMHFzQWZFeW5hZm15c3BCWkpHMzdWS1JtM3FpRkcwalEyRXlEUlNxSkdhajJfYkxYamFVaEQtakxjR180MHJ6TTQzbzl4WUd1RmRTdnYwR3g4VjFWWUE5ZjdzNDF2X3o3TWt0VUtsVlFWODRtMnpQMmVsUmRHV05NbGs5UERRRnlvTGVPbzVvY0lCTWcyNW1ybmN1R3BreXpXbXpVLUI0NnFqcjE2QVVpbmY4Z240ZjFLTUZ4eFhGRVhyQWJIcQ?oc=5)
 
@@ -527,16 +537,6 @@ Source: [Судово-юридична газета](https://news.google.com/rss
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0el80OEdkVTVJcS1EVjFOZUVyMzBwSHBfdTJRY0FIelR3Q2xOaVBPQ1FseUpoMXNkN3lQb1NUM1V4aS1xU1cwZ0c2bngxY3UwTllQUjFjeW1rSlZtUW9Z?oc=5)
-
----
-
-### [Atybry Approved for Pulmonary Hypertension Linked to Lung Disease - Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxOT2UtQURUSkI0ZlBPMHFZLUtheEJucl8tYk1VSFlLLWpOam1tTVRqUkVHaGtDc3ZUeGE3cmVxd1ItRTExU1lFNUR3SEp5eGQ5ck80NFE4c013OHBDZ0IxNG5jeVU4S2VERDBnOTRSVV96ZUplZ1hUcXdSd3YxX2lNTG1pa0I?oc=5)
-
-2026-12-15 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span> <span class="news-indication-tag">lung disease</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxOT2UtQURUSkI0ZlBPMHFZLUtheEJucl8tYk1VSFlLLWpOam1tTVRqUkVHaGtDc3ZUeGE3cmVxd1ItRTExU1lFNUR3SEp5eGQ5ck80NFE4c013OHBDZ0IxNG5jeVU4S2VERDBnOTRSVV96ZUplZ1hUcXdSd3YxX2lNTG1pa0I?oc=5)
 
 ---
 

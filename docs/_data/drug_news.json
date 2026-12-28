@@ -29,8 +29,8 @@
     },
     {
       "url": "/news/common-wart/",
-      "title": "warts (common wart) News",
-      "count": 23
+      "title": "wart (common wart) News",
+      "count": 28
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -281,7 +281,7 @@
     {
       "url": "/news/myocardial-infarction/",
       "title": "heart attack (myocardial infarction) News",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
@@ -448,7 +448,7 @@
     {
       "url": "/news/budesonide/",
       "title": "Budesonide News",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/rhinitis/",
@@ -473,7 +473,7 @@
     {
       "url": "/news/fibroepithelial-polyp/",
       "title": "skin tag (fibroepithelial polyp) News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/bupropion/": [
@@ -870,13 +870,13 @@
       "count": 50
     },
     {
-      "url": "/news/anxiety-disorder/",
-      "title": "anxiety (anxiety disorder) News",
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
       "count": 50
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "url": "/news/anxiety-disorder/",
+      "title": "anxiety (anxiety disorder) News",
       "count": 50
     },
     {
@@ -1244,7 +1244,7 @@
     {
       "url": "/news/diltiazem/",
       "title": "Diltiazem News",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/diphenylpyraline/": [
@@ -1868,12 +1868,12 @@
     {
       "url": "/news/iron/",
       "title": "Iron News",
-      "count": 29
+      "count": 32
     },
     {
       "url": "/news/vitamin-deficiency-disorder/",
       "title": "vitamin deficiency (vitamin deficiency disorder) News",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/isoniazid/": [
@@ -2260,7 +2260,7 @@
     {
       "url": "/news/myocardial-infarction/",
       "title": "heart attack (myocardial infarction) News",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/trichotillomania/",
@@ -2288,6 +2288,13 @@
       "url": "/news/cryptococcal-meningitis/",
       "title": "cryptococcal meningitis News",
       "count": 3
+    }
+  ],
+  "/drugs/miconazole/": [
+    {
+      "url": "/news/miconazole/",
+      "title": "Miconazole News",
+      "count": 1
     }
   ],
   "/drugs/moclobemide/": [
@@ -2677,13 +2684,13 @@
       "count": 50
     },
     {
-      "url": "/news/schizophrenia/",
-      "title": "psychosis (schizophrenia) News",
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
       "count": 50
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "url": "/news/schizophrenia/",
+      "title": "psychosis (schizophrenia) News",
       "count": 50
     }
   ],
@@ -2891,13 +2898,13 @@
       "count": 50
     },
     {
-      "url": "/news/schizophrenia/",
-      "title": "psychosis (schizophrenia) News",
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
       "count": 50
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "url": "/news/schizophrenia/",
+      "title": "psychosis (schizophrenia) News",
       "count": 50
     },
     {

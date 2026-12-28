@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Iron. 5 predicted indications."
 permalink: /news/iron/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # Iron News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>29 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>32 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,37 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (29)
+## Related News (32)
+
+### [Correcting This Common Vitamin Deficiency May Lower Cancer Deaths by 13%, According to New Study - Parade Magazine](https://news.google.com/rss/articles/CBMiogFBVV95cUxOUGw0ZVBqYXdfdXllOURUeFZhSUlNQmZlYmRWY1Y1eG5MbG5QdnJvNXNYbThQbW9tMmw5eFotRXNrbFhhWVVUbDNYTWZ0UDZqblJoNmZfZGZpWmxNanpRZ0JwWklVZm9nM3lfQmQzTDZkRS1FNGItaE5WOXF0bHU5S3BwOWt1WTg2QmRCQ1FoUWtTLXlxMHB6cDNwcnBEbmVTMUE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">vitamin deficiency</span>
+
+<span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
+
+Source: [Parade Magazine](https://news.google.com/rss/articles/CBMiogFBVV95cUxOUGw0ZVBqYXdfdXllOURUeFZhSUlNQmZlYmRWY1Y1eG5MbG5QdnJvNXNYbThQbW9tMmw5eFotRXNrbFhhWVVUbDNYTWZ0UDZqblJoNmZfZGZpWmxNanpRZ0JwWklVZm9nM3lfQmQzTDZkRS1FNGItaE5WOXF0bHU5S3BwOWt1WTg2QmRCQ1FoUWtTLXlxMHB6cDNwcnBEbmVTMUE?oc=5)
+
+---
+
+### ['Bald' tongue, more may be signs of this vitamin deficiency](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZFJ1SUdRTlI3ajRDbFZjM0c5N2tXQVRuNmpCVlVNZHoteEFnMmZnRjY4UGJWSm1WU1NwbXVCNzFla29xREtaYWhXRXJtbzUzNUU4RjNONjhJRVJ1Rzc4a1ZodzE1LTVoUG14M3BNcjhuM01sNmJGaW1pVTF2NFdFMVJIS2JRZ0M5U2dzeEFlcW9RaTJvS2kwN3h6NncybXBsX1FLWk00ZjhkWjVQelFmbTQ1Qlc5YnUwRWhwd0xHd3B5WTQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">vitamin deficiency</span>
+
+<span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
+
+Source: [DrBicuspid.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZFJ1SUdRTlI3ajRDbFZjM0c5N2tXQVRuNmpCVlVNZHoteEFnMmZnRjY4UGJWSm1WU1NwbXVCNzFla29xREtaYWhXRXJtbzUzNUU4RjNONjhJRVJ1Rzc4a1ZodzE1LTVoUG14M3BNcjhuM01sNmJGaW1pVTF2NFdFMVJIS2JRZ0M5U2dzeEFlcW9RaTJvS2kwN3h6NncybXBsX1FLWk00ZjhkWjVQelFmbTQ1Qlc5YnUwRWhwd0xHd3B5WTQ?oc=5)
+
+---
+
+### [1 in every 7 children in Surat found ill: Health screening of 9 lakh children reveals vitamin and iron defi... - Bhaskar English](https://news.google.com/rss/articles/CBMixgFBVV95cUxOSWU1V3JpY0tSQ19MMFBocDUtSV84eWVVWVdKeS1QNWVBWDVGZGdSMzdHQ0xsSWRreFRHeERGVUpVdkJ6SG1zZUhLX3hpRUJYLW9XbkdfX0NLNHhVUDJ4ekZIZDJIN3IzWG4tRmt3SjNZZkV0dTV5dWw2eXJad0gyNEdHWmNtRXdmUHFqcFdORWFxZjk3cFZ0R3NkeFN4Mm5reDNYLUpXdTQ5REhEZFFPck04c2xhLUw4bXc2X3F6Wi1LX29GMVHSAcsBQVVfeXFMTUc3UXR2QXdyclUtMXpETzN0M1lHSDRwWWVDREdRU3F1ajdjQ0xrV2QxM1UxWnY5SXJIOEE2NkpOb2U0X1doUjdnQkVoZUhIdDl6MUxKLWlaTnJxaWstU1ZRWk56S2Z3WFpHQ3l2OTE2a2RTaGhaYTdOWjB0UFN6TWRGdkRXOUhqbjdYc3hpSWdUR1pyQ2xBNEpjY3UxakF0dXVsMGxBVWJBRHZaMFJ0NjJDc2ljYzNXTFJNTERDN3d1VzZickQ0eVZfR2s?oc=5)
+
+2026-12-24 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Bhaskar English](https://news.google.com/rss/articles/CBMixgFBVV95cUxOSWU1V3JpY0tSQ19MMFBocDUtSV84eWVVWVdKeS1QNWVBWDVGZGdSMzdHQ0xsSWRreFRHeERGVUpVdkJ6SG1zZUhLX3hpRUJYLW9XbkdfX0NLNHhVUDJ4ekZIZDJIN3IzWG4tRmt3SjNZZkV0dTV5dWw2eXJad0gyNEdHWmNtRXdmUHFqcFdORWFxZjk3cFZ0R3NkeFN4Mm5reDNYLUpXdTQ5REhEZFFPck04c2xhLUw4bXc2X3F6Wi1LX29GMVHSAcsBQVVfeXFMTUc3UXR2QXdyclUtMXpETzN0M1lHSDRwWWVDREdRU3F1ajdjQ0xrV2QxM1UxWnY5SXJIOEE2NkpOb2U0X1doUjdnQkVoZUhIdDl6MUxKLWlaTnJxaWstU1ZRWk56S2Z3WFpHQ3l2OTE2a2RTaGhaYTdOWjB0UFN6TWRGdkRXOUhqbjdYc3hpSWdUR1pyQ2xBNEpjY3UxakF0dXVsMGxBVWJBRHZaMFJ0NjJDc2ljYzNXTFJNTERDN3d1VzZickQ0eVZfR2s?oc=5)
+
+---
 
 ### [You Might Be Iron Deficient and Not Know It - Time Magazine](https://news.google.com/rss/articles/CBMie0FVX3lxTE1HTGlyWk0waVhrRU1yWVIyZTRpRWFSVnMtbmUyb1ZPT0hvaklTZnl2Z0pwbHVVeEVjQnVrUTlmdElNNFZKczNaVGhBOW1pbHBLTks3Z1dZcFdkMjlRVUxqRjVjdTBrOXE5MndEN3R0SVc3WWlBSTd5ZnVhdw?oc=5)
 

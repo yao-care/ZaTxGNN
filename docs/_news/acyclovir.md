@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Acyclovir News
@@ -54,6 +54,26 @@ Source: [Mid Florida Newspapers](https://news.google.com/rss/articles/CBMi_wFBVV
 
 ---
 
+### [Leland Wart](https://news.google.com/rss/articles/CBMiekFVX3lxTE1PbTRGWm9NaHhtajE3b3JDcWdPYmlOSk1DS3luN3ZNa2tFVURqZld6NE5CdVJ1eUc1bXRtQ0FtV3JuSDk1M21vSkpteG5xV1o1OWhfMkJPbFNEcUV2VkljMXI0dWlRcGJpdUtRS3dBMjZIYl9lY05xNWln?oc=5)
+
+2026-12-25 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [FloWrestling](https://news.google.com/rss/articles/CBMiekFVX3lxTE1PbTRGWm9NaHhtajE3b3JDcWdPYmlOSk1DS3luN3ZNa2tFVURqZld6NE5CdVJ1eUc1bXRtQ0FtV3JuSDk1M21vSkpteG5xV1o1OWhfMkJPbFNEcUV2VkljMXI0dWlRcGJpdUtRS3dBMjZIYl9lY05xNWln?oc=5)
+
+---
+
+### [Fable Devs Built the RPG "Warts and All" for Players Who Break Games](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSE5BbHRDNGtJcEdLck9xWWU2bHYwT3lpaEdLMGE5Ty1IYmFvTTdkTVJ2RjVlcUhtZTRQaFUxeXZGaTVtMDBPQlVfQlJnY1RCbTcxbXFBZTJYdG9KdzAyb1lXbDRrUTd5Q0xKY3ZNTWRfeU4zQV9ad1pHWjZCY3ZzOGlTNEU2ekxXSGtZNnBPZG0zZWtUbHk3d09QVQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">warts</span>
+
+<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
+
+Source: [EGW.News](https://news.google.com/rss/articles/CBMimwFBVV95cUxQSE5BbHRDNGtJcEdLck9xWWU2bHYwT3lpaEdLMGE5Ty1IYmFvTTdkTVJ2RjVlcUhtZTRQaFUxeXZGaTVtMDBPQlVfQlJnY1RCbTcxbXFBZTJYdG9KdzAyb1lXbDRrUTd5Q0xKY3ZNTWRfeU4zQV9ad1pHWjZCY3ZzOGlTNEU2ekxXSGtZNnBPZG0zZWtUbHk3d09QVQ?oc=5)
+
+---
+
 ### [Flu, RSV, COVID-19, chickenpox cases up amid holiday travel](https://news.google.com/rss/articles/CBMie0FVX3lxTE42Z2FNc3ZaVnJqQmtQUl9UNWNCZ2dSNVJnWkpiclRoY2ZQdTJlRG9URm96b0hiVmNJbWFCV1pjNFZIcDhDTW9lR0hscTJqZFlQM3h4RTBZeWdyUHNCYWVtaldETlZJRFJNTEdTUXVTVmlzNjVSMEVkRTl0UQ?oc=5)
 
 2026-12-24 <span class="news-indication-tag">chickenpox</span>
@@ -84,6 +104,16 @@ Source: [Brantford Expositor](https://news.google.com/rss/articles/CBMiowFBVV95c
 
 ---
 
+### [Fable devs know some players "just want to break s***" because it's "inherently funny," so they built the RPG "warts and all"](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMjVqdW5lLVBMZFNMVjVhUmpsa1gwb0paeXlCbWdDcFFUdl9hbzBlc2pPTjVVOEFnaEZhTWZMa1VWX2ZrcDROUm5GTHNpNHJydE9hV2w4WlRpWVBYNEhEVnNXT0ViNHE1UWkxcnJMUThTRy16R3VRWl9JMml3OFZxdWo3M1VqM04xY1B3eDBPQm1VYlpxUzNzeU1UZHh0a3hSaTVHY2YwUXhWNjhqTmxyWUZrcHVvZnJmRTdlUGxaQVBMSXZTQ2NBOU5YT0JpNV9SOHNYdnNVR2JIdTVKVW43ZTN3dEpIN0k?oc=5)
+
+2026-12-24 <span class="news-indication-tag">warts</span>
+
+<span class="news-basis">Link: “warts” → predicted indication “common wart” (L5)</span>
+
+Source: [GamesRadar+](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMjVqdW5lLVBMZFNMVjVhUmpsa1gwb0paeXlCbWdDcFFUdl9hbzBlc2pPTjVVOEFnaEZhTWZMa1VWX2ZrcDROUm5GTHNpNHJydE9hV2w4WlRpWVBYNEhEVnNXT0ViNHE1UWkxcnJMUThTRy16R3VRWl9JMml3OFZxdWo3M1VqM04xY1B3eDBPQm1VYlpxUzNzeU1UZHh0a3hSaTVHY2YwUXhWNjhqTmxyWUZrcHVvZnJmRTdlUGxaQVBMSXZTQ2NBOU5YT0JpNV9SOHNYdnNVR2JIdTVKVW43ZTN3dEpIN0k?oc=5)
+
+---
+
 ### [Increase in Chickenpox Cases on Jeju Island, South Korea - Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeGVRMC10QU1RYkV5Vnc3RnlKYWdycnhabXB2N3RwQl9yblFydUo4ZG9mNGp6cndDQTlMX2ZhOEVaMFdBV09XY2EwVEtpT0l1YnVHR2V2bXRYeHEwYzk5T3lGdnp2OUZGNzBoM3Y4eXdnY1JkTW9aSlotaXo2dmVuTE5reUFOVkNEYWlaOVRWbng?oc=5)
 
 2026-12-24 <span class="news-indication-tag">chickenpox</span>
@@ -101,6 +131,16 @@ Source: [Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMikAFBVV
 <span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
 
 Source: [CiberCuba](https://news.google.com/rss/articles/CBMivgFBVV95cUxOMWNXZWFMcC12RzlXZkF2YTFuM1I0RVZOWlhUVWpNM2h0OS1PSWQ5VDZYRWdpOGYzUi04TFI2YWRtblg3VEJGQWRBU3ROUEw3dnNCUHZUcUVJU2ZPRDAxVEZ6QjNTbmxwVTdwRENDaFN0UHliWUN2Rks4alhITDg4TU02YzdJT1lJT2h5QkJaRGJCaVpNVDg3LXpEMkQtSHF2dlhNZ01ucmYwVWNCd3hXWEdhYVNjeW9TMXAwRVBn?oc=5)
+
+---
+
+### [How To Try to Treat a Wart on Your Own - Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMiakFVX3lxTE9fWmRrZEx6QTZZS0d6dWlPaGFYcnpadXl3eUZVNDVvUHdUd0FFZjIyZXliV2dRTjhBZFFOVjNiTzB1cFplcVFINEpYSGtfN285Vmg2MDFGYzQtZUFPVm54NkRIMzU3ZENISnc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [Cleveland Clinic Health Essentials](https://news.google.com/rss/articles/CBMiakFVX3lxTE9fWmRrZEx6QTZZS0d6dWlPaGFYcnpadXl3eUZVNDVvUHdUd0FFZjIyZXliV2dRTjhBZFFOVjNiTzB1cFplcVFINEpYSGtfN285Vmg2MDFGYzQtZUFPVm54NkRIMzU3ZENISnc?oc=5)
 
 ---
 
@@ -171,6 +211,16 @@ Source: [NBC 6 South Florida](https://news.google.com/rss/articles/CBMirwFBVV95c
 <span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
 
 Source: [CBS News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPeTluMXI5aHAtTklHQnNFajB6RG85amthSzF2Zk9xaC12WTAwenVsRW9ZbFdlVElXSFJ3UEtyOW1uSkJUM2NHbGlSWFkwbE9CZGhfOExNMU9UNlN2aFJLTU1keGFLTHpLbmVoaUktQ0VmaXJMYjdmN0lac0tuMjh0eks3Skd4aXV1MHRtajV4TDFMZnV0X1pZ?oc=5)
+
+---
+
+### [JDS Labs Atom DAC 2+ Ditches the Wall Wart and Makes Life Easier for PS5 Gamers](https://news.google.com/rss/articles/CBMibEFVX3lxTE1VOGxGMm5Yd0w5dmtpNTdPRUJqXzVzbEtYeUdZUWhfbWJRQkZjU0ZNNGhnejI5eHJjRFNheTJBZnJmM3VCY185alB4WXhwejlseW1oX29ST1hWTmRjdE1kNGFVTjNaNmlma3FBUg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [eCoustics](https://news.google.com/rss/articles/CBMibEFVX3lxTE1VOGxGMm5Yd0w5dmtpNTdPRUJqXzVzbEtYeUdZUWhfbWJRQkZjU0ZNNGhnejI5eHJjRFNheTJBZnJmM3VCY185alB4WXhwejlseW1oX29ST1hWTmRjdE1kNGFVTjNaNmlma3FBUg?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Source: [Farms.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxOYlZLSEl
 <span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOamJQLUh4THROeE81UWRiSWdlTlRKakxQdWZmWW5KeUw3QjBJeElZQi1HQXlPdEdUNFYzYk84cmVnY1hUdkx5NFBBMVJFZUdwREViV2Fpb2RDQUlEc2lIOFlmWlV0cmpDTFBfNnhoMmVEVkRleEJPUDlaUnB2UnczS1VPWXFjTUJKX2ZYZ01HaENqNUdoWkk3bWhfMGpuT3J3MFI2ZXlqSHJBQlgwM1FTM0NTWjJyYjk1cHBxWXZidlJ1eGg4WnZFZg?oc=5)
-
----
-
-### [Can long COVID symptoms finally disappear? New study offers hope and caution](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeGVzQlJMZjBJTmxwa0JScjRFbENDNmNYTVdTcFNXWnlFbVFfMUlzX0ZBeVZWd2s1cWZ4blp5M3lHLXhyZElZbVBWWnFLLVNRRnhGQ2JhMGgtV3dOVnA2QkVBTVNlby1JZDQ4ay1zLTRoSms4dl8yTUd1SzJVOG5CSVhva3hJOVRBYlZFblVJeUdGNjlrS3RQNGU3WDVLMHZpa0M1TFI3U0lMdEVuMjlZWmFKNFlnem52TnBr0gHPAUFVX3lxTE1sSmo5SnR2NUxLQUVReWVPSWtpZU1Temx4aFRlM29Hd1hQUVZCaHlaVlA0RTFSai01SjV5VTBHYjlkNUR4YVc1TE5ZWGNzQWxyMW1Ta3kySjY0SUJJMTdYTmlZNnVpc09kOUc3aHYxdm5EelBONHJKOWl0Y2lnVWx5OWQxck1iVWRDODh1aXM5VXVEclhuVkJTNldKMWIwaHJBQ2NRSDNsNG5NNTNHc0dOZGFNejJiSGtHZmp0cVAyc3VoNzhWaFJvanBMLWhDYw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">long COVID</span>
-
-<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
-
-Source: [Cleveland.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeGVzQlJMZjBJTmxwa0JScjRFbENDNmNYTVdTcFNXWnlFbVFfMUlzX0ZBeVZWd2s1cWZ4blp5M3lHLXhyZElZbVBWWnFLLVNRRnhGQ2JhMGgtV3dOVnA2QkVBTVNlby1JZDQ4ay1zLTRoSms4dl8yTUd1SzJVOG5CSVhva3hJOVRBYlZFblVJeUdGNjlrS3RQNGU3WDVLMHZpa0M1TFI3U0lMdEVuMjlZWmFKNFlnem52TnBr0gHPAUFVX3lxTE1sSmo5SnR2NUxLQUVReWVPSWtpZU1Temx4aFRlM29Hd1hQUVZCaHlaVlA0RTFSai01SjV5VTBHYjlkNUR4YVc1TE5ZWGNzQWxyMW1Ta3kySjY0SUJJMTdYTmlZNnVpc09kOUc3aHYxdm5EelBONHJKOWl0Y2lnVWx5OWQxck1iVWRDODh1aXM5VXVEclhuVkJTNldKMWIwaHJBQ2NRSDNsNG5NNTNHc0dOZGFNejJiSGtHZmp0cVAyc3VoNzhWaFJvanBMLWhDYw?oc=5)
-
----
-
-### [Could Ozempic help treat long COVID? Scientists launch major study to find out](https://news.google.com/rss/articles/CBMivgFBVV95cUxPenZSY1pIX2Z0TzM0VzlTTFFGb3JPS3NjOUVfMXpPcTFoR3VDN2lyRWtmdzZnUHJtRFB0US1DNDN1V2NwbXZRWG1hUWFYR0lPdUtyM3BKSWtfVUMzUXhpeU9QMXlZeGV1b0lCTDZiVHlXZFNhVk1CYjQ4UFBMYThzc0lYaFg5TVdpWmVtQ2FnWmRyYlR3SDR5YzZfcFBGMjloWnVsZHdjRHd4TmdaOHl2ZzVXMkpmeGJoR25SWGNn0gHSAUFVX3lxTFBMRFF5Z1UyNDJucWJUQVNaSzJBc3hlUnh4WUdOLTc0N1JDd3Y2REJ0WjNZSG91TFctRFJId001RTh4VmhpLTVDR0IyNUV5WWNJenhkeWliemVlczhJT29fUVROaHlVMzAta0luaGdGU21XWm9QU1pHcjVHRXhOcGlTMkNXc09kbGtwbzN4VFg0VGtwZzc4SXU3UGZaSXR1UnVaNHdWTmdVSWZQSjFzdHMyOW9pb2tPcG9NbU4yZDlBRDBtV0Nkc3hqNHNyZUIxOUNaZw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">long COVID</span>
-
-<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
-
-Source: [Cleveland.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxPenZSY1pIX2Z0TzM0VzlTTFFGb3JPS3NjOUVfMXpPcTFoR3VDN2lyRWtmdzZnUHJtRFB0US1DNDN1V2NwbXZRWG1hUWFYR0lPdUtyM3BKSWtfVUMzUXhpeU9QMXlZeGV1b0lCTDZiVHlXZFNhVk1CYjQ4UFBMYThzc0lYaFg5TVdpWmVtQ2FnWmRyYlR3SDR5YzZfcFBGMjloWnVsZHdjRHd4TmdaOHl2ZzVXMkpmeGJoR25SWGNn0gHSAUFVX3lxTFBMRFF5Z1UyNDJucWJUQVNaSzJBc3hlUnh4WUdOLTc0N1JDd3Y2REJ0WjNZSG91TFctRFJId001RTh4VmhpLTVDR0IyNUV5WWNJenhkeWliemVlczhJT29fUVROaHlVMzAta0luaGdGU21XWm9QU1pHcjVHRXhOcGlTMkNXc09kbGtwbzN4VFg0VGtwZzc4SXU3UGZaSXR1UnVaNHdWTmdVSWZQSjFzdHMyOW9pb2tPcG9NbU4yZDlBRDBtV0Nkc3hqNHNyZUIxOUNaZw?oc=5)
-
----
-
-### [Can long COVID cause multiple system atrophy? What research shows after Sarah Chihaya's death](https://news.google.com/rss/articles/CBMiogFBVV95cUxQMGNaSkZKNkExSGNJVXF2WmJsWkN6SlEteEhuVmpqakp0QTdETUFmQ28xQmROR21McTBxMEcwTUcxMEJNVVBVSDF2TWEzWVZqZGNpUGI5MmpMRnZ3cEpEZTFlQzdxTG9EZ1NrYWJNN05nVmFqY1hDcFVIcVRvNm1EUWhZMERjSndENFBXWHZyUjJFaEM5aUFUUFhWUTdSa2xuN0E?oc=5)
-
-2026-12-10 <span class="news-indication-tag">long COVID</span> <span class="news-indication-tag">multiple system atrophy</span>
-
-<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
-
-Source: [Nacionale](https://news.google.com/rss/articles/CBMiogFBVV95cUxQMGNaSkZKNkExSGNJVXF2WmJsWkN6SlEteEhuVmpqakp0QTdETUFmQ28xQmROR21McTBxMEcwTUcxMEJNVVBVSDF2TWEzWVZqZGNpUGI5MmpMRnZ3cEpEZTFlQzdxTG9EZ1NrYWJNN05nVmFqY1hDcFVIcVRvNm1EUWhZMERjSndENFBXWHZyUjJFaEM5aUFUUFhWUTdSa2xuN0E?oc=5)
-
----
-
-### [BIBB COUNTY, Ga. - Confirmed cases of chickenpox have been reported inside a Georgia law enforcement facility. The Bibb County Sheriff's Office says it's aware of confirmed cases of chickenpox within the Law Enforcement Center. Authorities say those affe](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Fa3JTaGdNU3V1bG52MFRESHZVdlpxNlktalJBV3N4N051amVpREFteTRZbXFfUkhqRGIyTWJjd2pqUm5TV21pTnM3eFpnMlI4MWc?oc=5)
-
-2026-12-10 <span class="news-indication-tag">chickenpox</span>
-
-<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
-
-Source: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Fa3JTaGdNU3V1bG52MFRESHZVdlpxNlktalJBV3N4N051amVpREFteTRZbXFfUkhqRGIyTWJjd2pqUm5TV21pTnM3eFpnMlI4MWc?oc=5)
-
----
-
-### [Chickenpox cases confirmed at Georgia jail](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGtSZzUzVFNKN05kU1pJREV1RDdQNWg2Yi1NRGs4SFFpeDQwN3NwMUFONGJhWkxlVHU5OWRxNjdRNUphS0U5d19XYWhQMDRLczNHcy1LZGFjeVZOV3VTeFI2RnloakZNNno2bXRSaG1xZWJYaUFWemhCOXJVOE1PUl9ObnowdHNaWGIyTkFHbXNGc1l1TDhiLVg5UjlTS24zdXVxM9IBuAFBVV95cUxPMG1rQXhYemRubDJkNmpfWXlnY1VrdE00M0djeFRpcmE0LWt0WGRqeGJsN2N5YV91Q0NaS0JtNVpsLWM1b2dHWkJmV3k5X01zUzVOck1XbFJDTTY2bWtsb1JhZWt5OE9mZUdpbllibWp6N0w0ZHRuODlhaXc4VmE3TkM1YlUzeWdOWUxPc0hpZ0dCWUtfWUdzZG9QN0MzRWRUa3dKR2tkYjlxQVpuUlpqRWY0bkdZLTRF?oc=5)
-
-2026-12-10 <span class="news-indication-tag">chickenpox</span>
-
-<span class="news-basis">Link: “chickenpox” → original (approved) indication</span>
-
-Source: [WSB-TV](https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGtSZzUzVFNKN05kU1pJREV1RDdQNWg2Yi1NRGs4SFFpeDQwN3NwMUFONGJhWkxlVHU5OWRxNjdRNUphS0U5d19XYWhQMDRLczNHcy1LZGFjeVZOV3VTeFI2RnloakZNNno2bXRSaG1xZWJYaUFWemhCOXJVOE1PUl9ObnowdHNaWGIyTkFHbXNGc1l1TDhiLVg5UjlTS24zdXVxM9IBuAFBVV95cUxPMG1rQXhYemRubDJkNmpfWXlnY1VrdE00M0djeFRpcmE0LWt0WGRqeGJsN2N5YV91Q0NaS0JtNVpsLWM1b2dHWkJmV3k5X01zUzVOck1XbFJDTTY2bWtsb1JhZWt5OE9mZUdpbllibWp6N0w0ZHRuODlhaXc4VmE3TkM1YlUzeWdOWUxPc0hpZ0dCWUtfWUdzZG9QN0MzRWRUa3dKR2tkYjlxQVpuUlpqRWY0bkdZLTRF?oc=5)
 
 ---
 

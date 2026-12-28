@@ -1,69 +1,1500 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-28T11:42:15.009838+00:00",
-  "count": 0,
+  "fetched_at": "2026-12-28T19:25:56.337432+00:00",
+  "count": 110,
   "queries": [
-    "coronary artery spasm",
-    "cortical cataract",
-    "cradle cap",
-    "craniofacial conodysplasia",
-    "craniostenosis cataract",
-    "creeping myiasis",
-    "croup",
-    "cryptococcal meningitis",
-    "cutaneous T-cell lymphoma",
-    "cystic teratoma",
-    "degenerative disc disease",
-    "degenerative joint disease",
-    "dementia with Lewy bodies",
-    "demyelinating disease",
-    "denture stomatitis",
-    "dependent personality disorder",
-    "dermatitis, atopic",
-    "dermatofibrosarcoma protuberans",
-    "dermoid cyst",
-    "diabetic cataract",
-    "diabetic eye disease",
-    "diabetic kidney disease",
-    "diabetic nephropathy",
-    "diabetic retinopathy",
-    "diffuse alopecia areata",
-    "diffuse cutaneous systemic sclerosis",
-    "diffuse scleroderma",
-    "drug-induced hepatitis",
-    "drug-induced liver injury",
-    "drug-induced localized lipodystrophy",
-    "drug-induced osteoporosis",
-    "dry eye",
-    "dry eye syndrome",
-    "dry eyes",
-    "dumping syndrome",
-    "duodenal obstruction",
-    "duodenogastric reflux",
-    "dyspepsia",
-    "ear infection",
-    "early menopause",
-    "echinococcosis",
-    "ectothrix infectious disease",
-    "effort syndrome",
-    "effort thrombosis",
-    "enchondroma",
-    "endometrial polyp",
-    "endometrial polyps",
-    "endothrix infectious disease",
-    "enteric fever",
-    "eosinophilic folliculitis",
-    "eosinophilic pustular folliculitis",
-    "epidemic keratoconjunctivitis",
-    "epiglottitis",
-    "epithelioid mesothelioma",
-    "epulis",
-    "esophageal candidiasis",
-    "esophageal disease",
-    "ewing sarcoma",
-    "exercise-induced malignant hyperthermia",
-    "exposure keratitis"
+    "ulcer in the mouth",
+    "ulceration of vulva",
+    "ulcerative proctosigmoiditis",
+    "ulcerative stomatitis",
+    "ulerythema ophryogenesis",
+    "unclassified intestinal pseudoobstruction",
+    "ureaplasma urethritis",
+    "urogenital tuberculosis",
+    "uterine inflammatory disease",
+    "uterine polyp",
+    "uterine polyps",
+    "uveitis",
+    "vaginal atrophy",
+    "vaginal thrush",
+    "vaginal yeast infection",
+    "vaginitis",
+    "variably protease-sensitive prionopathy",
+    "variant angina",
+    "varicella",
+    "vascular disease",
+    "vasospastic angina",
+    "vein disease",
+    "vernal conjunctivitis",
+    "vernal keratoconjunctivitis",
+    "vertebral disease",
+    "viral conjunctivitis",
+    "visceral calciphylaxis",
+    "vitamin D deficiency",
+    "vitamin K deficiency bleeding",
+    "vitamin deficiency",
+    "vitamin deficiency disorder",
+    "vitamin overdose",
+    "vitamin toxicity",
+    "vocal cord polyp",
+    "vulval ulceration",
+    "vulval ulcers",
+    "vulvar cancer",
+    "vulvar neoplasm",
+    "vulvar squamous neoplasm",
+    "vulvitis",
+    "vulvovaginal candidiasis",
+    "vulvovaginitis",
+    "wart",
+    "warts",
+    "wear and tear arthritis",
+    "werewolf syndrome",
+    "whim syndrome",
+    "wildervanck syndrome",
+    "worth syndrome",
+    "wound myiasis",
+    "xanthogranulomatous pyelonephritis",
+    "yeast infection",
+    "zinc toxicity",
+    "zinc, elevated plasma",
+    "16p11.2 deletion",
+    "16q24.1 microdeletion syndrome",
+    "2-hydroxyethyl methacrylate sensitization",
+    "ACE inhibitor angioedema",
+    "ADHD",
+    "Aarskog syndrome"
   ],
-  "failed": 60,
-  "news": []
+  "failed": 0,
+  "news": [
+    {
+      "id": "5da7961eb002",
+      "title": "50 years old with ovarian failure, woman gives birth to healthy baby after many failed IVFs - Laodong.vn",
+      "published": "2026-12-24T04:53:31+00:00",
+      "summary": "50 years old with ovarian failure, woman gives birth to healthy baby after many failed IVFs&nbsp;&nbsp;Laodong.vn",
+      "sources": [
+        {
+          "name": "Laodong.vn",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPX295TW5WOXNKYTMzc0prSlI0QlgtYUVsRHVfbjNLTzBvNTRFYi1UQXNCaVNfaGt3RjNBMlZhV2FiR3kzNFJJR3hraVB4blpnV1RZa2FNbG9CYmhvTXJDZDJsYXEyejR4QWt4Nkh4bjFQUmVGS2wwb3dhSkhRUDRCVXFYZUZvSXVFVUtEYjU3akR0UExKTXFyamlXazF2cGNyZmY2RFh6MXFjeFhFZldZTmZMcHZrbGV4MTg1bUY4NDJjZWNoSFE?oc=5"
+        }
+      ],
+      "query": "uterine polyps"
+    },
+    {
+      "id": "cc54e075d6dc",
+      "title": "Kashmera Shah IVF: What couples should ask fertility specialists before trying one more time - News9live",
+      "published": "2026-12-22T03:30:59+00:00",
+      "summary": "Kashmera Shah IVF: What couples should ask fertility specialists before trying one more time&nbsp;&nbsp;News9live",
+      "sources": [
+        {
+          "name": "News9live",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLTFNNW5oQkdtaWYyOVFDUmFaQWk2ZmFQNnQxRm1tM0dnTmt0WnlmVThBZmpUczl0RU5fTGZ1YzFYSWhZcFFvZHl4SGlERGM1VkgxZmFpNHBuQVRLcElNTm1BYWVpN1BQTVhKaHNTQTJTZFItSzdQNkFzSkY1OVhtVnBtUEZ1b1UzMUEwU0JialJob2RjWWhzX1NaXzJnaGUtal94SS1iY9IBrAFBVV95cUxNd1JVb3IwOGlGMmRVaU9OYmQ2eG5DNjhfd3k2Q3FNWEJpcVJlTGhMeG1aMVpMSk9KNnhBR1QtTUZVZ3FlamhEZnFPRmZmUWFFSmphYWxHalRRam5McGJfR1VKYVFGWTNibndFUFhQTXVBSDByelZ0S0lBcTMzZlVYWmdlTmxfMndubElzbDZEVnF6ekljelQwUTFuYUFlVFpQQWZJQ1UtNExmZ0lR?oc=5"
+        }
+      ],
+      "query": "uterine polyps"
+    },
+    {
+      "id": "628272a23c8e",
+      "title": "Selecting the Right Patients for Premium IOLs - Cleveland Clinic",
+      "published": "2026-12-28T06:28:52+00:00",
+      "summary": "Selecting the Right Patients for Premium IOLs&nbsp;&nbsp;Cleveland Clinic",
+      "sources": [
+        {
+          "name": "Cleveland Clinic",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONnMzWDhyMzVGYzVKRi1GYi04Q3RJLS1kY2xBUjVtZFpnT2pCa0hBQnp2OFlUbXI0eUdla0s4ZDJqamIyQXNPQ0o0LUQxcFAyTEtxamliaXRTZktub0Z0SWZ1anNxYkZLd1hXam9ET3hlcjNpMW5mQTdUajg1NXF6RHd0VklwUDJXRUFZ?oc=5"
+        }
+      ],
+      "query": "uveitis"
+    },
+    {
+      "id": "dfc616a8b014",
+      "title": "Two Toxoplasmosis Cases Show Unusual Deposits Along Retinal Vessels - Bioengineer.org",
+      "published": "2026-12-28T05:41:10+00:00",
+      "summary": "Two Toxoplasmosis Cases Show Unusual Deposits Along Retinal Vessels&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVEVaM1c0d051R0FUdENFczBUWEFzYXZtZFhLZTVORXEwanh0dXZWUzY0dkRySWpYeVBzTjU0UVJsSV8xakowV29fcGMtX1pZT2REWjlMRXZsTmdtWnAwTF82eTEwTzgxS1BXWE13MzNvMUZSWmg4eFFzb2JzX1JYM1g4OTNZbTQ2bHEyLVRnM0kwbjl2MHFF?oc=5"
+        }
+      ],
+      "query": "uveitis"
+    },
+    {
+      "id": "a501c3895ac1",
+      "title": "Primary Central Nervous System Burkitt Lymphoma: From Uveitis With Normal Neuroimaging to Complete Remission and Fatal Pulmonary Embolism - Cureus",
+      "published": "2026-12-25T15:23:56+00:00",
+      "summary": "Primary Central Nervous System Burkitt Lymphoma: From Uveitis With Normal Neuroimaging to Complete Remission and Fatal Pulmonary Embolism&nbsp;&nbsp;Cureus",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNdWhuejlKY0JwODBKSmZYcHhPZ1lHbWh2cENPNU90NE93dTc3bmJLNWx4VjU3cGo3X1JaanBHNFBTN29lNnU1ZGRld0llQ3hnRnpoVzRPZkJ4VDhzT2g4ai0yT1NvczkwN055ZWU0ekdLRXJYQkE0WmdlT1h1ZHB2QmstNTlfVHpLU2xRTUNqT3V2TElTcUpUdXR3S0dMaUJXaE44MHVPNDhKelFOcTBFMk5pWTJBTE0zZzhwdk9HcW1tbFNOY2cxYVlmVmdsQjQwZW12UWwySlJENDJFeGh6NzAxYVZwNVJhWUhIR1ZoRmVLQ1d3UFJPc2Y3d1VJT3hpRnFfVkd3?oc=5"
+        }
+      ],
+      "query": "uveitis"
+    },
+    {
+      "id": "e04eb10536d6",
+      "title": "Exploring the epigenetic mechanisms behind HTLV-1-associated inflammation - Medical Xpress",
+      "published": "2026-12-23T18:00:04+00:00",
+      "summary": "Exploring the epigenetic mechanisms behind HTLV-1-associated inflammation&nbsp;&nbsp;Medical Xpress",
+      "sources": [
+        {
+          "name": "Medical Xpress",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYVE0eEdYTGZDUUFJMnV1LTJLS0p4cWtud3JKdTMxczByeVlxQkFYa01ocGgxZEVack1XZjVXQmdCTkpId1dDUklMbWd0NXFtcUZnclNRWGlKU09OWmpRWkRRLUpBRHF6X09TV1VJSHF4SEpQdW9MU3ZiT1AwOVB3X1R3M1dZNmZ3Q1pDbDZ4d0ZzMktuWUd3bw?oc=5"
+        }
+      ],
+      "query": "uveitis"
+    },
+    {
+      "id": "c749905a40e7",
+      "title": "Conventional SLT tops direct SLT on 6-month success in glaucoma eyes - Glance by Eyes On Eyecare",
+      "published": "2026-12-22T16:15:06+00:00",
+      "summary": "Conventional SLT tops direct SLT on 6-month success in glaucoma eyes&nbsp;&nbsp;Glance by Eyes On Eyecare",
+      "sources": [
+        {
+          "name": "Glance by Eyes On Eyecare",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGZwOFZUNWJ6WFY5Q05sRUVCLUFmY0RDRjR4T19DOHJsZUdNUVhnNjJLTG5fSjlhVFlsYWRKNmhNWldCWUU0X1pUeEgxMmRWcUZuZ09JdHptNFZwd0toUXcwU1AwVERYbU1la0NLVlNidmJmTFVzOHFvZjNER2NqRE41SXBmT3ByZERJa2pIZEZNNjJJUktfY21fcUdHYXVJNFNYSzFqcEQwcmZMUlhNNFVWdmN0UXIzYlYxZlFB?oc=5"
+        }
+      ],
+      "query": "uveitis"
+    },
+    {
+      "id": "9c72692492fb",
+      "title": "In Photos: PM Modi inaugurates multi-speciality eye hospital in Varanasi - Mid-Day",
+      "published": "2026-12-22T08:22:00+00:00",
+      "summary": "In Photos: PM Modi inaugurates multi-speciality eye hospital in Varanasi&nbsp;&nbsp;Mid-Day",
+      "sources": [
+        {
+          "name": "Mid-Day",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONHAxZGYxTUhMZ2NON1hFVy1PbW9vaTBycnBKeXZJZGdaTTBsM0lrS1ZFSmVJYVhqaFNQSWJMQXd6S1RnUVpYeGtJbWpKUUR3dFI3dEx2Zl9RVElKaE1aWTlpb2lWM2VVdGpCU0QtNzgtc1NkY0dYWE55V3ZKakZiaWh4X0h4ZUFFMmdiQTI2a2pwRHdzS3RnMC0wM21Mamg5MzBSUHBaNUI0b29UMnFoY015eTJnbjlYVnN5WTZOVE92QURv?oc=5"
+        }
+      ],
+      "query": "uveitis"
+    },
+    {
+      "id": "6bdb466b4b22",
+      "title": "PM Modi Inaugurates 100-Bed Eye Hospital In Varanasi - NDTV",
+      "published": "2026-12-22T06:09:20+00:00",
+      "summary": "PM Modi Inaugurates 100-Bed Eye Hospital In Varanasi&nbsp;&nbsp;NDTV",
+      "sources": [
+        {
+          "name": "NDTV",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNnQtNjNXZVhhRTdaT1RQT1BKYlZEM2prSnE2LUdBYnlaZGk3WC01SXFONEZLZDVGSWJQNmhLWjZDbEFPcXllWUhVaVhOaFBRZS1sekdOZkdWMzMxTnNsZjlJWjRoNTVEUnNRazVQNjRCLURyRUpRaEtrU0piTlJKZnF0c0tQM1FfYWJqY2VEeWlUMnZvYjlzMdIBoAFBVV95cUxPLVlycnJpcF9IcjJpVEswOE01eXMyNkdvbUg0azlrUEFta2RfQ245Z2hmdUtBSVo1VXZoU2gwWVFTblM3NjNFQ1ZoN0JGZnNLNE9GdTRXMUtIQlY5UnNNVDNXSGQ2RWJZeUdueXQ5dkw4NTRSYURtaWxVdjBFb1owNHZidklsZ2RaVHFhanRHMEUydExyeXEyQ1MzYzQ0Z3pL?oc=5"
+        }
+      ],
+      "query": "uveitis"
+    },
+    {
+      "id": "7db74cab8d0f",
+      "title": "UP: PM Modi inaugurates Sadguru Netra Chikitsalaya in Varanasi - https://www.indiagazette.com/",
+      "published": "2026-12-22T03:01:00+00:00",
+      "summary": "UP: PM Modi inaugurates Sadguru Netra Chikitsalaya in Varanasi&nbsp;&nbsp;https://www.indiagazette.com/",
+      "sources": [
+        {
+          "name": "https://www.indiagazette.com/",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSTg5VlNUaWxIS0pyd2F3SGJ3SzA0N2YycTkwRWVwbFJXdGplV0NoeExIRkZtYjNGcVpKSHlfdHlsU2RzUlE1Z25iWFpHdUpKWlBVNk8tVm1qN1hfRlFmMXdyQkthRnN5bnpEZC00MG1ESUhfd3BlbEI3R0ZlNlZKUENpa0puMlJ4VEktUUU2NW9xY3l6ekE3dzZBdEZIRmpzUTQwQy1aXzI?oc=5"
+        }
+      ],
+      "query": "uveitis"
+    },
+    {
+      "id": "6e526a926edd",
+      "title": "Vaginal Estrogen Use Linked to Higher Perioperative UTI Risk in Postmenopausal Women Undergoing Hip... - Medical Dialogues",
+      "published": "2026-12-28T01:15:43+00:00",
+      "summary": "Vaginal Estrogen Use Linked to Higher Perioperative UTI Risk in Postmenopausal Women Undergoing Hip...&nbsp;&nbsp;Medical Dialogues",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQUnVMS2E0bXpIWG4tQmFkeFNRRWprTndYMU56eFNlSHpta05ESXhfY3pCWTVTWW55Zld4aXA5NGEyNnBrQmFhTER2LXFoRFdGQU1HYkEzejMxR1l2Z1ZJQUNuM3ppNVJnNGZJUjRudnAxRnVuOHpLMmhQdWRYZVhsYXFXNWM5ZnVpMEFza3A5Tk5UaTNqTmdGb3h4RFdrcEVEbmprTlhxV09pZFJTQnhSV3p1UmxqSGh1c2RlaWlEMnd2aHpJa3k4ckc1cG95MDJjM2ZmTFdycElDMjJqYVlTOFpJVklQNGV2VFp2TGsyaG42OUhPVXZKaS1QTjluTWVNOXAtNVI1RmhxZnBMUHR1N2FVRdIBmAJBVV95cUxPNW1XRnR0dU1FaGZkUjRubVl5RUpTSlF3bHE5ekJLaXc1MHRIVEEzS1h6R1RhVFQwSlJON1lhYl9ZOFgxU1dlV0p5c2NEaXl2WEJpcXZmNG9ES2VKV1VkQzgzR3U3dDB2R3FVdkx0a191OHlvNWpHX2FrVzhZdUNBbUdwbE50VE1KenA5QTlRT05pOWZ4WHNqWm9DbUlGeG1yLWd2M2plVkQzWVNTUG5MRWdlZ3JBY2pqN19iaWlnSWRwbllMTUJ1RXJMazNnRmJKb1NHYTNMYUYxMWpQajlVT0hueGN6SWJCT3lvZHZ5UkNVLXJPcEMzMWRzenhfWHVibmpQMF9OOVVIaVZsMGplcmJnbFdDZ3VS?oc=5"
+        }
+      ],
+      "query": "vaginal atrophy"
+    },
+    {
+      "id": "fb2cd9843beb",
+      "title": "How HRT can impact the sexual health of trans and non-binary people - http://gcn.ie/",
+      "published": "2026-12-22T15:42:47+00:00",
+      "summary": "How HRT can impact the sexual health of trans and non-binary people&nbsp;&nbsp;http://gcn.ie/",
+      "sources": [
+        {
+          "name": "http://gcn.ie/",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TWjZMN3VqNm5wT2MteS1uVF9SM0VKTzdiNkZxR3hoUXI1NnNkVmpkYVRxbHpVVTZPUkNybUF0aENDS2pwWG51dVdOVDBXU2taSVdfWGN2MGlXako3WUtkRndjaTd5bHV4QzBGZy1DVFZhZw?oc=5"
+        }
+      ],
+      "query": "vaginal atrophy"
+    },
+    {
+      "id": "b427aa704ece",
+      "title": "HSE Mid West urges public to plan ahead for loved ones this Christmas - Limerick's Live 95",
+      "published": "2026-12-24T13:03:47+00:00",
+      "summary": "HSE Mid West urges public to plan ahead for loved ones this Christmas&nbsp;&nbsp;Limerick's Live 95",
+      "sources": [
+        {
+          "name": "Limerick's Live 95",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSk9waFMxM25oVW5KLW1OZkZVMW9fZlRlVFo1VUR5TEs1QThnM2FJT1FodEZYU2hoTU1taHVJTk5JY1pBTlpYSjhTMkhLSDBfZnVXdXJZN3ZveDFjZnhIVHdGSllWSXpvMUpMb2ltNjVHZkI4eGNVaWJNWVVUay1jUFBGRGRpODRwTVBMY0NtRnRqOXVmZFZTMUhCbkdDWTJMWjJvMERKcGRrUzNRNFZSUA?oc=5"
+        }
+      ],
+      "query": "vaginal thrush"
+    },
+    {
+      "id": "4e599dc60d60",
+      "title": "Hospital beds are full at St Luke’s General Hospital Kilkenny, with longer wait times - Ireland Live News",
+      "published": "2026-12-22T09:43:00+00:00",
+      "summary": "Hospital beds are full at St Luke’s General Hospital Kilkenny, with longer wait times&nbsp;&nbsp;Ireland Live News",
+      "sources": [
+        {
+          "name": "Ireland Live News",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMU04MkxmX3JLeFpRZjFDNG8tNXd4cTFVSnh1WkluQkdMNUJ4Q2NtVjdrWkE3UFYteFVuZk8xeUxhQ3dsUFVMTDRuQjUxSHc5ajNTWGtwWks4WU9WQ1NfeVg2MEFtdVBCbDNuTmpyY1NnRTgwaWdscVlqclBOeWVxMDhVYVFoS1lFblQtd3ZYNlVMRHJtc3otb1RKZ0NhZ2JDY0hyMGliZTdzS3RqUzV6MnotVE5LNHVCNlB0NXBSNDlTMVN0YVJ4ajlZbkpfam1WS20zMy1zN0JlZw?oc=5"
+        }
+      ],
+      "query": "vaginal thrush"
+    },
+    {
+      "id": "724a028462b3",
+      "title": "Prestige Consumer Healthcare - Everyday pharmacy brand specialist - yespress.io",
+      "published": "2026-12-26T08:00:00+00:00",
+      "summary": "Prestige Consumer Healthcare - Everyday pharmacy brand specialist&nbsp;&nbsp;yespress.io",
+      "sources": [
+        {
+          "name": "yespress.io",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CR2ZqblZQMDF1akNKVlhEcEVaVTNMbGFHUEd1R2FJVnRyX1U3MEJMeGVOWEJlbVMxTm5OSWpJcGJudDB4eFZkSGZfRDJoM1FheFRjanhOS0R0Vzdz?oc=5"
+        }
+      ],
+      "query": "vaginal yeast infection"
+    },
+    {
+      "id": "baddd20abb0b",
+      "title": "Wyeth Pharmaceuticals Updates Premarin Vaginal Cream Prescribing Information - GeneOnline",
+      "published": "2026-12-28T10:34:13+00:00",
+      "summary": "Wyeth Pharmaceuticals Updates Premarin Vaginal Cream Prescribing Information&nbsp;&nbsp;GeneOnline",
+      "sources": [
+        {
+          "name": "GeneOnline",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUFBMdkJPZnJCWlNwYm5ZWkhnYzA5QVhaWnJETHlLZlV6OE50eGQ1eW5kR1U4RFFYVlpqcnpEdVhvQ2RpNzkxX2FudUpzbUVSVHM1VzVkaXNWZDBTWUtzb2hkajV0UnRjNVZETFNvcmRyMzJkQ01URmN4b0hkUHJuRUkyUWxFc2twei1LWldFX0JrenFhcVNuTGFhaWNUSVl6XzJ3WjZVTQ?oc=5"
+        }
+      ],
+      "query": "vaginitis"
+    },
+    {
+      "id": "ca2d99903994",
+      "title": "Chickenpox cases rise as state pushes vaccine requirement removal - Mid Florida Newspapers",
+      "published": "2026-12-26T13:00:00+00:00",
+      "summary": "Chickenpox cases rise as state pushes vaccine requirement removal&nbsp;&nbsp;Mid Florida Newspapers",
+      "sources": [
+        {
+          "name": "Mid Florida Newspapers",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZEp0ZklwX1NWY2FaR1l5dk9mclhuUkt1dzZTWllRck9XQzRRWVlIckQ4ZHpsSTJjOVU2a1FXT0E0cERhdXlhbWJuR1ZCQk92OFl1bWlwMVJTRzByMWlvcEZUZlNWT2wwTDk3MlZPcXNXMmszUE9WeDR3WXltMzZSeVhMd0tOZ1JtMnA4MjhlbG90dm1NZGQzdThMRmJvSHgyX0hOcW1SdjBLY0tPMWVUSUlVUWpjNGpyYlozMWE2NWxTcXlHSzRPUFBiX29jN1BHMVFlYVVaWkJmOGQzRzZRYk16SUx6U3ZzUlFZRGVCLWV6OF9YdTFPV2loRm1kS0E?oc=5"
+        }
+      ],
+      "query": "varicella"
+    },
+    {
+      "id": "ffb3991a372f",
+      "title": "Potential chickenpox exposure at Willett Urgent Care in Paris - Brantford Expositor",
+      "published": "2026-12-24T21:29:05+00:00",
+      "summary": "Potential chickenpox exposure at Willett Urgent Care in Paris&nbsp;&nbsp;Brantford Expositor",
+      "sources": [
+        {
+          "name": "Brantford Expositor",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdnA4Q05mU0hVZkM1UnBLaG13eGZRak9CVzVHSnBfbHdiYk9mVkJIaWo3Vm5oTC05NnJXZzVhMFZ4TTJKR2FjRktrN2dXR2dKR2p5NUI4QkhaX3BnanZrMXdCWDhYcEpiTmRXMGM3V3R1a3JqX2t3VEYwc0NPSlUyLXhFR3FFTzVOZWdWcTF1WDhkZzVMa01PQV8tdlpOQXNtcE9Z?oc=5"
+        }
+      ],
+      "query": "varicella"
+    },
+    {
+      "id": "7c8a2bdfd117",
+      "title": "Potential chickenpox exposure at Willett Urgent Care in Paris, Ont. - CTV News",
+      "published": "2026-12-24T17:06:42+00:00",
+      "summary": "Potential chickenpox exposure at Willett Urgent Care in Paris, Ont.&nbsp;&nbsp;CTV News",
+      "sources": [
+        {
+          "name": "CTV News",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOckpKcmlQZlZOaEh1Q0dsM0lVWG1EOW51bUUyNzlUZU9rbUtQM1NlOFZiY083TjA0VjhMNUhLTHJiUmMzeXVmTE9hSVdiVnpHV19Ma3R0WG94cE5UUHRiLXFmUjIzekVyX3VIYnVucldQYVQ5SnlCaWVSUGFVVFJiVlN3R3d5Z1llRXEtQWJtdjhUZk13VFFid1c4WS11dGgwQzNSdHVjbGVfLVk?oc=5"
+        }
+      ],
+      "query": "varicella"
+    },
+    {
+      "id": "07a50979c571",
+      "title": "Chickenpox On The Rise As FL Officials Push To End Vaccine Requirements - Patch",
+      "published": "2026-12-23T17:37:29+00:00",
+      "summary": "Chickenpox On The Rise As FL Officials Push To End Vaccine Requirements&nbsp;&nbsp;Patch",
+      "sources": [
+        {
+          "name": "Patch",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT01nTnFZLVVNZ2liel9hMUpXMU9pejg0dFlTS1ZUbi16bEIxVTNLLWg5YTlDSTNfTVBXZm1lZUhnZS04OUwyeDhRTVJtVFk3ckFVaXozZ0FVZFJWOVpGdXlUYTFQNExseWpGeE5DM21NQy1XOHkwdmF0azRYNzhjc1lDSkRzdlVsYWhCNXlaY2dyLXU40gG3AUFVX3lxTE8xa3ZtMjhXM2ZKdElON2xCOHoxdHN4ZVFJSFNXSUtrdzd2VmdXMjJtV0R5dFE4dHBHTjRlSUhZcW9XaWM5TWFaMUFsMUtIN1ROaTNpaXRfSm5aeHF0Tm1XS19GaVh3NzlfU0d5M2d4bEVQeVNGSEVDN19wY001WVFtbl9iemI0Rld3M042YWQ4MGY1SXlTNHJ0am9kSHVqc1lMdERtNWRnNm9oOW9XRk5KN2p6TXd3UQ?oc=5"
+        }
+      ],
+      "query": "varicella"
+    },
+    {
+      "id": "f40617cae30e",
+      "title": "Older Adults With Shingles Face 5.81-Fold Higher One-Year Cancer Diagnosis Risk, Study Finds - 헬스조선",
+      "published": "2026-12-23T16:00:00+00:00",
+      "summary": "Older Adults With Shingles Face 5.81-Fold Higher One-Year Cancer Diagnosis Risk, Study Finds&nbsp;&nbsp;헬스조선",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTnNUckJub1ZBR0wyTXJiUjJlWVZpVTVJbnBEc3RBdjFCUnk2TUJwbmdzRnRoeEdhdzlsQjdINm5zYnlQRjdkVUVDdVU3Zmc3MlVSRXlqZEozQmttQ2ZXazUxb003bGdDeVNEbGNKQ3Ffb0FOTGtfUnJKYWotS0E4aFZkV29WX0t1REE?oc=5"
+        }
+      ],
+      "query": "varicella"
+    },
+    {
+      "id": "97bb4cfefb76",
+      "title": "Florida Chickenpox Cases Rise 14% as State Moves to Repeal Vaccine Requirement - SSBCrack",
+      "published": "2026-12-23T09:02:34+00:00",
+      "summary": "Florida Chickenpox Cases Rise 14% as State Moves to Repeal Vaccine Requirement&nbsp;&nbsp;SSBCrack",
+      "sources": [
+        {
+          "name": "SSBCrack",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVGdBRndQckVwNFVsWGlCeEVhVGpUa19qVXVkMTRkNXpISk5ndzZzQXpHM2RZZGxoZm80TXA3RXAybEFMSXJlQW90Y29kaTRBZGExeEsxYmtCcXNWVkVsRzcweDdnWER6QWtVaHZ3Und5NE1KMGp0MGptNzVwbkpMWThpdE8yZnNpQlJIUTBqc2ZzRy1WdTJuNGxydW1DMDQ2QktlQmluVQ?oc=5"
+        }
+      ],
+      "query": "varicella"
+    },
+    {
+      "id": "47786e73d914",
+      "title": "Chickenpox cases rise in Florida as state pushes to remove vaccine requirement - AOL.co.uk",
+      "published": "2026-12-22T21:02:01+00:00",
+      "summary": "Chickenpox cases rise in Florida as state pushes to remove vaccine requirement&nbsp;&nbsp;AOL.co.uk",
+      "sources": [
+        {
+          "name": "AOL.co.uk",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN21xVnNqOFBJNURGS2VfR1lsV1U2NDhlVUhOQTc2QWRTeUg2bEFHSmZJZzREbTBPdnMtcUo3Rmh1bzlNd1RPZF9jMlVkSnlQcG82dzRoMkh6Q0I2VXBGbUFqY1RYVjdFQU54RTdJYm14YjIwQkI5Mmk3eE84ZzVHQnZxc3RTWUJa?oc=5"
+        }
+      ],
+      "query": "varicella"
+    },
+    {
+      "id": "ea58a7f073f1",
+      "title": "Chickenpox cases rise as state pushes vaccine requirement removal - NBC 6 South Florida",
+      "published": "2026-12-22T19:48:02+00:00",
+      "summary": "Chickenpox cases rise as state pushes vaccine requirement removal&nbsp;&nbsp;NBC 6 South Florida",
+      "sources": [
+        {
+          "name": "NBC 6 South Florida",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMEJEcFJxUHFJeEVuYU1pQy02WmltekdHQU5TM1BwSFRsbDlNZ0lNTXpJc1cxbzlGQURNZmJnM1Vpa29ZWXhVT2FhZ2ppbkFWT0hpZk92QVFYVk92d0tPNHdSVEd2dzJDX0pFZnYyUEkwX0wzdDVFNTVQd3NpaXBNZEZhX0xrLU83TjZiV19XOHZtR21WVGx3MUdGRTR0TnoyWjJpcFVPQnNQRDFGQk840gG3AUFVX3lxTE9iM0tWVkV3cEQ5cDk5YW9sM09pQlNjbGhvS2huRng4UE1MTjBXWGs2MUNtYl9CRzhnWklyWWk0ZU5wQlNCQ1BqM00tMURVdlVEMHNuZFM5MzRCaHhmczBsNzB4c2VDM3dDaEdkYVBRWFVEd2NXQURmSk83NUo2N2lBTEJlcFJOdDVDYTVpb2JKQTE0Qkxka051VE1NMVJwbG92bWNPYzBvVDEyb3FCNWk2MUlvckd5NA?oc=5"
+        }
+      ],
+      "query": "varicella"
+    },
+    {
+      "id": "c1ac5a6b4df4",
+      "title": "Miami chickenpox cases surge 50% as Florida pushes to repeal school vaccine requirement - CBS News",
+      "published": "2026-12-22T19:06:00+00:00",
+      "summary": "Miami chickenpox cases surge 50% as Florida pushes to repeal school vaccine requirement&nbsp;&nbsp;CBS News",
+      "sources": [
+        {
+          "name": "CBS News",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeTluMXI5aHAtTklHQnNFajB6RG85amthSzF2Zk9xaC12WTAwenVsRW9ZbFdlVElXSFJ3UEtyOW1uSkJUM2NHbGlSWFkwbE9CZGhfOExNMU9UNlN2aFJLTU1keGFLTHpLbmVoaUktQ0VmaXJMYjdmN0lac0tuMjh0eks3Skd4aXV1MHRtajV4TDFMZnV0X1pZ?oc=5"
+        }
+      ],
+      "query": "varicella"
+    },
+    {
+      "id": "c5bdc4d5b1ea",
+      "title": "A puzzling rash in a toddler - Contemporary Pediatrics",
+      "published": "2026-12-21T23:30:46+00:00",
+      "summary": "A puzzling rash in a toddler&nbsp;&nbsp;Contemporary Pediatrics",
+      "sources": [
+        {
+          "name": "Contemporary Pediatrics",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8yN1F0eVlMRzZoU0c4Szl2NHJxbXBZOHdLSmZSRXNxTms0ZHJ4MlBjcmhWbFZNc2ZSdWppRmlNM1ZzS2ZUajJPOGFDRGdZcUFjOE1vVFM1bkM3aENXaGFiMFVOSlMxNGMxUVlyUmtVRlN4VGJ0MEZYZUpTMlE?oc=5"
+        }
+      ],
+      "query": "varicella"
+    },
+    {
+      "id": "b5e5d1ca5283",
+      "title": "Low Testosterone Linked to Ocular Vascular Diagnoses in Men - Bioengineer.org",
+      "published": "2026-12-28T05:51:10+00:00",
+      "summary": "Low Testosterone Linked to Ocular Vascular Diagnoses in Men&nbsp;&nbsp;Bioengineer.org",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOXVLOXdRekZjaVFxc3VxZEVCdzZqU2V5cjVQdHpnckJTNTRMZHJwRXVPclZ1N28wVG03VVFPeEd3bHdlSG16TE5zYWQtUk42bjd5NFc3RWlVdDduX2pRVTdPUTY2YzBmQkFSRXkwcFpYbjNNcE5UNGdRRHRhbEZ0OHdjcDV0RW8yTmRUYg?oc=5"
+        }
+      ],
+      "query": "vascular disease"
+    },
+    {
+      "id": "32a5d5d99421",
+      "title": "Apollo launches vascular surgery department in Kolkata to address complex blood vessel disorders - Dailyhunt",
+      "published": "2026-12-27T13:58:14+00:00",
+      "summary": "Apollo launches vascular surgery department in Kolkata to address complex blood vessel disorders&nbsp;&nbsp;Dailyhunt",
+      "sources": [
+        {
+          "name": "Dailyhunt",
+          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPUmQ4MjZ2X1VXY0VxZzJvbWxiVVI1ZWxjUVFfODRpalNsQU9SNFIwTVd0VjVFZXpZaUQ0R3ZGcGgzczN5TFdvQUo5alZHWDViYzZhNUNwZHlhNFRDdVVkSzhfTDJJNW1xdTktY0JiLTlCM0QzQ0xnbEVRN0tGTVFNVkNmbDVOSEdIWWN5M2o5NjhKLThxRDVlZlFGTS0xTy1UU0Yzb0tpUGtQLVhCMWhNT1VsektKRGVnd3dRWm9wbnZCY1A3djRQaDgxVHA1aHlpekxBU2lKd3lCZTk2TGhqUVllSENBMWN3NkhjMEhEclB4VEdsV0haMVlzMnBDNkVqbDBZSF9GNkcwVUZVdHNVZy1KUmpJd1hQQTZ0cW0zRQ?oc=5"
+        }
+      ],
+      "query": "vascular disease"
+    },
+    {
+      "id": "50eb3018e654",
+      "title": "Viagra and Vascular Disease: What the Science Actually Says About Penile Health and Heart Risk - View GIpwr6DJY - NTNU",
+      "published": "2026-12-27T01:47:45+00:00",
+      "summary": "Viagra and Vascular Disease: What the Science Actually Says About Penile Health and Heart Risk - View GIpwr6DJY&nbsp;&nbsp;NTNU",
+      "sources": [
+        {
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV3NUTjd5N0JhUnUyTW5RRy1VNVZ4alVjU01vNDVOakpOeTllc0lmWUg4a0xUTFRTNkdQSHFRY1ZJb2FCUXp2R29IYVdkQkxlcVlWckRPNGNLN05YNVQxSWFFMTlHNWdSUGdOb2UyQ2pQQ25adWhGQ1dPSHA3OHBqRmE4eDRSdURxb0NDckRVMlRIZnNMdDVF?oc=5"
+        }
+      ],
+      "query": "vascular disease"
+    },
+    {
+      "id": "43b0ab0775d4",
+      "title": "The Cardiovascular Care Group Takes Aim at Silent Vascular Disease with Preventive Screening Program - The Fayetteville Observer",
+      "published": "2026-12-24T18:05:03+00:00",
+      "summary": "The Cardiovascular Care Group Takes Aim at Silent Vascular Disease with Preventive Screening Program&nbsp;&nbsp;The Fayetteville Observer",
+      "sources": [
+        {
+          "name": "The Fayetteville Observer",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLVRXdElZWXV2azVZaXFQRkNPdFZnSldCZFBsM0l1ZXZmTkdFbFlZT09VMVpPZEJKM1JnYThjdVdJX0VUbHp4SFdVbzJGbzJQTy1sNXdEcWY2Rnc0WHhkWEczWUtLUzJpeGxCSXlYV21hSjRMSmFZRGU4QmZtN1dLSGhQSEtlalFsYmkwSFdKVGxDRlBBQ0N2amF5T2NRd2Y2QUN3ODNBUGh6bEZwbW8wQTRBYVZiM0xDMTFzUktBeWxQeklXbGZXWjQwb1NVek1xdzdHTlA4OEpOeDN1SC1ubEx1VWh4MUlVdHJEOA?oc=5"
+        }
+      ],
+      "query": "vascular disease"
+    },
+    {
+      "id": "331b79f92fe7",
+      "title": "Leg pain, swelling, breathlessness may signal underlying vascular or heart conditions: Doctors - ThePrint",
+      "published": "2026-12-24T10:49:54+00:00",
+      "summary": "Leg pain, swelling, breathlessness may signal underlying vascular or heart conditions: Doctors&nbsp;&nbsp;ThePrint",
+      "sources": [
+        {
+          "name": "ThePrint",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaEhtdktlNmRkSVlJaVFDRm1nZUx2YUlLZm9qMk00VTh2NGVzd0dmT1ExS2k5Zlh4bVItc2lCeDRybHlDdy1jdjZPWGJyZy15b2hjdzNKOWF5dVJINkhXUmctTFNJWlBqMVBoZTc3U0xGU3lHTkZOT0p5U3FDNWd2aTM1Z1FSa2pCNTVybFpGeTA2S2xxQmZRdFQ3MnJYbFpiWlJ5R19Cekh0M2Y1WGpCVE1SdjF4ZFZIRVE2TVFBMHJYQl9S0gHKAUFVX3lxTE53MEtKMVNOLXRLSUhBSmR4UkZsZzJOWUgxTWIxMXVFTnkwak1oMlhma1VydENwcXhkNFBJajJQXzBYY0tJOTdMNnFBWGc0OXZxUzdvcm1yekF3LVZLSzJTQURxZ0xNSU5XT0I2eHpjQlZ6cURUUFZoWjB6dDdkOUhONFBJZ1JLS3U2MGhvanpMc2RlX3ljRzlmcVVId04xZzZxemRxSXRUR0lPNm5qcVg2MWp6ZVU1NkdzU3lZX2h4OTlxYnJMbzljY0E?oc=5"
+        }
+      ],
+      "query": "vascular disease"
+    },
+    {
+      "id": "2e8ae5a39386",
+      "title": "Diagnostic Dilemma: Lupus Myocarditis Presenting as Non-ST-Segment Elevation Myocardial Infarction - Cureus",
+      "published": "2026-12-27T21:14:01+00:00",
+      "summary": "Diagnostic Dilemma: Lupus Myocarditis Presenting as Non-ST-Segment Elevation Myocardial Infarction&nbsp;&nbsp;Cureus",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObW9ReVhCakh5Q3pCN3ktb0JoY3VzczBHZG9JS2ZFTjlQTFpuWGZEVlhjVUxfVWNydFRZTlhQckxJUHNLaTJkR0NxUUM2Nnd5ZkpQVzdwM19adUIwVnV4NlZjTlN4eWxrdlp6WHpndHlEUHpwZFhfVm8zeDVkSnhNUWRnbGlveG9tRS1zYnVwX2twM1pKU2RjemNSQ1dQS3psWHFzRm1Ca0xBcUtWVG5VLVFwWUhQRDRRbEdJdHRrR2J6NDFlZXk4SC1uQVpzOXhZTEE?oc=5"
+        }
+      ],
+      "query": "vasospastic angina"
+    },
+    {
+      "id": "ad2b0876ad4e",
+      "title": "Beyond Skin Deep - City Lifestyle",
+      "published": "2026-12-28T08:43:47+00:00",
+      "summary": "Beyond Skin Deep&nbsp;&nbsp;City Lifestyle",
+      "sources": [
+        {
+          "name": "City Lifestyle",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qY3lDRlVndkI1WE1tZ1doeDN3X25wdmRmWUNqMTlNNVJzWmRLS1JXQXVLZGdRWFNXR2FwZW1sdlk5eUxDS0JPZVhQTDVFdGU1RDA5a0VuLW42cHpKMGRWMk9mbw?oc=5"
+        }
+      ],
+      "query": "vein disease"
+    },
+    {
+      "id": "5c4382f303ed",
+      "title": "Christmas light show raises funds for Wisconsin Rapids baby - WSAW",
+      "published": "2026-12-27T00:40:00+00:00",
+      "summary": "Christmas light show raises funds for Wisconsin Rapids baby&nbsp;&nbsp;WSAW",
+      "sources": [
+        {
+          "name": "WSAW",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWF1b0l3RHY1Y2prWHNSZW8tS1FyaGY2VEhGR1MwSXR0UU9iYjBRbDJJemRXUmNqc25WVzNBYzl0bjlBeHJfMXd2ZE9iYlQxOXpUTXlfdHFuRTM1bHlPeGtjU3hsQVdlb3ZGZENhYUYxNEpCcHVjbDNaODhpUVl2aTFROUkwUWlpUUxIUmZpaDNkZ9IBpgFBVV95cUxONjVCM3k3WHFpZFc5cTBWMlVIWm5JRTVscmdqVFNxa0x0NHhYa05TbDdMRjRWNlNqbzcxR2VxLWlYTzJwRHVyVXUycWhjbHQyOWkxSlBZVkR1Ti1CVGxUMEUzVjhYOGtwOVhjUWlvVjVyWHctOHZpTUxzNmhjb1FYWFZkMHRrRkJZOTkxRkhWd1VTcUdPRGlRdm8ya1hXSXIxMUl2YXd3?oc=5"
+        }
+      ],
+      "query": "vein disease"
+    },
+    {
+      "id": "b787b720ea3e",
+      "title": "Center for Vein Restoration to spotlight blood clots and new vein treatments at national conference - PR Newswire",
+      "published": "2026-12-23T17:00:00+00:00",
+      "summary": "Center for Vein Restoration to spotlight blood clots and new vein treatments at national conference&nbsp;&nbsp;PR Newswire",
+      "sources": [
+        {
+          "name": "PR Newswire",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVkdvSmRpV2VLRHFpWDh1dG52cjdKWW5ORHh3WWVZTE1QYzhHYXFQVnRSRElFLWlIbVNzMDg2OWxjUTc3VjBralRMVnUxWFVqZ0ZyZ3dJOVFxSkR5UmtCb3E1MGJQTDN3d1pkR3k0aHpRUV80akIzQ0hOOFVtRmoxMElVWG04Z0dqRDZRODRhNjY4Y2xLWFpGMVN5aHVhTkZHZWIzRUg2UEdLTHpzMUhoS3NYX3NrM0c0VVd0WnB6dFhjMVJQbllFdjB1YWlfVzJ4ZWVpOTRWZExKS2pMZUhKUktfdW9YTjNiUTFn?oc=5"
+        }
+      ],
+      "query": "vein disease"
+    },
+    {
+      "id": "6b71e1250734",
+      "title": "Holy Cross offers specialized treatment for vein disease and urological conditions in Taos - The Taos News",
+      "published": "2026-12-23T11:24:00+00:00",
+      "summary": "Holy Cross offers specialized treatment for vein disease and urological conditions in Taos&nbsp;&nbsp;The Taos News",
+      "sources": [
+        {
+          "name": "The Taos News",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNZFFrVTZHY2FOSzI5eE95OFpQcUtEZG9WbHkyMFBwT29sZENuempKVElLTW81a04yODRmR2xhRk4zQVdJVlBlWERsVzBrQ0hTa05UM1BUT1E0OEFEbWpjaGpYdjNzZjZMeFJvUkRMZlVhOFRfTnZsUHlwOEh6ak10VVBVa3VSWDU2emtZZVdPeGV3Sko4Z1dUdmpVZGZTdFhRMG4zT0JKNUEyTkFiaGFueTdoZ2tPN3VURGRUMzkxOVpIRUp2eFJUZkNUOFJQbVNKOGxNWXFFSzl2cEJpQzB2OVVaYlRtaWhRT2pXd1Z6eHlTR2hkQ3pvVk1mbHNEaEhvUC1RUDln?oc=5"
+        }
+      ],
+      "query": "vein disease"
+    },
+    {
+      "id": "a88957537c44",
+      "title": "Doctor's warning over common winter eye symptom with 4 hidden causes - how to stop it - The Mirror",
+      "published": "2026-12-23T07:04:08+00:00",
+      "summary": "Doctor's warning over common winter eye symptom with 4 hidden causes - how to stop it&nbsp;&nbsp;The Mirror",
+      "sources": [
+        {
+          "name": "The Mirror",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORTRIbFJjZ3lzb2NCV0lDWkFiSEJ5elJMeENfS1VUX0FZZUItaWJSR05LZHFITExOWU5JcVV3SGFoWnNxWkoxSXN6WDBlRHAwZmRFMXRYeFZVeGZLS1kzcWlpQU5ESEdRX2lkbHpVdHdaRXZCVVFBMVdFWnNCeEtNMWx6RlNaWEHSAYwBQVVfeXFMTWVtSlQ3NzJVSVVuLUlRV0VhQmc1bFM4emhuajI3Z3AyMGJvVzUzUm1mMV9RWTlQOUtxd214Q29TRlJYNHY5b2M5VlRlTkk1MzFtR0NhUWJDNDFUVkRUVTBLVWJhSTR6d0VURGtWMDNBak5ldnhlNzJMYkxVMmJsdmY0NDRNVFhYZVk2Qjg?oc=5"
+        }
+      ],
+      "query": "viral conjunctivitis"
+    },
+    {
+      "id": "add940e27a4d",
+      "title": "Eye health in 2026: 5 most common problems, causes and prevention tips - The Week",
+      "published": "2026-12-22T10:42:01+00:00",
+      "summary": "Eye health in 2026: 5 most common problems, causes and prevention tips&nbsp;&nbsp;The Week",
+      "sources": [
+        {
+          "name": "The Week",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRlFFX3BpeGtZZ3YtUHhVdHZEcTRDbEtqbzJIRklOUjNHYVI2Wk50ZVgza29BMkMwWnZRaXIyUm9hQ1ZTSWwwVENaWlNicHB6SkNTOVFWUnlUZHI4WGJzNXF2S0ZSZ0hJMFBLSmZMUE4zWktoYlBXblZaNGR2OTBlSHJpa3hoOHUyVjlIeGxZQS1tZG9yckxQakk1azhldTVSd0RMWmFfcmtwZG9fTTZ6ZFRmUXpqdVQ3TFUw0gHAAUFVX3lxTE84dWt3bEozM1RDQVQ2aXViSXE2d0IzSDVJaWRKNDloVG5TdUd5QVdENVdENkdpX29wMTYzQ2VQY09FNE9tbWc3bUlpY1NrTWN4aldNZFd5YzVacHV1dDJ4MFpBRm5teVlmdERPQVZjZkhmY1VubmNXeU1TX0p6am84ZHBQalctZDduLXVPSVpFX1pGZ1VoLUZZdEdXSF9fbDdOWkZ6UXVvdVlsZllONVE0VmNaRmxsZkVrbTgtTUpZeQ?oc=5"
+        }
+      ],
+      "query": "viral conjunctivitis"
+    },
+    {
+      "id": "f5b7b0ac4cf2",
+      "title": "Correcting This Common Vitamin Deficiency May Lower Cancer Deaths by 13%, According to New Study - Parade Magazine",
+      "published": "2026-12-28T18:14:19+00:00",
+      "summary": "Correcting This Common Vitamin Deficiency May Lower Cancer Deaths by 13%, According to New Study&nbsp;&nbsp;Parade Magazine",
+      "sources": [
+        {
+          "name": "Parade Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUGw0ZVBqYXdfdXllOURUeFZhSUlNQmZlYmRWY1Y1eG5MbG5QdnJvNXNYbThQbW9tMmw5eFotRXNrbFhhWVVUbDNYTWZ0UDZqblJoNmZfZGZpWmxNanpRZ0JwWklVZm9nM3lfQmQzTDZkRS1FNGItaE5WOXF0bHU5S3BwOWt1WTg2QmRCQ1FoUWtTLXlxMHB6cDNwcnBEbmVTMUE?oc=5"
+        }
+      ],
+      "query": "vitamin D deficiency"
+    },
+    {
+      "id": "25a24b73da0b",
+      "title": "Vitamin D could reduce cancer deaths by 13%—but only in people with a deficiency - Periskopi",
+      "published": "2026-12-28T17:40:24+00:00",
+      "summary": "Vitamin D could reduce cancer deaths by 13%—but only in people with a deficiency&nbsp;&nbsp;Periskopi",
+      "sources": [
+        {
+          "name": "Periskopi",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTjVGRE96dDlOWFdTcUs2cklnS19POC1qVjhtbzhEaVNYTjBzYzdRSy1XaW80ZmRtVGhlNXJjSGlEVlhaQ21ZV0ZvYldGUnNEYkhNNnRZWmNrYW53bTFzZ0V5TW91MFZoXzMxSDNZd1czNzBBWlJKczdhZTFaWkdHQWw5TUwydUlQTFE?oc=5"
+        }
+      ],
+      "query": "vitamin D deficiency"
+    },
+    {
+      "id": "f5c0c418693f",
+      "title": "Vitamin D deficiency correction may cut cancer mortality by 13% - UA.NEWS",
+      "published": "2026-12-28T17:32:23+00:00",
+      "summary": "Vitamin D deficiency correction may cut cancer mortality by 13%&nbsp;&nbsp;UA.NEWS",
+      "sources": [
+        {
+          "name": "UA.NEWS",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObWw1V3kxR0lqMGlyYnBKY1NOTnpqTlNnd0dZSUxCX1k4X05waGw4ZlpyeE9FZVdFQkdTb25FY1NldUVvUnJRZ2toQ3dTSkxnbHdpbVR3YTdTODhZa3VFVWVnVGJIY0ZQVnRXUlRCY1dDLWtIbFhxSnRSWXVFUEcxSDdOVm9TMXljbWxkNXJNSC1UajJrNjZ2YXc3Z3FJTDZjY1hPRHRJUDRCT3RkYXBidDB3?oc=5"
+        }
+      ],
+      "query": "vitamin D deficiency"
+    },
+    {
+      "id": "5b0c5402605e",
+      "title": "Vitamin D could cut cancer deaths by 13%, but only for certain people - Science Daily",
+      "published": "2026-12-28T14:51:12+00:00",
+      "summary": "Vitamin D could cut cancer deaths by 13%, but only for certain people&nbsp;&nbsp;Science Daily",
+      "sources": [
+        {
+          "name": "Science Daily",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90Y1dZbXpzOGxtWmZzUkVLd1hlbFlDeEFnTE9YT0wwclkxMG1MZC0wR0FQc050cFdNeG9yNGU5Y2k2ZlduOGpIZ2RSd0FEOXZFN215dl94WmZGam1YMWUyek05RHk1Vm1TM3BFRTlXdw?oc=5"
+        }
+      ],
+      "query": "vitamin D deficiency"
+    },
+    {
+      "id": "8700cbc39a3f",
+      "title": "Comfort food, lack of sun have many Northeast Ohioans facing winter vitamin deficiencies - Ideastream",
+      "published": "2026-12-28T10:45:00+00:00",
+      "summary": "Comfort food, lack of sun have many Northeast Ohioans facing winter vitamin deficiencies&nbsp;&nbsp;Ideastream",
+      "sources": [
+        {
+          "name": "Ideastream",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOHFaVGZicDhnZkxFdVFjSFhROWNfa2ZNblpEVjQyc1Nlbl94Z2U5YUJCZFJNdnFxdnllNjNjQkllS3JobEc5VlBZWHZncVRZV2pWOTFnWGlxUUl4YTdEdmwxOGtRSnZBeWY4eXJwaU5UNlJzNGUyS0h0MUxiY1hubjd3Z2M1RmVveFlxWWZNTHJ0b2ZCZjRPdlM2eVdDb3pJN2NqQVd2d3Vidy1BVDVURmFPVFgzaHJJSTVFR1pUakVVVGpRaUU3bEwyck4?oc=5"
+        }
+      ],
+      "query": "vitamin D deficiency"
+    },
+    {
+      "id": "ba176988f9cc",
+      "title": "How to Get Enough Vitamin D in the Winter - GOODNET - Gateway to Doing Good",
+      "published": "2026-12-28T03:32:17+00:00",
+      "summary": "How to Get Enough Vitamin D in the Winter&nbsp;&nbsp;GOODNET - Gateway to Doing Good",
+      "sources": [
+        {
+          "name": "GOODNET - Gateway to Doing Good",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAweVc0Wm5QaERNVEV1eVNIb05qdUYteGJWNDZYXzdKZjRkbm5TdnY4NlZuYjB6cko0MFJZLTRBVkxaQm9rX09yMC1zN2s5bnFYbmpsczI5WlJmdFhFN20wVzJXWko0MDBzUkdTLTdTTDAxNHh1bm44SA?oc=5"
+        }
+      ],
+      "query": "vitamin D deficiency"
+    },
+    {
+      "id": "f37e27301d70",
+      "title": "Vitamin D Deficiency and Coronary Artery Disease Complexity: An Angiographic Correlation Study Using the SYNTAX Score - Cureus",
+      "published": "2026-12-27T18:44:01+00:00",
+      "summary": "Vitamin D Deficiency and Coronary Artery Disease Complexity: An Angiographic Correlation Study Using the SYNTAX Score&nbsp;&nbsp;Cureus",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOUhpcFhNcll5OUxaSDB1cVhpN0ZXd1lkYXluMldJY2wwR09pWHpXZFhobVlEcWxOV2RQYU5oWG81WVZfcFlSWjBaYUJjWEhGR2p2dGkybkNidVFiZ0VoOGVseGFja3ItVXprMG4xMWs4UHRFenV5enI1NVR5cEMtR1VGSWVQVmY4YzhXQk91VkRaT0FkQkRsRFZlWVlVYVJjS01GQnRjZk1BVXBEUTlRUTA1SDNYelJlb1dvV3VBRHNsM25LeW1vZ2ZJZ0tGRHZrTlFQcm94ZHAtWDBCQ2RXYkFmOEJNZ25IM1hr?oc=5"
+        }
+      ],
+      "query": "vitamin D deficiency"
+    },
+    {
+      "id": "c8eb5e861a77",
+      "title": "Summer Vitamin D Deficiency Linked to Higher Health Risks - Labroots",
+      "published": "2026-12-27T17:44:00+00:00",
+      "summary": "Summer Vitamin D Deficiency Linked to Higher Health Risks&nbsp;&nbsp;Labroots",
+      "sources": [
+        {
+          "name": "Labroots",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU0dYUk9GLTIyLWVJc2pfbWt3TWw0elBKaVl6ejEya3FUQTA0UUp2cHZaMDU5SDBGVjFFQ0s5Zy01enZHSUcyTlAtTW5PamdmbjlqNE5IUDV0REVXQVNmYlFRQ0FUaE9hQnpCQWFYS1cxSHhMQV9WcE1EVWRjUEFEb1FSZW5MRzRHUUxWclgzT1RVR01iVzU1MlVDZXhFdGwwYkRNTk00YXNsd9IBrwFBVV95cUxPcWtoUjRLdGJhalM0TlNNWE5OZ3VqYVVQS2luYzJRNGxHdXA5b2xPZVI4bXNkaGI0ekZZOG1ibXNNMFVGRTBjanBTSHB1N3c2N3VjY2diWVVHMUtxYzI5aEVqQmxLSHVETXljWmR5MUprOVZPQWxjNGhXcVpyS3cxdFpGZjBUeXZFdmZ4UWFaYS0xS1ZCWGkzRWxVN0x2TGdYbkVGay12bGhhOEdaa0hZ?oc=5"
+        }
+      ],
+      "query": "vitamin D deficiency"
+    },
+    {
+      "id": "447ced4d7f5b",
+      "title": "Sudden tiredness and mental fog: Vitamin D deficiency affects more and more people under 35 - Evidence Network",
+      "published": "2026-12-26T13:20:39+00:00",
+      "summary": "Sudden tiredness and mental fog: Vitamin D deficiency affects more and more people under 35&nbsp;&nbsp;Evidence Network",
+      "sources": [
+        {
+          "name": "Evidence Network",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONC1tQVY0dlI2RkhNNG5Ia1pxR1lxQWduZy14V2IycTJ2ZTZmX0hOWXNsOThCLXdwMDlsQm9YNlVBUUVHZmp0OGgySUFCS1dCSmpKc05RMV9IWkZLU25HbG5HT2VuTkNyZ1RGbnJyV1JfV1N5QVlNTFB5VGlPeER6VjFNbkNYaFNPMml2cXBGN0E3ckxiMW9JbTNfMTA4RTlWcno3Wl9GOGpjZlJyR0dUeXVKSFZfVWVyZHc?oc=5"
+        }
+      ],
+      "query": "vitamin D deficiency"
+    },
+    {
+      "id": "fe1478817d02",
+      "title": "Serum Vitamin D Concentrations and Their Association With Myopia and Refractive Severity in Adolescents: A Case-Control Study - Cureus",
+      "published": "2026-12-26T09:38:56+00:00",
+      "summary": "Serum Vitamin D Concentrations and Their Association With Myopia and Refractive Severity in Adolescents: A Case-Control Study&nbsp;&nbsp;Cureus",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPS29EdFhiUkNQdnRNRUNOYmZOYmNFdDNfcHBtSFFSX2NlWlNERHNnUm9TdVRJZmlRakRjaU84UURXeUtHU2JORnQ4LXg4VkJpT0VSX2NvNkYyTkc5TjNKYVVqcnFqRnpkYmxobDFaYVhuRlhfU1VqdWR6ODk1a05BVEpLYkViTnJ1UjlOQTFqN1p1MWNId0c2cjFuT1ZCSWMzcjdweWVsTnprWTRHLWFZcFlEdzk3UnRnZTJXZU11alFlR0RNUnpMdURZLW9BWjVpd3ZVTkh1eVNKTHl5M0JyVEhmaXcxUEFmY3diVEllLWtOaFpIbXc?oc=5"
+        }
+      ],
+      "query": "vitamin D deficiency"
+    },
+    {
+      "id": "9ae6a67613be",
+      "title": "Why the first hours after birth are important for newborn preventive care • Brand stories - Long Beach Post",
+      "published": "2026-12-28T16:00:51+00:00",
+      "summary": "Why the first hours after birth are important for newborn preventive care • Brand stories&nbsp;&nbsp;Long Beach Post",
+      "sources": [
+        {
+          "name": "Long Beach Post",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPanNLYWpSZUhNc3dBdmpJekVmWDdPU0d3aU1STENrQjNDanNfcGMtVy0tc3VWWUp3X245WHJCeHMxUDRnN2Z0V2VHMG16Vl9OUGtobE16bm12WXhrM3NzWklYU253djc1eU5aN184aXBoeFhLUGVvWHZnM2JDNU94NnRRblJQcjMtdmplcjBaSEdtaHhfY2NQWU1NSVRJVzliN1pWYQ?oc=5"
+        }
+      ],
+      "query": "vitamin K deficiency bleeding"
+    },
+    {
+      "id": "503361cae6e5",
+      "title": "NJ lawmakers want state to track vitamin K shots in newborns - New Jersey Monitor",
+      "published": "2026-12-28T13:06:57+00:00",
+      "summary": "NJ lawmakers want state to track vitamin K shots in newborns&nbsp;&nbsp;New Jersey Monitor",
+      "sources": [
+        {
+          "name": "New Jersey Monitor",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE03X1czSlFzTUlyMUlnX3NFUDZrdGJHcHNEU0RfVlRaeFlsR3I4a0k5TWFCYjB6bUozTFNlZlU5Um1fQWFSaG9XaWplSjFDeERMZ3JJVzFpbndqd0NCUjNYT2V3TnNaaUtfWXA3RHVIUUs0VDg?oc=5"
+        }
+      ],
+      "query": "vitamin K deficiency bleeding"
+    },
+    {
+      "id": "667de3563e73",
+      "title": "5 Things You Should Know About the Vitamin K Shot for Newborns - Right as Rain by UW Medicine",
+      "published": "2026-12-28T12:00:00+00:00",
+      "summary": "5 Things You Should Know About the Vitamin K Shot for Newborns&nbsp;&nbsp;Right as Rain by UW Medicine",
+      "sources": [
+        {
+          "name": "Right as Rain by UW Medicine",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQXZHcHhEX01Rakd0Q3ZMNnpxM0w4QXdRSXZ2ZUdCWHhaREVZeWtQci1DM2F5VU13cXZVeFRvY0dtTDVXR1BGa2Y2UkJIZnNJRlF6Z0tWZjM0RGktc1lMQnE2Mjl3aU5pOVlfMjZpZ0FGZHZsQ08zZGtGeXEzNTJkX3hvbDg?oc=5"
+        }
+      ],
+      "query": "vitamin K deficiency bleeding"
+    },
+    {
+      "id": "68c3b5784007",
+      "title": "Doctors Are Fighting to Save Babies’ Lives After Parents Refuse Vitamin K Shots - Howl.Link",
+      "published": "2026-12-27T15:59:32+00:00",
+      "summary": "Doctors Are Fighting to Save Babies’ Lives After Parents Refuse Vitamin K Shots&nbsp;&nbsp;Howl.Link",
+      "sources": [
+        {
+          "name": "Howl.Link",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA3QzFqbmFERWVWLXRFbDBfSVZiaHB6MXZhMVBYSjFZZWpJUExuOE04QWg4UmI2Sml6cE1V?oc=5"
+        }
+      ],
+      "query": "vitamin K deficiency bleeding"
+    },
+    {
+      "id": "dda243f59218",
+      "title": "Top wellness trends of 2026 (and why we don't follow them) - American Council on Science and Health",
+      "published": "2026-12-23T05:00:00+00:00",
+      "summary": "Top wellness trends of 2026 (and why we don't follow them)&nbsp;&nbsp;American Council on Science and Health",
+      "sources": [
+        {
+          "name": "American Council on Science and Health",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWkh4azlsdVFSbGxib2N1SEU4VkNKRWZFbFZ4a1BjbDBQbTYwTlYxWWZqaHdKTGU4OXZLRjR2enhYSFVFbGZLejR3aGFkUFRyXzNkaEhHemdCZkVTckV0YnVkS3RwT3c0Tko0YXJkd3Y3VWpaMXQyNmN4YWdyRFR0NGVGb0YzNTJQMl9Kblh4LUtJYWlyMnJyTVgxbw?oc=5"
+        }
+      ],
+      "query": "vitamin K deficiency bleeding"
+    },
+    {
+      "id": "9de8a6c40298",
+      "title": "What parents should know about the vitamin K shot and newborn bleeding risks - The Miami Times",
+      "published": "2026-12-23T00:50:35+00:00",
+      "summary": "What parents should know about the vitamin K shot and newborn bleeding risks&nbsp;&nbsp;The Miami Times",
+      "sources": [
+        {
+          "name": "The Miami Times",
+          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNN0dhMWxsUkE5U3RwSXU2aUUxN1J3VUtBdVUxa3E0TkxOMFNBMk4xRWlEREJfV2ZkYmhVSHNrdURSanZyMlVFdHUwaS12aVB6MnBGYTdiaXpmbWdZaDBIek4tOW9XNDd5YlAyNGNXZUlwNVNsRkZGVVJ4dzBOYkVMVzdTbXFOM3kteGFyeGlnZG9ER2JoVkNfeUFNZ0l5ZjZQZzZRTktCSXNiTWpnaF9EZXI1MXc3eE5UQktzNkdHc2Y4elpJMVdxX0l5dXRYNzRtb0hPNi1OaGlzVGhyZmtVaUI5TmdVUWhBLUM1UVFKMGNFdFFyMG16RjFVLWZabkhEU1NJRGRDb0YtQ3hNVjBYM0RUN3jSAZoCQVVfeXFMTUp0Y1Q2UkRTazU5VGFKNEM4WGJiQ1dnUjZsS1RLM2ZrR01jUW1TOE1QUzh1d1dDZ0ZIVTlnd25ydmFmOTQ1UmNzZnd3SFlSMlREXzZVeTlyUTc0amFYWGZ6eHpYUVBGYndZTk9kbkhPVjFkZ1k1VFJoWEhoNVpYWDNOUFBsOHNra1Rxa0RUYlFDTlpZZlVTLUs5VFM1SG0xVFRTYmVOZFhUZ1QxWjd3OE5MWlAwZGZ0WGdfM2ZMeXRBTVdXV1NyU2QtM01jc0VtYWdfZkRtcm81UU9tV0k2ZTBQay1BLTVJRzNTOWdueFpTUUVlYURCajNhTkZWWURXWmRMcUx4aS15Q0tRMTVSaDZ2bDVKZ0VXVUxR?oc=5"
+        }
+      ],
+      "query": "vitamin K deficiency bleeding"
+    },
+    {
+      "id": "d575caf690f9",
+      "title": "Olive's story - Centers for Disease Control and Prevention | CDC (.gov)",
+      "published": "2026-12-22T08:00:00+00:00",
+      "summary": "Olive's story&nbsp;&nbsp;Centers for Disease Control and Prevention | CDC (.gov)",
+      "sources": [
+        {
+          "name": "Centers for Disease Control and Prevention | CDC (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oeVNrSkNyZGpXQkM5WmZWZHM5MUNYdk1PcG5ERGtNSl9oVU1MLVQ4eVdPZXFkY0pXMUEzejZveHVkdTZTV1BEYTB2cV9HTTY3Z0c0aGZLR2tPcXZsc1dfd1ZrNWpCdzRiYzR3UXRReFRENDZH?oc=5"
+        }
+      ],
+      "query": "vitamin K deficiency bleeding"
+    },
+    {
+      "id": "87221ab29102",
+      "title": "Low energy and constant tiredness in winter may point to vitamin deficiencies: Doctors explain | Health - Hindustan Times",
+      "published": "2026-12-28T14:35:30+00:00",
+      "summary": "Low energy and constant tiredness in winter may point to vitamin deficiencies: Doctors explain | Health&nbsp;&nbsp;Hindustan Times",
+      "sources": [
+        {
+          "name": "Hindustan Times",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNS1Vab2N5c2hFbTd4UVhNSF9oSUhLX0V4cXBKQm92bEJpSXk2VXdxUmFyQk8tdW9vcXZtX3E4ZjN0X2x0S0ZVTEd1WXpZamlNa3JnOFNPZUtZeGhlc2d6NmpmOTdZOTJXNkw0eDJVNktjNVJpbmpQN2prNmxPb05yNHJ0Q2VxbWRPenpzWDZkUTBTSzFUeFNoMjhQb0xZY3FJNDlBQkt4NC15UnVOSzN4NW05NmIwajBHVERyR1g5bXJIdktIb3RqREdxRVpQazdBeDY4SXNPSFRpeW9UR1FpMTJEa0pDWENBLU9qeTBBZ1Jud2dFbnZnUnlR0gH6AUFVX3lxTE1LVVpvY3lzaEVtN3hRWE1IX2hJSEtfRXhxcEpCb3ZsQmlJeTZVd3FSYXJCTy11b29xdm1fcThmM3RfbHRLRlVMR3VZellqaU1rcmc4U09lS1l4aGVzZ3o2amY5N1k5Mlc2TDR4MlU2S2M1UmlualA3ams2bE9vTnI0cnRDZXFtZE96enNYNmRRMFNLMVR4U2gyOFBvTFljcUk0OUFCS3g0LXlSdU5LM3g1bTk2YjBqMEdURHJHWDltckh2S0hvdGpER3FFWlBrN0F4NjhJc09IVGl5b1RHUWkxMkRrSkNYQ0EtT2p5MEFnUm53Z0VudmdSeVE?oc=5"
+        }
+      ],
+      "query": "vitamin deficiency"
+    },
+    {
+      "id": "9cdb9394f44d",
+      "title": "'Bald' tongue, more may be signs of this vitamin deficiency - DrBicuspid.com",
+      "published": "2026-12-28T08:48:03+00:00",
+      "summary": "'Bald' tongue, more may be signs of this vitamin deficiency&nbsp;&nbsp;DrBicuspid.com",
+      "sources": [
+        {
+          "name": "DrBicuspid.com",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZFJ1SUdRTlI3ajRDbFZjM0c5N2tXQVRuNmpCVlVNZHoteEFnMmZnRjY4UGJWSm1WU1NwbXVCNzFla29xREtaYWhXRXJtbzUzNUU4RjNONjhJRVJ1Rzc4a1ZodzE1LTVoUG14M3BNcjhuM01sNmJGaW1pVTF2NFdFMVJIS2JRZ0M5U2dzeEFlcW9RaTJvS2kwN3h6NncybXBsX1FLWk00ZjhkWjVQelFmbTQ1Qlc5YnUwRWhwd0xHd3B5WTQ?oc=5"
+        }
+      ],
+      "query": "vitamin deficiency"
+    },
+    {
+      "id": "509c000b5935",
+      "title": "Why are more young Indians getting their vitamin B12 levels tested? Doctors explain the rising concern - Firstpost",
+      "published": "2026-12-26T09:18:31+00:00",
+      "summary": "Why are more young Indians getting their vitamin B12 levels tested? Doctors explain the rising concern&nbsp;&nbsp;Firstpost",
+      "sources": [
+        {
+          "name": "Firstpost",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObEtKTmJCenJ3VlZ2ZUlLakhLSzFqOTZDSHJWaGl2NTJTVHZxcHdTcnlWUEpRakFKX0lxMDM1eHU3LXZkUjdSeU5kTUlZQUNlLU1zdnBaTVFXeWpmbjEyREZZTkFxNENzQ0drZktPbWIzdllUSW95VnpVNEpCMnQ0OFJyUGN0TEZaQnBmeGxUOWNQU3p3Ym5PT2lncFhDVkVZTUhPVGVLRC1WSktKaWwyU2Jib2dWc2JSZnl1d0RmeXpYdDFHdjJCLUx6ZVpzcEVxWjFfdWtxZFQzbnNPaDk1UkhCZ0Nkd3B30gHuAUFVX3lxTE5QdWFxSTVCak5abV9hZVB6RTEzdUxURTE0dUcxOXlpMW5aclNvMncwRzdxNHluR2h1RzVMcUhLNHNhME92MG5tem11dlhvYjZPZkZZSDJPa2JsRzFjSFZ5djByVUJkRzY4UEdqcWdzeVpnTmJkOXp3TUVwSlhHMk9fLXUzb2xPUHRheU5JSnA1cnhMRGhXcWxGbFg0cmd2V3RTS29ITHR3bkVIb0I2UFg1N1pMUTQ4REtMbUtBTFJISjY2dWxTSlBqZmx4dnlFUG9ZYld0NnBrYTRBdnExZGJkdTNCLWdBMUozQ0ZXN2c?oc=5"
+        }
+      ],
+      "query": "vitamin deficiency"
+    },
+    {
+      "id": "1da3a5e2c976",
+      "title": "1 in every 7 children in Surat found ill: Health screening of 9 lakh children reveals vitamin and iron defi... - Bhaskar English",
+      "published": "2026-12-24T01:48:28+00:00",
+      "summary": "1 in every 7 children in Surat found ill: Health screening of 9 lakh children reveals vitamin and iron defi...&nbsp;&nbsp;Bhaskar English",
+      "sources": [
+        {
+          "name": "Bhaskar English",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSWU1V3JpY0tSQ19MMFBocDUtSV84eWVVWVdKeS1QNWVBWDVGZGdSMzdHQ0xsSWRreFRHeERGVUpVdkJ6SG1zZUhLX3hpRUJYLW9XbkdfX0NLNHhVUDJ4ekZIZDJIN3IzWG4tRmt3SjNZZkV0dTV5dWw2eXJad0gyNEdHWmNtRXdmUHFqcFdORWFxZjk3cFZ0R3NkeFN4Mm5reDNYLUpXdTQ5REhEZFFPck04c2xhLUw4bXc2X3F6Wi1LX29GMVHSAcsBQVVfeXFMTUc3UXR2QXdyclUtMXpETzN0M1lHSDRwWWVDREdRU3F1ajdjQ0xrV2QxM1UxWnY5SXJIOEE2NkpOb2U0X1doUjdnQkVoZUhIdDl6MUxKLWlaTnJxaWstU1ZRWk56S2Z3WFpHQ3l2OTE2a2RTaGhaYTdOWjB0UFN6TWRGdkRXOUhqbjdYc3hpSWdUR1pyQ2xBNEpjY3UxakF0dXVsMGxBVWJBRHZaMFJ0NjJDc2ljYzNXTFJNTERDN3d1VzZickQ0eVZfR2s?oc=5"
+        }
+      ],
+      "query": "vitamin deficiency"
+    },
+    {
+      "id": "1ce4ab9a93ad",
+      "title": "People With Vitamin D Deficiency Slept 23 Minutes Less Every Night and Scientists Think They Know Why - ZME Science",
+      "published": "2026-12-23T11:07:20+00:00",
+      "summary": "People With Vitamin D Deficiency Slept 23 Minutes Less Every Night and Scientists Think They Know Why&nbsp;&nbsp;ZME Science",
+      "sources": [
+        {
+          "name": "ZME Science",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeV9JTEhUUmNRTTJ1VXNjaXEyQnlGTHBGQlJGeUlrX0xiRVRxczZiSmF3V1UtaXllalpuY3A1TnhyZGNyeHpPdUNHaUFoeVIycVVKNHI4WlBOZVFHU3l0MWxSYUVJS0dOVENWdFllRS1VRWFzQmVRc3FDQzhyRFBMMkROQWRjVl9rMmZPRWxHN1p2S183dXlUZVE5X3JnYU5PejJWSlhlSXlHelhQUnlvd3JBVnZvRUZnRlFCZWNrb3FqQzh1VzYxRjBHTnNyWTA0ajh3Zg?oc=5"
+        }
+      ],
+      "query": "vitamin deficiency"
+    },
+    {
+      "id": "76199c9f379a",
+      "title": "What To Know About Vitamin D Deficiency and Hair Loss - Cleveland Clinic Health Essentials",
+      "published": "2026-12-22T05:08:25+00:00",
+      "summary": "What To Know About Vitamin D Deficiency and Hair Loss&nbsp;&nbsp;Cleveland Clinic Health Essentials",
+      "sources": [
+        {
+          "name": "Cleveland Clinic Health Essentials",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzYVBscURCamtvYk5jdk1oX3Ezak1UeU50WFRPcmE3N2FyZmNYaTF6cDFmNG5DQkZzazEweVhTbU1tSS1lU1BQRWw4S1NfbUpONTJ1ZHpUUEc1TG9yTy1idzVqNlZMdG1OelRqcEtEbEhiV2M?oc=5"
+        }
+      ],
+      "query": "vitamin deficiency"
+    },
+    {
+      "id": "9e3f67c4b791",
+      "title": "Vitamin D toxicity-associated hypercalcemia in Duchenne muscular dystrophy: a case report and literature review - Termedia",
+      "published": "2026-12-28T16:44:24+00:00",
+      "summary": "Vitamin D toxicity-associated hypercalcemia in Duchenne muscular dystrophy: a case report and literature review&nbsp;&nbsp;Termedia",
+      "sources": [
+        {
+          "name": "Termedia",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNV2l3Nk1MbFhIMVdvWWJFLUNhUC10VTJoOG5RcmY5UDU5Y2VQUGRyam4yMWJLenRSMGpOdDNqcGVvaW05OVJ2VzBsNURoZjlBM1N6dzJ1TWNqcFczTGV5b0dtaWVsS25qMnlTdmZ0cTcwTmE3S3RXVlhIX1JWOHNXLXNnenAxa1V5d0p6Vk5fMEk4cmcwTTQ2dEZRTThtS2FGMFFzWjk5M2d5bEFDaXlONTJQb0ZhSlBPempTd3ktZHBfZ0ZmMEYtY2J0Yl9XQW5QVjdyNU1MWnhCcXpIaUNOUFZsQmh3RGRO?oc=5"
+        }
+      ],
+      "query": "vitamin overdose"
+    },
+    {
+      "id": "e5d05fa32178",
+      "title": "Can You Overdose on Vitamins? The Hidden Dangers of Supplement Stacking - Banner Health",
+      "published": "2026-12-24T08:00:00+00:00",
+      "summary": "Can You Overdose on Vitamins? The Hidden Dangers of Supplement Stacking&nbsp;&nbsp;Banner Health",
+      "sources": [
+        {
+          "name": "Banner Health",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSXFOQ1RKX0dYOE1vVkNtenpNaGc0ZUkteWI1c0FfS09xcVFTVzdtaXZkV0NkNkt1eVAxa01JZmlKS09rOV9Na0dBeHE2azgwdjRmZU5tLXlLV09RdzlUWUE4RXhyU0JkVTFNNTV5NzBubW9CbmtSRHdzTUdnWVVWTkwxN2lzN1dub1JJQzRLaXhvUi1KZjJoUi1aY3BWXzJDdzhVSlZVczRuR2M?oc=5"
+        }
+      ],
+      "query": "vitamin overdose"
+    },
+    {
+      "id": "bbd9c9855c3d",
+      "title": "Jon Hamm Links Mad Men Smoking to Vocal Cord Surgery - Demokratis.co.id",
+      "published": "2026-12-24T09:13:37+00:00",
+      "summary": "Jon Hamm Links Mad Men Smoking to Vocal Cord Surgery&nbsp;&nbsp;Demokratis.co.id",
+      "sources": [
+        {
+          "name": "Demokratis.co.id",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ta1ZObTFXWGxGMmw2ODhmdENzTFJiX0hDT1RPZFpBcmZpbS1sc3RTUUt4V05qX0lLQVY3QWtJWFJmcXYzMTdUWDNQWW5VYk4xZUdHS3I0Q2RaeS00YkRnU2lGaFB1dw?oc=5"
+        }
+      ],
+      "query": "vocal cord polyp"
+    },
+    {
+      "id": "9ba60f887941",
+      "title": "Jon Hamm Links Mad Men Smoking to Vocal Cord Surgery - BeritaJejaring.co.id",
+      "published": "2026-12-24T09:08:28+00:00",
+      "summary": "Jon Hamm Links Mad Men Smoking to Vocal Cord Surgery&nbsp;&nbsp;BeritaJejaring.co.id",
+      "sources": [
+        {
+          "name": "BeritaJejaring.co.id",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WRzRob2Fpa2RYSUFoUTF2Z21LNWJ0SG8wRS1zSjVaLWFBYVVPSHBDZEdiX2MwTGUwd1JfNDNreTRCR25BRVA1SGdvaElpbTB4eW9HT011OTh2M0ZLZUNmRm93NHdMaFdocHdqWTFBU3gxYUVUZXc?oc=5"
+        }
+      ],
+      "query": "vocal cord polyp"
+    },
+    {
+      "id": "0b5f8bd65470",
+      "title": "Jon Hamm says fake ‘Mad Men’ cigarettes ‘shredded’ his voice, but hedges on surgery’s cause - Digg",
+      "published": "2026-12-24T00:10:49+00:00",
+      "summary": "Jon Hamm says fake ‘Mad Men’ cigarettes ‘shredded’ his voice, but hedges on surgery’s cause&nbsp;&nbsp;Digg",
+      "sources": [
+        {
+          "name": "Digg",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9PbVJQTXlCSWIzUGQ1VnkzVzVnNGh4REs0bVB3V2hfWE43X2RSa1ZPM0J4UEROWGl1ajJjcHU5Tnd3anZGNDdTV3M2cHhlZ05X?oc=5"
+        }
+      ],
+      "query": "vocal cord polyp"
+    },
+    {
+      "id": "c6f57919d4c7",
+      "title": "Jon Hamm Says Fake ‘Mad Men’ Cigarettes ‘Shredded’ His Voice Before Vocal Cord Surgery - Complex",
+      "published": "2026-12-23T19:29:08+00:00",
+      "summary": "Jon Hamm Says Fake ‘Mad Men’ Cigarettes ‘Shredded’ His Voice Before Vocal Cord Surgery&nbsp;&nbsp;Complex",
+      "sources": [
+        {
+          "name": "Complex",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObnZHT0habUd0c0NJUEdXLVA0UjA2X0UzZFdrYUJUSVg5eUlES2l5RmY4VUtDMXhKQWZ3eDNrZnBHWlgyYUExanVLcHVwUzVRVmxKY25EclhBNjZqblNRVk10elVDUXh3Xy0xQzZxblE1MjVyTWIydVFpWGVEQmN1X2hjdHE1SHFteVc3a1MtQno2eUx5SFRHTjQxd3Y?oc=5"
+        }
+      ],
+      "query": "vocal cord polyp"
+    },
+    {
+      "id": "a257e2cf6c5b",
+      "title": "UN Assembly president plans resolution and regional talks on Pollard’s caretaker appointment - www.razonysaber.com",
+      "published": "2026-12-23T01:14:36+00:00",
+      "summary": "UN Assembly president plans resolution and regional talks on Pollard’s caretaker appointment&nbsp;&nbsp;www.razonysaber.com",
+      "sources": [
+        {
+          "name": "www.razonysaber.com",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY29FRlNlaHI4NWgwMFd3N2pFRjZhOFZycmFPOFVGai1CNTdOTllxWGp1VHJZdERhaVA0elpXR2hQb19nb3o2V0hBazd0TUtVdGNDSlhyWmE5bWcySFVRMVZGekpqNDhsWjk4cEFMS0ZsdXN2SExIUEMtWEZld24wUXBFTlliQnc2VzhwWXEtRENQaXExbjZRZ2lBb2k0YjBPUnJaSkQ5S19UbW9heEhIWA?oc=5"
+        }
+      ],
+      "query": "vocal cord polyp"
+    },
+    {
+      "id": "1df8e4145b0f",
+      "title": "Mika Nakashima pauses singing after vocal-cord polyp diagnosis - www.razonysaber.com",
+      "published": "2026-12-22T22:34:57+00:00",
+      "summary": "Mika Nakashima pauses singing after vocal-cord polyp diagnosis&nbsp;&nbsp;www.razonysaber.com",
+      "sources": [
+        {
+          "name": "www.razonysaber.com",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLWlTTU9xZGs3aDFwLTZqMkhNSWNQbThYRFBndHZtckNpNlpKSkN4MUd6OWJZTFEwdEZJbTBNYVg2NUM1cXBsVEMxeXd2NEVZaG9TUzZBMGp3bnZCT25vbWtUX2V5ZjdHRTZSblp1Q0diU0UyUVdvLWN0WFBmT3I5c0JyR0tVa0NrMVljZ1VKUVpLdzFrNkgyVHpUaHB0ZmRic0trek9LSjF2TzNX?oc=5"
+        }
+      ],
+      "query": "vocal cord polyp"
+    },
+    {
+      "id": "94943cb65276",
+      "title": "Chiikawa film adds five giveaway rounds and three screening formats in Japan - www.razonysaber.com",
+      "published": "2026-12-22T22:34:57+00:00",
+      "summary": "Chiikawa film adds five giveaway rounds and three screening formats in Japan&nbsp;&nbsp;www.razonysaber.com",
+      "sources": [
+        {
+          "name": "www.razonysaber.com",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVjJEVXQybXMzZmt3Q1ZCazBCSFJSTUVfSWtIdEIxNUxMYjk0Q28yZGotUUxzSERJNE5scU1FdldiSjV5Y1pxT2RsdDhjWDNNLWNZRjRMMXBybjI2REZWY2J4OGZDZ3BtRWhtMDQyYTFiSFVQT0h2TjZhb0VPenV4ZkFveVF6Y3AzbzlTVVRTanBHM3NUWmNYbU92cUlzc09OaGIwOGEtNXBFei1QSW8w?oc=5"
+        }
+      ],
+      "query": "vocal cord polyp"
+    },
+    {
+      "id": "a5bd462100f8",
+      "title": "Peru mudslide kills 23 in San Gabán as search continues for highway passengers - www.razonysaber.com",
+      "published": "2026-12-22T19:11:32+00:00",
+      "summary": "Peru mudslide kills 23 in San Gabán as search continues for highway passengers&nbsp;&nbsp;www.razonysaber.com",
+      "sources": [
+        {
+          "name": "www.razonysaber.com",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQjlZUVpDcXU1SlVLUHJRdFd1Qjd6TF9rdHkyblRTU1N6b0dZSER5LVpMMzNlc3hpOHZ4UG1qdDA0b3AyZk5JNXppMHE0MzUybWxRZUlKSnppc3Z4ZHlnNjliQXlCajc3YS1tSzJQWGRfd2VjYlU3Z1NESGZhZFQtSVgzT3pFN0NQbTgyV3pHaw?oc=5"
+        }
+      ],
+      "query": "vocal cord polyp"
+    },
+    {
+      "id": "3bfc4c04fb1a",
+      "title": "Keith Urban Once Feared His Singing Career Was Over as Nicole Kidman Helped Him Through Vocal Cord Crisis: Source - NewsBreak: Local News & Alerts",
+      "published": "2026-12-22T01:53:32+00:00",
+      "summary": "Keith Urban Once Feared His Singing Career Was Over as Nicole Kidman Helped Him Through Vocal Cord Crisis: Source&nbsp;&nbsp;NewsBreak: Local News & Alerts",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNS2Y1RzJfdGxTZ09RVERYYTVJRlVzQWgxZV9Dcmpja19ObVgtb2MzeUV4dTNCOGZ3b2FPQk5DQzYzVmlOUVpiNHZ4U3NMR0F5amFZX0RfYUVXTVdCTmcwNEItbmRhc014T1owZVBUOXk1WHFvWDI3dS1zX2R6X3lLYXBZWUo0R3FpWmNHY2xkOElNT3VYT0pGckpzaHhDSW04aXdvNXdzRThyZ1VNQXBOMy1oRDlZT05uRzZzazlxaXFSdGNGN1lXVVc0a2ZQalpIOEJ4UFJuX2ZyaTlZRngxaXpPSkpuSXFUU2FxX1lKMnNOZDVlYUp5S3dpeElUMDNZ?oc=5"
+        }
+      ],
+      "query": "vocal cord polyp"
+    },
+    {
+      "id": "bf60f37691a4",
+      "title": "Keiichi Noda, the voice of Tetsuya in “Great Mazinger,” dies at 83 - www.razonysaber.com",
+      "published": "2026-12-21T22:28:32+00:00",
+      "summary": "Keiichi Noda, the voice of Tetsuya in “Great Mazinger,” dies at 83&nbsp;&nbsp;www.razonysaber.com",
+      "sources": [
+        {
+          "name": "www.razonysaber.com",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVUxhMU91bWpyZjA3X0VoVFZaVFdNWkp2bWd4QzVIUHJnWDlaTWFEcGg3c2RDZ2VQcldJLWhTZjJsS3o5RHUySXZVck1GQXhEdDhOalZrZzI1UExCdGxUU0JxOGtqNm1FcW1KYkRZNWN3UzBiNklqSzlXUXdTTGlzaDBQbjJESzh2bUZWcHpPeTFlbVRodjBSRXY4RHJ0SHlL?oc=5"
+        }
+      ],
+      "query": "vocal cord polyp"
+    },
+    {
+      "id": "ac299eb7bb38",
+      "title": "Oman performs first inguinal sentinel lymph node biopsy for gynaecological cancer - Times of Oman",
+      "published": "2026-12-28T14:10:00+00:00",
+      "summary": "Oman performs first inguinal sentinel lymph node biopsy for gynaecological cancer&nbsp;&nbsp;Times of Oman",
+      "sources": [
+        {
+          "name": "Times of Oman",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdkI5VkZMTGdRc094eW5XVmhQSHVzQ2dhenoxbnQ4SHVMc0o0WkhQMmJIbDc1QndUZ3hqLUpHZFo0QmxaVlRfVXk2U2NjX0tHdWROaU9LWmJCS214MklQclA3SVlVS2R1QUFYZ214Um9mUy14RnY2WGFVTzdTc1lDeTEzSGJnX2RGY0dCQ0lybzFwb0ZEZFFXMFdLcUFGQk5obUgzZ0VWNGduVjdGdmxVc2lvOU1DZUhXbDR1NA?oc=5"
+        }
+      ],
+      "query": "vulvar cancer"
+    },
+    {
+      "id": "eda553b2bfe6",
+      "title": "HPV causes cancer in both men and women, many parents are still subjective - Laodong.vn",
+      "published": "2026-12-28T09:16:04+00:00",
+      "summary": "HPV causes cancer in both men and women, many parents are still subjective&nbsp;&nbsp;Laodong.vn",
+      "sources": [
+        {
+          "name": "Laodong.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV3g3RTRVZWRZS25ZUTN2RWF4c1NXMjVpQTZUWlAzYW94U0RORldwekpvUjJWTFNEMnYxUzRuTnFJUWVkMG5wUHY5dWJOZ2hmV1hrYzEtYTFHVFRZMXFOYnJYU2dWdjlTb1Rxb2YxZmhMNzEtb19lSHJUUFpLYW1QaE5rWTVXM3RRZm56RkVCRFRoV3VoMWdhNV8tdnVzUmw0TW9n?oc=5"
+        }
+      ],
+      "query": "vulvar cancer"
+    },
+    {
+      "id": "3c4b23dd0979",
+      "title": "Human Papillomavirus (HPV) is widely known for its connection with cervical cancer, but its health impact goes far - theopenpress.in",
+      "published": "2026-12-24T06:45:00+00:00",
+      "summary": "Human Papillomavirus (HPV) is widely known for its connection with cervical cancer, but its health impact goes far&nbsp;&nbsp;theopenpress.in",
+      "sources": [
+        {
+          "name": "theopenpress.in",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZVU5M2lMdk1QMHhyQTMxVnZuMS02b21ERDVvaEd3Yjd3VFJGanVEMm5UYkQtRmk3Z0ZVNmhySzhmNEJHVEg3VXQ2d2NBd0ZFX0lpSkk5eFRFYXJ3OW1ieGhna3Z5NERabmlxOEtXOWpoNkVfRENZMHoyRUlOVG1QQUhMalhvZ01FdzBXbkZvM1BucXZq?oc=5"
+        }
+      ],
+      "query": "vulvar cancer"
+    },
+    {
+      "id": "9fdb409a30dc",
+      "title": "H-E-B Updates Product Listing for 1200 mg Miconazole Nitrate Yeast Infection Treatment - GeneOnline",
+      "published": "2026-12-28T04:49:23+00:00",
+      "summary": "H-E-B Updates Product Listing for 1200 mg Miconazole Nitrate Yeast Infection Treatment&nbsp;&nbsp;GeneOnline",
+      "sources": [
+        {
+          "name": "GeneOnline",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0Nob3V2UmM3RERsWDk5X25kbS1nZlNQc0c2WUNLU1lUZFZGVlhDT1VJZUdRS3FYQ2lRd18tYjFxVlRvLXFTUWozcE55TjRjY3hjeDZHM1haMDRkRVllQzVwdVBhamptOHlYOTVFVjZPX1l1emNVT3hPU0pBSk9NTTRoaU9laXUyai0yZUZiMWttSmwtNXRtNWxCc1FuaGtSYmlvaWhLV0lpWFNhY2dITTFyN3Y?oc=5"
+        }
+      ],
+      "query": "vulvovaginal candidiasis"
+    },
+    {
+      "id": "7ca18afe8647",
+      "title": "Antifungal Resistance: Public Health Impact, Resistance Mechanisms, and Therapeutic Advances - Infectious Disease Special Edition",
+      "published": "2026-12-22T15:10:23+00:00",
+      "summary": "Antifungal Resistance: Public Health Impact, Resistance Mechanisms, and Therapeutic Advances&nbsp;&nbsp;Infectious Disease Special Edition",
+      "sources": [
+        {
+          "name": "Infectious Disease Special Edition",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNW9BQVYxZG5iTlRId01nMHBwMnJjTXdQN3lQcnZZeXBVQW10eFNUSFRaOExyeXJhcUcxVkFFZlNYYWZpb1J2eEJ5S1VCUzBYV1VqRHJ3dGZBQTk1aWNNR2hzLWt2elA5d252TENDWmZQREZFdkRBeEg3SWFybnpHa0VXWkw1SlhaaFJFaFV2UjhJTXVTcVlrQWJvU3l4eW9FYy1reEstbDBKMXZCWGlNNDhTQ1dDOE9IbUxmUkpwZjFBWGdLRXpiLXBHWU56RnJjWGEya3A4OXBxQTNXRk0xSG9n?oc=5"
+        }
+      ],
+      "query": "vulvovaginal candidiasis"
+    },
+    {
+      "id": "a680ca4f0df7",
+      "title": "++[Transmisión*!] Lorenzo Musetti - Carlos Alcaraz En Vivo Gratis Transmisión 28/12/2026 Hoy - Buttondown",
+      "published": "2026-12-28T16:45:18+00:00",
+      "summary": "++[Transmisión*!] Lorenzo Musetti - Carlos Alcaraz En Vivo Gratis Transmisión 28/12/2026 Hoy&nbsp;&nbsp;Buttondown",
+      "sources": [
+        {
+          "name": "Buttondown",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSXg5Rm1NYTRwY3pseTQyOXpnSndVczhiNldNb0w3QWtsanpXLUw3Y3RNaVltMzFfUDVxbzlWaHh6TGU2T0xFZWwwV1lXa0NVemdBczRrWHRiQVNuN1NOTEZHQWFhUEdsVkJqNGRKS01IY01VMGRCbElLc29hOVBtSzNwUVh4N3Y1eW42MEFhcjU2b3RUU2Zn?oc=5"
+        }
+      ],
+      "query": "wart"
+    },
+    {
+      "id": "58aaddce2a0f",
+      "title": "After suffering from a cauliflower-like growth for 4 years, the man was shocked to discover he had cancer in his genital area. - Vietnam.vn",
+      "published": "2026-12-28T05:30:23+00:00",
+      "summary": "After suffering from a cauliflower-like growth for 4 years, the man was shocked to discover he had cancer in his genital area.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSzNFRzl2bno4UXkwNExoRmtVbFhnU2xuSU9KRUo4U3hvd1l0eXJHTUdRNTRzYlNUd0lYYTREUzZXWC1pajlxNkl2ajB5dHRtd014OU9TRVB4TzZ5TThsNzFBc3RVRl9Pc2UzV2U1emM3WHZsOFYzZTJNWldrMGxoZXllWkV5RUYtQ2sxdWJfYjFwcVBSVjFOOEdKZExBS1BmZjdFZ01tTW5HaTYwZFhNNw?oc=5"
+        }
+      ],
+      "query": "wart"
+    },
+    {
+      "id": "fb22626bc166",
+      "title": "Tag Away Skin Tag Remover: Worth Buying? [FAXBXr5zqiM] - NTNU",
+      "published": "2026-12-27T01:12:29+00:00",
+      "summary": "Tag Away Skin Tag Remover: Worth Buying? [FAXBXr5zqiM]&nbsp;&nbsp;NTNU",
+      "sources": [
+        {
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWx3UHN6WHN3ZmxXTWxsSFd2TVV5bmhhVEg3NlVMODQ2aGlzeVRxWVI1NzZDdzFlYzJJaGMtQU5wTDh2T0xUakowVk5wdWxKS2FDOTNDbEY0cFdpelcxQ3NRaXZvd1h2Q0dERnBFUUl6UWtoRW9KVExPR2hZRWV3T1Btang4VEo1Ul85LUg3azZJZ2V1cEZWa01SQVZ2UDNwX1E?oc=5"
+        }
+      ],
+      "query": "wart"
+    },
+    {
+      "id": "797ba800873b",
+      "title": "Three Numbers Before the Truck Comes - Quantisnow",
+      "published": "2026-12-26T03:24:18+00:00",
+      "summary": "Three Numbers Before the Truck Comes&nbsp;&nbsp;Quantisnow",
+      "sources": [
+        {
+          "name": "Quantisnow",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVG93RmVfZjZYNjdpNGlPTHJoZTd3LUgwNTFSSWJLdm9CMDhFVVB2ZUh1bnVuNkVuY3pHbFhkY051U0lCWmJiV21YTWJOX2xUVU9QZ3BROXd4NlFtVlRhODlMR19fYXNKay00SmE2dTBYblJiVlpWMFdqQmNmOEszS3lXN3dCMFplQ0UwazJxMjJDNzFraHE0M3NGR0pjSEo2dlV1Ug?oc=5"
+        }
+      ],
+      "query": "wart"
+    },
+    {
+      "id": "6d0a000c02c9",
+      "title": "Leland Wart - FloWrestling",
+      "published": "2026-12-25T23:18:51+00:00",
+      "summary": "Leland Wart&nbsp;&nbsp;FloWrestling",
+      "sources": [
+        {
+          "name": "FloWrestling",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PbTRGWm9NaHhtajE3b3JDcWdPYmlOSk1DS3luN3ZNa2tFVURqZld6NE5CdVJ1eUc1bXRtQ0FtV3JuSDk1M21vSkpteG5xV1o1OWhfMkJPbFNEcUV2VkljMXI0dWlRcGJpdUtRS3dBMjZIYl9lY05xNWln?oc=5"
+        }
+      ],
+      "query": "wart"
+    },
+    {
+      "id": "9b084c30752a",
+      "title": "How To Try to Treat a Wart on Your Own - Cleveland Clinic Health Essentials",
+      "published": "2026-12-24T08:00:00+00:00",
+      "summary": "How To Try to Treat a Wart on Your Own&nbsp;&nbsp;Cleveland Clinic Health Essentials",
+      "sources": [
+        {
+          "name": "Cleveland Clinic Health Essentials",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fWmRrZEx6QTZZS0d6dWlPaGFYcnpadXl3eUZVNDVvUHdUd0FFZjIyZXliV2dRTjhBZFFOVjNiTzB1cFplcVFINEpYSGtfN285Vmg2MDFGYzQtZUFPVm54NkRIMzU3ZENISnc?oc=5"
+        }
+      ],
+      "query": "wart"
+    },
+    {
+      "id": "792affa4306f",
+      "title": "How to Make a Potion of Freezing in Minecraft: Brew an Awkward Potion, Then Add One Ice Ball - stupidDOPE",
+      "published": "2026-12-24T04:57:34+00:00",
+      "summary": "How to Make a Potion of Freezing in Minecraft: Brew an Awkward Potion, Then Add One Ice Ball&nbsp;&nbsp;stupidDOPE",
+      "sources": [
+        {
+          "name": "stupidDOPE",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMkNIUFQ5d091aThEUWVCaFRMQVd3cHZjNWg5UF9CQ1NtSVhtYlhQNUlnb1prS1JfbFZ6aS1Bc1Zqa0pvTVZ1djM5eUljZXdSZ1h1ZE05RjRsUTQ2T0hKTTZwaTZtSnNOU1lHZnN2QlBVT2ZzMWszb0t0UEt2Z0pjX1BORTBoUVFUdWNtcmtDSFpTZDlUbEtiZG4wMHMxemtRYmxWWkJnVVlpT1M2ekt0RXlRcnV1Z2l6eVdXQmlwNA?oc=5"
+        }
+      ],
+      "query": "wart"
+    },
+    {
+      "id": "fe36b869f1d4",
+      "title": "We Officially Ranked the 10 Best Fantasy Books of All Time - Collider",
+      "published": "2026-12-22T22:55:12+00:00",
+      "summary": "We Officially Ranked the 10 Best Fantasy Books of All Time&nbsp;&nbsp;Collider",
+      "sources": [
+        {
+          "name": "Collider",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GWW51cEota2xpbXZzM3RJZkZXMmdVZzlwRE9vVVdTQVR3VmtwTEdjcFhtVC1OTlRDQnRMbFhIU1RBZE1iZk5peFNRU0oxOHQ4anY5VU4zcmdWMHVLdlQxMFlR?oc=5"
+        }
+      ],
+      "query": "wart"
+    },
+    {
+      "id": "ca3214c74c02",
+      "title": "JDS Labs Atom DAC 2+ Ditches the Wall Wart and Makes Life Easier for PS5 Gamers - eCoustics",
+      "published": "2026-12-22T08:47:49+00:00",
+      "summary": "JDS Labs Atom DAC 2+ Ditches the Wall Wart and Makes Life Easier for PS5 Gamers&nbsp;&nbsp;eCoustics",
+      "sources": [
+        {
+          "name": "eCoustics",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VOGxGMm5Yd0w5dmtpNTdPRUJqXzVzbEtYeUdZUWhfbWJRQkZjU0ZNNGhnejI5eHJjRFNheTJBZnJmM3VCY185alB4WXhwejlseW1oX29ST1hWTmRjdE1kNGFVTjNaNmlma3FBUg?oc=5"
+        }
+      ],
+      "query": "wart"
+    },
+    {
+      "id": "c115e740de34",
+      "title": "Mobile cervical screening hub to visit four sites - BBC",
+      "published": "2026-12-28T07:11:04+00:00",
+      "summary": "Mobile cervical screening hub to visit four sites&nbsp;&nbsp;BBC",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fbHg5MFJaR1FQb2lFVHhQdEdaQkl4bEJ6VlZpUkt5Vm55Nml2STBSSlF3RGg3THQxeHZNY2VzNnZGVi1mcUtma0VhSWY2RHdFMHpyLTJHZHJ0TTRFa1E?oc=5"
+        }
+      ],
+      "query": "warts"
+    },
+    {
+      "id": "0a04f6dd3d37",
+      "title": "Mangino column: A ship without a captain, compass or rudder - WV News",
+      "published": "2026-12-28T06:45:39+00:00",
+      "summary": "Mangino column: A ship without a captain, compass or rudder&nbsp;&nbsp;WV News",
+      "sources": [
+        {
+          "name": "WV News",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQalRiaUViZWREUzd3M2hScF82TnphWUdPVVlEQUZpalpYMGtKeWV6TGdvUjJsbGw4TlpjT1R3djgtaFdKNVgxcXJQRTFSOGV0X1VELUlOZnBVYTRkSmlyNHZtaVdfNEdnYkdDVy1WcFJwQmEzaldfLU04SXVPdzNfZWJFTXpTX2tETnZQWjhoNnEwendpM21FUHlxd2pMSDdhZHc?oc=5"
+        }
+      ],
+      "query": "warts"
+    },
+    {
+      "id": "9f0f02ea2de5",
+      "title": "Opinion: The Case For Sabres Trading For Blues Star Goalie Binnington - The Hockey News",
+      "published": "2026-12-27T00:04:51+00:00",
+      "summary": "Opinion: The Case For Sabres Trading For Blues Star Goalie Binnington&nbsp;&nbsp;The Hockey News",
+      "sources": [
+        {
+          "name": "The Hockey News",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSFVSMXlsT0p4SGtvM1ZrTmtSTFB0bk94b2FEZElENWh3T2lqazNWRy1jeEVsZ0FPVkZ0by1feVN0eERCYm5nZUVTRXFubnhycmZmaTA3Nkc4T0Mzd2pxVF9rbm53UVJBLTUyNWt1N0hwMWZBM2M2c09BaVNLcm1kai1Ud1lwWEtnQkx1LWVTY2tTZDVuSmhTUTBKTHN6cXMzWklSZWhtX0V4RDJ6NDFmMHdLSkZ3cTRLMFNsNmJHNUNXeDQ?oc=5"
+        }
+      ],
+      "query": "warts"
+    },
+    {
+      "id": "9ee8ee091d4b",
+      "title": "Churchill: Thinking about the famous grump from Albany - Times Union",
+      "published": "2026-12-26T15:03:11+00:00",
+      "summary": "Churchill: Thinking about the famous grump from Albany&nbsp;&nbsp;Times Union",
+      "sources": [
+        {
+          "name": "Times Union",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00OWI4UTM0UEJQdWN3UTZDUGhLRlZfaE9GVzZUcFkwWUM0by12eE1DRm9XYWYyNm9Ca0lQRGNRck16TXhPVlEyMEp1a0lhLXFHT3JaX1pWcjd1M2RBd1M5ZzREbktOQ0twRnZzS3lqdkR5ODgyWXowbw?oc=5"
+        }
+      ],
+      "query": "warts"
+    },
+    {
+      "id": "a77dfde61e4f",
+      "title": "Fable Devs Built the RPG \"Warts and All\" for Players Who Break Games - EGW.News",
+      "published": "2026-12-25T13:20:49+00:00",
+      "summary": "Fable Devs Built the RPG \"Warts and All\" for Players Who Break Games&nbsp;&nbsp;EGW.News",
+      "sources": [
+        {
+          "name": "EGW.News",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSE5BbHRDNGtJcEdLck9xWWU2bHYwT3lpaEdLMGE5Ty1IYmFvTTdkTVJ2RjVlcUhtZTRQaFUxeXZGaTVtMDBPQlVfQlJnY1RCbTcxbXFBZTJYdG9KdzAyb1lXbDRrUTd5Q0xKY3ZNTWRfeU4zQV9ad1pHWjZCY3ZzOGlTNEU2ekxXSGtZNnBPZG0zZWtUbHk3d09QVQ?oc=5"
+        }
+      ],
+      "query": "warts"
+    },
+    {
+      "id": "512decf27779",
+      "title": "Understanding flat bluish-brown growths penis and supporting skin health through evidence-based nutrition - View F5XRasOXB - NTNU",
+      "published": "2026-12-24T23:25:51+00:00",
+      "summary": "Understanding flat bluish-brown growths penis and supporting skin health through evidence-based nutrition - View F5XRasOXB&nbsp;&nbsp;NTNU",
+      "sources": [
+        {
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMXJ4cjZvMXo3czZQQXZ5ZFlLN1MzZ2k0NGpVQnpUM3BPWGthVnVabkZMdlVhdkwzUzJEQ1dBdWdTT3I4N3pfT3pXWVVucWliWFB6ejhpeEFDejF5cUZjWV9KRjVrZW52ZG5oRTh6ZXNGSjZqc3BXczhMSTFxUzdrTkd0UHBrTFp1SXVwS0VUdEZaWkoweVBv?oc=5"
+        }
+      ],
+      "query": "warts"
+    },
+    {
+      "id": "825470012dfc",
+      "title": "Fable devs know some players \"just want to break s***\" because it's \"inherently funny,\" so they built the RPG \"warts and all\" - GamesRadar+",
+      "published": "2026-12-24T13:00:00+00:00",
+      "summary": "Fable devs know some players \"just want to break s***\" because it's \"inherently funny,\" so they built the RPG \"warts and all\"&nbsp;&nbsp;GamesRadar+",
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMjVqdW5lLVBMZFNMVjVhUmpsa1gwb0paeXlCbWdDcFFUdl9hbzBlc2pPTjVVOEFnaEZhTWZMa1VWX2ZrcDROUm5GTHNpNHJydE9hV2w4WlRpWVBYNEhEVnNXT0ViNHE1UWkxcnJMUThTRy16R3VRWl9JMml3OFZxdWo3M1VqM04xY1B3eDBPQm1VYlpxUzNzeU1UZHh0a3hSaTVHY2YwUXhWNjhqTmxyWUZrcHVvZnJmRTdlUGxaQVBMSXZTQ2NBOU5YT0JpNV9SOHNYdnNVR2JIdTVKVW43ZTN3dEpIN0k?oc=5"
+        }
+      ],
+      "query": "warts"
+    },
+    {
+      "id": "ba6f4e18f88b",
+      "title": "A Woman Refused to Give Up a Stray Cat After Taking It to the Vet—Following Months of It Living Outside - TwistedSifter",
+      "published": "2026-12-26T14:49:36+00:00",
+      "summary": "A Woman Refused to Give Up a Stray Cat After Taking It to the Vet—Following Months of It Living Outside&nbsp;&nbsp;TwistedSifter",
+      "sources": [
+        {
+          "name": "TwistedSifter",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObDZXUkstN0IybGEwTGVhSFFqRGk2SlM3WF9rR0NvYlV5OUNaUVNicG5FcjdpLS1sY2szbkpUNHFvQ2hST1ZZdUV0aEt6aERxYjZPMVRMbl9IeHJXNU0tT0FlT0NWRFM2dk9tM0kzYkhCVXR3aGpnSXpZb3dGLVozTEpLUmtPLVVmdHVFeG5NbVBrWmhFaXFlRVFQTlpTT2t2Znd2RWNYdGt6bzE0dDZwM0dzZkhYR2dZRDZtWlVZdFNEeC1xQUxKVDg3WnJtX0lmSU9OUw?oc=5"
+        }
+      ],
+      "query": "yeast infection"
+    },
+    {
+      "id": "c8db573d7b47",
+      "title": "Microsoft Visio 2016 X64 En Us ISO: Installation Guide - View BQsc7drjQ - NTNU",
+      "published": "2026-12-25T16:06:56+00:00",
+      "summary": "Microsoft Visio 2016 X64 En Us ISO: Installation Guide - View BQsc7drjQ&nbsp;&nbsp;NTNU",
+      "sources": [
+        {
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZkVhRVFwMWJrU2VUMGNqTjF1b2RZTzk1SjkzNTA4VUd6UjFKNmYyeGdMaDAxOGRtWll0UEtQVVJseHdDNU1oeGQ5bURmSVNjVXk3clpLNF9ULWMzVXdYN3BiVzZBV0tSYkVWa0RKUExaVFpMazlxbW4wSHdSdURid0Ytam0wUXRPWmtndXE4bjBjSjRQeVVN?oc=5"
+        }
+      ],
+      "query": "yeast infection"
+    },
+    {
+      "id": "c9dd0b989473",
+      "title": "Jardiance and Farxiga users had nearly twice the risk of tight foreskin—but most men were unaffected - Medical Daily",
+      "published": "2026-12-25T15:05:57+00:00",
+      "summary": "Jardiance and Farxiga users had nearly twice the risk of tight foreskin—but most men were unaffected&nbsp;&nbsp;Medical Daily",
+      "sources": [
+        {
+          "name": "Medical Daily",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WaVRYeEhlRjFKR1VweWVpUzhZd0h4bU41X215Uml3dmF2ZzFPbzE2UXdWVlFFdWNuMUJfR21PczYwRWVnZk9sR1BxMXpaTEVHY3JNb0tTV0RWQmV5SE1pd1VlY2ZKMXJiN2VJOFRoRURGNlJSYTB6c1VaWQ?oc=5"
+        }
+      ],
+      "query": "yeast infection"
+    },
+    {
+      "id": "94001eef5b50",
+      "title": "80-year-old man fell with leg weakness from infection, Mill Hall PA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-25T03:59:00+00:00",
+      "summary": "80-year-old man fell with leg weakness from infection, Mill Hall PA&nbsp;&nbsp;NewsBreak: Local News & Alerts",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMjdaN1VXOEZYU0U3V2l3ZnRGYjF0WkFqN0ptbWFQSTFxdHFGZU9IVWczQkJWYU9xYVVxTE93dFY5MnNGTGw5QW1POE5kdlZvS0gzbXVEMFV1NFl0Z09ydTZlSnE2ckY0OF9Ec3UyMEJDTHNuNnpnOVA4SVJ3RzJvZVhrSklmZU1yQWQyYl9xOTY0UlpmQUZPaWU4akxueEkxcTBRdC1vSTFhZno1cC1NNV9CVTI3enlZbnVFZ0ZrOGFWZw?oc=5"
+        }
+      ],
+      "query": "yeast infection"
+    },
+    {
+      "id": "94dcb7371bd9",
+      "title": "IDSA Updates Aspergillosis Prevention Guidance for Liver, Kidney, Pancreas Transplant Recipients - Renal and Urology News",
+      "published": "2026-12-24T05:00:00+00:00",
+      "summary": "IDSA Updates Aspergillosis Prevention Guidance for Liver, Kidney, Pancreas Transplant Recipients&nbsp;&nbsp;Renal and Urology News",
+      "sources": [
+        {
+          "name": "Renal and Urology News",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaXExTEh6cUFZelY4WW9JZDlwMjY4NTVfeEEyTWV5YnN3eGIwYXhLX1BOZTdJeHJMcDl0UW9reHRkQWJLSFBVMG1vdFQxSkNXbnh1eDB1R2kzc2EtZjJWRUxoNGlhRnk2bXlZOFY3Sm5NS3FNZlltYW9CODdIU0tmemNHNjhPZmgtS2c0N0dUT2lBM2RrSjFXYVdmS0M?oc=5"
+        }
+      ],
+      "query": "yeast infection"
+    },
+    {
+      "id": "c8914e5402f1",
+      "title": "Can You Stop Psoriasis Treatment Once Skin Clears? [Video] - NewBeauty",
+      "published": "2026-12-23T17:00:25+00:00",
+      "summary": "Can You Stop Psoriasis Treatment Once Skin Clears? [Video]&nbsp;&nbsp;NewBeauty",
+      "sources": [
+        {
+          "name": "NewBeauty",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuTDZncVplRnNxaTcxQ3pUV0FZcWNKb1ZqeWtzS21LX2JPRHFSV2JiVkZ2bWJwZk5pNFNnWU9fQWdvOTFpd2hHNkRJWmU3OTI2cVlmZE81M1JsdUV3aFlHcW1iX1NlaXJCVUZXbkJJUk1HXzFBSjZGaw?oc=5"
+        }
+      ],
+      "query": "yeast infection"
+    },
+    {
+      "id": "57b155498473",
+      "title": "Aunt Sevvy, do Adventists believe in ADHD? - Adventist Today",
+      "published": "2026-12-28T18:32:47+00:00",
+      "summary": "Aunt Sevvy, do Adventists believe in ADHD?&nbsp;&nbsp;Adventist Today",
+      "sources": [
+        {
+          "name": "Adventist Today",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NUFkzYmdwT0JSTzllNkJvQWNDM3J6MVlJLXdmMGdhRTlUZGRhMWJZS3JwMUl0Z0JMd2xUcTdoSGJiUF8xTDg4TzYyeUZsd2M3QW9waXczWjJrWjNNX3NxcDgwWW84MVZNT0ZMUTVsRTE0MGpK?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "8d9ccea3276e",
+      "title": "The Author Who Cracked the Code of Getting Boys With ADHD to Sit Still and Read - WSJ",
+      "published": "2026-12-28T16:41:00+00:00",
+      "summary": "The Author Who Cracked the Code of Getting Boys With ADHD to Sit Still and Read&nbsp;&nbsp;WSJ",
+      "sources": [
+        {
+          "name": "WSJ",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNXVsSDE3SVhCWG9MWHNWR1RZSXRFQW9tclJ3RG1fY2tHVUdzcC1GdlRCU3hjbzQ5TElpM3M3cTVuaGQ2bkhab2huNUNwc2J4Qlowdmt6bFBhN2IxTlAxUWtfTFAwQXQtWUZSelN5aVZyeDB6RlZnZHN5RjZHSDhFQXNMVmRZeGdGNlYzZktuZVdSQjBz?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "4498b0e34397",
+      "title": "Labour Gvt Spends Millions of Tax Funds on Apple Watches & High-Tech Gadgets for ADHD Claimants - Hungarian Conservative",
+      "published": "2026-12-28T15:56:21+00:00",
+      "summary": "Labour Gvt Spends Millions of Tax Funds on Apple Watches & High-Tech Gadgets for ADHD Claimants&nbsp;&nbsp;Hungarian Conservative",
+      "sources": [
+        {
+          "name": "Hungarian Conservative",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY0FFRkwyTXBFcE9WRnBwd2hQM0t2aTRmT3ZlMndGalFFQmtreEhBLVRDZnB6OUNIaERuUjRrWFJFUlFXMkJZc3U2LTlCdVhBSmF5Y2k3MU1WNVJDVm9mNW1EZ3pxa1ktbDhCRmgta2FQcE5POUJ2X3VObEpMSjNpbVFQcHIzaHNONG8xVGtfQlZSckN2cTVjaDg3SXREQ0NTQklF?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "4225708437cc",
+      "title": "ADHD in 2026: Key Updates in Treatment, Diagnosis, and Policy - Psychiatric Times",
+      "published": "2026-12-28T14:04:30+00:00",
+      "summary": "ADHD in 2026: Key Updates in Treatment, Diagnosis, and Policy&nbsp;&nbsp;Psychiatric Times",
+      "sources": [
+        {
+          "name": "Psychiatric Times",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZTNNWmc3SUFKMHhYdWtESU56ZVVGSk5NaWpKNkNfX1IwdGFaRTEtTTd2dzJ0UWllZGFTaFVrREphbzBrcHZkZUUtc040QS1uTVVZUHBRWUxnQTBfUkQ4bDFJeVc0d29BTmlqdzRENUI5TlFGcWlCOTYwOGxjaGlsN1B6Y3ZpMVN2RmRYLWJrcURvVXZ2NEUwbXhVOFo?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "fa425bd2f7a8",
+      "title": "World Federation of ADHD: More evidence for benefits of exercise, less for efficacy of supplements - Science in Poland",
+      "published": "2026-12-28T12:07:51+00:00",
+      "summary": "World Federation of ADHD: More evidence for benefits of exercise, less for efficacy of supplements&nbsp;&nbsp;Science in Poland",
+      "sources": [
+        {
+          "name": "Science in Poland",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZnUyVDl0UWxqWmdlcnd5UWN5MDVucklYdm82M0k3REpqeEFVdTRoZkVlbTZaRzJXazl4bVkyQm56ZHVDNFMyZFd0ZHJVaC0yRGJyVTRNcmFZT016TnpkTjU0c3h5U0huSGFRUjRBblF2S2ZqVElYakpkWnlWOUxoM2NKUGxialBOZFNtM3RlMlRWSGJRUHRlOU1Ga2hSX2tLc29SaTkwTjhJTEl2cGt1N2cyLVl2aDJ4ODdtTTBEZnluVFh4R0RDUFNB?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "6aba46d6805f",
+      "title": "The surprising link between ADHD and dementia - The Telegraph",
+      "published": "2026-12-28T10:50:00+00:00",
+      "summary": "The surprising link between ADHD and dementia&nbsp;&nbsp;The Telegraph",
+      "sources": [
+        {
+          "name": "The Telegraph",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdDBmMDU2VDVRYnViVU1kZ0p5V3lGT2xCTnpFeHdjNXJFQUpid3VZQUJxWWIxYWsyRDJBZWFrSm1SLW9kM3pzR0VWdF82bXJyN3JxeGhQWU9zRUYwaHNFN2d6REtTdThoYmNLaE1JVlpNRVNmTUkxWl84MDB6UUhUc3lqOUFsRVpMM1p4a09MQ0ZHYlE?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "b169b24b75d3",
+      "title": "I Have ADHD. And Four Kids. How I Cope With Our Chaotic Family Life. - DER SPIEGEL - The German View",
+      "published": "2026-12-28T10:04:43+00:00",
+      "summary": "I Have ADHD. And Four Kids. How I Cope With Our Chaotic Family Life.&nbsp;&nbsp;DER SPIEGEL - The German View",
+      "sources": [
+        {
+          "name": "DER SPIEGEL - The German View",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFV1k2N1FrSmRuZnMtZC1Uc09UQi1ScjNKZFNBaUhHdmRUb0pFX2YyTmsxanJzQ2swT2hWYXZ4Uklhc1djWFNNdWdYblpWdlVHUzJubk8tZEMwOFpWMnA4SWFVM3NDYUZBMFdsU3FtcVhjUzEtQTNqSEln?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "e31577f7336a",
+      "title": "Fury as DWP hands out Apple Watches and gadgets to ADHD claimants - taxpayer bill 'doubles - AOL.com",
+      "published": "2026-12-28T09:09:36+00:00",
+      "summary": "Fury as DWP hands out Apple Watches and gadgets to ADHD claimants - taxpayer bill 'doubles&nbsp;&nbsp;AOL.com",
+      "sources": [
+        {
+          "name": "AOL.com",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16UlN5anNKX3RUSUxhSVd1YnN3UkFjRnZvVVhJeGZ4ZmlwSFNxOEM5VDVHLW14NVlGZVBuVGF3MndqczFFMmZ3ODFwNkowaGZGMmNMZGctVk9XQnREZ1hhaTNpTjhrVWlybl9xWU9aTEJiaGJnaDhudFhOX1Q?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "07e53413bfc0",
+      "title": "Fury as DWP hands out Apple Watches and gadgets to ADHD claimants - taxpayer bill 'doubles - Daily Express",
+      "published": "2026-12-28T09:06:00+00:00",
+      "summary": "Fury as DWP hands out Apple Watches and gadgets to ADHD claimants - taxpayer bill 'doubles&nbsp;&nbsp;Daily Express",
+      "sources": [
+        {
+          "name": "Daily Express",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNXJQLUJlZk1yd3paMW5VS2oxelA4VTg4T1Jrc1IzMTNjcXJpWFFCZEVCRkVrN0dPZGdGczVKbVNjUGdFUGp5TDlTNWROLS1aQnk2cTNkRDVsR2tSaTI4ZEV0QzhwblRMSWZaYUpRRUVuMS11WjZjSUdLTHRQOTlRQzBxcUlQNHFEaXfSAY8BQVVfeXFMTVVjNUVZZXJ0WGlnRkQzSGN2NUpQZ3hhNFlKaEF1Y3N6R0VKUDdwS0NsMHVuVURheEh1eUdJYWlzOUxkdDdwekZ4blFmM1VkNng2UnVfbmNDVjFNNVpkOGFDWmFKdExuRVM1Z3VoNUIwbHRjeTZEQlB1cTZRMHpGZnVIaW5LTnF6TVlyeGZzOGM?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "6eceff75cc9e",
+      "title": "Tisha Campbell Reveals Her Own Autism Diagnosis While Raising Her Autistic Son Xen: ‘I Know Myself So Much Better’ - Yahoo",
+      "published": "2026-12-28T06:23:00+00:00",
+      "summary": "Tisha Campbell Reveals Her Own Autism Diagnosis While Raising Her Autistic Son Xen: ‘I Know Myself So Much Better’&nbsp;&nbsp;Yahoo",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTGxxanlPUnpZMHF4VkNTdHNXMC1XZmlySUIyS2xhdWtBeVNIR29TLTczRnhGNnZGSl92RFlVNlE3UmhRNi1OUFVzWkM2MTdDUlhUejJEbDVFaDdJcUZYUkFkblI2d282OHpLbDh4TGc4MlJxcTRzQk9yeHMyX3ZFVk5BOS1VLUNJMUZmUkE0RHdsb1hCSHlyaVliVFRDTWNtVEpDeU80cUs3b21YeFN1UQ?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    }
+  ]
 }
