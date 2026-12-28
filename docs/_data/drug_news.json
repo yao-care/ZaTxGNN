@@ -154,16 +154,16 @@
     {
       "url": "/news/ampicillin/",
       "title": "Ampicillin News",
-      "count": 18
-    },
-    {
-      "url": "/news/chronic-rhinosinusitis/",
-      "title": "chronic sinusitis (chronic rhinosinusitis) News",
-      "count": 6
+      "count": 17
     },
     {
       "url": "/news/gingivitis/",
       "title": "gingivitis News",
+      "count": 5
+    },
+    {
+      "url": "/news/chronic-rhinosinusitis/",
+      "title": "chronic rhinosinusitis News",
       "count": 5
     },
     {
@@ -346,17 +346,17 @@
     {
       "url": "/news/bacitracin/",
       "title": "Bacitracin News",
-      "count": 9
-    },
-    {
-      "url": "/news/otitis-externa/",
-      "title": "swimmer's ear (otitis externa) News",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/chagas-cardiomyopathy/",
       "title": "Chagas disease (chagas cardiomyopathy) News",
       "count": 4
+    },
+    {
+      "url": "/news/otitis-externa/",
+      "title": "swimmer's ear (otitis externa) News",
+      "count": 3
     },
     {
       "url": "/news/infection-related-hemolytic-uremic-syndrome/",
@@ -730,7 +730,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 19
+      "count": 18
     },
     {
       "url": "/news/trichotillomania/",
@@ -1363,17 +1363,17 @@
     {
       "url": "/news/doxycycline/",
       "title": "Doxycycline News",
-      "count": 11
-    },
-    {
-      "url": "/news/otitis-externa/",
-      "title": "swimmer's ear (otitis externa) News",
-      "count": 4
+      "count": 10
     },
     {
       "url": "/news/chagas-cardiomyopathy/",
       "title": "Chagas disease (chagas cardiomyopathy) News",
       "count": 4
+    },
+    {
+      "url": "/news/otitis-externa/",
+      "title": "swimmer's ear (otitis externa) News",
+      "count": 3
     },
     {
       "url": "/news/infection-related-hemolytic-uremic-syndrome/",
@@ -1609,12 +1609,12 @@
     {
       "url": "/news/fentanyl/",
       "title": "Fentanyl News",
-      "count": 20
+      "count": 19
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 19
+      "count": 18
     }
   ],
   "/drugs/finasteride/": [
@@ -2127,16 +2127,11 @@
     {
       "url": "/news/levothyroxine/",
       "title": "Levothyroxine News",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/bilateral-renal-agenesis/",
       "title": "bilateral renal agenesis News",
-      "count": 1
-    },
-    {
-      "url": "/news/potter-sequence/",
-      "title": "Potter syndrome (potter sequence) News",
       "count": 1
     }
   ],
@@ -2345,7 +2340,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 19
+      "count": 18
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -2522,22 +2517,22 @@
     {
       "url": "/news/oxytetracycline/",
       "title": "Oxytetracycline News",
-      "count": 14
+      "count": 12
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
-      "title": "chronic sinusitis (chronic rhinosinusitis) News",
-      "count": 6
-    },
-    {
-      "url": "/news/otitis-externa/",
-      "title": "swimmer's ear (otitis externa) News",
-      "count": 4
+      "title": "chronic rhinosinusitis News",
+      "count": 5
     },
     {
       "url": "/news/chagas-cardiomyopathy/",
       "title": "Chagas disease (chagas cardiomyopathy) News",
       "count": 4
+    },
+    {
+      "url": "/news/otitis-externa/",
+      "title": "swimmer's ear (otitis externa) News",
+      "count": 3
     }
   ],
   "/drugs/perindopril/": [
@@ -2742,7 +2737,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 19
+      "count": 18
     },
     {
       "url": "/news/fibromyalgia/",
@@ -2849,7 +2844,7 @@
     {
       "url": "/news/hepatitis-c/",
       "title": "hepatitis c (hepatitis C) News",
-      "count": 32
+      "count": 31
     },
     {
       "url": "/news/hiv-infection/",
@@ -3218,12 +3213,12 @@
     {
       "url": "/news/tetracycline/",
       "title": "Tetracycline News",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
-      "title": "chronic sinusitis (chronic rhinosinusitis) News",
-      "count": 6
+      "title": "chronic rhinosinusitis News",
+      "count": 5
     }
   ],
   "/drugs/theophylline/": [
@@ -3259,17 +3254,17 @@
     {
       "url": "/news/tobramycin/",
       "title": "Tobramycin News",
-      "count": 9
-    },
-    {
-      "url": "/news/otitis-externa/",
-      "title": "swimmer's ear (otitis externa) News",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/chagas-cardiomyopathy/",
       "title": "Chagas disease (chagas cardiomyopathy) News",
       "count": 4
+    },
+    {
+      "url": "/news/otitis-externa/",
+      "title": "swimmer's ear (otitis externa) News",
+      "count": 3
     },
     {
       "url": "/news/infection-related-hemolytic-uremic-syndrome/",
