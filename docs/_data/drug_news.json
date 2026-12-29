@@ -1395,7 +1395,7 @@
     {
       "url": "/news/depression/",
       "title": "depression News",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/agoraphobia/",
@@ -2297,6 +2297,13 @@
       "count": 1
     }
   ],
+  "/drugs/midazolam/": [
+    {
+      "url": "/news/midazolam/",
+      "title": "Midazolam News",
+      "count": 1
+    }
+  ],
   "/drugs/moclobemide/": [
     {
       "url": "/news/moclobemide/",
@@ -2749,7 +2756,7 @@
     {
       "url": "/news/fibromyalgia/",
       "title": "fibromyalgia News",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/hyperthyroidism/",
@@ -3041,7 +3048,7 @@
     {
       "url": "/news/sertraline/",
       "title": "Sertraline News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/schizoid-personality-disorder/",

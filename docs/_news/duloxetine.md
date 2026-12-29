@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Duloxetine. 10 predicted indications."
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Duloxetine News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Worrying Can Feel More Like the Real You When Depression Symptoms Run High, Two U.S. Experiments Suggest](https://news.google.com/rss/articles/CBMixwFBVV95cUxQbEZ1NjB6NlFGS2lfQ2JabmZiRTExWFdFQkd0alE3ZjBoeERrLWgwNWtHdE9EbTlmcG9oLTRDdGEzWnRjZ0VvV25DWHFzUkdQcXJnN0pERVUwUlZoSk42Y1hmZTJ2dTgwVU1IM1RMMXF6c2tybFF5UXZSU2QxRmRZY2FzMUJOME1rdlg0MmFrNFFNeDRyQW5hdDQ3MUJXYmNpVG94cmc0Y2ExUENGMWxRMVVyMl9KcWVUTUZtSkl1YkhORGx1VEs4?oc=5)
+
+2026-12-29 <span class="news-indication-tag">depression</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication</span>
+
+Source: [inkl](https://news.google.com/rss/articles/CBMixwFBVV95cUxQbEZ1NjB6NlFGS2lfQ2JabmZiRTExWFdFQkd0alE3ZjBoeERrLWgwNWtHdE9EbTlmcG9oLTRDdGEzWnRjZ0VvV25DWHFzUkdQcXJnN0pERVUwUlZoSk42Y1hmZTJ2dTgwVU1IM1RMMXF6c2tybFF5UXZSU2QxRmRZY2FzMUJOME1rdlg0MmFrNFFNeDRyQW5hdDQ3MUJXYmNpVG94cmc0Y2ExUENGMWxRMVVyMl9KcWVUTUZtSkl1YkhORGx1VEs4?oc=5)
+
+---
 
 ### [Continuous Anxiety Score Links to Panoramic Errors Did Not Survive Correction](https://news.google.com/rss/articles/CBMipAFBVV95cUxNOEl3QW0xNzhMQ094N1lrUzhoaWszMWtQcUdCTHd6SExBbVpyRWxxa2E5OTB0aThaTmVYaXh1cE1xMXNKaXRqcjloS0g0NVFhaHJYQldac2t3RFVZWUxnbjZrNTkySFlOR1BzY3R3T0E1YmJGUEljNTdNaGVxQlZRVy1ycTJoX0lFTDVMc0RJRmpfVGJUOXhrYV9GT2JoMloybks5Mw?oc=5)
 
@@ -531,16 +541,6 @@ Source: [American Academy of Ophthalmology](https://news.google.com/rss/articles
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQVBCa1VPT1BjdXZjZmxLV21GR0s1dGtHdmNhR3BXc0dGS3RvTmVIZEZOcG5aXzNabEtLTkdBaWExQnFwWTZteVFkdk5FTE16ZkRrcE1uZUx3MVpOLUV6NW5LYW5BNHNsNXZqMXZlaVlyUXpaeXktOVJwWmE5Q0E4bWJwdy1adENaZUJOZmx2TzRzS1I3MmdvOFAwRVRqdnpP?oc=5)
-
----
-
-### [Study Maps Four Provisional Psychological Profiles in Social Anxiety](https://news.google.com/rss/articles/CBMimAFBVV95cUxPaDVYSV84dE53UG96Y2RDZl9FcDdxQUN4cnl3RFhQNm1SbFZTSFpVd3dkb2dwLXVaREFPMk53b2EwbTQ1ZkxDOGtaRW9EcmdoSmU0Vm9MekFiaUlJNWFCdzlnSXRFYXBTM1kwZHNxeTNnNHY0VURqb0VFSVFNaU1pUlpaSktyX1ZjS2Y3Vk1yWG91Tlh0M3BYcw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxPaDVYSV84dE53UG96Y2RDZl9FcDdxQUN4cnl3RFhQNm1SbFZTSFpVd3dkb2dwLXVaREFPMk53b2EwbTQ1ZkxDOGtaRW9EcmdoSmU0Vm9MekFiaUlJNWFCdzlnSXRFYXBTM1kwZHNxeTNnNHY0VURqb0VFSVFNaU1pUlpaSktyX1ZjS2Y3Vk1yWG91Tlh0M3BYcw?oc=5)
 
 ---
 

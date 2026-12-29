@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sertraline. 7 predicted indications."
 permalink: /news/sertraline/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-29
 ---
 
 # Sertraline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Sertraline?">
-<strong>Sertraline</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
+<strong>Sertraline</strong> currently has <strong>5 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Sertraline with the latest h
 <p><a href="{{ '/drugs/sertraline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Sertraline-Induced Akathisia With Concurrent Hyponatremia: A Case Report](https://news.google.com/rss/articles/CBMirwFBVV95cUxPT1Q5SmlidWw5ZktCemFhMktKaHZSMk5pNlItZnhRN1Z2MzZCUzNCcWtwRlFsUEpjQWNSdnY5R1YwLVZyVXBMZTdhazR2OS02eEFKcTBCX3lLXzNXek1Fbmlxc2EtYW44Q0tyRGc0N01TU19GQkI2MlpCMHJkYW1zSldweXg4aUFJaWpUSVFHa04xRlVxOXBfVHV5Nms4LWVPcmozVmllczZpSm9PZldv?oc=5)
+
+2026-12-29 <span class="news-drug-tag">Sertraline</span>
+
+<span class="news-basis">Link: “sertraline” → the news mentions this drug</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMirwFBVV95cUxPT1Q5SmlidWw5ZktCemFhMktKaHZSMk5pNlItZnhRN1Z2MzZCUzNCcWtwRlFsUEpjQWNSdnY5R1YwLVZyVXBMZTdhazR2OS02eEFKcTBCX3lLXzNXek1Fbmlxc2EtYW44Q0tyRGc0N01TU19GQkI2MlpCMHJkYW1zSldweXg4aUFJaWpUSVFHa04xRlVxOXBfVHV5Nms4LWVPcmozVmllczZpSm9PZldv?oc=5)
+
+---
 
 ### [Schizoid (1980)](https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRjhCdTFTOHhUN1hFVkZ6Wk9aODR4UkxRNU1aMHY2ZEF6b29faEJUVGxCZWpFQjA2UWFFdlVvaVdCTzdvVG9CczBRSHVNb3A5U3JxMjAtcmpvZkl1UnNNZFpmS3JWTE5EdnZwMU1R?oc=5)
 
