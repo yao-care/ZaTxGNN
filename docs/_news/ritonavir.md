@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ritonavir. 3 predicted indications."
 permalink: /news/ritonavir/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-29
 ---
 
 # Ritonavir News
@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Ritonavir with the latest he
 </div>
 
 ## Related News (50)
+
+### [STI Rates Rise Faster Than Population Aging Among Older Adults, Raising HIV/AIDS and Genital Wart Risks](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5)
+
+---
 
 ### [Advanced Human Immunodeficiency Virus Infection Presenting With Subacute Behavioral and Cognitive Decline](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMXZ6SEJ0RkhlZDRKZWptZW9WRjVubGVMYVJOSFZPYkJfcmhWYWQ5V0lRYlBUZ01RTHlvdmc0SDV2MG9ZNDlkRWtTLXpnNktNalJBZTFOU09NdkowRllJSW9laXFrLWtHVHY4MmhpWVRpZl8td3k2dmthSEdKTUk0eXF4MTR2SUd5ckJId0VTbHFQcVFTc2wyZUxMaGwzUEpVcEQ0RWMzSUNVZGlfdUpzVlNJWWJ4WDFna1B2QkNjb0pZU1BYeTVKYlJMZ3VWejBNWGVrcHdsWExiRnFj?oc=5)
 
@@ -534,16 +544,6 @@ Source: [Facebook](https://news.google.com/rss/articles/CBMi3wFBVV95cUxONU5BZUo2
 <span class="news-basis">Link: “AIDS” → original (approved) indication</span>
 
 Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMixgFBVV95cUxPdW4zV1JNUnJvRW9GYWxxTzNQZ3QzSlAxM3ZKWWZpa3ZYdmRNaEx0bllKZU9USXFEdFBZVXVBMTlkUmlhRFlzdm1MSjZLLVlHVU5hWFhkNFIzVXNteVVCWlBIWEV5emp2V09wWS1vSUdPQklTWDVZMEstQWQ4T2IzZ0EzY3g3OUsyTW81N19jeS1QZFFNbjZQWW1FRkRwdWFFd0FlUzR0VEh3Y3VFLTZfc1YtYjJyRTE4OWJnTnV3aThyYXJDZWc?oc=5)
-
----
-
-### [AIDS Commission urges youth to prioritise HIV prevention and testing - Ghana News Agency](https://news.google.com/rss/articles/CBMinAFBVV95cUxNcnljWFU3bVYtNTRIbDJfQlJSazM4SnBLMjBFT1VHQlZYMmFYWk5YSWZlMjNnanE5eHN5UnFDa0FiNWUtY045ZHhERlltSnFjLTltN0dVQVVibkYtQ2RLNnp0QzdJWko4SGpvbE9LVHJxUWVyYjdlTHNxbjBiT2k5elJIQ25qVGpLcnZEcGdBYWZtT2t4U0swTUd0V2Y?oc=5)
-
-2026-12-04 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
-
-Source: [Ghana News Agency](https://news.google.com/rss/articles/CBMinAFBVV95cUxNcnljWFU3bVYtNTRIbDJfQlJSazM4SnBLMjBFT1VHQlZYMmFYWk5YSWZlMjNnanE5eHN5UnFDa0FiNWUtY045ZHhERlltSnFjLTltN0dVQVVibkYtQ2RLNnp0QzdJWko4SGpvbE9LVHJxUWVyYjdlTHNxbjBiT2k5elJIQ25qVGpLcnZEcGdBYWZtT2t4U0swTUd0V2Y?oc=5)
 
 ---
 

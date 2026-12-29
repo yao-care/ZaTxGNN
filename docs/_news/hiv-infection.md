@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "human immunodeficiency virus (HIV infection) News"
+title: "AIDS (HIV infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about human immunodeficiency virus (HIV infection). 29 articles, 13 related drugs."
+description: "Health news about AIDS (HIV infection). 30 articles, 13 related drugs."
 permalink: /news/hiv-infection/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
-# human immunodeficiency virus (HIV infection) News
+# AIDS (HIV infection) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about human immunodeficiency virus (HIV infection)?">
-<strong>human immunodeficiency virus (HIV infection)</strong> currently has <strong>29 news articles</strong> and 13 related drugs.
+<p class="key-answer" data-question="What news is there about AIDS (HIV infection)?">
+<strong>AIDS (HIV infection)</strong> currently has <strong>30 news articles</strong> and 13 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “human immunodeficiency virus” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “AIDS” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -41,7 +41,15 @@ This page brings together the latest health news about “human immunodeficiency
 </ul>
 </div>
 
-## Related News (29)
+## Related News (30)
+
+### [STI Rates Rise Faster Than Population Aging Among Older Adults, Raising HIV/AIDS and Genital Wart Risks](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5)
+
+2026-12-29
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5)
+
+---
 
 ### [Advanced Human Immunodeficiency Virus Infection Presenting With Subacute Behavioral and Cognitive Decline](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMXZ6SEJ0RkhlZDRKZWptZW9WRjVubGVMYVJOSFZPYkJfcmhWYWQ5V0lRYlBUZ01RTHlvdmc0SDV2MG9ZNDlkRWtTLXpnNktNalJBZTFOU09NdkowRllJSW9laXFrLWtHVHY4MmhpWVRpZl8td3k2dmthSEdKTUk0eXF4MTR2SUd5ckJId0VTbHFQcVFTc2wyZUxMaGwzUEpVcEQ0RWMzSUNVZGlfdUpzVlNJWWJ4WDFna1B2QkNjb0pZU1BYeTVKYlJMZ3VWejBNWGVrcHdsWExiRnFj?oc=5)
 

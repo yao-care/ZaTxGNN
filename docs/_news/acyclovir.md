@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Acyclovir. 10 predicted indications."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Acyclovir News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Acyclovir with the latest he
 </div>
 
 ## Related News (50)
+
+### [STI Rates Rise Faster Than Population Aging Among Older Adults, Raising HIV/AIDS and Genital Wart Risks](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">wart</span>
+
+<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5)
+
+---
 
 ### [The death of a 6-year-old girl from chickenpox in Sharya has become a topic of federal airwaves](https://news.google.com/rss/articles/CBMirwFBVV95cUxPVHhYTHpRQVQxRkQ4ZXNhMnVmb3FLV2JWTmlFUHQtSjVEOHdWMWZvakZhcEFYTWtUQmtWVWdCOTBOdlhWWnFHWkVGTW92cjBkT01Mck5EOTdDUGFsbGx0RDkycGVMY0hVek5ZMzJSTV9ZXzNEa1pkeEhZZllaNENIYjNPQ1dJa2EyR3ZoaFAtUWVrOXBKSllsR3dfTE5rRFRiVm83LVZpblE1SU9HX2Uw?oc=5)
 
@@ -531,16 +541,6 @@ Source: [The Gazette • Western University's Newspaper](https://news.google.com
 <span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYjJKdGx3RnM1VzVDSk4yZ2Y0SnBpX1FHZjdiVWI1ckxGZS1tNzN4TWlZOUgyekZqMUdvZUJodm9hSGJuSkxyWDAyVlRPUllNM3REZHc4UWJ3c3pkdkw3NVk5eDM2Vi0xdmJFd201RV9EalFlV3lBYWd3WklxN0FQalRYNzU3ZnpQSnZOUkpoelpBeGNEWnc?oc=5)
-
----
-
-### [Tiny Soil Microbes Offer Hope for Potato Wart Control](https://news.google.com/rss/articles/CBMioAFBVV95cUxOYlZLSElIdkJfVm92clVNN2t2NnFfUVFIRU9mZFkyVVJQZ016dk5lTnFMaEtUYjJxczNPWUlsLTRiTHZ0Q2tqeGk4SEl5LWZTVFpVQlFWSHN1WlQ3blI5bEF0ZVVqYTRVdmZaOENHRFR4cTZJWi0yOXpYMGI0dWxVaDdpUHI3bFdZSHNERl9lRlhER0ZoaXlaUDgxeXp5YzBL?oc=5)
-
-2026-12-11 <span class="news-indication-tag">wart</span>
-
-<span class="news-basis">Link: “wart” → predicted indication “common wart” (L5)</span>
-
-Source: [Farms.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxOYlZLSElIdkJfVm92clVNN2t2NnFfUVFIRU9mZFkyVVJQZ016dk5lTnFMaEtUYjJxczNPWUlsLTRiTHZ0Q2tqeGk4SEl5LWZTVFpVQlFWSHN1WlQ3blI5bEF0ZVVqYTRVdmZaOENHRFR4cTZJWi0yOXpYMGI0dWxVaDdpUHI3bFdZSHNERl9lRlhER0ZoaXlaUDgxeXp5YzBL?oc=5)
 
 ---
 

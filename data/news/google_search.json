@@ -1,7 +1,7 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-29T13:03:27.236580+00:00",
-  "count": 86,
+  "fetched_at": "2026-12-29T13:37:11.588889+00:00",
+  "count": 96,
   "queries": [
     "duodenogastric reflux",
     "dyspepsia",
@@ -64,7 +64,7 @@
     "giant papillary conjunctivitis",
     "gingival recession"
   ],
-  "failed": 2,
+  "failed": 0,
   "news": [
     {
       "id": "7a214b261130",
@@ -145,19 +145,6 @@
       "query": "ear infection"
     },
     {
-      "id": "909401f3210d",
-      "title": "Doctors said it was earwax – days before my 40th, the real cause left my face PARALYSED - What's The Jam",
-      "published": "2026-12-29T09:19:46+00:00",
-      "summary": "Doctors said it was earwax – days before my 40th, the real cause left my face PARALYSED&nbsp;&nbsp;What's The Jam",
-      "sources": [
-        {
-          "name": "What's The Jam",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OS2M1X2FoYXBvY2taeF9vZEVHMjhHdlRERVg3cUhMb0hYX1dTejFUaFRHVVhnRjB1LU5rLTFnR2l1bzhCU0ZMbkE3cUQ4Y0JVM0lGYi1tVkV1R0Z5aXdMNDlJX0RhUno2a0t2Z3c0LXlqdU0waWtRSmpR0gF6QVVfeXFMT05LYzVfYWhhcG9ja1p4X29kRUcyOEd2VERFWDdxSExvSFhfV1N6MVRoVEdVWGdGMHUtTmstMWdHaXVvOEJTRkxuQTdxRDhjQlUzSUZiLW1WRXVHRnlpd0w0OUlfRGFSejZrS3ZndzQteWp1TTBpa1FKalE?oc=5"
-        }
-      ],
-      "query": "ear infection"
-    },
-    {
       "id": "83b317e0d0ad",
       "title": "A Close-Up Look at an Infected Ear Piercing - NewsBreak: Local News & Alerts",
       "published": "2026-12-27T22:45:13+00:00",
@@ -179,6 +166,19 @@
         {
           "name": "The Sun",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbEF3UDNmOE5xb0FzM0d2aW1WODRtNlVuSWFpcUFGYm4xendER1c0azFYMXFpR2NiQlBsRUpzbUJGRXB3SV82aVBvVjVUNG9LbXRNMVJHZzY3YWRRb2dJNXU0TlVBcEE2dGphdVhVck0zdUJwSnRnUzQwTG1NWmZIQzl2TVVjal83bDJEcS1wX2trS1pD?oc=5"
+        }
+      ],
+      "query": "ear infection"
+    },
+    {
+      "id": "250d097a655c",
+      "title": "Illinois Parents Suspected An Ear Infection In Crying Baby. X-Rays Led To Daycare Worker’s Arrest - NewsBreak: Local News & Alerts",
+      "published": "2026-12-26T23:24:59+00:00",
+      "summary": "Illinois Parents Suspected An Ear Infection In Crying Baby. X-Rays Led To Daycare Worker’s Arrest&nbsp;&nbsp;NewsBreak: Local News & Alerts",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQ19vZlhJeWlqNElWamo2UWhMWmNPRHZpZmF6SVBGbkMyaElQdEV5RnRUaVBSSjNRUll5RXNQTXhtLXFOc2Nubkx6dWlOT09QajF3dWlEbnE3SW5aSzd0SEQybGViNjk5UlVwVTRkZEhHSTVUcy1qMVp6eEZrM05EZ29hb21nZk5NSkx0OGwzOVA3WkxVR0RSU0hSQTk5QUhPM0cwRXB2ZUhzLVViSHRQTUdpalpGWDQ5N1NGLTRQMUdhT2l0c3o3dEtiZjR3RlhQa1lEV2RCVlVJdHprdlJDREJBMHFOTVB6dTJEVDM1MDY?oc=5"
         }
       ],
       "query": "ear infection"
@@ -886,19 +886,6 @@
       "query": "fibromyalgia"
     },
     {
-      "id": "554bca05ded9",
-      "title": "symbol__ Stock Quote Price and Forecast - CNN",
-      "published": "2026-12-28T06:47:51+00:00",
-      "summary": "symbol__ Stock Quote Price and Forecast&nbsp;&nbsp;CNN",
-      "sources": [
-        {
-          "name": "CNN",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xYUdIdXc0dHRwdnBSLUk2VVRyaUxhVmRsQ09lTUJkclNsTXVXOEp0VnJIQnNEQXAtdHo0aUloeWoyZC1XSVZQZkFKSWtuc3kw?oc=5"
-        }
-      ],
-      "query": "fibromyalgia"
-    },
-    {
       "id": "cf16bd4bff66",
       "title": "Aching All Over Each Morning? It May Be Fibromyalgia, Not a Winter Cold - Seoul Economic Daily",
       "published": "2026-12-27T00:41:09+00:00",
@@ -920,6 +907,19 @@
         {
           "name": "NewsBreak: Local News & Alerts",
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU25YYWFraHVidHV5YnNyX2l1c2JLX1hWQUpDdjFfYjBEQ2tlYTN1Ulcxd3NJdlJQdmN4WjktTnpWN2h2dXUyREItVE5FWVYtT3BEamhyNk05QzVIMFNSNUwxUnNLOEQ5d0UwVjdvOENxTVpRSC1JWFpYYVdBYjh1VWgxSnRHdi1IWFdvV0hLS0NjUEVrdmg0?oc=5"
+        }
+      ],
+      "query": "fibromyalgia"
+    },
+    {
+      "id": "e3beb1767644",
+      "title": "Low-Dose Naltrexone Being Studied as Treatment for Long COVID - Pain News Network",
+      "published": "2026-12-26T15:21:21+00:00",
+      "summary": "Low-Dose Naltrexone Being Studied as Treatment for Long COVID&nbsp;&nbsp;Pain News Network",
+      "sources": [
+        {
+          "name": "Pain News Network",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDlVeUFpeE5ZaHJLVU1UUzBZOXo5M1MtMl95M3dDNjA5eUVWckstLXl0d3VrbTcyaFVDaHNfRlVGd3cwRHU3ck5CVnlLMVZxcmZ0Nm5xZFUxWV9vZmRoNW9MalNWeW9VakRQZWt1MDlVbnA0T2ZxY0xfdGswdUtPTlNXQng4QmdmTEdESl9sV0xaQnFmZTIyS2VVTFpNZllUYjltYk9GeVpSTGs2b0hXWWlB?oc=5"
         }
       ],
       "query": "fibromyalgia"
@@ -1170,6 +1170,136 @@
         }
       ],
       "query": "generalized anxiety"
+    },
+    {
+      "id": "024a45d7e4b5",
+      "title": "Human papillomavirus prevention and action in the pharmacy - PharmacyToday.co.nz",
+      "published": "2026-12-29T02:08:13+00:00",
+      "summary": "Human papillomavirus prevention and action in the pharmacy&nbsp;&nbsp;PharmacyToday.co.nz",
+      "sources": [
+        {
+          "name": "PharmacyToday.co.nz",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORm44WFJxa3BUU3VwVXVMTDJhVXgyMTZrOVhiRlpOYlo0OHA4YWp0VmlYWFQ5dEdwUThNNjhwUW9aT2dpRUpJR3MyYlloTGRCaWQ2TWVvNTFkeEVJMUZFTjVnWS1lVGh1ekJuOHJtd2E5MVIxTHFYX3kxVUhlQXJmTW9QOGs5NjI5SzE1ZGVPc2xtNDlUYWp3bWYtQ2pvekdMYVVldjBNZlVkUFBSNXB1d2syX3hnalJJ?oc=5"
+        }
+      ],
+      "query": "genital warts"
+    },
+    {
+      "id": "e83017a27131",
+      "title": "STI Rates Rise Faster Than Population Aging Among Older Adults, Raising HIV/AIDS and Genital Wart Risks - 헬스조선",
+      "published": "2026-12-29T02:03:48+00:00",
+      "summary": "STI Rates Rise Faster Than Population Aging Among Older Adults, Raising HIV/AIDS and Genital Wart Risks&nbsp;&nbsp;헬스조선",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5"
+        }
+      ],
+      "query": "genital warts"
+    },
+    {
+      "id": "eda553b2bfe6",
+      "title": "HPV causes cancer in both men and women, many parents are still subjective - Laodong.vn",
+      "published": "2026-12-28T09:16:04+00:00",
+      "summary": "HPV causes cancer in both men and women, many parents are still subjective&nbsp;&nbsp;Laodong.vn",
+      "sources": [
+        {
+          "name": "Laodong.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV3g3RTRVZWRZS25ZUTN2RWF4c1NXMjVpQTZUWlAzYW94U0RORldwekpvUjJWTFNEMnYxUzRuTnFJUWVkMG5wUHY5dWJOZ2hmV1hrYzEtYTFHVFRZMXFOYnJYU2dWdjlTb1Rxb2YxZmhMNzEtb19lSHJUUFpLYW1QaE5rWTVXM3RRZm56RkVCRFRoV3VoMWdhNV8tdnVzUmw0TW9n?oc=5"
+        }
+      ],
+      "query": "genital warts"
+    },
+    {
+      "id": "7191911655eb",
+      "title": "Mobile cervical screening hub to visit four sites - BBC",
+      "published": "2026-12-28T07:11:04+00:00",
+      "summary": "Mobile cervical screening hub to visit four sites&nbsp;&nbsp;BBC",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53dGlBOU9yUmZvaU80MUlaSkVzM2F0LVhhZzVUeWVJdTlWRHhIVnp5U3JvTTl6TF8xTk1vNGtGcHpXbzFaN0gtcDI5a0NqRW94NjQ3TVh0MDZiVHc?oc=5"
+        }
+      ],
+      "query": "genital warts"
+    },
+    {
+      "id": "09b4c692b354",
+      "title": "OSAD and a group of Vietnamese KOLs check in at the health and wellness space at Tomorrowland. - Vietnam.vn",
+      "published": "2026-12-27T15:37:58+00:00",
+      "summary": "OSAD and a group of Vietnamese KOLs check in at the health and wellness space at Tomorrowland.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTDVvdjBYTUtQWm9kWkVGR3ljLUFoS2ZkZm1SY0h6aENMTTlaTUwwWTBfTWhsUHB0b005NUFOWURkbWxORFFhUnl5cmk0aFM4eU5tVEJ3a05UVXJvQXRfOXBHZ3lKbTBwOGhzZVhOQXVna1Mxc0RhakpwV3RwLU9OOFZOUWNrejZXc2hVS2lwMllBbFhwNVd2c3h3?oc=5"
+        }
+      ],
+      "query": "genital warts"
+    },
+    {
+      "id": "fe6ca471b37a",
+      "title": "What's inside the Tuk Tuk that made OSAD and Gen Z flock to check in at Tomorrowland? - Vietnam.vn",
+      "published": "2026-12-25T15:42:55+00:00",
+      "summary": "What's inside the Tuk Tuk that made OSAD and Gen Z flock to check in at Tomorrowland?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc0Uxd2NlaVBfeTBEci1fUlliX0pDdFNoeDNSRlJqbk05SVgwY0dZVk8tYi1HRTkwMFowYnNZNXhkR0dHTEhjU0RfNmFFVU9uMV9CRWRKWk5kS25OdE9QWDEzQmU5STFrb3psbDJmY0ItWF9TdWFBck82aEFjSHF4NGFYRWY3UXpRbVZ3Z0dlOUpnWllmZWRONWhoaEZ6MmltZ1E5M0kzRzY1WVhBWW1v?oc=5"
+        }
+      ],
+      "query": "genital warts"
+    },
+    {
+      "id": "3c4b23dd0979",
+      "title": "Human Papillomavirus (HPV) is widely known for its connection with cervical cancer, but its health impact goes far - theopenpress.in",
+      "published": "2026-12-24T06:45:00+00:00",
+      "summary": "Human Papillomavirus (HPV) is widely known for its connection with cervical cancer, but its health impact goes far&nbsp;&nbsp;theopenpress.in",
+      "sources": [
+        {
+          "name": "theopenpress.in",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZVU5M2lMdk1QMHhyQTMxVnZuMS02b21ERDVvaEd3Yjd3VFJGanVEMm5UYkQtRmk3Z0ZVNmhySzhmNEJHVEg3VXQ2d2NBd0ZFX0lpSkk5eFRFYXJ3OW1ieGhna3Z5NERabmlxOEtXOWpoNkVfRENZMHoyRUlOVG1QQUhMalhvZ01FdzBXbkZvM1BucXZq?oc=5"
+        }
+      ],
+      "query": "genital warts"
+    },
+    {
+      "id": "0cc4bad26f54",
+      "title": "HPV isn’t just a cervical cancer virus: Doctors explain what else the virus can affect - The Times of India",
+      "published": "2026-12-24T05:08:00+00:00",
+      "summary": "HPV isn’t just a cervical cancer virus: Doctors explain what else the virus can affect&nbsp;&nbsp;The Times of India",
+      "sources": [
+        {
+          "name": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPLU1oZlNZZHVwNXMyZDB1eHVNMHhTMzFLanFjTmZZalJTUmtEWVgyenhIVDJhaWVrZ3gwMDU0RUNfM3lpdHN1ZFN3YXpudVZBVi1jaFRkSmJYR09CMTZyWTdCVmNfc1AtS1M3RXIxNE0teDRPRkZYczd6WHltWnVpNG91WGtJZDhyaHJELTJWVDNwM2FQSXVtOWpxVEJGTGxtazY0R3RyWmlIanVrSDBVLXRsTThLTUJFaGdhb21tem5BQjBQVVhwcnFYN1ZxVzBDQWlMVXBIM3RwN3JxRWdSNDR3NUpfaFlY?oc=5"
+        }
+      ],
+      "query": "genital warts"
+    },
+    {
+      "id": "79cb691800c6",
+      "title": "Study finds just two doses of HPV vaccine offer sufficient protection for women - The Independent",
+      "published": "2026-12-24T04:31:00+00:00",
+      "summary": "Study finds just two doses of HPV vaccine offer sufficient protection for women&nbsp;&nbsp;The Independent",
+      "sources": [
+        {
+          "name": "The Independent",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYllfY3NxaS11TXpvY0IyTjdhMlVZQzZQTmZZNGhGRHdJUHVoMVl5cF9VWTlBRVZ5b052Y0pmemRSTHNzdllMZmU0MVVmNjNQcFVveGhYZF85aHVZeVZzbGxXb2ZSaFpHSFV3TGZsMklISFhqeVdvWm45RHY0a0R3cXpIVFdfdmg2SWhBYkl4RQ?oc=5"
+        }
+      ],
+      "query": "genital warts"
+    },
+    {
+      "id": "f19aee30729b",
+      "title": "Woman accuses ex-husband of infecting her with HPV and secretly filming sex, loses S$32k lawsuit - Stomp Singapore",
+      "published": "2026-12-23T04:19:28+00:00",
+      "summary": "Woman accuses ex-husband of infecting her with HPV and secretly filming sex, loses S$32k lawsuit&nbsp;&nbsp;Stomp Singapore",
+      "sources": [
+        {
+          "name": "Stomp Singapore",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOUp5TE5kZk9xVGlBdjZsMVljb25Ba0Z0N0VYd2ZQY1FHc1J1eEtkUjVsUVc3MHROcnNsSW1BUzBncjhRdGc4VkNERlJoVnA3Si11U1ZvcWtjekdCenFZMjlWR3k1MFNhZlVYNFZuUHM0TGRyT09tMDl4Qzd2VklqSTNoOW5zSHFfNTJyT3FCaGJzWGFPd0JmYy1GSkFVRjVxa1JYNVVDSTdWMmpuSFVGcEhuLVpveUV3UXFWZg?oc=5"
+        }
+      ],
+      "query": "genital warts"
     },
     {
       "id": "90011f55546f",

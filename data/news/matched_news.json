@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-29T13:08:21.252589+00:00",
-  "total_count": 2500,
-  "matched_count": 2431,
+  "last_updated": "2026-12-29T13:42:03.771177+00:00",
+  "total_count": 2507,
+  "matched_count": 2432,
   "news": [
     {
       "id": "90011f55546f",
@@ -90,19 +90,6 @@
       "matched_keywords": []
     },
     {
-      "id": "909401f3210d",
-      "title": "Doctors said it was earwax – days before my 40th, the real cause left my face PARALYSED - What's The Jam",
-      "published": "2026-12-29T09:19:46+00:00",
-      "summary": "Doctors said it was earwax – days before my 40th, the real cause left my face PARALYSED&nbsp;&nbsp;What's The Jam",
-      "sources": [
-        {
-          "name": "What's The Jam",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OS2M1X2FoYXBvY2taeF9vZEVHMjhHdlRERVg3cUhMb0hYX1dTejFUaFRHVVhnRjB1LU5rLTFnR2l1bzhCU0ZMbkE3cUQ4Y0JVM0lGYi1tVkV1R0Z5aXdMNDlJX0RhUno2a0t2Z3c0LXlqdU0waWtRSmpR0gF6QVVfeXFMT05LYzVfYWhhcG9ja1p4X29kRUcyOEd2VERFWDdxSExvSFhfV1N6MVRoVEdVWGdGMHUtTmstMWdHaXVvOEJTRkxuQTdxRDhjQlUzSUZiLW1WRXVHRnlpd0w0OUlfRGFSejZrS3ZndzQteWp1TTBpa1FKalE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "fed68def1b24",
       "title": "Do You Know the Four Ms of COPD?",
       "published": "2026-12-29T04:31:01+00:00",
@@ -131,6 +118,43 @@
           "type": "indication",
           "name": "depression",
           "keyword": "depression"
+        }
+      ]
+    },
+    {
+      "id": "024a45d7e4b5",
+      "title": "Human papillomavirus prevention and action in the pharmacy",
+      "published": "2026-12-29T02:08:13+00:00",
+      "summary": "Human papillomavirus prevention and action in the pharmacy&nbsp;&nbsp;PharmacyToday.co.nz",
+      "sources": [
+        {
+          "name": "PharmacyToday.co.nz",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORm44WFJxa3BUU3VwVXVMTDJhVXgyMTZrOVhiRlpOYlo0OHA4YWp0VmlYWFQ5dEdwUThNNjhwUW9aT2dpRUpJR3MyYlloTGRCaWQ2TWVvNTFkeEVJMUZFTjVnWS1lVGh1ekJuOHJtd2E5MVIxTHFYX3kxVUhlQXJmTW9QOGs5NjI5SzE1ZGVPc2xtNDlUYWp3bWYtQ2pvekdMYVVldjBNZlVkUFBSNXB1d2syX3hnalJJ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e83017a27131",
+      "title": "STI Rates Rise Faster Than Population Aging Among Older Adults, Raising HIV/AIDS and Genital Wart Risks",
+      "published": "2026-12-29T02:03:48+00:00",
+      "summary": "STI Rates Rise Faster Than Population Aging Among Older Adults, Raising HIV/AIDS and Genital Wart Risks&nbsp;&nbsp;헬스조선",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "HIV infection",
+          "keyword": "AIDS"
+        },
+        {
+          "type": "indication",
+          "name": "common wart",
+          "keyword": "wart"
         }
       ]
     },
@@ -377,6 +401,25 @@
       "matched_keywords": []
     },
     {
+      "id": "eda553b2bfe6",
+      "title": "HPV causes cancer in both men and women, many parents are still subjective",
+      "published": "2026-12-28T09:16:04+00:00",
+      "summary": "HPV causes cancer in both men and women, many parents are still subjective&nbsp;&nbsp;Laodong.vn",
+      "sources": [
+        {
+          "name": "Laodong.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV3g3RTRVZWRZS25ZUTN2RWF4c1NXMjVpQTZUWlAzYW94U0RORldwekpvUjJWTFNEMnYxUzRuTnFJUWVkMG5wUHY5dWJOZ2hmV1hrYzEtYTFHVFRZMXFOYnJYU2dWdjlTb1Rxb2YxZmhMNzEtb19lSHJUUFpLYW1QaE5rWTVXM3RRZm56RkVCRFRoV3VoMWdhNV8tdnVzUmw0TW9n?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer"
+        }
+      ]
+    },
+    {
       "id": "cf45954c2660",
       "title": "When Your Body Says Stop, She Listens - City Lifestyle",
       "published": "2026-12-28T08:05:18+00:00",
@@ -390,14 +433,14 @@
       "matched_keywords": []
     },
     {
-      "id": "554bca05ded9",
-      "title": "symbol__ Stock Quote Price and Forecast",
-      "published": "2026-12-28T06:47:51+00:00",
-      "summary": "symbol__ Stock Quote Price and Forecast&nbsp;&nbsp;CNN",
+      "id": "7191911655eb",
+      "title": "Mobile cervical screening hub to visit four sites",
+      "published": "2026-12-28T07:11:04+00:00",
+      "summary": "Mobile cervical screening hub to visit four sites&nbsp;&nbsp;BBC",
       "sources": [
         {
-          "name": "CNN",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xYUdIdXc0dHRwdnBSLUk2VVRyaUxhVmRsQ09lTUJkclNsTXVXOEp0VnJIQnNEQXAtdHo0aUloeWoyZC1XSVZQZkFKSWtuc3kw?oc=5"
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53dGlBOU9yUmZvaU80MUlaSkVzM2F0LVhhZzVUeWVJdTlWRHhIVnp5U3JvTTl6TF8xTk1vNGtGcHpXbzFaN0gtcDI5a0NqRW94NjQ3TVh0MDZiVHc?oc=5"
         }
       ],
       "matched_keywords": []
@@ -476,6 +519,19 @@
         {
           "name": "CancerNetwork",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN0Rpbi1uM2lWZThKUkNuRzBySVNSUnZsNm5CTnFkVHA4dXAwSEYteU9WUE93eEZtZ28zMTExT0ZCNl90cVkyM1hSQXkzSnE5TU1VVkViTlhZOG1QUmFsRFNtQWNfeFNLNWU5UWFVSDRfQWlxNlNyNzZRSFM1cFVQdnZSQ2FVX0R1WDdvZi1SYWl5Y1JSYXZISE9YSmktZ1lPUVVDTTZYaEltZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "09b4c692b354",
+      "title": "OSAD and a group of Vietnamese KOLs check in at the health and wellness space at Tomorrowland.",
+      "published": "2026-12-27T15:37:58+00:00",
+      "summary": "OSAD and a group of Vietnamese KOLs check in at the health and wellness space at Tomorrowland.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTDVvdjBYTUtQWm9kWkVGR3ljLUFoS2ZkZm1SY0h6aENMTTlaTUwwWTBfTWhsUHB0b005NUFOWURkbWxORFFhUnl5cmk0aFM4eU5tVEJ3a05UVXJvQXRfOXBHZ3lKbTBwOGhzZVhOQXVna1Mxc0RhakpwV3RwLU9OOFZOUWNrejZXc2hVS2lwMllBbFhwNVd2c3h3?oc=5"
         }
       ],
       "matched_keywords": []
@@ -571,6 +627,19 @@
       ]
     },
     {
+      "id": "250d097a655c",
+      "title": "Illinois Parents Suspected An Ear Infection In Crying Baby. X-Rays Led To Daycare Worker’s Arrest - NewsBreak: Local News & Alerts",
+      "published": "2026-12-26T23:24:59+00:00",
+      "summary": "Illinois Parents Suspected An Ear Infection In Crying Baby. X-Rays Led To Daycare Worker’s Arrest&nbsp;&nbsp;NewsBreak: Local News & Alerts",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQ19vZlhJeWlqNElWamo2UWhMWmNPRHZpZmF6SVBGbkMyaElQdEV5RnRUaVBSSjNRUll5RXNQTXhtLXFOc2Nubkx6dWlOT09QajF3dWlEbnE3SW5aSzd0SEQybGViNjk5UlVwVTRkZEhHSTVUcy1qMVp6eEZrM05EZ29hb21nZk5NSkx0OGwzOVA3WkxVR0RSU0hSQTk5QUhPM0cwRXB2ZUhzLVViSHRQTUdpalpGWDQ5N1NGLTRQMUdhT2l0c3o3dEtiZjR3RlhQa1lEV2RCVlVJdHprdlJDREJBMHFOTVB6dTJEVDM1MDY?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "64b6f99a6d59",
       "title": "Coming soon: Sullivan events - NewsBreak: Local News & Alerts",
       "published": "2026-12-26T23:12:28+00:00",
@@ -631,6 +700,19 @@
         {
           "name": "Mad In America",
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSkpaeTQxWFRMck45eU1iNXRXb3h1SzRkdmZ0RWNMdkZ4X2NUNHQyMEdENFF3VmtJQ0pnWlREeU80OHdDd2NITWF0MU14ZnljRlhmRUVjS1ZhS09zWEJ2amlha0VRS1pmNmxVeWpVUmFHYkhjQ1d1QzZCclM5bDIwSHNQWVZMXzBZeXpxZWdVbw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e3beb1767644",
+      "title": "Low-Dose Naltrexone Being Studied as Treatment for Long COVID - Pain News Network",
+      "published": "2026-12-26T15:21:21+00:00",
+      "summary": "Low-Dose Naltrexone Being Studied as Treatment for Long COVID&nbsp;&nbsp;Pain News Network",
+      "sources": [
+        {
+          "name": "Pain News Network",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDlVeUFpeE5ZaHJLVU1UUzBZOXo5M1MtMl95M3dDNjA5eUVWckstLXl0d3VrbTcyaFVDaHNfRlVGd3cwRHU3ck5CVnlLMVZxcmZ0Nm5xZFUxWV9vZmRoNW9MalNWeW9VakRQZWt1MDlVbnA0T2ZxY0xfdGswdUtPTlNXQng4QmdmTEdESl9sV0xaQnFmZTIyS2VVTFpNZllUYjltYk9GeVpSTGs2b0hXWWlB?oc=5"
         }
       ],
       "matched_keywords": []
@@ -762,6 +844,19 @@
         {
           "name": "Cureus",
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNFNsRHhNaUdsQkRqU3VZa3k0RG4yUzVsNUN6TklYbFd6VVgyb1pWbmZSRFJ5Vlh6bVlKZE5HdGtCN3h2c3hKcmdjc1Z1TWVfQmVMbHRONmZDZVRhb3E2UkJRNVdMRXh5VlhmY09HbkFrQU1fd04yaTRPam1XVlVLc2dqZEhTTV8xSk5Ca2x2X0RLdWtWbVRZckhMV00xbkRyLUFLOHdlNU14WnNwTG0zNWQ4UU9SaTJrUWdJ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "fe6ca471b37a",
+      "title": "What's inside the Tuk Tuk that made OSAD and Gen Z flock to check in at Tomorrowland?",
+      "published": "2026-12-25T15:42:55+00:00",
+      "summary": "What's inside the Tuk Tuk that made OSAD and Gen Z flock to check in at Tomorrowland?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc0Uxd2NlaVBfeTBEci1fUlliX0pDdFNoeDNSRlJqbk05SVgwY0dZVk8tYi1HRTkwMFowYnNZNXhkR0dHTEhjU0RfNmFFVU9uMV9CRWRKWk5kS25OdE9QWDEzQmU5STFrb3psbDJmY0ItWF9TdWFBck82aEFjSHF4NGFYRWY3UXpRbVZ3Z0dlOUpnWllmZWRONWhoaEZ6MmltZ1E5M0kzRzY1WVhBWW1v?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1028,6 +1123,25 @@
       ]
     },
     {
+      "id": "3c4b23dd0979",
+      "title": "Human Papillomavirus (HPV) is widely known for its connection with cervical cancer, but its health impact goes far",
+      "published": "2026-12-24T06:45:00+00:00",
+      "summary": "Human Papillomavirus (HPV) is widely known for its connection with cervical cancer, but its health impact goes far&nbsp;&nbsp;theopenpress.in",
+      "sources": [
+        {
+          "name": "theopenpress.in",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZVU5M2lMdk1QMHhyQTMxVnZuMS02b21ERDVvaEd3Yjd3VFJGanVEMm5UYkQtRmk3Z0ZVNmhySzhmNEJHVEg3VXQ2d2NBd0ZFX0lpSkk5eFRFYXJ3OW1ieGhna3Z5NERabmlxOEtXOWpoNkVfRENZMHoyRUlOVG1QQUhMalhvZ01FdzBXbkZvM1BucXZq?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer"
+        }
+      ]
+    },
+    {
       "id": "efec8003e779",
       "title": "xl American bully and German shepherd ... easy on my girl she had an ear infection #puppylove - NewsBreak: Local News & Alerts",
       "published": "2026-12-24T05:36:24+00:00",
@@ -1041,6 +1155,25 @@
       "matched_keywords": []
     },
     {
+      "id": "0cc4bad26f54",
+      "title": "HPV isn’t just a cervical cancer virus: Doctors explain what else the virus can affect - The Times of India",
+      "published": "2026-12-24T05:08:00+00:00",
+      "summary": "HPV isn’t just a cervical cancer virus: Doctors explain what else the virus can affect&nbsp;&nbsp;The Times of India",
+      "sources": [
+        {
+          "name": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPLU1oZlNZZHVwNXMyZDB1eHVNMHhTMzFLanFjTmZZalJTUmtEWVgyenhIVDJhaWVrZ3gwMDU0RUNfM3lpdHN1ZFN3YXpudVZBVi1jaFRkSmJYR09CMTZyWTdCVmNfc1AtS1M3RXIxNE0teDRPRkZYczd6WHltWnVpNG91WGtJZDhyaHJELTJWVDNwM2FQSXVtOWpxVEJGTGxtazY0R3RyWmlIanVrSDBVLXRsTThLTUJFaGdhb21tem5BQjBQVVhwcnFYN1ZxVzBDQWlMVXBIM3RwN3JxRWdSNDR3NUpfaFlY?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer"
+        }
+      ]
+    },
+    {
       "id": "77f6dff45c49",
       "title": "Scots mum unable to walk after spinal surgery reveals devastating rare illness - Daily Record",
       "published": "2026-12-24T04:34:34+00:00",
@@ -1049,6 +1182,19 @@
         {
           "name": "Daily Record",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS0lYV3h6aE1XcjJ3NnZESHpRd01HZUhMdmZaTi1leWEyRjJyLW5PUVlTUXNmTlQ5bkRNdjNSamtucktDU0g5YmdfME9EelBxcGZ1NlI3d2taNFJGMk53cFNLX2JWZFB3QTV2Q2xTcXVySnRUZjhWUTZVc1VNeGRFQm5YRGN3dHhMeDBob3BR0gGTAUFVX3lxTFBZM0lycDVwN05DUWlvS25NSmp3SzVZbmZpTHpubXBTdnVjLVBHSjZmNzhZZ19uUVpkcWJpX0ZZTkg0VG9kcG43VTlpQVN3LWdsMVJhOUVPRlo5UmwyS2daTlh1QmxCUV9XRTZYakFFWk9sUXgwZzFVd21ZWldvQWdkc3R6RkRCbWQ3MF94TzVONFQ5aw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "79cb691800c6",
+      "title": "Study finds just two doses of HPV vaccine offer sufficient protection for women - The Independent",
+      "published": "2026-12-24T04:31:00+00:00",
+      "summary": "Study finds just two doses of HPV vaccine offer sufficient protection for women&nbsp;&nbsp;The Independent",
+      "sources": [
+        {
+          "name": "The Independent",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYllfY3NxaS11TXpvY0IyTjdhMlVZQzZQTmZZNGhGRHdJUHVoMVl5cF9VWTlBRVZ5b052Y0pmemRSTHNzdllMZmU0MVVmNjNQcFVveGhYZF85aHVZeVZzbGxXb2ZSaFpHSFV3TGZsMklISFhqeVdvWm45RHY0a0R3cXpIVFdfdmg2SWhBYkl4RQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1159,6 +1305,19 @@
         {
           "name": "USA Today",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTzk3QnVPREF6bEoxSEt4ZGRaU0xrWWk5T3p1dFlkYm1iNE9fWnZZMTVTdjdSOEVDTXZYbUhYV2dzZmNfSkJfRHp3OGxSZzR4RzZ2T2h3YmtIblFpOTJsUGs2bUgyY0R3ck56QnA1X2t5TEJfWlRxY3pUdWt1ZkhTTjdsdzdUREV3QVUzeFNidEE3eGs4Qk52T0dTWlo0NWJjeUE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f19aee30729b",
+      "title": "Woman accuses ex-husband of infecting her with HPV and secretly filming sex, loses S$32k lawsuit - Stomp Singapore",
+      "published": "2026-12-23T04:19:28+00:00",
+      "summary": "Woman accuses ex-husband of infecting her with HPV and secretly filming sex, loses S$32k lawsuit&nbsp;&nbsp;Stomp Singapore",
+      "sources": [
+        {
+          "name": "Stomp Singapore",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOUp5TE5kZk9xVGlBdjZsMVljb25Ba0Z0N0VYd2ZQY1FHc1J1eEtkUjVsUVc3MHROcnNsSW1BUzBncjhRdGc4VkNERlJoVnA3Si11U1ZvcWtjekdCenFZMjlWR3k1MFNhZlVYNFZuUHM0TGRyT09tMDl4Qzd2VklqSTNoOW5zSHFfNTJyT3FCaGJzWGFPd0JmYy1GSkFVRjVxa1JYNVVDSTdWMmpuSFVGcEhuLVpveUV3UXFWZg?oc=5"
         }
       ],
       "matched_keywords": []
@@ -2983,25 +3142,6 @@
       ]
     },
     {
-      "id": "eda553b2bfe6",
-      "title": "HPV causes cancer in both men and women, many parents are still subjective",
-      "published": "2026-12-28T09:16:04+00:00",
-      "summary": "HPV causes cancer in both men and women, many parents are still subjective&nbsp;&nbsp;Laodong.vn",
-      "sources": [
-        {
-          "name": "Laodong.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV3g3RTRVZWRZS25ZUTN2RWF4c1NXMjVpQTZUWlAzYW94U0RORldwekpvUjJWTFNEMnYxUzRuTnFJUWVkMG5wUHY5dWJOZ2hmV1hrYzEtYTFHVFRZMXFOYnJYU2dWdjlTb1Rxb2YxZmhMNzEtb19lSHJUUFpLYW1QaE5rWTVXM3RRZm56RkVCRFRoV3VoMWdhNV8tdnVzUmw0TW9n?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer"
-        }
-      ]
-    },
-    {
       "id": "e31577f7336a",
       "title": "Fury as DWP hands out Apple Watches and gadgets to ADHD claimants - taxpayer bill 'doubles",
       "published": "2026-12-28T09:06:00+00:00",
@@ -3256,25 +3396,6 @@
           "type": "indication",
           "name": "common wart",
           "keyword": "wart"
-        }
-      ]
-    },
-    {
-      "id": "3c4b23dd0979",
-      "title": "Human Papillomavirus (HPV) is widely known for its connection with cervical cancer, but its health impact goes far",
-      "published": "2026-12-24T06:45:00+00:00",
-      "summary": "Human Papillomavirus (HPV) is widely known for its connection with cervical cancer, but its health impact goes far&nbsp;&nbsp;theopenpress.in",
-      "sources": [
-        {
-          "name": "theopenpress.in",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZVU5M2lMdk1QMHhyQTMxVnZuMS02b21ERDVvaEd3Yjd3VFJGanVEMm5UYkQtRmk3Z0ZVNmhySzhmNEJHVEg3VXQ2d2NBd0ZFX0lpSkk5eFRFYXJ3OW1ieGhna3Z5NERabmlxOEtXOWpoNkVfRENZMHoyRUlOVG1QQUhMalhvZ01FdzBXbkZvM1BucXZq?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer"
         }
       ]
     },
@@ -5470,25 +5591,6 @@
           "type": "indication",
           "name": "anxiety disorder",
           "keyword": "anxiety"
-        }
-      ]
-    },
-    {
-      "id": "0cc4bad26f54",
-      "title": "HPV isn’t just a cervical cancer virus: Doctors explain what else the virus can affect - The Times of India",
-      "published": "2026-12-24T05:08:00+00:00",
-      "summary": "HPV isn’t just a cervical cancer virus: Doctors explain what else the virus can affect&nbsp;&nbsp;The Times of India",
-      "sources": [
-        {
-          "name": "The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPLU1oZlNZZHVwNXMyZDB1eHVNMHhTMzFLanFjTmZZalJTUmtEWVgyenhIVDJhaWVrZ3gwMDU0RUNfM3lpdHN1ZFN3YXpudVZBVi1jaFRkSmJYR09CMTZyWTdCVmNfc1AtS1M3RXIxNE0teDRPRkZYczd6WHltWnVpNG91WGtJZDhyaHJELTJWVDNwM2FQSXVtOWpxVEJGTGxtazY0R3RyWmlIanVrSDBVLXRsTThLTUJFaGdhb21tem5BQjBQVVhwcnFYN1ZxVzBDQWlMVXBIM3RwN3JxRWdSNDR3NUpfaFlY?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer"
         }
       ]
     },
