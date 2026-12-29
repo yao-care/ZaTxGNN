@@ -1,7 +1,867 @@
 {
-  "generated": "2026-12-28T22:37:19.085937+00:00",
-  "count": 2408,
+  "generated": "2026-12-29T04:43:19.676792+00:00",
+  "count": 2428,
   "news": [
+    {
+      "id": "e63b7e8458ee",
+      "title": "Predictive Oncology Inc. Enters Service Order to Pay $40,000,000 Toward Deferred Purchase Price",
+      "published": "2026-12-29T01:08:00+00:00",
+      "sources": [
+        {
+          "name": "Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTmM4ZVNrNjlWMnhtTUQwenFsRWd2SHFOYUNPOHYzVGRWNnZSNGpwWWJIQ3VmaHZYbWZxbGIzTnhnVDktbEx6WVI3Vjk0VmktaG9VOWxrR1JPaFhTX210eTB6bVdSNTVxcTI3NVAzbzNPY1FwM2lGVVZ4cDlnakpad3VWcF9TeENCNXdDUy13T3J3YzFKVUJPWGREcXlIdWppZW1mRXFSMGhRNDNOV3VOalgwMmRBZVgyU0MtQg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncology",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ccec5b163100",
+      "title": "Glaucoma can still damage vision after eye pressure falls. Could semaglutide help?",
+      "published": "2026-12-29T00:01:00+00:00",
+      "sources": [
+        {
+          "name": "News-Medical",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQci1hcWdpdmNmZ0trRWpjUnpmLWVFcHA5WUhkck9UWDhOdUlwd0l3dC00d0dSal9xbzZkUVNCQm9FZW1NcjBTR19jRlU1RW91UDVkNjBiS3dyYWxJR01oSHB3N19odHI5Q2ZXRDEzNGtjcXMyT3dqUlJsX1ZKVExkaVVWZDNxTGctbTdCdnVEOThBTlV4eHluQjk0T2VlWnBmUEhWOFozT0RXZ29XRFRkWWJMMUlLQ0paWDNuRUtLc2xpazlueW5n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "36acf4d23d2f",
+      "title": "Panuch Eiamprapaporn: Beyond HER2 Positivity: The Next Frontier in Precision Oncology",
+      "published": "2026-12-28T20:22:27+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSm5CRGVCSzhMM00zVjRhT0w0cDNNQmY1dlQ0U3RMcE5iQktMbEJ0TDUzeTZhTUVLTDZESUdMMEpSMFN1S3FocmZrb0p0anFQbmFZNzM0cXVIcWdOb251TVhTclZ4TG14RzNSSkRZd2thUlRiRURsakFTejZseTRBdQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncology",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2d14bfb3f54",
+      "title": "One Shot At Relief? Frisco Knee Arthritis Trial Ends Dosing - Dallas Express",
+      "published": "2026-12-28T20:03:30+00:00",
+      "sources": [
+        {
+          "name": "Dallas Express",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdDUzZTFwSVNsaUVJOWwxY1pnVHI3VTU1WmFOSkV1UUVWVjNnb3QwN3l1U1JVQWxZTGM4cThycndlQXUwYk5MTTYyYVZVSy1ncDluOVhRWDBYWnVtbGlzZnc0ckYwaHN6dVF6UHZrazdjWVJPb01ZMVNRXzFXVnJ5bWpzVW5DNG1SY3BPbko5WHNIMFprR19v?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "babe6dfece8b",
+      "title": "Tarun Durga: Standout Oncology Papers and Clinical Trials of 2026",
+      "published": "2026-12-28T19:39:24+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TLWpsNUdtam9xODRlajctTHpKSmx0bFAxWjladnJzR3JrZzJFZHQ4eW5EX1U5czJXeVYxc2x1MlprSlhiUlFON0xpU2FCWjgwaWQwV0RvelowWVBJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncology",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3028e84f22a1",
+      "title": "FDA Breast Cancer Approvals of 2026: What Oncology Nurses Should Know - Oncology Nursing News",
+      "published": "2026-12-28T19:06:05+00:00",
+      "sources": [
+        {
+          "name": "Oncology Nursing News",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaUFWZUFHX05JcVo2V01jckhMaWw0VkJtbEpDWVdjS1hlaDhVeDB5UHoxcl9xcmJhYXhoejE4RU5VVXlIUW1FdF9tWWVUVUxJemstZFhmS1o3X193RkU4TGhheC1YcVpfVXNIQ3pScFdEWkw5MXZEQWkwX1d0c29FSjkyMF9lTTBMdm1VTWdZcHFPSXZFa0pBMzdpcVJBRThhZXl4LWpMWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4c6fb1a16dc7",
+      "title": "Sushil Beriwal: Siemens Healthineers Advances Radiation Oncology Training Across Asia in 2026",
+      "published": "2026-12-28T18:16:29+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RSERhcUowd1ZFekZRMHVTZmN1YkZ2M2Q5bVZqdzVGdVViVmMtWmlubUQxbVdHT1ZHckdsTnA2bVhmZEpmRFg1dlJZWHFDUkItRHpsNXV3anMzUGNTV0xvWksxcW9wbF9BT18tVjIxMHdCbVRIb3Zvb2pR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncology",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07c2ff5cb8d9",
+      "title": "Nicolò Matteo Luca Battisti։ Key Studies in Breast Oncology Presented in 2026",
+      "published": "2026-12-28T17:27:47+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYnR2Mm1OQ182M0hibWxkVzdJU1hLUFdpUGxta3Z3NldvUUdHYndUbW55RkZQYm1GWFlUY0lvUmhhbmxSUmFEY0FWb3d5YWRKS25KeXItMThzZGRUMmhfZzUwdnlUNDZWRUZTMjFnM2pMYVROYVM4aWdIaEhaN2IyUHZfTkI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncology",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c8f17b182ece",
+      "title": "UAE Approves Giredestrant for Early and Advanced Breast Cancer",
+      "published": "2026-12-28T17:19:19+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBMGtsbnFzT0luLVQ2SEZNR3ZkRE9JbXF1WTg3eG85M0p2RUhkRWhoNkYwaUxlQzBLUHljemRaeXBfdFp2V3JWcVVObjlCbjJZdTR4Xy1KNTlNZlBaYTlwSkVINVhQTnA4V2hwQjBB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba1c171b25ea",
+      "title": "TriCelX Completes Dosing in Phase 1/2 Knee Osteoarthritis Trial of XytriX - Ortho Spine News",
+      "published": "2026-12-28T16:55:00+00:00",
+      "sources": [
+        {
+          "name": "Ortho Spine News",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORFdiR1FlSDN0WWMzVjVTb0txaUhraWRha0RrZ1U3YXl5bkxKY2ljNmlER3VkR2FMWlgxMWZiYk5PLWh2eVlHN3F0SkZSMDYtbWJsbld6aC1mbXZSOW1ZN2Nvb1lJYmFYVTIyR2Nac1BGVFVZeTdPMV94U2xOeTU2Z01SSnluUU94Y1dndUtCeVlSSF85cWJiblZCMXhzNlJ1QXBScmE1M0wxbHdrTC1tMg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f9f68f826d87",
+      "title": "Blue Springs Clinic Uses Four-Stage Program for Non-Surgical Knee Osteoarthritis Care",
+      "published": "2026-12-28T15:30:06+00:00",
+      "sources": [
+        {
+          "name": "openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNU80c0JvdlNReEpaTmpOU1UzdGNFeUNVUXNMQ1ByZFpYOFdyS05leTBvenhXbmMyVWgxalVuVUgySVdyc2t5MlZ4LWhkZXhNdm1rMjNaaHVYX2JoRzJIbDBsTnhZRFJqNnY1UV9PUTlKZ2wyMVZVYjRLRjZVamNsYXJQM0xqTjB2UThqcHdtY1RYZThNVmh4NWFIUlo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3b9a2533505",
+      "title": "10 Must-Read Posts in Immuno-Oncology This Week",
+      "published": "2026-12-28T14:41:48+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mcklITUtOZEpOYU04bHZOVmVBZWp2bWFkTHdfb2FYb0VsSXduZE5acktOSFNzUERUckxlXzBual9zUk04V3hTak1PejVDWWk2SV95WVF1SFZQRDN3OFlj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncology",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d7f53f4fe7cb",
+      "title": "PD-L1 in peritoneal fluid may predict gastric cancer survival - Oncology Central",
+      "published": "2026-12-28T14:39:59+00:00",
+      "sources": [
+        {
+          "name": "Oncology Central",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcmhkMGYzYlcxZ3l0NHRWTmJxY0QwdXFPVTdGUWIwaWxOM0xINHAwZVEtYUt1ZG9obUVMZTMzSmYzVGJJNldlMGUzdGFTRXc5eUR0cWNDX3pDV25RT0ZLb181YzdweU1pVmRHanBNbDBrQWVueFhFbXdERENHS2FTTERkOXpxTWpsM1VMdzB1bHhyNml5cmtlay1wRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "674964bda6c2",
+      "title": "Delayed Tonsil Cancer Diagnosis After 4-Centimeter Neck Mass Raises Questions About Hospital Liability",
+      "published": "2026-12-28T14:00:00+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSVB0ZDg5cllnSXlBSTFhWS0xcjhiNnRNY1B3WEVKWUZ6Z3E5YmtiQUlHR01aRGt0cjhzejRWUW05TmM1Wl8tVzhnMW9Gc1FkWVRjSG44MzhaUGNIdVcxdDVjdFVfM1ZhYlR1dDNiR014Yjk5RndrRTQ3MTlkcnB6VlUxaFdpN1l2TlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2c9c4858a1a",
+      "title": "Low-dose radiation may ease arthritis pain when other treatments fall short",
+      "published": "2026-12-28T13:56:00+00:00",
+      "sources": [
+        {
+          "name": "WKYC",
+          "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNSnVFTkFOMWlBQ2dOUnF3WjlScUxEQ1loaFc2NVM0NS1kRmRxTXA2UE1VRE4xQmM5M3lLZnhMTkN3bHg2WlFzZ0F3cFl5cmFWTkNUZUtrQ3RhSVdacVd5bV9nMDBxdkl6X1BXcEVlTVYwSnJFQkgyNkE3dEtwQ0c4V1hDR1haUURjYzNNLTJxZUpEeE5iUmZ3ZkZoS0RzR0xVX2QyVVg0TTVKczl4SnBBOWFvSkNaemszTnROLVU5Y1kwMXlKYmZ2eHVyd0gwNEF2azEtTm1vQndUVHJxREJIdDY2cXJ1eFV2S3hhb05wX2lKZ0JMaG55Vi1iZG5vXzJMZGE4SW5LcFNlTkZQV0N2WFNwYlI0ZVdJdlpnZXBWVDFKT1gxOGFfLWY4TldYRzZPM2xaeHpTYW1OUW9aU3RGeHZDaDg5ZkhT?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "60c5e9ee6f57",
+      "title": "2026 in Review: Nurses and PAs at the Center of Supportive Care - Oncology Nursing News",
+      "published": "2026-12-28T13:06:03+00:00",
+      "sources": [
+        {
+          "name": "Oncology Nursing News",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaEowTFFaT18xNW1naF9UV3dlc1lvcldBSC16ajFpSkNCa1FUVVMzWDN3Z1EwQUUtN08zd0tUZDc4MVhBMFBraE14cHhNZXdmT0hEWlUwUUdqT1hvajFKR0NMZXlqNDNMd1BVMGczUTZKNDQ0US1SUjh0U3N1cnA2V3RtcTlHTDVlNVZiaXRPeThpd2wwZjdDN1g1bHpIbzA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncology",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9df94d9460ca",
+      "title": "Titanium Hip Joint Prostheses Market Forecast Higher by 2035 as Aging Demographics and Osteoarthritis Lift Demand",
+      "published": "2026-12-28T10:56:18+00:00",
+      "sources": [
+        {
+          "name": "IndexBox",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNM3hXMFRGeFY5NEtMUmRscWZnaUhadGkzNFFBMGU5RVN5MHJBTkIwYVh0U1RDTC1uRHFwQXI5RFlSdGltT1ZYa2ZIQU1mY290ZHo2aWk4bHNTdDhROGpNN05kM0xnZC1nOUY0OXc4VW15bWVWck1zdFBqN0xNMWxFM08xVDhaSWFCVzNETjR2Smx5eHQ2S0VqTUJXd1pUTkRvQXQwaUdnM1BjejZPRWxIVnFvWDd4QUtfSkRvU0hfVmhHakJMWG9WVUNYVG1vVVYzME54dDhYQ19Sdzg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "87b4595eae8e",
+      "title": "28-year-old woman treated for sciatic nerve pain, Minneapolis MN - NewsBreak: Local News & Alerts",
+      "published": "2026-12-27T20:28:46+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRGJUNFJPR3RmUm5nLU5tNXRvRFN3ZUFDV21oNU1YVzNWeWdUX0V1UlJzT2pVU0hiSl9VME1kaS0ya2tmS0d3OWFZbldMc1lxWUVUa3JnWlgwWkdqQm5VeGF1NUE0N2JBSFFDS0R1b1pJckxySmpDYUZ6UmRXcFd2R0t5T3JhbG82MTA5TXExSDhOX0hJUzVVZ3M2T0NmUTFsOGR1aVVmaDhmajFaZzRJZzJnakVVTk8xMEQ4M3hUbEJya2M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neuralgia",
+          "keyword": "nerve pain",
+          "related_drugs": [
+            {
+              "slug": "caffeine",
+              "name": "Caffeine",
+              "url": "/drugs/caffeine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "49119fc0b71f",
+      "title": "Expert Consensus Suggests ACTH May Reduce Steroid Use in Children with Frequently Relapsing Nephrotic Syndrome - citybuzz -",
+      "published": "2026-12-24T10:13:38+00:00",
+      "sources": [
+        {
+          "name": "citybuzz -",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNUltaE9GWTdBX2Z0VTdnMk91b1F4WHdLSHR4RDJWWkloYm1zU1JCYWtRUVNzT1B1Y3ZENUtTY0xvRTRhMEk2T1FONXhkSDl2Wk1NM1d4TG9CNmRhcXhKNlZFT092bXNpZGhQZDR3Y0c0ak53a2ViejVQZ0NuTTJWakRoVGh1QXhxaFJfeTNna25uMnpUc0k4RGdyMWNBZzdxbllCWVpJa2dVMkpfVldqa093MW9uM0t3YWVfcWpsaHQ5eFJIdTBMX0kxT3U4aWQ2QUJYY1pHallEOVNPd2lN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrotic syndrome",
+          "keyword": "nephrotic syndrome",
+          "related_drugs": [
+            {
+              "slug": "lidocaine",
+              "name": "Lidocaine",
+              "url": "/drugs/lidocaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "98864caedc0d",
+      "title": "Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease",
+      "published": "2026-12-24T09:34:03+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetic",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "diabetic eye disease",
+          "related_drugs": [
+            {
+              "slug": "ginseng",
+              "name": "Ginseng",
+              "url": "/drugs/ginseng/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da7ae5e72dfb",
+      "title": "Herbert Wertheim Cancer Institute and AAOM Oral Oncology Symposium 2027",
+      "published": "2026-12-24T08:21:30+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKYS1ULVZseEo1Rk1qTkg5ek5lOXJlSTBlUVplQVp2YVI1bGNnSGNYdzUyVUViU1NOUlRYVnlrYW9MalNSUW1HUkFweXVhM05FbUZGT0pRWjBFUy1jQ01iYmtLdHFSN2p3TWloVllMdExzUk9HeEhV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "56fc1d39057d",
+      "title": "Bausch + Lomb stock gains FDA clearance for ELIOS glaucoma system - AD HOC NEWS",
+      "published": "2026-12-24T00:55:48+00:00",
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc1pWdTlnZHVOMUtHZkp4UExVeTNJWk9CQ1dodFJtbHNEREdjSHljUUVVV28yVm9iRE9NMFdkUm03SkI3ZUxxdHE0cHAtRzhrdzVFeWlkUGw1YTJnXzRMOGIwSVNsbTBiTTJBclV0UDJyVTZMRXBsQVlRRVYxQUJ6NnlLd2dYT0s4Tk5jaEFGelFGczNXMXkxbE5SdE1RenNxTDB0YzZwbVNqUDdLN1N4M3JCZkM3dXBxQ1VvMFJCSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "22e68ba7b2ac",
+      "title": "2026 glaucoma highlights: Top expert videos and stories - Optometry Times",
+      "published": "2026-12-23T19:04:15+00:00",
+      "sources": [
+        {
+          "name": "Optometry Times",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVVua2JERWF5UUpTOTZRa0pZWVY0YXdJSWdxaHl5WHBJbGZidXRRT0hiblY3SGVJUHhFSkhSZ3ZQNG51RVZwOGU1ZEtuamJTTzdKbXp0N3RiUXRaSFdsOXFkUHpGRVZMTE1GczVJZHphb2NSY0hyQUY0TXV5ZkxHNmJZeVNLTlRx?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "6f93e5ff3658",
+      "title": "People's Pharmacy: For the best bet on vitamin D, take magnesium and K2 too - The Crescent",
+      "published": "2026-12-23T14:00:00+00:00",
+      "sources": [
+        {
+          "name": "The Crescent-News",
+          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQbVk0TkNpVThpSlNmM3JGR002alVmUHdWc015elNZX1c3U3U5VDdpWndzUTNKd0NIQS1zQnRiQS1PaEdkZUtHV0t4VUIya0FEa3R3TjBSbkc4SnJhSmxXWmlNdFhkSW41SHBDZFdsYnFCRklQRkM5VHFtd212S3h1Wmh6ZHl4N2E4STRNMHFzNGp6amQwNlhlVGNSakNEbFNOMENwSlZsTGxSbVdYMGRkUWd1aXpDV3FwdVhYcDdIRW5semxfcUFJYjZMSE8zQlRDWkgxc3F0MTR1ajN2NE9NRTZlTmFLRkdtYkF5N01ZTXFNbDQydWM3QW92eE9CRGdMMERPb1FtZ0VLYy1fYnpjd0F2RQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "magnesium",
+          "name": "Magnesium",
+          "slug": "magnesium",
+          "url": "/drugs/magnesium/"
+        }
+      ]
+    },
+    {
+      "id": "ea42ee33a32b",
+      "title": "Bausch + Lomb ELIOS glaucoma treatment receives FDA approval",
+      "published": "2026-12-23T12:48:01+00:00",
+      "sources": [
+        {
+          "name": "Optics.org",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLXdsR0ZtalFyZWhtUk9EQlpxWlFVOEN1UEw0a0FQTlB6djFHOEV0RTIxam1ZR1FqWlVTUHAzRVIzRzc2UkQ2bG9XbHVuc0Y4ZFJqRlR4UnZnUEdCQUNXWHY4SExzNFEtM2I4cjNKLWNpOU51MTBhXzZzdldjVUxOQ0szckltR0JDaGhz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "cc18dcba8ada",
+      "title": "Statins linked to lower glaucoma risk and less treatment escalation - Ophthalmology Times",
+      "published": "2026-12-23T11:06:48+00:00",
+      "sources": [
+        {
+          "name": "Ophthalmology Times",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHNZTFNfV1hRNGNqZ1YtQk1hX2tmZTNWZHhJSWtRamc2NXNpWVF3NXcxYlU5SS0yME5mN3QwQi02M0ZudXdGOGEyNzJYamlRb1BORW8xNExTRU81M1k1YnJXQ2J1SHMtLWdzVUw1TVh6SEpoWU81Zm1zeXlUbnhERFpWNWhPNGZkekpydDBjR1d3LW5qNXZIU2NpUloydnRRaS1IdHlOWklLcmM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c749905a40e7",
+      "title": "Conventional SLT tops direct SLT on 6-month success in glaucoma eyes - Glance by Eyes On Eyecare",
+      "published": "2026-12-22T16:15:06+00:00",
+      "sources": [
+        {
+          "name": "Glance by Eyes On Eyecare",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGZwOFZUNWJ6WFY5Q05sRUVCLUFmY0RDRjR4T19DOHJsZUdNUVhnNjJLTG5fSjlhVFlsYWRKNmhNWldCWUU0X1pUeEgxMmRWcUZuZ09JdHptNFZwd0toUXcwU1AwVERYbU1la0NLVlNidmJmTFVzOHFvZjNER2NqRE41SXBmT3ByZERJa2pIZEZNNjJJUktfY21fcUdHYXVJNFNYSzFqcEQwcmZMUlhNNFVWdmN0UXIzYlYxZlFB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "7a0a0028b6c0",
+      "title": "Ancestry Influences Genetic Risk in Nephrotic Syndrome",
+      "published": "2026-12-22T15:20:54+00:00",
+      "sources": [
+        {
+          "name": "EMJ",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX0VjT3pYNnZHdXdKSXdzX2lEZWJfTDd2dE9MRGg4SHN1OWFwcE1pbW5OQjZTeDFXbW5QejZoVXZuT24wSkpDcjRxbF8tR3U1ejZ2cjRDczdWQzVYQ1lQbWNTeXFjNXBWbkVHRjBpM1p6U2EtOGIyakxXekFPbjFRbkVTa3FQOTZCcXVlMmxnZjF0TDY5WFlhWUpFMk9ZSnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nephrotic syndrome",
+          "keyword": "nephrotic syndrome",
+          "related_drugs": [
+            {
+              "slug": "lidocaine",
+              "name": "Lidocaine",
+              "url": "/drugs/lidocaine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "d7eb05f30611",
       "title": "Woman vomiting with possible bowel obstruction in Atlanta, Atlanta GA - NewsBreak: Local News & Alerts",
@@ -461,41 +1321,6 @@
         {
           "name": "The Guardian",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRE10ekFCdkVmbXFYZE03bmh1dkRhbEk2eGR0TTg4VUdOcnZzWFNDVEY3WHQ2bTZYV2txaGRRN3lCOXMzbXZaYlJwTXZqRXcxa1licVZ1dkY3WmxjVE5QNU10SFpUcG9qdWhZRzdkNU9BSjR0R0ZmMnZ3WThmX0R3OV9DR0RLcFNYSHl0V1A3SXp0U1p5em1qajg5WExfbkp0djV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c8f17b182ece",
-      "title": "UAE Approves Giredestrant for Early and Advanced Breast Cancer",
-      "published": "2026-12-28T17:19:19+00:00",
-      "sources": [
-        {
-          "name": "Oncodaily",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBMGtsbnFzT0luLVQ2SEZNR3ZkRE9JbXF1WTg3eG85M0p2RUhkRWhoNkYwaUxlQzBLUHljemRaeXBfdFp2V3JWcVVObjlCbjJZdTR4Xy1KNTlNZlBaYTlwSkVINVhQTnA4V2hwQjBB?oc=5"
         }
       ],
       "keywords": [
@@ -2989,25 +3814,6 @@
       ]
     },
     {
-      "id": "c749905a40e7",
-      "title": "Conventional SLT tops direct SLT on 6-month success in glaucoma eyes - Glance by Eyes On Eyecare",
-      "published": "2026-12-22T16:15:06+00:00",
-      "sources": [
-        {
-          "name": "Glance by Eyes On Eyecare",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGZwOFZUNWJ6WFY5Q05sRUVCLUFmY0RDRjR4T19DOHJsZUdNUVhnNjJLTG5fSjlhVFlsYWRKNmhNWldCWUU0X1pUeEgxMmRWcUZuZ09JdHptNFZwd0toUXcwU1AwVERYbU1la0NLVlNidmJmTFVzOHFvZjNER2NqRE41SXBmT3ByZERJa2pIZEZNNjJJUktfY21fcUdHYXVJNFNYSzFqcEQwcmZMUlhNNFVWdmN0UXIzYlYxZlFB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "glaucoma",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "ca3214c74c02",
       "title": "JDS Labs Atom DAC 2+ Ditches the Wall Wart and Makes Life Easier for PS5 Gamers",
       "published": "2026-12-22T08:47:49+00:00",
@@ -3452,37 +4258,6 @@
           "name": "HIV infection",
           "keyword": "human immunodeficiency virus",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "98864caedc0d",
-      "title": "Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease",
-      "published": "2026-12-24T09:34:03+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetic",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "diabetic retinopathy",
-          "keyword": "diabetic eye disease",
-          "related_drugs": [
-            {
-              "slug": "ginseng",
-              "name": "Ginseng",
-              "url": "/drugs/ginseng/"
-            }
-          ]
         }
       ]
     },
@@ -9859,41 +10634,6 @@
       ]
     },
     {
-      "id": "da7ae5e72dfb",
-      "title": "Herbert Wertheim Cancer Institute and AAOM Oral Oncology Symposium 2027",
-      "published": "2026-12-24T08:21:30+00:00",
-      "sources": [
-        {
-          "name": "Oncodaily",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKYS1ULVZseEo1Rk1qTkg5ek5lOXJlSTBlUVplQVp2YVI1bGNnSGNYdzUyVUViU1NOUlRYVnlrYW9MalNSUW1HUkFweXVhM05FbUZGT0pRWjBFUy1jQ01iYmtLdHFSN2p3TWloVllMdExzUk9HeEhV?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "e8dc0d669563",
       "title": "Taking on the challenge of developing oral cancer vaccines",
       "published": "2026-12-24T06:16:20+00:00",
@@ -9925,25 +10665,6 @@
               "url": "/drugs/docetaxel/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "56fc1d39057d",
-      "title": "Bausch + Lomb stock gains FDA clearance for ELIOS glaucoma system - AD HOC NEWS",
-      "published": "2026-12-24T00:55:48+00:00",
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc1pWdTlnZHVOMUtHZkp4UExVeTNJWk9CQ1dodFJtbHNEREdjSHljUUVVV28yVm9iRE9NMFdkUm03SkI3ZUxxdHE0cHAtRzhrdzVFeWlkUGw1YTJnXzRMOGIwSVNsbTBiTTJBclV0UDJyVTZMRXBsQVlRRVYxQUJ6NnlLd2dYT0s4Tk5jaEFGelFGczNXMXkxbE5SdE1RenNxTDB0YzZwbVNqUDdLN1N4M3JCZkM3dXBxQ1VvMFJCSQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "glaucoma",
-          "related_drugs": []
         }
       ]
     },
@@ -9984,64 +10705,6 @@
               "url": "/drugs/tretinoin/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "22e68ba7b2ac",
-      "title": "2026 glaucoma highlights: Top expert videos and stories - Optometry Times",
-      "published": "2026-12-23T19:04:15+00:00",
-      "sources": [
-        {
-          "name": "Optometry Times",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVVua2JERWF5UUpTOTZRa0pZWVY0YXdJSWdxaHl5WHBJbGZidXRRT0hiblY3SGVJUHhFSkhSZ3ZQNG51RVZwOGU1ZEtuamJTTzdKbXp0N3RiUXRaSFdsOXFkUHpGRVZMTE1GczVJZHphb2NSY0hyQUY0TXV5ZkxHNmJZeVNLTlRx?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "glaucoma",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "6f93e5ff3658",
-      "title": "People's Pharmacy: For the best bet on vitamin D, take magnesium and K2 too - The Crescent",
-      "published": "2026-12-23T14:00:00+00:00",
-      "sources": [
-        {
-          "name": "The Crescent-News",
-          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQbVk0TkNpVThpSlNmM3JGR002alVmUHdWc015elNZX1c3U3U5VDdpWndzUTNKd0NIQS1zQnRiQS1PaEdkZUtHV0t4VUIya0FEa3R3TjBSbkc4SnJhSmxXWmlNdFhkSW41SHBDZFdsYnFCRklQRkM5VHFtd212S3h1Wmh6ZHl4N2E4STRNMHFzNGp6amQwNlhlVGNSakNEbFNOMENwSlZsTGxSbVdYMGRkUWd1aXpDV3FwdVhYcDdIRW5semxfcUFJYjZMSE8zQlRDWkgxc3F0MTR1ajN2NE9NRTZlTmFLRkdtYkF5N01ZTXFNbDQydWM3QW92eE9CRGdMMERPb1FtZ0VLYy1fYnpjd0F2RQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "magnesium",
-          "name": "Magnesium",
-          "slug": "magnesium",
-          "url": "/drugs/magnesium/"
-        }
-      ]
-    },
-    {
-      "id": "cc18dcba8ada",
-      "title": "Statins linked to lower glaucoma risk and less treatment escalation - Ophthalmology Times",
-      "published": "2026-12-23T11:06:48+00:00",
-      "sources": [
-        {
-          "name": "Ophthalmology Times",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHNZTFNfV1hRNGNqZ1YtQk1hX2tmZTNWZHhJSWtRamc2NXNpWVF3NXcxYlU5SS0yME5mN3QwQi02M0ZudXdGOGEyNzJYamlRb1BORW8xNExTRU81M1k1YnJXQ2J1SHMtLWdzVUw1TVh6SEpoWU81Zm1zeXlUbnhERFpWNWhPNGZkekpydDBjR1d3LW5qNXZIU2NpUloydnRRaS1IdHlOWklLcmM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "glaucoma",
-          "related_drugs": []
         }
       ]
     },

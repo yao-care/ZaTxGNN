@@ -3,9 +3,9 @@ layout: default
 title: "glaucoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about glaucoma. 30 articles, 2 related drugs."
+description: "Health news about glaucoma. 32 articles, 2 related drugs."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # glaucoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about glaucoma?">
-<strong>glaucoma</strong> currently has <strong>30 news articles</strong> and 2 related drugs.
+<strong>glaucoma</strong> currently has <strong>32 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “glaucoma” and lists 
 </ul>
 </div>
 
-## Related News (30)
+## Related News (32)
+
+### [Glaucoma can still damage vision after eye pressure falls. Could semaglutide help?](https://news.google.com/rss/articles/CBMixwFBVV95cUxQci1hcWdpdmNmZ0trRWpjUnpmLWVFcHA5WUhkck9UWDhOdUlwd0l3dC00d0dSal9xbzZkUVNCQm9FZW1NcjBTR19jRlU1RW91UDVkNjBiS3dyYWxJR01oSHB3N19odHI5Q2ZXRDEzNGtjcXMyT3dqUlJsX1ZKVExkaVVWZDNxTGctbTdCdnVEOThBTlV4eHluQjk0T2VlWnBmUEhWOFozT0RXZ29XRFRkWWJMMUlLQ0paWDNuRUtLc2xpazlueW5n?oc=5)
+
+2026-12-29
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxQci1hcWdpdmNmZ0trRWpjUnpmLWVFcHA5WUhkck9UWDhOdUlwd0l3dC00d0dSal9xbzZkUVNCQm9FZW1NcjBTR19jRlU1RW91UDVkNjBiS3dyYWxJR01oSHB3N19odHI5Q2ZXRDEzNGtjcXMyT3dqUlJsX1ZKVExkaVVWZDNxTGctbTdCdnVEOThBTlV4eHluQjk0T2VlWnBmUEhWOFozT0RXZ29XRFRkWWJMMUlLQ0paWDNuRUtLc2xpazlueW5n?oc=5)
+
+---
 
 ### [Bausch + Lomb stock gains FDA clearance for ELIOS glaucoma system - AD HOC NEWS](https://news.google.com/rss/articles/CBMivwFBVV95cUxNc1pWdTlnZHVOMUtHZkp4UExVeTNJWk9CQ1dodFJtbHNEREdjSHljUUVVV28yVm9iRE9NMFdkUm03SkI3ZUxxdHE0cHAtRzhrdzVFeWlkUGw1YTJnXzRMOGIwSVNsbTBiTTJBclV0UDJyVTZMRXBsQVlRRVYxQUJ6NnlLd2dYT0s4Tk5jaEFGelFGczNXMXkxbE5SdE1RenNxTDB0YzZwbVNqUDdLN1N4M3JCZkM3dXBxQ1VvMFJCSQ?oc=5)
 
@@ -45,6 +53,14 @@ Source: [AD HOC NEWS](https://news.google.com/rss/articles/CBMivwFBVV95cUxNc1pWd
 2026-12-23
 
 Source: [Optometry Times](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVVua2JERWF5UUpTOTZRa0pZWVY0YXdJSWdxaHl5WHBJbGZidXRRT0hiblY3SGVJUHhFSkhSZ3ZQNG51RVZwOGU1ZEtuamJTTzdKbXp0N3RiUXRaSFdsOXFkUHpGRVZMTE1GczVJZHphb2NSY0hyQUY0TXV5ZkxHNmJZeVNLTlRx?oc=5)
+
+---
+
+### [Bausch + Lomb ELIOS glaucoma treatment receives FDA approval](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLXdsR0ZtalFyZWhtUk9EQlpxWlFVOEN1UEw0a0FQTlB6djFHOEV0RTIxam1ZR1FqWlVTUHAzRVIzRzc2UkQ2bG9XbHVuc0Y4ZFJqRlR4UnZnUEdCQUNXWHY4SExzNFEtM2I4cjNKLWNpOU51MTBhXzZzdldjVUxOQ0szckltR0JDaGhz?oc=5)
+
+2026-12-23
+
+Source: [Optics.org](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLXdsR0ZtalFyZWhtUk9EQlpxWlFVOEN1UEw0a0FQTlB6djFHOEV0RTIxam1ZR1FqWlVTUHAzRVIzRzc2UkQ2bG9XbHVuc0Y4ZFJqRlR4UnZnUEdCQUNXWHY4SExzNFEtM2I4cjNKLWNpOU51MTBhXzZzdldjVUxOQ0szckltR0JDaGhz?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lidocaine. 10 predicted indications."
 permalink: /news/lidocaine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-29
 ---
 
 # Lidocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="What news is there about Lidocaine?">
-<strong>Lidocaine</strong> currently has <strong>7 news articles</strong>, with 10 predicted indications.
+<strong>Lidocaine</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Lidocaine with the latest he
 <p><a href="{{ '/drugs/lidocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (7)
+## Related News (9)
+
+### [Expert Consensus Suggests ACTH May Reduce Steroid Use in Children with Frequently Relapsing Nephrotic Syndrome - citybuzz -](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNUltaE9GWTdBX2Z0VTdnMk91b1F4WHdLSHR4RDJWWkloYm1zU1JCYWtRUVNzT1B1Y3ZENUtTY0xvRTRhMEk2T1FONXhkSDl2Wk1NM1d4TG9CNmRhcXhKNlZFT092bXNpZGhQZDR3Y0c0ak53a2ViejVQZ0NuTTJWakRoVGh1QXhxaFJfeTNna25uMnpUc0k4RGdyMWNBZzdxbllCWVpJa2dVMkpfVldqa093MW9uM0t3YWVfcWpsaHQ5eFJIdTBMX0kxT3U4aWQ2QUJYY1pHallEOVNPd2lN?oc=5)
+
+2026-12-24 <span class="news-indication-tag">nephrotic syndrome</span>
+
+<span class="news-basis">Link: “nephrotic syndrome” → predicted indication “nephrotic syndrome” (L5)</span>
+
+Source: [citybuzz -](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNUltaE9GWTdBX2Z0VTdnMk91b1F4WHdLSHR4RDJWWkloYm1zU1JCYWtRUVNzT1B1Y3ZENUtTY0xvRTRhMEk2T1FONXhkSDl2Wk1NM1d4TG9CNmRhcXhKNlZFT092bXNpZGhQZDR3Y0c0ak53a2ViejVQZ0NuTTJWakRoVGh1QXhxaFJfeTNna25uMnpUc0k4RGdyMWNBZzdxbllCWVpJa2dVMkpfVldqa093MW9uM0t3YWVfcWpsaHQ5eFJIdTBMX0kxT3U4aWQ2QUJYY1pHallEOVNPd2lN?oc=5)
+
+---
 
 ### [Sapphire the Helston hedgehog’s battle with stubborn ringworm](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbG15bDF5SlB5NV9YR1ZJTEhSMFk0WmFRVnhGYk9tQU45ZkRrSGVaVldYN1hJaTFUWGNZUE85ZUZCbndQajNORmJDMzAtS1pYWWhmbHJFQl9ZZ0haWGtSblFhV2ktWThDN3NFd0pIQ1BGXy1INzNOUG5vZDdOYzFuSlNpQXVxeDlmQzdIX09wZVNOWGx0cXFGcVln?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Lidocaine with the latest he
 <span class="news-basis">Link: “ringworm” → predicted indication “tinea corporis” (L5)</span>
 
 Source: [CornishStuff](https://news.google.com/rss/articles/CBMimgFBVV95cUxQbG15bDF5SlB5NV9YR1ZJTEhSMFk0WmFRVnhGYk9tQU45ZkRrSGVaVldYN1hJaTFUWGNZUE85ZUZCbndQajNORmJDMzAtS1pYWWhmbHJFQl9ZZ0haWGtSblFhV2ktWThDN3NFd0pIQ1BGXy1INzNOUG5vZDdOYzFuSlNpQXVxeDlmQzdIX09wZVNOWGx0cXFGcVln?oc=5)
+
+---
+
+### [Ancestry Influences Genetic Risk in Nephrotic Syndrome](https://news.google.com/rss/articles/CBMinwFBVV95cUxPX0VjT3pYNnZHdXdKSXdzX2lEZWJfTDd2dE9MRGg4SHN1OWFwcE1pbW5OQjZTeDFXbW5QejZoVXZuT24wSkpDcjRxbF8tR3U1ejZ2cjRDczdWQzVYQ1lQbWNTeXFjNXBWbkVHRjBpM1p6U2EtOGIyakxXekFPbjFRbkVTa3FQOTZCcXVlMmxnZjF0TDY5WFlhWUpFMk9ZSnc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">nephrotic syndrome</span>
+
+<span class="news-basis">Link: “nephrotic syndrome” → predicted indication “nephrotic syndrome” (L5)</span>
+
+Source: [EMJ](https://news.google.com/rss/articles/CBMinwFBVV95cUxPX0VjT3pYNnZHdXdKSXdzX2lEZWJfTDd2dE9MRGg4SHN1OWFwcE1pbW5OQjZTeDFXbW5QejZoVXZuT24wSkpDcjRxbF8tR3U1ejZ2cjRDczdWQzVYQ1lQbWNTeXFjNXBWbkVHRjBpM1p6U2EtOGIyakxXekFPbjFRbkVTa3FQOTZCcXVlMmxnZjF0TDY5WFlhWUpFMk9ZSnc?oc=5)
 
 ---
 

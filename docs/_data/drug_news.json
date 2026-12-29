@@ -492,7 +492,7 @@
     {
       "url": "/news/caffeine/",
       "title": "Caffeine News",
-      "count": 44
+      "count": 45
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -502,7 +502,7 @@
     {
       "url": "/news/neuralgia/",
       "title": "nerve pain (neuralgia) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
@@ -603,7 +603,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "carcinoma (cancer) News",
+      "title": "oncology (cancer) News",
       "count": 50
     },
     {
@@ -854,7 +854,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "carcinoma (cancer) News",
+      "title": "oncology (cancer) News",
       "count": 50
     },
     {
@@ -1272,7 +1272,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "carcinoma (cancer) News",
+      "title": "oncology (cancer) News",
       "count": 50
     },
     {
@@ -2139,7 +2139,7 @@
     {
       "url": "/news/lidocaine/",
       "title": "Lidocaine News",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/tinea-corporis/",
@@ -2149,7 +2149,7 @@
     {
       "url": "/news/nephrotic-syndrome/",
       "title": "nephrotic syndrome News",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/lisinopril/": [
@@ -3329,7 +3329,7 @@
     {
       "url": "/news/glaucoma/",
       "title": "glaucoma News",
-      "count": 30
+      "count": 32
     },
     {
       "url": "/news/vascular-disease/",
