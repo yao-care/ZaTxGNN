@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 
 ## Related News (50)
 
+### [PIP 'real danger' warning over call for eligibility changes for ADHD, anxiety, depression - Liverpool Echo](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdGJTR0lUbGdpWDRmSWVZYXRsQW1wMzcwTTZfNzFTeTV4d3FwZk9Na19NRFZQa3ZNVlVhWEFJM3NCRkVtRzVSZ1hkTnkyZU1Pd1l4bjRzMEQ2QUd4SXYwaUVhaEtVVWpjT0ZueXExNWo4Nm5YVC00NE5LZjctRW9nQmhZcnZYYXNSNnhqSkM5RTltZVnSAZgBQVVfeXFMTlBZcDBrUE5qd1lTUUhGRUtOQklGM3JFbFV1MXlWT2poaktEcU9ZRmxuc0JraDFqTngydEtpRWhIZ1JQc2ZOLUs2LWJKY2ZYcjgyblVfeF96VV82U1JESW16RWRZUUVrSlJXVXh5RHc1cWIxNHNMRlpHTnVrQ093R1h5T25VeE5Lc2xYanJMUnhjZVREa2JDb1Q?oc=5)
+
+2026-12-29 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication; “anxiety” → original (approved) indication</span>
+
+Source: [Liverpool Echo](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdGJTR0lUbGdpWDRmSWVZYXRsQW1wMzcwTTZfNzFTeTV4d3FwZk9Na19NRFZQa3ZNVlVhWEFJM3NCRkVtRzVSZ1hkTnkyZU1Pd1l4bjRzMEQ2QUd4SXYwaUVhaEtVVWpjT0ZueXExNWo4Nm5YVC00NE5LZjctRW9nQmhZcnZYYXNSNnhqSkM5RTltZVnSAZgBQVVfeXFMTlBZcDBrUE5qd1lTUUhGRUtOQklGM3JFbFV1MXlWT2poaktEcU9ZRmxuc0JraDFqTngydEtpRWhIZ1JQc2ZOLUs2LWJKY2ZYcjgyblVfeF96VV82U1JESW16RWRZUUVrSlJXVXh5RHc1cWIxNHNMRlpHTnVrQ093R1h5T25VeE5Lc2xYanJMUnhjZVREa2JDb1Q?oc=5)
+
+---
+
+### [PIP warning over call for rule changes for ADHD, anxiety, depression - Wales Online](https://news.google.com/rss/articles/CBMikAFBVV95cUxONWFlNVY1cGh1UUo2dTcxelNWMFotZDRzeW5rRWJweEk2SWVoNlM4bVg0TU9DN1owNHRnTVhSR0F1N01iWC0yWllTcmNGcHdaME83V3J0QzQ4RUVkOHNOSEtPTlRIX1JwSmtNX2ZTX3NFNEhUVEtRNG1zbEQ2eVFYbzdIb1dTcHFYZmVKSUR6U20?oc=5)
+
+2026-12-29 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span> <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication; “anxiety” → original (approved) indication</span>
+
+Source: [Wales Online](https://news.google.com/rss/articles/CBMikAFBVV95cUxONWFlNVY1cGh1UUo2dTcxelNWMFotZDRzeW5rRWJweEk2SWVoNlM4bVg0TU9DN1owNHRnTVhSR0F1N01iWC0yWllTcmNGcHdaME83V3J0QzQ4RUVkOHNOSEtPTlRIX1JwSmtNX2ZTX3NFNEhUVEtRNG1zbEQ2eVFYbzdIb1dTcHFYZmVKSUR6U20?oc=5) · [Cambridge News](https://news.google.com/rss/articles/CBMilAFBVV95cUxQOWNWZzJrYzFxX0pJRmoyS2Z2eTZXdmQxbUJoUXNld3dqYnBuSGpUdU0xMVFPcmJTbGhnTnAzcktqemMtNnh3ZHQ3QmV4TGc0NEd6WXp1bFZmWXlJdVd0TDFUSkFvZnJfS3ZxSnFmYm5nSHkyRDdPVFNLQ1IzTU1KRmZMaHVfbGdZUTl5QVJVZ3dDQ1dQ?oc=5)
+
+---
+
 ### [Worrying Can Feel More Like the Real You When Depression Symptoms Run High, Two U.S. Experiments Suggest](https://news.google.com/rss/articles/CBMixwFBVV95cUxQbEZ1NjB6NlFGS2lfQ2JabmZiRTExWFdFQkd0alE3ZjBoeERrLWgwNWtHdE9EbTlmcG9oLTRDdGEzWnRjZ0VvV25DWHFzUkdQcXJnN0pERVUwUlZoSk42Y1hmZTJ2dTgwVU1IM1RMMXF6c2tybFF5UXZSU2QxRmRZY2FzMUJOME1rdlg0MmFrNFFNeDRyQW5hdDQ3MUJXYmNpVG94cmc0Y2ExUENGMWxRMVVyMl9KcWVUTUZtSkl1YkhORGx1VEs4?oc=5)
 
 2026-12-29 <span class="news-indication-tag">depression</span>
@@ -521,26 +541,6 @@ Source: [IMDb](https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRjhCdTFTOHhU
 <span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
 
 Source: [Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
-
----
-
-### [Week in Review: Savings With Multiuse Ophthalmic Drop Protocols, Anxiety and Depression in Patients With Macular Disease, G20 Countries’ Cataract Burden - American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkFSbWhsWnVsSmNMRkxtalNEOERJTlRMOTk3UUdXSkp2UEhvSzRnQVVZbmpXTjgyZGZJUXJGQVRiMWE2U2pYbWxfdmloWjhXVnNhR0hVYXIyTDhSalo4MVhCcjdHTVVmc0dYZnVBTmdUSF9KMzh6Zlp0dW1vRzZZU3N6ZnVudnZjY3I0cVg0bjVlSWs?oc=5)
-
-2026-12-18 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “depression” → original (approved) indication; “anxiety” → original (approved) indication</span>
-
-Source: [American Academy of Ophthalmology](https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkFSbWhsWnVsSmNMRkxtalNEOERJTlRMOTk3UUdXSkp2UEhvSzRnQVVZbmpXTjgyZGZJUXJGQVRiMWE2U2pYbWxfdmloWjhXVnNhR0hVYXIyTDhSalo4MVhCcjdHTVVmc0dYZnVBTmdUSF9KMzh6Zlp0dW1vRzZZU3N6ZnVudnZjY3I0cVg0bjVlSWs?oc=5)
-
----
-
-### [Brain–Cerebellum Signals Differed in Anxiety, but Adjusted Results Weakened](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQVBCa1VPT1BjdXZjZmxLV21GR0s1dGtHdmNhR3BXc0dGS3RvTmVIZEZOcG5aXzNabEtLTkdBaWExQnFwWTZteVFkdk5FTE16ZkRrcE1uZUx3MVpOLUV6NW5LYW5BNHNsNXZqMXZlaVlyUXpaeXktOVJwWmE5Q0E4bWJwdy1adENaZUJOZmx2TzRzS1I3MmdvOFAwRVRqdnpP?oc=5)
-
-2026-12-18 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQVBCa1VPT1BjdXZjZmxLV21GR0s1dGtHdmNhR3BXc0dGS3RvTmVIZEZOcG5aXzNabEtLTkdBaWExQnFwWTZteVFkdk5FTE16ZkRrcE1uZUx3MVpOLUV6NW5LYW5BNHNsNXZqMXZlaVlyUXpaeXktOVJwWmE5Q0E4bWJwdy1adENaZUJOZmx2TzRzS1I3MmdvOFAwRVRqdnpP?oc=5)
 
 ---
 

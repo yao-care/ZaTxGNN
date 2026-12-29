@@ -37,6 +37,16 @@ This page combines the AI-predicted indications for Carbamazepine with the lates
 
 ## Related News (50)
 
+### [From a small, painless bump, the man discovered he had penile cancer.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmRTUzdOVzlaOC0tbG5UTjdSNElFOXB6dFNEQU9feGI0NTR2bnh3Y1ltZ0lTeVc3MG1GTGxNNEhoSjVPSVliV0oxbzlVbGdjWi1FOGNNWkgxcUZNcnVwS2tyWi1jYVkwQzFlNkY0M2djOHFpWTdRMERtdEdweXRXMjhQcTRfQnN1TzNaM2RkbjM5Z1pnYkZJ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmRTUzdOVzlaOC0tbG5UTjdSNElFOXB6dFNEQU9feGI0NTR2bnh3Y1ltZ0lTeVc3MG1GTGxNNEhoSjVPSVliV0oxbzlVbGdjWi1FOGNNWkgxcUZNcnVwS2tyWi1jYVkwQzFlNkY0M2djOHFpWTdRMERtdEdweXRXMjhQcTRfQnN1TzNaM2RkbjM5Z1pnYkZJ?oc=5)
+
+---
+
 ### [Predictive Oncology Inc. Enters Service Order to Pay $40,000,000 Toward Deferred Purchase Price](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTmM4ZVNrNjlWMnhtTUQwenFsRWd2SHFOYUNPOHYzVGRWNnZSNGpwWWJIQ3VmaHZYbWZxbGIzTnhnVDktbEx6WVI3Vjk0VmktaG9VOWxrR1JPaFhTX210eTB6bVdSNTVxcTI3NVAzbzNPY1FwM2lGVVZ4cDlnakpad3VWcF9TeENCNXdDUy13T3J3YzFKVUJPWGREcXlIdWppZW1mRXFSMGhRNDNOV3VOalgwMmRBZVgyU0MtQg?oc=5)
 
 2026-12-29 <span class="news-indication-tag">oncology</span>
@@ -524,16 +534,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EOFlKYmF
 <span class="news-basis">Link: “oncology” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
 
 Source: [Oncology Nursing News](https://news.google.com/rss/articles/CBMif0FVX3lxTFBEc253UE1ydkhhaXVVT2V1allBTXA5ZDQwSUd0eDdjZ3AwZUJMQjQ1LVdFaG9XZUtxa0Q3UGxKeHFXXzZOM056WE1zYzR2bVAxcjAzYmo0cUd5b3Jtc0lkaXdmVHZiaExOdDRaRm9OOXdUNlpfcUd6WjhuQzFNLTg?oc=5)
-
----
-
-### [California Confirms Ladera Ranch Ewing Sarcoma Cancer Cluster](https://news.google.com/rss/articles/CBMioAFBVV95cUxQOTJuY2VLa3Vwd2ZvaUN6UWsxdUU3SF9vZDdaYi1SMC1iTHllM2dtcXVSc09wT2NiS2VpSnJ6aDJrR3lLd3JwT1dxMFE0dWhoNTNhNXVZRjVxOW5yYXR3ZTR2aG1vUEx2SkxiWEU5VmFUZTRMTTAtQVREcWlLZkE4Y2lncHVmZGNrRkJETjdlRjlwb2h0eEdtMjBJMGU2RUNa?oc=5)
-
-2026-12-26 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">ewing sarcoma</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
-
-Source: [gadget.qoo10.co.id](https://news.google.com/rss/articles/CBMioAFBVV95cUxQOTJuY2VLa3Vwd2ZvaUN6UWsxdUU3SF9vZDdaYi1SMC1iTHllM2dtcXVSc09wT2NiS2VpSnJ6aDJrR3lLd3JwT1dxMFE0dWhoNTNhNXVZRjVxOW5yYXR3ZTR2aG1vUEx2SkxiWEU5VmFUZTRMTTAtQVREcWlLZkE4Y2lncHVmZGNrRkJETjdlRjlwb2h0eEdtMjBJMGU2RUNa?oc=5)
 
 ---
 

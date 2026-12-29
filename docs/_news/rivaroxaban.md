@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Rivaroxaban. 4 predicted indications."
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Rivaroxaban News
@@ -28,7 +28,7 @@ This page combines the AI-predicted indications for Rivaroxaban with the latest 
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (4)</strong>:<ul>
 <li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
-<li class="indication-matched">gout<span class="indication-tag">📰 gouty arthritis</span></li>
+<li class="indication-matched">gout<span class="indication-tag">📰 hyperuricemia</span></li>
 <li>HIV infectious disease</li>
 <li>brachydactyly-syndactyly syndrome</li>
 </ul></li>
@@ -37,6 +37,26 @@ This page combines the AI-predicted indications for Rivaroxaban with the latest 
 </div>
 
 ## Related News (50)
+
+### [Laos faces rising HIV infection rate - Vietnam+ (VietnamPlus)](https://news.google.com/rss/articles/CBMigwFBVV95cUxOdC1oRUphbEtMX1VEbElNS0I5YXdIRF8zeTl5dy1DRDlvYWVob3d2NEdlZWp2STJ3d0pGbUVjUDRMc1hYX2dXRlJHN1h1Q1VfaUlKWF9QTUQxNlpLYi1XSTdwcXk2Y2RvUkMyYktmejIxY2lxUEd6cUlaUmYxaU5ON0IyYw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L4)</span>
+
+Source: [Vietnam+ (VietnamPlus)](https://news.google.com/rss/articles/CBMigwFBVV95cUxOdC1oRUphbEtMX1VEbElNS0I5YXdIRF8zeTl5dy1DRDlvYWVob3d2NEdlZWp2STJ3d0pGbUVjUDRMc1hYX2dXRlJHN1h1Q1VfaUlKWF9QTUQxNlpLYi1XSTdwcXk2Y2RvUkMyYktmejIxY2lxUEd6cUlaUmYxaU5ON0IyYw?oc=5)
+
+---
+
+### [Police are searching for participants in a private sexual encounter due to a possible HIV infection](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPODlfVjByZVpUU3NzSkFtaUk1QWNOdl9jWlJlYkg4QnZCa01lb2pBN2dEWHZTS3ZpNDRaQ3ZOTVNFbENTa0dlNlNKVVZRRXJYOWdPZVhKc1lSdWpDWFQzWVNYTmhzbVJTbFpycHA2MlJGYnFULXdHLWFOMDg1dXdwMVdZMjNBNzE3ejVya3ZuekthVmpDQy1PbGZqU20yLUtpd2V4dmxhZ3hRZXVIVWlwWUR0eFlxX09KYnNrQXVxM1lzcHE0OGFyWTVXZEVPN2tRbWphQnd0V0c?oc=5)
+
+2026-12-27 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “HIV infection” → predicted indication “HIV infectious disease” (L4)</span>
+
+Source: [bluewin.ch](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPODlfVjByZVpUU3NzSkFtaUk1QWNOdl9jWlJlYkg4QnZCa01lb2pBN2dEWHZTS3ZpNDRaQ3ZOTVNFbENTa0dlNlNKVVZRRXJYOWdPZVhKc1lSdWpDWFQzWVNYTmhzbVJTbFpycHA2MlJGYnFULXdHLWFOMDg1dXdwMVdZMjNBNzE3ejVya3ZuekthVmpDQy1PbGZqU20yLUtpd2V4dmxhZ3hRZXVIVWlwWUR0eFlxX09KYnNrQXVxM1lzcHE0OGFyWTVXZEVPN2tRbWphQnd0V0c?oc=5)
+
+---
 
 ### [A favorite dish during Tet (Lunar New Year) can easily trigger gout attacks in people with the condition.](https://news.google.com/rss/articles/CBMijwFBVV95cUxPaG9jbktUR0RxZHFpdGU1cGlZaVdEZTVJZjdRR1JjSGdfTXBnWUsxeUVrNkcxOGNwczFLY2lxeW5Nc0JEb2FGWk80NDNQaFdPV195VHl2ay1YOEJ2bk9jUVdkNXFoWVAzMXpkQnJQRXBXdTBYWGNEZk5jSWlDVjB5U09wQjVzS21DbnJlaTRJMA?oc=5)
 
@@ -515,26 +535,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdERpT0
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMie0FVX3lxTE1kYlQtMGN0TWdXWmFROFZzUW1jTjVseEtBaEV5NExZbVQ2OWhkb0VXdkpUa0VqalhlV1h0dmhxa3E4anZ1bHRuWW1TV24tVlhFWnV2MEFJWFZKNkotWmdoODJ3LXBnYnZnbTl0QzdNQTlNN0U3akJUYTZEOA?oc=5) · [HealthDay](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWmwwMWI3bkltbFJlWG5aNXg2OFVmTFZCS3hkaHRBUXB5MG45bGFQTWNpNHFsbncxM3U1cGRRcVBRV1VydTVjeTlFcUxJWlRIWjJoN1JzRjBzSkU5SENnZEhFUlZBeXJvWE9hcnltWXhBWU5xYzQ1cGRKZ1AzcGphSzY2LU5FVjhDMmt5Z2J1YkhxSW1aVktRRTNGR2x5VzUzZm92WXh3WnpVM2haSjBGVHptSlktYWVjb2JBWkRyQUN2R3hKdm9hYU53?oc=5)
-
----
-
-### [The Gouty Arthritis Market Is Projected to Experience Robust Growth at a 6.4% CAGR Through 2030 - EIN Presswire](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPazFaSTBBX2dNOHBwcE56U3BuLWt0QW8ySTU5VlktVjkxOHVkWC1DV1oxNWU1SnRuSW8zNTVKRVRrX1BTcnBUN2Q0UHJIU2UzWEkwQTM4QUVYMl95SG1xSUFvSXN3N3RXSUFqck5ONEFuMlVMRjVyYVFPUGpuOWdZX0NMeE9ibl84azdWVzdFZ0V3NXhTOVR6VVVESEpkTFVlNFZOZUItUVdWaUpyVXpRZ0d0ZFl2ajBNMjVIT2EyU3lGc0hOWFh2bHpzT2VqVGNpQVFaajA1YWI?oc=5)
-
-2026-12-07 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">gouty arthritis</span>
-
-<span class="news-basis">Link: “gouty arthritis” → predicted indication “gout” (L5)</span>
-
-Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPazFaSTBBX2dNOHBwcE56U3BuLWt0QW8ySTU5VlktVjkxOHVkWC1DV1oxNWU1SnRuSW8zNTVKRVRrX1BTcnBUN2Q0UHJIU2UzWEkwQTM4QUVYMl95SG1xSUFvSXN3N3RXSUFqck5ONEFuMlVMRjVyYVFPUGpuOWdZX0NMeE9ibl84azdWVzdFZ0V3NXhTOVR6VVVESEpkTFVlNFZOZUItUVdWaUpyVXpRZ0d0ZFl2ajBNMjVIT2EyU3lGc0hOWFh2bHpzT2VqVGNpQVFaajA1YWI?oc=5)
-
----
-
-### [The Gouty Arthritis Market Is Projected to Experience Robust Growth at a 6.4% CAGR Through 2030 - EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlWdi1rZS1XOTBoZmp6dXJlUllpOW1RUjBvQjBWWGlsY2NWUVBjeXQyVTZqdjc3d052QU9HNG1OMUxVWHRVc0pUT2s1anE4Z2Jrd1kxTW9URnVzbFNhS0tTdjU1LXZzNFI4LUtLVVpSQkJsMDRfdXBPMGk0aVBGazhzMy1laFViV0E5WC16YXNlS19YaVVXV29WRl9rcUlld1pzdnV1Z2dMQmFxMWpUdE1JdUlVMVoyeTJTblhqZ0xUdzdmQzBueWxqUGFOWVVBbXc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">gouty arthritis</span>
-
-<span class="news-basis">Link: “gouty arthritis” → predicted indication “gout” (L5)</span>
-
-Source: [EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlWdi1rZS1XOTBoZmp6dXJlUllpOW1RUjBvQjBWWGlsY2NWUVBjeXQyVTZqdjc3d052QU9HNG1OMUxVWHRVc0pUT2s1anE4Z2Jrd1kxTW9URnVzbFNhS0tTdjU1LXZzNFI4LUtLVVpSQkJsMDRfdXBPMGk0aVBGazhzMy1laFViV0E5WC16YXNlS19YaVVXV29WRl9rcUlld1pzdnV1Z2dMQmFxMWpUdE1JdUlVMVoyeTJTblhqZ0xUdzdmQzBueWxqUGFOWVVBbXc?oc=5)
 
 ---
 

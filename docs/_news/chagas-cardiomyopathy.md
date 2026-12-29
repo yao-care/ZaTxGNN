@@ -3,9 +3,9 @@ layout: default
 title: "Chagas disease (chagas cardiomyopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Chagas disease (chagas cardiomyopathy). 4 articles, 7 related drugs."
+description: "Health news about Chagas disease (chagas cardiomyopathy). 5 articles, 7 related drugs."
 permalink: /news/chagas-cardiomyopathy/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Chagas disease (chagas cardiomyopathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Chagas disease (chagas cardiomyopathy)?">
-<strong>Chagas disease (chagas cardiomyopathy)</strong> currently has <strong>4 news articles</strong> and 7 related drugs.
+<strong>Chagas disease (chagas cardiomyopathy)</strong> currently has <strong>5 news articles</strong> and 7 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ This page brings together the latest health news about “Chagas disease” and 
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [From heartbreak to purpose: Raising awareness about Chagas disease in canines](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN1RyODV0TGVRMnp6ZzM1M254aERlWWZYOTVWYXRGRnlJMkY0SzJhMlAyOWlFcEo5eXYwdk9IN1VvcnZxaGpYTzFFcDlzb3l2TVkxQkNzZ29mSWRiWGQ0bDVMYnNIM3NncG9nN1Q4WWVvZERYSlk4Uk9peW1YTjRGejZSQ1ZSc3pUbUYzTzgwelVJUy1MQ0gwdzFQNnpjVG1VZlVUcHpQSjhNbjJ0LUQ5QUNWQTMzOTNzYnAwekJhRmVzRnlJVzVwVngwcG9XeklyOXF3NXpRX3NRc2x6VFJYNGM5WVFjT05yV2hNcTJSWjdZS2J5OEhLdnBMdFZTU28?oc=5)
+
+2026-12-29
+
+Source: [SouthTexasNews.com](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN1RyODV0TGVRMnp6ZzM1M254aERlWWZYOTVWYXRGRnlJMkY0SzJhMlAyOWlFcEo5eXYwdk9IN1VvcnZxaGpYTzFFcDlzb3l2TVkxQkNzZ29mSWRiWGQ0bDVMYnNIM3NncG9nN1Q4WWVvZERYSlk4Uk9peW1YTjRGejZSQ1ZSc3pUbUYzTzgwelVJUy1MQ0gwdzFQNnpjVG1VZlVUcHpQSjhNbjJ0LUQ5QUNWQTMzOTNzYnAwekJhRmVzRnlJVzVwVngwcG9XeklyOXF3NXpRX3NRc2x6VFJYNGM5WVFjT05yV2hNcTJSWjdZS2J5OEhLdnBMdFZTU28?oc=5)
+
+---
 
 ### [ABC Transporters Identified as Potential Factors in Chagas Disease Drug Resistance](https://news.google.com/rss/articles/CBMirwFBVV95cUxQUTM5UlVpS1l3cHVyRXBYYTE0UzRmMkhGTHVVdDRNYndtdU5iQXlwS0N3N1paRFVTUVQ4d2Q1dm54MmpjV0VOQVFNSUFpZmVTaVNKOXVKR0tuUkFoaVg5LUhCakhpUFZxcFQ1dm5iYm94M04xc2NMSE5Tekowd1RtSUVpOHF4XzNuOTZEV2t6eEJ4bjlMWmliS3JQYUZmQldYeGpOUjI0SG8taUNWUG5Z?oc=5)
 

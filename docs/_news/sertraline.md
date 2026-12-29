@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Sertraline?">
-<strong>Sertraline</strong> currently has <strong>5 news articles</strong>, with 7 predicted indications.
+<strong>Sertraline</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Sertraline with the latest h
 <li>paranoid personality disorder</li>
 <li class="indication-matched">schizotypal personality disorder<span class="indication-tag">📰 schizotypal</span></li>
 <li>histrionic personality disorder (disease)</li>
-<li class="indication-matched">schizoid personality disorder<span class="indication-tag">📰 schizoid personality disorder</span></li>
+<li class="indication-matched">schizoid personality disorder<span class="indication-tag">📰 schizoid</span></li>
 <li>benign paroxysmal torticollis of infancy</li>
 <li>dependent personality disorder</li>
 <li class="indication-matched">narcissistic personality disorder<span class="indication-tag">📰 narcissistic personality disorder</span></li>
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Sertraline with the latest h
 <p><a href="{{ '/drugs/sertraline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (4)
 
 ### [Sertraline-Induced Akathisia With Concurrent Hyponatremia: A Case Report](https://news.google.com/rss/articles/CBMirwFBVV95cUxPT1Q5SmlidWw5ZktCemFhMktKaHZSMk5pNlItZnhRN1Z2MzZCUzNCcWtwRlFsUEpjQWNSdnY5R1YwLVZyVXBMZTdhazR2OS02eEFKcTBCX3lLXzNXek1Fbmlxc2EtYW44Q0tyRGc0N01TU19GQkI2MlpCMHJkYW1zSldweXg4aUFJaWpUSVFHa04xRlVxOXBfVHV5Nms4LWVPcmozVmllczZpSm9PZldv?oc=5)
 
@@ -78,16 +78,6 @@ Source: [Судово-юридична газета](https://news.google.com/rss
 <span class="news-basis">Link: “narcissistic personality disorder” → predicted indication “narcissistic personality disorder” (L5)</span>
 
 Source: [YouTube](https://news.google.com/rss/articles/CBMiXEFVX3lxTE94eUNkdkxhOVdCaHVJdm9Wc3JhUU1Lc19hSG9yMmgzbDlyYnRGR2VvWEwxVHFqaWFDZjNyVDkxUkJRVFhFRHlKbGVwU0d5ZXZZczNTclJEQVFNc1lu?oc=5)
-
----
-
-### [A soldier with schizoid personality disorder tried to prove the connection of the illness with defending the Homeland: why the court refused to intervene - Судово-юридична газета](https://news.google.com/rss/articles/CBMikwJBVV95cUxQOVdSakMtamR1UVlXQnZDYmhPYnZNMDBLTjhvTmR4a3Nod2FReGV6YVZqVHNKVExQVmU2YnI0MXl4U0dmaEFsMGRUb1FyV25DMFFWSlR2Q1VERUpHSktPWFhHNWVxWjFWRXZnNVpuUXBsalVkazJEc19iX2ZFbkJWWldZUUFKVDJQTjRRZDJSRjJDOFUtVUNlUUNXVVVzVGk0eGlwM0gwZy1iMkpDa01zZ1RDRDdWU01TYzNRQU81RTQtQlpXMGNoMDBYUnJFXy11cXAzdXhTakJOeHRMZlphM1ltbWk0ZlY1N2x2c3psSDN2WXlDUkFpbGlBTVUyQ3otLXQ1aURXV3RhMFprVkYxbmY2VQ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">schizoid personality disorder</span>
-
-<span class="news-basis">Link: “schizoid personality disorder” → predicted indication “schizoid personality disorder” (L5)</span>
-
-Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMikwJBVV95cUxQOVdSakMtamR1UVlXQnZDYmhPYnZNMDBLTjhvTmR4a3Nod2FReGV6YVZqVHNKVExQVmU2YnI0MXl4U0dmaEFsMGRUb1FyV25DMFFWSlR2Q1VERUpHSktPWFhHNWVxWjFWRXZnNVpuUXBsalVkazJEc19iX2ZFbkJWWldZUUFKVDJQTjRRZDJSRjJDOFUtVUNlUUNXVVVzVGk0eGlwM0gwZy1iMkpDa01zZ1RDRDdWU01TYzNRQU81RTQtQlpXMGNoMDBYUnJFXy11cXAzdXhTakJOeHRMZlphM1ltbWk0ZlY1N2x2c3psSDN2WXlDUkFpbGlBTVUyQ3otLXQ1aURXV3RhMFprVkYxbmY2VQ?oc=5)
 
 ---
 

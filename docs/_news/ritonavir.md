@@ -37,6 +37,26 @@ This page combines the AI-predicted indications for Ritonavir with the latest he
 
 ## Related News (50)
 
+### [Laos faces rising HIV infection rate - Vietnam+ (VietnamPlus)](https://news.google.com/rss/articles/CBMigwFBVV95cUxOdC1oRUphbEtMX1VEbElNS0I5YXdIRF8zeTl5dy1DRDlvYWVob3d2NEdlZWp2STJ3d0pGbUVjUDRMc1hYX2dXRlJHN1h1Q1VfaUlKWF9QTUQxNlpLYi1XSTdwcXk2Y2RvUkMyYktmejIxY2lxUEd6cUlaUmYxaU5ON0IyYw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “hiv infection” → original (approved) indication; “HIV infection” → original (approved) indication</span>
+
+Source: [Vietnam+ (VietnamPlus)](https://news.google.com/rss/articles/CBMigwFBVV95cUxOdC1oRUphbEtMX1VEbElNS0I5YXdIRF8zeTl5dy1DRDlvYWVob3d2NEdlZWp2STJ3d0pGbUVjUDRMc1hYX2dXRlJHN1h1Q1VfaUlKWF9QTUQxNlpLYi1XSTdwcXk2Y2RvUkMyYktmejIxY2lxUEd6cUlaUmYxaU5ON0IyYw?oc=5)
+
+---
+
+### [Action for AIDS Singapore warns of data breach; Test results, sexual history offered for sale online - The Straits Times](https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ3FBQ1pNdkV6WF82RUtsLTRMdEFrblB6YnBEWUFHYVZlQjIyWnFCNkVxZEVtekJVV0s3ZE9RdUFucG9Md3lvNGZlclByT1FMaWgzdjduUnZycWt1REJ6cmFhZVhqQkNpcHhZS3BBZHpOTHRMRkFMOVgyYkt4Ymppd0hOSk9ZMHhucnZWZG8xendhdXFfc3JOc2lfUE1sTmRkTzBXcFlxRTdsTWZUSlNGaExZMDEzV1JvcUM1XzlZbnZQU3RqbDdWamtSS0lFRFU?oc=5)
+
+2026-12-29 <span class="news-indication-tag">AIDS</span>
+
+<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
+
+Source: [The Straits Times](https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ3FBQ1pNdkV6WF82RUtsLTRMdEFrblB6YnBEWUFHYVZlQjIyWnFCNkVxZEVtekJVV0s3ZE9RdUFucG9Md3lvNGZlclByT1FMaWgzdjduUnZycWt1REJ6cmFhZVhqQkNpcHhZS3BBZHpOTHRMRkFMOVgyYkt4Ymppd0hOSk9ZMHhucnZWZG8xendhdXFfc3JOc2lfUE1sTmRkTzBXcFlxRTdsTWZUSlNGaExZMDEzV1JvcUM1XzlZbnZQU3RqbDdWamtSS0lFRFU?oc=5)
+
+---
+
 ### [STI Rates Rise Faster Than Population Aging Among Older Adults, Raising HIV/AIDS and Genital Wart Risks](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5)
 
 2026-12-29 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">wart</span>
@@ -44,6 +64,26 @@ This page combines the AI-predicted indications for Ritonavir with the latest he
 <span class="news-basis">Link: “AIDS” → original (approved) indication</span>
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5)
+
+---
+
+### [Police are searching for participants in a private sexual encounter due to a possible HIV infection](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPODlfVjByZVpUU3NzSkFtaUk1QWNOdl9jWlJlYkg4QnZCa01lb2pBN2dEWHZTS3ZpNDRaQ3ZOTVNFbENTa0dlNlNKVVZRRXJYOWdPZVhKc1lSdWpDWFQzWVNYTmhzbVJTbFpycHA2MlJGYnFULXdHLWFOMDg1dXdwMVdZMjNBNzE3ejVya3ZuekthVmpDQy1PbGZqU20yLUtpd2V4dmxhZ3hRZXVIVWlwWUR0eFlxX09KYnNrQXVxM1lzcHE0OGFyWTVXZEVPN2tRbWphQnd0V0c?oc=5)
+
+2026-12-27 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">HIV infection</span>
+
+<span class="news-basis">Link: “hiv infection” → original (approved) indication; “HIV infection” → original (approved) indication</span>
+
+Source: [bluewin.ch](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPODlfVjByZVpUU3NzSkFtaUk1QWNOdl9jWlJlYkg4QnZCa01lb2pBN2dEWHZTS3ZpNDRaQ3ZOTVNFbENTa0dlNlNKVVZRRXJYOWdPZVhKc1lSdWpDWFQzWVNYTmhzbVJTbFpycHA2MlJGYnFULXdHLWFOMDg1dXdwMVdZMjNBNzE3ejVya3ZuekthVmpDQy1PbGZqU20yLUtpd2V4dmxhZ3hRZXVIVWlwWUR0eFlxX09KYnNrQXVxM1lzcHE0OGFyWTVXZEVPN2tRbWphQnd0V0c?oc=5)
+
+---
+
+### [July – December 2026 Newsletter - The Hepatitis C Trust](https://news.google.com/rss/articles/CBMifEFVX3lxTE9xU3cwTE9EWEVHbThOTkRYZ1ZURDBGU2ItYWw3VlVVZVFMRTl4b05iamJ4eEtNakhJdmtVVXpGR1V4VDh3WWNHWnhfaDc1Y0RNTWpuZEJQV1Fscm4tZEo0RHJkclFnMWUyMmRZRTFUeUs2LUQ0V1YtWEs0cWk?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hepatitis c</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
+
+Source: [The Hepatitis C Trust](https://news.google.com/rss/articles/CBMifEFVX3lxTE9xU3cwTE9EWEVHbThOTkRYZ1ZURDBGU2ItYWw3VlVVZVFMRTl4b05iamJ4eEtNakhJdmtVVXpGR1V4VDh3WWNHWnhfaDc1Y0RNTWpuZEJQV1Fscm4tZEo0RHJkclFnMWUyMmRZRTFUeUs2LUQ0V1YtWEs0cWk?oc=5)
 
 ---
 
@@ -494,56 +534,6 @@ Source: [Moneycontrol.com](https://news.google.com/rss/articles/CBMimAJBVV95cUxO
 <span class="news-basis">Link: “AIDS” → original (approved) indication</span>
 
 Source: [eNCA](https://news.google.com/rss/articles/CBMimAFBVV95cUxNckdsTENYeGhDTUtLVzFhai00bWJZZGtwdlk1X1Fvb095NGluX2hVLWZOR1JfcnBzMmNfZTFvMTRORTB2MnlzTzZNT1gybkxKaWJJZks1Z1hIdU9fTV9tcDRWbGJ1aENWWUVNaHNUUmNqSFdZbWxVdldmalAwbzJCUnU1NUlQbHdkd21iMnZxQXFEbDZqYTBxYg?oc=5)
-
----
-
-### [Know Your Status: Why Early, Accessible HIV Testing Is the Fastest Route to an AIDS-Free India - Health and Me](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTkE4QmlMVkpiLUFVekNwQzAzWkRYZEx3aU94T2c4Rlp2VnROeE12eV9ocG9LVlVCTmtlenRFbDBfcGQ2R29iNnVyTWRPUXpJM1NPNURwQjFsNWNYak40dk9iMUJXWF82bWxiM0NzODFFTVJLUEZDc2ctd1JWd19XVUZiangzendFTDIwYVN1WlVVVE5WaW1GQ09rNkxmV0VZMFdZaGNPakZIX1Ntckd5RDc2dFFoSTRpRGVZazdleUxUNWJ1SHU0ekRDWmRPSE9qV01WMko2RHlfQlJEaFd0aVRyS1V6V19zWlE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
-
-Source: [Health and Me](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTkE4QmlMVkpiLUFVekNwQzAzWkRYZEx3aU94T2c4Rlp2VnROeE12eV9ocG9LVlVCTmtlenRFbDBfcGQ2R29iNnVyTWRPUXpJM1NPNURwQjFsNWNYak40dk9iMUJXWF82bWxiM0NzODFFTVJLUEZDc2ctd1JWd19XVUZiangzendFTDIwYVN1WlVVVE5WaW1GQ09rNkxmV0VZMFdZaGNPakZIX1Ntckd5RDc2dFFoSTRpRGVZazdleUxUNWJ1SHU0ekRDWmRPSE9qV01WMko2RHlfQlJEaFd0aVRyS1V6V19zWlE?oc=5)
-
----
-
-### [Vihiga County has recorded 175 new HIV infections as of November 2026, with adolescents and young people accounting for a significant proportion of the cases, the County HIV/AIDS and STIs Coordinator, John Shigali, has said. Speaking to the Kenya New](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcTVBdFZKYjdlaUxnVEtIWEx3Zll0cVVhSFZjQVA1RjBPU1ZoeXItVWstWjZQZUt4RHRTb0lDckdjQjlCM1JreWxhQ280bG1sUkU2UmdiZkNIYXhyWXhUMFl0Wng4VWc5Nk52Y2otYldhWkJzclZteXg1OGE1QlRVQ2RTamlSMmE0NjVyNi1JVEs2QzBYVUNrSVExa3g1cjN4VUluWUcyMzZnZXBYdkxMMjR2a3hKUlVnZ3pHbkdjcUZiSmdpWTZ1TEpQSEV0M0J4djMyY21laU5xYXE1VWc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
-
-Source: [Facebook](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcTVBdFZKYjdlaUxnVEtIWEx3Zll0cVVhSFZjQVA1RjBPU1ZoeXItVWstWjZQZUt4RHRTb0lDckdjQjlCM1JreWxhQ280bG1sUkU2UmdiZkNIYXhyWXhUMFl0Wng4VWc5Nk52Y2otYldhWkJzclZteXg1OGE1QlRVQ2RTamlSMmE0NjVyNi1JVEs2QzBYVUNrSVExa3g1cjN4VUluWUcyMzZnZXBYdkxMMjR2a3hKUlVnZ3pHbkdjcUZiSmdpWTZ1TEpQSEV0M0J4djMyY21laU5xYXE1VWc?oc=5)
-
----
-
-### [Vihiga County has recorded 175 new HIV infections as of November 2026, with adolescents and young people accounting for a significant proportion of the cases, the County HIV/AIDS and STIs Coordinator, John Shigali, has said.
-
-Speaking to the Kenya News Agency (KNA), Shigali said the county had 19,602 people living with HIV, including 884 children, who were receiving medical care and treatment.
-
-He said the county’s HIV prevalence rate stood at 3.8 per cent, with women recording a higher prevalence of 5.0 per cent compared to 2.59 per cent among men.
-
-Of the new infections reported in November, 96 were among women, 36 among men and 43 among children.
-
-Shigali said the county had also recorded 257 deaths among people living with HIV, comprising 202 adults aged 15 years and above, 27 adolescents and 28 children.
-
-He expressed concern over the continued vulnerability of adolescents and young people to HIV infection, noting that they accounted for 51 per cent of the county’s new infections.](https://news.google.com/rss/articles/CBMi3wFBVV95cUxONU5BZUo2U016NVpWV1VIOEdFMzhXcVMzRHdKTWRObUpRWGhrWFBRWDN2Uk9VMUp4Y0xiTHc1YnpJNkd2Nm45dlV6U08xYzVqRU1mV2lsdnJqcGhsYnJ2UUdvRndhcm50STZHRkZOYklkeUhtRlNDX3BHSjU5cmgxOFp3REVkVmZ1dEY0QjZaaVJtcy1aRnFGZzFjbnhpMGdWQ2d1NTNQZmVlTmVwdS02dXI1Q0pDaHhjdlY4cmpQTm5EbXNhV2xIT0pPTDlGa2RYUHQ5dThRTDVWLTJEU2Fj?oc=5)
-
-2026-12-05 <span class="news-indication-tag">hiv infection</span> <span class="news-indication-tag">HIV infection</span>
-
-<span class="news-basis">Link: “hiv infection” → original (approved) indication; “HIV infection” → original (approved) indication</span>
-
-Source: [Facebook](https://news.google.com/rss/articles/CBMi3wFBVV95cUxONU5BZUo2U016NVpWV1VIOEdFMzhXcVMzRHdKTWRObUpRWGhrWFBRWDN2Uk9VMUp4Y0xiTHc1YnpJNkd2Nm45dlV6U08xYzVqRU1mV2lsdnJqcGhsYnJ2UUdvRndhcm50STZHRkZOYklkeUhtRlNDX3BHSjU5cmgxOFp3REVkVmZ1dEY0QjZaaVJtcy1aRnFGZzFjbnhpMGdWQ2d1NTNQZmVlTmVwdS02dXI1Q0pDaHhjdlY4cmpQTm5EbXNhV2xIT0pPTDlGa2RYUHQ5dThRTDVWLTJEU2Fj?oc=5)
-
----
-
-### [WHO | Guyana's innovative approach helps eliminate mother-to-child transmission of HIV and syphilis - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMixgFBVV95cUxPdW4zV1JNUnJvRW9GYWxxTzNQZ3QzSlAxM3ZKWWZpa3ZYdmRNaEx0bllKZU9USXFEdFBZVXVBMTlkUmlhRFlzdm1MSjZLLVlHVU5hWFhkNFIzVXNteVVCWlBIWEV5emp2V09wWS1vSUdPQklTWDVZMEstQWQ4T2IzZ0EzY3g3OUsyTW81N19jeS1QZFFNbjZQWW1FRkRwdWFFd0FlUzR0VEh3Y3VFLTZfc1YtYjJyRTE4OWJnTnV3aThyYXJDZWc?oc=5)
-
-2026-12-04 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
-
-Source: [European AIDS Treatment Group](https://news.google.com/rss/articles/CBMixgFBVV95cUxPdW4zV1JNUnJvRW9GYWxxTzNQZ3QzSlAxM3ZKWWZpa3ZYdmRNaEx0bllKZU9USXFEdFBZVXVBMTlkUmlhRFlzdm1MSjZLLVlHVU5hWFhkNFIzVXNteVVCWlBIWEV5emp2V09wWS1vSUdPQklTWDVZMEstQWQ4T2IzZ0EzY3g3OUsyTW81N19jeS1QZFFNbjZQWW1FRkRwdWFFd0FlUzR0VEh3Y3VFLTZfc1YtYjJyRTE4OWJnTnV3aThyYXJDZWc?oc=5)
 
 ---
 

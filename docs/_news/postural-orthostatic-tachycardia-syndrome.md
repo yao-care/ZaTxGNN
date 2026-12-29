@@ -3,9 +3,9 @@ layout: default
 title: "POTS (postural orthostatic tachycardia syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about POTS (postural orthostatic tachycardia syndrome). 46 articles, 3 related drugs."
+description: "Health news about POTS (postural orthostatic tachycardia syndrome). 50 articles, 3 related drugs."
 permalink: /news/postural-orthostatic-tachycardia-syndrome/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-29
 ---
 
 # POTS (postural orthostatic tachycardia syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about POTS (postural orthostatic tachycardia syndrome)?">
-<strong>POTS (postural orthostatic tachycardia syndrome)</strong> currently has <strong>46 news articles</strong> and 3 related drugs.
+<strong>POTS (postural orthostatic tachycardia syndrome)</strong> currently has <strong>50 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,79 @@ This page brings together the latest health news about “POTS” and lists the 
 </ul>
 </div>
 
-## Related News (46)
+## Related News (50)
+
+### [Zelda Movie Confirmed To Be Two Hours Of Link Breaking Into People’s Homes And Breaking All Their Pots - The Babylon Bee](https://news.google.com/rss/articles/CBMiyAFBVV95cUxORm5IeFVKWlNMTkJ1WC16Zk5yNXg4Ym9nZDgybEt0dko2V1UwLVp0YXhsMFVFel9COHNHam80TTJWSDkzYTItS2NTeU5PVEJOai1zcHo4QTNCR3h0bUo2Y29UdkV0cXplUXlaQUl5aktXaVpnMS1jZ01KTFV4UjBGdUx0SE5hUnJmbXQyd1pialBKaWxtYVFjSWltOWhxN1hpaXdfWDd6a2U4WU9rZUk5ZFdWS3o2WFRqZXF0ZEEzMkF2cURMZnBHNg?oc=5)
+
+2026-12-29
+
+Source: [The Babylon Bee](https://news.google.com/rss/articles/CBMiyAFBVV95cUxORm5IeFVKWlNMTkJ1WC16Zk5yNXg4Ym9nZDgybEt0dko2V1UwLVp0YXhsMFVFel9COHNHam80TTJWSDkzYTItS2NTeU5PVEJOai1zcHo4QTNCR3h0bUo2Y29UdkV0cXplUXlaQUl5aktXaVpnMS1jZ01KTFV4UjBGdUx0SE5hUnJmbXQyd1pialBKaWxtYVFjSWltOWhxN1hpaXdfWDd6a2U4WU9rZUk5ZFdWS3o2WFRqZXF0ZEEzMkF2cURMZnBHNg?oc=5)
+
+---
+
+### [UN1 Inoculation Linked to Greater Globe Amaranth Growth in Pots](https://news.google.com/rss/articles/CBMikgFBVV95cUxQejlkb0tBeVRzNzdOTEdycWFva1BKdnlLS0R0U0pkLXg3eVN1VlFGeldOeEgzQnI3bktWQXJrT0ZRb2FyVFdmcDlTVjRoY3JjcHpoVEJpYzVwQnl4YVNZQnU0Z214WmxibUdVU2l6YWtSNXExN0ZLam16TkI1Mjl0a2dXMUV1Umh2N0xET294eHJZZw?oc=5)
+
+2026-12-29
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxQejlkb0tBeVRzNzdOTEdycWFva1BKdnlLS0R0U0pkLXg3eVN1VlFGeldOeEgzQnI3bktWQXJrT0ZRb2FyVFdmcDlTVjRoY3JjcHpoVEJpYzVwQnl4YVNZQnU0Z214WmxibUdVU2l6YWtSNXExN0ZLam16TkI1Mjl0a2dXMUV1Umh2N0xET294eHJZZw?oc=5)
+
+---
+
+### [How Benilde sound designer Daryl Libongco turns pots and paper bags into movie magic](https://news.google.com/rss/articles/CBMigAFBVV95cUxQd196ZW1KUGk2dW5DLWp3ZzlDRjdmc1VvTWhBVXB2YlRMMUprQzRuVE0zNU0tOGFTd0VLaUdhWTJ5VzIwYVpqdnpZM2NfLXBza0dQQnh1dkdwcU5TbGNsWE5rY0h3aHNDMEJQcHdILTc3WlB1WjdVdzNydTJkUUhUVg?oc=5)
+
+2026-12-29
+
+Source: [astig.ph](https://news.google.com/rss/articles/CBMigAFBVV95cUxQd196ZW1KUGk2dW5DLWp3ZzlDRjdmc1VvTWhBVXB2YlRMMUprQzRuVE0zNU0tOGFTd0VLaUdhWTJ5VzIwYVpqdnpZM2NfLXBza0dQQnh1dkdwcU5TbGNsWE5rY0h3aHNDMEJQcHdILTc3WlB1WjdVdzNydTJkUUhUVg?oc=5)
+
+---
+
+### [Colourful Rajasthan-2026: Women race with pots balanced on their heads in Mount Abu - Bhaskar English](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZVZDQjhUQnBWemRjNGVDbzQ4UUtXQXBLZlNsSjFFTDVRcGdqaUpnVjdBR2EtLUZHa3lxZnhUX2dXLVhwNEpMRks1TkpRb05VZU43NEJ2NEtZdTJBekVLbDJPX24xQ2tVTVRaOGwwRG5HOExtd3pUZzNjbkZDVUxobTduMUxPX3h3TWJPODE5d3Bpd3h6XzA3VlVEcjJaYUsxXzFMLW4xcVlCUEdpb2xkZjVlcG0teGtlMWJfY3VvNVdGVG5xTWItUmtUZkNMeGp6a2MzZHpTdGIxZlVNSlMwOVRmRGhBVXZU?oc=5)
+
+2026-12-29
+
+Source: [Bhaskar English](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZVZDQjhUQnBWemRjNGVDbzQ4UUtXQXBLZlNsSjFFTDVRcGdqaUpnVjdBR2EtLUZHa3lxZnhUX2dXLVhwNEpMRks1TkpRb05VZU43NEJ2NEtZdTJBekVLbDJPX24xQ2tVTVRaOGwwRG5HOExtd3pUZzNjbkZDVUxobTduMUxPX3h3TWJPODE5d3Bpd3h6XzA3VlVEcjJaYUsxXzFMLW4xcVlCUEdpb2xkZjVlcG0teGtlMWJfY3VvNVdGVG5xTWItUmtUZkNMeGp6a2MzZHpTdGIxZlVNSlMwOVRmRGhBVXZU?oc=5)
+
+---
+
+### [FTSE 100 Watch: How Retirement Collective Pension Schemes Aim to Turn Pots Into Income - Kalkine Media](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQkxUMHl1M3RLYllzM1JYQ2Z4SXhzTXRQSmlzeEtzOXpFT201OVRmLTU0WTV5OENMNXFfVnpvZ2FFRFNpN2VwRGNpZ29EaVctczc3NDg1enRkcDY5cmExNWlac1VKX0JQSUgxZE1YN25hdXJlaE9pc25MLUU2QWpLbjFHbVN6UVJOT1BZbWlxbTlTWk8zOW90RURtU3Z3UDBpcnhpeUM1dkJONVFSak5CTkgzMEpFaDRHeTZEVWlZcDRDMndPWjdvWWIwYVBQM2tjc1dqNGlQTQ?oc=5)
+
+2026-12-29
+
+Source: [Kalkine Media](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQkxUMHl1M3RLYllzM1JYQ2Z4SXhzTXRQSmlzeEtzOXpFT201OVRmLTU0WTV5OENMNXFfVnpvZ2FFRFNpN2VwRGNpZ29EaVctczc3NDg1enRkcDY5cmExNWlac1VKX0JQSUgxZE1YN25hdXJlaE9pc25MLUU2QWpLbjFHbVN6UVJOT1BZbWlxbTlTWk8zOW90RURtU3Z3UDBpcnhpeUM1dkJONVFSak5CTkgzMEpFaDRHeTZEVWlZcDRDMndPWjdvWWIwYVBQM2tjc1dqNGlQTQ?oc=5)
+
+---
+
+### [Greyhound Ladbrokes Hosted Pots 352m Tue 29 Dec 2026 - Racing Queensland](https://news.google.com/rss/articles/CBMisgFBVV95cUxPdXBsUDlQMXE3SWZSRXAzRmRvcWg3UnRad0kwb3h4Wm0tVTQ2UWcwc2ttbmhQSXo5OHJOVlJlZHp0UjdQX3h3S1dMYWtSVzBFclpUVnBnQXVhTEJWb3JwYlNVY2dhWUNtb2lpWW9MNVFoa08tY3JoeGZTTldsaXdIdU5YT2t0aFRTdDU0STRsMlBVdzNDVmRkVTZ3aWZWNHpSbEllR2J1dHhnYjhZN2hDekNB?oc=5)
+
+2026-12-29
+
+Source: [Racing Queensland](https://news.google.com/rss/articles/CBMisgFBVV95cUxPdXBsUDlQMXE3SWZSRXAzRmRvcWg3UnRad0kwb3h4Wm0tVTQ2UWcwc2ttbmhQSXo5OHJOVlJlZHp0UjdQX3h3S1dMYWtSVzBFclpUVnBnQXVhTEJWb3JwYlNVY2dhWUNtb2lpWW9MNVFoa08tY3JoeGZTTldsaXdIdU5YT2t0aFRTdDU0STRsMlBVdzNDVmRkVTZ3aWZWNHpSbEllR2J1dHhnYjhZN2hDekNB?oc=5)
+
+---
+
+### [PSL POTS Race: Early Contenders Stake Their Claim - Soccer – Betting News](https://news.google.com/rss/articles/CBMif0FVX3lxTE1aR1JYdnI1WVk4UldWWFBjRzdNanpGV2JEdzdFcjJxODZkZm14c3g3V1BDSWpIR1p1YkZzZTRNbGxwek93Vy1fQm5NU2dRS1h6QkdoY2xqcVgtVFBoaGJsOUo2bDVoYnZFQWpyQXlXSV9xVENrLUs0WHhzZkVzLVU?oc=5)
+
+2026-12-29
+
+Source: [Soccer – Betting News](https://news.google.com/rss/articles/CBMif0FVX3lxTE1aR1JYdnI1WVk4UldWWFBjRzdNanpGV2JEdzdFcjJxODZkZm14c3g3V1BDSWpIR1p1YkZzZTRNbGxwek93Vy1fQm5NU2dRS1h6QkdoY2xqcVgtVFBoaGJsOUo2bDVoYnZFQWpyQXlXSV9xVENrLUs0WHhzZkVzLVU?oc=5)
+
+---
+
+### [Wild's Marcus Foligno: Pots shorthanded goal - CBS Sports](https://news.google.com/rss/articles/CBMikwFBVV95cUxObXVjaE90RkhpNlpXM2dzWWVwbkQ1TG8yNFdBazByZlFEVllNVC02d0VNNy1QeE5JUV9rV3hiY3l4YUY2bVhMbUFKdm5iZFQ0S2FUNzF6OG5RVGhrS0dLOVRnRldoNWV5bV8wR3M4ZDdzNGVvZExBeGJVS3p3NXdRVVhJX2xQVG1PWV92ZlUtVWVhcnM?oc=5)
+
+2026-12-29
+
+Source: [CBS Sports](https://news.google.com/rss/articles/CBMikwFBVV95cUxObXVjaE90RkhpNlpXM2dzWWVwbkQ1TG8yNFdBazByZlFEVllNVC02d0VNNy1QeE5JUV9rV3hiY3l4YUY2bVhMbUFKdm5iZFQ0S2FUNzF6OG5RVGhrS0dLOVRnRldoNWV5bV8wR3M4ZDdzNGVvZExBeGJVS3p3NXdRVVhJX2xQVG1PWV92ZlUtVWVhcnM?oc=5)
+
+---
+
+### [Marcus Foligno News: Pots shorthanded goal](https://news.google.com/rss/articles/CBMilAFBVV95cUxQN2ZrVjlJcTd1X1NWd1Y4WDg2bFUwM1BtQnJsd3BIUWlHM242aGFVY2RORU5vN1ItN1Y3WHJrSjQ3OGpMWWNWQUx3WjlzNjR5Y0pBaUo2SDRKYUJNMDUwR21KcV9SNXlvdC1OeU9rRVJQc0JQRHFrZGV2SllZVHo5WFRYNW9BUEhQckIwTnA2TlVYSndH?oc=5)
+
+2026-12-29
+
+Source: [RotoWire](https://news.google.com/rss/articles/CBMilAFBVV95cUxQN2ZrVjlJcTd1X1NWd1Y4WDg2bFUwM1BtQnJsd3BIUWlHM242aGFVY2RORU5vN1ItN1Y3WHJrSjQ3OGpMWWNWQUx3WjlzNjR5Y0pBaUo2SDRKYUJNMDUwR21KcV9SNXlvdC1OeU9rRVJQc0JQRHFrZGV2SllZVHo5WFRYNW9BUEhQckIwTnA2TlVYSndH?oc=5)
+
+---
 
 ### [RCN Technologies Projects 417% Public-Sector POTS Replacement Bookings Growth in 2026 - The Tennessean](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSzF5OWhWNnkwaVg5UVZEbFMzb1ZCdktEREF6QWNMTDQyekhxYkcwRW01WVZTcG1fUVcxSGZzYW5meXlDUUJKOE1ncENNNDFTRF9RRDNaZzI1aEtpaWpMNzZoRUJLdmJHUm9RTTJ5WFVZeW9WbGFXQzZNLTRHYWhpV1BSS1huVkNBb1M1R2ZNOTFJaXJZamFTQU9PTV9sY3k0S0RENDNjUlB4QWJuOUJPMlo5TmdWNk4zR2R2VU5ZODMtMnlaMHk1cVcxMHNlTjMyVWZMcDN3?oc=5)
 
@@ -359,46 +431,6 @@ Source: [Racing Queensland](https://news.google.com/rss/articles/CBMiswFBVV95cUx
 2026-12-03
 
 Source: [news.bet365.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxObnh1UWc2MFk0cV9YTVhIYmJHSnEwZE51LVJueGVTbEY3OHUwNzlaQUg2aXc4N0ctaHRSS29PdmtxbW9QLWxIbXBpeFhzbm5yMUdVTnRBOVA4UDZhaDJUaXlxQlNCaERnMFpqTVNuckphVFBkV19XR19xazZkSE1CVEVFN09naGlPU2ZCVzh2V0k1TVp5TlhIdXVQemtBTVI3N3JicVczTQ?oc=5)
-
----
-
-### [Authentic Bengali Mishti Doi Recipe: Creamy Caramelised Sweet Yoghurt Set Overnight In Earthen Clay Pots](https://news.google.com/rss/articles/CBMi1gFBVV95cUxObmxoal9PSkRBMk9GMVNxdWZqM2RCTzZfTUNreHVvdlJVSHNCSTN3V2E1YjJ6N1RyUjRmUk9UaG93c2xqMkdJN3pXNXFsdmI0R0ZjQmhKZEc0c2ZhcTJpNUlCRlFvWnlYRWZaNFBreXZZT3FOaEF0TlBsYmU4bW93aVJjTEJJUFkxeTc5dlNvV3hOdnVLQXh1SmM4VDQtNlFQSGJWTDUzM0d6WVFZZ0dmSlYzdzlrZEp2SWIwNUJURFJVOEEyY2J0cHZMczh1VER0dTJpWXhB0gHWAUFVX3lxTE5ubGhqX09KREEyT0YxU3F1ZmozZEJPNl9NQ2t4dW92UlVIc0JJM3dXYTViMno3VHJSNGZST1Rob3dzbGoyR0k3elc1cWx2YjRHRmNCaEpkRzRzZmFxMmk1SUJGUW9aeVhFZlo0UGt5dllPcU5oQXROUGxiZThtb3dpUmNMQklQWTF5Nzl2U29XeE52dUtBeHVKYzhUNC02UVBIYlZMNTMzR3pZUVlnR2ZKVjN3OWtkSnZJYjA1QlREUlU4QTJjYnRwdkxzOHVURHR1MmlZeEE?oc=5)
-
-2026-12-03
-
-Source: [Slurrp](https://news.google.com/rss/articles/CBMi1gFBVV95cUxObmxoal9PSkRBMk9GMVNxdWZqM2RCTzZfTUNreHVvdlJVSHNCSTN3V2E1YjJ6N1RyUjRmUk9UaG93c2xqMkdJN3pXNXFsdmI0R0ZjQmhKZEc0c2ZhcTJpNUlCRlFvWnlYRWZaNFBreXZZT3FOaEF0TlBsYmU4bW93aVJjTEJJUFkxeTc5dlNvV3hOdnVLQXh1SmM4VDQtNlFQSGJWTDUzM0d6WVFZZ0dmSlYzdzlrZEp2SWIwNUJURFJVOEEyY2J0cHZMczh1VER0dTJpWXhB0gHWAUFVX3lxTE5ubGhqX09KREEyT0YxU3F1ZmozZEJPNl9NQ2t4dW92UlVIc0JJM3dXYTViMno3VHJSNGZST1Rob3dzbGoyR0k3elc1cWx2YjRHRmNCaEpkRzRzZmFxMmk1SUJGUW9aeVhFZlo0UGt5dllPcU5oQXROUGxiZThtb3dpUmNMQklQWTF5Nzl2U29XeE52dUtBeHVKYzhUNC02UVBIYlZMNTMzR3pZUVlnR2ZKVjN3OWtkSnZJYjA1QlREUlU4QTJjYnRwdkxzOHVURHR1MmlZeEE?oc=5)
-
----
-
-### [SPP sets out three-stage plan to help savers turn pension pots into a sustainable retirement income - HR News](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMHgwdDdmVGVIc19xMVNPd2RZRkRKWUxVUm5hVzFMcGNwQkdubXZTZUl0Wmgwa3A4bDBKVnVDWU5Gb0RESE1PS0c5ZDY1elhSaW9yXzlncXBBR1VjTHlGd1BfdEdTQkUxR3IwUUE1elhLOXlwbzZWUHNTY0dlYzNUTGR5WGlIbWwyTkRDd2dNdFE4emVFRk5xMy1rN3lVYThTNnFyZ3NaWFRabkZvTlBMWWE1MEtzSlpIbDE0ZjJ3?oc=5)
-
-2026-12-03
-
-Source: [HR News](https://news.google.com/rss/articles/CBMivgFBVV95cUxQMHgwdDdmVGVIc19xMVNPd2RZRkRKWUxVUm5hVzFMcGNwQkdubXZTZUl0Wmgwa3A4bDBKVnVDWU5Gb0RESE1PS0c5ZDY1elhSaW9yXzlncXBBR1VjTHlGd1BfdEdTQkUxR3IwUUE1elhLOXlwbzZWUHNTY0dlYzNUTGR5WGlIbWwyTkRDd2dNdFE4emVFRk5xMy1rN3lVYThTNnFyZ3NaWFRabkZvTlBMWWE1MEtzSlpIbDE0ZjJ3?oc=5)
-
----
-
-### [Montigny FabLab Uses Meshy to Print Kids' Flower Pots](https://news.google.com/rss/articles/CBMiggFBVV95cUxPb0dIWThpWkV0ZnRPc2E2RlRDRno1ODMtR0hNc0M5S0NMalZpa1FBbnVQYXFwOF9zM3FhaGozb243R3gxS3VWVF9QVnZvbzBuLTNjQU5seTN2dHhXbFhJNk5PbjFYMWdGOHd4NXVqUVIyUjN6RWxIeHc0UVVjeDNQZHJn?oc=5)
-
-2026-12-03
-
-Source: [https://3dprinting.com/](https://news.google.com/rss/articles/CBMiggFBVV95cUxPb0dIWThpWkV0ZnRPc2E2RlRDRno1ODMtR0hNc0M5S0NMalZpa1FBbnVQYXFwOF9zM3FhaGozb243R3gxS3VWVF9QVnZvbzBuLTNjQU5seTN2dHhXbFhJNk5PbjFYMWdGOHd4NXVqUVIyUjN6RWxIeHc0UVVjeDNQZHJn?oc=5)
-
----
-
-### [Spruce Up Your Pots! - Eugene Weekly](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYRndObjVzdUxQZ2lZaVNNZzlla3A2NkYxTjR4RjhSYkVlMHlVd0M5R0JBc282WHpIcWdYTHFUZkN3Wlk0ZncxTjVyRmMwUm40a2N0STdkSnhKVldXSWlYRGd2aXFLdTQ?oc=5)
-
-2026-12-03
-
-Source: [Eugene Weekly](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYRndObjVzdUxQZ2lZaVNNZzlla3A2NkYxTjR4RjhSYkVlMHlVd0M5R0JBc282WHpIcWdYTHFUZkN3Wlk0ZncxTjVyRmMwUm40a2N0STdkSnhKVldXSWlYRGd2aXFLdTQ?oc=5)
-
----
-
-### [When is the Euro 2028 qualifying draw? Date, start time, pots and how to watch - Paddy Power News](https://news.google.com/rss/articles/CBMitAFBVV95cUxNT3dHak9WZGw3bjRIdGpQaHJMRWxvZ2tiTWxaYUdQV0tUTERoWnRBcmpIN0JHQXZ6R0lRd2Vqd3ZySll1RWxkcmlmMWJoOXg2c0hpR1dENF93aHhLbXZPb3NVREIzekZuWVNmWGtabnZmWTlxYXFXT0tWZmo2Vkw5V2IzMHpkWGNkVEVGNkdlelF6eEtDUDVIWkdYYnpNdzI2UVhWQzN2VHNtbjB4eG03dGJQVng?oc=5)
-
-2026-12-03
-
-Source: [Paddy Power News](https://news.google.com/rss/articles/CBMitAFBVV95cUxNT3dHak9WZGw3bjRIdGpQaHJMRWxvZ2tiTWxaYUdQV0tUTERoWnRBcmpIN0JHQXZ6R0lRd2Vqd3ZySll1RWxkcmlmMWJoOXg2c0hpR1dENF93aHhLbXZPb3NVREIzekZuWVNmWGtabnZmWTlxYXFXT0tWZmo2Vkw5V2IzMHpkWGNkVEVGNkdlelF6eEtDUDVIWkdYYnpNdzI2UVhWQzN2VHNtbjB4eG03dGJQVng?oc=5)
 
 ---
 
