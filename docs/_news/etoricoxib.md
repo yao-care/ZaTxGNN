@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Etoricoxib. 9 predicted indications."
 permalink: /news/etoricoxib/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Etoricoxib News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Etoricoxib with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
+<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
 <li>migraine with brainstem aura</li>
 <li>atrophoderma vermiculata</li>
 <li>ulerythema ophryogenesis</li>
@@ -42,6 +42,146 @@ This page combines the AI-predicted indications for Etoricoxib with the latest h
 </div>
 
 ## Related News (50)
+
+### [Briar Boleyn is a bestselling author, thanks in part to migraines and a Kindle - The Globe and Mail](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMnBHQmdFdGNaWGZrZWF4M1ZSVnUzQUg2WHRFeWJyc2I3M3FndGQzQ0Nzdzd4MEhYWWFlYzZjZW1hSnZOMzlIbXdaRS05N18yNmhuVWJFY05Ya2xrcTVRaTBOVXN0aVJ0SDJTeU1YTW1USVZjSWdFQXl4dzlObTY3QW5RLUNEMWg2U0FOMHM5QXlWMGs5R210ZTk2YmI2QVN6TUFHSnVCVjhIOXM?oc=5)
+
+2026-12-30 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [The Globe and Mail](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMnBHQmdFdGNaWGZrZWF4M1ZSVnUzQUg2WHRFeWJyc2I3M3FndGQzQ0Nzdzd4MEhYWWFlYzZjZW1hSnZOMzlIbXdaRS05N18yNmhuVWJFY05Ya2xrcTVRaTBOVXN0aVJ0SDJTeU1YTW1USVZjSWdFQXl4dzlObTY3QW5RLUNEMWg2U0FOMHM5QXlWMGs5R210ZTk2YmI2QVN6TUFHSnVCVjhIOXM?oc=5)
+
+---
+
+### [Does Salt Help Relieve Migraine Headaches? Neurologist Explains](https://news.google.com/rss/articles/CBMipAFBVV95cUxNNHZNNlF3NUhtS2hxd19HcWlKanV2MHRBVGUtaUNmOUdaNVdmNEVMU3VKSDRIUEN0U2xuYjdWMFpzWFgxY1psWWVIWDhtQ2hJVUQySExKUHViR2JsSmpxV214dlVOQmJHYjU4Nm9EUE9oeEtoQ3Rva0MtWGI3SjlzclBEa25fMHJUV3VZXzZkYlJrMUJFanMyMmV6VW82N1ozRlIzWg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMipAFBVV95cUxNNHZNNlF3NUhtS2hxd19HcWlKanV2MHRBVGUtaUNmOUdaNVdmNEVMU3VKSDRIUEN0U2xuYjdWMFpzWFgxY1psWWVIWDhtQ2hJVUQySExKUHViR2JsSmpxV214dlVOQmJHYjU4Nm9EUE9oeEtoQ3Rva0MtWGI3SjlzclBEa25fMHJUV3VZXzZkYlJrMUJFanMyMmV6VW82N1ozRlIzWg?oc=5)
+
+---
+
+### [Hormone Therapy Use Associated with Greater Migraine Burden in Postmenopausal Women: Study Finds - Medical Dialogues](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNM3pKM2RPN09WUGpFMVhkbGFwX05zTXMwVmhOUzVWWFNqUmljTEpHSnR3X1BweUgzT25UV3NuMTBua3loNUwzczBRRjhnanFISkc2ZXdiUDdvWmQ5a09NM1BlOGhMeVNYX2k0cC11akpteUZKY2tBWlE3U19FSjV5NlpFT2dVUUt6Mk9sdTFrdy0yOE04WFg0RE95YmhYVklWbjR0RVNYeHNnOGFOUVRjaFR2NGxfbEJPeDdjbzFxR2ZEWW1CTGJqQnJlUGxJci1qLTVfQ2NpWXZRYmJkZTdMWHZpMWtuVFM2VkEwMXZsd9IB9AFBVV95cUxQY3g3RlVwOEdlQjlmR3ktS0E4OHp0amtZZVNfNkRNSHgxNm9oMmoxWjYzWmhVVUVadFRsVzIwYzlmVVhOM05OaS1ULW1SQlBXSm1CV1ZaLVlMNWQ5MldKcGQ3N1NaMXpEeS1HQ2dwaDVwbVZoLTVZalIxV1VjNjVXamJ6am5fNi1WRkVKUTNEd19VSzRyNXJoWTBmcUNaVXBQSlAyaWdhekhfNk1NbWVhQ2tobzg3R3hnTEQ0dkJaN1Buc3ZUUE15WVpxWjJZcFV0UzlaaldQZ0RTa1U0T251azNIWXp6UFkwNmdHcE8zVVdTNUZk?oc=5)
+
+2026-12-30 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNM3pKM2RPN09WUGpFMVhkbGFwX05zTXMwVmhOUzVWWFNqUmljTEpHSnR3X1BweUgzT25UV3NuMTBua3loNUwzczBRRjhnanFISkc2ZXdiUDdvWmQ5a09NM1BlOGhMeVNYX2k0cC11akpteUZKY2tBWlE3U19FSjV5NlpFT2dVUUt6Mk9sdTFrdy0yOE04WFg0RE95YmhYVklWbjR0RVNYeHNnOGFOUVRjaFR2NGxfbEJPeDdjbzFxR2ZEWW1CTGJqQnJlUGxJci1qLTVfQ2NpWXZRYmJkZTdMWHZpMWtuVFM2VkEwMXZsd9IB9AFBVV95cUxQY3g3RlVwOEdlQjlmR3ktS0E4OHp0amtZZVNfNkRNSHgxNm9oMmoxWjYzWmhVVUVadFRsVzIwYzlmVVhOM05OaS1ULW1SQlBXSm1CV1ZaLVlMNWQ5MldKcGQ3N1NaMXpEeS1HQ2dwaDVwbVZoLTVZalIxV1VjNjVXamJ6am5fNi1WRkVKUTNEd19VSzRyNXJoWTBmcUNaVXBQSlAyaWdhekhfNk1NbWVhQ2tobzg3R3hnTEQ0dkJaN1Buc3ZUUE15WVpxWjJZcFV0UzlaaldQZ0RTa1U0T251azNIWXp6UFkwNmdHcE8zVVdTNUZk?oc=5)
+
+---
+
+### [Will Riley (migraine) questionable vs. Toronto - NBC Sports](https://news.google.com/rss/articles/CBMisAFBVV95cUxQOGg4cVRnTE10WlIteFNVTDF4Y2YwYWViNXYwNHVOdXFsck5kamNzckJpYTJXb0I5clpNNmwxRk9hb2ViY2IyRjJ5VEpsME94Y1h0YTgzVFBRTVNCVzV5aHhFcGdFcUFFcEtySUpyTUN3UzhmWFZIdTRFS3JMMzRIX2VYNXEzT05xVUdHQmR6ZllXU1V4MDVyYTMwT2YyMU9nRUlVX0pLaVRTZ0xoMTZaWA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NBC Sports](https://news.google.com/rss/articles/CBMisAFBVV95cUxQOGg4cVRnTE10WlIteFNVTDF4Y2YwYWViNXYwNHVOdXFsck5kamNzckJpYTJXb0I5clpNNmwxRk9hb2ViY2IyRjJ5VEpsME94Y1h0YTgzVFBRTVNCVzV5aHhFcGdFcUFFcEtySUpyTUN3UzhmWFZIdTRFS3JMMzRIX2VYNXEzT05xVUdHQmR6ZllXU1V4MDVyYTMwT2YyMU9nRUlVX0pLaVRTZ0xoMTZaWA?oc=5)
+
+---
+
+### [Scientists investigate possible link between favourite drinks and migraines](https://news.google.com/rss/articles/CBMipgFBVV95cUxOYmJ5dHI4UHlzM1dZN0xLOHJyN1VuUlIwUnF5LWxpcEViTXJsVy1RYzN5aVgxWVY4LWp5RVZnUTZGZHpacW1scW80MnlfN0ZmaHZOLVFJUEJNSUtvYmI2TFlmN3k4UHdadWNIcnVGd1FQc1pUMzMtV0FRZVE2X1lWMnZFWWZpWDFfY08tZ3cxNE82ZGtOR2t4SnA4WlZIcUVZdC1uclR3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [BGNES](https://news.google.com/rss/articles/CBMipgFBVV95cUxOYmJ5dHI4UHlzM1dZN0xLOHJyN1VuUlIwUnF5LWxpcEViTXJsVy1RYzN5aVgxWVY4LWp5RVZnUTZGZHpacW1scW80MnlfN0ZmaHZOLVFJUEJNSUtvYmI2TFlmN3k4UHdadWNIcnVGd1FQc1pUMzMtV0FRZVE2X1lWMnZFWWZpWDFfY08tZ3cxNE82ZGtOR2t4SnA4WlZIcUVZdC1uclR3?oc=5) · [BGNES](https://news.google.com/rss/articles/CBMipwFBVV95cUxOMDNqM0pSZDQxcmJteWhMeERNN1NiZWdhVFB5UURFMFlTSDVUam1DQThPMXdyYUdiVHdSR2s0aDRETXZoZ24wbHN3THhyckktZThQOTJLOEYwUFJuVDB6Sk9adnFUMXJkc1lpcVA1cXduYmxzeGhXZEoxV0ZicXdtUV9KekpYN0t3X2lkZGQwdDlOT0k0ck51dDhQanhsZTJKTzdKYXIyUQ?oc=5)
+
+---
+
+### [Researchers compared five everyday drinks and only tea showed a link to migraine](https://news.google.com/rss/articles/CBMixwFBVV95cUxQdUxPS3N0WXVlNDY2UTk3c205X2xJZGtDWTVJdm1IRTNhMTZEUnRkLTRPLUpUemMwNVhpNllRZkVkYzhwWG91YVZpYnZvSjduNUNrX2E2RHBkaUVsQ3lIbkhtYnBQZGxoT2dHZ3duQV9zSkVIM2ZUYzJKNGd5dmpCb0g3eHU3eFkzQkd0WDU2R2U2WGVJbnd0c1FtREVtOUFXMG9EQ0I5dUJTR2doUGlZS2hGcTNGNFdDT0REbktfNE52eklTME44?oc=5)
+
+2026-12-29 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxQdUxPS3N0WXVlNDY2UTk3c205X2xJZGtDWTVJdm1IRTNhMTZEUnRkLTRPLUpUemMwNVhpNllRZkVkYzhwWG91YVZpYnZvSjduNUNrX2E2RHBkaUVsQ3lIbkhtYnBQZGxoT2dHZ3duQV9zSkVIM2ZUYzJKNGd5dmpCb0g3eHU3eFkzQkd0WDU2R2U2WGVJbnd0c1FtREVtOUFXMG9EQ0I5dUJTR2doUGlZS2hGcTNGNFdDT0REbktfNE52eklTME44?oc=5)
+
+---
+
+### [Will Riley (migraine) listed questionable Wednesday](https://news.google.com/rss/articles/CBMingFBVV95cUxOOFJuVHhFbTh4X2k1M1NUdWhmWTJDQjBXQ2NWTmZPZnV6XzV1X0FzWTdfbUZ4TENPRktNRTFDS2JmSUpWenYxTEc2VHpFbFpteUh6ZVRNdDBFNXJXNllvQ3BUWnlwSHV4T0RKOG5fTjBNZDlNTlBsTkUxRXAwMkZWZHNNUVpSMXF5Y3dmWEVPRHB4dUdCNS1EaklhRDZwQdIBowFBVV95cUxQdnpxWEMyMUFBM2ZXMGotb0N3ZDRtaDhLU1drRmt1ZFp3V3JmNmRRdlNmbng2UEVDN3BoZlZGRnAyUHpXal83VmdjRVUteDBrWXVRLXRlZU5QaTFTT3N3OTBxRXFaY3BwVHhsTm9pM0hLajF2Vm1lTHB3cVlRbnh0ajJqSW03dlZzdUc4dWhmSFVTWG0wYVI0SUE1UW1FdmczLUhN?oc=5)
+
+2026-12-29 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [FantasyPros](https://news.google.com/rss/articles/CBMingFBVV95cUxOOFJuVHhFbTh4X2k1M1NUdWhmWTJDQjBXQ2NWTmZPZnV6XzV1X0FzWTdfbUZ4TENPRktNRTFDS2JmSUpWenYxTEc2VHpFbFpteUh6ZVRNdDBFNXJXNllvQ3BUWnlwSHV4T0RKOG5fTjBNZDlNTlBsTkUxRXAwMkZWZHNNUVpSMXF5Y3dmWEVPRHB4dUdCNS1EaklhRDZwQdIBowFBVV95cUxQdnpxWEMyMUFBM2ZXMGotb0N3ZDRtaDhLU1drRmt1ZFp3V3JmNmRRdlNmbng2UEVDN3BoZlZGRnAyUHpXal83VmdjRVUteDBrWXVRLXRlZU5QaTFTT3N3OTBxRXFaY3BwVHhsTm9pM0hLajF2Vm1lTHB3cVlRbnh0ajJqSW03dlZzdUc4dWhmSFVTWG0wYVI0SUE1UW1FdmczLUhN?oc=5)
+
+---
+
+### [Woman transported for migraine versus hypertensive crisis, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOQmFTXzFOZFlWUzJuR3FNZTNmM3QwOFNpb2IwbmJwRjZVNGhrVzlBa2VTZm9lbWY1ZTBwSldXdklMeEtrVXBFZTNvMnJ2X1M3cEVBbEJMT1A5Z0ZzTjlpWVNyRjRycE5Yc2ZBbHZNY1hIWWNDTkZiUGlXcmJYQ1pwUzJ0d2k0UGFEN2JoMFRqeWRreHFfUjk5TE5qYXdQVzBuNEVCSWtsVE9uaENzV19ITTlOeWd6aUdaR1BwTlExN1NwV3JlenU0TnBYVnVHbUk?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hypertensive</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOQmFTXzFOZFlWUzJuR3FNZTNmM3QwOFNpb2IwbmJwRjZVNGhrVzlBa2VTZm9lbWY1ZTBwSldXdklMeEtrVXBFZTNvMnJ2X1M3cEVBbEJMT1A5Z0ZzTjlpWVNyRjRycE5Yc2ZBbHZNY1hIWWNDTkZiUGlXcmJYQ1pwUzJ0d2k0UGFEN2JoMFRqeWRreHFfUjk5TE5qYXdQVzBuNEVCSWtsVE9uaENzV19ITTlOeWd6aUdaR1BwTlExN1NwV3JlenU0TnBYVnVHbUk?oc=5)
+
+---
+
+### [A Nerve Toxin Was Found in Migraine Ice Caps. The Study's Lead Author Explains.](https://news.google.com/rss/articles/CBMiXEFVX3lxTE00U0hkeHhJZWUxdHNZUHU3aTBPMzJpbWFVU0xvOERnVUlJMGMzYjFrM1hoYUhTYmdUNFlGM24zUGtCNjBOU3V6SWpOSHFSQVY2Vy1tSHRFRkR0WnVt?oc=5)
+
+2026-12-29 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [YouTube](https://news.google.com/rss/articles/CBMiXEFVX3lxTE00U0hkeHhJZWUxdHNZUHU3aTBPMzJpbWFVU0xvOERnVUlJMGMzYjFrM1hoYUhTYmdUNFlGM24zUGtCNjBOU3V6SWpOSHFSQVY2Vy1tSHRFRkR0WnVt?oc=5)
+
+---
+
+### [NeurologyLive® Year in Review 2026: Top Trending Headache and Migraine Studies](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTXUzb0NSbk1MM0lBdTB0QnhXeTRBVWU4TUpfZFpkcWY1OVZRcm40RVNMdmNJdUJPY3dLMUlITHJMM2MwX1RibXgwMnFlU0xWT3FfcWVzdldGNFRTZUU1b0RpU29YS2t5RUV6MlJkQmFNZ2h0OWtMUjNJazNKLUVvbVRtSXBWN1hnNVhaQmd0aVV4dEI5LUVobGF1NWRTODVGcGVJNGlGbnRkQmpmbGtpLQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NeurologyLive](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTXUzb0NSbk1MM0lBdTB0QnhXeTRBVWU4TUpfZFpkcWY1OVZRcm40RVNMdmNJdUJPY3dLMUlITHJMM2MwX1RibXgwMnFlU0xWT3FfcWVzdldGNFRTZUU1b0RpU29YS2t5RUV6MlJkQmFNZ2h0OWtMUjNJazNKLUVvbVRtSXBWN1hnNVhaQmd0aVV4dEI5LUVobGF1NWRTODVGcGVJNGlGbnRkQmpmbGtpLQ?oc=5)
+
+---
+
+### [Person with respiratory distress and migraine at cancer center, Lenoir NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNVGRtZzZSdWRGbENsRnNXTWFBZzdyZ3BUejlybUlacEZuOEtIOUxlMmJVWFNLNUJ5V0V0OG9xZ1ljTV9pT3J1MXlXMWx4WTFkZWdtQzR4QXNMV3JkVHUweVpHOFJuLVBoRnByOUVZalpYbWM5ejA0elJZSnNvenp4ZkdBUlh0bWRpTWNtelgwUGc3VnZkXzRZMkhUdk0wZlNrUXduM1daNmxHVUd3dnJlMTdrcWQ4WmNma3R4VVdzZnFyS2VMQWZDTzRR?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNVGRtZzZSdWRGbENsRnNXTWFBZzdyZ3BUejlybUlacEZuOEtIOUxlMmJVWFNLNUJ5V0V0OG9xZ1ljTV9pT3J1MXlXMWx4WTFkZWdtQzR4QXNMV3JkVHUweVpHOFJuLVBoRnByOUVZalpYbWM5ejA0elJZSnNvenp4ZkdBUlh0bWRpTWNtelgwUGc3VnZkXzRZMkhUdk0wZlNrUXduM1daNmxHVUd3dnJlMTdrcWQ4WmNma3R4VVdzZnFyS2VMQWZDTzRR?oc=5)
+
+---
+
+### [Man with migraines reported at South Metcalf Street, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxObldHVTVrbEU2Q3dtamhNRkQtZUVfbjBzcWFiTTZ2VFFWTk5TVDQ0SE5fUUFGOWpPV1dWQ0Y5R0wwclBlSVBWYnFwSXdEdUR0LW5MTmpsYzJiVjF4TzJqRG95UnVJSGJZXzBZdWlzN0hEV1h6VngwUDlCSzdlQ2tkdHJVbms5N3U5aTE0NFFTVzd0bmtJZHR5SDRmQVhsS0lHZU5maXBTakpzejRtbXFyWXNFVDlFYjhnSUY4YU9R?oc=5)
+
+2026-12-29 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxObldHVTVrbEU2Q3dtamhNRkQtZUVfbjBzcWFiTTZ2VFFWTk5TVDQ0SE5fUUFGOWpPV1dWQ0Y5R0wwclBlSVBWYnFwSXdEdUR0LW5MTmpsYzJiVjF4TzJqRG95UnVJSGJZXzBZdWlzN0hEV1h6VngwUDlCSzdlQ2tkdHJVbms5N3U5aTE0NFFTVzd0bmtJZHR5SDRmQVhsS0lHZU5maXBTakpzejRtbXFyWXNFVDlFYjhnSUY4YU9R?oc=5)
+
+---
+
+### [Riley Moss leaves Broncos–Bills Christmas game with migraine | Injury Insights - BVM Sports](https://news.google.com/rss/articles/CBMirwFBVV95cUxOWWdlSmpITmI2T3R3NU14RFBaTUpmZk15NktWb2dPdGNrRmlzS3BMc0RrYmM4OEhMcDlkSnhEMW5Ua1c4NXlDQTRYc0hWX1FpUHFwX3czQjREdWxJeEpYMHMyU1lMRnliSUlMWWczSk81XzZfU1c5YWV3Q09XNmQyX2lESTZGV01pdXgyU2R2aVFBRGFFY0ZxT2VTbHFHclQ0X0t1YjZ4OHlyQlQyZWdF?oc=5)
+
+2026-12-28 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [BVM Sports](https://news.google.com/rss/articles/CBMirwFBVV95cUxOWWdlSmpITmI2T3R3NU14RFBaTUpmZk15NktWb2dPdGNrRmlzS3BMc0RrYmM4OEhMcDlkSnhEMW5Ua1c4NXlDQTRYc0hWX1FpUHFwX3czQjREdWxJeEpYMHMyU1lMRnliSUlMWWczSk81XzZfU1c5YWV3Q09XNmQyX2lESTZGV01pdXgyU2R2aVFBRGFFY0ZxT2VTbHFHclQ0X0t1YjZ4OHlyQlQyZWdF?oc=5)
+
+---
+
+### [Riley Moss left the Broncos–Bills Christmas game with a migraine - Denver Sports 104.3 The Fan](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOejk5YUhxZzlIczNsNE0yYzMtNXFlVl9aZHk4cDNYWGpUSnRmTGV2OTBhQTVPUzRBa0Uxd1Y2MkxZWHp0cE1ja1Vvc20zbGM1SHNxYzNBM2dPSzlGaHFWdmh2V3pxLW9yb0dWdTQ5TThqOUdaSTdEaTBEMkJmR0drd0NwekJyVno3SWY1SXpYM0hDOURKeEx4U0tNcW04TUdUd0VCTEZlVEc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Denver Sports 104.3 The Fan](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOejk5YUhxZzlIczNsNE0yYzMtNXFlVl9aZHk4cDNYWGpUSnRmTGV2OTBhQTVPUzRBa0Uxd1Y2MkxZWHp0cE1ja1Vvc20zbGM1SHNxYzNBM2dPSzlGaHFWdmh2V3pxLW9yb0dWdTQ5TThqOUdaSTdEaTBEMkJmR0drd0NwekJyVno3SWY1SXpYM0hDOURKeEx4U0tNcW04TUdUd0VCTEZlVEc?oc=5)
+
+---
 
 ### [Inhaled Treprostinil Shows Modest Hemodynamic Benefits in Pulmonary Hypertension Associated with ILD:... - Medical Dialogues](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcjEzaGF3YnVQWnptMEwxLWxfZ04wbG01NFdGN2JOVEJHdE50dTQzaFByLUstZ0J2a3hubGl2S2RrRWJpdHFEQnJ1RW5NNkdJdkV3djNKekZJTjMySTJQUnc5NzRjRExlcmpzMm5HaVRiMTkzRmwtdW5xZVhLNzFzc0VodXJFZ1dRdXRWRmNsNTNIa1dpWEFMSHp1bkxraXNlWGxtc1lKVVZqWlg4NnRoTjNrZWFRU28tcDFyQlU2OXhYVlUxSnpZQU1pSDNoMWx4RFZSNFIxR2ZOZjNwZDVBZVFCM1lqSHF2MndpZ0ZtSdIB9AFBVV95cUxQTTNjcHhsSmJaMXdJcFVsaER5TTV1dEpVc3JtV0kxSHFxVkZfV1ZxTGktMnBsMzJ1QVZVMVoyWE9pLXE1Q3BEZzJsZkVGNThkb1N1dE56ajVONW8yN0M2azB2RXJaR3owREs5Ri1sM3ptc3VKdWNWSTZMTHcyTnd1WllKOUFFTnRhRE9lTGU5elk4MmtmQlZ4d08wUG9ZV3IxcVRxeWVGdmpuVnNRUWlDUmxhT0VBU0ZwNmxWQ0hvNC1NMzlSU0hfektCSGQ4MGl1NW9YbWh1SzNabWVfczZ0ajNxM09vMHphM1VLNDJsOXhhSXRI?oc=5)
 
@@ -400,148 +540,6 @@ Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMingFBVV95cUx
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Northampton Chronicle and Echo](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGNRSGJGTEZ0Y1R0VWI1VGZ4YWhBZ2huV2hJb0tYWm55ZWlsODdVU1dRaURkMDREbndBa0lwNTgxMHFBUV9kOGR2R2lfbGxqaV96cEFvZXdhM2l6cHNKcml5djIyZEhnNEtLQkxGQ0hlZmtBR3RteVRCT2pjQ3RMbndTdjA0MXVQbEIyV19JV2FkTkJka01xeEJmb3d2Sy03Y0NMSl9GekdfTHlna2FkMy1Xa2VrbzZ4TEt3NU1KZHZMdHRXS1FrYXF0bUdQRXFYRGxXT3N6bWM?oc=5)
-
----
-
-### [CalciMedica appoints Lexicon CEO Mike Exton to its board as it advances pulmonary hypertension drug programs.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1pVU0I2c0RESHFFaXVoX3NXVFJfdkhwMGR2QllQalo4WVQ2UEtaQWY4cWtkb2UtM0lfS0FuSVE1THI2ZVZpczhiSmw5SDNiWDZFYktTNDVCZnhmQlE5VVFScHYwU1o2WkRBdlVTM0Y5aHhDRWo5V2Rjdld2bjk1UzZLZXlzMTJYbV9Z?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
-
-Source: [Pluang](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1pVU0I2c0RESHFFaXVoX3NXVFJfdkhwMGR2QllQalo4WVQ2UEtaQWY4cWtkb2UtM0lfS0FuSVE1THI2ZVZpczhiSmw5SDNiWDZFYktTNDVCZnhmQlE5VVFScHYwU1o2WkRBdlVTM0Y5aHhDRWo5V2Rjdld2bjk1UzZLZXlzMTJYbV9Z?oc=5)
-
----
-
-### [New treatment approved for people with pulmonary hypertension linked to lung disease - Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span> <span class="news-indication-tag">lung disease</span>
-
-<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
-
-Source: [Open Access Government](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2hhTTdIVzgxV2JUSHVLYVZDNUsya2dvRVl2NXpEZjhHS3hPOThScGJIX0F6cUZVOHlMMGdycW9tNGRhdDJlU1ZjZXh6c0ZiUllkNHJXU1JHYVgtTzMtaEh0QkNUQVQtbmZfLVpWLVV2R2FUdWp2dWNYOTBSQjVuZDZTUFZGdXZsUkpoNzVURWZRLTJFOTlzUmhJYVdQSGVCLUczSmJGUFYzT0g2S2NtOVY0WmUxb0dBN1VEaVhzRWRaeDN3SVZDbw?oc=5)
-
----
-
-### [Atybry Approved for Pulmonary Hypertension Linked to Lung Disease - Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxOT2UtQURUSkI0ZlBPMHFZLUtheEJucl8tYk1VSFlLLWpOam1tTVRqUkVHaGtDc3ZUeGE3cmVxd1ItRTExU1lFNUR3SEp5eGQ5ck80NFE4c013OHBDZ0IxNG5jeVU4S2VERDBnOTRSVV96ZUplZ1hUcXdSd3YxX2lNTG1pa0I?oc=5)
-
-2026-12-15 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span> <span class="news-indication-tag">lung disease</span>
-
-<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
-
-Source: [Mirage News](https://news.google.com/rss/articles/CBMihAFBVV95cUxOT2UtQURUSkI0ZlBPMHFZLUtheEJucl8tYk1VSFlLLWpOam1tTVRqUkVHaGtDc3ZUeGE3cmVxd1ItRTExU1lFNUR3SEp5eGQ5ck80NFE4c013OHBDZ0IxNG5jeVU4S2VERDBnOTRSVV96ZUplZ1hUcXdSd3YxX2lNTG1pa0I?oc=5)
-
----
-
-### [Treprostinil (Atybry) approved to treat pulmonary hypertension associated with interstitial lung disease](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVJQWjNlNHp6ZVJ3R2RXNVNHdXNxaUktTWVHcTVHMy1oWkdiZXNHaFZaNDkyUkpJUm9yc1B1ZjVBaHhfYUFuY2VTa2RZZnVYeXhpTlQ4dVhrQnNydU9xUXdIQ3gyVlZybEZCc3ZIcU9tQ24tV0h5LTN6b1VSS1NoMXZEc1hHS2txZ1M3enVOTzlOUGlKUGRwNWxuNVY4U0FQcE1PRUlEcFVnVjRUVHlBSHgzM3kwUU56SWtwdlNfRE9PdEFjenRtQ1ppT2dtb21FSUIw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span> <span class="news-indication-tag">lung disease</span>
-
-<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
-
-Source: [GOV.UK](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTVJQWjNlNHp6ZVJ3R2RXNVNHdXNxaUktTWVHcTVHMy1oWkdiZXNHaFZaNDkyUkpJUm9yc1B1ZjVBaHhfYUFuY2VTa2RZZnVYeXhpTlQ4dVhrQnNydU9xUXdIQ3gyVlZybEZCc3ZIcU9tQ24tV0h5LTN6b1VSS1NoMXZEc1hHS2txZ1M3enVOTzlOUGlKUGRwNWxuNVY4U0FQcE1PRUlEcFVnVjRUVHlBSHgzM3kwUU56SWtwdlNfRE9PdEFjenRtQ1ppT2dtb21FSUIw?oc=5)
-
----
-
-### [Migraine and Smoking Each Raise Premature Stroke Risk, Danish Study Finds, With Highest Risk in Women With Both](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzY0ZmNfWVd3bE01VE81eXM1WmR0YVU2bl9qT3BaQ2taZjlaNW1jbTlNYk52eU5PWENMX3JnaUZ1OWNVVFg2OUZCVDZRZ2E4WmhWSHotVHFDN2RZaDVFWC1PcnVPT1AxajVFQzAzUjBfZ1VsX3Bkcm1zYUdwRjRKZ3lCS3FHRm9pOGxQdXJn?oc=5)
-
-2026-12-11 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxOYzY0ZmNfWVd3bE01VE81eXM1WmR0YVU2bl9qT3BaQ2taZjlaNW1jbTlNYk52eU5PWENMX3JnaUZ1OWNVVFg2OUZCVDZRZ2E4WmhWSHotVHFDN2RZaDVFWC1PcnVPT1AxajVFQzAzUjBfZ1VsX3Bkcm1zYUdwRjRKZ3lCS3FHRm9pOGxQdXJn?oc=5)
-
----
-
-### [University of Utah-born migraine lens technology receives FDA authorization](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMjNvdGdPNnNUQ2RDT20tSlRYUmtETEIwU3NOblQwWV9rZ01YY0lJV3U1VVFVQlNGOXJPSGU2cGxhSUpGLXhxeVJrSUZSMGdCVElrTmEtNmtkX3BwSHIwbkdoTkN3a2xUSjJjNXo1Q1BhSlo5eVhleUpPdktwQ1NjbFQ2aklmalJfOS1VU3ZTYy1BOWdLUTlYYWhLYkY3eWI2T2psakdVWEJTZS1xcDEzaUdR?oc=5)
-
-2026-12-11 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [KSL](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMjNvdGdPNnNUQ2RDT20tSlRYUmtETEIwU3NOblQwWV9rZ01YY0lJV3U1VVFVQlNGOXJPSGU2cGxhSUpGLXhxeVJrSUZSMGdCVElrTmEtNmtkX3BwSHIwbkdoTkN3a2xUSjJjNXo1Q1BhSlo5eVhleUpPdktwQ1NjbFQ2aklmalJfOS1VU3ZTYy1BOWdLUTlYYWhLYkY3eWI2T2psakdVWEJTZS1xcDEzaUdR?oc=5)
-
----
-
-### [Dr. Egilius Spierings Challenges New Migraine Recommendations: 'Migraine Care Has Already Outgrown These Guidelines' - Kitsap Sun](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMDdFZ3BkVUxrRXFnbWFXc1JlSVZaRExOY3V1ZjNlbHhkMEVuNXpaZlBFSG5Gcl9mUHlza0MyeGtjMWVhUDl4d0hJX2JENENGM2t2RnVPNThfeTdoZkllVHFCbDNXRmhfTFRFaVFGXzJpTEpJVHhObmJOYm9kNndhelNLS1VLMzV0ZURKVDlKZ1ZnMG15SHFGN1lEdzlBbmxLMWpwNC1nSjExSno2cGdzRTNqUlIweE5Pc1BaYlo1N0NoSW4wdi1ScWVZQ1hnTUVVejBPN1NwbUo1SVl2cGxNN3VOMFBxbU1ra0NNT0xnLWkycEMxcDhtSEhn?oc=5)
-
-2026-12-11 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Kitsap Sun](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMDdFZ3BkVUxrRXFnbWFXc1JlSVZaRExOY3V1ZjNlbHhkMEVuNXpaZlBFSG5Gcl9mUHlza0MyeGtjMWVhUDl4d0hJX2JENENGM2t2RnVPNThfeTdoZkllVHFCbDNXRmhfTFRFaVFGXzJpTEpJVHhObmJOYm9kNndhelNLS1VLMzV0ZURKVDlKZ1ZnMG15SHFGN1lEdzlBbmxLMWpwNC1nSjExSno2cGdzRTNqUlIweE5Pc1BaYlo1N0NoSW4wdi1ScWVZQ1hnTUVVejBPN1NwbUo1SVl2cGxNN3VOMFBxbU1ra0NNT0xnLWkycEMxcDhtSEhn?oc=5)
-
----
-
-### [Injection Shows No Preventive Benefit for Treatment-Resistant Chronic Migraine in Trial](https://news.google.com/rss/articles/CBMijgFBVV95cUxPdENrbUNTeG1nOEhWb056Wmp5MWhDQjNpU3RoQzF4SEhWR3A2R1FjVE83bDdHXzdUTkoxQWZzOF95TzVoZDVxSVRkZGstdlhwVEF5blhGTEdISy1NWnJ1bjJkbm14NXI0bUJPQURJRFdqZjNCNDk1VHMySkJ6MFVRRUFvMnJhMTlyb19CT1d3?oc=5)
-
-2026-12-11 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Wisevoter](https://news.google.com/rss/articles/CBMijgFBVV95cUxPdENrbUNTeG1nOEhWb056Wmp5MWhDQjNpU3RoQzF4SEhWR3A2R1FjVE83bDdHXzdUTkoxQWZzOF95TzVoZDVxSVRkZGstdlhwVEF5blhGTEdISy1NWnJ1bjJkbm14NXI0bUJPQURJRFdqZjNCNDk1VHMySkJ6MFVRRUFvMnJhMTlyb19CT1d3?oc=5)
-
----
-
-### [Chinese Medical Journal article review explores tailored hemodynamic criteria for severe pulmonary hypertension in chronic lung disease](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mTmRTYjY3LTZnVC1xYnlLM2tWakpabncxS3k1ZEpISllPRWEwSkhLSlJoYi1nXzRSaXZQQUdydjl4UzFtRDFTYmtVa2lRQ29yRXhickFSZGQxX1pF?oc=5)
-
-2026-12-11 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span> <span class="news-indication-tag">lung disease</span>
-
-<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mTmRTYjY3LTZnVC1xYnlLM2tWakpabncxS3k1ZEpISllPRWEwSkhLSlJoYi1nXzRSaXZQQUdydjl4UzFtRDFTYmtVa2lRQ29yRXhickFSZGQxX1pF?oc=5)
-
----
-
-### [Migraine vs Headache: कैसे पहचानें दोनों में अंतर? जानें लक्षण और पहचान का आसान तरीका
-
-#migraine #headache #healthtips #migrainesymptoms #dynamitenews](https://news.google.com/rss/articles/CBMi1AVBVV95cUxOUjQ2ZUJxLWZkZk8zNlByMlJLVnhiMDc1WGlPWWhDcUM0eGZKc0lTekZEWHJNRVNaemFrdDNDM3RlT0lyYjM2T2RLU2k5d3FLT3R4MVRQODFGb1RFOVlWOEJjVXZaM21YXzhLRWJ0N2lkODlJSzhsV2ZxNkhsSEJuSTA2cFRLSEtjdFdNUFFKRnNkbTdNMXBkZE5GdVBaSXNfb211RDJSZ1ZHRWtFYTF1a04tOXlVZEh6WjV0MVptQ0tTWkpyeGhJVHR2VGRsQlVHNEp2aU05SDU2Ql9xUV9tQ3JMVDdRWXd2ampzWmtiRVhMRTlBeEhzOVA0TmJKdDhWVHdkT0FzQmJ6Um95REVnRVB4LUJKTlZDeTN0UURKNUxsVHBNWC0wRzk5c0xYWFlOckpHbjVVRjY5bVpmSFpuRVI4aTBBQUVlLXM3Q0NtSjZqS0NlOFlQU1RuZ2FFQ05NUDhtb1NQTi1fUmxQeUpZcm5LRGs5YWpFbkwwMU9qcWJKQTBTWTROT3hZZzBHQVVrZnJrMDVvbEdrMXRTYUxIMGZKbWxBR282alhiVEFSVVVpVEk2WG0tVUlCNC1pZzdZMFU5bmo2RXdkNUFVcE1EX2taYjE2UkdpRXk5UU1tOU4xQmd6VGlIbDNfSEpPajNJSnhSSUdiNWg2MTlCa0Z4alE3bEJCdmlnN0FQZy16clF1bXMzWFd5THdiNnR5TVd2SXpSbmtmTW1PWVZZWTVQUFJZcWdGeS1xdlZXZDhsU3RMb2ZROGFQNjdXcllLTzItSFc4MjBJbjAtWXFlN0RucTlnNnEybHNXQ1FoOE56b0d3NEQ5VHhRTWxZeXJBalNJSmZiZ0plTnRKSXU3OEprSG1zMEVfeHU3ZVA5Y0stTTJ1dDZ6WVp4eG5DVUpSdW10SDgyR0dXVV9VNGNYZHFWQXpycmFIalJaZEx4Ni0tNUIxaVBV?oc=5)
-
-2026-12-11 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Facebook](https://news.google.com/rss/articles/CBMi1AVBVV95cUxOUjQ2ZUJxLWZkZk8zNlByMlJLVnhiMDc1WGlPWWhDcUM0eGZKc0lTekZEWHJNRVNaemFrdDNDM3RlT0lyYjM2T2RLU2k5d3FLT3R4MVRQODFGb1RFOVlWOEJjVXZaM21YXzhLRWJ0N2lkODlJSzhsV2ZxNkhsSEJuSTA2cFRLSEtjdFdNUFFKRnNkbTdNMXBkZE5GdVBaSXNfb211RDJSZ1ZHRWtFYTF1a04tOXlVZEh6WjV0MVptQ0tTWkpyeGhJVHR2VGRsQlVHNEp2aU05SDU2Ql9xUV9tQ3JMVDdRWXd2ampzWmtiRVhMRTlBeEhzOVA0TmJKdDhWVHdkT0FzQmJ6Um95REVnRVB4LUJKTlZDeTN0UURKNUxsVHBNWC0wRzk5c0xYWFlOckpHbjVVRjY5bVpmSFpuRVI4aTBBQUVlLXM3Q0NtSjZqS0NlOFlQU1RuZ2FFQ05NUDhtb1NQTi1fUmxQeUpZcm5LRGs5YWpFbkwwMU9qcWJKQTBTWTROT3hZZzBHQVVrZnJrMDVvbEdrMXRTYUxIMGZKbWxBR282alhiVEFSVVVpVEk2WG0tVUlCNC1pZzdZMFU5bmo2RXdkNUFVcE1EX2taYjE2UkdpRXk5UU1tOU4xQmd6VGlIbDNfSEpPajNJSnhSSUdiNWg2MTlCa0Z4alE3bEJCdmlnN0FQZy16clF1bXMzWFd5THdiNnR5TVd2SXpSbmtmTW1PWVZZWTVQUFJZcWdGeS1xdlZXZDhsU3RMb2ZROGFQNjdXcllLTzItSFc4MjBJbjAtWXFlN0RucTlnNnEybHNXQ1FoOE56b0d3NEQ5VHhRTWxZeXJBalNJSmZiZ0plTnRKSXU3OEprSG1zMEVfeHU3ZVA5Y0stTTJ1dDZ6WVp4eG5DVUpSdW10SDgyR0dXVV9VNGNYZHFWQXpycmFIalJaZEx4Ni0tNUIxaVBV?oc=5)
-
----
-
-### [AbobotulinumtoxinA reduced monthly migraine days versus placebo in adults with episodic and chronic migraine - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUWh6YkpSeHlUMEV1aEttR0Q4OXhWbmxaNFdkVVgxdHYxd2otOW1pMEszaENncVp2Tjh2eWVRZlNyWURuYkJlendQNE9oTEozWHNPQk5NdU4talZMemxjTDFCNEpqSngwdnVmTzVDSTV0a2pBdXl5REJzTllJR0tyWjBsc1JkMFJ6MUp5NzU2TWVWakZscVh3eU9HbkNXaVBIV1I5Z3Q5RERfUTdjUkpoLXRtNUlCdm9SaW51djV2cW8xU01ER3pKY2NJSmU2dG5vM3ZYS2N2RXM?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUWh6YkpSeHlUMEV1aEttR0Q4OXhWbmxaNFdkVVgxdHYxd2otOW1pMEszaENncVp2Tjh2eWVRZlNyWURuYkJlendQNE9oTEozWHNPQk5NdU4talZMemxjTDFCNEpqSngwdnVmTzVDSTV0a2pBdXl5REJzTllJR0tyWjBsc1JkMFJ6MUp5NzU2TWVWakZscVh3eU9HbkNXaVBIV1I5Z3Q5RERfUTdjUkpoLXRtNUlCdm9SaW51djV2cW8xU01ER3pKY2NJSmU2dG5vM3ZYS2N2RXM?oc=5)
-
----
-
-### [New Canadian Real-World Evidence at EHC 2026 Finds Approximately Half of Patients Reported Normal Functioning Four Hours After Acute Migraine Treatment with Ubrogepant - PR Newswire Canada](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOYzlTMm81QjllMWtsMV82a1NoaHVTOVI0eUJCdUVKNzhzbEhVZXFLVVZKMEdHcFFUUWlyVS1UdmNLOUM2RGRqQmRxcWhWVVY5RHRuOE94ZnFKX1VtdXBqY3dfdVUxQkhqeHd2TXJyckI2U3VMNkJGOWhlRXlmQ0tRME1vS0NZTTAxQ21mZ2NvQnZNZG0tLVcwVmRwNW9remFLdWttbHhkdVJxM0NVcGx4TjdwVEREXzA1WlhrcTdvR1pNRmUwWTRMUVRzOWJIcGc0SlNHOVV0bTBNSGxfS2drajNCUWpYSEhCdTIwbWNYSVVuUVNyOE9DZVd1amNhXzYxVmZRR0tjMXZwby1XZGhJVkF4THNHbFVULWhNOVo5YWgtTVhJdTZJM0V5UEp4YWRveFVCeF9US2hFQ0dTdUtrSDNn?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [PR Newswire Canada](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOYzlTMm81QjllMWtsMV82a1NoaHVTOVI0eUJCdUVKNzhzbEhVZXFLVVZKMEdHcFFUUWlyVS1UdmNLOUM2RGRqQmRxcWhWVVY5RHRuOE94ZnFKX1VtdXBqY3dfdVUxQkhqeHd2TXJyckI2U3VMNkJGOWhlRXlmQ0tRME1vS0NZTTAxQ21mZ2NvQnZNZG0tLVcwVmRwNW9remFLdWttbHhkdVJxM0NVcGx4TjdwVEREXzA1WlhrcTdvR1pNRmUwWTRMUVRzOWJIcGc0SlNHOVV0bTBNSGxfS2drajNCUWpYSEhCdTIwbWNYSVVuUVNyOE9DZVd1amNhXzYxVmZRR0tjMXZwby1XZGhJVkF4THNHbFVULWhNOVo5YWgtTVhJdTZJM0V5UEp4YWRveFVCeF9US2hFQ0dTdUtrSDNn?oc=5)
-
----
-
-### [AbbVie (NYSE:ABBV) Puts Menstrual Migraine Relief In The Spotlight With New Data - Kalkine Media](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRFdidDJxQTZQdDJhV3VwS2VRQ092d1VtZ0RJb3ZtSDl2b3V2WTVYSFZFeEpEN0VCYVNRT2pmSDM3OGgwLXRvLTBNSW0yc3Z3VVc4Ty1JRENUVzUwTTd5cW1NN1RRc1g1amIzSlN4RGFfXzZoVVlrM1E3Y2VVZkZjNUU4ZDFqcTktdHVtaUlfa05MU0ppZ181M2tuVll5bmdPQnFmbDhEUm9kZk8tRjJBMzdxU1BzNUNMV1Z0LUtyRWc?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Kalkine Media](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRFdidDJxQTZQdDJhV3VwS2VRQ092d1VtZ0RJb3ZtSDl2b3V2WTVYSFZFeEpEN0VCYVNRT2pmSDM3OGgwLXRvLTBNSW0yc3Z3VVc4Ty1JRENUVzUwTTd5cW1NN1RRc1g1amIzSlN4RGFfXzZoVVlrM1E3Y2VVZkZjNUU4ZDFqcTktdHVtaUlfa05MU0ppZ181M2tuVll5bmdPQnFmbDhEUm9kZk8tRjJBMzdxU1BzNUNMV1Z0LUtyRWc?oc=5)
-
----
-
-### [Anti-CGRP antibodies show strongest evidence for treating migraine with aura](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTWpPamdHZUIzeTJETGhKM3JwNkQzTXNrdzJfMGVZSFB4WHpxbEJQTkZ4MU54MWx2V01WSjlWYTIteFZ6SGpzeXEwN0dJVFc2cm1udDFyWUpQYWNpMlIwYUM3TTY3ZHdTRW5DUXpSeGY3S3V1NjhfdVhtU09MUzRENE53YmVEUmxLWGxab2NTaWQzaGZ0M2d5SUE3NnU1cXNHdWln?oc=5)
-
-2026-12-10 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTWpPamdHZUIzeTJETGhKM3JwNkQzTXNrdzJfMGVZSFB4WHpxbEJQTkZ4MU54MWx2V01WSjlWYTIteFZ6SGpzeXEwN0dJVFc2cm1udDFyWUpQYWNpMlIwYUM3TTY3ZHdTRW5DUXpSeGY3S3V1NjhfdVhtU09MUzRENE53YmVEUmxLWGxab2NTaWQzaGZ0M2d5SUE3NnU1cXNHdWln?oc=5)
 
 ---
 

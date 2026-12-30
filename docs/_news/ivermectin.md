@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ivermectin. 9 predicted indications."
 permalink: /news/ivermectin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-30
 ---
 
 # Ivermectin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about Ivermectin?">
-<strong>Ivermectin</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
+<strong>Ivermectin</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Ivermectin with the latest h
 <p><a href="{{ '/drugs/ivermectin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Can Methylene Blue, Stem Cells, Ivermectin Restore Cells?—Long Covid MD Joseph Varon - NTD News](https://news.google.com/rss/articles/CBMivwFBVV95cUxQVkNhM3k0RmVsYjJBaDFDY0dIV1V3V09lWkItVzRET0JCRkpGZ1k4Z3RQYmxSdDF0TV9uS2dGZjdvOGNIVlhGamV6Yk1wZDNBOEVhek1GN1BobUVjckdLa2FncXBZSHl2eEtGTHBxTXNqQ3g4LUwweXdfbUpyUFVQRGFZazJ5eXZfMV8tS0NyZk9fTEVicWs5YjJCWE5aMDJvSHJrd0VzdVZIeXhiVzlPODEyZTJ6aThkTFBkR1k0OA?oc=5)
+
+2026-12-30 <span class="news-drug-tag">Ivermectin</span>
+
+<span class="news-basis">Link: “ivermectin” → the news mentions this drug</span>
+
+Source: [NTD News](https://news.google.com/rss/articles/CBMivwFBVV95cUxQVkNhM3k0RmVsYjJBaDFDY0dIV1V3V09lWkItVzRET0JCRkpGZ1k4Z3RQYmxSdDF0TV9uS2dGZjdvOGNIVlhGamV6Yk1wZDNBOEVhek1GN1BobUVjckdLa2FncXBZSHl2eEtGTHBxTXNqQ3g4LUwweXdfbUpyUFVQRGFZazJ5eXZfMV8tS0NyZk9fTEVicWs5YjJCWE5aMDJvSHJrd0VzdVZIeXhiVzlPODEyZTJ6aThkTFBkR1k0OA?oc=5)
+
+---
 
 ### [Hefei Study Finds Nitrogen Dioxide Linked to Vaginitis Visits](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaTQ0ak5QdDRlUm1XaUF5MTJKN2Eyb00yci00cGNBMXN1UEYwZldDSnBPYVh5cGRkZktBRFhtRHRtR0c4ZWxCZl81ZFJmcFFmRnZxVlNoQVhQcDE0OFZhU19RMC1USXN2M3FFWm5FcTBaaTZrb2o0LTZvZGNpVDdxcEh4U0NpRFVHdXVjaVByWQ?oc=5)
 

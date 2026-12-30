@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Entacapone. 10 predicted indications."
 permalink: /news/entacapone/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Entacapone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Entacapone?">
-<strong>Entacapone</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Entacapone</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Entacapone with the latest h
 <p><a href="{{ '/drugs/entacapone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (24)
+
+### [Rebecca Crews' Parkinson's Story and the Early Signs to Know - EEW Magazine](https://news.google.com/rss/articles/CBMiswFBVV95cUxPaDl2Ujk1RjktVzhrZUhXVFlwV0h2aEFlYTVMeWVGWGI5VWhSa3p3c1hmTWMybWVKbk9heTJNVlhkUDBTYnljM29vdndjY3BZeWlZLWdSQ0lCazNUT3NXRFFaQUxnMGxYSXdQLXdDV0pZeU50WDlfd1p0YnV0bDBFakhFU0pxMHdUdXdEUGNXR0cydFNsMUV0dGo5Q1VkX05SakZHbzRqVG1iNnp2OGc0RU5mRQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [EEW Magazine](https://news.google.com/rss/articles/CBMiswFBVV95cUxPaDl2Ujk1RjktVzhrZUhXVFlwV0h2aEFlYTVMeWVGWGI5VWhSa3p3c1hmTWMybWVKbk9heTJNVlhkUDBTYnljM29vdndjY3BZeWlZLWdSQ0lCazNUT3NXRFFaQUxnMGxYSXdQLXdDV0pZeU50WDlfd1p0YnV0bDBFakhFU0pxMHdUdXdEUGNXR0cydFNsMUV0dGo5Q1VkX05SakZHbzRqVG1iNnp2OGc0RU5mRQ?oc=5)
+
+---
 
 ### [Thalamic MRI Study Finds Region-Specific Changes in Lewy Body Dementia](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQnRxaE5jTlRKWWo1RXFUR1p0RGp2aHhybTM3MmFOYkF6Nll2MWFkdjJPWWdOYlctZGZKSEZ4Z2dMYUMzVUZRcWxtcEhLUXdKbmdqQjNlMTJCaEU0cGJLLWtJelB1TDRvemc3cGRUNGE2ZFBrMjNoMEZ3WFhJc0ZmYWNUNlpfbVBYdkhpOVdyWkpteDdPLW5TeUVTSQ?oc=5)
 
@@ -51,6 +61,16 @@ This page combines the AI-predicted indications for Entacapone with the latest h
 <span class="news-basis">Link: “lewy body dementia” → predicted indication “Lewy body dementia” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQQnRxaE5jTlRKWWo1RXFUR1p0RGp2aHhybTM3MmFOYkF6Nll2MWFkdjJPWWdOYlctZGZKSEZ4Z2dMYUMzVUZRcWxtcEhLUXdKbmdqQjNlMTJCaEU0cGJLLWtJelB1TDRvemc3cGRUNGE2ZFBrMjNoMEZ3WFhJc0ZmYWNUNlpfbVBYdkhpOVdyWkpteDdPLW5TeUVTSQ?oc=5)
+
+---
+
+### [He Has Parkinson's at 65 and Turns Down Medigap, Sure a New Lab Breakthrough Means a Cure Is Close. It's the Last Time an Insurer Has to Say Yes to Him - 24/7 Wall St.](https://news.google.com/rss/articles/CBMipAJBVV95cUxQQW9zNUlIR2pnaENiWXNtMTZvc0xNaDRYNlhrb0hwUE1uZE92ZXlLeHV2aXdsZnBuVGl3Z3ZIUEh4MDEyZ1FLNnRHeEd3UzM3c3NjY3lsUUZ6LW9KdGhha0N1VFNGUzFQX2pDdzYtMUl5OFFaSE5uaFdlZ2VkMm9IOGQ4MzV1QzBtNGFxNFA2U2pYeWhLdTF2dC1DS2VXUW5xUzg1dXdmdy1tc0ZiOGNTME5ubkhVc04yR1Rtazk2M1dmN2NkM1hrRi1GN0N6c09OTjVoS0c0bS0tUmxnR2VieEozTEppY040aEl2c3hSMHRXWEpFZVlHOFBOUUpHd1g2Yk5UdkpERkh2NllYa3RIblE4cjFQQ1NOcm93R1JjdjVZa3NB?oc=5)
+
+2026-12-25 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [24/7 Wall St.](https://news.google.com/rss/articles/CBMipAJBVV95cUxQQW9zNUlIR2pnaENiWXNtMTZvc0xNaDRYNlhrb0hwUE1uZE92ZXlLeHV2aXdsZnBuVGl3Z3ZIUEh4MDEyZ1FLNnRHeEd3UzM3c3NjY3lsUUZ6LW9KdGhha0N1VFNGUzFQX2pDdzYtMUl5OFFaSE5uaFdlZ2VkMm9IOGQ4MzV1QzBtNGFxNFA2U2pYeWhLdTF2dC1DS2VXUW5xUzg1dXdmdy1tc0ZiOGNTME5ubkhVc04yR1Rtazk2M1dmN2NkM1hrRi1GN0N6c09OTjVoS0c0bS0tUmxnR2VieEozTEppY040aEl2c3hSMHRXWEpFZVlHOFBOUUpHd1g2Yk5UdkpERkh2NllYa3RIblE4cjFQQ1NOcm93R1JjdjVZa3NB?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Procaine. 10 predicted indications."
 permalink: /news/procaine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Procaine News
@@ -27,10 +27,10 @@ This page combines the AI-predicted indications for Procaine with the latest hea
 <ul>
 <li><strong>Evidence level</strong>: L4</li>
 <li><strong>Predicted indications (10)</strong>:<ul>
-<li>methemoglobinemia</li>
+<li class="indication-matched">methemoglobinemia<span class="indication-tag">📰 methemoglobinemia</span></li>
 <li>methemoglobinemia, alpha type</li>
 <li>Tourette syndrome</li>
-<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anaphylactic shock</span></li>
+<li class="indication-matched">anaphylaxis<span class="indication-tag">📰 anaphylactic reaction</span></li>
 <li>methemoglobin reductase deficiency</li>
 <li class="indication-matched">hyperthyroidism<span class="indication-tag">📰 hyperthyroidism</span></li>
 <li class="indication-matched">fibromyalgia<span class="indication-tag">📰 fibromyalgia</span></li>
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Procaine with the latest hea
 <span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
 
 Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMiogFBVV95cUxPM2g1Y3FVa0FIYkx6bVlTVUdFdVVBVGlnM051Q0pKV0wyNkY3Ry1qREx2Z2lFeGpZX18zY2l5ZWJLTjk4QV9ST21PcG0xRWlIXzRuMkZVZTRMMkZQNlVHVmx0eTF6aVBfMG01MWlHZS1wTW9qWno2NTkxaUx1M2s2eHRpUmtHeUUyUjJUQjI3Z3djbUw1eWQ4VHVzclhYc3hPZVE?oc=5)
+
+---
+
+### [Surviving 95.5% Methemoglobinemia: A Case Report of Severe Sodium Nitrite Poisoning](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZVdzTUJzWklmTS0tRWpmbHRHWk5kckp3OGZCdHo3Y1lXbGdIVFh1X0JfNUJIUmlPdUlURUp6c2lNelZ2SDB3ZG5OXzVaM2h2dTFQRFdidjRlYkhHRTkzM1BMRE5FdFBmU0lOQWpoZS1NdlRqVnhUbjgyZmZxUm5XbFpGY0VZdDdFYVFaaEZDMUFrekVXU2RhWEszdUlWSnlqWUxPNFFoR3FkWEU5Zy1JSTh2c3FHQmhNODhiWmR1NnlQTEM1cW55N2YxT0MyaFpMZXlEMg?oc=5)
+
+2026-12-26 <span class="news-drug-tag">Sodium</span> <span class="news-indication-tag">methemoglobinemia</span>
+
+<span class="news-basis">Link: “methemoglobinemia” → predicted indication “methemoglobinemia” (L4)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZVdzTUJzWklmTS0tRWpmbHRHWk5kckp3OGZCdHo3Y1lXbGdIVFh1X0JfNUJIUmlPdUlURUp6c2lNelZ2SDB3ZG5OXzVaM2h2dTFQRFdidjRlYkhHRTkzM1BMRE5FdFBmU0lOQWpoZS1NdlRqVnhUbjgyZmZxUm5XbFpGY0VZdDdFYVFaaEZDMUFrekVXU2RhWEszdUlWSnlqWUxPNFFoR3FkWEU5Zy1JSTh2c3FHQmhNODhiWmR1NnlQTEM1cW55N2YxT0MyaFpMZXlEMg?oc=5)
 
 ---
 
@@ -533,16 +543,6 @@ Source: [HCPLive](https://news.google.com/rss/articles/CBMidEFVX3lxTE1tRWpQR3Jka
 <span class="news-basis">Link: “anaphylactic reaction” → predicted indication “anaphylaxis” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOREpXMmtYV0FmSDZyM1Zrd0hDNHhRb1ZYVW5SZTRuVzc2VDM2ZEd5QUl0WkhaSHY3WW44cktKUVRZUk5aUDRfUDJNb19zSnVTcnhob1RzZGFqVkE4TU9reU5kckFqeDB2YUIxcG96Ylc2SlpxcVp3bEJDMXM3a1huSktjRjBSSkxvakdIY0lzU09sa2hjMkktMWZvZWlLRERxdS1mT1BQTkVzbHJ1RVlmVDNTN1FpYzJWNVljbzdvaldRR2hPS3ZMV2NFa0V0VUpP?oc=5)
-
----
-
-### [Person with anaphylactic shock near Lampwick Place, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSlhOWFFyYUswRkJYUGNnaTBQY3dBVVBscHpIejBlYU15RnQwUkxUb0dSamhZYUNMLURrRHQzc2paMkNBdlBSczdleWVwUENmVjNEU2dyYTFyY29xZVZ5Vy1rdHJ0Zmt5OERzeWNzZXZ2RFMzUE9DMlhMbFc4Mm14R094Q1VHbUNpOU8tc1FEbjlpWFJ4bkVJVDIyLXJON3M2Y3dmaXhQQmk3WlZvQW1YaGlMQVZPVnMzeGZyeks0RVI?oc=5)
-
-2026-12-13 <span class="news-indication-tag">anaphylactic shock</span>
-
-<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSlhOWFFyYUswRkJYUGNnaTBQY3dBVVBscHpIejBlYU15RnQwUkxUb0dSamhZYUNMLURrRHQzc2paMkNBdlBSczdleWVwUENmVjNEU2dyYTFyY29xZVZ5Vy1rdHJ0Zmt5OERzeWNzZXZ2RFMzUE9DMlhMbFc4Mm14R094Q1VHbUNpOU8tc1FEbjlpWFJ4bkVJVDIyLXJON3M2Y3dmaXhQQmk3WlZvQW1YaGlMQVZPVnMzeGZyeks0RVI?oc=5)
 
 ---
 

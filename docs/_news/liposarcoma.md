@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about liposarcoma. 5 articles, 1 related drugs."
 permalink: /news/liposarcoma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-30
 ---
 
 # liposarcoma News
@@ -34,7 +34,7 @@ This page brings together the latest health news about “liposarcoma” and lis
 
 ### [Lifileucel Shows 50% Response Rate in Refractory UPS and Liposarcoma - The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
 
-2026-12-16
+2026-12-28
 
 Source: [The American Journal of Managed Care](https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEctdTNTNzJFcGdDSE9VWVgtMXlEMzQ5SnBCMXhnbVBwUjZlRWtwY1pMV2Z6SElvMTNaWEc4SERkMUpZWE41SUZ5ajNwZUFDTlpjNVVxNUM4ck9Pem1rdXNHZGFhV3hFMV9IamUxMzlfSEhGM3h2cWJsbUl4V0VJQnM2TmNQLUhQWGVJcGR1cXU2TUpyVW9vMg?oc=5)
 

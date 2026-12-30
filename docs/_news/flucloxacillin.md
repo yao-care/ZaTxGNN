@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flucloxacillin. 10 predicted indications."
 permalink: /news/flucloxacillin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Flucloxacillin News
@@ -43,6 +43,46 @@ This page combines the AI-predicted indications for Flucloxacillin with the late
 </div>
 
 ## Related News (50)
+
+### [Kpandai DCE supports chiefs, assembly members, leprosy patients and police with rice, cash and a cow](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWXp6aGZJZnFQd3FsS1BXNVh0cU1qS2VqZHpWQm9ldFBMcGxTaG1iWm8wQjNZel81eTQxRkxvR0RINjl4eDctYlNMM1hpZlFoY1hNSWZFc1lIMjB0bWl0U1BvRGZpdEhZYzA1VWhFU29DZEw5Rm5PTGFzeWFWZEpOTFhKQ3haNm0yLXJDcUxGX1lnelVYc0lzeXVLMldySlptZFJCYS04OGdrbHo0OUxWSTluTjcwNDg1NWRwZVVRMzI5Ykk?oc=5)
+
+2026-12-30 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Adomonline.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWXp6aGZJZnFQd3FsS1BXNVh0cU1qS2VqZHpWQm9ldFBMcGxTaG1iWm8wQjNZel81eTQxRkxvR0RINjl4eDctYlNMM1hpZlFoY1hNSWZFc1lIMjB0bWl0U1BvRGZpdEhZYzA1VWhFU29DZEw5Rm5PTGFzeWFWZEpOTFhKQ3haNm0yLXJDcUxGX1lnelVYc0lzeXVLMldySlptZFJCYS04OGdrbHo0OUxWSTluTjcwNDg1NWRwZVVRMzI5Ykk?oc=5)
+
+---
+
+### [Leprosy cases in J&K jump 62% in two years - Daily Excelsior](https://news.google.com/rss/articles/CBMifEFVX3lxTE1ONnZRNGtPMDRYak1VRkYyR2NldTNHbXo2Y3hVMF95Y1FrU0UxaHBBc1JBWjA5LXhoSVpiMTlHYU1OeTc1WGZpYTVtSGhxdjJnMlM2ZlpiZ2R2SzBqWGpSVW9SVDV2MEFlQUo2VElmY1VLa0R1QlNxVXdkdkXSAYABQVVfeXFMT1VJYnRRRC1TbTg5bUQydmdpU1JXajVuUDZ5cW9DWFFYT3dkLTRDOXR2S214em9zV0NZUmVDZmpsMzd3MXV3dEctRjR1NHFEeVlpajg2Q3RENktRdG9XUkptcnMxTmtWWmN3QmpqeFVUSXNOeFJGaUllVVVaakFjdU8?oc=5)
+
+2026-12-29 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Daily Excelsior](https://news.google.com/rss/articles/CBMifEFVX3lxTE1ONnZRNGtPMDRYak1VRkYyR2NldTNHbXo2Y3hVMF95Y1FrU0UxaHBBc1JBWjA5LXhoSVpiMTlHYU1OeTc1WGZpYTVtSGhxdjJnMlM2ZlpiZ2R2SzBqWGpSVW9SVDV2MEFlQUo2VElmY1VLa0R1QlNxVXdkdkXSAYABQVVfeXFMT1VJYnRRRC1TbTg5bUQydmdpU1JXajVuUDZ5cW9DWFFYT3dkLTRDOXR2S214em9zV0NZUmVDZmpsMzd3MXV3dEctRjR1NHFEeVlpajg2Q3RENktRdG9XUkptcnMxTmtWWmN3QmpqeFVUSXNOeFJGaUllVVVaakFjdU8?oc=5)
+
+---
+
+### [Jammu Kashmir Reports 290 Leprosy Cases in Three Years, One Among Children - Kashmir Life](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQay04UFo2N2tBM3pzXy16Q0pUcXJKbnIzLUJwSTFCT3JWVHkwc1JxX2VuRTBiMFJKTU5HVUpYVUJ5TExhN3R2RXEtaVJIcEFFLW5NYUdDVDdWX1ZIQjlJQ196ekZrWEV6U2tDdTlMZFk1YmpjYTl2YmwwbjZYdEw1Z3VzdmF6Y1ZkSUExM3BlRmJiQWJ4OU9CS3FBOEdNWVZsaUtJTXhmbHI?oc=5)
+
+2026-12-29 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Kashmir Life](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQay04UFo2N2tBM3pzXy16Q0pUcXJKbnIzLUJwSTFCT3JWVHkwc1JxX2VuRTBiMFJKTU5HVUpYVUJ5TExhN3R2RXEtaVJIcEFFLW5NYUdDVDdWX1ZIQjlJQ196ekZrWEV6U2tDdTlMZFk1YmpjYTl2YmwwbjZYdEw1Z3VzdmF6Y1ZkSUExM3BlRmJiQWJ4OU9CS3FBOEdNWVZsaUtJTXhmbHI?oc=5)
+
+---
+
+### [Bagerhat remains leprosy hotspot as detection, rehabilitation efforts face hurdles - Dhaka Tribune](https://news.google.com/rss/articles/CBMioAFBVV95cUxPSEt6WkxSbVBEX0s4WGNYYkREQmRHblNRV2ltT3hYOHdJcnJIVlc5STJYRGwxNjZDbmZpTWpMSThsdTdtamNic1BFOWNfSENvSzRJN0RLamNkQS1NRkw3UzlkYjNBSWxsNmF4WEE0cmNKX19WSGh6OHNWVm42cXJnRHdBc1VYdkRXb0RnQTd1d3lPb2w2Mm5BNE9UQXVXYTlR0gGmAUFVX3lxTE94eVRNOGU5SExPWmd1OTMxNlR0X0tyS1gwZThQTWF5R1BqV2RFamU2UVdoeE5xNlQyRVB4cUR3aFlSS0NzcWZuSW5SNlhzUFNETTNGSUs4Wm5DRUYtR21KMXF4OVdzVDZIeFZCNlhBbDRPbENNWGV6YnBNTkgxTWwxVm95NGNLSUpYWm9Hd3F1Y093Mjh5YXluM01xOV94VG9qYTVhZWc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">leprosy</span>
+
+<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
+
+Source: [Dhaka Tribune](https://news.google.com/rss/articles/CBMioAFBVV95cUxPSEt6WkxSbVBEX0s4WGNYYkREQmRHblNRV2ltT3hYOHdJcnJIVlc5STJYRGwxNjZDbmZpTWpMSThsdTdtamNic1BFOWNfSENvSzRJN0RLamNkQS1NRkw3UzlkYjNBSWxsNmF4WEE0cmNKX19WSGh6OHNWVm42cXJnRHdBc1VYdkRXb0RnQTd1d3lPb2w2Mm5BNE9UQXVXYTlR0gGmAUFVX3lxTE94eVRNOGU5SExPWmd1OTMxNlR0X0tyS1gwZThQTWF5R1BqV2RFamU2UVdoeE5xNlQyRVB4cUR3aFlSS0NzcWZuSW5SNlhzUFNETTNGSUs4Wm5DRUYtR21KMXF4OVdzVDZIeFZCNlhBbDRPbENNWGV6YnBNTkgxTWwxVm95NGNLSUpYWm9Hd3F1Y093Mjh5YXluM01xOV94VG9qYTVhZWc?oc=5)
+
+---
 
 ### [Jalen Hurts Out For Season Due To Blood Clots In Lungs | HQ NFL](https://news.google.com/rss/articles/CBMiuwZBVV95cUxPMi1ZMW9raW41Ml83elBHT05LTVpjTjBSLXZsRDVtMDVUdk1NaUNTbm1INk5vR3VrOWtrZlF5akpBTlVYeHh3NC1Ub2thRmV5dUcyNG11bzRZNjZBX0M5VlpVUXhpOUJzWUEtVF8yUjU3ZFRaQmNYOW9nSHFTZFNvOWYzZHRBeVNkN1lucGVpcHpuN3JsTURwdzJDM2s0d1RUd002QUNIZmdlQWFIWlMxT202d3REY05nakJndkl6N0xJSEtiZFBaVzkxYzMxby1pQlhUeEYxUFBlTXVrN25BNUhfR1FIeEFkc3RDSTlXU2pwUFNnenhqdVZjX0hITzV6RWlyc0VydjdMbDdIbEJWT0N4LVFOS3BMa2lCXzdBSmFQYU5MTmg0QmQ3WlNRaFh2T0ozdU1CUmxRbmtFWnlWS2V4dlo1MS1pVEpPaXk2dnVfMzBwX1FJbkFISkpXZF9wRlVDMUUwX2dCbUR1Z2NiUmR6R1lHQklrVjkyZjBHWXBJcGdnbk5BdjI0aUhqeDY4TDRySWJPY1dTZTFJTkxSVFgxWHB0TjcxcmdfRlRCaXd1OGotOW8xaktYTURCdEpUcXdpZjlXZVNjYWNPMmI1ZVB5ZWtmWjNfamlaYmYycF8wQUxFSkxsSEMzN2o3eEZYZy1jcWI2OENzaGpDQVliYnE3RDRHUklmRUtUZm9QXzhqWGozVXBmZkpnZlhObE13X1hTXzFiSzYwelg5Rm9wdW5xcVFOOUx6VzQxOW1hNkk5SUNzdDlZVEZUVjE2TG9Ea3pRM2c2ZlVqUUdBWGxoQXpyWm5tVWJ4aDJWNjJpcHVMcVhZT0xSNVRoTS1kMzU1Ny12NkhwR0xpWHpCMzBScUotdjNOTS12RHYwN0dseFhIcGxJY0pBTS1Da0pjVzJxQVdqRXY2R2FMVW1TQzlOVXozdF92NUlOdE94UWdjZXo1TWFELWZOcVk4cExabmJveFZ3Vm40V21fNGtSTG9WVkl3S0txYXg3UU9iRklkYmcyQlpNV0FIRzZVXy02XzN4RXJjb2s5Y0ZfX291ZjdfUktPTU9xTjljLXVhcTY4UVFIaHFySXk1TmNaVQ?oc=5)
 
@@ -501,46 +541,6 @@ Source: [Oherald](https://news.google.com/rss/articles/CBMisAFBVV95cUxQaUgycU1QZ
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [FUN 107](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yQWp1cG5vZGRUVm5uODczOTBrcjN1bllTakE3OVQxWnUwZGVsVkFTMTFCSXBMOXpGUExiOXI5UllKQVpRS2FiX1o0YjJvUE4waVQ1anJzNWFXYU94WVMwWGY3YkVLckFv?oc=5)
-
----
-
-### [Prisons service unveils 10-year, leprosy, lung health policy - Kenya News Agency](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMmkzcUQ5QVVpdXFLVzA3UThiRWxuTVIwSWtOZER5N0NUVmV0RzBHb0tUNGFDVi1NSHA1MzR2YTRPT3FISG12YUlBNzJaVmg0dEF2c1NHTzVka25NSHI0d0t3ZFNlX01XVHAtRVhEaWpzWXNfcWhKNFJod0dwQk82a3JNY0E1NWM1ZTJVUXgtRWU?oc=5)
-
-2026-12-17 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [Kenya News Agency](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMmkzcUQ5QVVpdXFLVzA3UThiRWxuTVIwSWtOZER5N0NUVmV0RzBHb0tUNGFDVi1NSHA1MzR2YTRPT3FISG12YUlBNzJaVmg0dEF2c1NHTzVka25NSHI0d0t3ZFNlX01XVHAtRVhEaWpzWXNfcWhKNFJod0dwQk82a3JNY0E1NWM1ZTJVUXgtRWU?oc=5)
-
----
-
-### [Dignity without Borders: Interculturality and Human Rights in the Elimination of Leprosy in the Americas - Pan American Health Organization (PAHO)](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQXBZTGlVWVRaV2VDNDZXay1YRVhfSlB0UTNNRlR0NDlXVk83RFdKN2d4QU5aWnZpR3BmRmRpSVRwQWZOTmhTXzlHMElNV2dmS2RieXNvMlBHYmdEOVlsTVk5MmxsaEg4YVgxS3o2SGV3REt6dllMcXpnQzhROFQzVGNPNmpvYzNUT1dzaTdYbHlweDl5ZWt1YXhzb1N0MEo2NHI2RkZJQUhWMkRTdVp3UXd0RFR1LUNn?oc=5)
-
-2026-12-16 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [Pan American Health Organization (PAHO)](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQXBZTGlVWVRaV2VDNDZXay1YRVhfSlB0UTNNRlR0NDlXVk83RFdKN2d4QU5aWnZpR3BmRmRpSVRwQWZOTmhTXzlHMElNV2dmS2RieXNvMlBHYmdEOVlsTVk5MmxsaEg4YVgxS3o2SGV3REt6dllMcXpnQzhROFQzVGNPNmpvYzNUT1dzaTdYbHlweDl5ZWt1YXhzb1N0MEo2NHI2RkZJQUhWMkRTdVp3UXd0RFR1LUNn?oc=5)
-
----
-
-### [Florida Leprosy Cases Surge: Brevard County Leads Amid Declining Vaccination Rates - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNmRSWXBTd2NWdGIzNF81Z3VINXc5eGNlV09LRHhvVDRzSkxqUENlT3BHRHJfZEl2WmRzUHc2VWVyZXZOUlczV2JGRjR4ZHhlN2RmbVpmQ01MZ0IyZ2NTbklXS205WkUtTjVra2lnbXUzSDVmWDhsT1Fud1E5MXBmZGpud3MwSU85cWhnNEFJR3pibVpJZXFLcjN0U0hoR1hfV3BfVkZNNlVzQ0RMdkI3dF8zN2E4QjZ1bVhKMXJOQlVVTnBWdVFkYXBhYnJOQUxiSFkxU25kOWlHUVU?oc=5)
-
-2026-12-16 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNmRSWXBTd2NWdGIzNF81Z3VINXc5eGNlV09LRHhvVDRzSkxqUENlT3BHRHJfZEl2WmRzUHc2VWVyZXZOUlczV2JGRjR4ZHhlN2RmbVpmQ01MZ0IyZ2NTbklXS205WkUtTjVra2lnbXUzSDVmWDhsT1Fud1E5MXBmZGpud3MwSU85cWhnNEFJR3pibVpJZXFLcjN0U0hoR1hfV3BfVkZNNlVzQ0RMdkI3dF8zN2E4QjZ1bVhKMXJOQlVVTnBWdVFkYXBhYnJOQUxiSFkxU25kOWlHUVU?oc=5)
-
----
-
-### [Health Ministry workshop focuses on early detection, contact tracing to curb leprosy transmission - DD News](https://news.google.com/rss/articles/CBMivwFBVV95cUxQczh2a192cUVTNFp3R29wYVpJSDFSM0w1SHlKd29IM2dJME94WmNPTV9WdmxiM0oteEVDaVBrVUJsbGxSQTJVQ0xTaXp4MzZhcFQyR1hJdElsQlBuQ21VOFJyRjU5SzYzZHU1dXE4TXA4c1BJQm44RmJ2bFJzeG55SmJ0NFdRRjVSNFFSeDhaUWw5RWdmRzZkeGlNZ0xWRlNSOE96ZTdoX3pQTlRpdHlSRFNyUGJrNk94NWxuODhCZw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [DD News](https://news.google.com/rss/articles/CBMivwFBVV95cUxQczh2a192cUVTNFp3R29wYVpJSDFSM0w1SHlKd29IM2dJME94WmNPTV9WdmxiM0oteEVDaVBrVUJsbGxSQTJVQ0xTaXp4MzZhcFQyR1hJdElsQlBuQ21VOFJyRjU5SzYzZHU1dXE4TXA4c1BJQm44RmJ2bFJzeG55SmJ0NFdRRjVSNFFSeDhaUWw5RWdmRzZkeGlNZ0xWRlNSOE96ZTdoX3pQTlRpdHlSRFNyUGJrNk94NWxuODhCZw?oc=5)
 
 ---
 

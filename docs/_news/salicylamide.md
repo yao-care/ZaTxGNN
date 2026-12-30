@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Salicylamide?">
-<strong>Salicylamide</strong> currently has <strong>39 news articles</strong>, with 9 predicted indications.
+<strong>Salicylamide</strong> currently has <strong>40 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ This page combines the AI-predicted indications for Salicylamide with the latest
 <p><a href="{{ '/drugs/salicylamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (39)
+## Related News (40)
+
+### [Young Israeli Man With Serious Lung Disease Dedicates Torah After Five Years Of Saving](https://news.google.com/rss/articles/CBMiygFBVV95cUxOT1pIMkJOcFdrdkFEeWVaUE5NbWVBOXVyVTA5c1UzYkdCWXJxbHl4T2x6VFVsTmZYaWhsWVB2cFlSeGFLZHhudGc1MFdJQWRtcVVXZldWWnlHc01YeXZSSEoxTk44UXN6MWhEQ2lsa0hYb1RIMDRSc0VfamFVNzY3S2JQS1BDM2dTejlJaWEwQWtrZG1HTjQxclc2NFhXSUVneE9HdzJkYTkwUzJMenNYTkNSN2JHQnJocGtPQmw1ZDlYVldkcWhuSzhR?oc=5)
+
+2026-12-30 <span class="news-indication-tag">lung disease</span>
+
+<span class="news-basis">Link: “lung disease” → predicted indication “lung disease” (L5)</span>
+
+Source: [VINnews](https://news.google.com/rss/articles/CBMiygFBVV95cUxOT1pIMkJOcFdrdkFEeWVaUE5NbWVBOXVyVTA5c1UzYkdCWXJxbHl4T2x6VFVsTmZYaWhsWVB2cFlSeGFLZHhudGc1MFdJQWRtcVVXZldWWnlHc01YeXZSSEoxTk44UXN6MWhEQ2lsa0hYb1RIMDRSc0VfamFVNzY3S2JQS1BDM2dTejlJaWEwQWtrZG1HTjQxclc2NFhXSUVneE9HdzJkYTkwUzJMenNYTkNSN2JHQnJocGtPQmw1ZDlYVldkcWhuSzhR?oc=5)
+
+---
 
 ### [Atlantic Biologicals Corp. Updates Safety Labeling for Cepacol Extra Strength Sore Throat Lozenges](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTjJnTDh4MU91eFpVaW5CWVRtLWNGMkR3Sm1uU1lOOEFwM2otMlZiZU11a1JGc09oN0N0SkVJckw5VDJscDRxZmlIcUJySzRvT2g3bENCZTdIWVl3amdaZGk5NGZHWUt3SkZWNmhQeXV1cVlYaF9GOEZCeGo3d2hKZF9DOGF2STdTN2VIODB3WDBfcFVxaTJLRlV2NG1NN2NCTUhNb2RCQjJCeUJVVHZqeS02dkppckluSzN1WEJHUnlqT28?oc=5)
 

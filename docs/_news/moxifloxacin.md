@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Moxifloxacin. 9 predicted indications."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Moxifloxacin News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Moxifloxacin with the latest
 </div>
 
 ## Related News (50)
+
+### [India approves third CAR-T therapy for blood cancer](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNmUyX2dBUGFLVmZHa0JlWjVxLVdJZzdLODdwMlpBeUZLUDRoUDVlcXdQOE5xLUJ6OUJ1MWFna2R4RkpBbVBESmszYk5NWEFGcjRCenY2U21ISVZWX21vVDFFWERJWDFpZ2toYkVfZ0EwZUhwNF9IbE5ueERHdkt1T2VOcHV3UW1mRHpCVTJySUxLal9RMXlyS194RHBlLTJzV2FRR01DZloxSmU4SkRKakVlTzVFM210ZFFjYnduVlJmUWxXRFRBQmJfdVRMaFFrcXlNYtIB2gFBVV95cUxPWDQweW83ZlUyUWswYjZOZDQwazBJYzNsLWhUb29oTmh5UTZCQnRIbU1RTXB5Y1dYYUU5Nzd1VlJieENaN3I2REx3bk85akhmVzI1aF8wdW5LRWxkNF9NZEdBMHNUM2pWSkFTdXZLb1pHY0E4RDNCc0l5eW90Zk5UMlVCaXRTaVhDZUNnN2NpbkQ5UGRTcXFJZUh2amZ6SjZ6R19yakdsME1ua3BPLXRrd3FsWHJMb0dnMVRYSURoRmVaSGx6M2tpZEI5cmFzVEhoT0t6QWRMRlZ4Zw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [ETPharma](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNmUyX2dBUGFLVmZHa0JlWjVxLVdJZzdLODdwMlpBeUZLUDRoUDVlcXdQOE5xLUJ6OUJ1MWFna2R4RkpBbVBESmszYk5NWEFGcjRCenY2U21ISVZWX21vVDFFWERJWDFpZ2toYkVfZ0EwZUhwNF9IbE5ueERHdkt1T2VOcHV3UW1mRHpCVTJySUxLal9RMXlyS194RHBlLTJzV2FRR01DZloxSmU4SkRKakVlTzVFM210ZFFjYnduVlJmUWxXRFRBQmJfdVRMaFFrcXlNYtIB2gFBVV95cUxPWDQweW83ZlUyUWswYjZOZDQwazBJYzNsLWhUb29oTmh5UTZCQnRIbU1RTXB5Y1dYYUU5Nzd1VlJieENaN3I2REx3bk85akhmVzI1aF8wdW5LRWxkNF9NZEdBMHNUM2pWSkFTdXZLb1pHY0E4RDNCc0l5eW90Zk5UMlVCaXRTaVhDZUNnN2NpbkQ5UGRTcXFJZUh2amZ6SjZ6R19yakdsME1ua3BPLXRrd3FsWHJMb0dnMVRYSURoRmVaSGx6M2tpZEI5cmFzVEhoT0t6QWRMRlZ4Zw?oc=5)
+
+---
 
 ### [Bulging Eyes Led Doctors to a Woman's Blood Cancer, and She Died Days After Improving - Medical Daily](https://news.google.com/rss/articles/CBMihgFBVV95cUxPNGJWVmFmcE8xOWpmUFM2Um9zbUV0aXU3UGtqSHZaUmlDMVBHaHZCTzFGeEZkYXVLMS0xdEQyZGFOZVdyZTA5MkpYTWdxcTJtWHBzRXR5TVFnZHZ2SjRsRTFkY2oyNEdZSWVVeEZCdDdoV2dPcUs4SmdYc2hOcnpIcVN2S1h5UQ?oc=5)
 
@@ -548,16 +558,6 @@ Source: [KVOA](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOb2ZQVk1FWkx6
 <span class="news-basis">Link: “monoclonal gammopathy” → predicted indication “monoclonal gammopathy” (L5)</span>
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTFBheTQ0VUxHMDJjWDZGdnhxNHRVZDFMYndXS29SZEk1MnBKblNmSWszU2JnWGJ6LURHaVJjclNZaU1pTEg2VUJKN2VwTlhycElOZWl3anFzQnJ4OXdaRDZ2VDlIRlJidWZuYWNYSWdqaw?oc=5)
-
----
-
-### [Rutgers Cancer Institute and RWJBarnabas Health to Share Discoveries in Blood Cancer Research at Expo - Rutgers University](https://news.google.com/rss/articles/CBMivgFBVV95cUxON3NuT2s0RF9zOGIwNEJvckd5NUNlWnlXWmFXZFZfRTlKLTJnb0JtcU9LelBkSkt6ampwY2ktcXJVQndwWkJoMkZoVGFXZmZhQll5SjRoZVlVZFRFMU1KNmVFVEJvZXAwOWljb3Q4T3I5ejFXMi1xNmtnb3AyX0p5YVpSaWkxWDZCUGM5RXg3dV81LXM4VDRUbmNRM3lyd3VEc0U0ZlQydXctbUhPcy1EVkg4VFhqV3Nhd2k1OUh3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
-
-Source: [Rutgers University](https://news.google.com/rss/articles/CBMivgFBVV95cUxON3NuT2s0RF9zOGIwNEJvckd5NUNlWnlXWmFXZFZfRTlKLTJnb0JtcU9LelBkSkt6ampwY2ktcXJVQndwWkJoMkZoVGFXZmZhQll5SjRoZVlVZFRFMU1KNmVFVEJvZXAwOWljb3Q4T3I5ejFXMi1xNmtnb3AyX0p5YVpSaWkxWDZCUGM5RXg3dV81LXM4VDRUbmNRM3lyd3VEc0U0ZlQydXctbUhPcy1EVkg4VFhqV3Nhd2k1OUh3?oc=5)
 
 ---
 

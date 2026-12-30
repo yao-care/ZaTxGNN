@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Chlorobutanol. 9 predicted indications."
 permalink: /news/chlorobutanol/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Chlorobutanol News
@@ -43,6 +43,96 @@ This page combines the AI-predicted indications for Chlorobutanol with the lates
 
 ## Related News (50)
 
+### [Briar Boleyn is a bestselling author, thanks in part to migraines and a Kindle - The Globe and Mail](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMnBHQmdFdGNaWGZrZWF4M1ZSVnUzQUg2WHRFeWJyc2I3M3FndGQzQ0Nzdzd4MEhYWWFlYzZjZW1hSnZOMzlIbXdaRS05N18yNmhuVWJFY05Ya2xrcTVRaTBOVXN0aVJ0SDJTeU1YTW1USVZjSWdFQXl4dzlObTY3QW5RLUNEMWg2U0FOMHM5QXlWMGs5R210ZTk2YmI2QVN6TUFHSnVCVjhIOXM?oc=5)
+
+2026-12-30 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [The Globe and Mail](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMnBHQmdFdGNaWGZrZWF4M1ZSVnUzQUg2WHRFeWJyc2I3M3FndGQzQ0Nzdzd4MEhYWWFlYzZjZW1hSnZOMzlIbXdaRS05N18yNmhuVWJFY05Ya2xrcTVRaTBOVXN0aVJ0SDJTeU1YTW1USVZjSWdFQXl4dzlObTY3QW5RLUNEMWg2U0FOMHM5QXlWMGs5R210ZTk2YmI2QVN6TUFHSnVCVjhIOXM?oc=5)
+
+---
+
+### [Does Salt Help Relieve Migraine Headaches? Neurologist Explains](https://news.google.com/rss/articles/CBMipAFBVV95cUxNNHZNNlF3NUhtS2hxd19HcWlKanV2MHRBVGUtaUNmOUdaNVdmNEVMU3VKSDRIUEN0U2xuYjdWMFpzWFgxY1psWWVIWDhtQ2hJVUQySExKUHViR2JsSmpxV214dlVOQmJHYjU4Nm9EUE9oeEtoQ3Rva0MtWGI3SjlzclBEa25fMHJUV3VZXzZkYlJrMUJFanMyMmV6VW82N1ozRlIzWg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMipAFBVV95cUxNNHZNNlF3NUhtS2hxd19HcWlKanV2MHRBVGUtaUNmOUdaNVdmNEVMU3VKSDRIUEN0U2xuYjdWMFpzWFgxY1psWWVIWDhtQ2hJVUQySExKUHViR2JsSmpxV214dlVOQmJHYjU4Nm9EUE9oeEtoQ3Rva0MtWGI3SjlzclBEa25fMHJUV3VZXzZkYlJrMUJFanMyMmV6VW82N1ozRlIzWg?oc=5)
+
+---
+
+### [Hormone Therapy Use Associated with Greater Migraine Burden in Postmenopausal Women: Study Finds - Medical Dialogues](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNM3pKM2RPN09WUGpFMVhkbGFwX05zTXMwVmhOUzVWWFNqUmljTEpHSnR3X1BweUgzT25UV3NuMTBua3loNUwzczBRRjhnanFISkc2ZXdiUDdvWmQ5a09NM1BlOGhMeVNYX2k0cC11akpteUZKY2tBWlE3U19FSjV5NlpFT2dVUUt6Mk9sdTFrdy0yOE04WFg0RE95YmhYVklWbjR0RVNYeHNnOGFOUVRjaFR2NGxfbEJPeDdjbzFxR2ZEWW1CTGJqQnJlUGxJci1qLTVfQ2NpWXZRYmJkZTdMWHZpMWtuVFM2VkEwMXZsd9IB9AFBVV95cUxQY3g3RlVwOEdlQjlmR3ktS0E4OHp0amtZZVNfNkRNSHgxNm9oMmoxWjYzWmhVVUVadFRsVzIwYzlmVVhOM05OaS1ULW1SQlBXSm1CV1ZaLVlMNWQ5MldKcGQ3N1NaMXpEeS1HQ2dwaDVwbVZoLTVZalIxV1VjNjVXamJ6am5fNi1WRkVKUTNEd19VSzRyNXJoWTBmcUNaVXBQSlAyaWdhekhfNk1NbWVhQ2tobzg3R3hnTEQ0dkJaN1Buc3ZUUE15WVpxWjJZcFV0UzlaaldQZ0RTa1U0T251azNIWXp6UFkwNmdHcE8zVVdTNUZk?oc=5)
+
+2026-12-30 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNM3pKM2RPN09WUGpFMVhkbGFwX05zTXMwVmhOUzVWWFNqUmljTEpHSnR3X1BweUgzT25UV3NuMTBua3loNUwzczBRRjhnanFISkc2ZXdiUDdvWmQ5a09NM1BlOGhMeVNYX2k0cC11akpteUZKY2tBWlE3U19FSjV5NlpFT2dVUUt6Mk9sdTFrdy0yOE04WFg0RE95YmhYVklWbjR0RVNYeHNnOGFOUVRjaFR2NGxfbEJPeDdjbzFxR2ZEWW1CTGJqQnJlUGxJci1qLTVfQ2NpWXZRYmJkZTdMWHZpMWtuVFM2VkEwMXZsd9IB9AFBVV95cUxQY3g3RlVwOEdlQjlmR3ktS0E4OHp0amtZZVNfNkRNSHgxNm9oMmoxWjYzWmhVVUVadFRsVzIwYzlmVVhOM05OaS1ULW1SQlBXSm1CV1ZaLVlMNWQ5MldKcGQ3N1NaMXpEeS1HQ2dwaDVwbVZoLTVZalIxV1VjNjVXamJ6am5fNi1WRkVKUTNEd19VSzRyNXJoWTBmcUNaVXBQSlAyaWdhekhfNk1NbWVhQ2tobzg3R3hnTEQ0dkJaN1Buc3ZUUE15WVpxWjJZcFV0UzlaaldQZ0RTa1U0T251azNIWXp6UFkwNmdHcE8zVVdTNUZk?oc=5)
+
+---
+
+### [Will Riley (migraine) questionable vs. Toronto - NBC Sports](https://news.google.com/rss/articles/CBMisAFBVV95cUxQOGg4cVRnTE10WlIteFNVTDF4Y2YwYWViNXYwNHVOdXFsck5kamNzckJpYTJXb0I5clpNNmwxRk9hb2ViY2IyRjJ5VEpsME94Y1h0YTgzVFBRTVNCVzV5aHhFcGdFcUFFcEtySUpyTUN3UzhmWFZIdTRFS3JMMzRIX2VYNXEzT05xVUdHQmR6ZllXU1V4MDVyYTMwT2YyMU9nRUlVX0pLaVRTZ0xoMTZaWA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NBC Sports](https://news.google.com/rss/articles/CBMisAFBVV95cUxQOGg4cVRnTE10WlIteFNVTDF4Y2YwYWViNXYwNHVOdXFsck5kamNzckJpYTJXb0I5clpNNmwxRk9hb2ViY2IyRjJ5VEpsME94Y1h0YTgzVFBRTVNCVzV5aHhFcGdFcUFFcEtySUpyTUN3UzhmWFZIdTRFS3JMMzRIX2VYNXEzT05xVUdHQmR6ZllXU1V4MDVyYTMwT2YyMU9nRUlVX0pLaVRTZ0xoMTZaWA?oc=5)
+
+---
+
+### [Scientists investigate possible link between favourite drinks and migraines](https://news.google.com/rss/articles/CBMipgFBVV95cUxOYmJ5dHI4UHlzM1dZN0xLOHJyN1VuUlIwUnF5LWxpcEViTXJsVy1RYzN5aVgxWVY4LWp5RVZnUTZGZHpacW1scW80MnlfN0ZmaHZOLVFJUEJNSUtvYmI2TFlmN3k4UHdadWNIcnVGd1FQc1pUMzMtV0FRZVE2X1lWMnZFWWZpWDFfY08tZ3cxNE82ZGtOR2t4SnA4WlZIcUVZdC1uclR3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [BGNES](https://news.google.com/rss/articles/CBMipgFBVV95cUxOYmJ5dHI4UHlzM1dZN0xLOHJyN1VuUlIwUnF5LWxpcEViTXJsVy1RYzN5aVgxWVY4LWp5RVZnUTZGZHpacW1scW80MnlfN0ZmaHZOLVFJUEJNSUtvYmI2TFlmN3k4UHdadWNIcnVGd1FQc1pUMzMtV0FRZVE2X1lWMnZFWWZpWDFfY08tZ3cxNE82ZGtOR2t4SnA4WlZIcUVZdC1uclR3?oc=5) · [BGNES](https://news.google.com/rss/articles/CBMipwFBVV95cUxOMDNqM0pSZDQxcmJteWhMeERNN1NiZWdhVFB5UURFMFlTSDVUam1DQThPMXdyYUdiVHdSR2s0aDRETXZoZ24wbHN3THhyckktZThQOTJLOEYwUFJuVDB6Sk9adnFUMXJkc1lpcVA1cXduYmxzeGhXZEoxV0ZicXdtUV9KekpYN0t3X2lkZGQwdDlOT0k0ck51dDhQanhsZTJKTzdKYXIyUQ?oc=5)
+
+---
+
+### [Researchers compared five everyday drinks and only tea showed a link to migraine](https://news.google.com/rss/articles/CBMixwFBVV95cUxQdUxPS3N0WXVlNDY2UTk3c205X2xJZGtDWTVJdm1IRTNhMTZEUnRkLTRPLUpUemMwNVhpNllRZkVkYzhwWG91YVZpYnZvSjduNUNrX2E2RHBkaUVsQ3lIbkhtYnBQZGxoT2dHZ3duQV9zSkVIM2ZUYzJKNGd5dmpCb0g3eHU3eFkzQkd0WDU2R2U2WGVJbnd0c1FtREVtOUFXMG9EQ0I5dUJTR2doUGlZS2hGcTNGNFdDT0REbktfNE52eklTME44?oc=5)
+
+2026-12-29 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxQdUxPS3N0WXVlNDY2UTk3c205X2xJZGtDWTVJdm1IRTNhMTZEUnRkLTRPLUpUemMwNVhpNllRZkVkYzhwWG91YVZpYnZvSjduNUNrX2E2RHBkaUVsQ3lIbkhtYnBQZGxoT2dHZ3duQV9zSkVIM2ZUYzJKNGd5dmpCb0g3eHU3eFkzQkd0WDU2R2U2WGVJbnd0c1FtREVtOUFXMG9EQ0I5dUJTR2doUGlZS2hGcTNGNFdDT0REbktfNE52eklTME44?oc=5)
+
+---
+
+### [Will Riley (migraine) listed questionable Wednesday](https://news.google.com/rss/articles/CBMingFBVV95cUxOOFJuVHhFbTh4X2k1M1NUdWhmWTJDQjBXQ2NWTmZPZnV6XzV1X0FzWTdfbUZ4TENPRktNRTFDS2JmSUpWenYxTEc2VHpFbFpteUh6ZVRNdDBFNXJXNllvQ3BUWnlwSHV4T0RKOG5fTjBNZDlNTlBsTkUxRXAwMkZWZHNNUVpSMXF5Y3dmWEVPRHB4dUdCNS1EaklhRDZwQdIBowFBVV95cUxQdnpxWEMyMUFBM2ZXMGotb0N3ZDRtaDhLU1drRmt1ZFp3V3JmNmRRdlNmbng2UEVDN3BoZlZGRnAyUHpXal83VmdjRVUteDBrWXVRLXRlZU5QaTFTT3N3OTBxRXFaY3BwVHhsTm9pM0hLajF2Vm1lTHB3cVlRbnh0ajJqSW03dlZzdUc4dWhmSFVTWG0wYVI0SUE1UW1FdmczLUhN?oc=5)
+
+2026-12-29 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [FantasyPros](https://news.google.com/rss/articles/CBMingFBVV95cUxOOFJuVHhFbTh4X2k1M1NUdWhmWTJDQjBXQ2NWTmZPZnV6XzV1X0FzWTdfbUZ4TENPRktNRTFDS2JmSUpWenYxTEc2VHpFbFpteUh6ZVRNdDBFNXJXNllvQ3BUWnlwSHV4T0RKOG5fTjBNZDlNTlBsTkUxRXAwMkZWZHNNUVpSMXF5Y3dmWEVPRHB4dUdCNS1EaklhRDZwQdIBowFBVV95cUxQdnpxWEMyMUFBM2ZXMGotb0N3ZDRtaDhLU1drRmt1ZFp3V3JmNmRRdlNmbng2UEVDN3BoZlZGRnAyUHpXal83VmdjRVUteDBrWXVRLXRlZU5QaTFTT3N3OTBxRXFaY3BwVHhsTm9pM0hLajF2Vm1lTHB3cVlRbnh0ajJqSW03dlZzdUc4dWhmSFVTWG0wYVI0SUE1UW1FdmczLUhN?oc=5)
+
+---
+
+### [Woman transported for migraine versus hypertensive crisis, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOQmFTXzFOZFlWUzJuR3FNZTNmM3QwOFNpb2IwbmJwRjZVNGhrVzlBa2VTZm9lbWY1ZTBwSldXdklMeEtrVXBFZTNvMnJ2X1M3cEVBbEJMT1A5Z0ZzTjlpWVNyRjRycE5Yc2ZBbHZNY1hIWWNDTkZiUGlXcmJYQ1pwUzJ0d2k0UGFEN2JoMFRqeWRreHFfUjk5TE5qYXdQVzBuNEVCSWtsVE9uaENzV19ITTlOeWd6aUdaR1BwTlExN1NwV3JlenU0TnBYVnVHbUk?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hypertensive</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOQmFTXzFOZFlWUzJuR3FNZTNmM3QwOFNpb2IwbmJwRjZVNGhrVzlBa2VTZm9lbWY1ZTBwSldXdklMeEtrVXBFZTNvMnJ2X1M3cEVBbEJMT1A5Z0ZzTjlpWVNyRjRycE5Yc2ZBbHZNY1hIWWNDTkZiUGlXcmJYQ1pwUzJ0d2k0UGFEN2JoMFRqeWRreHFfUjk5TE5qYXdQVzBuNEVCSWtsVE9uaENzV19ITTlOeWd6aUdaR1BwTlExN1NwV3JlenU0TnBYVnVHbUk?oc=5)
+
+---
+
+### [A Nerve Toxin Was Found in Migraine Ice Caps. The Study's Lead Author Explains.](https://news.google.com/rss/articles/CBMiXEFVX3lxTE00U0hkeHhJZWUxdHNZUHU3aTBPMzJpbWFVU0xvOERnVUlJMGMzYjFrM1hoYUhTYmdUNFlGM24zUGtCNjBOU3V6SWpOSHFSQVY2Vy1tSHRFRkR0WnVt?oc=5)
+
+2026-12-29 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [YouTube](https://news.google.com/rss/articles/CBMiXEFVX3lxTE00U0hkeHhJZWUxdHNZUHU3aTBPMzJpbWFVU0xvOERnVUlJMGMzYjFrM1hoYUhTYmdUNFlGM24zUGtCNjBOU3V6SWpOSHFSQVY2Vy1tSHRFRkR0WnVt?oc=5)
+
+---
+
 ### [Labour splashes MILLIONS on Apple watches and headphones for Britons with ADHD - GB News](https://news.google.com/rss/articles/CBMilAFBVV95cUxQbzBkZUVockpEaVJUOWdnUWttRDEyVWN3UUNfakNaczRyVnVZTzE0NkpvSVVoLWRxSjB4b0NqNUhJbVF4TFJlb1BPMnBSZnZBN2lOUml6Z2xIcU5UQl85eDJBdE1pOWdkNl9MNHlqa3ZteUszTEdaYWYtY05qSjBtMk14UWZ0MFNZSmQ3TThMRDhyOVoy?oc=5)
 
 2026-12-29 <span class="news-indication-tag">ADHD</span>
@@ -60,6 +150,26 @@ Source: [GB News](https://news.google.com/rss/articles/CBMilAFBVV95cUxQbzBkZUVoc
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [UKNIP](https://news.google.com/rss/articles/CBMigwFBVV95cUxPVGlreEt0WlhBWGRtSVF5R1o1eDdIbExvaTVwd0F3aWdSMTNZTjZ4WXVuRkxJQTBOY21WRERJeXU3MU9uU214dG0yRmgtNjNYZF9oMk45SEFrS1FlMGhDU3l3SzhjY3o4SF9MQktSUmk0UFJacFI1bTJTS3JIdDQtWWdNbw?oc=5)
+
+---
+
+### [NeurologyLive® Year in Review 2026: Top Trending Headache and Migraine Studies](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTXUzb0NSbk1MM0lBdTB0QnhXeTRBVWU4TUpfZFpkcWY1OVZRcm40RVNMdmNJdUJPY3dLMUlITHJMM2MwX1RibXgwMnFlU0xWT3FfcWVzdldGNFRTZUU1b0RpU29YS2t5RUV6MlJkQmFNZ2h0OWtMUjNJazNKLUVvbVRtSXBWN1hnNVhaQmd0aVV4dEI5LUVobGF1NWRTODVGcGVJNGlGbnRkQmpmbGtpLQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NeurologyLive](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTXUzb0NSbk1MM0lBdTB0QnhXeTRBVWU4TUpfZFpkcWY1OVZRcm40RVNMdmNJdUJPY3dLMUlITHJMM2MwX1RibXgwMnFlU0xWT3FfcWVzdldGNFRTZUU1b0RpU29YS2t5RUV6MlJkQmFNZ2h0OWtMUjNJazNKLUVvbVRtSXBWN1hnNVhaQmd0aVV4dEI5LUVobGF1NWRTODVGcGVJNGlGbnRkQmpmbGtpLQ?oc=5)
+
+---
+
+### [Person with respiratory distress and migraine at cancer center, Lenoir NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNVGRtZzZSdWRGbENsRnNXTWFBZzdyZ3BUejlybUlacEZuOEtIOUxlMmJVWFNLNUJ5V0V0OG9xZ1ljTV9pT3J1MXlXMWx4WTFkZWdtQzR4QXNMV3JkVHUweVpHOFJuLVBoRnByOUVZalpYbWM5ejA0elJZSnNvenp4ZkdBUlh0bWRpTWNtelgwUGc3VnZkXzRZMkhUdk0wZlNrUXduM1daNmxHVUd3dnJlMTdrcWQ4WmNma3R4VVdzZnFyS2VMQWZDTzRR?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxNVGRtZzZSdWRGbENsRnNXTWFBZzdyZ3BUejlybUlacEZuOEtIOUxlMmJVWFNLNUJ5V0V0OG9xZ1ljTV9pT3J1MXlXMWx4WTFkZWdtQzR4QXNMV3JkVHUweVpHOFJuLVBoRnByOUVZalpYbWM5ejA0elJZSnNvenp4ZkdBUlh0bWRpTWNtelgwUGc3VnZkXzRZMkhUdk0wZlNrUXduM1daNmxHVUd3dnJlMTdrcWQ4WmNma3R4VVdzZnFyS2VMQWZDTzRR?oc=5)
 
 ---
 
@@ -103,6 +213,16 @@ Source: [Bailiwick Express](https://news.google.com/rss/articles/CBMitgFBVV95cUx
 
 ---
 
+### [Man with migraines reported at South Metcalf Street, Lima OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxObldHVTVrbEU2Q3dtamhNRkQtZUVfbjBzcWFiTTZ2VFFWTk5TVDQ0SE5fUUFGOWpPV1dWQ0Y5R0wwclBlSVBWYnFwSXdEdUR0LW5MTmpsYzJiVjF4TzJqRG95UnVJSGJZXzBZdWlzN0hEV1h6VngwUDlCSzdlQ2tkdHJVbms5N3U5aTE0NFFTVzd0bmtJZHR5SDRmQVhsS0lHZU5maXBTakpzejRtbXFyWXNFVDlFYjhnSUY4YU9R?oc=5)
+
+2026-12-29 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxObldHVTVrbEU2Q3dtamhNRkQtZUVfbjBzcWFiTTZ2VFFWTk5TVDQ0SE5fUUFGOWpPV1dWQ0Y5R0wwclBlSVBWYnFwSXdEdUR0LW5MTmpsYzJiVjF4TzJqRG95UnVJSGJZXzBZdWlzN0hEV1h6VngwUDlCSzdlQ2tkdHJVbms5N3U5aTE0NFFTVzd0bmtJZHR5SDRmQVhsS0lHZU5maXBTakpzejRtbXFyWXNFVDlFYjhnSUY4YU9R?oc=5)
+
+---
+
 ### [Is ADHD interfering with your New Year’s resolutions? - The Gilmer Mirror](https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ2RoLWUyc1ZMUXBseXB0emtjTWJESHN0cDlZRS1VbDVnR01lc2o5bjQ4cUswaHdaUnJDZlRneDkwaDdKZk9OWEJYZmhLQUVuVGdwMWw2WkN5OTNaT2pBcjBMMlN3TjdvME8wSkJVWEg5R0ktMkJJM0FVOWFXWkIwRnFaeXN6VDJIMXpLYkJQYnlUNjE5bVhz?oc=5)
 
 2026-12-28 <span class="news-indication-tag">ADHD</span>
@@ -110,6 +230,26 @@ Source: [Bailiwick Express](https://news.google.com/rss/articles/CBMitgFBVV95cUx
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
 
 Source: [The Gilmer Mirror](https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ2RoLWUyc1ZMUXBseXB0emtjTWJESHN0cDlZRS1VbDVnR01lc2o5bjQ4cUswaHdaUnJDZlRneDkwaDdKZk9OWEJYZmhLQUVuVGdwMWw2WkN5OTNaT2pBcjBMMlN3TjdvME8wSkJVWEg5R0ktMkJJM0FVOWFXWkIwRnFaeXN6VDJIMXpLYkJQYnlUNjE5bVhz?oc=5)
+
+---
+
+### [Riley Moss leaves Broncos–Bills Christmas game with migraine | Injury Insights - BVM Sports](https://news.google.com/rss/articles/CBMirwFBVV95cUxOWWdlSmpITmI2T3R3NU14RFBaTUpmZk15NktWb2dPdGNrRmlzS3BMc0RrYmM4OEhMcDlkSnhEMW5Ua1c4NXlDQTRYc0hWX1FpUHFwX3czQjREdWxJeEpYMHMyU1lMRnliSUlMWWczSk81XzZfU1c5YWV3Q09XNmQyX2lESTZGV01pdXgyU2R2aVFBRGFFY0ZxT2VTbHFHclQ0X0t1YjZ4OHlyQlQyZWdF?oc=5)
+
+2026-12-28 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [BVM Sports](https://news.google.com/rss/articles/CBMirwFBVV95cUxOWWdlSmpITmI2T3R3NU14RFBaTUpmZk15NktWb2dPdGNrRmlzS3BMc0RrYmM4OEhMcDlkSnhEMW5Ua1c4NXlDQTRYc0hWX1FpUHFwX3czQjREdWxJeEpYMHMyU1lMRnliSUlMWWczSk81XzZfU1c5YWV3Q09XNmQyX2lESTZGV01pdXgyU2R2aVFBRGFFY0ZxT2VTbHFHclQ0X0t1YjZ4OHlyQlQyZWdF?oc=5)
+
+---
+
+### [Riley Moss left the Broncos–Bills Christmas game with a migraine - Denver Sports 104.3 The Fan](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOejk5YUhxZzlIczNsNE0yYzMtNXFlVl9aZHk4cDNYWGpUSnRmTGV2OTBhQTVPUzRBa0Uxd1Y2MkxZWHp0cE1ja1Vvc20zbGM1SHNxYzNBM2dPSzlGaHFWdmh2V3pxLW9yb0dWdTQ5TThqOUdaSTdEaTBEMkJmR0drd0NwekJyVno3SWY1SXpYM0hDOURKeEx4U0tNcW04TUdUd0VCTEZlVEc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [Denver Sports 104.3 The Fan](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOejk5YUhxZzlIczNsNE0yYzMtNXFlVl9aZHk4cDNYWGpUSnRmTGV2OTBhQTVPUzRBa0Uxd1Y2MkxZWHp0cE1ja1Vvc20zbGM1SHNxYzNBM2dPSzlGaHFWdmh2V3pxLW9yb0dWdTQ5TThqOUdaSTdEaTBEMkJmR0drd0NwekJyVno3SWY1SXpYM0hDOURKeEx4U0tNcW04TUdUd0VCTEZlVEc?oc=5)
 
 ---
 
@@ -400,146 +540,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNN
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Women's Health](https://news.google.com/rss/articles/CBMihgFBVV95cUxPR1I3MkIxd2haU04taExIX0hjU09VTW4ydUtJb3d2ZnBYekplWkJpdW5JSlhIUkFrTjFKSHhXaG9idGVuSW9ONlFvVUtyQjg5d1BablREMUg0Y3lvT3dQNVZlTEhZRjlpQUllZFpTU1Roa0hpYzBidkdsalQyVnZPY3VZVHFCZw?oc=5)
-
----
-
-### [Review Finds Limited Direct Evidence on Vestibular Migraine in Older Adults](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ01qM0kyTFZzQVZOaUM2Z2IzOGlKaDhhQ3ktOWhORm1fcnR6N3laUnFLMEVsZWNnQmhTMWI3YUxUelFncHJmOGlsem84MjlMQWJHdjZwSXRlTmtDdHgtNm5Tbm1teVBQQ1BiOXVKcVlJNk5KRFdjQVZfdkkxNmtTOGV6R2RYdFh3ZS1hWVRVNGNYVlhEdXJvbHZMTElMU3Jxa2c?oc=5)
-
-2026-12-19 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ01qM0kyTFZzQVZOaUM2Z2IzOGlKaDhhQ3ktOWhORm1fcnR6N3laUnFLMEVsZWNnQmhTMWI3YUxUelFncHJmOGlsem84MjlMQWJHdjZwSXRlTmtDdHgtNm5Tbm1teVBQQ1BiOXVKcVlJNk5KRFdjQVZfdkkxNmtTOGV6R2RYdFh3ZS1hWVRVNGNYVlhEdXJvbHZMTElMU3Jxa2c?oc=5)
-
----
-
-### [Review Maps Migraine Treatment Choices Across Mood Disorders](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTEzMXdDMHVTZjRwZW1LSzY4VUZRVklfNUZNSWtYVVo5SlNMRUdmTDFnSHVac1lfWUY5eXlmMDFiYXROUDk5MFRjT3FBUXh1eU9IUGtibXhKQXV2aWg1M3hiTnVZdlhBYTFKQTNzRi14M2plUFlBYldtZmtFemxLamVhM3Q4QVE4dFRvNnJB?oc=5)
-
-2026-12-18 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTEzMXdDMHVTZjRwZW1LSzY4VUZRVklfNUZNSWtYVVo5SlNMRUdmTDFnSHVac1lfWUY5eXlmMDFiYXROUDk5MFRjT3FBUXh1eU9IUGtibXhKQXV2aWg1M3hiTnVZdlhBYTFKQTNzRi14M2plUFlBYldtZmtFemxLamVhM3Q4QVE4dFRvNnJB?oc=5)
-
----
-
-### [Why Photography Works Well for an ADHD Brain](https://news.google.com/rss/articles/CBMijgFBVV95cUxQUVMxdVg1RDNTRlkxNFRmSng2aUtoZGhfRllvSzJTbE1kOURIQnNlVU9ia3YwWVdtSkR1R2RVU2dPXzlSa254N1h4V01CTmtyV2xnYl8tX1JqMVJFMVpabTk3NlMyRXdIblVFSzVnbmpqWmN0Ry1ZbjJrWUpXR2JpVEdiUEpCZENQRU1JNnNn?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Fstoppers](https://news.google.com/rss/articles/CBMijgFBVV95cUxQUVMxdVg1RDNTRlkxNFRmSng2aUtoZGhfRllvSzJTbE1kOURIQnNlVU9ia3YwWVdtSkR1R2RVU2dPXzlSa254N1h4V01CTmtyV2xnYl8tX1JqMVJFMVpabTk3NlMyRXdIblVFSzVnbmpqWmN0Ry1ZbjJrWUpXR2JpVEdiUEpCZENQRU1JNnNn?oc=5)
-
----
-
-### [US-approved nerve stimulator may not actually help children with ADHD - New Scientist](https://news.google.com/rss/articles/CBMitgFBVV95cUxOM0RIeHhONnBXMXg3ZF9vODN6MnloRmFmOWYyNW05dlo4dWt1ZVhMZzFEZ0lBYVdRb1o5OVhqYkxFczRtSFJPcERlMlJwQzFGaUtTRU9hYUstcFMxUWRBczJNcWtEVmNFNUxxYTBEZnhVYWdVMGlwLUVMN3VXU3IwUjV0a0MwakNqV2tBcksyZFZaM2hpRl9IMGk4SFBBUnM0aHdvRlZaUVZ2elpiNXdGcDRSOFZTZw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [New Scientist](https://news.google.com/rss/articles/CBMitgFBVV95cUxOM0RIeHhONnBXMXg3ZF9vODN6MnloRmFmOWYyNW05dlo4dWt1ZVhMZzFEZ0lBYVdRb1o5OVhqYkxFczRtSFJPcERlMlJwQzFGaUtTRU9hYUstcFMxUWRBczJNcWtEVmNFNUxxYTBEZnhVYWdVMGlwLUVMN3VXU3IwUjV0a0MwakNqV2tBcksyZFZaM2hpRl9IMGk4SFBBUnM0aHdvRlZaUVZ2elpiNXdGcDRSOFZTZw?oc=5)
-
----
-
-### [Why More Women Are Being Diagnosed With ADHD During Menopause - HuffPost UK](https://news.google.com/rss/articles/CBMikAFBVV95cUxPUnJUd3AyMkh2OHpGcUxTczZDREgtOEJ6TFViNWNWS2FsMzFvekdnWTZ5Y200Yk1JbUczQmFaWFBTM1pZcks5Y3owX0x6N0t5VHdoR1RpSkduRWVOU2p4WTg2a2R4ankyenpBTDdXakJnMVAxdXpNMUtaNTBNYWxwUHZ2TGZEWHFaLVBfY0xUNFE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [HuffPost UK](https://news.google.com/rss/articles/CBMikAFBVV95cUxPUnJUd3AyMkh2OHpGcUxTczZDREgtOEJ6TFViNWNWS2FsMzFvekdnWTZ5Y200Yk1JbUczQmFaWFBTM1pZcks5Y3owX0x6N0t5VHdoR1RpSkduRWVOU2p4WTg2a2R4ankyenpBTDdXakJnMVAxdXpNMUtaNTBNYWxwUHZ2TGZEWHFaLVBfY0xUNFE?oc=5)
-
----
-
-### [Weibo Study Links ADHD Explanations to Likes, Work Difficulties to Reposts](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOEFLSWRMZFFKSUJuTjliZGFQd2ZtNHM2YkN3b0pZd29WYmtpLUtHblMycW92bG9LUDR5M2NSZFVfZTFQbnJHRjRpWTl4SWxNekxvMkZlVXdhS0k5M3VIVVFFbnljQUtPcEUyNGNyZWdwV1dqT1Z2Rk5XcUtJUmQyOXVTNGRPQ2tKUnBIUHRvRloxaDk4ck1HcXJ2QnhqMHc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxOOEFLSWRMZFFKSUJuTjliZGFQd2ZtNHM2YkN3b0pZd29WYmtpLUtHblMycW92bG9LUDR5M2NSZFVfZTFQbnJHRjRpWTl4SWxNekxvMkZlVXdhS0k5M3VIVVFFbnljQUtPcEUyNGNyZWdwV1dqT1Z2Rk5XcUtJUmQyOXVTNGRPQ2tKUnBIUHRvRloxaDk4ck1HcXJ2QnhqMHc?oc=5)
-
----
-
-### [‘I don’t think it’s a superpower’: Sue Perkins, 57, speaks openly about her ADHD – and what makes a difference - Women's Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxQOWtXelJYYllHSlNyb0J2cUhuT2o1bV9rT3FjM1BMR3lOUjR0d1VCR1NXNThtZ2RwaGctR0ZsZzRXY1hpWFVUMTdzRUdCczN5MXF4RzZDc1R3SFdacUdPYXNmdDZXbkFkRTR5Rkd2RVFUd2hIMW9RSmdJMlJoY0hDalRUY0pvZEJsYUhBZTg1dlJjazdJOEJ4Y1RmVzloczVnS2cw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Women's Health](https://news.google.com/rss/articles/CBMiowFBVV95cUxQOWtXelJYYllHSlNyb0J2cUhuT2o1bV9rT3FjM1BMR3lOUjR0d1VCR1NXNThtZ2RwaGctR0ZsZzRXY1hpWFVUMTdzRUdCczN5MXF4RzZDc1R3SFdacUdPYXNmdDZXbkFkRTR5Rkd2RVFUd2hIMW9RSmdJMlJoY0hDalRUY0pvZEJsYUhBZTg1dlJjazdJOEJ4Y1RmVzloczVnS2cw?oc=5)
-
----
-
-### [Scottish Tourette's Syndrome campaigner John Davidson to 'share untold stories' at 2027 event - Daily Record](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjNqWGk5U1VYb18zMUtCQS02bFJpOTVVN3pJengxVnJwTzQzb3VnMkxhWXRUcDBwNkJnclBUZVBOeXdaemlpQnNDTDgxcDJ1cVpMOTFkY1g2ci1PSm1KTWhEckZoaFhOYzVWa3FLajBaSi1fWEFEVmxNS1lxLTFfQUVMcWJMdkh2emJWR2J2N0RmbGZacjFlX0RxcDdNTEllalpr0gGoAUFVX3lxTFBYeUhvMVA5dmlVLUdWWWRmY1ZIMFVrc1ZTUW9jNkNlYUcycVQxVTdGcWNKTFRVSEN5M21yNG5DMGFjbFlhRDh4eDhVaFc2MW9wb1BjTThKZFpfT25PNm1lV1E4TXp4ODg2Mno0XzFweHlyNnQtRi1kZEVYVy1RcTMxOU1hMnFSdDNRblF3R3RYTU85elkzVVhhSUhzd0FoOFozRHVfQUlUXw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">Tourette's</span>
-
-<span class="news-basis">Link: “Tourette's” → predicted indication “Tourette syndrome” (L5)</span>
-
-Source: [Daily Record](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSjNqWGk5U1VYb18zMUtCQS02bFJpOTVVN3pJengxVnJwTzQzb3VnMkxhWXRUcDBwNkJnclBUZVBOeXdaemlpQnNDTDgxcDJ1cVpMOTFkY1g2ci1PSm1KTWhEckZoaFhOYzVWa3FLajBaSi1fWEFEVmxNS1lxLTFfQUVMcWJMdkh2emJWR2J2N0RmbGZacjFlX0RxcDdNTEllalpr0gGoAUFVX3lxTFBYeUhvMVA5dmlVLUdWWWRmY1ZIMFVrc1ZTUW9jNkNlYUcycVQxVTdGcWNKTFRVSEN5M21yNG5DMGFjbFlhRDh4eDhVaFc2MW9wb1BjTThKZFpfT25PNm1lV1E4TXp4ODg2Mno0XzFweHlyNnQtRi1kZEVYVy1RcTMxOU1hMnFSdDNRblF3R3RYTU85elkzVVhhSUhzd0FoOFozRHVfQUlUXw?oc=5)
-
----
-
-### [Great ADHD Myth among most complained about TV shows of 2026 - Wales Online](https://news.google.com/rss/articles/CBMihAFBVV95cUxONUdlWkd3dHRFTURod1RCT1EtdE82UnFKSy14T0VQWjJhZDFJWE03cGF6WTZYa0ltT3c2YTdBRjNGanhqUVhfSWwwMFcyZkNMSm9CcFBKSkItbl9aNVIwTzdxMzlTZGtoY01zWERsN3Iydm5vaWFzdXNpdkx3YnJoOGNZQlPSAYoBQVVfeXFMUElZYlVTVnFMWWxXMVcwM1o5X1FrVU5uS0YxOXlqVDNTT1hPa1Q5RUljYk4yYjMxX3FDd3JKUDNlei1KOWQ4aEp3b2Q5WVUwNHN1aGVIdHlxcm9ld1dXQUNiYWZUbllMMzVVV1RRbG5jUmZZOGM4aVNnQk04S0NDV1dnamVuTTY3WlVn?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Wales Online](https://news.google.com/rss/articles/CBMihAFBVV95cUxONUdlWkd3dHRFTURod1RCT1EtdE82UnFKSy14T0VQWjJhZDFJWE03cGF6WTZYa0ltT3c2YTdBRjNGanhqUVhfSWwwMFcyZkNMSm9CcFBKSkItbl9aNVIwTzdxMzlTZGtoY01zWERsN3Iydm5vaWFzdXNpdkx3YnJoOGNZQlPSAYoBQVVfeXFMUElZYlVTVnFMWWxXMVcwM1o5X1FrVU5uS0YxOXlqVDNTT1hPa1Q5RUljYk4yYjMxX3FDd3JKUDNlei1KOWQ4aEp3b2Q5WVUwNHN1aGVIdHlxcm9ld1dXQUNiYWZUbllMMzVVV1RRbG5jUmZZOGM4aVNnQk04S0NDV1dnamVuTTY3WlVn?oc=5)
-
----
-
-### [Professionals Describe Gaps in Children’s ADHD Care Pathways](https://news.google.com/rss/articles/CBMijAFBVV95cUxNYU9JbGo5WU5Bbms2ek1sWWxXRktpQWsxZ1hsQnNKZjhGM01kRGtZejNrSDBReFREMFR0YzVqT1J1UlVRRDJCZ3ZtVnJxcHFnd0twaGYzZmkxYzJzdVRaak1FMU1QeVFKX2NMQ3lyUGhCRVZSWGRwcGRhWnBtMENBV25la1ZrWnZFWm8yTg?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxNYU9JbGo5WU5Bbms2ek1sWWxXRktpQWsxZ1hsQnNKZjhGM01kRGtZejNrSDBReFREMFR0YzVqT1J1UlVRRDJCZ3ZtVnJxcHFnd0twaGYzZmkxYzJzdVRaak1FMU1QeVFKX2NMQ3lyUGhCRVZSWGRwcGRhWnBtMENBV25la1ZrWnZFWm8yTg?oc=5)
-
----
-
-### [Can You Have Autism Or ADHD And Not Know It? Experts Explain Masking](https://news.google.com/rss/articles/CBMiugFBVV95cUxPTnlBei04S0tyaWpMZkpKaEJFenJwSVg5ZW9aVU5KbTN2bVVncGhmZ1BlYjlfdTNGUlZJVElOM3NJaG5ibGxxVUlRenBpVjBBa0I5NG1DQ1lfWkk1R2pjRXlvbV9KS0xMSjNZdWhHbXAzeUVlMzZjQlZiNUlXcV85QWMwcFNNRDhCZWktTExjbHFiblJKdTRSTGVwd3ZjbnBjZ0ZnVmVBNnU3U3VIZnNycks4U3cyQWptY2c?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [NDTV](https://news.google.com/rss/articles/CBMiugFBVV95cUxPTnlBei04S0tyaWpMZkpKaEJFenJwSVg5ZW9aVU5KbTN2bVVncGhmZ1BlYjlfdTNGUlZJVElOM3NJaG5ibGxxVUlRenBpVjBBa0I5NG1DQ1lfWkk1R2pjRXlvbV9KS0xMSjNZdWhHbXAzeUVlMzZjQlZiNUlXcV85QWMwcFNNRDhCZWktTExjbHFiblJKdTRSTGVwd3ZjbnBjZ0ZnVmVBNnU3U3VIZnNycks4U3cyQWptY2c?oc=5)
-
----
-
-### [Nerve Cluster Botox Injections Fail to Ease Chronic Migraine](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSTg3b1BRb3FnTWpFY0twNk5adlRmUUEyMEV0U2g2aGp0QUJWWWpsYUlaWmlqNld1LU0tSHBhcTJMTDU4c1FhcUFndjJ2dmRFOG45aGY4MWRnMVhtUTlRZ0VoWHUyYWl5bGN4NEZhRlJ4MW5JMTFMdmU2LUVtREJmYmkwY21UcGpQd2FpQ0lZYnBmS2xFZ0poeXpadDZlejdwbjZWR1B3?oc=5)
-
-2026-12-18 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSTg3b1BRb3FnTWpFY0twNk5adlRmUUEyMEV0U2g2aGp0QUJWWWpsYUlaWmlqNld1LU0tSHBhcTJMTDU4c1FhcUFndjJ2dmRFOG45aGY4MWRnMVhtUTlRZ0VoWHUyYWl5bGN4NEZhRlJ4MW5JMTFMdmU2LUVtREJmYmkwY21UcGpQd2FpQ0lZYnBmS2xFZ0poeXpadDZlejdwbjZWR1B3?oc=5)
-
----
-
-### [Migraine, Smoking Both Associated With Premature Stroke - Neurology Advisor](https://news.google.com/rss/articles/CBMimAFBVV95cUxQczZlU3FsZUt3cHlhQkhiaC1MTEFNcFBjbzViZ2F4bTZJemFQQTZHSGFiejFyd0lUcGo3aFhrZUoxVnpBbm4zdGZxTmt4WVVMdUE4dmZITXcwaHNnU1pLNkFlMTVaOGh1VFVuUGtnUlc4X3FROFpxZmVYbE9uVnp6a2wwUGZNZHlrZG5rUC1oMW1PMjJ6eGU0UA?oc=5)
-
-2026-12-18 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMimAFBVV95cUxQczZlU3FsZUt3cHlhQkhiaC1MTEFNcFBjbzViZ2F4bTZJemFQQTZHSGFiejFyd0lUcGo3aFhrZUoxVnpBbm4zdGZxTmt4WVVMdUE4dmZITXcwaHNnU1pLNkFlMTVaOGh1VFVuUGtnUlc4X3FROFpxZmVYbE9uVnp6a2wwUGZNZHlrZG5rUC1oMW1PMjJ6eGU0UA?oc=5)
-
----
-
-### [Arayhu Approval Offers New Liquid Atomoxetine Option for ADHD - Neurology Advisor](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYkMwWnJZeTlfWXVRVGN2ajIwNGF3VjREenUwMzk4bElUMDFRamFMS0tFeFZGN3o1NjBsbkwwRW9QN2lKamZHS0pEd3MwVHNLbG4wZGxTUWZ2U1FJYzJWcGFfUy1PRnl3Z1J6RENJV0NFZUI1cmVxTUk2UnhlSW15ZGk5SUtnZG9QMy14UGpERVoyckU?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L5)</span>
-
-Source: [Neurology Advisor](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYkMwWnJZeTlfWXVRVGN2ajIwNGF3VjREenUwMzk4bElUMDFRamFMS0tFeFZGN3o1NjBsbkwwRW9QN2lKamZHS0pEd3MwVHNLbG4wZGxTUWZ2U1FJYzJWcGFfUy1PRnl3Z1J6RENJV0NFZUI1cmVxTUk2UnhlSW15ZGk5SUtnZG9QMy14UGpERVoyckU?oc=5)
 
 ---
 

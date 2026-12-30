@@ -3,9 +3,9 @@ layout: default
 title: "restless legs (restless legs syndrome) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about restless legs (restless legs syndrome). 10 articles, 5 related drugs."
+description: "Health news about restless legs (restless legs syndrome). 9 articles, 5 related drugs."
 permalink: /news/restless-legs-syndrome/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-30
 ---
 
 # restless legs (restless legs syndrome) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about restless legs (restless legs syndrome)?">
-<strong>restless legs (restless legs syndrome)</strong> currently has <strong>10 news articles</strong> and 5 related drugs.
+<strong>restless legs (restless legs syndrome)</strong> currently has <strong>9 news articles</strong> and 5 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page brings together the latest health news about “restless legs” and l
 </ul>
 </div>
 
-## Related News (10)
+## Related News (9)
 
 ### [Restless Legs Syndrome: People feel exhausted but their legs still want to "run" even when they need to rest.](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaDk2VUk0d3FSUTdqUnd6M1JUZGhHajNWWTQ2Q0tMNGVtSm9qempuMDlUZlJSVy1CS0lZUnBkR1UyRkhDN0c5VkJRUkEtZjE4a3ZzdnIxMkxjSThlV2ZGS0RPRGRMbVowT1RVUXNucFlEOURqR1huOUI0emNUYm92SFlUcklLMWVqcWNGOW5PYS1VWUdjM0hOZGF1a0JjZzBaVk4taGZCZXZGVGloaU93SU1tYw?oc=5)
 
@@ -112,14 +112,6 @@ Source: [practicalneurology.com](https://news.google.com/rss/articles/CBMixwFBVV
 2026-11-30
 
 Source: [WBOC TV](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQVlEybjNkbm9vOXI1Rk5BVUVFNHAweVdNamdfMDJ1Y3RrQVdpcVBFMUJ6ckhhMVRfUlkzWGExM0p1XzV4WmRadWpiRWN2Q0hSQVhGbkE4VVEyXzlVOHR2WDBRMzBlUjhoTFNERkczSlB4ZmNrX1piZ3NrUWMxM1lDdTZhQTlqYkZyMEdJOFBFbTZ0Q19CUUtGWjNnLW9WT1FnOVNkVUIxRlo4RFlkSk5lLVg3U2JoWGhiaElZUEtscC10QzBMSGRjSm9MNGNSNlp1bVNDbjhCUmpiWlZVamc0N3hnT1pZNERKVEhBVXpiang5enpMcm9WNmFVSDhfUmlBZnFBekFjZzg?oc=5)
-
----
-
-### [Founder who has lived with restless legs since age 16 releases RLStrap, an adjustable foot wrap worn in bed](https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2RNczlXSHhQMU5SY3N0YkZnMWJ0N1RqTXZUWXRneWdUTFlKcTBma2FQV1V1VlByVmFWMVVZYlBUQnE0ZTJyQVJzc3A2N1o3WlhnZXVrSllXR0ZsUzhaZXlxMFNsZEdzclI5SWswUkpTVDZuakxSa3VodG1ZQks1Nm9nbmhmYmpIMWJlN3dOMDJRYzFDMTRGZnc0N3hyQXM?oc=5)
-
-2026-11-30
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2RNczlXSHhQMU5SY3N0YkZnMWJ0N1RqTXZUWXRneWdUTFlKcTBma2FQV1V1VlByVmFWMVVZYlBUQnE0ZTJyQVJzc3A2N1o3WlhnZXVrSllXR0ZsUzhaZXlxMFNsZEdzclI5SWswUkpTVDZuakxSa3VodG1ZQks1Nm9nbmhmYmpIMWJlN3dOMDJRYzFDMTRGZnc0N3hyQXM?oc=5)
 
 ---
 

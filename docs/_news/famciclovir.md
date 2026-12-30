@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <li>post-infectious neuralgia</li>
 <li>sequela of COVID-19</li>
 <li>hepatitis C induced liver cirrhosis</li>
-<li class="indication-matched">malignant pleural mesothelioma<span class="indication-tag">📰 malignant pleural mesothelioma</span></li>
+<li class="indication-matched">malignant pleural mesothelioma<span class="indication-tag">📰 pleural mesothelioma</span></li>
 <li>AIDS-related disorder</li>
 <li>malignant epithelioid mesothelioma</li>
 <li class="indication-matched">chickenpox<span class="indication-tag">📰 chickenpox</span></li>
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 
 ## Related News (50)
 
+### [How can Anna Lisa avoid draining her savings from a forced early retirement due to long COVID? - Financial Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxNX0hucHM1eG1TbnN3dVZDVlpOdFVuOVJ5eWJxaVBmUnVRaFUwVEd2VlFzcXQwczZNMm84OTd3R2ZINGJnZmlKS1hQZS10dzh4YU9KQVV1OHA3T1hOLUVuR0NhTzVyR2cxZG9iTlVrX1hEMjlmeG9XUlR6enRwZndHeDhaWHBSY2RIYWoxdllzWnd3bnl4OVBEMlZWUHhzX1FhWmc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Financial Post](https://news.google.com/rss/articles/CBMiogFBVV95cUxNX0hucHM1eG1TbnN3dVZDVlpOdFVuOVJ5eWJxaVBmUnVRaFUwVEd2VlFzcXQwczZNMm84OTd3R2ZINGJnZmlKS1hQZS10dzh4YU9KQVV1OHA3T1hOLUVuR0NhTzVyR2cxZG9iTlVrX1hEMjlmeG9XUlR6enRwZndHeDhaWHBSY2RIYWoxdllzWnd3bnl4OVBEMlZWUHhzX1FhWmc?oc=5)
+
+---
+
 ### ["Half of Children Aged 1–4 Have No Chickenpox Antibodies"... After COVID-19, Immunity Gap Shifts to Ages 5–9](https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ0xYSkhZRi1qeU11NXc1LU9WdG0tVWN4d0RtVVp2anBieFlzMWhGZVZ5bU5jeXQzUl9TRjdZMkdpMUlINk9aOU1FXzdaVTdGR2dLbElBdjFJaS1nOFFrbDNtSlhpSi1nUFRlcHJFLWt4WVdiRHl3UF83UUN6X1QzQQ?oc=5)
 
 2026-12-30 <span class="news-indication-tag">chickenpox</span>
@@ -50,6 +60,26 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 <span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
 
 Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ0xYSkhZRi1qeU11NXc1LU9WdG0tVWN4d0RtVVp2anBieFlzMWhGZVZ5bU5jeXQzUl9TRjdZMkdpMUlINk9aOU1FXzdaVTdGR2dLbElBdjFJaS1nOFFrbDNtSlhpSi1nUFRlcHJFLWt4WVdiRHl3UF83UUN6X1QzQQ?oc=5)
+
+---
+
+### [New study looks at GLP-1s as possible long COVID treatment - Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ySEFtVDUxMzBjeVVBZ1Q1YVFkcjR3VWdURTZ3SVN6ZExudWpxb1l4UndKTnZsUWJndU0yQkV5TE9jRVVGeDNWdzVmMVVVN09WNjVSWVhIa3FZQ3RxTG5Z0gFcQVVfeXFMUGl4X1BzNEZ5Tl8zbWF5ZlZlaXh3OXBzbjZjZURTbUZubERwbTVvQnQtc1o0dWRLbkhOaFBHWWRfZjRYVUs5LTN0eEZmdWtBbjRZQUtMNHlKS0JiMks?oc=5)
+
+2026-12-29 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [Modern Ghana](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ySEFtVDUxMzBjeVVBZ1Q1YVFkcjR3VWdURTZ3SVN6ZExudWpxb1l4UndKTnZsUWJndU0yQkV5TE9jRVVGeDNWdzVmMVVVN09WNjVSWVhIa3FZQ3RxTG5Z0gFcQVVfeXFMUGl4X1BzNEZ5Tl8zbWF5ZlZlaXh3OXBzbjZjZURTbUZubERwbTVvQnQtc1o0dWRLbkhOaFBHWWRfZjRYVUs5LTN0eEZmdWtBbjRZQUtMNHlKS0JiMks?oc=5)
+
+---
+
+### [Adults with long COVID reported less brain fog after ketamine injections in a pilot trial - 2 Minute Medicine](https://news.google.com/rss/articles/CBMivwFBVV95cUxQcHM1dlEzTURiSmM4Q1NUeDJCSDc0QnFfc2lXZnQwQ0FhUXQ3RlduaDBvSGVxZ002T3RvSV9GQmNqa2M4Y3RESlp5VE9UUkhwSHVXMHotVzZTTmlRLTBTYkFDVTZjVUtpWk5YWTJuam8yd1ZLUUpUQUpJSUlyZ1NaSy11bnhtSnNPLTBsR3lJY0k4SmszNnBuMk9rUll5NkVnZGJwcFpQQzNZV2dGSmJvZ0ZZWlVXRGx4MFRMQnlOZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">long COVID</span>
+
+<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMivwFBVV95cUxQcHM1dlEzTURiSmM4Q1NUeDJCSDc0QnFfc2lXZnQwQ0FhUXQ3RlduaDBvSGVxZ002T3RvSV9GQmNqa2M4Y3RESlp5VE9UUkhwSHVXMHotVzZTTmlRLTBTYkFDVTZjVUtpWk5YWTJuam8yd1ZLUUpUQUpJSUlyZ1NaSy11bnhtSnNPLTBsR3lJY0k4SmszNnBuMk9rUll5NkVnZGJwcFpQQzNZV2dGSmJvZ0ZZWlVXRGx4MFRMQnlOZw?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONEI5
 <span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
 
 Source: [CBS News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSmpnc3N5YkMzTktuNmtRcHJHMW1tdXJmSURJZndYaFdhZE1yZFpibHdNazhCYXlXWlVsM3Jqa2syakUwTHJSS3RteDVlRmtYd1JzY3loT2RUdlZzdFlnUXNyTjdSLWtISHU3NXZ4TVVlbHFOQzN4X1g2Y3B1RzFqZmswLWhJelIt?oc=5)
-
----
-
-### [Why some patients recover while others develop long COVID - Managed Healthcare Executive](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTjlYSjlfc3lZUzMxa0h0RjJOQTFvc1pYQnJLME1SNHktZEZLeFBzQ2tPYnJJYjNRNDdoR093eEhaMTZTR1p0dnlLd3RWN29WY19kT1VNR1plNjNNODNFbUVVT1FlT1dBMDZQU2VmOTlpTUxQdFBHZGZ0OW14X0tleFYxekx6aGRVNnVSMU9fckc2RDZnSnFPajhzVWFMckdpSDRCMDdnR28?oc=5)
-
-2026-12-08 <span class="news-indication-tag">long COVID</span>
-
-<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
-
-Source: [Managed Healthcare Executive](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTjlYSjlfc3lZUzMxa0h0RjJOQTFvc1pYQnJLME1SNHktZEZLeFBzQ2tPYnJJYjNRNDdoR093eEhaMTZTR1p0dnlLd3RWN29WY19kT1VNR1plNjNNODNFbUVVT1FlT1dBMDZQU2VmOTlpTUxQdFBHZGZ0OW14X0tleFYxekx6aGRVNnVSMU9fckc2RDZnSnFPajhzVWFMckdpSDRCMDdnR28?oc=5)
-
----
-
-### [Duration of First-Line Chemotherapy as a Critical Independent Prognostic Factor in Malignant Pleural Mesothelioma: Insights from a Resource-Challenged Setting](https://news.google.com/rss/articles/CBMitAJBVV95cUxPRzlScmNUNXFnUW1HbVBkd1N0OXZHaDdaQnVpdnl4d3JERHhXb0lMRmVuY1AtSVpWNE5MLWlLbmlESWI2MVVydDZ1WXNLcDVuVVY4clYwTUJCRlB0blNyakxTQ3ZSQmFNWGt6RTFkUXBzcl9XV0QtT1duajB0ZjNuZUFNSjR2REpSZ2RSc2JQSDBJVlFxT1h1bzcxVTF4NU1ERWVvOWdOQXBXZFk3czhpOHlVNmtfdkpIZ2FXTWJidlFVOWRHVXZuOGoyWkxycG5wdUlBeDVrM0VZMTZUNkVWZXFpRjdyLUk0S2QtUU9IR2hfMWs5Uk00cE9nbU1kNVhYQ1pjQ2NqRDVDX21Xbk9lUzE3VktoTHNsWXFHVnYtbHdmb2FyNFkxNUVRNFNGUWZvUkdtRw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">malignant pleural mesothelioma</span>
-
-<span class="news-basis">Link: “malignant pleural mesothelioma” → predicted indication “malignant pleural mesothelioma” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMitAJBVV95cUxPRzlScmNUNXFnUW1HbVBkd1N0OXZHaDdaQnVpdnl4d3JERHhXb0lMRmVuY1AtSVpWNE5MLWlLbmlESWI2MVVydDZ1WXNLcDVuVVY4clYwTUJCRlB0blNyakxTQ3ZSQmFNWGt6RTFkUXBzcl9XV0QtT1duajB0ZjNuZUFNSjR2REpSZ2RSc2JQSDBJVlFxT1h1bzcxVTF4NU1ERWVvOWdOQXBXZFk3czhpOHlVNmtfdkpIZ2FXTWJidlFVOWRHVXZuOGoyWkxycG5wdUlBeDVrM0VZMTZUNkVWZXFpRjdyLUk0S2QtUU9IR2hfMWs5Uk00cE9nbU1kNVhYQ1pjQ2NqRDVDX21Xbk9lUzE3VktoTHNsWXFHVnYtbHdmb2FyNFkxNUVRNFNGUWZvUkdtRw?oc=5)
-
----
-
-### [Tuscola County Health Department reports two chickenpox cases](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcGhJMVg0dzBXTW1zUDI3Qks0bzBVZTJVeXZ0ZWstTEtscVBaTWNJYWpTYlRjenZUeDdjNWFscXFmQ25LN09ROENUTGJUN0NhSnFGOElqdVBFamdSLVE1ZXptdWN4TVhtdWhLVU95REQxaEM4SXRwd1lLQTJZRC1ZQjZaME9yRkJQSUdHcVo4VFppamFOZU1uQjJTVDA1RHF6?oc=5)
-
-2026-12-07 <span class="news-indication-tag">chickenpox</span>
-
-<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
-
-Source: [WSMH](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcGhJMVg0dzBXTW1zUDI3Qks0bzBVZTJVeXZ0ZWstTEtscVBaTWNJYWpTYlRjenZUeDdjNWFscXFmQ25LN09ROENUTGJUN0NhSnFGOElqdVBFamdSLVE1ZXptdWN4TVhtdWhLVU95REQxaEM4SXRwd1lLQTJZRC1ZQjZaME9yRkJQSUdHcVo4VFppamFOZU1uQjJTVDA1RHF6?oc=5)
 
 ---
 

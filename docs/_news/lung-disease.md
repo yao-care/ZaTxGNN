@@ -3,9 +3,9 @@ layout: default
 title: "lung disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lung disease. 25 articles, 1 related drugs."
+description: "Health news about lung disease. 26 articles, 1 related drugs."
 permalink: /news/lung-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-30
 ---
 
 # lung disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about lung disease?">
-<strong>lung disease</strong> currently has <strong>25 news articles</strong> and 1 related drugs.
+<strong>lung disease</strong> currently has <strong>26 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “lung disease” and li
 </ul>
 </div>
 
-## Related News (25)
+## Related News (26)
+
+### [Young Israeli Man With Serious Lung Disease Dedicates Torah After Five Years Of Saving](https://news.google.com/rss/articles/CBMiygFBVV95cUxOT1pIMkJOcFdrdkFEeWVaUE5NbWVBOXVyVTA5c1UzYkdCWXJxbHl4T2x6VFVsTmZYaWhsWVB2cFlSeGFLZHhudGc1MFdJQWRtcVVXZldWWnlHc01YeXZSSEoxTk44UXN6MWhEQ2lsa0hYb1RIMDRSc0VfamFVNzY3S2JQS1BDM2dTejlJaWEwQWtrZG1HTjQxclc2NFhXSUVneE9HdzJkYTkwUzJMenNYTkNSN2JHQnJocGtPQmw1ZDlYVldkcWhuSzhR?oc=5)
+
+2026-12-30
+
+Source: [VINnews](https://news.google.com/rss/articles/CBMiygFBVV95cUxOT1pIMkJOcFdrdkFEeWVaUE5NbWVBOXVyVTA5c1UzYkdCWXJxbHl4T2x6VFVsTmZYaWhsWVB2cFlSeGFLZHhudGc1MFdJQWRtcVVXZldWWnlHc01YeXZSSEoxTk44UXN6MWhEQ2lsa0hYb1RIMDRSc0VfamFVNzY3S2JQS1BDM2dTejlJaWEwQWtrZG1HTjQxclc2NFhXSUVneE9HdzJkYTkwUzJMenNYTkNSN2JHQnJocGtPQmw1ZDlYVldkcWhuSzhR?oc=5)
+
+---
 
 ### [Interstitial Lung Disease (ILD) Market 2026-2036: New](https://news.google.com/rss/articles/CBMijwFBVV95cUxNd1UtQktWREFOTGRJdUdOQ1JBTm1HT3lyTU9ncDZpNE9abnRQQm54aVNBUkw5Tmpxck1XRXY5ZGRwM2V6Vl8xRWM1WWhEVnZEd3BONFJ0dEc1b3hLMnVENG13R21FTkdjeVI3Mk45UURvMXhRNlB5S01rMXZ0MzdVUDYxZnpmNV9QaUppMDFScw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ramipril. 9 predicted indications."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Ramipril News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Ramipril with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Woman transported for migraine versus hypertensive crisis, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOQmFTXzFOZFlWUzJuR3FNZTNmM3QwOFNpb2IwbmJwRjZVNGhrVzlBa2VTZm9lbWY1ZTBwSldXdklMeEtrVXBFZTNvMnJ2X1M3cEVBbEJMT1A5Z0ZzTjlpWVNyRjRycE5Yc2ZBbHZNY1hIWWNDTkZiUGlXcmJYQ1pwUzJ0d2k0UGFEN2JoMFRqeWRreHFfUjk5TE5qYXdQVzBuNEVCSWtsVE9uaENzV19ITTlOeWd6aUdaR1BwTlExN1NwV3JlenU0TnBYVnVHbUk?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hypertensive</span> <span class="news-indication-tag">migraine</span>
+
+<span class="news-basis">Link: “hypertensive” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOQmFTXzFOZFlWUzJuR3FNZTNmM3QwOFNpb2IwbmJwRjZVNGhrVzlBa2VTZm9lbWY1ZTBwSldXdklMeEtrVXBFZTNvMnJ2X1M3cEVBbEJMT1A5Z0ZzTjlpWVNyRjRycE5Yc2ZBbHZNY1hIWWNDTkZiUGlXcmJYQ1pwUzJ0d2k0UGFEN2JoMFRqeWRreHFfUjk5TE5qYXdQVzBuNEVCSWtsVE9uaENzV19ITTlOeWd6aUdaR1BwTlExN1NwV3JlenU0TnBYVnVHbUk?oc=5)
+
+---
 
 ### [Anderson man charged with neglect after infant suffers skull fracture, brain bleed](https://news.google.com/rss/articles/CBMitAFBVV95cUxQdHZFc0RIOVBTUkZFNDF2MHhHY1JQLW9GS3RpUXVvUEM2LW8zNHJwajJPTnJkVzk1ZFQxS2FJWklWWUNJaW1mV0M1YU5qQ3g2dzYyTWRTYTFxVWZOUmtiZFNleDVpVUY0TGVSRWliRWFpSFJpNERTMWxYVGE4Y01Fd0lKcTBIRnFlMmRLRWJQYi1jZzdGNVRPQk9qN1ZSUVRpQ2xKZDgtb2ZHZk5LbmljeThXeTA?oc=5)
 
@@ -530,16 +540,6 @@ Source: [ET Manufacturing](https://news.google.com/rss/articles/CBMi2wFBVV95cUxO
 <span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [KCTV](https://news.google.com/rss/articles/CBMipgFBVV95cUxOUzdnMXlmcm1xMkZtX2pMSkpIc0tuRVNLYnpmMDlMcEhQNVJJSWxaUEhrS1FJb0p6QXg1LUJ5dWNYSWRTMDVQUS1ITHVtNmt6dTZ3RTBLNWpIcDVWM2h2S3ZHSFVmQm03SG1pcUFNSjBoczVCODFkQjZITFN3MC1hanpUQzFNMHRjUEpkQUwzd1FCM2l3OFFWVHI2TVpOV296ekZpMkV30gG6AUFVX3lxTE54amsxNGhFQU5SNnlFajJjZFlWdDJ2TXltWlFqQVlDYnlOcW1zMDFadHg2dS1PdXlzbGhjb3g4ZDRCZGRtVkNBdFpXeUhLWEtjLVAxaHNyb2lneXFzc2FrRGJLWUV2U1pWdjQ2YkpBdGF3b19HbFRuVWFua2hhOFhPQ1pUY21FTllieU1YTXpxX2hUYndjNkpMLV93amk3VW1XZk1xcTc5RzhMSWRqbVkxeFNIWGppajZqdw?oc=5) · [KCTV](https://news.google.com/rss/articles/CBMirgFBVV95cUxPck1ZR05DVWd4TVpaa3FPQnhvTlBuYUFsTDZwSnc3S0NRNTVnV3c4ZkpCUDZxLXcxQXdZUkZHUXdKUy1UYnZ2MFNZY3YtbVdZVTdraHpOenlDcm1nNjNxNm9sZ2pTX0ozLVlFVTJfYWpqUjNzRWVpek9tWnpzVzNrVmxkVVlPVy1aZWpVZWhRUmZGY2RDRHZnanFVcjlOXzFZelJkQ0xqRC1hZTJEcFE?oc=5)
-
----
-
-### [78-year-old male transferred for possible brain bleed, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQLS1YVklyeUUzQUZWTklTU0IxZ1lEdHRKWElFdXBKTzNQa2dVU1FtTHZsVGo4X1RHSjljV0g2RGNUYUNkdHlEQ0Vqc0dLdmw0RmQ1R2pDNHJjQjAyQ0l3ZkFpLTJUWnNuaGpnV25zZGZNZkRra3RxbUtDYmFKT1hOR1Noam8tME1MNmF3ZXljZUxmM2VhTHZtZGN1bkNqb2wxT2RrYm0xZE5zaloyUmJVamJWaFRvVXYzTUtXM1Awb3NuTENtUHZIVUdB?oc=5)
-
-2026-12-19 <span class="news-indication-tag">brain bleed</span>
-
-<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQLS1YVklyeUUzQUZWTklTU0IxZ1lEdHRKWElFdXBKTzNQa2dVU1FtTHZsVGo4X1RHSjljV0g2RGNUYUNkdHlEQ0Vqc0dLdmw0RmQ1R2pDNHJjQjAyQ0l3ZkFpLTJUWnNuaGpnV25zZGZNZkRra3RxbUtDYmFKT1hOR1Noam8tME1MNmF3ZXljZUxmM2VhTHZtZGN1bkNqb2wxT2RrYm0xZE5zaloyUmJVamJWaFRvVXYzTUtXM1Awb3NuTENtUHZIVUdB?oc=5)
 
 ---
 

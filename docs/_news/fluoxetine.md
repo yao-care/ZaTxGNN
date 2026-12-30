@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Fluoxetine. 8 predicted indications."
 permalink: /news/fluoxetine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Fluoxetine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Fluoxetine?">
-<strong>Fluoxetine</strong> currently has <strong>37 news articles</strong>, with 8 predicted indications.
+<strong>Fluoxetine</strong> currently has <strong>42 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,57 @@ This page combines the AI-predicted indications for Fluoxetine with the latest h
 <p><a href="{{ '/drugs/fluoxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (42)
+
+### [Woman having manic episode becomes aggressive at home, Toledo OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOSlBnNklCT0M3YXF0LXZMQWVydVhXcVJ0bjZfS3NLLWxnQXVhTDhKRm1fT1FBQnQ4UlYxZHFBcDcyeFRnQi1UQk5CcmhteVhLUTBOc0ZBZlNmVGxueEk2MHNjSzQxRnZPNWFhLXpoOC1wUHVnT2JST1hWalhOdlBsalE4TzNLWFJyVnlhbmNELTJTNkR0ajJRMFNUeUFaWEx3UFhrVnBaSVdDaDhYaldHUHBROC1ocVhFeFh5SHl3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivgFBVV95cUxOSlBnNklCT0M3YXF0LXZMQWVydVhXcVJ0bjZfS3NLLWxnQXVhTDhKRm1fT1FBQnQ4UlYxZHFBcDcyeFRnQi1UQk5CcmhteVhLUTBOc0ZBZlNmVGxueEk2MHNjSzQxRnZPNWFhLXpoOC1wUHVnT2JST1hWalhOdlBsalE4TzNLWFJyVnlhbmNELTJTNkR0ajJRMFNUeUFaWEx3UFhrVnBaSVdDaDhYaldHUHBROC1ocVhFeFh5SHl3?oc=5)
+
+---
+
+### [Man with manic episode reported at Boulder library, Boulder CO - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxQdjR5dkVraDJmUTRXZkc4aU9IbTByN2VUdGJVT2kxaGZPdkp5VEZUaDc5WFl0WlM2TFZTQlEtYmtvTXJmNjFiLTZ5TDFNUG5ScldYdFdNUVJWSDc2dnFnYjRVZWFCcG82ME5WVi1mbWxyZUhzSTRiZUNLN2ZHeGpEb2d1SUZyU3M2OVdXSzAyMGwtNEY5R25YRVl0ZVZhSmdOUlYwcEVicDRsTzBzMTlJaGE2V2p3V1daSnNEQ2NFaw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivwFBVV95cUxQdjR5dkVraDJmUTRXZkc4aU9IbTByN2VUdGJVT2kxaGZPdkp5VEZUaDc5WFl0WlM2TFZTQlEtYmtvTXJmNjFiLTZ5TDFNUG5ScldYdFdNUVJWSDc2dnFnYjRVZWFCcG82ME5WVi1mbWxyZUhzSTRiZUNLN2ZHeGpEb2d1SUZyU3M2OVdXSzAyMGwtNEY5R25YRVl0ZVZhSmdOUlYwcEVicDRsTzBzMTlJaGE2V2p3V1daSnNEQ2NFaw?oc=5)
+
+---
+
+### [Woman experiencing manic episode with hallucinations, Indianapolis IN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQRFVvZ1B6UW1hMWJlcFFIZlBZYkVXM0ZSdV9WNEVLTGVnWUhUU2dyVFVWTWZYNDlNVWRELUtfMlZBWGd4MHZ4OWt1S3hWbzFkaUxmZENyYWR4UTVsUXZhSDVXTHJYT1U4MTR3N3hscTZsWGh2S3RQenZEdmJzeGFScnhUR0N1RjlGajgzZ0k4Rlo5R1VWQUJEWXFaaF9IT3ltU1VsNjdNa3NvZjRIVkJ3YlFjT3JLenRwMlZEdmsxWUtpNC0tN2w4cDVhVQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQRFVvZ1B6UW1hMWJlcFFIZlBZYkVXM0ZSdV9WNEVLTGVnWUhUU2dyVFVWTWZYNDlNVWRELUtfMlZBWGd4MHZ4OWt1S3hWbzFkaUxmZENyYWR4UTVsUXZhSDVXTHJYT1U4MTR3N3hscTZsWGh2S3RQenZEdmJzeGFScnhUR0N1RjlGajgzZ0k4Rlo5R1VWQUJEWXFaaF9IT3ltU1VsNjdNa3NvZjRIVkJ3YlFjT3JLenRwMlZEdmsxWUtpNC0tN2w4cDVhVQ?oc=5)
+
+---
+
+### [Possible manic episode at Phoenix residence, Phoenix AZ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUGR2WlV4OUZINllYTTVXZmNSN1hlRXBoZFRjdW1SdlJZQlRMRlNhWnR2SGlwSGlyaTlWdWNjcE42OElYSGwtcVhxS2wtZGk5Z1pEalV4TGdfZXhkRTBZMEExampGUTkzMjUzNFZvdk5NRU9YTWRuU19Ub19fY3NHSS1uWElhN2tVX2cyRVJoSkhESHRQSG10cE15d1NtcmRPVzVScWxyQ2VvM3NYZWJwLUNLdWlvelk?oc=5)
+
+2026-12-27 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPUGR2WlV4OUZINllYTTVXZmNSN1hlRXBoZFRjdW1SdlJZQlRMRlNhWnR2SGlwSGlyaTlWdWNjcE42OElYSGwtcVhxS2wtZGk5Z1pEalV4TGdfZXhkRTBZMEExampGUTkzMjUzNFZvdk5NRU9YTWRuU19Ub19fY3NHSS1uWElhN2tVX2cyRVJoSkhESHRQSG10cE15d1NtcmRPVzVScWxyQ2VvM3NYZWJwLUNLdWlvelk?oc=5)
+
+---
+
+### [Woman having manic episode breaks glass and acts erratic, Owings Mills MD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxNeENGWW55TlMtd2o1MGtRTk9FWlZfSTJjejFONmpTNkNfcTJaaFoxODdFczB5cFBDbTVncGJlb0VKaC1oel9mbUtfMXEtLThpdXpjeXh0RnB0a21sT1JUaTJlRkZKN2dlM0J5TG1VOTBjNzhwd2xQVEk3QXhfc3h2a1ZVT2t4bzl2eFUzeVVUR3pkWDRqUmZkbVozam1MZnU2X1ZqaElJQkdXWm44R25WNFBzZjQxZ3poZm5aNWJEWGVEcGM1Rlp2bzFtYTZUWTA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">manic episode</span>
+
+<span class="news-basis">Link: “manic episode” → predicted indication “manic bipolar affective disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxNeENGWW55TlMtd2o1MGtRTk9FWlZfSTJjejFONmpTNkNfcTJaaFoxODdFczB5cFBDbTVncGJlb0VKaC1oel9mbUtfMXEtLThpdXpjeXh0RnB0a21sT1JUaTJlRkZKN2dlM0J5TG1VOTBjNzhwd2xQVEk3QXhfc3h2a1ZVT2t4bzl2eFUzeVVUR3pkWDRqUmZkbVozam1MZnU2X1ZqaElJQkdXWm44R25WNFBzZjQxZ3poZm5aNWJEWGVEcGM1Rlp2bzFtYTZUWTA?oc=5)
+
+---
 
 ### [A Mathematics Clinic turns phobia into fascination - Ghana News Agency](https://news.google.com/rss/articles/CBMihAFBVV95cUxObWdFRTJ5Ni03eno2VVdZQmh3TVQzOS12QlFYRkZXdnhSWDItNG1UbXZFTG1XZ2oyZElwMkZYYURhY3JfVThtbm10ZXBEd0xQeHQ5QTFrcUZnLVEyMXJYRTUydHcwcnpBMjlkNXpDMVA0Uno3SW9JdjJ1RGdXOHNCR20wWmI?oc=5)
 

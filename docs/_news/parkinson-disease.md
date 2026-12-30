@@ -3,9 +3,9 @@ layout: default
 title: "Parkinson's (Parkinson disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Parkinson's (Parkinson disease). 11 articles, 2 related drugs."
+description: "Health news about Parkinson's (Parkinson disease). 13 articles, 2 related drugs."
 permalink: /news/parkinson-disease/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-30
 ---
 
 # Parkinson's (Parkinson disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about Parkinson's (Parkinson disease)?">
-<strong>Parkinson's (Parkinson disease)</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
+<strong>Parkinson's (Parkinson disease)</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “Parkinson's” and lis
 </ul>
 </div>
 
-## Related News (11)
+## Related News (13)
+
+### [Rebecca Crews' Parkinson's Story and the Early Signs to Know - EEW Magazine](https://news.google.com/rss/articles/CBMiswFBVV95cUxPaDl2Ujk1RjktVzhrZUhXVFlwV0h2aEFlYTVMeWVGWGI5VWhSa3p3c1hmTWMybWVKbk9heTJNVlhkUDBTYnljM29vdndjY3BZeWlZLWdSQ0lCazNUT3NXRFFaQUxnMGxYSXdQLXdDV0pZeU50WDlfd1p0YnV0bDBFakhFU0pxMHdUdXdEUGNXR0cydFNsMUV0dGo5Q1VkX05SakZHbzRqVG1iNnp2OGc0RU5mRQ?oc=5)
+
+2026-12-29
+
+Source: [EEW Magazine](https://news.google.com/rss/articles/CBMiswFBVV95cUxPaDl2Ujk1RjktVzhrZUhXVFlwV0h2aEFlYTVMeWVGWGI5VWhSa3p3c1hmTWMybWVKbk9heTJNVlhkUDBTYnljM29vdndjY3BZeWlZLWdSQ0lCazNUT3NXRFFaQUxnMGxYSXdQLXdDV0pZeU50WDlfd1p0YnV0bDBFakhFU0pxMHdUdXdEUGNXR0cydFNsMUV0dGo5Q1VkX05SakZHbzRqVG1iNnp2OGc0RU5mRQ?oc=5)
+
+---
+
+### [He Has Parkinson's at 65 and Turns Down Medigap, Sure a New Lab Breakthrough Means a Cure Is Close. It's the Last Time an Insurer Has to Say Yes to Him - 24/7 Wall St.](https://news.google.com/rss/articles/CBMipAJBVV95cUxQQW9zNUlIR2pnaENiWXNtMTZvc0xNaDRYNlhrb0hwUE1uZE92ZXlLeHV2aXdsZnBuVGl3Z3ZIUEh4MDEyZ1FLNnRHeEd3UzM3c3NjY3lsUUZ6LW9KdGhha0N1VFNGUzFQX2pDdzYtMUl5OFFaSE5uaFdlZ2VkMm9IOGQ4MzV1QzBtNGFxNFA2U2pYeWhLdTF2dC1DS2VXUW5xUzg1dXdmdy1tc0ZiOGNTME5ubkhVc04yR1Rtazk2M1dmN2NkM1hrRi1GN0N6c09OTjVoS0c0bS0tUmxnR2VieEozTEppY040aEl2c3hSMHRXWEpFZVlHOFBOUUpHd1g2Yk5UdkpERkh2NllYa3RIblE4cjFQQ1NOcm93R1JjdjVZa3NB?oc=5)
+
+2026-12-25
+
+Source: [24/7 Wall St.](https://news.google.com/rss/articles/CBMipAJBVV95cUxQQW9zNUlIR2pnaENiWXNtMTZvc0xNaDRYNlhrb0hwUE1uZE92ZXlLeHV2aXdsZnBuVGl3Z3ZIUEh4MDEyZ1FLNnRHeEd3UzM3c3NjY3lsUUZ6LW9KdGhha0N1VFNGUzFQX2pDdzYtMUl5OFFaSE5uaFdlZ2VkMm9IOGQ4MzV1QzBtNGFxNFA2U2pYeWhLdTF2dC1DS2VXUW5xUzg1dXdmdy1tc0ZiOGNTME5ubkhVc04yR1Rtazk2M1dmN2NkM1hrRi1GN0N6c09OTjVoS0c0bS0tUmxnR2VieEozTEppY040aEl2c3hSMHRXWEpFZVlHOFBOUUpHd1g2Yk5UdkpERkh2NllYa3RIblE4cjFQQ1NOcm93R1JjdjVZa3NB?oc=5)
+
+---
 
 ### [Brain models aid search for rare juvenile parkinsonism treatment - Parkinson's News Today](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGNkeFQxbDBLa2JvZTdVRm44UG1XS1pHWWZlN0dWcEtPR2c1TUZPZDRxYXkzblVLZjJiQi1oUE9EN1BvM01ici1PZ0VRVGZQRzUyMGhRTS1FTUp5WWlXdktjNUJudG4xMzZ3MlNjSlNkaTQwU01md1hmNHpKb3Nmb2xmR19IbDVFN2NPZ2gwcmlrUVE5YWE5Y0JiVk9HaTA?oc=5)
 
