@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Duloxetine. 10 predicted indications."
 permalink: /news/duloxetine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Duloxetine News
@@ -71,6 +71,16 @@ Source: [Wales Online](https://news.google.com/rss/articles/CBMikAFBVV95cUxONWFl
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [inkl](https://news.google.com/rss/articles/CBMixwFBVV95cUxQbEZ1NjB6NlFGS2lfQ2JabmZiRTExWFdFQkd0alE3ZjBoeERrLWgwNWtHdE9EbTlmcG9oLTRDdGEzWnRjZ0VvV25DWHFzUkdQcXJnN0pERVUwUlZoSk42Y1hmZTJ2dTgwVU1IM1RMMXF6c2tybFF5UXZSU2QxRmRZY2FzMUJOME1rdlg0MmFrNFFNeDRyQW5hdDQ3MUJXYmNpVG94cmc0Y2ExUENGMWxRMVVyMl9KcWVUTUZtSkl1YkhORGx1VEs4?oc=5)
+
+---
+
+### [Trans teens with family support are less likely to face chronic anxiety and depression, study finds](https://news.google.com/rss/articles/CBMijAFBVV95cUxOMUFHdTBoU1Z1RENyaTYyM0VqNXFnUW5VNWhDS2N4akZpVjlTZ2lnQlhHblU4Wmp3Zld4RU55Vmh1dW14Q3p4Yk9MWmpmUUR3a3N0RmlaTmFSOGNoZGppQllFN052bVJycXVXTS1xVkh4OUJuNnJ3OGRfazA2MHlFRG5CZ1hpdTlacjR1Vg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “depression” → original (approved) indication; “anxiety” → original (approved) indication</span>
+
+Source: [Pride.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxOMUFHdTBoU1Z1RENyaTYyM0VqNXFnUW5VNWhDS2N4akZpVjlTZ2lnQlhHblU4Wmp3Zld4RU55Vmh1dW14Q3p4Yk9MWmpmUUR3a3N0RmlaTmFSOGNoZGppQllFN052bVJycXVXTS1xVkh4OUJuNnJ3OGRfazA2MHlFRG5CZ1hpdTlacjR1Vg?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [Судово-юридична газета](https://news.google.com/rss
 <span class="news-basis">Link: “schizoid” → predicted indication “schizoid personality disorder” (L5)</span>
 
 Source: [IMDb](https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRjhCdTFTOHhUN1hFVkZ6Wk9aODR4UkxRNU1aMHY2ZEF6b29faEJUVGxCZWpFQjA2UWFFdlVvaVdCTzdvVG9CczBRSHVNb3A5U3JxMjAtcmpvZkl1UnNNZFpmS3JWTE5EdnZwMU1R?oc=5)
-
----
-
-### ['Severe agoraphobia left me unable to open my front door - now I run my own business’ - Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">agoraphobia</span>
-
-<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
-
-Source: [Glasgow Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxNV21EVndVbHJmSU5xMEh6b0N4SjZGVmtLYTZuTUlrV2FFQk5GUmJFSVU0dm5jX1Y3SnluRkNYNHc0bTFFM1lJMzRjaWJjd3gtMDhYMXFLMVppcnpobG5LeHJiM3JiOEI2bmQ0TkNPZHdzbkM5Vk96dmpTa0k1S2pfTlg4TnVuaEV2cHFZcDhUZDQwNmtPcXZR0gGcAUFVX3lxTFBBRVQxVlBQQzhGdkRVMFhiYUlrZ3hHaVE3QWh1eVlMWHZ6LWg0dFc0QnpGUDgwa3dXTTdZLTRlRGE0UGRiVkxBSThQN0FSSF9JTExkc2UxMkpUMjR4TlFrMERBZzJ4dGpDalc1WjU1cjJxZjFQelR5RWhrdHVQY3VoUVFZeDdMWDhic25QTFBkLXo4TzBSUXd3enZYZQ?oc=5)
 
 ---
 

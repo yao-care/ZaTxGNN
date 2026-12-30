@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Famciclovir. 9 predicted indications."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Famciclovir News
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Famciclovir with the latest 
 </div>
 
 ## Related News (50)
+
+### ["Half of Children Aged 1–4 Have No Chickenpox Antibodies"... After COVID-19, Immunity Gap Shifts to Ages 5–9](https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ0xYSkhZRi1qeU11NXc1LU9WdG0tVWN4d0RtVVp2anBieFlzMWhGZVZ5bU5jeXQzUl9TRjdZMkdpMUlINk9aOU1FXzdaVTdGR2dLbElBdjFJaS1nOFFrbDNtSlhpSi1nUFRlcHJFLWt4WVdiRHl3UF83UUN6X1QzQQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ0xYSkhZRi1qeU11NXc1LU9WdG0tVWN4d0RtVVp2anBieFlzMWhGZVZ5bU5jeXQzUl9TRjdZMkdpMUlINk9aOU1FXzdaVTdGR2dLbElBdjFJaS1nOFFrbDNtSlhpSi1nUFRlcHJFLWt4WVdiRHl3UF83UUN6X1QzQQ?oc=5)
+
+---
 
 ### [The death of a 6-year-old girl from chickenpox in Sharya has become a topic of federal airwaves](https://news.google.com/rss/articles/CBMirwFBVV95cUxPVHhYTHpRQVQxRkQ4ZXNhMnVmb3FLV2JWTmlFUHQtSjVEOHdWMWZvakZhcEFYTWtUQmtWVWdCOTBOdlhWWnFHWkVGTW92cjBkT01Mck5EOTdDUGFsbGx0RDkycGVMY0hVek5ZMzJSTV9ZXzNEa1pkeEhZZllaNENIYjNPQ1dJa2EyR3ZoaFAtUWVrOXBKSllsR3dfTE5rRFRiVm83LVZpblE1SU9HX2Uw?oc=5)
 
@@ -120,6 +130,16 @@ Source: [CiberCuba](https://news.google.com/rss/articles/CBMivgFBVV95cUxOMWNXZWF
 <span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
 
 Source: [ABC7 WWSB](https://news.google.com/rss/articles/CBMiugFBVV95cUxNQnpwNG5BajJtUGIzcDdSc3lyMVRLNFV5dWRSb3MtaEVhYWlCeVNhN0hrR2FZNXQ4OW84N3IxYzJWVldXNnFJTFVjcDNFb0RnWFBtLXMtd1YyUzRicUxKcVpaWXY0SjlQLWlLOFRwYkVFb2VkckQ4cU4yZWVBOFlkVS1NcEVUTlFRQ09hUjVaMEV0Zjd2MVI4cnpkSFdEMzJYN3JCN3pxM2x0RVJ5MVVjN3lXSmZwNmlhVHfSAc4BQVVfeXFMTUNXc3J4UElKNjNEc3NhVWJCODk5UV9BanFNVEhmOGlBQ0lyLWtmMGZyVEhhNFg5NEJwbk5idHB4MjhUUDMzMUJQRzE3TGY3X0ZWNEdVSklrRDVjT29rQzZRbnhFdVVTS3BWZnVmWFpXbmZ6Ul92Uk9haGc3V01ZSExiNGU0TTJOdVpjbFlvNW1Idlp0c2JwblQwRXFwZGZldUt1eWJaenJielN6QmZwQXVZZ1NZZVJQU0RwUGkzQ0VZdFBvNTB2cjJJRzdFY2c?oc=5)
+
+---
+
+### [Chickenpox cases rise as state tries to remove vaccine requirement](https://news.google.com/rss/articles/CBMic0FVX3lxTE5YVWtsZ00xc1BaTG4tbERveHB2eG9pVUx4STBRaXo1RU9rcTVzSXdMWTk1ZUloSW1Lclo0MXRuYU5sdTk0WHUzc0ExbXZKVEZkbC02czNoZ2RpX3ZYdDNxM2NSLXY1ODlWcW42LW1lYWhZb2c?oc=5)
+
+2026-12-23 <span class="news-indication-tag">chickenpox</span>
+
+<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
+
+Source: [JaxToday](https://news.google.com/rss/articles/CBMic0FVX3lxTE5YVWtsZ00xc1BaTG4tbERveHB2eG9pVUx4STBRaXo1RU9rcTVzSXdMWTk1ZUloSW1Lclo0MXRuYU5sdTk0WHUzc0ExbXZKVEZkbC02czNoZ2RpX3ZYdDNxM2NSLXY1ODlWcW42LW1lYWhZb2c?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Source: [EMJ](https://news.google.com/rss/articles/CBMitAJBVV95cUxPRzlScmNUNXFnU
 <span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
 
 Source: [WSMH](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcGhJMVg0dzBXTW1zUDI3Qks0bzBVZTJVeXZ0ZWstTEtscVBaTWNJYWpTYlRjenZUeDdjNWFscXFmQ25LN09ROENUTGJUN0NhSnFGOElqdVBFamdSLVE1ZXptdWN4TVhtdWhLVU95REQxaEM4SXRwd1lLQTJZRC1ZQjZaME9yRkJQSUdHcVo4VFppamFOZU1uQjJTVDA1RHF6?oc=5)
-
----
-
-### [Tuscola County warns of chickenpox exposure at 2 local events - WJRT ABC12](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaU8xTU1hNHpqc0ZvLUhJSnBReEczLTZHbUgtOThFMjJLZllhd05TNEZMY2lqaU5wOWdGcGczZEJxZ3VUZU1MUC12cFRILXMyUnBIN0dSN084d2VlaUNvZ1kzZ2dyTlByVldpVUJXb0UtX2tfUzJJY0RrRnJzX2NJTGtwSHhwQXFtbFE5dzdSSjRoZnZ0ejZPYXBhQzl5LU1reWtoQ3JxVTlqTmZjaDlUWUlNRC1pX2lzX0M3QWJpUUgtbEpROW91RDBYN2tETzRMVng0MlV6VHBmLWJDcWc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">chickenpox</span>
-
-<span class="news-basis">Link: “chickenpox” → predicted indication “chickenpox” (L5)</span>
-
-Source: [WJRT ABC12](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaU8xTU1hNHpqc0ZvLUhJSnBReEczLTZHbUgtOThFMjJLZllhd05TNEZMY2lqaU5wOWdGcGczZEJxZ3VUZU1MUC12cFRILXMyUnBIN0dSN084d2VlaUNvZ1kzZ2dyTlByVldpVUJXb0UtX2tfUzJJY0RrRnJzX2NJTGtwSHhwQXFtbFE5dzdSSjRoZnZ0ejZPYXBhQzl5LU1reWtoQ3JxVTlqTmZjaDlUWUlNRC1pX2lzX0M3QWJpUUgtbEpROW91RDBYN2tETzRMVng0MlV6VHBmLWJDcWc?oc=5)
-
----
-
-### [Real-world US study finds greater risk of long COVID in 1 EDS type - Ehlers-Danlos News](https://news.google.com/rss/articles/CBMimwFBVV95cUxNbDVVbFd4bkFhajR0ZVB0NW9sc2lwOUIzSzYyMmFCQnowbnhhUExCdDV6Q21tbnc2b1RZOHgwUk1ZZ20xWkR0TFB3dGNVMFVYeHBOWXNodTdWcmplT0Ywc0RKLThrN2M5ZVhaX2N6WUlBaEpMdFYxMGdYQXNlcjhHUklQendRbFB5SEI0dkFvWl9HOFFkeFNtNFBPbw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">long COVID</span>
-
-<span class="news-basis">Link: “long COVID” → predicted indication “sequela of COVID-19” (L5)</span>
-
-Source: [Ehlers-Danlos News](https://news.google.com/rss/articles/CBMimwFBVV95cUxNbDVVbFd4bkFhajR0ZVB0NW9sc2lwOUIzSzYyMmFCQnowbnhhUExCdDV6Q21tbnc2b1RZOHgwUk1ZZ20xWkR0TFB3dGNVMFVYeHBOWXNodTdWcmplT0Ywc0RKLThrN2M5ZVhaX2N6WUlBaEpMdFYxMGdYQXNlcjhHUklQendRbFB5SEI0dkFvWl9HOFFkeFNtNFBPbw?oc=5)
 
 ---
 

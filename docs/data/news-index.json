@@ -1,7 +1,1413 @@
 {
-  "generated": "2026-12-30T02:00:08.663579+00:00",
-  "count": 2475,
+  "generated": "2026-12-30T09:28:39.970938+00:00",
+  "count": 2492,
   "news": [
+    {
+      "id": "f84930c95af8",
+      "title": "PET Study Links Lower SV2A Binding to Drug-Refractory Classical Trigeminal Neuralgia",
+      "published": "2026-12-30T09:00:14+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcDFjVks0c1ZNRERlclQ1VXRHMXJXUXN1d2R1dnN5azIxOWxQc3NoODhsR0NGSUtPX01SQW9mbnlzbmJHZXBiVnlEVVo4eTRvXzdFR21wTWMyZEcyYkNXRHVoemE2TUt4NmE4VU8xYnlsTzZvSGtNUlpTVmJMR0NDM0Z1TjBBYS1vQldDcWZiVUNzVF9xWmdySEx0RHNQMGhpYmpSTjhZTmE2ZGtkeVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neuralgia",
+          "keyword": "neuralgia",
+          "related_drugs": [
+            {
+              "slug": "caffeine",
+              "name": "Caffeine",
+              "url": "/drugs/caffeine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "trigeminal neuralgia",
+          "keyword": "trigeminal neuralgia",
+          "related_drugs": [
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "phenobarbital",
+              "name": "Phenobarbital",
+              "url": "/drugs/phenobarbital/"
+            },
+            {
+              "slug": "phenytoin",
+              "name": "Phenytoin",
+              "url": "/drugs/phenytoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cf75846ac5ce",
+      "title": "Light-Driven Nanorobot Shows T-Cell Activity in Tumor Models",
+      "published": "2026-12-30T08:55:14+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVVdXUDlYNWRid3hsUnlwR2VYOEh5V3hSSUF5bGg1MDBFenVQMU8zX3FUTlBnalVWWXJvam9Wb0RWeFFrNzZLYmlULTlfTnEzX2xES1NFdkt5RjQtTUwxQVFORmx0eTF1UGJMNWJUTzFxckNVdmpNaTZHcHI4TzJvVllnVlNJaEQ4Uy1WY05R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6347c7838179",
+      "title": "KFSH Achieves 95.2% Survival Rate for Children with the Most Common Kidney Cancer - Detroit Free Press",
+      "published": "2026-12-30T07:58:03+00:00",
+      "sources": [
+        {
+          "name": "Detroit Free Press",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQUVWZ2RuWGsxTzNWN3RtTVVrZXV5OEpDbzhPeHdMbW9ranlxVFowVmQ2THA2YjNMRzN1QWNKSENwRkNpLU8zblRYS1Y4QlFZMC15elAtZGZDZU9BaWZlX0huWHpaTXc2bDJ6bEJHWFNwQkZseUF6a093ejNCZjlaMHFyVWNqN1lsS3ZPa1ZPb2FFNElJTDR1VVE0OXk3TDQ0aDFwaWcwZVpJc2toTkwwQldBNi10Y0lMLTMyNWtTN1VDaGNGajRGaFp3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "59efe024d909",
+      "title": "Year-end medical miracle: Vietnamese newborn has 2.1kg facial tumor removed at 4 days old - Tuoi Tre News | The News Gateway to Vietnam",
+      "published": "2026-12-30T07:35:00+00:00",
+      "sources": [
+        {
+          "name": "Tuoi Tre News | The News Gateway to Vietnam",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVW95NnkxREkwdGpNY0VvOEJnam9NOGRBQVFsakFOMkdJQjhBMWFlLVdxUTlkc296V25yMmVVTFQ0ZE1WREkxQ1I1S0JqV2paUFZtZ1VfdERfQU9PRFh3emszeVV2MXZubnU2cGlOOFpIWmd1WGtaNGY0MlVmbjY0SFZTNGY1ZEZQVDZPYjJaaC1fc1lSZU51ei1POFUzSWhMRXVNeUVyUWJMYnJXY29ocWFkUm9XZEZHRmV1WkxQNjI5OGlMNlN5bHd5WUp3cVU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3fa6c4aab3ff",
+      "title": "Peptide Radiotracers Show DLL3 Targeting in Preclinical Lung Cancer Models",
+      "published": "2026-12-30T06:03:49+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaXQxMGNWMGJhOFV2RzdTZW5YT2puVU5TdWdnOHctalVMU05JUlBzSEdHejBsZFQzTXgyR3NScmQ0TTZOam1tTFlWS0dGTDNFZ1hkQklGOHpPQ0lHVXBlb0EyM2R0VTBhY1pUc0NSd194VERFVjFOZldJcHc5MlRJQi12LTRYVW84UnVqcUdVUzNRdjZvMENJMElkZmhYNHZE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f71627ea2d9c",
+      "title": "Review Maps How Lactate May Reprogram Tumor-Associated Macrophages",
+      "published": "2026-12-30T03:24:57+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdjRRNU43clpuMnZWeU1UblNWU2tuNy1EUEN6alQydXc4dlozd1VHSXBOQTM5TlJ3dnAtcTQxZUE1YUhhYUVySTl5ZHRYcTNmTkEtaVFRSHRFbUg0MzhqVTVBMjhNNmt1ZzdBczNjZUdudGJpSmY3UEs3SGw1a3Q5Q2xJbE5ySkV3Zlg3encwdWxlVm5wcEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "303ee314e833",
+      "title": "Cancer Review Finds Tumor Geography Complicates Targeted Treatment",
+      "published": "2026-12-30T03:23:52+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT29GQ2hOc0pibGdFLXZvdU9rcDlQdXA0UjF2U1JnRElBb1pyRnh0ZUE1YTRWUlZQSTNjUlpjWEIxVHNWeHRzY25PQ2dYYlhlOFkwWVBBVFg0M2FxV3VnYXBoWXFKQVB1a3kwT2tLZ3hsa3NUZmNZdFZ3c0tpRWllc3NlUy1TZEJMZ3RieHhZeTc1UXlvREE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "103a22a53b74",
+      "title": "A Toddler's Eye Socket Tumor Turned Out to Be a Tooth, 139 Years Before a Teen's Case",
+      "published": "2026-12-30T02:30:06+00:00",
+      "sources": [
+        {
+          "name": "inkl",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb0dQczdJNDNZTEdUN19XTlExOFpXN0RlSXJZRzRBbkp4WW9mWURzWi1rbnZTN1QyRWQyOTZxVjV6bi1Uelg5N0lCZ2pDbXlObnN1QVFrMk55akdJTjI0VDdMQWNRTEhIWHVxY2Q1NkFMUUJEWE5FUUNXYVhDOVhtdUwtRm8xM3lwSHg5ZmhtbjYweTBsUlJWc1dCZ0N2UjVqMlVjU1NfWUJ0SHNL?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a84214fb19d4",
+      "title": "\"Half of Children Aged 1–4 Have No Chickenpox Antibodies\"... After COVID-19, Immunity Gap Shifts to Ages 5–9",
+      "published": "2026-12-30T01:24:28+00:00",
+      "sources": [
+        {
+          "name": "스포츠조선",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ0xYSkhZRi1qeU11NXc1LU9WdG0tVWN4d0RtVVp2anBieFlzMWhGZVZ5bU5jeXQzUl9TRjdZMkdpMUlINk9aOU1FXzdaVTdGR2dLbElBdjFJaS1nOFFrbDNtSlhpSi1nUFRlcHJFLWt4WVdiRHl3UF83UUN6X1QzQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "90c04f1a6f90",
+      "title": "College football has its warts, but the playoff gets one thing right - New York Post",
+      "published": "2026-12-30T01:13:00+00:00",
+      "sources": [
+        {
+          "name": "New York Post",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOFM4QlJSZFpLUUItQzh5SkI1UkJQcm9CbVlWaWR5Wk01RVA4ejNKbGZDa2ZsZEctcHZGUG5jRVlJVXBhTEFVUmkxMzAwb0s4MXlWUEhKcHpwb1Jhd2Z3S1FCb0hOSEZ1d0tCSkhIUHkxUTZNbE5ZM2hKUXM3V29memx1cEZyQXB1SURxOWUyaXMzNHYzWFA4czRLelhZNHVFOUFfdmZ3ZXY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common wart",
+          "keyword": "warts",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faa4bb16954c",
+      "title": "Even With Gloves, Hands and Feet Feel Like Ice... Thought It Was Simple Cold Hands and Feet, but Could It Be Vascular Disease?",
+      "published": "2026-12-30T00:16:57+00:00",
+      "sources": [
+        {
+          "name": "스포츠조선",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdi1MVzdGclluOEI1X0dySVFxTS1iR3NzZXh3MGNya2xNNjNvNXZPM1RMWTZWNUJKc1V5TkgycERqT0VCaVVLby0wVWtMU1k0TE1EeTJJX0pJZmxUeHVTTG95UWFkUDNFZWkxbjh1S3NJUlUxRkt6OWxqZlpqLUc0NQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "vascular disease",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07d9f8e457a0",
+      "title": "Physician calls for integrated approach to vitamin D deficiency and oral health | Gulf Times - Gulf Times",
+      "published": "2026-12-29T21:00:00+00:00",
+      "sources": [
+        {
+          "name": "Gulf Times",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdDdSa281eDJnVUFKQk9MXzNjTnEycmdiRFpYdk92LW5BMHNkOE9sY25BcE5ScXB3LWt2bFhUaDNFcXBVbE9PSWlINXRqeEdLVTh1Tk5LNXc5SEFuVmZWN3FHcmVQaUpRZ3hndXh4LTdDd1ZTaUdiQlF1RWtGTFN3YUdTV2daMVV3X3F0UnBWSjR1UjFBVDhWLXIwMTZwLUI3c004bm56Y2Fvd1B0cVQ0cC1FZExHWjlMNnY2WS1LQURKeUxha2fSAcsBQVVfeXFMTXdqbzZ2b25RdjNoUk1EdWdYSXJDZXVpcDUzTGQ5My1hUUZOSVFFZ0N0UlBESGRNcVNrcG5PdUd3MTVCLV9RMm9Mc1A4Q0Vzd0s1aTFPRlUwSXdGRWRPNEY4OWhWUkdGR3VMQ3p3MG5yMGVxcHNTVXFGUzVEN2RtaklBLVRRbU5hWkFhR0dGYm8tbW5XdHk4NkhzRlpXSmMyR0ZITThzYVBLQlRoNlY4b1FjcjdaOHlndVp0d3A5UzAxS2Z5dnZWM2w4MWM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obsolete vitamin d deficiency",
+          "keyword": "vitamin D deficiency",
+          "related_drugs": [
+            {
+              "slug": "l-lysine",
+              "name": "L-Lysine",
+              "url": "/drugs/l-lysine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5bba64bcfad0",
+      "title": "Correcting vitamin D deficiency could reduce cancer deaths by 13%, study finds - Pharmacy Business",
+      "published": "2026-12-29T18:29:43+00:00",
+      "sources": [
+        {
+          "name": "Pharmacy Business",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LQUVGNllibXdMS3V3QUlVMmRzdGxzcXBtUFJhVmI0QmtWeENoUUZWR3JrbVRyT0w4WFBDRk9IalZ3a29oZ3hDM1NKWGZEUDJnQVB3aDU5QnlZSk5QcFlFdkVhWkFGOHJPU1VnYzdn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "obsolete vitamin d deficiency",
+          "keyword": "vitamin D deficiency",
+          "related_drugs": [
+            {
+              "slug": "l-lysine",
+              "name": "L-Lysine",
+              "url": "/drugs/l-lysine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4c63d9f7adda",
+      "title": "This Common Vitamin Deficiency Could Be Costing You 20 Minutes of Sleep a Night - Parade Magazine",
+      "published": "2026-12-29T15:50:00+00:00",
+      "sources": [
+        {
+          "name": "Parade Magazine",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RcWlHbTd4YW9PVWpnMk5YaDFrUGZiWkVaMHEtYm5HQTN6bEg3djEtTDVjaDk1SVoxcHVmbm9MWjJZdlB4VGZaWXVPQ0xCeXJUS0JZOVBGZ2U2clBaYzJwc0JRQ0p0X3BwbG5SaERFWm4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vitamin deficiency disorder",
+          "keyword": "vitamin deficiency",
+          "related_drugs": [
+            {
+              "slug": "iron",
+              "name": "Iron",
+              "url": "/drugs/iron/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "740ed51359f4",
+      "title": "Typhoid outbreak claims lives of chief, former MCE in Oti Region",
+      "published": "2026-12-29T15:27:12+00:00",
+      "sources": [
+        {
+          "name": "GhanaWeb",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSUlIWnA2Z21NS05LWktZZF82cHdxRkhQSy15NmJ3OTdTc2R1VUd6YkVpdHRMbmU3cmxaTkVPZ2NNU3Z5TFdmSnItaGdhMXRHcE9lNk9Lclc5V3dTYTNVRkp1QjdaWkRQbUdwczVwRGtUbG5GZmtrTUU1a25kSXVCa1gzLXZiVVN5YW5CWGFrWDNoZUVTc0dyUlZPQWtjcUlLOUl0RGQtQVFveldUclFiT0s3QWt0NXBUZWpQQzlRamRzVFZXQ0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "typhoid fever",
+          "keyword": "typhoid",
+          "related_drugs": [
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "481a8a5d763e",
+      "title": "Correcting Vitamin D Deficiency Could Cut Cancer Deaths By 13%",
+      "published": "2026-12-29T15:03:45+00:00",
+      "sources": [
+        {
+          "name": "NDTV",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTGwtYnNQdjVJdl9OejVHZ0l6aWFLRnduSkVCWnRoX2t4RzV5SmpkV0ZQT1R5RGQ3TlZVeWdaUU0tT21iX1FYdC1yYnpPdmdoMl9zUVlhOGdVOFJTb19MVV9FMjZPbFpEbVFnWVdQcUVPRER1cFZhNl92MVdYa0VsZFJQd0JVWkZNeXk3SGJZMVhrLWhiaThLdFExOEYwZ1J10gGoAUFVX3lxTE1aazM1T2RkRUQ3dndmRXRUb09YX3h1aXViSE04X0xuSnFNcmF0ZzFaM3RpT2tnQWpLeF9hZTBROUFMUjdXWEhWd21RZlQ1ZHFpaElzRGwxQVZ2OXR2Q2dndlNNaXNzc0F4VV85U3ZTLVBXT01SaHJnS1JseHJvZ25UWjMxUGUtY3RYY25tei1ibGZnSEU5ZUdFdElUVld0ZjBXVjVHT1g4Zg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "17866bee92f2",
+      "title": "Vitamin D could cut cancer deaths by 13%, but only for certain people, suggests study - Medical Dialogues",
+      "published": "2026-12-28T14:51:12+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPb3hEakVVU05XVHIwZ3dEQ3FkSEhJS0puZ2hHSmlVeWJjYVV5MDliV0VuMGM1eFhLNzAwdzNSZm0tRzlUa1pLenotRTJoS0M1dXBKVU50eEpwQWtfMFNZS3p2SlFnakRabUtSaXdhYzdFdWlZSUVwdVVPcnpDNkhXWWFhLTM5amowZDJVMzM3eWpOUWZteDdoTEcyRTFZeUpJQmZrT19aMUpqWnNhNFYzczIwdzNIYTRiQmNLM1h3U0pndVBuNmdDTVNVY9IB0AFBVV95cUxPclQwdmxwMEgweUlhaFpKZThpQTJRM3d5cy16eWt5bndfc1p4bG92UkxYSjRKVTV3RzZ1eG9wQXJ0UU52UkQyQkRFV1VSbGdvNkRCSHBxbVIxQk5LRmhsVGItRDBqX1RvMDFIcmxsQXpKNUxQaXJSNXZpbU8xU2hvRXNtQkhXWjI5TDZ0eGVyY2s0Q24wcFRXZXRxWHd2QnBkNVFlOGk1X2c2SjlBN3BtRjZyU1ZIY0ZuUkpRWVVjYldFNGREMWUyMG9xZGNrb3BL?oc=5"
+        },
+        {
+          "name": "Science Daily",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90Y1dZbXpzOGxtWmZzUkVLd1hlbFlDeEFnTE9YT0wwclkxMG1MZC0wR0FQc050cFdNeG9yNGU5Y2k2ZlduOGpIZ2RSd0FEOXZFN215dl94WmZGam1YMWUyek05RHk1Vm1TM3BFRTlXdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0fa19d3634d1",
+      "title": "Bimekizumab Tied to Lower Flare Rate in SpA-Related Uveitis",
+      "published": "2026-12-29T13:49:40+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd2s4NVhLdUJHZzZVWGk1d3RrMWlZOXpXNXZ1UWwydFIwcTZmdDJzLTJfSTZBNlR3OHpaT2x5NWw2c1FIQ0JQeTNkaGtBLThfOElTQWJFZXhvR1JHREdXV3ZGWFgxbjBkT3hreEZPZmlfeC1rdnZZNm5HdzZZZUZYcVZWNlluOXRWNnA0MW0tZ09qOThoaU42eC05cUpVTUYtYkY4OEVDeVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "uveitis",
+          "keyword": "uveitis",
+          "related_drugs": [
+            {
+              "slug": "amylmetacresol",
+              "name": "Amylmetacresol",
+              "url": "/drugs/amylmetacresol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "29656c2b0684",
+      "title": "Study Links Vitamin D Deficit to Higher Cancer Mortality Risk",
+      "published": "2026-12-29T13:07:03+00:00",
+      "sources": [
+        {
+          "name": "재경일보",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wUUVvNDRZRUR0VkdMY2pOakRLM0ZZcDNqMzZkTnJPV3hNSDFGUXFISnlSckt5Vno0SlJVclhkYnkyVzkzcENUVnJvOHpTeWl5cmNTMEJSVVEzR3VaWmtKWVFB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e37ca53f0777",
+      "title": "Winter Fatigue: Low Vitamin D, B12 or Iron May Explain Constant Tiredness, Doctors Warn People - Newstrack English",
+      "published": "2026-12-29T10:00:07+00:00",
+      "sources": [
+        {
+          "name": "Newstrack English",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUVVQdEJmOU9qdVVTbHg3REVMUTNYWkVYTGs0X0o5LTd3WVBSSTBwZnpzTUJHdkNvdGVDRDVlWWJyR1YwaUM0WHh6RFZEMTdnbDRuXzdNNWdjVnczMWMya0VTMWM4Q3hTQUZ5eTBqNVdwX2tkWHEwS1FDVjNvdXQweFVFa01oNkVSR2d3SmRiUWpsZ2lSXzNDNGI4UmdyeG1FRm9WbDlaR3pVTzB4dkRYMzc0cURReWtEd0l5V0hxUU1uQndxdjJNVmxlZmtPVFM30gHWAUFVX3lxTE1qTl8xRlhaQTh0cHdtU1M2cTRRNU9tR0VTZXFJVWxRa2tCSW40bjRJNGI2a3NvQjlNMmdIZTFBbGZoZm9FM1NMVkJZZGVua01VUGpsV0s0cjBnNy13RS1sLXdnaFJoMlVMY3FpRGdXb1RBRml5SXJlWjVrTG45ZHRuMWotdW1fMmlyRVN6Q1RVeElCZmtaODdnSmZkVlV2MXJVWEtleC1qX3BOUkJOZHFycDBYck5JeTJWSW1laG10ZjJza0xzWldlek5GQWJTUDVsNFNNT0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "iron",
+          "name": "Iron",
+          "slug": "iron",
+          "url": "/drugs/iron/"
+        }
+      ]
+    },
+    {
+      "id": "6b758541bd6e",
+      "title": "Herman Brenner’s Study Finds Correcting Vitamin D Deficiency Cuts Cancer Deaths by 13%",
+      "published": "2026-12-29T08:16:37+00:00",
+      "sources": [
+        {
+          "name": "Inkorr",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa2VyVlpuc0xreW9ZSGNVdlJZQ0NWY1VlYmJoZzVFUzMtNzcyN1NIMDlnQkloM05VemJXaDlQc3lzQVlDZ2dHbTZPbFdTWk4tYzZFd1Q2dnpyRU9QcC1PWVh5ME1UQTVCdDhOMVA5SVVGUTc2X3g1ZUF4SmgwVmFKeU11cmFITmNDZHZLOGN6NzNsUGZMeU9ZaG1Ta3B0RjlFMUNqMVRwZGtQUDFqOV92UGNVeUNzNHpmdXfSAb8BQVVfeXFMTjhOaGV4c1otS3o1M08ydVR2eVBDLW12a0h5QW40WW1GNmVxdkhJNjZlYUpsNFMwZFo2U1ZpbzRmMkZLMkdfWWQxcExUNlg4RVc0b0Uwc1ZmNTN4U1RnR1FBS3Q2Y3FYZTVsNjdqdENTTjdCY1lkWkxVaC1jXzYyUWxLRk5Oa2JnWmtES0I4SlRKdWt4ajdwRzF1TGcxdURxR3BzcU0zQTBabkk5cFlScG1Ob216RjZOb2EwYlJ3d0k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eaca76dded01",
+      "title": "From a small, painless bump, the man discovered he had penile cancer.",
+      "published": "2026-12-29T08:03:58+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmRTUzdOVzlaOC0tbG5UTjdSNElFOXB6dFNEQU9feGI0NTR2bnh3Y1ltZ0lTeVc3MG1GTGxNNEhoSjVPSVliV0oxbzlVbGdjWi1FOGNNWkgxcUZNcnVwS2tyWi1jYVkwQzFlNkY0M2djOHFpWTdRMERtdEdweXRXMjhQcTRfQnN1TzNaM2RkbjM5Z1pnYkZJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7eb257ea3227",
+      "title": "Vitamin D may lower cancer deaths only in people who are deficient, according to a new model - Medical Daily",
+      "published": "2026-12-29T04:40:28+00:00",
+      "sources": [
+        {
+          "name": "Medical Daily",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNVRPVndwckpBaUFORmpYUEowSVcxZVBVREc2TTIxUnU4MUQ1Ym9mUzJwYk5VZ3RkOE94UnhyeDBlUXlISEx0Q0NsS2s1UTRpV05pdzZ1UDhoNUlRWFVWSFM0OXVBUTlBdmZidS1zdkZmLVp5VTNkR0t5S0Z5cUh3WUJEeDAyS25pOHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e83017a27131",
+      "title": "STI Rates Rise Faster Than Population Aging Among Older Adults, Raising HIV/AIDS and Genital Wart Risks",
+      "published": "2026-12-29T02:03:48+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV infection",
+          "keyword": "AIDS",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "common wart",
+          "keyword": "wart",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "907e95ff04ac",
+      "title": "Trans teens with family support are less likely to face chronic anxiety and depression, study finds",
+      "published": "2026-12-28T23:45:45+00:00",
+      "sources": [
+        {
+          "name": "Pride.com",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMUFHdTBoU1Z1RENyaTYyM0VqNXFnUW5VNWhDS2N4akZpVjlTZ2lnQlhHblU4Wmp3Zld4RU55Vmh1dW14Q3p4Yk9MWmpmUUR3a3N0RmlaTmFSOGNoZGppQllFN052bVJycXVXTS1xVkh4OUJuNnJ3OGRfazA2MHlFRG5CZ1hpdTlacjR1Vg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depression",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "anxiety",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f5b7b0ac4cf2",
+      "title": "Correcting This Common Vitamin Deficiency May Lower Cancer Deaths by 13%, According to New Study - Parade Magazine",
+      "published": "2026-12-28T18:16:23+00:00",
+      "sources": [
+        {
+          "name": "Parade Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUGw0ZVBqYXdfdXllOURUeFZhSUlNQmZlYmRWY1Y1eG5MbG5QdnJvNXNYbThQbW9tMmw5eFotRXNrbFhhWVVUbDNYTWZ0UDZqblJoNmZfZGZpWmxNanpRZ0JwWklVZm9nM3lfQmQzTDZkRS1FNGItaE5WOXF0bHU5S3BwOWt1WTg2QmRCQ1FoUWtTLXlxMHB6cDNwcnBEbmVTMUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "vitamin deficiency disorder",
+          "keyword": "vitamin deficiency",
+          "related_drugs": [
+            {
+              "slug": "iron",
+              "name": "Iron",
+              "url": "/drugs/iron/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eda553b2bfe6",
+      "title": "HPV causes cancer in both men and women, many parents are still subjective",
+      "published": "2026-12-28T09:16:04+00:00",
+      "sources": [
+        {
+          "name": "Laodong.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV3g3RTRVZWRZS25ZUTN2RWF4c1NXMjVpQTZUWlAzYW94U0RORldwekpvUjJWTFNEMnYxUzRuTnFJUWVkMG5wUHY5dWJOZ2hmV1hrYzEtYTFHVFRZMXFOYnJYU2dWdjlTb1Rxb2YxZmhMNzEtb19lSHJUUFpLYW1QaE5rWTVXM3RRZm56RkVCRFRoV3VoMWdhNV8tdnVzUmw0TW9n?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "58aaddce2a0f",
+      "title": "After suffering from a cauliflower-like growth for 4 years, the man was shocked to discover he had cancer in his genital area.",
+      "published": "2026-12-28T05:30:23+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSzNFRzl2bno4UXkwNExoRmtVbFhnU2xuSU9KRUo4U3hvd1l0eXJHTUdRNTRzYlNUd0lYYTREUzZXWC1pajlxNkl2ajB5dHRtd014OU9TRVB4TzZ5TThsNzFBc3RVRl9Pc2UzV2U1emM3WHZsOFYzZTJNWldrMGxoZXllWkV5RUYtQ2sxdWJfYjFwcVBSVjFOOEdKZExBS1BmZjdFZ01tTW5HaTYwZFhNNw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9fdb409a30dc",
+      "title": "H-E-B Updates Product Listing for 1200 mg Miconazole Nitrate Yeast Infection Treatment",
+      "published": "2026-12-28T04:49:23+00:00",
+      "sources": [
+        {
+          "name": "GeneOnline",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0Nob3V2UmM3RERsWDk5X25kbS1nZlNQc0c2WUNLU1lUZFZGVlhDT1VJZUdRS3FYQ2lRd18tYjFxVlRvLXFTUWozcE55TjRjY3hjeDZHM1haMDRkRVllQzVwdVBhamptOHlYOTVFVjZPX1l1emNVT3hPU0pBSk9NTTRoaU9laXUyai0yZUZiMWttSmwtNXRtNWxCc1FuaGtSYmlvaWhLV0lpWFNhY2dITTFyN3Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "miconazole",
+          "name": "Miconazole",
+          "slug": "miconazole",
+          "url": "/drugs/miconazole/"
+        }
+      ]
+    },
+    {
+      "id": "516d80e03d35",
+      "title": "Five crore children to get typhoid vaccine - New Age BD",
+      "published": "2026-12-27T23:36:21+00:00",
+      "sources": [
+        {
+          "name": "New Age BD",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLXQzM1dpaDVhWFNqUmVSeXBJMGVlYmlhQXBKaHNJbDNuekNPZzdSMkFqT0c3Q2QyOFQ1YVd0c3Jia1hKYnB6ZE95aldlMWktZllFMk5sckVMekhCdXZjbEU4X3MtTUV4X0VIOWN4a1QxZ0Y3Q1RMZFlTQk91ejRwM0RHV2J2YUZ1RmpqZ095Q1QzNnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "typhoid fever",
+          "keyword": "typhoid",
+          "related_drugs": [
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2e8ae5a39386",
+      "title": "Diagnostic Dilemma: Lupus Myocarditis Presenting as Non-ST-Segment Elevation Myocardial Infarction",
+      "published": "2026-12-27T21:14:01+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObW9ReVhCakh5Q3pCN3ktb0JoY3VzczBHZG9JS2ZFTjlQTFpuWGZEVlhjVUxfVWNydFRZTlhQckxJUHNLaTJkR0NxUUM2Nnd5ZkpQVzdwM19adUIwVnV4NlZjTlN4eWxrdlp6WHpndHlEUHpwZFhfVm8zeDVkSnhNUWRnbGlveG9tRS1zYnVwX2twM1pKU2RjemNSQ1dQS3psWHFzRm1Ca0xBcUtWVG5VLVFwWUhQRDRRbEdJdHRrR2J6NDFlZXk4SC1uQVpzOXhZTEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "myocardial infarction",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "50eb3018e654",
+      "title": "Viagra and Vascular Disease: What the Science Actually Says About Penile Health and Heart Risk - View GIpwr6DJY",
+      "published": "2026-12-27T01:47:45+00:00",
+      "sources": [
+        {
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV3NUTjd5N0JhUnUyTW5RRy1VNVZ4alVjU01vNDVOakpOeTllc0lmWUg4a0xUTFRTNkdQSHFRY1ZJb2FCUXp2R29IYVdkQkxlcVlWckRPNGNLN05YNVQxSWFFMTlHNWdSUGdOb2UyQ2pQQ25adWhGQ1dPSHA3OHBqRmE4eDRSdURxb0NDckRVMlRIZnNMdDVF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "vascular disease",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fb22626bc166",
+      "title": "Tag Away Skin Tag Remover: Worth Buying? [FAXBXr5zqiM]",
+      "published": "2026-12-27T01:12:29+00:00",
+      "sources": [
+        {
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWx3UHN6WHN3ZmxXTWxsSFd2TVV5bmhhVEg3NlVMODQ2aGlzeVRxWVI1NzZDdzFlYzJJaGMtQU5wTDh2T0xUakowVk5wdWxKS2FDOTNDbEY0cFdpelcxQ3NRaXZvd1h2Q0dERnBFUUl6UWtoRW9KVExPR2hZRWV3T1Btang4VEo1Ul85LUg3azZJZ2V1cEZWa01SQVZ2UDNwX1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibroepithelial polyp",
+          "keyword": "skin tag",
+          "related_drugs": [
+            {
+              "slug": "budesonide",
+              "name": "Budesonide",
+              "url": "/drugs/budesonide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0792af835dc9",
+      "title": "Suspected Enteric Fever Presenting As Acute Emphysematous Cholangitis and Pneumobilia: A Rare Case",
+      "published": "2026-12-26T11:43:56+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNXlnbGZMbWNfMnZIVXYyTi1fTEpKZHRYWjU5U1d4aENMeWNycEY2VlY0U1hKNzZsMzZ6OE9hNFY3cXBWTVNjaXNvbHhrQUJkSjFLV2d4UlU2OEZjSnlTUy1zNlVZeFh0bEhiMDBuZTU5X2QxX3B2R1poNWhTUWZ1YzhJcmFta2l2RFYwVmpjZFJSTzJmMmY0RW5Tb0h6SkNCUG0xc0NwdzZfV2YzbzlWc3AtTmFlZ2tDa2ZMdUsySjdWQUNvelBlbW5QS2t3OVBjUVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "typhoid fever",
+          "keyword": "enteric fever",
+          "related_drugs": [
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6d0a000c02c9",
+      "title": "Leland Wart",
+      "published": "2026-12-25T23:18:51+00:00",
+      "sources": [
+        {
+          "name": "FloWrestling",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PbTRGWm9NaHhtajE3b3JDcWdPYmlOSk1DS3luN3ZNa2tFVURqZld6NE5CdVJ1eUc1bXRtQ0FtV3JuSDk1M21vSkpteG5xV1o1OWhfMkJPbFNEcUV2VkljMXI0dWlRcGJpdUtRS3dBMjZIYl9lY05xNWln?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common wart",
+          "keyword": "wart",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a501c3895ac1",
+      "title": "Primary Central Nervous System Burkitt Lymphoma: From Uveitis With Normal Neuroimaging to Complete Remission and Fatal Pulmonary Embolism",
+      "published": "2026-12-25T15:23:56+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNdWhuejlKY0JwODBKSmZYcHhPZ1lHbWh2cENPNU90NE93dTc3bmJLNWx4VjU3cGo3X1JaanBHNFBTN29lNnU1ZGRld0llQ3hnRnpoVzRPZkJ4VDhzT2g4ai0yT1NvczkwN055ZWU0ekdLRXJYQkE0WmdlT1h1ZHB2QmstNTlfVHpLU2xRTUNqT3V2TElTcUpUdXR3S0dMaUJXaE44MHVPNDhKelFOcTBFMk5pWTJBTE0zZzhwdk9HcW1tbFNOY2cxYVlmVmdsQjQwZW12UWwySlJENDJFeGh6NzAxYVZwNVJhWUhIR1ZoRmVLQ1d3UFJPc2Y3d1VJT3hpRnFfVkd3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pulmonary embolism",
+          "keyword": "pulmonary embolism",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "uveitis",
+          "keyword": "uveitis",
+          "related_drugs": [
+            {
+              "slug": "amylmetacresol",
+              "name": "Amylmetacresol",
+              "url": "/drugs/amylmetacresol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ffb3991a372f",
+      "title": "Potential chickenpox exposure at Willett Urgent Care in Paris - Brantford Expositor",
+      "published": "2026-12-24T17:06:42+00:00",
+      "sources": [
+        {
+          "name": "Brantford Expositor",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdnA4Q05mU0hVZkM1UnBLaG13eGZRak9CVzVHSnBfbHdiYk9mVkJIaWo3Vm5oTC05NnJXZzVhMFZ4TTJKR2FjRktrN2dXR2dKR2p5NUI4QkhaX3BnanZrMXdCWDhYcEpiTmRXMGM3V3R1a3JqX2t3VEYwc0NPSlUyLXhFR3FFTzVOZWdWcTF1WDhkZzVMa01PQV8tdlpOQXNtcE9Z?oc=5"
+        },
+        {
+          "name": "CTV News",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOckpKcmlQZlZOaEh1Q0dsM0lVWG1EOW51bUUyNzlUZU9rbUtQM1NlOFZiY083TjA0VjhMNUhLTHJiUmMzeXVmTE9hSVdiVnpHV19Ma3R0WG94cE5UUHRiLXFmUjIzekVyX3VIYnVucldQYVQ5SnlCaWVSUGFVVFJiVlN3R3d5Z1llRXEtQWJtdjhUZk13VFFid1c4WS11dGgwQzNSdHVjbGVfLVk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0df2a5669fd0",
+      "title": "The Cardiovascular Care Group Takes Aim at Silent Vascular Disease with Preventive Screening Program - The Columbus Dispatch",
+      "published": "2026-12-24T18:18:02+00:00",
+      "sources": [
+        {
+          "name": "The Columbus Dispatch",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdERFeDJ6UWloVUNhQjF6Z3FMTzlVQXJiT1JmYU0tNll0N05QMlFxQmZRZTlqZ2VIanNLQTdMUjBlbmFxVmhob0tlOXQ5eWlldXVBdV9sSVZzdkVOVVJuOWwyMzZRcUVlamlkUVhRYmlxNVEya1V4ZXdpOEJYenZzbU9ubl9SVi1oQUJSb05YNjE2MXZaVThIZmRWMFhZQ2JESjVBU3RVTVRYNXBlTmE0X1RZQllldDJWbXY2Q0xSRF9vWkQ4cTcxSnN5T3R0bEdDSFVURzh3OVpGaHhUTEhCN0pCc0dmLVNT?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "vascular disease",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9b084c30752a",
+      "title": "How To Try to Treat a Wart on Your Own - Cleveland Clinic Health Essentials",
+      "published": "2026-12-24T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Cleveland Clinic Health Essentials",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fWmRrZEx6QTZZS0d6dWlPaGFYcnpadXl3eUZVNDVvUHdUd0FFZjIyZXliV2dRTjhBZFFOVjNiTzB1cFplcVFINEpYSGtfN285Vmg2MDFGYzQtZUFPVm54NkRIMzU3ZENISnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common wart",
+          "keyword": "wart",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f0b9b3cd04bb",
+      "title": "HPV Virus: 6 Health Problems in Men and Women Beyond Cervical Cancer",
+      "published": "2026-12-24T06:45:00+00:00",
+      "sources": [
+        {
+          "name": "theopenpress.in",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZVU5M2lMdk1QMHhyQTMxVnZuMS02b21ERDVvaEd3Yjd3VFJGanVEMm5UYkQtRmk3Z0ZVNmhySzhmNEJHVEg3VXQ2d2NBd0ZFX0lpSkk5eFRFYXJ3OW1ieGhna3Z5NERabmlxOEtXOWpoNkVfRENZMHoyRUlOVG1QQUhMalhvZ01FdzBXbkZvM1BucXZq?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "93e5517d2215",
+      "title": "Chickenpox cases rise as state tries to remove vaccine requirement",
+      "published": "2026-12-23T18:50:09+00:00",
+      "sources": [
+        {
+          "name": "JaxToday",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YVWtsZ00xc1BaTG4tbERveHB2eG9pVUx4STBRaXo1RU9rcTVzSXdMWTk1ZUloSW1Lclo0MXRuYU5sdTk0WHUzc0ExbXZKVEZkbC02czNoZ2RpX3ZYdDNxM2NSLXY1ODlWcW42LW1lYWhZb2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07a50979c571",
+      "title": "Chickenpox On The Rise As FL Officials Push To End Vaccine Requirements",
+      "published": "2026-12-23T17:37:29+00:00",
+      "sources": [
+        {
+          "name": "Patch",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT01nTnFZLVVNZ2liel9hMUpXMU9pejg0dFlTS1ZUbi16bEIxVTNLLWg5YTlDSTNfTVBXZm1lZUhnZS04OUwyeDhRTVJtVFk3ckFVaXozZ0FVZFJWOVpGdXlUYTFQNExseWpGeE5DM21NQy1XOHkwdmF0azRYNzhjc1lDSkRzdlVsYWhCNXlaY2dyLXU40gG3AUFVX3lxTE8xa3ZtMjhXM2ZKdElON2xCOHoxdHN4ZVFJSFNXSUtrdzd2VmdXMjJtV0R5dFE4dHBHTjRlSUhZcW9XaWM5TWFaMUFsMUtIN1ROaTNpaXRfSm5aeHF0Tm1XS19GaVh3NzlfU0d5M2d4bEVQeVNGSEVDN19wY001WVFtbl9iemI0Rld3M042YWQ4MGY1SXlTNHJ0am9kSHVqc1lMdERtNWRnNm9oOW9XRk5KN2p6TXd3UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chickenpox",
+          "keyword": "chickenpox",
+          "related_drugs": [
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b787b720ea3e",
+      "title": "Center for Vein Restoration to spotlight blood clots and new vein treatments at national conference - PR Newswire",
+      "published": "2026-12-23T17:00:00+00:00",
+      "sources": [
+        {
+          "name": "PR Newswire",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVkdvSmRpV2VLRHFpWDh1dG52cjdKWW5ORHh3WWVZTE1QYzhHYXFQVnRSRElFLWlIbVNzMDg2OWxjUTc3VjBralRMVnUxWFVqZ0ZyZ3dJOVFxSkR5UmtCb3E1MGJQTDN3d1pkR3k0aHpRUV80akIzQ0hOOFVtRmoxMElVWG04Z0dqRDZRODRhNjY4Y2xLWFpGMVN5aHVhTkZHZWIzRUg2UEdLTHpzMUhoS3NYX3NrM0c0VVd0WnB6dFhjMVJQbllFdjB1YWlfVzJ4ZWVpOTRWZExKS2pMZUhKUktfdW9YTjNiUTFn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "thrombotic disease",
+          "keyword": "blood clots",
+          "related_drugs": [
+            {
+              "slug": "caffeine",
+              "name": "Caffeine",
+              "url": "/drugs/caffeine/"
+            },
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f40617cae30e",
+      "title": "Older Adults With Shingles Face 5.81-Fold Higher One-Year Cancer Diagnosis Risk, Study Finds",
+      "published": "2026-12-23T16:00:00+00:00",
+      "sources": [
+        {
+          "name": "헬스조선",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTnNUckJub1ZBR0wyTXJiUjJlWVZpVTVJbnBEc3RBdjFCUnk2TUJwbmdzRnRoeEdhdzlsQjdINm5zYnlQRjdkVUVDdVU3Zmc3MlVSRXlqZEozQmttQ2ZXazUxb003bGdDeVNEbGNKQ3Ffb0FOTGtfUnJKYWotS0E4aFZkV29WX0t1REE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "49cc9d1f5f73",
+      "title": "Review Links Gut Microbes to Uveitis, but Human Evidence Remains Limited",
+      "published": "2026-12-23T11:49:56+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNampTSnZidlBSSFVlSS1halhFU1I1QTFlQXZyRHgyemUyV3RlYWFzaU5sZWxtUV9hazhBRkFGcTQ3bmxpY3lmcTdSMGVpVERQaTg4Mi1PZ3d0bXktbTdXZjBBa19HMmtPXzhHc3ByeWhFUmh2SEd4ZHUtQm00S29ZQjlBZGlLM1pHX3hsMHdlbFZ5YWVqczdMQVl0Z0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "uveitis",
+          "keyword": "uveitis",
+          "related_drugs": [
+            {
+              "slug": "amylmetacresol",
+              "name": "Amylmetacresol",
+              "url": "/drugs/amylmetacresol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6b71e1250734",
+      "title": "Holy Cross offers specialized treatment for vein disease and urological conditions in Taos - The Taos News",
+      "published": "2026-12-23T11:24:00+00:00",
+      "sources": [
+        {
+          "name": "The Taos News",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNZFFrVTZHY2FOSzI5eE95OFpQcUtEZG9WbHkyMFBwT29sZENuempKVElLTW81a04yODRmR2xhRk4zQVdJVlBlWERsVzBrQ0hTa05UM1BUT1E0OEFEbWpjaGpYdjNzZjZMeFJvUkRMZlVhOFRfTnZsUHlwOEh6ak10VVBVa3VSWDU2emtZZVdPeGV3Sko4Z1dUdmpVZGZTdFhRMG4zT0JKNUEyTkFiaGFueTdoZ2tPN3VURGRUMzkxOVpIRUp2eFJUZkNUOFJQbVNKOGxNWXFFSzl2cEJpQzB2OVVaYlRtaWhRT2pXd1Z6eHlTR2hkQ3pvVk1mbHNEaEhvUC1RUDln?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vein disease",
+          "keyword": "vein disease",
+          "related_drugs": [
+            {
+              "slug": "caffeine",
+              "name": "Caffeine",
+              "url": "/drugs/caffeine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "d15bc2bdf7dd",
       "title": "\"I don’t think there was a dry eye\": Tessa Peake-Jones on Granchester goodbyes - Prima UK",
@@ -1644,41 +3050,6 @@
       ]
     },
     {
-      "id": "eaca76dded01",
-      "title": "From a small, painless bump, the man discovered he had penile cancer.",
-      "published": "2026-12-29T08:03:58+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmRTUzdOVzlaOC0tbG5UTjdSNElFOXB6dFNEQU9feGI0NTR2bnh3Y1ltZ0lTeVc3MG1GTGxNNEhoSjVPSVliV0oxbzlVbGdjWi1FOGNNWkgxcUZNcnVwS2tyWi1jYVkwQzFlNkY0M2djOHFpWTdRMERtdEdweXRXMjhQcTRfQnN1TzNaM2RkbjM5Z1pnYkZJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "bce4528575ba",
       "title": "PSL POTS Race: Early Contenders Stake Their Claim - Soccer – Betting News",
       "published": "2026-12-29T06:59:27+00:00",
@@ -1813,37 +3184,6 @@
       ]
     },
     {
-      "id": "e83017a27131",
-      "title": "STI Rates Rise Faster Than Population Aging Among Older Adults, Raising HIV/AIDS and Genital Wart Risks",
-      "published": "2026-12-29T02:03:48+00:00",
-      "sources": [
-        {
-          "name": "헬스조선",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkZWZ2NjdVY5d2J3OERuVGExYm5yT0k3QS1pVnRwdE1zdkJ5OTNlN2VkdlRjXzAwNllpWFR0aEJwNGNFWDFKdWNaT21TVk9tMHhoNzdoZ2FYYWVMeDdLZkcwcnUwUEYyZWcyQy1xZGUxc1dWckpuYWlzYUk2SHVzdmI3azVSVENLaGc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "HIV infection",
-          "keyword": "AIDS",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "common wart",
-          "keyword": "wart",
-          "related_drugs": [
-            {
-              "slug": "acyclovir",
-              "name": "Acyclovir",
-              "url": "/drugs/acyclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "5a52f9777a06",
       "title": "Is ADHD interfering with your New Year’s resolutions? - The Gilmer Mirror",
       "published": "2026-12-28T23:41:58+00:00",
@@ -1965,41 +3305,6 @@
       ]
     },
     {
-      "id": "eda553b2bfe6",
-      "title": "HPV causes cancer in both men and women, many parents are still subjective",
-      "published": "2026-12-28T09:16:04+00:00",
-      "sources": [
-        {
-          "name": "Laodong.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV3g3RTRVZWRZS25ZUTN2RWF4c1NXMjVpQTZUWlAzYW94U0RORldwekpvUjJWTFNEMnYxUzRuTnFJUWVkMG5wUHY5dWJOZ2hmV1hrYzEtYTFHVFRZMXFOYnJYU2dWdjlTb1Rxb2YxZmhMNzEtb19lSHJUUFpLYW1QaE5rWTVXM3RRZm56RkVCRFRoV3VoMWdhNV8tdnVzUmw0TW9n?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c89fe53c1256",
       "title": "Anti-Jo-1-Positive Antisynthetase Syndrome Coexisting With Palmoplantar Psoriasis: A Diagnostic Challenge",
       "published": "2026-12-28T09:14:01+00:00",
@@ -2021,61 +3326,6 @@
               "url": "/drugs/allopurinol/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "58aaddce2a0f",
-      "title": "After suffering from a cauliflower-like growth for 4 years, the man was shocked to discover he had cancer in his genital area.",
-      "published": "2026-12-28T05:30:23+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSzNFRzl2bno4UXkwNExoRmtVbFhnU2xuSU9KRUo4U3hvd1l0eXJHTUdRNTRzYlNUd0lYYTREUzZXWC1pajlxNkl2ajB5dHRtd014OU9TRVB4TzZ5TThsNzFBc3RVRl9Pc2UzV2U1emM3WHZsOFYzZTJNWldrMGxoZXllWkV5RUYtQ2sxdWJfYjFwcVBSVjFOOEdKZExBS1BmZjdFZ01tTW5HaTYwZFhNNw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9fdb409a30dc",
-      "title": "H-E-B Updates Product Listing for 1200 mg Miconazole Nitrate Yeast Infection Treatment",
-      "published": "2026-12-28T04:49:23+00:00",
-      "sources": [
-        {
-          "name": "GeneOnline",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0Nob3V2UmM3RERsWDk5X25kbS1nZlNQc0c2WUNLU1lUZFZGVlhDT1VJZUdRS3FYQ2lRd18tYjFxVlRvLXFTUWozcE55TjRjY3hjeDZHM1haMDRkRVllQzVwdVBhamptOHlYOTVFVjZPX1l1emNVT3hPU0pBSk9NTTRoaU9laXUyai0yZUZiMWttSmwtNXRtNWxCc1FuaGtSYmlvaWhLV0lpWFNhY2dITTFyN3Y?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "miconazole",
-          "name": "Miconazole",
-          "slug": "miconazole",
-          "url": "/drugs/miconazole/"
         }
       ]
     },
@@ -2175,56 +3425,6 @@
           "name": "hepatitis B",
           "keyword": "hepatitis b",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "fb22626bc166",
-      "title": "Tag Away Skin Tag Remover: Worth Buying? [FAXBXr5zqiM]",
-      "published": "2026-12-27T01:12:29+00:00",
-      "sources": [
-        {
-          "name": "NTNU",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWx3UHN6WHN3ZmxXTWxsSFd2TVV5bmhhVEg3NlVMODQ2aGlzeVRxWVI1NzZDdzFlYzJJaGMtQU5wTDh2T0xUakowVk5wdWxKS2FDOTNDbEY0cFdpelcxQ3NRaXZvd1h2Q0dERnBFUUl6UWtoRW9KVExPR2hZRWV3T1Btang4VEo1Ul85LUg3azZJZ2V1cEZWa01SQVZ2UDNwX1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibroepithelial polyp",
-          "keyword": "skin tag",
-          "related_drugs": [
-            {
-              "slug": "budesonide",
-              "name": "Budesonide",
-              "url": "/drugs/budesonide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6d0a000c02c9",
-      "title": "Leland Wart",
-      "published": "2026-12-25T23:18:51+00:00",
-      "sources": [
-        {
-          "name": "FloWrestling",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PbTRGWm9NaHhtajE3b3JDcWdPYmlOSk1DS3luN3ZNa2tFVURqZld6NE5CdVJ1eUc1bXRtQ0FtV3JuSDk1M21vSkpteG5xV1o1OWhfMkJPbFNEcUV2VkljMXI0dWlRcGJpdUtRS3dBMjZIYl9lY05xNWln?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common wart",
-          "keyword": "wart",
-          "related_drugs": [
-            {
-              "slug": "acyclovir",
-              "name": "Acyclovir",
-              "url": "/drugs/acyclovir/"
-            }
-          ]
         }
       ]
     },
@@ -2356,66 +3556,6 @@
               "slug": "risperidone",
               "name": "Risperidone",
               "url": "/drugs/risperidone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9b084c30752a",
-      "title": "How To Try to Treat a Wart on Your Own - Cleveland Clinic Health Essentials",
-      "published": "2026-12-24T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Cleveland Clinic Health Essentials",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fWmRrZEx6QTZZS0d6dWlPaGFYcnpadXl3eUZVNDVvUHdUd0FFZjIyZXliV2dRTjhBZFFOVjNiTzB1cFplcVFINEpYSGtfN285Vmg2MDFGYzQtZUFPVm54NkRIMzU3ZENISnc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common wart",
-          "keyword": "wart",
-          "related_drugs": [
-            {
-              "slug": "acyclovir",
-              "name": "Acyclovir",
-              "url": "/drugs/acyclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3c4b23dd0979",
-      "title": "Human Papillomavirus (HPV) is widely known for its connection with cervical cancer, but its health impact goes far",
-      "published": "2026-12-24T06:45:00+00:00",
-      "sources": [
-        {
-          "name": "theopenpress.in",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZVU5M2lMdk1QMHhyQTMxVnZuMS02b21ERDVvaEd3Yjd3VFJGanVEMm5UYkQtRmk3Z0ZVNmhySzhmNEJHVEg3VXQ2d2NBd0ZFX0lpSkk5eFRFYXJ3OW1ieGhna3Z5NERabmlxOEtXOWpoNkVfRENZMHoyRUlOVG1QQUhMalhvZ01FdzBXbkZvM1BucXZq?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
             }
           ]
         }
@@ -2599,31 +3739,6 @@
               "slug": "docetaxel",
               "name": "Docetaxel",
               "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0792af835dc9",
-      "title": "Suspected Enteric Fever Presenting As Acute Emphysematous Cholangitis and Pneumobilia: A Rare Case",
-      "published": "2026-12-26T11:43:56+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNXlnbGZMbWNfMnZIVXYyTi1fTEpKZHRYWjU5U1d4aENMeWNycEY2VlY0U1hKNzZsMzZ6OE9hNFY3cXBWTVNjaXNvbHhrQUJkSjFLV2d4UlU2OEZjSnlTUy1zNlVZeFh0bEhiMDBuZTU5X2QxX3B2R1poNWhTUWZ1YzhJcmFta2l2RFYwVmpjZFJSTzJmMmY0RW5Tb0h6SkNCUG0xc0NwdzZfV2YzbzlWc3AtTmFlZ2tDa2ZMdUsySjdWQUNvelBlbW5QS2t3OVBjUVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "typhoid fever",
-          "keyword": "enteric fever",
-          "related_drugs": [
-            {
-              "slug": "vancomycin",
-              "name": "Vancomycin",
-              "url": "/drugs/vancomycin/"
             }
           ]
         }
@@ -5273,35 +6388,6 @@
       ]
     },
     {
-      "id": "ffb3991a372f",
-      "title": "Potential chickenpox exposure at Willett Urgent Care in Paris - Brantford Expositor",
-      "published": "2026-12-24T17:06:42+00:00",
-      "sources": [
-        {
-          "name": "Brantford Expositor",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdnA4Q05mU0hVZkM1UnBLaG13eGZRak9CVzVHSnBfbHdiYk9mVkJIaWo3Vm5oTC05NnJXZzVhMFZ4TTJKR2FjRktrN2dXR2dKR2p5NUI4QkhaX3BnanZrMXdCWDhYcEpiTmRXMGM3V3R1a3JqX2t3VEYwc0NPSlUyLXhFR3FFTzVOZWdWcTF1WDhkZzVMa01PQV8tdlpOQXNtcE9Z?oc=5"
-        },
-        {
-          "name": "CTV News",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOckpKcmlQZlZOaEh1Q0dsM0lVWG1EOW51bUUyNzlUZU9rbUtQM1NlOFZiY083TjA0VjhMNUhLTHJiUmMzeXVmTE9hSVdiVnpHV19Ma3R0WG94cE5UUHRiLXFmUjIzekVyX3VIYnVucldQYVQ5SnlCaWVSUGFVVFJiVlN3R3d5Z1llRXEtQWJtdjhUZk13VFFid1c4WS11dGgwQzNSdHVjbGVfLVk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chickenpox",
-          "keyword": "chickenpox",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "be92a9d5bf94",
       "title": "Homeowner Fatally Shoots Intruder | Fake Immigration Attorney | Chickenpox On The Rise: FL News",
       "published": "2026-12-24T20:16:43+00:00",
@@ -5540,53 +6626,6 @@
       ]
     },
     {
-      "id": "f5b7b0ac4cf2",
-      "title": "Correcting This Common Vitamin Deficiency May Lower Cancer Deaths by 13%, According to New Study - Parade Magazine",
-      "published": "2026-12-28T18:14:19+00:00",
-      "sources": [
-        {
-          "name": "Parade Magazine",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUGw0ZVBqYXdfdXllOURUeFZhSUlNQmZlYmRWY1Y1eG5MbG5QdnJvNXNYbThQbW9tMmw5eFotRXNrbFhhWVVUbDNYTWZ0UDZqblJoNmZfZGZpWmxNanpRZ0JwWklVZm9nM3lfQmQzTDZkRS1FNGItaE5WOXF0bHU5S3BwOWt1WTg2QmRCQ1FoUWtTLXlxMHB6cDNwcnBEbmVTMUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "vitamin deficiency disorder",
-          "keyword": "vitamin deficiency",
-          "related_drugs": [
-            {
-              "slug": "iron",
-              "name": "Iron",
-              "url": "/drugs/iron/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "25a24b73da0b",
       "title": "Vitamin D could reduce cancer deaths by 13%—but only in people with a deficiency",
       "published": "2026-12-28T17:40:24+00:00",
@@ -5751,41 +6790,6 @@
               "slug": "ropinirole",
               "name": "Ropinirole",
               "url": "/drugs/ropinirole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5b0c5402605e",
-      "title": "Vitamin D could cut cancer deaths by 13%, but only for certain people - Science Daily",
-      "published": "2026-12-28T14:51:12+00:00",
-      "sources": [
-        {
-          "name": "Science Daily",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90Y1dZbXpzOGxtWmZzUkVLd1hlbFlDeEFnTE9YT0wwclkxMG1MZC0wR0FQc050cFdNeG9yNGU5Y2k2ZlduOGpIZ2RSd0FEOXZFN215dl94WmZGam1YMWUyek05RHk1Vm1TM3BFRTlXdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
             }
           ]
         }
@@ -6106,81 +7110,6 @@
       ]
     },
     {
-      "id": "2e8ae5a39386",
-      "title": "Diagnostic Dilemma: Lupus Myocarditis Presenting as Non-ST-Segment Elevation Myocardial Infarction",
-      "published": "2026-12-27T21:14:01+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObW9ReVhCakh5Q3pCN3ktb0JoY3VzczBHZG9JS2ZFTjlQTFpuWGZEVlhjVUxfVWNydFRZTlhQckxJUHNLaTJkR0NxUUM2Nnd5ZkpQVzdwM19adUIwVnV4NlZjTlN4eWxrdlp6WHpndHlEUHpwZFhfVm8zeDVkSnhNUWRnbGlveG9tRS1zYnVwX2twM1pKU2RjemNSQ1dQS3psWHFzRm1Ca0xBcUtWVG5VLVFwWUhQRDRRbEdJdHRrR2J6NDFlZXk4SC1uQVpzOXhZTEE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myocardial infarction",
-          "keyword": "myocardial infarction",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "50eb3018e654",
-      "title": "Viagra and Vascular Disease: What the Science Actually Says About Penile Health and Heart Risk - View GIpwr6DJY",
-      "published": "2026-12-27T01:47:45+00:00",
-      "sources": [
-        {
-          "name": "NTNU",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV3NUTjd5N0JhUnUyTW5RRy1VNVZ4alVjU01vNDVOakpOeTllc0lmWUg4a0xUTFRTNkdQSHFRY1ZJb2FCUXp2R29IYVdkQkxlcVlWckRPNGNLN05YNVQxSWFFMTlHNWdSUGdOb2UyQ2pQQ25adWhGQ1dPSHA3OHBqRmE4eDRSdURxb0NDckRVMlRIZnNMdDVF?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "vascular disease",
-          "keyword": "vascular disease",
-          "related_drugs": [
-            {
-              "slug": "travoprost",
-              "name": "Travoprost",
-              "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a501c3895ac1",
-      "title": "Primary Central Nervous System Burkitt Lymphoma: From Uveitis With Normal Neuroimaging to Complete Remission and Fatal Pulmonary Embolism",
-      "published": "2026-12-25T15:23:56+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNdWhuejlKY0JwODBKSmZYcHhPZ1lHbWh2cENPNU90NE93dTc3bmJLNWx4VjU3cGo3X1JaanBHNFBTN29lNnU1ZGRld0llQ3hnRnpoVzRPZkJ4VDhzT2g4ai0yT1NvczkwN055ZWU0ekdLRXJYQkE0WmdlT1h1ZHB2QmstNTlfVHpLU2xRTUNqT3V2TElTcUpUdXR3S0dMaUJXaE44MHVPNDhKelFOcTBFMk5pWTJBTE0zZzhwdk9HcW1tbFNOY2cxYVlmVmdsQjQwZW12UWwySlJENDJFeGh6NzAxYVZwNVJhWUhIR1ZoRmVLQ1d3UFJPc2Y3d1VJT3hpRnFfVkd3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pulmonary embolism",
-          "keyword": "pulmonary embolism",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "uveitis",
-          "keyword": "uveitis",
-          "related_drugs": [
-            {
-              "slug": "amylmetacresol",
-              "name": "Amylmetacresol",
-              "url": "/drugs/amylmetacresol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a77dfde61e4f",
       "title": "Fable Devs Built the RPG \"Warts and All\" for Players Who Break Games",
       "published": "2026-12-25T13:20:49+00:00",
@@ -6272,126 +7201,6 @@
           "name": "Iron",
           "slug": "iron",
           "url": "/drugs/iron/"
-        }
-      ]
-    },
-    {
-      "id": "07a50979c571",
-      "title": "Chickenpox On The Rise As FL Officials Push To End Vaccine Requirements",
-      "published": "2026-12-23T17:37:29+00:00",
-      "sources": [
-        {
-          "name": "Patch",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT01nTnFZLVVNZ2liel9hMUpXMU9pejg0dFlTS1ZUbi16bEIxVTNLLWg5YTlDSTNfTVBXZm1lZUhnZS04OUwyeDhRTVJtVFk3ckFVaXozZ0FVZFJWOVpGdXlUYTFQNExseWpGeE5DM21NQy1XOHkwdmF0azRYNzhjc1lDSkRzdlVsYWhCNXlaY2dyLXU40gG3AUFVX3lxTE8xa3ZtMjhXM2ZKdElON2xCOHoxdHN4ZVFJSFNXSUtrdzd2VmdXMjJtV0R5dFE4dHBHTjRlSUhZcW9XaWM5TWFaMUFsMUtIN1ROaTNpaXRfSm5aeHF0Tm1XS19GaVh3NzlfU0d5M2d4bEVQeVNGSEVDN19wY001WVFtbl9iemI0Rld3M042YWQ4MGY1SXlTNHJ0am9kSHVqc1lMdERtNWRnNm9oOW9XRk5KN2p6TXd3UQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chickenpox",
-          "keyword": "chickenpox",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b787b720ea3e",
-      "title": "Center for Vein Restoration to spotlight blood clots and new vein treatments at national conference - PR Newswire",
-      "published": "2026-12-23T17:00:00+00:00",
-      "sources": [
-        {
-          "name": "PR Newswire",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVkdvSmRpV2VLRHFpWDh1dG52cjdKWW5ORHh3WWVZTE1QYzhHYXFQVnRSRElFLWlIbVNzMDg2OWxjUTc3VjBralRMVnUxWFVqZ0ZyZ3dJOVFxSkR5UmtCb3E1MGJQTDN3d1pkR3k0aHpRUV80akIzQ0hOOFVtRmoxMElVWG04Z0dqRDZRODRhNjY4Y2xLWFpGMVN5aHVhTkZHZWIzRUg2UEdLTHpzMUhoS3NYX3NrM0c0VVd0WnB6dFhjMVJQbllFdjB1YWlfVzJ4ZWVpOTRWZExKS2pMZUhKUktfdW9YTjNiUTFn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "thrombotic disease",
-          "keyword": "blood clots",
-          "related_drugs": [
-            {
-              "slug": "caffeine",
-              "name": "Caffeine",
-              "url": "/drugs/caffeine/"
-            },
-            {
-              "slug": "flucloxacillin",
-              "name": "Flucloxacillin",
-              "url": "/drugs/flucloxacillin/"
-            },
-            {
-              "slug": "theophylline",
-              "name": "Theophylline",
-              "url": "/drugs/theophylline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f40617cae30e",
-      "title": "Older Adults With Shingles Face 5.81-Fold Higher One-Year Cancer Diagnosis Risk, Study Finds",
-      "published": "2026-12-23T16:00:00+00:00",
-      "sources": [
-        {
-          "name": "헬스조선",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTnNUckJub1ZBR0wyTXJiUjJlWVZpVTVJbnBEc3RBdjFCUnk2TUJwbmdzRnRoeEdhdzlsQjdINm5zYnlQRjdkVUVDdVU3Zmc3MlVSRXlqZEozQmttQ2ZXazUxb003bGdDeVNEbGNKQ3Ffb0FOTGtfUnJKYWotS0E4aFZkV29WX0t1REE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6b71e1250734",
-      "title": "Holy Cross offers specialized treatment for vein disease and urological conditions in Taos - The Taos News",
-      "published": "2026-12-23T11:24:00+00:00",
-      "sources": [
-        {
-          "name": "The Taos News",
-          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNZFFrVTZHY2FOSzI5eE95OFpQcUtEZG9WbHkyMFBwT29sZENuempKVElLTW81a04yODRmR2xhRk4zQVdJVlBlWERsVzBrQ0hTa05UM1BUT1E0OEFEbWpjaGpYdjNzZjZMeFJvUkRMZlVhOFRfTnZsUHlwOEh6ak10VVBVa3VSWDU2emtZZVdPeGV3Sko4Z1dUdmpVZGZTdFhRMG4zT0JKNUEyTkFiaGFueTdoZ2tPN3VURGRUMzkxOVpIRUp2eFJUZkNUOFJQbVNKOGxNWXFFSzl2cEJpQzB2OVVaYlRtaWhRT2pXd1Z6eHlTR2hkQ3pvVk1mbHNEaEhvUC1RUDln?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "vein disease",
-          "keyword": "vein disease",
-          "related_drugs": [
-            {
-              "slug": "caffeine",
-              "name": "Caffeine",
-              "url": "/drugs/caffeine/"
-            }
-          ]
         }
       ]
     },
@@ -15656,31 +16465,6 @@
               "slug": "docetaxel",
               "name": "Docetaxel",
               "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "49cc9d1f5f73",
-      "title": "Review Links Gut Microbes to Uveitis, but Human Evidence Remains Limited",
-      "published": "2026-12-23T11:49:56+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNampTSnZidlBSSFVlSS1halhFU1I1QTFlQXZyRHgyemUyV3RlYWFzaU5sZWxtUV9hazhBRkFGcTQ3bmxpY3lmcTdSMGVpVERQaTg4Mi1PZ3d0bXktbTdXZjBBa19HMmtPXzhHc3ByeWhFUmh2SEd4ZHUtQm00S29ZQjlBZGlLM1pHX3hsMHdlbFZ5YWVqczdMQVl0Z0E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "uveitis",
-          "keyword": "uveitis",
-          "related_drugs": [
-            {
-              "slug": "amylmetacresol",
-              "name": "Amylmetacresol",
-              "url": "/drugs/amylmetacresol/"
             }
           ]
         }
@@ -76241,51 +77025,6 @@
       ]
     },
     {
-      "id": "48c16a2dd798",
-      "title": "The 4 Best DHT-Blocking Shampoos to Fight Hair Loss",
-      "published": "2026-11-30T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Healthline",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mWThNOEtvT3oyTkUxekZlTXJ4VUl0MklPT2w5SmZSOEJuSG02RHZxWVFRVFAzOWNhdzZGNm01S2V0aUQ1ZFZFZ19pWUs2Qi15RkxXRjA1UGdFTmI5QTVWNzYtYS1qN0prWVdv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hair loss",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "e11c30fae622",
       "title": "\"Tucker Carlson Is A Malignant Tumor\": Asmongold Slams Tucker Carlson Over His Qatar Ties And Controversial Interview - NDTV Sports",
       "published": "2026-12-06T12:33:51+00:00",
@@ -76785,76 +77524,6 @@
               "slug": "docetaxel",
               "name": "Docetaxel",
               "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1cc4b35f3013",
-      "title": "Best Products for Postpartum Hair Loss in 2026",
-      "published": "2026-11-30T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Healthline",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42WkJDYjBJZ1JrRnZvQndGNDVKYWoyRjlQZ2llNFNLaE00dzZzODNqakE5QndaZW0zcFJ3NFFQV1l4cGdYTFZDZTJrT0R3VURKSWFyMnpZS1hyN1VxNi1WZlRGZWY0dmdYOFM0eXhOTkRoQjBzZWRDLU5OMVJ4Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hair loss",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3bbc0cab4a88",
-      "title": "Chickenpox in adults: A few blisters can quickly become life-threatening.",
-      "published": "2026-11-30T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYUhIRldJMHJxaG1EMjl4ZEp0bEYzSmdsd1NPTnhjbzU0eUtmdmZmVHozRjRLV1hURm1hTG5EMVh6Qk10SGZrVTNWS2VQT2JUdzI2cXpLaWRURlU3U0tJR1BSaDViYmNfanU5VkM1NDhqMTlsQXFWcFdKV1RQOHlGNHNzSHFyeERwb1ZPYVd1TVdpWjd5ZGRiWWNLdGM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chickenpox",
-          "keyword": "chickenpox",
-          "related_drugs": [
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
             }
           ]
         }
@@ -78529,36 +79198,6 @@
           "name": "glaucoma",
           "keyword": "glaucoma",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "03b8554faabd",
-      "title": "Postoperative Anal Stenosis Outcomes Linked to Specific Traditional Chinese Medicine Syndromes",
-      "published": "2026-11-30T07:39:09+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ2U2WU1uSWRHazlKR2s1MUlCc25hWHBHR29KRHZ4V3dTRVlqMDFZYUpaV1d4dzBOY2FhMFlEYUJHcEI4eEsxbDZPaWdGR2lPUEE0MTlfRnJ1Yml6cEY5UXpPTGpWTnV6ZklHRF83OXhmVmQ1ZVhMZjNLU1k0SDVtamQtZWJfZV9pWWRUcmFfSFc2NnJWUFlxWFVlbm1CLUE1V3lUMzlUX05iSTdDWVJ6eklBb2Y5S01ua2Nj?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anorectal stricture",
-          "keyword": "anal stenosis",
-          "related_drugs": [
-            {
-              "slug": "dexpanthenol",
-              "name": "Dexpanthenol",
-              "url": "/drugs/dexpanthenol/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
         }
       ]
     },
@@ -81785,128 +82424,6 @@
       ]
     },
     {
-      "id": "9c0d4a0e545b",
-      "title": "Confused About Headache & Its 3 Major Types Explained 🧠 | Migraine Tension & Cluster Headache.Watch",
-      "published": "2026-11-30T06:21:26+00:00",
-      "sources": [
-        {
-          "name": "YouTube",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iRHM1M01uX08zZ0d6amg4WUFGM05oX2JzM2RhT0tJSDhnVmhWcFV6eldnRklkREhuNGI2T0dPUE1COVpYTm1xWHdTLU5pTnlKMkhSeU5sWm9uTno2?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "trigeminal autonomic cephalalgia",
-          "keyword": "cluster headache",
-          "related_drugs": [
-            {
-              "slug": "caffeine",
-              "name": "Caffeine",
-              "url": "/drugs/caffeine/"
-            },
-            {
-              "slug": "codeine",
-              "name": "Codeine",
-              "url": "/drugs/codeine/"
-            },
-            {
-              "slug": "cyclizine",
-              "name": "Cyclizine",
-              "url": "/drugs/cyclizine/"
-            },
-            {
-              "slug": "dexmedetomidine",
-              "name": "Dexmedetomidine",
-              "url": "/drugs/dexmedetomidine/"
-            },
-            {
-              "slug": "dextromethorphan",
-              "name": "Dextromethorphan",
-              "url": "/drugs/dextromethorphan/"
-            },
-            {
-              "slug": "dihydrocodeine",
-              "name": "Dihydrocodeine",
-              "url": "/drugs/dihydrocodeine/"
-            },
-            {
-              "slug": "ephedrine",
-              "name": "Ephedrine",
-              "url": "/drugs/ephedrine/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "phenylephrine",
-              "name": "Phenylephrine",
-              "url": "/drugs/phenylephrine/"
-            },
-            {
-              "slug": "salicylamide",
-              "name": "Salicylamide",
-              "url": "/drugs/salicylamide/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "migraine",
-          "related_drugs": [
-            {
-              "slug": "apixaban",
-              "name": "Apixaban",
-              "url": "/drugs/apixaban/"
-            },
-            {
-              "slug": "atropine",
-              "name": "Atropine",
-              "url": "/drugs/atropine/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "dexmedetomidine",
-              "name": "Dexmedetomidine",
-              "url": "/drugs/dexmedetomidine/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "407629da707d",
       "title": "Jerry's Recovery From Respiratory Failure and Severe Infection - Kindred Hospitals",
       "published": "2026-12-04T16:10:39+00:00",
@@ -82939,25 +83456,6 @@
               "url": "/drugs/ropinirole/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "9b1a44e1f235",
-      "title": "Mum-of-four reveals warning sign before major heart attack",
-      "published": "2026-11-30T03:23:00+00:00",
-      "sources": [
-        {
-          "name": "PerthNow",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxONmpEaWNGWVhPMW40N1hvelk5MUhYcWswUGdWbERUNGxnYjBPWTlYMkROM3hqNTZvSUQ0T01NMEpwR0s0Y3p5SXlmNklmQkdCckpLc3lxZHRQdnZwRUNXdl9seEpqVUZPcWlNcWpVaTBRTU9sWF9EczJOUTE4enhpMUpSTXM4aE5hQzN2OFQyNmJrRDNPVkZUazFFOEF6YVlOYmNHdGY4QlVVOXpzVWNQQWFxUGI3UFVhZ3cwMUpfNy1wenU3UDhneWg5b1NqSGdEdmRTYWZtMDdKR295THllb3hPX3RZMEpwcm9qcExEQ2lSX3UyOFphSVFLM19lQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myocardial infarction",
-          "keyword": "heart attack",
-          "related_drugs": []
         }
       ]
     },
@@ -84177,31 +84675,6 @@
               "slug": "ropinirole",
               "name": "Ropinirole",
               "url": "/drugs/ropinirole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "16ecb1b07e70",
-      "title": "Antenatal Diagnosis of Sirenomelia Type VI Associated With Bilateral Renal Agenesis: A Case Report With Radiographic Confirmation",
-      "published": "2026-11-30T08:50:18+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQU2tVaTVLeFY0WnB4QktKeTNMcUVPVjJ6NmFnd08tVG5ZeEs0bFpPSVlock05Q1pJdzRtaWd1MFRBUzZVLWJtSlBCczdOcUp4Vnp2X3dPUHQzb1FqQzVUT2xkU19pR2JrSENvYjZId1hCdXBMakRHVVBLcTZ6RDdSSGYwVFFEaEw5cE0yVm9zRVBnNVptazRGWEpYRUJJTDllX3pUemE4bV8xSVA1bnNISFAwcjBhdmxEVjFCMlhuTUxVYm9WQ1IxTWd5UjNxVjhnQ0EwTGNxU2dwOEhlanJLU3doZnpsOTR0ckhsbVdzYjlKUTQwMWRoajZzdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "bilateral renal agenesis",
-          "keyword": "bilateral renal agenesis",
-          "related_drugs": [
-            {
-              "slug": "levothyroxine",
-              "name": "Levothyroxine",
-              "url": "/drugs/levothyroxine/"
             }
           ]
         }
@@ -86590,56 +87063,6 @@
               "slug": "orphenadrine",
               "name": "Orphenadrine",
               "url": "/drugs/orphenadrine/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e3bfbe58fcda",
-      "title": "Late-Life ADHD Diagnosis: Lessons From an 82-Year-Old Patient - Psychiatric Times",
-      "published": "2026-11-30T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Psychiatric Times",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTFd2a0hzUlRJNGhnRXY1MGVmMkxVNEdhTVVNaUFZWG50dHA1U0t3dmZBSGV0TFI1ODR5bHpJY2ZkNkp6N2p1YzNhQm4zV3hqUVBGN0hXRGJOTWlMUUhfWmJ4aHZZSWsxOGl2Q0tBN0otbGZXRWdjNFRxRUlzaWJXRENQN2hRV0hVRmNRRHdzRkNLdm4tRXN6UXlzcnZ0dw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
             },
             {
               "slug": "pramipexole",

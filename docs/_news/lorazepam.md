@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lorazepam. 1 predicted indications."
 permalink: /news/lorazepam/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Lorazepam News
@@ -52,6 +52,16 @@ Source: [Liverpool Echo](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdG
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Wales Online](https://news.google.com/rss/articles/CBMikAFBVV95cUxONWFlNVY1cGh1UUo2dTcxelNWMFotZDRzeW5rRWJweEk2SWVoNlM4bVg0TU9DN1owNHRnTVhSR0F1N01iWC0yWllTcmNGcHdaME83V3J0QzQ4RUVkOHNOSEtPTlRIX1JwSmtNX2ZTX3NFNEhUVEtRNG1zbEQ2eVFYbzdIb1dTcHFYZmVKSUR6U20?oc=5) · [Cambridge News](https://news.google.com/rss/articles/CBMilAFBVV95cUxQOWNWZzJrYzFxX0pJRmoyS2Z2eTZXdmQxbUJoUXNld3dqYnBuSGpUdU0xMVFPcmJTbGhnTnAzcktqemMtNnh3ZHQ3QmV4TGc0NEd6WXp1bFZmWXlJdVd0TDFUSkFvZnJfS3ZxSnFmYm5nSHkyRDdPVFNLQ1IzTU1KRmZMaHVfbGdZUTl5QVJVZ3dDQ1dQ?oc=5)
+
+---
+
+### [Trans teens with family support are less likely to face chronic anxiety and depression, study finds](https://news.google.com/rss/articles/CBMijAFBVV95cUxOMUFHdTBoU1Z1RENyaTYyM0VqNXFnUW5VNWhDS2N4akZpVjlTZ2lnQlhHblU4Wmp3Zld4RU55Vmh1dW14Q3p4Yk9MWmpmUUR3a3N0RmlaTmFSOGNoZGppQllFN052bVJycXVXTS1xVkh4OUJuNnJ3OGRfazA2MHlFRG5CZ1hpdTlacjR1Vg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Pride.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxOMUFHdTBoU1Z1RENyaTYyM0VqNXFnUW5VNWhDS2N4akZpVjlTZ2lnQlhHblU4Wmp3Zld4RU55Vmh1dW14Q3p4Yk9MWmpmUUR3a3N0RmlaTmFSOGNoZGppQllFN052bVJycXVXTS1xVkh4OUJuNnJ3OGRfazA2MHlFRG5CZ1hpdTlacjR1Vg?oc=5)
 
 ---
 
@@ -522,16 +532,6 @@ Source: [WBAL-TV](https://news.google.com/rss/articles/CBMihwFBVV95cUxQWWIxLUxsR
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Facebook](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdnlzMWFnaWNXMFhJa1BmWDgzM3RXZ1J4MlBmdVdqZHl2dXl3c05xMHRaMkdEM0hTOFdHMGNlYW9TNUtwYV83ci15Y0dOSzgwUHlNT1hPMlJOa3lVZ2ZQYkVYVFItRzZta1hjazZJRTVTRktKWGFFWm5lV1FvaU81eHpTd29mVnhxNmhjdEdsOVVUdFpCV3NNc3hfSHVoN2c1TXNFZ2QyT2dMTmhQcThWMzYwbkpVRVBxN0JXVDhSUmNEY1JyaHp2a2lsTVNUa3JpV0NaSQ?oc=5)
-
----
-
-### [Review Finds No Definitive CBT Response Markers for Childhood Anxiety](https://news.google.com/rss/articles/CBMimgFBVV95cUxQV05NVmJ4MVJDWE1WZGZLOHlnMzBvMTdGSWVDMWpMWllHalZEa3hVVERzNjNiNFQta3RmLWhSVlluYVViX3JZeGtnc0p4THB2ZU1ENjhDQmFncFM3b3dTZjBMRUl0V0hvV2lRSDk0clNnZFlST2QtUk1Wa085dDBuWG91UTZ0b19hdHdMLXp1NG5UOUFHZ1ZkQS1n?oc=5)
-
-2026-12-12 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxQV05NVmJ4MVJDWE1WZGZLOHlnMzBvMTdGSWVDMWpMWllHalZEa3hVVERzNjNiNFQta3RmLWhSVlluYVViX3JZeGtnc0p4THB2ZU1ENjhDQmFncFM3b3dTZjBMRUl0V0hvV2lRSDk0clNnZFlST2QtUk1Wa085dDBuWG91UTZ0b19hdHdMLXp1NG5UOUFHZ1ZkQS1n?oc=5)
 
 ---
 

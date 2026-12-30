@@ -3,9 +3,9 @@ layout: default
 title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 22 articles, 2 related drugs."
+description: "Health news about heart attack (myocardial infarction). 21 articles, 2 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # heart attack (myocardial infarction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>22 news articles</strong> and 2 related drugs.
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>21 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (22)
+## Related News (21)
 
 ### [Diagnostic Dilemma: Lupus Myocarditis Presenting as Non-ST-Segment Elevation Myocardial Infarction](https://news.google.com/rss/articles/CBMi0gFBVV95cUxObW9ReVhCakh5Q3pCN3ktb0JoY3VzczBHZG9JS2ZFTjlQTFpuWGZEVlhjVUxfVWNydFRZTlhQckxJUHNLaTJkR0NxUUM2Nnd5ZkpQVzdwM19adUIwVnV4NlZjTlN4eWxrdlp6WHpndHlEUHpwZFhfVm8zeDVkSnhNUWRnbGlveG9tRS1zYnVwX2twM1pKU2RjemNSQ1dQS3psWHFzRm1Ca0xBcUtWVG5VLVFwWUhQRDRRbEdJdHRrR2J6NDFlZXk4SC1uQVpzOXhZTEE?oc=5)
 
@@ -198,14 +198,6 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMHFpTU
 2026-12-03
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMingJBVV95cUxQUnRkcDVtSUlfdTdzTkNYQkJ1Tmxoa1Q1Y1lrNndKbG5qWjhvbEpNWGxXdnpTV1FtVEQ1dGtJcUdoMTZnd0NPUEU5bnJvN3EtenJMS280Sm5mNGxBRnlDWGtnbkk4bUdoWHZ3VTFLTlp0SUJ4em5pRjRTMHAwbzJPX185Zm40YkI1TDJocENKS2tKQ2lLT3d4S2ZBRm0xOWlPTGtHdmdBeG0yNmkwOWdLVlJEVFlySkU4bUFDX2tuOEVWUjFoeVozOTdWbWFWOWx6cHVId2pxX0YzMnFXX3RrWWFOdG9RR21Lc1RYVVpTdGltV2pKMl9DdVI3Nm9ZTG9yazU1QXFxU1pXbmlWU0dBTjB5VlNBZVFkTjJIb2tR?oc=5)
-
----
-
-### [Mum-of-four reveals warning sign before major heart attack](https://news.google.com/rss/articles/CBMi_gFBVV95cUxONmpEaWNGWVhPMW40N1hvelk5MUhYcWswUGdWbERUNGxnYjBPWTlYMkROM3hqNTZvSUQ0T01NMEpwR0s0Y3p5SXlmNklmQkdCckpLc3lxZHRQdnZwRUNXdl9seEpqVUZPcWlNcWpVaTBRTU9sWF9EczJOUTE4enhpMUpSTXM4aE5hQzN2OFQyNmJrRDNPVkZUazFFOEF6YVlOYmNHdGY4QlVVOXpzVWNQQWFxUGI3UFVhZ3cwMUpfNy1wenU3UDhneWg5b1NqSGdEdmRTYWZtMDdKR295THllb3hPX3RZMEpwcm9qcExEQ2lSX3UyOFphSVFLM19lQQ?oc=5)
-
-2026-11-30
-
-Source: [PerthNow](https://news.google.com/rss/articles/CBMi_gFBVV95cUxONmpEaWNGWVhPMW40N1hvelk5MUhYcWswUGdWbERUNGxnYjBPWTlYMkROM3hqNTZvSUQ0T01NMEpwR0s0Y3p5SXlmNklmQkdCckpLc3lxZHRQdnZwRUNXdl9seEpqVUZPcWlNcWpVaTBRTU9sWF9EczJOUTE4enhpMUpSTXM4aE5hQzN2OFQyNmJrRDNPVkZUazFFOEF6YVlOYmNHdGY4QlVVOXpzVWNQQWFxUGI3UFVhZ3cwMUpfNy1wenU3UDhneWg5b1NqSGdEdmRTYWZtMDdKR295THllb3hPX3RZMEpwcm9qcExEQ2lSX3UyOFphSVFLM19lQQ?oc=5)
 
 ---
 

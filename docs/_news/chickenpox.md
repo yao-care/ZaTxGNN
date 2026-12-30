@@ -3,9 +3,9 @@ layout: default
 title: "chickenpox News"
 parent: Health News
 nav_exclude: true
-description: "Health news about chickenpox. 42 articles, 2 related drugs."
+description: "Health news about chickenpox. 43 articles, 2 related drugs."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # chickenpox News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about chickenpox?">
-<strong>chickenpox</strong> currently has <strong>42 news articles</strong> and 2 related drugs.
+<strong>chickenpox</strong> currently has <strong>43 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ This page brings together the latest health news about “chickenpox” and list
 </ul>
 </div>
 
-## Related News (42)
+## Related News (43)
+
+### ["Half of Children Aged 1–4 Have No Chickenpox Antibodies"... After COVID-19, Immunity Gap Shifts to Ages 5–9](https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ0xYSkhZRi1qeU11NXc1LU9WdG0tVWN4d0RtVVp2anBieFlzMWhGZVZ5bU5jeXQzUl9TRjdZMkdpMUlINk9aOU1FXzdaVTdGR2dLbElBdjFJaS1nOFFrbDNtSlhpSi1nUFRlcHJFLWt4WVdiRHl3UF83UUN6X1QzQQ?oc=5)
+
+2026-12-30
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ0xYSkhZRi1qeU11NXc1LU9WdG0tVWN4d0RtVVp2anBieFlzMWhGZVZ5bU5jeXQzUl9TRjdZMkdpMUlINk9aOU1FXzdaVTdGR2dLbElBdjFJaS1nOFFrbDNtSlhpSi1nUFRlcHJFLWt4WVdiRHl3UF83UUN6X1QzQQ?oc=5)
+
+---
 
 ### [The death of a 6-year-old girl from chickenpox in Sharya has become a topic of federal airwaves](https://news.google.com/rss/articles/CBMirwFBVV95cUxPVHhYTHpRQVQxRkQ4ZXNhMnVmb3FLV2JWTmlFUHQtSjVEOHdWMWZvakZhcEFYTWtUQmtWVWdCOTBOdlhWWnFHWkVGTW92cjBkT01Mck5EOTdDUGFsbGx0RDkycGVMY0hVek5ZMzJSTV9ZXzNEa1pkeEhZZllaNENIYjNPQ1dJa2EyR3ZoaFAtUWVrOXBKSllsR3dfTE5rRFRiVm83LVZpblE1SU9HX2Uw?oc=5)
 
@@ -101,6 +109,14 @@ Source: [CiberCuba](https://news.google.com/rss/articles/CBMivgFBVV95cUxOMWNXZWF
 2026-12-23
 
 Source: [ABC7 WWSB](https://news.google.com/rss/articles/CBMiugFBVV95cUxNQnpwNG5BajJtUGIzcDdSc3lyMVRLNFV5dWRSb3MtaEVhYWlCeVNhN0hrR2FZNXQ4OW84N3IxYzJWVldXNnFJTFVjcDNFb0RnWFBtLXMtd1YyUzRicUxKcVpaWXY0SjlQLWlLOFRwYkVFb2VkckQ4cU4yZWVBOFlkVS1NcEVUTlFRQ09hUjVaMEV0Zjd2MVI4cnpkSFdEMzJYN3JCN3pxM2x0RVJ5MVVjN3lXSmZwNmlhVHfSAc4BQVVfeXFMTUNXc3J4UElKNjNEc3NhVWJCODk5UV9BanFNVEhmOGlBQ0lyLWtmMGZyVEhhNFg5NEJwbk5idHB4MjhUUDMzMUJQRzE3TGY3X0ZWNEdVSklrRDVjT29rQzZRbnhFdVVTS3BWZnVmWFpXbmZ6Ul92Uk9haGc3V01ZSExiNGU0TTJOdVpjbFlvNW1Idlp0c2JwblQwRXFwZGZldUt1eWJaenJielN6QmZwQXVZZ1NZZVJQU0RwUGkzQ0VZdFBvNTB2cjJJRzdFY2c?oc=5)
+
+---
+
+### [Chickenpox cases rise as state tries to remove vaccine requirement](https://news.google.com/rss/articles/CBMic0FVX3lxTE5YVWtsZ00xc1BaTG4tbERveHB2eG9pVUx4STBRaXo1RU9rcTVzSXdMWTk1ZUloSW1Lclo0MXRuYU5sdTk0WHUzc0ExbXZKVEZkbC02czNoZ2RpX3ZYdDNxM2NSLXY1ODlWcW42LW1lYWhZb2c?oc=5)
+
+2026-12-23
+
+Source: [JaxToday](https://news.google.com/rss/articles/CBMic0FVX3lxTE5YVWtsZ00xc1BaTG4tbERveHB2eG9pVUx4STBRaXo1RU9rcTVzSXdMWTk1ZUloSW1Lclo0MXRuYU5sdTk0WHUzc0ExbXZKVEZkbC02czNoZ2RpX3ZYdDNxM2NSLXY1ODlWcW42LW1lYWhZb2c?oc=5)
 
 ---
 
@@ -365,14 +381,6 @@ Source: [WHNT.com](https://news.google.com/rss/articles/CBMivwFBVV95cUxQb0NQYm9E
 2026-12-01
 
 Source: [Athens The News Courier](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOEZvNG5zR2tVSkw1R3I0M3hLTG5KN1BJdXdyamxvNmhrWk1YR2V2U0hRaXdkYms5NG53NmlWS0pPZXF4Y3NsQy02Y1JJaG5hSXdPOV9EM2RKbkhEcGpIN3ZRbTBGdkY0NkdBYWhOX3ROaGQ1RXpvYXNjaUJqUWJoSFkzUTR5RXBXRFVaR3R5YVZSSmtOX1BNNVNpV1ctMzJSVXFmcHJUWWZ3QQ?oc=5)
-
----
-
-### [Chickenpox in adults: A few blisters can quickly become life-threatening.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYUhIRldJMHJxaG1EMjl4ZEp0bEYzSmdsd1NPTnhjbzU0eUtmdmZmVHozRjRLV1hURm1hTG5EMVh6Qk10SGZrVTNWS2VQT2JUdzI2cXpLaWRURlU3U0tJR1BSaDViYmNfanU5VkM1NDhqMTlsQXFWcFdKV1RQOHlGNHNzSHFyeERwb1ZPYVd1TVdpWjd5ZGRiWWNLdGM?oc=5)
-
-2026-11-30
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYUhIRldJMHJxaG1EMjl4ZEp0bEYzSmdsd1NPTnhjbzU0eUtmdmZmVHozRjRLV1hURm1hTG5EMVh6Qk10SGZrVTNWS2VQT2JUdzI2cXpLaWRURlU3U0tJR1BSaDViYmNfanU5VkM1NDhqMTlsQXFWcFdKV1RQOHlGNHNzSHFyeERwb1ZPYVd1TVdpWjd5ZGRiWWNLdGM?oc=5)
 
 ---
 

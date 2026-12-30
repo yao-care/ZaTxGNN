@@ -3,9 +3,9 @@ layout: default
 title: "vitamin D deficiency (obsolete vitamin d deficiency) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about vitamin D deficiency (obsolete vitamin d deficiency). 4 articles, 1 related drugs."
+description: "Health news about vitamin D deficiency (obsolete vitamin d deficiency). 6 articles, 1 related drugs."
 permalink: /news/obsolete-vitamin-d-deficiency/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-30
 ---
 
 # vitamin D deficiency (obsolete vitamin d deficiency) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="What news is there about vitamin D deficiency (obsolete vitamin d deficiency)?">
-<strong>vitamin D deficiency (obsolete vitamin d deficiency)</strong> currently has <strong>4 news articles</strong> and 1 related drugs.
+<strong>vitamin D deficiency (obsolete vitamin d deficiency)</strong> currently has <strong>6 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “vitamin D deficiency�
 </ul>
 </div>
 
-## Related News (4)
+## Related News (6)
+
+### [Physician calls for integrated approach to vitamin D deficiency and oral health | Gulf Times - Gulf Times](https://news.google.com/rss/articles/CBMixgFBVV95cUxOdDdSa281eDJnVUFKQk9MXzNjTnEycmdiRFpYdk92LW5BMHNkOE9sY25BcE5ScXB3LWt2bFhUaDNFcXBVbE9PSWlINXRqeEdLVTh1Tk5LNXc5SEFuVmZWN3FHcmVQaUpRZ3hndXh4LTdDd1ZTaUdiQlF1RWtGTFN3YUdTV2daMVV3X3F0UnBWSjR1UjFBVDhWLXIwMTZwLUI3c004bm56Y2Fvd1B0cVQ0cC1FZExHWjlMNnY2WS1LQURKeUxha2fSAcsBQVVfeXFMTXdqbzZ2b25RdjNoUk1EdWdYSXJDZXVpcDUzTGQ5My1hUUZOSVFFZ0N0UlBESGRNcVNrcG5PdUd3MTVCLV9RMm9Mc1A4Q0Vzd0s1aTFPRlUwSXdGRWRPNEY4OWhWUkdGR3VMQ3p3MG5yMGVxcHNTVXFGUzVEN2RtaklBLVRRbU5hWkFhR0dGYm8tbW5XdHk4NkhzRlpXSmMyR0ZITThzYVBLQlRoNlY4b1FjcjdaOHlndVp0d3A5UzAxS2Z5dnZWM2w4MWM?oc=5)
+
+2026-12-29
+
+Source: [Gulf Times](https://news.google.com/rss/articles/CBMixgFBVV95cUxOdDdSa281eDJnVUFKQk9MXzNjTnEycmdiRFpYdk92LW5BMHNkOE9sY25BcE5ScXB3LWt2bFhUaDNFcXBVbE9PSWlINXRqeEdLVTh1Tk5LNXc5SEFuVmZWN3FHcmVQaUpRZ3hndXh4LTdDd1ZTaUdiQlF1RWtGTFN3YUdTV2daMVV3X3F0UnBWSjR1UjFBVDhWLXIwMTZwLUI3c004bm56Y2Fvd1B0cVQ0cC1FZExHWjlMNnY2WS1LQURKeUxha2fSAcsBQVVfeXFMTXdqbzZ2b25RdjNoUk1EdWdYSXJDZXVpcDUzTGQ5My1hUUZOSVFFZ0N0UlBESGRNcVNrcG5PdUd3MTVCLV9RMm9Mc1A4Q0Vzd0s1aTFPRlUwSXdGRWRPNEY4OWhWUkdGR3VMQ3p3MG5yMGVxcHNTVXFGUzVEN2RtaklBLVRRbU5hWkFhR0dGYm8tbW5XdHk4NkhzRlpXSmMyR0ZITThzYVBLQlRoNlY4b1FjcjdaOHlndVp0d3A5UzAxS2Z5dnZWM2w4MWM?oc=5)
+
+---
+
+### [Correcting vitamin D deficiency could reduce cancer deaths by 13%, study finds - Pharmacy Business](https://news.google.com/rss/articles/CBMibkFVX3lxTE9LQUVGNllibXdMS3V3QUlVMmRzdGxzcXBtUFJhVmI0QmtWeENoUUZWR3JrbVRyT0w4WFBDRk9IalZ3a29oZ3hDM1NKWGZEUDJnQVB3aDU5QnlZSk5QcFlFdkVhWkFGOHJPU1VnYzdn?oc=5)
+
+2026-12-29
+
+Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMibkFVX3lxTE9LQUVGNllibXdMS3V3QUlVMmRzdGxzcXBtUFJhVmI0QmtWeENoUUZWR3JrbVRyT0w4WFBDRk9IalZ3a29oZ3hDM1NKWGZEUDJnQVB3aDU5QnlZSk5QcFlFdkVhWkFGOHJPU1VnYzdn?oc=5)
+
+---
 
 ### [Are urban kids missing the ‘sunshine vitamin’? Paediatrician reveals everything about vitamin D deficiency | Health - Hindustan Times](https://news.google.com/rss/articles/CBMi0wFBVV95cUxON25RaXhxNkk1Njk0Rl9PdGV2WUZKWkIxVm9RU1cwN0tndUQwY3RESG1ZMjZfVkRjV3RkcnRHVjExQ0hhTjBmX0hIeEY5MnJsdUtQNFpXa1FQTFZ0dUxGSnhFLWZPQmkteHNJcDZiNGdLakJ3dWtEMFFfcU5OR0VjR1BKZFN3VW5wdThWcmJNS2tmWjJMYUYtdXpPMnB1RlBMTC1JV2hZbFRSY1IzUkpzV2xtYjdsU3NITWszVUhwQmZzMVQtMmpQNldia0JaYUxaX2hz0gHYAUFVX3lxTE9SV0RiMnJqV3VocVBHMXdtLUJrSlNHTm11Y3hjY2NXTUlmZ3hIUUsyckxUUVMtRkdZNDluVEZTNVdGaU42aExyS1hjVVhIaEFUVGZJY0ptczQxeFdrdkwyUU9KQ0lfSWNGSi1QYWREYThkY2VUdTN3NlVmME41WVJZMXlmRFBhLWd1TEljaGNlRGtLLW1fNGdhV3BNb1oyV3RkMlRvRDMwbTU4T256VjJsMmVXUWg1UDIxTW9TQkhCVXJSNm1DanV3ZkZvMHJreG9PZmFmOGVHcA?oc=5)
 

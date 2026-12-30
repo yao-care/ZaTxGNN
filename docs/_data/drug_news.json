@@ -25,12 +25,12 @@
     {
       "url": "/news/chickenpox/",
       "title": "chickenpox News",
-      "count": 42
+      "count": 43
     },
     {
       "url": "/news/common-wart/",
-      "title": "wart (common wart) News",
-      "count": 29
+      "title": "warts (common wart) News",
+      "count": 30
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -191,12 +191,12 @@
     {
       "url": "/news/amylmetacresol/",
       "title": "Amylmetacresol News",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/uveitis/",
       "title": "uveitis News",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -208,12 +208,12 @@
     {
       "url": "/news/apixaban/",
       "title": "Apixaban News",
-      "count": 45
+      "count": 44
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 45
+      "count": 44
     }
   ],
   "/drugs/aripiprazole/": [
@@ -286,7 +286,7 @@
     {
       "url": "/news/myocardial-infarction/",
       "title": "heart attack (myocardial infarction) News",
-      "count": 22
+      "count": 21
     },
     {
       "url": "/news/pulmonary-hypertension-owing-to-lung-disease-andor-hypoxia/",
@@ -310,12 +310,12 @@
     {
       "url": "/news/atropine/",
       "title": "Atropine News",
-      "count": 46
+      "count": 45
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 45
+      "count": 44
     }
   ],
   "/drugs/azathioprine/": [
@@ -507,12 +507,12 @@
     {
       "url": "/news/neuralgia/",
       "title": "nerve pain (neuralgia) News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
       "title": "cluster headache (trigeminal autonomic cephalalgia) News",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/vein-disease/",
@@ -575,7 +575,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 45
+      "count": 44
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -608,7 +608,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -730,7 +730,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 45
+      "count": 44
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -859,7 +859,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -875,13 +875,13 @@
       "count": 50
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "url": "/news/anxiety-disorder/",
+      "title": "anxiety (anxiety disorder) News",
       "count": 50
     },
     {
-      "url": "/news/anxiety-disorder/",
-      "title": "anxiety (anxiety disorder) News",
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
       "count": 50
     },
     {
@@ -926,7 +926,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 45
+      "count": 44
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -975,12 +975,12 @@
     {
       "url": "/news/codeine/",
       "title": "Codeine News",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
       "title": "cluster headache (trigeminal autonomic cephalalgia) News",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/colchicine/": [
@@ -1006,7 +1006,7 @@
     {
       "url": "/news/cyclizine/",
       "title": "Cyclizine News",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/cold-urticaria/",
@@ -1016,7 +1016,7 @@
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
       "title": "cluster headache (trigeminal autonomic cephalalgia) News",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/cycloserine/": [
@@ -1113,41 +1113,29 @@
     {
       "url": "/news/dexmedetomidine/",
       "title": "Dexmedetomidine News",
-      "count": 48
+      "count": 47
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 45
+      "count": 44
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
       "title": "cluster headache (trigeminal autonomic cephalalgia) News",
-      "count": 4
-    }
-  ],
-  "/drugs/dexpanthenol/": [
-    {
-      "url": "/news/dexpanthenol/",
-      "title": "Dexpanthenol News",
-      "count": 1
-    },
-    {
-      "url": "/news/anorectal-stricture/",
-      "title": "anal stenosis (anorectal stricture) News",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/dextromethorphan/": [
     {
       "url": "/news/dextromethorphan/",
       "title": "Dextromethorphan News",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
       "title": "cluster headache (trigeminal autonomic cephalalgia) News",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/cervical-disc-degenerative-disorder/",
@@ -1227,7 +1215,7 @@
     {
       "url": "/news/dihydrocodeine/",
       "title": "Dihydrocodeine News",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/cold-urticaria/",
@@ -1237,7 +1225,7 @@
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
       "title": "cluster headache (trigeminal autonomic cephalalgia) News",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/cervical-disc-degenerative-disorder/",
@@ -1277,7 +1265,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "oncology (cancer) News",
+      "title": "tumor (cancer) News",
       "count": 50
     },
     {
@@ -1400,7 +1388,7 @@
     {
       "url": "/news/depression/",
       "title": "depression News",
-      "count": 36
+      "count": 37
     },
     {
       "url": "/news/agoraphobia/",
@@ -1507,12 +1495,12 @@
     {
       "url": "/news/ephedrine/",
       "title": "Ephedrine News",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
       "title": "cluster headache (trigeminal autonomic cephalalgia) News",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/ergocalciferol/": [
@@ -1541,7 +1529,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 45
+      "count": 44
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1551,7 +1539,7 @@
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
       "title": "cluster headache (trigeminal autonomic cephalalgia) News",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/famciclovir/": [
@@ -1563,7 +1551,7 @@
     {
       "url": "/news/chickenpox/",
       "title": "chickenpox News",
-      "count": 42
+      "count": 43
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -1837,7 +1825,7 @@
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
       "title": "cluster headache (trigeminal autonomic cephalalgia) News",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/ipratropium/": [
@@ -1873,12 +1861,12 @@
     {
       "url": "/news/iron/",
       "title": "Iron News",
-      "count": 32
+      "count": 34
     },
     {
       "url": "/news/vitamin-deficiency-disorder/",
       "title": "vitamin deficiency (vitamin deficiency disorder) News",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/isoniazid/": [
@@ -1965,12 +1953,12 @@
     {
       "url": "/news/l-lysine/",
       "title": "L-Lysine News",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/obsolete-vitamin-d-deficiency/",
       "title": "vitamin D deficiency (obsolete vitamin d deficiency) News",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/l-phenylalanine/": [
@@ -2091,12 +2079,12 @@
     {
       "url": "/news/lamotrigine/",
       "title": "Lamotrigine News",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/trigeminal-neuralgia/",
       "title": "suicide disease (trigeminal neuralgia) News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/epilepsy/",
@@ -2126,18 +2114,6 @@
       "url": "/news/monoclonal-gammopathy/",
       "title": "MGUS (monoclonal gammopathy) News",
       "count": 2
-    }
-  ],
-  "/drugs/levothyroxine/": [
-    {
-      "url": "/news/levothyroxine/",
-      "title": "Levothyroxine News",
-      "count": 1
-    },
-    {
-      "url": "/news/bilateral-renal-agenesis/",
-      "title": "bilateral renal agenesis News",
-      "count": 1
     }
   ],
   "/drugs/lidocaine/": [
@@ -2265,7 +2241,7 @@
     {
       "url": "/news/myocardial-infarction/",
       "title": "heart attack (myocardial infarction) News",
-      "count": 22
+      "count": 21
     },
     {
       "url": "/news/trichotillomania/",
@@ -2354,7 +2330,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "migraine (migraine disorder) News",
-      "count": 45
+      "count": 44
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -2483,12 +2459,12 @@
     {
       "url": "/news/norfloxacin/",
       "title": "Norfloxacin News",
-      "count": 19
+      "count": 21
     },
     {
       "url": "/news/typhoid-fever/",
-      "title": "enteric fever (typhoid fever) News",
-      "count": 17
+      "title": "typhoid (typhoid fever) News",
+      "count": 19
     },
     {
       "url": "/news/monoclonal-gammopathy/",
@@ -2570,12 +2546,12 @@
     {
       "url": "/news/phenobarbital/",
       "title": "Phenobarbital News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/trigeminal-neuralgia/",
       "title": "suicide disease (trigeminal neuralgia) News",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/phenol/": [
@@ -2618,12 +2594,12 @@
     {
       "url": "/news/phenylephrine/",
       "title": "Phenylephrine News",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
       "title": "cluster headache (trigeminal autonomic cephalalgia) News",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/phenylpropanolamine/": [
@@ -2657,12 +2633,12 @@
     {
       "url": "/news/phenytoin/",
       "title": "Phenytoin News",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/trigeminal-neuralgia/",
       "title": "suicide disease (trigeminal neuralgia) News",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/pioglitazone/": [
@@ -2996,18 +2972,13 @@
       "url": "/news/pharyngitis/",
       "title": "sore throat (pharyngitis) News",
       "count": 11
-    },
-    {
-      "url": "/news/anorectal-stricture/",
-      "title": "anal stenosis (anorectal stricture) News",
-      "count": 1
     }
   ],
   "/drugs/salicylamide/": [
     {
       "url": "/news/salicylamide/",
       "title": "Salicylamide News",
-      "count": 40
+      "count": 39
     },
     {
       "url": "/news/lung-disease/",
@@ -3022,7 +2993,7 @@
     {
       "url": "/news/trigeminal-autonomic-cephalalgia/",
       "title": "cluster headache (trigeminal autonomic cephalalgia) News",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/selenium/": [
@@ -3346,7 +3317,7 @@
     {
       "url": "/news/vascular-disease/",
       "title": "vascular disease News",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
@@ -3519,12 +3490,12 @@
     {
       "url": "/news/vancomycin/",
       "title": "Vancomycin News",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/typhoid-fever/",
-      "title": "enteric fever (typhoid fever) News",
-      "count": 17
+      "title": "typhoid (typhoid fever) News",
+      "count": 19
     },
     {
       "url": "/news/salmonellosis/",
