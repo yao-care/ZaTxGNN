@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Duloxetine with the latest h
 <li>paranoid personality disorder</li>
 <li>histrionic personality disorder (disease)</li>
 <li>schizotypal personality disorder</li>
-<li class="indication-matched">schizoid personality disorder<span class="indication-tag">📰 schizoid</span></li>
+<li>schizoid personality disorder</li>
 <li>Ohdo syndrome and variants</li>
 <li>ligneous conjunctivitis</li>
 <li>blepharophimosis - intellectual disability syndrome, Ohdo type</li>
@@ -81,6 +81,16 @@ Source: [inkl](https://news.google.com/rss/articles/CBMixwFBVV95cUxQbEZ1NjB6NlFG
 <span class="news-basis">Link: “depression” → original (approved) indication; “anxiety” → original (approved) indication</span>
 
 Source: [Pride.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxOMUFHdTBoU1Z1RENyaTYyM0VqNXFnUW5VNWhDS2N4akZpVjlTZ2lnQlhHblU4Wmp3Zld4RU55Vmh1dW14Q3p4Yk9MWmpmUUR3a3N0RmlaTmFSOGNoZGppQllFN052bVJycXVXTS1xVkh4OUJuNnJ3OGRfazA2MHlFRG5CZ1hpdTlacjR1Vg?oc=5)
+
+---
+
+### [Agoraphobia: Learning to leave the house by drumming to my own beat](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WRzBYUmZ1U2pzYUc3UFI5Y25CVENfcDZUUWVYTFhrWnBmb0p0eDJ5OG1TVTA2bXRjN0tmcmpZa3dkVUFPa3FUeVZ5ZTAtN0EtXzZVRmg3TlRNX00?oc=5)
+
+2026-12-28 <span class="news-indication-tag">agoraphobia</span>
+
+<span class="news-basis">Link: “agoraphobia” → predicted indication “agoraphobia” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WRzBYUmZ1U2pzYUc3UFI5Y25CVENfcDZUUWVYTFhrWnBmb0p0eDJ5OG1TVTA2bXRjN0tmcmpZa3dkVUFPa3FUeVZ5ZTAtN0EtXzZVRmg3TlRNX00?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [News9live](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQak5QNVV
 <span class="news-basis">Link: “depression” → original (approved) indication</span>
 
 Source: [Судово-юридична газета](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVk1DcjNWa1psTnNhbGpXVnRDSkE1TjJROEcxME1zTldrNjI1eXlQZUxPOHhpRkRaYUhYSEtZLU1pTldfTTM5MlNQXzBCYTJhc1Q4WldVX090d2Ixa0pWVWVDd1JpUVJiM2xOYjdVbE00RXRMd2Q5QVlmc2oxNzVZZjhnMzl0aUV5TG1ySml1XzdzMVZMRjd0aFlXUThKSUcyUXFlSXN5TWtMRFFuazV5V2ZLTUdpdGRLa0dxWE5pT0ZWRFhlQWlEX183TlpBUWhTUm1WRWxLcHpRTzI2cHljQ1M1TllSQQ?oc=5)
-
----
-
-### [Schizoid (1980)](https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRjhCdTFTOHhUN1hFVkZ6Wk9aODR4UkxRNU1aMHY2ZEF6b29faEJUVGxCZWpFQjA2UWFFdlVvaVdCTzdvVG9CczBRSHVNb3A5U3JxMjAtcmpvZkl1UnNNZFpmS3JWTE5EdnZwMU1R?oc=5)
-
-2026-12-21 <span class="news-indication-tag">schizoid</span>
-
-<span class="news-basis">Link: “schizoid” → predicted indication “schizoid personality disorder” (L5)</span>
-
-Source: [IMDb](https://news.google.com/rss/articles/CBMibkFVX3lxTE4tRjhCdTFTOHhUN1hFVkZ6Wk9aODR4UkxRNU1aMHY2ZEF6b29faEJUVGxCZWpFQjA2UWFFdlVvaVdCTzdvVG9CczBRSHVNb3A5U3JxMjAtcmpvZkl1UnNNZFpmS3JWTE5EdnZwMU1R?oc=5)
 
 ---
 

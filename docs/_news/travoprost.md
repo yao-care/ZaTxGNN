@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 
 ## Related News (50)
 
+### [Jewelers Mutual Invests $10M in SCAD Bench Jeweler Training](https://news.google.com/rss/articles/CBMipAFBVV95cUxPR1JzenExdm1qblppX3JiNkJxQlZFQVd2TGJ4UTFHZFcwMl9LMEoxVmhRYmhiSzhUbWpYWGdKdUt2NTRGNkd0bkZJWHFjLXJLeXN4LUs1d3o0dWFGME0tQjJwenBLTWpOZjVCd1VGY0p5ZHgwV2ZOTVlHQ1RYSDFxSUtQMW5DaExmWkJZRldqcTI0bDJjNm9GWjUyM1dPRC10cWZKaQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [Hoodline](https://news.google.com/rss/articles/CBMipAFBVV95cUxPR1JzenExdm1qblppX3JiNkJxQlZFQVd2TGJ4UTFHZFcwMl9LMEoxVmhRYmhiSzhUbWpYWGdKdUt2NTRGNkd0bkZJWHFjLXJLeXN4LUs1d3o0dWFGME0tQjJwenBLTWpOZjVCd1VGY0p5ZHgwV2ZOTVlHQ1RYSDFxSUtQMW5DaExmWkJZRldqcTI0bDJjNm9GWjUyM1dPRC10cWZKaQ?oc=5)
+
+---
+
+### [SCAD, Atlanta History Center highlights Georgia’s past through fashion](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ1pnYTRKdTNfYWtUMEtEeWdCRUdMSkg4V1RuVjgtTmRHTFBtXzlGODBsMlRlMFVGdzN4RHd2WmpuTi1HSG1qcWttTjM1S3BkaWhhdklVVXdTSXBid1dObGY5UzBfcjlIWjBqOXQ2QTBCbFptMjNjaEFBQS04QWxzXzZHNWNOTEpNUzItQ21GLUpMNVctakp4MGZsWGh1ZUZjNHd4UDZVQkxCY21nT3ItT2lXRHkxX212cFUzdEZnMV91cjRSam5ya2c4ZWc3bGJXWThr0gHnAUFVX3lxTE11bnkyaTRuMWlwNlFBeVl1bmNDUFlON0hmVnplN1poQVNKTE9qVmpqSUlCSWNBR1hVVE9sTDhWSjl4SzAtTm9zcXV4TWVqbUItQ3NNUzdOZktvbzNNMHhobThxVEd3N3hleWdBSjdLSGlMdjVNeHlkTXFlTHI4V3FaWkxQekZ1LWFBZmlZSm1ZRHVpeGRjQzVPRFFUVG92VnlnR192U3lxLUE1YWJiS3BmZXNJTnRGR0Z0Y3ZiWG5sLVlPRk1JTnl5eWpvMjRVQmpQUmotRnUtbjk2Y3ZlQ3NsV0lPLTNlZw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">SCAD</span>
+
+<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
+
+Source: [WSB-TV](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ1pnYTRKdTNfYWtUMEtEeWdCRUdMSkg4V1RuVjgtTmRHTFBtXzlGODBsMlRlMFVGdzN4RHd2WmpuTi1HSG1qcWttTjM1S3BkaWhhdklVVXdTSXBid1dObGY5UzBfcjlIWjBqOXQ2QTBCbFptMjNjaEFBQS04QWxzXzZHNWNOTEpNUzItQ21GLUpMNVctakp4MGZsWGh1ZUZjNHd4UDZVQkxCY21nT3ItT2lXRHkxX212cFUzdEZnMV91cjRSam5ya2c4ZWc3bGJXWThr0gHnAUFVX3lxTE11bnkyaTRuMWlwNlFBeVl1bmNDUFlON0hmVnplN1poQVNKTE9qVmpqSUlCSWNBR1hVVE9sTDhWSjl4SzAtTm9zcXV4TWVqbUItQ3NNUzdOZktvbzNNMHhobThxVEd3N3hleWdBSjdLSGlMdjVNeHlkTXFlTHI4V3FaWkxQekZ1LWFBZmlZSm1ZRHVpeGRjQzVPRFFUVG92VnlnR192U3lxLUE1YWJiS3BmZXNJTnRGR0Z0Y3ZiWG5sLVlPRk1JTnl5eWpvMjRVQmpQUmotRnUtbjk2Y3ZlQ3NsV0lPLTNlZw?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMikAFBVV95cUxQV1RUbE5EdG1id1NEMkIwcHpKV2lXaVl1eHVqUXhxbnBsalRvYi1SUkhZUk83WGxhN2IweTlDSVNNUUNma1lwaGhWVHctZ3VtT2lGTzJSUmhCbVlxSFg1cGlWajFpY3BSaWNkcEJTRlZ3LTF6c0JzRnE1QTlqYTY0MFdCZXUxYlVxSGsxMGR3SE0?oc=5)
+
+---
+
 ### [Even With Gloves, Hands and Feet Feel Like Ice... Thought It Was Simple Cold Hands and Feet, but Could It Be Vascular Disease?](https://news.google.com/rss/articles/CBMigAFBVV95cUxNdi1MVzdGclluOEI1X0dySVFxTS1iR3NzZXh3MGNya2xNNjNvNXZPM1RMWTZWNUJKc1V5TkgycERqT0VCaVVLby0wVWtMU1k0TE1EeTJJX0pJZmxUeHVTTG95UWFkUDNFZWkxbjh1S3NJUlUxRkt6OWxqZlpqLUc0NQ?oc=5)
 
 2026-12-30 <span class="news-indication-tag">vascular disease</span>
@@ -521,26 +541,6 @@ Source: [Montclair Local News](https://news.google.com/rss/articles/CBMitgFBVV95
 <span class="news-basis">Link: “spontaneous coronary artery dissection” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFZiSFJIcDBvaFRYT3hNQXV0aFViWUkweHdIWjlheXhFQ1h3bktoMU9KZXIzdEJhc1cySEJQMk92eGdIVXNNcUhyQUVlY19VRlE4eDhOMFBkODNKVXRUTFM1QmR5ai1PVVNnR1BRNzlGUzdhbHczSWJLaTltRm5yRTlUS0RtbFlOREE?oc=5)
-
----
-
-### [NJ Assembly advances Fantasia-backed bill to strengthen screening for pregnancy-related hypertension, endometriosis - WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5)
-
----
-
-### [Alembic Pharma gets USFDA nod for hypertension tablet Riociguat - ET Manufacturing](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck5Fa1dzVlU5aC1wT3ZXRU9GQ3ZuSXhEcFBvWWFPT1huZFhKUkNCRlJ2SUk2NC1GaHItaFloQmZEOGpxdkJMYlVpc0tFYzJkcl81OTRKQjI4V3pZYUhIQkktd3pybDdIQmE5NVQyOTJhUHhaZ2RDdUZrZVZpeDdrbm5DNW9ZMDhDejBtblpsUHJ3Z196VVI5czZTdVA4d0pTNzVGNU1JdjBqY0dKZjV3YU9uV1AwcUZjT1RhZjAtLVVZbmJtZjJaWVVQTDJGemFmSGNoN0dRbnBJc1XSAeABQVVfeXFMT2pZemZveHM5OXNaV1Zub2ZuR1VqRE9yNDVCRHZPSjY0QWdsc2xZd0E3TVMyQURSOFFQaU5zdkFHQWRMWXpqXzVDcFBseFdubk10NHh0S2pWMDRWUExfN09qS3pxaVFtZEdBZUZrWkx0UHY2VGdrTGpZdWUwNWlFTDBnRTdSVDlidEVnUjVBdkZOWGtpYUxGTGtXbzJXb0RCV190ZGkzTFJLS0VRNUhaTDRNUGxLaFFuVTJyOGhVWDlxNjZuTUpGdHg3TG8yUWZWc1ZVS3lOWEpEejdiMUR1OW4?oc=5)
-
-2026-12-19 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [ET Manufacturing](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck5Fa1dzVlU5aC1wT3ZXRU9GQ3ZuSXhEcFBvWWFPT1huZFhKUkNCRlJ2SUk2NC1GaHItaFloQmZEOGpxdkJMYlVpc0tFYzJkcl81OTRKQjI4V3pZYUhIQkktd3pybDdIQmE5NVQyOTJhUHhaZ2RDdUZrZVZpeDdrbm5DNW9ZMDhDejBtblpsUHJ3Z196VVI5czZTdVA4d0pTNzVGNU1JdjBqY0dKZjV3YU9uV1AwcUZjT1RhZjAtLVVZbmJtZjJaWVVQTDJGemFmSGNoN0dRbnBJc1XSAeABQVVfeXFMT2pZemZveHM5OXNaV1Zub2ZuR1VqRE9yNDVCRHZPSjY0QWdsc2xZd0E3TVMyQURSOFFQaU5zdkFHQWRMWXpqXzVDcFBseFdubk10NHh0S2pWMDRWUExfN09qS3pxaVFtZEdBZUZrWkx0UHY2VGdrTGpZdWUwNWlFTDBnRTdSVDlidEVnUjVBdkZOWGtpYUxGTGtXbzJXb0RCV190ZGkzTFJLS0VRNUhaTDRNUGxLaFFuVTJyOGhVWDlxNjZuTUpGdHg3TG8yUWZWc1ZVS3lOWEpEejdiMUR1OW4?oc=5)
 
 ---
 

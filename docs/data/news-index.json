@@ -1,7 +1,1388 @@
 {
-  "generated": "2026-12-30T17:46:45.706345+00:00",
-  "count": 2532,
+  "generated": "2026-12-30T23:44:32.002954+00:00",
+  "count": 2543,
   "news": [
+    {
+      "id": "3ce631547116",
+      "title": "'Surrender? Never': Defiant Cuban dictator mocks Trump, claims US bombed 'pots and pans' - Fox News",
+      "published": "2026-12-30T22:21:33+00:00",
+      "sources": [
+        {
+          "name": "Fox News",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYmNiX2hFYnRMOGNfWGhjV1VwVE9raW5PaTFfM2hwZU1MMnQyamdrYVhrM3Z6TUJodmZqNl83RjluNEEzbmlUM2RCR3ZhZGFwSUtkYTNKdGFDVUZqcDFmbkFrMmY3cklrQkJMTFJKNVpmVXU2RVN2bDJrbEtMRHJhd0VRMEF0SFh4WGN6OU1fcWRJcG9odktER3J3Y3dTVk8zRklPV1EzZUw0QlnSAbABQVVfeXFMTXQ2ck8wbzJwanFSN3NLOGgzUWEyY21HQjlPSUVwaGczUWpldEtzQmlINzhXcEJXcmR5YU9jQlVfMmpxd3NEZWpzbEFiaGd6UVBvX3hLYVRXR0p1U0NWaFJ1SG1UM2Q4OWI0WWZTTlZtb3BCQThSVUV6NUprTWprcDE3d3hFR3pPVGl1eURDaUVYSGd2X01iSl9qaDBLQlRMRXpLU21yTnJOWGQ4aFlXU1M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "fenoterol",
+              "name": "Fenoterol",
+              "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fa615132a04d",
+      "title": "Three Amendments Improved Saline Soil and Cotton in Greenhouse Pots",
+      "published": "2026-12-30T21:57:30+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQlJzX1JNLXVjMi1jb29sY1NlZkFSRkhTRW5CUGdVWXR2RGlkY2NycVNfTWJkMldOVzcwVUVpU01yc1lRaHc1ZE9BRDFER3VDZEdkWU41MXpvYktkZlY2dUNwbG5UZE9EQ3Zjc2hQZGplYVhad0NwQS0xTGttdDVHSEZwb1ZNS25nbmZwTG9jaGlPanU5OHg0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "fenoterol",
+              "name": "Fenoterol",
+              "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4fbfe999423b",
+      "title": "Jewelers Mutual Invests $10M in SCAD Bench Jeweler Training",
+      "published": "2026-12-30T21:54:29+00:00",
+      "sources": [
+        {
+          "name": "Hoodline",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR1JzenExdm1qblppX3JiNkJxQlZFQVd2TGJ4UTFHZFcwMl9LMEoxVmhRYmhiSzhUbWpYWGdKdUt2NTRGNkd0bkZJWHFjLXJLeXN4LUs1d3o0dWFGME0tQjJwenBLTWpOZjVCd1VGY0p5ZHgwV2ZOTVlHQ1RYSDFxSUtQMW5DaExmWkJZRldqcTI0bDJjNm9GWjUyM1dPRC10cWZKaQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b25fa0d58f84",
+      "title": "In rice pots, partial slurry raised ammonia loss without significant yield gain over mineral fertilizer",
+      "published": "2026-12-30T21:21:51+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZHI1Wnd0THdmNGNZVU5SM2JCYWR5eUxMX0hJM0tyNEZiU1NOMVZhaTFVZ1Azb0ZFWmRLdm9zcHE5amxCUW9RS3l4QU45WVMtV21ZUkJITkNDbTRnUHgzYnVLVks1REZBckZqbTY2dXkxN2p6UUpRVXQtWHRfV2xpc1lsMlVFZjNMQWt0bXJOd0lsVlJvX0NYbmtHVm5rVG01Y0UzRGV4bzh3ZzBxb04waldOdThlMWdfaDNJblJCd0hYM2VoeWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "fenoterol",
+              "name": "Fenoterol",
+              "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c84a57651096",
+      "title": "Hair loss specialist provides free wigs to those in need - OC Today",
+      "published": "2026-12-30T21:02:00+00:00",
+      "sources": [
+        {
+          "name": "OC Today-Dispatch",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQM0drUmMyMlVFYzcxNWpkRHRvVWIwNm96V0xSVGRqd1dMS0VxZUdoREFCZjZlcl9fWXlYVDRTY1FrZ3ZsSElwMEtDMFFxZFM1NzBPcFhMSWFaSzI5SHJGUEU5eEIzLWtLSlgyZ2podGQ5Tk9SYWlOaW9WTmhna1lJNFhLRTFsUnFETXJVYnQ4RmNHYzhIQnVzZk5Pby1ZMjhLX2x2U1pOazlfZ05udW1fcDJPZkRPWFE2amxyVE1wR0RDcWNvRFpCcDRCdURzQXFwbjVMa0hVV3oyek53aEctRXM5cw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d7d90c98b102",
+      "title": "‘Too many children are misunderstood’: Petition for ADHD education in schools reaches 30k signatures - The Independent",
+      "published": "2026-12-30T18:57:00+00:00",
+      "sources": [
+        {
+          "name": "The Independent",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVElPR1FqWGhBaUZSRHBmb0FxNUVhZXAyWWRSd0VVeTBlWXltX1NISUFiTmY4TWIxS3JLdTJIbHJsaEgxckJ0eFNSXzFiU0JFdnpac2huOUtYYm9kME84d0o2SVBEeVltLWg2aUVDLXNQN3VwOXRjZHl5ckZ1SmhpOEs1TENKT2JiUGRFN1R1U1B5U2RlbmpiMWFlNEYzM1JiSjdhWTZJS3JERlk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4f2c99812d57",
+      "title": "Russia to move up to $83bn of old pension pots into savings scheme that missed Putin’s target",
+      "published": "2026-12-30T18:20:14+00:00",
+      "sources": [
+        {
+          "name": "IntelliNews",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYk1WYU5FMjJZcUNUSE02WVJxcm1ZVzFXUjRkZFh3VDBndXFRWUFyOElBM3RXVmlzRWdlRDZWUjAxS01oeE1iNHJhZVhOOFNXdDF2UlY4Q3RweGhiUUNoYWRuOTdHVjlPdzFxYmk0QWdiYTJxUllYbVdINzZLRVFiWHQyekVfZEg3VXhNY1lIcW9EeC13WmoyN3BZSkJTeVdhZkN2SEdUMHJubE1rUWd6R3JGX0xWRFp6bmxqdA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "fenoterol",
+              "name": "Fenoterol",
+              "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3efdd941f659",
+      "title": "New Jersey Bill Would Let Drivers With Autism, Tourette's Flag Officers With Blue Envelope",
+      "published": "2026-12-30T17:58:11+00:00",
+      "sources": [
+        {
+          "name": "Hoodline",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORmRwT1JHU3o1U0JaZHV4RlVXNm43Qy0zN1FkM1N2M1hycHRMVWthSkZCWmxxaFBqZ2RMc3o4R2NtcGNQVUNYNzhSNUp2RFM0ZE14WExIMEhlTzIwS1RJamlCMGg1S0ZBTlFYbU1ua1JxNTJzSDRiNW05WjRhbFRPbGNvRlY1SVNodENnSEZHQ2YyQ2lBc2Q0UUhQMnpNcVhDX2FGNy1JVDZfaWw4Ry1rZjZHQm9tTDZ2dnpj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette's",
+          "related_drugs": [
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "fentanyl",
+              "name": "Fentanyl",
+              "url": "/drugs/fentanyl/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "573d9a1f3359",
+      "title": "IMNM,CABA,PFX,TRIN,FFIN,ELUT,HYPD,ZBIO,ALT,BLCO,TSLX,FRST,ENTX,GRNT,BLIN,SSP,PCF,GAIA,GEF-B,SPMC,IRIX,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada",
+      "published": "2026-12-30T03:18:52+00:00",
+      "sources": [
+        {
+          "name": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPY0ZxMVR6WU1vVUd6Z01xdWpEYXZ2N2N6bFhlWHNLNFl4OGxVbG9PZThaY3c3RzkyUEVWVXB2RWNycTNucFRJOUNTUDRPZWlKa1BrSEVaQ1pXczZtOTBkTGJLUHRTNExsRG85Z19zVzlBVUhwX1ZpWFJPTXVMYk5YcXBDRVVIN3kzdXRqTFoyRzQ0YkJUaWtaQU11S21ndFRCZWVTMWJHanNUM1hPVEU2U19oVWl0WHR0S2NfTDhINWFkc0oyNkpsUEREd0dzYUxOWnN1VVFXQ1hCd0MxbDdORg?oc=5"
+        },
+        {
+          "name": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSENjYjB6aWN3dnA4ZFhFcjlqOGEtT25GR3NfQTI4M0FzOEhQTGVMUXNuVkVYdVJuWnZHZk15bHJxWFd0TUtUSXBPcFcyd2RQbTBYdVlMcDJkUHNvc3VrZEZQS1N2ZWloNVF2WEZjZXhqekdPZ1pwaEZxRG0zWU1TQmd5eFF3YWNHQVl6WkcxR2I2T2dRNHRNMHZiRGZ6Qk9aekRhaVRQZlN0Q29PWVF6REdwSEZVaHZmV2xab0lDM0V1ZXFBUXA1bGhMS0pXNlY0dkpOTnFtRVdEcU0?oc=5"
+        },
+        {
+          "name": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbzR4SU1GT0lQRHl5b3ZSRkt2Z3Q5dUtlMUNHcmJSSkpXUTJQTEJHTXpBcGgyQXBzSDdLR3ZlSEcwWFIyaldpSG9oNkhWSmM5UUZuNGJPRTZzdFF5UG95d2VQX2FSNEJtV2hNVVBkMTh3eW5TZEtPUnBQZThCczgzeGVZMUhOZmVEWHFRVWhINHVLRXRVSEJycFA2R0oxeWlFQjg5Z3ZkY2dfQlhYX1N6a21RRkFtR0hQM2trNVlSMEtMRUo0MVItQl9nREl1aUtkdDFSZk9oQTBDenhBcFg2NQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "immune-mediated necrotizing myopathy",
+          "keyword": "IMNM",
+          "related_drugs": [
+            {
+              "slug": "allopurinol",
+              "name": "Allopurinol",
+              "url": "/drugs/allopurinol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fafd83181c9d",
+      "title": "Red Wings' Nate Danielson: Pots first goal of season - CBS Sports",
+      "published": "2026-12-30T15:05:13+00:00",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM1NJRW0yZ3lycXlKc1JGYk9PZ1VQcEdIUkNReWV0YnpDZTRlVlFPRmhpMTRvdVgybFkyREF3NndDWld2S1BVSFZMdjFYY180LUNpOHQ5eEQ5ZFk3REZCMTV6NklERm9pUEVWMDZ3d3g0aTVXU29LRGM5Q1Z5dXJvUWUtTjczOGhseXhtY1NxVExDdzFmNFpfblBIaE50UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "fenoterol",
+              "name": "Fenoterol",
+              "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "62c3285a38dc",
+      "title": "Nate Danielson News: Pots first goal of season",
+      "published": "2026-12-30T15:05:13+00:00",
+      "sources": [
+        {
+          "name": "RotoWire",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeFJrSTIxQzRkTEV0VWtmVGdKdndia2pvUEhXa3ZiOEl3Tm5hcWk5dUZNeHpSblV5QXV4bDRuQU0xR09CeE1LenhZRnllYzBUMmFQSGtMRTFOcDZTWllpcHZTS3RveGdTOFR1STB2ZFVLX19Hb2ZTbXM0eEdvV0NZS3NwVmhNS3ZrNHROY3RhWmpqYjNVaXFEbS1R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "fenoterol",
+              "name": "Fenoterol",
+              "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f46662a67c08",
+      "title": "Zelda Movie Confirmed To Be Two Hours Of Link Breaking Into People’s Homes And Breaking All Their Pots - The Babylon Bee",
+      "published": "2026-12-30T14:56:37+00:00",
+      "sources": [
+        {
+          "name": "The Babylon Bee",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORm5IeFVKWlNMTkJ1WC16Zk5yNXg4Ym9nZDgybEt0dko2V1UwLVp0YXhsMFVFel9COHNHam80TTJWSDkzYTItS2NTeU5PVEJOai1zcHo4QTNCR3h0bUo2Y29UdkV0cXplUXlaQUl5aktXaVpnMS1jZ01KTFV4UjBGdUx0SE5hUnJmbXQyd1pialBKaWxtYVFjSWltOWhxN1hpaXdfWDd6a2U4WU9rZUk5ZFdWS3o2WFRqZXF0ZEEzMkF2cURMZnBHNg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "fenoterol",
+              "name": "Fenoterol",
+              "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2c3b7bded83",
+      "title": "Emmi recycled yoghurt pots: Birte Dorenkamp interview - Grocery Trade News",
+      "published": "2026-12-30T14:01:30+00:00",
+      "sources": [
+        {
+          "name": "Grocery Trade News",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvNWxxeFkyQ0dFZDFtVTNqM2MtZHVOVlUzZzY0Y0J6ZnQzai0xY2ZJdS0wQlhnT0lzS1V5cWFtcmRxU051NkN3Ynl5Z2RHNndUTWU3N1RPVGtLbzhkanhaR2ctQURFZTVNTkF3bUVKWTFVdkZjUXpEalVR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "fenoterol",
+              "name": "Fenoterol",
+              "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d9443d4c113d",
+      "title": "NJ bill aims to help drivers with autism, Tourettes during traffic stops - New Jersey Monitor",
+      "published": "2026-12-30T13:03:23+00:00",
+      "sources": [
+        {
+          "name": "New Jersey Monitor",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGdzFFYTBNUEdJVUxPRGJXVU9rSnRFc2VHd0FXM1NWVzFsTml2NkpRWE15SGV3WFN5dzZ0MTlXYXdfSVZzT09QTG9lTVZNLWRCSTNRdmdMa3lHbnllSE5XLWZGaWZyZlR1OUk1VTkzaUFjRGlfNUQ5Tk1WTmVYZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourettes",
+          "related_drugs": [
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "fentanyl",
+              "name": "Fentanyl",
+              "url": "/drugs/fentanyl/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3010f476392c",
+      "title": "Lizzo opens up about her battle with traction alopecia which led to hair transplant - The Mirror US - News, Sports, Celebrities and Showbiz",
+      "published": "2026-12-30T12:00:00+00:00",
+      "sources": [
+        {
+          "name": "The Mirror US - News, Sports, Celebrities and Showbiz",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTlNuT2R5OGI0YjhMcG1tdXRIUE1YeVlvOFBOVVpBMTBwbk9JUlN3QXJ1c2EzekNGc3B0b293V3JVT2cxbWlkXzA4M3o1WEc2Uk5UMm1URGpab09JZm8yZEpob2hsOUFxS1hjeEx4a056Mm9UZmFielZkSEpWSGd1NE1rcVpmLWJfMmVFOWNkUTJMemY2YWhVVdIBngFBVV95cUxNaU1LY0htWXBNSjNTR1JEdXFIenR1dllFNTFnMzR6VXIxNTJhZE1VVGlIaE8tci1QdnBCSUVIUlRhV2I2MDhSZWUtd1VjclFobW9OZDlSLWVKb0J5bWszSDgzUjlORlkyQ0RWVGEwTmM2U3hIeENQTkh0VkpWeXhzZHhnVzJyV2F0aUhmdDM5c0JOcFdjWUxJQmpwREREdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "43c477aa6350",
+      "title": "Amine-Functionalized Silica with Zinc Sulfate Raised Wheat Grain Zinc in Pots",
+      "published": "2026-12-30T10:57:31+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQmkzYlhySGNHYU9fRTRkVXJJVmRxb0tnM29uNFMwY2RjZTU1bHRoanJVb1llZHF4TEhtTFlFQUhfcUM1bzdZOXRta09aMUNMR2l1VVgwdmMxUHJndkVoT3lDNEtZUEIyYUR3ZlRLQzBjZTFENHdweEk5SFd1ZmE5cVowRXZIYnRUVERUZk50S01qdFpjck5LRmpCU3lFNmlPcXJvUA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "zinc sulfate",
+          "name": "Zinc Sulfate",
+          "slug": "zinc-sulfate",
+          "url": "/drugs/zinc-sulfate/"
+        },
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "fenoterol",
+              "name": "Fenoterol",
+              "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "33fa3c1932f0",
+      "title": "Maple Leafs' Easton Cowan: Pots pair in win - CBS Sports",
+      "published": "2026-12-30T07:56:12+00:00",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSkJQaV9SeHI5eUI1dHd3YzlSUW9nYi1BYklwLV9ISGppTE1sOFJLbkxIQ3l3eDNqb3VQa19iUDB0cjhLbDJjSWt3d1pmS3RNZWVLOUotX1p6X1pnc2ZlZEx6eG8xVDJKcnlsenY2N3BWZUtYbE94M3gtdTdoZ3FVbkp0ZjdwQmhvZ1RWVEVuVzZ4Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "postural orthostatic tachycardia syndrome",
+          "keyword": "POTS",
+          "related_drugs": [
+            {
+              "slug": "fenoterol",
+              "name": "Fenoterol",
+              "url": "/drugs/fenoterol/"
+            },
+            {
+              "slug": "l-tyrosine",
+              "name": "L-Tyrosine",
+              "url": "/drugs/l-tyrosine/"
+            },
+            {
+              "slug": "tyrosine",
+              "name": "Tyrosine",
+              "url": "/drugs/tyrosine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b23dfb5b8788",
+      "title": "SCAD, Atlanta History Center highlights Georgia’s past through fashion",
+      "published": "2026-12-30T04:39:00+00:00",
+      "sources": [
+        {
+          "name": "WSB-TV",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ1pnYTRKdTNfYWtUMEtEeWdCRUdMSkg4V1RuVjgtTmRHTFBtXzlGODBsMlRlMFVGdzN4RHd2WmpuTi1HSG1qcWttTjM1S3BkaWhhdklVVXdTSXBid1dObGY5UzBfcjlIWjBqOXQ2QTBCbFptMjNjaEFBQS04QWxzXzZHNWNOTEpNUzItQ21GLUpMNVctakp4MGZsWGh1ZUZjNHd4UDZVQkxCY21nT3ItT2lXRHkxX212cFUzdEZnMV91cjRSam5ya2c4ZWc3bGJXWThr0gHnAUFVX3lxTE11bnkyaTRuMWlwNlFBeVl1bmNDUFlON0hmVnplN1poQVNKTE9qVmpqSUlCSWNBR1hVVE9sTDhWSjl4SzAtTm9zcXV4TWVqbUItQ3NNUzdOZktvbzNNMHhobThxVEd3N3hleWdBSjdLSGlMdjVNeHlkTXFlTHI4V3FaWkxQekZ1LWFBZmlZSm1ZRHVpeGRjQzVPRFFUVG92VnlnR192U3lxLUE1YWJiS3BmZXNJTnRGR0Z0Y3ZiWG5sLVlPRk1JTnl5eWpvMjRVQmpQUmotRnUtbjk2Y3ZlQ3NsV0lPLTNlZw?oc=5"
+        },
+        {
+          "name": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQV1RUbE5EdG1id1NEMkIwcHpKV2lXaVl1eHVqUXhxbnBsalRvYi1SUkhZUk83WGxhN2IweTlDSVNNUUNma1lwaGhWVHctZ3VtT2lGTzJSUmhCbVlxSFg1cGlWajFpY3BSaWNkcEJTRlZ3LTF6c0JzRnE1QTlqYTY0MFdCZXUxYlVxSGsxMGR3SE0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faa4bb16954c",
+      "title": "Even With Gloves, Hands and Feet Feel Like Ice... Thought It Was Simple Cold Hands and Feet, but Could It Be Vascular Disease?",
+      "published": "2026-12-30T00:16:57+00:00",
+      "sources": [
+        {
+          "name": "스포츠조선",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdi1MVzdGclluOEI1X0dySVFxTS1iR3NzZXh3MGNya2xNNjNvNXZPM1RMWTZWNUJKc1V5TkgycERqT0VCaVVLby0wVWtMU1k0TE1EeTJJX0pJZmxUeHVTTG95UWFkUDNFZWkxbjh1S3NJUlUxRkt6OWxqZlpqLUc0NQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "vascular disease",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5c4cd380ed9a",
+      "title": "What’s Next for Alopecia Areata Care Beyond the Severe Adult Consensus - HCP Live",
+      "published": "2026-12-29T18:32:05+00:00",
+      "sources": [
+        {
+          "name": "HCP Live",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQmd5QzJmdlpucEZqd2RlRzhZTjRSUkU4c3F1Q0dRQlNqRkRtS291MlVQMzMtNUhEa0ZfN3otVzh6X1pFT1d1WUFlVWtURm5jZV9HUk1rWVlLWVFhZDhxcEJxajNYSVZ0SzhrUy1zY1JyaF9icE40TzE0eXVGZVk1X3dVMFBNSXVJQlZvWjI2YkRra0xSWjFCVzlKLWdBalFi?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "alopecia areata",
+          "keyword": "alopecia areata",
+          "related_drugs": [
+            {
+              "slug": "hydrocortisone",
+              "name": "Hydrocortisone",
+              "url": "/drugs/hydrocortisone/"
+            },
+            {
+              "slug": "prednisolone",
+              "name": "Prednisolone",
+              "url": "/drugs/prednisolone/"
+            },
+            {
+              "slug": "prednisone",
+              "name": "Prednisone",
+              "url": "/drugs/prednisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a9c1adb8d0e8",
+      "title": "Alzheimer's Blood Test Accuracy; Autism Paper Retracted; Tourette's Tic Improvement - MedPage Today",
+      "published": "2026-12-29T16:26:06+00:00",
+      "sources": [
+        {
+          "name": "MedPage Today",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DSjN3QUx4dFV2Xzl3QllyMkkxTVRrNFFiaW1URFBKNDZMVDNZcFlic2lheUF1bFphTTJiMVFjTVJMam13cHViZWhKMHVDbnFUem1ieUcyM1o2YUF4aG9IcnBtVXQ2QWJsYXpvY2g3UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette's",
+          "related_drugs": [
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "fentanyl",
+              "name": "Fentanyl",
+              "url": "/drugs/fentanyl/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "475833b0b251",
+      "title": "More and more young people are seeking medical attention for hair loss and baldness.",
+      "published": "2026-12-29T13:22:25+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRk1Wd01ZZEh0YklYWDl1VDhQU3I0VlFWcU1WbUVvZzh4Z25PNVNlQzZRaWRodVNiNms5ekYyNnJKbXEwTEJickdIN2xwenUtcGJyMVhmbkVaVWN4cnFLcVM3cFU3UFFDZW1ydFNMa1R1SHhxSUdjZ2R1andhUk92WVM0akxhUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0a6d09b3caf7",
+      "title": "IMNM,CABA,PFX,FFIN,ELUT,ZBIO,HYPD,AVBC,ALT,BLCO,TSLX,FRST,ENTX,BLIN,GRNT,SSP,PCF,GAIA,SPMC,GEF-B,APCX,IRIX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada",
+      "published": "2026-12-29T04:15:18+00:00",
+      "sources": [
+        {
+          "name": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUFpNa0JMY1E4akpzbzZwQTYzUl91LXV6ZDRCNHNLbFBhRnJlMTE0b2V5VTlFVDlBUGsyZW5FdF9VX21rdjA1UmJfb0N5X0ItOTYyRkdPaE9hbXVjY1RRRnd5R2UxQ25VMS1nQ1B0NG9Eem9fblJGbU5wZ2UzSXY0T09Sa1h3ZlRwWWNsb19Rc29rMEIxMjNMQ1lkN200Rm1oYUhvbWE3Qm5WcG9ZQ0ktQUdJZ3FyNXlUR0dWdkV1a3BwUnY1V1hwRENUaENiQlVmMjVVVTFQRU1kVllQUk11Tw?oc=5"
+        },
+        {
+          "name": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUkJOQVozNHNlRjVtRkJfVnJ3bTFfa0NpMTc0LWtQb3N3cG5BZ0RIeEd2RHBLSzZqVXRvbi1VYkpjQnBnSEdsb1VGYUtYUHZodEpWX2FWTS1oTl9mdkxPdUJ5cF9OYllNX1pRaVVKLWVwam1zektEOWthRWdqQ1ZIUTIyM2VYMWRPQzZ3djBycTBtUHk5Z1ZwUm1adVRvWFNBbktnZEZjMzQ2Nk9VdXlqTDA0YlhpeUdHN1Uyc1dXejhTd015eXU2U0hxWUJtRTlzZ1dJNXJVWnRhdXRRVWlLUA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "immune-mediated necrotizing myopathy",
+          "keyword": "IMNM",
+          "related_drugs": [
+            {
+              "slug": "allopurinol",
+              "name": "Allopurinol",
+              "url": "/drugs/allopurinol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d6e283236ce7",
+      "title": "Lizzo opens up about hair transplant after struggling with traction alopecia",
+      "published": "2026-12-29T00:12:42+00:00",
+      "sources": [
+        {
+          "name": "TheGrio",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5RZmp5LThRN09EWlVaUFowZDE0Zm5ZR3pmM21nUWdLZU9HM0F2YW9ZSDJnVWZIRllMRzVLOTg3WkluOU1EN1o4YVFPNWlCY00ydUlIaC1RZGRjTm5zN1ZiY3BZZFBWRnlsOVY3S0ttZ1h6SzhPV0ZvaVN2bw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3442a7c389a0",
+      "title": "Lizzo Details Traction Alopecia, Gets Hair Transplant",
+      "published": "2026-12-28T22:23:17+00:00",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd1BYUFlHbFZJYVpPRmpGUUIzTXUybWYyTUZDeUVMTzdoVXlGU1JSYlNoYWk2cFRNZ0xsXzhlbFR6Qkh2UHhwdWlsZ09IR0xMYVFONklSVHBnUnAyT3ZSdDJtZ25faFB6el9pTlVncUhQeWlnVmJnTGc2NHBMTlBySF9KY1V3STVOUDU3SEM1NUFWVEgyWC1PS2R0SUFXRUI2NjhvZC1ZVHJISzRMTWpJejk2LVc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f9ab8ee646bc",
+      "title": "Lizzo Opens Up About Her Hair Transplant After Dealing With Traction Alopecia",
+      "published": "2026-12-28T16:18:01+00:00",
+      "sources": [
+        {
+          "name": "Essence",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56THB0b3U4ZVpfczZidWpLVVVoSXI4R2RKNXRsZlo4X1B1bWJ4S0w1Z3o3dkFJeC1lQzFla0RGZ2N1amh1T1Z6a2w0ampDT1I1LU11ZktPUk9VeE1vR1JsTFZjUUtQTHhNOE5kbm5idm5rYmVmcHNvWg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c3fc716d81f7",
+      "title": "Inhaled Treprostinil Shows Modest Hemodynamic Benefits in Pulmonary Hypertension Associated with ILD:... - Medical Dialogues",
+      "published": "2026-12-28T15:00:49+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcjEzaGF3YnVQWnptMEwxLWxfZ04wbG01NFdGN2JOVEJHdE50dTQzaFByLUstZ0J2a3hubGl2S2RrRWJpdHFEQnJ1RW5NNkdJdkV3djNKekZJTjMySTJQUnc5NzRjRExlcmpzMm5HaVRiMTkzRmwtdW5xZVhLNzFzc0VodXJFZ1dRdXRWRmNsNTNIa1dpWEFMSHp1bkxraXNlWGxtc1lKVVZqWlg4NnRoTjNrZWFRU28tcDFyQlU2OXhYVlUxSnpZQU1pSDNoMWx4RFZSNFIxR2ZOZjNwZDVBZVFCM1lqSHF2MndpZ0ZtSdIB9AFBVV95cUxQTTNjcHhsSmJaMXdJcFVsaER5TTV1dEpVc3JtV0kxSHFxVkZfV1ZxTGktMnBsMzJ1QVZVMVoyWE9pLXE1Q3BEZzJsZkVGNThkb1N1dE56ajVONW8yN0M2azB2RXJaR3owREs5Ri1sM3ptc3VKdWNWSTZMTHcyTnd1WllKOUFFTnRhRE9lTGU5elk4MmtmQlZ4d08wUG9ZV3IxcVRxeWVGdmpuVnNRUWlDUmxhT0VBU0ZwNmxWQ0hvNC1NMzlSU0hfektCSGQ4MGl1NW9YbWh1SzNabWVfczZ0ajNxM09vMHphM1VLNDJsOXhhSXRI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary hypertension",
+          "keyword": "pulmonary hypertension",
+          "related_drugs": [
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "nitroglycerin",
+              "name": "Nitroglycerin",
+              "url": "/drugs/nitroglycerin/"
+            },
+            {
+              "slug": "roxithromycin",
+              "name": "Roxithromycin",
+              "url": "/drugs/roxithromycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4457f0980c2b",
+      "title": "Immunome, Inc. Balance Sheet – NASDAQ:IMNM",
+      "published": "2026-12-28T13:35:01+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOakNCTHZlNWREbklDNDdxMkFFdUFISlBfaDNvRkxlaGZQQkgzTVVScW92aVBDYTVOS09pcHRISGp5WDVDSDBTZTBhanNUU0V5Um5IeUhXdkxWVS13RXNiYUU0dlQwb2w4QUU4MHRsbUEweUFONkR3TnhHaW9jT0JxcEZmM19VbDRIVHU5YUtHTXZxcFdtaHkyOXln?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "immune-mediated necrotizing myopathy",
+          "keyword": "IMNM",
+          "related_drugs": [
+            {
+              "slug": "allopurinol",
+              "name": "Allopurinol",
+              "url": "/drugs/allopurinol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3b6ea2bf0c37",
+      "title": "IMNM,CABA,PFX,TRIN,FFIN,ELUT,ZBIO,HYPD,BLCO,ALT,TSLX,FRST,ENTX,BLIN,GRNT,SSP,PCF,GAIA,SPMC,GEF-B,IRIX,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada",
+      "published": "2026-12-28T12:32:35+00:00",
+      "sources": [
+        {
+          "name": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOM1YxTG96Smp2T1VId00yZXVkbjVndWJPeVBvY1E5MmpSN3NJb2ZUeFVNV3pVZEdZdXNwelplRWdtem8yVXJjT2hiZmk3OEJaSkNpV3diYUVEZDliQ201cHNFVGIwN2Y0dFdyNU1zYnlaM0Z2WGlJMm5wbWlocVJWNko2T0haeG8ycEtWa3BLMHdVRUxWVWlfQ1R6R2ljU1FDQnMzMHc2NlVhWGlvVVdIMmRNelVKbjNZTkdJX2xnWlRxdzJHdWpIS0l3UDh3VFVtQ1JvTncyVWhpRERkek9tZg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "immune-mediated necrotizing myopathy",
+          "keyword": "IMNM",
+          "related_drugs": [
+            {
+              "slug": "allopurinol",
+              "name": "Allopurinol",
+              "url": "/drugs/allopurinol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ae77e05b7437",
+      "title": "Agoraphobia: Learning to leave the house by drumming to my own beat",
+      "published": "2026-12-28T06:21:56+00:00",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WRzBYUmZ1U2pzYUc3UFI5Y25CVENfcDZUUWVYTFhrWnBmb0p0eDJ5OG1TVTA2bXRjN0tmcmpZa3dkVUFPa3FUeVZ5ZTAtN0EtXzZVRmg3TlRNX00?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "agoraphobia",
+          "keyword": "agoraphobia",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "desvenlafaxine",
+              "name": "Desvenlafaxine",
+              "url": "/drugs/desvenlafaxine/"
+            },
+            {
+              "slug": "duloxetine",
+              "name": "Duloxetine",
+              "url": "/drugs/duloxetine/"
+            },
+            {
+              "slug": "moclobemide",
+              "name": "Moclobemide",
+              "url": "/drugs/moclobemide/"
+            },
+            {
+              "slug": "olanzapine",
+              "name": "Olanzapine",
+              "url": "/drugs/olanzapine/"
+            },
+            {
+              "slug": "trazodone",
+              "name": "Trazodone",
+              "url": "/drugs/trazodone/"
+            },
+            {
+              "slug": "zolpidem",
+              "name": "Zolpidem",
+              "url": "/drugs/zolpidem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "88f644a47aab",
+      "title": "IMNM,CABA,PFX,TRIN,FFIN,ELUT,ZBIO,HYPD,ALT,BLCO,FRST,TSLX,ENTX,GRNT,BLIN,SSP,PCF,GAIA,SPMC,GEF-B,IRIX,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada",
+      "published": "2026-12-27T08:48:14+00:00",
+      "sources": [
+        {
+          "name": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMlowU1Z6cC0tQm1hNUYzck9Ja1o0ZW5yd21iNTNXMXR1eFVmRG5MNl9weU02ZHVRbmJwNUJNa19ka3d5Q1dRTVZqV01hZ29fV2V2V2QtUU94U1NBMGhQZ0ZBQ244azVPVUdmb2RTQ1MxYmpYZFg4OWFjdmxwaFJZa2ZSclU4bWpJM29makVWa25rbnlnYVptaTdLb1dnemQxdUJiandWTHVIRlZvSGczVFlhbkszVjZHOVdoT0F6dDlJRkNMU0FDSUFxdVdfWU5OZjdBaEJFNnNGUkw3Uk9hRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "immune-mediated necrotizing myopathy",
+          "keyword": "IMNM",
+          "related_drugs": [
+            {
+              "slug": "allopurinol",
+              "name": "Allopurinol",
+              "url": "/drugs/allopurinol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc2431c7e4c7",
+      "title": "Alopecia in 2026: Advancing Targeted Therapies and Redefining Hair Regrowth - Dermatology Times",
+      "published": "2026-12-26T14:27:32+00:00",
+      "sources": [
+        {
+          "name": "Dermatology Times",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT29iRUZ5Vmp1dkEteHU0a1ZVZU9QakNldjE3eTFDZTh4alFFcm9mRUsteHl5dDVkd1FRV2E3T3dqUVhwYi00Tk9sNVR0T0VURG9KR2J2RGNXSm1tanAydFZBTG5rZDlYT09Dai1oZkswajZBajFfVXRiMUlITlV5ME1sNEFHRkVSc0ZmUXhid2RTekcxQkZMeG9NR1FIWTN6ckFCUjdkWnhTbEQ2MmVnSG5R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7dcbaf634919",
+      "title": "Seborrhoeic Dermatitis Linked to Higher Odds of Rosacea and Dry Eye",
+      "published": "2026-12-26T14:14:49+00:00",
+      "sources": [
+        {
+          "name": "EMJ",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f74aed4aa943",
+      "title": "Culcheth mum launches petition for tics and Tourette's national NHS care pathway - Warrington Guardian",
+      "published": "2026-12-26T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "Warrington Guardian",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette's",
+          "related_drugs": [
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "fentanyl",
+              "name": "Fentanyl",
+              "url": "/drugs/fentanyl/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bce28f23b4ea",
+      "title": "IMNM Jan 2027 24.000 call (IMNM270115C00024000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "published": "2026-12-25T19:27:23+00:00",
+      "sources": [
+        {
+          "name": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FZmtwcldmME9zZHEyRThOR3RkSHY1WEtoMy1oQlRENDZlYVpybmNudmVQc2h1V3J1eHdOZ2VxSTlCeWNpaEplcVVMRnV6VmI3QUMzOFNzVmFpVE5Xb2xwbUFkWkdjVm1uM2NEcGxR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "immune-mediated necrotizing myopathy",
+          "keyword": "IMNM",
+          "related_drugs": [
+            {
+              "slug": "allopurinol",
+              "name": "Allopurinol",
+              "url": "/drugs/allopurinol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12a55ac65637",
+      "title": "IMNM,CABA,PFX,TRIN,FFIN,ELUT,HYPD,ZBIO,ALT,BLCO,TSLX,FRST,ENTX,BLIN,GRNT,SSP,PCF,GAIA,GEF-B,SPMC,IRIX,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada",
+      "published": "2026-12-25T16:48:36+00:00",
+      "sources": [
+        {
+          "name": "Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZml0Z1E1NFZmNFg0WlVxWlBheEFSWVdhYjNCcFZ1MEg5dFJuSG1XQTB2VDZCaUhMR0E2V0tndXJUSXluOEt0SUVPTjJHNDZSdUlEYVhwdUhnM01lNlU5VFRnRVo2Vk9VVVg5d3hySEpEQVRXRmVhR0dBTmFfel8yZVotQ1lmYlFpaldNNDdxeENScDFHd3EwV05zNm1XeGMwTEFnVmxHNEhVUURsV0NRMHdwdmYzb3hGTEp4RzhxUDktU3dNUWVVUGV3ekUtdlp3Z241NkIzVUNndlRKLTJoSg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "immune-mediated necrotizing myopathy",
+          "keyword": "IMNM",
+          "related_drugs": [
+            {
+              "slug": "allopurinol",
+              "name": "Allopurinol",
+              "url": "/drugs/allopurinol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "51cb1f565955",
+      "title": "Gene therapy shows promise for Phelan-McDermid syndrome",
+      "published": "2026-12-24T12:25:30+00:00",
+      "sources": [
+        {
+          "name": "RegMedNet",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONDBWeWlZUkl3U1BQZFF3SjVWbzR6YkRHdmFaSDJ5VW5UMVBuc080dGI1QUdheGEwSjQxNjlwVFlXaDlFaGc0Zjd2Rm8zOVFFMjZCemVkSlBIbUY5VUhqalFHbnpVVnk2SGp4M011LVlDT1lEUm1kbHVZMWNiX0lGNDhSdVlzTXQ0Rnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phelan-mcdermid syndrome",
+          "keyword": "phelan-mcdermid syndrome",
+          "related_drugs": [
+            {
+              "slug": "aripiprazole",
+              "name": "Aripiprazole",
+              "url": "/drugs/aripiprazole/"
+            },
+            {
+              "slug": "risperidone",
+              "name": "Risperidone",
+              "url": "/drugs/risperidone/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "32fbd842d06b",
       "title": "Kpandai DCE supports chiefs, assembly members, leprosy patients and police with rice, cash and a cow",
@@ -2511,31 +3892,6 @@
       ]
     },
     {
-      "id": "faa4bb16954c",
-      "title": "Even With Gloves, Hands and Feet Feel Like Ice... Thought It Was Simple Cold Hands and Feet, but Could It Be Vascular Disease?",
-      "published": "2026-12-30T00:16:57+00:00",
-      "sources": [
-        {
-          "name": "스포츠조선",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdi1MVzdGclluOEI1X0dySVFxTS1iR3NzZXh3MGNya2xNNjNvNXZPM1RMWTZWNUJKc1V5TkgycERqT0VCaVVLby0wVWtMU1k0TE1EeTJJX0pJZmxUeHVTTG95UWFkUDNFZWkxbjh1S3NJUlUxRkt6OWxqZlpqLUc0NQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "vascular disease",
-          "keyword": "vascular disease",
-          "related_drugs": [
-            {
-              "slug": "travoprost",
-              "name": "Travoprost",
-              "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "07d9f8e457a0",
       "title": "Physician calls for integrated approach to vitamin D deficiency and oral health | Gulf Times - Gulf Times",
       "published": "2026-12-29T21:00:00+00:00",
@@ -4098,41 +5454,6 @@
       ]
     },
     {
-      "id": "7dcbaf634919",
-      "title": "Seborrhoeic Dermatitis Linked to Higher Odds of Rosacea and Dry Eye",
-      "published": "2026-12-26T14:14:49+00:00",
-      "sources": [
-        {
-          "name": "EMJ",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "dry eye",
-          "related_drugs": [
-            {
-              "slug": "cysteine",
-              "name": "Cysteine",
-              "url": "/drugs/cysteine/"
-            },
-            {
-              "slug": "l-cysteine",
-              "name": "L-Cysteine",
-              "url": "/drugs/l-cysteine/"
-            },
-            {
-              "slug": "phenol",
-              "name": "Phenol",
-              "url": "/drugs/phenol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c0f9db60a140",
       "title": "Suspected Enteric Fever Presenting As Acute Emphysematous Cholangitis and Pneumobilia: A Rare Case",
       "published": "2026-12-26T11:24:20+00:00",
@@ -4522,41 +5843,6 @@
           "name": "epilepsy",
           "keyword": "epilepsy",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "f46662a67c08",
-      "title": "Zelda Movie Confirmed To Be Two Hours Of Link Breaking Into People’s Homes And Breaking All Their Pots - The Babylon Bee",
-      "published": "2026-12-29T18:44:09+00:00",
-      "sources": [
-        {
-          "name": "The Babylon Bee",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORm5IeFVKWlNMTkJ1WC16Zk5yNXg4Ym9nZDgybEt0dko2V1UwLVp0YXhsMFVFel9COHNHam80TTJWSDkzYTItS2NTeU5PVEJOai1zcHo4QTNCR3h0bUo2Y29UdkV0cXplUXlaQUl5aktXaVpnMS1jZ01KTFV4UjBGdUx0SE5hUnJmbXQyd1pialBKaWxtYVFjSWltOWhxN1hpaXdfWDd6a2U4WU9rZUk5ZFdWS3o2WFRqZXF0ZEEzMkF2cURMZnBHNg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "postural orthostatic tachycardia syndrome",
-          "keyword": "POTS",
-          "related_drugs": [
-            {
-              "slug": "fenoterol",
-              "name": "Fenoterol",
-              "url": "/drugs/fenoterol/"
-            },
-            {
-              "slug": "l-tyrosine",
-              "name": "L-Tyrosine",
-              "url": "/drugs/l-tyrosine/"
-            },
-            {
-              "slug": "tyrosine",
-              "name": "Tyrosine",
-              "url": "/drugs/tyrosine/"
-            }
-          ]
         }
       ]
     },
@@ -5296,35 +6582,6 @@
       ]
     },
     {
-      "id": "7e87661af421",
-      "title": "IMNM,CABA,PFX,FFIN,ELUT,ZBIO,HYPD,AVBC,ALT,BLCO,FRST,TSLX,ENTX,BLIN,GRNT,SSP,PCF,GAIA,SPMC,GEF-B,APCX,IRIX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada",
-      "published": "2026-12-28T12:32:35+00:00",
-      "sources": [
-        {
-          "name": "Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUkJOQVozNHNlRjVtRkJfVnJ3bTFfa0NpMTc0LWtQb3N3cG5BZ0RIeEd2RHBLSzZqVXRvbi1VYkpjQnBnSEdsb1VGYUtYUHZodEpWX2FWTS1oTl9mdkxPdUJ5cF9OYllNX1pRaVVKLWVwam1zektEOWthRWdqQ1ZIUTIyM2VYMWRPQzZ3djBycTBtUHk5Z1ZwUm1adVRvWFNBbktnZEZjMzQ2Nk9VdXlqTDA0YlhpeUdHN1Uyc1dXejhTd015eXU2U0hxWUJtRTlzZ1dJNXJVWnRhdXRRVWlLUA?oc=5"
-        },
-        {
-          "name": "Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOM1YxTG96Smp2T1VId00yZXVkbjVndWJPeVBvY1E5MmpSN3NJb2ZUeFVNV3pVZEdZdXNwelplRWdtem8yVXJjT2hiZmk3OEJaSkNpV3diYUVEZDliQ201cHNFVGIwN2Y0dFdyNU1zYnlaM0Z2WGlJMm5wbWlocVJWNko2T0haeG8ycEtWa3BLMHdVRUxWVWlfQ1R6R2ljU1FDQnMzMHc2NlVhWGlvVVdIMmRNelVKbjNZTkdJX2xnWlRxdzJHdWpIS0l3UDh3VFVtQ1JvTncyVWhpRERkek9tZg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "immune-mediated necrotizing myopathy",
-          "keyword": "IMNM",
-          "related_drugs": [
-            {
-              "slug": "allopurinol",
-              "name": "Allopurinol",
-              "url": "/drugs/allopurinol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "5a52f9777a06",
       "title": "Is ADHD interfering with your New Year’s resolutions? - The Gilmer Mirror",
       "published": "2026-12-28T23:41:58+00:00",
@@ -5375,77 +6632,6 @@
       ]
     },
     {
-      "id": "c3fc716d81f7",
-      "title": "Inhaled Treprostinil Shows Modest Hemodynamic Benefits in Pulmonary Hypertension Associated with ILD:... - Medical Dialogues",
-      "published": "2026-12-28T15:00:49+00:00",
-      "sources": [
-        {
-          "name": "Medical Dialogues",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcjEzaGF3YnVQWnptMEwxLWxfZ04wbG01NFdGN2JOVEJHdE50dTQzaFByLUstZ0J2a3hubGl2S2RrRWJpdHFEQnJ1RW5NNkdJdkV3djNKekZJTjMySTJQUnc5NzRjRExlcmpzMm5HaVRiMTkzRmwtdW5xZVhLNzFzc0VodXJFZ1dRdXRWRmNsNTNIa1dpWEFMSHp1bkxraXNlWGxtc1lKVVZqWlg4NnRoTjNrZWFRU28tcDFyQlU2OXhYVlUxSnpZQU1pSDNoMWx4RFZSNFIxR2ZOZjNwZDVBZVFCM1lqSHF2MndpZ0ZtSdIB9AFBVV95cUxQTTNjcHhsSmJaMXdJcFVsaER5TTV1dEpVc3JtV0kxSHFxVkZfV1ZxTGktMnBsMzJ1QVZVMVoyWE9pLXE1Q3BEZzJsZkVGNThkb1N1dE56ajVONW8yN0M2azB2RXJaR3owREs5Ri1sM3ptc3VKdWNWSTZMTHcyTnd1WllKOUFFTnRhRE9lTGU5elk4MmtmQlZ4d08wUG9ZV3IxcVRxeWVGdmpuVnNRUWlDUmxhT0VBU0ZwNmxWQ0hvNC1NMzlSU0hfektCSGQ4MGl1NW9YbWh1SzNabWVfczZ0ajNxM09vMHphM1VLNDJsOXhhSXRI?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hypertension",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "pulmonary hypertension",
-          "keyword": "pulmonary hypertension",
-          "related_drugs": [
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "nitroglycerin",
-              "name": "Nitroglycerin",
-              "url": "/drugs/nitroglycerin/"
-            },
-            {
-              "slug": "roxithromycin",
-              "name": "Roxithromycin",
-              "url": "/drugs/roxithromycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4457f0980c2b",
-      "title": "Immunome, Inc. Balance Sheet – NASDAQ:IMNM",
-      "published": "2026-12-28T13:35:01+00:00",
-      "sources": [
-        {
-          "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOakNCTHZlNWREbklDNDdxMkFFdUFISlBfaDNvRkxlaGZQQkgzTVVScW92aVBDYTVOS09pcHRISGp5WDVDSDBTZTBhanNUU0V5Um5IeUhXdkxWVS13RXNiYUU0dlQwb2w4QUU4MHRsbUEweUFONkR3TnhHaW9jT0JxcEZmM19VbDRIVHU5YUtHTXZxcFdtaHkyOXln?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "immune-mediated necrotizing myopathy",
-          "keyword": "IMNM",
-          "related_drugs": [
-            {
-              "slug": "allopurinol",
-              "name": "Allopurinol",
-              "url": "/drugs/allopurinol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c89fe53c1256",
       "title": "Anti-Jo-1-Positive Antisynthetase Syndrome Coexisting With Palmoplantar Psoriasis: A Diagnostic Challenge",
       "published": "2026-12-28T09:14:01+00:00",
@@ -5460,35 +6646,6 @@
           "type": "indication",
           "name": "antisynthetase syndrome",
           "keyword": "antisynthetase syndrome",
-          "related_drugs": [
-            {
-              "slug": "allopurinol",
-              "name": "Allopurinol",
-              "url": "/drugs/allopurinol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "949a468b76fa",
-      "title": "IMNM,CABA,PFX,TRIN,FFIN,ELUT,ZBIO,HYPD,ALT,BLCO,FRST,TSLX,ENTX,GRNT,BLIN,SSP,PCF,GAIA,SPMC,GEF-B,APCX,IRIX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada",
-      "published": "2026-12-27T08:48:14+00:00",
-      "sources": [
-        {
-          "name": "Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbzR4SU1GT0lQRHl5b3ZSRkt2Z3Q5dUtlMUNHcmJSSkpXUTJQTEJHTXpBcGgyQXBzSDdLR3ZlSEcwWFIyaldpSG9oNkhWSmM5UUZuNGJPRTZzdFF5UG95d2VQX2FSNEJtV2hNVVBkMTh3eW5TZEtPUnBQZThCczgzeGVZMUhOZmVEWHFRVWhINHVLRXRVSEJycFA2R0oxeWlFQjg5Z3ZkY2dfQlhYX1N6a21RRkFtR0hQM2trNVlSMEtMRUo0MVItQl9nREl1aUtkdDFSZk9oQTBDenhBcFg2NQ?oc=5"
-        },
-        {
-          "name": "Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMlowU1Z6cC0tQm1hNUYzck9Ja1o0ZW5yd21iNTNXMXR1eFVmRG5MNl9weU02ZHVRbmJwNUJNa19ka3d5Q1dRTVZqV01hZ29fV2V2V2QtUU94U1NBMGhQZ0ZBQ244azVPVUdmb2RTQ1MxYmpYZFg4OWFjdmxwaFJZa2ZSclU4bWpJM29makVWa25rbnlnYVptaTdLb1dnemQxdUJiandWTHVIRlZvSGczVFlhbkszVjZHOVdoT0F6dDlJRkNMU0FDSUFxdVdfWU5OZjdBaEJFNnNGUkw3Uk9hRQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "immune-mediated necrotizing myopathy",
-          "keyword": "IMNM",
           "related_drugs": [
             {
               "slug": "allopurinol",
@@ -5570,60 +6727,6 @@
       ]
     },
     {
-      "id": "bce28f23b4ea",
-      "title": "IMNM Jan 2027 24.000 call (IMNM270115C00024000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
-      "published": "2026-12-25T19:27:23+00:00",
-      "sources": [
-        {
-          "name": "Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FZmtwcldmME9zZHEyRThOR3RkSHY1WEtoMy1oQlRENDZlYVpybmNudmVQc2h1V3J1eHdOZ2VxSTlCeWNpaEplcVVMRnV6VmI3QUMzOFNzVmFpVE5Xb2xwbUFkWkdjVm1uM2NEcGxR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "immune-mediated necrotizing myopathy",
-          "keyword": "IMNM",
-          "related_drugs": [
-            {
-              "slug": "allopurinol",
-              "name": "Allopurinol",
-              "url": "/drugs/allopurinol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "12a55ac65637",
-      "title": "IMNM,CABA,PFX,TRIN,FFIN,ELUT,HYPD,ZBIO,ALT,BLCO,TSLX,FRST,ENTX,BLIN,GRNT,SSP,PCF,GAIA,GEF-B,SPMC,IRIX,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada",
-      "published": "2026-12-25T04:17:33+00:00",
-      "sources": [
-        {
-          "name": "Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZml0Z1E1NFZmNFg0WlVxWlBheEFSWVdhYjNCcFZ1MEg5dFJuSG1XQTB2VDZCaUhMR0E2V0tndXJUSXluOEt0SUVPTjJHNDZSdUlEYVhwdUhnM01lNlU5VFRnRVo2Vk9VVVg5d3hySEpEQVRXRmVhR0dBTmFfel8yZVotQ1lmYlFpaldNNDdxeENScDFHd3EwV05zNm1XeGMwTEFnVmxHNEhVUURsV0NRMHdwdmYzb3hGTEp4RzhxUDktU3dNUWVVUGV3ekUtdlp3Z241NkIzVUNndlRKLTJoSg?oc=5"
-        },
-        {
-          "name": "Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNLUhfeTdzaVo4WDltTGc0bkg2SXA1VlZSX0RUM1BMTzVpXzQ3dkdKVFd0VzFHMzBkNEd4bmhzQy1CM2Mxamp6a1JfSGlaa1dKOFFsU1RqRlh2MFcwZXZJNUdsOXJrRGlHZWdqNFp0Vmo0MGQycmVhVEdKRENfck5lRF85bjZMUVRfVUhqdVBYVUhSanozM2pMUVhiei1DbFg2a1gyV3J2Q215TlNxaVRlckxhRGFoNi1ieVFnSnJBNWxHaFlrN3JtYndQSE1qVV9EZzRFaEpCbEliV3FEbXU4dQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "immune-mediated necrotizing myopathy",
-          "keyword": "IMNM",
-          "related_drugs": [
-            {
-              "slug": "allopurinol",
-              "name": "Allopurinol",
-              "url": "/drugs/allopurinol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "0e858335a13a",
       "title": "Makana Eyre: A Christmas Letter And A Family Torn Apart By Leprosy - Honolulu Civil Beat",
       "published": "2026-12-25T15:05:00+00:00",
@@ -5669,36 +6772,6 @@
           "name": "hepatitis C",
           "keyword": "hepatitis c",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "51cb1f565955",
-      "title": "Gene therapy shows promise for Phelan-McDermid syndrome",
-      "published": "2026-12-24T12:25:30+00:00",
-      "sources": [
-        {
-          "name": "RegMedNet",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONDBWeWlZUkl3U1BQZFF3SjVWbzR6YkRHdmFaSDJ5VW5UMVBuc080dGI1QUdheGEwSjQxNjlwVFlXaDlFaGc0Zjd2Rm8zOVFFMjZCemVkSlBIbUY5VUhqalFHbnpVVnk2SGp4M011LVlDT1lEUm1kbHVZMWNiX0lGNDhSdVlzTXQ0Rnc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phelan-mcdermid syndrome",
-          "keyword": "phelan-mcdermid syndrome",
-          "related_drugs": [
-            {
-              "slug": "aripiprazole",
-              "name": "Aripiprazole",
-              "url": "/drugs/aripiprazole/"
-            },
-            {
-              "slug": "risperidone",
-              "name": "Risperidone",
-              "url": "/drugs/risperidone/"
-            }
-          ]
         }
       ]
     },
@@ -10443,46 +11516,6 @@
       ]
     },
     {
-      "id": "f74aed4aa943",
-      "title": "Culcheth mum launches petition for tics and Tourette's national NHS care pathway - Warrington Guardian",
-      "published": "2026-12-26T05:00:00+00:00",
-      "sources": [
-        {
-          "name": "Warrington Guardian",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette's",
-          "related_drugs": [
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "fentanyl",
-              "name": "Fentanyl",
-              "url": "/drugs/fentanyl/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "1999eca6b011",
       "title": "Ethan Klein Denies Cocaine Use On Livestream; Says Sniffing Is A Tourette’s Tic",
       "published": "2026-12-25T18:08:52+00:00",
@@ -11883,51 +12916,6 @@
               "slug": "dorzolamide",
               "name": "Dorzolamide",
               "url": "/drugs/dorzolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cc2431c7e4c7",
-      "title": "Alopecia in 2026: Advancing Targeted Therapies and Redefining Hair Regrowth - Dermatology Times",
-      "published": "2026-12-26T14:27:32+00:00",
-      "sources": [
-        {
-          "name": "Dermatology Times",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT29iRUZ5Vmp1dkEteHU0a1ZVZU9QakNldjE3eTFDZTh4alFFcm9mRUsteHl5dDVkd1FRV2E3T3dqUVhwYi00Tk9sNVR0T0VURG9KR2J2RGNXSm1tanAydFZBTG5rZDlYT09Dai1oZkswajZBajFfVXRiMUlITlV5ME1sNEFHRkVSc0ZmUXhid2RTekcxQkZMeG9NR1FIWTN6ckFCUjdkWnhTbEQ2MmVnSG5R?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "alopecia",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
             }
           ]
         }
@@ -76052,66 +77040,6 @@
       ]
     },
     {
-      "id": "17d439c9adef",
-      "title": "Y&R Spoilers December 1: The Wart Man Fills In the Blanks About Matt Clark - Soap Central",
-      "published": "2026-11-30T23:17:42+00:00",
-      "sources": [
-        {
-          "name": "Soap Central",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQllnd05COHJ3Q3I2YXJqWTJQamI1T21DZElrYV9ENW40STY4OEFRdC1YU1laTXVfaFR6QnRUWkZBaXNnWWxVQlVYVml1bC13bFR2RC1GLWpIRFVXMGMxeHAyQWZ0dEZycjFqcFNKcDRZVkNnYkkxY201REs2MVAtdGU0Nnh1eFQ0RUVob2JpVWxfLXpmVmNodmZieGZtXy1fRFdaWFdBay1TVzlZNElMVVItcmtDakJyLWhEdDZ3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common wart",
-          "keyword": "wart",
-          "related_drugs": [
-            {
-              "slug": "acyclovir",
-              "name": "Acyclovir",
-              "url": "/drugs/acyclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "85d13a7d2e40",
-      "title": "How my father’s cancer diagnosis led to a career at UT MD Anderson - UT MD Anderson",
-      "published": "2026-11-30T18:55:56+00:00",
-      "sources": [
-        {
-          "name": "UT MD Anderson",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWXM1NlN5ME1tVGpTYVRvVE0wRk9EUjctdUhwa2RoZDJDSk5TM3ZNbUZoaDV2RTJEWDhUbURPRy0zb3B2cU1HSlRkNDdhdWtOTUdMVlEwdno1MlpkanRVeEVtR1dfWlo1dGpsTFBRU2hfamdyTUpNWnB2MGxDb3dDdHBtVHVzY1pTY1dtejd2bTVORlFhRng2UjIyU3lYM3hFWkx0ZF9odnY4N1plTThWVWpwUHB0YlBhS2pQNkVTay0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "04d84b3e4fae",
       "title": "Prolonged breastfeeding linked to higher osteoporosis odds in Iranian postmenopausal women",
       "published": "2026-12-05T21:05:47+00:00",
@@ -76420,36 +77348,6 @@
           "name": "HIV infection",
           "keyword": "AIDS",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "86b8ff7799d3",
-      "title": "Horror Books that Target Common Phobias - The Lineup",
-      "published": "2026-11-30T18:15:50+00:00",
-      "sources": [
-        {
-          "name": "The Lineup",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zQThaQmVsMUZuNHk1UGZ4MmpYd213c3ltQjdiN1FOMExlNTJnXy14bWF6cTlhcGpXNW9sS2Q0bWVMUW5UbVJ4Nm5QQVktb0dIRmlSQjI5Y2x4YkF6TmNULW5UWFpEV05odjZmYWF6ejY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phobic disorder",
-          "keyword": "phobias",
-          "related_drugs": [
-            {
-              "slug": "fluoxetine",
-              "name": "Fluoxetine",
-              "url": "/drugs/fluoxetine/"
-            },
-            {
-              "slug": "trazodone",
-              "name": "Trazodone",
-              "url": "/drugs/trazodone/"
-            }
-          ]
         }
       ]
     },
@@ -77580,151 +78478,6 @@
               "slug": "procaine",
               "name": "Procaine",
               "url": "/drugs/procaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b13956af1105",
-      "title": "IRLA: Q1 2027 BOS data will guide pivotal planning, while PH-ILD development advances on PVR results",
-      "published": "2026-11-30T19:11:11+00:00",
-      "sources": [
-        {
-          "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPb1Z0dWxuY1EzcHF0dllFU3FnWmhzWm5fWTl5YXZVcmdSNTNVYi02TWRodXFqenN6eTNEVF9tSWM0NjVVNUk2MC1HTFFTVkYzN2pnYlVJN1V4bEpLM1hTQXhhRnVVM2pOb1ZhVzFkUTZnLXdtaWRZcTFudmZFNFdkUHNfaWY3ZmdLdEhWRW40ZVVXektvWVNzOHF5VktJcXlnQWxCX1I4LWU0NkNBSkRjYjB6U01uUVctUDlCYmdaYllxckNtSXpxZ1RFWExobU4tQWNmSkJ5bzlYSzVOeUttSmo2R3FySDhWaXhFTW1oVUREVDNKejBRM1Y3Zy1Id2VjdUFEQVcwSVBjelAyM1dydko3OA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pulmonary hypertension owing to lung disease and/or hypoxia",
-          "keyword": "PH-ILD",
-          "related_drugs": [
-            {
-              "slug": "amiloride",
-              "name": "Amiloride",
-              "url": "/drugs/amiloride/"
-            },
-            {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "atenolol",
-              "name": "Atenolol",
-              "url": "/drugs/atenolol/"
-            },
-            {
-              "slug": "benazepril",
-              "name": "Benazepril",
-              "url": "/drugs/benazepril/"
-            },
-            {
-              "slug": "bisoprolol",
-              "name": "Bisoprolol",
-              "url": "/drugs/bisoprolol/"
-            },
-            {
-              "slug": "captopril",
-              "name": "Captopril",
-              "url": "/drugs/captopril/"
-            },
-            {
-              "slug": "carvedilol",
-              "name": "Carvedilol",
-              "url": "/drugs/carvedilol/"
-            },
-            {
-              "slug": "chlorthalidone",
-              "name": "Chlorthalidone",
-              "url": "/drugs/chlorthalidone/"
-            },
-            {
-              "slug": "cilazapril",
-              "name": "Cilazapril",
-              "url": "/drugs/cilazapril/"
-            },
-            {
-              "slug": "felodipine",
-              "name": "Felodipine",
-              "url": "/drugs/felodipine/"
-            },
-            {
-              "slug": "fosinopril",
-              "name": "Fosinopril",
-              "url": "/drugs/fosinopril/"
-            },
-            {
-              "slug": "irbesartan",
-              "name": "Irbesartan",
-              "url": "/drugs/irbesartan/"
-            },
-            {
-              "slug": "labetalol",
-              "name": "Labetalol",
-              "url": "/drugs/labetalol/"
-            },
-            {
-              "slug": "lisinopril",
-              "name": "Lisinopril",
-              "url": "/drugs/lisinopril/"
-            },
-            {
-              "slug": "losartan",
-              "name": "Losartan",
-              "url": "/drugs/losartan/"
-            },
-            {
-              "slug": "metoprolol",
-              "name": "Metoprolol",
-              "url": "/drugs/metoprolol/"
-            },
-            {
-              "slug": "perindopril",
-              "name": "Perindopril",
-              "url": "/drugs/perindopril/"
-            },
-            {
-              "slug": "potassium",
-              "name": "Potassium",
-              "url": "/drugs/potassium/"
-            },
-            {
-              "slug": "quinapril",
-              "name": "Quinapril",
-              "url": "/drugs/quinapril/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            },
-            {
-              "slug": "trandolapril",
-              "name": "Trandolapril",
-              "url": "/drugs/trandolapril/"
-            },
-            {
-              "slug": "triamterene",
-              "name": "Triamterene",
-              "url": "/drugs/triamterene/"
-            },
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
-            },
-            {
-              "slug": "verapamil",
-              "name": "Verapamil",
-              "url": "/drugs/verapamil/"
             }
           ]
         }
@@ -78996,26 +79749,6 @@
       ]
     },
     {
-      "id": "f0030c3b748d",
-      "title": "Gut Microbiome May Link Chronic Iron Overload to Cognitive Decline in Thalassemia",
-      "published": "2026-11-30T20:04:27+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaGhzMWUteDYyLUdwaFZWRjA2QTZPQjBoTFE5dFd5SElFdDc0QkZuYlJrUlhwQXFYN0xtaC1oZ1dfd2RnNmR0elYybzVjSHllQVlYUTVTMVdDVWFKaFFIRVlYQzlxV3cwWUlyRXI2RVhWQ1ZSTEx3eF9xczhoT2NsbjhTWHJrYVhxTWdRU241YUExNHNnVUdGeThkSHJGQ1gxakY2ajlCclBFZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "iron",
-          "name": "Iron",
-          "slug": "iron",
-          "url": "/drugs/iron/"
-        }
-      ]
-    },
-    {
       "id": "e11c30fae622",
       "title": "\"Tucker Carlson Is A Malignant Tumor\": Asmongold Slams Tucker Carlson Over His Qatar Ties And Controversial Interview - NDTV Sports",
       "published": "2026-12-06T12:33:51+00:00",
@@ -79458,41 +80191,6 @@
         {
           "name": "FOX8 WGHP",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa1FWdEdYSUVEb2h3ekptTjlwTUdnWGt5Y3R2OVRDTGE5VW43cUR4ZnAtbUdpcXFianlMYWFrbEg2Sm1LQUQ4NlkzWnI3Rl9NblBtVERJZVFVSFF2RG0yYVF4eDZNbE9CSnUwNHJhS1MxRkthcXZZd1lYZl9pQ0U3UmVPSXBwYTVMUTM1RG54QTJ5Tnl2em5vMWZGM1V4emJHU3g00gGoAUFVX3lxTFBzZ0dKUklfN2pNNXp6bUNjb3NITjJUdGsxamRoNTRfYkNxblFWX0VKZ2pvc18ya05ndnVHUGhXRWRLS2JhY01DSTMzUi1oaUZTamFCME1xRGY1WVFyZ1Y5VEpYZ2tqZVByRzBPOTBTQnpnb09YdGVZOGhsakxsQjVaN0JpOUxfVzA0QU1MVUlrVjVkN25kM2U3V19JcVZ2ZnJ1a2JYY1hLSA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2ba2ea50764e",
-      "title": "Actor Gary Sinise confronts his son’s death from a rare bone cancer in a new memoir - Chicago Sun",
-      "published": "2026-11-30T18:31:00+00:00",
-      "sources": [
-        {
-          "name": "Chicago Sun-Times",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa010cEJoWDUtNUdjN004RUF6OHRseTRpOExsd2J6WDY4NXNPV3piUWJRQnlGczlVYWJ4bHRlUDVvUERKbUVCNzhnUURQNXBMSGxNV3B3Y0JIQWM5TzN5YW1uYWt0eWJ3Um1ydDRxeWhFMUdkUzFnQ182V1c3ck9nZ1A0M0lvc2hXWVloUkRTRnJ5aF9SVW40bW5vNW1pOFlKVE1Sc0R1ZHpRRVU2UU40?oc=5"
         }
       ],
       "keywords": [
@@ -81106,68 +81804,6 @@
               "slug": "tamsulosin",
               "name": "Tamsulosin",
               "url": "/drugs/tamsulosin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "179773e97368",
-      "title": "Angioedema symptoms may help predict need for airway intervention - Angioedema News",
-      "published": "2026-11-30T22:22:12+00:00",
-      "sources": [
-        {
-          "name": "Angioedema News",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV083RHBHR0RoN0JSaXBVX3BBM3U4QUZkMjhCUko1cFA4SzhBS193bXpOWW9IUmpCeC1JbjFzbXA4aG9SOUx3Xzh6QU5iLVRkajE4RU9FamhvYk95aGlqNnVWaWJpLXRfaUpSRENTWllSWnVHa3ZPTGZaaHpaaktJdkE3RElsNWZtOUJ4c29mMTYyT1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "angioedema",
-          "keyword": "angioedema",
-          "related_drugs": [
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7bca4819ff0b",
-      "title": "Symptom-free carrier found in hereditary angioedema family",
-      "published": "2026-11-30T18:06:22+00:00",
-      "sources": [
-        {
-          "name": "EurekAlert!",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EYWg4N3ZfTmhGX3ppaG9hT1lCak9VWjVWdnRNYVNPT1gtczNoSldiMkYyaEVlZmNlcnJLMFRWdkdBT3R6TTZWM0Q4bXF2QUtsTG9GVDFGanZXZnhD?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "angioedema",
-          "keyword": "angioedema",
-          "related_drugs": [
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "hereditary angioedema",
-          "keyword": "hereditary angioedema",
-          "related_drugs": [
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
             }
           ]
         }
@@ -82991,71 +83627,6 @@
               "slug": "travoprost",
               "name": "Travoprost",
               "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3bc5490c68e3",
-      "title": "Farkas apologizes to Calgary resident with Tourette syndrome over Friday council mishap - CTV News",
-      "published": "2026-11-30T21:44:27+00:00",
-      "sources": [
-        {
-          "name": "CTV News",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnJ4ZF9CMGNsUUppQVp2dVd4SlV6U0gyOEFLQU94ckZjWXhqcFd6Z243WUN5ck94MUtHNnQ3aENtVjRFeUFTSm9Jcy11ZWp0UDAySWVoRnpGZ2JjZzIybGNKVWFEQnRrOExwRlRyY0JYZ043TlloeHlkOVFlYU16WVY3amNya3BpR095SndPa29iQ0VKbHgtMEhHeURrMWpPV2F1dVdvdHFVc2QtY09sd1RRX0VXa05lTlpv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "tourette syndrome",
-          "related_drugs": [
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "fentanyl",
-              "name": "Fentanyl",
-              "url": "/drugs/fentanyl/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f4a64c4fa380",
-      "title": "Delayed Kallmann Syndrome Diagnosis in Woman Followed Lifelong Anosmia and Amenorrhea",
-      "published": "2026-11-30T20:29:28+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMl9uMFdJeHFTRGhmX3V4OTVFU084QnhOTVZZWDhOQzVLcXM3UXJ3alJMaFdYTko1R25mM0ZKOTNPTWhiaXh6UktrVzR2TjRZRTlSY0p2MGJqZjZHdnppRmpnaUo5ZjJBdHk0UTBZZGJtR1dPbkptSkJiTWM2b3NlZlNZOVlTVnlCeDZnbXZ3ekFOUFh1VXhGM1lFUkpNMWwzRnNkS1JKWXE4NzFCcXJB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypogonadotropic hypogonadism with or without anosmia",
-          "keyword": "Kallmann syndrome",
-          "related_drugs": [
-            {
-              "slug": "dienogest",
-              "name": "Dienogest",
-              "url": "/drugs/dienogest/"
             }
           ]
         }
@@ -85191,81 +85762,6 @@
       ]
     },
     {
-      "id": "bccb5e239d9e",
-      "title": "LSO/Pappano/Jansen review – how a schizophrenic visionary inspired a new colour-filled concerto - The Guardian",
-      "published": "2026-11-30T18:41:00+00:00",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbk1IbGh1b2pCUTRkNGxncTVuZGN0aVp2akJHdHEtT3RGZ2xDd05zXzd4aThwVVhta3lqNUZqTXcyNFcyWTFycUhnWmxYeWVtTHgzNl9WWG55SEdJWmxySi15U1g2dkZ5Nm9iWTF1eG05UUwtVTMxX2c0T2ladzhKbnpDcEZHSDZmZHBGdG5JcDlWV2VGVjQ3MlFGbjY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "schizophrenic",
-          "related_drugs": [
-            {
-              "slug": "orphenadrine",
-              "name": "Orphenadrine",
-              "url": "/drugs/orphenadrine/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "46112e8ec5a9",
-      "title": "RLStop, founded by a man who has lived with restless legs since 16, opens its website to Spanish speaking customers - WBOC TV",
-      "published": "2026-11-30T17:45:04+00:00",
-      "sources": [
-        {
-          "name": "WBOC TV",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQVlEybjNkbm9vOXI1Rk5BVUVFNHAweVdNamdfMDJ1Y3RrQVdpcVBFMUJ6ckhhMVRfUlkzWGExM0p1XzV4WmRadWpiRWN2Q0hSQVhGbkE4VVEyXzlVOHR2WDBRMzBlUjhoTFNERkczSlB4ZmNrX1piZ3NrUWMxM1lDdTZhQTlqYkZyMEdJOFBFbTZ0Q19CUUtGWjNnLW9WT1FnOVNkVUIxRlo4RFlkSk5lLVg3U2JoWGhiaElZUEtscC10QzBMSGRjSm9MNGNSNlp1bVNDbjhCUmpiWlZVamc0N3hnT1pZNERKVEhBVXpiang5enpMcm9WNmFVSDhfUmlBZnFBekFjZzg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "restless legs syndrome",
-          "keyword": "restless legs",
-          "related_drugs": [
-            {
-              "slug": "clonazepam",
-              "name": "Clonazepam",
-              "url": "/drugs/clonazepam/"
-            },
-            {
-              "slug": "l-tryptophan",
-              "name": "L-Tryptophan",
-              "url": "/drugs/l-tryptophan/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "tryptophan",
-              "name": "Tryptophan",
-              "url": "/drugs/tryptophan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "ef78c4477827",
       "title": "Blood tests for cancer are on the rise. One of them saved her life - شبكة تواصل الإخبارية",
       "published": "2026-12-04T13:26:48+00:00",
@@ -86378,74 +86874,6 @@
               "slug": "ropinirole",
               "name": "Ropinirole",
               "url": "/drugs/ropinirole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bcd447c4ec81",
-      "title": "Chatbots Offer Short-Term Youth Depression Relief but Lack Consistent Anxiety Benefits",
-      "published": "2026-11-30T19:24:27+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcTdCZHY5LXk5RUp4Z0JZYldXVHhSeDAySHRRdHNaWWh4S1UweVZHNF9xT1FyUy1mT2dxLVZPdC1sZ1c5Y2ZubVRIM0RrdV9qTlpaeUt5WHR0Ymg5QTdCMkUwMy1qX2ViWFc1dUc3T3kzak82R2s1djc3QWh1RVZ5dUN3U0pzcUc1NmFuc3NNUFdxcWFBamVtS2VFUnZjZ0RoZzAyWDZRT21Rdm1NbjgwZQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depression",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "anxiety",
-          "related_drugs": [
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b56d7a2c16f8",
-      "title": "Symptom-Free Child Carries Pathogenic SERPING1 Variant in Hereditary Angioedema Pedigree Study",
-      "published": "2026-11-30T17:44:20+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYUlucDZ5TERpZ25TdjdDYjJvRmN3N19GZTlWTUVhOUxnMmF5aERpSVF6cWlKTVR0SWo2OU96czN1V3hjQUNPSnZWd0RYQmFwM3FFbnhPQ0E5UUs1OXh4MVllMTVyT2dqazFJZ0pDSDlzVkhpSi1DWVd5dTBUUjdBM0p2U244d2pnWjcwelRIdDBYcjMteDQtYjN0VkxGLUJ0a21aU0NtN0JyVkkzcHQ4SGV1WnRXT2hFenlv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "angioedema",
-          "keyword": "angioedema",
-          "related_drugs": [
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "hereditary angioedema",
-          "keyword": "hereditary angioedema",
-          "related_drugs": [
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
             }
           ]
         }

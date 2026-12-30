@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Ropinirole with the latest h
 
 ## Related News (50)
 
+### [‘Too many children are misunderstood’: Petition for ADHD education in schools reaches 30k signatures - The Independent](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVElPR1FqWGhBaUZSRHBmb0FxNUVhZXAyWWRSd0VVeTBlWXltX1NISUFiTmY4TWIxS3JLdTJIbHJsaEgxckJ0eFNSXzFiU0JFdnpac2huOUtYYm9kME84d0o2SVBEeVltLWg2aUVDLXNQN3VwOXRjZHl5ckZ1SmhpOEs1TENKT2JiUGRFN1R1U1B5U2RlbmpiMWFlNEYzM1JiSjdhWTZJS3JERlk?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [The Independent](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVElPR1FqWGhBaUZSRHBmb0FxNUVhZXAyWWRSd0VVeTBlWXltX1NISUFiTmY4TWIxS3JLdTJIbHJsaEgxckJ0eFNSXzFiU0JFdnpac2huOUtYYm9kME84d0o2SVBEeVltLWg2aUVDLXNQN3VwOXRjZHl5ckZ1SmhpOEs1TENKT2JiUGRFN1R1U1B5U2RlbmpiMWFlNEYzM1JiSjdhWTZJS3JERlk?oc=5)
+
+---
+
 ### [Labour splashes MILLIONS on Apple watches and headphones for Britons with ADHD - GB News](https://news.google.com/rss/articles/CBMilAFBVV95cUxQbzBkZUVockpEaVJUOWdnUWttRDEyVWN3UUNfakNaczRyVnVZTzE0NkpvSVVoLWRxSjB4b0NqNUhJbVF4TFJlb1BPMnBSZnZBN2lOUml6Z2xIcU5UQl85eDJBdE1pOWdkNl9MNHlqa3ZteUszTEdaYWYtY05qSjBtMk14UWZ0MFNZSmQ3TThMRDhyOVoy?oc=5)
 
 2026-12-29 <span class="news-indication-tag">ADHD</span>
@@ -531,16 +541,6 @@ Source: [BlackSportsOnline](https://news.google.com/rss/articles/CBMiqgFBVV95cUx
 <span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
 
 Source: [TMZ](https://news.google.com/rss/articles/CBMijwFBVV95cUxPY2JuczFXbG9iVkJ3TE0tUnZiT1l1cjc1NURuQjg3eUtlR0phMENLWExUeGl6Y0hJckp0akwzT2lPTHdybUtzYjNhUkRzVDh2cjVBcGVWc1JOSFppVzhqUHJVWlNyM2x1dTM4dHRXV0wyU0JZUHJ4bmhwdkNVLVBOLUZWZ0RySE1uT24tekN0QQ?oc=5)
-
----
-
-### [Monica Reveals Shannon Brown Schizophrenia Diagnosis - HOT 97](https://news.google.com/rss/articles/CBMihwFBVV95cUxNbDJvTG9fSlBhcUc5UkJqVVJjZXFhMUdvalBZNVg4SUNsb0UySlNXM0tnRGlZTGdMbkRxcWtNVHpfckhLbEhsS2d4bm40dF95a2EzcmhYRF80NEVsRC1ReVZ0eFJCT2ZFaEd3Qk9peWxacVhuOVZhdUZiWmRRX1p5cUdVZ0s2LTQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">schizophrenia</span>
-
-<span class="news-basis">Link: “schizophrenia” → predicted indication “schizophrenia” (L5)</span>
-
-Source: [HOT 97](https://news.google.com/rss/articles/CBMihwFBVV95cUxNbDJvTG9fSlBhcUc5UkJqVVJjZXFhMUdvalBZNVg4SUNsb0UySlNXM0tnRGlZTGdMbkRxcWtNVHpfckhLbEhsS2d4bm40dF95a2EzcmhYRF80NEVsRC1ReVZ0eFJCT2ZFaEd3Qk9peWxacVhuOVZhdUZiWmRRX1p5cUdVZ0s2LTQ?oc=5)
 
 ---
 

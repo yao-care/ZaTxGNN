@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to L-Tyrosine. 10 predicted indications."
 permalink: /news/l-tyrosine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # L-Tyrosine News
@@ -44,13 +44,103 @@ This page combines the AI-predicted indications for L-Tyrosine with the latest h
 
 ## Related News (50)
 
+### ['Surrender? Never': Defiant Cuban dictator mocks Trump, claims US bombed 'pots and pans' - Fox News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYmNiX2hFYnRMOGNfWGhjV1VwVE9raW5PaTFfM2hwZU1MMnQyamdrYVhrM3Z6TUJodmZqNl83RjluNEEzbmlUM2RCR3ZhZGFwSUtkYTNKdGFDVUZqcDFmbkFrMmY3cklrQkJMTFJKNVpmVXU2RVN2bDJrbEtMRHJhd0VRMEF0SFh4WGN6OU1fcWRJcG9odktER3J3Y3dTVk8zRklPV1EzZUw0QlnSAbABQVVfeXFMTXQ2ck8wbzJwanFSN3NLOGgzUWEyY21HQjlPSUVwaGczUWpldEtzQmlINzhXcEJXcmR5YU9jQlVfMmpxd3NEZWpzbEFiaGd6UVBvX3hLYVRXR0p1U0NWaFJ1SG1UM2Q4OWI0WWZTTlZtb3BCQThSVUV6NUprTWprcDE3d3hFR3pPVGl1eURDaUVYSGd2X01iSl9qaDBLQlRMRXpLU21yTnJOWGQ4aFlXU1M?oc=5)
+
+2026-12-30 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Fox News](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYmNiX2hFYnRMOGNfWGhjV1VwVE9raW5PaTFfM2hwZU1MMnQyamdrYVhrM3Z6TUJodmZqNl83RjluNEEzbmlUM2RCR3ZhZGFwSUtkYTNKdGFDVUZqcDFmbkFrMmY3cklrQkJMTFJKNVpmVXU2RVN2bDJrbEtMRHJhd0VRMEF0SFh4WGN6OU1fcWRJcG9odktER3J3Y3dTVk8zRklPV1EzZUw0QlnSAbABQVVfeXFMTXQ2ck8wbzJwanFSN3NLOGgzUWEyY21HQjlPSUVwaGczUWpldEtzQmlINzhXcEJXcmR5YU9jQlVfMmpxd3NEZWpzbEFiaGd6UVBvX3hLYVRXR0p1U0NWaFJ1SG1UM2Q4OWI0WWZTTlZtb3BCQThSVUV6NUprTWprcDE3d3hFR3pPVGl1eURDaUVYSGd2X01iSl9qaDBLQlRMRXpLU21yTnJOWGQ4aFlXU1M?oc=5)
+
+---
+
+### [Three Amendments Improved Saline Soil and Cotton in Greenhouse Pots](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQlJzX1JNLXVjMi1jb29sY1NlZkFSRkhTRW5CUGdVWXR2RGlkY2NycVNfTWJkMldOVzcwVUVpU01yc1lRaHc1ZE9BRDFER3VDZEdkWU41MXpvYktkZlY2dUNwbG5UZE9EQ3Zjc2hQZGplYVhad0NwQS0xTGttdDVHSEZwb1ZNS25nbmZwTG9jaGlPanU5OHg0?oc=5)
+
+2026-12-30 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQlJzX1JNLXVjMi1jb29sY1NlZkFSRkhTRW5CUGdVWXR2RGlkY2NycVNfTWJkMldOVzcwVUVpU01yc1lRaHc1ZE9BRDFER3VDZEdkWU41MXpvYktkZlY2dUNwbG5UZE9EQ3Zjc2hQZGplYVhad0NwQS0xTGttdDVHSEZwb1ZNS25nbmZwTG9jaGlPanU5OHg0?oc=5)
+
+---
+
+### [In rice pots, partial slurry raised ammonia loss without significant yield gain over mineral fertilizer](https://news.google.com/rss/articles/CBMixgFBVV95cUxNZHI1Wnd0THdmNGNZVU5SM2JCYWR5eUxMX0hJM0tyNEZiU1NOMVZhaTFVZ1Azb0ZFWmRLdm9zcHE5amxCUW9RS3l4QU45WVMtV21ZUkJITkNDbTRnUHgzYnVLVks1REZBckZqbTY2dXkxN2p6UUpRVXQtWHRfV2xpc1lsMlVFZjNMQWt0bXJOd0lsVlJvX0NYbmtHVm5rVG01Y0UzRGV4bzh3ZzBxb04waldOdThlMWdfaDNJblJCd0hYM2VoeWc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMixgFBVV95cUxNZHI1Wnd0THdmNGNZVU5SM2JCYWR5eUxMX0hJM0tyNEZiU1NOMVZhaTFVZ1Azb0ZFWmRLdm9zcHE5amxCUW9RS3l4QU45WVMtV21ZUkJITkNDbTRnUHgzYnVLVks1REZBckZqbTY2dXkxN2p6UUpRVXQtWHRfV2xpc1lsMlVFZjNMQWt0bXJOd0lsVlJvX0NYbmtHVm5rVG01Y0UzRGV4bzh3ZzBxb04waldOdThlMWdfaDNJblJCd0hYM2VoeWc?oc=5)
+
+---
+
+### [Russia to move up to $83bn of old pension pots into savings scheme that missed Putin’s target](https://news.google.com/rss/articles/CBMivAFBVV95cUxNYk1WYU5FMjJZcUNUSE02WVJxcm1ZVzFXUjRkZFh3VDBndXFRWUFyOElBM3RXVmlzRWdlRDZWUjAxS01oeE1iNHJhZVhOOFNXdDF2UlY4Q3RweGhiUUNoYWRuOTdHVjlPdzFxYmk0QWdiYTJxUllYbVdINzZLRVFiWHQyekVfZEg3VXhNY1lIcW9EeC13WmoyN3BZSkJTeVdhZkN2SEdUMHJubE1rUWd6R3JGX0xWRFp6bmxqdA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [IntelliNews](https://news.google.com/rss/articles/CBMivAFBVV95cUxNYk1WYU5FMjJZcUNUSE02WVJxcm1ZVzFXUjRkZFh3VDBndXFRWUFyOElBM3RXVmlzRWdlRDZWUjAxS01oeE1iNHJhZVhOOFNXdDF2UlY4Q3RweGhiUUNoYWRuOTdHVjlPdzFxYmk0QWdiYTJxUllYbVdINzZLRVFiWHQyekVfZEg3VXhNY1lIcW9EeC13WmoyN3BZSkJTeVdhZkN2SEdUMHJubE1rUWd6R3JGX0xWRFp6bmxqdA?oc=5)
+
+---
+
+### [Red Wings' Nate Danielson: Pots first goal of season - CBS Sports](https://news.google.com/rss/articles/CBMingFBVV95cUxOM1NJRW0yZ3lycXlKc1JGYk9PZ1VQcEdIUkNReWV0YnpDZTRlVlFPRmhpMTRvdVgybFkyREF3NndDWld2S1BVSFZMdjFYY180LUNpOHQ5eEQ5ZFk3REZCMTV6NklERm9pUEVWMDZ3d3g0aTVXU29LRGM5Q1Z5dXJvUWUtTjczOGhseXhtY1NxVExDdzFmNFpfblBIaE50UQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [CBS Sports](https://news.google.com/rss/articles/CBMingFBVV95cUxOM1NJRW0yZ3lycXlKc1JGYk9PZ1VQcEdIUkNReWV0YnpDZTRlVlFPRmhpMTRvdVgybFkyREF3NndDWld2S1BVSFZMdjFYY180LUNpOHQ5eEQ5ZFk3REZCMTV6NklERm9pUEVWMDZ3d3g0aTVXU29LRGM5Q1Z5dXJvUWUtTjczOGhseXhtY1NxVExDdzFmNFpfblBIaE50UQ?oc=5)
+
+---
+
+### [Nate Danielson News: Pots first goal of season](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeFJrSTIxQzRkTEV0VWtmVGdKdndia2pvUEhXa3ZiOEl3Tm5hcWk5dUZNeHpSblV5QXV4bDRuQU0xR09CeE1LenhZRnllYzBUMmFQSGtMRTFOcDZTWllpcHZTS3RveGdTOFR1STB2ZFVLX19Hb2ZTbXM0eEdvV0NZS3NwVmhNS3ZrNHROY3RhWmpqYjNVaXFEbS1R?oc=5)
+
+2026-12-30 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [RotoWire](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeFJrSTIxQzRkTEV0VWtmVGdKdndia2pvUEhXa3ZiOEl3Tm5hcWk5dUZNeHpSblV5QXV4bDRuQU0xR09CeE1LenhZRnllYzBUMmFQSGtMRTFOcDZTWllpcHZTS3RveGdTOFR1STB2ZFVLX19Hb2ZTbXM0eEdvV0NZS3NwVmhNS3ZrNHROY3RhWmpqYjNVaXFEbS1R?oc=5)
+
+---
+
 ### [Zelda Movie Confirmed To Be Two Hours Of Link Breaking Into People’s Homes And Breaking All Their Pots - The Babylon Bee](https://news.google.com/rss/articles/CBMiyAFBVV95cUxORm5IeFVKWlNMTkJ1WC16Zk5yNXg4Ym9nZDgybEt0dko2V1UwLVp0YXhsMFVFel9COHNHam80TTJWSDkzYTItS2NTeU5PVEJOai1zcHo4QTNCR3h0bUo2Y29UdkV0cXplUXlaQUl5aktXaVpnMS1jZ01KTFV4UjBGdUx0SE5hUnJmbXQyd1pialBKaWxtYVFjSWltOWhxN1hpaXdfWDd6a2U4WU9rZUk5ZFdWS3o2WFRqZXF0ZEEzMkF2cURMZnBHNg?oc=5)
 
-2026-12-29 <span class="news-indication-tag">POTS</span>
+2026-12-30 <span class="news-indication-tag">POTS</span>
 
 <span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
 
 Source: [The Babylon Bee](https://news.google.com/rss/articles/CBMiyAFBVV95cUxORm5IeFVKWlNMTkJ1WC16Zk5yNXg4Ym9nZDgybEt0dko2V1UwLVp0YXhsMFVFel9COHNHam80TTJWSDkzYTItS2NTeU5PVEJOai1zcHo4QTNCR3h0bUo2Y29UdkV0cXplUXlaQUl5aktXaVpnMS1jZ01KTFV4UjBGdUx0SE5hUnJmbXQyd1pialBKaWxtYVFjSWltOWhxN1hpaXdfWDd6a2U4WU9rZUk5ZFdWS3o2WFRqZXF0ZEEzMkF2cURMZnBHNg?oc=5)
+
+---
+
+### [Emmi recycled yoghurt pots: Birte Dorenkamp interview - Grocery Trade News](https://news.google.com/rss/articles/CBMiekFVX3lxTFBvNWxxeFkyQ0dFZDFtVTNqM2MtZHVOVlUzZzY0Y0J6ZnQzai0xY2ZJdS0wQlhnT0lzS1V5cWFtcmRxU051NkN3Ynl5Z2RHNndUTWU3N1RPVGtLbzhkanhaR2ctQURFZTVNTkF3bUVKWTFVdkZjUXpEalVR?oc=5)
+
+2026-12-30 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Grocery Trade News](https://news.google.com/rss/articles/CBMiekFVX3lxTFBvNWxxeFkyQ0dFZDFtVTNqM2MtZHVOVlUzZzY0Y0J6ZnQzai0xY2ZJdS0wQlhnT0lzS1V5cWFtcmRxU051NkN3Ynl5Z2RHNndUTWU3N1RPVGtLbzhkanhaR2ctQURFZTVNTkF3bUVKWTFVdkZjUXpEalVR?oc=5)
+
+---
+
+### [Amine-Functionalized Silica with Zinc Sulfate Raised Wheat Grain Zinc in Pots](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQmkzYlhySGNHYU9fRTRkVXJJVmRxb0tnM29uNFMwY2RjZTU1bHRoanJVb1llZHF4TEhtTFlFQUhfcUM1bzdZOXRta09aMUNMR2l1VVgwdmMxUHJndkVoT3lDNEtZUEIyYUR3ZlRLQzBjZTFENHdweEk5SFd1ZmE5cVowRXZIYnRUVERUZk50S01qdFpjck5LRmpCU3lFNmlPcXJvUA?oc=5)
+
+2026-12-30 <span class="news-drug-tag">Zinc Sulfate</span> <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxPQmkzYlhySGNHYU9fRTRkVXJJVmRxb0tnM29uNFMwY2RjZTU1bHRoanJVb1llZHF4TEhtTFlFQUhfcUM1bzdZOXRta09aMUNMR2l1VVgwdmMxUHJndkVoT3lDNEtZUEIyYUR3ZlRLQzBjZTFENHdweEk5SFd1ZmE5cVowRXZIYnRUVERUZk50S01qdFpjck5LRmpCU3lFNmlPcXJvUA?oc=5)
+
+---
+
+### [Maple Leafs' Easton Cowan: Pots pair in win - CBS Sports](https://news.google.com/rss/articles/CBMikgFBVV95cUxOSkJQaV9SeHI5eUI1dHd3YzlSUW9nYi1BYklwLV9ISGppTE1sOFJLbkxIQ3l3eDNqb3VQa19iUDB0cjhLbDJjSWt3d1pmS3RNZWVLOUotX1p6X1pnc2ZlZEx6eG8xVDJKcnlsenY2N3BWZUtYbE94M3gtdTdoZ3FVbkp0ZjdwQmhvZ1RWVEVuVzZ4Zw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
+
+Source: [CBS Sports](https://news.google.com/rss/articles/CBMikgFBVV95cUxOSkJQaV9SeHI5eUI1dHd3YzlSUW9nYi1BYklwLV9ISGppTE1sOFJLbkxIQ3l3eDNqb3VQa19iUDB0cjhLbDJjSWt3d1pmS3RNZWVLOUotX1p6X1pnc2ZlZEx6eG8xVDJKcnlsenY2N3BWZUtYbE94M3gtdTdoZ3FVbkp0ZjdwQmhvZ1RWVEVuVzZ4Zw?oc=5)
 
 ---
 
@@ -451,96 +541,6 @@ Source: [Racing Queensland](https://news.google.com/rss/articles/CBMisgFBVV95cUx
 <span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
 
 Source: [Spadepoker](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdWlxb0NuWTRpeWhidEtIVGhyZExHQlFSSW9tVHlmRnlCQXpqaUp1dTljTUV0MksyaHFfTGxvVVFGek5Ualp2a0hSTUxoSENnN1k0U2lDV3hXTThlZ3NIQ3lRUnVWWWQtemNxYUppaVp5SDR4ZWNjMGVoNTQtSXQxSnZGdmluLUJ2bnlnWktQdTlTeFlmNFVtU1hSMURLU3pLT0dBcVJvS3JsUGl0b3BoeXpDR2FxTlNkbzdCcXgzc0tSeHVVZ0FRNVhXenBvcWtVRV8weQ?oc=5)
-
----
-
-### [Golden Knights' Raphael Lavoie: Pots another goal - CBS Sports](https://news.google.com/rss/articles/CBMimgFBVV95cUxPY2JGMmtaejNDRGtFOWhlMjBHbkdXWEJIamVPajB5V2JzSENKamlBcngtZVpfS3FRN0R1VkcwNDBTMVRHdFdjeXZ5VGthUTNqRV9xREJiRGZlTVprYmdlSVZXQ204cjZzNjJxN2ZaT181WEZNQTh4XzZCcHpQOEpoNkdReXJXTWIzREZOZXNiNk5WM3hFS3ZuVUt3?oc=5)
-
-2026-12-06 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
-
-Source: [CBS Sports](https://news.google.com/rss/articles/CBMimgFBVV95cUxPY2JGMmtaejNDRGtFOWhlMjBHbkdXWEJIamVPajB5V2JzSENKamlBcngtZVpfS3FRN0R1VkcwNDBTMVRHdFdjeXZ5VGthUTNqRV9xREJiRGZlTVprYmdlSVZXQ204cjZzNjJxN2ZaT181WEZNQTh4XzZCcHpQOEpoNkdReXJXTWIzREZOZXNiNk5WM3hFS3ZuVUt3?oc=5)
-
----
-
-### [Penguins' Rickard Rakell: Pots goal Saturday - CBS Sports](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdGhLYXJKVm5fUzhNek56UlhTdDdrS05OZ0MtUnJrS3o1VWYxcFhmTTdJZVpFbWRTWkRucVQwR0FWV09yckt5VWp2b0ZBZmViNlJXenloRGszSWgwd1J5T05BZmFhaHdnTXZnMUM4bERJeUZTekx6TGs4X1dPcEEwcGFKa1g2NDRMSERTcUFCSDZRQ1E?oc=5)
-
-2026-12-06 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
-
-Source: [CBS Sports](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdGhLYXJKVm5fUzhNek56UlhTdDdrS05OZ0MtUnJrS3o1VWYxcFhmTTdJZVpFbWRTWkRucVQwR0FWV09yckt5VWp2b0ZBZmViNlJXenloRGszSWgwd1J5T05BZmFhaHdnTXZnMUM4bERJeUZTekx6TGs4X1dPcEEwcGFKa1g2NDRMSERTcUFCSDZRQ1E?oc=5)
-
----
-
-### [Sabres' Josh Norris: Pots goal Friday - CBS Sports](https://news.google.com/rss/articles/CBMiigFBVV95cUxNVWtTNXFHLXk1OEtLam1tSk01MVhhcENLWERKVkduT082OXRlZU5JbE5FbldHUkZvTkV3TmJTUGZNLWJJeVZFQkN1ZTdvQnVOVVZTMjNnTEp6RXVTdzlUQWprTThGNHNfWGZqbmU0SHNfc21GWUdNdlNGZkFxa0g1Y00tU2ZzUi1BY3c?oc=5)
-
-2026-12-05 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
-
-Source: [CBS Sports](https://news.google.com/rss/articles/CBMiigFBVV95cUxNVWtTNXFHLXk1OEtLam1tSk01MVhhcENLWERKVkduT082OXRlZU5JbE5FbldHUkZvTkV3TmJTUGZNLWJJeVZFQkN1ZTdvQnVOVVZTMjNnTEp6RXVTdzlUQWprTThGNHNfWGZqbmU0SHNfc21GWUdNdlNGZkFxa0g1Y00tU2ZzUi1BY3c?oc=5)
-
----
-
-### [Pablo Capati IV on Paburo Pots, His Father's Craft, and Doing Things Differently - L'Officiel Philippines](https://news.google.com/rss/articles/CBMifkFVX3lxTE5DMkFLQXBJT0JRTkczb3lNcHhqUXloa1VXeVhkYURLNE1OZlpBYUhIeEdfd0gzYWNHX2h1bVNkcTdRVmxpWHI2WjRlR1UxWG9weTI5aXFrazlEMjN0TzZPY0JUTTk3bFdxQVJwbVh4UnZxUmtoOGNFWEhXdnRhZw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
-
-Source: [L'Officiel Philippines](https://news.google.com/rss/articles/CBMifkFVX3lxTE5DMkFLQXBJT0JRTkczb3lNcHhqUXloa1VXeVhkYURLNE1OZlpBYUhIeEdfd0gzYWNHX2h1bVNkcTdRVmxpWHI2WjRlR1UxWG9weTI5aXFrazlEMjN0TzZPY0JUTTk3bFdxQVJwbVh4UnZxUmtoOGNFWEhXdnRhZw?oc=5)
-
----
-
-### [Need new pots and pans? Walmart has 3 cookware sets starting at just $49](https://news.google.com/rss/articles/CBMioAFBVV95cUxNOTgxVHlrZlhRRWpvRjdsM1NMNFJFMUxDd0ZWOHlYdWVndW0ycUdtZHdGVGxadG84NHh2Ty1yOXNkTGhYQjU1cWEwbUxJVVpLSVV2Slk4YWF3OVc4ZXctU2FzNllDSGh4dUdDM1JTNDZ1U3Y0QWFpMFpoNGtoaXU1Ri1JVGlWVjd3enRBTmpkZF8zTk1va2w5eVJBdm1XUmVv?oc=5)
-
-2026-12-05 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
-
-Source: [Yahoo](https://news.google.com/rss/articles/CBMioAFBVV95cUxNOTgxVHlrZlhRRWpvRjdsM1NMNFJFMUxDd0ZWOHlYdWVndW0ycUdtZHdGVGxadG84NHh2Ty1yOXNkTGhYQjU1cWEwbUxJVVpLSVV2Slk4YWF3OVc4ZXctU2FzNllDSGh4dUdDM1JTNDZ1U3Y0QWFpMFpoNGtoaXU1Ri1JVGlWVjd3enRBTmpkZF8zTk1va2w5eVJBdm1XUmVv?oc=5) · [PennLive.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYmd0LWlMQThUaFdkQi1GMFp4Z19JX0VXdkZaX3NJV0MtbTRpSFF4ZG9rYXh3Sy1iZHVzUkl0QWdaa2Z4Qk84a2FSdXRhbElKVk1Bdmdwal9kay1HVUR0VXBFODgxOHE4YkhtNXlnTXVWclJFTTlBY0pKdm52S01wLWZjUUdjQ0xZd3lha0R6LVdnRm5IbF9TMU9wbjF4RHV5VjJPWF9QVkZqSlZqUEhVVFBjRmN5R3NpcUxFQUZ4NjU?oc=5)
-
----
-
-### [All set: here's how the EURO 2028 qualifying draw pots will look 🏆](https://news.google.com/rss/articles/CBMipgFBVV95cUxObTd4am9CdmJqMVRuRmF6dERsWGtiMXFMOGVxTlg0Qi1scV9DczhCRkVuSE5GUUpZV3MyTHRqMzNqaTJBbUxxeGJnOWo5WVRzWkRfNmpPdFNoRXRWYkNPN25UNmdlUWVZVDczcERpb3pNeW9VeldVVTVxdnNMLU8yMTNYTFpkYWZWLTFsV1hlUDFna0dVcTZOYndyVl9MQXJZQXNCdEVR?oc=5)
-
-2026-12-04 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
-
-Source: [OneFootball](https://news.google.com/rss/articles/CBMipgFBVV95cUxObTd4am9CdmJqMVRuRmF6dERsWGtiMXFMOGVxTlg0Qi1scV9DczhCRkVuSE5GUUpZV3MyTHRqMzNqaTJBbUxxeGJnOWo5WVRzWkRfNmpPdFNoRXRWYkNPN25UNmdlUWVZVDczcERpb3pNeW9VeldVVTVxdnNMLU8yMTNYTFpkYWZWLTFsV1hlUDFna0dVcTZOYndyVl9MQXJZQXNCdEVR?oc=5)
-
----
-
-### [When is Euro 2028 qualifying draw and how does it work? Pots, permutations and how to watch - London Evening Standard](https://news.google.com/rss/articles/CBMivAFBVV95cUxONWw2TGFza3FMNmZsMTlQcC12REl2UkZ3UGNSbnUxZ0xXR01BZUczeUZMajVacTlPTWtMOG43alVaUVhJWTJTNUFDc0dPUVd1aTM5amk0NnRTVUZBTEhyd3BsT1Q1OVctX2VBZXQ3bHdoekhfQ29XVndtZWVUSWpSdG9SbU52Yi1jQWg1QUwxeVM0Z2dSSzV4SUxGWjdBLTJlcXZzTTdvM1d5eWh6Sy1UdWZ3RXFsYURZM3RyMw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
-
-Source: [London Evening Standard](https://news.google.com/rss/articles/CBMivAFBVV95cUxONWw2TGFza3FMNmZsMTlQcC12REl2UkZ3UGNSbnUxZ0xXR01BZUczeUZMajVacTlPTWtMOG43alVaUVhJWTJTNUFDc0dPUVd1aTM5amk0NnRTVUZBTEhyd3BsT1Q1OVctX2VBZXQ3bHdoekhfQ29XVndtZWVUSWpSdG9SbU52Yi1jQWg1QUwxeVM0Z2dSSzV4SUxGWjdBLTJlcXZzTTdvM1d5eWh6Sy1UdWZ3RXFsYURZM3RyMw?oc=5)
-
----
-
-### [Pots – Teaser Trailer | Co-op Treasure Hunting Game](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9iWW0yV2NHcmlUNUZIUEdUVnBXT3VQU191UWJpTE5xRFhMNHE5Rmw0V3dvdVR1Wl9KZkU3U2JyaUxCZw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
-
-Source: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9iWW0yV2NHcmlUNUZIUEdUVnBXT3VQU191UWJpTE5xRFhMNHE5Rmw0V3dvdVR1Wl9KZkU3U2JyaUxCZw?oc=5)
-
----
-
-### [Senators' Shane Pinto: Pots lone goal in loss - CBS Sports](https://news.google.com/rss/articles/CBMilAFBVV95cUxNZVZiWG9YMDNEOEhWWFNFUTJ6XzIzcWpqX1VKeDhHM2xiTi1fWUZnUFRjaGw1RDQycENYMDFmcXRRSmhsYmwtZGpqcHFqaURsYzAyRWg1Z1lDeVJEYlQ5LTJwdnR3NXR3SElNQXZVbVJaZl8wcWRhdkN3ZHE3M210NnVraHlvdkhaQnNLQ1JHSi1vMlAt?oc=5)
-
-2026-12-04 <span class="news-indication-tag">POTS</span>
-
-<span class="news-basis">Link: “POTS” → predicted indication “postural orthostatic tachycardia syndrome” (L5)</span>
-
-Source: [CBS Sports](https://news.google.com/rss/articles/CBMilAFBVV95cUxNZVZiWG9YMDNEOEhWWFNFUTJ6XzIzcWpqX1VKeDhHM2xiTi1fWUZnUFRjaGw1RDQycENYMDFmcXRRSmhsYmwtZGpqcHFqaURsYzAyRWg1Z1lDeVJEYlQ5LTJwdnR3NXR3SElNQXZVbVJaZl8wcWRhdkN3ZHE3M210NnVraHlvdkhaQnNLQ1JHSi1vMlAt?oc=5)
 
 ---
 

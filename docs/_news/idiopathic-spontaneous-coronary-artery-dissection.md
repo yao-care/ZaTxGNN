@@ -3,9 +3,9 @@ layout: default
 title: "SCAD (idiopathic spontaneous coronary artery dissection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about SCAD (idiopathic spontaneous coronary artery dissection). 9 articles, 2 related drugs."
+description: "Health news about SCAD (idiopathic spontaneous coronary artery dissection). 11 articles, 2 related drugs."
 permalink: /news/idiopathic-spontaneous-coronary-artery-dissection/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-30
 ---
 
 # SCAD (idiopathic spontaneous coronary artery dissection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="What news is there about SCAD (idiopathic spontaneous coronary artery dissection)?">
-<strong>SCAD (idiopathic spontaneous coronary artery dissection)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
+<strong>SCAD (idiopathic spontaneous coronary artery dissection)</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “SCAD” and lists the 
 </ul>
 </div>
 
-## Related News (9)
+## Related News (11)
+
+### [Jewelers Mutual Invests $10M in SCAD Bench Jeweler Training](https://news.google.com/rss/articles/CBMipAFBVV95cUxPR1JzenExdm1qblppX3JiNkJxQlZFQVd2TGJ4UTFHZFcwMl9LMEoxVmhRYmhiSzhUbWpYWGdKdUt2NTRGNkd0bkZJWHFjLXJLeXN4LUs1d3o0dWFGME0tQjJwenBLTWpOZjVCd1VGY0p5ZHgwV2ZOTVlHQ1RYSDFxSUtQMW5DaExmWkJZRldqcTI0bDJjNm9GWjUyM1dPRC10cWZKaQ?oc=5)
+
+2026-12-30
+
+Source: [Hoodline](https://news.google.com/rss/articles/CBMipAFBVV95cUxPR1JzenExdm1qblppX3JiNkJxQlZFQVd2TGJ4UTFHZFcwMl9LMEoxVmhRYmhiSzhUbWpYWGdKdUt2NTRGNkd0bkZJWHFjLXJLeXN4LUs1d3o0dWFGME0tQjJwenBLTWpOZjVCd1VGY0p5ZHgwV2ZOTVlHQ1RYSDFxSUtQMW5DaExmWkJZRldqcTI0bDJjNm9GWjUyM1dPRC10cWZKaQ?oc=5)
+
+---
+
+### [SCAD, Atlanta History Center highlights Georgia’s past through fashion](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ1pnYTRKdTNfYWtUMEtEeWdCRUdMSkg4V1RuVjgtTmRHTFBtXzlGODBsMlRlMFVGdzN4RHd2WmpuTi1HSG1qcWttTjM1S3BkaWhhdklVVXdTSXBid1dObGY5UzBfcjlIWjBqOXQ2QTBCbFptMjNjaEFBQS04QWxzXzZHNWNOTEpNUzItQ21GLUpMNVctakp4MGZsWGh1ZUZjNHd4UDZVQkxCY21nT3ItT2lXRHkxX212cFUzdEZnMV91cjRSam5ya2c4ZWc3bGJXWThr0gHnAUFVX3lxTE11bnkyaTRuMWlwNlFBeVl1bmNDUFlON0hmVnplN1poQVNKTE9qVmpqSUlCSWNBR1hVVE9sTDhWSjl4SzAtTm9zcXV4TWVqbUItQ3NNUzdOZktvbzNNMHhobThxVEd3N3hleWdBSjdLSGlMdjVNeHlkTXFlTHI4V3FaWkxQekZ1LWFBZmlZSm1ZRHVpeGRjQzVPRFFUVG92VnlnR192U3lxLUE1YWJiS3BmZXNJTnRGR0Z0Y3ZiWG5sLVlPRk1JTnl5eWpvMjRVQmpQUmotRnUtbjk2Y3ZlQ3NsV0lPLTNlZw?oc=5)
+
+2026-12-30
+
+Source: [WSB-TV](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ1pnYTRKdTNfYWtUMEtEeWdCRUdMSkg4V1RuVjgtTmRHTFBtXzlGODBsMlRlMFVGdzN4RHd2WmpuTi1HSG1qcWttTjM1S3BkaWhhdklVVXdTSXBid1dObGY5UzBfcjlIWjBqOXQ2QTBCbFptMjNjaEFBQS04QWxzXzZHNWNOTEpNUzItQ21GLUpMNVctakp4MGZsWGh1ZUZjNHd4UDZVQkxCY21nT3ItT2lXRHkxX212cFUzdEZnMV91cjRSam5ya2c4ZWc3bGJXWThr0gHnAUFVX3lxTE11bnkyaTRuMWlwNlFBeVl1bmNDUFlON0hmVnplN1poQVNKTE9qVmpqSUlCSWNBR1hVVE9sTDhWSjl4SzAtTm9zcXV4TWVqbUItQ3NNUzdOZktvbzNNMHhobThxVEd3N3hleWdBSjdLSGlMdjVNeHlkTXFlTHI4V3FaWkxQekZ1LWFBZmlZSm1ZRHVpeGRjQzVPRFFUVG92VnlnR192U3lxLUE1YWJiS3BmZXNJTnRGR0Z0Y3ZiWG5sLVlPRk1JTnl5eWpvMjRVQmpQUmotRnUtbjk2Y3ZlQ3NsV0lPLTNlZw?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMikAFBVV95cUxQV1RUbE5EdG1id1NEMkIwcHpKV2lXaVl1eHVqUXhxbnBsalRvYi1SUkhZUk83WGxhN2IweTlDSVNNUUNma1lwaGhWVHctZ3VtT2lGTzJSUmhCbVlxSFg1cGlWajFpY3BSaWNkcEJTRlZ3LTF6c0JzRnE1QTlqYTY0MFdCZXUxYlVxSGsxMGR3SE0?oc=5)
+
+---
 
 ### [‘Common Threads’ connects Atlanta History Center’s archives with SCAD student designers - ARTS ATL](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTWhuTVVoek5lUzBuSUZDLUlUZVFWWXkyTDFCR0VTNHVXdXA4aU1oTGc5cWJZTmIyV3hvZUg1NkU0NUdmQldCbW84MGw1UTZxNG5yeUt2OFVuWHM5TGhsdTZJLTBRVy0zOGo1M3BFZHZ3RkZhbGVBb2k4SmJEb19SNXc5RXBGaDFOT0F0Sjk0M2pweFoyOFZtR2ZPaTA3UGhzRzBLQXptVWdGR2N1dUE?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "hereditary angioedema News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hereditary angioedema. 11 articles, 1 related drugs."
+description: "Health news about hereditary angioedema. 9 articles, 1 related drugs."
 permalink: /news/hereditary-angioedema/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # hereditary angioedema News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about hereditary angioedema?">
-<strong>hereditary angioedema</strong> currently has <strong>11 news articles</strong> and 1 related drugs.
+<strong>hereditary angioedema</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about â€œhereditary angioedemaâ
 </ul>
 </div>
 
-## Related News (11)
+## Related News (9)
 
 ### [Hereditary Angioedema: Trial Supports New Oral Rescue Treatment - Medical Dialogues](https://news.google.com/rss/articles/CBMisAFBVV95cUxOM21jWmxsOVE2TG1HbUpnc2FtU2FJb3puUkVWby1OdjlfaXN3ZW01eTBsTVBCLWxEQk1ydW1xWHlHX3ZCQXBEelJPUUxrUmNBNmU0V05seTQ4QURtbUZKSnhiLXlLZGd0bGx6LTVXczk2WnFBYWpXTWxIRzBaZ0ZvbFZOSzVnMDdRY01wV2QzNXpwOThxeW5OUWVSX0VHQTZDVE1UUjZwd3VTSTBlVFV1QtIBtgFBVV95cUxPd216RXc0RHRLVE5pbWQ2bUlpc2dESHRFTTBCVzRHV0VPb0VENEx4dkFJOWZtTU9FVENpVllaZU9OWTZ5ZVExX29oNm5qNk9vZTAzTWk5NUdISWNqd1ZpWXFfcmRvYXdOVHdIT0E5NmFpaGJDSTNSMHJfQ1ZvaDFfMlhZQXo4M3RrTlMxNWdUQXRGUWxsLUhUT2RYSTZIMjlYWlUwekk5dkIyUFJWQ2JzUHhEdGVHUQ?oc=5)
 
@@ -101,22 +101,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxOc1k2Tn
 2026-12-02
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxQY2tSSnJCcjFUSzItY2h5WHpsSk51ZW0tMHl1M2VKVHRjQy0wRGdtcjhJVkpkNzhvaTEtcHpNdHZBYlRxZlFDekcydGxhUXdwdlJlRXRiRjBPUHlpWGt6YS1PWU1HVlJzRG4tY0I4Wm80cHhGQ2JvTUNfNjBqQklLaUYyWDhjLTZ4UW9xYTNqUURHQWdwLXItM0R4OA?oc=5)
-
----
-
-### [Symptom-free carrier found in hereditary angioedema family](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EYWg4N3ZfTmhGX3ppaG9hT1lCak9VWjVWdnRNYVNPT1gtczNoSldiMkYyaEVlZmNlcnJLMFRWdkdBT3R6TTZWM0Q4bXF2QUtsTG9GVDFGanZXZnhD?oc=5)
-
-2026-11-30
-
-Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EYWg4N3ZfTmhGX3ppaG9hT1lCak9VWjVWdnRNYVNPT1gtczNoSldiMkYyaEVlZmNlcnJLMFRWdkdBT3R6TTZWM0Q4bXF2QUtsTG9GVDFGanZXZnhD?oc=5)
-
----
-
-### [Symptom-Free Child Carries Pathogenic SERPING1 Variant in Hereditary Angioedema Pedigree Study](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYUlucDZ5TERpZ25TdjdDYjJvRmN3N19GZTlWTUVhOUxnMmF5aERpSVF6cWlKTVR0SWo2OU96czN1V3hjQUNPSnZWd0RYQmFwM3FFbnhPQ0E5UUs1OXh4MVllMTVyT2dqazFJZ0pDSDlzVkhpSi1DWVd5dTBUUjdBM0p2U244d2pnWjcwelRIdDBYcjMteDQtYjN0VkxGLUJ0a21aU0NtN0JyVkkzcHQ4SGV1WnRXT2hFenlv?oc=5)
-
-2026-11-30
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYUlucDZ5TERpZ25TdjdDYjJvRmN3N19GZTlWTUVhOUxnMmF5aERpSVF6cWlKTVR0SWo2OU96czN1V3hjQUNPSnZWd0RYQmFwM3FFbnhPQ0E5UUs1OXh4MVllMTVyT2dqazFJZ0pDSDlzVkhpSi1DWVd5dTBUUjdBM0p2U244d2pnWjcwelRIdDBYcjMteDQtYjN0VkxGLUJ0a21aU0NtN0JyVkkzcHQ4SGV1WnRXT2hFenlv?oc=5)
 
 ---
 

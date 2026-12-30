@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dienogest. 10 predicted indications."
 permalink: /news/dienogest/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Dienogest News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Dienogest?">
-<strong>Dienogest</strong> currently has <strong>16 news articles</strong>, with 10 predicted indications.
+<strong>Dienogest</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Dienogest with the latest he
 <li class="indication-matched">isolated growth hormone deficiency<span class="indication-tag">📰 growth hormone deficiency</span></li>
 <li>symptomatic form of fragile X syndrome in female carrier</li>
 <li class="indication-matched">blepharophimosis-epicanthus inversus-ptosis<span class="indication-tag">📰 BPES</span></li>
-<li class="indication-matched">hypogonadotropic hypogonadism with or without anosmia<span class="indication-tag">📰 Kallmann syndrome</span></li>
+<li>hypogonadotropic hypogonadism with or without anosmia</li>
 <li>partial trisomy/tetrasomy of the short arm of chromosome 5</li>
 <li>blepharophimosis-epicanthus inversus-ptosis due to 3q23 rearrangement syndrome</li>
 <li>partial trisomy/tetrasomy of the short arm of chromosome 18</li>
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Dienogest with the latest he
 <p><a href="{{ '/drugs/dienogest/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (15)
 
 ### [Teijin Pharma wins Japan approval for once-weekly growth hormone deficiency treatment SKYTROFA - Indian Pharma Post](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRXBiMldHYWgxUGV0WGE3amNENlAzNkU2dEJzU3pwa1JWZ2l0YlBUR2xIck5XeHNfVEw2Uk5pQ21ac2JRUGpoVHY4eUMtbElDZ0FCQXB2REFJcFBUSmdqbks3eFB1VDBDM3VyUnc5cHZXS2FXZl91X1BBelU2X2FWVmMyNzIwREJqcm5uWThHUWZvLXZwRk4wakZEYjFIZVdDTzZNMC0xclpSR3pMTE96WVhNOVFoc1lCRHJLTmRDNGNzd24wbGxqUW5OZDlNcmVYc3Y2T21hckpkTjhD0gHjAUFVX3lxTE96anZzdzdoT090b0pWdHd6MEtYV1lCamhyeE1GTE5ZUU5mUEpkcU9LZEJoWDVkeVJLM3JQN3JTbDY1eWtpdU5DbXRXWmh5cVdYUW5FVktYaVhjSE9pLXdwZWtxOVk1MmNzZGdGbVdERjZoUmpIYXMySXR1NGZBb3Yyb1NVb095NEY5dHJaX21VRGRvSE9PeWpRZEk0WVp1R3B3dW1SR2F0bDBKaERRMGJTU1ZDWVU2eElVWEx3cVQ4NTRHRHltNWNEbkpzSVkyTXNsNGFjSVVhaUR1S2t1TGstcTVr?oc=5)
 
@@ -191,16 +191,6 @@ Source: [Belfast Live](https://news.google.com/rss/articles/CBMilAFBVV95cUxPOC1z
 <span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
 
 Source: [breezejmu.org](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPa2UtcG11Qm9tb3BCOWhyQ0lnUzM0Q2JxVDVwaVRxWjJJS3JGWHhaakxvdUVEdWp4ZEN5UGU2X1dmcE4teTRWSlg5QUxyRjN3NUdfaU0xbWhFTmRuM2hmSTF6ZXg1T3pnRlRuVTRYa1pkSVVMbG02TEFVcWR2MnJKbktibTFXNU11ZklEbUJuTTFhQkpnS3U2d1hPWkV1anlUZTIxUFZrVzFnMWVLVzdRbjdoR1FGQWZpLTBjaVF3SFc4Mi0xdGhsRWZYbkZfNU9FNzZ1T2dyOEdiUXJXWkpSVE1veHhYYk4zSzZORDg0aw?oc=5)
-
----
-
-### [Delayed Kallmann Syndrome Diagnosis in Woman Followed Lifelong Anosmia and Amenorrhea](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMl9uMFdJeHFTRGhmX3V4OTVFU084QnhOTVZZWDhOQzVLcXM3UXJ3alJMaFdYTko1R25mM0ZKOTNPTWhiaXh6UktrVzR2TjRZRTlSY0p2MGJqZjZHdnppRmpnaUo5ZjJBdHk0UTBZZGJtR1dPbkptSkJiTWM2b3NlZlNZOVlTVnlCeDZnbXZ3ekFOUFh1VXhGM1lFUkpNMWwzRnNkS1JKWXE4NzFCcXJB?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Kallmann syndrome</span>
-
-<span class="news-basis">Link: “Kallmann syndrome” → predicted indication “hypogonadotropic hypogonadism with or without anosmia” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMl9uMFdJeHFTRGhmX3V4OTVFU084QnhOTVZZWDhOQzVLcXM3UXJ3alJMaFdYTko1R25mM0ZKOTNPTWhiaXh6UktrVzR2TjRZRTlSY0p2MGJqZjZHdnppRmpnaUo5ZjJBdHk0UTBZZGJtR1dPbkptSkJiTWM2b3NlZlNZOVlTVnlCeDZnbXZ3ekFOUFh1VXhGM1lFUkpNMWwzRnNkS1JKWXE4NzFCcXJB?oc=5)
 
 ---
 

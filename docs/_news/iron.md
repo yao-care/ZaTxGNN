@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>34 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>33 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (34)
+## Related News (33)
 
 ### [This Common Vitamin Deficiency Could Be Costing You 20 Minutes of Sleep a Night - Parade Magazine](https://news.google.com/rss/articles/CBMicEFVX3lxTE9RcWlHbTd4YW9PVWpnMk5YaDFrUGZiWkVaMHEtYm5HQTN6bEg3djEtTDVjaDk1SVoxcHVmbm9MWjJZdlB4VGZaWXVPQ0xCeXJUS0JZOVBGZ2U2clBaYzJwc0JRQ0p0X3BwbG5SaERFWm4?oc=5)
 
@@ -366,16 +366,6 @@ Source: [mahamedianews](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZzZ
 <span class="news-basis">Link: “iron” → the news mentions this drug</span>
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwb2hoR0tJbjRCQ0FRUk9HalM3bGhSNXFKRzN6aFlNeXVWQ2hEV282ZVI3LXJwSFZRNXV2OGFTbVBIVlR4d0JyUjR1YnJib01QcG55aDJmdUJhQTl3?oc=5)
-
----
-
-### [Gut Microbiome May Link Chronic Iron Overload to Cognitive Decline in Thalassemia](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaGhzMWUteDYyLUdwaFZWRjA2QTZPQjBoTFE5dFd5SElFdDc0QkZuYlJrUlhwQXFYN0xtaC1oZ1dfd2RnNmR0elYybzVjSHllQVlYUTVTMVdDVWFKaFFIRVlYQzlxV3cwWUlyRXI2RVhWQ1ZSTEx3eF9xczhoT2NsbjhTWHJrYVhxTWdRU241YUExNHNnVUdGeThkSHJGQ1gxakY2ajlCclBFZw?oc=5)
-
-2026-11-30 <span class="news-drug-tag">Iron</span>
-
-<span class="news-basis">Link: “iron” → the news mentions this drug</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaGhzMWUteDYyLUdwaFZWRjA2QTZPQjBoTFE5dFd5SElFdDc0QkZuYlJrUlhwQXFYN0xtaC1oZ1dfd2RnNmR0elYybzVjSHllQVlYUTVTMVdDVWFKaFFIRVlYQzlxV3cwWUlyRXI2RVhWQ1ZSTEx3eF9xczhoT2NsbjhTWHJrYVhxTWdRU241YUExNHNnVUdGeThkSHJGQ1gxakY2ajlCclBFZw?oc=5)
 
 ---
 
