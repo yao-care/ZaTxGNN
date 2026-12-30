@@ -1,7 +1,983 @@
 {
-  "generated": "2026-12-29T21:19:44.984274+00:00",
-  "count": 2457,
+  "generated": "2026-12-30T02:00:08.663579+00:00",
+  "count": 2475,
   "news": [
+    {
+      "id": "d15bc2bdf7dd",
+      "title": "\"I don’t think there was a dry eye\": Tessa Peake-Jones on Granchester goodbyes - Prima UK",
+      "published": "2026-12-30T00:09:55+00:00",
+      "sources": [
+        {
+          "name": "Prima UK",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95RW84ZEo5cDRqT0RpemJJUTFISHVzSWxSXzdyN19zdzkwZ3B5MzNGTE8tcjhob3o4V05ZTWxnUlNsRzN0VFBRb3ZyLVNyNVUtdXhiS1lMcXlnMVhEMkZaVnVONFkzemxsM0pKZmdaUU5wZEZ5QUtSVA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3b3d5684217",
+      "title": "Dry Eye Apps Show Measurement Agreement, but Home Change Detection Is Unproven",
+      "published": "2026-12-29T23:14:47+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM0lxaVRmdXdxNHVhOG9kZ2pjanI0SVJJeGJ5OTlkUnVjb2ZZcUNldEVSTFBUYlZaR3kxQjNuMEhQTHkwQTMxSnhyNGRwc1gtbE9BZjk0VE9JdTFROXhBZVFPbmNQUVg2cTV0czlCWlR0RE1HczlGUFlHVlB6VEVhUm9hanpaQm5kX19OZF9vNzMwd3l3UDdLWGljQ25NbXk0MmVpag?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faa9070dd88c",
+      "title": "Dry Eyes? This Simple 2-Minute Blinking Trick May Bring Soothing Relief - Woman's World",
+      "published": "2026-12-29T19:00:12+00:00",
+      "sources": [
+        {
+          "name": "Woman's World",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkFZZXRZRll5REI2OVpiWVBGN0wwNW9mRW54R3RTS3NkYzJnMFRkWFRNR2NDQWFmaXBNcy1wUVRtN0pLZFNSMkp2SVAyellDUkRyWnZzcHIzV3lDWGJIRUkyQnk4S3c5NExEdTFSal8zUVNqb3ZSY1hJMVU1QmlpZGdXVXRYeDRyMndNYmkzQ0dFVUNRNkN5TTRKOA?oc=5"
+        },
+        {
+          "name": "AOL.com",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iQmpBOXppcjlpZ0FXVHFrMmFvYm5IQkdkbmFCSEtvUTAyTHBjQzRWNWsta29DcC1NMFNqdUtIZ2w5SlRZNUd3Vy05UHYyZW9wdGhHd0swLWE2QTZFdmdkTDJ1Y094aHhUaldiV05tbkozT3AtTUQw?oc=5"
+        },
+        {
+          "name": "Yahoo Health",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMl9mZlc4MC1JcGVWal9CTV83ZGUwQWtyazFlRjJuVV9DVDZWbU45UGVKS21BUXhYUlVGUGE3WGpNN2g4U0xmRmtuYmt3WXVTY3lFWWRrM0tNbHZNazl2NFNUcnVKb1lNUFQxbkJIVm0xUjRxaWRGdi1aWFl5MHVpa0Z4TlFZWUR4dnJDYXJqMEM3d3gybFVLRGprWkszbWNuVGZyNGgyc1NFbkdsRkpDTldn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eyes",
+          "related_drugs": [
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f3f1d58c6612",
+      "title": "2026 dry eye highlights: Top 10 most-watched expert videos - Ophthalmology Times",
+      "published": "2026-12-29T15:07:06+00:00",
+      "sources": [
+        {
+          "name": "Ophthalmology Times",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRVh5eF9TbUo1dXVMcXp0Ui13ZHZsdHhCVUJMZlJHSVppZTFhVVFSbXpOYlRROEJjMzVXQlBoUHJGSmpWWFhQOVF3ZmFKTmctaVFnS0dsN0hwVTEyeEctVzF3Skw1MmhObWR1cDREVFNzOHd6TFZscUhGT1pLQ3dSSEtUZF9KZWx6ZkdxZQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "038063fb0f77",
+      "title": "Toddler with suspected croup and mild breathing issues, Sacramento CA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-29T11:08:41+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbHEzbVNlaWhfMGFDbWtIcDZZOUxpVFdyeUZ5QzhLbkpHa1ZURy15SGZrWWlGMHRZeFdyeE1jTzkzaE9tT2xFdUxJRXpXdXRmWGV1eUdkUGtHT3ZIQzJabll5cEFPWGdyWTJsdDdWWUZXcUpwWFI3aFpFZmZmYU5HWkZkVjdvUUEwZGVLU3RVRFJHUVN1QkhibU5sa2x5V2JyVDB0cHAtSjAyZ3lOM1hpbTE0OVljYlczM2pqM20zS0pJSWkyX3Y2bFZB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "laryngotracheitis",
+          "keyword": "croup",
+          "related_drugs": [
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            },
+            {
+              "slug": "vilanterol",
+              "name": "Vilanterol",
+              "url": "/drugs/vilanterol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "88a03b28aca4",
+      "title": "Ribociclib (Kisqali): A CDK4/6 Inhibitor for Breast Cancer – Mechanism of Action, Dosage, Clinical Uses, Trials, and Side Effects",
+      "published": "2026-12-29T07:09:14+00:00",
+      "sources": [
+        {
+          "name": "Oncodaily",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9EOWh6ZG9pZHZrNXRlTGZLcmY1RU1TNzRtd0ZHQWl4dEVQN3dLbUhJc0JmbVc0cHpjc25McW1tQ0JFMGVKYUczSFBPUTRHbnZzUkE2YndfNGpRYWZpNURJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "40ba77a8a6c3",
+      "title": "GL PharmTech's Dry Eye Disease Drug Makes First Export to Thailand… Contract Worth Up to $12.5 Million - BigGo Finance",
+      "published": "2026-12-29T06:05:00+00:00",
+      "sources": [
+        {
+          "name": "BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15Z0tHT3ZZb2Y0SVgyaFROY09pWnVkdVoyeU5JNTZNRHRFLUJtdGw5ZjIwbDdSX0U2LUx1SU5tNjJjXy1QVjVPUEVfeHVLRUhzUkxuNDlTNnhQYnhFRUl0NEZoc3dnSVRBaUlEcEp2b2lPV053SGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "88615a86f9c8",
+      "title": "Tumor Gene Test Let Two-Thirds of Higher-Risk Breast Cancer Patients Skip Chemo With Less Early Distress - Medical Daily",
+      "published": "2026-12-29T05:20:22+00:00",
+      "sources": [
+        {
+          "name": "Medical Daily",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONTRSYlg3YjBsQ1hOOUV4dWxCaThoWkI1RzdxMndlcVpOSlJ2cENOYmJrU003clo2Y2JEM3VxUEx3Vk9PUjFwNF8wWlJTUHpXcS0yNldUaktKaDlyTmJXaWZBRThScVVBdW9mZHRaUDJaTkZyT3J3T2R1eUU5X2pZdmdoYWl6LXgyZmh2V1NyenRCdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d2c7adaa1bc2",
+      "title": "North Yorkshire optician opens specialist clinic for dry eye sufferers - Darlington & Stockton Times",
+      "published": "2026-12-29T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "Darlington & Stockton Times",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmN1T0VpVHR3T3R2dTZNdzVEN21qbV9EYnlsR2FYYXNHVGFwMFU3N3N0UFJacWNnSFV1YWlzekNXRDhwODlzajFyTFN2aUhTakMwVFFOV09uNlhmNms2aVB5RXN4OUhYaU03RENHVDZ0bWFteWZTTmUza0tiNG93bHk4Zk9qdG1nZmFVbk1feWRibk02Y2d4dnN1a19IbDNCTHJsR0xCNVphcWdXS0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "38db68c2b816",
+      "title": "Osteoarthritis Treatment Market to Witness 7.5% CAGR Growth Through 2035 - Market.us Media",
+      "published": "2026-12-29T00:25:52+00:00",
+      "sources": [
+        {
+          "name": "Market.us Media",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBU294elVoTXZDQXVFY0tEU0t1MEhGS0RucEFLZld6UC1pdHgwSnl0WHlOejRpRGNDeld0RktNUUY2UTZSekZHYU9CODFWVjBBOFJDTVU1ZGh2LXlMaS1ES1VTalN0RllJNUtjNEh3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "osteoarthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "38016419e7ee",
+      "title": "Suffering from dry eyes is no laughing matter... but at least it might help - Daily Mail",
+      "published": "2026-12-28T23:32:03+00:00",
+      "sources": [
+        {
+          "name": "Daily Mail",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQREFJSlJZZjdHVzRZcHl6N1UxRFZ2SWdsbENvS3JwODZESXR6TFNtckJLaHRqVnZtcmpQOVMzUlVIRGI5b05FcDBlX2E2SDVBX3gtdXF3Qjh4SG1UMEVwdDFNMWxoVk9GVUFycnJEYlVhdjhVSEJJTVhVdENSVHUxYkR5WTV4TGpnTEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eyes",
+          "related_drugs": [
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2bef3b24704e",
+      "title": "Citius Oncology (CTOR) FY26 Loss Widens Despite $9.2 Mln LYMPHIR Sales",
+      "published": "2026-12-28T08:05:00+00:00",
+      "sources": [
+        {
+          "name": "Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZVNZZ3JObGhKZ1hGT1llVkRWRmJheVJSb3owMWtyd0ExRXEzWjBxSUZfamFKaDdyNHlRa1puM1E3M2dzNTlaNklqQW5QUFhpSDh4cXQyVTFvaXF5VF9HWm1rcjJ6WG44SkxoME1GS1pvVl9nUW81Q2JZdEZ5WFZGRnBZa0NPUjU2cl82LXVxTXhKTHd3eV9TcC1iTG5yQjQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncology",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5e14f9adf5f2",
+      "title": "Young girl with croup and flu A transported to hospital, Greeley CO - NewsBreak: Local News & Alerts",
+      "published": "2026-12-27T22:33:36+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdUw0bFk3YXM1TTlTWTVCTUlOUDRJYzZsUThzOWZqUUszT0lBbk5lWW0tZXNWVDVlSW9JUVVjV0NvTGd1ZWZQRGlFNElGTkF0LVd4TzUyc01oZXJQZ0xUM2lIOXQ0MU40V1BNeXpYbW10UDc3eml3MTZPVDc0UnBkcTB1NFctWWpxemtTMmpBM2ROSEFsb0RSMXVHZUZUejBBNDhZeFUwT25Sbjl1ZUdEcU1HczgyV0JCdXM4TG9Uaks?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "laryngotracheitis",
+          "keyword": "croup",
+          "related_drugs": [
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            },
+            {
+              "slug": "vilanterol",
+              "name": "Vilanterol",
+              "url": "/drugs/vilanterol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "235243408eb8",
+      "title": "Acharya Balkrishna shares simple home remedy for indigestion: Ajwain and dry ginger powder with honey - The Statesman",
+      "published": "2026-12-27T09:30:00+00:00",
+      "sources": [
+        {
+          "name": "The Statesman",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxObXlhTEhRTDdLRkJ1bTd5TmlidTAzNFBfMlAwYUlrandpNWwzOXBCOXJvY3VzRTRCMGlmczhNbzE4WGUxNHdPUHd6RjNrMHk2aTJrZXpsR0k3OGpPUmh0NERiZmp1UzJjYW1SNkZPcXdhV1lyeVZpNWRYMVRza2JEWnNWc0wzaGF1Q05NbFlSQW1QVEJpSzdIeVc1Tm1hRGRHcHFXckVvUmd2TU1RYkpMUWpfR2N5Y3hYVlVIQk16WWhDcFVpLU9feGZ2MEVWZ1BYaXF5NnVFSk1jM2lJN0h5MWhHLU1McUFQWUYtN1RLdVhjd3Vn0gH6AUFVX3lxTE1rRnpHUXRNU194UmJSTERMajZwUGhacjhrMjlfYzNFTUVMbk5NYkVyX0ptZEVoSTZFakt3anZ3Zk4zMHFBWFRfS1VDTkdMNXN0TE5UZUFybjlwVUdoS2tPdXVKMUtNSnBHcXdvMUtDSngzOXF1WW9sRGVHbUNnWm5qTWg3LVZLaXVGS0EzTWRKcGVPcHgwQVBSWjk2ZUNncXpSdi0zYlFlV3FYd050cm9JSmZtcFFoWWdVSWhFM1Iwd1c5aWJtZzFxU0xNQk1FOTJkdEFkQWNRc3JndGtkYkhvUE5Da2szdXplZXpueVk0TUpicEUyOTFtaEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dyspepsia",
+          "keyword": "indigestion",
+          "related_drugs": [
+            {
+              "slug": "biotin",
+              "name": "Biotin",
+              "url": "/drugs/biotin/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6f03669f5fcc",
+      "title": "Citius Oncology Annual Results and Update - Kalkine India",
+      "published": "2026-12-26T17:17:00+00:00",
+      "sources": [
+        {
+          "name": "Kalkine India",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQTBMdWNWVE1PaXBmdzRaclowWENUUklqT2ZYaHdTeThLMHFBTWJqdWFDLUxNS2RuVnNXUzd4VWdMZjVleXFfeW9jQUhoOTBiN05Rb3ItNkQycGdyVVl6OFFzZmNiVDlLdDNuTmdtYUNNVGdNb2VKU29aQnl4cmZMYVFtaU5RSjlOb0JTU1RrdW5kZWU3SGFnQk5lUnlWREN2NzZ0N2FZcjdWb1BHLWIzX3h3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncology",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7dcbaf634919",
+      "title": "Seborrhoeic Dermatitis Linked to Higher Odds of Rosacea and Dry Eye",
+      "published": "2026-12-26T14:14:49+00:00",
+      "sources": [
+        {
+          "name": "EMJ",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c0f9db60a140",
+      "title": "Suspected Enteric Fever Presenting As Acute Emphysematous Cholangitis and Pneumobilia: A Rare Case",
+      "published": "2026-12-26T11:24:20+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOGlLVDVuWXQzakd4Q1FUbFliZzNRYVJQOWJSVUNyZEtNazM3c3FORHhESXVKdF9adkVyZTUxVmZhRFVQbTZobm5CSWZNcDdadmZUdGNtMXpUbElBVHBBVGNsWmd5cTJMM3Z0blhiOWlwSU5kcmRZYjdjb2M5Q1JsbGpWVnFoejZYN0FpOHd6QUdSLVdtTUg4elZVMXpVbnNjR3dpY3cwUUJyVXZnUWR3c1ZuVmVyMUZVSmlwSm9MUFNZc3A5WmEyS3d6a1M5ZW1EcTR0NThZMUY1ZWR4XzhQZTRBR2ozVzVOS09F?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "typhoid fever",
+          "keyword": "enteric fever",
+          "related_drugs": [
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8725f0ce0e6f",
+      "title": "Thalamic MRI Study Finds Region-Specific Changes in Lewy Body Dementia",
+      "published": "2026-12-26T10:09:05+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQnRxaE5jTlRKWWo1RXFUR1p0RGp2aHhybTM3MmFOYkF6Nll2MWFkdjJPWWdOYlctZGZKSEZ4Z2dMYUMzVUZRcWxtcEhLUXdKbmdqQjNlMTJCaEU0cGJLLWtJelB1TDRvemc3cGRUNGE2ZFBrMjNoMEZ3WFhJc0ZmYWNUNlpfbVBYdkhpOVdyWkpteDdPLW5TeUVTSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "lewy body dementia",
+          "keyword": "lewy body dementia",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "808507b98b3d",
+      "title": "Patient transferred for croup to Children’s Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts",
+      "published": "2026-12-26T02:11:34+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ0QybWNKZGRQWmxNWVpsNUFieWhITkxJR2I1MjhPTFEyS2RmbkFtb2lSdUtIR0M1S3FxeWM5VXBwdmxKeGh1Y2JxOWREaVlxb1pYSjYzM3JEV3lwNmRRYVhTejgxWVh0eG5zMmx6b0VJb2JweTNPRk5Od2ItREhRSFlnQTRFQXgwMDduLTBPOHV2U1ZSVzZneHVFbkVVbUJ5QUJ3RjFGLWlySWFMTUtVM0J0MVBQY3NXb2xEUWQ2VEZPNmU5bHNsQXBsSHI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "laryngotracheitis",
+          "keyword": "croup",
+          "related_drugs": [
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            },
+            {
+              "slug": "vilanterol",
+              "name": "Vilanterol",
+              "url": "/drugs/vilanterol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cfef91ccfbf9",
+      "title": "Why Every First-Onset Psychosis Needs a Full Workup - Psychiatric Times",
+      "published": "2026-12-25T15:00:00+00:00",
+      "sources": [
+        {
+          "name": "Psychiatric Times",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNejBFMUVEMFpvVWJNbE42MEVSZ1hRWUMtZTBqbHI4TVRzWUxjbkRhaEMyZGxvQ25wTEJKQkRFRUhVN3B0Y252QjU4eW9UX3BPcUtkU1pnbjZLRE9aQk82YXZZUk5LTTUyODB3MXlVUVNqTk9MQ2lITXNZUE5uMUNEX0pjcmQtTktTcmhmdElYV2lHemJ2X1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "psychosis",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3491d8add08c",
+      "title": "Pneumonia Tops Direct Causes of Death in Neurodegeneration",
+      "published": "2026-12-24T16:20:03+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORG5kS1BJRS1RVXZ4Sm1HWmdEUGROcFg1eUZtb0JZVkdhLVhfU3VXQmlfMXZiV0VmbFhfVnB2Z3Mwc2NnWnFqOHRHSDJoVlF6OVRvNW5CUzdtSmNaajdta1pkMjZxbmF5LU1NSEJfYXVEWldlQVp4UGYxcS1udDB0VHpNdDQteTNfSVIzYjlZLTh3S3FEVEVXeUVySDVQT3dlMHN4Q2RvWUs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3b23ebd385d6",
+      "title": "Beta-Blockers Linked to Higher Risk of Microvascular Complications in Hypertension: Study - Medical Dialogues",
+      "published": "2026-12-24T15:30:54+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeGpuYmlSazNZQUZBcTAtWi1rcVV0RlZtaVBnWklOWFZ1bzRRUV9SNDVKY2wtTWhOdEtlWV9UTjVyNzQ3azlaTEFfMDBYV1daY3ZuYnI5d0ViaDBIZTZ5VWNrTXdiNDQ1M2VZMFhqZHBQNWNGYTJCWW1vR2RlUDZiY1FjMU5IOUNWS2NQanlkQjN3dUVRQlBCUVVnZ0t4SUFHazN3YkljdnlmN2pEQU1GWndGTHV5aWxIektBM0lxaHN0VmM4TzlyZVVEMzFvMUQxS1o4MjBDT0xQVlAw0gHiAUFVX3lxTFB4Mk9YMlJKYk1kWkVvQnhpSXZSakp1dVlUbmtiVXJpenlwV09hMU92cDd6OE00WWNaX2M2SzRHY1pTbUFSSEtNclBReFkzbXN2R3JsWkhiWTFWYnp5dXB4ZHFVS2d0RlJIdFpHQUZoanFRNTZ6VE82QVFxYV9jaXBjWkppV0w2M2VLcXVrYS16WDZXMWx4aTdUY3JsTkVKa1B0a0FLalZDSDItbzZ6eVg5MkFReDZwMVAwek5qaW1laXQxcFJUQnVzV3h3VUxvV1RxeGh5akVVcmU5ZmFPQ2RPNkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "eb26346ee127",
+      "title": "Advanced Human Immunodeficiency Virus Infection Presenting With Subacute Behavioral and Cognitive Decline",
+      "published": "2026-12-24T10:38:35+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMXZ6SEJ0RkhlZDRKZWptZW9WRjVubGVMYVJOSFZPYkJfcmhWYWQ5V0lRYlBUZ01RTHlvdmc0SDV2MG9ZNDlkRWtTLXpnNktNalJBZTFOU09NdkowRllJSW9laXFrLWtHVHY4MmhpWVRpZl8td3k2dmthSEdKTUk0eXF4MTR2SUd5ckJId0VTbHFQcVFTc2wyZUxMaGwzUEpVcEQ0RWMzSUNVZGlfdUpzVlNJWWJ4WDFna1B2QkNjb0pZU1BYeTVKYlJMZ3VWejBNWGVrcHdsWExiRnFj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "HIV infection",
+          "keyword": "human immunodeficiency virus",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "98864caedc0d",
+      "title": "Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease",
+      "published": "2026-12-24T09:34:03+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetic",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "diabetic eye disease",
+          "related_drugs": [
+            {
+              "slug": "ginseng",
+              "name": "Ginseng",
+              "url": "/drugs/ginseng/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7eb9d79d5031",
+      "title": "Tirzepatide may improve kidney health for youths with type 2 diabetes",
+      "published": "2026-12-24T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Healio",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeWxrTXgteU00Wm1YNzE4ckZqRlFRSVVKVDFQbFk3RUJQZDQ1akR1MkE2ckZuR1BHMjFEU0duR1lnd2ZrVDNJdDYtLUFOMW1oVkdGLXdzaTFuTDg4Z2ZDSEtZdHNkNUxuU0pnWkNuWUN0aEhPd2M5RDhnY0tyMlJPclNvdVFuQWNkYWZMdFlIZUs1NmhIQ0lWTnY4UWdaTXNZVk1SOU9TRjhJR2JFNmpCeWlPaWp3MjV5Mzh4ZQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "896d4c516fd7",
+      "title": "Herbal Formulas May Improve Short-Term Dyspepsia Response, Review Finds",
+      "published": "2026-12-24T07:58:56+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQby10dTJnVzdOSVF6b0ZYSGxfaUZ4TnRqWEVXbzNZXzNsVTFzeUoyaFAtSTdOUk00TTQtR0NIVUljZG8tUVR6QTkyLUdlaS1KeWs1VktmM2NYci04SlJHSENJSnpDeXpSQXJJMlFqNXBYLXBIZHc1WTdSQnNCdWJ1eTZkNFJaaGY2ZUo2Y0Y1Q21JeWNBTWR6Zlo1OA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dyspepsia",
+          "keyword": "dyspepsia",
+          "related_drugs": [
+            {
+              "slug": "biotin",
+              "name": "Biotin",
+              "url": "/drugs/biotin/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d6f471ab203a",
+      "title": "Eosinophil-Rich Primary Cutaneous Anaplastic Large Cell Lymphoma With a CD8+ Phenotype Mimicking Pyoderma Gangrenosum: A Diagnostic Challenge Due to Obscured CD30+ Tumor Cells",
+      "published": "2026-12-24T07:22:04+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNQ3ZRckdkNVpLSHBNRzVZWnh6ZEhiNTQyRlJ5cENnNWIwRzFBZ1NuZFVFWjQ0RnhReVFwN2hlLTFzdi1JNUJEcm84M21GbW9xNG9rODV2cE9Icm0tbzFjLW95WWJ2S2l2b1NKc3o3ckV4MEl1ZmoyWUdoM2R3YXdJMFpfZkx5X3ZobzFrZnRuOFM5MEQzb1d4SUg1TE5aU093bkEzdWpGYTl5QnRwYmxnTHFWWmRDTXlmT0h6aVlYeUZFVHNJaFMxQlZvWjVqZDNrSDIzTmxpdDlCSDFZNm5ZUGE0OXpENXhuaC1OZTFiZ2ZuSTVDRHRfOVA5dUY1NUdBODVPWTA1WTNQRGN0YUFsSzdxQnBOdThQbGhwUU9ocHFEb0lzQWtRU09PckQ5TFkyODJnSE53?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06ddb9bfa719",
+      "title": "Citius Oncology Posts $9.2 Million FY2026 Revenue and $52.8 Million Net Loss",
+      "published": "2026-12-23T22:20:46+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdUdWUWlKdHIwU3ZuU3RvcW5mMG1ma09UckR1MWhsSU1OQXR1MGwtTTBGWUZ2RDFMYmZweEpjM01uTHh5MTQ1Y2tfcjdNc3BpNk5BUEtxejRjbzFtekxaZDZISzhlWUQ5Qm1LUkNqVkxKU0dFVEpaTFdhaFJHVHh6eXJ0VzVEd0tQTjZIN0pwOFhnNmNZbjMyYzdQb1BwOER5OWY1ME44YjF4OUIxSVRkNmlEaUtiNnlvWTdqcDV2RWhQMmlfX0hLQzczMDV1OTJhc2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncology",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3a3324a693f",
+      "title": "Citius Oncology, Inc. Reports Fiscal Year 2026 Financial Results and Provides Business Update - PR Newswire",
+      "published": "2026-12-23T22:15:00+00:00",
+      "sources": [
+        {
+          "name": "PR Newswire",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNY2tQVVZXX25Na05QMkwzUmctamdKV19KWGtCVXl5dnpxR1RMd01ST1hKai12YmNwMzlTNVdVLXNURXc5UDV1M1VIdF9pbEV2M1ZRTjg2TVBuMEFRMHJTSnhtbjFabWVpc3g1UkFlYmxOZmM5VVlIOW55Zk9VWHp4WWs5dm9vNnBINlJUMDYzM1Vaa3REZkZ0cnJVME9VeGlCMVZBSmdPWHJRZUhYZ0dTWFVzSTBPT0tYVENCODBPcTFnWXlIVllRd3hlcWxuRzRqN2dqNkJZVFBJS3o3RER1eg?oc=5"
+        },
+        {
+          "name": "PR Newswire",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUEZkSHZHNnA1TEEyVEw2MHY5YjBiUEd1dlBud0dNaVozRVJhQW5zUTF6QU1WZ25iWTJpWFctbU1NNDg4SjVMUlk5dWI2enJaTkhKUXpYMElGelh6UE5MemxGM055WGFRUHlRZTVrRjNsOW5QZE11UnZUMG9jVkRSSk82eXpQeG9aUFlacWRkWl9tWm41WXVmYlZUMjNVbThUcG5RZmRrU0pMUDRtYWlMbFV1cVFuZlBfek5fWGtLaTdvN2xfWVE4TjR2aEQ3ZXdhZklJeUZVV3FtenF3bWVvbVBUem1FYXRCM1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncology",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "29c98e699e5a",
+      "title": "FDA Path for COMP360 Psilocybin in Depression Treatment - Psychiatric Times",
+      "published": "2026-12-23T20:58:47+00:00",
+      "sources": [
+        {
+          "name": "Psychiatric Times",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2ljRVVuWF9jMWhwc3ZIWGkzZmJfbGxhYzlVMUlPdG1DZTV0N3M1dGFiVHpPMVh6ejBlWWtaRTQ0OVZwV0ZVRi1rdDBWckd1STY4RjBudmRzRjRRbUwtNGN5SE9VbHFod2VHbEw2azA5Z29rVnR5YzRJMzQ1d3RvR2MxZ2lhNk5tWWFBa3R0czJmRjdkY2ZoZ05jOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depression",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2fbf89e4080c",
+      "title": "Skill Checkup: A 56-Year-Old Woman With T2D and Obesity - Medscape Reference",
+      "published": "2026-12-23T20:42:35+00:00",
+      "sources": [
+        {
+          "name": "Medscape Reference",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUVltRmhpRlNqM1pqeFE0Z1FONU9NeEhpLTdmYmdBY2k3WEJlbk1GVHlJQ1RObTJDWEhXTUNUZElYSTlHM0NaeGllVGMybHpKeTVXRWlVYnAwMTc4RXlWQmVUcmtvNkxBTTE2WmdBMW02U2xsN0dXRnc3c285Wlh2emZSUFA2bjU5TkFuVGZrSGdHZzNTamFOc1M1ZmlyNG5SOFJkZDhkd2NXUVZpeV9ETA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "obesity",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a4980d01418b",
+      "title": "Brain organoids reveal hidden cause of genetic epilepsy - Drug Target Review",
+      "published": "2026-12-23T10:27:59+00:00",
+      "sources": [
+        {
+          "name": "Drug Target Review",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTDZPeVcySFp1QzVyV3F6b2I5TG9zWF9zTjVYa2FWMVpDWWhOZTFLNVBXSF94Q0Fhb2JHRXk5ekdMUURCNXN1RG5Xc090S3NsT01NVWJ5UUZtX2RxSTNNeWRCYWZKdENTSXBrQmpsZDF1MGRVR3o4WVJQM3V4aVVrMFhxcm9rWGhWdTBVdnVUbWsxRXBDaWJGRl9zaVRtNFBsSVBKUWM0NA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "epilepsy",
+          "keyword": "epilepsy",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "f46662a67c08",
       "title": "Zelda Movie Confirmed To Be Two Hours Of Link Breaking Into People’s Homes And Breaking All Their Pots - The Babylon Bee",
@@ -1565,36 +2541,6 @@
       ]
     },
     {
-      "id": "235243408eb8",
-      "title": "Acharya Balkrishna shares simple home remedy for indigestion: Ajwain and dry ginger powder with honey - The Statesman",
-      "published": "2026-12-27T09:30:00+00:00",
-      "sources": [
-        {
-          "name": "The Statesman",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxObXlhTEhRTDdLRkJ1bTd5TmlidTAzNFBfMlAwYUlrandpNWwzOXBCOXJvY3VzRTRCMGlmczhNbzE4WGUxNHdPUHd6RjNrMHk2aTJrZXpsR0k3OGpPUmh0NERiZmp1UzJjYW1SNkZPcXdhV1lyeVZpNWRYMVRza2JEWnNWc0wzaGF1Q05NbFlSQW1QVEJpSzdIeVc1Tm1hRGRHcHFXckVvUmd2TU1RYkpMUWpfR2N5Y3hYVlVIQk16WWhDcFVpLU9feGZ2MEVWZ1BYaXF5NnVFSk1jM2lJN0h5MWhHLU1McUFQWUYtN1RLdVhjd3Vn0gH6AUFVX3lxTE1rRnpHUXRNU194UmJSTERMajZwUGhacjhrMjlfYzNFTUVMbk5NYkVyX0ptZEVoSTZFakt3anZ3Zk4zMHFBWFRfS1VDTkdMNXN0TE5UZUFybjlwVUdoS2tPdXVKMUtNSnBHcXdvMUtDSngzOXF1WW9sRGVHbUNnWm5qTWg3LVZLaXVGS0EzTWRKcGVPcHgwQVBSWjk2ZUNncXpSdi0zYlFlV3FYd050cm9JSmZtcFFoWWdVSWhFM1Iwd1c5aWJtZzFxU0xNQk1FOTJkdEFkQWNRc3JndGtkYkhvUE5Da2szdXplZXpueVk0TUpicEUyOTFtaEE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dyspepsia",
-          "keyword": "indigestion",
-          "related_drugs": [
-            {
-              "slug": "biotin",
-              "name": "Biotin",
-              "url": "/drugs/biotin/"
-            },
-            {
-              "slug": "sodium",
-              "name": "Sodium",
-              "url": "/drugs/sodium/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "cf16bd4bff66",
       "title": "Aching All Over Each Morning? It May Be Fibromyalgia, Not a Winter Cold - Seoul Economic Daily",
       "published": "2026-12-27T00:41:09+00:00",
@@ -1884,36 +2830,6 @@
               "slug": "docetaxel",
               "name": "Docetaxel",
               "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "896d4c516fd7",
-      "title": "Herbal Formulas May Improve Short-Term Dyspepsia Response, Review Finds",
-      "published": "2026-12-24T07:58:56+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQby10dTJnVzdOSVF6b0ZYSGxfaUZ4TnRqWEVXbzNZXzNsVTFzeUoyaFAtSTdOUk00TTQtR0NIVUljZG8tUVR6QTkyLUdlaS1KeWs1VktmM2NYci04SlJHSENJSnpDeXpSQXJJMlFqNXBYLXBIZHc1WTdSQnNCdWJ1eTZkNFJaaGY2ZUo2Y0Y1Q21JeWNBTWR6Zlo1OA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dyspepsia",
-          "keyword": "dyspepsia",
-          "related_drugs": [
-            {
-              "slug": "biotin",
-              "name": "Biotin",
-              "url": "/drugs/biotin/"
-            },
-            {
-              "slug": "sodium",
-              "name": "Sodium",
-              "url": "/drugs/sodium/"
             }
           ]
         }
@@ -2648,37 +3564,6 @@
               "slug": "lidocaine",
               "name": "Lidocaine",
               "url": "/drugs/lidocaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "98864caedc0d",
-      "title": "Retinal Scan Features Linked to Conbercept Response in Diabetic Eye Disease",
-      "published": "2026-12-24T09:34:03+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetic",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "diabetic retinopathy",
-          "keyword": "diabetic eye disease",
-          "related_drugs": [
-            {
-              "slug": "ginseng",
-              "name": "Ginseng",
-              "url": "/drugs/ginseng/"
             }
           ]
         }
@@ -5716,41 +6601,6 @@
       ]
     },
     {
-      "id": "7dcbaf634919",
-      "title": "Seborrhoeic Dermatitis Linked to Higher Odds of Rosacea and Dry Eye",
-      "published": "2026-12-26T14:14:49+00:00",
-      "sources": [
-        {
-          "name": "EMJ",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "dry eye",
-          "related_drugs": [
-            {
-              "slug": "cysteine",
-              "name": "Cysteine",
-              "url": "/drugs/cysteine/"
-            },
-            {
-              "slug": "l-cysteine",
-              "name": "L-Cysteine",
-              "url": "/drugs/l-cysteine/"
-            },
-            {
-              "slug": "phenol",
-              "name": "Phenol",
-              "url": "/drugs/phenol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "186080ea1336",
       "title": "Alexander County inmate, released early, likely died of congestive heart failure - Hickory Daily Record",
       "published": "2026-12-26T12:49:44+00:00",
@@ -5770,31 +6620,6 @@
               "slug": "dorzolamide",
               "name": "Dorzolamide",
               "url": "/drugs/dorzolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8725f0ce0e6f",
-      "title": "Thalamic MRI Study Finds Region-Specific Changes in Lewy Body Dementia",
-      "published": "2026-12-26T10:09:05+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQnRxaE5jTlRKWWo1RXFUR1p0RGp2aHhybTM3MmFOYkF6Nll2MWFkdjJPWWdOYlctZGZKSEZ4Z2dMYUMzVUZRcWxtcEhLUXdKbmdqQjNlMTJCaEU0cGJLLWtJelB1TDRvemc3cGRUNGE2ZFBrMjNoMEZ3WFhJc0ZmYWNUNlpfbVBYdkhpOVdyWkpteDdPLW5TeUVTSQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "lewy body dementia",
-          "keyword": "lewy body dementia",
-          "related_drugs": [
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
             }
           ]
         }
@@ -5882,36 +6707,6 @@
       ]
     },
     {
-      "id": "808507b98b3d",
-      "title": "Patient transferred for croup to Children’s Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts",
-      "published": "2026-12-26T02:11:34+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ0QybWNKZGRQWmxNWVpsNUFieWhITkxJR2I1MjhPTFEyS2RmbkFtb2lSdUtIR0M1S3FxeWM5VXBwdmxKeGh1Y2JxOWREaVlxb1pYSjYzM3JEV3lwNmRRYVhTejgxWVh0eG5zMmx6b0VJb2JweTNPRk5Od2ItREhRSFlnQTRFQXgwMDduLTBPOHV2U1ZSVzZneHVFbkVVbUJ5QUJ3RjFGLWlySWFMTUtVM0J0MVBQY3NXb2xEUWQ2VEZPNmU5bHNsQXBsSHI?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "laryngotracheitis",
-          "keyword": "croup",
-          "related_drugs": [
-            {
-              "slug": "theophylline",
-              "name": "Theophylline",
-              "url": "/drugs/theophylline/"
-            },
-            {
-              "slug": "vilanterol",
-              "name": "Vilanterol",
-              "url": "/drugs/vilanterol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "47285dd6fa23",
       "title": "Male with congestive heart failure struggles to breathe, Middletown OH - NewsBreak: Local News & Alerts",
       "published": "2026-12-25T21:37:57+00:00",
@@ -5937,133 +6732,6 @@
       ]
     },
     {
-      "id": "cfef91ccfbf9",
-      "title": "Why Every First-Onset Psychosis Needs a Full Workup - Psychiatric Times",
-      "published": "2026-12-25T15:00:00+00:00",
-      "sources": [
-        {
-          "name": "Psychiatric Times",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNejBFMUVEMFpvVWJNbE42MEVSZ1hRWUMtZTBqbHI4TVRzWUxjbkRhaEMyZGxvQ25wTEJKQkRFRUhVN3B0Y252QjU4eW9UX3BPcUtkU1pnbjZLRE9aQk82YXZZUk5LTTUyODB3MXlVUVNqTk9MQ2lITXNZUE5uMUNEX0pjcmQtTktTcmhmdElYV2lHemJ2X1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "psychosis",
-          "related_drugs": [
-            {
-              "slug": "orphenadrine",
-              "name": "Orphenadrine",
-              "url": "/drugs/orphenadrine/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3491d8add08c",
-      "title": "Pneumonia Tops Direct Causes of Death in Neurodegeneration",
-      "published": "2026-12-24T16:20:03+00:00",
-      "sources": [
-        {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORG5kS1BJRS1RVXZ4Sm1HWmdEUGROcFg1eUZtb0JZVkdhLVhfU3VXQmlfMXZiV0VmbFhfVnB2Z3Mwc2NnWnFqOHRHSDJoVlF6OVRvNW5CUzdtSmNaajdta1pkMjZxbmF5LU1NSEJfYXVEWldlQVp4UGYxcS1udDB0VHpNdDQteTNfSVIzYjlZLTh3S3FEVEVXeUVySDVQT3dlMHN4Q2RvWUs?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pneumonia",
-          "keyword": "pneumonia",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "3b23ebd385d6",
-      "title": "Beta-Blockers Linked to Higher Risk of Microvascular Complications in Hypertension: Study - Medical Dialogues",
-      "published": "2026-12-24T15:30:54+00:00",
-      "sources": [
-        {
-          "name": "Medical Dialogues",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeGpuYmlSazNZQUZBcTAtWi1rcVV0RlZtaVBnWklOWFZ1bzRRUV9SNDVKY2wtTWhOdEtlWV9UTjVyNzQ3azlaTEFfMDBYV1daY3ZuYnI5d0ViaDBIZTZ5VWNrTXdiNDQ1M2VZMFhqZHBQNWNGYTJCWW1vR2RlUDZiY1FjMU5IOUNWS2NQanlkQjN3dUVRQlBCUVVnZ0t4SUFHazN3YkljdnlmN2pEQU1GWndGTHV5aWxIektBM0lxaHN0VmM4TzlyZVVEMzFvMUQxS1o4MjBDT0xQVlAw0gHiAUFVX3lxTFB4Mk9YMlJKYk1kWkVvQnhpSXZSakp1dVlUbmtiVXJpenlwV09hMU92cDd6OE00WWNaX2M2SzRHY1pTbUFSSEtNclBReFkzbXN2R3JsWkhiWTFWYnp5dXB4ZHFVS2d0RlJIdFpHQUZoanFRNTZ6VE82QVFxYV9jaXBjWkppV0w2M2VLcXVrYS16WDZXMWx4aTdUY3JsTkVKa1B0a0FLalZDSDItbzZ6eVg5MkFReDZwMVAwek5qaW1laXQxcFJUQnVzV3h3VUxvV1RxeGh5akVVcmU5ZmFPQ2RPNkE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hypertension",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "eb26346ee127",
-      "title": "Advanced Human Immunodeficiency Virus Infection Presenting With Subacute Behavioral and Cognitive Decline",
-      "published": "2026-12-24T10:38:35+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMXZ6SEJ0RkhlZDRKZWptZW9WRjVubGVMYVJOSFZPYkJfcmhWYWQ5V0lRYlBUZ01RTHlvdmc0SDV2MG9ZNDlkRWtTLXpnNktNalJBZTFOU09NdkowRllJSW9laXFrLWtHVHY4MmhpWVRpZl8td3k2dmthSEdKTUk0eXF4MTR2SUd5ckJId0VTbHFQcVFTc2wyZUxMaGwzUEpVcEQ0RWMzSUNVZGlfdUpzVlNJWWJ4WDFna1B2QkNjb0pZU1BYeTVKYlJMZ3VWejBNWGVrcHdsWExiRnFj?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "HIV infection",
-          "keyword": "human immunodeficiency virus",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "d6f471ab203a",
-      "title": "Eosinophil-Rich Primary Cutaneous Anaplastic Large Cell Lymphoma With a CD8+ Phenotype Mimicking Pyoderma Gangrenosum: A Diagnostic Challenge Due to Obscured CD30+ Tumor Cells",
-      "published": "2026-12-24T07:22:04+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNQ3ZRckdkNVpLSHBNRzVZWnh6ZEhiNTQyRlJ5cENnNWIwRzFBZ1NuZFVFWjQ0RnhReVFwN2hlLTFzdi1JNUJEcm84M21GbW9xNG9rODV2cE9Icm0tbzFjLW95WWJ2S2l2b1NKc3o3ckV4MEl1ZmoyWUdoM2R3YXdJMFpfZkx5X3ZobzFrZnRuOFM5MEQzb1d4SUg1TE5aU093bkEzdWpGYTl5QnRwYmxnTHFWWmRDTXlmT0h6aVlYeUZFVHNJaFMxQlZvWjVqZDNrSDIzTmxpdDlCSDFZNm5ZUGE0OXpENXhuaC1OZTFiZ2ZuSTVDRHRfOVA5dUY1NUdBODVPWTA1WTNQRGN0YUFsSzdxQnBOdThQbGhwUU9ocHFEb0lzQWtRU09PckQ5TFkyODJnSE53?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumor",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f7a17ac743fd",
       "title": "Partnership advances diabetic eye screening",
       "published": "2026-12-24T06:30:00+00:00",
@@ -6078,79 +6746,6 @@
           "type": "indication",
           "name": "diabetes mellitus",
           "keyword": "diabetic",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "06ddb9bfa719",
-      "title": "Citius Oncology Posts $9.2 Million FY2026 Revenue and $52.8 Million Net Loss",
-      "published": "2026-12-23T22:20:46+00:00",
-      "sources": [
-        {
-          "name": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdUdWUWlKdHIwU3ZuU3RvcW5mMG1ma09UckR1MWhsSU1OQXR1MGwtTTBGWUZ2RDFMYmZweEpjM01uTHh5MTQ1Y2tfcjdNc3BpNk5BUEtxejRjbzFtekxaZDZISzhlWUQ5Qm1LUkNqVkxKU0dFVEpaTFdhaFJHVHh6eXJ0VzVEd0tQTjZIN0pwOFhnNmNZbjMyYzdQb1BwOER5OWY1ME44YjF4OUIxSVRkNmlEaUtiNnlvWTdqcDV2RWhQMmlfX0hLQzczMDV1OTJhc2c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "oncology",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "29c98e699e5a",
-      "title": "FDA Path for COMP360 Psilocybin in Depression Treatment - Psychiatric Times",
-      "published": "2026-12-23T20:58:47+00:00",
-      "sources": [
-        {
-          "name": "Psychiatric Times",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2ljRVVuWF9jMWhwc3ZIWGkzZmJfbGxhYzlVMUlPdG1DZTV0N3M1dGFiVHpPMVh6ejBlWWtaRTQ0OVZwV0ZVRi1rdDBWckd1STY4RjBudmRzRjRRbUwtNGN5SE9VbHFod2VHbEw2azA5Z29rVnR5YzRJMzQ1d3RvR2MxZ2lhNk5tWWFBa3R0czJmRjdkY2ZoZ05jOA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depression",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "2fbf89e4080c",
-      "title": "Skill Checkup: A 56-Year-Old Woman With T2D and Obesity - Medscape Reference",
-      "published": "2026-12-23T20:42:35+00:00",
-      "sources": [
-        {
-          "name": "Medscape Reference",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUVltRmhpRlNqM1pqeFE0Z1FONU9NeEhpLTdmYmdBY2k3WEJlbk1GVHlJQ1RObTJDWEhXTUNUZElYSTlHM0NaeGllVGMybHpKeTVXRWlVYnAwMTc4RXlWQmVUcmtvNkxBTTE2WmdBMW02U2xsN0dXRnc3c285Wlh2emZSUFA2bjU5TkFuVGZrSGdHZzNTamFOc1M1ZmlyNG5SOFJkZDhkd2NXUVZpeV9ETA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "obesity",
           "related_drugs": []
         }
       ]

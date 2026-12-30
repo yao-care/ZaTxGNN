@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metformin. 5 predicted indications."
 permalink: /news/metformin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Metformin News
@@ -76,6 +76,16 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2VkUz
 <span class="news-basis">Link: “diabetic” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
+
+---
+
+### [Tirzepatide may improve kidney health for youths with type 2 diabetes](https://news.google.com/rss/articles/CBMivAFBVV95cUxPeWxrTXgteU00Wm1YNzE4ckZqRlFRSVVKVDFQbFk3RUJQZDQ1akR1MkE2ckZuR1BHMjFEU0duR1lnd2ZrVDNJdDYtLUFOMW1oVkdGLXdzaTFuTDg4Z2ZDSEtZdHNkNUxuU0pnWkNuWUN0aEhPd2M5RDhnY0tyMlJPclNvdVFuQWNkYWZMdFlIZUs1NmhIQ0lWTnY4UWdaTXNZVk1SOU9TRjhJR2JFNmpCeWlPaWp3MjV5Mzh4ZQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Healio](https://news.google.com/rss/articles/CBMivAFBVV95cUxPeWxrTXgteU00Wm1YNzE4ckZqRlFRSVVKVDFQbFk3RUJQZDQ1akR1MkE2ckZuR1BHMjFEU0duR1lnd2ZrVDNJdDYtLUFOMW1oVkdGLXdzaTFuTDg4Z2ZDSEtZdHNkNUxuU0pnWkNuWUN0aEhPd2M5RDhnY0tyMlJPclNvdVFuQWNkYWZMdFlIZUs1NmhIQ0lWTnY4UWdaTXNZVk1SOU9TRjhJR2JFNmpCeWlPaWp3MjV5Mzh4ZQ?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcm
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMie0FVX3lxTE1HMldLMHVHX0xpc3JFM1A0OElmdlFrX0dGQmlqSnRfbGdaS29SQXdhYU04b0I3Tmh4TTdNa2tuZV9NV0kxU3I3aG96NjVTdE00LU5HZkpHdGRCM01jeEIzaVRJaDZfQ3hqZ09Ybl9pYTI2SjBqU1hTTEVvUQ?oc=5)
-
----
-
-### [Prolactin Association in Diabetic Kidney Disease Was Strongest Below eGFR 15](https://news.google.com/rss/articles/CBMiowFBVV95cUxQUG5oLW1mRDJwckJVX2hDb3JQZFhLQTdGNVkwZFNzNGZ0SDdYRUVIVWtHQ1kyVTY5bFJhSUtmZ2tJclhrZGRaTHRzRVI1Ui1XVUFqMWFIenVtay05eFRrNGU3dFF3ZkN1MEZwcHNBNkw1R29jY2ZCeVNhSThwdllNTGlKV3JvMDAxTUs4Y3hQblEzVVdNb0ptakFKX3VDVG83YnNF?oc=5)
-
-2026-12-14 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic kidney disease</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxQUG5oLW1mRDJwckJVX2hDb3JQZFhLQTdGNVkwZFNzNGZ0SDdYRUVIVWtHQ1kyVTY5bFJhSUtmZ2tJclhrZGRaTHRzRVI1Ui1XVUFqMWFIenVtay05eFRrNGU3dFF3ZkN1MEZwcHNBNkw1R29jY2ZCeVNhSThwdllNTGlKV3JvMDAxTUs4Y3hQblEzVVdNb0ptakFKX3VDVG83YnNF?oc=5)
 
 ---
 

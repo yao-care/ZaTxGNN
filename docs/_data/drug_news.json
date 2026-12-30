@@ -614,7 +614,7 @@
     {
       "url": "/news/epilepsy/",
       "title": "epilepsy News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/carbocisteine/": [
@@ -1045,12 +1045,12 @@
     {
       "url": "/news/cysteine/",
       "title": "Cysteine News",
-      "count": 28
+      "count": 35
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "dry eye (dry eye syndrome) News",
-      "count": 17
+      "count": 24
     },
     {
       "url": "/news/pharyngitis/",
@@ -1936,12 +1936,12 @@
     {
       "url": "/news/l-cysteine/",
       "title": "L-Cysteine News",
-      "count": 28
+      "count": 35
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "dry eye (dry eye syndrome) News",
-      "count": 17
+      "count": 24
     },
     {
       "url": "/news/pharyngitis/",
@@ -2091,7 +2091,7 @@
     {
       "url": "/news/lamotrigine/",
       "title": "Lamotrigine News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/trigeminal-neuralgia/",
@@ -2101,7 +2101,7 @@
     {
       "url": "/news/epilepsy/",
       "title": "epilepsy News",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/latanoprost/": [
@@ -2483,12 +2483,12 @@
     {
       "url": "/news/norfloxacin/",
       "title": "Norfloxacin News",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/typhoid-fever/",
       "title": "enteric fever (typhoid fever) News",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/monoclonal-gammopathy/",
@@ -2582,12 +2582,12 @@
     {
       "url": "/news/phenol/",
       "title": "Phenol News",
-      "count": 17
+      "count": 24
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "dry eye (dry eye syndrome) News",
-      "count": 17
+      "count": 24
     }
   ],
   "/drugs/phenoxymethylpenicillin/": [
@@ -2696,13 +2696,13 @@
       "count": 50
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "url": "/news/schizophrenia/",
+      "title": "psychosis (schizophrenia) News",
       "count": 50
     },
     {
-      "url": "/news/schizophrenia/",
-      "title": "psychosis (schizophrenia) News",
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
       "count": 50
     }
   ],
@@ -2910,13 +2910,13 @@
       "count": 50
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "ADHD (attention deficit-hyperactivity disorder) News",
+      "url": "/news/schizophrenia/",
+      "title": "psychosis (schizophrenia) News",
       "count": 50
     },
     {
-      "url": "/news/schizophrenia/",
-      "title": "psychosis (schizophrenia) News",
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "ADHD (attention deficit-hyperactivity disorder) News",
       "count": 50
     },
     {
@@ -3244,7 +3244,7 @@
     {
       "url": "/news/theophylline/",
       "title": "Theophylline News",
-      "count": 40
+      "count": 42
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -3259,7 +3259,7 @@
     {
       "url": "/news/laryngotracheitis/",
       "title": "croup (laryngotracheitis) News",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/thiamine/": [
@@ -3519,12 +3519,12 @@
     {
       "url": "/news/vancomycin/",
       "title": "Vancomycin News",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/typhoid-fever/",
       "title": "enteric fever (typhoid fever) News",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/salmonellosis/",
@@ -3563,12 +3563,12 @@
     {
       "url": "/news/vilanterol/",
       "title": "Vilanterol News",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/laryngotracheitis/",
       "title": "croup (laryngotracheitis) News",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/vildagliptin/": [

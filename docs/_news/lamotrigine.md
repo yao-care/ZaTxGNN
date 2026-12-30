@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lamotrigine. 2 predicted indications."
 permalink: /news/lamotrigine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Lamotrigine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Lamotrigine?">
-<strong>Lamotrigine</strong> currently has <strong>11 news articles</strong>, with 2 predicted indications.
+<strong>Lamotrigine</strong> currently has <strong>12 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ This page combines the AI-predicted indications for Lamotrigine with the latest 
 <p><a href="{{ '/drugs/lamotrigine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Brain organoids reveal hidden cause of genetic epilepsy - Drug Target Review](https://news.google.com/rss/articles/CBMipwFBVV95cUxOTDZPeVcySFp1QzVyV3F6b2I5TG9zWF9zTjVYa2FWMVpDWWhOZTFLNVBXSF94Q0Fhb2JHRXk5ekdMUURCNXN1RG5Xc090S3NsT01NVWJ5UUZtX2RxSTNNeWRCYWZKdENTSXBrQmpsZDF1MGRVR3o4WVJQM3V4aVVrMFhxcm9rWGhWdTBVdnVUbWsxRXBDaWJGRl9zaVRtNFBsSVBKUWM0NA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">epilepsy</span>
+
+<span class="news-basis">Link: “epilepsy” → original (approved) indication</span>
+
+Source: [Drug Target Review](https://news.google.com/rss/articles/CBMipwFBVV95cUxOTDZPeVcySFp1QzVyV3F6b2I5TG9zWF9zTjVYa2FWMVpDWWhOZTFLNVBXSF94Q0Fhb2JHRXk5ekdMUURCNXN1RG5Xc090S3NsT01NVWJ5UUZtX2RxSTNNeWRCYWZKdENTSXBrQmpsZDF1MGRVR3o4WVJQM3V4aVVrMFhxcm9rWGhWdTBVdnVUbWsxRXBDaWJGRl9zaVRtNFBsSVBKUWM0NA?oc=5)
+
+---
 
 ### [TachoSil-Assisted Vascular Transposition in Microvascular Decompression for Trigeminal Neuralgia Associated With Vertebrobasilar Dolichoectasia: A Retrospective Case Series](https://news.google.com/rss/articles/CBMitAJBVV95cUxNYVdGdGItdTZMcUFmSDFoblVnLXhSaVZfckl1TkNnZ2hyS084cG44UExwbVljNXhSa0JtT1pidkw4dE5tZi1kSm51SWgwSjhqei15NlRra1h6cVM5MFhXQ2kzdVZLUHRfS1gzNmhNUi16aHdiZTdmaGdVaFJMZExsYVRxVmZPWFVnYndwbHF5ODFfN1BLdDNGY0kyRE8zSE1xUnZWZjFBdGxadzlodjctd2J0Wm9LTGpobENLeUpGUkFUMGMzR3NDVnVBSEZlM216MGtwMVVuaEotVTBYOE9fZjFxallpcGh0enNrMDFJcGdqaGJkbTBGSURfQi1CUXRtSDlsLU16VjZsbG9qUW1WY1NiMDdocUY5TWdQZFF4UVlKaWFkOWFSNnJqTGRiUkg5c3dRMA?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clopidogrel. 7 predicted indications."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Clopidogrel News
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Clopidogrel with the latest 
 </div>
 
 ## Related News (50)
+
+### [Osteoarthritis Treatment Market to Witness 7.5% CAGR Growth Through 2035 - Market.us Media](https://news.google.com/rss/articles/CBMibkFVX3lxTFBBU294elVoTXZDQXVFY0tEU0t1MEhGS0RucEFLZld6UC1pdHgwSnl0WHlOejRpRGNDeld0RktNUUY2UTZSekZHYU9CODFWVjBBOFJDTVU1ZGh2LXlMaS1ES1VTalN0RllJNUtjNEh3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">osteoarthritis</span>
+
+<span class="news-basis">Link: “osteoarthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Market.us Media](https://news.google.com/rss/articles/CBMibkFVX3lxTFBBU294elVoTXZDQXVFY0tEU0t1MEhGS0RucEFLZld6UC1pdHgwSnl0WHlOejRpRGNDeld0RktNUUY2UTZSekZHYU9CODFWVjBBOFJDTVU1ZGh2LXlMaS1ES1VTalN0RllJNUtjNEh3?oc=5)
+
+---
 
 ### [One Shot At Relief? Frisco Knee Arthritis Trial Ends Dosing - Dallas Express](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdDUzZTFwSVNsaUVJOWwxY1pnVHI3VTU1WmFOSkV1UUVWVjNnb3QwN3l1U1JVQWxZTGM4cThycndlQXUwYk5MTTYyYVZVSy1ncDluOVhRWDBYWnVtbGlzZnc0ckYwaHN6dVF6UHZrazdjWVJPb01ZMVNRXzFXVnJ5bWpzVW5DNG1SY3BPbko5WHNIMFprR19v?oc=5)
 
@@ -530,16 +540,6 @@ Source: [springermedicine.com](https://news.google.com/rss/articles/CBMiqgFBVV95
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5); “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxPWTJ4c253N0w4a2VtN1pMZk52Q2ZKemtSU3pZMmdtcExXTXo3QTlBTEhEZWhzRDc0NHlFMnB1VzNQbG5LWlFDc1NOcDMzaVJic01xVWVEanZPVGEycnczdUdxalRvSEU2MUFmeGo3TEFpMDBvckVnZVpJZXdKT3BId2NRSVhVcE5yeFBKdjdzaDhuR0J5TWNFaHhPbFVJeTJsSjVN?oc=5)
-
----
-
-### [Cullinan Therapeutics to Host Webcast to Present Updated Clinical Results for CLN-978, a CD19 T Cell Engager, in Systemic Lupus Erythematosus, Rheumatoid Arthritis and Sjögrens Disease](https://news.google.com/rss/articles/CBMi8wJBVV95cUxOUkRqUThrSTlBZGtxTzVna3RndklZZm9sR00tVDZzamNqaGxyeFJFcEpFV1lDdmN0SmhtZ3dIc3JTT0hyc1B1UUNmdUtXYlV6SHI3TzVPM0VZdU4xZV83d21tY3VIbzdIcjdPdXA5M0lpOGN1VnRkZU51MzU0ck9jcjg4SzlGcTdWbWtOakdPSkNERTFMcUZOb2NyMVFiTUhTZWYteFprQUhpaWxvT2FnWlRCT0EtTGxOb1NYcE0zSDFkcTQ1bWpmNGJoaUpPUDl1V28wUmUzNVU5MW5DWGlFd3ZHSVdVaGs3ZmtOSG02RTltcVRrTEZnaVVyZVN6bHNCQVlaV1FnZTlQY21BQnVSMXhXUUFhMndMcnZQbm5EVjFoY09tckFVcDhPcklXQTQzejlSQll6OVNVaFA4cXdwOGJSZ1VhbVBmOHlMa2JSOGNsUjkzOG8zTlFqQ0hDbmh6U3E0ejNQLTh4cXpBSmduQURGcw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5); “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMi8wJBVV95cUxOUkRqUThrSTlBZGtxTzVna3RndklZZm9sR00tVDZzamNqaGxyeFJFcEpFV1lDdmN0SmhtZ3dIc3JTT0hyc1B1UUNmdUtXYlV6SHI3TzVPM0VZdU4xZV83d21tY3VIbzdIcjdPdXA5M0lpOGN1VnRkZU51MzU0ck9jcjg4SzlGcTdWbWtOakdPSkNERTFMcUZOb2NyMVFiTUhTZWYteFprQUhpaWxvT2FnWlRCT0EtTGxOb1NYcE0zSDFkcTQ1bWpmNGJoaUpPUDl1V28wUmUzNVU5MW5DWGlFd3ZHSVdVaGs3ZmtOSG02RTltcVRrTEZnaVVyZVN6bHNCQVlaV1FnZTlQY21BQnVSMXhXUUFhMndMcnZQbm5EVjFoY09tckFVcDhPcklXQTQzejlSQll6OVNVaFA4cXdwOGJSZ1VhbVBmOHlMa2JSOGNsUjkzOG8zTlFqQ0hDbmh6U3E0ejNQLTh4cXpBSmduQURGcw?oc=5)
 
 ---
 

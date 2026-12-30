@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Phenol. 8 predicted indications."
 permalink: /news/phenol/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Phenol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Phenol?">
-<strong>Phenol</strong> currently has <strong>17 news articles</strong>, with 8 predicted indications.
+<strong>Phenol</strong> currently has <strong>24 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,77 @@ This page combines the AI-predicted indications for Phenol with the latest healt
 <p><a href="{{ '/drugs/phenol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (24)
+
+### ["I don’t think there was a dry eye": Tessa Peake-Jones on Granchester goodbyes - Prima UK](https://news.google.com/rss/articles/CBMieEFVX3lxTE95RW84ZEo5cDRqT0RpemJJUTFISHVzSWxSXzdyN19zdzkwZ3B5MzNGTE8tcjhob3o4V05ZTWxnUlNsRzN0VFBRb3ZyLVNyNVUtdXhiS1lMcXlnMVhEMkZaVnVONFkzemxsM0pKZmdaUU5wZEZ5QUtSVA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Prima UK](https://news.google.com/rss/articles/CBMieEFVX3lxTE95RW84ZEo5cDRqT0RpemJJUTFISHVzSWxSXzdyN19zdzkwZ3B5MzNGTE8tcjhob3o4V05ZTWxnUlNsRzN0VFBRb3ZyLVNyNVUtdXhiS1lMcXlnMVhEMkZaVnVONFkzemxsM0pKZmdaUU5wZEZ5QUtSVA?oc=5)
+
+---
+
+### [Dry Eye Apps Show Measurement Agreement, but Home Change Detection Is Unproven](https://news.google.com/rss/articles/CBMipAFBVV95cUxNM0lxaVRmdXdxNHVhOG9kZ2pjanI0SVJJeGJ5OTlkUnVjb2ZZcUNldEVSTFBUYlZaR3kxQjNuMEhQTHkwQTMxSnhyNGRwc1gtbE9BZjk0VE9JdTFROXhBZVFPbmNQUVg2cTV0czlCWlR0RE1HczlGUFlHVlB6VEVhUm9hanpaQm5kX19OZF9vNzMwd3l3UDdLWGljQ25NbXk0MmVpag?oc=5)
+
+2026-12-29 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxNM0lxaVRmdXdxNHVhOG9kZ2pjanI0SVJJeGJ5OTlkUnVjb2ZZcUNldEVSTFBUYlZaR3kxQjNuMEhQTHkwQTMxSnhyNGRwc1gtbE9BZjk0VE9JdTFROXhBZVFPbmNQUVg2cTV0czlCWlR0RE1HczlGUFlHVlB6VEVhUm9hanpaQm5kX19OZF9vNzMwd3l3UDdLWGljQ25NbXk0MmVpag?oc=5)
+
+---
+
+### [Dry Eyes? This Simple 2-Minute Blinking Trick May Bring Soothing Relief - Woman's World](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkFZZXRZRll5REI2OVpiWVBGN0wwNW9mRW54R3RTS3NkYzJnMFRkWFRNR2NDQWFmaXBNcy1wUVRtN0pLZFNSMkp2SVAyellDUkRyWnZzcHIzV3lDWGJIRUkyQnk4S3c5NExEdTFSal8zUVNqb3ZSY1hJMVU1QmlpZGdXVXRYeDRyMndNYmkzQ0dFVUNRNkN5TTRKOA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">dry eyes</span>
+
+<span class="news-basis">Link: “dry eyes” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Woman's World](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkFZZXRZRll5REI2OVpiWVBGN0wwNW9mRW54R3RTS3NkYzJnMFRkWFRNR2NDQWFmaXBNcy1wUVRtN0pLZFNSMkp2SVAyellDUkRyWnZzcHIzV3lDWGJIRUkyQnk4S3c5NExEdTFSal8zUVNqb3ZSY1hJMVU1QmlpZGdXVXRYeDRyMndNYmkzQ0dFVUNRNkN5TTRKOA?oc=5) · [AOL.com](https://news.google.com/rss/articles/CBMid0FVX3lxTE5iQmpBOXppcjlpZ0FXVHFrMmFvYm5IQkdkbmFCSEtvUTAyTHBjQzRWNWsta29DcC1NMFNqdUtIZ2w5SlRZNUd3Vy05UHYyZW9wdGhHd0swLWE2QTZFdmdkTDJ1Y094aHhUaldiV05tbkozT3AtTUQw?oc=5) · [Yahoo Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxOMl9mZlc4MC1JcGVWal9CTV83ZGUwQWtyazFlRjJuVV9DVDZWbU45UGVKS21BUXhYUlVGUGE3WGpNN2g4U0xmRmtuYmt3WXVTY3lFWWRrM0tNbHZNazl2NFNUcnVKb1lNUFQxbkJIVm0xUjRxaWRGdi1aWFl5MHVpa0Z4TlFZWUR4dnJDYXJqMEM3d3gybFVLRGprWkszbWNuVGZyNGgyc1NFbkdsRkpDTldn?oc=5)
+
+---
+
+### [2026 dry eye highlights: Top 10 most-watched expert videos - Ophthalmology Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRVh5eF9TbUo1dXVMcXp0Ui13ZHZsdHhCVUJMZlJHSVppZTFhVVFSbXpOYlRROEJjMzVXQlBoUHJGSmpWWFhQOVF3ZmFKTmctaVFnS0dsN0hwVTEyeEctVzF3Skw1MmhObWR1cDREVFNzOHd6TFZscUhGT1pLQ3dSSEtUZF9KZWx6ZkdxZQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxNRVh5eF9TbUo1dXVMcXp0Ui13ZHZsdHhCVUJMZlJHSVppZTFhVVFSbXpOYlRROEJjMzVXQlBoUHJGSmpWWFhQOVF3ZmFKTmctaVFnS0dsN0hwVTEyeEctVzF3Skw1MmhObWR1cDREVFNzOHd6TFZscUhGT1pLQ3dSSEtUZF9KZWx6ZkdxZQ?oc=5)
+
+---
+
+### [GL PharmTech's Dry Eye Disease Drug Makes First Export to Thailand… Contract Worth Up to $12.5 Million - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE15Z0tHT3ZZb2Y0SVgyaFROY09pWnVkdVoyeU5JNTZNRHRFLUJtdGw5ZjIwbDdSX0U2LUx1SU5tNjJjXy1QVjVPUEVfeHVLRUhzUkxuNDlTNnhQYnhFRUl0NEZoc3dnSVRBaUlEcEp2b2lPV053SGc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE15Z0tHT3ZZb2Y0SVgyaFROY09pWnVkdVoyeU5JNTZNRHRFLUJtdGw5ZjIwbDdSX0U2LUx1SU5tNjJjXy1QVjVPUEVfeHVLRUhzUkxuNDlTNnhQYnhFRUl0NEZoc3dnSVRBaUlEcEp2b2lPV053SGc?oc=5)
+
+---
+
+### [North Yorkshire optician opens specialist clinic for dry eye sufferers - Darlington & Stockton Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmN1T0VpVHR3T3R2dTZNdzVEN21qbV9EYnlsR2FYYXNHVGFwMFU3N3N0UFJacWNnSFV1YWlzekNXRDhwODlzajFyTFN2aUhTakMwVFFOV09uNlhmNms2aVB5RXN4OUhYaU03RENHVDZ0bWFteWZTTmUza0tiNG93bHk4Zk9qdG1nZmFVbk1feWRibk02Y2d4dnN1a19IbDNCTHJsR0xCNVphcWdXS0E?oc=5)
+
+2026-12-29 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Darlington & Stockton Times](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmN1T0VpVHR3T3R2dTZNdzVEN21qbV9EYnlsR2FYYXNHVGFwMFU3N3N0UFJacWNnSFV1YWlzekNXRDhwODlzajFyTFN2aUhTakMwVFFOV09uNlhmNms2aVB5RXN4OUhYaU03RENHVDZ0bWFteWZTTmUza0tiNG93bHk4Zk9qdG1nZmFVbk1feWRibk02Y2d4dnN1a19IbDNCTHJsR0xCNVphcWdXS0E?oc=5)
+
+---
+
+### [Suffering from dry eyes is no laughing matter... but at least it might help - Daily Mail](https://news.google.com/rss/articles/CBMiigFBVV95cUxQREFJSlJZZjdHVzRZcHl6N1UxRFZ2SWdsbENvS3JwODZESXR6TFNtckJLaHRqVnZtcmpQOVMzUlVIRGI5b05FcDBlX2E2SDVBX3gtdXF3Qjh4SG1UMEVwdDFNMWxoVk9GVUFycnJEYlVhdjhVSEJJTVhVdENSVHUxYkR5WTV4TGpnTEE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">dry eyes</span>
+
+<span class="news-basis">Link: “dry eyes” → predicted indication “dry eye syndrome” (L5)</span>
+
+Source: [Daily Mail](https://news.google.com/rss/articles/CBMiigFBVV95cUxQREFJSlJZZjdHVzRZcHl6N1UxRFZ2SWdsbENvS3JwODZESXR6TFNtckJLaHRqVnZtcmpQOVMzUlVIRGI5b05FcDBlX2E2SDVBX3gtdXF3Qjh4SG1UMEVwdDFNMWxoVk9GVUFycnJEYlVhdjhVSEJJTVhVdENSVHUxYkR5WTV4TGpnTEE?oc=5)
+
+---
 
 ### [Grandpa stepped in for the father- daughter dance... and there wasn't a dry eye in the room 🥹🤍 - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQM1JDcTJlc0tRbjVRLXpmWTdfLVFIdDFtZTNvWnhWQkttT01Ocnk2WEo3blV5dUhUZXd2NXJnRUJhYWNsNXZQTVhqcS1wN1ZFaTN3TmRxWFpFcHZmQkNmTzR1QjE1Z0F2UW9xUU1wMnFTVjBBSC13ZGpqMGsxaGVFcHpYRGFCNXlMT0lXZVRaNzNVejFjUVJFX2tUVXpxM25WU055cXZPVzdyTy1haWhkbldEVHNpcGE4aVVJY2NBM0dHTlI2bWgyMnM0OWQtLXE4TW02VnN1U2I2NkU?oc=5)
 

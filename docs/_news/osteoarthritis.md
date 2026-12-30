@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about arthritis (osteoarthritis). 50 articles, 4 related drugs."
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # arthritis (osteoarthritis) News
@@ -34,6 +34,14 @@ This page brings together the latest health news about “arthritis” and lists
 </div>
 
 ## Related News (50)
+
+### [Osteoarthritis Treatment Market to Witness 7.5% CAGR Growth Through 2035 - Market.us Media](https://news.google.com/rss/articles/CBMibkFVX3lxTFBBU294elVoTXZDQXVFY0tEU0t1MEhGS0RucEFLZld6UC1pdHgwSnl0WHlOejRpRGNDeld0RktNUUY2UTZSekZHYU9CODFWVjBBOFJDTVU1ZGh2LXlMaS1ES1VTalN0RllJNUtjNEh3?oc=5)
+
+2026-12-29
+
+Source: [Market.us Media](https://news.google.com/rss/articles/CBMibkFVX3lxTFBBU294elVoTXZDQXVFY0tEU0t1MEhGS0RucEFLZld6UC1pdHgwSnl0WHlOejRpRGNDeld0RktNUUY2UTZSekZHYU9CODFWVjBBOFJDTVU1ZGh2LXlMaS1ES1VTalN0RllJNUtjNEh3?oc=5)
+
+---
 
 ### [One Shot At Relief? Frisco Knee Arthritis Trial Ends Dosing - Dallas Express](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdDUzZTFwSVNsaUVJOWwxY1pnVHI3VTU1WmFOSkV1UUVWVjNnb3QwN3l1U1JVQWxZTGM4cThycndlQXUwYk5MTTYyYVZVSy1ncDluOVhRWDBYWnVtbGlzZnc0ckYwaHN6dVF6UHZrazdjWVJPb01ZMVNRXzFXVnJ5bWpzVW5DNG1SY3BPbko5WHNIMFprR19v?oc=5)
 
@@ -424,14 +432,6 @@ Source: [GlobeNewswire](https://news.google.com/rss/articles/CBMi8wJBVV95cUxOUkR
 2026-12-21
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYTBHV3NmYnBZaXdNOWt4SmNOeWlLaEtoMVNYbTBfV3hGYXZJelBqckNKcVdibm1RaUxCbmc0SjN2LTV4QmpnQm5QWC1DbW02RGl6RXdlQndsbmdLLXpHUmxQajR4RVRFN2lFVnBNQlF3WGMxWXVJRFpVemhjY0ZFTEticmFUNWoycGxoOEJvdFVWWUpTZ0MzclJ5NHRTbnVSX3dxdDRtMnlZdUVId0g0dkNtQjZJNzBialVWZ2lUelpFZ1gtY0JKaXh2MXQwNUFGUnRzUFNiRG5aOXBNU3B4WmR2bmNTTExZb09PUV9R?oc=5)
-
----
-
-### [Biologics improved arthritis responses in trials, but safety evidence remains limited](https://news.google.com/rss/articles/CBMirgFBVV95cUxOWkVmMzIxUkxWT1FVSjlwZFE1S3RxNzJHdkhEVTNsNkJ1eXEwUVJiWWJoTXVjSXNXQWo2OFo5VzM2dlktQzFIUzNKcGVTRE41VEdJVHF4M2RrNkZVNnRDakdLd0Q5UnNfSEdsVTlsRzg2RmtrWW1HVFBPUFVYTFdiUkQ2UUZXZk5EdlFvU0piVGNPajhickFRc3lja3U2SWo4VGpwTVRsMHlUOUpuQmc?oc=5)
-
-2026-12-21
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxOWkVmMzIxUkxWT1FVSjlwZFE1S3RxNzJHdkhEVTNsNkJ1eXEwUVJiWWJoTXVjSXNXQWo2OFo5VzM2dlktQzFIUzNKcGVTRE41VEdJVHF4M2RrNkZVNnRDakdLd0Q5UnNfSEdsVTlsRzg2RmtrWW1HVFBPUFVYTFdiUkQ2UUZXZk5EdlFvU0piVGNPajhickFRc3lja3U2SWo4VGpwTVRsMHlUOUpuQmc?oc=5)
 
 ---
 

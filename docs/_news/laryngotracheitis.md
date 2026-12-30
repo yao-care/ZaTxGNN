@@ -3,9 +3,9 @@ layout: default
 title: "croup (laryngotracheitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about croup (laryngotracheitis). 1 articles, 3 related drugs."
+description: "Health news about croup (laryngotracheitis). 3 articles, 3 related drugs."
 permalink: /news/laryngotracheitis/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # croup (laryngotracheitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about croup (laryngotracheitis)?">
-<strong>croup (laryngotracheitis)</strong> currently has <strong>1 news articles</strong> and 3 related drugs.
+<strong>croup (laryngotracheitis)</strong> currently has <strong>3 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “croup” and lists the
 </ul>
 </div>
 
-## Related News (1)
+## Related News (3)
+
+### [Toddler with suspected croup and mild breathing issues, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPbHEzbVNlaWhfMGFDbWtIcDZZOUxpVFdyeUZ5QzhLbkpHa1ZURy15SGZrWWlGMHRZeFdyeE1jTzkzaE9tT2xFdUxJRXpXdXRmWGV1eUdkUGtHT3ZIQzJabll5cEFPWGdyWTJsdDdWWUZXcUpwWFI3aFpFZmZmYU5HWkZkVjdvUUEwZGVLU3RVRFJHUVN1QkhibU5sa2x5V2JyVDB0cHAtSjAyZ3lOM1hpbTE0OVljYlczM2pqM20zS0pJSWkyX3Y2bFZB?oc=5)
+
+2026-12-29
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPbHEzbVNlaWhfMGFDbWtIcDZZOUxpVFdyeUZ5QzhLbkpHa1ZURy15SGZrWWlGMHRZeFdyeE1jTzkzaE9tT2xFdUxJRXpXdXRmWGV1eUdkUGtHT3ZIQzJabll5cEFPWGdyWTJsdDdWWUZXcUpwWFI3aFpFZmZmYU5HWkZkVjdvUUEwZGVLU3RVRFJHUVN1QkhibU5sa2x5V2JyVDB0cHAtSjAyZ3lOM1hpbTE0OVljYlczM2pqM20zS0pJSWkyX3Y2bFZB?oc=5)
+
+---
+
+### [Young girl with croup and flu A transported to hospital, Greeley CO - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdUw0bFk3YXM1TTlTWTVCTUlOUDRJYzZsUThzOWZqUUszT0lBbk5lWW0tZXNWVDVlSW9JUVVjV0NvTGd1ZWZQRGlFNElGTkF0LVd4TzUyc01oZXJQZ0xUM2lIOXQ0MU40V1BNeXpYbW10UDc3eml3MTZPVDc0UnBkcTB1NFctWWpxemtTMmpBM2ROSEFsb0RSMXVHZUZUejBBNDhZeFUwT25Sbjl1ZUdEcU1HczgyV0JCdXM4TG9Uaks?oc=5)
+
+2026-12-27
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdUw0bFk3YXM1TTlTWTVCTUlOUDRJYzZsUThzOWZqUUszT0lBbk5lWW0tZXNWVDVlSW9JUVVjV0NvTGd1ZWZQRGlFNElGTkF0LVd4TzUyc01oZXJQZ0xUM2lIOXQ0MU40V1BNeXpYbW10UDc3eml3MTZPVDc0UnBkcTB1NFctWWpxemtTMmpBM2ROSEFsb0RSMXVHZUZUejBBNDhZeFUwT25Sbjl1ZUdEcU1HczgyV0JCdXM4TG9Uaks?oc=5)
+
+---
 
 ### [Patient transferred for croup to Children’s Minneapolis, Minneapolis MN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ0QybWNKZGRQWmxNWVpsNUFieWhITkxJR2I1MjhPTFEyS2RmbkFtb2lSdUtIR0M1S3FxeWM5VXBwdmxKeGh1Y2JxOWREaVlxb1pYSjYzM3JEV3lwNmRRYVhTejgxWVh0eG5zMmx6b0VJb2JweTNPRk5Od2ItREhRSFlnQTRFQXgwMDduLTBPOHV2U1ZSVzZneHVFbkVVbUJ5QUJ3RjFGLWlySWFMTUtVM0J0MVBQY3NXb2xEUWQ2VEZPNmU5bHNsQXBsSHI?oc=5)
 

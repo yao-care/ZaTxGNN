@@ -3,9 +3,9 @@ layout: default
 title: "epilepsy News"
 parent: Health News
 nav_exclude: true
-description: "Health news about epilepsy. 4 articles, 3 related drugs."
+description: "Health news about epilepsy. 5 articles, 3 related drugs."
 permalink: /news/epilepsy/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-30
 ---
 
 # epilepsy News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="What news is there about epilepsy?">
-<strong>epilepsy</strong> currently has <strong>4 news articles</strong> and 3 related drugs.
+<strong>epilepsy</strong> currently has <strong>5 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “epilepsy” and lists 
 </ul>
 </div>
 
-## Related News (4)
+## Related News (5)
+
+### [Brain organoids reveal hidden cause of genetic epilepsy - Drug Target Review](https://news.google.com/rss/articles/CBMipwFBVV95cUxOTDZPeVcySFp1QzVyV3F6b2I5TG9zWF9zTjVYa2FWMVpDWWhOZTFLNVBXSF94Q0Fhb2JHRXk5ekdMUURCNXN1RG5Xc090S3NsT01NVWJ5UUZtX2RxSTNNeWRCYWZKdENTSXBrQmpsZDF1MGRVR3o4WVJQM3V4aVVrMFhxcm9rWGhWdTBVdnVUbWsxRXBDaWJGRl9zaVRtNFBsSVBKUWM0NA?oc=5)
+
+2026-12-23
+
+Source: [Drug Target Review](https://news.google.com/rss/articles/CBMipwFBVV95cUxOTDZPeVcySFp1QzVyV3F6b2I5TG9zWF9zTjVYa2FWMVpDWWhOZTFLNVBXSF94Q0Fhb2JHRXk5ekdMUURCNXN1RG5Xc090S3NsT01NVWJ5UUZtX2RxSTNNeWRCYWZKdENTSXBrQmpsZDF1MGRVR3o4WVJQM3V4aVVrMFhxcm9rWGhWdTBVdnVUbWsxRXBDaWJGRl9zaVRtNFBsSVBKUWM0NA?oc=5)
+
+---
 
 ### [Greg Dickerson’s Health: About the Late Celtics Reporter’s Epilepsy & Medical History - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYVk2bjhxdjQtQ3FHQl9kMTdvMHYzQ2Ewak43VXh6TDRoNkZUZEw5bzEwSjE4Y01OMnQzZUUxOUhUNUQ2UkRta1lYclZWTjJ0Q3BtbGJvZnMwWWJJeGZuZGk0X2F1TGFXUXpqR0NlSzNWSWhOM1g2bzdjS2lmUEdmRnA1QnZaSm1oZklXSFFPTkNaMlVaTkZIdDdPeVFzNUt0d0pERTBTLXoyeFN5a3Z1TFNXMlNVUHRmbTRaY1c0REdxd0s4RHpWNlBVcHFZWlg0ay13WGpVZGJMSnM?oc=5)
 

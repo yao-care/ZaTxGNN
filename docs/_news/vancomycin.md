@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vancomycin. 10 predicted indications."
 permalink: /news/vancomycin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Vancomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Vancomycin?">
-<strong>Vancomycin</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Vancomycin</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Vancomycin with the latest h
 <p><a href="{{ '/drugs/vancomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
 
 ### [Suspected Enteric Fever Presenting As Acute Emphysematous Cholangitis and Pneumobilia: A Rare Case](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNXlnbGZMbWNfMnZIVXYyTi1fTEpKZHRYWjU5U1d4aENMeWNycEY2VlY0U1hKNzZsMzZ6OE9hNFY3cXBWTVNjaXNvbHhrQUJkSjFLV2d4UlU2OEZjSnlTUy1zNlVZeFh0bEhiMDBuZTU5X2QxX3B2R1poNWhTUWZ1YzhJcmFta2l2RFYwVmpjZFJSTzJmMmY0RW5Tb0h6SkNCUG0xc0NwdzZfV2YzbzlWc3AtTmFlZ2tDa2ZMdUsySjdWQUNvelBlbW5QS2t3OVBjUVE?oc=5)
 
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Vancomycin with the latest h
 <span class="news-basis">Link: “enteric fever” → predicted indication “typhoid fever” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNXlnbGZMbWNfMnZIVXYyTi1fTEpKZHRYWjU5U1d4aENMeWNycEY2VlY0U1hKNzZsMzZ6OE9hNFY3cXBWTVNjaXNvbHhrQUJkSjFLV2d4UlU2OEZjSnlTUy1zNlVZeFh0bEhiMDBuZTU5X2QxX3B2R1poNWhTUWZ1YzhJcmFta2l2RFYwVmpjZFJSTzJmMmY0RW5Tb0h6SkNCUG0xc0NwdzZfV2YzbzlWc3AtTmFlZ2tDa2ZMdUsySjdWQUNvelBlbW5QS2t3OVBjUVE?oc=5)
+
+---
+
+### [Suspected Enteric Fever Presenting As Acute Emphysematous Cholangitis and Pneumobilia: A Rare Case](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOGlLVDVuWXQzakd4Q1FUbFliZzNRYVJQOWJSVUNyZEtNazM3c3FORHhESXVKdF9adkVyZTUxVmZhRFVQbTZobm5CSWZNcDdadmZUdGNtMXpUbElBVHBBVGNsWmd5cTJMM3Z0blhiOWlwSU5kcmRZYjdjb2M5Q1JsbGpWVnFoejZYN0FpOHd6QUdSLVdtTUg4elZVMXpVbnNjR3dpY3cwUUJyVXZnUWR3c1ZuVmVyMUZVSmlwSm9MUFNZc3A5WmEyS3d6a1M5ZW1EcTR0NThZMUY1ZWR4XzhQZTRBR2ozVzVOS09F?oc=5)
+
+2026-12-26 <span class="news-indication-tag">enteric fever</span>
+
+<span class="news-basis">Link: “enteric fever” → predicted indication “typhoid fever” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOGlLVDVuWXQzakd4Q1FUbFliZzNRYVJQOWJSVUNyZEtNazM3c3FORHhESXVKdF9adkVyZTUxVmZhRFVQbTZobm5CSWZNcDdadmZUdGNtMXpUbElBVHBBVGNsWmd5cTJMM3Z0blhiOWlwSU5kcmRZYjdjb2M5Q1JsbGpWVnFoejZYN0FpOHd6QUdSLVdtTUg4elZVMXpVbnNjR3dpY3cwUUJyVXZnUWR3c1ZuVmVyMUZVSmlwSm9MUFNZc3A5WmEyS3d6a1M5ZW1EcTR0NThZMUY1ZWR4XzhQZTRBR2ozVzVOS09F?oc=5)
 
 ---
 

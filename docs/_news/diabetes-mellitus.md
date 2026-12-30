@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about diabetes (diabetes mellitus). 50 articles, 5 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # diabetes (diabetes mellitus) News
@@ -64,6 +64,14 @@ Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQV2VkUz
 2026-12-24
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW96MDFnVGh3WDU0N3dGRTM5MGF4Vlk3dU9fajhacUpFQmtQenJtZUJzTUtodlZpeXBsZ2FkcXNiS0VDQ3hrS29Ya2o4TzRxc3doWnYtOTZZcVFWWkI5RHplSi1id3RwWjlYSHN5YU5fU01WWXJPbE9la3BPTWM0VGpmV3Bhb2FlTUZqOC1IVnlQRUhBc1pBY2IxSldBRk5pNkE?oc=5)
+
+---
+
+### [Tirzepatide may improve kidney health for youths with type 2 diabetes](https://news.google.com/rss/articles/CBMivAFBVV95cUxPeWxrTXgteU00Wm1YNzE4ckZqRlFRSVVKVDFQbFk3RUJQZDQ1akR1MkE2ckZuR1BHMjFEU0duR1lnd2ZrVDNJdDYtLUFOMW1oVkdGLXdzaTFuTDg4Z2ZDSEtZdHNkNUxuU0pnWkNuWUN0aEhPd2M5RDhnY0tyMlJPclNvdVFuQWNkYWZMdFlIZUs1NmhIQ0lWTnY4UWdaTXNZVk1SOU9TRjhJR2JFNmpCeWlPaWp3MjV5Mzh4ZQ?oc=5)
+
+2026-12-24
+
+Source: [Healio](https://news.google.com/rss/articles/CBMivAFBVV95cUxPeWxrTXgteU00Wm1YNzE4ckZqRlFRSVVKVDFQbFk3RUJQZDQ1akR1MkE2ckZuR1BHMjFEU0duR1lnd2ZrVDNJdDYtLUFOMW1oVkdGLXdzaTFuTDg4Z2ZDSEtZdHNkNUxuU0pnWkNuWUN0aEhPd2M5RDhnY0tyMlJPclNvdVFuQWNkYWZMdFlIZUs1NmhIQ0lWTnY4UWdaTXNZVk1SOU9TRjhJR2JFNmpCeWlPaWp3MjV5Mzh4ZQ?oc=5)
 
 ---
 
@@ -424,14 +432,6 @@ Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi8wFBVV95cUx
 2026-12-13
 
 Source: [The Hindu](https://news.google.com/rss/articles/CBMizgFBVV95cUxQSGJiQ2JZUk9TeEQ4UFNsYnhDRGFJQnlJV05UeG16Yl9LSjFwMzNnd2Y3RXQwdDRwWHREX1dJaVUyVDcwM2lTbklMeXFFMEs4eVJfSnFzWHdGV29jOVZxc0ctY2lfbDZIejFZeEVYa3JwZEdQSXVNRjUyMk5tckN0V3JyZFZvenJ0TE9mR0NyQ0NiZTVPODNiOUJwRmFxZVE0YkhRVGNSbFRISFpPWHVYZ0s1dnp1NlNVaU1sanliMkFrYTVvd05GSUhHVEw3UdIB1AFBVV95cUxOV2ZreHZ3NU5lb3h5UVFUcks5RU1iT3Z2a2ZtNE5JQ0tIcjhxQlQxampaMWIyVVp1S3VCTWcxdzlPX0d6QTJ6SmdFV1BjcDc0d1lnaTlEc0x5WW0tOXhxa3pXRi1DWFN6d2ZWUGtGTnhLcVh2SmNJZjQ1MnNQa2pxbVNIcjhDekNzbWNneDIxSS1oeFB6b3BFaDVYNzJfZ2Nwa3NSRHNCMGVOZXNiYWtEek5qNzYtazNVZVJzVFA5YU0tZDhiZ090SlRZUVlUR3ZiVU1MVQ?oc=5)
-
----
-
-### [Does Smoking Make Diabetic Eye Disease Worse? - Health and Me](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHNCWW14aW0wR0pxY3lDNlY5SmxZTXE3Z0Z0UDVvd2V1aXdxeWRDaU5jdmdwc2NUdXhfZ0ZjUG9EZHdLc05MYmJQd3VIN1NtQURVUEoyZGlsSTBaME5RY3p6cm5nbnd6Vi1HdERzRVRvQnlvYnNWTFpTOWNWOTY0d0lMa2JSNHBDMGQ0YW5yYW9pZ2JsZ3ZrYWlLUmJBOUxTdlJSZy05TkxtZw?oc=5)
-
-2026-12-13
-
-Source: [Health and Me](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHNCWW14aW0wR0pxY3lDNlY5SmxZTXE3Z0Z0UDVvd2V1aXdxeWRDaU5jdmdwc2NUdXhfZ0ZjUG9EZHdLc05MYmJQd3VIN1NtQURVUEoyZGlsSTBaME5RY3p6cm5nbnd6Vi1HdERzRVRvQnlvYnNWTFpTOWNWOTY0d0lMa2JSNHBDMGQ0YW5yYW9pZ2JsZ3ZrYWlLUmJBOUxTdlJSZy05TkxtZw?oc=5)
 
 ---
 
