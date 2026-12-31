@@ -3,9 +3,9 @@ layout: default
 title: "vascular disease News"
 parent: Health News
 nav_exclude: true
-description: "Health news about vascular disease. 11 articles, 2 related drugs."
+description: "Health news about vascular disease. 10 articles, 2 related drugs."
 permalink: /news/vascular-disease/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # vascular disease News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about vascular disease?">
-<strong>vascular disease</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
+<strong>vascular disease</strong> currently has <strong>10 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “vascular disease” an
 </ul>
 </div>
 
-## Related News (11)
+## Related News (10)
 
 ### [Even With Gloves, Hands and Feet Feel Like Ice... Thought It Was Simple Cold Hands and Feet, but Could It Be Vascular Disease?](https://news.google.com/rss/articles/CBMigAFBVV95cUxNdi1MVzdGclluOEI1X0dySVFxTS1iR3NzZXh3MGNya2xNNjNvNXZPM1RMWTZWNUJKc1V5TkgycERqT0VCaVVLby0wVWtMU1k0TE1EeTJJX0pJZmxUeHVTTG95UWFkUDNFZWkxbjh1S3NJUlUxRkt6OWxqZlpqLUc0NQ?oc=5)
 
@@ -109,14 +109,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQW
 2026-12-04
 
 Source: [MDLinx](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGNKWkxBbVRicnpJaFBXUmlCMms4elBfVUxkYnh1RnpOWkhYODg0ZlhtVkJlSTB2VHVHRzBscXd6TGNGaTRwRzgzRDNSbWZnSEsyZVlqa2dYbkpDRVhxMTJkMF85b1prTjkwYllJTFpSWk9Mb1VOemhGQklvbWdyYzFCTmRQbXlsSjdFb2RiUURFRnJqNWxXUWRVYXdwS2hXMG1nVzRoLTVYa2lLMnZjR3JNWHZZTUZrR3hTZ0R3TlJFa0tjZkZhLTNCdkVmNnE1VmQ4cQ?oc=5)
-
----
-
-### [Study Links Regular Tea Drinking to Lower Risk of Vascular Disease - The Well News](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeS1oWXFQeXVtaXdncFY0eENFV2NHNENscm9pcE54cXBnRkNnR0hjZlNZYmlYTHh4Ym1JeFF5RVVfeDNJUHoyZXVvS0JQOXVSSDIyRFNqR0g0NEcxcTY3OC1JdWxJQ0NEYUNTcGFXM01pWS1jOVduekxEMGFVbDJqaUI4WW5yWDROYTZhX1lHdHJaSFZEVmdtc05jTjNnMHAtaWpxQw?oc=5)
-
-2026-12-01
-
-Source: [The Well News](https://news.google.com/rss/articles/CBMipAFBVV95cUxQeS1oWXFQeXVtaXdncFY0eENFV2NHNENscm9pcE54cXBnRkNnR0hjZlNZYmlYTHh4Ym1JeFF5RVVfeDNJUHoyZXVvS0JQOXVSSDIyRFNqR0g0NEcxcTY3OC1JdWxJQ0NEYUNTcGFXM01pWS1jOVduekxEMGFVbDJqaUI4WW5yWDROYTZhX1lHdHJaSFZEVmdtc05jTjNnMHAtaWpxQw?oc=5)
 
 ---
 

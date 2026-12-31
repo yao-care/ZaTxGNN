@@ -3,7 +3,7 @@ layout: default
 title: "glaucoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about glaucoma. 30 articles, 2 related drugs."
+description: "Health news about glaucoma. 29 articles, 2 related drugs."
 permalink: /news/glaucoma/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about glaucoma?">
-<strong>glaucoma</strong> currently has <strong>30 news articles</strong> and 2 related drugs.
+<strong>glaucoma</strong> currently has <strong>29 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “glaucoma” and lists 
 </ul>
 </div>
 
-## Related News (30)
+## Related News (29)
 
 ### [Glaucoma can still damage vision after eye pressure falls. Could semaglutide help?](https://news.google.com/rss/articles/CBMixwFBVV95cUxQci1hcWdpdmNmZ0trRWpjUnpmLWVFcHA5WUhkck9UWDhOdUlwd0l3dC00d0dSal9xbzZkUVNCQm9FZW1NcjBTR19jRlU1RW91UDVkNjBiS3dyYWxJR01oSHB3N19odHI5Q2ZXRDEzNGtjcXMyT3dqUlJsX1ZKVExkaVVWZDNxTGctbTdCdnVEOThBTlV4eHluQjk0T2VlWnBmUEhWOFozT0RXZ29XRFRkWWJMMUlLQ0paWDNuRUtLc2xpazlueW5n?oc=5)
 
@@ -261,14 +261,6 @@ Source: [GenomeWeb](https://news.google.com/rss/articles/CBMijgFBVV95cUxNaE00cTQ
 2026-12-02
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcHdTd2g4Rnd2M1ZUeDk2WFlUNmhrdThxNlhMQm53Y3o2bm41b3JqZGxJU2pYUjZ1Zzl4X0h1T29uS0ZzLWszTGZBLTNVMGlQWnZGSmtyNW5Fc09LeW5zNmlxd1dIamF3VDU2VHNRWE5NQmlIVmpJWlI2cFpETU9ON2FXV0QtdnJQWUJHNjlUcHo1X09pU1FJSXNsSnZ5eDZSQ3I4TlNMWXZxd3dFcnJyX24yMFJhSlVJZkVF?oc=5)
-
----
-
-### [Glaucoma: Understanding the disease - Santa Clarita Valley Signal](https://news.google.com/rss/articles/CBMic0FVX3lxTE9RQ1kyblZ6Um9VVkFFRFZROU1fUVpHM2VaY19obmNQbWg5SnJyMENlRjZqZkE0cVp3ckZzZXd3VWFucnJOeHVkNkJKMDdKT01DeUlFbV8xUmxJUkdacnN3RHdEQlV2TXo0cFo2ZFZQaHZSMWc?oc=5)
-
-2026-12-01
-
-Source: [Santa Clarita Valley Signal](https://news.google.com/rss/articles/CBMic0FVX3lxTE9RQ1kyblZ6Um9VVkFFRFZROU1fUVpHM2VaY19obmNQbWg5SnJyMENlRjZqZkE0cVp3ckZzZXd3VWFucnJOeHVkNkJKMDdKT01DeUlFbV8xUmxJUkdacnN3RHdEQlV2TXo0cFo2ZFZQaHZSMWc?oc=5)
 
 ---
 

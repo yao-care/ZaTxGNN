@@ -3,9 +3,9 @@ layout: default
 title: "cluster headache (trigeminal autonomic cephalalgia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about cluster headache (trigeminal autonomic cephalalgia). 3 articles, 12 related drugs."
+description: "Health news about cluster headache (trigeminal autonomic cephalalgia). 2 articles, 12 related drugs."
 permalink: /news/trigeminal-autonomic-cephalalgia/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # cluster headache (trigeminal autonomic cephalalgia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about cluster headache (trigeminal autonomic cephalalgia)?">
-<strong>cluster headache (trigeminal autonomic cephalalgia)</strong> currently has <strong>3 news articles</strong> and 12 related drugs.
+<strong>cluster headache (trigeminal autonomic cephalalgia)</strong> currently has <strong>2 news articles</strong> and 12 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page brings together the latest health news about “cluster headache” an
 </ul>
 </div>
 
-## Related News (3)
+## Related News (2)
 
 ### [Cluster headache sufferer screams from the agonising pain - Daily Mail](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxVV2sxQWtaZEZCSlB5bURTOGhlUnBUWjJEZ2NtZXU5V01XMUNKLXl3T3ZlR3JGZmhuSDZxWUtXcFpNM3REYXZDYkFSTVRnUjJZdHVqTWRBUGRQakpYSEN5RXBvR25sQ2xBWURhVHoya1Vta3dYMU5ITnp2bl8zSURRM0RSUVRPSXhHUFJvTFFDZDMxaTkwcVhpV3FiN1M0TEU5UWVhaEpWa1pOekE?oc=5)
 
@@ -55,14 +55,6 @@ Source: [Daily Mail](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxVV2
 2026-12-03
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmVWZzE5Q3p6dVUxU0pzclBRaWp1WjBTY25FV09GMHl4RU5tSmt6ZFNkVkVONkhSdnE0MDNzd1hYZ2o2U3Nvb1JwOVdXdTdTTE5zTldlc3BIRGZ5SHJuMHRSM1ltOUE2THNpNkN0Y3BGUmtPTUZpNFByZGtsRHB0cmQ5WkVlekdZZkZCcTliYw?oc=5)
-
----
-
-### [Study Links Cluster Headache With High Rates of Burnout | Neuro Therapy Today](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE9zY21kRFpOZGMwYy1TbFhTZGNFUjhrS0h1dzRtb1AtQ2tXZERxUi1JZ2c1M3ZSb2pjajRWb0RHRnVnV2xkQkpuOU9Ka042NURwRFZ3UWRKMktJR2lpS0pWdXFobmotZ05kZHBIbXV5RjJDem1NQkhBa1g4dW41MkVNSHlLTXAtb0x1NEtaWHdRa01aYTZ5dGFYYUlBbVRDZ0E?oc=5)
-
-2026-12-01
-
-Source: [DocWireNews](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE9zY21kRFpOZGMwYy1TbFhTZGNFUjhrS0h1dzRtb1AtQ2tXZERxUi1JZ2c1M3ZSb2pjajRWb0RHRnVnV2xkQkpuOU9Ka042NURwRFZ3UWRKMktJR2lpS0pWdXFobmotZ05kZHBIbXV5RjJDem1NQkhBa1g4dW41MkVNSHlLTXAtb0x1NEtaWHdRa01aYTZ5dGFYYUlBbVRDZ0E?oc=5)
 
 ---
 

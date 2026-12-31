@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Etoricoxib with the latest h
 <li>benign prostatic hyperplasia (disease)</li>
 <li>kyphoscoliotic heart disease</li>
 <li>headache disorder</li>
-<li class="indication-matched">trigeminal autonomic cephalalgia<span class="indication-tag">📰 cluster headache</span></li>
+<li>trigeminal autonomic cephalalgia</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/etoricoxib/' | relative_url }}">View full drug report →</a></p>
@@ -93,6 +93,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
+### [Woman with asthma and pulmonary hypertension has breathing trouble, Gettysburg PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTjl0bEFhZmVyWVhFWHVvQzBlelVPUkpwdVJ2RlF0c3dndzdlSHUycHVFcnNIYUFic2U4Rkw4SmpKUzE4bTJ5SGlyX28yRG1wQ2w2Vm9sYzdxMWVCNEVqdENjZmxBSmZmXzhXVjhjcEZJWTlnVjdPTWNfY0Z5QUhzVDJ4Ti1KeTFvSFFkX29DLXBud2w3UDBkeldRQmxQT21XWV9HeG1oNTZ1b0NiZnhUX2hWSDF6Ti1WczBmNHJCdG5STjhLTG5NakZLM1F0NFNrTkFSMWlRc1pBZms?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTjl0bEFhZmVyWVhFWHVvQzBlelVPUkpwdVJ2RlF0c3dndzdlSHUycHVFcnNIYUFic2U4Rkw4SmpKUzE4bTJ5SGlyX28yRG1wQ2w2Vm9sYzdxMWVCNEVqdENjZmxBSmZmXzhXVjhjcEZJWTlnVjdPTWNfY0Z5QUhzVDJ4Ti1KeTFvSFFkX29DLXBud2w3UDBkeldRQmxQT21XWV9HeG1oNTZ1b0NiZnhUX2hWSDF6Ti1WczBmNHJCdG5STjhLTG5NakZLM1F0NFNrTkFSMWlRc1pBZms?oc=5)
+
+---
+
 ### [Briar Boleyn is a bestselling author, thanks in part to migraines and a Kindle - The Globe and Mail](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMnBHQmdFdGNaWGZrZWF4M1ZSVnUzQUg2WHRFeWJyc2I3M3FndGQzQ0Nzdzd4MEhYWWFlYzZjZW1hSnZOMzlIbXdaRS05N18yNmhuVWJFY05Ya2xrcTVRaTBOVXN0aVJ0SDJTeU1YTW1USVZjSWdFQXl4dzlObTY3QW5RLUNEMWg2U0FOMHM5QXlWMGs5R210ZTk2YmI2QVN6TUFHSnVCVjhIOXM?oc=5)
 
 2026-12-30 <span class="news-indication-tag">migraines</span>
@@ -103,6 +113,16 @@ Source: [The Globe and Mail](https://news.google.com/rss/articles/CBMiqwFBVV95cU
 
 ---
 
+### [Distinct Immune Cell Profiles and Reduced Intercellular Signaling Identified in Fibrosing Mediastinitis Patients With Pulmonary Hypertension](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1EySUpvb1ZuTVNrNW8wR01laVZ1N0EtcE5jRnExR2g5a0JNVmFERklYdUFKTGhUbkw2VzR5R3hjbXVEUmhqWUVzZHdxZ3dBcVNMeEtmYXhSTmktVHA2YVc2VlNCRzhvbTdEakZGTHNzYTVKdjZMRTVuRUlUZHhNLV9ZWWZvMWRIMWZWb3E1ZXpSRWNpZVVXbGtwUkdlVUVKaW1IbmEyMEhhZUROd2JEUGlNN0w1MmxodkdTempOUDdDVVcxWk9jUFZJOFV4WGNVVjBVYnZJVzRVNjhvTEZ2d1F1MDg1SzNITVF0VFhMNHJ0MW81Q3BsZGU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1EySUpvb1ZuTVNrNW8wR01laVZ1N0EtcE5jRnExR2g5a0JNVmFERklYdUFKTGhUbkw2VzR5R3hjbXVEUmhqWUVzZHdxZ3dBcVNMeEtmYXhSTmktVHA2YVc2VlNCRzhvbTdEakZGTHNzYTVKdjZMRTVuRUlUZHhNLV9ZWWZvMWRIMWZWb3E1ZXpSRWNpZVVXbGtwUkdlVUVKaW1IbmEyMEhhZUROd2JEUGlNN0w1MmxodkdTempOUDdDVVcxWk9jUFZJOFV4WGNVVjBVYnZJVzRVNjhvTEZ2d1F1MDg1SzNITVF0VFhMNHJ0MW81Q3BsZGU?oc=5)
+
+---
+
 ### [Does Salt Help Relieve Migraine Headaches? Neurologist Explains](https://news.google.com/rss/articles/CBMipAFBVV95cUxNNHZNNlF3NUhtS2hxd19HcWlKanV2MHRBVGUtaUNmOUdaNVdmNEVMU3VKSDRIUEN0U2xuYjdWMFpzWFgxY1psWWVIWDhtQ2hJVUQySExKUHViR2JsSmpxV214dlVOQmJHYjU4Nm9EUE9oeEtoQ3Rva0MtWGI3SjlzclBEa25fMHJUV3VZXzZkYlJrMUJFanMyMmV6VW82N1ozRlIzWg?oc=5)
 
 2026-12-30 <span class="news-indication-tag">migraine</span>
@@ -110,6 +130,16 @@ Source: [The Globe and Mail](https://news.google.com/rss/articles/CBMiqwFBVV95cU
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMipAFBVV95cUxNNHZNNlF3NUhtS2hxd19HcWlKanV2MHRBVGUtaUNmOUdaNVdmNEVMU3VKSDRIUEN0U2xuYjdWMFpzWFgxY1psWWVIWDhtQ2hJVUQySExKUHViR2JsSmpxV214dlVOQmJHYjU4Nm9EUE9oeEtoQ3Rva0MtWGI3SjlzclBEa25fMHJUV3VZXzZkYlJrMUJFanMyMmV6VW82N1ozRlIzWg?oc=5)
+
+---
+
+### [Pulmonary hypertension: Why it can be hard to diagnose - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSUtObDRyMzFMdDRhU29YMDJueEhpYnhPV1FQejE5TFhzYXlESEp6UmMtU3E2RndSVjVWdkF5Zmtadk56Q3RnUjdPT1hXbElmbjlqWlVVYWczNDYtN1ZSVUg5SzF2aVZmNVZYbFE0OENoaHJBM0xBU25sbjRlclBnOFF6UEk1dWh5VElXR2QzVG1yMjdaZ3JHa1plSnV3cXc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSUtObDRyMzFMdDRhU29YMDJueEhpYnhPV1FQejE5TFhzYXlESEp6UmMtU3E2RndSVjVWdkF5Zmtadk56Q3RnUjdPT1hXbElmbjlqWlVVYWczNDYtN1ZSVUg5SzF2aVZmNVZYbFE0OENoaHJBM0xBU25sbjRlclBnOFF6UEk1dWh5VElXR2QzVG1yMjdaZ3JHa1plSnV3cXc?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMi_wJBVV95cU
 <span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [Benefits and Pensions Monitor](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUmZrOU4yc3R2VVFvRTJVcTdQelh0amNDaDNjLUVUX3J1ZUE0WWo4NXJJdlRWT1lTckRqc3AwR1JBUVBSM1NiQ2EtMVZEVmJJbmtrR2M1bnZQM0JyUjM0NHF4UjdiYk9rVm93ekMxazJ4RFAtUHVhTTdRYkRjRERwNnF2Qk1LZjFuZzk1SldQTGFPQXlHUV9DY0gtQXo5NWZNWVM3WjhXVFBVaDh3eHFfZXQ5RVNHMk8wTmc5dzFJRl9QMjh6a0M4NWFac0RybGZ1X1lvck5rSmZvdExkSDl5Xy1GdV8yTXFR?oc=5)
-
----
-
-### [Dementia, Stroke Drive Neurological Deaths In Canada: Migraine Tops Disability Burden - Health and Me](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbGF3MHNfS3Rkc3M5ZjR0RGtBLWJYLU1TVDFodkxkVXdFdUZEYWRVbW9ISmZZYWR0Xy1mRU1uZGdIUnJVSzBEZW93VGE3eTRzSmdOQlp4Y0sxUUtqMGpHUHdkMmZEbVhLOXJVR0JJalpjTXpIQkZDM3BndGhSYUQ2S29uY0N5c0pMT0MzdW5mUDNtc2o5UENadjF0UFBOdUhYanJoNUttTkd3Y0hFUUEyanhRR3B0cHJLTE9wWXpNdEM3TjhXNk9KTjBzZVdnVXdBajExb0FqdHM?oc=5)
-
-2026-12-17 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Health and Me](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbGF3MHNfS3Rkc3M5ZjR0RGtBLWJYLU1TVDFodkxkVXdFdUZEYWRVbW9ISmZZYWR0Xy1mRU1uZGdIUnJVSzBEZW93VGE3eTRzSmdOQlp4Y0sxUUtqMGpHUHdkMmZEbVhLOXJVR0JJalpjTXpIQkZDM3BndGhSYUQ2S29uY0N5c0pMT0MzdW5mUDNtc2o5UENadjF0UFBOdUhYanJoNUttTkd3Y0hFUUEyanhRR3B0cHJLTE9wWXpNdEM3TjhXNk9KTjBzZVdnVXdBajExb0FqdHM?oc=5)
-
----
-
-### [Cluster headache sufferer screams from the agonising pain - Daily Mail](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxVV2sxQWtaZEZCSlB5bURTOGhlUnBUWjJEZ2NtZXU5V01XMUNKLXl3T3ZlR3JGZmhuSDZxWUtXcFpNM3REYXZDYkFSTVRnUjJZdHVqTWRBUGRQakpYSEN5RXBvR25sQ2xBWURhVHoya1Vta3dYMU5ITnp2bl8zSURRM0RSUVRPSXhHUFJvTFFDZDMxaTkwcVhpV3FiN1M0TEU5UWVhaEpWa1pOekE?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cluster headache</span>
-
-<span class="news-basis">Link: “cluster headache” → predicted indication “trigeminal autonomic cephalalgia” (L5)</span>
-
-Source: [Daily Mail](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxVV2sxQWtaZEZCSlB5bURTOGhlUnBUWjJEZ2NtZXU5V01XMUNKLXl3T3ZlR3JGZmhuSDZxWUtXcFpNM3REYXZDYkFSTVRnUjJZdHVqTWRBUGRQakpYSEN5RXBvR25sQ2xBWURhVHoya1Vta3dYMU5ITnp2bl8zSURRM0RSUVRPSXhHUFJvTFFDZDMxaTkwcVhpV3FiN1M0TEU5UWVhaEpWa1pOekE?oc=5)
-
----
-
-### [Pulmonary Hypertension Review Finds Immune Effects Depend on Context](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlp6ekZZby0yZlBnR2VPMTdUTHZpZ1UwblRzUkxCb0NGOXhSVkxTV2x4WTVsbnVMczkwYkhlVVoxdTdNQnkyQi1VeXlUcjRhRU5UR1NUUzJDcjVOOUt0ZnlTRW9Yb3lRVHVveXJLbFl5YzB2M0dVOGJLX19MSm9UUzFkVDkwa3RyWlNsNldnd09QRHpYdFJFMg?oc=5)
 
 ---
 

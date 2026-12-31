@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Donepezil. 8 predicted indications."
 permalink: /news/donepezil/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Donepezil News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Donepezil?">
-<strong>Donepezil</strong> currently has <strong>18 news articles</strong>, with 8 predicted indications.
+<strong>Donepezil</strong> currently has <strong>17 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Donepezil with the latest he
 <p><a href="{{ '/drugs/donepezil/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (17)
 
 ### [NeurologyLive® Year in Review 2026: Top Interviews in Movement Disorders](https://news.google.com/rss/articles/CBMioAFBVV95cUxOMDQ3RFM1VEZaN1RRS2ZQYm4xTnZaUEMtOU5ZRFp0WklLRzJBYXROWUZQbmhZY3hSMlYyaFdFRTE0LWRXV2g3bE42eXhaMHdFRVdPZzlJX1VsYWg5YW5UM0RyMlk2U0xPX01TSTlqVEVMTkJOa1UyNU42dXhKNVBwU3ZWRUNVMkdsX01YajIyMkx1cDBRb042aWFySEYwRnlq?oc=5)
 
@@ -209,16 +209,6 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMitwFBVV95cUx
 <span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
 
 Source: [Specialty Pharmacy Continuum](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWmhuX1NJRUliZ1JDUWRLTGxsNWYyUXQwMXFzelQ4VmFweGpLNkVvRFdOOEE2cmhobDZMY3FKcXoyUlNHTl9vb1QzSGRqT3ZqTmY2WXFxRzZMbzlYQWVRR0xuc0JyYUpiTTBnWTlfS1BtLTJ6aVJCOU1FUUtQcEZsaGd6dXEzVmJnX3l4WGdEVWVaSDlNV0hza0pNM3B3ZEVoSjAxUmt3MXhwSW9uOXN2RHAta1k1clZUejVOUlFsLWx3bEVIVVRMLXZ4TnV6WWtkMWRzSA?oc=5)
-
----
-
-### [AIMS Tardive Dyskinesia Screening Increased by Pharmacists - Specialty Pharmacy Continuum](https://news.google.com/rss/articles/CBMizwFBVV95cUxPQjFsTVJQNTlXVGNkakVNa0MyVHRKZHo0Q0lWUHVKZmVOUVc5X09TR2ZTSkdZQmFTMzhSRng3TWUzakZIbUZwOVV1S2djaVh4S3JvbEY2d0Z2VHRVUG5vT0NRdUUxUkVwWDVOOGYzV1BiUFBoM0FZU0VobWx1T0tYbjItdVd2ZzNyaEZZaWRUWXU5bGJsT01uc1ozQlZEeDRzbmJwV0ZNLUJIYTVWVnIyWkJKMkhWem9EUFJQZkE5MkRYVlM4bDZlUzkzb2thSVE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">tardive dyskinesia</span>
-
-<span class="news-basis">Link: “tardive dyskinesia” → predicted indication “lingual-facial-buccal dyskinesia” (L5)</span>
-
-Source: [Specialty Pharmacy Continuum](https://news.google.com/rss/articles/CBMizwFBVV95cUxPQjFsTVJQNTlXVGNkakVNa0MyVHRKZHo0Q0lWUHVKZmVOUVc5X09TR2ZTSkdZQmFTMzhSRng3TWUzakZIbUZwOVV1S2djaVh4S3JvbEY2d0Z2VHRVUG5vT0NRdUUxUkVwWDVOOGYzV1BiUFBoM0FZU0VobWx1T0tYbjItdVd2ZzNyaEZZaWRUWXU5bGJsT01uc1ozQlZEeDRzbmJwV0ZNLUJIYTVWVnIyWkJKMkhWem9EUFJQZkE5MkRYVlM4bDZlUzkzb2thSVE?oc=5)
 
 ---
 

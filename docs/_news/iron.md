@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Iron?">
-<strong>Iron</strong> currently has <strong>31 news articles</strong>, with 5 predicted indications.
+<strong>Iron</strong> currently has <strong>32 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ This page combines the AI-predicted indications for Iron with the latest health 
 <p><a href="{{ '/drugs/iron/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (31)
+## Related News (32)
 
 ### [This Common Vitamin Deficiency Could Be Costing You 20 Minutes of Sleep a Night - Parade Magazine](https://news.google.com/rss/articles/CBMicEFVX3lxTE9RcWlHbTd4YW9PVWpnMk5YaDFrUGZiWkVaMHEtYm5HQTN6bEg3djEtTDVjaDk1SVoxcHVmbm9MWjJZdlB4VGZaWXVPQ0xCeXJUS0JZOVBGZ2U2clBaYzJwc0JRQ0p0X3BwbG5SaERFWm4?oc=5)
 
@@ -76,6 +76,16 @@ Source: [Parade Magazine](https://news.google.com/rss/articles/CBMiogFBVV95cUxOU
 <span class="news-basis">Link: “vitamin deficiency” → predicted indication “vitamin deficiency disorder” (L5)</span>
 
 Source: [DrBicuspid.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZFJ1SUdRTlI3ajRDbFZjM0c5N2tXQVRuNmpCVlVNZHoteEFnMmZnRjY4UGJWSm1WU1NwbXVCNzFla29xREtaYWhXRXJtbzUzNUU4RjNONjhJRVJ1Rzc4a1ZodzE1LTVoUG14M3BNcjhuM01sNmJGaW1pVTF2NFdFMVJIS2JRZ0M5U2dzeEFlcW9RaTJvS2kwN3h6NncybXBsX1FLWk00ZjhkWjVQelFmbTQ1Qlc5YnUwRWhwd0xHd3B5WTQ?oc=5)
+
+---
+
+### [‘Ferritin Face’ Might Be a Sign of Iron Deficiency - Verywell Health](https://news.google.com/rss/articles/CBMieEFVX3lxTFBfenBRbnZMN1JJamhKV1BJNUFHLUNaa3N4dXFMd1dEMHpmVVI2ZG9PeUJ4NzdLeEwyMDNTLXZPQklJemhjWWxGb0ROZ0ZpaGtkOW56dGQxbWVzeTExWXpJYkF5Xy0tQ3JPcjYtTmFrNTA1TGs0eHV6Nw?oc=5)
+
+2026-12-25 <span class="news-drug-tag">Iron</span>
+
+<span class="news-basis">Link: “iron” → the news mentions this drug</span>
+
+Source: [Verywell Health](https://news.google.com/rss/articles/CBMieEFVX3lxTFBfenBRbnZMN1JJamhKV1BJNUFHLUNaa3N4dXFMd1dEMHpmVVI2ZG9PeUJ4NzdLeEwyMDNTLXZPQklJemhjWWxGb0ROZ0ZpaGtkOW56dGQxbWVzeTExWXpJYkF5Xy0tQ3JPcjYtTmFrNTA1TGs0eHV6Nw?oc=5)
 
 ---
 

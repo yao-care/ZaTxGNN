@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salicylamide. 9 predicted indications."
 permalink: /news/salicylamide/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Salicylamide News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Salicylamide?">
-<strong>Salicylamide</strong> currently has <strong>40 news articles</strong>, with 9 predicted indications.
+<strong>Salicylamide</strong> currently has <strong>39 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Salicylamide with the latest
 <p><a href="{{ '/drugs/salicylamide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (39)
 
 ### [Young Israeli Man With Serious Lung Disease Dedicates Torah After Five Years Of Saving](https://news.google.com/rss/articles/CBMiygFBVV95cUxOT1pIMkJOcFdrdkFEeWVaUE5NbWVBOXVyVTA5c1UzYkdCWXJxbHl4T2x6VFVsTmZYaWhsWVB2cFlSeGFLZHhudGc1MFdJQWRtcVVXZldWWnlHc01YeXZSSEoxTk44UXN6MWhEQ2lsa0hYb1RIMDRSc0VfamFVNzY3S2JQS1BDM2dTejlJaWEwQWtrZG1HTjQxclc2NFhXSUVneE9HdzJkYTkwUzJMenNYTkNSN2JHQnJocGtPQmw1ZDlYVldkcWhuSzhR?oc=5)
 
@@ -430,16 +430,6 @@ Source: [Magzter](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdm5RZTZ0W
 <span class="news-basis">Link: “cluster headache” → predicted indication “trigeminal autonomic cephalalgia” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmVWZzE5Q3p6dVUxU0pzclBRaWp1WjBTY25FV09GMHl4RU5tSmt6ZFNkVkVONkhSdnE0MDNzd1hYZ2o2U3Nvb1JwOVdXdTdTTE5zTldlc3BIRGZ5SHJuMHRSM1ltOUE2THNpNkN0Y3BGUmtPTUZpNFByZGtsRHB0cmQ5WkVlekdZZkZCcTliYw?oc=5)
-
----
-
-### [Study Links Cluster Headache With High Rates of Burnout | Neuro Therapy Today](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE9zY21kRFpOZGMwYy1TbFhTZGNFUjhrS0h1dzRtb1AtQ2tXZERxUi1JZ2c1M3ZSb2pjajRWb0RHRnVnV2xkQkpuOU9Ka042NURwRFZ3UWRKMktJR2lpS0pWdXFobmotZ05kZHBIbXV5RjJDem1NQkhBa1g4dW41MkVNSHlLTXAtb0x1NEtaWHdRa01aYTZ5dGFYYUlBbVRDZ0E?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cluster headache</span>
-
-<span class="news-basis">Link: “cluster headache” → predicted indication “trigeminal autonomic cephalalgia” (L5)</span>
-
-Source: [DocWireNews](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE9zY21kRFpOZGMwYy1TbFhTZGNFUjhrS0h1dzRtb1AtQ2tXZERxUi1JZ2c1M3ZSb2pjajRWb0RHRnVnV2xkQkpuOU9Ka042NURwRFZ3UWRKMktJR2lpS0pWdXFobmotZ05kZHBIbXV5RjJDem1NQkhBa1g4dW41MkVNSHlLTXAtb0x1NEtaWHdRa01aYTZ5dGFYYUlBbVRDZ0E?oc=5)
 
 ---
 

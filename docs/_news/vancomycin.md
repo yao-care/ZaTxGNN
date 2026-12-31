@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Vancomycin. 10 predicted indications."
 permalink: /news/vancomycin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Vancomycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Vancomycin?">
-<strong>Vancomycin</strong> currently has <strong>25 news articles</strong>, with 10 predicted indications.
+<strong>Vancomycin</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Vancomycin with the latest h
 <p><a href="{{ '/drugs/vancomycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (26)
 
 ### [Typhoid outbreak claims lives of chief, former MCE in Oti Region](https://news.google.com/rss/articles/CBMixgFBVV95cUxOSUlIWnA2Z21NS05LWktZZF82cHdxRkhQSy15NmJ3OTdTc2R1VUd6YkVpdHRMbmU3cmxaTkVPZ2NNU3Z5TFdmSnItaGdhMXRHcE9lNk9Lclc5V3dTYTNVRkp1QjdaWkRQbUdwczVwRGtUbG5GZmtrTUU1a25kSXVCa1gzLXZiVVN5YW5CWGFrWDNoZUVTc0dyUlZPQWtjcUlLOUl0RGQtQVFveldUclFiT0s3QWt0NXBUZWpQQzlRamRzVFZXQ0E?oc=5)
 
@@ -81,6 +81,16 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNXlnbGZMbW
 <span class="news-basis">Link: “enteric fever” → predicted indication “typhoid fever” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOGlLVDVuWXQzakd4Q1FUbFliZzNRYVJQOWJSVUNyZEtNazM3c3FORHhESXVKdF9adkVyZTUxVmZhRFVQbTZobm5CSWZNcDdadmZUdGNtMXpUbElBVHBBVGNsWmd5cTJMM3Z0blhiOWlwSU5kcmRZYjdjb2M5Q1JsbGpWVnFoejZYN0FpOHd6QUdSLVdtTUg4elZVMXpVbnNjR3dpY3cwUUJyVXZnUWR3c1ZuVmVyMUZVSmlwSm9MUFNZc3A5WmEyS3d6a1M5ZW1EcTR0NThZMUY1ZWR4XzhQZTRBR2ozVzVOS09F?oc=5)
+
+---
+
+### [Global Warming Raises Infection Risks, With Cryptosporidiosis, Legionellosis and Salmonellosis Most Affected](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdWZmZWFtZmZMOWRoV2x5NThQMGlkSnVIcjFkM3o5TUhUbFBQR1FRdEk3WW1rc0JKRlpiSS0xNWY0QTNrWms4X0RrXzN4aTFFaXN4S1ZXSUtHSnZHQlVaQ2wtWFZYUU1lRTJjM3JBSm1zeVJaeGpacllnWEZHc0I3RjVrSnJHRm5EYnc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">salmonellosis</span>
+
+<span class="news-basis">Link: “salmonellosis” → predicted indication “salmonellosis” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdWZmZWFtZmZMOWRoV2x5NThQMGlkSnVIcjFkM3o5TUhUbFBQR1FRdEk3WW1rc0JKRlpiSS0xNWY0QTNrWms4X0RrXzN4aTFFaXN4S1ZXSUtHSnZHQlVaQ2wtWFZYUU1lRTJjM3JBSm1zeVJaeGpacllnWEZHc0I3RjVrSnJHRm5EYnc?oc=5)
 
 ---
 

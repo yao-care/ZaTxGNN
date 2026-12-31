@@ -64,6 +64,36 @@ Source: [Hoodline](https://news.google.com/rss/articles/CBMipAFBVV95cUxPR1JzenEx
 
 ---
 
+### [Woman with asthma and pulmonary hypertension has breathing trouble, Gettysburg PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTjl0bEFhZmVyWVhFWHVvQzBlelVPUkpwdVJ2RlF0c3dndzdlSHUycHVFcnNIYUFic2U4Rkw4SmpKUzE4bTJ5SGlyX28yRG1wQ2w2Vm9sYzdxMWVCNEVqdENjZmxBSmZmXzhXVjhjcEZJWTlnVjdPTWNfY0Z5QUhzVDJ4Ti1KeTFvSFFkX29DLXBud2w3UDBkeldRQmxQT21XWV9HeG1oNTZ1b0NiZnhUX2hWSDF6Ti1WczBmNHJCdG5STjhLTG5NakZLM1F0NFNrTkFSMWlRc1pBZms?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTjl0bEFhZmVyWVhFWHVvQzBlelVPUkpwdVJ2RlF0c3dndzdlSHUycHVFcnNIYUFic2U4Rkw4SmpKUzE4bTJ5SGlyX28yRG1wQ2w2Vm9sYzdxMWVCNEVqdENjZmxBSmZmXzhXVjhjcEZJWTlnVjdPTWNfY0Z5QUhzVDJ4Ti1KeTFvSFFkX29DLXBud2w3UDBkeldRQmxQT21XWV9HeG1oNTZ1b0NiZnhUX2hWSDF6Ti1WczBmNHJCdG5STjhLTG5NakZLM1F0NFNrTkFSMWlRc1pBZms?oc=5)
+
+---
+
+### [Distinct Immune Cell Profiles and Reduced Intercellular Signaling Identified in Fibrosing Mediastinitis Patients With Pulmonary Hypertension](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1EySUpvb1ZuTVNrNW8wR01laVZ1N0EtcE5jRnExR2g5a0JNVmFERklYdUFKTGhUbkw2VzR5R3hjbXVEUmhqWUVzZHdxZ3dBcVNMeEtmYXhSTmktVHA2YVc2VlNCRzhvbTdEakZGTHNzYTVKdjZMRTVuRUlUZHhNLV9ZWWZvMWRIMWZWb3E1ZXpSRWNpZVVXbGtwUkdlVUVKaW1IbmEyMEhhZUROd2JEUGlNN0w1MmxodkdTempOUDdDVVcxWk9jUFZJOFV4WGNVVjBVYnZJVzRVNjhvTEZ2d1F1MDg1SzNITVF0VFhMNHJ0MW81Q3BsZGU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1EySUpvb1ZuTVNrNW8wR01laVZ1N0EtcE5jRnExR2g5a0JNVmFERklYdUFKTGhUbkw2VzR5R3hjbXVEUmhqWUVzZHdxZ3dBcVNMeEtmYXhSTmktVHA2YVc2VlNCRzhvbTdEakZGTHNzYTVKdjZMRTVuRUlUZHhNLV9ZWWZvMWRIMWZWb3E1ZXpSRWNpZVVXbGtwUkdlVUVKaW1IbmEyMEhhZUROd2JEUGlNN0w1MmxodkdTempOUDdDVVcxWk9jUFZJOFV4WGNVVjBVYnZJVzRVNjhvTEZ2d1F1MDg1SzNITVF0VFhMNHJ0MW81Q3BsZGU?oc=5)
+
+---
+
+### [Pulmonary hypertension: Why it can be hard to diagnose - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSUtObDRyMzFMdDRhU29YMDJueEhpYnhPV1FQejE5TFhzYXlESEp6UmMtU3E2RndSVjVWdkF5Zmtadk56Q3RnUjdPT1hXbElmbjlqWlVVYWczNDYtN1ZSVUg5SzF2aVZmNVZYbFE0OENoaHJBM0xBU25sbjRlclBnOFF6UEk1dWh5VElXR2QzVG1yMjdaZ3JHa1plSnV3cXc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSUtObDRyMzFMdDRhU29YMDJueEhpYnhPV1FQejE5TFhzYXlESEp6UmMtU3E2RndSVjVWdkF5Zmtadk56Q3RnUjdPT1hXbElmbjlqWlVVYWczNDYtN1ZSVUg5SzF2aVZmNVZYbFE0OENoaHJBM0xBU25sbjRlclBnOFF6UEk1dWh5VElXR2QzVG1yMjdaZ3JHa1plSnV3cXc?oc=5)
+
+---
+
 ### [SCAD, Atlanta History Center highlights Georgia’s past through fashion](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ1pnYTRKdTNfYWtUMEtEeWdCRUdMSkg4V1RuVjgtTmRHTFBtXzlGODBsMlRlMFVGdzN4RHd2WmpuTi1HSG1qcWttTjM1S3BkaWhhdklVVXdTSXBid1dObGY5UzBfcjlIWjBqOXQ2QTBCbFptMjNjaEFBQS04QWxzXzZHNWNOTEpNUzItQ21GLUpMNVctakp4MGZsWGh1ZUZjNHd4UDZVQkxCY21nT3ItT2lXRHkxX212cFUzdEZnMV91cjRSam5ya2c4ZWc3bGJXWThr0gHnAUFVX3lxTE11bnkyaTRuMWlwNlFBeVl1bmNDUFlON0hmVnplN1poQVNKTE9qVmpqSUlCSWNBR1hVVE9sTDhWSjl4SzAtTm9zcXV4TWVqbUItQ3NNUzdOZktvbzNNMHhobThxVEd3N3hleWdBSjdLSGlMdjVNeHlkTXFlTHI4V3FaWkxQekZ1LWFBZmlZSm1ZRHVpeGRjQzVPRFFUVG92VnlnR192U3lxLUE1YWJiS3BmZXNJTnRGR0Z0Y3ZiWG5sLVlPRk1JTnl5eWpvMjRVQmpQUmotRnUtbjk2Y3ZlQ3NsV0lPLTNlZw?oc=5)
 
 2026-12-30 <span class="news-indication-tag">SCAD</span>
@@ -511,36 +541,6 @@ Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqAFBVV95c
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [Business Wire](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaktFN3c2Q3ViR2NxZWJGenoyN18tUU50N3ViWW9MYUVkTmExR0ZLMXF5a1VFWXRIQ1FYVUZ1ZnJDMXRuZEdqLTZFdk84WkYtTjhVQXhpMXZvZHp1SUIzVGI4SlVqTXFoRXZSczRmbUE3VmVSOFNlX1FieDAyMjA0UTJ1eGZDQzZaREp6TnlOa3VzMGZJcjdOUFNJa2dPZWcxSTdjV2tVTGVaekpJWHQ5ZFVvei0zX1UwQ3JLX3ZqR3FjcnpualgxbUdyNjBPYXpaOEpzVVpYNzcxXzVtb29hZ0Jn?oc=5)
-
----
-
-### [Inhaled treatment approved for pulmonary hypertension in lung disease - The Pharmacist](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZDZ2dGo4UDNYMDZfdmlIcFF0Qy13ZmJxQnM1cnIyczktZ29aRW05SlMzdFFnbTVxU2w5SzQ5dFhIaFpCSWJYMy1rNnlnYXBOZ2NSUnloU1MxVEtJSGVOdDNKRXAzUkJyd1hNbjZzVkZ5MHZLNDJ0ZXdsRWVhS04zbG1MVl9JZzhVYnA2VDJTVUZuaFlaaFprNFdVZEFzeW80VXFTWEZBcUwtNnZpVHc0eQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span> <span class="news-indication-tag">lung disease</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [The Pharmacist](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZDZ2dGo4UDNYMDZfdmlIcFF0Qy13ZmJxQnM1cnIyczktZ29aRW05SlMzdFFnbTVxU2w5SzQ5dFhIaFpCSWJYMy1rNnlnYXBOZ2NSUnloU1MxVEtJSGVOdDNKRXAzUkJyd1hNbjZzVkZ5MHZLNDJ0ZXdsRWVhS04zbG1MVl9JZzhVYnA2VDJTVUZuaFlaaFprNFdVZEFzeW80VXFTWEZBcUwtNnZpVHc0eQ?oc=5)
-
----
-
-### [Clinical and neurocognitive outcomes in patients with supra-arch vascular disease following transcatheter aortic valve replacement](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnR1I4NWVZM3dtWkswSi1fdWFJT0MxTFZrSTJsc1FzZmEwN0cyUm1BNnEySEpkYnZaNmNrbXY0aEotREpua0tjR1dkNjBYWVdqMUZZY0pUc25CbXFnSG1V?oc=5)
-
-2026-12-21 <span class="news-indication-tag">vascular disease</span>
-
-<span class="news-basis">Link: “vascular disease” → predicted indication “vascular disease” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnR1I4NWVZM3dtWkswSi1fdWFJT0MxTFZrSTJsc1FzZmEwN0cyUm1BNnEySEpkYnZaNmNrbXY0aEotREpua0tjR1dkNjBYWVdqMUZZY0pUc25CbXFnSG1V?oc=5)
-
----
-
-### [MKA Welcomes Tony Award Winner Leslie Odom Jr. and SCAD President Paula Wallace - Montclair Local News](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZUt2R1oxaWdQc01GcngzblNiajZ5aThkMUxvcmtPdWVnalI4bE9TdVF6TDVFYjZHUXZ2UFdPcTQ4elVLaDJQQmpCRVdja0JYOEZUMGcxdldBQ09vT2N4Z1J0eGpYY011dGtNUXNLMlFfN1dLUXVLRXoxLVI5eEh6OHQxNlpxcXVXbV9zTG1MLTRFM085RFRoUzRadWpiZm03dy14ZXZRUzYzb0ZrUGNQblBVRVQ5Zw?oc=5)
-
-2026-12-20 <span class="news-indication-tag">SCAD</span>
-
-<span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
-
-Source: [Montclair Local News](https://news.google.com/rss/articles/CBMitgFBVV95cUxOZUt2R1oxaWdQc01GcngzblNiajZ5aThkMUxvcmtPdWVnalI4bE9TdVF6TDVFYjZHUXZ2UFdPcTQ4elVLaDJQQmpCRVdja0JYOEZUMGcxdldBQ09vT2N4Z1J0eGpYY011dGtNUXNLMlFfN1dLUXVLRXoxLVI5eEh6OHQxNlpxcXVXbV9zTG1MLTRFM085RFRoUzRadWpiZm03dy14ZXZRUzYzb0ZrUGNQblBVRVQ5Zw?oc=5)
 
 ---
 

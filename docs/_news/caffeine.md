@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Caffeine?">
-<strong>Caffeine</strong> currently has <strong>42 news articles</strong>, with 8 predicted indications.
+<strong>Caffeine</strong> currently has <strong>39 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (42)
+## Related News (39)
 
 ### [PET Study Links Lower SV2A Binding to Drug-Refractory Classical Trigeminal Neuralgia](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcDFjVks0c1ZNRERlclQ1VXRHMXJXUXN1d2R1dnN5azIxOWxQc3NoODhsR0NGSUtPX01SQW9mbnlzbmJHZXBiVnlEVVo4eTRvXzdFR21wTWMyZEcyYkNXRHVoemE2TUt4NmE4VU8xYnlsTzZvSGtNUlpTVmJMR0NDM0Z1TjBBYS1vQldDcWZiVUNzVF9xWmdySEx0RHNQMGhpYmpSTjhZTmE2ZGtkeVE?oc=5)
 
@@ -429,36 +429,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmVWZz
 <span class="news-basis">Link: “neuralgia” → predicted indication “neuralgia” (L5)</span>
 
 Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
-
----
-
-### [A Recent Study Links "Keto-Friendly" Sweeteners to Blood Clots. Doctors Explain Which to Avoid - Men's Journal](https://news.google.com/rss/articles/CBMiekFVX3lxTE5kdlpSVkJiVWo2bVV4VGVmT1B5WlBFWUxSOU9MdnJ6S3BUcW5zRU8tanBJY0piT1ZhMTgtSmxxczJaTjVHWjZnaXpsTHR5VFVKWW5DRXdTUm05eThQdWJMOF96bHU2blp0ekgwdGllRlpjVFBOQ0QyQmFB?oc=5)
-
-2026-12-01 <span class="news-indication-tag">blood clots</span>
-
-<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
-
-Source: [Men's Journal](https://news.google.com/rss/articles/CBMiekFVX3lxTE5kdlpSVkJiVWo2bVV4VGVmT1B5WlBFWUxSOU9MdnJ6S3BUcW5zRU8tanBJY0piT1ZhMTgtSmxxczJaTjVHWjZnaXpsTHR5VFVKWW5DRXdTUm05eThQdWJMOF96bHU2blp0ekgwdGllRlpjVFBOQ0QyQmFB?oc=5)
-
----
-
-### [Study Links Cluster Headache With High Rates of Burnout | Neuro Therapy Today](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE9zY21kRFpOZGMwYy1TbFhTZGNFUjhrS0h1dzRtb1AtQ2tXZERxUi1JZ2c1M3ZSb2pjajRWb0RHRnVnV2xkQkpuOU9Ka042NURwRFZ3UWRKMktJR2lpS0pWdXFobmotZ05kZHBIbXV5RjJDem1NQkhBa1g4dW41MkVNSHlLTXAtb0x1NEtaWHdRa01aYTZ5dGFYYUlBbVRDZ0E?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cluster headache</span>
-
-<span class="news-basis">Link: “cluster headache” → predicted indication “trigeminal autonomic cephalalgia” (L5)</span>
-
-Source: [DocWireNews](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE9zY21kRFpOZGMwYy1TbFhTZGNFUjhrS0h1dzRtb1AtQ2tXZERxUi1JZ2c1M3ZSb2pjajRWb0RHRnVnV2xkQkpuOU9Ka042NURwRFZ3UWRKMktJR2lpS0pWdXFobmotZ05kZHBIbXV5RjJDem1NQkhBa1g4dW41MkVNSHlLTXAtb0x1NEtaWHdRa01aYTZ5dGFYYUlBbVRDZ0E?oc=5)
-
----
-
-### [US researchers find how a hormone linked to heart failure promotes blood clots — ScienceDaily](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT2VocjgzcDR6YzdxUV9fY0oyazBfQ2pZd2RySWNnZmhiTU11eWNrbTB1NWZYdjRUUUNJbDZ4Z0cxX3RNbnVqX3JnOHdHOVZRbVRMSUR2TkJTekVYa0NGd3BQX0J4c0MzbTlJT1otSWlINnNsT3NDV2lMRV9ZTXNjcW5mSGgxTXZMSXExUzM3N2x6ZlRFbzZBNktjaGNSWmhNWTJ1c3ZmVW9IREMyNTljSGVtaUZ4V095dVhxckw4azVuWnB4MGczZA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">blood clots</span> <span class="news-indication-tag">heart failure</span>
-
-<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
-
-Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT2VocjgzcDR6YzdxUV9fY0oyazBfQ2pZd2RySWNnZmhiTU11eWNrbTB1NWZYdjRUUUNJbDZ4Z0cxX3RNbnVqX3JnOHdHOVZRbVRMSUR2TkJTekVYa0NGd3BQX0J4c0MzbTlJT1otSWlINnNsT3NDV2lMRV9ZTXNjcW5mSGgxTXZMSXExUzM3N2x6ZlRFbzZBNktjaGNSWmhNWTJ1c3ZmVW9IREMyNTljSGVtaUZ4V095dVhxckw4azVuWnB4MGczZA?oc=5)
 
 ---
 

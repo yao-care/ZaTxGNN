@@ -53,6 +53,36 @@ Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMivwFBVV95cUxQWkts
 
 ---
 
+### [Woman with asthma and pulmonary hypertension has breathing trouble, Gettysburg PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTjl0bEFhZmVyWVhFWHVvQzBlelVPUkpwdVJ2RlF0c3dndzdlSHUycHVFcnNIYUFic2U4Rkw4SmpKUzE4bTJ5SGlyX28yRG1wQ2w2Vm9sYzdxMWVCNEVqdENjZmxBSmZmXzhXVjhjcEZJWTlnVjdPTWNfY0Z5QUhzVDJ4Ti1KeTFvSFFkX29DLXBud2w3UDBkeldRQmxQT21XWV9HeG1oNTZ1b0NiZnhUX2hWSDF6Ti1WczBmNHJCdG5STjhLTG5NakZLM1F0NFNrTkFSMWlRc1pBZms?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTjl0bEFhZmVyWVhFWHVvQzBlelVPUkpwdVJ2RlF0c3dndzdlSHUycHVFcnNIYUFic2U4Rkw4SmpKUzE4bTJ5SGlyX28yRG1wQ2w2Vm9sYzdxMWVCNEVqdENjZmxBSmZmXzhXVjhjcEZJWTlnVjdPTWNfY0Z5QUhzVDJ4Ti1KeTFvSFFkX29DLXBud2w3UDBkeldRQmxQT21XWV9HeG1oNTZ1b0NiZnhUX2hWSDF6Ti1WczBmNHJCdG5STjhLTG5NakZLM1F0NFNrTkFSMWlRc1pBZms?oc=5)
+
+---
+
+### [Distinct Immune Cell Profiles and Reduced Intercellular Signaling Identified in Fibrosing Mediastinitis Patients With Pulmonary Hypertension](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1EySUpvb1ZuTVNrNW8wR01laVZ1N0EtcE5jRnExR2g5a0JNVmFERklYdUFKTGhUbkw2VzR5R3hjbXVEUmhqWUVzZHdxZ3dBcVNMeEtmYXhSTmktVHA2YVc2VlNCRzhvbTdEakZGTHNzYTVKdjZMRTVuRUlUZHhNLV9ZWWZvMWRIMWZWb3E1ZXpSRWNpZVVXbGtwUkdlVUVKaW1IbmEyMEhhZUROd2JEUGlNN0w1MmxodkdTempOUDdDVVcxWk9jUFZJOFV4WGNVVjBVYnZJVzRVNjhvTEZ2d1F1MDg1SzNITVF0VFhMNHJ0MW81Q3BsZGU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1EySUpvb1ZuTVNrNW8wR01laVZ1N0EtcE5jRnExR2g5a0JNVmFERklYdUFKTGhUbkw2VzR5R3hjbXVEUmhqWUVzZHdxZ3dBcVNMeEtmYXhSTmktVHA2YVc2VlNCRzhvbTdEakZGTHNzYTVKdjZMRTVuRUlUZHhNLV9ZWWZvMWRIMWZWb3E1ZXpSRWNpZVVXbGtwUkdlVUVKaW1IbmEyMEhhZUROd2JEUGlNN0w1MmxodkdTempOUDdDVVcxWk9jUFZJOFV4WGNVVjBVYnZJVzRVNjhvTEZ2d1F1MDg1SzNITVF0VFhMNHJ0MW81Q3BsZGU?oc=5)
+
+---
+
+### [Pulmonary hypertension: Why it can be hard to diagnose - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSUtObDRyMzFMdDRhU29YMDJueEhpYnhPV1FQejE5TFhzYXlESEp6UmMtU3E2RndSVjVWdkF5Zmtadk56Q3RnUjdPT1hXbElmbjlqWlVVYWczNDYtN1ZSVUg5SzF2aVZmNVZYbFE0OENoaHJBM0xBU25sbjRlclBnOFF6UEk1dWh5VElXR2QzVG1yMjdaZ3JHa1plSnV3cXc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSUtObDRyMzFMdDRhU29YMDJueEhpYnhPV1FQejE5TFhzYXlESEp6UmMtU3E2RndSVjVWdkF5Zmtadk56Q3RnUjdPT1hXbElmbjlqWlVVYWczNDYtN1ZSVUg5SzF2aVZmNVZYbFE0OENoaHJBM0xBU25sbjRlclBnOFF6UEk1dWh5VElXR2QzVG1yMjdaZ3JHa1plSnV3cXc?oc=5)
+
+---
+
 ### [Woman transported for migraine versus hypertensive crisis, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOQmFTXzFOZFlWUzJuR3FNZTNmM3QwOFNpb2IwbmJwRjZVNGhrVzlBa2VTZm9lbWY1ZTBwSldXdklMeEtrVXBFZTNvMnJ2X1M3cEVBbEJMT1A5Z0ZzTjlpWVNyRjRycE5Yc2ZBbHZNY1hIWWNDTkZiUGlXcmJYQ1pwUzJ0d2k0UGFEN2JoMFRqeWRreHFfUjk5TE5qYXdQVzBuNEVCSWtsVE9uaENzV19ITTlOeWd6aUdaR1BwTlExN1NwV3JlenU0TnBYVnVHbUk?oc=5)
 
 2026-12-29 <span class="news-indication-tag">hypertensive</span> <span class="news-indication-tag">migraine</span>
@@ -510,36 +540,6 @@ Source: [Racing Post](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcGZnR
 <span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [SSBCrack](https://news.google.com/rss/articles/CBMiygFBVV95cUxNOHQ4NmVlb2xWYUh3X1BGSHJPNVN4R3Zqcms1REE4VG10ZnZRUUt0V0hqcVNiWG5uTlhOYjN2U0p0YmJhVTZyQzJhRGVGRGs4VTJWaDl1ZEFUUUNBbXdDN1h2OGNNWHdLNGZkT0w4ZU5KRGZNaW4xOGkzNlRCVm5CYzdRa1J0cGtTaHJZeXhpc2hCU1VqMEhGMmtIYXpMQ2J0U1VqdUYtVDhVRV9sZmgtY183VS1fUlZ5RWFVOTFVUHE3emhMX1kwT1F3?oc=5)
-
----
-
-### [Elderly woman transferred for brain bleed treatment, Delray Beach FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc2V0NUFFdTl3N2lONUdrVVI1WGp6dXBNVkw0MkdJeGRZYjR4ZXRSRWNPRW1uYm9qVkk5aUZ4SjIyUmdZTjRZNHMzN2hfOVlya1BZSnVzRlpONURJS3R1UGp2b2RGUFRYUmExYWRVSi1WYllQM0tTeTVOMVZYN0dMamtPS192YXNZMVc3TXRoUzFpM0tWQUo2VHJTeERYU0RRcnJ4Y1BMOW9fUGZ5aTIxRGJidVYyZm9iSmdPOGtqck9vWFhSVGo0QQ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">brain bleed</span>
-
-<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc2V0NUFFdTl3N2lONUdrVVI1WGp6dXBNVkw0MkdJeGRZYjR4ZXRSRWNPRW1uYm9qVkk5aUZ4SjIyUmdZTjRZNHMzN2hfOVlya1BZSnVzRlpONURJS3R1UGp2b2RGUFRYUmExYWRVSi1WYllQM0tTeTVOMVZYN0dMamtPS192YXNZMVc3TXRoUzFpM0tWQUo2VHJTeERYU0RRcnJ4Y1BMOW9fUGZ5aTIxRGJidVYyZm9iSmdPOGtqck9vWFhSVGo0QQ?oc=5)
-
----
-
-### [NJ Assembly advances Fantasia-backed bill to strengthen screening for pregnancy-related hypertension, endometriosis - WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [WRNJ Radio](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVkyM2hNazVWTXF6TTNPS0JFekpsOFkwTlRtdnVvNUlvclFzTm1vMHFvS1VMNVNnWXUzVkRXX3QwS0pJN0tVWlFFWE5pSEgtZzZNUnEyVlhNaDFxTVJfMG1teEEwcVZUS2lpWDBoUXlJeHJiUTRSMTVWZGdwZWdJdjdmOWF3eEFvSWVVcDREUHRFdFZ5Tkp2Y0NFbHF4X3hCNXNEd0p1VkFHanRJNmVQeGhYNW84VFA1dHBidHZfQ0d6OGlBMmpEOEw5ekgza19ldlBJ?oc=5)
-
----
-
-### [Alembic Pharma gets USFDA nod for hypertension tablet Riociguat - ET Manufacturing](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck5Fa1dzVlU5aC1wT3ZXRU9GQ3ZuSXhEcFBvWWFPT1huZFhKUkNCRlJ2SUk2NC1GaHItaFloQmZEOGpxdkJMYlVpc0tFYzJkcl81OTRKQjI4V3pZYUhIQkktd3pybDdIQmE5NVQyOTJhUHhaZ2RDdUZrZVZpeDdrbm5DNW9ZMDhDejBtblpsUHJ3Z196VVI5czZTdVA4d0pTNzVGNU1JdjBqY0dKZjV3YU9uV1AwcUZjT1RhZjAtLVVZbmJtZjJaWVVQTDJGemFmSGNoN0dRbnBJc1XSAeABQVVfeXFMT2pZemZveHM5OXNaV1Zub2ZuR1VqRE9yNDVCRHZPSjY0QWdsc2xZd0E3TVMyQURSOFFQaU5zdkFHQWRMWXpqXzVDcFBseFdubk10NHh0S2pWMDRWUExfN09qS3pxaVFtZEdBZUZrWkx0UHY2VGdrTGpZdWUwNWlFTDBnRTdSVDlidEVnUjVBdkZOWGtpYUxGTGtXbzJXb0RCV190ZGkzTFJLS0VRNUhaTDRNUGxLaFFuVTJyOGhVWDlxNjZuTUpGdHg3TG8yUWZWc1ZVS3lOWEpEejdiMUR1OW4?oc=5)
-
-2026-12-19 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [ET Manufacturing](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOck5Fa1dzVlU5aC1wT3ZXRU9GQ3ZuSXhEcFBvWWFPT1huZFhKUkNCRlJ2SUk2NC1GaHItaFloQmZEOGpxdkJMYlVpc0tFYzJkcl81OTRKQjI4V3pZYUhIQkktd3pybDdIQmE5NVQyOTJhUHhaZ2RDdUZrZVZpeDdrbm5DNW9ZMDhDejBtblpsUHJ3Z196VVI5czZTdVA4d0pTNzVGNU1JdjBqY0dKZjV3YU9uV1AwcUZjT1RhZjAtLVVZbmJtZjJaWVVQTDJGemFmSGNoN0dRbnBJc1XSAeABQVVfeXFMT2pZemZveHM5OXNaV1Zub2ZuR1VqRE9yNDVCRHZPSjY0QWdsc2xZd0E3TVMyQURSOFFQaU5zdkFHQWRMWXpqXzVDcFBseFdubk10NHh0S2pWMDRWUExfN09qS3pxaVFtZEdBZUZrWkx0UHY2VGdrTGpZdWUwNWlFTDBnRTdSVDlidEVnUjVBdkZOWGtpYUxGTGtXbzJXb0RCV190ZGkzTFJLS0VRNUhaTDRNUGxLaFFuVTJyOGhVWDlxNjZuTUpGdHg3TG8yUWZWc1ZVS3lOWEpEejdiMUR1OW4?oc=5)
 
 ---
 

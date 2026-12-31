@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Roxithromycin. 8 predicted indications."
 permalink: /news/roxithromycin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Roxithromycin News
@@ -49,6 +49,36 @@ This page combines the AI-predicted indications for Roxithromycin with the lates
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [Adomonline.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWXp6aGZJZnFQd3FsS1BXNVh0cU1qS2VqZHpWQm9ldFBMcGxTaG1iWm8wQjNZel81eTQxRkxvR0RINjl4eDctYlNMM1hpZlFoY1hNSWZFc1lIMjB0bWl0U1BvRGZpdEhZYzA1VWhFU29DZEw5Rm5PTGFzeWFWZEpOTFhKQ3haNm0yLXJDcUxGX1lnelVYc0lzeXVLMldySlptZFJCYS04OGdrbHo0OUxWSTluTjcwNDg1NWRwZVVRMzI5Ykk?oc=5)
+
+---
+
+### [Woman with asthma and pulmonary hypertension has breathing trouble, Gettysburg PA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTjl0bEFhZmVyWVhFWHVvQzBlelVPUkpwdVJ2RlF0c3dndzdlSHUycHVFcnNIYUFic2U4Rkw4SmpKUzE4bTJ5SGlyX28yRG1wQ2w2Vm9sYzdxMWVCNEVqdENjZmxBSmZmXzhXVjhjcEZJWTlnVjdPTWNfY0Z5QUhzVDJ4Ti1KeTFvSFFkX29DLXBud2w3UDBkeldRQmxQT21XWV9HeG1oNTZ1b0NiZnhUX2hWSDF6Ti1WczBmNHJCdG5STjhLTG5NakZLM1F0NFNrTkFSMWlRc1pBZms?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">asthma</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTjl0bEFhZmVyWVhFWHVvQzBlelVPUkpwdVJ2RlF0c3dndzdlSHUycHVFcnNIYUFic2U4Rkw4SmpKUzE4bTJ5SGlyX28yRG1wQ2w2Vm9sYzdxMWVCNEVqdENjZmxBSmZmXzhXVjhjcEZJWTlnVjdPTWNfY0Z5QUhzVDJ4Ti1KeTFvSFFkX29DLXBud2w3UDBkeldRQmxQT21XWV9HeG1oNTZ1b0NiZnhUX2hWSDF6Ti1WczBmNHJCdG5STjhLTG5NakZLM1F0NFNrTkFSMWlRc1pBZms?oc=5)
+
+---
+
+### [Distinct Immune Cell Profiles and Reduced Intercellular Signaling Identified in Fibrosing Mediastinitis Patients With Pulmonary Hypertension](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1EySUpvb1ZuTVNrNW8wR01laVZ1N0EtcE5jRnExR2g5a0JNVmFERklYdUFKTGhUbkw2VzR5R3hjbXVEUmhqWUVzZHdxZ3dBcVNMeEtmYXhSTmktVHA2YVc2VlNCRzhvbTdEakZGTHNzYTVKdjZMRTVuRUlUZHhNLV9ZWWZvMWRIMWZWb3E1ZXpSRWNpZVVXbGtwUkdlVUVKaW1IbmEyMEhhZUROd2JEUGlNN0w1MmxodkdTempOUDdDVVcxWk9jUFZJOFV4WGNVVjBVYnZJVzRVNjhvTEZ2d1F1MDg1SzNITVF0VFhMNHJ0MW81Q3BsZGU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd3J6N1EySUpvb1ZuTVNrNW8wR01laVZ1N0EtcE5jRnExR2g5a0JNVmFERklYdUFKTGhUbkw2VzR5R3hjbXVEUmhqWUVzZHdxZ3dBcVNMeEtmYXhSTmktVHA2YVc2VlNCRzhvbTdEakZGTHNzYTVKdjZMRTVuRUlUZHhNLV9ZWWZvMWRIMWZWb3E1ZXpSRWNpZVVXbGtwUkdlVUVKaW1IbmEyMEhhZUROd2JEUGlNN0w1MmxodkdTempOUDdDVVcxWk9jUFZJOFV4WGNVVjBVYnZJVzRVNjhvTEZ2d1F1MDg1SzNITVF0VFhMNHJ0MW81Q3BsZGU?oc=5)
+
+---
+
+### [Pulmonary hypertension: Why it can be hard to diagnose - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSUtObDRyMzFMdDRhU29YMDJueEhpYnhPV1FQejE5TFhzYXlESEp6UmMtU3E2RndSVjVWdkF5Zmtadk56Q3RnUjdPT1hXbElmbjlqWlVVYWczNDYtN1ZSVUg5SzF2aVZmNVZYbFE0OENoaHJBM0xBU25sbjRlclBnOFF6UEk1dWh5VElXR2QzVG1yMjdaZ3JHa1plSnV3cXc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “pulmonary hypertension” → predicted indication “pulmonary hypertension” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSUtObDRyMzFMdDRhU29YMDJueEhpYnhPV1FQejE5TFhzYXlESEp6UmMtU3E2RndSVjVWdkF5Zmtadk56Q3RnUjdPT1hXbElmbjlqWlVVYWczNDYtN1ZSVUg5SzF2aVZmNVZYbFE0OENoaHJBM0xBU25sbjRlclBnOFF6UEk1dWh5VElXR2QzVG1yMjdaZ3JHa1plSnV3cXc?oc=5)
 
 ---
 
@@ -509,36 +539,6 @@ Source: [Inshorts](https://news.google.com/rss/articles/CBMirAFBVV95cUxNdk9QQ3Jl
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [ET HealthWorld](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUExFajVLX0hfRk4xc24zMjFUS2pXWlZ4dXcxdDNWeXZJb3N4S1VudjFQMWwtRXhLdm1oR1o4WUlMOENjWU45NXh5Y2M0QUlaa1Eta19LZHRfbTUtZ0tQdk5mbWhxdDR4R1hpaG9sQUc1ZHNJdlIzdURScVREUVhJNHkwbF84WHAxQk9TektWRGZEc3ZucFBuUmxuN0lmNTl2bUZDcEpjU0lnVm9XaklocWVmeEFJSjJMcXhIZDNxWklXSl80Q2Z2ckxxVVJMVk1XMHJRQWVjNno5cER3dFpqakVjWdIB6AFBVV95cUxNc1J6RnNVTkRTeWVKYmF2SkJCQkhwSVNDbEdob0FUSTl3WHJfY08ydVFPNDk2c2lIQjY4U3RncnpRQTJVdGFkLVNQOGFvRE5SUTdGRU1RNDg4R0pLcERwMVQ5UnRzZms5U21QNk5pajBwMkJHSGdDeXNWWTNWaHVKb0FTcmQ4NzVJR09aejJ6XzE3OTNfUjd3MmRCNE1tWThKVjJRUTFiWVZlRHdlOG1JNVRnQnJyUmlVTmFSZ3pKVnVsX05FeC15SC0zYjlDZ2t6cmJJWDBWaUZhZUJINkI1a0VPMVEwTFVU?oc=5)
-
----
-
-### [Delhi leprosy reporting made compulsory as searches expand - Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE10cDVYekNZYlFZZjdtU2JnM0MzbXI1V0dxdWNIM2ItZEY5WkxqTHNXejNObDJhUHlXODFWUThZVWhwVjlKR1lEU3JINE1ZOHctLXRGZG5rX3lHaWVUaTA1UDE5cVZGdUlBU1lzRWQyUlJMTURNc0twR0VR?oc=5)
-
-2026-12-09 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [Urban Acres](https://news.google.com/rss/articles/CBMiekFVX3lxTE10cDVYekNZYlFZZjdtU2JnM0MzbXI1V0dxdWNIM2ItZEY5WkxqTHNXejNObDJhUHlXODFWUThZVWhwVjlKR1lEU3JINE1ZOHctLXRGZG5rX3lHaWVUaTA1UDE5cVZGdUlBU1lzRWQyUlJMTURNc0twR0VR?oc=5)
-
----
-
-### [Govt makes reporting of leprosy cases mandatory](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMGkwaHk5dzNVQXA0alZiTm5taWtLazZYRGtDNXFxYnFfN0FFZTl0M3JMcnhocjhIRlY5S3JHRWt1c2F0aXdYQnNERHRod1p1QnlwbDUwazRYYUhWNjJfMGZMN0JaV201VXBzTkRNR0NmWGxfTlNPblJLOGVNU1FFdGs4MUxrU0FDN2JuYmVoXzk3OUd50gGaAUFVX3lxTE5wdFpObml4TTcwMmFoaGFWMmptU3FLRzRsd1o2SDJ4S2d0bHNSaDUxRGFiVkx0U1NIcUpBSXgtd2xjMmQ4SGlqTy10Mnp0amsyVFhGZVZmd0o5T2dnb0JySUJscEVMTmpBSThPT3JhdmRHSVVheTVoX3BJd0xTRWRGekFJVVdOdUVwN3JFNDAwSllKel9YSHlzQXc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [MillenniumPost](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMGkwaHk5dzNVQXA0alZiTm5taWtLazZYRGtDNXFxYnFfN0FFZTl0M3JMcnhocjhIRlY5S3JHRWt1c2F0aXdYQnNERHRod1p1QnlwbDUwazRYYUhWNjJfMGZMN0JaV201VXBzTkRNR0NmWGxfTlNPblJLOGVNU1FFdGs4MUxrU0FDN2JuYmVoXzk3OUd50gGaAUFVX3lxTE5wdFpObml4TTcwMmFoaGFWMmptU3FLRzRsd1o2SDJ4S2d0bHNSaDUxRGFiVkx0U1NIcUpBSXgtd2xjMmQ4SGlqTy10Mnp0amsyVFhGZVZmd0o5T2dnb0JySUJscEVMTmpBSThPT3JhdmRHSVVheTVoX3BJd0xTRWRGekFJVVdOdUVwN3JFNDAwSllKel9YSHlzQXc?oc=5)
-
----
-
-### [Applications Open for LRI Flagship Grant for Leprosy Research - fundsforNGOs - Grants and Resources for Sustainability](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [fundsforNGOs - Grants and Resources for Sustainability](https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5)
 
 ---
 

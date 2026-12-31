@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Lidocaine?">
-<strong>Lidocaine</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
+<strong>Lidocaine</strong> currently has <strong>11 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Lidocaine with the latest he
 <p><a href="{{ '/drugs/lidocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Cornish hedgehog recovering from severe ringworm grows back fur and prickles - Falmouth Packet](https://news.google.com/rss/articles/CBMinAFBVV95cUxPenJmdFlCSzJZdjhBcXE1LXpwMmZVYWRrMEpXc2RRbjhKTHJmTkUyMzBIVDQ5RU5tekw1YXRkdWVKdktMWTl6by1PSEtKUWtQMjBpY1pHOTBUbjM1cnY1ZXdCUnpDMGNmYUNPMjdMMUJYS3JUMWxFODJ3Ym5odGMzR1RkMEZJWWgxeUFTbnRnX1hRQ0dCSDlOWENTZGc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ringworm</span>
+
+<span class="news-basis">Link: “ringworm” → predicted indication “tinea corporis” (L5)</span>
+
+Source: [Falmouth Packet](https://news.google.com/rss/articles/CBMinAFBVV95cUxPenJmdFlCSzJZdjhBcXE1LXpwMmZVYWRrMEpXc2RRbjhKTHJmTkUyMzBIVDQ5RU5tekw1YXRkdWVKdktMWTl6by1PSEtKUWtQMjBpY1pHOTBUbjM1cnY1ZXdCUnpDMGNmYUNPMjdMMUJYS3JUMWxFODJ3Ym5odGMzR1RkMEZJWWgxeUFTbnRnX1hRQ0dCSDlOWENTZGc?oc=5)
+
+---
 
 ### [How Variant-Level Insight Could Change Congenital Nephrotic Syndrome Care - UVA Health](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVGxYcTFnc0pQSGM1MnR6Q0lRMXNqTnBJWHBud0lmcVlRUkUybGc1d1h5LVd4QmRBN2xEbmpwUWpuZHJNdkhTV1NxYjA4VmtsRzhidTBLMDNtWTBnZ0laeDl3c2tNaWNsLWtORXRNVk9lY2Vfa2JGUWZqQm1kbHJucDdqVWp0RXJ3LU1BUnZNeWNiVFVWa3BwUw?oc=5)
 

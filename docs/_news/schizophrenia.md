@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about psychosis (schizophrenia). 50 articles, 3 related drugs."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # psychosis (schizophrenia) News
@@ -33,6 +33,54 @@ This page brings together the latest health news about “psychosis” and lists
 </div>
 
 ## Related News (50)
+
+### ["The first big streamer to literally overdose live this year" - Sneako goes off on Clavicular after he claimed he was in "religious psychosis"](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMnM0VzdTNGZoUFpwSU1lMWhJdGFOcFQwOTczendBTmZmZzY1dHc5YmpnUWRXR1hFeHRtNFNnb002LVlBZ0dDckl5UHp1M2lIWnNIVXlKQkpsMHJJd0V3SGJMdnZUZHQtVDlMbW9FOGFzRnpRUWtuZUhhel9rRnNmaWJPOWMzUEdhS2oySWNXdWpWN3JiOF9oRURXM29RRU1IYVVjeE1kS0U0azdUb3BnWi10blZWN1VkUTdfSGcwY3RhdWxzQllUR2hRUllPa2FxcFZOT1Mtc2V0LUxsRDNtcEZkNXhidWQwNVJlRHM1RzZubDY2eXgw?oc=5)
+
+2026-12-31
+
+Source: [primetimer.com](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMnM0VzdTNGZoUFpwSU1lMWhJdGFOcFQwOTczendBTmZmZzY1dHc5YmpnUWRXR1hFeHRtNFNnb002LVlBZ0dDckl5UHp1M2lIWnNIVXlKQkpsMHJJd0V3SGJMdnZUZHQtVDlMbW9FOGFzRnpRUWtuZUhhel9rRnNmaWJPOWMzUEdhS2oySWNXdWpWN3JiOF9oRURXM29RRU1IYVVjeE1kS0U0azdUb3BnWi10blZWN1VkUTdfSGcwY3RhdWxzQllUR2hRUllPa2FxcFZOT1Mtc2V0LUxsRDNtcEZkNXhidWQwNVJlRHM1RzZubDY2eXgw?oc=5)
+
+---
+
+### [Cannabis-Linked Psychosis Shows Distinct Changes in Thought and Body Perception, Study Finds - The Indian Practitioner](https://news.google.com/rss/articles/CBMixAFBVV95cUxQc2pTSlNvdzVOeENKU2lyZFNhVnFqSkdZZEFtc2xBUWI5QWk4WGZJdy1NejhhVGpoaEhKSGtFelphR1hsTFF3RDlOUjJGeHBoMHdVS1MxTlhlSjVUZE1xYXppTmx4eXFyNjMtaFdhUTNQeDRieVZKTTNZaXpJdzZXamFRZnBvY1QzTkJlNWZqamJpekhTNW9oMXBKaTJlNkNRcGxZVElpZFllN1lFUk9oQklzZTZsRGhudjNVNlEyb2lzWVg3?oc=5)
+
+2026-12-31
+
+Source: [The Indian Practitioner](https://news.google.com/rss/articles/CBMixAFBVV95cUxQc2pTSlNvdzVOeENKU2lyZFNhVnFqSkdZZEFtc2xBUWI5QWk4WGZJdy1NejhhVGpoaEhKSGtFelphR1hsTFF3RDlOUjJGeHBoMHdVS1MxTlhlSjVUZE1xYXppTmx4eXFyNjMtaFdhUTNQeDRieVZKTTNZaXpJdzZXamFRZnBvY1QzTkJlNWZqamJpekhTNW9oMXBKaTJlNkNRcGxZVElpZFllN1lFUk9oQklzZTZsRGhudjNVNlEyb2lzWVg3?oc=5)
+
+---
+
+### [Review Maps α5 Receptors as a Preclinical Lead for Alzheimer’s Psychosis](https://news.google.com/rss/articles/CBMiowFBVV95cUxQRzdDY3M1YnFCbDY1bkRLZ3JYUWtHM2tiam9BMWM2NDRFQWZIX3JGYjdaaWNNTXFnaU9GZzljZTUzN1B0UE1aZU9UUWNuRlY1WVp3ZVdIUUk2NUJHd3JzX0JkTXRXRTBad3FlUlF1Y1A2dkI4YVZRUF8zeTIzOGVBaHZoOTB4R3ROQmNiYjhhVHJ1cmQyN3p3M203YjFmVDZYZjFF?oc=5)
+
+2026-12-31
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxQRzdDY3M1YnFCbDY1bkRLZ3JYUWtHM2tiam9BMWM2NDRFQWZIX3JGYjdaaWNNTXFnaU9GZzljZTUzN1B0UE1aZU9UUWNuRlY1WVp3ZVdIUUk2NUJHd3JzX0JkTXRXRTBad3FlUlF1Y1A2dkI4YVZRUF8zeTIzOGVBaHZoOTB4R3ROQmNiYjhhVHJ1cmQyN3p3M203YjFmVDZYZjFF?oc=5)
+
+---
+
+### [Family therapy linked to better functioning in young people at risk of psychosis — News-Medical](https://news.google.com/rss/articles/CBMixwFBVV95cUxOaDVjMjB6X1lHNWluajZKRDBsemx1NVRJUUxCWVY2b2hNcXQzaGFIRU9sdVdqOFJUUFI1SXRKZGxNYkxUdWV3X1hScVBwbXIyVWU1dHBkMUJGUXlNZEE3T2JPaDFmVjFvakFNLVdHQjVoYnVfOU1PRzZLMXFqWWdOY29Pd1JyS1BRQU9FQUhSWG5Kb01XaUdEeGlzQ29wbGVDWFpMMHBGaExCMkFhWmpXMlRmTkJzSEl1bHktVHprOEUtZmlsSGFN?oc=5)
+
+2026-12-31
+
+Source: [UA.NEWS](https://news.google.com/rss/articles/CBMixwFBVV95cUxOaDVjMjB6X1lHNWluajZKRDBsemx1NVRJUUxCWVY2b2hNcXQzaGFIRU9sdVdqOFJUUFI1SXRKZGxNYkxUdWV3X1hScVBwbXIyVWU1dHBkMUJGUXlNZEE3T2JPaDFmVjFvakFNLVdHQjVoYnVfOU1PRzZLMXFqWWdOY29Pd1JyS1BRQU9FQUhSWG5Kb01XaUdEeGlzQ29wbGVDWFpMMHBGaExCMkFhWmpXMlRmTkJzSEl1bHktVHprOEUtZmlsSGFN?oc=5)
+
+---
+
+### [ERP Review Finds Shared Sensory Processing Changes in Trauma and Psychosis](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWEVKOENmTjBrTHgyMmR0WDc5ZFAtVy1yU3A3T1Y2eXhWdlFUUjZKSlpTRUVrcTUwdTYzV2d6RF9rQUo2a1h3N2szZnB2MG5DRzJfNWdBQUhfbVhHRFd2WmZTMmhYTXVmWXkwWV93M05lbmg2YVNfaURvdGNNaVFnX2dKNlROTUl0UlIybk5GeEliSG1HQUpTUlZESW5jUjhU?oc=5)
+
+2026-12-30
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWEVKOENmTjBrTHgyMmR0WDc5ZFAtVy1yU3A3T1Y2eXhWdlFUUjZKSlpTRUVrcTUwdTYzV2d6RF9rQUo2a1h3N2szZnB2MG5DRzJfNWdBQUhfbVhHRFd2WmZTMmhYTXVmWXkwWV93M05lbmg2YVNfaURvdGNNaVFnX2dKNlROTUl0UlIybk5GeEliSG1HQUpTUlZESW5jUjhU?oc=5)
+
+---
+
+### [Man with possible psychosis reports racing heart in health facility, Beachwood OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWVpQVjljZjZGYjZjUDh2SEFkTG1aOVJTVVNvN0ZrRXVEdm8ycFNKQkdxcnBFdExJSHhId1ZHclRjWGQ0TURBSWRHT3Fna0Z1Zk5zdjZxaDVBNEY2TmdiLV95RVhDMXFZTnV2bVhxV3BTMmk1NVFBUHdXaTRDNWo3U041Unk0MTBRaEN6ZFZUbWlwanJiT3BJNGhiRmotUkJhbFc1a1E5WkRiSDMtU1VXcmx0WGhqYmQ4LWk5TVJGdlN1ZjhLY25WSUlBelliSVAyTmp6YUlhcUViajQ?oc=5)
+
+2026-12-30
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWVpQVjljZjZGYjZjUDh2SEFkTG1aOVJTVVNvN0ZrRXVEdm8ycFNKQkdxcnBFdExJSHhId1ZHclRjWGQ0TURBSWRHT3Fna0Z1Zk5zdjZxaDVBNEY2TmdiLV95RVhDMXFZTnV2bVhxV3BTMmk1NVFBUHdXaTRDNWo3U041Unk0MTBRaEN6ZFZUbWlwanJiT3BJNGhiRmotUkJhbFc1a1E5WkRiSDMtU1VXcmx0WGhqYmQ4LWk5TVJGdlN1ZjhLY25WSUlBelliSVAyTmp6YUlhcUViajQ?oc=5)
+
+---
 
 ### [Why Every First-Onset Psychosis Needs a Full Workup - Psychiatric Times](https://news.google.com/rss/articles/CBMilgFBVV95cUxNejBFMUVEMFpvVWJNbE42MEVSZ1hRWUMtZTBqbHI4TVRzWUxjbkRhaEMyZGxvQ25wTEJKQkRFRUhVN3B0Y252QjU4eW9UX3BPcUtkU1pnbjZLRE9aQk82YXZZUk5LTTUyODB3MXlVUVNqTk9MQ2lITXNZUE5uMUNEX0pjcmQtTktTcmhmdElYV2lHemJ2X1E?oc=5)
 
@@ -383,54 +431,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxOT
 2026-12-20
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVkNWZzUwQjJHdGtfXzNkZHNIcTBib21Ec3NUYWRYU3dlMWJNcVExM1dSbDZjX29VNzlyQmtqTmFtTGNjQ1NOT1ROejVRcUVtMEZrVVNRenJqb3lDSFVaR3RlTHh0cmtaSzNZS1kzR1d0bjZsNHNSbTctMGE1aUxRa3FGckpkSUR4dHdBN0lMREM4U29HdERpWjBlWFYta0YwODBzRFlONWZFdlR3LXlfZjg2SVNuQzE4NTFGb1pQb3lLLUZER3FiY2RaSlJQdTlf?oc=5)
-
----
-
-### [Resident in psychosis causing disturbance at sober home, Scottsdale AZ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOMVZrTGJnQnp0bl8ycDFrc2dHNklYd3lGLVRFTXVVNVVNbHNzMkwwQzh5MEVEZmNPZDFqdkxubmp6NFN0Qi1VSzV2LUhiOG9hSF9QeDZIeXFwSmxxSFJ5U2YxMXhzNDhqaUUxdTZhV014RUFSWHZRc1pnUi1Fbll2QWw2MkwzcnJzS0JkSzVtMU5fbXJTcE0ybzFWcEhpRWR6ZDYxeTVqLTB6bW40YXNRSGZDSVFqUXVES0pLZ3pRenFVRzNQUmc?oc=5)
-
-2026-12-20
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixgFBVV95cUxOMVZrTGJnQnp0bl8ycDFrc2dHNklYd3lGLVRFTXVVNVVNbHNzMkwwQzh5MEVEZmNPZDFqdkxubmp6NFN0Qi1VSzV2LUhiOG9hSF9QeDZIeXFwSmxxSFJ5U2YxMXhzNDhqaUUxdTZhV014RUFSWHZRc1pnUi1Fbll2QWw2MkwzcnJzS0JkSzVtMU5fbXJTcE0ybzFWcEhpRWR6ZDYxeTVqLTB6bW40YXNRSGZDSVFqUXVES0pLZ3pRenFVRzNQUmc?oc=5)
-
----
-
-### [Man with schizophrenia off meds sees hallucinations at hotel, Gastonia NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPcnExeWxnWVZmdU5iRUc1Q3BKQkNrNW5iS0RHSkJxSmpMVWZiR05SQjhOQ09UN3RVQXdpYU9NR2wxWHhxb0NRWTViaVhqb0xvUG9fQ0hHWTZFdlRLc3EwUkF4RnVBYzBNV0dpOFlfWjNjUHU3Tm9zd1k3SWdNakpsTFdIMjZZWDQzZjB4SjNoWlJqVWg3VVVYcmhJYnpUelpWTlF0VUw0a2VNOXhlX29aSV90OHdZblFqNGt0R21sbkx4YmplLXR0bWZ3?oc=5)
-
-2026-12-20
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPcnExeWxnWVZmdU5iRUc1Q3BKQkNrNW5iS0RHSkJxSmpMVWZiR05SQjhOQ09UN3RVQXdpYU9NR2wxWHhxb0NRWTViaVhqb0xvUG9fQ0hHWTZFdlRLc3EwUkF4RnVBYzBNV0dpOFlfWjNjUHU3Tm9zd1k3SWdNakpsTFdIMjZZWDQzZjB4SjNoWlJqVWg3VVVYcmhJYnpUelpWTlF0VUw0a2VNOXhlX29aSV90OHdZblFqNGt0R21sbkx4YmplLXR0bWZ3?oc=5)
-
----
-
-### [Schizophrenic person having mental breakdown at Harris Ave, Albany NY - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxPRGdabndrWVNTZExDcS1CcE9TWUR0MEZublc4WWZHYkZfMTEtNkZDZjdYY3JIOWtXQ0k4WmJxMVBIVkk4N2dKS0tnMzVjY3ZsRmpCcDM1VVU3RE9QX1N4M3hSVXRoTlNIUjdzY29PMWJHNGE4Y05qWTFvemNCd2RFOFFUNXhCTVlaRzBLR1RrbXFPMVNRTTlQcDhjT2RCUzFrUktaVmZMZ3BrdnM1YzVYaVFvMHNuZnlBUDVIUUt1dTRjWV9kaGlhMVNGUQ?oc=5)
-
-2026-12-20
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxPRGdabndrWVNTZExDcS1CcE9TWUR0MEZublc4WWZHYkZfMTEtNkZDZjdYY3JIOWtXQ0k4WmJxMVBIVkk4N2dKS0tnMzVjY3ZsRmpCcDM1VVU3RE9QX1N4M3hSVXRoTlNIUjdzY29PMWJHNGE4Y05qWTFvemNCd2RFOFFUNXhCTVlaRzBLR1RrbXFPMVNRTTlQcDhjT2RCUzFrUktaVmZMZ3BrdnM1YzVYaVFvMHNuZnlBUDVIUUt1dTRjWV9kaGlhMVNGUQ?oc=5)
-
----
-
-### [Two Species Showed Exploratory MetS Severity Links in Stable Schizophrenia](https://news.google.com/rss/articles/CBMioAFBVV95cUxOR3ZDWEk1R1pEQkhULS1GTzRDa2JNSnJackt4WHlIU2NQWFI0dXUzWDdjSGdDWkxlNzk5dDMxemJRRGVZTzhER0dsOEQzZXVvT0JxZHVWUUZUSnlBX0l4RzNpNmR1RGsxd1NKU2RybTdxVm9xTW9ZbDdWbU9RMXAyaHV0aW9vREw0SzJLNVNkVDc2cXNTYTJmaHRYLUg3VWpK?oc=5)
-
-2026-12-19
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxOR3ZDWEk1R1pEQkhULS1GTzRDa2JNSnJackt4WHlIU2NQWFI0dXUzWDdjSGdDWkxlNzk5dDMxemJRRGVZTzhER0dsOEQzZXVvT0JxZHVWUUZUSnlBX0l4RzNpNmR1RGsxd1NKU2RybTdxVm9xTW9ZbDdWbU9RMXAyaHV0aW9vREw0SzJLNVNkVDc2cXNTYTJmaHRYLUg3VWpK?oc=5)
-
----
-
-### [GTA VI psychosis is not a clinical disorder, psychologist says - Mix Vale](https://news.google.com/rss/articles/CBMiogFBVV95cUxQMGZWa2JQMlJhNGRYanZFWFpDR0IyQktOdURLd2lLTGtqNEhPbG50LXFFZGxaY2dpdi1vWWV4Rjh2SVFaQ1ZFem9GRE1MWFB2MDR4RGVrakJ6QzhSN0k2X0VZRXRydUd3NWNMb3hTeVAzc19SdXZsaVRTUTJjSnBMdG9qMlZIUHdodV9ZUXV6cGM2MXFtVERJOW1wT0tnMXA4dmc?oc=5)
-
-2026-12-19
-
-Source: [Mix Vale](https://news.google.com/rss/articles/CBMiogFBVV95cUxQMGZWa2JQMlJhNGRYanZFWFpDR0IyQktOdURLd2lLTGtqNEhPbG50LXFFZGxaY2dpdi1vWWV4Rjh2SVFaQ1ZFem9GRE1MWFB2MDR4RGVrakJ6QzhSN0k2X0VZRXRydUd3NWNMb3hTeVAzc19SdXZsaVRTUTJjSnBMdG9qMlZIUHdodV9ZUXV6cGM2MXFtVERJOW1wT0tnMXA4dmc?oc=5)
-
----
-
-### [Hajduk's European summary: Exceeded expectations and a schizophrenic environment](https://news.google.com/rss/articles/CBMisgFBVV95cUxQTGtxRFM5WmFBdkYyVlpHQWw1ZkxlMlNOVUw5dHdkM1lyM1ZVUEJucV9aRXhpVEQ4X1JnWmZscmx4YXBnMjJtOHpXWHRpTnJibTFzMFBNQktlRGYtelVHQXEyVDRZN1RQRmZ0clQxaW1nWGgtTnJaRnBFYjB6S0owZlJ2SGtUalZFZnJIMU1LSmlpLXdkY2dxWElCdWt4MFdtQ2gyNm5tMG5vUkMwaGlyN0hB?oc=5)
-
-2026-12-19
-
-Source: [Portal.hr](https://news.google.com/rss/articles/CBMisgFBVV95cUxQTGtxRFM5WmFBdkYyVlpHQWw1ZkxlMlNOVUw5dHdkM1lyM1ZVUEJucV9aRXhpVEQ4X1JnWmZscmx4YXBnMjJtOHpXWHRpTnJibTFzMFBNQktlRGYtelVHQXEyVDRZN1RQRmZ0clQxaW1nWGgtTnJaRnBFYjB6S0owZlJ2SGtUalZFZnJIMU1LSmlpLXdkY2dxWElCdWt4MFdtQ2gyNm5tMG5vUkMwaGlyN0hB?oc=5)
 
 ---
 

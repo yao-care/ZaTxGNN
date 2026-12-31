@@ -3,9 +3,9 @@ layout: default
 title: "respiratory failure News"
 parent: Health News
 nav_exclude: true
-description: "Health news about respiratory failure. 19 articles, 1 related drugs."
+description: "Health news about respiratory failure. 22 articles, 1 related drugs."
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-31
 ---
 
 # respiratory failure News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="What news is there about respiratory failure?">
-<strong>respiratory failure</strong> currently has <strong>19 news articles</strong> and 1 related drugs.
+<strong>respiratory failure</strong> currently has <strong>22 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “respiratory failure”
 </ul>
 </div>
 
-## Related News (19)
+## Related News (22)
+
+### [79-year-old woman with respiratory failure flown to hospital, Dalton GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQVTdQV0F3cnpZaHhxamxjVDZqbDRoRXYtWEM1N2pLaUx2Y0w1NHFHYnk2elRkZ0tubmRKYTc3U2dIY2pJM3ZRbm82ZWR3aWgydUxuc3NQMHdsM245SmljdEg4RUl2RmRUYjBGRThFTDNKZW14b2lGMHdzWGotdjlQUW9kV0k0UEZxNVVlMDJvRTNHb1djWHhra2N5bVpwNURfYUs5U2NuaTVIZC14WEsybFZsZEx0YjVCTHl3ekxxU3RDaUdXWHZV?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQVTdQV0F3cnpZaHhxamxjVDZqbDRoRXYtWEM1N2pLaUx2Y0w1NHFHYnk2elRkZ0tubmRKYTc3U2dIY2pJM3ZRbm82ZWR3aWgydUxuc3NQMHdsM245SmljdEg4RUl2RmRUYjBGRThFTDNKZW14b2lGMHdzWGotdjlQUW9kV0k0UEZxNVVlMDJvRTNHb1djWHhra2N5bVpwNURfYUs5U2NuaTVIZC14WEsybFZsZEx0YjVCTHl3ekxxU3RDaUdXWHZV?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUlRuZlRDbDZZVTBSa040TmlzU2RlME5tUS1CWjktUkJYNEI0bzA5eHNrQ0Q1Slg5NUsyaGZUX3ZQYk81QV92WElKSkV5eFJqSXFxLWJPcVBLazBLNzlGY3hMUTMxX0xHc0ZxWEVsNzg2NS1ZOU1vN2ZDSzZIaDh6dEVULU5UT2c4NFZydG4yN280MVVMb0swWVQ1SXRkbVhtY0dGWmRoU2lCcDkyaGl2MllORmVma1JTeWY4bUdhVms?oc=5)
+
+---
+
+### [Man with respiratory failure transported in Tucson hospital, Tucson AZ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPbmZkei1KbDl0djVtZEczQVVyS21mMWd4VVg2SFo0eG5yWHQ1UmJObUtXcXpvSlc0R1FhMllwNFhib1EwYWpUcU9EaXZIWDlpM0ZLc0Z1Qk4wLU4wOVc3TEpybTVkellyNS15YnVHbWV4YkpfNXpkSHNiQXFETi1ucGo2aG5DU0dCRzh5NGFaUW12WkhUc1JCWmZyNG82czRmaU5VTGhKbjJlVzZfM2U3cHFJUUUtM1JZVGQ4SnZId2dqOWNMMmo1OXZGSk0?oc=5)
+
+2026-12-30
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPbmZkei1KbDl0djVtZEczQVVyS21mMWd4VVg2SFo0eG5yWHQ1UmJObUtXcXpvSlc0R1FhMllwNFhib1EwYWpUcU9EaXZIWDlpM0ZLc0Z1Qk4wLU4wOVc3TEpybTVkellyNS15YnVHbWV4YkpfNXpkSHNiQXFETi1ucGo2aG5DU0dCRzh5NGFaUW12WkhUc1JCWmZyNG82czRmaU5VTGhKbjJlVzZfM2U3cHFJUUUtM1JZVGQ4SnZId2dqOWNMMmo1OXZGSk0?oc=5)
+
+---
+
+### [70-year-old male intubated for respiratory failure, Blue Ridge GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ3I4SU9iVTFvT29RSWt4SGpJaV9MdUUwR25nV3RUTVc3YU9NTy0xR3RxRmpTWFlQQ2xRM2ZvVmFWcl8yN0V1bmVrWnFNY19DU1VGN2lhWHN5NGRza0ZBdTh1Ymg4eGxaOU9ZSnNFSHlHRkd0Q0lmdVJHa0dSQXlBb1dqTlgtcUs0NjMxd0lLTVdZdVVtNEcxQU8yeXJxeGxZemlINkRaaE1WYk9VeUhzTmx4UHNkdC12OHVNV01fLUtXMkJ0?oc=5)
+
+2026-12-30
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ3I4SU9iVTFvT29RSWt4SGpJaV9MdUUwR25nV3RUTVc3YU9NTy0xR3RxRmpTWFlQQ2xRM2ZvVmFWcl8yN0V1bmVrWnFNY19DU1VGN2lhWHN5NGRza0ZBdTh1Ymg4eGxaOU9ZSnNFSHlHRkd0Q0lmdVJHa0dSQXlBb1dqTlgtcUs0NjMxd0lLTVdZdVVtNEcxQU8yeXJxeGxZemlINkRaaE1WYk9VeUhzTmx4UHNkdC12OHVNV01fLUtXMkJ0?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxQRGpxZU40bHNjM0U2cEFxM3ZmX080aE9GQ3ozLW0tbEptcU9VUm12QXNMZzVZd1gxMmYtdlpiX3I1bGx1VnphdFgzbXFJSXNTbWt3Nk9Bd1hQU1FLMk1IUjEzZ2FrUzltYnVQdHV5STVCd1N2N2tNRUQ1YUZzTlhMMldoSU4tNGtrVnRIYnJXUzBKZk5tVHhmQnB1VTBpUHkySVdZZlVaWDlmVkpORTJCa1dDYmI5MDdzcG1wVlB4dUtBSHQz?oc=5)
+
+---
 
 ### [Adult patient with respiratory failure transferred to ICU, Roxboro NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxQYlV2U2lYd2YyS3lYMGZDQTVHMjh2U2NmSW1UY3FhMG1VT25HQUVXREl2V1pndVg1VU81UHpRSUtGZnUzeVBtSWU2OTJoUE5GME90M2NScWNHY1lROXFrR3M1ZFU5RktMTUZyVEtfRkpKTjNJRzRxRTc4NEpwUUYxbkhfU25zUVk5UEFkUU4tdGtEWk84WmRFdW9vVWdsRHJZX1dWN0o4VGY4ekRWQUE3M0lVTzVkRFdtYVZwaHFDdXJ5NTB0N2JyZHFIOA?oc=5)
 

@@ -61,6 +61,26 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa
 
 ---
 
+### [79-year-old woman with respiratory failure flown to hospital, Dalton GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQVTdQV0F3cnpZaHhxamxjVDZqbDRoRXYtWEM1N2pLaUx2Y0w1NHFHYnk2elRkZ0tubmRKYTc3U2dIY2pJM3ZRbm82ZWR3aWgydUxuc3NQMHdsM245SmljdEg4RUl2RmRUYjBGRThFTDNKZW14b2lGMHdzWGotdjlQUW9kV0k0UEZxNVVlMDJvRTNHb1djWHhra2N5bVpwNURfYUs5U2NuaTVIZC14WEsybFZsZEx0YjVCTHl3ekxxU3RDaUdXWHZV?oc=5)
+
+2026-12-31 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixwFBVV95cUxQVTdQV0F3cnpZaHhxamxjVDZqbDRoRXYtWEM1N2pLaUx2Y0w1NHFHYnk2elRkZ0tubmRKYTc3U2dIY2pJM3ZRbm82ZWR3aWgydUxuc3NQMHdsM245SmljdEg4RUl2RmRUYjBGRThFTDNKZW14b2lGMHdzWGotdjlQUW9kV0k0UEZxNVVlMDJvRTNHb1djWHhra2N5bVpwNURfYUs5U2NuaTVIZC14WEsybFZsZEx0YjVCTHl3ekxxU3RDaUdXWHZV?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUlRuZlRDbDZZVTBSa040TmlzU2RlME5tUS1CWjktUkJYNEI0bzA5eHNrQ0Q1Slg5NUsyaGZUX3ZQYk81QV92WElKSkV5eFJqSXFxLWJPcVBLazBLNzlGY3hMUTMxX0xHc0ZxWEVsNzg2NS1ZOU1vN2ZDSzZIaDh6dEVULU5UT2c4NFZydG4yN280MVVMb0swWVQ1SXRkbVhtY0dGWmRoU2lCcDkyaGl2MllORmVma1JTeWY4bUdhVms?oc=5)
+
+---
+
+### [Man with respiratory failure transported in Tucson hospital, Tucson AZ - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPbmZkei1KbDl0djVtZEczQVVyS21mMWd4VVg2SFo0eG5yWHQ1UmJObUtXcXpvSlc0R1FhMllwNFhib1EwYWpUcU9EaXZIWDlpM0ZLc0Z1Qk4wLU4wOVc3TEpybTVkellyNS15YnVHbWV4YkpfNXpkSHNiQXFETi1ucGo2aG5DU0dCRzh5NGFaUW12WkhUc1JCWmZyNG82czRmaU5VTGhKbjJlVzZfM2U3cHFJUUUtM1JZVGQ4SnZId2dqOWNMMmo1OXZGSk0?oc=5)
+
+2026-12-30 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPbmZkei1KbDl0djVtZEczQVVyS21mMWd4VVg2SFo0eG5yWHQ1UmJObUtXcXpvSlc0R1FhMllwNFhib1EwYWpUcU9EaXZIWDlpM0ZLc0Z1Qk4wLU4wOVc3TEpybTVkellyNS15YnVHbWV4YkpfNXpkSHNiQXFETi1ucGo2aG5DU0dCRzh5NGFaUW12WkhUc1JCWmZyNG82czRmaU5VTGhKbjJlVzZfM2U3cHFJUUUtM1JZVGQ4SnZId2dqOWNMMmo1OXZGSk0?oc=5)
+
+---
+
 ### [Person with congestive heart failure symptoms at courthouse, Atlanta GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNWTJOWU5pSEl1dmdwelRhTENmbVdRdVhkU1ZSZnh1a0xLWm0zcDc5WWY5UW96a0o4Tl8zSE9CcmIwYUtIQ0JPRFNUcjl2ZmRhNHh3ak0yWVliaWVmTXVTM1BWWmZGUFRCNDA1M0lsUXBTQVRfaFBKbGliblFMdmNhOUFMTXloQUJCb3ZwV0J3VlNWVjhDSkpOTFpOSHVmRVNWSGlKazRuYW9nYlVpT3AyVTlUYUViMWhxbS1weXZYOVBtTnJ3US1XVDVFNG03Zw?oc=5)
 
 2026-12-30 <span class="news-indication-tag">congestive heart failure</span>
@@ -81,6 +101,16 @@ Source: [OC Today-Dispatch](https://news.google.com/rss/articles/CBMi4wFBVV95cUx
 
 ---
 
+### [70-year-old male intubated for respiratory failure, Blue Ridge GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ3I4SU9iVTFvT29RSWt4SGpJaV9MdUUwR25nV3RUTVc3YU9NTy0xR3RxRmpTWFlQQ2xRM2ZvVmFWcl8yN0V1bmVrWnFNY19DU1VGN2lhWHN5NGRza0ZBdTh1Ymg4eGxaOU9ZSnNFSHlHRkd0Q0lmdVJHa0dSQXlBb1dqTlgtcUs0NjMxd0lLTVdZdVVtNEcxQU8yeXJxeGxZemlINkRaaE1WYk9VeUhzTmx4UHNkdC12OHVNV01fLUtXMkJ0?oc=5)
+
+2026-12-30 <span class="news-indication-tag">respiratory failure</span>
+
+<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ3I4SU9iVTFvT29RSWt4SGpJaV9MdUUwR25nV3RUTVc3YU9NTy0xR3RxRmpTWFlQQ2xRM2ZvVmFWcl8yN0V1bmVrWnFNY19DU1VGN2lhWHN5NGRza0ZBdTh1Ymg4eGxaOU9ZSnNFSHlHRkd0Q0lmdVJHa0dSQXlBb1dqTlgtcUs0NjMxd0lLTVdZdVVtNEcxQU8yeXJxeGxZemlINkRaaE1WYk9VeUhzTmx4UHNkdC12OHVNV01fLUtXMkJ0?oc=5) · [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMixAFBVV95cUxQRGpxZU40bHNjM0U2cEFxM3ZmX080aE9GQ3ozLW0tbEptcU9VUm12QXNMZzVZd1gxMmYtdlpiX3I1bGx1VnphdFgzbXFJSXNTbWt3Nk9Bd1hQU1FLMk1IUjEzZ2FrUzltYnVQdHV5STVCd1N2N2tNRUQ1YUZzTlhMMldoSU4tNGtrVnRIYnJXUzBKZk5tVHhmQnB1VTBpUHkySVdZZlVaWDlmVkpORTJCa1dDYmI5MDdzcG1wVlB4dUtBSHQz?oc=5)
+
+---
+
 ### [Lizzo opens up about her battle with traction alopecia which led to hair transplant - The Mirror US - News, Sports, Celebrities and Showbiz](https://news.google.com/rss/articles/CBMimAFBVV95cUxOTlNuT2R5OGI0YjhMcG1tdXRIUE1YeVlvOFBOVVpBMTBwbk9JUlN3QXJ1c2EzekNGc3B0b293V3JVT2cxbWlkXzA4M3o1WEc2Uk5UMm1URGpab09JZm8yZEpob2hsOUFxS1hjeEx4a056Mm9UZmFielZkSEpWSGd1NE1rcVpmLWJfMmVFOWNkUTJMemY2YWhVVdIBngFBVV95cUxNaU1LY0htWXBNSjNTR1JEdXFIenR1dllFNTFnMzR6VXIxNTJhZE1VVGlIaE8tci1QdnBCSUVIUlRhV2I2MDhSZWUtd1VjclFobW9OZDlSLWVKb0J5bWszSDgzUjlORlkyQ0RWVGEwTmM2U3hIeENQTkh0VkpWeXhzZHhnVzJyV2F0aUhmdDM5c0JOcFdjWUxJQmpwREREdw?oc=5)
 
 2026-12-30 <span class="news-indication-tag">alopecia</span>
@@ -88,6 +118,16 @@ Source: [OC Today-Dispatch](https://news.google.com/rss/articles/CBMi4wFBVV95cUx
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [The Mirror US - News, Sports, Celebrities and Showbiz](https://news.google.com/rss/articles/CBMimAFBVV95cUxOTlNuT2R5OGI0YjhMcG1tdXRIUE1YeVlvOFBOVVpBMTBwbk9JUlN3QXJ1c2EzekNGc3B0b293V3JVT2cxbWlkXzA4M3o1WEc2Uk5UMm1URGpab09JZm8yZEpob2hsOUFxS1hjeEx4a056Mm9UZmFielZkSEpWSGd1NE1rcVpmLWJfMmVFOWNkUTJMemY2YWhVVdIBngFBVV95cUxNaU1LY0htWXBNSjNTR1JEdXFIenR1dllFNTFnMzR6VXIxNTJhZE1VVGlIaE8tci1QdnBCSUVIUlRhV2I2MDhSZWUtd1VjclFobW9OZDlSLWVKb0J5bWszSDgzUjlORlkyQ0RWVGEwTmM2U3hIeENQTkh0VkpWeXhzZHhnVzJyV2F0aUhmdDM5c0JOcFdjWUxJQmpwREREdw?oc=5)
+
+---
+
+### [TK Carter cause of death: Systolic heart failure at 69, examiner reported](https://news.google.com/rss/articles/CBMingFBVV95cUxNSTNnQ2laVVBydDM1NjJCakhGUUJDQ19uc1JCeE5LMzFqZzA5Z2VndTlyc1BXVXB1SmR5LTBXLXhqZmZoTjl4WVNTal9Wd3BiSFRrOXR3NDlPX2JUcllDMDdFMFhmeC01cG0weEROVUhzSUVlVnBXbkMzVGJGMnpmX0JtbmhnOTVGYWRQUU9TSkMtbGFDVFBnYTNuSU5WUQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
+
+Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMingFBVV95cUxNSTNnQ2laVVBydDM1NjJCakhGUUJDQ19uc1JCeE5LMzFqZzA5Z2VndTlyc1BXVXB1SmR5LTBXLXhqZmZoTjl4WVNTal9Wd3BiSFRrOXR3NDlPX2JUcllDMDdFMFhmeC01cG0weEROVUhzSUVlVnBXbkMzVGJGMnpmX0JtbmhnOTVGYWRQUU9TSkMtbGFDVFBnYTNuSU5WUQ?oc=5)
 
 ---
 
@@ -498,46 +538,6 @@ Source: [Kindred Hospitals](https://news.google.com/rss/articles/CBMiuwFBVV95cUx
 <span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
 
 Source: [Nasdaq](https://news.google.com/rss/articles/CBMisAFBVV95cUxQNTJlZl9wcDVMNHdpUGp0NFduSDRxRGpiRng5SGVzV09PSVdFNzZQdXB1Q3Y1U0ZUQjBlQmVZT09vSTFCRDR3NldRUUlNVzBCOUtJbXFVRFY3MjlDSGNYZzhaaEhoNkhvNEQxeF81U1ZaQi1JWnFwbGtteHhkVy0zNGlYNUE5V2UtLUdXbk1Zc25mMUQ4eWhfT0Fsd3lVU25DMzBPWVRpU25oYmNYdEVzNA?oc=5)
-
----
-
-### [Frankie Valli's cause of death is pneumonia due to respiratory failure, rep confirms - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRlpyaFM3SnA4cUZmVFVXdkdRX3l1cEhSdlFvNlBUcTZyRFI0WFZDd1AwbjQ1a1VrSXIwSXFEWERtQmdXYzNibU1DVERzaTdXclI0RjJGU0tKUXc2LVRwcUJtenVuSWZ6TEVza0ljbEtEcVlrYUZ5cmRFLUt2SjFpZ19WN3Z1YU56RFc3RVdjV3Rhb1E4MUxhMWNNQmVYSlZwM3ZENGpmaGV4TDlBQ2RncDhhZUMtcUdrTUdPX3dTeHhtX3AyQlhfY2xoT215QkxPSFRFODc5V3E5QQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">respiratory failure</span>
-
-<span class="news-basis">Link: “respiratory failure” → predicted indication “respiratory failure” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRlpyaFM3SnA4cUZmVFVXdkdRX3l1cEhSdlFvNlBUcTZyRFI0WFZDd1AwbjQ1a1VrSXIwSXFEWERtQmdXYzNibU1DVERzaTdXclI0RjJGU0tKUXc2LVRwcUJtenVuSWZ6TEVza0ljbEtEcVlrYUZ5cmRFLUt2SjFpZ19WN3Z1YU56RFc3RVdjV3Rhb1E4MUxhMWNNQmVYSlZwM3ZENGpmaGV4TDlBQ2RncDhhZUMtcUdrTUdPX3dTeHhtX3AyQlhfY2xoT215QkxPSFRFODc5V3E5QQ?oc=5)
-
----
-
-### [Nektar Initiates Phase 3 Trial of REZPEG in Alopecia Areata - Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxPNS1DTG56UmNPM18xcFFVY3NOUGtoeVNYVzU5bmpwbVNBY0JNcWotTXVQZVQ2ZXlmU0MzcFlDa216WDgtZ3B2YnZYQTk4QzZScG1BUTBSYXE1blhpMnY4a09qU2xWVUFkb04wRmpKVzRnbTJZOHV5clVIX3hUNGpKQWhjd0lLS1dweE5ZYUt0eGI2RUpBWk9hQkoxaE5IQQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Dermatology Times](https://news.google.com/rss/articles/CBMingFBVV95cUxPNS1DTG56UmNPM18xcFFVY3NOUGtoeVNYVzU5bmpwbVNBY0JNcWotTXVQZVQ2ZXlmU0MzcFlDa216WDgtZ3B2YnZYQTk4QzZScG1BUTBSYXE1blhpMnY4a09qU2xWVUFkb04wRmpKVzRnbTJZOHV5clVIX3hUNGpKQWhjd0lLS1dweE5ZYUt0eGI2RUpBWk9hQkoxaE5IQQ?oc=5)
-
----
-
-### [Nektar Therapeutics Starts Phase 3 Trial of Alopecia Areata Drug Candidate](https://news.google.com/rss/articles/CBMixgFBVV95cUxQSTV5THZrV2hnclo1MXVLUFpBUWhGcl9YTmVVRW4wWEVaSnZYZ0dQRWI1S0lXSUkzYWJPN3I3dm5VZDhDdG11WlgwV1N5eDdxc1E1SEZrT2ZuV3pxT196UTllZk5iYUdnbzhwZzVVeFpHbm5laFNfMUNUSzFOM2djQkZ0NnVhaGcxTExEU0MyaElNQUNKUENXc3V4UkxBcTdvWDZwelhNSG1iOTVoSmxna3hod3ZNLTdzN1FKZ1AxTFk1V1pmaEE?oc=5)
-
-2026-12-22 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [marketscreener.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxQSTV5THZrV2hnclo1MXVLUFpBUWhGcl9YTmVVRW4wWEVaSnZYZ0dQRWI1S0lXSUkzYWJPN3I3dm5VZDhDdG11WlgwV1N5eDdxc1E1SEZrT2ZuV3pxT196UTllZk5iYUdnbzhwZzVVeFpHbm5laFNfMUNUSzFOM2djQkZ0NnVhaGcxTExEU0MyaElNQUNKUENXc3V4UkxBcTdvWDZwelhNSG1iOTVoSmxna3hod3ZNLTdzN1FKZ1AxTFk1V1pmaEE?oc=5)
-
----
-
-### [Nektar Starts Phase 3 Rezpegaldesleukin Trial in Alopecia Areata](https://news.google.com/rss/articles/CBMilgFBVV95cUxQek0xVUtTS2ZGdmJZTUxMOFF6VkhBb2FQYnhmR1kyZkE2UGRUNkVfWmR2TmJ1NU9Tc1FqWTFHanBNeVdjZ1ZCMjRzY0lxSkpVd1J5NTBmV1ZqNnpuaEVnenJqVXZBbjVQUFQ0Z1VOdmF5VUxNS0dRRmlFQUQ4bXlJazlyRmtWX1B2azIwWG1lMXBLaWRxeVE?oc=5)
-
-2026-12-22 <span class="news-indication-tag">alopecia</span> <span class="news-indication-tag">alopecia areata</span>
-
-<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
-
-Source: [Securities.io](https://news.google.com/rss/articles/CBMilgFBVV95cUxQek0xVUtTS2ZGdmJZTUxMOFF6VkhBb2FQYnhmR1kyZkE2UGRUNkVfWmR2TmJ1NU9Tc1FqWTFHanBNeVdjZ1ZCMjRzY0lxSkpVd1J5NTBmV1ZqNnpuaEVnenJqVXZBbjVQUFQ0Z1VOdmF5VUxNS0dRRmlFQUQ4bXlJazlyRmtWX1B2azIwWG1lMXBLaWRxeVE?oc=5)
 
 ---
 
