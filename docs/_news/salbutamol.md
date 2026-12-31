@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Salbutamol. 8 predicted indications."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Salbutamol News
@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Salbutamol with the latest h
 </div>
 
 ## Related News (50)
+
+### [Olathe child dies after apparent severe reaction to common cold virus](https://news.google.com/rss/articles/CBMimgFBVV95cUxQNk9oX2l1R0NqRGZHTTBMV1RnU01hdlhiWEI3N0h3QUZmTVBCbnM2cTV5QUJZcEpzVVRmRmhGM2M0NUxFTXVHdFRXYUJFOGs0TzcxZTZoQ0hXSXZsdlk3VnctaUpOcnVvdDJ3aW1ZMk9nSjhrWG5nRGhWdkdlMUwxTHJudE1NM2Ffd2xDTGc3VFo5SFJfTGlEOW5B0gGfAUFVX3lxTE9QMnlIXzRJUkt0c3hJeER4dlZpTlFZZDRfLVFJTldZTTd0SVZMM3RFY2J1SHpxcHQ3T2JsSTJ0TzNBUmN0YmcwMThKZkZCeENqRUNPODJKTGJBZjRJUU45Vmg5alVRejFEZVRFdC1TdklGT2lBdlViZ3pqVzZRRVhDMG9PN3ZLZzNWMUVuSG1XXzFCLUQ5eS04bGlSSVM3cw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">common cold</span>
+
+<span class="news-basis">Link: “common cold” → predicted indication “common cold” (L5)</span>
+
+Source: [FOX4KC.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxQNk9oX2l1R0NqRGZHTTBMV1RnU01hdlhiWEI3N0h3QUZmTVBCbnM2cTV5QUJZcEpzVVRmRmhGM2M0NUxFTXVHdFRXYUJFOGs0TzcxZTZoQ0hXSXZsdlk3VnctaUpOcnVvdDJ3aW1ZMk9nSjhrWG5nRGhWdkdlMUwxTHJudE1NM2Ffd2xDTGc3VFo5SFJfTGlEOW5B0gGfAUFVX3lxTE9QMnlIXzRJUkt0c3hJeER4dlZpTlFZZDRfLVFJTldZTTd0SVZMM3RFY2J1SHpxcHQ3T2JsSTJ0TzNBUmN0YmcwMThKZkZCeENqRUNPODJKTGJBZjRJUU45Vmg5alVRejFEZVRFdC1TdklGT2lBdlViZ3pqVzZRRVhDMG9PN3ZLZzNWMUVuSG1XXzFCLUQ5eS04bGlSSVM3cw?oc=5)
+
+---
 
 ### [Loneliness can worsen common cold symptoms, so call me, k?](https://news.google.com/rss/articles/CBMia0FVX3lxTE5ld2FhVE9FLVc5U1VsTGgzWEtHRVdrNUNWSWtVTHdvVjRhYTI3aHFBbmJrOUtxalFHYTNsVklNZ3luVmxPWDh1UjRtSGIyd3FkV18xZUJTSFBoQWlFNWIyeXM4S2Y3cHp4T3V3?oc=5)
 
@@ -529,16 +539,6 @@ Source: [Tyla](https://news.google.com/rss/articles/CBMikgFBVV95cUxOZHhOeFBfR2xu
 <span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
 
 Source: [People.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ2M4Q3VMUlFPRVd4aTZxdWIyeUtoNFRBRlRoSzVXa05vOG9vY2FHaDdvX09ZXzRNVDRoWVFqOHRVVmx3NXN6MElITXZtcmRfMEhDQ1B0UGY3LUp1bmhPcWs3dzZadzEwMHNPWGJBaHpvb3BST0ZmLVhYZktrUS1sdzBHdDZNaUJTZ3B0eEE2Z1pFLUphMHRHbUJOdER0UGZvMWUwcFQ0RQ?oc=5)
-
----
-
-### [Expert says two-ingredient drink gets rid of blocked nose, sore throat and cough - The Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxQREsxLTBIR0Y0aVlJRkhYWnRPOWZnM08tYTJuem5IamtEMXB1V0NWaE9KSmVFRTZoaGRyUExTNUlrT25KVFpkNTAyZGVXTVFJRmhNbmtoXzYyc1h1LUdLejVLTGtlZ3NRZG9WQ25HZTZqd3p6c3FnbGpPUkl1WTE0MGk3emrSAYoBQVVfeXFMUDRQNGhMRHVuNnBpckhxZjg4TlBVVE85WVUxMGxBRkFWaTZDdlVUa1pHbmgxZzJ6NU9fdWZYTGREOW9iZ3Zvc3hJUHR1QVNoVEZsdERiTnhBdENZdE5UM1B4cmVrMm5kYnFXWUMyRDBCMnZSVnJXa2YzX0tOVURFbzI0Mk4zb3V4Q0Fn?oc=5)
-
-2026-12-11 <span class="news-indication-tag">sore throat</span>
-
-<span class="news-basis">Link: “sore throat” → predicted indication “pharyngitis” (L5)</span>
-
-Source: [The Mirror](https://news.google.com/rss/articles/CBMihAFBVV95cUxQREsxLTBIR0Y0aVlJRkhYWnRPOWZnM08tYTJuem5IamtEMXB1V0NWaE9KSmVFRTZoaGRyUExTNUlrT25KVFpkNTAyZGVXTVFJRmhNbmtoXzYyc1h1LUdLejVLTGtlZ3NRZG9WQ25HZTZqd3p6c3FnbGpPUkl1WTE0MGk3emrSAYoBQVVfeXFMUDRQNGhMRHVuNnBpckhxZjg4TlBVVE85WVUxMGxBRkFWaTZDdlVUa1pHbmgxZzJ6NU9fdWZYTGREOW9iZ3Zvc3hJUHR1QVNoVEZsdERiTnhBdENZdE5UM1B4cmVrMm5kYnFXWUMyRDBCMnZSVnJXa2YzX0tOVURFbzI0Mk4zb3V4Q0Fn?oc=5)
 
 ---
 

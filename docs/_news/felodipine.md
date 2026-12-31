@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Felodipine. 5 predicted indications."
 permalink: /news/felodipine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Felodipine News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Felodipine with the latest h
 </div>
 
 ## Related News (50)
+
+### [Diabetes Vs High Blood Pressure: Which Is a Bigger Threat To Your Kidneys? Nephrologist Explains](https://news.google.com/rss/articles/CBMivwFBVV95cUxQWktseFZIOW9IM3k5STVsUU1zZHZPQ0tvclpPSTROUWtQNlJ0ei1yRTJoSW1MV1VYYlBFc1AxS2UyWEdxcXpNRzVpTHVNaFRRSURRWHdGbmJwdFRaR05yS3BWeHpIM0ZiWUczcUxsZFdnQkdmTS1nUlFhM01ZMjZxdUFPQmhNSk53ajFjMmphSXQxVEgyOWN4aDVlSTREV3RGNlZWZVV2ZGFuZzJmVlVxQUY4VVJ3VVhQUk5hUXBoSQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMivwFBVV95cUxQWktseFZIOW9IM3k5STVsUU1zZHZPQ0tvclpPSTROUWtQNlJ0ei1yRTJoSW1MV1VYYlBFc1AxS2UyWEdxcXpNRzVpTHVNaFRRSURRWHdGbmJwdFRaR05yS3BWeHpIM0ZiWUczcUxsZFdnQkdmTS1nUlFhM01ZMjZxdUFPQmhNSk53ajFjMmphSXQxVEgyOWN4aDVlSTREV3RGNlZWZVV2ZGFuZzJmVlVxQUY4VVJ3VVhQUk5hUXBoSQ?oc=5)
+
+---
 
 ### [Woman transported for migraine versus hypertensive crisis, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOQmFTXzFOZFlWUzJuR3FNZTNmM3QwOFNpb2IwbmJwRjZVNGhrVzlBa2VTZm9lbWY1ZTBwSldXdklMeEtrVXBFZTNvMnJ2X1M3cEVBbEJMT1A5Z0ZzTjlpWVNyRjRycE5Yc2ZBbHZNY1hIWWNDTkZiUGlXcmJYQ1pwUzJ0d2k0UGFEN2JoMFRqeWRreHFfUjk5TE5qYXdQVzBuNEVCSWtsVE9uaENzV19ITTlOeWd6aUdaR1BwTlExN1NwV3JlenU0TnBYVnVHbUk?oc=5)
 
@@ -526,16 +536,6 @@ Source: [News-Medical](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN2pi
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mTmRTYjY3LTZnVC1xYnlLM2tWakpabncxS3k1ZEpISllPRWEwSkhLSlJoYi1nXzRSaXZQQUdydjl4UzFtRDFTYmtVa2lRQ29yRXhickFSZGQxX1pF?oc=5)
-
----
-
-### [Why Is Pulmonary Arterial Hypertension so Hard to Diagnose?](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdFF4ZENiWDJyOUZVT1hnQmZXYTVNWTRlbGxpVm1RODFmQmFIZTJ2OXBOZHI3TnpFek1JWmp1SHJJYjA4ZlZvRUhCNVhkUTNBV1Z4QWczcFYxSm9KWDg4WXdhelM1MjNjeW84Vnhmd3RNZDRMdmk3YThPLWFhVHNXMXZIcUhuTUFWLXJQU2Rpa3EyTW5WSDgxblJldzhMMkVQUGs5MA?oc=5)
-
-2026-12-09 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Medscape](https://news.google.com/rss/articles/CBMipAFBVV95cUxQdFF4ZENiWDJyOUZVT1hnQmZXYTVNWTRlbGxpVm1RODFmQmFIZTJ2OXBOZHI3TnpFek1JWmp1SHJJYjA4ZlZvRUhCNVhkUTNBV1Z4QWczcFYxSm9KWDg4WXdhelM1MjNjeW84Vnhmd3RNZDRMdmk3YThPLWFhVHNXMXZIcUhuTUFWLXJQU2Rpa3EyTW5WSDgxblJldzhMMkVQUGs5MA?oc=5)
 
 ---
 

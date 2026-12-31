@@ -3,7 +3,7 @@ layout: default
 title: "heart failure (congestive heart failure) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure (congestive heart failure). 34 articles, 1 related drugs."
+description: "Health news about heart failure (congestive heart failure). 41 articles, 1 related drugs."
 permalink: /news/congestive-heart-failure/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure (congestive heart failure)?">
-<strong>heart failure (congestive heart failure)</strong> currently has <strong>34 news articles</strong> and 1 related drugs.
+<strong>heart failure (congestive heart failure)</strong> currently has <strong>41 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,63 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (34)
+## Related News (41)
+
+### [This app listens to heart failure patients’ voices to spot fluid buildup - Interesting Engineering](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVmFYOVZIY2ZqM1FST2kzSGJDanRhaW41dUI2NG13a0lHVGhINDFWaXFEZUdTWUR1c1EwTmZXUDNEMU5vZkphYkYzall0VTB2bi1TWkN0RmxpWkdhQUF3amYwdlBvTkc1REZHTExWNTJVMTZod0c4NS1wSTBDOFllcTV3LXZBcjc4bEpPTHlIUGE3NG1kWDFn?oc=5)
+
+2026-12-31
+
+Source: [Interesting Engineering](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVmFYOVZIY2ZqM1FST2kzSGJDanRhaW41dUI2NG13a0lHVGhINDFWaXFEZUdTWUR1c1EwTmZXUDNEMU5vZkphYkYzall0VTB2bi1TWkN0RmxpWkdhQUF3amYwdlBvTkc1REZHTExWNTJVMTZod0c4NS1wSTBDOFllcTV3LXZBcjc4bEpPTHlIUGE3NG1kWDFn?oc=5)
+
+---
+
+### [Study Links Right Atrial Strain With Heart Failure in Dogs](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGFiVHJrR2Jfd0hhWVlUeWNqZDBodjkxbDdTaWozeW83X2V0YlU5dUQyTFhZcGNtMi12bllNai10bXJVOEVzYjRJbWY1UDVXU201ZElMOVMyN1NwNTdjOWt4Rjdpa3l1dXhyTHRLZ3JtRXlodXFBcDNCTnpMSXIxbkpTd0NEMTlHLWtr?oc=5)
+
+2026-12-31
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGFiVHJrR2Jfd0hhWVlUeWNqZDBodjkxbDdTaWozeW83X2V0YlU5dUQyTFhZcGNtMi12bllNai10bXJVOEVzYjRJbWY1UDVXU201ZElMOVMyN1NwNTdjOWt4Rjdpa3l1dXhyTHRLZ3JtRXlodXFBcDNCTnpMSXIxbkpTd0NEMTlHLWtr?oc=5)
+
+---
+
+### [Person with congestive heart failure symptoms at courthouse, Atlanta GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNWTJOWU5pSEl1dmdwelRhTENmbVdRdVhkU1ZSZnh1a0xLWm0zcDc5WWY5UW96a0o4Tl8zSE9CcmIwYUtIQ0JPRFNUcjl2ZmRhNHh3ak0yWVliaWVmTXVTM1BWWmZGUFRCNDA1M0lsUXBTQVRfaFBKbGliblFMdmNhOUFMTXloQUJCb3ZwV0J3VlNWVjhDSkpOTFpOSHVmRVNWSGlKazRuYW9nYlVpT3AyVTlUYUViMWhxbS1weXZYOVBtTnJ3US1XVDVFNG03Zw?oc=5)
+
+2026-12-30
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNWTJOWU5pSEl1dmdwelRhTENmbVdRdVhkU1ZSZnh1a0xLWm0zcDc5WWY5UW96a0o4Tl8zSE9CcmIwYUtIQ0JPRFNUcjl2ZmRhNHh3ak0yWVliaWVmTXVTM1BWWmZGUFRCNDA1M0lsUXBTQVRfaFBKbGliblFMdmNhOUFMTXloQUJCb3ZwV0J3VlNWVjhDSkpOTFpOSHVmRVNWSGlKazRuYW9nYlVpT3AyVTlUYUViMWhxbS1weXZYOVBtTnJ3US1XVDVFNG03Zw?oc=5)
+
+---
+
+### [Elderly woman with heart failure has shortness of breath, Steubenville OH - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxPNTlWdFl0SE44N2x2MVdsSDl5NzRTSkRTaVZLZFd1Wk9rbFREd1BtZ3UwOC0zNEdPdGpMdUw3ZjJpOUxnODF4bGtMTDVncV8wdGF6cHNlaEhycmJhc3FUODhkX2Z3QmhKSHdwUEppZTl4elB5VzNlWC11bmw5b2c0WU5sSk9CLXdmMVBES3JPelR1cEFkN05xRTM5RWJLaHFtZm82d2sxNl9DUFpaaHF5c2xBVnlGNEFwUW9oaDRVSXU4T2dFc3NGb2RNcHlPQQ?oc=5)
+
+2026-12-29
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxPNTlWdFl0SE44N2x2MVdsSDl5NzRTSkRTaVZLZFd1Wk9rbFREd1BtZ3UwOC0zNEdPdGpMdUw3ZjJpOUxnODF4bGtMTDVncV8wdGF6cHNlaEhycmJhc3FUODhkX2Z3QmhKSHdwUEppZTl4elB5VzNlWC11bmw5b2c0WU5sSk9CLXdmMVBES3JPelR1cEFkN05xRTM5RWJLaHFtZm82d2sxNl9DUFpaaHF5c2xBVnlGNEFwUW9oaDRVSXU4T2dFc3NGb2RNcHlPQQ?oc=5)
+
+---
+
+### [86-year-old man with chest pain and heart failure, King NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNUDdndmN3Mzdjb2xKbGp6OXI3bU9qeC10ZHJGSjgydlpIWENSSFlyS2E1SUhxQnVSaGE2d0h3M2pPbld1eGdFOVBiamlsR2xkMDhnZUNNR1JKYXF6RkFYZHhmU1JQMGF3U2ZsUDdfNUpOM3phZUI3RlJsMEN3d293SGwwZHVvMzRnQkpPV2lfWTIxMDdxVVZYTFBJSC1pbUFfQ0hWbmRjVjF2Qk5mc3NwT0p2Skt0dUY0RzBqbg?oc=5)
+
+2026-12-29
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMivAFBVV95cUxNUDdndmN3Mzdjb2xKbGp6OXI3bU9qeC10ZHJGSjgydlpIWENSSFlyS2E1SUhxQnVSaGE2d0h3M2pPbld1eGdFOVBiamlsR2xkMDhnZUNNR1JKYXF6RkFYZHhmU1JQMGF3U2ZsUDdfNUpOM3phZUI3RlJsMEN3d293SGwwZHVvMzRnQkpPV2lfWTIxMDdxVVZYTFBJSC1pbUFfQ0hWbmRjVjF2Qk5mc3NwT0p2Skt0dUY0RzBqbg?oc=5)
+
+---
+
+### [Middle-aged man breathing slowly after heart failure at home, Southington CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxPRl9JVmhtZ0ZIWXRqRXVzWWo4SkR3bUdEUk5FQmtERDI5MUxhSnJxZDUyRGF2ZzlnTE51aFcwbVlpRzlaS2Z2WXFLUS1KdEtvNzRTNnRCTlAtUnpzaEc0UWNyRGNBRFBTSUdXNmxBMnVGeGhsZEZrNV9yVjV3bVFaRWxVbWpydHhJeUNEYlpwbHJZVGRCZVdReDVDTUx1MDYxZDhobkg5WlVyRWtxWGFEN3FQUXJxWmVxeEpENHJBakhZNlQ5alFhbTlTd05IUQ?oc=5)
+
+2026-12-29
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxPRl9JVmhtZ0ZIWXRqRXVzWWo4SkR3bUdEUk5FQmtERDI5MUxhSnJxZDUyRGF2ZzlnTE51aFcwbVlpRzlaS2Z2WXFLUS1KdEtvNzRTNnRCTlAtUnpzaEc0UWNyRGNBRFBTSUdXNmxBMnVGeGhsZEZrNV9yVjV3bVFaRWxVbWpydHhJeUNEYlpwbHJZVGRCZVdReDVDTUx1MDYxZDhobkg5WlVyRWtxWGFEN3FQUXJxWmVxeEpENHJBakhZNlQ5alFhbTlTd05IUQ?oc=5)
+
+---
+
+### [Patient with heart failure and anemia ready for transfer, Gainesville FL - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNMngzckw2SkZZdTRLeFlBWElZVDNIXzJKcG5BZERNS2RRaFVzQlZieVI3YTBldGd4bzdMZXNZNUt5dF9LNUhFSVhscnBWMktpQnhtQmdxTUtNSldFNE9seERHTi1yVHh1OHd1ZFF3MDBCcHVJbk1ZTzFhQkFZc2cwRHUwbnhOZW5mRHhNTGVSN0llNmx4aTNTLXhKUHQtR2xvQ3lrRGpVcEJqbVlYenlVQ09VU2xrMFZKd2FJbjBSOWR4RC1rTVZDSldOR09Cdw?oc=5)
+
+2026-12-28
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxNMngzckw2SkZZdTRLeFlBWElZVDNIXzJKcG5BZERNS2RRaFVzQlZieVI3YTBldGd4bzdMZXNZNUt5dF9LNUhFSVhscnBWMktpQnhtQmdxTUtNSldFNE9seERHTi1yVHh1OHd1ZFF3MDBCcHVJbk1ZTzFhQkFZc2cwRHUwbnhOZW5mRHhNTGVSN0llNmx4aTNTLXhKUHQtR2xvQ3lrRGpVcEJqbVlYenlVQ09VU2xrMFZKd2FJbjBSOWR4RC1rTVZDSldOR09Cdw?oc=5)
+
+---
 
 ### [Arabic Insomnia Scale Shows Reliability in Jordanian Heart Failure Study](https://news.google.com/rss/articles/CBMingFBVV95cUxQSm1QZ0JUSDZOWk9iSGs3dVBrOUVuUDB3dXpaaGpFQnFvNFZkV1dMT3lWRXpiMVRXak5iaGxLaHpUZzJIcFBDVEh3ODZCdXBVek9STHEyUnA3S0FtXzJKUktueFN6QjFNVkNXbmhWUWpmTDNGNXVOT2U3S1Z3V25GQUhVZUs5eElSWEFkX1VHczdWaDBNX2VQX3hQOWxKUQ?oc=5)
 

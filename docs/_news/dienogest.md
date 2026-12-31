@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Dienogest. 10 predicted indications."
 permalink: /news/dienogest/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Dienogest News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Dienogest?">
-<strong>Dienogest</strong> currently has <strong>15 news articles</strong>, with 10 predicted indications.
+<strong>Dienogest</strong> currently has <strong>17 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ This page combines the AI-predicted indications for Dienogest with the latest he
 <p><a href="{{ '/drugs/dienogest/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (15)
+## Related News (17)
+
+### [Jung Kyung Ho Battles Early Menopause in "Synaptic Romance" Teaser - MyDramaList News](https://news.google.com/rss/articles/CBMimAFBVV95cUxQWmttc3djbDZFdzNMZmN2YktFdWtSTzVuNklnXzhRRGl5ZDNnWnF1QVNWTkI2a2lBQXYyOFVCRy1VVTZKcm5aZmlkZmplT2RicmxYUWRRZDFCeS1nZVVVb1ZwOVY3QnJueTNXMWR1MG9FVWJ2aXhVMmthZkN0Y3FkOXIwc0hZUDdZVFVwd1dLdnZNbWlNOW9IOA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">early menopause</span>
+
+<span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
+
+Source: [MyDramaList News](https://news.google.com/rss/articles/CBMimAFBVV95cUxQWmttc3djbDZFdzNMZmN2YktFdWtSTzVuNklnXzhRRGl5ZDNnWnF1QVNWTkI2a2lBQXYyOFVCRy1VVTZKcm5aZmlkZmplT2RicmxYUWRRZDFCeS1nZVVVb1ZwOVY3QnJueTNXMWR1MG9FVWJ2aXhVMmthZkN0Y3FkOXIwc0hZUDdZVFVwd1dLdnZNbWlNOW9IOA?oc=5)
+
+---
+
+### [Corrie's Catherine Tyldesley Announces Pregnancy After Fearing Early Menopause](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUU2UGRjRG1vel8zRGlfaTg1Q1BQS0l0eEdUWkVLMnVITWV1ejdQOUIxRVR2aE5pM0dGYlllZFp1anpqclZKOFpVVWZ0ZkRIUHQ0MnRGZ1NSMTRXZ0lPUWVWMHRmVEhvdUt3UGg2VXBiLXdjU3VXMDVCYjdtbGNtZ0dFX3BEVHV4Qkdj?oc=5)
+
+2026-12-29 <span class="news-indication-tag">early menopause</span>
+
+<span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
+
+Source: [rollercoaster.ie](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUU2UGRjRG1vel8zRGlfaTg1Q1BQS0l0eEdUWkVLMnVITWV1ejdQOUIxRVR2aE5pM0dGYlllZFp1anpqclZKOFpVVWZ0ZkRIUHQ0MnRGZ1NSMTRXZ0lPUWVWMHRmVEhvdUt3UGg2VXBiLXdjU3VXMDVCYjdtbGNtZ0dFX3BEVHV4Qkdj?oc=5)
+
+---
+
+### [Late Menarche and Early Menopause Raise Osteoporosis Risk... A Reproductive Span of 40 Years or More Lowers It by 18%](https://news.google.com/rss/articles/CBMigAFBVV95cUxQTXU3TUR3eDVrM0kzSWdNcDByN3A4YWhTXzh3TldBS1dqSjhvT3FWUzlpQjhaMERFdXhmLXpfUC1oWTNXNFQyTUN3S1VyQjhXd2lLRHdWVjg1LU1sMDB3WVRTVW1XTGxRY3ZyU0JmU1dkLXdkbk5CWmN0NXlVX1hnSA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">osteoporosis</span> <span class="news-indication-tag">early menopause</span>
+
+<span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
+
+Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxQTXU3TUR3eDVrM0kzSWdNcDByN3A4YWhTXzh3TldBS1dqSjhvT3FWUzlpQjhaMERFdXhmLXpfUC1oWTNXNFQyTUN3S1VyQjhXd2lLRHdWVjg1LU1sMDB3WVRTVW1XTGxRY3ZyU0JmU1dkLXdkbk5CWmN0NXlVX1hnSA?oc=5)
+
+---
 
 ### [Teijin Pharma wins Japan approval for once-weekly growth hormone deficiency treatment SKYTROFA - Indian Pharma Post](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRXBiMldHYWgxUGV0WGE3amNENlAzNkU2dEJzU3pwa1JWZ2l0YlBUR2xIck5XeHNfVEw2Uk5pQ21ac2JRUGpoVHY4eUMtbElDZ0FCQXB2REFJcFBUSmdqbks3eFB1VDBDM3VyUnc5cHZXS2FXZl91X1BBelU2X2FWVmMyNzIwREJqcm5uWThHUWZvLXZwRk4wakZEYjFIZVdDTzZNMC0xclpSR3pMTE96WVhNOVFoc1lCRHJLTmRDNGNzd24wbGxqUW5OZDlNcmVYc3Y2T21hckpkTjhD0gHjAUFVX3lxTE96anZzdzdoT090b0pWdHd6MEtYV1lCamhyeE1GTE5ZUU5mUEpkcU9LZEJoWDVkeVJLM3JQN3JTbDY1eWtpdU5DbXRXWmh5cVdYUW5FVktYaVhjSE9pLXdwZWtxOVk1MmNzZGdGbVdERjZoUmpIYXMySXR1NGZBb3Yyb1NVb095NEY5dHJaX21VRGRvSE9PeWpRZEk0WVp1R3B3dW1SR2F0bDBKaERRMGJTU1ZDWVU2eElVWEx3cVQ4NTRHRHltNWNEbkpzSVkyTXNsNGFjSVVhaUR1S2t1TGstcTVr?oc=5)
 
@@ -71,16 +101,6 @@ Source: [NewVision.co.ug](https://news.google.com/rss/articles/CBMipwFBVV95cUxOU
 <span class="news-basis">Link: “growth hormone deficiency” → predicted indication “isolated growth hormone deficiency” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSjE0bkM2WjBlcm0xektWSjByVzlvZ3dVNDI3VkhKanFiMWJxSTVMZ2FVQUQxamFfZUx3NkJjQXBGbHAxUWhjRmEwNDRaZkppeDZwdUFhOERnMHlDeUN2M1hJYjc2OUU1Umt4NzR5RmpnYnZQdTh3cDZKbVNocnMzbUlBTHRzVU9VekRTeUs4eVZqa0V4dFFONF9lVEhVanBwUkdlUU9lbTg4ZS1NaFNtTnVqcHlZeXNDdlhkUzJQODcwVzNFS0hYLVZBV2R0MWVxY2Q5SEJ3czNWcDRNWG1Na2dQRm9SVk94WWdRaktPUUE?oc=5)
-
----
-
-### [Corrie's Catherine Tyldesley Announces Pregnancy After Fearing Early Menopause](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUU2UGRjRG1vel8zRGlfaTg1Q1BQS0l0eEdUWkVLMnVITWV1ejdQOUIxRVR2aE5pM0dGYlllZFp1anpqclZKOFpVVWZ0ZkRIUHQ0MnRGZ1NSMTRXZ0lPUWVWMHRmVEhvdUt3UGg2VXBiLXdjU3VXMDVCYjdtbGNtZ0dFX3BEVHV4Qkdj?oc=5)
-
-2026-12-17 <span class="news-indication-tag">early menopause</span>
-
-<span class="news-basis">Link: “early menopause” → predicted indication “primary ovarian failure” (L5)</span>
-
-Source: [rollercoaster.ie](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUU2UGRjRG1vel8zRGlfaTg1Q1BQS0l0eEdUWkVLMnVITWV1ejdQOUIxRVR2aE5pM0dGYlllZFp1anpqclZKOFpVVWZ0ZkRIUHQ0MnRGZ1NSMTRXZ0lPUWVWMHRmVEhvdUt3UGg2VXBiLXdjU3VXMDVCYjdtbGNtZ0dFX3BEVHV4Qkdj?oc=5)
 
 ---
 

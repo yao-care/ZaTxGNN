@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Fluoxetine?">
-<strong>Fluoxetine</strong> currently has <strong>42 news articles</strong>, with 8 predicted indications.
+<strong>Fluoxetine</strong> currently has <strong>41 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,14 +33,14 @@ This page combines the AI-predicted indications for Fluoxetine with the latest h
 <li>histrionic personality disorder (disease)</li>
 <li>benign paroxysmal torticollis of infancy</li>
 <li class="indication-matched">manic bipolar affective disorder<span class="indication-tag">📰 bipolar mania</span></li>
-<li class="indication-matched">phobic disorder<span class="indication-tag">📰 phobias</span></li>
+<li class="indication-matched">phobic disorder<span class="indication-tag">📰 phobia</span></li>
 <li>Ohdo syndrome and variants</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/fluoxetine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (42)
+## Related News (41)
 
 ### ['Reacher' Star Alan Ritchson's Rune King Thor Instagram Post Sparks Online Speculation About a Manic Episode - International Business Times UK](https://news.google.com/rss/articles/CBMikwFBVV95cUxQS0RiUXhZTklrazAzMEZBdFB1cDE1TVc4MW1jM1pqWkNwZlg5RkduUDA5aG5ocGRkRkh5WkJPOTk0aDZacWpoTGpYQVZmSlZYOW9jN1ZaQ2RvanpJa1E2MV91SjMwdXFzanBNYzBwUW1yMHJjdm9od1NieUJTbGFLSGNGOXI5YTM2UGJ4azhncE13STQ?oc=5)
 
@@ -449,16 +449,6 @@ Source: [Ajuntament de Barcelona](https://news.google.com/rss/articles/CBMixgFBV
 <span class="news-basis">Link: “phobia” → predicted indication “phobic disorder” (L5)</span>
 
 Source: [Shetland Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQanZ2cWV4bno4Vy1RTzNnZllCRzhhakRSbXR0OE85Wkk1SE5KSDFrOTRmbnRIek9RTHh1YWZlREZxc19zcldzOHlDQkdWUUlJa3haYzZGN1dJdEZBR3QtMjZkMzVsTGVUS0MzWmowUThMTW1GWEtpOXJJQUJKSnduMHhzdWx4bU9oWFg0VlFxRnkzYzduZWI2c2FCRmRvT1h0MGRPZnBvTzQ?oc=5)
-
----
-
-### [What Are YOU Afraid Of? The Guys Reveal Their Phobias - 98 Rock Baltimore](https://news.google.com/rss/articles/CBMigwFBVV95cUxPTm9IcE5MMTlmV3RGaFpTMF9LdGhGdTNpLVFMWWxHUWl0OVpBcUh6dEZzRzNWQ2FwTmk4Uno2ZGV5cVZYcUZFbTBQREdXT1lrRHVBdENVVDl0bS1NS0pxaEJhUlg5OGNRTEJpd0R1eDROZjFBTm1QQmpiYnVqMmV2dzdDMA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">phobias</span>
-
-<span class="news-basis">Link: “phobias” → predicted indication “phobic disorder” (L5)</span>
-
-Source: [98 Rock Baltimore](https://news.google.com/rss/articles/CBMigwFBVV95cUxPTm9IcE5MMTlmV3RGaFpTMF9LdGhGdTNpLVFMWWxHUWl0OVpBcUh6dEZzRzNWQ2FwTmk4Uno2ZGV5cVZYcUZFbTBQREdXT1lrRHVBdENVVDl0bS1NS0pxaEJhUlg5OGNRTEJpd0R1eDROZjFBTm1QQmpiYnVqMmV2dzdDMA?oc=5)
 
 ---
 

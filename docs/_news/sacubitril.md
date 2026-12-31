@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sacubitril. 5 predicted indications."
 permalink: /news/sacubitril/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 ---
 
 # Sacubitril News
@@ -38,6 +38,16 @@ This page combines the AI-predicted indications for Sacubitril with the latest h
 </div>
 
 ## Related News (50)
+
+### [Gut Bacteria Linked to Recorded Eye Involvement in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjhYVmJ6cmlTVDQxeTJxd1o2Y2xnMXhZd3BadFdhWnFfQUV4d2F1MFpCZExBR19mR094M081a1dwWVRudUEtSkR3OS1XcVF4Q3lpWWtvZjF5WjNsOExRV3BqUXFWSmhSRTYwTUNURkpTMmktR0RVcFRzTjVVemJjd2tmNHNnOFpoWjVjaHNxNmRQUUhnNmJPUDhuc28?oc=5)
+
+2026-12-30 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjhYVmJ6cmlTVDQxeTJxd1o2Y2xnMXhZd3BadFdhWnFfQUV4d2F1MFpCZExBR19mR094M081a1dwWVRudUEtSkR3OS1XcVF4Q3lpWWtvZjF5WjNsOExRV3BqUXFWSmhSRTYwTUNURkpTMmktR0RVcFRzTjVVemJjd2tmNHNnOFpoWjVjaHNxNmRQUUhnNmJPUDhuc28?oc=5)
+
+---
 
 ### [Disease Activity and Treatment Discontinuation According to Biologic Class in Rheumatoid Arthritis: A Cross-Sectional Study From a Moroccan Tertiary Center](https://news.google.com/rss/articles/CBMingJBVV95cUxOeVpaUE8yQS0zeW83UEFqNl9wWVBwbVhvT1dwczUxclN3TTgwSUZyQWJ1VDBqdS1CTzc1a0FLdHpERWRNMWNFNmhKczlxeVNSaG15aE5TaXJTVHY3dEYwNGJQSEw0bU5ZUWM4Wm9nT0NrVXlCVkFld3Nvcjk4X0ZNVkxLaDBiRm9NWlBDM2hyRWtxQnpTcDY3NDVkZkduM0VkMm1HQ0hvc3BHUVVlbXFDVDhuSWdSYTBhV180VllHRnhBUVdvVmthWUMzeXR1d3UzcHBLUE1lM0pobUc3M0ViYWN3WUh5YXV2V3lNTnMxMlpqOWdjdnhKV3BjQWNnbW1QcnBBZlYwVmdnekk5SkFIaGVneGowNDN2UV9CN1Zn?oc=5)
 
@@ -526,16 +536,6 @@ Source: [The Pharma Letter](https://news.google.com/rss/articles/CBMitgFBVV95cUx
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Wisevoter](https://news.google.com/rss/articles/CBMimAFBVV95cUxQa1pqWnkzdlBYaUo5V09CeW5WZnhRbk40S3J1T3FKc3A1anJSRFk2TURXNGI5VE1tb1pQOHpBbXhsaGMtRG1EdTVIZ1o2b2Noazd3cFF3REZpelNFWTkyNENLdHdMWjREN09pZHF4V1dtZExtTHpYRzI3c1pWcHlNbjlTUF9KV19aUHUzY1JBbUJZYm9NaW1Ldg?oc=5)
-
----
-
-### [Scientists Are Uncovering the Hidden Origins of Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTGZnc0RlSzNGMlNvNUVKd0ZXR19LREZkekpqNkJXRXZFWXRfbU50RXNHSUI2bXNOM1lIZVU1ZGpHTExaWU0yY1VwbVRoT0QwSGlYWHA1ZjNRY1FFb21kSnpLZUxoZ21wRUY3OHdEY3RyaFZtR2ZMdkRaMVZ0MGVVNXJvNndCa1VNR1c0WHpGaW83cVVPSjhDUTRR?oc=5)
-
-2026-12-02 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [SciTechDaily](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTGZnc0RlSzNGMlNvNUVKd0ZXR19LREZkekpqNkJXRXZFWXRfbU50RXNHSUI2bXNOM1lIZVU1ZGpHTExaWU0yY1VwbVRoT0QwSGlYWHA1ZjNRY1FFb21kSnpLZUxoZ21wRUY3OHdEY3RyaFZtR2ZMdkRaMVZ0MGVVNXJvNndCa1VNR1c0WHpGaW83cVVPSjhDUTRR?oc=5)
 
 ---
 

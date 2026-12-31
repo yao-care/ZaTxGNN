@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Flucloxacillin. 10 predicted indications."
 permalink: /news/flucloxacillin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Flucloxacillin News
@@ -51,6 +51,16 @@ This page combines the AI-predicted indications for Flucloxacillin with the late
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [Adomonline.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWXp6aGZJZnFQd3FsS1BXNVh0cU1qS2VqZHpWQm9ldFBMcGxTaG1iWm8wQjNZel81eTQxRkxvR0RINjl4eDctYlNMM1hpZlFoY1hNSWZFc1lIMjB0bWl0U1BvRGZpdEhZYzA1VWhFU29DZEw5Rm5PTGFzeWFWZEpOTFhKQ3haNm0yLXJDcUxGX1lnelVYc0lzeXVLMldySlptZFJCYS04OGdrbHo0OUxWSTluTjcwNDg1NWRwZVVRMzI5Ykk?oc=5)
+
+---
+
+### [Gut Bacteria Linked to Recorded Eye Involvement in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjhYVmJ6cmlTVDQxeTJxd1o2Y2xnMXhZd3BadFdhWnFfQUV4d2F1MFpCZExBR19mR094M081a1dwWVRudUEtSkR3OS1XcVF4Q3lpWWtvZjF5WjNsOExRV3BqUXFWSmhSRTYwTUNURkpTMmktR0RVcFRzTjVVemJjd2tmNHNnOFpoWjVjaHNxNmRQUUhnNmJPUDhuc28?oc=5)
+
+2026-12-30 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjhYVmJ6cmlTVDQxeTJxd1o2Y2xnMXhZd3BadFdhWnFfQUV4d2F1MFpCZExBR19mR094M081a1dwWVRudUEtSkR3OS1XcVF4Q3lpWWtvZjF5WjNsOExRV3BqUXFWSmhSRTYwTUNURkpTMmktR0RVcFRzTjVVemJjd2tmNHNnOFpoWjVjaHNxNmRQUUhnNmJPUDhuc28?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Source: [U.S. News & World Report](https://news.google.com/rss/articles/CBMi4AFB
 <span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
 
 Source: [Oherald](https://news.google.com/rss/articles/CBMisAFBVV95cUxQaUgycU1QZjFvZ28xNVdaWjNOeDNoUjFsY2gyOGtjLUQwWm85T3V5SGIzbV9oSV9UYzdvSWVzeGlmclBxVko2X09UTmpaTllzdzZrckgtOUNpLTQ1TzR3aE9URkp2LWs1UFBhcWJpY3RzMURfX29xLVlNY29qbFJTZk53RkJjT1VhMkhNWU1GMm9HNlhDTlM2QnlDXzlsTXdlSHprc1pmYi1OeGtPakZ6WA?oc=5)
-
----
-
-### [From Seaside Lab to Leprosy Hospital: The Wild History of Penikese Island - FUN 107](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yQWp1cG5vZGRUVm5uODczOTBrcjN1bllTakE3OVQxWnUwZGVsVkFTMTFCSXBMOXpGUExiOXI5UllKQVpRS2FiX1o0YjJvUE4waVQ1anJzNWFXYU94WVMwWGY3YkVLckFv?oc=5)
-
-2026-12-17 <span class="news-indication-tag">leprosy</span>
-
-<span class="news-basis">Link: “leprosy” → predicted indication “leprosy” (L5)</span>
-
-Source: [FUN 107](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yQWp1cG5vZGRUVm5uODczOTBrcjN1bllTakE3OVQxWnUwZGVsVkFTMTFCSXBMOXpGUExiOXI5UllKQVpRS2FiX1o0YjJvUE4waVQ1anJzNWFXYU94WVMwWGY3YkVLckFv?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to L-Cysteine. 7 predicted indications."
 permalink: /news/l-cysteine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # L-Cysteine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about L-Cysteine?">
-<strong>L-Cysteine</strong> currently has <strong>35 news articles</strong>, with 7 predicted indications.
+<strong>L-Cysteine</strong> currently has <strong>38 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,37 @@ This page combines the AI-predicted indications for L-Cysteine with the latest h
 <p><a href="{{ '/drugs/l-cysteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (35)
+## Related News (38)
+
+### [Ocumension reports that acoltremon eye drops met the primary endpoint in a Phase III dry eye trial in China - 2 Minute Medicine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdWdmZGo0WVl4OGxHMExQSW51TTRlREpUSEttZVZhMmhEbnVQczN0eHd4dGZnYUtSd0d4SjdkRkFJTF81OWpJdlJtdERyMlJyU0ltbmU0QVhGVmJhVmFiLVByYnphanJqNXpNbDRYeUpCSEpKamhFOEhPOHRPa2JneXlPUXg5VEdETmg3amNUaGYwMnRsSC04ZldQZVRaTWRPRFBrN3B6RHhVUzdwb2tzamFsaG9neWFhT2tfdFZ4V3ZjR2lmWm15UmFER1B4RlNCSUNmN0lSOA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “Dry eye syndrome” (L4)</span>
+
+Source: [2 Minute Medicine](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdWdmZGo0WVl4OGxHMExQSW51TTRlREpUSEttZVZhMmhEbnVQczN0eHd4dGZnYUtSd0d4SjdkRkFJTF81OWpJdlJtdERyMlJyU0ltbmU0QVhGVmJhVmFiLVByYnphanJqNXpNbDRYeUpCSEpKamhFOEhPOHRPa2JneXlPUXg5VEdETmg3amNUaGYwMnRsSC04ZldQZVRaTWRPRFBrN3B6RHhVUzdwb2tzamFsaG9neWFhT2tfdFZ4V3ZjR2lmWm15UmFER1B4RlNCSUNmN0lSOA?oc=5)
+
+---
+
+### [Alcon's first-in-class TRPM8 agonist meets Phase III endpoint in China for dry eye disease](https://news.google.com/rss/articles/CBMikgFBVV95cUxQU2pHcE5ETnNoWlpxUVIwYTNWLTJ6b3ItalE3azQzUlZjdUJtU2dmQ25LZzZ6UTZHZUx4ekJWUTlVNGd2bUNuTEg0ak1GZXBwdDlwWjBOQnhiS2x6Um1PTU52dXc3cEFQbzJ4QjlueG9KZXQ5TUlfUUgzbTRHS1BwOE1kSzF0cHpkMFUyZmxEMl8zUQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “Dry eye syndrome” (L4)</span>
+
+Source: [AllSci](https://news.google.com/rss/articles/CBMikgFBVV95cUxQU2pHcE5ETnNoWlpxUVIwYTNWLTJ6b3ItalE3azQzUlZjdUJtU2dmQ25LZzZ6UTZHZUx4ekJWUTlVNGd2bUNuTEg0ak1GZXBwdDlwWjBOQnhiS2x6Um1PTU52dXc3cEFQbzJ4QjlueG9KZXQ5TUlfUUgzbTRHS1BwOE1kSzF0cHpkMFUyZmxEMl8zUQ?oc=5)
+
+---
+
+### [Not a Dry Eye in the House: Sjögren's syndrome - Bluffton Icon](https://news.google.com/rss/articles/CBMihwFBVV95cUxNWkJiNS16QnY3NHRtMFBXWWdQMko5b0FoZ2RfM3VoVU9paXRsUXVyaVJRUXdPb0l5V1JtTVJLNnBZa3FIX0ZWdEdQZjhwc3BpRHZqMlFXWGdFLWc4Y3JlNW1hNDRCelFCNUx2R2JFMGE4LXhOQ1VNdUtONWM1RzFHQzB3R1JOQUk?oc=5)
+
+2026-12-30 <span class="news-indication-tag">dry eye</span>
+
+<span class="news-basis">Link: “dry eye” → predicted indication “Dry eye syndrome” (L4)</span>
+
+Source: [Bluffton Icon](https://news.google.com/rss/articles/CBMihwFBVV95cUxNWkJiNS16QnY3NHRtMFBXWWdQMko5b0FoZ2RfM3VoVU9paXRsUXVyaVJRUXdPb0l5V1JtTVJLNnBZa3FIX0ZWdEdQZjhwc3BpRHZqMlFXWGdFLWc4Y3JlNW1hNDRCelFCNUx2R2JFMGE4LXhOQ1VNdUtONWM1RzFHQzB3R1JOQUk?oc=5)
+
+---
 
 ### ["I don’t think there was a dry eye": Tessa Peake-Jones on Granchester goodbyes - Prima UK](https://news.google.com/rss/articles/CBMieEFVX3lxTE95RW84ZEo5cDRqT0RpemJJUTFISHVzSWxSXzdyN19zdzkwZ3B5MzNGTE8tcjhob3o4V05ZTWxnUlNsRzN0VFBRb3ZyLVNyNVUtdXhiS1lMcXlnMVhEMkZaVnVONFkzemxsM0pKZmdaUU5wZEZ5QUtSVA?oc=5)
 
@@ -61,13 +91,13 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxNM
 
 ---
 
-### [Dry Eyes? This Simple 2-Minute Blinking Trick May Bring Soothing Relief - Woman's World](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkFZZXRZRll5REI2OVpiWVBGN0wwNW9mRW54R3RTS3NkYzJnMFRkWFRNR2NDQWFmaXBNcy1wUVRtN0pLZFNSMkp2SVAyellDUkRyWnZzcHIzV3lDWGJIRUkyQnk4S3c5NExEdTFSal8zUVNqb3ZSY1hJMVU1QmlpZGdXVXRYeDRyMndNYmkzQ0dFVUNRNkN5TTRKOA?oc=5)
+### [Dry Eyes? This Simple 2-Minute Blinking Trick May Bring Soothing Relief - Yahoo Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxOMl9mZlc4MC1JcGVWal9CTV83ZGUwQWtyazFlRjJuVV9DVDZWbU45UGVKS21BUXhYUlVGUGE3WGpNN2g4U0xmRmtuYmt3WXVTY3lFWWRrM0tNbHZNazl2NFNUcnVKb1lNUFQxbkJIVm0xUjRxaWRGdi1aWFl5MHVpa0Z4TlFZWUR4dnJDYXJqMEM3d3gybFVLRGprWkszbWNuVGZyNGgyc1NFbkdsRkpDTldn?oc=5)
 
 2026-12-29 <span class="news-indication-tag">dry eyes</span>
 
 <span class="news-basis">Link: “dry eyes” → predicted indication “Dry eye syndrome” (L4)</span>
 
-Source: [Woman's World](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkFZZXRZRll5REI2OVpiWVBGN0wwNW9mRW54R3RTS3NkYzJnMFRkWFRNR2NDQWFmaXBNcy1wUVRtN0pLZFNSMkp2SVAyellDUkRyWnZzcHIzV3lDWGJIRUkyQnk4S3c5NExEdTFSal8zUVNqb3ZSY1hJMVU1QmlpZGdXVXRYeDRyMndNYmkzQ0dFVUNRNkN5TTRKOA?oc=5) · [AOL.com](https://news.google.com/rss/articles/CBMid0FVX3lxTE5iQmpBOXppcjlpZ0FXVHFrMmFvYm5IQkdkbmFCSEtvUTAyTHBjQzRWNWsta29DcC1NMFNqdUtIZ2w5SlRZNUd3Vy05UHYyZW9wdGhHd0swLWE2QTZFdmdkTDJ1Y094aHhUaldiV05tbkozT3AtTUQw?oc=5) · [Yahoo Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxOMl9mZlc4MC1JcGVWal9CTV83ZGUwQWtyazFlRjJuVV9DVDZWbU45UGVKS21BUXhYUlVGUGE3WGpNN2g4U0xmRmtuYmt3WXVTY3lFWWRrM0tNbHZNazl2NFNUcnVKb1lNUFQxbkJIVm0xUjRxaWRGdi1aWFl5MHVpa0Z4TlFZWUR4dnJDYXJqMEM3d3gybFVLRGprWkszbWNuVGZyNGgyc1NFbkdsRkpDTldn?oc=5)
+Source: [Yahoo Health](https://news.google.com/rss/articles/CBMisgFBVV95cUxOMl9mZlc4MC1JcGVWal9CTV83ZGUwQWtyazFlRjJuVV9DVDZWbU45UGVKS21BUXhYUlVGUGE3WGpNN2g4U0xmRmtuYmt3WXVTY3lFWWRrM0tNbHZNazl2NFNUcnVKb1lNUFQxbkJIVm0xUjRxaWRGdi1aWFl5MHVpa0Z4TlFZWUR4dnJDYXJqMEM3d3gybFVLRGprWkszbWNuVGZyNGgyc1NFbkdsRkpDTldn?oc=5) · [Woman's World](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkFZZXRZRll5REI2OVpiWVBGN0wwNW9mRW54R3RTS3NkYzJnMFRkWFRNR2NDQWFmaXBNcy1wUVRtN0pLZFNSMkp2SVAyellDUkRyWnZzcHIzV3lDWGJIRUkyQnk4S3c5NExEdTFSal8zUVNqb3ZSY1hJMVU1QmlpZGdXVXRYeDRyMndNYmkzQ0dFVUNRNkN5TTRKOA?oc=5)
 
 ---
 

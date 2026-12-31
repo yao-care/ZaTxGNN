@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amiodarone. 9 predicted indications."
 permalink: /news/amiodarone/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 ---
 
 # Amiodarone News
@@ -30,7 +30,7 @@ This page combines the AI-predicted indications for Amiodarone with the latest h
 <li>catecholaminergic polymorphic ventricular tachycardia</li>
 <li>incessant infant ventricular tachycardia</li>
 <li class="indication-matched">obsolete bundle branch block<span class="indication-tag">📰 bundle branch block</span></li>
-<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 inflammatory arthritis</span></li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid</span></li>
 <li>brachydactyly-syndactyly syndrome</li>
 <li>heparin cofactor 2 deficiency</li>
 <li>trichotillomania</li>
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Amiodarone with the latest h
 </div>
 
 ## Related News (50)
+
+### [Gut Bacteria Linked to Recorded Eye Involvement in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjhYVmJ6cmlTVDQxeTJxd1o2Y2xnMXhZd3BadFdhWnFfQUV4d2F1MFpCZExBR19mR094M081a1dwWVRudUEtSkR3OS1XcVF4Q3lpWWtvZjF5WjNsOExRV3BqUXFWSmhSRTYwTUNURkpTMmktR0RVcFRzTjVVemJjd2tmNHNnOFpoWjVjaHNxNmRQUUhnNmJPUDhuc28?oc=5)
+
+2026-12-30 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjhYVmJ6cmlTVDQxeTJxd1o2Y2xnMXhZd3BadFdhWnFfQUV4d2F1MFpCZExBR19mR094M081a1dwWVRudUEtSkR3OS1XcVF4Q3lpWWtvZjF5WjNsOExRV3BqUXFWSmhSRTYwTUNURkpTMmktR0RVcFRzTjVVemJjd2tmNHNnOFpoWjVjaHNxNmRQUUhnNmJPUDhuc28?oc=5)
+
+---
 
 ### [A favorite dish during Tet (Lunar New Year) can easily trigger gout attacks in people with the condition.](https://news.google.com/rss/articles/CBMijwFBVV95cUxPaG9jbktUR0RxZHFpdGU1cGlZaVdEZTVJZjdRR1JjSGdfTXBnWUsxeUVrNkcxOGNwczFLY2lxeW5Nc0JEb2FGWk80NDNQaFdPV195VHl2ay1YOEJ2bk9jUVdkNXFoWVAzMXpkQnJQRXBXdTBYWGNEZk5jSWlDVjB5U09wQjVzS21DbnJlaTRJMA?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Investing.com Canada](https://news.google.com/rss/articles/CBMixgFBVV95
 <span class="news-basis">Link: “rheumatoid” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Gilmore Health News](https://news.google.com/rss/articles/CBMitAJBVV95cUxNbkJVNGQ5eW5TdWdhZDhpeHNhaF9LZmI0WEN6aU9vdkotQTZzbm52YzF0eGV0RFZLZ0xIdXhraVhsNjVlQlFhcXNPY1lhbThJVHl5b3UxenhQMjIxUXQ1Wl8yTU43dWZub0FoZV96LWlHUnF2ZnBvQ1dRb3p0TzJxMVFsbm0tZ2dvSWx3V29Pc0hGS2RueTEtMk15LVBES2VIV2RPQVE4SDFCVkduVWxvb2tnejFoM1YtYlhuNmRFQXJ5ZGd4V2ZOeWRScHNYMjdtaTF4enNJUmdBaGo1LVY0a3dZbEt1dDlOV2lILUVmU1FjcXZfZGUxVGNsSE1haVhzay04UWFNY0t3UEZCZHNhRFJRTXlvdzlSaElfYmtlNEFlWWF0NUotVUVnVUJoMm9rT182OA?oc=5)
-
----
-
-### [German knee registry finds modestly higher septic revision risk in inflammatory arthritis](https://news.google.com/rss/articles/CBMitAFBVV95cUxOR0JTX0FiRWNyTm9tWkRkVU9UczdLck1TMHFCWlY3eFBpdlFkYU1wdGxXa2hIOTlRYl9CRHJHNGdBeERGZm1UNS11ejRrT3hBdmNzcVlvWUNUM29PN2FnVUlCSVZpcXl0MG1OYWpWUDd0TDdScUxyMlc1cnBURUtzQXdFaEt5NFhoWmtoNkd0eVRRZGNYZ2g4aUNBTHI1QkZhV3lfYl9WVEJseTk1Rnc2WEdtc0w?oc=5)
-
-2026-12-06 <span class="news-indication-tag">inflammatory arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “inflammatory arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMitAFBVV95cUxOR0JTX0FiRWNyTm9tWkRkVU9UczdLck1TMHFCWlY3eFBpdlFkYU1wdGxXa2hIOTlRYl9CRHJHNGdBeERGZm1UNS11ejRrT3hBdmNzcVlvWUNUM29PN2FnVUlCSVZpcXl0MG1OYWpWUDd0TDdScUxyMlc1cnBURUtzQXdFaEt5NFhoWmtoNkd0eVRRZGNYZ2g4aUNBTHI1QkZhV3lfYl9WVEJseTk1Rnc2WEdtc0w?oc=5)
 
 ---
 

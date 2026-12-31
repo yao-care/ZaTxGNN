@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Warfarin. 7 predicted indications."
 permalink: /news/warfarin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Warfarin News
@@ -40,6 +40,16 @@ This page combines the AI-predicted indications for Warfarin with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Gut Bacteria Linked to Recorded Eye Involvement in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjhYVmJ6cmlTVDQxeTJxd1o2Y2xnMXhZd3BadFdhWnFfQUV4d2F1MFpCZExBR19mR094M081a1dwWVRudUEtSkR3OS1XcVF4Q3lpWWtvZjF5WjNsOExRV3BqUXFWSmhSRTYwTUNURkpTMmktR0RVcFRzTjVVemJjd2tmNHNnOFpoWjVjaHNxNmRQUUhnNmJPUDhuc28?oc=5)
+
+2026-12-30 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjhYVmJ6cmlTVDQxeTJxd1o2Y2xnMXhZd3BadFdhWnFfQUV4d2F1MFpCZExBR19mR094M081a1dwWVRudUEtSkR3OS1XcVF4Q3lpWWtvZjF5WjNsOExRV3BqUXFWSmhSRTYwTUNURkpTMmktR0RVcFRzTjVVemJjd2tmNHNnOFpoWjVjaHNxNmRQUUhnNmJPUDhuc28?oc=5)
+
+---
 
 ### [Jalen Hurts Out For Season Due To Blood Clots In Lungs | HQ NFL](https://news.google.com/rss/articles/CBMiuwZBVV95cUxPMi1ZMW9raW41Ml83elBHT05LTVpjTjBSLXZsRDVtMDVUdk1NaUNTbm1INk5vR3VrOWtrZlF5akpBTlVYeHh3NC1Ub2thRmV5dUcyNG11bzRZNjZBX0M5VlpVUXhpOUJzWUEtVF8yUjU3ZFRaQmNYOW9nSHFTZFNvOWYzZHRBeVNkN1lucGVpcHpuN3JsTURwdzJDM2s0d1RUd002QUNIZmdlQWFIWlMxT202d3REY05nakJndkl6N0xJSEtiZFBaVzkxYzMxby1pQlhUeEYxUFBlTXVrN25BNUhfR1FIeEFkc3RDSTlXU2pwUFNnenhqdVZjX0hITzV6RWlyc0VydjdMbDdIbEJWT0N4LVFOS3BMa2lCXzdBSmFQYU5MTmg0QmQ3WlNRaFh2T0ozdU1CUmxRbmtFWnlWS2V4dlo1MS1pVEpPaXk2dnVfMzBwX1FJbkFISkpXZF9wRlVDMUUwX2dCbUR1Z2NiUmR6R1lHQklrVjkyZjBHWXBJcGdnbk5BdjI0aUhqeDY4TDRySWJPY1dTZTFJTkxSVFgxWHB0TjcxcmdfRlRCaXd1OGotOW8xaktYTURCdEpUcXdpZjlXZVNjYWNPMmI1ZVB5ZWtmWjNfamlaYmYycF8wQUxFSkxsSEMzN2o3eEZYZy1jcWI2OENzaGpDQVliYnE3RDRHUklmRUtUZm9QXzhqWGozVXBmZkpnZlhObE13X1hTXzFiSzYwelg5Rm9wdW5xcVFOOUx6VzQxOW1hNkk5SUNzdDlZVEZUVjE2TG9Ea3pRM2c2ZlVqUUdBWGxoQXpyWm5tVWJ4aDJWNjJpcHVMcVhZT0xSNVRoTS1kMzU1Ny12NkhwR0xpWHpCMzBScUotdjNOTS12RHYwN0dseFhIcGxJY0pBTS1Da0pjVzJxQVdqRXY2R2FMVW1TQzlOVXozdF92NUlOdE94UWdjZXo1TWFELWZOcVk4cExabmJveFZ3Vm40V21fNGtSTG9WVkl3S0txYXg3UU9iRklkYmcyQlpNV0FIRzZVXy02XzN4RXJjb2s5Y0ZfX291ZjdfUktPTU9xTjljLXVhcTY4UVFIaHFySXk1TmNaVQ?oc=5)
 
@@ -528,16 +538,6 @@ Source: [Diabetes.co.uk](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbG
 <span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Black Hills Pioneer](https://news.google.com/rss/articles/CBMiogJBVV95cUxQQ2xNdVQ0MWoxVl9Ma3BOWUtkajVxTHpleTFVZGt4Y1pMNDdneWVuUkpTc3VMbzR6S0lwZVplOFhIUGFQWTN6M0M0OHFLbG5BLVpzNXJ5cHFqbUMybVZLY2FSU1VISF9DV292S0JjbjVmSWZlOG5Cc0lkVHBPdm9uTm5UaWk1OUw2djI3bGp6WnZlZFNIenFYSzJ4WUlwRHpJeEt4OU9zam5TbkEwbGxTZUtLMnFXUGNDVHg2RUlpV3hVbzhUU3EzU2FYVW8wU2RnV1RhWjltX01Ea3NoY0c1NjEyakdOM0h6V2FHQ0Y3V3NvdXdKMkk5bDRaYkhFU29hQmNMdFJteHR0U2JhR1lFdDFoZVUtTFhwTXJDQXdSLThIdw?oc=5)
-
----
-
-### [Rheumatoid Arthritis Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdERpT0pCZl9LY1Ztc2VPUmlnM0Q0SEJ6WGc0S2FVNmN1OUhmRFRUUEdmZkxtQ0VBX3g0czRVZEhqYjJyYmVWNENucG9QT1o4TGxaWlY2VWZaMW1GUHl6QjJTaFpFWFR3Yml6U2JZZVlrRGcxQ0MxVWVwUkc2eXFzYmtickdyVjZ1UUtSZEtBMXJZcW1W?oc=5)
-
-2026-12-09 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdERpT0pCZl9LY1Ztc2VPUmlnM0Q0SEJ6WGc0S2FVNmN1OUhmRFRUUEdmZkxtQ0VBX3g0czRVZEhqYjJyYmVWNENucG9QT1o4TGxaWlY2VWZaMW1GUHl6QjJTaFpFWFR3Yml6U2JZZVlrRGcxQ0MxVWVwUkc2eXFzYmtickdyVjZ1UUtSZEtBMXJZcW1W?oc=5)
 
 ---
 

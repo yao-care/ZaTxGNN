@@ -3,9 +3,9 @@ layout: default
 title: "respiratory infection (pneumonia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about respiratory infection (pneumonia). 28 articles, 2 related drugs."
+description: "Health news about respiratory infection (pneumonia). 27 articles, 2 related drugs."
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # respiratory infection (pneumonia) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about respiratory infection (pneumonia)?">
-<strong>respiratory infection (pneumonia)</strong> currently has <strong>28 news articles</strong> and 2 related drugs.
+<strong>respiratory infection (pneumonia)</strong> currently has <strong>27 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “respiratory infection�
 </ul>
 </div>
 
-## Related News (28)
+## Related News (27)
 
 ### [Pneumonia: symptoms, causes, treatment and when to get emergency help - Head Topics](https://news.google.com/rss/articles/CBMilgFBVV95cUxQM2tSbnZWVmNJWGFfemYyTi04LXFqS0VZZ3pYM0pBRUo4WmZXQy04QnJtTm5XaVJQWW1IY2J1N2t0VVhma2dzdUMxb0hDZDlnMXROUjVXamlXcWdPNEJCb2docTRnODBUOVdOWGZaVnlqMnVzQ3d2a2NDR05QaGFpT0l6WGJIZi16Y2wwS25oV05GQWJUREE?oc=5)
 
@@ -245,14 +245,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMinAJBVV95cUxNU0NidW1tWF
 2026-12-02
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
-
----
-
-### [Pneumonia Risks Rise With Age: Choosing the Right Vaccine](https://news.google.com/rss/articles/CBMijAFBVV95cUxPR24ybkJjN19ucklsR19QZ3Z3VERLbTMzdU5vR25jdGFQVkJrMVdXVUpzekhwdkFld180N2FETVRQRUZZUkQ2dVZqY0xCZHp5c1oycExicWpGMW5PUE5aUmpUMV93Z1Y4YjZNT2c3Y2wwZW9JMkhLRkxobFFWMFQ1ckUtZGJoUVU5dk1Mbw?oc=5)
-
-2026-12-01
-
-Source: [조선일보](https://news.google.com/rss/articles/CBMijAFBVV95cUxPR24ybkJjN19ucklsR19QZ3Z3VERLbTMzdU5vR25jdGFQVkJrMVdXVUpzekhwdkFld180N2FETVRQRUZZUkQ2dVZqY0xCZHp5c1oycExicWpGMW5PUE5aUmpUMV93Z1Y4YjZNT2c3Y2wwZW9JMkhLRkxobFFWMFQ1ckUtZGJoUVU5dk1Mbw?oc=5)
 
 ---
 

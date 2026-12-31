@@ -35,7 +35,7 @@ This page combines the AI-predicted indications for Nitrofurantoin with the late
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
 <li class="indication-matched">sclerosing cholangitis<span class="indication-tag">📰 sclerosing cholangitis</span></li>
 <li>methemoglobinemia, alpha type</li>
-<li class="indication-matched">gout<span class="indication-tag">📰 gouty arthritis</span></li>
+<li class="indication-matched">gout<span class="indication-tag">📰 hyperuricemia</span></li>
 <li class="indication-matched">methemoglobinemia<span class="indication-tag">📰 methemoglobinemia</span></li>
 </ul></li>
 </ul>
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Nitrofurantoin with the late
 </div>
 
 ## Related News (50)
+
+### [Gut Bacteria Linked to Recorded Eye Involvement in Rheumatoid Arthritis](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjhYVmJ6cmlTVDQxeTJxd1o2Y2xnMXhZd3BadFdhWnFfQUV4d2F1MFpCZExBR19mR094M081a1dwWVRudUEtSkR3OS1XcVF4Q3lpWWtvZjF5WjNsOExRV3BqUXFWSmhSRTYwTUNURkpTMmktR0RVcFRzTjVVemJjd2tmNHNnOFpoWjVjaHNxNmRQUUhnNmJPUDhuc28?oc=5)
+
+2026-12-30 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
+
+<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjhYVmJ6cmlTVDQxeTJxd1o2Y2xnMXhZd3BadFdhWnFfQUV4d2F1MFpCZExBR19mR094M081a1dwWVRudUEtSkR3OS1XcVF4Q3lpWWtvZjF5WjNsOExRV3BqUXFWSmhSRTYwTUNURkpTMmktR0RVcFRzTjVVemJjd2tmNHNnOFpoWjVjaHNxNmRQUUhnNmJPUDhuc28?oc=5)
+
+---
 
 ### [Surviving 95.5% Methemoglobinemia: A Case Report of Severe Sodium Nitrite Poisoning](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObENpSDZkb0pMR3Jra2s4dlBnWGxQa0REWGMwWDJqMFV1bHh5eWFjM0psRUoxT2dnQk1mWjl4X2hsekp6RnFwMWtweksweE94cGZYdWN5NU10XzU5eVgtVm9ONXBUajE0X3RKNjZLSkJyLVgzMjNCZzdnMENKVF91czBaUThkNElGWHZMM19NMkpBcWRMTHM2YkgtZjdrNEp4S193M2hTX01KUTZtN3Bqd296blk3QWJSbW1R?oc=5)
 
@@ -531,16 +541,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTU5jZWth
 <span class="news-basis">Link: “inflammatory arthritis” → predicted indication “rheumatoid arthritis” (L4)</span>
 
 Source: [EMJ](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVFtV3VBOG9wMWp2NF9RdDRXS0VxWFowckV1TkRBeXZ6ZXJiVG5BcUxCbXFqMUNFeHpQbVIyb2kwSzZNWUlrUFBCZlR1X1RVNmd2UU9YZ2dwWkNxdzhkVzlwazR6Y3pxUlYzbFRZaE1HcWk3ZXQ5dTlobkJfWm1jMjlTcGVTUWFTRzhRdXktY0hWVXYxV0tCd3lHaV8xQ3VyQkRvNkJIbU5KOUtiRXo0TW9YS0YzM05J?oc=5)
-
----
-
-### [Apichope's Unit Receives Trial Approval On Tablets For Treating Acute Gouty Arthritis](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPM3RZTU1tUUFWOXRhekpFOUxoekJIVEs4dUQzSUl2bG1FTVZTUFlqZDduTkZmSW5McDBYTUVyZXBFREhOTndFQmhVRENlZ2FZMGRNSTVPbl9tZ0Z3eWZYYmtnbFItVkhBRllwS2pzNTFsS3RzcURmOEp2ZzBjUk40RmN2OER1dkhLOGV0UDZ5Mmp1WjhQNk1kVTVvNlJYMnlNNDA3eE40X3BXTkQ0RjBwc2VuNlpDSHZaejlJb045b2I5ajVRMFh6UDhGWDRDZHRFRHQ1RHRsSTl6Tnc1TmVaZWlnNUp5N1JXREtn?oc=5)
-
-2026-12-15 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">gouty arthritis</span>
-
-<span class="news-basis">Link: “gouty arthritis” → predicted indication “gout” (L5)</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPM3RZTU1tUUFWOXRhekpFOUxoekJIVEs4dUQzSUl2bG1FTVZTUFlqZDduTkZmSW5McDBYTUVyZXBFREhOTndFQmhVRENlZ2FZMGRNSTVPbl9tZ0Z3eWZYYmtnbFItVkhBRllwS2pzNTFsS3RzcURmOEp2ZzBjUk40RmN2OER1dkhLOGV0UDZ5Mmp1WjhQNk1kVTVvNlJYMnlNNDA3eE40X3BXTkQ0RjBwc2VuNlpDSHZaejlJb045b2I5ajVRMFh6UDhGWDRDZHRFRHQ1RHRsSTl6Tnc1TmVaZWlnNUp5N1JXREtn?oc=5)
 
 ---
 

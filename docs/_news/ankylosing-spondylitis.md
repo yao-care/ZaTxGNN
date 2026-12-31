@@ -3,9 +3,9 @@ layout: default
 title: "axial spondyloarthritis (ankylosing spondylitis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about axial spondyloarthritis (ankylosing spondylitis). 15 articles, 1 related drugs."
+description: "Health news about axial spondyloarthritis (ankylosing spondylitis). 14 articles, 1 related drugs."
 permalink: /news/ankylosing-spondylitis/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # axial spondyloarthritis (ankylosing spondylitis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about axial spondyloarthritis (ankylosing spondylitis)?">
-<strong>axial spondyloarthritis (ankylosing spondylitis)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
+<strong>axial spondyloarthritis (ankylosing spondylitis)</strong> currently has <strong>14 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “axial spondyloarthriti
 </ul>
 </div>
 
-## Related News (15)
+## Related News (14)
 
 ### [Ankylosing Spondylitis Erectile Dysfunction: Causes and Management - View rgnIoaD5p](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUEUzbEp2VUh6ZGFCZHlobjZsVS1yM3gyRTFuVHNWSm5mRlppQWZIaVRNU1k3ZENNemlQS1pXZmQtQ05iSUFUbWc3QVFLZ0xEbXBLdlRWMXFMY0pVMkMtR2VPb3p1QVZubm4zQTIzeWtZMDJfU2FZak9Sa3VuWTJaYkxndnNZX1ZVaUhEc0dKZWhlV2MtZXRn?oc=5)
 
@@ -141,14 +141,6 @@ Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMickFVX
 2026-12-02
 
 Source: [Korea Biomedical Review](https://news.google.com/rss/articles/CBMibkFVX3lxTE16cGN4ZFdxOTFiUVFud19EckNhampWZl9BMWJCV211UENXeFNqVVdsVkl4MkFSNnNJZ1EwcGplaUN3OUhtdE9rSXlKMXRWSHVSVVJIal83VERYLXhBM2NYcWZYVVh0cGVXdDVtTWh30gFyQVVfeXFMTkpKeFM0dW5OZHh1NmFEWkpqend0TjhjM2JfLUVqeDRnTWJKOTFfYjVMcVl3WVNzY3BIVVN6blNwNEl6Qy05eVJHV1JGTmg2YWNUcmRZUHJpdDZfMUg3TS1VRktnb3hINS1fQlByTTFKekx3?oc=5)
-
----
-
-### [Ankylosing Spondylitis Market: How Regulatory Developments Are Shaping Future Market Trends](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdHlTM0pEa1N6YjE1U1UtNjZuSWliTnh6VE9USmJlX3NkeHhpWk1MTWhwUlVwenljZVBjejJqdGVWTHQ3ZEpXSEtYbGlFaVVxclhVVVdGSW4ycWZNRW9lcE1JVHJWQW11OTNUbl9kcFdlOVBxeUFmNVlkVE9DdGtKc2tmdHUzOVdaVG9qRjYtd3ZZZHNaejdCVw?oc=5)
-
-2026-12-01
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdHlTM0pEa1N6YjE1U1UtNjZuSWliTnh6VE9USmJlX3NkeHhpWk1MTWhwUlVwenljZVBjejJqdGVWTHQ3ZEpXSEtYbGlFaVVxclhVVVdGSW4ycWZNRW9lcE1JVHJWQW11OTNUbl9kcFdlOVBxeUFmNVlkVE9DdGtKc2tmdHUzOVdaVG9qRjYtd3ZZZHNaejdCVw?oc=5)
 
 ---
 

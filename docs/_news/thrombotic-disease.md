@@ -3,7 +3,7 @@ layout: default
 title: "blood clots (thrombotic disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood clots (thrombotic disease). 27 articles, 4 related drugs."
+description: "Health news about blood clots (thrombotic disease). 25 articles, 4 related drugs."
 permalink: /news/thrombotic-disease/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about blood clots (thrombotic disease)?">
-<strong>blood clots (thrombotic disease)</strong> currently has <strong>27 news articles</strong> and 4 related drugs.
+<strong>blood clots (thrombotic disease)</strong> currently has <strong>25 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page brings together the latest health news about “blood clots” and lis
 </ul>
 </div>
 
-## Related News (27)
+## Related News (25)
 
 ### [Jalen Hurts Out For Season Due To Blood Clots In Lungs | HQ NFL](https://news.google.com/rss/articles/CBMiuwZBVV95cUxPMi1ZMW9raW41Ml83elBHT05LTVpjTjBSLXZsRDVtMDVUdk1NaUNTbm1INk5vR3VrOWtrZlF5akpBTlVYeHh3NC1Ub2thRmV5dUcyNG11bzRZNjZBX0M5VlpVUXhpOUJzWUEtVF8yUjU3ZFRaQmNYOW9nSHFTZFNvOWYzZHRBeVNkN1lucGVpcHpuN3JsTURwdzJDM2s0d1RUd002QUNIZmdlQWFIWlMxT202d3REY05nakJndkl6N0xJSEtiZFBaVzkxYzMxby1pQlhUeEYxUFBlTXVrN25BNUhfR1FIeEFkc3RDSTlXU2pwUFNnenhqdVZjX0hITzV6RWlyc0VydjdMbDdIbEJWT0N4LVFOS3BMa2lCXzdBSmFQYU5MTmg0QmQ3WlNRaFh2T0ozdU1CUmxRbmtFWnlWS2V4dlo1MS1pVEpPaXk2dnVfMzBwX1FJbkFISkpXZF9wRlVDMUUwX2dCbUR1Z2NiUmR6R1lHQklrVjkyZjBHWXBJcGdnbk5BdjI0aUhqeDY4TDRySWJPY1dTZTFJTkxSVFgxWHB0TjcxcmdfRlRCaXd1OGotOW8xaktYTURCdEpUcXdpZjlXZVNjYWNPMmI1ZVB5ZWtmWjNfamlaYmYycF8wQUxFSkxsSEMzN2o3eEZYZy1jcWI2OENzaGpDQVliYnE3RDRHUklmRUtUZm9QXzhqWGozVXBmZkpnZlhObE13X1hTXzFiSzYwelg5Rm9wdW5xcVFOOUx6VzQxOW1hNkk5SUNzdDlZVEZUVjE2TG9Ea3pRM2c2ZlVqUUdBWGxoQXpyWm5tVWJ4aDJWNjJpcHVMcVhZT0xSNVRoTS1kMzU1Ny12NkhwR0xpWHpCMzBScUotdjNOTS12RHYwN0dseFhIcGxJY0pBTS1Da0pjVzJxQVdqRXY2R2FMVW1TQzlOVXozdF92NUlOdE94UWdjZXo1TWFELWZOcVk4cExabmJveFZ3Vm40V21fNGtSTG9WVkl3S0txYXg3UU9iRklkYmcyQlpNV0FIRzZVXy02XzN4RXJjb2s5Y0ZfX291ZjdfUktPTU9xTjljLXVhcTY4UVFIaHFySXk1TmNaVQ?oc=5)
 
@@ -239,22 +239,6 @@ Source: [Men's Journal](https://news.google.com/rss/articles/CBMiekFVX3lxTE5kdlp
 2026-12-01
 
 Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT2VocjgzcDR6YzdxUV9fY0oyazBfQ2pZd2RySWNnZmhiTU11eWNrbTB1NWZYdjRUUUNJbDZ4Z0cxX3RNbnVqX3JnOHdHOVZRbVRMSUR2TkJTekVYa0NGd3BQX0J4c0MzbTlJT1otSWlINnNsT3NDV2lMRV9ZTXNjcW5mSGgxTXZMSXExUzM3N2x6ZlRFbzZBNktjaGNSWmhNWTJ1c3ZmVW9IREMyNTljSGVtaUZ4V095dVhxckw4azVuWnB4MGczZA?oc=5)
-
----
-
-### ['Blood clots developed after Moderna shot…': Witness makes explosive COVID vaccine injury claim - The Economic Times](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNGFmNDFhRlNONWprN2g1SGJSQkd5X0VCR0tBOXd2U0lLLWJic2tuMWZQeUFOazZTRThPSUlqaHRQS1RXOGNNelozYUQ4cGJUR04tVC1FTVMyZC1VdUVHaU5ibldBMzJYVWpPN0FOckZNNTVkSk9LWEF0T21kOVVmc2tQY2JaakJ2SVRFa3Q3eHJwd2ZfR2N3MTFfUjhLaC05bVFuSnNfYzBRSlgxenZzb2tnd1Rud3hiUzFlSUVLdVFndUg2OUlaeld5OTBwZGtidjdvdGtGVXpRdHd3aHEyYzZhUUtiU1I5M3BOMUNfWFBaRFUxZ3JN?oc=5)
-
-2026-12-01
-
-Source: [The Economic Times](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNGFmNDFhRlNONWprN2g1SGJSQkd5X0VCR0tBOXd2U0lLLWJic2tuMWZQeUFOazZTRThPSUlqaHRQS1RXOGNNelozYUQ4cGJUR04tVC1FTVMyZC1VdUVHaU5ibldBMzJYVWpPN0FOckZNNTVkSk9LWEF0T21kOVVmc2tQY2JaakJ2SVRFa3Q3eHJwd2ZfR2N3MTFfUjhLaC05bVFuSnNfYzBRSlgxenZzb2tnd1Rud3hiUzFlSUVLdVFndUg2OUlaeld5OTBwZGtidjdvdGtGVXpRdHd3aHEyYzZhUUtiU1I5M3BOMUNfWFBaRFUxZ3JN?oc=5) · [The Economic Times](https://news.google.com/rss/articles/CBMijwJBVV95cUxPX0ZjUGl2TThMczlMMmJsN3JXQlFjX19ZOUhEalJUMDg2TlduVXI4UXpKUVlqQlFhNjByMlA1OGM5aDFUNmxYdFVGMlNxUkpmWUlENnpsYmlhaGNXVDVwQ2tnQVFaQmlpVThoek9rck1ZeC03SjN5RVp5bTJyeDUyNGdqQWVVaUFXMHJrUTdMbzctOVlpN0d2eFZoTjZ4NzVzTkhoQzlDSzZTUXdKcXpfZEVtUmpZNHd1dUwxYzNyZ0pIbzZUTGVBUTVocmMyc3BpOWRvb1pMd0g2WkU4WXRBdGkyeWk2bzI2UGlGc0pkMUpab1pHR1BtOTlHMWZiRmZ4UE1Eb1l3d3VXbVczZG1B0gGIAkFVX3lxTE5ydlBVZ0R4VVItQkNXWDZLVXJ4Z3NObHNwTnpDM3hCMlJIaGc4ZU9zY2xBVEE1M0ZDeUhRbUlUSUkzNC0wRjBVcGtkS3ZNRG1QZ3hLQ1dlMzVCVVhIaFgyVUJVcGY3VS1IdEppVE1XRmN2NjZIYmMtS3RUMFlFU3NxMEtNS0JLWVpxVXpHRzBpY2tOeE9ZNVRRMEphWEVRUkRTZnZ3NmM2UF96N1hlMjRnN3pnMkJDM1YwSlAxdzl2b1VQZ1JLMTJYRUlFak9pT3ZWVkh3c1pFZ25WekxhcXljdXZndjRFNzNzZGxFMXRjMWdORllaXzVHQ0hud3VNOFplN09nVk9jVQ?oc=5)
-
----
-
-### [Jalen Hurts diagnosed with blood clots in both lungs; Eagles expect full recovery](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KeXR2ejR1T1lXNmd5X3Y3SEFUeVFrOWNzRzJXRGl6MlRsV3JsUDQtZlZ2NmFSckpWRnhjdElCc0pCbnJoTTFIMUNudlhiM3c?oc=5)
-
-2026-12-01
-
-Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KeXR2ejR1T1lXNmd5X3Y3SEFUeVFrOWNzRzJXRGl6MlRsV3JsUDQtZlZ2NmFSckpWRnhjdElCc0pCbnJoTTFIMUNudlhiM3c?oc=5)
 
 ---
 

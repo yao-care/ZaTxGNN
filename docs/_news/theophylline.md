@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>41 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>39 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (41)
+## Related News (39)
 
 ### [Toddler with suspected croup and mild breathing issues, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPbHEzbVNlaWhfMGFDbWtIcDZZOUxpVFdyeUZ5QzhLbkpHa1ZURy15SGZrWWlGMHRZeFdyeE1jTzkzaE9tT2xFdUxJRXpXdXRmWGV1eUdkUGtHT3ZIQzJabll5cEFPWGdyWTJsdDdWWUZXcUpwWFI3aFpFZmZmYU5HWkZkVjdvUUEwZGVLU3RVRFJHUVN1QkhibU5sa2x5V2JyVDB0cHAtSjAyZ3lOM1hpbTE0OVljYlczM2pqM20zS0pJSWkyX3Y2bFZB?oc=5)
 
@@ -427,26 +427,6 @@ Source: [Men's Journal](https://news.google.com/rss/articles/CBMiekFVX3lxTE5kdlp
 <span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
 
 Source: [UA.NEWS](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT2VocjgzcDR6YzdxUV9fY0oyazBfQ2pZd2RySWNnZmhiTU11eWNrbTB1NWZYdjRUUUNJbDZ4Z0cxX3RNbnVqX3JnOHdHOVZRbVRMSUR2TkJTekVYa0NGd3BQX0J4c0MzbTlJT1otSWlINnNsT3NDV2lMRV9ZTXNjcW5mSGgxTXZMSXExUzM3N2x6ZlRFbzZBNktjaGNSWmhNWTJ1c3ZmVW9IREMyNTljSGVtaUZ4V095dVhxckw4azVuWnB4MGczZA?oc=5)
-
----
-
-### ['Blood clots developed after Moderna shot…': Witness makes explosive COVID vaccine injury claim - The Economic Times](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNGFmNDFhRlNONWprN2g1SGJSQkd5X0VCR0tBOXd2U0lLLWJic2tuMWZQeUFOazZTRThPSUlqaHRQS1RXOGNNelozYUQ4cGJUR04tVC1FTVMyZC1VdUVHaU5ibldBMzJYVWpPN0FOckZNNTVkSk9LWEF0T21kOVVmc2tQY2JaakJ2SVRFa3Q3eHJwd2ZfR2N3MTFfUjhLaC05bVFuSnNfYzBRSlgxenZzb2tnd1Rud3hiUzFlSUVLdVFndUg2OUlaeld5OTBwZGtidjdvdGtGVXpRdHd3aHEyYzZhUUtiU1I5M3BOMUNfWFBaRFUxZ3JN?oc=5)
-
-2026-12-01 <span class="news-indication-tag">blood clots</span>
-
-<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
-
-Source: [The Economic Times](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNGFmNDFhRlNONWprN2g1SGJSQkd5X0VCR0tBOXd2U0lLLWJic2tuMWZQeUFOazZTRThPSUlqaHRQS1RXOGNNelozYUQ4cGJUR04tVC1FTVMyZC1VdUVHaU5ibldBMzJYVWpPN0FOckZNNTVkSk9LWEF0T21kOVVmc2tQY2JaakJ2SVRFa3Q3eHJwd2ZfR2N3MTFfUjhLaC05bVFuSnNfYzBRSlgxenZzb2tnd1Rud3hiUzFlSUVLdVFndUg2OUlaeld5OTBwZGtidjdvdGtGVXpRdHd3aHEyYzZhUUtiU1I5M3BOMUNfWFBaRFUxZ3JN?oc=5) · [The Economic Times](https://news.google.com/rss/articles/CBMijwJBVV95cUxPX0ZjUGl2TThMczlMMmJsN3JXQlFjX19ZOUhEalJUMDg2TlduVXI4UXpKUVlqQlFhNjByMlA1OGM5aDFUNmxYdFVGMlNxUkpmWUlENnpsYmlhaGNXVDVwQ2tnQVFaQmlpVThoek9rck1ZeC03SjN5RVp5bTJyeDUyNGdqQWVVaUFXMHJrUTdMbzctOVlpN0d2eFZoTjZ4NzVzTkhoQzlDSzZTUXdKcXpfZEVtUmpZNHd1dUwxYzNyZ0pIbzZUTGVBUTVocmMyc3BpOWRvb1pMd0g2WkU4WXRBdGkyeWk2bzI2UGlGc0pkMUpab1pHR1BtOTlHMWZiRmZ4UE1Eb1l3d3VXbVczZG1B0gGIAkFVX3lxTE5ydlBVZ0R4VVItQkNXWDZLVXJ4Z3NObHNwTnpDM3hCMlJIaGc4ZU9zY2xBVEE1M0ZDeUhRbUlUSUkzNC0wRjBVcGtkS3ZNRG1QZ3hLQ1dlMzVCVVhIaFgyVUJVcGY3VS1IdEppVE1XRmN2NjZIYmMtS3RUMFlFU3NxMEtNS0JLWVpxVXpHRzBpY2tOeE9ZNVRRMEphWEVRUkRTZnZ3NmM2UF96N1hlMjRnN3pnMkJDM1YwSlAxdzl2b1VQZ1JLMTJYRUlFak9pT3ZWVkh3c1pFZ25WekxhcXljdXZndjRFNzNzZGxFMXRjMWdORllaXzVHQ0hud3VNOFplN09nVk9jVQ?oc=5)
-
----
-
-### [Jalen Hurts diagnosed with blood clots in both lungs; Eagles expect full recovery](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KeXR2ejR1T1lXNmd5X3Y3SEFUeVFrOWNzRzJXRGl6MlRsV3JsUDQtZlZ2NmFSckpWRnhjdElCc0pCbnJoTTFIMUNudlhiM3c?oc=5)
-
-2026-12-01 <span class="news-indication-tag">blood clots</span>
-
-<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
-
-Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KeXR2ejR1T1lXNmd5X3Y3SEFUeVFrOWNzRzJXRGl6MlRsV3JsUDQtZlZ2NmFSckpWRnhjdElCc0pCbnJoTTFIMUNudlhiM3c?oc=5)
 
 ---
 

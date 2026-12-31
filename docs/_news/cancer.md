@@ -42,6 +42,22 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxOS
 
 ---
 
+### [Computational Screen Flags Cholestasis Risk in Two Cancer Drugs](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ0ZTME4tc1hOck9ESzNIcnBCY3lKRW96aUNqQ21JOUxKcVJMY2F3Q1pENHVMWjhtZnR5aW9XeFljWk1zOWlVSnJvcU1DdDBqMzhnT1R0dTc4eDI3VFYzSHBlNU1ZczdnNndzRUdac2xpLS12Q0dUU2dSZzNFNXFQb1lJOERmT0RIcC1hUmVVS04zdw?oc=5)
+
+2026-12-31
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ0ZTME4tc1hOck9ESzNIcnBCY3lKRW96aUNqQ21JOUxKcVJMY2F3Q1pENHVMWjhtZnR5aW9XeFljWk1zOWlVSnJvcU1DdDBqMzhnT1R0dTc4eDI3VFYzSHBlNU1ZczdnNndzRUdac2xpLS12Q0dUU2dSZzNFNXFQb1lJOERmT0RIcC1hUmVVS04zdw?oc=5)
+
+---
+
+### [Illinois College basketball coach grateful after battle with cancer - The State Journal](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMDVNbFh1b3FWel9KTmxYV3NtTncyOGhWZGloNmNzNzY0ZkJyM3ltYmQzYXU1WDgzZUIxTDF3SWotamRGUGQ0cWdpSzFWblZrWG9GaklmUTg2V2dIYTg5ZklhTUR2VkVlQ2F3Qk5HQzM1QVBiRXJwRURYeFFscXZlZHR6TllJR3lZZ0FpQWU0cnoxdDh2NkVQX1pHMUpJN0RPWS1lR3FWbU0xRE1wZmxHUk5QbzdkRXZYbGxBUHM3RlFsQXdIeVdTWjk4M25HanNEdEdtVTdQU0NRNDh2MnRZ?oc=5)
+
+2026-12-30
+
+Source: [The State Journal-Register](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMDVNbFh1b3FWel9KTmxYV3NtTncyOGhWZGloNmNzNzY0ZkJyM3ltYmQzYXU1WDgzZUIxTDF3SWotamRGUGQ0cWdpSzFWblZrWG9GaklmUTg2V2dIYTg5ZklhTUR2VkVlQ2F3Qk5HQzM1QVBiRXJwRURYeFFscXZlZHR6TllJR3lZZ0FpQWU0cnoxdDh2NkVQX1pHMUpJN0RPWS1lR3FWbU0xRE1wZmxHUk5QbzdkRXZYbGxBUHM3RlFsQXdIeVdTWjk4M25HanNEdEdtVTdQU0NRNDh2MnRZ?oc=5)
+
+---
+
 ### [Could Your Dentist Detect Oral Cancer Before You Notice the Symptoms - Big News Network.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxPMUNQRG5vM09WTkxqVWxMUzNjNXF2eXJVUXhFM0d6NUExMkdHeDJTVlRJWjZHbkhyQjlwQ2xaUkw2OFA4TV9NbkdyZkVXdFpkOUotTVVaMHppa1QwWXRBYXpsRTBKaEFadDV5ME5OMnB4ZHJGMVBmZXI5OUVac21CM1RxRHh6TVRzUEwwd1BrVmQ4VWw2a05CTmJYQ0tEeWhyV21Xa1d0cHl0c0ZKRThwSDNmaHA?oc=5)
 
 2026-12-30
@@ -415,22 +431,6 @@ Source: [UA.NEWS](https://news.google.com/rss/articles/CBMisgFBVV95cUxObWw1V3kxR
 2026-12-28
 
 Source: [Oncodaily](https://news.google.com/rss/articles/CBMihAFBVV95cUxOYnR2Mm1OQ182M0hibWxkVzdJU1hLUFdpUGxta3Z3NldvUUdHYndUbW55RkZQYm1GWFlUY0lvUmhhbmxSUmFEY0FWb3d5YWRKS25KeXItMThzZGRUMmhfZzUwdnlUNDZWRUZTMjFnM2pMYVROYVM4aWdIaEhaN2IyUHZfTkI?oc=5)
-
----
-
-### [UAE Approves Giredestrant for Early and Advanced Breast Cancer](https://news.google.com/rss/articles/CBMibkFVX3lxTFBBMGtsbnFzT0luLVQ2SEZNR3ZkRE9JbXF1WTg3eG85M0p2RUhkRWhoNkYwaUxlQzBLUHljemRaeXBfdFp2V3JWcVVObjlCbjJZdTR4Xy1KNTlNZlBaYTlwSkVINVhQTnA4V2hwQjBB?oc=5)
-
-2026-12-28
-
-Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBBMGtsbnFzT0luLVQ2SEZNR3ZkRE9JbXF1WTg3eG85M0p2RUhkRWhoNkYwaUxlQzBLUHljemRaeXBfdFp2V3JWcVVObjlCbjJZdTR4Xy1KNTlNZlBaYTlwSkVINVhQTnA4V2hwQjBB?oc=5)
-
----
-
-### [Working together for gastric cancer prevention: the HELPER study - International Agency for Research on Cancer (IARC)](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUVFOdjdtbkdqT0gzalJVby1lNERKa1BuWXNTX2lCd0tBNTl2WWV0amV4dTdSVmxwYi04ZGpER0gtSHZVaTJtQ1czTDZGc05UX0R3aFFWSzBVVktzMXpfN3gxaDZwRGF4aTBVSkJtQlJZYkFrYTVXNUJJNUxhTl8tS1lLTGR5ZkFhSl8zOE9sZmo4OVZadHhNUG9SaU5PVGMyQk9sQVdQMA?oc=5)
-
-2026-12-28
-
-Source: [International Agency for Research on Cancer (IARC)](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUVFOdjdtbkdqT0gzalJVby1lNERKa1BuWXNTX2lCd0tBNTl2WWV0amV4dTdSVmxwYi04ZGpER0gtSHZVaTJtQ1czTDZGc05UX0R3aFFWSzBVVktzMXpfN3gxaDZwRGF4aTBVSkJtQlJZYkFrYTVXNUJJNUxhTl8tS1lLTGR5ZkFhSl8zOE9sZmo4OVZadHhNUG9SaU5PVGMyQk9sQVdQMA?oc=5)
 
 ---
 

@@ -1,7 +1,1059 @@
 {
-  "generated": "2026-12-31T06:39:22.633151+00:00",
-  "count": 2554,
+  "generated": "2026-12-31T15:25:14.468698+00:00",
+  "count": 2558,
   "news": [
+    {
+      "id": "ec443a72bcbd",
+      "title": "Ocumension reports that acoltremon eye drops met the primary endpoint in a Phase III dry eye trial in China - 2 Minute Medicine",
+      "published": "2026-12-31T13:18:45+00:00",
+      "sources": [
+        {
+          "name": "2 Minute Medicine",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdWdmZGo0WVl4OGxHMExQSW51TTRlREpUSEttZVZhMmhEbnVQczN0eHd4dGZnYUtSd0d4SjdkRkFJTF81OWpJdlJtdERyMlJyU0ltbmU0QVhGVmJhVmFiLVByYnphanJqNXpNbDRYeUpCSEpKamhFOEhPOHRPa2JneXlPUXg5VEdETmg3amNUaGYwMnRsSC04ZldQZVRaTWRPRFBrN3B6RHhVUzdwb2tzamFsaG9neWFhT2tfdFZ4V3ZjR2lmWm15UmFER1B4RlNCSUNmN0lSOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "72f6c3a23962",
+      "title": "This app listens to heart failure patients’ voices to spot fluid buildup - Interesting Engineering",
+      "published": "2026-12-31T12:55:00+00:00",
+      "sources": [
+        {
+          "name": "Interesting Engineering",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVmFYOVZIY2ZqM1FST2kzSGJDanRhaW41dUI2NG13a0lHVGhINDFWaXFEZUdTWUR1c1EwTmZXUDNEMU5vZkphYkYzall0VTB2bi1TWkN0RmxpWkdhQUF3amYwdlBvTkc1REZHTExWNTJVMTZod0c4NS1wSTBDOFllcTV3LXZBcjc4bEpPTHlIUGE3NG1kWDFn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e0e12eb3f1ad",
+      "title": "Diabetes Vs High Blood Pressure: Which Is a Bigger Threat To Your Kidneys? Nephrologist Explains",
+      "published": "2026-12-31T07:34:50+00:00",
+      "sources": [
+        {
+          "name": "Onlymyhealth",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWktseFZIOW9IM3k5STVsUU1zZHZPQ0tvclpPSTROUWtQNlJ0ei1yRTJoSW1MV1VYYlBFc1AxS2UyWEdxcXpNRzVpTHVNaFRRSURRWHdGbmJwdFRaR05yS3BWeHpIM0ZiWUczcUxsZFdnQkdmTS1nUlFhM01ZMjZxdUFPQmhNSk53ajFjMmphSXQxVEgyOWN4aDVlSTREV3RGNlZWZVV2ZGFuZzJmVlVxQUY4VVJ3VVhQUk5hUXBoSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "high blood pressure",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "73df7613aaf1",
+      "title": "Study Links Right Atrial Strain With Heart Failure in Dogs",
+      "published": "2026-12-31T05:57:10+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGFiVHJrR2Jfd0hhWVlUeWNqZDBodjkxbDdTaWozeW83X2V0YlU5dUQyTFhZcGNtMi12bllNai10bXJVOEVzYjRJbWY1UDVXU201ZElMOVMyN1NwNTdjOWt4Rjdpa3l1dXhyTHRLZ3JtRXlodXFBcDNCTnpMSXIxbkpTd0NEMTlHLWtr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bcd2f8fc44d8",
+      "title": "Computational Screen Flags Cholestasis Risk in Two Cancer Drugs",
+      "published": "2026-12-31T05:42:07+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ0ZTME4tc1hOck9ESzNIcnBCY3lKRW96aUNqQ21JOUxKcVJMY2F3Q1pENHVMWjhtZnR5aW9XeFljWk1zOWlVSnJvcU1DdDBqMzhnT1R0dTc4eDI3VFYzSHBlNU1ZczdnNndzRUdac2xpLS12Q0dUU2dSZzNFNXFQb1lJOERmT0RIcC1hUmVVS04zdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7d8bed8e649e",
+      "title": "Facial paralysis due to complications from middle ear infection.",
+      "published": "2026-12-31T05:14:55+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJS3dSTmNoMXd6NFE4aTRfNnFPc2RwUldvVU9TVGhQMWo0SlRBV3VIY2NTQUs4SGxBLU5sLUFZZHpOcXFrSXdHd0k5em1KOFEtc0o5WUI1M0RxbXM4V056TkFrU2wwaVZDdjMyM09jTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "infectious otitis media",
+          "keyword": "middle ear infection",
+          "related_drugs": [
+            {
+              "slug": "cefazolin",
+              "name": "Cefazolin",
+              "url": "/drugs/cefazolin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6c520b082ae6",
+      "title": "Olathe child dies after apparent severe reaction to common cold virus",
+      "published": "2026-12-31T03:56:40+00:00",
+      "sources": [
+        {
+          "name": "FOX4KC.com",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNk9oX2l1R0NqRGZHTTBMV1RnU01hdlhiWEI3N0h3QUZmTVBCbnM2cTV5QUJZcEpzVVRmRmhGM2M0NUxFTXVHdFRXYUJFOGs0TzcxZTZoQ0hXSXZsdlk3VnctaUpOcnVvdDJ3aW1ZMk9nSjhrWG5nRGhWdkdlMUwxTHJudE1NM2Ffd2xDTGc3VFo5SFJfTGlEOW5B0gGfAUFVX3lxTE9QMnlIXzRJUkt0c3hJeER4dlZpTlFZZDRfLVFJTldZTTd0SVZMM3RFY2J1SHpxcHQ3T2JsSTJ0TzNBUmN0YmcwMThKZkZCeENqRUNPODJKTGJBZjRJUU45Vmg5alVRejFEZVRFdC1TdklGT2lBdlViZ3pqVzZRRVhDMG9PN3ZLZzNWMUVuSG1XXzFCLUQ5eS04bGlSSVM3cw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "common cold",
+          "related_drugs": [
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "322a3a06ef3f",
+      "title": "Temozolomide Overdose Case Shows Liver Injury Before Severe Blood Toxicity",
+      "published": "2026-12-31T02:11:58+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTDlVaDFkUUhKWklVdXgwaG9VLU5CaUtfcklUQWM2WFZISUFUdlUxNjY3YzNuQ01NdzIxTGVLQnVjSHVwWWJLRUlfMkFGczc3R0Rwa2FSQXRub1RrQ1JNaXREOHNxSGtld1hOdmNaRWktSkV3S2dzeEo1UUhnQ2JBRDAyaXdWRHVLY0VxclZ0SzVOS1Z0SUNkbVpDQ0IyVnhF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "temozolomide",
+          "name": "Temozolomide",
+          "slug": "temozolomide",
+          "url": "/drugs/temozolomide/"
+        }
+      ]
+    },
+    {
+      "id": "6607ee4d9ae9",
+      "title": "Person with congestive heart failure symptoms at courthouse, Atlanta GA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-30T21:45:17+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWTJOWU5pSEl1dmdwelRhTENmbVdRdVhkU1ZSZnh1a0xLWm0zcDc5WWY5UW96a0o4Tl8zSE9CcmIwYUtIQ0JPRFNUcjl2ZmRhNHh3ak0yWVliaWVmTXVTM1BWWmZGUFRCNDA1M0lsUXBTQVRfaFBKbGliblFMdmNhOUFMTXloQUJCb3ZwV0J3VlNWVjhDSkpOTFpOSHVmRVNWSGlKazRuYW9nYlVpT3AyVTlUYUViMWhxbS1weXZYOVBtTnJ3US1XVDVFNG03Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "congestive heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9f828a954e95",
+      "title": "Thyroid Measures Show Nonlinear Links to Retinopathy in Type 2 Diabetes",
+      "published": "2026-12-30T21:24:05+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLVBWZ1RKeGg1S3RIUUFyU25fTktsY3VvTS1Na1h1WkkzWjcwVFMxUXYxQWNWdWNKRHFHRkpkOWJ0Vm9ZSDhRWUN1d3NsbTEyc0JMOXhST3lkQ0o0djhISUZIbkRXY1BpUkhKQXhMVnJnYmJLeUliUHZ4YmIwS2FZeXpGX0tXRmZNcWpZX1VRT0hqbjd2MGlobkxZSkY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "57dbd0ab7df4",
+      "title": "Illinois College basketball coach grateful after battle with cancer - The State Journal",
+      "published": "2026-12-30T19:20:00+00:00",
+      "sources": [
+        {
+          "name": "The State Journal-Register",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMDVNbFh1b3FWel9KTmxYV3NtTncyOGhWZGloNmNzNzY0ZkJyM3ltYmQzYXU1WDgzZUIxTDF3SWotamRGUGQ0cWdpSzFWblZrWG9GaklmUTg2V2dIYTg5ZklhTUR2VkVlQ2F3Qk5HQzM1QVBiRXJwRURYeFFscXZlZHR6TllJR3lZZ0FpQWU0cnoxdDh2NkVQX1pHMUpJN0RPWS1lR3FWbU0xRE1wZmxHUk5QbzdkRXZYbGxBUHM3RlFsQXdIeVdTWjk4M25HanNEdEdtVTdQU0NRNDh2MnRZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0cf0101619ae",
+      "title": "Diabetic Eye Screening: Telemedicine, AI Uptake Remains Low",
+      "published": "2026-12-30T16:15:50+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSzJNLXF1Sy1xM2lueHRoanhYQldzb3U0eTdvOWFPZklMWncwUjMwSzFtblRGOEpTT2RfQUxEMU5PMURGTzVxbC1rRVBzc0syMGdVY0xReG9uN0lEQXQtcnpmTTF2cFltRURtOWtQbmZXVDBVNFhiUmJ0bjRpLWxOamY3WTB2OFV4RGMybmUzZFhsR3BnZ3UxUF9IODc3cFRUWWJ1am5YbFliZTA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetic",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "47cce288414c",
+      "title": "Gut Bacteria Linked to Recorded Eye Involvement in Rheumatoid Arthritis",
+      "published": "2026-12-30T13:17:37+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjhYVmJ6cmlTVDQxeTJxd1o2Y2xnMXhZd3BadFdhWnFfQUV4d2F1MFpCZExBR19mR094M081a1dwWVRudUEtSkR3OS1XcVF4Q3lpWWtvZjF5WjNsOExRV3BqUXFWSmhSRTYwTUNURkpTMmktR0RVcFRzTjVVemJjd2tmNHNnOFpoWjVjaHNxNmRQUUhnNmJPUDhuc28?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "rheumatoid arthritis",
+          "keyword": "rheumatoid arthritis",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "flucloxacillin",
+              "name": "Flucloxacillin",
+              "url": "/drugs/flucloxacillin/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            },
+            {
+              "slug": "sacubitril",
+              "name": "Sacubitril",
+              "url": "/drugs/sacubitril/"
+            },
+            {
+              "slug": "warfarin",
+              "name": "Warfarin",
+              "url": "/drugs/warfarin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "osteoarthritis",
+          "keyword": "arthritis",
+          "related_drugs": [
+            {
+              "slug": "azathioprine",
+              "name": "Azathioprine",
+              "url": "/drugs/azathioprine/"
+            },
+            {
+              "slug": "cefpodoxime",
+              "name": "Cefpodoxime",
+              "url": "/drugs/cefpodoxime/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "tretinoin",
+              "name": "Tretinoin",
+              "url": "/drugs/tretinoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "47d5a5ec2292",
+      "title": "Alcon's first-in-class TRPM8 agonist meets Phase III endpoint in China for dry eye disease",
+      "published": "2026-12-30T12:09:34+00:00",
+      "sources": [
+        {
+          "name": "AllSci",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU2pHcE5ETnNoWlpxUVIwYTNWLTJ6b3ItalE3azQzUlZjdUJtU2dmQ25LZzZ6UTZHZUx4ekJWUTlVNGd2bUNuTEg0ak1GZXBwdDlwWjBOQnhiS2x6Um1PTU52dXc3cEFQbzJ4QjlueG9KZXQ5TUlfUUgzbTRHS1BwOE1kSzF0cHpkMFUyZmxEMl8zUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f6967f725d60",
+      "title": "Not a Dry Eye in the House: Sjögren's syndrome - Bluffton Icon",
+      "published": "2026-12-30T12:00:00+00:00",
+      "sources": [
+        {
+          "name": "Bluffton Icon",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWkJiNS16QnY3NHRtMFBXWWdQMko5b0FoZ2RfM3VoVU9paXRsUXVyaVJRUXdPb0l5V1JtTVJLNnBZa3FIX0ZWdEdQZjhwc3BpRHZqMlFXWGdFLWc4Y3JlNW1hNDRCelFCNUx2R2JFMGE4LXhOQ1VNdUtONWM1RzFHQzB3R1JOQUk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0574a8e1f235",
+      "title": "Children With Hydatid Disease in Western Algeria: A 216-Patient Study",
+      "published": "2026-12-30T06:30:12+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTk12Uy12LXViQktGZGlSVVBOSlFnaXRmNFR4dk04cHBmcy0xbzBseDZTbU1fM2FNYkdvMF9pUktVX19LVDFYblJ5bF9mLUFYRm5vakJrWElXNEY1WlVBVjhnQjhTZjJobVFBYTE0cVk3Qzhia2cyclIxOHMtMW9ZNnY4NUZTY2JEZjdMQ0xyYi1xMU9mcUV6Ug?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "echinococcus granulosus infectious disease",
+          "keyword": "hydatid disease",
+          "related_drugs": [
+            {
+              "slug": "griseofulvin",
+              "name": "Griseofulvin",
+              "url": "/drugs/griseofulvin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c906688ea21d",
+      "title": "Jung Kyung Ho Battles Early Menopause in \"Synaptic Romance\" Teaser - MyDramaList News",
+      "published": "2026-12-30T06:00:42+00:00",
+      "sources": [
+        {
+          "name": "MyDramaList News",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWmttc3djbDZFdzNMZmN2YktFdWtSTzVuNklnXzhRRGl5ZDNnWnF1QVNWTkI2a2lBQXYyOFVCRy1VVTZKcm5aZmlkZmplT2RicmxYUWRRZDFCeS1nZVVVb1ZwOVY3QnJueTNXMWR1MG9FVWJ2aXhVMmthZkN0Y3FkOXIwc0hZUDdZVFVwd1dLdnZNbWlNOW9IOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "primary ovarian failure",
+          "keyword": "early menopause",
+          "related_drugs": [
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "dienogest",
+              "name": "Dienogest",
+              "url": "/drugs/dienogest/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "68ab75ae2dee",
+      "title": "Elderly woman with heart failure has shortness of breath, Steubenville OH - NewsBreak: Local News & Alerts",
+      "published": "2026-12-29T23:41:29+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNTlWdFl0SE44N2x2MVdsSDl5NzRTSkRTaVZLZFd1Wk9rbFREd1BtZ3UwOC0zNEdPdGpMdUw3ZjJpOUxnODF4bGtMTDVncV8wdGF6cHNlaEhycmJhc3FUODhkX2Z3QmhKSHdwUEppZTl4elB5VzNlWC11bmw5b2c0WU5sSk9CLXdmMVBES3JPelR1cEFkN05xRTM5RWJLaHFtZm82d2sxNl9DUFpaaHF5c2xBVnlGNEFwUW9oaDRVSXU4T2dFc3NGb2RNcHlPQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bf7c12112f5d",
+      "title": "Dry Eyes? This Simple 2-Minute Blinking Trick May Bring Soothing Relief - Yahoo Health",
+      "published": "2026-12-29T19:00:12+00:00",
+      "sources": [
+        {
+          "name": "Yahoo Health",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMl9mZlc4MC1JcGVWal9CTV83ZGUwQWtyazFlRjJuVV9DVDZWbU45UGVKS21BUXhYUlVGUGE3WGpNN2g4U0xmRmtuYmt3WXVTY3lFWWRrM0tNbHZNazl2NFNUcnVKb1lNUFQxbkJIVm0xUjRxaWRGdi1aWFl5MHVpa0Z4TlFZWUR4dnJDYXJqMEM3d3gybFVLRGprWkszbWNuVGZyNGgyc1NFbkdsRkpDTldn?oc=5"
+        },
+        {
+          "name": "Woman's World",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkFZZXRZRll5REI2OVpiWVBGN0wwNW9mRW54R3RTS3NkYzJnMFRkWFRNR2NDQWFmaXBNcy1wUVRtN0pLZFNSMkp2SVAyellDUkRyWnZzcHIzV3lDWGJIRUkyQnk4S3c5NExEdTFSal8zUVNqb3ZSY1hJMVU1QmlpZGdXVXRYeDRyMndNYmkzQ0dFVUNRNkN5TTRKOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eyes",
+          "related_drugs": [
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "66861ddaeb58",
+      "title": "86-year-old man with chest pain and heart failure, King NC - NewsBreak: Local News & Alerts",
+      "published": "2026-12-29T14:58:55+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUDdndmN3Mzdjb2xKbGp6OXI3bU9qeC10ZHJGSjgydlpIWENSSFlyS2E1SUhxQnVSaGE2d0h3M2pPbld1eGdFOVBiamlsR2xkMDhnZUNNR1JKYXF6RkFYZHhmU1JQMGF3U2ZsUDdfNUpOM3phZUI3RlJsMEN3d293SGwwZHVvMzRnQkpPV2lfWTIxMDdxVVZYTFBJSC1pbUFfQ0hWbmRjVjF2Qk5mc3NwT0p2Skt0dUY0RzBqbg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "45517f2f8396",
+      "title": "Corrie's Catherine Tyldesley Announces Pregnancy After Fearing Early Menopause",
+      "published": "2026-12-29T12:39:37+00:00",
+      "sources": [
+        {
+          "name": "rollercoaster.ie",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUU2UGRjRG1vel8zRGlfaTg1Q1BQS0l0eEdUWkVLMnVITWV1ejdQOUIxRVR2aE5pM0dGYlllZFp1anpqclZKOFpVVWZ0ZkRIUHQ0MnRGZ1NSMTRXZ0lPUWVWMHRmVEhvdUt3UGg2VXBiLXdjU3VXMDVCYjdtbGNtZ0dFX3BEVHV4Qkdj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "primary ovarian failure",
+          "keyword": "early menopause",
+          "related_drugs": [
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "dienogest",
+              "name": "Dienogest",
+              "url": "/drugs/dienogest/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1b0bffc0c310",
+      "title": "A 52-Year-Old Woman With Diabetes Ate Rhubarb Every Day for 4 Weeks, and a Biopsy Found Oxalate Crystals in Her Failing Kidneys - NewsBreak: Local News & Alerts",
+      "published": "2026-12-29T12:22:49+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPb0RGUFo5N1FuTjZzZjBubEhZQXgxYjF3YUdYVGEtSXUwdnMtOV9FX3JoR0xGbXpzX3J4eUhrSjdUMzVOUHVIY0RkakxHdHBZcGdHWDh6anFDU2EzcHFUQnpuR21NY2diZlkzcVBFSEJNcFRoRWY5cmI1NjFpV1NFdWJuOFp4WF9PMHV1NjFjMExzbHJOSmNBOHF6X3hDYTVVcDRUdU9BWjZTamhkY056OXZjYTJ2bElXZGdTSTk0QTFVNHhXY3dzQnA0OFlZTTdhazVLS3RRay0wYnJUWEFtUVdVNWNzRlpXRWhCa1NHLWNMR2JLMmZzZHNtajlJNVhWTU1rWlZPSms1NWJseHUwMmdVc2RtMUwtb2lvdg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "038063fb0f77",
+      "title": "Toddler with suspected croup and mild breathing issues, Sacramento CA - NewsBreak: Local News & Alerts",
+      "published": "2026-12-29T11:08:41+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbHEzbVNlaWhfMGFDbWtIcDZZOUxpVFdyeUZ5QzhLbkpHa1ZURy15SGZrWWlGMHRZeFdyeE1jTzkzaE9tT2xFdUxJRXpXdXRmWGV1eUdkUGtHT3ZIQzJabll5cEFPWGdyWTJsdDdWWUZXcUpwWFI3aFpFZmZmYU5HWkZkVjdvUUEwZGVLU3RVRFJHUVN1QkhibU5sa2x5V2JyVDB0cHAtSjAyZ3lOM1hpbTE0OVljYlczM2pqM20zS0pJSWkyX3Y2bFZB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "laryngotracheitis",
+          "keyword": "croup",
+          "related_drugs": [
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            },
+            {
+              "slug": "vilanterol",
+              "name": "Vilanterol",
+              "url": "/drugs/vilanterol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a96d6bef7d58",
+      "title": "Middle-aged man breathing slowly after heart failure at home, Southington CT - NewsBreak: Local News & Alerts",
+      "published": "2026-12-29T07:47:49+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRl9JVmhtZ0ZIWXRqRXVzWWo4SkR3bUdEUk5FQmtERDI5MUxhSnJxZDUyRGF2ZzlnTE51aFcwbVlpRzlaS2Z2WXFLUS1KdEtvNzRTNnRCTlAtUnpzaEc0UWNyRGNBRFBTSUdXNmxBMnVGeGhsZEZrNV9yVjV3bVFaRWxVbWpydHhJeUNEYlpwbHJZVGRCZVdReDVDTUx1MDYxZDhobkg5WlVyRWtxWGFEN3FQUXJxWmVxeEpENHJBakhZNlQ5alFhbTlTd05IUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "88615a86f9c8",
+      "title": "Tumor Gene Test Let Two-Thirds of Higher-Risk Breast Cancer Patients Skip Chemo With Less Early Distress - Medical Daily",
+      "published": "2026-12-29T05:20:22+00:00",
+      "sources": [
+        {
+          "name": "Medical Daily",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONTRSYlg3YjBsQ1hOOUV4dWxCaThoWkI1RzdxMndlcVpOSlJ2cENOYmJrU003clo2Y2JEM3VxUEx3Vk9PUjFwNF8wWlJTUHpXcS0yNldUaktKaDlyTmJXaWZBRThScVVBdW9mZHRaUDJaTkZyT3J3T2R1eUU5X2pZdmdoYWl6LXgyZmh2V1NyenRCdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aa901c4b75a6",
+      "title": "Patient with heart failure and anemia ready for transfer, Gainesville FL - NewsBreak: Local News & Alerts",
+      "published": "2026-12-28T20:54:11+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMngzckw2SkZZdTRLeFlBWElZVDNIXzJKcG5BZERNS2RRaFVzQlZieVI3YTBldGd4bzdMZXNZNUt5dF9LNUhFSVhscnBWMktpQnhtQmdxTUtNSldFNE9seERHTi1yVHh1OHd1ZFF3MDBCcHVJbk1ZTzFhQkFZc2cwRHUwbnhOZW5mRHhNTGVSN0llNmx4aTNTLXhKUHQtR2xvQ3lrRGpVcEJqbVlYenlVQ09VU2xrMFZKd2FJbjBSOWR4RC1rTVZDSldOR09Cdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2bef3b24704e",
+      "title": "Citius Oncology (CTOR) FY26 Loss Widens Despite $9.2 Mln LYMPHIR Sales",
+      "published": "2026-12-28T08:05:00+00:00",
+      "sources": [
+        {
+          "name": "Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZVNZZ3JObGhKZ1hGT1llVkRWRmJheVJSb3owMWtyd0ExRXEzWjBxSUZfamFKaDdyNHlRa1puM1E3M2dzNTlaNklqQW5QUFhpSDh4cXQyVTFvaXF5VF9HWm1rcjJ6WG44SkxoME1GS1pvVl9nUW81Q2JZdEZ5WFZGRnBZa0NPUjU2cl82LXVxTXhKTHd3eV9TcC1iTG5yQjQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncology",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5e14f9adf5f2",
+      "title": "Young girl with croup and flu A transported to hospital, Greeley CO - NewsBreak: Local News & Alerts",
+      "published": "2026-12-27T22:33:36+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdUw0bFk3YXM1TTlTWTVCTUlOUDRJYzZsUThzOWZqUUszT0lBbk5lWW0tZXNWVDVlSW9JUVVjV0NvTGd1ZWZQRGlFNElGTkF0LVd4TzUyc01oZXJQZ0xUM2lIOXQ0MU40V1BNeXpYbW10UDc3eml3MTZPVDc0UnBkcTB1NFctWWpxemtTMmpBM2ROSEFsb0RSMXVHZUZUejBBNDhZeFUwT25Sbjl1ZUdEcU1HczgyV0JCdXM4TG9Uaks?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "laryngotracheitis",
+          "keyword": "croup",
+          "related_drugs": [
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            },
+            {
+              "slug": "vilanterol",
+              "name": "Vilanterol",
+              "url": "/drugs/vilanterol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "047bd8326de6",
+      "title": "Late Menarche and Early Menopause Raise Osteoporosis Risk... A Reproductive Span of 40 Years or More Lowers It by 18%",
+      "published": "2026-12-27T22:19:34+00:00",
+      "sources": [
+        {
+          "name": "스포츠조선",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTXU3TUR3eDVrM0kzSWdNcDByN3A4YWhTXzh3TldBS1dqSjhvT3FWUzlpQjhaMERFdXhmLXpfUC1oWTNXNFQyTUN3S1VyQjhXd2lLRHdWVjg1LU1sMDB3WVRTVW1XTGxRY3ZyU0JmU1dkLXdkbk5CWmN0NXlVX1hnSA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "osteoporosis",
+          "keyword": "osteoporosis",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "primary ovarian failure",
+          "keyword": "early menopause",
+          "related_drugs": [
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "dienogest",
+              "name": "Dienogest",
+              "url": "/drugs/dienogest/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "235243408eb8",
+      "title": "Acharya Balkrishna shares simple home remedy for indigestion: Ajwain and dry ginger powder with honey - The Statesman",
+      "published": "2026-12-27T09:30:00+00:00",
+      "sources": [
+        {
+          "name": "The Statesman",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxObXlhTEhRTDdLRkJ1bTd5TmlidTAzNFBfMlAwYUlrandpNWwzOXBCOXJvY3VzRTRCMGlmczhNbzE4WGUxNHdPUHd6RjNrMHk2aTJrZXpsR0k3OGpPUmh0NERiZmp1UzJjYW1SNkZPcXdhV1lyeVZpNWRYMVRza2JEWnNWc0wzaGF1Q05NbFlSQW1QVEJpSzdIeVc1Tm1hRGRHcHFXckVvUmd2TU1RYkpMUWpfR2N5Y3hYVlVIQk16WWhDcFVpLU9feGZ2MEVWZ1BYaXF5NnVFSk1jM2lJN0h5MWhHLU1McUFQWUYtN1RLdVhjd3Vn0gH6AUFVX3lxTE1rRnpHUXRNU194UmJSTERMajZwUGhacjhrMjlfYzNFTUVMbk5NYkVyX0ptZEVoSTZFakt3anZ3Zk4zMHFBWFRfS1VDTkdMNXN0TE5UZUFybjlwVUdoS2tPdXVKMUtNSnBHcXdvMUtDSngzOXF1WW9sRGVHbUNnWm5qTWg3LVZLaXVGS0EzTWRKcGVPcHgwQVBSWjk2ZUNncXpSdi0zYlFlV3FYd050cm9JSmZtcFFoWWdVSWhFM1Iwd1c5aWJtZzFxU0xNQk1FOTJkdEFkQWNRc3JndGtkYkhvUE5Da2szdXplZXpueVk0TUpicEUyOTFtaEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dyspepsia",
+          "keyword": "indigestion",
+          "related_drugs": [
+            {
+              "slug": "biotin",
+              "name": "Biotin",
+              "url": "/drugs/biotin/"
+            },
+            {
+              "slug": "sodium",
+              "name": "Sodium",
+              "url": "/drugs/sodium/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6f03669f5fcc",
+      "title": "Citius Oncology Annual Results and Update - Kalkine India",
+      "published": "2026-12-26T17:17:00+00:00",
+      "sources": [
+        {
+          "name": "Kalkine India",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQTBMdWNWVE1PaXBmdzRaclowWENUUklqT2ZYaHdTeThLMHFBTWJqdWFDLUxNS2RuVnNXUzd4VWdMZjVleXFfeW9jQUhoOTBiN05Rb3ItNkQycGdyVVl6OFFzZmNiVDlLdDNuTmdtYUNNVGdNb2VKU29aQnl4cmZMYVFtaU5RSjlOb0JTU1RrdW5kZWU3SGFnQk5lUnlWREN2NzZ0N2FZcjdWb1BHLWIzX3h3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "oncology",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7dcbaf634919",
+      "title": "Seborrhoeic Dermatitis Linked to Higher Odds of Rosacea and Dry Eye",
+      "published": "2026-12-26T14:14:49+00:00",
+      "sources": [
+        {
+          "name": "EMJ",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "dry eye",
+          "related_drugs": [
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "l-cysteine",
+              "name": "L-Cysteine",
+              "url": "/drugs/l-cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cfef91ccfbf9",
+      "title": "Why Every First-Onset Psychosis Needs a Full Workup - Psychiatric Times",
+      "published": "2026-12-25T15:00:00+00:00",
+      "sources": [
+        {
+          "name": "Psychiatric Times",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNejBFMUVEMFpvVWJNbE42MEVSZ1hRWUMtZTBqbHI4TVRzWUxjbkRhaEMyZGxvQ25wTEJKQkRFRUhVN3B0Y252QjU4eW9UX3BPcUtkU1pnbjZLRE9aQk82YXZZUk5LTTUyODB3MXlVUVNqTk9MQ2lITXNZUE5uMUNEX0pjcmQtTktTcmhmdElYV2lHemJ2X1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "psychosis",
+          "related_drugs": [
+            {
+              "slug": "orphenadrine",
+              "name": "Orphenadrine",
+              "url": "/drugs/orphenadrine/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3491d8add08c",
+      "title": "Pneumonia Tops Direct Causes of Death in Neurodegeneration",
+      "published": "2026-12-24T16:20:03+00:00",
+      "sources": [
+        {
+          "name": "Medscape",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORG5kS1BJRS1RVXZ4Sm1HWmdEUGROcFg1eUZtb0JZVkdhLVhfU3VXQmlfMXZiV0VmbFhfVnB2Z3Mwc2NnWnFqOHRHSDJoVlF6OVRvNW5CUzdtSmNaajdta1pkMjZxbmF5LU1NSEJfYXVEWldlQVp4UGYxcS1udDB0VHpNdDQteTNfSVIzYjlZLTh3S3FEVEVXeUVySDVQT3dlMHN4Q2RvWUs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "pneumonia",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3b23ebd385d6",
+      "title": "Beta-Blockers Linked to Higher Risk of Microvascular Complications in Hypertension: Study - Medical Dialogues",
+      "published": "2026-12-24T15:30:54+00:00",
+      "sources": [
+        {
+          "name": "Medical Dialogues",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeGpuYmlSazNZQUZBcTAtWi1rcVV0RlZtaVBnWklOWFZ1bzRRUV9SNDVKY2wtTWhOdEtlWV9UTjVyNzQ3azlaTEFfMDBYV1daY3ZuYnI5d0ViaDBIZTZ5VWNrTXdiNDQ1M2VZMFhqZHBQNWNGYTJCWW1vR2RlUDZiY1FjMU5IOUNWS2NQanlkQjN3dUVRQlBCUVVnZ0t4SUFHazN3YkljdnlmN2pEQU1GWndGTHV5aWxIektBM0lxaHN0VmM4TzlyZVVEMzFvMUQxS1o4MjBDT0xQVlAw0gHiAUFVX3lxTFB4Mk9YMlJKYk1kWkVvQnhpSXZSakp1dVlUbmtiVXJpenlwV09hMU92cDd6OE00WWNaX2M2SzRHY1pTbUFSSEtNclBReFkzbXN2R3JsWkhiWTFWYnp5dXB4ZHFVS2d0RlJIdFpHQUZoanFRNTZ6VE82QVFxYV9jaXBjWkppV0w2M2VLcXVrYS16WDZXMWx4aTdUY3JsTkVKa1B0a0FLalZDSDItbzZ6eVg5MkFReDZwMVAwek5qaW1laXQxcFJUQnVzV3h3VUxvV1RxeGh5akVVcmU5ZmFPQ2RPNkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hypertension",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "cdacc7589e75",
       "title": "Acupuncture Linked to an MRI Change in Migraine Study",
@@ -92,31 +1144,6 @@
               "slug": "docetaxel",
               "name": "Docetaxel",
               "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7d8bed8e649e",
-      "title": "Facial paralysis due to complications from middle ear infection.",
-      "published": "2026-12-31T05:14:55+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJS3dSTmNoMXd6NFE4aTRfNnFPc2RwUldvVU9TVGhQMWo0SlRBV3VIY2NTQUs4SGxBLU5sLUFZZHpOcXFrSXdHd0k5em1KOFEtc0o5WUI1M0RxbXM4V056TkFrU2wwaVZDdjMyM09jTQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "infectious otitis media",
-          "keyword": "middle ear infection",
-          "related_drugs": [
-            {
-              "slug": "cefazolin",
-              "name": "Cefazolin",
-              "url": "/drugs/cefazolin/"
             }
           ]
         }
@@ -3071,41 +4098,6 @@
       ]
     },
     {
-      "id": "7dcbaf634919",
-      "title": "Seborrhoeic Dermatitis Linked to Higher Odds of Rosacea and Dry Eye",
-      "published": "2026-12-26T14:14:49+00:00",
-      "sources": [
-        {
-          "name": "EMJ",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQekMwOHVHaDktMUdNLUFXYXZJb1F4bzl2WjBiQk1MSHRsQU1RZTBFUGRSVTB3eENzRERIZGpRRHlETmp6SlhQdjZCLUtWbTNkdEdRc2RSdTJpcE9Xa19vUmthTTFDcUVUdXI4UzRWbV9nWlE3bDZ4X2RRS3VXNEY2aEl2RFVmNE14bVFVXzVRUm1ucDc3Slp2eWxPNnJyMVJPVm1wQkFOOURodEdrTzU3c3VB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "dry eye",
-          "related_drugs": [
-            {
-              "slug": "cysteine",
-              "name": "Cysteine",
-              "url": "/drugs/cysteine/"
-            },
-            {
-              "slug": "l-cysteine",
-              "name": "L-Cysteine",
-              "url": "/drugs/l-cysteine/"
-            },
-            {
-              "slug": "phenol",
-              "name": "Phenol",
-              "url": "/drugs/phenol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f74aed4aa943",
       "title": "Culcheth mum launches petition for tics and Tourette's national NHS care pathway - Warrington Guardian",
       "published": "2026-12-26T05:00:00+00:00",
@@ -5777,49 +6769,6 @@
       ]
     },
     {
-      "id": "faa9070dd88c",
-      "title": "Dry Eyes? This Simple 2-Minute Blinking Trick May Bring Soothing Relief - Woman's World",
-      "published": "2026-12-29T19:00:12+00:00",
-      "sources": [
-        {
-          "name": "Woman's World",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkFZZXRZRll5REI2OVpiWVBGN0wwNW9mRW54R3RTS3NkYzJnMFRkWFRNR2NDQWFmaXBNcy1wUVRtN0pLZFNSMkp2SVAyellDUkRyWnZzcHIzV3lDWGJIRUkyQnk4S3c5NExEdTFSal8zUVNqb3ZSY1hJMVU1QmlpZGdXVXRYeDRyMndNYmkzQ0dFVUNRNkN5TTRKOA?oc=5"
-        },
-        {
-          "name": "AOL.com",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iQmpBOXppcjlpZ0FXVHFrMmFvYm5IQkdkbmFCSEtvUTAyTHBjQzRWNWsta29DcC1NMFNqdUtIZ2w5SlRZNUd3Vy05UHYyZW9wdGhHd0swLWE2QTZFdmdkTDJ1Y094aHhUaldiV05tbkozT3AtTUQw?oc=5"
-        },
-        {
-          "name": "Yahoo Health",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMl9mZlc4MC1JcGVWal9CTV83ZGUwQWtyazFlRjJuVV9DVDZWbU45UGVKS21BUXhYUlVGUGE3WGpNN2g4U0xmRmtuYmt3WXVTY3lFWWRrM0tNbHZNazl2NFNUcnVKb1lNUFQxbkJIVm0xUjRxaWRGdi1aWFl5MHVpa0Z4TlFZWUR4dnJDYXJqMEM3d3gybFVLRGprWkszbWNuVGZyNGgyc1NFbkdsRkpDTldn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "dry eyes",
-          "related_drugs": [
-            {
-              "slug": "cysteine",
-              "name": "Cysteine",
-              "url": "/drugs/cysteine/"
-            },
-            {
-              "slug": "l-cysteine",
-              "name": "L-Cysteine",
-              "url": "/drugs/l-cysteine/"
-            },
-            {
-              "slug": "phenol",
-              "name": "Phenol",
-              "url": "/drugs/phenol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f3f1d58c6612",
       "title": "2026 dry eye highlights: Top 10 most-watched expert videos - Ophthalmology Times",
       "published": "2026-12-29T15:07:06+00:00",
@@ -5849,36 +6798,6 @@
               "slug": "phenol",
               "name": "Phenol",
               "url": "/drugs/phenol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "038063fb0f77",
-      "title": "Toddler with suspected croup and mild breathing issues, Sacramento CA - NewsBreak: Local News & Alerts",
-      "published": "2026-12-29T11:08:41+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbHEzbVNlaWhfMGFDbWtIcDZZOUxpVFdyeUZ5QzhLbkpHa1ZURy15SGZrWWlGMHRZeFdyeE1jTzkzaE9tT2xFdUxJRXpXdXRmWGV1eUdkUGtHT3ZIQzJabll5cEFPWGdyWTJsdDdWWUZXcUpwWFI3aFpFZmZmYU5HWkZkVjdvUUEwZGVLU3RVRFJHUVN1QkhibU5sa2x5V2JyVDB0cHAtSjAyZ3lOM1hpbTE0OVljYlczM2pqM20zS0pJSWkyX3Y2bFZB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "laryngotracheitis",
-          "keyword": "croup",
-          "related_drugs": [
-            {
-              "slug": "theophylline",
-              "name": "Theophylline",
-              "url": "/drugs/theophylline/"
-            },
-            {
-              "slug": "vilanterol",
-              "name": "Vilanterol",
-              "url": "/drugs/vilanterol/"
             }
           ]
         }
@@ -5949,41 +6868,6 @@
               "slug": "phenol",
               "name": "Phenol",
               "url": "/drugs/phenol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "88615a86f9c8",
-      "title": "Tumor Gene Test Let Two-Thirds of Higher-Risk Breast Cancer Patients Skip Chemo With Less Early Distress - Medical Daily",
-      "published": "2026-12-29T05:20:22+00:00",
-      "sources": [
-        {
-          "name": "Medical Daily",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONTRSYlg3YjBsQ1hOOUV4dWxCaThoWkI1RzdxMndlcVpOSlJ2cENOYmJrU003clo2Y2JEM3VxUEx3Vk9PUjFwNF8wWlJTUHpXcS0yNldUaktKaDlyTmJXaWZBRThScVVBdW9mZHRaUDJaTkZyT3J3T2R1eUU5X2pZdmdoYWl6LXgyZmh2V1NyenRCdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
             }
           ]
         }
@@ -6100,136 +6984,6 @@
       ]
     },
     {
-      "id": "2bef3b24704e",
-      "title": "Citius Oncology (CTOR) FY26 Loss Widens Despite $9.2 Mln LYMPHIR Sales",
-      "published": "2026-12-28T08:05:00+00:00",
-      "sources": [
-        {
-          "name": "Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZVNZZ3JObGhKZ1hGT1llVkRWRmJheVJSb3owMWtyd0ExRXEzWjBxSUZfamFKaDdyNHlRa1puM1E3M2dzNTlaNklqQW5QUFhpSDh4cXQyVTFvaXF5VF9HWm1rcjJ6WG44SkxoME1GS1pvVl9nUW81Q2JZdEZ5WFZGRnBZa0NPUjU2cl82LXVxTXhKTHd3eV9TcC1iTG5yQjQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "oncology",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5e14f9adf5f2",
-      "title": "Young girl with croup and flu A transported to hospital, Greeley CO - NewsBreak: Local News & Alerts",
-      "published": "2026-12-27T22:33:36+00:00",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdUw0bFk3YXM1TTlTWTVCTUlOUDRJYzZsUThzOWZqUUszT0lBbk5lWW0tZXNWVDVlSW9JUVVjV0NvTGd1ZWZQRGlFNElGTkF0LVd4TzUyc01oZXJQZ0xUM2lIOXQ0MU40V1BNeXpYbW10UDc3eml3MTZPVDc0UnBkcTB1NFctWWpxemtTMmpBM2ROSEFsb0RSMXVHZUZUejBBNDhZeFUwT25Sbjl1ZUdEcU1HczgyV0JCdXM4TG9Uaks?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "laryngotracheitis",
-          "keyword": "croup",
-          "related_drugs": [
-            {
-              "slug": "theophylline",
-              "name": "Theophylline",
-              "url": "/drugs/theophylline/"
-            },
-            {
-              "slug": "vilanterol",
-              "name": "Vilanterol",
-              "url": "/drugs/vilanterol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "235243408eb8",
-      "title": "Acharya Balkrishna shares simple home remedy for indigestion: Ajwain and dry ginger powder with honey - The Statesman",
-      "published": "2026-12-27T09:30:00+00:00",
-      "sources": [
-        {
-          "name": "The Statesman",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxObXlhTEhRTDdLRkJ1bTd5TmlidTAzNFBfMlAwYUlrandpNWwzOXBCOXJvY3VzRTRCMGlmczhNbzE4WGUxNHdPUHd6RjNrMHk2aTJrZXpsR0k3OGpPUmh0NERiZmp1UzJjYW1SNkZPcXdhV1lyeVZpNWRYMVRza2JEWnNWc0wzaGF1Q05NbFlSQW1QVEJpSzdIeVc1Tm1hRGRHcHFXckVvUmd2TU1RYkpMUWpfR2N5Y3hYVlVIQk16WWhDcFVpLU9feGZ2MEVWZ1BYaXF5NnVFSk1jM2lJN0h5MWhHLU1McUFQWUYtN1RLdVhjd3Vn0gH6AUFVX3lxTE1rRnpHUXRNU194UmJSTERMajZwUGhacjhrMjlfYzNFTUVMbk5NYkVyX0ptZEVoSTZFakt3anZ3Zk4zMHFBWFRfS1VDTkdMNXN0TE5UZUFybjlwVUdoS2tPdXVKMUtNSnBHcXdvMUtDSngzOXF1WW9sRGVHbUNnWm5qTWg3LVZLaXVGS0EzTWRKcGVPcHgwQVBSWjk2ZUNncXpSdi0zYlFlV3FYd050cm9JSmZtcFFoWWdVSWhFM1Iwd1c5aWJtZzFxU0xNQk1FOTJkdEFkQWNRc3JndGtkYkhvUE5Da2szdXplZXpueVk0TUpicEUyOTFtaEE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dyspepsia",
-          "keyword": "indigestion",
-          "related_drugs": [
-            {
-              "slug": "biotin",
-              "name": "Biotin",
-              "url": "/drugs/biotin/"
-            },
-            {
-              "slug": "sodium",
-              "name": "Sodium",
-              "url": "/drugs/sodium/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6f03669f5fcc",
-      "title": "Citius Oncology Annual Results and Update - Kalkine India",
-      "published": "2026-12-26T17:17:00+00:00",
-      "sources": [
-        {
-          "name": "Kalkine India",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQTBMdWNWVE1PaXBmdzRaclowWENUUklqT2ZYaHdTeThLMHFBTWJqdWFDLUxNS2RuVnNXUzd4VWdMZjVleXFfeW9jQUhoOTBiN05Rb3ItNkQycGdyVVl6OFFzZmNiVDlLdDNuTmdtYUNNVGdNb2VKU29aQnl4cmZMYVFtaU5RSjlOb0JTU1RrdW5kZWU3SGFnQk5lUnlWREN2NzZ0N2FZcjdWb1BHLWIzX3h3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "oncology",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c0f9db60a140",
       "title": "Suspected Enteric Fever Presenting As Acute Emphysematous Cholangitis and Pneumobilia: A Rare Case",
       "published": "2026-12-26T11:24:20+00:00",
@@ -6281,79 +7035,6 @@
               "url": "/drugs/vilanterol/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "cfef91ccfbf9",
-      "title": "Why Every First-Onset Psychosis Needs a Full Workup - Psychiatric Times",
-      "published": "2026-12-25T15:00:00+00:00",
-      "sources": [
-        {
-          "name": "Psychiatric Times",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNejBFMUVEMFpvVWJNbE42MEVSZ1hRWUMtZTBqbHI4TVRzWUxjbkRhaEMyZGxvQ25wTEJKQkRFRUhVN3B0Y252QjU4eW9UX3BPcUtkU1pnbjZLRE9aQk82YXZZUk5LTTUyODB3MXlVUVNqTk9MQ2lITXNZUE5uMUNEX0pjcmQtTktTcmhmdElYV2lHemJ2X1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "psychosis",
-          "related_drugs": [
-            {
-              "slug": "orphenadrine",
-              "name": "Orphenadrine",
-              "url": "/drugs/orphenadrine/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3491d8add08c",
-      "title": "Pneumonia Tops Direct Causes of Death in Neurodegeneration",
-      "published": "2026-12-24T16:20:03+00:00",
-      "sources": [
-        {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORG5kS1BJRS1RVXZ4Sm1HWmdEUGROcFg1eUZtb0JZVkdhLVhfU3VXQmlfMXZiV0VmbFhfVnB2Z3Mwc2NnWnFqOHRHSDJoVlF6OVRvNW5CUzdtSmNaajdta1pkMjZxbmF5LU1NSEJfYXVEWldlQVp4UGYxcS1udDB0VHpNdDQteTNfSVIzYjlZLTh3S3FEVEVXeUVySDVQT3dlMHN4Q2RvWUs?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pneumonia",
-          "keyword": "pneumonia",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "3b23ebd385d6",
-      "title": "Beta-Blockers Linked to Higher Risk of Microvascular Complications in Hypertension: Study - Medical Dialogues",
-      "published": "2026-12-24T15:30:54+00:00",
-      "sources": [
-        {
-          "name": "Medical Dialogues",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeGpuYmlSazNZQUZBcTAtWi1rcVV0RlZtaVBnWklOWFZ1bzRRUV9SNDVKY2wtTWhOdEtlWV9UTjVyNzQ3azlaTEFfMDBYV1daY3ZuYnI5d0ViaDBIZTZ5VWNrTXdiNDQ1M2VZMFhqZHBQNWNGYTJCWW1vR2RlUDZiY1FjMU5IOUNWS2NQanlkQjN3dUVRQlBCUVVnZ0t4SUFHazN3YkljdnlmN2pEQU1GWndGTHV5aWxIektBM0lxaHN0VmM4TzlyZVVEMzFvMUQxS1o4MjBDT0xQVlAw0gHiAUFVX3lxTFB4Mk9YMlJKYk1kWkVvQnhpSXZSakp1dVlUbmtiVXJpenlwV09hMU92cDd6OE00WWNaX2M2SzRHY1pTbUFSSEtNclBReFkzbXN2R3JsWkhiWTFWYnp5dXB4ZHFVS2d0RlJIdFpHQUZoanFRNTZ6VE82QVFxYV9jaXBjWkppV0w2M2VLcXVrYS16WDZXMWx4aTdUY3JsTkVKa1B0a0FLalZDSDItbzZ6eVg5MkFReDZwMVAwek5qaW1laXQxcFJUQnVzV3h3VUxvV1RxeGh5akVVcmU5ZmFPQ2RPNkE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hypertension",
-          "related_drugs": []
         }
       ]
     },
@@ -39112,36 +39793,6 @@
               "slug": "clomipramine",
               "name": "Clomipramine",
               "url": "/drugs/clomipramine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "45517f2f8396",
-      "title": "Corrie's Catherine Tyldesley Announces Pregnancy After Fearing Early Menopause",
-      "published": "2026-12-17T12:39:56+00:00",
-      "sources": [
-        {
-          "name": "rollercoaster.ie",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUU2UGRjRG1vel8zRGlfaTg1Q1BQS0l0eEdUWkVLMnVITWV1ejdQOUIxRVR2aE5pM0dGYlllZFp1anpqclZKOFpVVWZ0ZkRIUHQ0MnRGZ1NSMTRXZ0lPUWVWMHRmVEhvdUt3UGg2VXBiLXdjU3VXMDVCYjdtbGNtZ0dFX3BEVHV4Qkdj?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "primary ovarian failure",
-          "keyword": "early menopause",
-          "related_drugs": [
-            {
-              "slug": "desogestrel",
-              "name": "Desogestrel",
-              "url": "/drugs/desogestrel/"
-            },
-            {
-              "slug": "dienogest",
-              "name": "Dienogest",
-              "url": "/drugs/dienogest/"
             }
           ]
         }
@@ -76119,26 +76770,6 @@
       ]
     },
     {
-      "id": "6733fff24337",
-      "title": "Pharmacist shares 'suitable alternative' alert after diltiazem supply notice warning - Wales Online",
-      "published": "2026-12-01T10:43:00+00:00",
-      "sources": [
-        {
-          "name": "Wales Online",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVkFzUVZZaXJJY2Q0UHRsVm1sV2FoRUc1THNwWUJLVEVhRWwycEFDT3c3Sk1HX2c4T1l5UzJ4NWVNVFlIZ0VlVS16dTRzQWwwcDBVTXRmVE5XVUVST2VnUHdaMmJBVFZoWFYwZWNIVmhLNVlKQ1QwWndKb1dxRUhRUEVXRUZ0ZFh4OFBGUFVTR2ZIUlpJdDdzSVBORdIBoAFBVV95cUxPaGxoZ3VZNlhNNEFDUUJhakppMlZwQkc1VWtXWTlNUHJCY3NGTkJIWGluaWE2SjRHV2VPZldaX1JpOE44TEhPMDdoTDJyaUV3ZEFfUGp4bEtOTlhTcUk4RmNJeHZINjltUnJnUHlfSWY4d3JmWTdsLVFvZ2gtMTR5YVlLY193Tk4zd2RXdUhOMFJCQmxMeW5kdnptSEdYYkRV?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "diltiazem",
-          "name": "Diltiazem",
-          "slug": "diltiazem",
-          "url": "/drugs/diltiazem/"
-        }
-      ]
-    },
-    {
       "id": "5754e74a4ada",
       "title": "No difference seen in MACE risk with TNFi, IL-6Ri in rheumatoid arthritis - Medical Xpress",
       "published": "2026-12-07T16:48:56+00:00",
@@ -76882,41 +77513,6 @@
           "type": "indication",
           "name": "schizophrenia",
           "keyword": "schizophrenic",
-          "related_drugs": [
-            {
-              "slug": "orphenadrine",
-              "name": "Orphenadrine",
-              "url": "/drugs/orphenadrine/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6a9a737e7fe3",
-      "title": "Tyson Fury cleared to fight Joshua after schizophrenia claim edited",
-      "published": "2026-12-01T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "NewsGhana",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa2Nsc2R3MTlBQWRyQlVfcUdTdEFqTkdlUFpsYzRsdFBIM01RQ1dyOWJNU0pIa2V6cWQyUDkzMTJSVXZoblBTeGctbVF1SEU3WjJNb3RtQzd0MGo2RjRaSS1kV0N0N0doRHpiM3VrMXQxVURZX3hiNUFFLUR4dnB2TDFJN19CZGJBOHNOYk52ZkJTVzVVZWVjUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "schizophrenia",
           "related_drugs": [
             {
               "slug": "orphenadrine",
@@ -77951,75 +78547,6 @@
               "url": "/drugs/docetaxel/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "b4fa9014bffc",
-      "title": "What Are YOU Afraid Of? The Guys Reveal Their Phobias - 98 Rock Baltimore",
-      "published": "2026-12-01T13:43:03+00:00",
-      "sources": [
-        {
-          "name": "98 Rock Baltimore",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTm9IcE5MMTlmV3RGaFpTMF9LdGhGdTNpLVFMWWxHUWl0OVpBcUh6dEZzRzNWQ2FwTmk4Uno2ZGV5cVZYcUZFbTBQREdXT1lrRHVBdENVVDl0bS1NS0pxaEJhUlg5OGNRTEJpd0R1eDROZjFBTm1QQmpiYnVqMmV2dzdDMA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phobic disorder",
-          "keyword": "phobias",
-          "related_drugs": [
-            {
-              "slug": "fluoxetine",
-              "name": "Fluoxetine",
-              "url": "/drugs/fluoxetine/"
-            },
-            {
-              "slug": "trazodone",
-              "name": "Trazodone",
-              "url": "/drugs/trazodone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c66d0bc2251a",
-      "title": "Pneumonia Risks Rise With Age: Choosing the Right Vaccine",
-      "published": "2026-12-01T11:15:42+00:00",
-      "sources": [
-        {
-          "name": "조선일보",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR24ybkJjN19ucklsR19QZ3Z3VERLbTMzdU5vR25jdGFQVkJrMVdXVUpzekhwdkFld180N2FETVRQRUZZUkQ2dVZqY0xCZHp5c1oycExicWpGMW5PUE5aUmpUMV93Z1Y4YjZNT2c3Y2wwZW9JMkhLRkxobFFWMFQ1ckUtZGJoUVU5dk1Mbw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pneumonia",
-          "keyword": "pneumonia",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "093d9a7a33a2",
-      "title": "Citrus flavonoid naringenin shields bones from iron overload damage — via the Tfeb/p62/Nrf2 antioxidant pathway",
-      "published": "2026-12-01T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "EurekAlert!",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwb2hoR0tJbjRCQ0FRUk9HalM3bGhSNXFKRzN6aFlNeXVWQ2hEV282ZVI3LXJwSFZRNXV2OGFTbVBIVlR4d0JyUjR1YnJib01QcG55aDJmdUJhQTl3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "iron",
-          "name": "Iron",
-          "slug": "iron",
-          "url": "/drugs/iron/"
         }
       ]
     },
@@ -80251,66 +80778,6 @@
       ]
     },
     {
-      "id": "ef432f89cbe3",
-      "title": "Excess iron weakens brain neuron defences: Study",
-      "published": "2026-12-01T10:31:08+00:00",
-      "sources": [
-        {
-          "name": "mahamedianews",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZzZyOFZibUVaMGlYeTJWczdDZEVwU3hldXBleDJpaDVEYlprSGdySEpxUmxvREFtNU1xWkRuZklRb3MwYWs0R0J1cmdXRkw4c3l3a0FCblQxNkloUWhMLTZhYzNESm14TmgybDI0UUppMVpnQXFFUTFpV056U25xMThFelhodjNYaVREZlduUXotZXlURTM5QWMySkZPTkM0ZGc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "iron",
-          "name": "Iron",
-          "slug": "iron",
-          "url": "/drugs/iron/"
-        }
-      ]
-    },
-    {
-      "id": "d33a3929338e",
-      "title": "Swansea boy Ryan, 13, has lived with arthritis since he was six - Swansea Bay News",
-      "published": "2026-12-01T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Swansea Bay News",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaWZPcTRraS1jZ1ZTTXdneGtMRVRSanpOV2dJa1p3X3owYXlfX2x4OWZQUzZtMG9JRUhPMi16a2EzdjJkVHNFbzJGVFJtXzJaTWcyRUNMRjIycURQZXdhdmxpWHVjRkFrSlJoZjF5QjNKYzdIVUpKNDVTR2M4c2stdE9zSXdjd0VGdzBidU9NTW9NWVdTM1NjNUp6Yw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "osteoarthritis",
-          "keyword": "arthritis",
-          "related_drugs": [
-            {
-              "slug": "azathioprine",
-              "name": "Azathioprine",
-              "url": "/drugs/azathioprine/"
-            },
-            {
-              "slug": "cefpodoxime",
-              "name": "Cefpodoxime",
-              "url": "/drugs/cefpodoxime/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "tretinoin",
-              "name": "Tretinoin",
-              "url": "/drugs/tretinoin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "e11c30fae622",
       "title": "\"Tucker Carlson Is A Malignant Tumor\": Asmongold Slams Tucker Carlson Over His Qatar Ties And Controversial Interview - NDTV Sports",
       "published": "2026-12-06T12:33:51+00:00",
@@ -80740,41 +81207,6 @@
               "slug": "travoprost",
               "name": "Travoprost",
               "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "50d7ccd1b504",
-      "title": "North Carolina doctor uses breakthrough cancer treatment - FOX8 WGHP",
-      "published": "2026-12-01T14:23:37+00:00",
-      "sources": [
-        {
-          "name": "FOX8 WGHP",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa1FWdEdYSUVEb2h3ekptTjlwTUdnWGt5Y3R2OVRDTGE5VW43cUR4ZnAtbUdpcXFianlMYWFrbEg2Sm1LQUQ4NlkzWnI3Rl9NblBtVERJZVFVSFF2RG0yYVF4eDZNbE9CSnUwNHJhS1MxRkthcXZZd1lYZl9pQ0U3UmVPSXBwYTVMUTM1RG54QTJ5Tnl2em5vMWZGM1V4emJHU3g00gGoAUFVX3lxTFBzZ0dKUklfN2pNNXp6bUNjb3NITjJUdGsxamRoNTRfYkNxblFWX0VKZ2pvc18ya05ndnVHUGhXRWRLS2JhY01DSTMzUi1oaUZTamFCME1xRGY1WVFyZ1Y5VEpYZ2tqZVByRzBPOTBTQnpnb09YdGVZOGhsakxsQjVaN0JpOUxfVzA0QU1MVUlrVjVkN25kM2U3V19JcVZ2ZnJ1a2JYY1hLSA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
             }
           ]
         }
@@ -82243,135 +82675,6 @@
       ]
     },
     {
-      "id": "dc1c0dcb69a0",
-      "title": "Myositis Subtypes Respond to Efgartigimod in Phase 3 Trial",
-      "published": "2026-12-01T12:29:26+00:00",
-      "sources": [
-        {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN2V6V2JwdWZlRTZHdTVxOGQxQTZaZmZfcjVNNWoyZjRPbFZjWnJwV3hoQkJhNUM2eXJtOVh0cTZyVU1UTWJkWEVwMVExclV6UzJiUnlacW5HNkcyVmk1TEh3TGNuR013Vm13Q1V0bTJQYWRzVXVxaDhQTGo2V2JXYzlhc2I4MVJ3RXZnWDItUmRFenFYRHRyZGRnNTZvYXhx?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myositis",
-          "keyword": "myositis",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e0a8edfb0d24",
-      "title": "Best red light therapy for hair loss (2026): Devices and what actually works",
-      "published": "2026-12-01T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Wareable",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9uRWY5M3hnNWVqWW0tRUtGOUpUb2h4S2FfRi11clpHQVRqaUZIeFRrUlpTTlBWU05pQlFGV2MwZUs1ZU9lY0lkSDk3V3p4YlNrdHh0dnB4ajdLMVEtNmY2WjFObzFCRUFYcnVZZGx6T1dWM0ZGOGFmakp6STZNUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hair loss",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e138a23a9903",
-      "title": "Suicide warning for men’s baldness, prostate medications: finasteride and dutasteride",
-      "published": "2026-12-01T06:57:48+00:00",
-      "sources": [
-        {
-          "name": "SMH.com.au",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTWVnOGxIWlNsS3FLeGpHc09DcWd3Y09IUGF2SlZwdmFrTHJ5dEFFdjF0VjJPYTN4LTRsY2dBc2NQeGc3Mnphakw0OUpNUTk5YWtuWUlsbk5PcmVBaUVCRjJvSkF2SGQzdmhEemZCTzBvckFYV2piN041QTNTYXQ3N2hSa1Z1Z29YSlFtN0tpTGJJZURCTE1iR081bVFSckloR2RuNE1ZLUI0V0N1TFVR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "dutasteride",
-          "name": "Dutasteride",
-          "slug": "dutasteride",
-          "url": "/drugs/dutasteride/"
-        },
-        {
-          "type": "drug",
-          "keyword": "finasteride",
-          "name": "Finasteride",
-          "slug": "finasteride",
-          "url": "/drugs/finasteride/"
-        },
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "baldness",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "d970dbd90489",
       "title": "Bishal Gyawali: An Invitation to Subscribe to the Oncology BG Lab Monthly Newsletter and Explore Classic Papers",
       "published": "2026-12-05T20:50:19+00:00",
@@ -83072,31 +83375,6 @@
               "slug": "docetaxel",
               "name": "Docetaxel",
               "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5806780b2c94",
-      "title": "Efgartigimod Meets Primary Endpoint in Myositis Trial",
-      "published": "2026-12-01T13:17:00+00:00",
-      "sources": [
-        {
-          "name": "Wisevoter",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcUxkSkNKamxkcXRNMWFZYTcwNmRkQi1YeFcwN1NpOU1BaS1uQVY0bFR3OUZuVkZCYmZJb0daRll6cUFJYkdlOVJmdm5UQmpGbUh0cmFmdmlBZGswbkRveGM4T3ZGc3VYekJMNmhCMnZnM2FjUzhPME1sR3YzWk9xTkdpeDNKSk5WbXRN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "myositis",
-          "keyword": "myositis",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
             }
           ]
         }
@@ -86214,41 +86492,6 @@
       ]
     },
     {
-      "id": "35fe46a42c63",
-      "title": "Study finds 10 AI skin cancer apps fail accuracy standards - Daily Beirut",
-      "published": "2026-12-01T11:49:54+00:00",
-      "sources": [
-        {
-          "name": "Daily Beirut",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLVRYWVBmRXUwME1EeEpPcTVHZnJlcXlCd3pxMXFvemZ6UG9NZXF5YVphT0stQVQ2MDlRd0lXcFpwcmlOQWQtYWFzWmdyVnJZX1hjdDEyRlg4RFJWS3JZbVVIZHcxUGRZVmYtTkZjWFNYLXU4b0VFcDlGLVZ1aHJYak1CVkZLWUFSc1dOWDRxZVpzX296UHN4aw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "ef78c4477827",
       "title": "Blood tests for cancer are on the rise. One of them saved her life - شبكة تواصل الإخبارية",
       "published": "2026-12-04T13:26:48+00:00",
@@ -87286,81 +87529,6 @@
               "slug": "telmisartan",
               "name": "Telmisartan",
               "url": "/drugs/telmisartan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "412991a04d62",
-      "title": "Is Fear of the Unknown Fueling Anxiety in Young Adults?",
-      "published": "2026-12-01T09:42:40+00:00",
-      "sources": [
-        {
-          "name": "Medscape",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc3g1TTZKUWZIelZ6VEVpQUxwd09JR2xhM2dJcjJ6bXpuNzlBZ20zX2dEM2RLUkZKb0hqanNJbG1wTDZmU1BPeEp6d1BVSDE5SV9VZkJZYlNZOEl2U0oxS3FGR3JwdkFuZ0E1WkRSY3MzekIzd0VQazhiT3k5aVo4eWJqbWp1YkowTW1sZVZJQkJwaG56ZHc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "anxiety",
-          "related_drugs": [
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c26d10f4c64f",
-      "title": "Analysis of the Attention Deficit Hyperactivity Disorder (ADHD) Apps Market Reveals Major Growth Prospects",
-      "published": "2026-12-01T09:04:40+00:00",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY0p2NHZJN0hXN1R0dEhSVFhpSjk0Rm0yNHhCVEVEcTUwYTdjTmg0SHlhclc2Z0pDLWNMbl9rUmlsc2xQc2ozSWhuY2piekZuLVVPWFhEYnNLTDFwbmVpSXJ3UDNvdk5CR3A2MTJhZGpXNkg1ZW5TNFlKUnd6cTN4cVlsc1BaM3lXRXdYd0JFVmpqWFlVR21j?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
             }
           ]
         }
@@ -89528,105 +89696,6 @@
               "slug": "dorzolamide",
               "name": "Dorzolamide",
               "url": "/drugs/dorzolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "913c44a4485e",
-      "title": "'Blood clots developed after Moderna shot…': Witness makes explosive COVID vaccine injury claim - The Economic Times",
-      "published": "2026-12-01T15:04:00+00:00",
-      "sources": [
-        {
-          "name": "The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNGFmNDFhRlNONWprN2g1SGJSQkd5X0VCR0tBOXd2U0lLLWJic2tuMWZQeUFOazZTRThPSUlqaHRQS1RXOGNNelozYUQ4cGJUR04tVC1FTVMyZC1VdUVHaU5ibldBMzJYVWpPN0FOckZNNTVkSk9LWEF0T21kOVVmc2tQY2JaakJ2SVRFa3Q3eHJwd2ZfR2N3MTFfUjhLaC05bVFuSnNfYzBRSlgxenZzb2tnd1Rud3hiUzFlSUVLdVFndUg2OUlaeld5OTBwZGtidjdvdGtGVXpRdHd3aHEyYzZhUUtiU1I5M3BOMUNfWFBaRFUxZ3JN?oc=5"
-        },
-        {
-          "name": "The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPX0ZjUGl2TThMczlMMmJsN3JXQlFjX19ZOUhEalJUMDg2TlduVXI4UXpKUVlqQlFhNjByMlA1OGM5aDFUNmxYdFVGMlNxUkpmWUlENnpsYmlhaGNXVDVwQ2tnQVFaQmlpVThoek9rck1ZeC03SjN5RVp5bTJyeDUyNGdqQWVVaUFXMHJrUTdMbzctOVlpN0d2eFZoTjZ4NzVzTkhoQzlDSzZTUXdKcXpfZEVtUmpZNHd1dUwxYzNyZ0pIbzZUTGVBUTVocmMyc3BpOWRvb1pMd0g2WkU4WXRBdGkyeWk2bzI2UGlGc0pkMUpab1pHR1BtOTlHMWZiRmZ4UE1Eb1l3d3VXbVczZG1B0gGIAkFVX3lxTE5ydlBVZ0R4VVItQkNXWDZLVXJ4Z3NObHNwTnpDM3hCMlJIaGc4ZU9zY2xBVEE1M0ZDeUhRbUlUSUkzNC0wRjBVcGtkS3ZNRG1QZ3hLQ1dlMzVCVVhIaFgyVUJVcGY3VS1IdEppVE1XRmN2NjZIYmMtS3RUMFlFU3NxMEtNS0JLWVpxVXpHRzBpY2tOeE9ZNVRRMEphWEVRUkRTZnZ3NmM2UF96N1hlMjRnN3pnMkJDM1YwSlAxdzl2b1VQZ1JLMTJYRUlFak9pT3ZWVkh3c1pFZ25WekxhcXljdXZndjRFNzNzZGxFMXRjMWdORllaXzVHQ0hud3VNOFplN09nVk9jVQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "thrombotic disease",
-          "keyword": "blood clots",
-          "related_drugs": [
-            {
-              "slug": "caffeine",
-              "name": "Caffeine",
-              "url": "/drugs/caffeine/"
-            },
-            {
-              "slug": "flucloxacillin",
-              "name": "Flucloxacillin",
-              "url": "/drugs/flucloxacillin/"
-            },
-            {
-              "slug": "theophylline",
-              "name": "Theophylline",
-              "url": "/drugs/theophylline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "09e28a356be8",
-      "title": "Ankylosing Spondylitis Market: How Regulatory Developments Are Shaping Future Market Trends",
-      "published": "2026-12-01T08:24:18+00:00",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdHlTM0pEa1N6YjE1U1UtNjZuSWliTnh6VE9USmJlX3NkeHhpWk1MTWhwUlVwenljZVBjejJqdGVWTHQ3ZEpXSEtYbGlFaVVxclhVVVdGSW4ycWZNRW9lcE1JVHJWQW11OTNUbl9kcFdlOVBxeUFmNVlkVE9DdGtKc2tmdHUzOVdaVG9qRjYtd3ZZZHNaejdCVw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "ankylosing spondylitis",
-          "keyword": "ankylosing spondylitis",
-          "related_drugs": [
-            {
-              "slug": "tocilizumab",
-              "name": "Tocilizumab",
-              "url": "/drugs/tocilizumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "dc93ab3e2145",
-      "title": "Jalen Hurts diagnosed with blood clots in both lungs; Eagles expect full recovery",
-      "published": "2026-12-01T06:50:00+00:00",
-      "sources": [
-        {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KeXR2ejR1T1lXNmd5X3Y3SEFUeVFrOWNzRzJXRGl6MlRsV3JsUDQtZlZ2NmFSckpWRnhjdElCc0pCbnJoTTFIMUNudlhiM3c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "thrombotic disease",
-          "keyword": "blood clots",
-          "related_drugs": [
-            {
-              "slug": "caffeine",
-              "name": "Caffeine",
-              "url": "/drugs/caffeine/"
-            },
-            {
-              "slug": "flucloxacillin",
-              "name": "Flucloxacillin",
-              "url": "/drugs/flucloxacillin/"
-            },
-            {
-              "slug": "theophylline",
-              "name": "Theophylline",
-              "url": "/drugs/theophylline/"
             }
           ]
         }
