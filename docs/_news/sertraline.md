@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sertraline. 7 predicted indications."
 permalink: /news/sertraline/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Sertraline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Sertraline?">
-<strong>Sertraline</strong> currently has <strong>4 news articles</strong>, with 7 predicted indications.
+<strong>Sertraline</strong> currently has <strong>9 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ This page combines the AI-predicted indications for Sertraline with the latest h
 <p><a href="{{ '/drugs/sertraline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (4)
+## Related News (9)
 
 ### [Sertraline-Induced Akathisia With Concurrent Hyponatremia: A Case Report](https://news.google.com/rss/articles/CBMirwFBVV95cUxPT1Q5SmlidWw5ZktCemFhMktKaHZSMk5pNlItZnhRN1Z2MzZCUzNCcWtwRlFsUEpjQWNSdnY5R1YwLVZyVXBMZTdhazR2OS02eEFKcTBCX3lLXzNXek1Fbmlxc2EtYW44Q0tyRGc0N01TU19GQkI2MlpCMHJkYW1zSldweXg4aUFJaWpUSVFHa04xRlVxOXBfVHV5Nms4LWVPcmozVmllczZpSm9PZldv?oc=5)
 
@@ -48,6 +48,56 @@ This page combines the AI-predicted indications for Sertraline with the latest h
 <span class="news-basis">Link: “sertraline” → the news mentions this drug</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMirwFBVV95cUxPT1Q5SmlidWw5ZktCemFhMktKaHZSMk5pNlItZnhRN1Z2MzZCUzNCcWtwRlFsUEpjQWNSdnY5R1YwLVZyVXBMZTdhazR2OS02eEFKcTBCX3lLXzNXek1Fbmlxc2EtYW44Q0tyRGc0N01TU19GQkI2MlpCMHJkYW1zSldweXg4aUFJaWpUSVFHa04xRlVxOXBfVHV5Nms4LWVPcmozVmllczZpSm9PZldv?oc=5)
+
+---
+
+### [Father of 12 Nick Cannon makes honest admission about narcissistic personality disorder diagnosis](https://news.google.com/rss/articles/CBMivAFBVV95cUxPcE5pZDl6ckVDbWUwYS00YUpKVG95NXhnOWhqNENHSk91d0EyRlpNWlpzM1E3YWJ1YkN6VDNjZzk1TVhiM0FOVnE5RUlCWnhQMjFzcHJ2VGZQU2R0OTVwaHZQMTI4R1BveXJ0UjRBRWRxTy1IUDRlRlF0VW1GdlVyR2U4LWY0SWlzenBNcGtvdV9iOWxieTk0QlV4X1ZoTUx1Mk10ckVXTVFuTjZXYVJKOTVTd2I2cWc2aHF5dg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">narcissistic personality disorder</span>
+
+<span class="news-basis">Link: “narcissistic personality disorder” → predicted indication “narcissistic personality disorder” (L5)</span>
+
+Source: [LADbible](https://news.google.com/rss/articles/CBMivAFBVV95cUxPcE5pZDl6ckVDbWUwYS00YUpKVG95NXhnOWhqNENHSk91d0EyRlpNWlpzM1E3YWJ1YkN6VDNjZzk1TVhiM0FOVnE5RUlCWnhQMjFzcHJ2VGZQU2R0OTVwaHZQMTI4R1BveXJ0UjRBRWRxTy1IUDRlRlF0VW1GdlVyR2U4LWY0SWlzenBNcGtvdV9iOWxieTk0QlV4X1ZoTUx1Mk10ckVXTVFuTjZXYVJKOTVTd2I2cWc2aHF5dg?oc=5)
+
+---
+
+### [Nick Cannon talks narcissistic personality disorder diagnosis - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3FsLW51Q3N6d0pPc2pOUllDZXZmWnF2MVZJdEdBTWswdnQwekV5ZTRiLXVkbzQ4VDN3bGZHQ2ZJSUdUUXF5STZjdzBDb1ctQVUtM2tJMkgtYkNTX0tKZ3VGMnBIU2hKU2htRjZDcTFNd1d0aG9JaXQ3MTFsMW5JTWJVWFFYNVAyemw3bHVsM0dISWptTHlKTWlZRHhpSEh1NHl4WHBYX1BaaXFWM0E5b2hyMkVvRlY5Y2lj?oc=5)
+
+2026-12-25 <span class="news-indication-tag">narcissistic personality disorder</span>
+
+<span class="news-basis">Link: “narcissistic personality disorder” → predicted indication “narcissistic personality disorder” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3FsLW51Q3N6d0pPc2pOUllDZXZmWnF2MVZJdEdBTWswdnQwekV5ZTRiLXVkbzQ4VDN3bGZHQ2ZJSUdUUXF5STZjdzBDb1ctQVUtM2tJMkgtYkNTX0tKZ3VGMnBIU2hKU2htRjZDcTFNd1d0aG9JaXQ3MTFsMW5JTWJVWFFYNVAyemw3bHVsM0dISWptTHlKTWlZRHhpSEh1NHl4WHBYX1BaaXFWM0E5b2hyMkVvRlY5Y2lj?oc=5)
+
+---
+
+### [Nick Cannon gets real about his narcissistic personality disorder: "I get a lot of s***" - TAG24 NEWS USA INC](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPb2N6cHNCRW1Xd0dVTnNfWmE3ZkRnblRaQS13b09oazRvZVloUVZORGFmZXdJNzdXeDJGYzlfbnM2VzA2QWIzdzFzMlJmQzhkOW85MFRNM2tDREZlWGhXbXRDUF93bDFnY0lXNGdON1NZTDNSR2hKbXhON25pbU95SFZiVndOWjMwYkFfSnZpTEVKWFFuZlhaVTdLbEtIN3RmdXM3ZEloV1VCMUxiOTFUT2MwOVFGV3FsQlRQaG5Dc3pyd9IBxwFBVV95cUxQMzV1TTFVYVFOMzJXOGpxQ2pLVkYySjducjJLUW9tVHhKUU4xaHJBV2h0UmxJQ05hWnBlNTZ4LTF0bV9haEhSTGN3SXpOaE80dDVhaG94TGxaeEJQYzY1RzVyUVkwV1RYZFFpaS0xTXNRRmR0eVVlY2JIVjhNQjRMVE9HYTJsUGY4VHVpaDVpMm1Qd1FuajlCTlg2blV5NDVlcFFRTVFybWtxRExnOFhubUlNdWZQT3M0WkJGMmRPSzh4NEVQc1JF?oc=5)
+
+2026-12-24 <span class="news-indication-tag">narcissistic personality disorder</span>
+
+<span class="news-basis">Link: “narcissistic personality disorder” → predicted indication “narcissistic personality disorder” (L5)</span>
+
+Source: [TAG24 NEWS USA INC](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPb2N6cHNCRW1Xd0dVTnNfWmE3ZkRnblRaQS13b09oazRvZVloUVZORGFmZXdJNzdXeDJGYzlfbnM2VzA2QWIzdzFzMlJmQzhkOW85MFRNM2tDREZlWGhXbXRDUF93bDFnY0lXNGdON1NZTDNSR2hKbXhON25pbU95SFZiVndOWjMwYkFfSnZpTEVKWFFuZlhaVTdLbEtIN3RmdXM3ZEloV1VCMUxiOTFUT2MwOVFGV3FsQlRQaG5Dc3pyd9IBxwFBVV95cUxQMzV1TTFVYVFOMzJXOGpxQ2pLVkYySjducjJLUW9tVHhKUU4xaHJBV2h0UmxJQ05hWnBlNTZ4LTF0bV9haEhSTGN3SXpOaE80dDVhaG94TGxaeEJQYzY1RzVyUVkwV1RYZFFpaS0xTXNRRmR0eVVlY2JIVjhNQjRMVE9HYTJsUGY4VHVpaDVpMm1Qd1FuajlCTlg2blV5NDVlcFFRTVFybWtxRExnOFhubUlNdWZQT3M0WkJGMmRPSzh4NEVQc1JF?oc=5)
+
+---
+
+### [Nick Cannon Addresses Biggest Misconceptions About His Narcissistic Personality Disorder - E! News](https://news.google.com/rss/articles/CBMisgFBVV95cUxQX1RBOTlFYTQ0MzV3d3RYaHZjM3ZBb1o4VnZ0c21LYURRQklkLTM2T2NrZ1pYSG9KOGIzNEx0RlRNSjJ6X1EtbWdtMVJQY2I4ZDFtYVRET0ZSc2gwS3JYZ0VpNDdXNGdNbkNSWmxsRVZnUzJ4RG55X2ZDQ2MzeElhQVROWDVzeVo1RVRrZXpkX1lieWlzX202cHJSVDBrTkZyX1Z4Z2FINWlFc05ra3ZnMDBn?oc=5)
+
+2026-12-24 <span class="news-indication-tag">narcissistic personality disorder</span>
+
+<span class="news-basis">Link: “narcissistic personality disorder” → predicted indication “narcissistic personality disorder” (L5)</span>
+
+Source: [E! News](https://news.google.com/rss/articles/CBMisgFBVV95cUxQX1RBOTlFYTQ0MzV3d3RYaHZjM3ZBb1o4VnZ0c21LYURRQklkLTM2T2NrZ1pYSG9KOGIzNEx0RlRNSjJ6X1EtbWdtMVJQY2I4ZDFtYVRET0ZSc2gwS3JYZ0VpNDdXNGdNbkNSWmxsRVZnUzJ4RG55X2ZDQ2MzeElhQVROWDVzeVo1RVRrZXpkX1lieWlzX202cHJSVDBrTkZyX1Z4Z2FINWlFc05ra3ZnMDBn?oc=5)
+
+---
+
+### [Nick Cannon Reflects on Being Diagnosed With Narcissistic Personality Disorder: ‘It’s a Spectrum’ - Us Weekly](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMktGanNZdnBtRFZZbGpsb1pETUVpQ0xiYll1QzZFZ2NQcnY5VHdya0l4WXB0cW9KZ1cxejkzOXRQQm50Tm5xTE9CZDdEMkNEdmNzemE1T1d3TUxydDFvOTNhSG5hQ2hwS0loOVFyX1NLd1pQSmk3T21LRThqdVFRaUlUeVh3ODlfd0RmSE5vcmg2VzlDbzhDX3RUMWhvVnlQOWxwUFJaZmhQVnlBNS1nbmt0UQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">narcissistic personality disorder</span>
+
+<span class="news-basis">Link: “narcissistic personality disorder” → predicted indication “narcissistic personality disorder” (L5)</span>
+
+Source: [Us Weekly](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMktGanNZdnBtRFZZbGpsb1pETUVpQ0xiYll1QzZFZ2NQcnY5VHdya0l4WXB0cW9KZ1cxejkzOXRQQm50Tm5xTE9CZDdEMkNEdmNzemE1T1d3TUxydDFvOTNhSG5hQ2hwS0loOVFyX1NLd1pQSmk3T21LRThqdVFRaUlUeVh3ODlfd0RmSE5vcmg2VzlDbzhDX3RUMWhvVnlQOWxwUFJaZmhQVnlBNS1nbmt0UQ?oc=5)
 
 ---
 

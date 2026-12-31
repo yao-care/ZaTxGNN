@@ -3,9 +3,9 @@ layout: default
 title: "blood clots (thrombotic disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about blood clots (thrombotic disease). 28 articles, 4 related drugs."
+description: "Health news about blood clots (thrombotic disease). 27 articles, 4 related drugs."
 permalink: /news/thrombotic-disease/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # blood clots (thrombotic disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about blood clots (thrombotic disease)?">
-<strong>blood clots (thrombotic disease)</strong> currently has <strong>28 news articles</strong> and 4 related drugs.
+<strong>blood clots (thrombotic disease)</strong> currently has <strong>27 news articles</strong> and 4 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page brings together the latest health news about “blood clots” and lis
 </ul>
 </div>
 
-## Related News (28)
+## Related News (27)
 
 ### [Jalen Hurts Out For Season Due To Blood Clots In Lungs | HQ NFL](https://news.google.com/rss/articles/CBMiuwZBVV95cUxPMi1ZMW9raW41Ml83elBHT05LTVpjTjBSLXZsRDVtMDVUdk1NaUNTbm1INk5vR3VrOWtrZlF5akpBTlVYeHh3NC1Ub2thRmV5dUcyNG11bzRZNjZBX0M5VlpVUXhpOUJzWUEtVF8yUjU3ZFRaQmNYOW9nSHFTZFNvOWYzZHRBeVNkN1lucGVpcHpuN3JsTURwdzJDM2s0d1RUd002QUNIZmdlQWFIWlMxT202d3REY05nakJndkl6N0xJSEtiZFBaVzkxYzMxby1pQlhUeEYxUFBlTXVrN25BNUhfR1FIeEFkc3RDSTlXU2pwUFNnenhqdVZjX0hITzV6RWlyc0VydjdMbDdIbEJWT0N4LVFOS3BMa2lCXzdBSmFQYU5MTmg0QmQ3WlNRaFh2T0ozdU1CUmxRbmtFWnlWS2V4dlo1MS1pVEpPaXk2dnVfMzBwX1FJbkFISkpXZF9wRlVDMUUwX2dCbUR1Z2NiUmR6R1lHQklrVjkyZjBHWXBJcGdnbk5BdjI0aUhqeDY4TDRySWJPY1dTZTFJTkxSVFgxWHB0TjcxcmdfRlRCaXd1OGotOW8xaktYTURCdEpUcXdpZjlXZVNjYWNPMmI1ZVB5ZWtmWjNfamlaYmYycF8wQUxFSkxsSEMzN2o3eEZYZy1jcWI2OENzaGpDQVliYnE3RDRHUklmRUtUZm9QXzhqWGozVXBmZkpnZlhObE13X1hTXzFiSzYwelg5Rm9wdW5xcVFOOUx6VzQxOW1hNkk5SUNzdDlZVEZUVjE2TG9Ea3pRM2c2ZlVqUUdBWGxoQXpyWm5tVWJ4aDJWNjJpcHVMcVhZT0xSNVRoTS1kMzU1Ny12NkhwR0xpWHpCMzBScUotdjNOTS12RHYwN0dseFhIcGxJY0pBTS1Da0pjVzJxQVdqRXY2R2FMVW1TQzlOVXozdF92NUlOdE94UWdjZXo1TWFELWZOcVk4cExabmJveFZ3Vm40V21fNGtSTG9WVkl3S0txYXg3UU9iRklkYmcyQlpNV0FIRzZVXy02XzN4RXJjb2s5Y0ZfX291ZjdfUktPTU9xTjljLXVhcTY4UVFIaHFySXk1TmNaVQ?oc=5)
 
@@ -255,14 +255,6 @@ Source: [The Economic Times](https://news.google.com/rss/articles/CBMi9wFBVV95cU
 2026-12-01
 
 Source: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KeXR2ejR1T1lXNmd5X3Y3SEFUeVFrOWNzRzJXRGl6MlRsV3JsUDQtZlZ2NmFSckpWRnhjdElCc0pCbnJoTTFIMUNudlhiM3c?oc=5)
-
----
-
-### [A hormone that warns of heart failure may also fuel life-threatening blood clots - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9BMER5aG05c1luMUZHTjl6NnRsNzJVNGVtMjB0SXRyY2dhOXNHR1pVbDhxZzRDQi04MGt5b3lTR3oybHNtSnJxVmpMRHRnU25zcmY2VGpFaHhJMnJaVGFfSEdYT1c3N2NyOFc2RW9mTQ?oc=5)
-
-2026-12-01
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE9BMER5aG05c1luMUZHTjl6NnRsNzJVNGVtMjB0SXRyY2dhOXNHR1pVbDhxZzRDQi04MGt5b3lTR3oybHNtSnJxVmpMRHRnU25zcmY2VGpFaHhJMnJaVGFfSEdYT1c3N2NyOFc2RW9mTQ?oc=5)
 
 ---
 

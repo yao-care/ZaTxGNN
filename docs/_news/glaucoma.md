@@ -3,9 +3,9 @@ layout: default
 title: "glaucoma News"
 parent: Health News
 nav_exclude: true
-description: "Health news about glaucoma. 31 articles, 2 related drugs."
+description: "Health news about glaucoma. 30 articles, 2 related drugs."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # glaucoma News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about glaucoma?">
-<strong>glaucoma</strong> currently has <strong>31 news articles</strong> and 2 related drugs.
+<strong>glaucoma</strong> currently has <strong>30 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “glaucoma” and lists 
 </ul>
 </div>
 
-## Related News (31)
+## Related News (30)
 
 ### [Glaucoma can still damage vision after eye pressure falls. Could semaglutide help?](https://news.google.com/rss/articles/CBMixwFBVV95cUxQci1hcWdpdmNmZ0trRWpjUnpmLWVFcHA5WUhkck9UWDhOdUlwd0l3dC00d0dSal9xbzZkUVNCQm9FZW1NcjBTR19jRlU1RW91UDVkNjBiS3dyYWxJR01oSHB3N19odHI5Q2ZXRDEzNGtjcXMyT3dqUlJsX1ZKVExkaVVWZDNxTGctbTdCdnVEOThBTlV4eHluQjk0T2VlWnBmUEhWOFozT0RXZ29XRFRkWWJMMUlLQ0paWDNuRUtLc2xpazlueW5n?oc=5)
 
@@ -269,14 +269,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc
 2026-12-01
 
 Source: [Santa Clarita Valley Signal](https://news.google.com/rss/articles/CBMic0FVX3lxTE9RQ1kyblZ6Um9VVkFFRFZROU1fUVpHM2VaY19obmNQbWg5SnJyMENlRjZqZkE0cVp3ckZzZXd3VWFucnJOeHVkNkJKMDdKT01DeUlFbV8xUmxJUkdacnN3RHdEQlV2TXo0cFo2ZFZQaHZSMWc?oc=5)
-
----
-
-### [Glaucoma, Steroid Use Increase Pediatric Ocular Hypertension Risk - Optometry Advisor](https://news.google.com/rss/articles/CBMipgFBVV95cUxPN1VSbDVTX0kxczV4cjJ3Um55Ymd4NXM3QVh3YnRvbVNKcHlBdVhUZTE2OGpOVG9hVThuSXNHRHJOQXNONkc0QlUwOEV6TzhvcVdTQ2Q1RXpuRDFiUjVSRXpWMVZGWU9EdHplSXdnUG1SX1lxQ3Y4RnlaRWZHLXJvTFdvNHFIUUZOaDlDd1NjTGVFLVk2aXNhUDBxUzk0cDlxbWw2bHFn?oc=5)
-
-2026-12-01
-
-Source: [Optometry Advisor](https://news.google.com/rss/articles/CBMipgFBVV95cUxPN1VSbDVTX0kxczV4cjJ3Um55Ymd4NXM3QVh3YnRvbVNKcHlBdVhUZTE2OGpOVG9hVThuSXNHRHJOQXNONkc0QlUwOEV6TzhvcVdTQ2Q1RXpuRDFiUjVSRXpWMVZGWU9EdHplSXdnUG1SX1lxQ3Y4RnlaRWZHLXJvTFdvNHFIUUZOaDlDd1NjTGVFLVk2aXNhUDBxUzk0cDlxbWw2bHFn?oc=5)
 
 ---
 

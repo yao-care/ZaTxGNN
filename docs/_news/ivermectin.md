@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ivermectin. 9 predicted indications."
 permalink: /news/ivermectin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Ivermectin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Ivermectin?">
-<strong>Ivermectin</strong> currently has <strong>6 news articles</strong>, with 9 predicted indications.
+<strong>Ivermectin</strong> currently has <strong>5 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,13 @@ This page combines the AI-predicted indications for Ivermectin with the latest h
 <li>neonatal candidiasis</li>
 <li>candida glabrata</li>
 <li>postmenopausal atrophic vaginitis</li>
-<li class="indication-matched">candidiasis, invasive<span class="indication-tag">📰 invasive candidiasis</span></li>
+<li>candidiasis, invasive</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ivermectin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (6)
+## Related News (5)
 
 ### [Can Methylene Blue, Stem Cells, Ivermectin Restore Cells?—Long Covid MD Joseph Varon - NTD News](https://news.google.com/rss/articles/CBMivwFBVV95cUxQVkNhM3k0RmVsYjJBaDFDY0dIV1V3V09lWkItVzRET0JCRkpGZ1k4Z3RQYmxSdDF0TV9uS2dGZjdvOGNIVlhGamV6Yk1wZDNBOEVhek1GN1BobUVjckdLa2FncXBZSHl2eEtGTHBxTXNqQ3g4LUwweXdfbUpyUFVQRGFZazJ5eXZfMV8tS0NyZk9fTEVicWs5YjJCWE5aMDJvSHJrd0VzdVZIeXhiVzlPODEyZTJ6aThkTFBkR1k0OA?oc=5)
 
@@ -90,16 +90,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxQaGFUNE
 <span class="news-basis">Link: “genital warts” → predicted indication “anogenital human papillomavirus infection” (L5)</span>
 
 Source: [EIN News](https://news.google.com/rss/articles/CBMitwFBVV95cUxNYS1ubmpIcjN4djE1MThGX1JER0VyTUU0Y0hKbXQyVEZlTHFqYjNjLTRldDNuTE5FSjZKX1FHTC1LOVVmUkhjV3lnMUdoeVMxTkNOMC1oTGJfVjRCYndIRUJrUS1raGM0Z1N0ZXp0WmdXeDZ2N0VmZXdUa2toXzZYcnZScHFwMC1RdTNzQzY4NlN4RG9YcDRVVTVpdE1xRFVudnNjR0FkcEdrZ2JHS2RPWXFlT1VlUHM?oc=5)
-
----
-
-### [Safety and efficacy of amphotericin B cholesteryl sulfate complex in Chinese patients with invasive candidiasis and invasive aspergillosis](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
-
-2026-12-01 <span class="news-indication-tag">invasive candidiasis</span>
-
-<span class="news-basis">Link: “invasive candidiasis” → predicted indication “candidiasis, invasive” (L5)</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yamNrOEZnYXlnYjRId3lPYkdMZDd4VGhGR25UYjhXSUNDYnl6ZGxqMzIzelFSOHNacUdVQUhPaWo2LWZfZ3BydXN6TlVqUzBYMnIzWHJSR3hiQU1MSlZN?oc=5)
 
 ---
 

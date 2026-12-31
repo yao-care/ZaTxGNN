@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Procaine. 10 predicted indications."
 permalink: /news/procaine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Procaine News
@@ -81,6 +81,16 @@ Source: [MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTE5DSjN
 <span class="news-basis">Link: “fibromyalgia” → predicted indication “fibromyalgia” (L5)</span>
 
 Source: [Seoul Economic Daily](https://news.google.com/rss/articles/CBMiogFBVV95cUxPM2g1Y3FVa0FIYkx6bVlTVUdFdVVBVGlnM051Q0pKV0wyNkY3Ry1qREx2Z2lFeGpZX18zY2l5ZWJLTjk4QV9ST21PcG0xRWlIXzRuMkZVZTRMMkZQNlVHVmx0eTF6aVBfMG01MWlHZS1wTW9qWno2NTkxaUx1M2s2eHRpUmtHeUUyUjJUQjI3Z3djbUw1eWQ4VHVzclhYc3hPZVE?oc=5)
+
+---
+
+### [Surviving 95.5% Methemoglobinemia: A Case Report of Severe Sodium Nitrite Poisoning](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObENpSDZkb0pMR3Jra2s4dlBnWGxQa0REWGMwWDJqMFV1bHh5eWFjM0psRUoxT2dnQk1mWjl4X2hsekp6RnFwMWtweksweE94cGZYdWN5NU10XzU5eVgtVm9ONXBUajE0X3RKNjZLSkJyLVgzMjNCZzdnMENKVF91czBaUThkNElGWHZMM19NMkpBcWRMTHM2YkgtZjdrNEp4S193M2hTX01KUTZtN3Bqd296blk3QWJSbW1R?oc=5)
+
+2026-12-26 <span class="news-drug-tag">Sodium</span> <span class="news-indication-tag">methemoglobinemia</span>
+
+<span class="news-basis">Link: “methemoglobinemia” → predicted indication “methemoglobinemia” (L4)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObENpSDZkb0pMR3Jra2s4dlBnWGxQa0REWGMwWDJqMFV1bHh5eWFjM0psRUoxT2dnQk1mWjl4X2hsekp6RnFwMWtweksweE94cGZYdWN5NU10XzU5eVgtVm9ONXBUajE0X3RKNjZLSkJyLVgzMjNCZzdnMENKVF91czBaUThkNElGWHZMM19NMkpBcWRMTHM2YkgtZjdrNEp4S193M2hTX01KUTZtN3Bqd296blk3QWJSbW1R?oc=5)
 
 ---
 
@@ -533,16 +543,6 @@ Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMi0AFBVV95cU
 <span class="news-basis">Link: “Tourettes” → predicted indication “Tourette syndrome” (L5)</span>
 
 Source: [CILISOS](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVpMdlAySG1zRXotQTVrT2Z2VGVoZzc5aU4wZERkYUNrdFBzNlYzZmZaSElvNnpsODhSeXo2QnFSeGRUVFNHc2NwbTlGVHdnbG5idFktckk2X3R0Y0pSVkNJTVlRVjBHS2F3UDBpTlNxSlRVV1Z5WWZqUlRZd3lNUU1qWmFndjM5VDFrSFg4LU1HdW5pejlXVDZ4N21ibmNLX3VCSGRjN1lSdFpQMWfSAbMBQVVfeXFMTWxtVkU2MzJqd3lLYU93NXJjdVBUOWgyb0ZoSzBxTlV4N2tkOGU1VVFDZzVMNkRUZHAtNmpTQUpqZ0VLYWUwNGxfVVZucU1mOHM3NWNCeHFfVHZpd3NCbEd3Wno5SlFEQWJVNGc5N2ZNXzBBMGVHMWczanJVU2ZNSWpMS2hRU3VoMC1td2lpaG1IeTE2cV9hYXMwX29kVHJKM2F1dTNEUGZTQ2ZvMmpLYnE4Vk0?oc=5)
-
----
-
-### [Elderly man suffers severe anaphylactic shock after being stung by a bee.](https://news.google.com/rss/articles/CBMid0FVX3lxTE05Y2JyVE5OYnZFRndZQTdYaXF4NTljVENLcXg0Smxpc29LRWZUX3BSZFFNTDlYOWFvLXJ3cTEyYllGUmZaUk5YM2Zndm9rS193MTRKODlvbDhKUndFRUhFbHFBaGhrM3lxSklFS0pVY3hfZmpzWC1z?oc=5)
-
-2026-12-15 <span class="news-indication-tag">anaphylactic shock</span>
-
-<span class="news-basis">Link: “anaphylactic shock” → predicted indication “anaphylaxis” (L5)</span>
-
-Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE05Y2JyVE5OYnZFRndZQTdYaXF4NTljVENLcXg0Smxpc29LRWZUX3BSZFFNTDlYOWFvLXJ3cTEyYllGUmZaUk5YM2Zndm9rS193MTRKODlvbDhKUndFRUhFbHFBaGhrM3lxSklFS0pVY3hfZmpzWC1z?oc=5)
 
 ---
 

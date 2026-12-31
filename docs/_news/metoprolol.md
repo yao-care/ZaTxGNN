@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metoprolol. 6 predicted indications."
 permalink: /news/metoprolol/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Metoprolol News
@@ -47,6 +47,16 @@ This page combines the AI-predicted indications for Metoprolol with the latest h
 <span class="news-basis">Link: “hypertensive” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxOQmFTXzFOZFlWUzJuR3FNZTNmM3QwOFNpb2IwbmJwRjZVNGhrVzlBa2VTZm9lbWY1ZTBwSldXdklMeEtrVXBFZTNvMnJ2X1M3cEVBbEJMT1A5Z0ZzTjlpWVNyRjRycE5Yc2ZBbHZNY1hIWWNDTkZiUGlXcmJYQ1pwUzJ0d2k0UGFEN2JoMFRqeWRreHFfUjk5TE5qYXdQVzBuNEVCSWtsVE9uaENzV19ITTlOeWd6aUdaR1BwTlExN1NwV3JlenU0TnBYVnVHbUk?oc=5)
+
+---
+
+### [Dyslipidemia is often asymptomatic but can lead to heart attack and stroke.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOamZvcTZUMmpQdDV0SE0yVWJJOVV1V2NwVks2WnZGbDRKWTZtUjVqTk5VWm92eXV0WUxoX3BIcXdsS085OEVmam9nc2JhZVZJU2pQbVE3dWltbXQyTXZfeElYd1FHbTJUMGNUN0xpSUpncEdpdTFhNy1lcWtxc1BHVlRqYTFLcXRpX3dDeFBkNnRrTUVva3FEU2diQjhSb0Q1Mk1VYXZqcEM?oc=5)
+
+2026-12-29 <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOamZvcTZUMmpQdDV0SE0yVWJJOVV1V2NwVks2WnZGbDRKWTZtUjVqTk5VWm92eXV0WUxoX3BIcXdsS085OEVmam9nc2JhZVZJU2pQbVE3dWltbXQyTXZfeElYd1FHbTJUMGNUN0xpSUpncEdpdTFhNy1lcWtxc1BHVlRqYTFLcXRpX3dDeFBkNnRrTUVva3FEU2diQjhSb0Q1Mk1VYXZqcEM?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ Source: [Ghana Business News](https://news.google.com/rss/articles/CBMisAFBVV95c
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [MSF - Médecins Sans Frontières](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX2NxNjRES2pZVzdyaHNaeXJhTmNUYXhkeVhSWGVFUUtpWnowTGhkZEdFenA2YnB0aW93T2dUQk42N0JyRUdsY1pLYk9wTWl0ZksyUWpwTnNwN0NPdkRLZmJSd1czMWxDQTcwdWRSV2VMRUdkcTFELTU2bDh4VjJrdldvTmNzUEgwMmJGcnB0dDNhdG9GN1UtNXliU3FJSHFZWUlBQ2gzem94RmRLeEZNS2duY0pYVE0y?oc=5)
-
----
-
-### [UK Biobank Study Links Shift-Work Protein Signature to Hypertension](https://news.google.com/rss/articles/CBMilwFBVV95cUxQYThvVG56NGRsQ3VkSWlaZ2ZLXzJyeFJwRlNuSVdGRGQtSVBYZWpmbGRSbV9UbWhxU1B2TmsxeUZlMDZuVFlfNF9FMmRpamlaZzAzV0ZXQmFUWWs5UkRqakFJcU5PWG9jdkJrbmwxcmVwZnNJUGtoMWt5UmFoaldXWXJ1d3dRUnphNWM5UmV4bktZRUowanRJ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQYThvVG56NGRsQ3VkSWlaZ2ZLXzJyeFJwRlNuSVdGRGQtSVBYZWpmbGRSbV9UbWhxU1B2TmsxeUZlMDZuVFlfNF9FMmRpamlaZzAzV0ZXQmFUWWs5UkRqakFJcU5PWG9jdkJrbmwxcmVwZnNJUGtoMWt5UmFoaldXWXJ1d3dRUnphNWM5UmV4bktZRUowanRJ?oc=5)
 
 ---
 

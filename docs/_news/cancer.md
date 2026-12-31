@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about tumor (cancer). 50 articles, 3 related drugs."
 permalink: /news/cancer/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # tumor (cancer) News
@@ -33,6 +33,14 @@ This page brings together the latest health news about “tumor” and lists the
 </div>
 
 ## Related News (50)
+
+### [RAF1-Fusion Sarcoma Emerged Years After Lung Cancer Surgery](https://news.google.com/rss/articles/CBMijAFBVV95cUxOS3pQMktxUHlod2RHQlBZN2dWNTF0THRHMERSMkVZNTlqekU1bHJjcy1UcnozblE2M3Z0M0UwbVZPaVlDN1N5ZkdPbEdGYmpZOG1xZFB1bEhWM0lEQ2E4ZmdySTJOUFlzb1lET0tMbmxnVnlPLWxnT2liQklEa1hZM0diTVJlcGFrdnNrOQ?oc=5)
+
+2026-12-31
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxOS3pQMktxUHlod2RHQlBZN2dWNTF0THRHMERSMkVZNTlqekU1bHJjcy1UcnozblE2M3Z0M0UwbVZPaVlDN1N5ZkdPbEdGYmpZOG1xZFB1bEhWM0lEQ2E4ZmdySTJOUFlzb1lET0tMbmxnVnlPLWxnT2liQklEa1hZM0diTVJlcGFrdnNrOQ?oc=5)
+
+---
 
 ### [Could Your Dentist Detect Oral Cancer Before You Notice the Symptoms - Big News Network.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxPMUNQRG5vM09WTkxqVWxMUzNjNXF2eXJVUXhFM0d6NUExMkdHeDJTVlRJWjZHbkhyQjlwQ2xaUkw2OFA4TV9NbkdyZkVXdFpkOUotTVVaMHppa1QwWXRBYXpsRTBKaEFadDV5ME5OMnB4ZHJGMVBmZXI5OUVac21CM1RxRHh6TVRzUEwwd1BrVmQ4VWw2a05CTmJYQ0tEeWhyV21Xa1d0cHl0c0ZKRThwSDNmaHA?oc=5)
 
@@ -62,7 +70,7 @@ Source: [PinkNews](https://news.google.com/rss/articles/CBMikwFBVV95cUxQS1VVTUhL
 
 2026-12-30
 
-Source: [ETPharma](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNmUyX2dBUGFLVmZHa0JlWjVxLVdJZzdLODdwMlpBeUZLUDRoUDVlcXdQOE5xLUJ6OUJ1MWFna2R4RkpBbVBESmszYk5NWEFGcjRCenY2U21ISVZWX21vVDFFWERJWDFpZ2toYkVfZ0EwZUhwNF9IbE5ueERHdkt1T2VOcHV3UW1mRHpCVTJySUxLal9RMXlyS194RHBlLTJzV2FRR01DZloxSmU4SkRKakVlTzVFM210ZFFjYnduVlJmUWxXRFRBQmJfdVRMaFFrcXlNYtIB2gFBVV95cUxPWDQweW83ZlUyUWswYjZOZDQwazBJYzNsLWhUb29oTmh5UTZCQnRIbU1RTXB5Y1dYYUU5Nzd1VlJieENaN3I2REx3bk85akhmVzI1aF8wdW5LRWxkNF9NZEdBMHNUM2pWSkFTdXZLb1pHY0E4RDNCc0l5eW90Zk5UMlVCaXRTaVhDZUNnN2NpbkQ5UGRTcXFJZUh2amZ6SjZ6R19yakdsME1ua3BPLXRrd3FsWHJMb0dnMVRYSURoRmVaSGx6M2tpZEI5cmFzVEhoT0t6QWRMRlZ4Zw?oc=5)
+Source: [pharma.economictimes.indiatimes.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNmUyX2dBUGFLVmZHa0JlWjVxLVdJZzdLODdwMlpBeUZLUDRoUDVlcXdQOE5xLUJ6OUJ1MWFna2R4RkpBbVBESmszYk5NWEFGcjRCenY2U21ISVZWX21vVDFFWERJWDFpZ2toYkVfZ0EwZUhwNF9IbE5ueERHdkt1T2VOcHV3UW1mRHpCVTJySUxLal9RMXlyS194RHBlLTJzV2FRR01DZloxSmU4SkRKakVlTzVFM210ZFFjYnduVlJmUWxXRFRBQmJfdVRMaFFrcXlNYtIB2gFBVV95cUxPWDQweW83ZlUyUWswYjZOZDQwazBJYzNsLWhUb29oTmh5UTZCQnRIbU1RTXB5Y1dYYUU5Nzd1VlJieENaN3I2REx3bk85akhmVzI1aF8wdW5LRWxkNF9NZEdBMHNUM2pWSkFTdXZLb1pHY0E4RDNCc0l5eW90Zk5UMlVCaXRTaVhDZUNnN2NpbkQ5UGRTcXFJZUh2amZ6SjZ6R19yakdsME1ua3BPLXRrd3FsWHJMb0dnMVRYSURoRmVaSGx6M2tpZEI5cmFzVEhoT0t6QWRMRlZ4Zw?oc=5)
 
 ---
 
@@ -87,6 +95,14 @@ Source: [Tuoi Tre News | The News Gateway to Vietnam](https://news.google.com/rs
 2026-12-30
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaXQxMGNWMGJhOFV2RzdTZW5YT2puVU5TdWdnOHctalVMU05JUlBzSEdHejBsZFQzTXgyR3NScmQ0TTZOam1tTFlWS0dGTDNFZ1hkQklGOHpPQ0lHVXBlb0EyM2R0VTBhY1pUc0NSd194VERFVjFOZldJcHc5MlRJQi12LTRYVW84UnVqcUdVUzNRdjZvMENJMElkZmhYNHZE?oc=5)
+
+---
+
+### [A Cancer Review Proposes Four Interacting Routes of Chemical Damage](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ256LThvNTFJeHhoMkpYa3ljMnBCanBxY3d1eHNuT1dpLWpZV0E1Snh5OGtvc19TZEYwSzJTSHk3ME01Q0luUXNLQy04Znd2MkFDODkxNFRnXzEwdUNpMEkwMmV3aEpVVGhoTDEyMEJZUnlEZGFFaEdiTGZNdXk1YlVucU05SU1RTG1pdXZ0QlBQSE0yVU44?oc=5)
+
+2026-12-30
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ256LThvNTFJeHhoMkpYa3ljMnBCanBxY3d1eHNuT1dpLWpZV0E1Snh5OGtvc19TZEYwSzJTSHk3ME01Q0luUXNLQy04Znd2MkFDODkxNFRnXzEwdUNpMEkwMmV3aEpVVGhoTDEyMEJZUnlEZGFFaEdiTGZNdXk1YlVucU05SU1RTG1pdXZ0QlBQSE0yVU44?oc=5)
 
 ---
 
@@ -151,6 +167,14 @@ Source: [Pharmacy Business](https://news.google.com/rss/articles/CBMibkFVX3lxTE9
 2026-12-29
 
 Source: [Yahoo News UK](https://news.google.com/rss/articles/CBMiekFVX3lxTE9rMVhrdlFmM3dock1DNkpteXhIV2U0RHJtOFpBcVR5YW4wOTlha2tMd0kwTjNrV01jNFdvcWhlalhxSldkYUUzT1dhVndFS0pDT3JlTFk2V0c5RjhoYXQ0NkxVS3MtQTZmMnk4YXJFWmtMQ3VNV2FabGxR?oc=5)
+
+---
+
+### [LEMS and cancer: what ophthalmologists should do next - Ophthalmology Times](https://news.google.com/rss/articles/CBMihwFBVV95cUxQUHRISHpMTEUzRjdGc005R3lzRnRyUzZPYmQ3cW9nakZDVTZXTktWRFBvN3BvdVZWRzJjYkcyM2c2el9YSGdnWHZHLWZRRkQwRU5WMVlnWjBzdDYwc2lrSmVBRndwdUJHOFdLV1NzWXRiR1FyS1JzbWdiTUFFUThlZnlBMVFGREk?oc=5)
+
+2026-12-29
+
+Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMihwFBVV95cUxQUHRISHpMTEUzRjdGc005R3lzRnRyUzZPYmQ3cW9nakZDVTZXTktWRFBvN3BvdVZWRzJjYkcyM2c2el9YSGdnWHZHLWZRRkQwRU5WMVlnWjBzdDYwc2lrSmVBRndwdUJHOFdLV1NzWXRiR1FyS1JzbWdiTUFFUThlZnlBMVFGREk?oc=5)
 
 ---
 
@@ -407,30 +431,6 @@ Source: [Oncodaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFBBMGtsbnF
 2026-12-28
 
 Source: [International Agency for Research on Cancer (IARC)](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUVFOdjdtbkdqT0gzalJVby1lNERKa1BuWXNTX2lCd0tBNTl2WWV0amV4dTdSVmxwYi04ZGpER0gtSHZVaTJtQ1czTDZGc05UX0R3aFFWSzBVVktzMXpfN3gxaDZwRGF4aTBVSkJtQlJZYkFrYTVXNUJJNUxhTl8tS1lLTGR5ZkFhSl8zOE9sZmo4OVZadHhNUG9SaU5PVGMyQk9sQVdQMA?oc=5)
-
----
-
-### [Cancer RADAR: understanding cancer among people with a migration background in Europe - International Agency for Research on Cancer (IARC)](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVU1ZWmhhY1hVSWp6NkI4Qi1maWl1c1VUbGt6MmwzTmNyWmZyU19icTVnT2kwX2VFbUt4TGxKV1RkY3JJajJaQ1djT3BVY2tlVjFjMVVKV0FmLVZwOVJBaldJaFh3VThaMXZEY1NpMGRkVnBBb2w4MDlsTlBiOTc5TVRUYldqYWJfb1ZJcUYwUWd0S1lNZlkxeExjczhwVWFvUXRDelFScmFPeHRyaTFPT1JfTVUxeEpvcFllU0pPaWdCUEE?oc=5)
-
-2026-12-28
-
-Source: [International Agency for Research on Cancer (IARC)](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVU1ZWmhhY1hVSWp6NkI4Qi1maWl1c1VUbGt6MmwzTmNyWmZyU19icTVnT2kwX2VFbUt4TGxKV1RkY3JJajJaQ1djT3BVY2tlVjFjMVVKV0FmLVZwOVJBaldJaFh3VThaMXZEY1NpMGRkVnBBb2w4MDlsTlBiOTc5TVRUYldqYWJfb1ZJcUYwUWd0S1lNZlkxeExjczhwVWFvUXRDelFScmFPeHRyaTFPT1JfTVUxeEpvcFllU0pPaWdCUEE?oc=5)
-
----
-
-### [Broadway Veterans Will Run Half Marathon in Memory of Bret Hanna-Shuford for Blood Cancer Research](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc1Y3ZjZGWUtrbS1OV0p4NUo3dW5GTnpZNENGcXFuYThWanBXcmg0S3Y5eVVFeWNLTlV2M3RoMGdhb0M4QkdYLUlWWnNrc0p3SkFEbDRVU3dfd09IZHpScU52bjU0UHQ1WTYxejRYY1Y3N0IwWDRQaWFmbGtoN3RTckxqVWl0NzRQRmEtdVlsM1BoVWVJcG13SERiZU44Mnk4dEdCbGZ3c3FaSnZ1Vk5HeFNIeGRxU01PT0drU3pPNkdxMzlsNHRFS0Nfc0VPcnhGUmR1eTE0eWdLZTNVWkE?oc=5)
-
-2026-12-28
-
-Source: [BroadwayWorld](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc1Y3ZjZGWUtrbS1OV0p4NUo3dW5GTnpZNENGcXFuYThWanBXcmg0S3Y5eVVFeWNLTlV2M3RoMGdhb0M4QkdYLUlWWnNrc0p3SkFEbDRVU3dfd09IZHpScU52bjU0UHQ1WTYxejRYY1Y3N0IwWDRQaWFmbGtoN3RTckxqVWl0NzRQRmEtdVlsM1BoVWVJcG13SERiZU44Mnk4dEdCbGZ3c3FaSnZ1Vk5HeFNIeGRxU01PT0drU3pPNkdxMzlsNHRFS0Nfc0VPcnhGUmR1eTE0eWdLZTNVWkE?oc=5)
-
----
-
-### [Vitamin D could cut cancer deaths by 13%, but only for certain people, suggests study - Medical Dialogues](https://news.google.com/rss/articles/CBMiywFBVV95cUxPb3hEakVVU05XVHIwZ3dEQ3FkSEhJS0puZ2hHSmlVeWJjYVV5MDliV0VuMGM1eFhLNzAwdzNSZm0tRzlUa1pLenotRTJoS0M1dXBKVU50eEpwQWtfMFNZS3p2SlFnakRabUtSaXdhYzdFdWlZSUVwdVVPcnpDNkhXWWFhLTM5amowZDJVMzM3eWpOUWZteDdoTEcyRTFZeUpJQmZrT19aMUpqWnNhNFYzczIwdzNIYTRiQmNLM1h3U0pndVBuNmdDTVNVY9IB0AFBVV95cUxPclQwdmxwMEgweUlhaFpKZThpQTJRM3d5cy16eWt5bndfc1p4bG92UkxYSjRKVTV3RzZ1eG9wQXJ0UU52UkQyQkRFV1VSbGdvNkRCSHBxbVIxQk5LRmhsVGItRDBqX1RvMDFIcmxsQXpKNUxQaXJSNXZpbU8xU2hvRXNtQkhXWjI5TDZ0eGVyY2s0Q24wcFRXZXRxWHd2QnBkNVFlOGk1X2c2SjlBN3BtRjZyU1ZIY0ZuUkpRWVVjYldFNGREMWUyMG9xZGNrb3BL?oc=5)
-
-2026-12-28
-
-Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiywFBVV95cUxPb3hEakVVU05XVHIwZ3dEQ3FkSEhJS0puZ2hHSmlVeWJjYVV5MDliV0VuMGM1eFhLNzAwdzNSZm0tRzlUa1pLenotRTJoS0M1dXBKVU50eEpwQWtfMFNZS3p2SlFnakRabUtSaXdhYzdFdWlZSUVwdVVPcnpDNkhXWWFhLTM5amowZDJVMzM3eWpOUWZteDdoTEcyRTFZeUpJQmZrT19aMUpqWnNhNFYzczIwdzNIYTRiQmNLM1h3U0pndVBuNmdDTVNVY9IB0AFBVV95cUxPclQwdmxwMEgweUlhaFpKZThpQTJRM3d5cy16eWt5bndfc1p4bG92UkxYSjRKVTV3RzZ1eG9wQXJ0UU52UkQyQkRFV1VSbGdvNkRCSHBxbVIxQk5LRmhsVGItRDBqX1RvMDFIcmxsQXpKNUxQaXJSNXZpbU8xU2hvRXNtQkhXWjI5TDZ0eGVyY2s0Q24wcFRXZXRxWHd2QnBkNVFlOGk1X2c2SjlBN3BtRjZyU1ZIY0ZuUkpRWVVjYldFNGREMWUyMG9xZGNrb3BL?oc=5) · [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE90Y1dZbXpzOGxtWmZzUkVLd1hlbFlDeEFnTE9YT0wwclkxMG1MZC0wR0FQc050cFdNeG9yNGU5Y2k2ZlduOGpIZ2RSd0FEOXZFN215dl94WmZGam1YMWUyek05RHk1Vm1TM3BFRTlXdw?oc=5)
 
 ---
 

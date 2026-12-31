@@ -3,9 +3,9 @@ layout: default
 title: "Parkinson's (Parkinson disease) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about Parkinson's (Parkinson disease). 13 articles, 2 related drugs."
+description: "Health news about Parkinson's (Parkinson disease). 15 articles, 2 related drugs."
 permalink: /news/parkinson-disease/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Parkinson's (Parkinson disease) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Parkinson's (Parkinson disease)?">
-<strong>Parkinson's (Parkinson disease)</strong> currently has <strong>13 news articles</strong> and 2 related drugs.
+<strong>Parkinson's (Parkinson disease)</strong> currently has <strong>15 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “Parkinson's” and lis
 </ul>
 </div>
 
-## Related News (13)
+## Related News (15)
+
+### [San Roque University Hospitals in Las Palmas de Gran Canaria successfully perform their first personalized treatment for Parkinson's disease using new high-precision electrodes - Maspalomas 24h](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNTZOb2xOSjZSYkhfc2MxU2YyU3ctN2NzXzhBZUtQOEpocTZNLVBMSElBTHA3cXBWLUprakJwVlRPUC01QzlfZFRucnVnT2phR1BTdmhzVHluYmJYbU15eHhmRjN2NGY4a2ZSTlV4VW0yOEJEUE91emZGTzdOaUhaWWtkTXBQYjVSeDhDOTB3UllVVktCNE9JQnU5Y3UwaXN0ZVNIWTV5M0xpOFZLcnRKbHNpZUZVdnUzcjdaaUo2dUo0NEltSmhvcEpFbFNLel9TaEh4YzFjdUNKV2tGVHdjS01R?oc=5)
+
+2026-12-30
+
+Source: [Maspalomas 24h](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNTZOb2xOSjZSYkhfc2MxU2YyU3ctN2NzXzhBZUtQOEpocTZNLVBMSElBTHA3cXBWLUprakJwVlRPUC01QzlfZFRucnVnT2phR1BTdmhzVHluYmJYbU15eHhmRjN2NGY4a2ZSTlV4VW0yOEJEUE91emZGTzdOaUhaWWtkTXBQYjVSeDhDOTB3UllVVktCNE9JQnU5Y3UwaXN0ZVNIWTV5M0xpOFZLcnRKbHNpZUZVdnUzcjdaaUo2dUo0NEltSmhvcEpFbFNLel9TaEh4YzFjdUNKV2tGVHdjS01R?oc=5)
+
+---
+
+### [MEDICAL ROUNDS: Latest treatment options for Parkinson's disease](https://news.google.com/rss/articles/CBMingFBVV95cUxPNm9TTXJobF9xeFRNNkl4UjBZSmQ0SkVVSTNPVThiUWV0RThvTHRmTEJPaXdJS0x1M0lKNWctVzhvYUJtWjlRTWUxajdUWEp5U0l2RHlrRlFrbDBIYWgyUEl2NE5jblFra2JVN25wSzIzLW01UEIxdG15aDl0aG5jOVF6MEc2XzdEN01OOWRWN0taOFRxc29KM0VPSUM0UQ?oc=5)
+
+2026-12-30
+
+Source: [WFSB](https://news.google.com/rss/articles/CBMingFBVV95cUxPNm9TTXJobF9xeFRNNkl4UjBZSmQ0SkVVSTNPVThiUWV0RThvTHRmTEJPaXdJS0x1M0lKNWctVzhvYUJtWjlRTWUxajdUWEp5U0l2RHlrRlFrbDBIYWgyUEl2NE5jblFra2JVN25wSzIzLW01UEIxdG15aDl0aG5jOVF6MEc2XzdEN01OOWRWN0taOFRxc29KM0VPSUM0UQ?oc=5)
+
+---
 
 ### [Rebecca Crews' Parkinson's Story and the Early Signs to Know - EEW Magazine](https://news.google.com/rss/articles/CBMiswFBVV95cUxPaDl2Ujk1RjktVzhrZUhXVFlwV0h2aEFlYTVMeWVGWGI5VWhSa3p3c1hmTWMybWVKbk9heTJNVlhkUDBTYnljM29vdndjY3BZeWlZLWdSQ0lCazNUT3NXRFFaQUxnMGxYSXdQLXdDV0pZeU50WDlfd1p0YnV0bDBFakhFU0pxMHdUdXdEUGNXR0cydFNsMUV0dGo5Q1VkX05SakZHbzRqVG1iNnp2OGc0RU5mRQ?oc=5)
 

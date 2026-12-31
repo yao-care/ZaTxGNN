@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lidocaine. 10 predicted indications."
 permalink: /news/lidocaine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Lidocaine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="What news is there about Lidocaine?">
-<strong>Lidocaine</strong> currently has <strong>9 news articles</strong>, with 10 predicted indications.
+<strong>Lidocaine</strong> currently has <strong>10 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Lidocaine with the latest he
 <p><a href="{{ '/drugs/lidocaine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [How Variant-Level Insight Could Change Congenital Nephrotic Syndrome Care - UVA Health](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVGxYcTFnc0pQSGM1MnR6Q0lRMXNqTnBJWHBud0lmcVlRUkUybGc1d1h5LVd4QmRBN2xEbmpwUWpuZHJNdkhTV1NxYjA4VmtsRzhidTBLMDNtWTBnZ0laeDl3c2tNaWNsLWtORXRNVk9lY2Vfa2JGUWZqQm1kbHJucDdqVWp0RXJ3LU1BUnZNeWNiVFVWa3BwUw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">nephrotic syndrome</span>
+
+<span class="news-basis">Link: “nephrotic syndrome” → predicted indication “nephrotic syndrome” (L5)</span>
+
+Source: [UVA Health](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVGxYcTFnc0pQSGM1MnR6Q0lRMXNqTnBJWHBud0lmcVlRUkUybGc1d1h5LVd4QmRBN2xEbmpwUWpuZHJNdkhTV1NxYjA4VmtsRzhidTBLMDNtWTBnZ0laeDl3c2tNaWNsLWtORXRNVk9lY2Vfa2JGUWZqQm1kbHJucDdqVWp0RXJ3LU1BUnZNeWNiVFVWa3BwUw?oc=5)
+
+---
 
 ### [Expert Consensus Suggests ACTH May Reduce Steroid Use in Children with Frequently Relapsing Nephrotic Syndrome - citybuzz -](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNUltaE9GWTdBX2Z0VTdnMk91b1F4WHdLSHR4RDJWWkloYm1zU1JCYWtRUVNzT1B1Y3ZENUtTY0xvRTRhMEk2T1FONXhkSDl2Wk1NM1d4TG9CNmRhcXhKNlZFT092bXNpZGhQZDR3Y0c0ak53a2ViejVQZ0NuTTJWakRoVGh1QXhxaFJfeTNna25uMnpUc0k4RGdyMWNBZzdxbllCWVpJa2dVMkpfVldqa093MW9uM0t3YWVfcWpsaHQ5eFJIdTBMX0kxT3U4aWQ2QUJYY1pHallEOVNPd2lN?oc=5)
 

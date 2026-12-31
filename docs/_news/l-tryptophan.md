@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to L-Tryptophan. 8 predicted indications."
 permalink: /news/l-tryptophan/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # L-Tryptophan News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about L-Tryptophan?">
-<strong>L-Tryptophan</strong> currently has <strong>11 news articles</strong>, with 8 predicted indications.
+<strong>L-Tryptophan</strong> currently has <strong>12 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ This page combines the AI-predicted indications for L-Tryptophan with the latest
 <p><a href="{{ '/drugs/l-tryptophan/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Surviving 95.5% Methemoglobinemia: A Case Report of Severe Sodium Nitrite Poisoning](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObENpSDZkb0pMR3Jra2s4dlBnWGxQa0REWGMwWDJqMFV1bHh5eWFjM0psRUoxT2dnQk1mWjl4X2hsekp6RnFwMWtweksweE94cGZYdWN5NU10XzU5eVgtVm9ONXBUajE0X3RKNjZLSkJyLVgzMjNCZzdnMENKVF91czBaUThkNElGWHZMM19NMkpBcWRMTHM2YkgtZjdrNEp4S193M2hTX01KUTZtN3Bqd296blk3QWJSbW1R?oc=5)
+
+2026-12-26 <span class="news-drug-tag">Sodium</span> <span class="news-indication-tag">methemoglobinemia</span>
+
+<span class="news-basis">Link: “methemoglobinemia” → predicted indication “methemoglobinemia” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObENpSDZkb0pMR3Jra2s4dlBnWGxQa0REWGMwWDJqMFV1bHh5eWFjM0psRUoxT2dnQk1mWjl4X2hsekp6RnFwMWtweksweE94cGZYdWN5NU10XzU5eVgtVm9ONXBUajE0X3RKNjZLSkJyLVgzMjNCZzdnMENKVF91czBaUThkNElGWHZMM19NMkpBcWRMTHM2YkgtZjdrNEp4S193M2hTX01KUTZtN3Bqd296blk3QWJSbW1R?oc=5)
+
+---
 
 ### [Surviving 95.5% Methemoglobinemia: A Case Report of Severe Sodium Nitrite Poisoning](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZVdzTUJzWklmTS0tRWpmbHRHWk5kckp3OGZCdHo3Y1lXbGdIVFh1X0JfNUJIUmlPdUlURUp6c2lNelZ2SDB3ZG5OXzVaM2h2dTFQRFdidjRlYkhHRTkzM1BMRE5FdFBmU0lOQWpoZS1NdlRqVnhUbjgyZmZxUm5XbFpGY0VZdDdFYVFaaEZDMUFrekVXU2RhWEszdUlWSnlqWUxPNFFoR3FkWEU5Zy1JSTh2c3FHQmhNODhiWmR1NnlQTEM1cW55N2YxT0MyaFpMZXlEMg?oc=5)
 

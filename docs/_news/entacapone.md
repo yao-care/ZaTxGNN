@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Entacapone. 10 predicted indications."
 permalink: /news/entacapone/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Entacapone News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Entacapone?">
-<strong>Entacapone</strong> currently has <strong>24 news articles</strong>, with 10 predicted indications.
+<strong>Entacapone</strong> currently has <strong>26 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Entacapone with the latest h
 <p><a href="{{ '/drugs/entacapone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (24)
+## Related News (26)
+
+### [San Roque University Hospitals in Las Palmas de Gran Canaria successfully perform their first personalized treatment for Parkinson's disease using new high-precision electrodes - Maspalomas 24h](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNTZOb2xOSjZSYkhfc2MxU2YyU3ctN2NzXzhBZUtQOEpocTZNLVBMSElBTHA3cXBWLUprakJwVlRPUC01QzlfZFRucnVnT2phR1BTdmhzVHluYmJYbU15eHhmRjN2NGY4a2ZSTlV4VW0yOEJEUE91emZGTzdOaUhaWWtkTXBQYjVSeDhDOTB3UllVVktCNE9JQnU5Y3UwaXN0ZVNIWTV5M0xpOFZLcnRKbHNpZUZVdnUzcjdaaUo2dUo0NEltSmhvcEpFbFNLel9TaEh4YzFjdUNKV2tGVHdjS01R?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [Maspalomas 24h](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNTZOb2xOSjZSYkhfc2MxU2YyU3ctN2NzXzhBZUtQOEpocTZNLVBMSElBTHA3cXBWLUprakJwVlRPUC01QzlfZFRucnVnT2phR1BTdmhzVHluYmJYbU15eHhmRjN2NGY4a2ZSTlV4VW0yOEJEUE91emZGTzdOaUhaWWtkTXBQYjVSeDhDOTB3UllVVktCNE9JQnU5Y3UwaXN0ZVNIWTV5M0xpOFZLcnRKbHNpZUZVdnUzcjdaaUo2dUo0NEltSmhvcEpFbFNLel9TaEh4YzFjdUNKV2tGVHdjS01R?oc=5)
+
+---
+
+### [MEDICAL ROUNDS: Latest treatment options for Parkinson's disease](https://news.google.com/rss/articles/CBMingFBVV95cUxPNm9TTXJobF9xeFRNNkl4UjBZSmQ0SkVVSTNPVThiUWV0RThvTHRmTEJPaXdJS0x1M0lKNWctVzhvYUJtWjlRTWUxajdUWEp5U0l2RHlrRlFrbDBIYWgyUEl2NE5jblFra2JVN25wSzIzLW01UEIxdG15aDl0aG5jOVF6MEc2XzdEN01OOWRWN0taOFRxc29KM0VPSUM0UQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Parkinson's</span>
+
+<span class="news-basis">Link: “Parkinson's” → original (approved) indication</span>
+
+Source: [WFSB](https://news.google.com/rss/articles/CBMingFBVV95cUxPNm9TTXJobF9xeFRNNkl4UjBZSmQ0SkVVSTNPVThiUWV0RThvTHRmTEJPaXdJS0x1M0lKNWctVzhvYUJtWjlRTWUxajdUWEp5U0l2RHlrRlFrbDBIYWgyUEl2NE5jblFra2JVN25wSzIzLW01UEIxdG15aDl0aG5jOVF6MEc2XzdEN01OOWRWN0taOFRxc29KM0VPSUM0UQ?oc=5)
+
+---
 
 ### [Rebecca Crews' Parkinson's Story and the Early Signs to Know - EEW Magazine](https://news.google.com/rss/articles/CBMiswFBVV95cUxPaDl2Ujk1RjktVzhrZUhXVFlwV0h2aEFlYTVMeWVGWGI5VWhSa3p3c1hmTWMybWVKbk9heTJNVlhkUDBTYnljM29vdndjY3BZeWlZLWdSQ0lCazNUT3NXRFFaQUxnMGxYSXdQLXdDV0pZeU50WDlfd1p0YnV0bDBFakhFU0pxMHdUdXdEUGNXR0cydFNsMUV0dGo5Q1VkX05SakZHbzRqVG1iNnp2OGc0RU5mRQ?oc=5)
 
