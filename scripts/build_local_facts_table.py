@@ -30,8 +30,8 @@ import local_facts_table_lib as L  # noqa: E402
 
 SOURCE_RECORDS = None       # 證據包 tfda.records 全收（本站只有一個來源）
 HEADING = "## South Africa Registration Facts"
-BEFORE = [r"^## Cytotoxicity\b", r"^## Safety Considerations\b", r"^## Conclusion and Next Steps\b",
-          r"^## Review Log\b", r"^## Disclaimer\b"]
+BEFORE = [r"^## Cytotoxicity\b", r"^## Safety Considerations\b",
+          r"^## Conclusion and Next Steps\b", r"^## Disclaimer\b"]
 FIELDS = [("dosage_form", "Dosage form", 8),
           ("therapeutic_area", "Pharmacological classification", 5),
           ("kind", "Formulation", 2),

@@ -24,7 +24,7 @@ import local_trials_lib as L  # noqa: E402
 COUNTRY = "South Africa"
 HEADING = "## Registered Clinical Trials in South Africa"
 BEFORE = [r"^## South Africa Market Information\b", r"^## Cytotoxicity\b", r"^## Safety Considerations\b",
-          r"^## Conclusion and Next Steps\b", r"^## Review Log\b", r"^## Disclaimer\b"]
+          r"^## Conclusion and Next Steps\b", r"^## Disclaimer\b"]
 
 TEXT = {
     "country": "South Africa",
