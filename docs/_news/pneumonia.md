@@ -3,7 +3,7 @@ layout: default
 title: "lung infection (pneumonia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about lung infection (pneumonia). 28 articles, 2 related drugs."
+description: "Health news about lung infection (pneumonia). 27 articles, 2 related drugs."
 permalink: /news/pneumonia/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about lung infection (pneumonia)?">
-<strong>lung infection (pneumonia)</strong> currently has <strong>28 news articles</strong> and 2 related drugs.
+<strong>lung infection (pneumonia)</strong> currently has <strong>27 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “lung infection” and 
 </ul>
 </div>
 
-## Related News (28)
+## Related News (27)
 
 ### [Warning of drug shortage for catch-all bronchitis, pneumonia, & sinusitis remedy - The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
 
@@ -245,14 +245,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPV0NIZVR6cT
 2026-12-03
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE90QWt5am9OQlRTSEs1UXBERFRlTnhKSzBILWZDd21CTjR6RWFGaUFrdG5RVE45TDZ1Z0NsT3IwYS0zeVh1NVh4bTlieVBfakdSRFZyWlVVSmlocS1DTVdEaW55UGhLUFFqc2Y3UDlsNXZaYmlJblhBREhvTWRfZEE?oc=5)
-
----
-
-### [A Narrative Review on Pediatric Exogenous Lipoid Pneumonia in Saudi Arabia: Diagnostic Challenges, Therapeutic Strategies, and Prevention](https://news.google.com/rss/articles/CBMinAJBVV95cUxNU0NidW1tWFR5TEpGOGd1b1ZOZUZ1ODF2ZWZoODlSTDBJU1hBWWoxaDRRUXVMOEItbTlaVHhFRkVUVGlJdjR1QWpzcFJiZW9nVVlJREtWZTA1Wno3THdVeS1LeTFmckFkWUlwVnFfUXBVN1VtVlVzMVFibkY5aHZubDY0cHF5VDRib09zbVhxTjJEeWhHRXB3NENYUGJqTlRNX1Bwc3lKdnZaRzlKd21wbms1a2g2Nm9WYVlWemFUaGlsSmpYSW1ibE16TDlNclhaM3NXUTZ5Zy1laWJMcUtubW1ELURUbVNxOFVLTVRmTHlaRlFDYVBBM253RzFIUkxsUWs5LTEwYWxUVGZKTkxpdXEyaGJPU2FhS0Yxag?oc=5)
-
-2026-12-02
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMinAJBVV95cUxNU0NidW1tWFR5TEpGOGd1b1ZOZUZ1ODF2ZWZoODlSTDBJU1hBWWoxaDRRUXVMOEItbTlaVHhFRkVUVGlJdjR1QWpzcFJiZW9nVVlJREtWZTA1Wno3THdVeS1LeTFmckFkWUlwVnFfUXBVN1VtVlVzMVFibkY5aHZubDY0cHF5VDRib09zbVhxTjJEeWhHRXB3NENYUGJqTlRNX1Bwc3lKdnZaRzlKd21wbms1a2g2Nm9WYVlWemFUaGlsSmpYSW1ibE16TDlNclhaM3NXUTZ5Zy1laWJMcUtubW1ELURUbVNxOFVLTVRmTHlaRlFDYVBBM253RzFIUkxsUWs5LTEwYWxUVGZKTkxpdXEyaGJPU2FhS0Yxag?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "overweight (obesity) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about overweight (obesity). 9 articles, 1 related drugs."
+description: "Health news about overweight (obesity). 10 articles, 1 related drugs."
 permalink: /news/obesity/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-01
 ---
 
 # overweight (obesity) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about overweight (obesity)?">
-<strong>overweight (obesity)</strong> currently has <strong>9 news articles</strong> and 1 related drugs.
+<strong>overweight (obesity)</strong> currently has <strong>10 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “overweight” and list
 </ul>
 </div>
 
-## Related News (9)
+## Related News (10)
+
+### [Japan’s year-end approvals: drugs for obesity, Sjögren’s, more - BioWorld News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRW9OMFFob0RpRG5ZRDFuX1FjZVpmM3pJSkdzOGFtemJYNWZPeW1COEFmUWlNYnhCN3VDdWFvLWtZYnV6NUVESUVTMDRrUlhkOWQ2QmJYUjdnWHEtc3BkVGtMZU1JdlR3M2hiSFNuOVJWY3lidEY2RThubDdBZ1JTclVCLVJjLUY2MHlERzNoS0dUOERwNW84MURUc3AtOUk?oc=5)
+
+2026-12-29
+
+Source: [BioWorld News](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRW9OMFFob0RpRG5ZRDFuX1FjZVpmM3pJSkdzOGFtemJYNWZPeW1COEFmUWlNYnhCN3VDdWFvLWtZYnV6NUVESUVTMDRrUlhkOWQ2QmJYUjdnWHEtc3BkVGtMZU1JdlR3M2hiSFNuOVJWY3lidEY2RThubDdBZ1JTclVCLVJjLUY2MHlERzNoS0dUOERwNW84MURUc3AtOUk?oc=5)
+
+---
 
 ### [️Crystal❤️overcoming obesity, OCD, agoraphobia 🤝❤️ you are kicking ass keep it up #SpreadTheLove #TooFunnyToScroll - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZjBwT2lEbmllNWJfTUtEYTN1UEdDUzlCTFBjYUJQMFlDcTBlMG84UG1ROW1lZ2FSV1BQZnRUanhqYWg3dGgtRDg1RkhyMG9GRk02SUVSb3dYRzVCZ2tyNXpJV3hxYnFxbWZWX28xbVdId05LeEpPNVZzejUyU2FlMVBBcFFMYzA1TFVRNS1fZ24ydk90TWlqN1ZmVUtWU0VYMC1sQzg2R2RTOTBsRFRsbjRFUFJSdVB0eC1KQm9KcE1oVDN0eXBZRGRhdGZFNUprSEFFTWFMVmpsa09yNV9DZGxmNXUwMlY3LU4yZWlRTDdidklWOWlRTk9PRQ?oc=5)
 

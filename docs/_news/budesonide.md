@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Budesonide?">
-<strong>Budesonide</strong> currently has <strong>40 news articles</strong>, with 10 predicted indications.
+<strong>Budesonide</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (40)
+## Related News (38)
 
 ### [Skin Tag Remover Dr Scholls 2026: The Truth Dermatologists Dont Want You To Know [odqsXwHtSsz]](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcUR1SElrWDhNX1p4clZWdnhHVnBmZktoZDFlSi0xMjZwb3IzRnJGbW95ODdhQUlpLWJQTEE1YWdNeE9zM0JYU1BNYkJtbGE1ZEdFOUhLbzM2T0ZjWmg2VThIbE9ZM1NFX1lPc2JPdm1Ld1lSQnRmWDRhdTRNT0JvM3FMRGp4b0N6VWZnMkNocWYzaWlWeDlQcXlfdnhibUFIN2c?oc=5)
 
@@ -421,26 +421,6 @@ Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOR3ZF
 <span class="news-basis">Link: “rhinitis” → original (approved) indication</span>
 
 Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1keXdTRjRCVlJ2cldLTEd2VnlBRHZLWm5zQV9fZXVMbWdFbjFId0x6bFc1SHZZeFhLdGhET3dWd2ZZa095bkJxRXExSzM0c04ycUtXQk9jR18?oc=5)
-
----
-
-### [Amanda Marshall Postpones Kitchener, Hamilton Shows Due to Bronchitis](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZm5lTGRtRlJoWUphRl9KeFRqUXZ5WUgxU2RDcnBabXh4bWhha2E3TjBCOUZqVENRYmt6aXBNR0l6bkF5ME41SUhvZDZtMzR5b1ZLalRqMC1JRlAxZ01OY3ROc0ktYl9GZFpZZTJsdXVkODZMb1lnWkhSb2tPMmlIaEIyTHFMWGswbm5rbmxkMWZZOGxaYlpLZkRlZ1RoRXVCRnQyOVI0ZGhnYXRnY1hR?oc=5)
-
-2026-12-02 <span class="news-indication-tag">bronchitis</span>
-
-<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
-
-Source: [Exclaim!](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZm5lTGRtRlJoWUphRl9KeFRqUXZ5WUgxU2RDcnBabXh4bWhha2E3TjBCOUZqVENRYmt6aXBNR0l6bkF5ME41SUhvZDZtMzR5b1ZLalRqMC1JRlAxZ01OY3ROc0ktYl9GZFpZZTJsdXVkODZMb1lnWkhSb2tPMmlIaEIyTHFMWGswbm5rbmxkMWZZOGxaYlpLZkRlZ1RoRXVCRnQyOVI0ZGhnYXRnY1hR?oc=5)
-
----
-
-### [People's Pharmacy: Can coconut oil help eliminate skin tags? - The Crescent](https://news.google.com/rss/articles/CBMi_wFBVV95cUxON2tFUE84SmlXYi02RlF0ZVY1aEp2S21YbmtKNHRZNW5BbWZpcGFUZzh5ZFk4ZEtoYTdHYTlSVk5BZnZlZVFPUWMxMWVqSGh1NTlvRVlLR3ZKMVBWRkduTHp1UERFV1Y0MGI0bGp1N1Boam1OYXdoSjZNNmZxY2RpX1ZFVDZwRnZSLUxQUEw4azdjOEVCckdFbmVNLUZ4am03NmRaOUlvTTk3S0ZQQklDTi13QWFyRjVpTGJXZVZjUDBBYkY5RE9yQU9QTGRVdXQ0V0REdVdwbVNpbnZYS2JOM3JNT013LV9XNGQwLVF2bURoWUdXN09PLUZLMk1SRjg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">skin tags</span>
-
-<span class="news-basis">Link: “skin tags” → predicted indication “fibroepithelial polyp” (L5)</span>
-
-Source: [The Crescent-News](https://news.google.com/rss/articles/CBMi_wFBVV95cUxON2tFUE84SmlXYi02RlF0ZVY1aEp2S21YbmtKNHRZNW5BbWZpcGFUZzh5ZFk4ZEtoYTdHYTlSVk5BZnZlZVFPUWMxMWVqSGh1NTlvRVlLR3ZKMVBWRkduTHp1UERFV1Y0MGI0bGp1N1Boam1OYXdoSjZNNmZxY2RpX1ZFVDZwRnZSLUxQUEw4azdjOEVCckdFbmVNLUZ4am03NmRaOUlvTTk3S0ZQQklDTi13QWFyRjVpTGJXZVZjUDBBYkY5RE9yQU9QTGRVdXQ0V0REdVdwbVNpbnZYS2JOM3JNT013LV9XNGQwLVF2bURoWUdXN09PLUZLMk1SRjg?oc=5)
 
 ---
 

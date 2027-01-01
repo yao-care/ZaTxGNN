@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Cefpodoxime with the latest 
 
 ## Related News (50)
 
+### [Luteolin Improved Inflammation and Mitochondrial Measures in Gouty Arthritis Rats](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUw1RTBySDZ1OEtkLXZoZi1NTWVyNUhVczNNOTNJZzUtcFp1QV9zYTdlUjhUUFJkcnZ6WjBqdU1GY3pzOUhWOWZ0MElWNmdoSnBIR0FtMUlfRUZDRERtZENxUXhZT2JXamlxSFJTY0RHbGRIR3hFQnIybnA1R3gzaWhUOEc1VkVYdUt2OXUwTE10am9ONUsyUUhFZlFzd0pyaXdPVS1MYlhtdw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">gouty arthritis</span>
+
+<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUw1RTBySDZ1OEtkLXZoZi1NTWVyNUhVczNNOTNJZzUtcFp1QV9zYTdlUjhUUFJkcnZ6WjBqdU1GY3pzOUhWOWZ0MElWNmdoSnBIR0FtMUlfRUZDRERtZENxUXhZT2JXamlxSFJTY0RHbGRIR3hFQnIybnA1R3gzaWhUOEc1VkVYdUt2OXUwTE10am9ONUsyUUhFZlFzd0pyaXdPVS1MYlhtdw?oc=5)
+
+---
+
 ### [More than a symptom: multisite chronic pain reveals neuro–immune–metabolic links between rheumatoid arthritis and depression](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
 
 2026-12-30 <span class="news-indication-tag">depression</span> <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
@@ -523,16 +533,6 @@ Source: [ZME Science](https://news.google.com/rss/articles/CBMizgFBVV95cUxOS09SZ
 <span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
 
 Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUkxzNHgwMjFmRHEwbjVtVEJvVnBJVV9fWGRjbzJEX3ZHOWFPOXFkajdWWUMzckRULVVTWlFRY0RGU0pwQlgybEFjRkJoajVvSVlXWmNxa1dtNGNzbE9qNmpQVXpOTFB2blFBUG51VFVRQVIydXdSLVktdzVEOXVFcEJoMTJ5cTh4d2VHSk5n?oc=5)
-
----
-
-### [Childhood abuse raises risk of arthritis, study suggests - The Telegraph](https://news.google.com/rss/articles/CBMiogFBVV95cUxNNWV4VVNSdHBNS3ZELXo1QXRUbzBLdnFGWkdrU2xyS1RIMjdzOF82OVlhRW8tc092OHNjTzJRVEVsLVV4OVp3NDYxbGx5Z18waEEzOVI2bkhnYTJjbHFKcmx2WlNkU3pnQkdwN3llOVR6enNRdzNLal9OYmNVMWFSU05oN2R3dWJrUVlabnN5ZWFQd0JBWkxJS1VQNnBUVHQweXc?oc=5)
-
-2026-12-22 <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “arthritis” → predicted indication “osteoarthritis” (L5)</span>
-
-Source: [The Telegraph](https://news.google.com/rss/articles/CBMiogFBVV95cUxNNWV4VVNSdHBNS3ZELXo1QXRUbzBLdnFGWkdrU2xyS1RIMjdzOF82OVlhRW8tc092OHNjTzJRVEVsLVV4OVp3NDYxbGx5Z18waEEzOVI2bkhnYTJjbHFKcmx2WlNkU3pnQkdwN3llOVR6enNRdzNLal9OYmNVMWFSU05oN2R3dWJrUVlabnN5ZWFQd0JBWkxJS1VQNnBUVHQweXc?oc=5)
 
 ---
 

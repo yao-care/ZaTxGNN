@@ -3,9 +3,9 @@ layout: default
 title: "heart failure (congestive heart failure) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure (congestive heart failure). 41 articles, 1 related drugs."
+description: "Health news about heart failure (congestive heart failure). 49 articles, 1 related drugs."
 permalink: /news/congestive-heart-failure/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # heart failure (congestive heart failure) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure (congestive heart failure)?">
-<strong>heart failure (congestive heart failure)</strong> currently has <strong>41 news articles</strong> and 1 related drugs.
+<strong>heart failure (congestive heart failure)</strong> currently has <strong>49 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,71 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (41)
+## Related News (49)
+
+### [Husband of elderly farmer who sued Kangana Ranaut dies of heart failure - The Tribune](https://news.google.com/rss/articles/CBMitgFBVV95cUxNTl9VTlRrOGtqUnpwYzNKamVTNUpQenJHUUN5VENteWpBY0NzUHdjQlg2eUJkbVRNSVhtR3NzYlJyODd5MmVWSU53MlFibU1XM2R1ZVNNSGwyVmc1bHBwNFY5YUwtSFBBSm96dnZ6WkV2TzdoempTdldLZ1NoLTkyRE1lWHU1TUtza01YZ1htR3BfdE56LXVfUEZ1OUNobkg2SXdwLU5jeDJINFZYV0xSWE1IREtKZ9IBugFBVV95cUxPdHJiR3ZnYnJJNHlBQ1owMV9HcGpBM3dXeG1rWl9rckVBUlV5WkNfeng1ZFhhdm1odFFIYnhLdGxGTGpISThBMlVfUFF3WmdxUEEzMnZkeThFbzdLamo3dkVLMG0tSUt4Y0JDNTZiY0J5QmdtUmtmUElLeWNxN2s4VVpYZEg0MEl2dGpaVWM1b2l1REJxYTR5RDNZcHBSZk1ESHE4dDhLVVBvX2pleWJzWWtXemVzLUZXYlE?oc=5)
+
+2027-01-01
+
+Source: [The Tribune](https://news.google.com/rss/articles/CBMitgFBVV95cUxNTl9VTlRrOGtqUnpwYzNKamVTNUpQenJHUUN5VENteWpBY0NzUHdjQlg2eUJkbVRNSVhtR3NzYlJyODd5MmVWSU53MlFibU1XM2R1ZVNNSGwyVmc1bHBwNFY5YUwtSFBBSm96dnZ6WkV2TzdoempTdldLZ1NoLTkyRE1lWHU1TUtza01YZ1htR3BfdE56LXVfUEZ1OUNobkg2SXdwLU5jeDJINFZYV0xSWE1IREtKZ9IBugFBVV95cUxPdHJiR3ZnYnJJNHlBQ1owMV9HcGpBM3dXeG1rWl9rckVBUlV5WkNfeng1ZFhhdm1odFFIYnhLdGxGTGpISThBMlVfUFF3WmdxUEEzMnZkeThFbzdLamo3dkVLMG0tSUt4Y0JDNTZiY0J5QmdtUmtmUElLeWNxN2s4VVpYZEg0MEl2dGpaVWM1b2l1REJxYTR5RDNZcHBSZk1ESHE4dDhLVVBvX2pleWJzWWtXemVzLUZXYlE?oc=5)
+
+---
+
+### [Sodium-Glucose Cotransporter 2 (SGLT2) Inhibitor-Associated Euglycemic Ketoacidosis in Patients Without Diabetes: A Narrative Review of Acute Heart Failure and Cardiac Surgery](https://news.google.com/rss/articles/CBMitgJBVV95cUxOUUlLQVVjMGNPWGhRMzI2dXlad0hhS1dQNmdJLWlGc2hKd2tDTkhJQ2ZNVWltVl8tbUVLNUVKbm51R0tsaS1zU08yd2hjT2c2MG5EdWRFejhzODBILU5EbF9uMVkzRVhtYXlNRDFITmNMTWE1NmY3ZFFjTW5VMjlSYklRZV8yd3dFZXF4OU9naHNrSklmQkRSbHVrNEVjWFpvTV9Va096QkZ4dF81aV9JRWVqS1pOUHVxVTdYd3Fhdlp3T2t1cGVraUVaUDM5SkNJYk5tcXM0WnFTUFRENmJJYkIxZnk0N2VMRkVGQ3ZFWm9DN3BpLWo0OVhuajctd0lpaVR6TmlaUEJIcFh2NVZtY19zSzlPemFwdTl0RFQ1VU1LYVRzcTQ0Skw2cHllM0llV0VHSGR3?oc=5)
+
+2027-01-01
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxOUUlLQVVjMGNPWGhRMzI2dXlad0hhS1dQNmdJLWlGc2hKd2tDTkhJQ2ZNVWltVl8tbUVLNUVKbm51R0tsaS1zU08yd2hjT2c2MG5EdWRFejhzODBILU5EbF9uMVkzRVhtYXlNRDFITmNMTWE1NmY3ZFFjTW5VMjlSYklRZV8yd3dFZXF4OU9naHNrSklmQkRSbHVrNEVjWFpvTV9Va096QkZ4dF81aV9JRWVqS1pOUHVxVTdYd3Fhdlp3T2t1cGVraUVaUDM5SkNJYk5tcXM0WnFTUFRENmJJYkIxZnk0N2VMRkVGQ3ZFWm9DN3BpLWo0OVhuajctd0lpaVR6TmlaUEJIcFh2NVZtY19zSzlPemFwdTl0RFQ1VU1LYVRzcTQ0Skw2cHllM0llV0VHSGR3?oc=5)
+
+---
+
+### ["It can cause instant lockjaw and paralysis, uncontrollable shaking, suffocation and heart failure." 11 deadliest, nastiest animal secretions - BBC Wildlife Magazine](https://news.google.com/rss/articles/CBMigAFBVV95cUxNZWJzQ19XWU1CdVU2eUxpNnY4UUszWktoMUhwcjA5a3pSSW5XY2ljSGJyMDZLNUVYQ2V2bUxoRVZ1TVdxdHh6d09UZUgzVlVHREtodVVhS2ZzazJPZ3U4NmJxY2Z2d29KMG1xdHRBQ0tDTVMtWkpjUVlQQXRoOGpPNw?oc=5)
+
+2027-01-01
+
+Source: [BBC Wildlife Magazine](https://news.google.com/rss/articles/CBMigAFBVV95cUxNZWJzQ19XWU1CdVU2eUxpNnY4UUszWktoMUhwcjA5a3pSSW5XY2ljSGJyMDZLNUVYQ2V2bUxoRVZ1TVdxdHh6d09UZUgzVlVHREtodVVhS2ZzazJPZ3U4NmJxY2Z2d29KMG1xdHRBQ0tDTVMtWkpjUVlQQXRoOGpPNw?oc=5)
+
+---
+
+### [Constipation linked to doubled risk of heart failure, stroke and heart attacks in major health study - The Eastleigh Voice](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcmdFdXNtbnNsYndsV0tRNlNsU1hMOWIzeFVFcjhkM1Z5YkJlcjI5SEdFMTZiRkhFaUZxS3JPcExYV2k1REE2ZWVYX1h5SWV3NjZ0Z1BxTEhLeVptNjA5SnpwQW9DbnRmRjdmT2xEY01qcUxpU0w4S2dvdUVBVXQ3ZnNZU3pDeUY1cjlqbEEzdWE2Tnh2dElHelE4R1ZVeVlEOHZ0RVhicm5sZDRQQk1qYkRyMjI2S0VDRkM3a0tsc0t3OWJ6ei04aWNuTXNOVFRJUHJBdXNYd0dUZw?oc=5)
+
+2027-01-01
+
+Source: [The Eastleigh Voice](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcmdFdXNtbnNsYndsV0tRNlNsU1hMOWIzeFVFcjhkM1Z5YkJlcjI5SEdFMTZiRkhFaUZxS3JPcExYV2k1REE2ZWVYX1h5SWV3NjZ0Z1BxTEhLeVptNjA5SnpwQW9DbnRmRjdmT2xEY01qcUxpU0w4S2dvdUVBVXQ3ZnNZU3pDeUY1cjlqbEEzdWE2Tnh2dElHelE4R1ZVeVlEOHZ0RVhicm5sZDRQQk1qYkRyMjI2S0VDRkM3a0tsc0t3OWJ6ei04aWNuTXNOVFRJUHJBdXNYd0dUZw?oc=5)
+
+---
+
+### [75-year-old man with hip pain and heart failure symptoms, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPeDZNdVMxMFJ3bE1OU3p0Rkk5NWNOeGhsUjdjbFJSQlZrZTI3SEl2RTRSVzlVanhoRkhzVTVTUDJJQkxOZFhmR29XMGdCTG9WejY3djQxeTJsc1BVN3dsSU55d1BTaDVFSUdSaXhZR2Fwby1lZG1YeVpSWFFRVWlULWZNaUNPa2VJY3BrQ1NMSUpDWGszdXBzWDNKSndiNVBxTWZDX201ZWc1SmhPYk1HcnlrS0U1VzBsaUppSlpJbFh6ZTk3YU1laWNkN2E?oc=5)
+
+2027-01-01
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizAFBVV95cUxPeDZNdVMxMFJ3bE1OU3p0Rkk5NWNOeGhsUjdjbFJSQlZrZTI3SEl2RTRSVzlVanhoRkhzVTVTUDJJQkxOZFhmR29XMGdCTG9WejY3djQxeTJsc1BVN3dsSU55d1BTaDVFSUdSaXhZR2Fwby1lZG1YeVpSWFFRVWlULWZNaUNPa2VJY3BrQ1NMSUpDWGszdXBzWDNKSndiNVBxTWZDX201ZWc1SmhPYk1HcnlrS0U1VzBsaUppSlpJbFh6ZTk3YU1laWNkN2E?oc=5)
+
+---
+
+### [Woman with heart failure feels unwell near Leonard Bridge Road, Chatsworth GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQOHNfd0N5ckRXM3VULWNfZ2tWVnRwRGJtTU50bnlTazFZeGRLNWhNOXB2RVRhVndwdVkzMnZScUloMXNteDJsUk8wVDM2bkhfczNqc0J2Um5uandNRmxrcVdSdlliWmQxVWdzSnB5QmZPUWREN0t6RjVBRkk3b3lPYXpzVDJTMmU3WmoxNUpzQkxLcU5HYnhKRnNTUnluMV9LbUNlenA5a1M4V2hfN2tuQjI2SUFDYjRsazdxcnNaT1NGbGNYOEM2ckdTX1ViakU?oc=5)
+
+2027-01-01
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQOHNfd0N5ckRXM3VULWNfZ2tWVnRwRGJtTU50bnlTazFZeGRLNWhNOXB2RVRhVndwdVkzMnZScUloMXNteDJsUk8wVDM2bkhfczNqc0J2Um5uandNRmxrcVdSdlliWmQxVWdzSnB5QmZPUWREN0t6RjVBRkk3b3lPYXpzVDJTMmU3WmoxNUpzQkxLcU5HYnhKRnNTUnluMV9LbUNlenA5a1M4V2hfN2tuQjI2SUFDYjRsazdxcnNaT1NGbGNYOEM2ckdTX1ViakU?oc=5)
+
+---
+
+### [White Lines on Chest CT: Heart Failure, Cancer, Sarcoid, Fibrosis and More](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4wSko1R3FfX1hQaHVMLUpMVDNhUEExbWd1Rl9aVEJwTWNrOFp5U2tYS2JYY05heFgyXzhqQ29yYWxoQQ?oc=5)
+
+2026-12-31
+
+Source: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4wSko1R3FfX1hQaHVMLUpMVDNhUEExbWd1Rl9aVEJwTWNrOFp5U2tYS2JYY05heFgyXzhqQ29yYWxoQQ?oc=5)
+
+---
+
+### [New generation drugs open up new prospects for treating heart failure and chronic kidney disease.](https://news.google.com/rss/articles/CBMikAFBVV95cUxNVnZwbjU2aVE0czJDVU5CaHNfaEhlMXVrZXBVUmVORjNHd3hPTm83Sl9qbjNsQjBiTnVSSVdpRHZPMlpMOFhTY2VudUVnUjEzckljRTZ4OEh3LUhVWnoyNnNYRU1uSW1QaWIyYlZ5UDhMdWNJTjM1Y0lRLXlmR3NnTm0xMWRfZEJ3ZGtzZEZSYVo?oc=5)
+
+2026-12-31
+
+Source: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNVnZwbjU2aVE0czJDVU5CaHNfaEhlMXVrZXBVUmVORjNHd3hPTm83Sl9qbjNsQjBiTnVSSVdpRHZPMlpMOFhTY2VudUVnUjEzckljRTZ4OEh3LUhVWnoyNnNYRU1uSW1QaWIyYlZ5UDhMdWNJTjM1Y0lRLXlmR3NnTm0xMWRfZEJ3ZGtzZEZSYVo?oc=5)
+
+---
 
 ### [This app listens to heart failure patients’ voices to spot fluid buildup - Interesting Engineering](https://news.google.com/rss/articles/CBMilwFBVV95cUxOVmFYOVZIY2ZqM1FST2kzSGJDanRhaW41dUI2NG13a0lHVGhINDFWaXFEZUdTWUR1c1EwTmZXUDNEMU5vZkphYkYzall0VTB2bi1TWkN0RmxpWkdhQUF3amYwdlBvTkc1REZHTExWNTJVMTZod0c4NS1wSTBDOFllcTV3LXZBcjc4bEpPTHlIUGE3NG1kWDFn?oc=5)
 

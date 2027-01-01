@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Citalopram. 5 predicted indications."
 permalink: /news/citalopram/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Citalopram News
@@ -38,6 +38,26 @@ This page combines the AI-predicted indications for Citalopram with the latest h
 </div>
 
 ## Related News (50)
+
+### [Medicinal Plant Review Maps Anxiety Evidence, Finds Clinical Gaps](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTlVfM2IwYUpsMHhlNFYyT0VvZ1VZYnd6WlFNazAyRWROd192SjBHeFlQN3Q0dkdmSGJUVHFZLWsyZUhuUWs1b0hibFhhd2ttOElsYXZMcm1LbmtlN2gtQlVmRU5Mazkwb2hoVjFqa1JzdUlBMzJOTFFsT0NlTnRydU9RVF85SWJNUUV3WFYtN09tdjQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTlVfM2IwYUpsMHhlNFYyT0VvZ1VZYnd6WlFNazAyRWROd192SjBHeFlQN3Q0dkdmSGJUVHFZLWsyZUhuUWs1b0hibFhhd2ttOElsYXZMcm1LbmtlN2gtQlVmRU5Mazkwb2hoVjFqa1JzdUlBMzJOTFFsT0NlTnRydU9RVF85SWJNUUV3WFYtN09tdjQ?oc=5)
+
+---
+
+### [Separation anxiety and parental accommodation are more tightly linked when attachment security is lower](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZGM3eGVxRzA1bWREU1p6WjBzOXY1UjI0QmUtZUp6RlNKS2RQenhDVWN0b3NwRGpoOUlYVHpnODV3UEUwanQ2YmRtV29td0tFN3hHc1ZlMUprN3loZmp1Vm9iU1BWRVM0LXRiTmZVYV9JalJxMnVMWUVpdEhkWHlUdTFfQUlvMEhDSlZVQkNTQWdVT01CTG1JeGNWd2xVbTAtQzV5OXFKYlc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZGM3eGVxRzA1bWREU1p6WjBzOXY1UjI0QmUtZUp6RlNKS2RQenhDVWN0b3NwRGpoOUlYVHpnODV3UEUwanQ2YmRtV29td0tFN3hHc1ZlMUprN3loZmp1Vm9iU1BWRVM0LXRiTmZVYV9JalJxMnVMWUVpdEhkWHlUdTFfQUlvMEhDSlZVQkNTQWdVT01CTG1JeGNWd2xVbTAtQzV5OXFKYlc?oc=5)
+
+---
 
 ### [PIP 'real danger' warning over call for eligibility changes for ADHD, anxiety, depression - Liverpool Echo](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdGJTR0lUbGdpWDRmSWVZYXRsQW1wMzcwTTZfNzFTeTV4d3FwZk9Na19NRFZQa3ZNVlVhWEFJM3NCRkVtRzVSZ1hkTnkyZU1Pd1l4bjRzMEQ2QUd4SXYwaUVhaEtVVWpjT0ZueXExNWo4Nm5YVC00NE5LZjctRW9nQmhZcnZYYXNSNnhqSkM5RTltZVnSAZgBQVVfeXFMTlBZcDBrUE5qd1lTUUhGRUtOQklGM3JFbFV1MXlWT2poaktEcU9ZRmxuc0JraDFqTngydEtpRWhIZ1JQc2ZOLUs2LWJKY2ZYcjgyblVfeF96VV82U1JESW16RWRZUUVrSlJXVXh5RHc1cWIxNHNMRlpHTnVrQ093R1h5T25VeE5Lc2xYanJMUnhjZVREa2JDb1Q?oc=5)
 
@@ -516,26 +536,6 @@ Source: [NOLA.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxPUGJ1Tms2
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [SRN News](https://news.google.com/rss/articles/CBMiggFBVV95cUxQejl3U0JIV2VqYzdSUXJ6ZktZbmhXY3lQamhEZHRIaFhXYTdlQ0l2enByNjJqZmllMUlqQndzQVlTNjJCNGxfRm8xSXl2QlQyOTE2ZE5hd20wVDVDZHhxekppZHZ0ZVQ1NHpMREhCLTVna2Q0UUNWOG0tQ2xrVjVtMXVn?oc=5)
-
----
-
-### [Gotye Sues Doechii Over Anxiety Sample And Unpaid Royalties](https://news.google.com/rss/articles/CBMie0FVX3lxTFBFY0NYVHkyUnpOWm02c1FybmFGSVNDVG8tc1hDUlNSdks3TXl1eEh6SkE4QlVUbk9hZzZObnU2RWxaa1JJYmg5Nko2dmZCNEdaLVVRclMtc05UZDBaTGJDWkc5LTdsQ3lQWHo3N01qckVERVVCZUREQVBjTQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Noise11](https://news.google.com/rss/articles/CBMie0FVX3lxTFBFY0NYVHkyUnpOWm02c1FybmFGSVNDVG8tc1hDUlNSdks3TXl1eEh6SkE4QlVUbk9hZzZObnU2RWxaa1JJYmg5Nko2dmZCNEdaLVVRclMtc05UZDBaTGJDWkc5LTdsQ3lQWHo3N01qckVERVVCZUREQVBjTQ?oc=5)
-
----
-
-### [Gotye Hits Doechii With A $10 Million Lawsuit Over “Anxiety” - Capital FM Africa](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLXNvXzhTVWVfOW1iWnFGVTA0LV9ORVgwVDVST2VHbWduMGVDOVpzdUJ6RXgyd0daZzZJUnhFdTY3T0JWYjNWUnBKQm8tbFJTWEhXM1VGeHBVM2Y4RktYU1NON2xOUUZyRDFiUHROOFNUMVZpVXZ2NGJVN2VWbEg2V2VhaW1EUmdTYlA0?oc=5)
-
-2026-12-12 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Capital FM Africa](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLXNvXzhTVWVfOW1iWnFGVTA0LV9ORVgwVDVST2VHbWduMGVDOVpzdUJ6RXgyd0daZzZJUnhFdTY3T0JWYjNWUnBKQm8tbFJTWEhXM1VGeHBVM2Y4RktYU1NON2xOUUZyRDFiUHROOFNUMVZpVXZ2NGJVN2VWbEg2V2VhaW1EUmdTYlA0?oc=5)
 
 ---
 

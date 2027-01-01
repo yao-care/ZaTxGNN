@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ritonavir. 3 predicted indications."
 permalink: /news/ritonavir/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Ritonavir News
@@ -36,6 +36,56 @@ This page combines the AI-predicted indications for Ritonavir with the latest he
 </div>
 
 ## Related News (50)
+
+### [Pakistan’s Hepatitis C Programme Targets Elimination This Year](https://news.google.com/rss/articles/CBMimgFBVV95cUxOa2E2cnQ1Ylk5NnR2T0NzU21IU09tU3Zhamc1MzhtSzZWeks0T2JaeVM1eDdwWXRESXlyc0x1aVVWUlJZQWJHam5vTjR5cUwwclFiaXNXeVNkaHZXdVBRMDNUSHZNQzRmTkwyc0p6Qm9OaTh1T1p2SGY4SzVOdFJZSFYwdUVYbGRJQzhGeXVrek5YMkxCV1FmOW9B?oc=5)
+
+2027-01-01 <span class="news-indication-tag">hepatitis c</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
+
+Source: [UrduPoint](https://news.google.com/rss/articles/CBMimgFBVV95cUxOa2E2cnQ1Ylk5NnR2T0NzU21IU09tU3Zhamc1MzhtSzZWeks0T2JaeVM1eDdwWXRESXlyc0x1aVVWUlJZQWJHam5vTjR5cUwwclFiaXNXeVNkaHZXdVBRMDNUSHZNQzRmTkwyc0p6Qm9OaTh1T1p2SGY4SzVOdFJZSFYwdUVYbGRJQzhGeXVrek5YMkxCV1FmOW9B?oc=5)
+
+---
+
+### [Third new-generation drug approved for hepatitis C treatment in B.C. - Vancouver Sun](https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3Y1ZGxPUUViSzVHOHlEbGRPMS1VbTdLVUZyc09JZW05R0ZYWDJaelpwQ09Kb3lwYTRvb2w0YTVqV3VQVzVITHBiZ25XYjZBaHppRV90amFJa250MVdSc0I3Zk9JelkwZVRQVEVoZXlRQkVqRWFobDJMNXZYbzRCaU5wYWRSVHlNdmpUbXpVajJSaTdFOUhCSi1QMTNFSU1ZWld2WUJKZw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">hepatitis c</span> <span class="news-indication-tag">hepatitis C</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication; “hepatitis C” → original (approved) indication</span>
+
+Source: [Vancouver Sun](https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3Y1ZGxPUUViSzVHOHlEbGRPMS1VbTdLVUZyc09JZW05R0ZYWDJaelpwQ09Kb3lwYTRvb2w0YTVqV3VQVzVITHBiZ25XYjZBaHppRV90amFJa250MVdSc0I3Zk9JelkwZVRQVEVoZXlRQkVqRWFobDJMNXZYbzRCaU5wYWRSVHlNdmpUbXpVajJSaTdFOUhCSi1QMTNFSU1ZWld2WUJKZw?oc=5)
+
+---
+
+### [Hepatitis C testing and treatment limited in outpatient substance use disorder centers, study suggests](https://news.google.com/rss/articles/CBMixAFBVV95cUxQSkJXZXR3ZWhrQ2Z6cWxGbU9wd3ZDSFdaQlcxa3hlRnV2elpjRGZRaGJ4Q0UyTlRRcTA3MVJ5enQtWW43NUpjTWZ1cGRoN202UWJkWEdWNm9LMk04S0gxLU5ZSW95TEstY1RaX2RDNVNsRVZsLVZBS2lvMkdNVUx4Q1hDa2NTZHYwVlhhTlhZUHMxaVNsVHJ1ZGdrVUw4WEpBYmp4THJFY2Q2WDBYLVR4cDRyUlNwOEpVNVJ5Z0FJYm5QN3BO?oc=5)
+
+2026-12-31 <span class="news-indication-tag">hepatitis c</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
+
+Source: [CIDRAP](https://news.google.com/rss/articles/CBMixAFBVV95cUxQSkJXZXR3ZWhrQ2Z6cWxGbU9wd3ZDSFdaQlcxa3hlRnV2elpjRGZRaGJ4Q0UyTlRRcTA3MVJ5enQtWW43NUpjTWZ1cGRoN202UWJkWEdWNm9LMk04S0gxLU5ZSW95TEstY1RaX2RDNVNsRVZsLVZBS2lvMkdNVUx4Q1hDa2NTZHYwVlhhTlhZUHMxaVNsVHJ1ZGdrVUw4WEpBYmp4THJFY2Q2WDBYLVR4cDRyUlNwOEpVNVJ5Z0FJYm5QN3BO?oc=5)
+
+---
+
+### [ANTH joins hepatitis C drive in Bhara Kahu - | Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjRSdFQ1d2Rkand1RkdoN29mMll4TU1zeEk5WVFuN2htYlhSN3NfdENnLTR4YVAzVDNvMm5kMlJsZTNrMGNETFZOamFuSjdrckZKcE41eWswa29MbWp6V3FHMFdHX1lpMThJeHdjQS1aekwxTy1ScVAwQjN0LVVRVg?oc=5)
+
+2026-12-31 <span class="news-indication-tag">hepatitis c</span> <span class="news-indication-tag">hepatitis C</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication; “hepatitis C” → original (approved) indication</span>
+
+Source: [| Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjRSdFQ1d2Rkand1RkdoN29mMll4TU1zeEk5WVFuN2htYlhSN3NfdENnLTR4YVAzVDNvMm5kMlJsZTNrMGNETFZOamFuSjdrckZKcE41eWswa29MbWp6V3FHMFdHX1lpMThJeHdjQS1aekwxTy1ScVAwQjN0LVVRVg?oc=5)
+
+---
+
+### [Islamabad Health Office Screens AGPR Staff for Hepatitis C](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUXhIZHBrbmllMVo1N1NaOXBEZUNWRFFsekN4V0p4U2ZITUNGQTNBRkcwT2xwUldLU2xkY3R3a0ptSTA4NDF1am5RYkcxOVZzQnUwb1pWcXVyY0hDRk9STWNWbHg1MVN4S0ZsUFJqaEFXTEZwZHVJb1Z4YVozYmE3RVF4dFl5QkkyN29tTmpraFBnVWhhcmt4RQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">hepatitis c</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
+
+Source: [UrduPoint](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUXhIZHBrbmllMVo1N1NaOXBEZUNWRFFsekN4V0p4U2ZITUNGQTNBRkcwT2xwUldLU2xkY3R3a0ptSTA4NDF1am5RYkcxOVZzQnUwb1pWcXVyY0hDRk9STWNWbHg1MVN4S0ZsUFJqaEFXTEZwZHVJb1Z4YVozYmE3RVF4dFl5QkkyN29tTmpraFBnVWhhcmt4RQ?oc=5)
+
+---
 
 ### [Laos faces rising HIV infection rate - Vietnam+ (VietnamPlus)](https://news.google.com/rss/articles/CBMigwFBVV95cUxOdC1oRUphbEtMX1VEbElNS0I5YXdIRF8zeTl5dy1DRDlvYWVob3d2NEdlZWp2STJ3d0pGbUVjUDRMc1hYX2dXRlJHN1h1Q1VfaUlKWF9QTUQxNlpLYi1XSTdwcXk2Y2RvUkMyYktmejIxY2lxUEd6cUlaUmYxaU5ON0IyYw?oc=5)
 
@@ -484,56 +534,6 @@ Source: [ET HealthWorld](https://news.google.com/rss/articles/CBMiygFBVV95cUxPWn
 <span class="news-basis">Link: “hepatitis c” → original (approved) indication; “hepatitis C” → original (approved) indication</span>
 
 Source: [ET HealthWorld](https://news.google.com/rss/articles/CBMizwFBVV95cUxPN3cyU092YXlWb3ZJdWszLXgwRlRadTZYdHpkVXZWSjdxQS1ZdTN0T0tHaWN3R0ZTbFNpbFNhbmxvbXZRdVlJY1FjQ1c2LUd5eWhRYmZCam5IQjg1ZU5sOWJRYVZ6VVRfOGNiRnU0cENmUEZobl9pRjFiOXJSZEphazZGUUhTeEtlQzZCWEsxVkhQc2xoMGQxcm5LTmdrcEhhNFEtYnotNktsMERlcnhXU3RxaHRPWUwzQVdiSllnNXZoanJId1BhLU9CZlRPd3PSAc8BQVVfeXFMTzd3MlNPdmF5Vm92SXVrMy14MEZUWnU2WHR6ZFV2Vko3cUEtWXUzdE9LR2ljd0dGU2xTaWxTYW5sb212UXVZSWNRY0NXNi1HeXloUWJmQmpuSEI4NWVObDliUWFWelVUXzhjYkZ1NHBDZlBGaG5faUYxYjlyUmRKYWs2RlFIU3hLZUM2QlhLMVZIUHNsaDBkMXJuS05na3BIYTRRLWJ6LTZLbDBEZXJ4V1N0cWh0T1lMM0FXYkpZZzV2aGpySHdQYS1PQmZUT3dz?oc=5)
-
----
-
-### [Abbott launches Alinity Anti-HCV assay for Hepatitis C antibodies - Indian Pharma Post](https://news.google.com/rss/articles/CBMirgFBVV95cUxPeWtzcFFoTG9xTXNSVHktRTE4b0MxOHk4aVU4NV8xVlVlWkJ5aUhISzFiNmd5ekRndFFOeWpRS3A2X3ltbzQ1VThwX2VTUUY1UnpCN2R0SEdoeXowU1M4NUZXU2NJTTgwSE9zRk1vN2NsX2lqMVl3TmVuRl8zLWFhVHVobTljZk9zOHlzdnFHZDByZXIwTUtQMDdTSDhoeFowclV0cXlBNjJiZkRodWfSAbwBQVVfeXFMUE5lUXZlaExvakJaZ3pjNmZaTlNyM1Bxd2tKZWhtMmNvNGZXWUdNdjJnaE9MdkNWS01CM3ptclVnVU9lSzJhcHpwZm5UX2RrbFNFM1RnODd5Tm9faExsNXBPXy1WTDQwUkhxVFVoQzlHN2lUR2NKSnBMLWd5cVlxa25RbVQ2Y3hfZjlHc0d5OTZGdzBwa29FMFRRVEFyNURNMkIxVjBlb1lwWl8yd3labXBvSDctOXVYRFpyUTk?oc=5)
-
-2026-12-09 <span class="news-indication-tag">hepatitis c</span>
-
-<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
-
-Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMirgFBVV95cUxPeWtzcFFoTG9xTXNSVHktRTE4b0MxOHk4aVU4NV8xVlVlWkJ5aUhISzFiNmd5ekRndFFOeWpRS3A2X3ltbzQ1VThwX2VTUUY1UnpCN2R0SEdoeXowU1M4NUZXU2NJTTgwSE9zRk1vN2NsX2lqMVl3TmVuRl8zLWFhVHVobTljZk9zOHlzdnFHZDByZXIwTUtQMDdTSDhoeFowclV0cXlBNjJiZkRodWfSAbwBQVVfeXFMUE5lUXZlaExvakJaZ3pjNmZaTlNyM1Bxd2tKZWhtMmNvNGZXWUdNdjJnaE9MdkNWS01CM3ptclVnVU9lSzJhcHpwZm5UX2RrbFNFM1RnODd5Tm9faExsNXBPXy1WTDQwUkhxVFVoQzlHN2lUR2NKSnBMLWd5cVlxa25RbVQ2Y3hfZjlHc0d5OTZGdzBwa29FMFRRVEFyNURNMkIxVjBlb1lwWl8yd3labXBvSDctOXVYRFpyUTk?oc=5)
-
----
-
-### [Scoping Review Finds TROP-2 Aids Papillary Thyroid Cancer Diagnosis Despite Variability](https://news.google.com/rss/articles/CBMisgFBVV95cUxNdGRxWGs4dkxHaV9JYnpLZklpMHZ6cWY1dzdxaldNbDF6VmJTWUlDOEdWX2ctelZycTI4Q1V3Q1U4MThETVlsQ01HMXBLSXNEVE55c2ZMMlotVzdyRFo0Rm4ycWo1OU03Q3lqMDVZZE9FRk1fMlNNMEYxazlRVEdBZUpBcDkxQ1VON3FGTV9ZYVhxNDBaUnBmbV9FMUNoaGhuSy1sMzVESWtmUUZYdWxDam53?oc=5)
-
-2026-12-08 <span class="news-indication-tag">AIDS</span> <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxNdGRxWGs4dkxHaV9JYnpLZklpMHZ6cWY1dzdxaldNbDF6VmJTWUlDOEdWX2ctelZycTI4Q1V3Q1U4MThETVlsQ01HMXBLSXNEVE55c2ZMMlotVzdyRFo0Rm4ycWo1OU03Q3lqMDVZZE9FRk1fMlNNMEYxazlRVEdBZUpBcDkxQ1VON3FGTV9ZYVhxNDBaUnBmbV9FMUNoaGhuSy1sMzVESWtmUUZYdWxDam53?oc=5)
-
----
-
-### [Craig Mack Cause of Death: Bad Boy Rapper Died of HIV/AIDS at 47, Death Certificate Revealed](https://news.google.com/rss/articles/CBMitwFBVV95cUxOZlpVNTJqbmdwTHRLMFRnTW5CalNOVlk5ZGhTbjFGRnp5UWZwQU93Wk4zamViU054UW01UGQwQU01dXhxeFBJRVZncm9sN2hxOEl6elJNU2ZzeXY3eUxaR3ZEdXZhX1lCQURYOW82bXd3bWFsSkhXWUV5dGd2Z1ZQMFZXTXFsVDlzVncxdU01QWFWMWhMUHRCS1ZpUUpuYThrWExNR2YxVklVWlVndW9QaXBQdnJycUU?oc=5)
-
-2026-12-08 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
-
-Source: [www.mcgoo.com.au](https://news.google.com/rss/articles/CBMitwFBVV95cUxOZlpVNTJqbmdwTHRLMFRnTW5CalNOVlk5ZGhTbjFGRnp5UWZwQU93Wk4zamViU054UW01UGQwQU01dXhxeFBJRVZncm9sN2hxOEl6elJNU2ZzeXY3eUxaR3ZEdXZhX1lCQURYOW82bXd3bWFsSkhXWUV5dGd2Z1ZQMFZXTXFsVDlzVncxdU01QWFWMWhMUHRCS1ZpUUpuYThrWExNR2YxVklVWlVndW9QaXBQdnJycUU?oc=5)
-
----
-
-### ["Soon after I was born, I had very bad jaundice..": Ibrahim Ali Khan on using hearing aids; all...](https://news.google.com/rss/articles/CBMimAJBVV95cUxORllINnZnZUhMekg0SmRUTGl6blR4UzgwYmc2UGtFTDh0cXdSSWhPRFRQMXRVZzNpUWF2d0d2Mm1SUXJTa1ktaE5XNWdvVFVGaDZpVGNoM3V4T1FrcHU4dThqWm5sSV8yTFhrTTRibHlkUjRrd3M2MlhOSGgwTm1wNUdJTFVGQ3pPcDNBLVFaOUktWFFzZjczY1hUQkJNRW9PZ0twcWZzdXVyMWdaV2JqNmxNM29PWHlzTkpBZEFDTmx1TzNDUnRKekdRZWFPQjhZTTZCMzZBX3Y2TF9SNnF3c0xMNXd3NWJaeWstYjIwczlSZU1HeVlHOVFlY2hNR1ZidzBUQVpOQ3FoWFNocHYtbTlNODNfOUxz0gGeAkFVX3lxTE11LWlnejFMTnBGWHVuajVEbzJFdTM0WGxuSTZ6bGZYVzU1bFpodnNSQkxfNHVMclgyZDRaaUQyQkdZdjJYdVRiN0VGbXZYNEtVWTlQNGEwZzJGX2Nkb21Gay05V2pJTXRaaTdOLS1yQlJkdVJzSGx0cFpCaHJibHFGeVV2TWhkcjdoQ0pGSDN2RHVjUjF2ZVFtX1JwNlFsaW9acXpvcm1sbF9HYjE3RlJnMFJ6V1ZQX0ZEMEwtZUZYWmhWaF8yWVdld3QzSmpTVEhicEx2OXFjQWJvdHFGbVkzUE1XWjhJeENtczNPRUNxc3g1RncxOU9YOFNHM1B3d0duVU5DSzZsN2pNMDBsc2NOQkdfYmZBdURDeVFmamc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
-
-Source: [Moneycontrol.com](https://news.google.com/rss/articles/CBMimAJBVV95cUxORllINnZnZUhMekg0SmRUTGl6blR4UzgwYmc2UGtFTDh0cXdSSWhPRFRQMXRVZzNpUWF2d0d2Mm1SUXJTa1ktaE5XNWdvVFVGaDZpVGNoM3V4T1FrcHU4dThqWm5sSV8yTFhrTTRibHlkUjRrd3M2MlhOSGgwTm1wNUdJTFVGQ3pPcDNBLVFaOUktWFFzZjczY1hUQkJNRW9PZ0twcWZzdXVyMWdaV2JqNmxNM29PWHlzTkpBZEFDTmx1TzNDUnRKekdRZWFPQjhZTTZCMzZBX3Y2TF9SNnF3c0xMNXd3NWJaeWstYjIwczlSZU1HeVlHOVFlY2hNR1ZidzBUQVpOQ3FoWFNocHYtbTlNODNfOUxz0gGeAkFVX3lxTE11LWlnejFMTnBGWHVuajVEbzJFdTM0WGxuSTZ6bGZYVzU1bFpodnNSQkxfNHVMclgyZDRaaUQyQkdZdjJYdVRiN0VGbXZYNEtVWTlQNGEwZzJGX2Nkb21Gay05V2pJTXRaaTdOLS1yQlJkdVJzSGx0cFpCaHJibHFGeVV2TWhkcjdoQ0pGSDN2RHVjUjF2ZVFtX1JwNlFsaW9acXpvcm1sbF9HYjE3RlJnMFJ6V1ZQX0ZEMEwtZUZYWmhWaF8yWVdld3QzSmpTVEhicEx2OXFjQWJvdHFGbVkzUE1XWjhJeENtczNPRUNxc3g1RncxOU9YOFNHM1B3d0duVU5DSzZsN2pNMDBsc2NOQkdfYmZBdURDeVFmamc?oc=5)
-
----
-
-### [AIDS healthcare foundation highlights overlap between GBV and HIV](https://news.google.com/rss/articles/CBMimAFBVV95cUxNckdsTENYeGhDTUtLVzFhai00bWJZZGtwdlk1X1Fvb095NGluX2hVLWZOR1JfcnBzMmNfZTFvMTRORTB2MnlzTzZNT1gybkxKaWJJZks1Z1hIdU9fTV9tcDRWbGJ1aENWWUVNaHNUUmNqSFdZbWxVdldmalAwbzJCUnU1NUlQbHdkd21iMnZxQXFEbDZqYTBxYg?oc=5)
-
-2026-12-05 <span class="news-indication-tag">AIDS</span>
-
-<span class="news-basis">Link: “AIDS” → original (approved) indication</span>
-
-Source: [eNCA](https://news.google.com/rss/articles/CBMimAFBVV95cUxNckdsTENYeGhDTUtLVzFhai00bWJZZGtwdlk1X1Fvb095NGluX2hVLWZOR1JfcnBzMmNfZTFvMTRORTB2MnlzTzZNT1gybkxKaWJJZks1Z1hIdU9fTV9tcDRWbGJ1aENWWUVNaHNUUmNqSFdZbWxVdldmalAwbzJCUnU1NUlQbHdkd21iMnZxQXFEbDZqYTBxYg?oc=5)
 
 ---
 

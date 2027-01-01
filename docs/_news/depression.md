@@ -3,7 +3,7 @@ layout: default
 title: "depression News"
 parent: Health News
 nav_exclude: true
-description: "Health news about depression. 38 articles, 1 related drugs."
+description: "Health news about depression. 35 articles, 1 related drugs."
 permalink: /news/depression/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about depression?">
-<strong>depression</strong> currently has <strong>38 news articles</strong> and 1 related drugs.
+<strong>depression</strong> currently has <strong>35 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “depression” and list
 </ul>
 </div>
 
-## Related News (38)
+## Related News (35)
 
 ### [GMA News. . Food as Medicine — Van Gogh is Bipolar founder Jetro Vin Rafael on choosing life 
 
@@ -319,30 +319,6 @@ Source: [Passionate In Marketing](https://news.google.com/rss/articles/CBMiywFBV
 2026-12-02
 
 Source: [Health and Me](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUNMUGM4aVNjMUkxYXFzM00zaEhPZnY3el9MTWhCaVpuZnhrWU8zYUZ1eVk0TkJHWjhpVlRFdXptUGZMYktZMUtBNUNPcG1KMEtTVGJQT3BrV0cwd2QtMzJZRnl1a3FyUjl4YnpFN2d3TkdhTVBDdWxKZDM5T3VLWHdIaURoLTZ3ZGZPMUFsRTZQdWNSUWdZbU53SzBmUDdaVTVtR3BMQlprdEVncnNvZ1hHRkktcDhzbks2TmQzSFdLM0JHVnpoZEF4N1F0c0wtN0NtZjkyS1Axdw?oc=5)
-
----
-
-### [Anxiety and Depression Together: What the Research Says About Treating Both at Once](https://news.google.com/rss/articles/CBMisAFBVV95cUxNaHMzdDRMMFE0RzFyUWVfbmxJY1BPSElhdTFTQ0lDdl84M1ZxcnM4djZSVnNnQU1RaXQtT2dKUjF5aG95aGZnaDAxMkZ0MklGb3lSYkMxR0tEeVlHR294UUN3ZEVROEZSNlg1djFsZW9reUJwLU1TRDNjS3VpRzlXUEVDUWxfUllsU3NoQ2RRODJNVnVQSW4yWFdKVFRNalJJZEVlRkVWQVB3bUtCdWpnbQ?oc=5)
-
-2026-12-02
-
-Source: [MedicalResearch.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxNaHMzdDRMMFE0RzFyUWVfbmxJY1BPSElhdTFTQ0lDdl84M1ZxcnM4djZSVnNnQU1RaXQtT2dKUjF5aG95aGZnaDAxMkZ0MklGb3lSYkMxR0tEeVlHR294UUN3ZEVROEZSNlg1djFsZW9reUJwLU1TRDNjS3VpRzlXUEVDUWxfUllsU3NoQ2RRODJNVnVQSW4yWFdKVFRNalJJZEVlRkVWQVB3bUtCdWpnbQ?oc=5)
-
----
-
-### [Anxiety, Depression Understudied in Trigeminal Neuralgia - Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
-
-2026-12-02
-
-Source: [Pain Medicine News](https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FWNGwzN1JvOGU0VlpuUTlmWXJmaU91UGd5VnJrUWp4bHlSN25sR3dxbTByV1RPZ0kweUtXanoxYzZjeENrbjFtUm1ubkNnM3F4dFp0ZHRhalJVaWd4N3Q1dnpkTG1ObXhFSmJrbkFQQ3Rid1hrbTVLbVBQY25aZjhqZ29HY09BZ2htOE1adjlRT2o4OHIzYjN3T3hTdFRfamljaTZzNmZwRmJqM3ZrRDY3blV6YnZLdGtaQTZLRlVBWGdJS3VLX1p6Yw?oc=5)
-
----
-
-### [Multimodal attention model predicts depression and anxiety on public interview datasets](https://news.google.com/rss/articles/CBMisgFBVV95cUxQOVdOSVN1SWNycXhXQ1R5R1Q4cm54ZFAtYkpKeVVoR05GNVVfX0lzMUlIa3ZZODdnRjFlSkN5N3FaMzlEQ2s5N0N3Z2E5YmZMYnBmR3hyMC1fNkxsUGhyUW5DcVBUVFJ0TWwwalhrVDA1bjhqR2FHXzJBTTRpN0RGLW81UVJhQjEwVks1VHhBbmEzMlV0Ym4tRWxFdk5uVm5EN2luNzhpWlFVVHYxRWxrQ0hB?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxQOVdOSVN1SWNycXhXQ1R5R1Q4cm54ZFAtYkpKeVVoR05GNVVfX0lzMUlIa3ZZODdnRjFlSkN5N3FaMzlEQ2s5N0N3Z2E5YmZMYnBmR3hyMC1fNkxsUGhyUW5DcVBUVFJ0TWwwalhrVDA1bjhqR2FHXzJBTTRpN0RGLW81UVJhQjEwVks1VHhBbmEzMlV0Ym4tRWxFdk5uVm5EN2luNzhpWlFVVHYxRWxrQ0hB?oc=5)
 
 ---
 

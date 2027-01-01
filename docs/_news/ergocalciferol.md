@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ergocalciferol. 5 predicted indications."
 permalink: /news/ergocalciferol/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Ergocalciferol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Ergocalciferol?">
-<strong>Ergocalciferol</strong> currently has <strong>16 news articles</strong>, with 5 predicted indications.
+<strong>Ergocalciferol</strong> currently has <strong>17 news articles</strong>, with 5 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ This page combines the AI-predicted indications for Ergocalciferol with the late
 <p><a href="{{ '/drugs/ergocalciferol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (17)
+
+### [Pulp Sensibility Persisted in One Tooth After Severe Periodontal Bone Loss](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVlRzQ2NtSnJCZGZtbFRUbHNBLUtKNE9PeXpYVThJVWIyd0wwV3NYVEROczJ1Nm9waFB3akdfbWtXV0tZemJCLUNIOXE2UjRGOU1mYlBCaDZiRlJHeEd3bXI5Q192VUZ6b3VzYnVSMXczNkFtZjkxM2pLMklZcENWUm54UGI1V2VtbXdtNWdKcW1WcmtDWHZsdExaTkhUQkFn?oc=5)
+
+2026-12-30 <span class="news-indication-tag">bone loss</span>
+
+<span class="news-basis">Link: “bone loss” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVlRzQ2NtSnJCZGZtbFRUbHNBLUtKNE9PeXpYVThJVWIyd0wwV3NYVEROczJ1Nm9waFB3akdfbWtXV0tZemJCLUNIOXE2UjRGOU1mYlBCaDZiRlJHeEd3bXI5Q192VUZ6b3VzYnVSMXczNkFtZjkxM2pLMklZcENWUm54UGI1V2VtbXdtNWdKcW1WcmtDWHZsdExaTkhUQkFn?oc=5)
+
+---
 
 ### [Late Menarche and Early Menopause Raise Osteoporosis Risk... A Reproductive Span of 40 Years or More Lowers It by 18%](https://news.google.com/rss/articles/CBMigAFBVV95cUxQTXU3TUR3eDVrM0kzSWdNcDByN3A4YWhTXzh3TldBS1dqSjhvT3FWUzlpQjhaMERFdXhmLXpfUC1oWTNXNFQyTUN3S1VyQjhXd2lLRHdWVjg1LU1sMDB3WVRTVW1XTGxRY3ZyU0JmU1dkLXdkbk5CWmN0NXlVX1hnSA?oc=5)
 

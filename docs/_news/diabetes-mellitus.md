@@ -35,6 +35,14 @@ This page brings together the latest health news about “diabetes” and lists 
 
 ## Related News (50)
 
+### [Sodium-Glucose Cotransporter 2 (SGLT2) Inhibitor-Associated Euglycemic Ketoacidosis in Patients Without Diabetes: A Narrative Review of Acute Heart Failure and Cardiac Surgery](https://news.google.com/rss/articles/CBMitgJBVV95cUxOUUlLQVVjMGNPWGhRMzI2dXlad0hhS1dQNmdJLWlGc2hKd2tDTkhJQ2ZNVWltVl8tbUVLNUVKbm51R0tsaS1zU08yd2hjT2c2MG5EdWRFejhzODBILU5EbF9uMVkzRVhtYXlNRDFITmNMTWE1NmY3ZFFjTW5VMjlSYklRZV8yd3dFZXF4OU9naHNrSklmQkRSbHVrNEVjWFpvTV9Va096QkZ4dF81aV9JRWVqS1pOUHVxVTdYd3Fhdlp3T2t1cGVraUVaUDM5SkNJYk5tcXM0WnFTUFRENmJJYkIxZnk0N2VMRkVGQ3ZFWm9DN3BpLWo0OVhuajctd0lpaVR6TmlaUEJIcFh2NVZtY19zSzlPemFwdTl0RFQ1VU1LYVRzcTQ0Skw2cHllM0llV0VHSGR3?oc=5)
+
+2027-01-01
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxOUUlLQVVjMGNPWGhRMzI2dXlad0hhS1dQNmdJLWlGc2hKd2tDTkhJQ2ZNVWltVl8tbUVLNUVKbm51R0tsaS1zU08yd2hjT2c2MG5EdWRFejhzODBILU5EbF9uMVkzRVhtYXlNRDFITmNMTWE1NmY3ZFFjTW5VMjlSYklRZV8yd3dFZXF4OU9naHNrSklmQkRSbHVrNEVjWFpvTV9Va096QkZ4dF81aV9JRWVqS1pOUHVxVTdYd3Fhdlp3T2t1cGVraUVaUDM5SkNJYk5tcXM0WnFTUFRENmJJYkIxZnk0N2VMRkVGQ3ZFWm9DN3BpLWo0OVhuajctd0lpaVR6TmlaUEJIcFh2NVZtY19zSzlPemFwdTl0RFQ1VU1LYVRzcTQ0Skw2cHllM0llV0VHSGR3?oc=5)
+
+---
+
 ### [Diabetes Vs High Blood Pressure: Which Is a Bigger Threat To Your Kidneys? Nephrologist Explains](https://news.google.com/rss/articles/CBMivwFBVV95cUxQWktseFZIOW9IM3k5STVsUU1zZHZPQ0tvclpPSTROUWtQNlJ0ei1yRTJoSW1MV1VYYlBFc1AxS2UyWEdxcXpNRzVpTHVNaFRRSURRWHdGbmJwdFRaR05yS3BWeHpIM0ZiWUczcUxsZFdnQkdmTS1nUlFhM01ZMjZxdUFPQmhNSk53ajFjMmphSXQxVEgyOWN4aDVlSTREV3RGNlZWZVV2ZGFuZzJmVlVxQUY4VVJ3VVhQUk5hUXBoSQ?oc=5)
 
 2026-12-31
@@ -67,11 +75,35 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
+### [Cauliflower-Like Skin Bumps Were Fat From His Blood, and They Exposed Hidden Diabetes - Medical Daily](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWmtOUTBmOUVaR0VKWlRxMVkycWk0NHpwVVQzM1poNm9PRERlZDNPMnY3RS1xSVk0bnpXNEZudnJyT1VCNms2LUR0eTRiQ3RXc2hncFdfY2tHYVUtVXh3N0MxS25mUW5SZ0JCVTByTDJEbUZBLVVkOXRGNnpxbEVEbFRJb0lubXhwZlYwQ1FTbFVtU2dxSDQtNg?oc=5)
+
+2026-12-30
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWmtOUTBmOUVaR0VKWlRxMVkycWk0NHpwVVQzM1poNm9PRERlZDNPMnY3RS1xSVk0bnpXNEZudnJyT1VCNms2LUR0eTRiQ3RXc2hncFdfY2tHYVUtVXh3N0MxS25mUW5SZ0JCVTByTDJEbUZBLVVkOXRGNnpxbEVEbFRJb0lubXhwZlYwQ1FTbFVtU2dxSDQtNg?oc=5)
+
+---
+
 ### [A 52-Year-Old Woman With Diabetes Ate Rhubarb Every Day for 4 Weeks, and a Biopsy Found Oxalate Crystals in Her Failing Kidneys - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMinAJBVV95cUxPb0RGUFo5N1FuTjZzZjBubEhZQXgxYjF3YUdYVGEtSXUwdnMtOV9FX3JoR0xGbXpzX3J4eUhrSjdUMzVOUHVIY0RkakxHdHBZcGdHWDh6anFDU2EzcHFUQnpuR21NY2diZlkzcVBFSEJNcFRoRWY5cmI1NjFpV1NFdWJuOFp4WF9PMHV1NjFjMExzbHJOSmNBOHF6X3hDYTVVcDRUdU9BWjZTamhkY056OXZjYTJ2bElXZGdTSTk0QTFVNHhXY3dzQnA0OFlZTTdhazVLS3RRay0wYnJUWEFtUVdVNWNzRlpXRWhCa1NHLWNMR2JLMmZzZHNtajlJNVhWTU1rWlZPSms1NWJseHUwMmdVc2RtMUwtb2lvdg?oc=5)
 
 2026-12-29
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMinAJBVV95cUxPb0RGUFo5N1FuTjZzZjBubEhZQXgxYjF3YUdYVGEtSXUwdnMtOV9FX3JoR0xGbXpzX3J4eUhrSjdUMzVOUHVIY0RkakxHdHBZcGdHWDh6anFDU2EzcHFUQnpuR21NY2diZlkzcVBFSEJNcFRoRWY5cmI1NjFpV1NFdWJuOFp4WF9PMHV1NjFjMExzbHJOSmNBOHF6X3hDYTVVcDRUdU9BWjZTamhkY056OXZjYTJ2bElXZGdTSTk0QTFVNHhXY3dzQnA0OFlZTTdhazVLS3RRay0wYnJUWEFtUVdVNWNzRlpXRWhCa1NHLWNMR2JLMmZzZHNtajlJNVhWTU1rWlZPSms1NWJseHUwMmdVc2RtMUwtb2lvdg?oc=5)
+
+---
+
+### [Escitalopram-Associated Hypoglycemia in a Non-diabetic Adult: A Case Report](https://news.google.com/rss/articles/CBMizAFBVV95cUxNal9XakdEZjcxblBYQjFpQ19EQzctVFFHd3FGU2lLankxMEhwSXlzcFV1MGdHT3BSdHRxUmVvRTFXaGJLQk45akVRT2dVSnRLVXplekxabnRUQTQ4cnBodG1MaVZyd1RST3dmRjRRZ2NLc1YzZzdpc3k5bUFNVHJJdmRIdVQzcTlQSnRuQXM2ZXJaTHZva29BekFzRFVtMlB5UEltX3BxZS1nYUhOOHFMQlQxeFh3ZUdXVUZUeXJ5X3pSNlpLdUY1RFFwZnE?oc=5)
+
+2026-12-29
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMizAFBVV95cUxNal9XakdEZjcxblBYQjFpQ19EQzctVFFHd3FGU2lLankxMEhwSXlzcFV1MGdHT3BSdHRxUmVvRTFXaGJLQk45akVRT2dVSnRLVXplekxabnRUQTQ4cnBodG1MaVZyd1RST3dmRjRRZ2NLc1YzZzdpc3k5bUFNVHJJdmRIdVQzcTlQSnRuQXM2ZXJaTHZva29BekFzRFVtMlB5UEltX3BxZS1nYUhOOHFMQlQxeFh3ZUdXVUZUeXJ5X3pSNlpLdUY1RFFwZnE?oc=5)
+
+---
+
+### [Full text: Pediatric endocrinology, diabetology, and metabolic medicine in 2024–2025: evolving paradigms from early interception to holistic care, Barbara Głowińska-Olszewska - Pediatric Endocrinology Diabetes and Metabolism 4/2026](https://news.google.com/rss/articles/CBMihAJBVV95cUxOUG5lSi1lR0NtLWdzbmhWdGx2dTQ3RklYMVRmTTR2Vm5JZFk5ZTYxelZhU1gzcC1CeVRkdTkyUnIyWHBZS0JieVRBazhNMlFod2hBcU1lOFRTbFZfQURQWDcyXzc0SnpmLWxSSXdiV255Ukp2NVF1MWd5ZEwtMk9telJqQndYWFQwVFBsTWk0WWY0dy1Bejl6YU5lUzZIaEJWWm9EbGRMMVVuQjN5RE1fNHhSR1R5ZEJHVjQ3UWUzUVYyMkppS1RpT1pqYWwyWjZzczZfT3J6OFA5VmhZTkR0RHhwejZjcUFRaTIwbTgxd0JEb196Ujg2RXN1OTBDQld5cjc3bQ?oc=5)
+
+2026-12-28
+
+Source: [Termedia](https://news.google.com/rss/articles/CBMihAJBVV95cUxOUG5lSi1lR0NtLWdzbmhWdGx2dTQ3RklYMVRmTTR2Vm5JZFk5ZTYxelZhU1gzcC1CeVRkdTkyUnIyWHBZS0JieVRBazhNMlFod2hBcU1lOFRTbFZfQURQWDcyXzc0SnpmLWxSSXdiV255Ukp2NVF1MWd5ZEwtMk9telJqQndYWFQwVFBsTWk0WWY0dy1Bejl6YU5lUzZIaEJWWm9EbGRMMVVuQjN5RE1fNHhSR1R5ZEJHVjQ3UWUzUVYyMkppS1RpT1pqYWwyWjZzczZfT3J6OFA5VmhZTkR0RHhwejZjcUFRaTIwbTgxd0JEb196Ujg2RXN1OTBDQld5cjc3bQ?oc=5)
 
 ---
 
@@ -400,38 +432,6 @@ Source: [The Diabetes Times](https://news.google.com/rss/articles/CBMirwFBVV95cU
 2026-12-15
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxQcDk4S2RYWm1yaHZSaGVOTUkzdmZPemhaU05abGdaNjQyNktmSkY2NVVzV2dHTlcxbWpPY0U1Tm84aGdiNHlDZ3NqbldqQnNJTXgyV0c0aUV3cUc4dW5iaVZvc1E5YTVVdGVNVHk1UGJrSDRKcEloNEcxajk1NUxkbFByTUlDdlVqaWUxcA?oc=5)
-
----
-
-### [Study looks at prevalence of diabetic retinopathy assessment - Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcmw5YXgtNW95aWQwUXVXVVMyeFRvZmQ5NXBGYjNfWVhhalNPRDdfdGVqczRvMW9ETXpQVzdCZ1ozdzB3REVDR0lDeWdLRUxBdm9vSGk4SlN3bnRrajhWQW9GU3pmeFFBekZiR3VtNTFRTnljZktDYkptRllqSEpBeg?oc=5)
-
-2026-12-14
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcmw5YXgtNW95aWQwUXVXVVMyeFRvZmQ5NXBGYjNfWVhhalNPRDdfdGVqczRvMW9ETXpQVzdCZ1ozdzB3REVDR0lDeWdLRUxBdm9vSGk4SlN3bnRrajhWQW9GU3pmeFFBekZiR3VtNTFRTnljZktDYkptRllqSEpBeg?oc=5) · [HealthDay](https://news.google.com/rss/articles/CBMirwFBVV95cUxNa09CbFdHS2RIcHNxX2JJeEtXNXJCR3RaQmJpNVZxZTVMN29GRjloM21WdlFyUGx0R0o4bUlYMmZKMFRXd283aDE2c3BjZkFySVZ5R1RKRVB3TG1zeUtrOEdHc0RrcTB6NGZRWW96ZUtkSTNNdmc0VjFneEdTanZVWDlmM2pjMWZzTE1wc0NZWEU4eG13dWR1SkNaYzFBVThxTUpvX2hqQ1ZtMGtfdE5r?oc=5)
-
----
-
-### [How Accurate Is Portable Retinal Imaging in Diabetes? - Diabetes In Control](https://news.google.com/rss/articles/CBMie0FVX3lxTE1HMldLMHVHX0xpc3JFM1A0OElmdlFrX0dGQmlqSnRfbGdaS29SQXdhYU04b0I3Tmh4TTdNa2tuZV9NV0kxU3I3aG96NjVTdE00LU5HZkpHdGRCM01jeEIzaVRJaDZfQ3hqZ09Ybl9pYTI2SjBqU1hTTEVvUQ?oc=5)
-
-2026-12-14
-
-Source: [Diabetes In Control](https://news.google.com/rss/articles/CBMie0FVX3lxTE1HMldLMHVHX0xpc3JFM1A0OElmdlFrX0dGQmlqSnRfbGdaS29SQXdhYU04b0I3Tmh4TTdNa2tuZV9NV0kxU3I3aG96NjVTdE00LU5HZkpHdGRCM01jeEIzaVRJaDZfQ3hqZ09Ybl9pYTI2SjBqU1hTTEVvUQ?oc=5)
-
----
-
-### [Prolactin Association in Diabetic Kidney Disease Was Strongest Below eGFR 15](https://news.google.com/rss/articles/CBMiowFBVV95cUxQUG5oLW1mRDJwckJVX2hDb3JQZFhLQTdGNVkwZFNzNGZ0SDdYRUVIVWtHQ1kyVTY5bFJhSUtmZ2tJclhrZGRaTHRzRVI1Ui1XVUFqMWFIenVtay05eFRrNGU3dFF3ZkN1MEZwcHNBNkw1R29jY2ZCeVNhSThwdllNTGlKV3JvMDAxTUs4Y3hQblEzVVdNb0ptakFKX3VDVG83YnNF?oc=5)
-
-2026-12-14
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiowFBVV95cUxQUG5oLW1mRDJwckJVX2hDb3JQZFhLQTdGNVkwZFNzNGZ0SDdYRUVIVWtHQ1kyVTY5bFJhSUtmZ2tJclhrZGRaTHRzRVI1Ui1XVUFqMWFIenVtay05eFRrNGU3dFF3ZkN1MEZwcHNBNkw1R29jY2ZCeVNhSThwdllNTGlKV3JvMDAxTUs4Y3hQblEzVVdNb0ptakFKX3VDVG83YnNF?oc=5)
-
----
-
-### [Vivoryon announces a €7 million raise at €0.50 per share for a trial in diabetic kidney disease - Idéal Investisseur](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOS3JzeXZLRTNGaWM4UXJmWWJ0aGljQVNaSEduOEtHMjJubEFSUWdBZWUxWTVFVmJWQXlVRWJtMWlyYmlGRkY3UGV4bmtNUzVDLUh3c1I5a3RqZkprUXB4TTF2Tkx1clFkQmJkQ2hab3BNYXppWmR6aUZwOWxmaktxUUNDOTJlNkFoY2JBQllXMEllX2FNSk1qV2lrSlJUOWhONDBvTE9CVFNEUU5NRVUtLVJKWGNPMHJ1MDN1bk9yVlRUREJPeWYwSTVkcDdVRnhQTG9jWmtjeV9NMTFuN0hlNWhNclFaWXFlLXFVdXd3OA?oc=5)
-
-2026-12-14
-
-Source: [Idéal Investisseur](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOS3JzeXZLRTNGaWM4UXJmWWJ0aGljQVNaSEduOEtHMjJubEFSUWdBZWUxWTVFVmJWQXlVRWJtMWlyYmlGRkY3UGV4bmtNUzVDLUh3c1I5a3RqZkprUXB4TTF2Tkx1clFkQmJkQ2hab3BNYXppWmR6aUZwOWxmaktxUUNDOTJlNkFoY2JBQllXMEllX2FNSk1qV2lrSlJUOWhONDBvTE9CVFNEUU5NRVUtLVJKWGNPMHJ1MDN1bk9yVlRUREJPeWYwSTVkcDdVRnhQTG9jWmtjeV9NMTFuN0hlNWhNclFaWXFlLXFVdXd3OA?oc=5)
 
 ---
 

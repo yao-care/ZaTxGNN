@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Framycetin. 7 predicted indications."
 permalink: /news/framycetin/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-01
 ---
 
 # Framycetin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about Framycetin?">
-<strong>Framycetin</strong> currently has <strong>10 news articles</strong>, with 7 predicted indications.
+<strong>Framycetin</strong> currently has <strong>11 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Framycetin with the latest h
 <p><a href="{{ '/drugs/framycetin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Bushwick-Williamsburg Has 2nd-Highest NYC Gonorrhea Rate - Bushwick Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxNek5WQnNmb0RjTTJRNDh0MWJPa0lxclVVU19iZ2JVbnk5dGFVVDh4aFREbFJfdVlERXJNa2pHdXVSbWlPbXNCY0VGbDdEWDh6X0FTY2hOUjNDTFV1TUNIaURiamRTU0szYlRSM3FIMXpxenVFSVAyaE91a0U1LUNxakRkOUx3aXRzbWpPR2dkNV9BZGFlbHFhbExNNUYtcVNTRUpvald3?oc=5)
+
+2027-01-01 <span class="news-indication-tag">gonorrhea</span>
+
+<span class="news-basis">Link: “gonorrhea” → predicted indication “gonococcal urethritis” (L5)</span>
+
+Source: [Bushwick Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxNek5WQnNmb0RjTTJRNDh0MWJPa0lxclVVU19iZ2JVbnk5dGFVVDh4aFREbFJfdVlERXJNa2pHdXVSbWlPbXNCY0VGbDdEWDh6X0FTY2hOUjNDTFV1TUNIaURiamRTU0szYlRSM3FIMXpxenVFSVAyaE91a0U1LUNxakRkOUx3aXRzbWpPR2dkNV9BZGFlbHFhbExNNUYtcVNTRUpvald3?oc=5)
+
+---
 
 ### [Gastro, gonorrhoea and the bugs that made NSW sick in 2026](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHlmOVczRW5mQjRKNERnazJSZWRWUW5YZk0tbFhQbExsS0QtT3h4Qnl3N3FXend3bEhfZkdvc1JjMjZCYjJGTWhGR0h3RUkxcGFuQWQtNUpoeFFXVDAyV0EyUEJUUktGVUZyZnA3OWxGeXY2VEpDODYtM01WLTNGaDc1SkQ?oc=5)
 

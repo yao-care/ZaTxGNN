@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amiodarone. 9 predicted indications."
 permalink: /news/amiodarone/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Amiodarone News
@@ -35,13 +35,53 @@ This page combines the AI-predicted indications for Amiodarone with the latest h
 <li>heparin cofactor 2 deficiency</li>
 <li>trichotillomania</li>
 <li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
-<li class="indication-matched">gout<span class="indication-tag">📰 hyperuricemia</span></li>
+<li class="indication-matched">gout<span class="indication-tag">📰 gout</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/amiodarone/' | relative_url }}">View full drug report →</a></p>
 </div>
 
 ## Related News (50)
+
+### [10 Best Rising Athletes to Watch in 2027: AJ Dybantsa, Fernando Mendoza, Gout Gout and Tennis' Next Big Star - International Business Times Australia](https://news.google.com/rss/articles/CBMibEFVX3lxTFB4OEV0eDlOTWJBY1hQUWZVejNCVDNYckxoTUNEb3dncmpreHNfTURYSC1ZQ1M4LUF2ZnYwbURKM3Z0Q0NvUjdzUUhhT1Z6SVNjYVpLZk5RS2hWWHdFcjhFRU90SjJDckZKMHVCcw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [International Business Times Australia](https://news.google.com/rss/articles/CBMibEFVX3lxTFB4OEV0eDlOTWJBY1hQUWZVejNCVDNYckxoTUNEb3dncmpreHNfTURYSC1ZQ1M4LUF2ZnYwbURKM3Z0Q0NvUjdzUUhhT1Z6SVNjYVpLZk5RS2hWWHdFcjhFRU90SjJDckZKMHVCcw?oc=5)
+
+---
+
+### [Man with severe gout pain and swelling treated at hospital, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPa0ptV0U2RTFFcUsydVE5NGM0VWw1WmZwbGxsbE5JWmtEbVllSVpoM2JFZVgxa09OaXY2ck8wam1RQTliaG9IR1RpVk1QSWI4aFZxZ0UzcVBVdTRRUHIwS3hTUWVBTldQWm1BckVidzFJOFFSU2U0NE9YdWFPZTlrQzYzNVRHYURQWW9hN0tWVzNFYWpzOVp3NGF0QWJEeE9UckNMOVdLOHptYzE0SG05MjlCVllRVG5BcnVuQUxzQVZtYkhjZjlIYi02RkNpcGs?oc=5)
+
+2027-01-01 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPa0ptV0U2RTFFcUsydVE5NGM0VWw1WmZwbGxsbE5JWmtEbVllSVpoM2JFZVgxa09OaXY2ck8wam1RQTliaG9IR1RpVk1QSWI4aFZxZ0UzcVBVdTRRUHIwS3hTUWVBTldQWm1BckVidzFJOFFSU2U0NE9YdWFPZTlrQzYzNVRHYURQWW9hN0tWVzNFYWpzOVp3NGF0QWJEeE9UckNMOVdLOHptYzE0SG05MjlCVllRVG5BcnVuQUxzQVZtYkhjZjlIYi02RkNpcGs?oc=5)
+
+---
+
+### [Luteolin Improved Inflammation and Mitochondrial Measures in Gouty Arthritis Rats](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUw1RTBySDZ1OEtkLXZoZi1NTWVyNUhVczNNOTNJZzUtcFp1QV9zYTdlUjhUUFJkcnZ6WjBqdU1GY3pzOUhWOWZ0MElWNmdoSnBIR0FtMUlfRUZDRERtZENxUXhZT2JXamlxSFJTY0RHbGRIR3hFQnIybnA1R3gzaWhUOEc1VkVYdUt2OXUwTE10am9ONUsyUUhFZlFzd0pyaXdPVS1MYlhtdw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">gouty arthritis</span>
+
+<span class="news-basis">Link: “gouty arthritis” → predicted indication “gout” (L5)</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUw1RTBySDZ1OEtkLXZoZi1NTWVyNUhVczNNOTNJZzUtcFp1QV9zYTdlUjhUUFJkcnZ6WjBqdU1GY3pzOUhWOWZ0MElWNmdoSnBIR0FtMUlfRUZDRERtZENxUXhZT2JXamlxSFJTY0RHbGRIR3hFQnIybnA1R3gzaWhUOEc1VkVYdUt2OXUwTE10am9ONUsyUUhFZlFzd0pyaXdPVS1MYlhtdw?oc=5)
+
+---
+
+### [A gout-fighting enzyme that cleans up its own toxic byproduct](https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5dEdPZUE4OGRTaXB3enBsdEs5QUxMaC1CdjJlN3Y3X1ZqRjdoS29vY2FFSVFka044UmtLa1VyMmt2MHJnLXVLRFVZYmZvdWlObXRUdW94blgwYjRo?oc=5)
+
+2026-12-31 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5dEdPZUE4OGRTaXB3enBsdEs5QUxMaC1CdjJlN3Y3X1ZqRjdoS29vY2FFSVFka044UmtLa1VyMmt2MHJnLXVLRFVZYmZvdWlObXRUdW94blgwYjRo?oc=5)
+
+---
 
 ### [More than a symptom: multisite chronic pain reveals neuro–immune–metabolic links between rheumatoid arthritis and depression](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
 
@@ -500,46 +540,6 @@ Source: [Times Now](https://news.google.com/rss/articles/CBMiigJBVV95cUxQZ3Y2akR
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [IndexBox](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaWpyeTh0UjJpbHQwak1mcFl6YWtUNWZFbmRWOTI0UHlWVUVPdExPYVE5ZXRkYTJMR1FGQXpPTlJTclNpbWw1RVRHaGZkalZGNU1aMnA4WDN5eURmR2FaUUFzbnY4amptN1A0YUt1dm9WdFF2VUdKdXh5ZHdxVjJFbG9ZNUFCMUdHQldybkNSRU9pemlJeUJ6eVZ2dG9rWWlISmswb3dfWkt6UjF0ZDg4TXd1eVU5Sm5qVXVjWVNRdXJkaEtYMFpibWZMNmY1SDFH?oc=5)
-
----
-
-### [Hyperuricemia Drugs Market Revenue Expected to Exceed $7.64 Billion by 2030 Driven by Increasing Demand - EIN News](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNHNxOV93WHhHTlA3SGRtWE5CLWwxTTZPSmhoMG5BWFJ1cmx0WVBnQ2cwVlAwRW05aFZIazE5VF9tSW96MTllLTBlRFBYWFZQRm50dUtJaDFnaUtqd09zYVNKblJ0anNIMmNrcVRYRmp1NGplN2I4bEhRUHdJejhSdnJKdXNOeFhQMEs2Wm1nY3p6b1RXV19kSlFKSWJISnBsR1NKSXV5Q09aTzFPOHhwNlc5SlVLZGxScExpTEkyYXZ1eERPT2pRMC1wbVdSNFpwUnBqN1B5RGFTTThH?oc=5)
-
-2026-12-09 <span class="news-indication-tag">hyperuricemia</span>
-
-<span class="news-basis">Link: “hyperuricemia” → predicted indication “gout” (L5)</span>
-
-Source: [EIN News](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNHNxOV93WHhHTlA3SGRtWE5CLWwxTTZPSmhoMG5BWFJ1cmx0WVBnQ2cwVlAwRW05aFZIazE5VF9tSW96MTllLTBlRFBYWFZQRm50dUtJaDFnaUtqd09zYVNKblJ0anNIMmNrcVRYRmp1NGplN2I4bEhRUHdJejhSdnJKdXNOeFhQMEs2Wm1nY3p6b1RXV19kSlFKSWJISnBsR1NKSXV5Q09aTzFPOHhwNlc5SlVLZGxScExpTEkyYXZ1eERPT2pRMC1wbVdSNFpwUnBqN1B5RGFTTThH?oc=5)
-
----
-
-### [Monument Health neurosurgeon performs region’s first vagus nerve stimulation implant for rheumatoid arthritis - Black Hills Pioneer](https://news.google.com/rss/articles/CBMiogJBVV95cUxQQ2xNdVQ0MWoxVl9Ma3BOWUtkajVxTHpleTFVZGt4Y1pMNDdneWVuUkpTc3VMbzR6S0lwZVplOFhIUGFQWTN6M0M0OHFLbG5BLVpzNXJ5cHFqbUMybVZLY2FSU1VISF9DV292S0JjbjVmSWZlOG5Cc0lkVHBPdm9uTm5UaWk1OUw2djI3bGp6WnZlZFNIenFYSzJ4WUlwRHpJeEt4OU9zam5TbkEwbGxTZUtLMnFXUGNDVHg2RUlpV3hVbzhUU3EzU2FYVW8wU2RnV1RhWjltX01Ea3NoY0c1NjEyakdOM0h6V2FHQ0Y3V3NvdXdKMkk5bDRaYkhFU29hQmNMdFJteHR0U2JhR1lFdDFoZVUtTFhwTXJDQXdSLThIdw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Black Hills Pioneer](https://news.google.com/rss/articles/CBMiogJBVV95cUxQQ2xNdVQ0MWoxVl9Ma3BOWUtkajVxTHpleTFVZGt4Y1pMNDdneWVuUkpTc3VMbzR6S0lwZVplOFhIUGFQWTN6M0M0OHFLbG5BLVpzNXJ5cHFqbUMybVZLY2FSU1VISF9DV292S0JjbjVmSWZlOG5Cc0lkVHBPdm9uTm5UaWk1OUw2djI3bGp6WnZlZFNIenFYSzJ4WUlwRHpJeEt4OU9zam5TbkEwbGxTZUtLMnFXUGNDVHg2RUlpV3hVbzhUU3EzU2FYVW8wU2RnV1RhWjltX01Ea3NoY0c1NjEyakdOM0h6V2FHQ0Y3V3NvdXdKMkk5bDRaYkhFU29hQmNMdFJteHR0U2JhR1lFdDFoZVUtTFhwTXJDQXdSLThIdw?oc=5)
-
----
-
-### [Rheumatoid Arthritis Market Size, Epidemiology, Emerging Therapies, and Forecast Through 2036 - DelveInsight](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdERpT0pCZl9LY1Ztc2VPUmlnM0Q0SEJ6WGc0S2FVNmN1OUhmRFRUUEdmZkxtQ0VBX3g0czRVZEhqYjJyYmVWNENucG9QT1o4TGxaWlY2VWZaMW1GUHl6QjJTaFpFWFR3Yml6U2JZZVlrRGcxQ0MxVWVwUkc2eXFzYmtickdyVjZ1UUtSZEtBMXJZcW1W?oc=5)
-
-2026-12-09 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxOdERpT0pCZl9LY1Ztc2VPUmlnM0Q0SEJ6WGc0S2FVNmN1OUhmRFRUUEdmZkxtQ0VBX3g0czRVZEhqYjJyYmVWNENucG9QT1o4TGxaWlY2VWZaMW1GUHl6QjJTaFpFWFR3Yml6U2JZZVlrRGcxQ0MxVWVwUkc2eXFzYmtickdyVjZ1UUtSZEtBMXJZcW1W?oc=5)
-
----
-
-### [No difference seen in MACE risk with TNFi, IL-6Ri in rheumatoid arthritis - Medical Xpress](https://news.google.com/rss/articles/CBMie0FVX3lxTE1kYlQtMGN0TWdXWmFROFZzUW1jTjVseEtBaEV5NExZbVQ2OWhkb0VXdkpUa0VqalhlV1h0dmhxa3E4anZ1bHRuWW1TV24tVlhFWnV2MEFJWFZKNkotWmdoODJ3LXBnYnZnbTl0QzdNQTlNN0U3akJUYTZEOA?oc=5)
-
-2026-12-07 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Medical Xpress](https://news.google.com/rss/articles/CBMie0FVX3lxTE1kYlQtMGN0TWdXWmFROFZzUW1jTjVseEtBaEV5NExZbVQ2OWhkb0VXdkpUa0VqalhlV1h0dmhxa3E4anZ1bHRuWW1TV24tVlhFWnV2MEFJWFZKNkotWmdoODJ3LXBnYnZnbTl0QzdNQTlNN0U3akJUYTZEOA?oc=5) · [HealthDay](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWmwwMWI3bkltbFJlWG5aNXg2OFVmTFZCS3hkaHRBUXB5MG45bGFQTWNpNHFsbncxM3U1cGRRcVBRV1VydTVjeTlFcUxJWlRIWjJoN1JzRjBzSkU5SENnZEhFUlZBeXJvWE9hcnltWXhBWU5xYzQ1cGRKZ1AzcGphSzY2LU5FVjhDMmt5Z2J1YkhxSW1aVktRRTNGR2x5VzUzZm92WXh3WnpVM2haSjBGVHptSlktYWVjb2JBWkRyQUN2R3hKdm9hYU53?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Sodium. 10 predicted indications."
 permalink: /news/sodium/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Sodium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Sodium?">
-<strong>Sodium</strong> currently has <strong>27 news articles</strong>, with 10 predicted indications.
+<strong>Sodium</strong> currently has <strong>29 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Sodium with the latest healt
 <p><a href="{{ '/drugs/sodium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (27)
+## Related News (29)
+
+### [Bushwick-Williamsburg Has 2nd-Highest NYC Gonorrhea Rate - Bushwick Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxNek5WQnNmb0RjTTJRNDh0MWJPa0lxclVVU19iZ2JVbnk5dGFVVDh4aFREbFJfdVlERXJNa2pHdXVSbWlPbXNCY0VGbDdEWDh6X0FTY2hOUjNDTFV1TUNIaURiamRTU0szYlRSM3FIMXpxenVFSVAyaE91a0U1LUNxakRkOUx3aXRzbWpPR2dkNV9BZGFlbHFhbExNNUYtcVNTRUpvald3?oc=5)
+
+2027-01-01 <span class="news-indication-tag">gonorrhea</span>
+
+<span class="news-basis">Link: “gonorrhea” → predicted indication “gonococcal urethritis” (L5)</span>
+
+Source: [Bushwick Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxNek5WQnNmb0RjTTJRNDh0MWJPa0lxclVVU19iZ2JVbnk5dGFVVDh4aFREbFJfdVlERXJNa2pHdXVSbWlPbXNCY0VGbDdEWDh6X0FTY2hOUjNDTFV1TUNIaURiamRTU0szYlRSM3FIMXpxenVFSVAyaE91a0U1LUNxakRkOUx3aXRzbWpPR2dkNV9BZGFlbHFhbExNNUYtcVNTRUpvald3?oc=5)
+
+---
+
+### [Sodium-Glucose Cotransporter 2 (SGLT2) Inhibitor-Associated Euglycemic Ketoacidosis in Patients Without Diabetes: A Narrative Review of Acute Heart Failure and Cardiac Surgery](https://news.google.com/rss/articles/CBMitgJBVV95cUxOUUlLQVVjMGNPWGhRMzI2dXlad0hhS1dQNmdJLWlGc2hKd2tDTkhJQ2ZNVWltVl8tbUVLNUVKbm51R0tsaS1zU08yd2hjT2c2MG5EdWRFejhzODBILU5EbF9uMVkzRVhtYXlNRDFITmNMTWE1NmY3ZFFjTW5VMjlSYklRZV8yd3dFZXF4OU9naHNrSklmQkRSbHVrNEVjWFpvTV9Va096QkZ4dF81aV9JRWVqS1pOUHVxVTdYd3Fhdlp3T2t1cGVraUVaUDM5SkNJYk5tcXM0WnFTUFRENmJJYkIxZnk0N2VMRkVGQ3ZFWm9DN3BpLWo0OVhuajctd0lpaVR6TmlaUEJIcFh2NVZtY19zSzlPemFwdTl0RFQ1VU1LYVRzcTQ0Skw2cHllM0llV0VHSGR3?oc=5)
+
+2027-01-01 <span class="news-drug-tag">Sodium</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “sodium” → the news mentions this drug</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxOUUlLQVVjMGNPWGhRMzI2dXlad0hhS1dQNmdJLWlGc2hKd2tDTkhJQ2ZNVWltVl8tbUVLNUVKbm51R0tsaS1zU08yd2hjT2c2MG5EdWRFejhzODBILU5EbF9uMVkzRVhtYXlNRDFITmNMTWE1NmY3ZFFjTW5VMjlSYklRZV8yd3dFZXF4OU9naHNrSklmQkRSbHVrNEVjWFpvTV9Va096QkZ4dF81aV9JRWVqS1pOUHVxVTdYd3Fhdlp3T2t1cGVraUVaUDM5SkNJYk5tcXM0WnFTUFRENmJJYkIxZnk0N2VMRkVGQ3ZFWm9DN3BpLWo0OVhuajctd0lpaVR6TmlaUEJIcFh2NVZtY19zSzlPemFwdTl0RFQ1VU1LYVRzcTQ0Skw2cHllM0llV0VHSGR3?oc=5)
+
+---
 
 ### [Acharya Balkrishna shares simple home remedy for indigestion: Ajwain and dry ginger powder with honey - The Statesman](https://news.google.com/rss/articles/CBMi9AFBVV95cUxObXlhTEhRTDdLRkJ1bTd5TmlidTAzNFBfMlAwYUlrandpNWwzOXBCOXJvY3VzRTRCMGlmczhNbzE4WGUxNHdPUHd6RjNrMHk2aTJrZXpsR0k3OGpPUmh0NERiZmp1UzJjYW1SNkZPcXdhV1lyeVZpNWRYMVRza2JEWnNWc0wzaGF1Q05NbFlSQW1QVEJpSzdIeVc1Tm1hRGRHcHFXckVvUmd2TU1RYkpMUWpfR2N5Y3hYVlVIQk16WWhDcFVpLU9feGZ2MEVWZ1BYaXF5NnVFSk1jM2lJN0h5MWhHLU1McUFQWUYtN1RLdVhjd3Vn0gH6AUFVX3lxTE1rRnpHUXRNU194UmJSTERMajZwUGhacjhrMjlfYzNFTUVMbk5NYkVyX0ptZEVoSTZFakt3anZ3Zk4zMHFBWFRfS1VDTkdMNXN0TE5UZUFybjlwVUdoS2tPdXVKMUtNSnBHcXdvMUtDSngzOXF1WW9sRGVHbUNnWm5qTWg3LVZLaXVGS0EzTWRKcGVPcHgwQVBSWjk2ZUNncXpSdi0zYlFlV3FYd050cm9JSmZtcFFoWWdVSWhFM1Iwd1c5aWJtZzFxU0xNQk1FOTJkdEFkQWNRc3JndGtkYkhvUE5Da2szdXplZXpueVk0TUpicEUyOTFtaEE?oc=5)
 

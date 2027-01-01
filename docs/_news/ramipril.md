@@ -43,6 +43,46 @@ This page combines the AI-predicted indications for Ramipril with the latest hea
 
 ## Related News (50)
 
+### [Blood test may help predict pulmonary hypertension risk - Medical Dialogues](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWpTTVEyTjI5TlRPWW8wM0o0U05PaG5DWW1pdHpzbktJeEJzYU03el9CSXJGTDNaLTYwSHNvY3h1cDRTVThqTTREeHRjR01fN3BRb2VZTUZrbGRvcWFSNW9pT2gxX1ZvczRhMnBDczRRVWI0SGo1MHFwZHItcHN3akRYUVBXd0pRNTdxXzdUbW5Ec1lRWHBaQUJXSkw1V1JjV29KUUlyWU5OX0HSAbABQVVfeXFMTlR4T2dyQVJwYlUyakhEVjlWRmd4UTdpTW5PVERhenpVdExuOXF6VUtJRlJfVUZ5ajdIQkhOaFlyUDZhUzkyMjdwTm8yTUFLaGgzN2RoY3AzU1l4U1JjeHJQank2dnpSd3dTbjlVakpfUEhRdjdBUWR4d2xQWUNlNVM5NTNsOXJBU04yRkVsUWdWU2ItdDhnREM3eWlsbjhjSWE5dG1hOVhVTk1Uc0lKRUs?oc=5)
+
+2027-01-01 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWpTTVEyTjI5TlRPWW8wM0o0U05PaG5DWW1pdHpzbktJeEJzYU03el9CSXJGTDNaLTYwSHNvY3h1cDRTVThqTTREeHRjR01fN3BRb2VZTUZrbGRvcWFSNW9pT2gxX1ZvczRhMnBDczRRVWI0SGo1MHFwZHItcHN3akRYUVBXd0pRNTdxXzdUbW5Ec1lRWHBaQUJXSkw1V1JjV29KUUlyWU5OX0HSAbABQVVfeXFMTlR4T2dyQVJwYlUyakhEVjlWRmd4UTdpTW5PVERhenpVdExuOXF6VUtJRlJfVUZ5ajdIQkhOaFlyUDZhUzkyMjdwTm8yTUFLaGgzN2RoY3AzU1l4U1JjeHJQank2dnpSd3dTbjlVakpfUEhRdjdBUWR4d2xQWUNlNVM5NTNsOXJBU04yRkVsUWdWU2ItdDhnREM3eWlsbjhjSWE5dG1hOVhVTk1Uc0lKRUs?oc=5)
+
+---
+
+### [George Medicines Updates Prescribing Information for WIDAPLIK Hypertension Tablet](https://news.google.com/rss/articles/CBMirgFBVV95cUxQNmFXaXFiS01iT0VCTW1DcDMweEpGQm44MXZ3V0NpOGpYbjh3VlNfdHB1SlJ6cVAxbEFqVmZaRWZ4SEpiOXdnbk1qNlo1Z0VDZXFiTG1SWUlPRmxQSlpHLVR3c0lsYmdiUXltUUd2amJMbzFUcVlrMVg1N29JWE01d2UxaVVzdkFEUmh1ajdrVW5pTlFzaHpBS2JUTUYwNElTbzgxcnVwc3VrdkNjcGc?oc=5)
+
+2027-01-01 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [www.geneonline.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxQNmFXaXFiS01iT0VCTW1DcDMweEpGQm44MXZ3V0NpOGpYbjh3VlNfdHB1SlJ6cVAxbEFqVmZaRWZ4SEpiOXdnbk1qNlo1Z0VDZXFiTG1SWUlPRmxQSlpHLVR3c0lsYmdiUXltUUd2amJMbzFUcVlrMVg1N29JWE01d2UxaVVzdkFEUmh1ajdrVW5pTlFzaHpBS2JUTUYwNElTbzgxcnVwc3VrdkNjcGc?oc=5)
+
+---
+
+### [Bilateral Anterior Rectus Sheath Turnover Flaps for Recurrent Intra-abdominal Hypertension After Emergency Reduction of a Giant Inguinal Hernia: A Case Report](https://news.google.com/rss/articles/CBMiogJBVV95cUxNQWk2ekU1NXJ1eVFlaXJSVmE3aHdRcXpmVTk0NXltYVlaM0trdEZaak9iVnU1dTdOOFBHTU1pd0VuQXEzNDhUaDdBazdGYzhXWHBvUjByMWtIVWRlV1lGOUV1NzlORWEyQmF4OWR3eFYyOUlDRllBdXZOMDVITnJ4VnJITWRKaXJlYWh1NHR3SEw3dS1OWTJvdEJHWmc5VEJDUlJHNmpKcTFFeTB6WGN6WXIxZE9rM01heDR0eEtMWURDY21sV1NBY21fajBZTFYxbVpJeTN6MThyMVhkZXJEenBwSVRnRzZwWnRiTGFyV28xLXZNSWxac1I3Y01fd2lEN251N3lCbnF2MUFXWXplMUlSYlI1RER5ZkJUOU8xXzhadw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiogJBVV95cUxNQWk2ekU1NXJ1eVFlaXJSVmE3aHdRcXpmVTk0NXltYVlaM0trdEZaak9iVnU1dTdOOFBHTU1pd0VuQXEzNDhUaDdBazdGYzhXWHBvUjByMWtIVWRlV1lGOUV1NzlORWEyQmF4OWR3eFYyOUlDRllBdXZOMDVITnJ4VnJITWRKaXJlYWh1NHR3SEw3dS1OWTJvdEJHWmc5VEJDUlJHNmpKcTFFeTB6WGN6WXIxZE9rM01heDR0eEtMWURDY21sV1NBY21fajBZTFYxbVpJeTN6MThyMVhkZXJEenBwSVRnRzZwWnRiTGFyV28xLXZNSWxac1I3Y01fd2lEN251N3lCbnF2MUFXWXplMUlSYlI1RER5ZkJUOU8xXzhadw?oc=5)
+
+---
+
+### [When high blood pressure warrants a trip to the hospital - The Washington Post](https://news.google.com/rss/articles/CBMioAFBVV95cUxOVXZMWmVyTXpaVWtZaVRiZUIxLVRkd20yUFcxeC1LTVFPS2JPU0hWVWJDbXFxcGx3bTVGUGdTZlQ3NG9tdThzNTFta21fdmZWbnl0SFZrek1hV0l3MnJWVUlzZkgzclFNZS1GWFhWcHpyNUZHZnd6Y2pJMkkzNGZGSzlEY1pldWZGckZfbWs3dGw4VVh4T1k2VnU0WG5sRHlY?oc=5)
+
+2026-12-31 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [The Washington Post](https://news.google.com/rss/articles/CBMioAFBVV95cUxOVXZMWmVyTXpaVWtZaVRiZUIxLVRkd20yUFcxeC1LTVFPS2JPU0hWVWJDbXFxcGx3bTVGUGdTZlQ3NG9tdThzNTFta21fdmZWbnl0SFZrek1hV0l3MnJWVUlzZkgzclFNZS1GWFhWcHpyNUZHZnd6Y2pJMkkzNGZGSzlEY1pldWZGckZfbWs3dGw4VVh4T1k2VnU0WG5sRHlY?oc=5)
+
+---
+
 ### [Interfacility transfer of male with sepsis and brain bleed, Grand Rapids MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNVJ5Rk1PSWVYNDJhanRKeURVeTJITDlxVm5ab0tuMWU5RmhHekM4VVYyb1BNZV8zNmRfSkJpN3NvYWJsR1pROTBmR1otN0VVMk95amNvWGdmZEJlVzZnMUxxeXM4eTZPLXZfMXhiQWpoYWNtY0xxcG5UQmlocUdzaWlLTEZBLTdzTXU0ZGxIYlAxUmF1b3RxTF9PY3hHZ0Mxa1dzYW1yeGdxNGRGSEpPZ3k3YmFoYUVidTF6OHYzWWdWNjQ3cDJiLW91SlhaNlNUU0E?oc=5)
 
 2026-12-31 <span class="news-indication-tag">brain bleed</span>
@@ -80,6 +120,16 @@ Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMivwFBVV95cUxQWkts
 <span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNHpoNVV4UnY4TDZNSGFGVXZERkk5V2NfdEhaYmJiYnI3SVgtcUs1emFxNHhIOUZqZXBBTGxXYVoySzBWXzRfZGhFdW9QUVpXRWhzSWxEV3d0OThWcXMtNy14bjhTdV8tN2N0YlduWDk3Wm45dGZrLU01Nm94d2FmaG9KLVEtM2JDZlc3QzF4QU0yMzlQTG02R2wybTRCcjJZMUJVMy0yRFg0ZUdaY1JoTWNuaHRjSm41QXF5TlpMeG1FZEJvcUYxQ3UzcWhjRk5IZzRn?oc=5)
+
+---
+
+### [Geographic Overlap in Maternal Hypertension and Preterm Birth in Mississippi, 2021–2025 - Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lcGxSR2pOZ1NxREVuOURWT2NyT1BPZUE2UlZSQ2NyR3FlcVpvNndvd0FlTXZ4RjFaLTgwWEdlSmhjcTNTUmFoS0xlOWVYb19TQlNLQUJyU1NwOUU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lcGxSR2pOZ1NxREVuOURWT2NyT1BPZUE2UlZSQ2NyR3FlcVpvNndvd0FlTXZ4RjFaLTgwWEdlSmhjcTNTUmFoS0xlOWVYb19TQlNLQUJyU1NwOUU?oc=5)
 
 ---
 
@@ -490,56 +540,6 @@ Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMio
 <span class="news-basis">Link: “bleed on the brain” → predicted indication “intracerebral hemorrhage” (L5)</span>
 
 Source: [Chronicle Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM3R5bXd2OTZSdDBGVXFqWVg3ZkVkV2tkUkJvUEl4TWRiVFZSbmJrNTdqTDAzOWlIR19PcDE2MDNKbkpRenNWRF8wVlVJU3dQRkNHenQ2cDdaUjZTdlFWMkFqT3BxQ1B3WDViSGhTME1ya29SWFdjd25xbzRzaEJlMWx1eTAwUmVfNWloMzRMejJ2TmJEUTg40gGcAUFVX3lxTE1qckxFQTdZWWJQTlVfYXhoTDdXajFTRS1FRzhmM0Y4Zy1MUmF4b25JZ2swU0I4ZjBjSkl6QVRQbnhtbk1UZ05tTnlwNUlUc2hMUERma2tUTi1Gd2J5RlJ5cmVaVlF3MkNoTXdkdzhVcTZkRkRqS3MwS3ppbDlXQ2tlM0hLWW1RdktZa2JuSnJ1eXZRdEg5R05CRkFDag?oc=5)
-
----
-
-### [Lohypto's FDA nod gives hypertension a second aldosterone-targeting option - FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RQnVVTjQ5b2lwbnhzZFBoelpQeEdZc1YwdE8tZXFVTzBUMHBPZjV4VUZ2TDVLVkptTzNKY2lfUUpWV1phY0JiTFV5VG5OVWxtV0VV?oc=5)
-
-2026-12-21 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RQnVVTjQ5b2lwbnhzZFBoelpQeEdZc1YwdE8tZXFVTzBUMHBPZjV4VUZ2TDVLVkptTzNKY2lfUUpWV1phY0JiTFV5VG5OVWxtV0VV?oc=5)
-
----
-
-### [MLYS: FDA approval clears Lohypto for uncontrolled hypertension, with U.S. launch planned for early January 2027](https://news.google.com/rss/articles/CBMiogJBVV95cUxPeVNDeGRyVjlvMzNFWjZTUm85ZWdvYnlvMzZ2RldLZXg5Q3NqWjJyTGZTbVVtMm0xbS1VYURlbVpMVWxyd0Z1dFM4UTBqR3JJWWhpYjhXak1lblNyV09SWHlYdUpUZUtyYkZHLWFUSFRKV3ZDbzNOR2RxZF9oNUVVVWxINmI0VDNZOVBmRVl3R0tWTk9fS0tTOUFLRWRKZnJqRnVnVmF0NjUxUXNXWGNUUFRmMTVDemJFdV96alJKMmdaUHUwa21zX0k3ZHlMQWI1U3BVVWFUSlUyTVlaUExBN3F0b3Z5ekE0MlRXazVUak9fcXRPdGgyLWlheEJ4QmFwV0tGMzFiLXZhalBBQXZhZ19XTUl6cDJwVUNJZndEVnFFdw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMiogJBVV95cUxPeVNDeGRyVjlvMzNFWjZTUm85ZWdvYnlvMzZ2RldLZXg5Q3NqWjJyTGZTbVVtMm0xbS1VYURlbVpMVWxyd0Z1dFM4UTBqR3JJWWhpYjhXak1lblNyV09SWHlYdUpUZUtyYkZHLWFUSFRKV3ZDbzNOR2RxZF9oNUVVVWxINmI0VDNZOVBmRVl3R0tWTk9fS0tTOUFLRWRKZnJqRnVnVmF0NjUxUXNXWGNUUFRmMTVDemJFdV96alJKMmdaUHUwa21zX0k3ZHlMQWI1U3BVVWFUSlUyTVlaUExBN3F0b3Z5ekE0MlRXazVUak9fcXRPdGgyLWlheEJ4QmFwV0tGMzFiLXZhalBBQXZhZ19XTUl6cDJwVUNJZndEVnFFdw?oc=5)
-
----
-
-### [Lorundrostat Approved in Adults With Hypertension Who Are Not Adequately Controlled - Pharmacy Times](https://news.google.com/rss/articles/CBMiugFBVV95cUxPWEFVVkRpWnVBbHkySWVfbnFqajNlOV81X3dhNThXOENhN2ZNYmNUZm1qT3c3U3RGX3VlUFhMZGozMVNzWUNqSm1DWnd0eVFycFVCYlN6TmpqaWtUbktHX01XV3EwaE5qSGpSZWVKNTJmckFiQVdpUXhGNy1vTEZFWFJ2TXB5MzZVY0JiQmhiMVR0Nmt6NDIxX2Fab1V5RTBCMnNaX19XTUV6aGJ6My1nMV9LWHpTdHdZQXc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMiugFBVV95cUxPWEFVVkRpWnVBbHkySWVfbnFqajNlOV81X3dhNThXOENhN2ZNYmNUZm1qT3c3U3RGX3VlUFhMZGozMVNzWUNqSm1DWnd0eVFycFVCYlN6TmpqaWtUbktHX01XV3EwaE5qSGpSZWVKNTJmckFiQVdpUXhGNy1vTEZFWFJ2TXB5MzZVY0JiQmhiMVR0Nmt6NDIxX2Fab1V5RTBCMnNaX19XTUV6aGJ6My1nMV9LWHpTdHdZQXc?oc=5)
-
----
-
-### [Mineralys Shares Up on FDA Approval for Hypertension Drug](https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ1ZEWURqVnBaUWwtYzNnTWU4TlVxazZNVFRMcXNrS0RIOC0wRzNQdTlZSkFoT2xTaGYyWnRmZWJEaUJucURMQktBUjYyTVNyV0dmeGx3Z2VLODhLSnRSS010SEJGS0hZMFFmTFRaMmoxMmVCWW5HSW5sZUxJSlRDUU1objZnT1ZYaGZENW5SdEhmeWhCcjBHOUZMLTVEMS1Db2VnSGZycHI1el8xbU1N?oc=5)
-
-2026-12-21 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [marketscreener.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ1ZEWURqVnBaUWwtYzNnTWU4TlVxazZNVFRMcXNrS0RIOC0wRzNQdTlZSkFoT2xTaGYyWnRmZWJEaUJucURMQktBUjYyTVNyV0dmeGx3Z2VLODhLSnRSS010SEJGS0hZMFFmTFRaMmoxMmVCWW5HSW5sZUxJSlRDUU1objZnT1ZYaGZENW5SdEhmeWhCcjBHOUZMLTVEMS1Db2VnSGZycHI1el8xbU1N?oc=5)
-
----
-
-### [FDA Approves Lorundrostat (Lohypto) for Hypertension](https://news.google.com/rss/articles/CBMihgFBVV95cUxOYUloSzk5aXlYMm55c1AtZ25lc0lkQkRLOU1QTTJBU2pqaGtxVGZKdnNlbk82V3ktQllFVk5tSE9kRUprMi0tVGxCNjUyOThfVGhaV19uMkM1TnhnWUNZbFB1ZjRPS1hPRHAxXzlqb1JMeE1jbG1raVEyQUZpVTZ5cG55MmRiUQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMihgFBVV95cUxOYUloSzk5aXlYMm55c1AtZ25lc0lkQkRLOU1QTTJBU2pqaGtxVGZKdnNlbk82V3ktQllFVk5tSE9kRUprMi0tVGxCNjUyOThfVGhaV19uMkM1TnhnWUNZbFB1ZjRPS1hPRHAxXzlqb1JMeE1jbG1raVEyQUZpVTZ5cG55MmRiUQ?oc=5)
 
 ---
 

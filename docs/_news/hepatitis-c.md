@@ -3,9 +3,9 @@ layout: default
 title: "hepatitis c (hepatitis C) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis c (hepatitis C). 29 articles, 1 related drugs."
+description: "Health news about hepatitis c (hepatitis C). 33 articles, 1 related drugs."
 permalink: /news/hepatitis-c/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # hepatitis c (hepatitis C) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis c (hepatitis C)?">
-<strong>hepatitis c (hepatitis C)</strong> currently has <strong>29 news articles</strong> and 1 related drugs.
+<strong>hepatitis c (hepatitis C)</strong> currently has <strong>33 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,47 @@ This page brings together the latest health news about “hepatitis c” and lis
 </ul>
 </div>
 
-## Related News (29)
+## Related News (33)
+
+### [Pakistan’s Hepatitis C Programme Targets Elimination This Year](https://news.google.com/rss/articles/CBMimgFBVV95cUxOa2E2cnQ1Ylk5NnR2T0NzU21IU09tU3Zhamc1MzhtSzZWeks0T2JaeVM1eDdwWXRESXlyc0x1aVVWUlJZQWJHam5vTjR5cUwwclFiaXNXeVNkaHZXdVBRMDNUSHZNQzRmTkwyc0p6Qm9OaTh1T1p2SGY4SzVOdFJZSFYwdUVYbGRJQzhGeXVrek5YMkxCV1FmOW9B?oc=5)
+
+2027-01-01
+
+Source: [UrduPoint](https://news.google.com/rss/articles/CBMimgFBVV95cUxOa2E2cnQ1Ylk5NnR2T0NzU21IU09tU3Zhamc1MzhtSzZWeks0T2JaeVM1eDdwWXRESXlyc0x1aVVWUlJZQWJHam5vTjR5cUwwclFiaXNXeVNkaHZXdVBRMDNUSHZNQzRmTkwyc0p6Qm9OaTh1T1p2SGY4SzVOdFJZSFYwdUVYbGRJQzhGeXVrek5YMkxCV1FmOW9B?oc=5)
+
+---
+
+### [Third new-generation drug approved for hepatitis C treatment in B.C. - Vancouver Sun](https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3Y1ZGxPUUViSzVHOHlEbGRPMS1VbTdLVUZyc09JZW05R0ZYWDJaelpwQ09Kb3lwYTRvb2w0YTVqV3VQVzVITHBiZ25XYjZBaHppRV90amFJa250MVdSc0I3Zk9JelkwZVRQVEVoZXlRQkVqRWFobDJMNXZYbzRCaU5wYWRSVHlNdmpUbXpVajJSaTdFOUhCSi1QMTNFSU1ZWld2WUJKZw?oc=5)
+
+2027-01-01
+
+Source: [Vancouver Sun](https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3Y1ZGxPUUViSzVHOHlEbGRPMS1VbTdLVUZyc09JZW05R0ZYWDJaelpwQ09Kb3lwYTRvb2w0YTVqV3VQVzVITHBiZ25XYjZBaHppRV90amFJa250MVdSc0I3Zk9JelkwZVRQVEVoZXlRQkVqRWFobDJMNXZYbzRCaU5wYWRSVHlNdmpUbXpVajJSaTdFOUhCSi1QMTNFSU1ZWld2WUJKZw?oc=5)
+
+---
+
+### [Hepatitis C testing and treatment limited in outpatient substance use disorder centers, study suggests](https://news.google.com/rss/articles/CBMixAFBVV95cUxQSkJXZXR3ZWhrQ2Z6cWxGbU9wd3ZDSFdaQlcxa3hlRnV2elpjRGZRaGJ4Q0UyTlRRcTA3MVJ5enQtWW43NUpjTWZ1cGRoN202UWJkWEdWNm9LMk04S0gxLU5ZSW95TEstY1RaX2RDNVNsRVZsLVZBS2lvMkdNVUx4Q1hDa2NTZHYwVlhhTlhZUHMxaVNsVHJ1ZGdrVUw4WEpBYmp4THJFY2Q2WDBYLVR4cDRyUlNwOEpVNVJ5Z0FJYm5QN3BO?oc=5)
+
+2026-12-31
+
+Source: [CIDRAP](https://news.google.com/rss/articles/CBMixAFBVV95cUxQSkJXZXR3ZWhrQ2Z6cWxGbU9wd3ZDSFdaQlcxa3hlRnV2elpjRGZRaGJ4Q0UyTlRRcTA3MVJ5enQtWW43NUpjTWZ1cGRoN202UWJkWEdWNm9LMk04S0gxLU5ZSW95TEstY1RaX2RDNVNsRVZsLVZBS2lvMkdNVUx4Q1hDa2NTZHYwVlhhTlhZUHMxaVNsVHJ1ZGdrVUw4WEpBYmp4THJFY2Q2WDBYLVR4cDRyUlNwOEpVNVJ5Z0FJYm5QN3BO?oc=5)
+
+---
+
+### [ANTH joins hepatitis C drive in Bhara Kahu - | Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjRSdFQ1d2Rkand1RkdoN29mMll4TU1zeEk5WVFuN2htYlhSN3NfdENnLTR4YVAzVDNvMm5kMlJsZTNrMGNETFZOamFuSjdrckZKcE41eWswa29MbWp6V3FHMFdHX1lpMThJeHdjQS1aekwxTy1ScVAwQjN0LVVRVg?oc=5)
+
+2026-12-31
+
+Source: [| Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjRSdFQ1d2Rkand1RkdoN29mMll4TU1zeEk5WVFuN2htYlhSN3NfdENnLTR4YVAzVDNvMm5kMlJsZTNrMGNETFZOamFuSjdrckZKcE41eWswa29MbWp6V3FHMFdHX1lpMThJeHdjQS1aekwxTy1ScVAwQjN0LVVRVg?oc=5)
+
+---
+
+### [Islamabad Health Office Screens AGPR Staff for Hepatitis C](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUXhIZHBrbmllMVo1N1NaOXBEZUNWRFFsekN4V0p4U2ZITUNGQTNBRkcwT2xwUldLU2xkY3R3a0ptSTA4NDF1am5RYkcxOVZzQnUwb1pWcXVyY0hDRk9STWNWbHg1MVN4S0ZsUFJqaEFXTEZwZHVJb1Z4YVozYmE3RVF4dFl5QkkyN29tTmpraFBnVWhhcmt4RQ?oc=5)
+
+2026-12-31
+
+Source: [UrduPoint](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUXhIZHBrbmllMVo1N1NaOXBEZUNWRFFsekN4V0p4U2ZITUNGQTNBRkcwT2xwUldLU2xkY3R3a0ptSTA4NDF1am5RYkcxOVZzQnUwb1pWcXVyY0hDRk9STWNWbHg1MVN4S0ZsUFJqaEFXTEZwZHVJb1Z4YVozYmE3RVF4dFl5QkkyN29tTmpraFBnVWhhcmt4RQ?oc=5)
+
+---
 
 ### [July – December 2026 Newsletter - The Hepatitis C Trust](https://news.google.com/rss/articles/CBMifEFVX3lxTE9xU3cwTE9EWEVHbThOTkRYZ1ZURDBGU2ItYWw3VlVVZVFMRTl4b05iamJ4eEtNakhJdmtVVXpGR1V4VDh3WWNHWnhfaDc1Y0RNTWpuZEJQV1Fscm4tZEo0RHJkclFnMWUyMmRZRTFUeUs2LUQ0V1YtWEs0cWk?oc=5)
 
@@ -253,14 +293,6 @@ Source: [ET HealthWorld](https://news.google.com/rss/articles/CBMizwFBVV95cUxPN3
 2026-12-09
 
 Source: [Indian Pharma Post](https://news.google.com/rss/articles/CBMirgFBVV95cUxPeWtzcFFoTG9xTXNSVHktRTE4b0MxOHk4aVU4NV8xVlVlWkJ5aUhISzFiNmd5ekRndFFOeWpRS3A2X3ltbzQ1VThwX2VTUUY1UnpCN2R0SEdoeXowU1M4NUZXU2NJTTgwSE9zRk1vN2NsX2lqMVl3TmVuRl8zLWFhVHVobTljZk9zOHlzdnFHZDByZXIwTUtQMDdTSDhoeFowclV0cXlBNjJiZkRodWfSAbwBQVVfeXFMUE5lUXZlaExvakJaZ3pjNmZaTlNyM1Bxd2tKZWhtMmNvNGZXWUdNdjJnaE9MdkNWS01CM3ptclVnVU9lSzJhcHpwZm5UX2RrbFNFM1RnODd5Tm9faExsNXBPXy1WTDQwUkhxVFVoQzlHN2lUR2NKSnBMLWd5cVlxa25RbVQ2Y3hfZjlHc0d5OTZGdzBwa29FMFRRVEFyNURNMkIxVjBlb1lwWl8yd3labXBvSDctOXVYRFpyUTk?oc=5)
-
----
-
-### [Lower Nitric Oxide Linked to Liver Cancer After Antiviral Hepatitis C Cure](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUC10MmlNSjZrX1V1ZGZEWUlBeVpjTEdOMENHLTFtcFpZN1pabzhpY2gyZURReFpTSi1mRi1ZWmt1WXJUT3RjeHg3QThyWlFEdXZLNEU0SUxLa2lrV3I4b1YyTG5PZHp2LTlKZWloN2FKNU5YM01Nbk42VHlpOWdXQXkzNzZBY0RUTG00LU11cHFTN0pFblJqd0RuVXVsYV9E?oc=5)
 
 ---
 

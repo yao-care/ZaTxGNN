@@ -44,6 +44,26 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 
 ## Related News (50)
 
+### [Blood test may help predict pulmonary hypertension risk - Medical Dialogues](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWpTTVEyTjI5TlRPWW8wM0o0U05PaG5DWW1pdHpzbktJeEJzYU03el9CSXJGTDNaLTYwSHNvY3h1cDRTVThqTTREeHRjR01fN3BRb2VZTUZrbGRvcWFSNW9pT2gxX1ZvczRhMnBDczRRVWI0SGo1MHFwZHItcHN3akRYUVBXd0pRNTdxXzdUbW5Ec1lRWHBaQUJXSkw1V1JjV29KUUlyWU5OX0HSAbABQVVfeXFMTlR4T2dyQVJwYlUyakhEVjlWRmd4UTdpTW5PVERhenpVdExuOXF6VUtJRlJfVUZ5ajdIQkhOaFlyUDZhUzkyMjdwTm8yTUFLaGgzN2RoY3AzU1l4U1JjeHJQank2dnpSd3dTbjlVakpfUEhRdjdBUWR4d2xQWUNlNVM5NTNsOXJBU04yRkVsUWdWU2ItdDhnREM3eWlsbjhjSWE5dG1hOVhVTk1Uc0lKRUs?oc=5)
+
+2027-01-01 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWpTTVEyTjI5TlRPWW8wM0o0U05PaG5DWW1pdHpzbktJeEJzYU03el9CSXJGTDNaLTYwSHNvY3h1cDRTVThqTTREeHRjR01fN3BRb2VZTUZrbGRvcWFSNW9pT2gxX1ZvczRhMnBDczRRVWI0SGo1MHFwZHItcHN3akRYUVBXd0pRNTdxXzdUbW5Ec1lRWHBaQUJXSkw1V1JjV29KUUlyWU5OX0HSAbABQVVfeXFMTlR4T2dyQVJwYlUyakhEVjlWRmd4UTdpTW5PVERhenpVdExuOXF6VUtJRlJfVUZ5ajdIQkhOaFlyUDZhUzkyMjdwTm8yTUFLaGgzN2RoY3AzU1l4U1JjeHJQank2dnpSd3dTbjlVakpfUEhRdjdBUWR4d2xQWUNlNVM5NTNsOXJBU04yRkVsUWdWU2ItdDhnREM3eWlsbjhjSWE5dG1hOVhVTk1Uc0lKRUs?oc=5)
+
+---
+
+### [George Medicines Updates Prescribing Information for WIDAPLIK Hypertension Tablet](https://news.google.com/rss/articles/CBMirgFBVV95cUxQNmFXaXFiS01iT0VCTW1DcDMweEpGQm44MXZ3V0NpOGpYbjh3VlNfdHB1SlJ6cVAxbEFqVmZaRWZ4SEpiOXdnbk1qNlo1Z0VDZXFiTG1SWUlPRmxQSlpHLVR3c0lsYmdiUXltUUd2amJMbzFUcVlrMVg1N29JWE01d2UxaVVzdkFEUmh1ajdrVW5pTlFzaHpBS2JUTUYwNElTbzgxcnVwc3VrdkNjcGc?oc=5)
+
+2027-01-01 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [www.geneonline.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxQNmFXaXFiS01iT0VCTW1DcDMweEpGQm44MXZ3V0NpOGpYbjh3VlNfdHB1SlJ6cVAxbEFqVmZaRWZ4SEpiOXdnbk1qNlo1Z0VDZXFiTG1SWUlPRmxQSlpHLVR3c0lsYmdiUXltUUd2amJMbzFUcVlrMVg1N29JWE01d2UxaVVzdkFEUmh1ajdrVW5pTlFzaHpBS2JUTUYwNElTbzgxcnVwc3VrdkNjcGc?oc=5)
+
+---
+
 ### [Aberdeen woman reflects on SCAD heart attack experience - Dakota News Now](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcUJrWnAzWnZ4S1JJaThuQTNMT01HQk94elh6clZfc3A3TkV6S1dzVWFJYnVkN1kweGlqZ3M4a2NtZmdabXhvTm95RVY2Nk1PYS1QdFpXaGlUeEF5QzU1VWhXOG9kcW5pQzZVOU9ySDV5LTg0a3B5X2hFQTlKcjRHMlg0NW1WSGM5V3RZN19rb2RqcWc0bUlBQ0JR0gGuAUFVX3lxTE5FRFAwbGU0TnpDelhtZ1JQVktMaW5KZDZNd1dGZmMwcGpmV3RoR1M4TDltMnk2YXhBZ2pzWGtMeFh1S3lhQllSaFctOTZVZ1FhVVA3eGJyeFZSMmRkSDdlaVRHcnlYcGpHVTI4bXBkRGVheWNyb3NtVjlyS1VqUi1jUUg2eTFIZVBvREpiSW9ITndERkhnVkdUSUVXLTFRblFMLWV1NHl2TDRLUF9wUQ?oc=5)
 
 2027-01-01 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">SCAD</span>
@@ -51,6 +71,26 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 <span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
 
 Source: [Dakota News Now](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcUJrWnAzWnZ4S1JJaThuQTNMT01HQk94elh6clZfc3A3TkV6S1dzVWFJYnVkN1kweGlqZ3M4a2NtZmdabXhvTm95RVY2Nk1PYS1QdFpXaGlUeEF5QzU1VWhXOG9kcW5pQzZVOU9ySDV5LTg0a3B5X2hFQTlKcjRHMlg0NW1WSGM5V3RZN19rb2RqcWc0bUlBQ0JR0gGuAUFVX3lxTE5FRFAwbGU0TnpDelhtZ1JQVktMaW5KZDZNd1dGZmMwcGpmV3RoR1M4TDltMnk2YXhBZ2pzWGtMeFh1S3lhQllSaFctOTZVZ1FhVVA3eGJyeFZSMmRkSDdlaVRHcnlYcGpHVTI4bXBkRGVheWNyb3NtVjlyS1VqUi1jUUg2eTFIZVBvREpiSW9ITndERkhnVkdUSUVXLTFRblFMLWV1NHl2TDRLUF9wUQ?oc=5)
+
+---
+
+### [Bilateral Anterior Rectus Sheath Turnover Flaps for Recurrent Intra-abdominal Hypertension After Emergency Reduction of a Giant Inguinal Hernia: A Case Report](https://news.google.com/rss/articles/CBMiogJBVV95cUxNQWk2ekU1NXJ1eVFlaXJSVmE3aHdRcXpmVTk0NXltYVlaM0trdEZaak9iVnU1dTdOOFBHTU1pd0VuQXEzNDhUaDdBazdGYzhXWHBvUjByMWtIVWRlV1lGOUV1NzlORWEyQmF4OWR3eFYyOUlDRllBdXZOMDVITnJ4VnJITWRKaXJlYWh1NHR3SEw3dS1OWTJvdEJHWmc5VEJDUlJHNmpKcTFFeTB6WGN6WXIxZE9rM01heDR0eEtMWURDY21sV1NBY21fajBZTFYxbVpJeTN6MThyMVhkZXJEenBwSVRnRzZwWnRiTGFyV28xLXZNSWxac1I3Y01fd2lEN251N3lCbnF2MUFXWXplMUlSYlI1RER5ZkJUOU8xXzhadw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiogJBVV95cUxNQWk2ekU1NXJ1eVFlaXJSVmE3aHdRcXpmVTk0NXltYVlaM0trdEZaak9iVnU1dTdOOFBHTU1pd0VuQXEzNDhUaDdBazdGYzhXWHBvUjByMWtIVWRlV1lGOUV1NzlORWEyQmF4OWR3eFYyOUlDRllBdXZOMDVITnJ4VnJITWRKaXJlYWh1NHR3SEw3dS1OWTJvdEJHWmc5VEJDUlJHNmpKcTFFeTB6WGN6WXIxZE9rM01heDR0eEtMWURDY21sV1NBY21fajBZTFYxbVpJeTN6MThyMVhkZXJEenBwSVRnRzZwWnRiTGFyV28xLXZNSWxac1I3Y01fd2lEN251N3lCbnF2MUFXWXplMUlSYlI1RER5ZkJUOU8xXzhadw?oc=5)
+
+---
+
+### [When high blood pressure warrants a trip to the hospital - The Washington Post](https://news.google.com/rss/articles/CBMioAFBVV95cUxOVXZMWmVyTXpaVWtZaVRiZUIxLVRkd20yUFcxeC1LTVFPS2JPU0hWVWJDbXFxcGx3bTVGUGdTZlQ3NG9tdThzNTFta21fdmZWbnl0SFZrek1hV0l3MnJWVUlzZkgzclFNZS1GWFhWcHpyNUZHZnd6Y2pJMkkzNGZGSzlEY1pldWZGckZfbWs3dGw4VVh4T1k2VnU0WG5sRHlY?oc=5)
+
+2026-12-31 <span class="news-indication-tag">high blood pressure</span>
+
+<span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
+
+Source: [The Washington Post](https://news.google.com/rss/articles/CBMioAFBVV95cUxOVXZMWmVyTXpaVWtZaVRiZUIxLVRkd20yUFcxeC1LTVFPS2JPU0hWVWJDbXFxcGx3bTVGUGdTZlQ3NG9tdThzNTFta21fdmZWbnl0SFZrek1hV0l3MnJWVUlzZkgzclFNZS1GWFhWcHpyNUZHZnd6Y2pJMkkzNGZGSzlEY1pldWZGckZfbWs3dGw4VVh4T1k2VnU0WG5sRHlY?oc=5)
 
 ---
 
@@ -71,6 +111,16 @@ Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMivwFBVV95cUxQWkts
 <span class="news-basis">Link: “SCAD” → predicted indication “idiopathic spontaneous coronary artery dissection” (L5)</span>
 
 Source: [Hoodline](https://news.google.com/rss/articles/CBMipAFBVV95cUxPR1JzenExdm1qblppX3JiNkJxQlZFQVd2TGJ4UTFHZFcwMl9LMEoxVmhRYmhiSzhUbWpYWGdKdUt2NTRGNkd0bkZJWHFjLXJLeXN4LUs1d3o0dWFGME0tQjJwenBLTWpOZjVCd1VGY0p5ZHgwV2ZOTVlHQ1RYSDFxSUtQMW5DaExmWkJZRldqcTI0bDJjNm9GWjUyM1dPRC10cWZKaQ?oc=5)
+
+---
+
+### [Geographic Overlap in Maternal Hypertension and Preterm Birth in Mississippi, 2021–2025 - Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lcGxSR2pOZ1NxREVuOURWT2NyT1BPZUE2UlZSQ2NyR3FlcVpvNndvd0FlTXZ4RjFaLTgwWEdlSmhjcTNTUmFoS0xlOWVYb19TQlNLQUJyU1NwOUU?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [Centers for Disease Control and Prevention | CDC (.gov)](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lcGxSR2pOZ1NxREVuOURWT2NyT1BPZUE2UlZSQ2NyR3FlcVpvNndvd0FlTXZ4RjFaLTgwWEdlSmhjcTNTUmFoS0xlOWVYb19TQlNLQUJyU1NwOUU?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Source: [TradingView](https://news.google.com/rss/articles/CBMiogJBVV95cUxPeVNDe
 <span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
 
 Source: [NewYork-Presbyterian](https://news.google.com/rss/articles/CBMikgFBVV95cUxOdTU0Qk1FSUZ3Z21vMHZ4Wml6ZnJhazFMaUt4aGdwU3pzLXNBN3NkX1cxUkgzVGd1LWlyb0RYdUl2SXg4ckpFXy1nbVViaklOUzFSTFFVQkRaVmFnckRyd2owSjhEOGFJazFIbndHOURYY3BFMVp6UFROeFJsdEdVclZReDU5anphWWFLZkIwM0FpQQ?oc=5)
-
----
-
-### [FDA grants clearance to Bausch + Lomb's ELIOS for glaucoma surgery - Optometry Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxPSFNjMGc3cmttRUlmNVFmYXdSSG9JVFBEc0E1VEtFN2xXcllCM1hLNFhoYlM2UlBibkpoT00yV0RUZzRHWm95WTdMbFZSV0hjeENfYXRGV2NBVmxteEpMeDdXenNlUDlWTG43NDc3ZHNCbm04bV9FeG5NV0RNNnNTVGdfTzBoMUdZYVpfLUdhVlNUaXRiSDk3Tw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Optometry Times](https://news.google.com/rss/articles/CBMimAFBVV95cUxPSFNjMGc3cmttRUlmNVFmYXdSSG9JVFBEc0E1VEtFN2xXcllCM1hLNFhoYlM2UlBibkpoT00yV0RUZzRHWm95WTdMbFZSV0hjeENfYXRGV2NBVmxteEpMeDdXenNlUDlWTG43NDc3ZHNCbm04bV9FeG5NV0RNNnNTVGdfTzBoMUdZYVpfLUdhVlNUaXRiSDk3Tw?oc=5)
-
----
-
-### [Lorundrostat Approved in Adults With Hypertension Who Are Not Adequately Controlled - Pharmacy Times](https://news.google.com/rss/articles/CBMiugFBVV95cUxPWEFVVkRpWnVBbHkySWVfbnFqajNlOV81X3dhNThXOENhN2ZNYmNUZm1qT3c3U3RGX3VlUFhMZGozMVNzWUNqSm1DWnd0eVFycFVCYlN6TmpqaWtUbktHX01XV3EwaE5qSGpSZWVKNTJmckFiQVdpUXhGNy1vTEZFWFJ2TXB5MzZVY0JiQmhiMVR0Nmt6NDIxX2Fab1V5RTBCMnNaX19XTUV6aGJ6My1nMV9LWHpTdHdZQXc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Pharmacy Times](https://news.google.com/rss/articles/CBMiugFBVV95cUxPWEFVVkRpWnVBbHkySWVfbnFqajNlOV81X3dhNThXOENhN2ZNYmNUZm1qT3c3U3RGX3VlUFhMZGozMVNzWUNqSm1DWnd0eVFycFVCYlN6TmpqaWtUbktHX01XV3EwaE5qSGpSZWVKNTJmckFiQVdpUXhGNy1vTEZFWFJ2TXB5MzZVY0JiQmhiMVR0Nmt6NDIxX2Fab1V5RTBCMnNaX19XTUV6aGJ6My1nMV9LWHpTdHdZQXc?oc=5)
-
----
-
-### [Mineralys Shares Up on FDA Approval for Hypertension Drug](https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ1ZEWURqVnBaUWwtYzNnTWU4TlVxazZNVFRMcXNrS0RIOC0wRzNQdTlZSkFoT2xTaGYyWnRmZWJEaUJucURMQktBUjYyTVNyV0dmeGx3Z2VLODhLSnRSS010SEJGS0hZMFFmTFRaMmoxMmVCWW5HSW5sZUxJSlRDUU1objZnT1ZYaGZENW5SdEhmeWhCcjBHOUZMLTVEMS1Db2VnSGZycHI1el8xbU1N?oc=5)
-
-2026-12-21 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [marketscreener.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ1ZEWURqVnBaUWwtYzNnTWU4TlVxazZNVFRMcXNrS0RIOC0wRzNQdTlZSkFoT2xTaGYyWnRmZWJEaUJucURMQktBUjYyTVNyV0dmeGx3Z2VLODhLSnRSS010SEJGS0hZMFFmTFRaMmoxMmVCWW5HSW5sZUxJSlRDUU1objZnT1ZYaGZENW5SdEhmeWhCcjBHOUZMLTVEMS1Db2VnSGZycHI1el8xbU1N?oc=5)
-
----
-
-### [FDA Approves Lorundrostat (Lohypto) for Hypertension](https://news.google.com/rss/articles/CBMihgFBVV95cUxOYUloSzk5aXlYMm55c1AtZ25lc0lkQkRLOU1QTTJBU2pqaGtxVGZKdnNlbk82V3ktQllFVk5tSE9kRUprMi0tVGxCNjUyOThfVGhaV19uMkM1TnhnWUNZbFB1ZjRPS1hPRHAxXzlqb1JMeE1jbG1raVEyQUZpVTZ5cG55MmRiUQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [HCPLive](https://news.google.com/rss/articles/CBMihgFBVV95cUxOYUloSzk5aXlYMm55c1AtZ25lc0lkQkRLOU1QTTJBU2pqaGtxVGZKdnNlbk82V3ktQllFVk5tSE9kRUprMi0tVGxCNjUyOThfVGhaV19uMkM1TnhnWUNZbFB1ZjRPS1hPRHAxXzlqb1JMeE1jbG1raVEyQUZpVTZ5cG55MmRiUQ?oc=5)
-
----
-
-### [FDA clears Bausch + Lomb’s ELIOS laser for glaucoma surgery - Ophthalmology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlJtck42aldyNy1sTEllOTljT1gzcnBudkZZWGxvbWQ3MTJhTDNEVXJzbS16LU1zbmpIN0p4dmF0TDBKZUZCbVk1Z1FnX25oWWJHb2N3TXdXOFNZUHhIcER3VWVhT2c3bFZQWEZaWDFiRGw3QVdvQm1aRng5SWxFM3JORXlHRVhRMExqNnZieW5VbUwyNVFUSTFpOTFlaENvVFZ2M1prSDQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [Ophthalmology Times](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlJtck42aldyNy1sTEllOTljT1gzcnBudkZZWGxvbWQ3MTJhTDNEVXJzbS16LU1zbmpIN0p4dmF0TDBKZUZCbVk1Z1FnX25oWWJHb2N3TXdXOFNZUHhIcER3VWVhT2c3bFZQWEZaWDFiRGw3QVdvQm1aRng5SWxFM3JORXlHRVhRMExqNnZieW5VbUwyNVFUSTFpOTFlaENvVFZ2M1prSDQ?oc=5)
 
 ---
 

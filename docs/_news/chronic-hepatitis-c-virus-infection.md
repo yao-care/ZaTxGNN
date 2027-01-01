@@ -3,9 +3,9 @@ layout: default
 title: "hepatitis C (chronic hepatitis c virus infection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis C (chronic hepatitis c virus infection). 9 articles, 2 related drugs."
+description: "Health news about hepatitis C (chronic hepatitis c virus infection). 11 articles, 2 related drugs."
 permalink: /news/chronic-hepatitis-c-virus-infection/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # hepatitis C (chronic hepatitis c virus infection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis C (chronic hepatitis c virus infection)?">
-<strong>hepatitis C (chronic hepatitis c virus infection)</strong> currently has <strong>9 news articles</strong> and 2 related drugs.
+<strong>hepatitis C (chronic hepatitis c virus infection)</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,23 @@ This page brings together the latest health news about “hepatitis C” and lis
 </ul>
 </div>
 
-## Related News (9)
+## Related News (11)
+
+### [Third new-generation drug approved for hepatitis C treatment in B.C. - Vancouver Sun](https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3Y1ZGxPUUViSzVHOHlEbGRPMS1VbTdLVUZyc09JZW05R0ZYWDJaelpwQ09Kb3lwYTRvb2w0YTVqV3VQVzVITHBiZ25XYjZBaHppRV90amFJa250MVdSc0I3Zk9JelkwZVRQVEVoZXlRQkVqRWFobDJMNXZYbzRCaU5wYWRSVHlNdmpUbXpVajJSaTdFOUhCSi1QMTNFSU1ZWld2WUJKZw?oc=5)
+
+2027-01-01
+
+Source: [Vancouver Sun](https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3Y1ZGxPUUViSzVHOHlEbGRPMS1VbTdLVUZyc09JZW05R0ZYWDJaelpwQ09Kb3lwYTRvb2w0YTVqV3VQVzVITHBiZ25XYjZBaHppRV90amFJa250MVdSc0I3Zk9JelkwZVRQVEVoZXlRQkVqRWFobDJMNXZYbzRCaU5wYWRSVHlNdmpUbXpVajJSaTdFOUhCSi1QMTNFSU1ZWld2WUJKZw?oc=5)
+
+---
+
+### [ANTH joins hepatitis C drive in Bhara Kahu - | Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjRSdFQ1d2Rkand1RkdoN29mMll4TU1zeEk5WVFuN2htYlhSN3NfdENnLTR4YVAzVDNvMm5kMlJsZTNrMGNETFZOamFuSjdrckZKcE41eWswa29MbWp6V3FHMFdHX1lpMThJeHdjQS1aekwxTy1ScVAwQjN0LVVRVg?oc=5)
+
+2026-12-31
+
+Source: [| Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjRSdFQ1d2Rkand1RkdoN29mMll4TU1zeEk5WVFuN2htYlhSN3NfdENnLTR4YVAzVDNvMm5kMlJsZTNrMGNETFZOamFuSjdrckZKcE41eWswa29MbWp6V3FHMFdHX1lpMThJeHdjQS1aekwxTy1ScVAwQjN0LVVRVg?oc=5)
+
+---
 
 ### [EurekAlert! | Curative hepatitis C therapy is not enough: review maps persistent gaps across the global care cascade - European AIDS Treatment Group](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX3ZmXzNRbWF0NS1veGVZeXJCTzd2cjYzX1pOZVZZLUpKdTNWaGtqb0YxMjlHMi04cE9VRGVOOTFCMFlXMERkTjhjcnFwN0xMZEg3azNITHlGeVNNaXJpNTlZUFEybUc1NmpGbUpLNlE1WHNLdEJpejB4SHdxYzJQVWxuWG5XNjl5NDBBRnhUaFpCQWtvVkdKWDNjVTFTdzE2MU42NzNnd2lmNENyc1RPVC1iX2FWdGY0OUw5QjlHaGMtVEd2YmJxaWpSVGhZajVuZEdBU29TcW5GVEE?oc=5)
 

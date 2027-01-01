@@ -105,6 +105,16 @@ Source: [Cancer Health](https://news.google.com/rss/articles/CBMiaEFVX3lxTE85czF
 
 ---
 
+### [White Lines on Chest CT: Heart Failure, Cancer, Sarcoid, Fibrosis and More](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4wSko1R3FfX1hQaHVMLUpMVDNhUEExbWd1Rl9aVEJwTWNrOFp5U2tYS2JYY05heFgyXzhqQ29yYWxoQQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4wSko1R3FfX1hQaHVMLUpMVDNhUEExbWd1Rl9aVEJwTWNrOFp5U2tYS2JYY05heFgyXzhqQ29yYWxoQQ?oc=5)
+
+---
+
 ### [Moroccan Cobra Venom Shows Lab Activity Against Brain Tumor Cells, Study Finds - Barlaman Today](https://news.google.com/rss/articles/CBMitgFBVV95cUxNa21yY3lFVnlCY2JtUFB4VUdZX0xRQWtHbndxbFhPUnBxRjAzNWVwWGtUN09yOGpFWFZRRzRtMzhLWnZWUEJJVERLRDBJM3FESmlDOUZOeTRvVkJ1cFhUVXg0blNzUDN3TXQ0ODJRU21GSUtqNWtpOG9oQnRJSzdtc09iTmlIREpTRVYydXFBUFVMRkJyVFRqYnpCS3d3TjRKV1U4Wl9ma2kta2E1T200ZXRaN1hfQQ?oc=5)
 
 2026-12-31 <span class="news-indication-tag">tumor</span>
@@ -122,6 +132,16 @@ Source: [Barlaman Today](https://news.google.com/rss/articles/CBMitgFBVV95cUxNa2
 <span class="news-basis">Link: “tumor” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
 
 Source: [qz.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxNTGpTM08wcnY0ajBTamsxaUxoRlNWQ2VmUWVNcnNRMW9vUk5mWlZKQkgyWHlEc0xjUHVHX0dGRUVyZFBQbEhIQlFOZU9fVnFvQ1k5VkZJWlgwcHA3cm9VeFc2bGduY2ZvY1U0VjVKakdOSWttRmF3blM0RjdXN3V2dVhrUUo?oc=5)
+
+---
+
+### [Actress Park Jung-soo shares health secrets after overcoming thyroid cancer](https://news.google.com/rss/articles/CBMickFVX3lxTFBHQ003ZEhOMUFlcWk2akF3Tk5GQ3VYSXVRdXFMYjBmVVk0TDYwRFBIZUtmMndLRDVic0Z2MXRnbk1SaW54NWwyM1BTTEttam1RNGVGVjhKaDlJalFJd0FSWldkSEhpa2ZOTFFDRHZXWFNXUQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
+
+Source: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTFBHQ003ZEhOMUFlcWk2akF3Tk5GQ3VYSXVRdXFMYjBmVVk0TDYwRFBIZUtmMndLRDVic0Z2MXRnbk1SaW54NWwyM1BTTEttam1RNGVGVjhKaDlJalFJd0FSWldkSEhpa2ZOTFFDRHZXWFNXUQ?oc=5)
 
 ---
 
@@ -512,26 +532,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxOa
 <span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ256LThvNTFJeHhoMkpYa3ljMnBCanBxY3d1eHNuT1dpLWpZV0E1Snh5OGtvc19TZEYwSzJTSHk3ME01Q0luUXNLQy04Znd2MkFDODkxNFRnXzEwdUNpMEkwMmV3aEpVVGhoTDEyMEJZUnlEZGFFaEdiTGZNdXk1YlVucU05SU1RTG1pdXZ0QlBQSE0yVU44?oc=5)
-
----
-
-### [Review Maps How Lactate May Reprogram Tumor-Associated Macrophages](https://news.google.com/rss/articles/CBMilgFBVV95cUxPdjRRNU43clpuMnZWeU1UblNWU2tuNy1EUEN6alQydXc4dlozd1VHSXBOQTM5TlJ3dnAtcTQxZUE1YUhhYUVySTl5ZHRYcTNmTkEtaVFRSHRFbUg0MzhqVTVBMjhNNmt1ZzdBczNjZUdudGJpSmY3UEs3SGw1a3Q5Q2xJbE5ySkV3Zlg3encwdWxlVm5wcEE?oc=5)
-
-2026-12-30 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxPdjRRNU43clpuMnZWeU1UblNWU2tuNy1EUEN6alQydXc4dlozd1VHSXBOQTM5TlJ3dnAtcTQxZUE1YUhhYUVySTl5ZHRYcTNmTkEtaVFRSHRFbUg0MzhqVTVBMjhNNmt1ZzdBczNjZUdudGJpSmY3UEs3SGw1a3Q5Q2xJbE5ySkV3Zlg3encwdWxlVm5wcEE?oc=5)
-
----
-
-### [Cancer Review Finds Tumor Geography Complicates Targeted Treatment](https://news.google.com/rss/articles/CBMilgFBVV95cUxNT29GQ2hOc0pibGdFLXZvdU9rcDlQdXA0UjF2U1JnRElBb1pyRnh0ZUE1YTRWUlZQSTNjUlpjWEIxVHNWeHRzY25PQ2dYYlhlOFkwWVBBVFg0M2FxV3VnYXBoWXFKQVB1a3kwT2tLZ3hsa3NUZmNZdFZ3c0tpRWllc3NlUy1TZEJMZ3RieHhZeTc1UXlvREE?oc=5)
-
-2026-12-30 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “primary cutaneous T-cell lymphoma” (L3)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxNT29GQ2hOc0pibGdFLXZvdU9rcDlQdXA0UjF2U1JnRElBb1pyRnh0ZUE1YTRWUlZQSTNjUlpjWEIxVHNWeHRzY25PQ2dYYlhlOFkwWVBBVFg0M2FxV3VnYXBoWXFKQVB1a3kwT2tLZ3hsa3NUZmNZdFZ3c0tpRWllc3NlUy1TZEJMZ3RieHhZeTc1UXlvREE?oc=5)
 
 ---
 

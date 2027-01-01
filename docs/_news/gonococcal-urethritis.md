@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "gonorrhoea (gonococcal urethritis) News"
+title: "gonorrhea (gonococcal urethritis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about gonorrhoea (gonococcal urethritis). 5 articles, 6 related drugs."
+description: "Health news about gonorrhea (gonococcal urethritis). 6 articles, 6 related drugs."
 permalink: /news/gonococcal-urethritis/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-01
 ---
 
-# gonorrhoea (gonococcal urethritis) News
+# gonorrhea (gonococcal urethritis) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about gonorrhoea (gonococcal urethritis)?">
-<strong>gonorrhoea (gonococcal urethritis)</strong> currently has <strong>5 news articles</strong> and 6 related drugs.
+<p class="key-answer" data-question="What news is there about gonorrhea (gonococcal urethritis)?">
+<strong>gonorrhea (gonococcal urethritis)</strong> currently has <strong>6 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “gonorrhoea” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “gonorrhea” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “gonorrhoea” and list
 </ul>
 </div>
 
-## Related News (5)
+## Related News (6)
+
+### [Bushwick-Williamsburg Has 2nd-Highest NYC Gonorrhea Rate - Bushwick Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxNek5WQnNmb0RjTTJRNDh0MWJPa0lxclVVU19iZ2JVbnk5dGFVVDh4aFREbFJfdVlERXJNa2pHdXVSbWlPbXNCY0VGbDdEWDh6X0FTY2hOUjNDTFV1TUNIaURiamRTU0szYlRSM3FIMXpxenVFSVAyaE91a0U1LUNxakRkOUx3aXRzbWpPR2dkNV9BZGFlbHFhbExNNUYtcVNTRUpvald3?oc=5)
+
+2027-01-01
+
+Source: [Bushwick Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxNek5WQnNmb0RjTTJRNDh0MWJPa0lxclVVU19iZ2JVbnk5dGFVVDh4aFREbFJfdVlERXJNa2pHdXVSbWlPbXNCY0VGbDdEWDh6X0FTY2hOUjNDTFV1TUNIaURiamRTU0szYlRSM3FIMXpxenVFSVAyaE91a0U1LUNxakRkOUx3aXRzbWpPR2dkNV9BZGFlbHFhbExNNUYtcVNTRUpvald3?oc=5)
+
+---
 
 ### [Gastro, gonorrhoea and the bugs that made NSW sick in 2026](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHlmOVczRW5mQjRKNERnazJSZWRWUW5YZk0tbFhQbExsS0QtT3h4Qnl3N3FXend3bEhfZkdvc1JjMjZCYjJGTWhGR0h3RUkxcGFuQWQtNUpoeFFXVDAyV0EyUEJUUktGVUZyZnA3OWxGeXY2VEpDODYtM01WLTNGaDc1SkQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Lorazepam. 1 predicted indications."
 permalink: /news/lorazepam/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Lorazepam News
@@ -34,6 +34,26 @@ This page combines the AI-predicted indications for Lorazepam with the latest he
 </div>
 
 ## Related News (50)
+
+### [Medicinal Plant Review Maps Anxiety Evidence, Finds Clinical Gaps](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTlVfM2IwYUpsMHhlNFYyT0VvZ1VZYnd6WlFNazAyRWROd192SjBHeFlQN3Q0dkdmSGJUVHFZLWsyZUhuUWs1b0hibFhhd2ttOElsYXZMcm1LbmtlN2gtQlVmRU5Mazkwb2hoVjFqa1JzdUlBMzJOTFFsT0NlTnRydU9RVF85SWJNUUV3WFYtN09tdjQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTlVfM2IwYUpsMHhlNFYyT0VvZ1VZYnd6WlFNazAyRWROd192SjBHeFlQN3Q0dkdmSGJUVHFZLWsyZUhuUWs1b0hibFhhd2ttOElsYXZMcm1LbmtlN2gtQlVmRU5Mazkwb2hoVjFqa1JzdUlBMzJOTFFsT0NlTnRydU9RVF85SWJNUUV3WFYtN09tdjQ?oc=5)
+
+---
+
+### [Separation anxiety and parental accommodation are more tightly linked when attachment security is lower](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZGM3eGVxRzA1bWREU1p6WjBzOXY1UjI0QmUtZUp6RlNKS2RQenhDVWN0b3NwRGpoOUlYVHpnODV3UEUwanQ2YmRtV29td0tFN3hHc1ZlMUprN3loZmp1Vm9iU1BWRVM0LXRiTmZVYV9JalJxMnVMWUVpdEhkWHlUdTFfQUlvMEhDSlZVQkNTQWdVT01CTG1JeGNWd2xVbTAtQzV5OXFKYlc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">anxiety</span>
+
+<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
+
+Source: [PsyPost](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZGM3eGVxRzA1bWREU1p6WjBzOXY1UjI0QmUtZUp6RlNKS2RQenhDVWN0b3NwRGpoOUlYVHpnODV3UEUwanQ2YmRtV29td0tFN3hHc1ZlMUprN3loZmp1Vm9iU1BWRVM0LXRiTmZVYV9JalJxMnVMWUVpdEhkWHlUdTFfQUlvMEhDSlZVQkNTQWdVT01CTG1JeGNWd2xVbTAtQzV5OXFKYlc?oc=5)
+
+---
 
 ### [PIP 'real danger' warning over call for eligibility changes for ADHD, anxiety, depression - Liverpool Echo](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdGJTR0lUbGdpWDRmSWVZYXRsQW1wMzcwTTZfNzFTeTV4d3FwZk9Na19NRFZQa3ZNVlVhWEFJM3NCRkVtRzVSZ1hkTnkyZU1Pd1l4bjRzMEQ2QUd4SXYwaUVhaEtVVWpjT0ZueXExNWo4Nm5YVC00NE5LZjctRW9nQmhZcnZYYXNSNnhqSkM5RTltZVnSAZgBQVVfeXFMTlBZcDBrUE5qd1lTUUhGRUtOQklGM3JFbFV1MXlWT2poaktEcU9ZRmxuc0JraDFqTngydEtpRWhIZ1JQc2ZOLUs2LWJKY2ZYcjgyblVfeF96VV82U1JESW16RWRZUUVrSlJXVXh5RHc1cWIxNHNMRlpHTnVrQ093R1h5T25VeE5Lc2xYanJMUnhjZVREa2JDb1Q?oc=5)
 
@@ -512,26 +532,6 @@ Source: [Noise11](https://news.google.com/rss/articles/CBMie0FVX3lxTFBFY0NYVHkyU
 <span class="news-basis">Link: “anxiety” → original (approved) indication</span>
 
 Source: [Capital FM Africa](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLXNvXzhTVWVfOW1iWnFGVTA0LV9ORVgwVDVST2VHbWduMGVDOVpzdUJ6RXgyd0daZzZJUnhFdTY3T0JWYjNWUnBKQm8tbFJTWEhXM1VGeHBVM2Y4RktYU1NON2xOUUZyRDFiUHROOFNUMVZpVXZ2NGJVN2VWbEg2V2VhaW1EUmdTYlA0?oc=5)
-
----
-
-### [Magnesium supplements promise better sleep and less anxiety, but the evidence doesn't match the hype](https://news.google.com/rss/articles/CBMihwFBVV95cUxQWWIxLUxsRmlCbTJnRFhuS0V6Z0gyV0p0WFlLN0tYM1l6Q3YyQVNLMXp1UTRaSE03eXQ0aGxBTnlvUEtCR3pQd1BRN19FUm8tN1k3RWpONlVjeTlGMEZnVjNGRlYzRHpPaERPMFBoLUFzZ2Jtay1JajhxdTc1NjAzQXUwc2tLMzA?oc=5)
-
-2026-12-12 <span class="news-drug-tag">Magnesium</span> <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [WBAL-TV](https://news.google.com/rss/articles/CBMihwFBVV95cUxQWWIxLUxsRmlCbTJnRFhuS0V6Z0gyV0p0WFlLN0tYM1l6Q3YyQVNLMXp1UTRaSE03eXQ0aGxBTnlvUEtCR3pQd1BRN19FUm8tN1k3RWpONlVjeTlGMEZnVjNGRlYzRHpPaERPMFBoLUFzZ2Jtay1JajhxdTc1NjAzQXUwc2tLMzA?oc=5)
-
----
-
-### [Doechii’s Grammy-winning song “Anxiety” sampled Gotye’s 2011 hit “Somebody That I Used to Know.” On Friday, Gotye sued Doechii for copyright infringement. https://www.nytimes.com/2026/12/12/arts/music/doechii-gotye-lawsuit-anxiety.html?utm_source=facebook&utm_medium=social&utm_campaign=dhfacebook&utm_content=app.dashsocial.com%2Fnytimes%2Flibrary%2Fmedia%2F760215549&smid=fb-nytimes](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdnlzMWFnaWNXMFhJa1BmWDgzM3RXZ1J4MlBmdVdqZHl2dXl3c05xMHRaMkdEM0hTOFdHMGNlYW9TNUtwYV83ci15Y0dOSzgwUHlNT1hPMlJOa3lVZ2ZQYkVYVFItRzZta1hjazZJRTVTRktKWGFFWm5lV1FvaU81eHpTd29mVnhxNmhjdEdsOVVUdFpCV3NNc3hfSHVoN2c1TXNFZ2QyT2dMTmhQcThWMzYwbkpVRVBxN0JXVDhSUmNEY1JyaHp2a2lsTVNUa3JpV0NaSQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → original (approved) indication</span>
-
-Source: [Facebook](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdnlzMWFnaWNXMFhJa1BmWDgzM3RXZ1J4MlBmdVdqZHl2dXl3c05xMHRaMkdEM0hTOFdHMGNlYW9TNUtwYV83ci15Y0dOSzgwUHlNT1hPMlJOa3lVZ2ZQYkVYVFItRzZta1hjazZJRTVTRktKWGFFWm5lV1FvaU81eHpTd29mVnhxNmhjdEdsOVVUdFpCV3NNc3hfSHVoN2c1TXNFZ2QyT2dMTmhQcThWMzYwbkpVRVBxN0JXVDhSUmNEY1JyaHp2a2lsTVNUa3JpV0NaSQ?oc=5)
 
 ---
 

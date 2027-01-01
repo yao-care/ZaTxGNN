@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Glimepiride with the latest 
 
 ## Related News (50)
 
+### [Sodium-Glucose Cotransporter 2 (SGLT2) Inhibitor-Associated Euglycemic Ketoacidosis in Patients Without Diabetes: A Narrative Review of Acute Heart Failure and Cardiac Surgery](https://news.google.com/rss/articles/CBMitgJBVV95cUxOUUlLQVVjMGNPWGhRMzI2dXlad0hhS1dQNmdJLWlGc2hKd2tDTkhJQ2ZNVWltVl8tbUVLNUVKbm51R0tsaS1zU08yd2hjT2c2MG5EdWRFejhzODBILU5EbF9uMVkzRVhtYXlNRDFITmNMTWE1NmY3ZFFjTW5VMjlSYklRZV8yd3dFZXF4OU9naHNrSklmQkRSbHVrNEVjWFpvTV9Va096QkZ4dF81aV9JRWVqS1pOUHVxVTdYd3Fhdlp3T2t1cGVraUVaUDM5SkNJYk5tcXM0WnFTUFRENmJJYkIxZnk0N2VMRkVGQ3ZFWm9DN3BpLWo0OVhuajctd0lpaVR6TmlaUEJIcFh2NVZtY19zSzlPemFwdTl0RFQ1VU1LYVRzcTQ0Skw2cHllM0llV0VHSGR3?oc=5)
+
+2027-01-01 <span class="news-drug-tag">Sodium</span> <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart failure</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxOUUlLQVVjMGNPWGhRMzI2dXlad0hhS1dQNmdJLWlGc2hKd2tDTkhJQ2ZNVWltVl8tbUVLNUVKbm51R0tsaS1zU08yd2hjT2c2MG5EdWRFejhzODBILU5EbF9uMVkzRVhtYXlNRDFITmNMTWE1NmY3ZFFjTW5VMjlSYklRZV8yd3dFZXF4OU9naHNrSklmQkRSbHVrNEVjWFpvTV9Va096QkZ4dF81aV9JRWVqS1pOUHVxVTdYd3Fhdlp3T2t1cGVraUVaUDM5SkNJYk5tcXM0WnFTUFRENmJJYkIxZnk0N2VMRkVGQ3ZFWm9DN3BpLWo0OVhuajctd0lpaVR6TmlaUEJIcFh2NVZtY19zSzlPemFwdTl0RFQ1VU1LYVRzcTQ0Skw2cHllM0llV0VHSGR3?oc=5)
+
+---
+
 ### [Diabetes Vs High Blood Pressure: Which Is a Bigger Threat To Your Kidneys? Nephrologist Explains](https://news.google.com/rss/articles/CBMivwFBVV95cUxQWktseFZIOW9IM3k5STVsUU1zZHZPQ0tvclpPSTROUWtQNlJ0ei1yRTJoSW1MV1VYYlBFc1AxS2UyWEdxcXpNRzVpTHVNaFRRSURRWHdGbmJwdFRaR05yS3BWeHpIM0ZiWUczcUxsZFdnQkdmTS1nUlFhM01ZMjZxdUFPQmhNSk53ajFjMmphSXQxVEgyOWN4aDVlSTREV3RGNlZWZVV2ZGFuZzJmVlVxQUY4VVJ3VVhQUk5hUXBoSQ?oc=5)
 
 2026-12-31 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">high blood pressure</span>
@@ -83,6 +93,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 
 ---
 
+### [Cauliflower-Like Skin Bumps Were Fat From His Blood, and They Exposed Hidden Diabetes - Medical Daily](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWmtOUTBmOUVaR0VKWlRxMVkycWk0NHpwVVQzM1poNm9PRERlZDNPMnY3RS1xSVk0bnpXNEZudnJyT1VCNms2LUR0eTRiQ3RXc2hncFdfY2tHYVUtVXh3N0MxS25mUW5SZ0JCVTByTDJEbUZBLVVkOXRGNnpxbEVEbFRJb0lubXhwZlYwQ1FTbFVtU2dxSDQtNg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Medical Daily](https://news.google.com/rss/articles/CBMimAFBVV95cUxOWmtOUTBmOUVaR0VKWlRxMVkycWk0NHpwVVQzM1poNm9PRERlZDNPMnY3RS1xSVk0bnpXNEZudnJyT1VCNms2LUR0eTRiQ3RXc2hncFdfY2tHYVUtVXh3N0MxS25mUW5SZ0JCVTByTDJEbUZBLVVkOXRGNnpxbEVEbFRJb0lubXhwZlYwQ1FTbFVtU2dxSDQtNg?oc=5)
+
+---
+
 ### [A 52-Year-Old Woman With Diabetes Ate Rhubarb Every Day for 4 Weeks, and a Biopsy Found Oxalate Crystals in Her Failing Kidneys - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMinAJBVV95cUxPb0RGUFo5N1FuTjZzZjBubEhZQXgxYjF3YUdYVGEtSXUwdnMtOV9FX3JoR0xGbXpzX3J4eUhrSjdUMzVOUHVIY0RkakxHdHBZcGdHWDh6anFDU2EzcHFUQnpuR21NY2diZlkzcVBFSEJNcFRoRWY5cmI1NjFpV1NFdWJuOFp4WF9PMHV1NjFjMExzbHJOSmNBOHF6X3hDYTVVcDRUdU9BWjZTamhkY056OXZjYTJ2bElXZGdTSTk0QTFVNHhXY3dzQnA0OFlZTTdhazVLS3RRay0wYnJUWEFtUVdVNWNzRlpXRWhCa1NHLWNMR2JLMmZzZHNtajlJNVhWTU1rWlZPSms1NWJseHUwMmdVc2RtMUwtb2lvdg?oc=5)
 
 2026-12-29 <span class="news-indication-tag">diabetes</span>
@@ -90,6 +110,26 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMinAJBVV95cUxPb0RGUFo5N1FuTjZzZjBubEhZQXgxYjF3YUdYVGEtSXUwdnMtOV9FX3JoR0xGbXpzX3J4eUhrSjdUMzVOUHVIY0RkakxHdHBZcGdHWDh6anFDU2EzcHFUQnpuR21NY2diZlkzcVBFSEJNcFRoRWY5cmI1NjFpV1NFdWJuOFp4WF9PMHV1NjFjMExzbHJOSmNBOHF6X3hDYTVVcDRUdU9BWjZTamhkY056OXZjYTJ2bElXZGdTSTk0QTFVNHhXY3dzQnA0OFlZTTdhazVLS3RRay0wYnJUWEFtUVdVNWNzRlpXRWhCa1NHLWNMR2JLMmZzZHNtajlJNVhWTU1rWlZPSms1NWJseHUwMmdVc2RtMUwtb2lvdg?oc=5)
+
+---
+
+### [Escitalopram-Associated Hypoglycemia in a Non-diabetic Adult: A Case Report](https://news.google.com/rss/articles/CBMizAFBVV95cUxNal9XakdEZjcxblBYQjFpQ19EQzctVFFHd3FGU2lLankxMEhwSXlzcFV1MGdHT3BSdHRxUmVvRTFXaGJLQk45akVRT2dVSnRLVXplekxabnRUQTQ4cnBodG1MaVZyd1RST3dmRjRRZ2NLc1YzZzdpc3k5bUFNVHJJdmRIdVQzcTlQSnRuQXM2ZXJaTHZva29BekFzRFVtMlB5UEltX3BxZS1nYUhOOHFMQlQxeFh3ZUdXVUZUeXJ5X3pSNlpLdUY1RFFwZnE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">diabetic</span>
+
+<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMizAFBVV95cUxNal9XakdEZjcxblBYQjFpQ19EQzctVFFHd3FGU2lLankxMEhwSXlzcFV1MGdHT3BSdHRxUmVvRTFXaGJLQk45akVRT2dVSnRLVXplekxabnRUQTQ4cnBodG1MaVZyd1RST3dmRjRRZ2NLc1YzZzdpc3k5bUFNVHJJdmRIdVQzcTlQSnRuQXM2ZXJaTHZva29BekFzRFVtMlB5UEltX3BxZS1nYUhOOHFMQlQxeFh3ZUdXVUZUeXJ5X3pSNlpLdUY1RFFwZnE?oc=5)
+
+---
+
+### [Full text: Pediatric endocrinology, diabetology, and metabolic medicine in 2024–2025: evolving paradigms from early interception to holistic care, Barbara Głowińska-Olszewska - Pediatric Endocrinology Diabetes and Metabolism 4/2026](https://news.google.com/rss/articles/CBMihAJBVV95cUxOUG5lSi1lR0NtLWdzbmhWdGx2dTQ3RklYMVRmTTR2Vm5JZFk5ZTYxelZhU1gzcC1CeVRkdTkyUnIyWHBZS0JieVRBazhNMlFod2hBcU1lOFRTbFZfQURQWDcyXzc0SnpmLWxSSXdiV255Ukp2NVF1MWd5ZEwtMk9telJqQndYWFQwVFBsTWk0WWY0dy1Bejl6YU5lUzZIaEJWWm9EbGRMMVVuQjN5RE1fNHhSR1R5ZEJHVjQ3UWUzUVYyMkppS1RpT1pqYWwyWjZzczZfT3J6OFA5VmhZTkR0RHhwejZjcUFRaTIwbTgxd0JEb196Ujg2RXN1OTBDQld5cjc3bQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [Termedia](https://news.google.com/rss/articles/CBMihAJBVV95cUxOUG5lSi1lR0NtLWdzbmhWdGx2dTQ3RklYMVRmTTR2Vm5JZFk5ZTYxelZhU1gzcC1CeVRkdTkyUnIyWHBZS0JieVRBazhNMlFod2hBcU1lOFRTbFZfQURQWDcyXzc0SnpmLWxSSXdiV255Ukp2NVF1MWd5ZEwtMk9telJqQndYWFQwVFBsTWk0WWY0dy1Bejl6YU5lUzZIaEJWWm9EbGRMMVVuQjN5RE1fNHhSR1R5ZEJHVjQ3UWUzUVYyMkppS1RpT1pqYWwyWjZzczZfT3J6OFA5VmhZTkR0RHhwejZjcUFRaTIwbTgxd0JEb196Ujg2RXN1OTBDQld5cjc3bQ?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxQW
 <span class="news-basis">Link: “diabetic” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdnNhdFU2aGpIR1ZzSzRMaFZSWGRkOExwaG9HQUd2Znc1blFIRWVVSkg5a0g2cGh0ZmNpUXRmMUEzaFR1S0hrNkJLRnpSNmRwWElVWHNmVTY0OWdWa1hESTAtQkNGa2c3eDhuaktWMkZmejA1UmpqcWZ6QUEtbjk1NE1nR2ZiamI0UG15Z3ByUjVqbzhTQ1VXMnBjM1QyekFZOHU1SmU0RHFuYi1WZlE?oc=5)
-
----
-
-### [EyePoint Pharmaceuticals restructures to sharpen focus on pivotal diabetic eye-disease programme](https://news.google.com/rss/articles/CBMizgFBVV95cUxOUHNvd0dLVkNpaHdWOVZCNWhHVUtvdlVDVHhvYXhMM1p0UVI1WEdEVi1NSTFiT3pueEFxS19oWTRJSlFtb3RfRU9acHY3aFlPSmpXLU84NE5ldDd2RmxPMFoxSmI3MUVwTXNaT250OXFwdmp2eGpGT3NudUVubW9YOEVZblRSZFJBeGNjTlpoV1ZrbUotQUZ6aEd0NEVtcEQtdEpadm9zNWowbUFNaW9qaVU3My1jOEpsazRWeXJIVHFnaTVRdTRzSnNROVJpdw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">diabetic</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [kalkine.ca](https://news.google.com/rss/articles/CBMizgFBVV95cUxOUHNvd0dLVkNpaHdWOVZCNWhHVUtvdlVDVHhvYXhMM1p0UVI1WEdEVi1NSTFiT3pueEFxS19oWTRJSlFtb3RfRU9acHY3aFlPSmpXLU84NE5ldDd2RmxPMFoxSmI3MUVwTXNaT250OXFwdmp2eGpGT3NudUVubW9YOEVZblRSZFJBeGNjTlpoV1ZrbUotQUZ6aEd0NEVtcEQtdEpadm9zNWowbUFNaW9qaVU3My1jOEpsazRWeXJIVHFnaTVRdTRzSnNROVJpdw?oc=5)
-
----
-
-### [Renin lineage cells show no glomerular recruitment but pancreatic enrichment in experimental diabetic kidney disease](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wX2hXWmtiVFJQc1FXWTg3LXcwYmtRRjY5S0p0Wm82RUJTWHVDWkdGeEg2a0dQQWhPeW5Cai1SR1pzUllGWlJHWTZSN204R0Z4RGVyekhVeFRJejdjLTBB?oc=5)
-
-2026-12-16 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic kidney disease</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wX2hXWmtiVFJQc1FXWTg3LXcwYmtRRjY5S0p0Wm82RUJTWHVDWkdGeEg2a0dQQWhPeW5Cai1SR1pzUllGWlJHWTZSN204R0Z4RGVyekhVeFRJejdjLTBB?oc=5)
-
----
-
-### [A Hypothesis Links Repeated Nutrient Exposure to Diabetic Kidney Disease](https://news.google.com/rss/articles/CBMingFBVV95cUxOazNFYW8wZDJneFBTMFVOVUwwaTc1UzRCVXBwempjRWtzZGJJM1h5WFJLV1lVbGJtZUpDcUtPTUhLdy1IbWo2a1ZleFFsVXJSNUZEWmFpUzVsNEQtS1JjeTEwSWwwOVFCbDd0bF9kVHBCN2o5cWRlNm1YcjUxUHpiUHVYMXMydmpFaDdDN3B5V3R0aFdVRVNlY3JzV0NKQQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic kidney disease</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOazNFYW8wZDJneFBTMFVOVUwwaTc1UzRCVXBwempjRWtzZGJJM1h5WFJLV1lVbGJtZUpDcUtPTUhLdy1IbWo2a1ZleFFsVXJSNUZEWmFpUzVsNEQtS1JjeTEwSWwwOVFCbDd0bF9kVHBCN2o5cWRlNm1YcjUxUHpiUHVYMXMydmpFaDdDN3B5V3R0aFdVRVNlY3JzV0NKQQ?oc=5)
-
----
-
-### [South Africa: MSF hands over activities in Eastern Cape after strengthening diabetes and hypertension care - MSF - Médecins Sans Frontières](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX2NxNjRES2pZVzdyaHNaeXJhTmNUYXhkeVhSWGVFUUtpWnowTGhkZEdFenA2YnB0aW93T2dUQk42N0JyRUdsY1pLYk9wTWl0ZksyUWpwTnNwN0NPdkRLZmJSd1czMWxDQTcwdWRSV2VMRUdkcTFELTU2bDh4VjJrdldvTmNzUEgwMmJGcnB0dDNhdG9GN1UtNXliU3FJSHFZWUlBQ2gzem94RmRLeEZNS2duY0pYVE0y?oc=5)
-
-2026-12-16 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
-
-Source: [MSF - Médecins Sans Frontières](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX2NxNjRES2pZVzdyaHNaeXJhTmNUYXhkeVhSWGVFUUtpWnowTGhkZEdFenA2YnB0aW93T2dUQk42N0JyRUdsY1pLYk9wTWl0ZksyUWpwTnNwN0NPdkRLZmJSd1czMWxDQTcwdWRSV2VMRUdkcTFELTU2bDh4VjJrdldvTmNzUEgwMmJGcnB0dDNhdG9GN1UtNXliU3FJSHFZWUlBQ2gzem94RmRLeEZNS2duY0pYVE0y?oc=5)
 
 ---
 

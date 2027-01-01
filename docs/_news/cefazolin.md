@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Cefazolin?">
-<strong>Cefazolin</strong> currently has <strong>13 news articles</strong>, with 8 predicted indications.
+<strong>Cefazolin</strong> currently has <strong>12 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Cefazolin with the latest he
 <p><a href="{{ '/drugs/cefazolin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (12)
 
 ### [Facial paralysis due to complications from middle ear infection.](https://news.google.com/rss/articles/CBMib0FVX3lxTFBJS3dSTmNoMXd6NFE4aTRfNnFPc2RwUldvVU9TVGhQMWo0SlRBV3VIY2NTQUs4SGxBLU5sLUFZZHpOcXFrSXdHd0k5em1KOFEtc0o5WUI1M0RxbXM4V056TkFrU2wwaVZDdjMyM09jTQ?oc=5)
 
@@ -159,16 +159,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “chronic otitis media” → predicted indication “chronic otitis media” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMisAJBVV95cUxPWTZZYWtGWldrQlQ5eEpDOVk2T1Y2dERuVnhVMkhra0Y4WU9LNm94dkM4REtDOFgwUXRVSVppUDBJd3hyVXVSX3RadVVlM0FPZm5FMUVQWkpCT0Q2S3FOODJxN3hLZ1lPampSX05uWXZlQXd5Sms1MGplQzhEZXlFRGhUV0d4RlIwQ0otOHh1ZHQwU0ZDVmdHREM3THdDR2g5aGNCY2laZXZWOFd0V2pLRjN3aDBLWHZQTDI2Y1MwRVhMYVRYV0UzMUZIZTZjbFVpTS1lNnBSRkl6UDFLWjVQYUYxcG1ER3hTekd4WU5ld0dGUkdPWXRZZjl0Y0YwM3JYd3dGN0RucG4walV1cW9DS3M2UHYwOWdkWnlfNC15WVF3QVB6OXhQTnBVRkliWllp?oc=5)
-
----
-
-### [Amanda Marshall Postpones Kitchener, Hamilton Shows Due to Bronchitis](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZm5lTGRtRlJoWUphRl9KeFRqUXZ5WUgxU2RDcnBabXh4bWhha2E3TjBCOUZqVENRYmt6aXBNR0l6bkF5ME41SUhvZDZtMzR5b1ZLalRqMC1JRlAxZ01OY3ROc0ktYl9GZFpZZTJsdXVkODZMb1lnWkhSb2tPMmlIaEIyTHFMWGswbm5rbmxkMWZZOGxaYlpLZkRlZ1RoRXVCRnQyOVI0ZGhnYXRnY1hR?oc=5)
-
-2026-12-02 <span class="news-indication-tag">bronchitis</span>
-
-<span class="news-basis">Link: “bronchitis” → predicted indication “bronchitis” (L5)</span>
-
-Source: [Exclaim!](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZm5lTGRtRlJoWUphRl9KeFRqUXZ5WUgxU2RDcnBabXh4bWhha2E3TjBCOUZqVENRYmt6aXBNR0l6bkF5ME41SUhvZDZtMzR5b1ZLalRqMC1JRlAxZ01OY3ROc0ktYl9GZFpZZTJsdXVkODZMb1lnWkhSb2tPMmlIaEIyTHFMWGswbm5rbmxkMWZZOGxaYlpLZkRlZ1RoRXVCRnQyOVI0ZGhnYXRnY1hR?oc=5)
 
 ---
 

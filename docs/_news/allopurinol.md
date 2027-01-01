@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Allopurinol. 10 predicted indications."
 permalink: /news/allopurinol/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Allopurinol News
@@ -43,6 +43,46 @@ This page combines the AI-predicted indications for Allopurinol with the latest 
 </div>
 
 ## Related News (50)
+
+### [10 Best Rising Athletes to Watch in 2027: AJ Dybantsa, Fernando Mendoza, Gout Gout and Tennis' Next Big Star - International Business Times Australia](https://news.google.com/rss/articles/CBMibEFVX3lxTFB4OEV0eDlOTWJBY1hQUWZVejNCVDNYckxoTUNEb3dncmpreHNfTURYSC1ZQ1M4LUF2ZnYwbURKM3Z0Q0NvUjdzUUhhT1Z6SVNjYVpLZk5RS2hWWHdFcjhFRU90SjJDckZKMHVCcw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [International Business Times Australia](https://news.google.com/rss/articles/CBMibEFVX3lxTFB4OEV0eDlOTWJBY1hQUWZVejNCVDNYckxoTUNEb3dncmpreHNfTURYSC1ZQ1M4LUF2ZnYwbURKM3Z0Q0NvUjdzUUhhT1Z6SVNjYVpLZk5RS2hWWHdFcjhFRU90SjJDckZKMHVCcw?oc=5)
+
+---
+
+### [Man with severe gout pain and swelling treated at hospital, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPa0ptV0U2RTFFcUsydVE5NGM0VWw1WmZwbGxsbE5JWmtEbVllSVpoM2JFZVgxa09OaXY2ck8wam1RQTliaG9IR1RpVk1QSWI4aFZxZ0UzcVBVdTRRUHIwS3hTUWVBTldQWm1BckVidzFJOFFSU2U0NE9YdWFPZTlrQzYzNVRHYURQWW9hN0tWVzNFYWpzOVp3NGF0QWJEeE9UckNMOVdLOHptYzE0SG05MjlCVllRVG5BcnVuQUxzQVZtYkhjZjlIYi02RkNpcGs?oc=5)
+
+2027-01-01 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxPa0ptV0U2RTFFcUsydVE5NGM0VWw1WmZwbGxsbE5JWmtEbVllSVpoM2JFZVgxa09OaXY2ck8wam1RQTliaG9IR1RpVk1QSWI4aFZxZ0UzcVBVdTRRUHIwS3hTUWVBTldQWm1BckVidzFJOFFSU2U0NE9YdWFPZTlrQzYzNVRHYURQWW9hN0tWVzNFYWpzOVp3NGF0QWJEeE9UckNMOVdLOHptYzE0SG05MjlCVllRVG5BcnVuQUxzQVZtYkhjZjlIYi02RkNpcGs?oc=5)
+
+---
+
+### [Luteolin Improved Inflammation and Mitochondrial Measures in Gouty Arthritis Rats](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUw1RTBySDZ1OEtkLXZoZi1NTWVyNUhVczNNOTNJZzUtcFp1QV9zYTdlUjhUUFJkcnZ6WjBqdU1GY3pzOUhWOWZ0MElWNmdoSnBIR0FtMUlfRUZDRERtZENxUXhZT2JXamlxSFJTY0RHbGRIR3hFQnIybnA1R3gzaWhUOEc1VkVYdUt2OXUwTE10am9ONUsyUUhFZlFzd0pyaXdPVS1MYlhtdw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">gouty arthritis</span>
+
+<span class="news-basis">Link: “gouty arthritis” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUw1RTBySDZ1OEtkLXZoZi1NTWVyNUhVczNNOTNJZzUtcFp1QV9zYTdlUjhUUFJkcnZ6WjBqdU1GY3pzOUhWOWZ0MElWNmdoSnBIR0FtMUlfRUZDRERtZENxUXhZT2JXamlxSFJTY0RHbGRIR3hFQnIybnA1R3gzaWhUOEc1VkVYdUt2OXUwTE10am9ONUsyUUhFZlFzd0pyaXdPVS1MYlhtdw?oc=5)
+
+---
+
+### [A gout-fighting enzyme that cleans up its own toxic byproduct](https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5dEdPZUE4OGRTaXB3enBsdEs5QUxMaC1CdjJlN3Y3X1ZqRjdoS29vY2FFSVFka044UmtLa1VyMmt2MHJnLXVLRFVZYmZvdWlObXRUdW94blgwYjRo?oc=5)
+
+2026-12-31 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5dEdPZUE4OGRTaXB3enBsdEs5QUxMaC1CdjJlN3Y3X1ZqRjdoS29vY2FFSVFka044UmtLa1VyMmt2MHJnLXVLRFVZYmZvdWlObXRUdW94blgwYjRo?oc=5)
+
+---
 
 ### [IMNM,CABA,PFX,TRIN,FFIN,ELUT,HYPD,ZBIO,ALT,BLCO,TSLX,FRST,ENTX,GRNT,BLIN,SSP,PCF,GAIA,GEF-B,SPMC,IRIX,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPY0ZxMVR6WU1vVUd6Z01xdWpEYXZ2N2N6bFhlWHNLNFl4OGxVbG9PZThaY3c3RzkyUEVWVXB2RWNycTNucFRJOUNTUDRPZWlKa1BrSEVaQ1pXczZtOTBkTGJLUHRTNExsRG85Z19zVzlBVUhwX1ZpWFJPTXVMYk5YcXBDRVVIN3kzdXRqTFoyRzQ0YkJUaWtaQU11S21ndFRCZWVTMWJHanNUM1hPVEU2U19oVWl0WHR0S2NfTDhINWFkc0oyNkpsUEREd0dzYUxOWnN1VVFXQ1hCd0MxbDdORg?oc=5)
 
@@ -501,46 +541,6 @@ Source: [EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlWdi1r
 <span class="news-basis">Link: “gout” → original (approved) indication</span>
 
 Source: [Investing.com Canada](https://news.google.com/rss/articles/CBMixgFBVV95cUxPUWtXSzFYekkzc2lXZ2FmWDU4MU00dTgyYUNub2g2RVdST0ZDWXFVcGV4Q3ROc1gzRzV2bkQ4dEwzcGNwS3gyb3ZzNVc0OEFPcEF1Z1A0YmFLMU5CQmliaUFScWZ5NEp1TTVxWjVBczVEeksybjVER19pMTJJT01xaG9qTlZfemoxTXM0QXNwcHpCSWk4LXhkLS1qc25Tb3BiNEx2dzlDcXp0cDZCaVZSODJ0c2ZWZlczWEFJYW9oNkd5dEl6MFE?oc=5)
-
----
-
-### [IMNM270115P00017000 Interactive Stock Chart | IMNM Jan 2027 17.000 put Stock - Yahoo Finance](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBocE9sMnpiRmN6bldSQWswd3BiNml5Z0J0RXBBNkY5VnItMTUxdTlPTnBCWkl4OWJLWW5uNUJQamVZSEozbVEzNElTeDFQN1gzQ3pldW1yRG5wc1VReHIzWg?oc=5)
-
-2026-12-06 <span class="news-indication-tag">IMNM</span>
-
-<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
-
-Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBocE9sMnpiRmN6bldSQWswd3BiNml5Z0J0RXBBNkY5VnItMTUxdTlPTnBCWkl4OWJLWW5uNUJQamVZSEozbVEzNElTeDFQN1gzQ3pldW1yRG5wc1VReHIzWg?oc=5)
-
----
-
-### [IMNM,CABA,PFX,FFIN,ELUT,HYPD,ZBIO,AVBC,ALT,BLCO,FRST,TSLX,ENTX,BLIN,GRNT,SSP,PCF,GAIA,SPMC,GEF-B,IRIX,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVkN6RlFpOEM3VmlNamQ2S1AwZU9uTEowVkdtbU91UVJmOEM2REJBaUdHQlRmN2p2a0NLdFY0RDk3dXhBaDFqU21HX2ozS0dtRE1SVUhPbndob3d3dUFfMHNjVjJxcFNyZndQUVd2VFZpVXF0bm1maVdMa1VkdTEydlVxZnU3SEJVeUxIMFBiRFlfajVhZXhhN09qbzNhLVk3eFdyZTg2azNuN2FzS0FHbENzUFBYalFMaFlmMGJjYkZjMUxhM3hhWFh2THI0VDRqMGdseE1qZzZRV1lCVVl4ZA?oc=5)
-
-2026-12-06 <span class="news-indication-tag">IMNM</span>
-
-<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
-
-Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVkN6RlFpOEM3VmlNamQ2S1AwZU9uTEowVkdtbU91UVJmOEM2REJBaUdHQlRmN2p2a0NLdFY0RDk3dXhBaDFqU21HX2ozS0dtRE1SVUhPbndob3d3dUFfMHNjVjJxcFNyZndQUVd2VFZpVXF0bm1maVdMa1VkdTEydlVxZnU3SEJVeUxIMFBiRFlfajVhZXhhN09qbzNhLVk3eFdyZTg2azNuN2FzS0FHbENzUFBYalFMaFlmMGJjYkZjMUxhM3hhWFh2THI0VDRqMGdseE1qZzZRV1lCVVl4ZA?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMmYwT19QUHc5cFBpSjlHcFVEckJwUWs2dzdPVnJXbVpDSEt5QmdIZ0YtOFJGWFRtMWRrcThYU2FvQmpwR255YTVzUG45RFNWTFZmbjBiaENOenJJY0VCTk9ySVp5T3lrdy04N24tQ1FSWUtEcEE5U0hGbVlJMmZJZE5qOFB0OHVWSDFIeTJ5OTlocE1NR0NwZDN1Z0tMQy1QMkM5LXk2aDZSekRyVEtvaVpMTm9WZlc0ZnRYQXU5R1RsandxRVZUTHJseTRZUVdYaGtodHZLeHZ3Qmc?oc=5)
-
----
-
-### [IMNM Dec 2026 23.000 put (IMNM261218P00023000) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tMEtoUG5pVlM2UWUwVkJWN3QwSGdLOVFGUHhlTkVrYk9PeW9JQloyNGhwY1paTWNBZy1pdUNSbVlWcW5tTFlEM2V3a0paZVFwQnVEVE5xZzhJbEgtdVdpOUVNM0ZJQQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">IMNM</span>
-
-<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
-
-Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tMEtoUG5pVlM2UWUwVkJWN3QwSGdLOVFGUHhlTkVrYk9PeW9JQloyNGhwY1paTWNBZy1pdUNSbVlWcW5tTFlEM2V3a0paZVFwQnVEVE5xZzhJbEgtdVdpOUVNM0ZJQQ?oc=5) · [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6SkM5cm5Kc0VEY05uQ3hCbkdmR0h6SXQxOUE0X29IT2xRTWhuejZSSmVpRUc3eHVTNW9ueUcwYWNQbExVVU1KWlpFRkVwZkFoNHcwZWJaV3BqbVhVLWZsSWdDU3dXdw?oc=5)
-
----
-
-### [IMNM Jan 2028 22.000 put (IMNM280121P00022000) interactive stock chart - Yahoo Finance UK](https://news.google.com/rss/articles/CBMibkFVX3lxTE5fa1ZFYVA3Q01tZDUtTG5DRmFWeDNNUG5aYmZxaEZCejBvOWRCeTZmTVhFZE1TOWZDYWtKV3M4YXhvSGR2WFRCV0tXc01tanZPekIwa2lOclhGZy11VGF6WFJaV1MxNktXNGoxX01n?oc=5)
-
-2026-12-05 <span class="news-indication-tag">IMNM</span>
-
-<span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
-
-Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMibkFVX3lxTE5fa1ZFYVA3Q01tZDUtTG5DRmFWeDNNUG5aYmZxaEZCejBvOWRCeTZmTVhFZE1TOWZDYWtKV3M4YXhvSGR2WFRCV0tXc01tanZPekIwa2lOclhGZy11VGF6WFJaV1MxNktXNGoxX01n?oc=5)
 
 ---
 

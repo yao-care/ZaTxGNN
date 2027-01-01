@@ -3,9 +3,9 @@ layout: default
 title: "bone loss (osteoporosis) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about bone loss (osteoporosis). 15 articles, 1 related drugs."
+description: "Health news about bone loss (osteoporosis). 16 articles, 1 related drugs."
 permalink: /news/osteoporosis/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # bone loss (osteoporosis) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about bone loss (osteoporosis)?">
-<strong>bone loss (osteoporosis)</strong> currently has <strong>15 news articles</strong> and 1 related drugs.
+<strong>bone loss (osteoporosis)</strong> currently has <strong>16 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “bone loss” and lists
 </ul>
 </div>
 
-## Related News (15)
+## Related News (16)
+
+### [Pulp Sensibility Persisted in One Tooth After Severe Periodontal Bone Loss](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVlRzQ2NtSnJCZGZtbFRUbHNBLUtKNE9PeXpYVThJVWIyd0wwV3NYVEROczJ1Nm9waFB3akdfbWtXV0tZemJCLUNIOXE2UjRGOU1mYlBCaDZiRlJHeEd3bXI5Q192VUZ6b3VzYnVSMXczNkFtZjkxM2pLMklZcENWUm54UGI1V2VtbXdtNWdKcW1WcmtDWHZsdExaTkhUQkFn?oc=5)
+
+2026-12-30
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVlRzQ2NtSnJCZGZtbFRUbHNBLUtKNE9PeXpYVThJVWIyd0wwV3NYVEROczJ1Nm9waFB3akdfbWtXV0tZemJCLUNIOXE2UjRGOU1mYlBCaDZiRlJHeEd3bXI5Q192VUZ6b3VzYnVSMXczNkFtZjkxM2pLMklZcENWUm54UGI1V2VtbXdtNWdKcW1WcmtDWHZsdExaTkhUQkFn?oc=5)
+
+---
 
 ### [Late Menarche and Early Menopause Raise Osteoporosis Risk... A Reproductive Span of 40 Years or More Lowers It by 18%](https://news.google.com/rss/articles/CBMigAFBVV95cUxQTXU3TUR3eDVrM0kzSWdNcDByN3A4YWhTXzh3TldBS1dqSjhvT3FWUzlpQjhaMERFdXhmLXpfUC1oWTNXNFQyTUN3S1VyQjhXd2lLRHdWVjg1LU1sMDB3WVRTVW1XTGxRY3ZyU0JmU1dkLXdkbk5CWmN0NXlVX1hnSA?oc=5)
 
