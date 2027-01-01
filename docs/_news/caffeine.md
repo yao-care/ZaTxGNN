@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Caffeine?">
-<strong>Caffeine</strong> currently has <strong>45 news articles</strong>, with 8 predicted indications.
+<strong>Caffeine</strong> currently has <strong>46 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <li>papillary conjunctivitis</li>
 <li class="indication-matched">neuralgia<span class="indication-tag">📰 neuralgia</span></li>
 <li>glossodynia</li>
-<li>coccygodynia</li>
+<li class="indication-matched">coccygodynia<span class="indication-tag">📰 tailbone pain</span></li>
 <li class="indication-matched">trigeminal autonomic cephalalgia<span class="indication-tag">📰 cluster headache</span></li>
 <li class="indication-matched">vein disease<span class="indication-tag">📰 vein disease</span></li>
 </ul></li>
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (45)
+## Related News (46)
 
 ### [LeBron, Blood Clots, Phillies Heartbreak, Flyers Miracle: 2026 In Philly Sports](https://news.google.com/rss/articles/CBMitwFBVV95cUxOM2dDU293eDNkbllpNXNVSGZOMkRGQTZIZVhqOHRJRy0ybHZ1UlNmeXZJaEN4YU1XZzNUOUJGOGtMemZmUzlHR2RhZEVKNkdaNG1FRHotaWdQWlZyd29ZNmdacHdDY25XNEhSdVplaUxVbzNPRHFsZVI1VDMtMFlGUXFaano2SEVNX2hWMFZNYV9obmdILTVIY3lxazcyUFRCbk1zWHFYLWw4QlkzQmJKUV9SdElqTzTSAcwBQVVfeXFMUHpXSWxoczRkVGJvb1VqQ3RxaG5VOEJsQlA4OHUwU2FMdzU2MktjSUZiQXlLNTdEd2t5X0ItbHBkMXI2dTZPSWcxNTBnUE8tekQweHJOMVRDVU8yanRzU01NTFRPRDVXWDBzWGxrZEVLM1BWV1N4QVcyZHBfV0ZUV1RuSzJxTXo0bHczNjBFSDhlQmhoZ1lXY3FjQlZ5amlydk5jSHJ2Q185WFhDQVRpUDNRYzZlUlBLcVlFM0RHN2FXX1JwOG5rVVdaSUZZ?oc=5)
 
@@ -99,6 +99,16 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
 
 Source: [Rolling Out](https://news.google.com/rss/articles/CBMie0FVX3lxTE9fc18zUUFiTTFPT3d5Qlp4WnJnajJ5aHZURUUtVUFuZUFIN3U0Q1N0cWlRX1BFNUJQOWRlMURjcDNHdFI3MzM4MlozWS1GYlFiUHRXX05peFVhTFdrUlBZTXhKeGNMYk1sT3BLSUJVcXVSLXlBdlppTVczSQ?oc=5)
+
+---
+
+### [64-year-old woman reports tailbone pain after fall, Easton MD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRXRfdzZKc2lXYTFmN2IycHk5Njc1T1VRNWt0MkRwN3ZxX1hTVnNIQWZZU2FhSmtlbTN5UHctei04b2Z6czFWdFRLc0picHZlazBGYzNyMDNFSHBoX0s3Nk9xeWdMYkpycmVRMWFpWGZjaXNfeGxRU0M2dTk5QzRpQ2t5VDlaQS01SlU0V1M4Rk1MZTNydE5INTUwY3Z1cTc4LVdFOTEwdy1ZYkFwaGY5NEpUbU9uSkRhZlE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">tailbone pain</span>
+
+<span class="news-basis">Link: “tailbone pain” → predicted indication “coccygodynia” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRXRfdzZKc2lXYTFmN2IycHk5Njc1T1VRNWt0MkRwN3ZxX1hTVnNIQWZZU2FhSmtlbTN5UHctei04b2Z6czFWdFRLc0picHZlazBGYzNyMDNFSHBoX0s3Nk9xeWdMYkpycmVRMWFpWGZjaXNfeGxRU0M2dTk5QzRpQ2t5VDlaQS01SlU0V1M4Rk1MZTNydE5INTUwY3Z1cTc4LVdFOTEwdy1ZYkFwaGY5NEpUbU9uSkRhZlE?oc=5)
 
 ---
 

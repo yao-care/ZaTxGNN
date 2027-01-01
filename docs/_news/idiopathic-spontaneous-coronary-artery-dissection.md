@@ -3,9 +3,9 @@ layout: default
 title: "SCAD (idiopathic spontaneous coronary artery dissection) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about SCAD (idiopathic spontaneous coronary artery dissection). 11 articles, 2 related drugs."
+description: "Health news about SCAD (idiopathic spontaneous coronary artery dissection). 12 articles, 2 related drugs."
 permalink: /news/idiopathic-spontaneous-coronary-artery-dissection/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # SCAD (idiopathic spontaneous coronary artery dissection) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about SCAD (idiopathic spontaneous coronary artery dissection)?">
-<strong>SCAD (idiopathic spontaneous coronary artery dissection)</strong> currently has <strong>11 news articles</strong> and 2 related drugs.
+<strong>SCAD (idiopathic spontaneous coronary artery dissection)</strong> currently has <strong>12 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “SCAD” and lists the 
 </ul>
 </div>
 
-## Related News (11)
+## Related News (12)
+
+### [Aberdeen woman reflects on SCAD heart attack experience - Dakota News Now](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcUJrWnAzWnZ4S1JJaThuQTNMT01HQk94elh6clZfc3A3TkV6S1dzVWFJYnVkN1kweGlqZ3M4a2NtZmdabXhvTm95RVY2Nk1PYS1QdFpXaGlUeEF5QzU1VWhXOG9kcW5pQzZVOU9ySDV5LTg0a3B5X2hFQTlKcjRHMlg0NW1WSGM5V3RZN19rb2RqcWc0bUlBQ0JR0gGuAUFVX3lxTE5FRFAwbGU0TnpDelhtZ1JQVktMaW5KZDZNd1dGZmMwcGpmV3RoR1M4TDltMnk2YXhBZ2pzWGtMeFh1S3lhQllSaFctOTZVZ1FhVVA3eGJyeFZSMmRkSDdlaVRHcnlYcGpHVTI4bXBkRGVheWNyb3NtVjlyS1VqUi1jUUg2eTFIZVBvREpiSW9ITndERkhnVkdUSUVXLTFRblFMLWV1NHl2TDRLUF9wUQ?oc=5)
+
+2027-01-01
+
+Source: [Dakota News Now](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcUJrWnAzWnZ4S1JJaThuQTNMT01HQk94elh6clZfc3A3TkV6S1dzVWFJYnVkN1kweGlqZ3M4a2NtZmdabXhvTm95RVY2Nk1PYS1QdFpXaGlUeEF5QzU1VWhXOG9kcW5pQzZVOU9ySDV5LTg0a3B5X2hFQTlKcjRHMlg0NW1WSGM5V3RZN19rb2RqcWc0bUlBQ0JR0gGuAUFVX3lxTE5FRFAwbGU0TnpDelhtZ1JQVktMaW5KZDZNd1dGZmMwcGpmV3RoR1M4TDltMnk2YXhBZ2pzWGtMeFh1S3lhQllSaFctOTZVZ1FhVVA3eGJyeFZSMmRkSDdlaVRHcnlYcGpHVTI4bXBkRGVheWNyb3NtVjlyS1VqUi1jUUg2eTFIZVBvREpiSW9ITndERkhnVkdUSUVXLTFRblFMLWV1NHl2TDRLUF9wUQ?oc=5)
+
+---
 
 ### [Jewelers Mutual Invests $10M in SCAD Bench Jeweler Training](https://news.google.com/rss/articles/CBMipAFBVV95cUxPR1JzenExdm1qblppX3JiNkJxQlZFQVd2TGJ4UTFHZFcwMl9LMEoxVmhRYmhiSzhUbWpYWGdKdUt2NTRGNkd0bkZJWHFjLXJLeXN4LUs1d3o0dWFGME0tQjJwenBLTWpOZjVCd1VGY0p5ZHgwV2ZOTVlHQ1RYSDFxSUtQMW5DaExmWkJZRldqcTI0bDJjNm9GWjUyM1dPRC10cWZKaQ?oc=5)
 

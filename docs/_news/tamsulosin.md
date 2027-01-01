@@ -44,6 +44,16 @@ This page combines the AI-predicted indications for Tamsulosin with the latest h
 
 ## Related News (50)
 
+### [Salon focuses on women with hair loss: At San Mateo’s Bond Hair Bar, the power of hair loss solutions can be transformative - San Mateo Daily Journal](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUEdkN0FVUEo5VEVGUmJsZy1pU1ZLRHBCbEd1b0VsZVd0TFNtRGVuZDZfQ0JOdWQwMTB1cF9oQlhkVWlMUzlVak5SaTViOXFNZkhUSnVLQnNpNFJqTktZcXZ0Y1JMRlc1OXV5MlVWbkNmS0tmZUNiTmhRVWFKbmdYOXoxUnRxcDRfS2hzTGtsRWpjNUgtd3ZpZGVZa2lMSUZXLVp1ZWk2VERYQmFoZUhuajNXMW01Umw0dlNfM2ppMDNaYnlUc3NCVVVpWnhpc1l2OHoyQW1PR3dIUno5OWJRZE5oakhQVkM4TnBVRjAtdmlIV0M5?oc=5)
+
+2026-12-31 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [San Mateo Daily Journal](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUEdkN0FVUEo5VEVGUmJsZy1pU1ZLRHBCbEd1b0VsZVd0TFNtRGVuZDZfQ0JOdWQwMTB1cF9oQlhkVWlMUzlVak5SaTViOXFNZkhUSnVLQnNpNFJqTktZcXZ0Y1JMRlc1OXV5MlVWbkNmS0tmZUNiTmhRVWFKbmdYOXoxUnRxcDRfS2hzTGtsRWpjNUgtd3ZpZGVZa2lMSUZXLVp1ZWk2VERYQmFoZUhuajNXMW01Umw0dlNfM2ppMDNaYnlUc3NCVVVpWnhpc1l2OHoyQW1PR3dIUno5OWJRZE5oakhQVkM4TnBVRjAtdmlIV0M5?oc=5)
+
+---
+
 ### [Hair loss specialist provides free wigs to those in need - OC Today](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQM0drUmMyMlVFYzcxNWpkRHRvVWIwNm96V0xSVGRqd1dMS0VxZUdoREFCZjZlcl9fWXlYVDRTY1FrZ3ZsSElwMEtDMFFxZFM1NzBPcFhMSWFaSzI5SHJGUEU5eEIzLWtLSlgyZ2podGQ5Tk9SYWlOaW9WTmhna1lJNFhLRTFsUnFETXJVYnQ4RmNHYzhIQnVzZk5Pby1ZMjhLX2x2U1pOazlfZ05udW1fcDJPZkRPWFE2amxyVE1wR0RDcWNvRFpCcDRCdURzQXFwbjVMa0hVV3oyek53aEctRXM5cw?oc=5)
 
 2026-12-30 <span class="news-indication-tag">hair loss</span>
@@ -531,16 +541,6 @@ Source: [Business Today](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMl
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Peradaban.id](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zaHN2RWhCTTk2NzVhQlJPal9yMWw1aV9mZkc0b2tzTmlzQU5SOUdSRG1TM3hrdFhHV0VqTlpzcXNzTHprd05xWDRPUGJ4UnRNNUZVeGtnQUZ5Y2pXMW5N?oc=5)
-
----
-
-### [Veradermics Advances Daily Hair Loss Pill in Clinical Trials](https://news.google.com/rss/articles/CBMic0FVX3lxTFBSLWdnVGdQY2gtQlgycGdIVG1VSFJDbjBCOHV1a0N6Z3QzYXFYRTZDdXIxdDBVMzA3U29BbGVUQ0VPaTdOY0htVlY5TEV5eE8wMFhqeHlsV3dpUnJfMnQzaUdtX1VpZ3U1NUtQQm5RQkpMTTA?oc=5)
-
-2026-12-17 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMic0FVX3lxTFBSLWdnVGdQY2gtQlgycGdIVG1VSFJDbjBCOHV1a0N6Z3QzYXFYRTZDdXIxdDBVMzA3U29BbGVUQ0VPaTdOY0htVlY5TEV5eE8wMFhqeHlsV3dpUnJfMnQzaUdtX1VpZ3U1NUtQQm5RQkpMTTA?oc=5) · [cwibc.co.id](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9abkpxQ05IckdYT19CVkRjRVVpbUZQTzBza0ZrMVpSakQyRW1PNXN6OTdsZ0JlaFZGTnFoTjhGdFVsQktuUG9lNFRReTlOR2k1OEZBRC1DRWNSbFEwNXdXVGF4Mks1ekE?oc=5)
 
 ---
 

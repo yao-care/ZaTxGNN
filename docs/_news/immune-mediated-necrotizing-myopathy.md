@@ -3,9 +3,9 @@ layout: default
 title: "IMNM (immune-mediated necrotizing myopathy) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about IMNM (immune-mediated necrotizing myopathy). 40 articles, 1 related drugs."
+description: "Health news about IMNM (immune-mediated necrotizing myopathy). 38 articles, 1 related drugs."
 permalink: /news/immune-mediated-necrotizing-myopathy/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # IMNM (immune-mediated necrotizing myopathy) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about IMNM (immune-mediated necrotizing myopathy)?">
-<strong>IMNM (immune-mediated necrotizing myopathy)</strong> currently has <strong>40 news articles</strong> and 1 related drugs.
+<strong>IMNM (immune-mediated necrotizing myopathy)</strong> currently has <strong>38 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “IMNM” and lists the 
 </ul>
 </div>
 
-## Related News (40)
+## Related News (38)
 
 ### [IMNM,CABA,PFX,TRIN,FFIN,ELUT,HYPD,ZBIO,ALT,BLCO,TSLX,FRST,ENTX,GRNT,BLIN,SSP,PCF,GAIA,GEF-B,SPMC,IRIX,APCX,RAL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPY0ZxMVR6WU1vVUd6Z01xdWpEYXZ2N2N6bFhlWHNLNFl4OGxVbG9PZThaY3c3RzkyUEVWVXB2RWNycTNucFRJOUNTUDRPZWlKa1BrSEVaQ1pXczZtOTBkTGJLUHRTNExsRG85Z19zVzlBVUhwX1ZpWFJPTXVMYk5YcXBDRVVIN3kzdXRqTFoyRzQ0YkJUaWtaQU11S21ndFRCZWVTMWJHanNUM1hPVEU2U19oVWl0WHR0S2NfTDhINWFkc0oyNkpsUEREd0dzYUxOWnN1VVFXQ1hCd0MxbDdORg?oc=5)
 
@@ -333,22 +333,6 @@ Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV9
 2026-12-02
 
 Source: [Yahoo Finance](https://news.google.com/rss/articles/CBMiYEFVX3lxTE90RElmaGZoSjFVZ0Z2ZzR2WmJydkd2S1lyVGZSeUNfUkFQOWxqbEhKWWRhVVpNN2pqRWZsTEJ3THVsOXF5ME5ERWV0dlFBU09NYmo4enYybWFKNTBRR3hGNg?oc=5) · [Yahoo Finance](https://news.google.com/rss/articles/CBMiYEFVX3lxTE85eHFPOUVPTER0TjFJbzlJVVlLMkRsZURsSzI4bE83YURQQS14b1ZiY3ZDdEdsaENjVDNIcWp4elNoMHljZGhaUW1zTVR4alNraFFSemhjN2lheW0tNmJIZA?oc=5)
-
----
-
-### [IMNM Dec 2026 27.000 put (IMNM261218P00027000) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZkFVX3lxTE81QUhhNDc4YVdLbThoazVnMWh6QktUNGdSVFJiYWJwYnNKUW1XTGIyTGMzUThXUXBlX2Z0VUptQUxvTXUxLVdva2ZjYjNNVjlOT0dOdEtVRXNIZ1YxeE9ablZOUHVWQQ?oc=5)
-
-2026-12-02
-
-Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMiZkFVX3lxTE81QUhhNDc4YVdLbThoazVnMWh6QktUNGdSVFJiYWJwYnNKUW1XTGIyTGMzUThXUXBlX2Z0VUptQUxvTXUxLVdva2ZjYjNNVjlOT0dOdEtVRXNIZ1YxeE9ablZOUHVWQQ?oc=5)
-
----
-
-### [IMNM Dec 2026 30.000 put (IMNM261218P00030000) interactive stock chart - Yahoo Finance UK](https://news.google.com/rss/articles/CBMibkFVX3lxTE5iRFFqYjFqQnRaMVRPc3FvTVVpR1Y4anFXOGduSVV3cWFsbnllZXY0S1UxNnc5RHJmQWVhREJjRkFUUUxpaE8zMVZycEN6Z3lMTVZWUzEyaW5qRm94WnpWajItWnk0eFQ2S3ZtbWdR?oc=5)
-
-2026-12-02
-
-Source: [Yahoo Finance UK](https://news.google.com/rss/articles/CBMibkFVX3lxTE5iRFFqYjFqQnRaMVRPc3FvTVVpR1Y4anFXOGduSVV3cWFsbnllZXY0S1UxNnc5RHJmQWVhREJjRkFUUUxpaE8zMVZycEN6Z3lMTVZWUzEyaW5qRm94WnpWajItWnk0eFQ2S3ZtbWdR?oc=5)
 
 ---
 

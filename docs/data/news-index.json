@@ -1,7 +1,1107 @@
 {
-  "generated": "2027-01-01T02:50:28.484453+00:00",
-  "count": 2623,
+  "generated": "2027-01-01T11:17:45.096293+00:00",
+  "count": 2627,
   "news": [
+    {
+      "id": "dc34f76fb50c",
+      "title": "Singer Brooke Valentine And Husband Marcus Black Reveal She Suffered A Postpartum Heart Attack After Giving Birth To Twins - Hollywood Unlocked",
+      "published": "2027-01-01T04:53:35+00:00",
+      "sources": [
+        {
+          "name": "Hollywood Unlocked",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQLWNTc3I4Y1dTZFVrMUVzMXBIaUVzb1hQSHE5YjlEbk16VTlRcUlUb3A1Njk5SFQxZDZzcjlMUDNxSTFnUVlBb1JiZWlCd0k1V1o3TlMybko5M1Z4Tm5QajFkZDlzWkgzR2RXYnp4V0RtX1lDSmtZU1UzU2cxT0NNXzV4YmtuQ3hpM1R4YlJBQWFzb3RNSkhoNkF1b3pPSVZXV3FmQ1VzNTZ5WXZEQm5DNnpybkFNOUF6aUd1YmNVNWRhZmZyY0ZQX2RjOGx1d3BpVmhQczJLaWJzejlwMVRPaTRCUUw5YnB3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "heart attack",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "de88a1beda39",
+      "title": "Busy Philipps says rant about Jeffrey Epstein led to brain tumor diagnosis",
+      "published": "2027-01-01T04:24:51+00:00",
+      "sources": [
+        {
+          "name": "NewsNation",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVXhMU2daQ1cweVE0TE9Ha2pmUFRhak8tWmxQMnhTMmZmcFhRRE9lVkd5QWZSMV9WU0dBODdiRGstZnFodGJGRngtX1dVeW5PSThBMmFhQ1llWWFsZnAzdGZPWms1Nml0ZUd5SERLcW4tNUVWVUJUR29vRjdYd1FoXzJaRlNtTS1QanFkWVRVLThqcy1reURNVWFHVnU2Mlhq0gGmAUFVX3lxTE5Dckd1TnNUVVNJR2RtUmtlaHhNRHJLa2VfT1V6dlBMNzR3XzdVUnNIcUdWTE5MdVdXVTU4TjNGaEtFb3dYSUp4TDNPRkZuZjg0SXl6Yy01eC1sd0VOenVRQ2Y5UkVvdV9fVzZSRDl4aEYtQlpjeHlOZmNOUDE1QmZhdkxjMFMtcFlkMUhkZFpEYUNqNm5PVmx5aDZ4SHFwV3Y0YWQ3bHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0d7fc4894d1f",
+      "title": "FAPI PET Scans Show Closest Tumor-Margin Match at 15% Threshold",
+      "published": "2027-01-01T03:04:08+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYm1VSEMzMEdxRFE1RWxCc2JBYTlWZDZIN3c3ZjBYQVgwdFIwQTNDWkVNbUxMX0xodEFWMU5ma2Zzbl85RFZVM0F1M3lVYjNvLUw4MlNUNS1YUlBDc2FjRzVfbGNjUHhlYmdKbEc5WVdNUGJsOV90YmlVLWMxNS1vWkh3LXVZbmFSSVkwVmJrS0Q?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "84ed3782f773",
+      "title": "Aberdeen woman reflects on SCAD heart attack experience - Dakota News Now",
+      "published": "2027-01-01T00:51:00+00:00",
+      "sources": [
+        {
+          "name": "Dakota News Now",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcUJrWnAzWnZ4S1JJaThuQTNMT01HQk94elh6clZfc3A3TkV6S1dzVWFJYnVkN1kweGlqZ3M4a2NtZmdabXhvTm95RVY2Nk1PYS1QdFpXaGlUeEF5QzU1VWhXOG9kcW5pQzZVOU9ySDV5LTg0a3B5X2hFQTlKcjRHMlg0NW1WSGM5V3RZN19rb2RqcWc0bUlBQ0JR0gGuAUFVX3lxTE5FRFAwbGU0TnpDelhtZ1JQVktMaW5KZDZNd1dGZmMwcGpmV3RoR1M4TDltMnk2YXhBZ2pzWGtMeFh1S3lhQllSaFctOTZVZ1FhVVA3eGJyeFZSMmRkSDdlaVRHcnlYcGpHVTI4bXBkRGVheWNyb3NtVjlyS1VqUi1jUUg2eTFIZVBvREpiSW9ITndERkhnVkdUSUVXLTFRblFMLWV1NHl2TDRLUF9wUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myocardial infarction",
+          "keyword": "heart attack",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "idiopathic spontaneous coronary artery dissection",
+          "keyword": "SCAD",
+          "related_drugs": [
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b308c874c825",
+      "title": "ATAT1’s Cancer Effects Depend on Tumor Type and Treatment",
+      "published": "2027-01-01T00:44:04+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYzh6UnNHS2F5Yl9hNXYxcm93NTNkc0E3QnpSNWpHWXA0LUEwRVNSZU84MmRidHZFSXNqQ193c0RqX092MjlxOG5hU2tpWl9QcFZyREFuM19Hd1RXZ1FLYmVDaU4wVThmaS1HSlljUDc1enkyVEEwMEVpSDdLcndiVjltQkhzRWRm?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f73d8b8b91d9",
+      "title": "Moroccan Cobra Venom Shows Lab Activity Against Brain Tumor Cells, Study Finds - Barlaman Today",
+      "published": "2026-12-31T22:00:27+00:00",
+      "sources": [
+        {
+          "name": "Barlaman Today",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa21yY3lFVnlCY2JtUFB4VUdZX0xRQWtHbndxbFhPUnBxRjAzNWVwWGtUN09yOGpFWFZRRzRtMzhLWnZWUEJJVERLRDBJM3FESmlDOUZOeTRvVkJ1cFhUVXg0blNzUDN3TXQ0ODJRU21GSUtqNWtpOG9oQnRJSzdtc09iTmlIREpTRVYydXFBUFVMRkJyVFRqYnpCS3d3TjRKV1U4Wl9ma2kta2E1T200ZXRaN1hfQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "53ba4ef04ba3",
+      "title": "Busy Philipps says brain tumor, not perimenopause, behind symptoms",
+      "published": "2026-12-31T21:49:42+00:00",
+      "sources": [
+        {
+          "name": "qz.com",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTGpTM08wcnY0ajBTamsxaUxoRlNWQ2VmUWVNcnNRMW9vUk5mWlZKQkgyWHlEc0xjUHVHX0dGRUVyZFBQbEhIQlFOZU9fVnFvQ1k5VkZJWlgwcHA3cm9VeFc2bGduY2ZvY1U0VjVKakdOSWttRmF3blM0RjdXN3V2dVhrUUo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7da541a4c7bb",
+      "title": "Review Maps T-Cell Therapy Promise and Barriers in Liver Cancer",
+      "published": "2026-12-31T20:46:05+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb21XRlBNVHpLUGF6V0lleHVYZkV6YkpvY2F3LWUwbVE3TWpYeklCeTJaZHhZUXgzUFZIbkNLMVB2WE14b3ZkMVZLMFh3NXBXSmJ6amRUOWN0SjVfQzRRQ1llZHZzNHJPNVpWakF2VlluNEZ3TC1MQ2IxcFdGY185bFhwRWZ5RG9HQkdSaFlYNVdKUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cfee9cb0476d",
+      "title": "Age and Tumor Size Associated With Progression in CNS Solitary Fibrous Tumors",
+      "published": "2026-12-31T19:29:05+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV2hNSEkyR2c4QjgwU3FFYk1HMG1yd1dNa3hyeFQzakFSZWJLOWdpbEZmcHJVMTFJNG5vMDI5OFVtTHFObEdsdTUwX2NoN0puVjJtaDloWEtLbkpDdHhLTVBGelVQNmxnRzVvcExGQ2dpWU1yWjU1RGZ4aFpIV0I2aHBuMG1xOGxiclRPR3RvOUowb2xjZFNIYjZJVGlVeEdFNVdtcQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f311f7d6365b",
+      "title": "Ovarian Tumor Case Showed Small-Cell Features After Treatment",
+      "published": "2026-12-31T19:15:08+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY2lOai1UcEhfRDlreVYtMXhqZXRfQTJwX2FNRDAwNm1leWwwU1FjVUw5Y0ljX1l4YncxMGYwaGxQTWdjR0tVcGZkMldUUTZMYTRGYUlha2VVd290UnBuSVYwOElYb0ZCdTg2YVY2VEFVT09ScUxPVGZBQUtHWE1LR25BdmJTdWdpd0U4YXB1aw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aeca354262ac",
+      "title": "Mesenchymal Tumor Cells Linked to Metastasis in Colorectal Cancer",
+      "published": "2026-12-31T18:55:08+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcEhINUZWSWJNczhKYmI4UWMyZ2pVbnBiZlRaSk5Tamw0NElURU9fR19IUGgzSmNYZjlKdG9JdnFaQmlYWi1hU3dFdWwtdWFnOURQRDdHZXVaRUxGWm9yMzNmZ1B2MnIxSW1WZ3VkekRBRUt4ZWJLYU9oMFE5VlExMHhlNHFaTjNCM0I3S1VrVjhIZkhE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "67da374d8aca",
+      "title": "Salon focuses on women with hair loss: At San Mateo’s Bond Hair Bar, the power of hair loss solutions can be transformative - San Mateo Daily Journal",
+      "published": "2026-12-31T13:00:00+00:00",
+      "sources": [
+        {
+          "name": "San Mateo Daily Journal",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUEdkN0FVUEo5VEVGUmJsZy1pU1ZLRHBCbEd1b0VsZVd0TFNtRGVuZDZfQ0JOdWQwMTB1cF9oQlhkVWlMUzlVak5SaTViOXFNZkhUSnVLQnNpNFJqTktZcXZ0Y1JMRlc1OXV5MlVWbkNmS0tmZUNiTmhRVWFKbmdYOXoxUnRxcDRfS2hzTGtsRWpjNUgtd3ZpZGVZa2lMSUZXLVp1ZWk2VERYQmFoZUhuajNXMW01Umw0dlNfM2ppMDNaYnlUc3NCVVVpWnhpc1l2OHoyQW1PR3dIUno5OWJRZE5oakhQVkM4TnBVRjAtdmlIV0M5?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "104fefce0d1a",
+      "title": "H. pylori vaccine shows promise against stomach cancer in preclinical study - Oncology Central",
+      "published": "2026-12-31T04:55:41+00:00",
+      "sources": [
+        {
+          "name": "Oncology Central",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZGxWUTNmQzgxeGxCYnoyRFEtcEdDSHplemE4UXI4X0UzYUpRaW5neHdrZ2NjemJFYkJfTWVpSXpCUGdyYjZfQXlmR1hVclI2VVpfX3AwYmZIT3ZmSm8yTDhVNTlnZ1BGdEJJZEVjWDE4QUJHNXR4ZWM4eHVVS19JdmNXamxQdGd5NFpPeEpWZW9tR190TGdpdURuYWtQRUdCWmRmUU5zMU5Ud05S?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c23b35ed33b9",
+      "title": "Make ADHD education mandatory in schools, say campaigners as 30,000 sign petition - NewsBreak: Local News & Alerts",
+      "published": "2026-12-30T21:27:56+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQclJieElwQUZ1ZzZwV3AxTVpzemNtbXRucGNzNWJLS2RJZ285VFg1QzJGUUFIbE40WGh1TFJ2REJRaVQ2VjBDNXY3MGR2UGtIWWU3MzRWN2FZY0Jya3hVTUU5cnQxNS1GQjVBT0MzcFhjM2NrWVBSR2VqS1RuMDNPOGd1MVdfdllwN3BLWVJrQjB5czJfTkg1VnRKcE45Q3FzZlhfcFhZSC15YXktM3hwaGdyWjEwS0pBWUJQUUJnekxNdlo4MGpQOHFKZDVwd3IxODRwdks5NndSQW8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1cc325fb963",
+      "title": "Skin Tag Remover Dr Scholls 2026: The Truth Dermatologists Dont Want You To Know [odqsXwHtSsz]",
+      "published": "2026-12-30T19:11:16+00:00",
+      "sources": [
+        {
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcUR1SElrWDhNX1p4clZWdnhHVnBmZktoZDFlSi0xMjZwb3IzRnJGbW95ODdhQUlpLWJQTEE1YWdNeE9zM0JYU1BNYkJtbGE1ZEdFOUhLbzM2T0ZjWmg2VThIbE9ZM1NFX1lPc2JPdm1Ld1lSQnRmWDRhdTRNT0JvM3FMRGp4b0N6VWZnMkNocWYzaWlWeDlQcXlfdnhibUFIN2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibroepithelial polyp",
+          "keyword": "skin tag",
+          "related_drugs": [
+            {
+              "slug": "budesonide",
+              "name": "Budesonide",
+              "url": "/drugs/budesonide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d7d90c98b102",
+      "title": "‘Too many children are misunderstood’: Petition for ADHD education in schools reaches 30k signatures - The Independent",
+      "published": "2026-12-30T16:59:10+00:00",
+      "sources": [
+        {
+          "name": "The Independent",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVElPR1FqWGhBaUZSRHBmb0FxNUVhZXAyWWRSd0VVeTBlWXltX1NISUFiTmY4TWIxS3JLdTJIbHJsaEgxckJ0eFNSXzFiU0JFdnpac2huOUtYYm9kME84d0o2SVBEeVltLWg2aUVDLXNQN3VwOXRjZHl5ckZ1SmhpOEs1TENKT2JiUGRFN1R1U1B5U2RlbmpiMWFlNEYzM1JiSjdhWTZJS3JERlk?oc=5"
+        },
+        {
+          "name": "Newswav",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVmZuOXI5Q3pWN2xxeTVxM2lfOWpFdGFGS3FjQ2ZMS2VsSEJZcEZTb0V1bDl5dHVkSnJXY0NubUlUSW1hUnlPZFlOMTEwVlBVM3N6bjVzTEU1V0YwWlU1b0hrZkJ5RzU2SlBjZ251eFRuZE5YbVdjeHlIb1MyTkFEelpSX1Ayc1FoTlFnZFU0bUE5aFJfaVJMU0dCSUFqX2paZE95VHY3UVc3bGIwWU1fbjhmN0FyUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9bb0946dacd9",
+      "title": "Bacteria Acquired in Childhood Could Lead to Stomach Cancer, but an Experimental Vaccine May Prevent It - NewsBreak: Local News & Alerts",
+      "published": "2026-12-30T17:45:23+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWi1zbXJvOW5SVWpmZVJqRGVHOVV5Z2pScEgxVDdJYWhEYWNjSm1SNl9IdHR5WTY5TzJPa0VOcjNwa2hJTEFOOVl2SG12dEtxQ296Qkw4S1hsS250SnlLbE5SeC1UcEsyRm44QjRJb0hEZURyNW1FUWFTXzdSNGUzellrZjdPNi1MRFpWRS1yUjVuNk9kS1FGTVJ5aUtCaEs1TjNvVC10UWt2bGo4VFFMV0Y5OU8zQTBrMHBJRXZwOU1fT1U0eEpmX19Ja2JlWnBLZDh6QzloeTBZeEwxUWdIcF9UelVqb1lsZzBPNkVMb3JHUFczR09rWm5vdkxQbGs?oc=5"
+        },
+        {
+          "name": "Discover Magazine",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR0lpQS05SW94aFk2SmV2VkEzdjZCWVlWQzN6bWc5X3E1Zk9tT1k5MnlrTU9XZXM4b2VubzhYSUVEZC1mSzRyRzJLSlJ0V0k2WUdXT2NuYXhDMHR1NDFzSFdMQVFla2RPNFNHYWdlZzdfMFdfcGp0ajdnYVdiNW5mZWFQY3FoVllraktjekhLclk2QVJldm1ERlVrQlpOZjlJSG5yMlJlbzU1dnRCQ1NYYmprRzhxN1RJZEdneU5RTGp5RlNWeVkxZ1FsS1daSWFtN29qZmhNRlo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3efdd941f659",
+      "title": "New Jersey Bill Would Let Drivers With Autism, Tourette's Flag Officers With Blue Envelope",
+      "published": "2026-12-30T17:58:11+00:00",
+      "sources": [
+        {
+          "name": "Hoodline",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORmRwT1JHU3o1U0JaZHV4RlVXNm43Qy0zN1FkM1N2M1hycHRMVWthSkZCWmxxaFBqZ2RMc3o4R2NtcGNQVUNYNzhSNUp2RFM0ZE14WExIMEhlTzIwS1RJamlCMGg1S0ZBTlFYbU1ua1JxNTJzSDRiNW05WjRhbFRPbGNvRlY1SVNodENnSEZHQ2YyQ2lBc2Q0UUhQMnpNcVhDX2FGNy1JVDZfaWw4Ry1rZjZHQm9tTDZ2dnpj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette's",
+          "related_drugs": [
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "fentanyl",
+              "name": "Fentanyl",
+              "url": "/drugs/fentanyl/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d9443d4c113d",
+      "title": "NJ bill aims to help drivers with autism, Tourettes during traffic stops - New Jersey Monitor",
+      "published": "2026-12-30T13:03:23+00:00",
+      "sources": [
+        {
+          "name": "New Jersey Monitor",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGdzFFYTBNUEdJVUxPRGJXVU9rSnRFc2VHd0FXM1NWVzFsTml2NkpRWE15SGV3WFN5dzZ0MTlXYXdfSVZzT09QTG9lTVZNLWRCSTNRdmdMa3lHbnllSE5XLWZGaWZyZlR1OUk1VTkzaUFjRGlfNUQ5Tk1WTmVYZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourettes",
+          "related_drugs": [
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "fentanyl",
+              "name": "Fentanyl",
+              "url": "/drugs/fentanyl/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9beaaacaa809",
+      "title": "64-year-old woman reports tailbone pain after fall, Easton MD - NewsBreak: Local News & Alerts",
+      "published": "2026-12-30T11:45:12+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRXRfdzZKc2lXYTFmN2IycHk5Njc1T1VRNWt0MkRwN3ZxX1hTVnNIQWZZU2FhSmtlbTN5UHctei04b2Z6czFWdFRLc0picHZlazBGYzNyMDNFSHBoX0s3Nk9xeWdMYkpycmVRMWFpWGZjaXNfeGxRU0M2dTk5QzRpQ2t5VDlaQS01SlU0V1M4Rk1MZTNydE5INTUwY3Z1cTc4LVdFOTEwdy1ZYkFwaGY5NEpUbU9uSkRhZlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "coccygodynia",
+          "keyword": "tailbone pain",
+          "related_drugs": [
+            {
+              "slug": "caffeine",
+              "name": "Caffeine",
+              "url": "/drugs/caffeine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8350aaf100e7",
+      "title": "New Vaccine With Common Bacteria In Its Crosshairs Could Help In The Fight Against Stomach Cancer",
+      "published": "2026-12-30T11:21:12+00:00",
+      "sources": [
+        {
+          "name": "IFLScience",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNc3h5d2tzVXZmeGlOak1OeXgzWVNZQ3RuRFZ4amttZzZ2UVlpeWg0OF9yVmJ1ZFZuZzBtNlJxVy12QjdHNzNBWEFyZkVoU1gyR0Rla2p5eGtKVW9OY24wUDdQMVh1Y1MybXk5bGQ2M1FOQmNZQ3NlX1F4NWV6UjZKOU5yWTQ4RkJ6WDB6SC00N0E4Uk1fVjZFbi12ZUkzUzFfSHYtbXAzSDJTeTVaRDBadWpOU0dkaUkzZEc2RjJEY2EyR2xjY1pGZXdn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "210b559cb36b",
+      "title": "Ski Racer Lindsey Vonn, 42, Eyelid Skin Cancer Surgery Update",
+      "published": "2026-12-30T11:13:10+00:00",
+      "sources": [
+        {
+          "name": "SurvivorNet",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdXVXTEpKU3hSZWZQR21oYTEyVENNV2xfUm42cElvUW9xNFNmdFVadG13TVBkSlRFazhXSEtDOHY3WGNnejFNT1M4aUd4cHdiTmNfODdtN0NWaUZVNDhWYi1xUDdiZk5yOUFxcjVLeC1ZcTV2Y05FUDRYbldjdVhDMEJvXy1ka1k2R0NrSFJkWEpSZTdkTU5BZ2FKX0s?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f84930c95af8",
+      "title": "PET Study Links Lower SV2A Binding to Drug-Refractory Classical Trigeminal Neuralgia",
+      "published": "2026-12-30T09:00:14+00:00",
+      "sources": [
+        {
+          "name": "Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcDFjVks0c1ZNRERlclQ1VXRHMXJXUXN1d2R1dnN5azIxOWxQc3NoODhsR0NGSUtPX01SQW9mbnlzbmJHZXBiVnlEVVo4eTRvXzdFR21wTWMyZEcyYkNXRHVoemE2TUt4NmE4VU8xYnlsTzZvSGtNUlpTVmJMR0NDM0Z1TjBBYS1vQldDcWZiVUNzVF9xWmdySEx0RHNQMGhpYmpSTjhZTmE2ZGtkeVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neuralgia",
+          "keyword": "neuralgia",
+          "related_drugs": [
+            {
+              "slug": "caffeine",
+              "name": "Caffeine",
+              "url": "/drugs/caffeine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "trigeminal neuralgia",
+          "keyword": "trigeminal neuralgia",
+          "related_drugs": [
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "phenobarbital",
+              "name": "Phenobarbital",
+              "url": "/drugs/phenobarbital/"
+            },
+            {
+              "slug": "phenytoin",
+              "name": "Phenytoin",
+              "url": "/drugs/phenytoin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3aaf49c81af8",
+      "title": "Tried everything for my trich, still ended up with PID 💔 #Trich #PID #WomensHealth #RecurringInfection #PelvicInflammatoryDisease #IntimateHealth #WomenSupportingWomen #HealthStory #WomensWellness #MomTok - NewsBreak: Local News & Alerts",
+      "published": "2026-12-29T21:12:56+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNSjJabS0yTENEVkQ3N3dzaC1ZQ3lpVkxGc05jbHlEZVRCQ2NlUkljYnBrSHBBU2lqVjNlSFZKUm1aQzktb0JDdS1DWFpoT05uMmpySElsb1ZVbUgtNFJPeTlqY2NBZTVYOV9wYXhoNk1ZNURnWDdSX2JyaFJ4anhZWGFhbXpoUmJqRDUwczJkYjlRSWxnM056ZkFsdmNMNDRzYXR6RW8xaDAyWER1d2pMLTZaUDRwM0ExTzR4V3ZnUmtnSkpqOXFHV0hTcUtjdkY5MUdiSUprelpKcEF1dl9QSnlxUmNvcWpkY3hfY3VPMUxJdWNuLVNVNXEwZy03RDQ3RXdzZHUtZ3RPeHFBSWgyN2p4bUJjb09zYUJ4ODBqcXlYN3hVSG5rMkNfeTZxUV94VU9uanJZT0U4eVlGNDVkbGNCN2xKX1lidWpVbmhFcmFRdURpZEp0VUZ1Qmdjd3IyX0c5ZU0xYV96SmVVdW0yYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "trichomonal vulvovaginitis",
+          "keyword": "trich",
+          "related_drugs": [
+            {
+              "slug": "sulfanilamide",
+              "name": "Sulfanilamide",
+              "url": "/drugs/sulfanilamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a9c1adb8d0e8",
+      "title": "Alzheimer's Blood Test Accuracy; Autism Paper Retracted; Tourette's Tic Improvement - MedPage Today",
+      "published": "2026-12-29T16:26:06+00:00",
+      "sources": [
+        {
+          "name": "MedPage Today",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DSjN3QUx4dFV2Xzl3QllyMkkxTVRrNFFiaW1URFBKNDZMVDNZcFlic2lheUF1bFphTTJiMVFjTVJMam13cHViZWhKMHVDbnFUem1ieUcyM1o2YUF4aG9IcnBtVXQ2QWJsYXpvY2g3UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette's",
+          "related_drugs": [
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "fentanyl",
+              "name": "Fentanyl",
+              "url": "/drugs/fentanyl/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "740ed51359f4",
+      "title": "Typhoid outbreak claims lives of chief, former MCE in Oti Region",
+      "published": "2026-12-29T15:27:12+00:00",
+      "sources": [
+        {
+          "name": "GhanaWeb",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSUlIWnA2Z21NS05LWktZZF82cHdxRkhQSy15NmJ3OTdTc2R1VUd6YkVpdHRMbmU3cmxaTkVPZ2NNU3Z5TFdmSnItaGdhMXRHcE9lNk9Lclc5V3dTYTNVRkp1QjdaWkRQbUdwczVwRGtUbG5GZmtrTUU1a25kSXVCa1gzLXZiVVN5YW5CWGFrWDNoZUVTc0dyUlZPQWtjcUlLOUl0RGQtQVFveldUclFiT0s3QWt0NXBUZWpQQzlRamRzVFZXQ0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "typhoid fever",
+          "keyword": "typhoid",
+          "related_drugs": [
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a7998bc53f09",
+      "title": "Symptoms of skin cancer as Nick Ferrari diagnosed after concern on This Morning - Liverpool Echo",
+      "published": "2026-12-27T12:33:00+00:00",
+      "sources": [
+        {
+          "name": "Liverpool Echo",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX1lhQk1CMFB2eVZ6U1dTcHNWa3gydk95U1hRY2FBQUVXU0hiS2JmVkFLMVNHT3BLSUhQWlU1bUJWaGRhWDlkSFdwWi1kZ25xckItTUI2Njgtc3l1UHB5WXUyZ3E3MG5BaHRNRUd6Y0ZLTGtHRUFLcGlGcHI1WGFrbFJCTjB0MEJJeURwQ3pUZ9IBlAFBVV95cUxPZWtNaHlOaDRLS1pmN05oNEdHd0lKNnVSRkh4TWQyd0hXdnFZREs2OTBjdFhtUWk5S1M5RmU1cnlrR2VEd0FqNjRoOWVmMGMzYXVMamNOaC1TcHJocWpkM2NDNnphaU5NOE9fajdfaDI3Ymd4T194dU5VSmJiRmdYWjRGdmNWYzdtT1U0MF84SHNwZkx6?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cancer",
+          "related_drugs": [
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clobetasol",
+              "name": "Clobetasol",
+              "url": "/drugs/clobetasol/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fb22626bc166",
+      "title": "Tag Away Skin Tag Remover: Worth Buying? [FAXBXr5zqiM]",
+      "published": "2026-12-27T01:12:29+00:00",
+      "sources": [
+        {
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWx3UHN6WHN3ZmxXTWxsSFd2TVV5bmhhVEg3NlVMODQ2aGlzeVRxWVI1NzZDdzFlYzJJaGMtQU5wTDh2T0xUakowVk5wdWxKS2FDOTNDbEY0cFdpelcxQ3NRaXZvd1h2Q0dERnBFUUl6UWtoRW9KVExPR2hZRWV3T1Btang4VEo1Ul85LUg3azZJZ2V1cEZWa01SQVZ2UDNwX1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibroepithelial polyp",
+          "keyword": "skin tag",
+          "related_drugs": [
+            {
+              "slug": "budesonide",
+              "name": "Budesonide",
+              "url": "/drugs/budesonide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0792af835dc9",
+      "title": "Suspected Enteric Fever Presenting As Acute Emphysematous Cholangitis and Pneumobilia: A Rare Case",
+      "published": "2026-12-26T11:43:56+00:00",
+      "sources": [
+        {
+          "name": "Cureus",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNXlnbGZMbWNfMnZIVXYyTi1fTEpKZHRYWjU5U1d4aENMeWNycEY2VlY0U1hKNzZsMzZ6OE9hNFY3cXBWTVNjaXNvbHhrQUJkSjFLV2d4UlU2OEZjSnlTUy1zNlVZeFh0bEhiMDBuZTU5X2QxX3B2R1poNWhTUWZ1YzhJcmFta2l2RFYwVmpjZFJSTzJmMmY0RW5Tb0h6SkNCUG0xc0NwdzZfV2YzbzlWc3AtTmFlZ2tDa2ZMdUsySjdWQUNvelBlbW5QS2t3OVBjUVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "typhoid fever",
+          "keyword": "enteric fever",
+          "related_drugs": [
+            {
+              "slug": "vancomycin",
+              "name": "Vancomycin",
+              "url": "/drugs/vancomycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5a2fc7737a17",
+      "title": "Innovation Unveiled: Skin Tag Remover Success Stories From Shark Tank [zNyKPpk2Gnl]",
+      "published": "2026-12-26T08:30:42+00:00",
+      "sources": [
+        {
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNDhwdGRFek80QTN2S2tLaUlkblBvVGotTzByUG9jUTdBb01FaV9UbVhwd1Z1a3lPc05YYkJNLV95X1E2XzFGWjJsb0VDTlpMMWswTEdnOGRELUxZYkx5ZlpOcWhDS0U1UzZCYkp6bXdIbFU3Mjc1OG90NVdWejVtX09TR28yenVydU80SDEzX0VlWTdEN2IyaHBJUTNvb0hDUGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibroepithelial polyp",
+          "keyword": "skin tag",
+          "related_drugs": [
+            {
+              "slug": "budesonide",
+              "name": "Budesonide",
+              "url": "/drugs/budesonide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f74aed4aa943",
+      "title": "Culcheth mum launches petition for tics and Tourette's national NHS care pathway - Warrington Guardian",
+      "published": "2026-12-26T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "Warrington Guardian",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tourette syndrome",
+          "keyword": "Tourette's",
+          "related_drugs": [
+            {
+              "slug": "chlorobutanol",
+              "name": "Chlorobutanol",
+              "url": "/drugs/chlorobutanol/"
+            },
+            {
+              "slug": "fentanyl",
+              "name": "Fentanyl",
+              "url": "/drugs/fentanyl/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7258d4ee32d3",
+      "title": "Best Skin Tag Remover 2026: Top Picks And Reviews [T4Z5uYN2XPn]",
+      "published": "2026-12-25T18:49:21+00:00",
+      "sources": [
+        {
+          "name": "NTNU",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR3NPaXFmam5udndZdGJ6T0p0UkJtNHozQ3E3OEoxTUJpQXQ2MmxoMHV2Q0Vva3puS1dvZWYzWWFmdFFaU2RTc05XU290aDk0ckdNN2ZsTTZ6c25DZ2pOaFFqbWJraHZOOGNIOFpXTUlLSGhTQWVyTklSaTUyOHNsd0lueDZHLUhGU0h5aVRvMzJrMnN4aHdmaFhNVkJpTUY4eVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibroepithelial polyp",
+          "keyword": "skin tag",
+          "related_drugs": [
+            {
+              "slug": "budesonide",
+              "name": "Budesonide",
+              "url": "/drugs/budesonide/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "1e82832d3d51",
       "title": "Prostate Cancer, Day 5,889 – Pathology Report - Cancer Health",
@@ -193,41 +1293,6 @@
       ]
     },
     {
-      "id": "7da541a4c7bb",
-      "title": "Review Maps T-Cell Therapy Promise and Barriers in Liver Cancer",
-      "published": "2026-12-31T20:46:05+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb21XRlBNVHpLUGF6V0lleHVYZkV6YkpvY2F3LWUwbVE3TWpYeklCeTJaZHhZUXgzUFZIbkNLMVB2WE14b3ZkMVZLMFh3NXBXSmJ6amRUOWN0SjVfQzRRQ1llZHZzNHJPNVpWakF2VlluNEZ3TC1MQ2IxcFdGY185bFhwRWZ5RG9HQkdSaFlYNVdKUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cancer",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "32231fd1540d",
       "title": "GLP-1s and Breast Cancer: What Oncology Nurses and PAs Should Know - Oncology Nursing News",
       "published": "2026-12-31T20:44:04+00:00",
@@ -377,41 +1442,6 @@
               "slug": "ropinirole",
               "name": "Ropinirole",
               "url": "/drugs/ropinirole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f311f7d6365b",
-      "title": "Ovarian Tumor Case Showed Small-Cell Features After Treatment",
-      "published": "2026-12-31T19:15:08+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY2lOai1UcEhfRDlreVYtMXhqZXRfQTJwX2FNRDAwNm1leWwwU1FjVUw5Y0ljX1l4YncxMGYwaGxQTWdjR0tVcGZkMldUUTZMYTRGYUlha2VVd290UnBuSVYwOElYb0ZCdTg2YVY2VEFVT09ScUxPVGZBQUtHWE1LR25BdmJTdWdpd0U4YXB1aw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumor",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
             }
           ]
         }
@@ -1597,60 +2627,6 @@
               "slug": "theophylline",
               "name": "Theophylline",
               "url": "/drugs/theophylline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "013146c8cd50",
-      "title": "‘Too many children are misunderstood’: Petition for ADHD education in schools reaches 30k signatures",
-      "published": "2026-12-30T16:59:10+00:00",
-      "sources": [
-        {
-          "name": "Newswav",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVmZuOXI5Q3pWN2xxeTVxM2lfOWpFdGFGS3FjQ2ZMS2VsSEJZcEZTb0V1bDl5dHVkSnJXY0NubUlUSW1hUnlPZFlOMTEwVlBVM3N6bjVzTEU1V0YwWlU1b0hrZkJ5RzU2SlBjZ251eFRuZE5YbVdjeHlIb1MyTkFEelpSX1Ayc1FoTlFnZFU0bUE5aFJfaVJMU0dCSUFqX2paZE95VHY3UVc3bGIwWU1fbjhmN0FyUQ?oc=5"
-        },
-        {
-          "name": "inkl",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd2l0Z3hvUXlUdE5JcmNBMGFfQUdqZFh3WjBGbFdhVmpYZWhfSllXc2xJakoyTUg0MGFOYzEwNF9XNUV2bXhzaHY1b0QzMVl4MlNIME9DVWR5MjJIZE1ielk2Z0ZGYWpZMXJoMmZxaHJYekZNaG5GOHZxZXBnTG9aUXlXaG52bldNSU9PVHNZclFNSjEtZUJVSmZtY1pVaWRUeWNNUXQxdC13V2NadmV2SU5qVGJWano3dkxzeFJIVU4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
             }
           ]
         }
@@ -6482,56 +7458,6 @@
       ]
     },
     {
-      "id": "d7d90c98b102",
-      "title": "‘Too many children are misunderstood’: Petition for ADHD education in schools reaches 30k signatures - The Independent",
-      "published": "2026-12-30T18:57:00+00:00",
-      "sources": [
-        {
-          "name": "The Independent",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVElPR1FqWGhBaUZSRHBmb0FxNUVhZXAyWWRSd0VVeTBlWXltX1NISUFiTmY4TWIxS3JLdTJIbHJsaEgxckJ0eFNSXzFiU0JFdnpac2huOUtYYm9kME84d0o2SVBEeVltLWg2aUVDLXNQN3VwOXRjZHl5ckZ1SmhpOEs1TENKT2JiUGRFN1R1U1B5U2RlbmpiMWFlNEYzM1JiSjdhWTZJS3JERlk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "4f2c99812d57",
       "title": "Russia to move up to $83bn of old pension pots into savings scheme that missed Putin’s target",
       "published": "2026-12-30T18:20:14+00:00",
@@ -6561,46 +7487,6 @@
               "slug": "tyrosine",
               "name": "Tyrosine",
               "url": "/drugs/tyrosine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3efdd941f659",
-      "title": "New Jersey Bill Would Let Drivers With Autism, Tourette's Flag Officers With Blue Envelope",
-      "published": "2026-12-30T17:58:11+00:00",
-      "sources": [
-        {
-          "name": "Hoodline",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORmRwT1JHU3o1U0JaZHV4RlVXNm43Qy0zN1FkM1N2M1hycHRMVWthSkZCWmxxaFBqZ2RMc3o4R2NtcGNQVUNYNzhSNUp2RFM0ZE14WExIMEhlTzIwS1RJamlCMGg1S0ZBTlFYbU1ua1JxNTJzSDRiNW05WjRhbFRPbGNvRlY1SVNodENnSEZHQ2YyQ2lBc2Q0UUhQMnpNcVhDX2FGNy1JVDZfaWw4Ry1rZjZHQm9tTDZ2dnpj?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette's",
-          "related_drugs": [
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "fentanyl",
-              "name": "Fentanyl",
-              "url": "/drugs/fentanyl/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
             }
           ]
         }
@@ -6774,46 +7660,6 @@
               "slug": "tyrosine",
               "name": "Tyrosine",
               "url": "/drugs/tyrosine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d9443d4c113d",
-      "title": "NJ bill aims to help drivers with autism, Tourettes during traffic stops - New Jersey Monitor",
-      "published": "2026-12-30T13:03:23+00:00",
-      "sources": [
-        {
-          "name": "New Jersey Monitor",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGdzFFYTBNUEdJVUxPRGJXVU9rSnRFc2VHd0FXM1NWVzFsTml2NkpRWE15SGV3WFN5dzZ0MTlXYXdfSVZzT09QTG9lTVZNLWRCSTNRdmdMa3lHbnllSE5XLWZGaWZyZlR1OUk1VTkzaUFjRGlfNUQ5Tk1WTmVYZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourettes",
-          "related_drugs": [
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "fentanyl",
-              "name": "Fentanyl",
-              "url": "/drugs/fentanyl/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
             }
           ]
         }
@@ -7057,46 +7903,6 @@
               "slug": "prednisone",
               "name": "Prednisone",
               "url": "/drugs/prednisone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a9c1adb8d0e8",
-      "title": "Alzheimer's Blood Test Accuracy; Autism Paper Retracted; Tourette's Tic Improvement - MedPage Today",
-      "published": "2026-12-29T16:26:06+00:00",
-      "sources": [
-        {
-          "name": "MedPage Today",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DSjN3QUx4dFV2Xzl3QllyMkkxTVRrNFFiaW1URFBKNDZMVDNZcFlic2lheUF1bFphTTJiMVFjTVJMam13cHViZWhKMHVDbnFUem1ieUcyM1o2YUF4aG9IcnBtVXQ2QWJsYXpvY2g3UQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette's",
-          "related_drugs": [
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "fentanyl",
-              "name": "Fentanyl",
-              "url": "/drugs/fentanyl/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
             }
           ]
         }
@@ -7482,46 +8288,6 @@
               "slug": "tamsulosin",
               "name": "Tamsulosin",
               "url": "/drugs/tamsulosin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f74aed4aa943",
-      "title": "Culcheth mum launches petition for tics and Tourette's national NHS care pathway - Warrington Guardian",
-      "published": "2026-12-26T05:00:00+00:00",
-      "sources": [
-        {
-          "name": "Warrington Guardian",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLTk3dGxBVTJ3alFXdjJNVWY4dmxTdmpEbVNXVWhMek52Q0ljVnc3VURpcENpczJUNjA3SjdpbWZGZk5ZLTYxWGdJbzFTbGF0T2ZKa2pnTWlzWnVRWXVtRlE1WDlHVHBUTVdFN1d6SDUzVVRlTk9CLXJnNzNoVlBwZDV1aTdFNThNR2RySWFCLV9WeEZpSW1wSlc4YWxldw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette's",
-          "related_drugs": [
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "fentanyl",
-              "name": "Fentanyl",
-              "url": "/drugs/fentanyl/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
             }
           ]
         }
@@ -8708,53 +9474,6 @@
       ]
     },
     {
-      "id": "f84930c95af8",
-      "title": "PET Study Links Lower SV2A Binding to Drug-Refractory Classical Trigeminal Neuralgia",
-      "published": "2026-12-30T09:00:14+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcDFjVks0c1ZNRERlclQ1VXRHMXJXUXN1d2R1dnN5azIxOWxQc3NoODhsR0NGSUtPX01SQW9mbnlzbmJHZXBiVnlEVVo4eTRvXzdFR21wTWMyZEcyYkNXRHVoemE2TUt4NmE4VU8xYnlsTzZvSGtNUlpTVmJMR0NDM0Z1TjBBYS1vQldDcWZiVUNzVF9xWmdySEx0RHNQMGhpYmpSTjhZTmE2ZGtkeVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "neuralgia",
-          "keyword": "neuralgia",
-          "related_drugs": [
-            {
-              "slug": "caffeine",
-              "name": "Caffeine",
-              "url": "/drugs/caffeine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "trigeminal neuralgia",
-          "keyword": "trigeminal neuralgia",
-          "related_drugs": [
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "phenobarbital",
-              "name": "Phenobarbital",
-              "url": "/drugs/phenobarbital/"
-            },
-            {
-              "slug": "phenytoin",
-              "name": "Phenytoin",
-              "url": "/drugs/phenytoin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "cf75846ac5ce",
       "title": "Light-Driven Nanorobot Shows T-Cell Activity in Tumor Models",
       "published": "2026-12-30T08:55:14+00:00",
@@ -9141,31 +9860,6 @@
               "slug": "iron",
               "name": "Iron",
               "url": "/drugs/iron/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "740ed51359f4",
-      "title": "Typhoid outbreak claims lives of chief, former MCE in Oti Region",
-      "published": "2026-12-29T15:27:12+00:00",
-      "sources": [
-        {
-          "name": "GhanaWeb",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSUlIWnA2Z21NS05LWktZZF82cHdxRkhQSy15NmJ3OTdTc2R1VUd6YkVpdHRMbmU3cmxaTkVPZ2NNU3Z5TFdmSnItaGdhMXRHcE9lNk9Lclc5V3dTYTNVRkp1QjdaWkRQbUdwczVwRGtUbG5GZmtrTUU1a25kSXVCa1gzLXZiVVN5YW5CWGFrWDNoZUVTc0dyUlZPQWtjcUlLOUl0RGQtQVFveldUclFiT0s3QWt0NXBUZWpQQzlRamRzVFZXQ0E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "typhoid fever",
-          "keyword": "typhoid",
-          "related_drugs": [
-            {
-              "slug": "vancomycin",
-              "name": "Vancomycin",
-              "url": "/drugs/vancomycin/"
             }
           ]
         }
@@ -9668,56 +10362,6 @@
               "slug": "travoprost",
               "name": "Travoprost",
               "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fb22626bc166",
-      "title": "Tag Away Skin Tag Remover: Worth Buying? [FAXBXr5zqiM]",
-      "published": "2026-12-27T01:12:29+00:00",
-      "sources": [
-        {
-          "name": "NTNU",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWx3UHN6WHN3ZmxXTWxsSFd2TVV5bmhhVEg3NlVMODQ2aGlzeVRxWVI1NzZDdzFlYzJJaGMtQU5wTDh2T0xUakowVk5wdWxKS2FDOTNDbEY0cFdpelcxQ3NRaXZvd1h2Q0dERnBFUUl6UWtoRW9KVExPR2hZRWV3T1Btang4VEo1Ul85LUg3azZJZ2V1cEZWa01SQVZ2UDNwX1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibroepithelial polyp",
-          "keyword": "skin tag",
-          "related_drugs": [
-            {
-              "slug": "budesonide",
-              "name": "Budesonide",
-              "url": "/drugs/budesonide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0792af835dc9",
-      "title": "Suspected Enteric Fever Presenting As Acute Emphysematous Cholangitis and Pneumobilia: A Rare Case",
-      "published": "2026-12-26T11:43:56+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNXlnbGZMbWNfMnZIVXYyTi1fTEpKZHRYWjU5U1d4aENMeWNycEY2VlY0U1hKNzZsMzZ6OE9hNFY3cXBWTVNjaXNvbHhrQUJkSjFLV2d4UlU2OEZjSnlTUy1zNlVZeFh0bEhiMDBuZTU5X2QxX3B2R1poNWhTUWZ1YzhJcmFta2l2RFYwVmpjZFJSTzJmMmY0RW5Tb0h6SkNCUG0xc0NwdzZfV2YzbzlWc3AtTmFlZ2tDa2ZMdUsySjdWQUNvelBlbW5QS2t3OVBjUVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "typhoid fever",
-          "keyword": "enteric fever",
-          "related_drugs": [
-            {
-              "slug": "vancomycin",
-              "name": "Vancomycin",
-              "url": "/drugs/vancomycin/"
             }
           ]
         }
@@ -77841,26 +78485,6 @@
       ]
     },
     {
-      "id": "892753cbb691",
-      "title": "Urgent warning to Australians taking common medication finasteride as eight suicides are reported - Daily Mail",
-      "published": "2026-12-02T05:25:18+00:00",
-      "sources": [
-        {
-          "name": "Daily Mail",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTGg4R2d4SEI4UU9xSFNMbDZ2LXRBaDRZQkZJT2x5cVJ1T2ViVl9hcDV2cG5Fam5SNGVjSlMxSE1RSU1yVWR2WG1jd2xjODFWYlp0Y2FWRjg0MFNlc0FuSHlUUjhidDN3WHFvVUhLZzVzbG1oRXNZZ1VpdnI1RDlQRmFOaEp5VGY5TlI4ejVDOVhSOU9ham1KaUU1U29QZklWRFJqcUIwV1R2OG5kNlcyQTQ4c3B3N3JMYmttbWpUaTU3eC1CTjN4Ums1VUJhUEJocTFIZjkxONIB3AFBVV95cUxQbnkzSlJndExTUDI5Z2VZVU9nUnUxUFpmemhDZ1owcklzWWVwU2l6Vko3RDJWUG5YOWNpN1pOLW4tYnp1TGFRd0VYZ0JsZ3M3cUFyMlFPb05iVi03U1VTVmhlZW95bER4SG16eHJoUy1wWkVlR083OHlTLUhMcjFvOFFvM1B3dzI5NU5OTlhEQi1CNnNiWGh2Ym9sTDN0R1hpam9xZzVNSS1QTk15UWtQcDZkTUhWTTZmUEM1MHpCS2MwX21OTHZuQXAzbkFNbEhnOEJObVE2NTNIMFdr?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "finasteride",
-          "name": "Finasteride",
-          "slug": "finasteride",
-          "url": "/drugs/finasteride/"
-        }
-      ]
-    },
-    {
       "id": "48763bb892c9",
       "title": "Software Can Measure Brain Tumor Marker on Standard MRI Scanners - Imaging Technology News",
       "published": "2026-12-08T15:37:16+00:00",
@@ -79846,46 +80470,6 @@
       ]
     },
     {
-      "id": "dfadbd0982a7",
-      "title": "Mum's heartbreaking plea as daughter with Tourette's is left isolated at school - The Bolton News",
-      "published": "2026-12-02T05:13:00+00:00",
-      "sources": [
-        {
-          "name": "The Bolton News",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTJ1SFZLUWlwWXFYSmR5dnNfa09OMDhWZ05zRE95WjJPenBlaG93NWZ1ay1ydTdYR1hLaDRGazlCT0ZkV0doUWFQM1NJVG5sVkdnbFVWVGJxRnJRQ3FXY2xSbEpzOVoxbllpWTk2X0tlUzBuWXdfeXVhZ1JMbVR1elEzdGk0SWhhYU5LdF9FaFk3UlVaQ3FFcWVyZjRaajg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "tourette syndrome",
-          "keyword": "Tourette's",
-          "related_drugs": [
-            {
-              "slug": "chlorobutanol",
-              "name": "Chlorobutanol",
-              "url": "/drugs/chlorobutanol/"
-            },
-            {
-              "slug": "fentanyl",
-              "name": "Fentanyl",
-              "url": "/drugs/fentanyl/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "5754e74a4ada",
       "title": "No difference seen in MACE risk with TNFi, IL-6Ri in rheumatoid arthritis - Medical Xpress",
       "published": "2026-12-07T16:48:56+00:00",
@@ -80586,31 +81170,6 @@
           "name": "Clarithromycin",
           "slug": "clarithromycin",
           "url": "/drugs/clarithromycin/"
-        }
-      ]
-    },
-    {
-      "id": "40e295fffecc",
-      "title": "ASK THE DOCTORS: Seborrheic Dermatitis Is a Mild Form of Eczema - Jackson Progress",
-      "published": "2026-12-02T09:00:00+00:00",
-      "sources": [
-        {
-          "name": "Jackson Progress-Argus",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNjgtZTNzSkE5aWVJbFJoOE5IWW5JUTNwdkpiNGFPT0FoNjFWOXFCcm9haWhLeEFXS2VmeHRxdUw2bDlDYVA5VEtjNXlYTVJuaGt1TllGejA4X3Z0NzJ4Ulc2OG5KR1BUdWM5dmJxM2gtaDN5VXprbHMwQllLX1gta1pRbnIzZjZJSHMwZUNBRGVGeGpkeG1DZDNJeGlvT1M1dklLMGl1dFdhZ1NlejZIT3dVb3dQa2NhOVo3T2lzSWpZamUweWhWSjJ4VV9zd3ZtNmlhOExCTHRSZzZCNno3LUxHLU1kN3pjckNoUg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "seborrheic dermatitis",
-          "keyword": "seborrheic dermatitis",
-          "related_drugs": [
-            {
-              "slug": "tacrolimus",
-              "name": "Tacrolimus",
-              "url": "/drugs/tacrolimus/"
-            }
-          ]
         }
       ]
     },
@@ -84042,31 +84601,6 @@
       ]
     },
     {
-      "id": "7c9bd7bb5c63",
-      "title": "Tardive Dyskinesia Online Education Prompts Patient Evaluation - Specialty Pharmacy Continuum",
-      "published": "2026-12-02T03:57:14+00:00",
-      "sources": [
-        {
-          "name": "Specialty Pharmacy Continuum",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWmhuX1NJRUliZ1JDUWRLTGxsNWYyUXQwMXFzelQ4VmFweGpLNkVvRFdOOEE2cmhobDZMY3FKcXoyUlNHTl9vb1QzSGRqT3ZqTmY2WXFxRzZMbzlYQWVRR0xuc0JyYUpiTTBnWTlfS1BtLTJ6aVJCOU1FUUtQcEZsaGd6dXEzVmJnX3l4WGdEVWVaSDlNV0hza0pNM3B3ZEVoSjAxUmt3MXhwSW9uOXN2RHAta1k1clZUejVOUlFsLWx3bEVIVVRMLXZ4TnV6WWtkMWRzSA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "lingual-facial-buccal dyskinesia",
-          "keyword": "tardive dyskinesia",
-          "related_drugs": [
-            {
-              "slug": "donepezil",
-              "name": "Donepezil",
-              "url": "/drugs/donepezil/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "ce9cb0562f6f",
       "title": "Arthritis Foundation hosts Jingle Bell Run for research and support",
       "published": "2026-12-05T23:03:40+00:00",
@@ -85459,76 +85993,6 @@
       ]
     },
     {
-      "id": "63c7318a9ec4",
-      "title": "Mental health warnings for baldness, prostate medications - Australian Journal of Pharmacy",
-      "published": "2026-12-02T08:27:01+00:00",
-      "sources": [
-        {
-          "name": "Australian Journal of Pharmacy",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNW1kZGZuRzVkWklOX0RWV2NVTl9UdnBjQmhhOUNQdmZDTHk2a1N0dVVDZ29UUGswYTZQYndyLVFFc05wTnVhcFh3eXJ5RjJRcDV4U0hSZ2NzV1NScXNKVWgxLWFjMS1oZDluNFFnRVZ3M1BfS1dvdVU3dzBTQWNZZjhsR0RZZWJo?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "baldness",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "17686d4fbe32",
-      "title": "[Interview] ‘No reason to delay effective treatment’: EULAR chief on changing ankylosing spondylitis care - Korea Biomedical Review",
-      "published": "2026-12-02T07:27:32+00:00",
-      "sources": [
-        {
-          "name": "Korea Biomedical Review",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16cGN4ZFdxOTFiUVFud19EckNhampWZl9BMWJCV211UENXeFNqVVdsVkl4MkFSNnNJZ1EwcGplaUN3OUhtdE9rSXlKMXRWSHVSVVJIal83VERYLXhBM2NYcWZYVVh0cGVXdDVtTWh30gFyQVVfeXFMTkpKeFM0dW5OZHh1NmFEWkpqend0TjhjM2JfLUVqeDRnTWJKOTFfYjVMcVl3WVNzY3BIVVN6blNwNEl6Qy05eVJHV1JGTmg2YWNUcmRZUHJpdDZfMUg3TS1VRktnb3hINS1fQlByTTFKekx3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "ankylosing spondylitis",
-          "keyword": "ankylosing spondylitis",
-          "related_drugs": [
-            {
-              "slug": "tocilizumab",
-              "name": "Tocilizumab",
-              "url": "/drugs/tocilizumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "d970dbd90489",
       "title": "Bishal Gyawali: An Invitation to Subscribe to the Oncology BG Lab Monthly Newsletter and Explore Classic Papers",
       "published": "2026-12-05T20:50:19+00:00",
@@ -86194,41 +86658,6 @@
               "slug": "travoprost",
               "name": "Travoprost",
               "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "817365764d4f",
-      "title": "Dermatomyositis as an Initial Presentation of Gastric Carcinoma: A Case Report and Literature Review of a Rare Paraneoplastic Manifestation",
-      "published": "2026-12-02T05:05:33+00:00",
-      "sources": [
-        {
-          "name": "Cureus",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOMWhrTXJELURnemI3M2dTV3dZMy14azJwUE9Zb3c0WU5LbVlQZFJMNVhSeGJyd2ptNkFSM1lfN0QzTXE4Tl82MHpmN05nM0VZM1hfUkhFT3A4eVpOT2xmWWUwQlUwZ2xIT3FkSHo1Z2FIQ1ZhNU0yWGdnbkUzYzdGS2pYRWRRX1N6OWRROGN2RHRreW1IRDJ6STRBaGlrSWZEQXJ0S3hoR3cyazQ2TUJrbDVqRHhUSkNCaVlUQUdyRm85dXFZcmt5YVh5Y0xiVHktSUpXWm9QWWprU2l6OVFRaUtRMkppOGlsQUh1bUZWZmwtVXhucFVma2hLWFlKaVRtRG1lU09jOUo?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "carcinoma",
-          "related_drugs": [
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clobetasol",
-              "name": "Clobetasol",
-              "url": "/drugs/clobetasol/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
             }
           ]
         }
@@ -88457,26 +88886,6 @@
       ]
     },
     {
-      "id": "9208f787d510",
-      "title": "Bedtime Atropine Test Helped Three Patients Avoid Pacemakers in Case Series",
-      "published": "2026-12-02T11:09:52+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYzk0RUZ4ZnkxNmc2RVlkWnk3TWRYUnJEWXE2RDJHaXBvbVg5MFBLTV9ockZ1TE1DOXd2VHBiQllyNXFPdkFFbHlyNnlCX2NveWJieF9wVHI4QURCVy03NnpsZ3NzY1hEUXlqV1BZRE1yekwtd0pQTDdqM1VRNE5NNi02WnFvemJoMVJWMGNCZjlNVi1pd1NKVk9pM2R1RjROSGc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "atropine",
-          "name": "Atropine",
-          "slug": "atropine",
-          "url": "/drugs/atropine/"
-        }
-      ]
-    },
-    {
       "id": "407629da707d",
       "title": "Jerry's Recovery From Respiratory Failure and Severe Infection - Kindred Hospitals",
       "published": "2026-12-04T16:10:39+00:00",
@@ -89215,31 +89624,6 @@
               "slug": "cocaine",
               "name": "Cocaine",
               "url": "/drugs/cocaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ed65bca01d7f",
-      "title": "FDA upgrades recall of 19 million eggs to highest risk level for Salmonella poisoning",
-      "published": "2026-12-02T09:23:04+00:00",
-      "sources": [
-        {
-          "name": "mynbc15.com",
-          "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPSTJBSjJ0Y3E2Z2lXMkx4NUZ5T0l3SGdyZG1lbll6bjFyYXczaVN0UWpNejNwTDgzMlh0VDlMQmFsZUlOZ1JkcUVKa1BrS0trQllLem1VQm1rekNfcktqT1BGMHNLeXpwcXpsOVR6R3JwZ3ZyYmRLSENGdjJCTjVkYkdQQjEwdHJxbk9tSG0wekpITC01UmxldklMZlpORkU2Vnczb01pRmJGVDdrVGZyVVp3MjlBdGxtWmxxeXpIQjRCaFRjVm1NNlNyTlZhcU5SV1U0c2Nrd19zNndvWHV5ZGozNWlVUkt0RWtQckhZeXEtZGRpWmJCNTczTGFzQVJvY2JGZHhjZEQzS2lseFBEYkI2NWtwTEJoVWdZemQ3WEhxbFFiOWFCRWFxN0I4WFRGeUtqQUt4TVBGc2RoQ1FybDJoRGZDSnczcXJlbEZWVmcxbUxsZ2VOaFpwVUxCdWdUN2NieG5qV0VuQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonella poisoning",
-          "related_drugs": [
-            {
-              "slug": "vancomycin",
-              "name": "Vancomycin",
-              "url": "/drugs/vancomycin/"
             }
           ]
         }
@@ -90117,93 +90501,6 @@
       ]
     },
     {
-      "id": "2e8cecfa01fe",
-      "title": "Hereditary Angioedema Therapeutics Market to Reach USD 16.2",
-      "published": "2026-12-02T10:29:55+00:00",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY2tSSnJCcjFUSzItY2h5WHpsSk51ZW0tMHl1M2VKVHRjQy0wRGdtcjhJVkpkNzhvaTEtcHpNdHZBYlRxZlFDekcydGxhUXdwdlJlRXRiRjBPUHlpWGt6YS1PWU1HVlJzRG4tY0I4Wm80cHhGQ2JvTUNfNjBqQklLaUYyWDhjLTZ4UW9xYTNqUURHQWdwLXItM0R4OA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "angioedema",
-          "keyword": "angioedema",
-          "related_drugs": [
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "hereditary angioedema",
-          "keyword": "hereditary angioedema",
-          "related_drugs": [
-            {
-              "slug": "artemether",
-              "name": "Artemether",
-              "url": "/drugs/artemether/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0cb5d98225b2",
-      "title": "The Axial Spondyloarthritis (axSpA) Market is Projected to Grow at an 8.5% CAGR Until 2030",
-      "published": "2026-12-02T09:27:50+00:00",
-      "sources": [
-        {
-          "name": "openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTkd0aWJNczZpRWlydjVWTFQ4YVdUT0pHOUpVWkRKdG1Bc2tZMzNicjFURmJISXA4aWhBY0JXRnRFV3V2TWZnekg3QVJPZEJHeW1obDg1OGNYZlVDYmYyeTZZTDNOTTh4bHpPQWRHTURQRDdvTWFWTERmeDgwNWZ0ZWROVFZ6TWgxdDhteEZXTWtuUkhpbld5cVRvUGVpUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "ankylosing spondylitis",
-          "keyword": "axial spondyloarthritis",
-          "related_drugs": [
-            {
-              "slug": "tocilizumab",
-              "name": "Tocilizumab",
-              "url": "/drugs/tocilizumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "812645e96479",
-      "title": "[Interview] ‘No reason to delay effective treatment’: EULAR chief on changing ankylosing spondylitis care - Korea Biomedical Review",
-      "published": "2026-12-02T07:58:58+00:00",
-      "sources": [
-        {
-          "name": "Korea Biomedical Review",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KSnhTNHVuTmR4dTZhRFpKanp3dE44YzNiXy1Fang0Z01iSjkxX2I1THFZd1lTc2NwSFVTem5TcDRJekMtOXlSR1dSRk5oNmFjVHJkWVByaXQ2XzFIN00tVUZLZ294SDUtX0JQck0xSnpMd9IBckFVX3lxTE5KSnhTNHVuTmR4dTZhRFpKanp3dE44YzNiXy1Fang0Z01iSjkxX2I1THFZd1lTc2NwSFVTem5TcDRJekMtOXlSR1dSRk5oNmFjVHJkWVByaXQ2XzFIN00tVUZLZ294SDUtX0JQck0xSnpMdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "ankylosing spondylitis",
-          "keyword": "ankylosing spondylitis",
-          "related_drugs": [
-            {
-              "slug": "tocilizumab",
-              "name": "Tocilizumab",
-              "url": "/drugs/tocilizumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "5ea275142216",
       "title": "DEA rule keeps telehealth an option for ADHD patients' prescriptions",
       "published": "2026-12-03T22:23:00+00:00",
@@ -90925,56 +91222,6 @@
               "slug": "docetaxel",
               "name": "Docetaxel",
               "url": "/drugs/docetaxel/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5b729988e872",
-      "title": "IMNM Dec 2026 27.000 put (IMNM261218P00027000) stock price, news, quote and history - Yahoo Finance UK",
-      "published": "2026-12-02T10:54:20+00:00",
-      "sources": [
-        {
-          "name": "Yahoo Finance UK",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81QUhhNDc4YVdLbThoazVnMWh6QktUNGdSVFJiYWJwYnNKUW1XTGIyTGMzUThXUXBlX2Z0VUptQUxvTXUxLVdva2ZjYjNNVjlOT0dOdEtVRXNIZ1YxeE9ablZOUHVWQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "immune-mediated necrotizing myopathy",
-          "keyword": "IMNM",
-          "related_drugs": [
-            {
-              "slug": "allopurinol",
-              "name": "Allopurinol",
-              "url": "/drugs/allopurinol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "30d22dafe9bc",
-      "title": "IMNM Dec 2026 30.000 put (IMNM261218P00030000) interactive stock chart - Yahoo Finance UK",
-      "published": "2026-12-02T10:44:39+00:00",
-      "sources": [
-        {
-          "name": "Yahoo Finance UK",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iRFFqYjFqQnRaMVRPc3FvTVVpR1Y4anFXOGduSVV3cWFsbnllZXY0S1UxNnc5RHJmQWVhREJjRkFUUUxpaE8zMVZycEN6Z3lMTVZWUzEyaW5qRm94WnpWajItWnk0eFQ2S3ZtbWdR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "immune-mediated necrotizing myopathy",
-          "keyword": "IMNM",
-          "related_drugs": [
-            {
-              "slug": "allopurinol",
-              "name": "Allopurinol",
-              "url": "/drugs/allopurinol/"
             }
           ]
         }
@@ -92171,74 +92418,6 @@
               "slug": "clomipramine",
               "name": "Clomipramine",
               "url": "/drugs/clomipramine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a16096a9ff83",
-      "title": "Network Analysis Links Anxiety, Sleep, and FSH in Women With Depression",
-      "published": "2026-12-02T06:35:38+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRGtZTTNIN29JV0tQaXRKVlVZaXJONEk3Tnd1bk9YeHZPaG1PcHlTanhvQ0hxNUpVQ1NNY2NuZjJLOGhqY29aRWdNQXJLaEtlajNlQ2NMc0NyTDU3MGNHd3k0ejRIOGhXODhlRzI0aXlMNTd0WUp3Q21kbXlWanFoWm5DcmRVa2xDQ29iY2lsaUtZYmFYaHRNMHB3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depression",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "anxiety",
-          "related_drugs": [
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "76622674655a",
-      "title": "Sleep markers associated with cognitive decline in anxiety and insomnia cohort",
-      "published": "2026-12-02T06:05:34+00:00",
-      "sources": [
-        {
-          "name": "Bioengineer.org",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS3ZXa1pIci1lTHBibnpwUlE0YTFaQllxOENvZm9MUFY5VE5oX1FQQnZxNG9CSHRuUjduY2ZBVWZvUEppRS0xSk8zSnN6dGhmY3EtY3VpTlgxTUhaVmJ0OWxtNkJVblMwemJMQWEyOW10VzZXem9KZWdSVUdZTE1BZHc5bnBwZW5ldEhzeHpaNDJfTDhHaE1xTUl3aFFlMmN3YUNqSGZ3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety disorder",
-          "keyword": "anxiety",
-          "related_drugs": [
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "sleep disorder, initiating and maintaining sleep",
-          "keyword": "insomnia",
-          "related_drugs": [
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
             }
           ]
         }

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Artemether. 8 predicted indications."
 permalink: /news/artemether/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Artemether News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Artemether?">
-<strong>Artemether</strong> currently has <strong>18 news articles</strong>, with 8 predicted indications.
+<strong>Artemether</strong> currently has <strong>17 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Artemether with the latest h
 <p><a href="{{ '/drugs/artemether/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (18)
+## Related News (17)
 
 ### [Hereditary Angioedema: Trial Supports New Oral Rescue Treatment - Medical Dialogues](https://news.google.com/rss/articles/CBMisAFBVV95cUxOM21jWmxsOVE2TG1HbUpnc2FtU2FJb3puUkVWby1OdjlfaXN3ZW01eTBsTVBCLWxEQk1ydW1xWHlHX3ZCQXBEelJPUUxrUmNBNmU0V05seTQ4QURtbUZKSnhiLXlLZGd0bGx6LTVXczk2WnFBYWpXTWxIRzBaZ0ZvbFZOSzVnMDdRY01wV2QzNXpwOThxeW5OUWVSX0VHQTZDVE1UUjZwd3VTSTBlVFV1QtIBtgFBVV95cUxPd216RXc0RHRLVE5pbWQ2bUlpc2dESHRFTTBCVzRHV0VPb0VENEx4dkFJOWZtTU9FVENpVllaZU9OWTZ5ZVExX29oNm5qNk9vZTAzTWk5NUdISWNqd1ZpWXFfcmRvYXdOVHdIT0E5NmFpaGJDSTNSMHJfQ1ZvaDFfMlhZQXo4M3RrTlMxNWdUQXRGUWxsLUhUT2RYSTZIMjlYWlUwekk5dkIyUFJWQ2JzUHhEdGVHUQ?oc=5)
 
@@ -209,16 +209,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd25EOU9hU2
 <span class="news-basis">Link: “angioedema” → predicted indication “angioedema” (L5); “hereditary angioedema” → predicted indication “hereditary angioedema” (L5)</span>
 
 Source: [openPR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxOc1k2TnlUY0VRVlg4d1lDZHh1dVgwSFlDQUJ4OHBOQnUwWEtVbVF4NWJqRWJFM1JsMTJ2ZWFoMjRXNVdRZmE3RlgwN0NJOE1CVWtub0NiUTdwVjRTcHRqUnRmdmFsS1hDbmRraU12cU8zX3lwR3U5Wmt2dDBHSDFFZ1JHYkNPUEQ5ZklXRU5UVG9uRTVtWVdZ?oc=5)
-
----
-
-### [Hereditary Angioedema Therapeutics Market to Reach USD 16.2](https://news.google.com/rss/articles/CBMimwFBVV95cUxQY2tSSnJCcjFUSzItY2h5WHpsSk51ZW0tMHl1M2VKVHRjQy0wRGdtcjhJVkpkNzhvaTEtcHpNdHZBYlRxZlFDekcydGxhUXdwdlJlRXRiRjBPUHlpWGt6YS1PWU1HVlJzRG4tY0I4Wm80cHhGQ2JvTUNfNjBqQklLaUYyWDhjLTZ4UW9xYTNqUURHQWdwLXItM0R4OA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">angioedema</span> <span class="news-indication-tag">hereditary angioedema</span>
-
-<span class="news-basis">Link: “angioedema” → predicted indication “angioedema” (L5); “hereditary angioedema” → predicted indication “hereditary angioedema” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMimwFBVV95cUxQY2tSSnJCcjFUSzItY2h5WHpsSk51ZW0tMHl1M2VKVHRjQy0wRGdtcjhJVkpkNzhvaTEtcHpNdHZBYlRxZlFDekcydGxhUXdwdlJlRXRiRjBPUHlpWGt6YS1PWU1HVlJzRG4tY0I4Wm80cHhGQ2JvTUNfNjBqQklLaUYyWDhjLTZ4UW9xYTNqUURHQWdwLXItM0R4OA?oc=5)
 
 ---
 

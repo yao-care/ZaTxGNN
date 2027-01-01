@@ -3,9 +3,9 @@ layout: default
 title: "insomnia (sleep disorder, initiating and maintaining sleep) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 34 articles, 1 related drugs."
+description: "Health news about insomnia (sleep disorder, initiating and maintaining sleep). 33 articles, 1 related drugs."
 permalink: /news/sleep-disorder-initiating-and-maintaining-sleep/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-01
 ---
 
 # insomnia (sleep disorder, initiating and maintaining sleep) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="What news is there about insomnia (sleep disorder, initiating and maintaining sleep)?">
-<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>34 news articles</strong> and 1 related drugs.
+<strong>insomnia (sleep disorder, initiating and maintaining sleep)</strong> currently has <strong>33 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “insomnia” and lists 
 </ul>
 </div>
 
-## Related News (34)
+## Related News (33)
 
 ### [Arabic Insomnia Scale Shows Reliability in Jordanian Heart Failure Study](https://news.google.com/rss/articles/CBMingFBVV95cUxQSm1QZ0JUSDZOWk9iSGs3dVBrOUVuUDB3dXpaaGpFQnFvNFZkV1dMT3lWRXpiMVRXak5iaGxLaHpUZzJIcFBDVEh3ODZCdXBVek9STHEyUnA3S0FtXzJKUktueFN6QjFNVkNXbmhWUWpmTDNGNXVOT2U3S1Z3V25GQUhVZUs5eElSWEFkX1VHczdWaDBNX2VQX3hQOWxKUQ?oc=5)
 
@@ -293,14 +293,6 @@ Source: [Psychiatric Times](https://news.google.com/rss/articles/CBMiwAFBVV95cUx
 2026-12-05
 
 Source: [El Constitucional](https://news.google.com/rss/articles/CBMisgFBVV95cUxNdEJGUmc0bzQ1bHVfbS1vdEN5bFQ5VjBmQ0I1SmIzeW83eUZBc2VkcGg1NlNuOXJyOUw0ODhLbU5fRGxLc1Q1ZXVNY25jRlpESWNPUEM4TEwycUVvaHU0LWdiVnU0VnpPQl9nYWJHWnJObXFXQ3FqMDkxYTRUZnBVWXR1WGc2RDJORkxqMzlHZUxiTHFTY3h1bmY2cC1CbFBFTGlUQnpzNTBmMXNNcEVaVUpn?oc=5)
-
----
-
-### [Sleep markers associated with cognitive decline in anxiety and insomnia cohort](https://news.google.com/rss/articles/CBMipgFBVV95cUxQS3ZXa1pIci1lTHBibnpwUlE0YTFaQllxOENvZm9MUFY5VE5oX1FQQnZxNG9CSHRuUjduY2ZBVWZvUEppRS0xSk8zSnN6dGhmY3EtY3VpTlgxTUhaVmJ0OWxtNkJVblMwemJMQWEyOW10VzZXem9KZWdSVUdZTE1BZHc5bnBwZW5ldEhzeHpaNDJfTDhHaE1xTUl3aFFlMmN3YUNqSGZ3?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMipgFBVV95cUxQS3ZXa1pIci1lTHBibnpwUlE0YTFaQllxOENvZm9MUFY5VE5oX1FQQnZxNG9CSHRuUjduY2ZBVWZvUEppRS0xSk8zSnN6dGhmY3EtY3VpTlgxTUhaVmJ0OWxtNkJVblMwemJMQWEyOW10VzZXem9KZWdSVUdZTE1BZHc5bnBwZW5ldEhzeHpaNDJfTDhHaE1xTUl3aFFlMmN3YUNqSGZ3?oc=5)
 
 ---
 

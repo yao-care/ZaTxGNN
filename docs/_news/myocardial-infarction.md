@@ -3,7 +3,7 @@ layout: default
 title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 23 articles, 2 related drugs."
+description: "Health news about heart attack (myocardial infarction). 25 articles, 2 related drugs."
 permalink: /news/myocardial-infarction/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>23 news articles</strong> and 2 related drugs.
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>25 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (23)
+## Related News (25)
+
+### [Singer Brooke Valentine And Husband Marcus Black Reveal She Suffered A Postpartum Heart Attack After Giving Birth To Twins - Hollywood Unlocked](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQLWNTc3I4Y1dTZFVrMUVzMXBIaUVzb1hQSHE5YjlEbk16VTlRcUlUb3A1Njk5SFQxZDZzcjlMUDNxSTFnUVlBb1JiZWlCd0k1V1o3TlMybko5M1Z4Tm5QajFkZDlzWkgzR2RXYnp4V0RtX1lDSmtZU1UzU2cxT0NNXzV4YmtuQ3hpM1R4YlJBQWFzb3RNSkhoNkF1b3pPSVZXV3FmQ1VzNTZ5WXZEQm5DNnpybkFNOUF6aUd1YmNVNWRhZmZyY0ZQX2RjOGx1d3BpVmhQczJLaWJzejlwMVRPaTRCUUw5YnB3?oc=5)
+
+2027-01-01
+
+Source: [Hollywood Unlocked](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQLWNTc3I4Y1dTZFVrMUVzMXBIaUVzb1hQSHE5YjlEbk16VTlRcUlUb3A1Njk5SFQxZDZzcjlMUDNxSTFnUVlBb1JiZWlCd0k1V1o3TlMybko5M1Z4Tm5QajFkZDlzWkgzR2RXYnp4V0RtX1lDSmtZU1UzU2cxT0NNXzV4YmtuQ3hpM1R4YlJBQWFzb3RNSkhoNkF1b3pPSVZXV3FmQ1VzNTZ5WXZEQm5DNnpybkFNOUF6aUd1YmNVNWRhZmZyY0ZQX2RjOGx1d3BpVmhQczJLaWJzejlwMVRPaTRCUUw5YnB3?oc=5)
+
+---
+
+### [Aberdeen woman reflects on SCAD heart attack experience - Dakota News Now](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcUJrWnAzWnZ4S1JJaThuQTNMT01HQk94elh6clZfc3A3TkV6S1dzVWFJYnVkN1kweGlqZ3M4a2NtZmdabXhvTm95RVY2Nk1PYS1QdFpXaGlUeEF5QzU1VWhXOG9kcW5pQzZVOU9ySDV5LTg0a3B5X2hFQTlKcjRHMlg0NW1WSGM5V3RZN19rb2RqcWc0bUlBQ0JR0gGuAUFVX3lxTE5FRFAwbGU0TnpDelhtZ1JQVktMaW5KZDZNd1dGZmMwcGpmV3RoR1M4TDltMnk2YXhBZ2pzWGtMeFh1S3lhQllSaFctOTZVZ1FhVVA3eGJyeFZSMmRkSDdlaVRHcnlYcGpHVTI4bXBkRGVheWNyb3NtVjlyS1VqUi1jUUg2eTFIZVBvREpiSW9ITndERkhnVkdUSUVXLTFRblFMLWV1NHl2TDRLUF9wUQ?oc=5)
+
+2027-01-01
+
+Source: [Dakota News Now](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcUJrWnAzWnZ4S1JJaThuQTNMT01HQk94elh6clZfc3A3TkV6S1dzVWFJYnVkN1kweGlqZ3M4a2NtZmdabXhvTm95RVY2Nk1PYS1QdFpXaGlUeEF5QzU1VWhXOG9kcW5pQzZVOU9ySDV5LTg0a3B5X2hFQTlKcjRHMlg0NW1WSGM5V3RZN19rb2RqcWc0bUlBQ0JR0gGuAUFVX3lxTE5FRFAwbGU0TnpDelhtZ1JQVktMaW5KZDZNd1dGZmMwcGpmV3RoR1M4TDltMnk2YXhBZ2pzWGtMeFh1S3lhQllSaFctOTZVZ1FhVVA3eGJyeFZSMmRkSDdlaVRHcnlYcGpHVTI4bXBkRGVheWNyb3NtVjlyS1VqUi1jUUg2eTFIZVBvREpiSW9ITndERkhnVkdUSUVXLTFRblFMLWV1NHl2TDRLUF9wUQ?oc=5)
+
+---
 
 ### [One Diabetes Drug Seems to Also Protect Against Heart Attack And Stroke. Here's Why. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vaV9jT0NzcmZLamhrUGpJLVpjWlZ1c1dMZ1M3aDY5anFqbjJlVnhwUy1HY3JERmozaXdEY3ZyZVctaVUwMzhTY2FDNzJQdjdIYWdOSnBQRWRsa3RlQzNtdV93RzZMSzQz?oc=5)
 

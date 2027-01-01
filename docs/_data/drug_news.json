@@ -64,7 +64,7 @@
     {
       "url": "/news/immune-mediated-necrotizing-myopathy/",
       "title": "IMNM (immune-mediated necrotizing myopathy) News",
-      "count": 40
+      "count": 38
     },
     {
       "url": "/news/gout/",
@@ -225,17 +225,17 @@
     {
       "url": "/news/artemether/",
       "title": "Artemether News",
-      "count": 18
+      "count": 17
     },
     {
       "url": "/news/angioedema/",
       "title": "angioedema News",
-      "count": 17
+      "count": 16
     },
     {
       "url": "/news/hereditary-angioedema/",
       "title": "hereditary angioedema News",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/conjunctivitis/",
@@ -274,7 +274,7 @@
     {
       "url": "/news/myocardial-infarction/",
       "title": "heart attack (myocardial infarction) News",
-      "count": 23
+      "count": 25
     }
   ],
   "/drugs/atorvastatin/": [
@@ -417,7 +417,7 @@
     {
       "url": "/news/budesonide/",
       "title": "Budesonide News",
-      "count": 37
+      "count": 40
     },
     {
       "url": "/news/bronchitis/",
@@ -435,14 +435,14 @@
       "count": 9
     },
     {
-      "url": "/news/allergic-rhinitis/",
-      "title": "nasal allergy (allergic rhinitis) News",
+      "url": "/news/fibroepithelial-polyp/",
+      "title": "skin tag (fibroepithelial polyp) News",
       "count": 8
     },
     {
-      "url": "/news/fibroepithelial-polyp/",
-      "title": "skin tag (fibroepithelial polyp) News",
-      "count": 5
+      "url": "/news/allergic-rhinitis/",
+      "title": "nasal allergy (allergic rhinitis) News",
+      "count": 8
     }
   ],
   "/drugs/bupropion/": [
@@ -461,7 +461,7 @@
     {
       "url": "/news/caffeine/",
       "title": "Caffeine News",
-      "count": 45
+      "count": 46
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -477,6 +477,11 @@
       "url": "/news/trigeminal-autonomic-cephalalgia/",
       "title": "cluster headache (trigeminal autonomic cephalalgia) News",
       "count": 2
+    },
+    {
+      "url": "/news/coccygodynia/",
+      "title": "tailbone pain (coccygodynia) News",
+      "count": 1
     },
     {
       "url": "/news/vein-disease/",
@@ -532,13 +537,13 @@
       "count": 50
     },
     {
-      "url": "/news/migraine-disorder/",
-      "title": "migraines (migraine disorder) News",
+      "url": "/news/alopecia/",
+      "title": "hair loss (alopecia) News",
       "count": 50
     },
     {
-      "url": "/news/alopecia/",
-      "title": "hair loss (alopecia) News",
+      "url": "/news/migraine-disorder/",
+      "title": "migraines (migraine disorder) News",
       "count": 50
     },
     {
@@ -680,7 +685,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 19
+      "count": 18
     },
     {
       "url": "/news/trichotillomania/",
@@ -1078,7 +1083,7 @@
     {
       "url": "/news/sleep-disorder-initiating-and-maintaining-sleep/",
       "title": "insomnia (sleep disorder, initiating and maintaining sleep) News",
-      "count": 34
+      "count": 33
     }
   ],
   "/drugs/diclofenac/": [
@@ -1204,12 +1209,12 @@
     {
       "url": "/news/donepezil/",
       "title": "Donepezil News",
-      "count": 17
+      "count": 16
     },
     {
       "url": "/news/lingual-facial-buccal-dyskinesia/",
       "title": "tardive dyskinesia (lingual-facial-buccal dyskinesia) News",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/extrapyramidal-and-movement-disease/",
@@ -1297,7 +1302,7 @@
     {
       "url": "/news/depression/",
       "title": "depression News",
-      "count": 39
+      "count": 38
     },
     {
       "url": "/news/agoraphobia/",
@@ -1506,19 +1511,12 @@
     {
       "url": "/news/fentanyl/",
       "title": "Fentanyl News",
-      "count": 20
+      "count": 19
     },
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 19
-    }
-  ],
-  "/drugs/finasteride/": [
-    {
-      "url": "/news/finasteride/",
-      "title": "Finasteride News",
-      "count": 1
+      "count": 18
     }
   ],
   "/drugs/flucloxacillin/": [
@@ -2094,7 +2092,7 @@
     {
       "url": "/news/myocardial-infarction/",
       "title": "heart attack (myocardial infarction) News",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/trichotillomania/",
@@ -2183,7 +2181,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 19
+      "count": 18
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -2563,7 +2561,7 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Tourette's (tourette syndrome) News",
-      "count": 19
+      "count": 18
     },
     {
       "url": "/news/fibromyalgia/",
@@ -2933,7 +2931,7 @@
     {
       "url": "/news/sulfanilamide/",
       "title": "Sulfanilamide News",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/vulvar-neoplasm/",
@@ -2942,20 +2940,20 @@
     },
     {
       "url": "/news/trichomonal-vulvovaginitis/",
-      "title": "trichomoniasis (trichomonal vulvovaginitis) News",
-      "count": 1
+      "title": "trich (trichomonal vulvovaginitis) News",
+      "count": 2
     }
   ],
   "/drugs/tacrolimus/": [
     {
       "url": "/news/tacrolimus/",
       "title": "Tacrolimus News",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/seborrheic-dermatitis/",
       "title": "seborrheic dermatitis News",
-      "count": 9
+      "count": 8
     }
   ],
   "/drugs/tadalafil/": [
@@ -3102,12 +3100,12 @@
     {
       "url": "/news/tocilizumab/",
       "title": "Tocilizumab News",
-      "count": 16
+      "count": 13
     },
     {
       "url": "/news/ankylosing-spondylitis/",
       "title": "axial spondyloarthritis (ankylosing spondylitis) News",
-      "count": 14
+      "count": 11
     }
   ],
   "/drugs/tramadol/": [
@@ -3141,7 +3139,7 @@
     {
       "url": "/news/idiopathic-spontaneous-coronary-artery-dissection/",
       "title": "SCAD (idiopathic spontaneous coronary artery dissection) News",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/vascular-disease/",
@@ -3297,7 +3295,7 @@
     {
       "url": "/news/vancomycin/",
       "title": "Vancomycin News",
-      "count": 26
+      "count": 25
     },
     {
       "url": "/news/typhoid-fever/",
@@ -3307,7 +3305,7 @@
     {
       "url": "/news/salmonellosis/",
       "title": "salmonella poisoning (salmonellosis) News",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/paratyphoid-fever/",
