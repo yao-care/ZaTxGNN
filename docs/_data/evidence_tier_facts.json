@@ -171,9 +171,9 @@
     "l": "L2",
     "i": "bronchitis",
     "lt": 107,
-    "lv": 92,
+    "lv": 90,
     "r": 4,
-    "rs": "Registered clinical trials in South Africa: 5 (filtered from ClinicalTrials.gov by trial-site country)",
+    "rs": "Registration facts for South Africa (counted over 90 current registrations)",
     "x": 0
    },
    {
@@ -523,9 +523,9 @@
     "l": "L4",
     "i": "simian immunodeficiency virus infection",
     "lt": 38,
-    "lv": 19,
+    "lv": 18,
     "r": 4,
-    "rs": "Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country)",
+    "rs": "Registration facts for South Africa (counted over 18 current registrations)",
     "x": 0
    },
    {
@@ -556,9 +556,9 @@
     "l": "L4",
     "i": "nasal cavity disease",
     "lt": 120,
-    "lv": 76,
+    "lv": 75,
     "r": 5,
-    "rs": "Registered clinical trials in South Africa: 1 (filtered from ClinicalTrials.gov by trial-site country)",
+    "rs": "Registration facts for South Africa (counted over 75 current registrations)",
     "x": 0
    },
    {
@@ -710,9 +710,9 @@
     "l": "L4",
     "i": "simian immunodeficiency virus infection",
     "lt": 74,
-    "lv": 39,
+    "lv": 36,
     "r": 6,
-    "rs": "Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country)",
+    "rs": "Registration facts for South Africa (counted over 36 current registrations)",
     "x": 0
    },
    {
@@ -786,9 +786,9 @@
     "l": "L5",
     "i": "nasal cavity disease",
     "lt": 269,
-    "lv": 150,
+    "lv": 148,
     "r": 3,
-    "rs": "Registration facts for South Africa (counted over 150 current registrations)",
+    "rs": "Registration facts for South Africa (counted over 148 current registrations)",
     "x": 0
    },
    {
@@ -797,20 +797,9 @@
     "l": "L5",
     "i": "feline acquired immunodeficiency syndrome",
     "lt": 195,
-    "lv": 138,
-    "r": 4,
-    "rs": "Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country)",
-    "x": 0
-   },
-   {
-    "t": "Caffeine",
-    "u": "/drugs/caffeine/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 205,
     "lv": 135,
     "r": 4,
-    "rs": "Registered clinical trials in South Africa: 2 (filtered from ClinicalTrials.gov by trial-site country)",
+    "rs": "Registration facts for South Africa (counted over 135 current registrations)",
     "x": 0
    },
    {
@@ -822,6 +811,17 @@
     "lv": 135,
     "r": 4,
     "rs": "Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country)",
+    "x": 0
+   },
+   {
+    "t": "Caffeine",
+    "u": "/drugs/caffeine/",
+    "l": "L5",
+    "i": "nasal cavity disease",
+    "lt": 205,
+    "lv": 132,
+    "r": 4,
+    "rs": "Registration facts for South Africa (counted over 132 current registrations)",
     "x": 0
    },
    {
@@ -1028,9 +1028,9 @@
     "l": "L5",
     "i": "brain stem infarction",
     "lt": 107,
-    "lv": 82,
+    "lv": 81,
     "r": 5,
-    "rs": "Registered clinical trials in South Africa: 5 (filtered from ClinicalTrials.gov by trial-site country)",
+    "rs": "Registration facts for South Africa (counted over 81 current registrations)",
     "x": 0
    },
    {
@@ -1089,17 +1089,6 @@
     "x": 0
    },
    {
-    "t": "Aripiprazole",
-    "u": "/drugs/aripiprazole/",
-    "l": "L5",
-    "i": "gaze palsy, familial horizontal, with progressive scoliosis",
-    "lt": 87,
-    "lv": 68,
-    "r": 5,
-    "rs": "Registered clinical trials in South Africa: 10 (filtered from ClinicalTrials.gov by trial-site country)",
-    "x": 0
-   },
-   {
     "t": "Ascorbic Acid",
     "u": "/drugs/ascorbic-acid/",
     "l": "L5",
@@ -1130,6 +1119,17 @@
     "lv": 67,
     "r": 5,
     "rs": "Registered clinical trials in South Africa: 3 (filtered from ClinicalTrials.gov by trial-site country)",
+    "x": 0
+   },
+   {
+    "t": "Aripiprazole",
+    "u": "/drugs/aripiprazole/",
+    "l": "L5",
+    "i": "gaze palsy, familial horizontal, with progressive scoliosis",
+    "lt": 87,
+    "lv": 66,
+    "r": 5,
+    "rs": "Registration facts for South Africa (counted over 66 current registrations)",
     "x": 0
    },
    {
@@ -1182,9 +1182,9 @@
     "l": "L5",
     "i": "nasal cavity disease",
     "lt": 124,
-    "lv": 62,
+    "lv": 61,
     "r": 5,
-    "rs": "Registered clinical trials in South Africa: 1 (filtered from ClinicalTrials.gov by trial-site country)",
+    "rs": "Registration facts for South Africa (counted over 61 current registrations)",
     "x": 0
    },
    {
@@ -1193,9 +1193,9 @@
     "l": "L5",
     "i": "nasal cavity disease",
     "lt": 96,
-    "lv": 61,
+    "lv": 60,
     "r": 3,
-    "rs": "Registration facts for South Africa (counted over 61 current registrations)",
+    "rs": "Registration facts for South Africa (counted over 60 current registrations)",
     "x": 0
    },
    {
@@ -1210,17 +1210,6 @@
     "x": 0
    },
    {
-    "t": "Lidocaine",
-    "u": "/drugs/lidocaine/",
-    "l": "L5",
-    "i": "punctate epithelial keratoconjunctivitis",
-    "lt": 78,
-    "lv": 57,
-    "r": 3,
-    "rs": "Registration facts for South Africa (counted over 57 current registrations)",
-    "x": 0
-   },
-   {
     "t": "Meloxicam",
     "u": "/drugs/meloxicam/",
     "l": "L5",
@@ -1229,6 +1218,17 @@
     "lv": 57,
     "r": 4,
     "rs": "Registered clinical trials in South Africa: 1 (filtered from ClinicalTrials.gov by trial-site country)",
+    "x": 0
+   },
+   {
+    "t": "Lidocaine",
+    "u": "/drugs/lidocaine/",
+    "l": "L5",
+    "i": "punctate epithelial keratoconjunctivitis",
+    "lt": 78,
+    "lv": 56,
+    "r": 3,
+    "rs": "Registration facts for South Africa (counted over 56 current registrations)",
     "x": 0
    },
    {
@@ -1243,17 +1243,6 @@
     "x": 0
    },
    {
-    "t": "Sulfamethoxazole",
-    "u": "/drugs/sulfamethoxazole/",
-    "l": "L5",
-    "i": "acute contagious conjunctivitis",
-    "lt": 75,
-    "lv": 54,
-    "r": 5,
-    "rs": "Registered clinical trials in South Africa: 2 (filtered from ClinicalTrials.gov by trial-site country)",
-    "x": 0
-   },
-   {
     "t": "Levetiracetam",
     "u": "/drugs/levetiracetam/",
     "l": "L5",
@@ -1262,17 +1251,6 @@
     "lv": 53,
     "r": 4,
     "rs": "Registered clinical trials in South Africa: 4 (filtered from ClinicalTrials.gov by trial-site country)",
-    "x": 0
-   },
-   {
-    "t": "Trimethoprim",
-    "u": "/drugs/trimethoprim/",
-    "l": "L5",
-    "i": "punctate epithelial keratoconjunctivitis",
-    "lt": 76,
-    "lv": 53,
-    "r": 5,
-    "rs": "Registered clinical trials in South Africa: 2 (filtered from ClinicalTrials.gov by trial-site country)",
     "x": 0
    },
    {
@@ -1320,28 +1298,6 @@
     "x": 0
    },
    {
-    "t": "Ritonavir",
-    "u": "/drugs/ritonavir/",
-    "l": "L5",
-    "i": "feline acquired immunodeficiency syndrome",
-    "lt": 60,
-    "lv": 50,
-    "r": 5,
-    "rs": "Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country)",
-    "x": 0
-   },
-   {
-    "t": "Clarithromycin",
-    "u": "/drugs/clarithromycin/",
-    "l": "L5",
-    "i": "polyclonal hyperviscosity syndrome",
-    "lt": 56,
-    "lv": 49,
-    "r": 4,
-    "rs": "Registered clinical trials in South Africa: 2 (filtered from ClinicalTrials.gov by trial-site country)",
-    "x": 0
-   },
-   {
     "t": "Clotrimazole",
     "u": "/drugs/clotrimazole/",
     "l": "L5",
@@ -1364,6 +1320,17 @@
     "x": 0
    },
    {
+    "t": "Sulfamethoxazole",
+    "u": "/drugs/sulfamethoxazole/",
+    "l": "L5",
+    "i": "acute contagious conjunctivitis",
+    "lt": 75,
+    "lv": 49,
+    "r": 5,
+    "rs": "Registration facts for South Africa (counted over 49 current registrations)",
+    "x": 0
+   },
+   {
     "t": "Citric Acid",
     "u": "/drugs/citric-acid/",
     "l": "L5",
@@ -1371,6 +1338,39 @@
     "lt": 67,
     "lv": 48,
     "r": 2,
+    "rs": "Registration facts for South Africa (counted over 48 current registrations)",
+    "x": 0
+   },
+   {
+    "t": "Clarithromycin",
+    "u": "/drugs/clarithromycin/",
+    "l": "L5",
+    "i": "polyclonal hyperviscosity syndrome",
+    "lt": 56,
+    "lv": 48,
+    "r": 4,
+    "rs": "Registration facts for South Africa (counted over 48 current registrations)",
+    "x": 0
+   },
+   {
+    "t": "Ritonavir",
+    "u": "/drugs/ritonavir/",
+    "l": "L5",
+    "i": "feline acquired immunodeficiency syndrome",
+    "lt": 60,
+    "lv": 48,
+    "r": 5,
+    "rs": "Registration facts for South Africa (counted over 48 current registrations)",
+    "x": 0
+   },
+   {
+    "t": "Trimethoprim",
+    "u": "/drugs/trimethoprim/",
+    "l": "L5",
+    "i": "punctate epithelial keratoconjunctivitis",
+    "lt": 76,
+    "lv": 48,
+    "r": 5,
     "rs": "Registration facts for South Africa (counted over 48 current registrations)",
     "x": 0
    },
@@ -1394,17 +1394,6 @@
     "lv": 46,
     "r": 3,
     "rs": "Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country)",
-    "x": 0
-   },
-   {
-    "t": "Guaifenesin",
-    "u": "/drugs/guaifenesin/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 80,
-    "lv": 45,
-    "r": 3,
-    "rs": "Registration facts for South Africa (counted over 45 current registrations)",
     "x": 0
    },
    {
@@ -1441,6 +1430,17 @@
     "x": 0
    },
    {
+    "t": "Guaifenesin",
+    "u": "/drugs/guaifenesin/",
+    "l": "L5",
+    "i": "nasal cavity disease",
+    "lt": 80,
+    "lv": 44,
+    "r": 3,
+    "rs": "Registration facts for South Africa (counted over 44 current registrations)",
+    "x": 0
+   },
+   {
     "t": "Mometasone",
     "u": "/drugs/mometasone/",
     "l": "L5",
@@ -1448,17 +1448,6 @@
     "lt": 50,
     "lv": 44,
     "r": 6,
-    "rs": "Registered clinical trials in South Africa: 2 (filtered from ClinicalTrials.gov by trial-site country)",
-    "x": 0
-   },
-   {
-    "t": "Irbesartan",
-    "u": "/drugs/irbesartan/",
-    "l": "L5",
-    "i": "malignant hypertensive renal disease",
-    "lt": 76,
-    "lv": 43,
-    "r": 4,
     "rs": "Registered clinical trials in South Africa: 2 (filtered from ClinicalTrials.gov by trial-site country)",
     "x": 0
    },
@@ -1514,6 +1503,17 @@
     "lt": 43,
     "lv": 39,
     "r": 3,
+    "rs": "Registration facts for South Africa (counted over 39 current registrations)",
+    "x": 0
+   },
+   {
+    "t": "Irbesartan",
+    "u": "/drugs/irbesartan/",
+    "l": "L5",
+    "i": "malignant hypertensive renal disease",
+    "lt": 76,
+    "lv": 39,
+    "r": 4,
     "rs": "Registration facts for South Africa (counted over 39 current registrations)",
     "x": 0
    },
@@ -1749,17 +1749,6 @@
     "x": 0
    },
    {
-    "t": "Erythromycin",
-    "u": "/drugs/erythromycin/",
-    "l": "L5",
-    "i": "punctate epithelial keratoconjunctivitis",
-    "lt": 58,
-    "lv": 31,
-    "r": 3,
-    "rs": "Registration facts for South Africa (counted over 31 current registrations)",
-    "x": 0
-   },
-   {
     "t": "Glimepiride",
     "u": "/drugs/glimepiride/",
     "l": "L5",
@@ -1768,17 +1757,6 @@
     "lv": 31,
     "r": 5,
     "rs": "Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country)",
-    "x": 0
-   },
-   {
-    "t": "Clopidogrel",
-    "u": "/drugs/clopidogrel/",
-    "l": "L5",
-    "i": "migraine with brainstem aura",
-    "lt": 36,
-    "lv": 30,
-    "r": 4,
-    "rs": "Registered clinical trials in South Africa: 10 (filtered from ClinicalTrials.gov by trial-site country)",
     "x": 0
    },
    {
@@ -1801,6 +1779,17 @@
     "lv": 30,
     "r": 4,
     "rs": "Registration facts for South Africa (counted over 30 current registrations)",
+    "x": 0
+   },
+   {
+    "t": "Clopidogrel",
+    "u": "/drugs/clopidogrel/",
+    "l": "L5",
+    "i": "migraine with brainstem aura",
+    "lt": 36,
+    "lv": 29,
+    "r": 4,
+    "rs": "Registration facts for South Africa (counted over 29 current registrations)",
     "x": 0
    },
    {
@@ -1845,6 +1834,17 @@
     "lv": 29,
     "r": 5,
     "rs": "Registered clinical trials in South Africa: 2 (filtered from ClinicalTrials.gov by trial-site country)",
+    "x": 0
+   },
+   {
+    "t": "Erythromycin",
+    "u": "/drugs/erythromycin/",
+    "l": "L5",
+    "i": "punctate epithelial keratoconjunctivitis",
+    "lt": 58,
+    "lv": 28,
+    "r": 3,
+    "rs": "Registration facts for South Africa (counted over 28 current registrations)",
     "x": 0
    },
    {
@@ -1914,17 +1914,6 @@
     "x": 0
    },
    {
-    "t": "Mepyramine",
-    "u": "/drugs/mepyramine/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 56,
-    "lv": 26,
-    "r": 3,
-    "rs": "Registration facts for South Africa (counted over 26 current registrations)",
-    "x": 0
-   },
-   {
     "t": "Prednisolone Acetate",
     "u": "/drugs/prednisolone-acetate/",
     "l": "L5",
@@ -1933,17 +1922,6 @@
     "lv": 26,
     "r": 4,
     "rs": "Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country)",
-    "x": 0
-   },
-   {
-    "t": "Triprolidine",
-    "u": "/drugs/triprolidine/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 54,
-    "lv": 26,
-    "r": 4,
-    "rs": "Registration facts for South Africa (counted over 26 current registrations)",
     "x": 0
    },
    {
@@ -1965,6 +1943,17 @@
     "lt": 45,
     "lv": 25,
     "r": 1,
+    "rs": "Registration facts for South Africa (counted over 25 current registrations)",
+    "x": 0
+   },
+   {
+    "t": "Mepyramine",
+    "u": "/drugs/mepyramine/",
+    "l": "L5",
+    "i": "nasal cavity disease",
+    "lt": 56,
+    "lv": 25,
+    "r": 3,
     "rs": "Registration facts for South Africa (counted over 25 current registrations)",
     "x": 0
    },
@@ -1999,6 +1988,17 @@
     "lv": 25,
     "r": 5,
     "rs": "Registered clinical trials in South Africa: 3 (filtered from ClinicalTrials.gov by trial-site country)",
+    "x": 0
+   },
+   {
+    "t": "Triprolidine",
+    "u": "/drugs/triprolidine/",
+    "l": "L5",
+    "i": "nasal cavity disease",
+    "lt": 54,
+    "lv": 25,
+    "r": 4,
+    "rs": "Registration facts for South Africa (counted over 25 current registrations)",
     "x": 0
    },
    {
@@ -2057,17 +2057,6 @@
     "x": 0
    },
    {
-    "t": "Lopinavir",
-    "u": "/drugs/lopinavir/",
-    "l": "L5",
-    "i": "feline acquired immunodeficiency syndrome",
-    "lt": 29,
-    "lv": 24,
-    "r": 4,
-    "rs": "Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country)",
-    "x": 0
-   },
-   {
     "t": "Metoclopramide",
     "u": "/drugs/metoclopramide/",
     "l": "L5",
@@ -2075,17 +2064,6 @@
     "lt": 39,
     "lv": 24,
     "r": 4,
-    "rs": "Registration facts for South Africa (counted over 24 current registrations)",
-    "x": 0
-   },
-   {
-    "t": "Mirtazapine",
-    "u": "/drugs/mirtazapine/",
-    "l": "L5",
-    "i": "Ohdo syndrome and variants",
-    "lt": 26,
-    "lv": 24,
-    "r": 3,
     "rs": "Registration facts for South Africa (counted over 24 current registrations)",
     "x": 0
    },
@@ -2208,6 +2186,28 @@
     "lv": 22,
     "r": 4,
     "rs": "Registered clinical trials in South Africa: 3 (filtered from ClinicalTrials.gov by trial-site country)",
+    "x": 0
+   },
+   {
+    "t": "Lopinavir",
+    "u": "/drugs/lopinavir/",
+    "l": "L5",
+    "i": "feline acquired immunodeficiency syndrome",
+    "lt": 29,
+    "lv": 22,
+    "r": 4,
+    "rs": "Registration facts for South Africa (counted over 22 current registrations)",
+    "x": 0
+   },
+   {
+    "t": "Mirtazapine",
+    "u": "/drugs/mirtazapine/",
+    "l": "L5",
+    "i": "Ohdo syndrome and variants",
+    "lt": 26,
+    "lv": 22,
+    "r": 3,
+    "rs": "Registration facts for South Africa (counted over 22 current registrations)",
     "x": 0
    },
    {
@@ -2838,17 +2838,6 @@
     "x": 0
    },
    {
-    "t": "Stavudine",
-    "u": "/drugs/stavudine/",
-    "l": "L5",
-    "i": "feline acquired immunodeficiency syndrome",
-    "lt": 35,
-    "lv": 12,
-    "r": 4,
-    "rs": "Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country)",
-    "x": 0
-   },
-   {
     "t": "Vitamin E",
     "u": "/drugs/vitamin-e/",
     "l": "L5",
@@ -2992,17 +2981,6 @@
     "x": null
    },
    {
-    "t": "Ofloxacin",
-    "u": "/drugs/ofloxacin/",
-    "l": "L5",
-    "i": "hyperamylasemia",
-    "lt": 10,
-    "lv": 10,
-    "r": 3,
-    "rs": "Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country)",
-    "x": 0
-   },
-   {
     "t": "Rilpivirine",
     "u": "/drugs/rilpivirine/",
     "l": "L5",
@@ -3032,6 +3010,17 @@
     "lt": 11,
     "lv": 10,
     "r": 2,
+    "rs": "Registration facts for South Africa (counted over 10 current registrations)",
+    "x": 0
+   },
+   {
+    "t": "Stavudine",
+    "u": "/drugs/stavudine/",
+    "l": "L5",
+    "i": "feline acquired immunodeficiency syndrome",
+    "lt": 35,
+    "lv": 10,
+    "r": 4,
     "rs": "Registration facts for South Africa (counted over 10 current registrations)",
     "x": 0
    },
@@ -3107,6 +3096,17 @@
     "l": "L5",
     "i": "trigeminal nerve neoplasm",
     "lt": 8,
+    "lv": 8,
+    "r": 3,
+    "rs": "Registration facts for South Africa (counted over 8 current registrations)",
+    "x": 0
+   },
+   {
+    "t": "Ofloxacin",
+    "u": "/drugs/ofloxacin/",
+    "l": "L5",
+    "i": "hyperamylasemia",
+    "lt": 10,
     "lv": 8,
     "r": 3,
     "rs": "Registration facts for South Africa (counted over 8 current registrations)",
@@ -3231,17 +3231,6 @@
     "lv": 7,
     "r": 3,
     "rs": "Registration facts for South Africa (counted over 7 current registrations)",
-    "x": 0
-   },
-   {
-    "t": "Azathioprine",
-    "u": "/drugs/azathioprine/",
-    "l": "L5",
-    "i": "colobomatous microphthalmia-rhizomelic dysplasia syndrome",
-    "lt": 8,
-    "lv": 6,
-    "r": 3,
-    "rs": "Registration facts for South Africa (counted over 6 current registrations)",
     "x": 0
    },
    {
@@ -3374,6 +3363,17 @@
     "lv": 6,
     "r": 5,
     "rs": "Registered clinical trials in South Africa: 7 (filtered from ClinicalTrials.gov by trial-site country)",
+    "x": 0
+   },
+   {
+    "t": "Azathioprine",
+    "u": "/drugs/azathioprine/",
+    "l": "L5",
+    "i": "colobomatous microphthalmia-rhizomelic dysplasia syndrome",
+    "lt": 8,
+    "lv": 5,
+    "r": 3,
+    "rs": "Registration facts for South Africa (counted over 5 current registrations)",
     "x": 0
    },
    {
@@ -3641,17 +3641,6 @@
     "x": 0
    },
    {
-    "t": "Dipyridamole",
-    "u": "/drugs/dipyridamole/",
-    "l": "L5",
-    "i": "sick sinus syndrome 2, autosomal dominant",
-    "lt": 5,
-    "lv": 3,
-    "r": 4,
-    "rs": "Registered clinical trials in South Africa: 1 (filtered from ClinicalTrials.gov by trial-site country)",
-    "x": 0
-   },
-   {
     "t": "Insulin Degludec",
     "u": "/drugs/insulin-degludec/",
     "l": "L5",
@@ -3844,6 +3833,17 @@
     "l": "L5",
     "i": "primary release disorder of platelets",
     "lt": 1,
+    "lv": 1,
+    "r": 4,
+    "rs": "Registration facts for South Africa (counted over 1 current registrations)",
+    "x": 0
+   },
+   {
+    "t": "Dipyridamole",
+    "u": "/drugs/dipyridamole/",
+    "l": "L5",
+    "i": "sick sinus syndrome 2, autosomal dominant",
+    "lt": 5,
     "lv": 1,
     "r": 4,
     "rs": "Registration facts for South Africa (counted over 1 current registrations)",

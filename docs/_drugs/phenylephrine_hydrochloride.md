@@ -5,7 +5,7 @@ parent: Known Uses Only (No New Predictions)
 nav_order: 418
 noindex: true
 sitemap: false
-last_modified_at: 2026-12-23
+last_modified_at: 2027-01-01
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -41,8 +41,8 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 | Item | Content |
 |------|------|
 | Original Indication | Not recorded in the local data |
-| South Africa Market Status | Marketed (valid licences: 76 of 120; 7 of the valid not confirmed by SAHPRA) |
-| Number of SAHPRA Registrations | 120 (valid: 76, of which 7 not confirmed by SAHPRA) |
+| South Africa Market Status | Marketed (valid licences: 75 of 120; 7 of the valid not confirmed by SAHPRA) |
+| Number of SAHPRA Registrations | 120 (valid: 75, of which 7 not confirmed by SAHPRA) |
 
 ---
 

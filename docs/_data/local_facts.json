@@ -18,7 +18,7 @@
   "drugs_without_data": 1,
   "drugs_partial": 0,
   "items_total": 17184,
-  "items_current": 12636
+  "items_current": 12571
  },
  "reviews": {
   "records": 1482,
@@ -41,7 +41,7 @@
    "u": "/drugs/acetaminophen/",
    "l": "N/A",
    "lt": 560,
-   "lv": 387,
+   "lv": 385,
    "r": 3,
    "i": ""
   },
@@ -50,7 +50,7 @@
    "u": "/drugs/paracetamol/",
    "l": "N/A",
    "lt": 559,
-   "lv": 386,
+   "lv": 384,
    "r": 3,
    "i": ""
   },
@@ -104,7 +104,7 @@
    "u": "/drugs/codeine/",
    "l": "L5",
    "lt": 269,
-   "lv": 150,
+   "lv": 148,
    "r": 3,
    "i": "nasal cavity disease"
   }
@@ -263,136 +263,136 @@
    "d": "2027-01-01"
   },
   {
-   "t": "Zolpidem",
-   "u": "/drugs/zolpidem/",
-   "s": "Registered clinical trials in South Africa: 1 (filtered from ClinicalTrials.gov by trial-site country)",
-   "d": "2026-12-25"
-  },
-  {
    "t": "Zidovudine",
    "u": "/drugs/zidovudine/",
-   "s": "Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country)",
-   "d": "2026-12-25"
+   "s": "Registration facts for South Africa (counted over 36 current registrations)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Warfarin",
-   "u": "/drugs/warfarin/",
-   "s": "Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Vitamin E",
-   "u": "/drugs/vitamin-e/",
-   "s": "Registered clinical trials in South Africa: 1 (filtered from ClinicalTrials.gov by trial-site country)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Vitamin A",
-   "u": "/drugs/vitamin-a/",
-   "s": "Registered clinical trials in South Africa: 1 (filtered from ClinicalTrials.gov by trial-site country)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Vildagliptin",
-   "u": "/drugs/vildagliptin/",
-   "s": "Registered clinical trials in South Africa: 1 (filtered from ClinicalTrials.gov by trial-site country)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Vilanterol",
-   "u": "/drugs/vilanterol/",
-   "s": "Registered clinical trials in South Africa: 7 (filtered from ClinicalTrials.gov by trial-site country)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Vancomycin",
-   "u": "/drugs/vancomycin/",
-   "s": "Registered clinical trials in South Africa: 8 (filtered from ClinicalTrials.gov by trial-site country)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Valsartan",
-   "u": "/drugs/valsartan/",
-   "s": "Registered clinical trials in South Africa: 6 (filtered from ClinicalTrials.gov by trial-site country)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Umeclidinium",
-   "u": "/drugs/umeclidinium/",
-   "s": "Registered clinical trials in South Africa: 4 (filtered from ClinicalTrials.gov by trial-site country)",
-   "d": "2026-12-25"
+   "t": "Triprolidine",
+   "u": "/drugs/triprolidine/",
+   "s": "Registration facts for South Africa (counted over 25 current registrations)",
+   "d": "2027-01-01"
   },
   {
    "t": "Trimethoprim",
    "u": "/drugs/trimethoprim/",
-   "s": "Registered clinical trials in South Africa: 2 (filtered from ClinicalTrials.gov by trial-site country)",
-   "d": "2026-12-25"
+   "s": "Registration facts for South Africa (counted over 48 current registrations)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Tocilizumab",
-   "u": "/drugs/tocilizumab/",
-   "s": "Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country)",
-   "d": "2026-12-25"
+   "t": "Sulfamethoxazole",
+   "u": "/drugs/sulfamethoxazole/",
+   "s": "Registration facts for South Africa (counted over 49 current registrations)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Tobramycin",
-   "u": "/drugs/tobramycin/",
-   "s": "Registered clinical trials in South Africa: 2 (filtered from ClinicalTrials.gov by trial-site country)",
-   "d": "2026-12-25"
+   "t": "Stavudine",
+   "u": "/drugs/stavudine/",
+   "s": "Registration facts for South Africa (counted over 10 current registrations)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Tiotropium",
-   "u": "/drugs/tiotropium/",
-   "s": "Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country)",
-   "d": "2026-12-25"
+   "t": "Simvastatin",
+   "u": "/drugs/simvastatin/",
+   "s": "Registration facts for South Africa (counted over 81 current registrations)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Thrombin",
-   "u": "/drugs/thrombin/",
-   "s": "Registered clinical trials in South Africa: 1 (filtered from ClinicalTrials.gov by trial-site country)",
-   "d": "2026-12-25"
+   "t": "Sildenafil",
+   "u": "/drugs/sildenafil/",
+   "s": "Registration facts for South Africa (counted over 74 current registrations)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Theophylline",
-   "u": "/drugs/theophylline/",
-   "s": "Registered clinical trials in South Africa: 1 (filtered from ClinicalTrials.gov by trial-site country)",
-   "d": "2026-12-25"
+   "t": "Ritonavir",
+   "u": "/drugs/ritonavir/",
+   "s": "Registration facts for South Africa (counted over 48 current registrations)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Tenofovir Disoproxil",
-   "u": "/drugs/tenofovir-disoproxil/",
-   "s": "Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country)",
-   "d": "2026-12-25"
+   "t": "Pseudoephedrine Hydrochloride",
+   "u": "/drugs/pseudoephedrine-hydrochloride/",
+   "s": "Registration facts for South Africa (counted over 61 current registrations)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Tenofovir Alafenamide",
-   "u": "/drugs/tenofovir-alafenamide/",
-   "s": "Registered clinical trials in South Africa: 6 (filtered from ClinicalTrials.gov by trial-site country)",
-   "d": "2026-12-25"
+   "t": "Pseudoephedrine",
+   "u": "/drugs/pseudoephedrine/",
+   "s": "Registration facts for South Africa (counted over 61 current registrations)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Tenofovir",
-   "u": "/drugs/tenofovir/",
-   "s": "Registered clinical trials in South Africa: 12 (filtered from ClinicalTrials.gov by trial-site country)",
-   "d": "2026-12-25"
+   "t": "Promethazine",
+   "u": "/drugs/promethazine/",
+   "s": "Registration facts for South Africa (counted over 28 current registrations)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Temozolomide",
-   "u": "/drugs/temozolomide/",
-   "s": "Registered clinical trials in South Africa: 4 (filtered from ClinicalTrials.gov by trial-site country)",
-   "d": "2026-12-25"
+   "t": "Phenylephrine",
+   "u": "/drugs/phenylephrine/",
+   "s": "Registration facts for South Africa (counted over 75 current registrations)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Telmisartan",
-   "u": "/drugs/telmisartan/",
-   "s": "Registered clinical trials in South Africa: 10 (filtered from ClinicalTrials.gov by trial-site country)",
-   "d": "2026-12-25"
+   "t": "Ofloxacin",
+   "u": "/drugs/ofloxacin/",
+   "s": "Registration facts for South Africa (counted over 8 current registrations)",
+   "d": "2027-01-01"
   },
   {
-   "t": "Tazobactam",
-   "u": "/drugs/tazobactam/",
-   "s": "Registered clinical trials in South Africa: 7 (filtered from ClinicalTrials.gov by trial-site country)",
-   "d": "2026-12-25"
+   "t": "Nevirapine",
+   "u": "/drugs/nevirapine/",
+   "s": "Registration facts for South Africa (counted over 18 current registrations)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Montelukast",
+   "u": "/drugs/montelukast/",
+   "s": "Registration facts for South Africa (counted over 90 current registrations)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Mirtazapine",
+   "u": "/drugs/mirtazapine/",
+   "s": "Registration facts for South Africa (counted over 22 current registrations)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Mepyramine",
+   "u": "/drugs/mepyramine/",
+   "s": "Registration facts for South Africa (counted over 25 current registrations)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Lopinavir",
+   "u": "/drugs/lopinavir/",
+   "s": "Registration facts for South Africa (counted over 22 current registrations)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Lidocaine",
+   "u": "/drugs/lidocaine/",
+   "s": "Registration facts for South Africa (counted over 56 current registrations)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Lamivudine",
+   "u": "/drugs/lamivudine/",
+   "s": "Registration facts for South Africa (counted over 135 current registrations)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Irbesartan",
+   "u": "/drugs/irbesartan/",
+   "s": "Registration facts for South Africa (counted over 39 current registrations)",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Guaifenesin",
+   "u": "/drugs/guaifenesin/",
+   "s": "Registration facts for South Africa (counted over 44 current registrations)",
+   "d": "2027-01-01"
   }
  ],
  "recent_licence_reviews": [

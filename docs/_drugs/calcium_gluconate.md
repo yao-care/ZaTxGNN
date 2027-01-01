@@ -5,7 +5,7 @@ layout: default
 title: Calcium Gluconate
 parent: Known Uses Only (No New Predictions)
 nav_order: 95
-last_modified_at: 2026-11-06
+last_modified_at: 2027-01-01
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -41,8 +41,8 @@ Evidence Level: **N/A** | Predicted Indications: **0**
 | Item | Content |
 |------|---------|
 | Original Indication | Not recorded in the local data |
-| South Africa Market Status | Marketed (valid licences: 12 of 18; 1 of the valid not confirmed by SAHPRA) |
-| Number of SAHPRA Registrations | 18 (valid: 12, of which 1 not confirmed by SAHPRA) |
+| South Africa Market Status | Marketed (valid licences: 11 of 18; 1 of the valid not confirmed by SAHPRA) |
+| Number of SAHPRA Registrations | 18 (valid: 11, of which 1 not confirmed by SAHPRA) |
 
 ---
 
