@@ -12,23 +12,23 @@
  "public_pages": 414,
  "licence_snapshot": "za_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 411,
-  "drugs_with_current": 403,
+  "drugs_with_data": 413,
+  "drugs_with_current": 405,
   "drugs_none_current": 8,
-  "drugs_without_data": 3,
+  "drugs_without_data": 1,
   "drugs_partial": 0,
-  "items_total": 16611,
-  "items_current": 12243
+  "items_total": 17184,
+  "items_current": 12636
  },
  "reviews": {
-  "records": 1479,
+  "records": 1482,
   "pages": 501,
   "public_pages_with_records": 413,
   "by_action": {
    "annotate": 1,
-   "correct": 512,
+   "correct": 513,
    "mechanism": 363,
-   "section": 603
+   "section": 605
   }
  },
  "fhir": {
@@ -42,6 +42,15 @@
    "l": "N/A",
    "lt": 560,
    "lv": 387,
+   "r": 3,
+   "i": ""
+  },
+  {
+   "t": "Paracetamol",
+   "u": "/drugs/paracetamol/",
+   "l": "N/A",
+   "lt": 559,
+   "lv": 386,
    "r": 3,
    "i": ""
   },
@@ -98,15 +107,6 @@
    "lv": 150,
    "r": 3,
    "i": "nasal cavity disease"
-  },
-  {
-   "t": "Tenofovir",
-   "u": "/drugs/tenofovir/",
-   "l": "L4",
-   "lt": 179,
-   "lv": 148,
-   "r": 4,
-   "i": "simian immunodeficiency virus infection"
   }
  ],
  "no_current": [
@@ -251,6 +251,18 @@
  },
  "recent_reviews": [
   {
+   "t": "Paracetamol",
+   "u": "/drugs/paracetamol/",
+   "s": "“The examples below are single-ingredient registrations recorded as valid.” → 改成描述程式產生的登記表，不寫死張數",
+   "d": "2027-01-01"
+  },
+  {
+   "t": "Nicotinic Acid",
+   "u": "/drugs/nicotinic-acid/",
+   "s": "Registration facts for South Africa (counted over 7 current registrations)",
+   "d": "2027-01-01"
+  },
+  {
    "t": "Zolpidem",
    "u": "/drugs/zolpidem/",
    "s": "Registered clinical trials in South Africa: 1 (filtered from ClinicalTrials.gov by trial-site country)",
@@ -381,21 +393,15 @@
    "u": "/drugs/tazobactam/",
    "s": "Registered clinical trials in South Africa: 7 (filtered from ClinicalTrials.gov by trial-site country)",
    "d": "2026-12-25"
-  },
-  {
-   "t": "Tamsulosin",
-   "u": "/drugs/tamsulosin/",
-   "s": "Registered clinical trials in South Africa: 3 (filtered from ClinicalTrials.gov by trial-site country)",
-   "d": "2026-12-25"
-  },
-  {
-   "t": "Tadalafil",
-   "u": "/drugs/tadalafil/",
-   "s": "Registered clinical trials in South Africa: 3 (filtered from ClinicalTrials.gov by trial-site country)",
-   "d": "2026-12-25"
   }
  ],
  "recent_licence_reviews": [
+  {
+   "t": "Paracetamol",
+   "u": "/drugs/paracetamol/",
+   "s": "“The examples below are single-ingredient registrations recorded as valid.” → 改成描述程式產生的登記表，不寫死張數",
+   "d": "2027-01-01"
+  },
   {
    "t": "Norgestimate",
    "u": "/drugs/norgestimate/",
