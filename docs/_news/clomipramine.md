@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Clomipramine. 8 predicted indications."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Clomipramine News
@@ -42,6 +42,36 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 
 ## Related News (50)
 
+### [ADHD Brain — How a Severe ADHD Professor Learned to Master Focus - The Korea Daily](https://news.google.com/rss/articles/CBMickFVX3lxTE9QNV8yRW5MenZtT2RQdmwxNXk3NnV6TDJ1dVF6anBrYmlpblBEcXUwV2RueXNCNVhmeUFrenIySDN6ZlVtMjZLeFFfY1cxYkY0dmJ5ek9WWVllSDFfeWM3Z1F2b2RlLV9vYnB6SGx5dTQzdw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [The Korea Daily](https://news.google.com/rss/articles/CBMickFVX3lxTE9QNV8yRW5MenZtT2RQdmwxNXk3NnV6TDJ1dVF6anBrYmlpblBEcXUwV2RueXNCNVhmeUFrenIySDN6ZlVtMjZLeFFfY1cxYkY0dmJ5ek9WWVllSDFfeWM3Z1F2b2RlLV9vYnB6SGx5dTQzdw?oc=5)
+
+---
+
+### [ADHD and Comorbid SUD: Can One Approach Treat Both?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVGNvWTZYNHRkUzJfM1c2N0NWQ1ZCa3NfbHBEWHlNb1NRNzQ0eFhhTlYtd1FxZDVhaS1RUk5uczgzc0VYSERKUEkybE9KS2FuRW00b1dfRlhsWWZBbVgtWHBSN08yZlBqNjd1dXdjWUxyZ2tqVmdveXZTcU5MNllxeXBSZmt4TU5yZHJDU1lmQjcxaWZNOGZIQ3J5WDhOYmxmSzFLY0pWckx4Qm8?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVGNvWTZYNHRkUzJfM1c2N0NWQ1ZCa3NfbHBEWHlNb1NRNzQ0eFhhTlYtd1FxZDVhaS1RUk5uczgzc0VYSERKUEkybE9KS2FuRW00b1dfRlhsWWZBbVgtWHBSN08yZlBqNjd1dXdjWUxyZ2tqVmdveXZTcU5MNllxeXBSZmt4TU5yZHJDU1lmQjcxaWZNOGZIQ3J5WDhOYmxmSzFLY0pWckx4Qm8?oc=5)
+
+---
+
+### [Eating a colourful diet may help ADHD, say scientists](https://news.google.com/rss/articles/CBMif0FVX3lxTE9WY08xM3VlQ1d6T3JwSkFZQ0t6TXhhUTk0Tk1NelV6UDk4bjBTdDdsVGhsWmlqYnk5T1JxWU5vWEctYXVGb0VqcFNBVVdBalRCNkVXUzI3TUV2QU1xM1BmYXhwTndXX3NZQ1BYTFNBajJEd25pTHdpeGJtNUpPQjg?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE9WY08xM3VlQ1d6T3JwSkFZQ0t6TXhhUTk0Tk1NelV6UDk4bjBTdDdsVGhsWmlqYnk5T1JxWU5vWEctYXVGb0VqcFNBVVdBalRCNkVXUzI3TUV2QU1xM1BmYXhwTndXX3NZQ1BYTFNBajJEd25pTHdpeGJtNUpPQjg?oc=5) · [The Telegraph](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTVgxUG95Y2N0Q2JNUEgzdHo2cFBuQVhQcDBZVnZZaEd0X1BpYnlyTzFRRXhfeXdtWmZ6ZmNzd3g0MFZpZjRmWnQ0QS1NVDJ5eU90Q1cyYVBLOUdqV2tNdlBHRzFGSVRCNHZPM2s0NGdOcUdQa1JobWd2aVItSjFLOFRKMU16emtFbDZRX2ZHWEpFMEV1Y1BUYnhhUVZFVXVBTzNZ?oc=5)
+
+---
+
 ### [‘Too many children are misunderstood’: Petition for ADHD education in schools reaches 30k signatures - The Independent](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVElPR1FqWGhBaUZSRHBmb0FxNUVhZXAyWWRSd0VVeTBlWXltX1NISUFiTmY4TWIxS3JLdTJIbHJsaEgxckJ0eFNSXzFiU0JFdnpac2huOUtYYm9kME84d0o2SVBEeVltLWg2aUVDLXNQN3VwOXRjZHl5ckZ1SmhpOEs1TENKT2JiUGRFN1R1U1B5U2RlbmpiMWFlNEYzM1JiSjdhWTZJS3JERlk?oc=5)
 
 2026-12-30 <span class="news-indication-tag">ADHD</span>
@@ -49,6 +79,36 @@ This page combines the AI-predicted indications for Clomipramine with the latest
 <span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
 
 Source: [The Independent](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVElPR1FqWGhBaUZSRHBmb0FxNUVhZXAyWWRSd0VVeTBlWXltX1NISUFiTmY4TWIxS3JLdTJIbHJsaEgxckJ0eFNSXzFiU0JFdnpac2huOUtYYm9kME84d0o2SVBEeVltLWg2aUVDLXNQN3VwOXRjZHl5ckZ1SmhpOEs1TENKT2JiUGRFN1R1U1B5U2RlbmpiMWFlNEYzM1JiSjdhWTZJS3JERlk?oc=5)
+
+---
+
+### [‘Too many children are misunderstood’: Petition for ADHD education in schools reaches 30k signatures](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVmZuOXI5Q3pWN2xxeTVxM2lfOWpFdGFGS3FjQ2ZMS2VsSEJZcEZTb0V1bDl5dHVkSnJXY0NubUlUSW1hUnlPZFlOMTEwVlBVM3N6bjVzTEU1V0YwWlU1b0hrZkJ5RzU2SlBjZ251eFRuZE5YbVdjeHlIb1MyTkFEelpSX1Ayc1FoTlFnZFU0bUE5aFJfaVJMU0dCSUFqX2paZE95VHY3UVc3bGIwWU1fbjhmN0FyUQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [Newswav](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVmZuOXI5Q3pWN2xxeTVxM2lfOWpFdGFGS3FjQ2ZMS2VsSEJZcEZTb0V1bDl5dHVkSnJXY0NubUlUSW1hUnlPZFlOMTEwVlBVM3N6bjVzTEU1V0YwWlU1b0hrZkJ5RzU2SlBjZ251eFRuZE5YbVdjeHlIb1MyTkFEelpSX1Ayc1FoTlFnZFU0bUE5aFJfaVJMU0dCSUFqX2paZE95VHY3UVc3bGIwWU1fbjhmN0FyUQ?oc=5) · [inkl](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd2l0Z3hvUXlUdE5JcmNBMGFfQUdqZFh3WjBGbFdhVmpYZWhfSllXc2xJakoyTUg0MGFOYzEwNF9XNUV2bXhzaHY1b0QzMVl4MlNIME9DVWR5MjJIZE1ielk2Z0ZGYWpZMXJoMmZxaHJYekZNaG5GOHZxZXBnTG9aUXlXaG52bldNSU9PVHNZclFNSjEtZUJVSmZtY1pVaWRUeWNNUXQxdC13V2NadmV2SU5qVGJWano3dkxzeFJIVU4?oc=5)
+
+---
+
+### [Researcher from Montreal wins national award for a project supporting workers with ADHD disorder](https://news.google.com/rss/articles/CBMizgFBVV95cUxPS2FqTjBTNmtZNHhfbzlTcVVFOU8tSWcxeU41TWpFc2FYaWRiMzRETWlhbmQtQlBveGI2UDF5bWd3NWJ5M3FpZXQ2TTRSYjR1T2VBTDJWNFYxTDItc0N0X3MzX2VITnhudGlEbV9tSEF1Tm9wYTNHNkJUNUpQenNsNFJkbldpZkZFX1lzV0FhV1JOdldvNTBvbTM2VUN2MlBFakdaVndTWjdldXBLVWRoS1RsS0dFMkotb1pqN0xQc25qMzBKZVBIUW05Rm9aUQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [arabcanadanews.ca](https://news.google.com/rss/articles/CBMizgFBVV95cUxPS2FqTjBTNmtZNHhfbzlTcVVFOU8tSWcxeU41TWpFc2FYaWRiMzRETWlhbmQtQlBveGI2UDF5bWd3NWJ5M3FpZXQ2TTRSYjR1T2VBTDJWNFYxTDItc0N0X3MzX2VITnhudGlEbV9tSEF1Tm9wYTNHNkJUNUpQenNsNFJkbldpZkZFX1lzV0FhV1JOdldvNTBvbTM2VUN2MlBFakdaVndTWjdldXBLVWRoS1RsS0dFMkotb1pqN0xQc25qMzBKZVBIUW05Rm9aUQ?oc=5)
+
+---
+
+### [Kids With the Same ADHD Symptoms Can Have Opposite Brain Patterns - Around Prague](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMGNZN1p5SDBYeHlCd25MRDJQRE5MT0hDLWlNOWRkd1JPVkIxX0txQ25HLUpoMS1pNVhaeGVEY0NDMGppTlJkZVRaaUZ3dWFHa1N5T3VCNUZTeHk3cm9ZMkx1X0dSNGJ1Tl9YZ3I1X1JZelhmTi05TWgyMXFPVFhyeFZlUzBoZEhqWkJsR3BYQmJ5YzdVYzVBNnN1bHM1RjF0NWdibS1LT2Y?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
+
+Source: [Around Prague](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMGNZN1p5SDBYeHlCd25MRDJQRE5MT0hDLWlNOWRkd1JPVkIxX0txQ25HLUpoMS1pNVhaeGVEY0NDMGppTlJkZVRaaUZ3dWFHa1N5T3VCNUZTeHk3cm9ZMkx1X0dSNGJ1Tl9YZ3I1X1JZelhmTi05TWgyMXFPVFhyeFZlUzBoZEhqWkJsR3BYQmJ5YzdVYzVBNnN1bHM1RjF0NWdibS1LT2Y?oc=5)
 
 ---
 
@@ -479,66 +539,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMy
 <span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
 
 Source: [WDRB](https://news.google.com/rss/articles/CBMitgFBVV95cUxOM0xZLXh1dlRNSEIzVUJScGJydV8tYVFuUVFseGFhcTJuYW9lM3JzOXU0SkdpTXJucTkyR1lvWjNZb1MwVUpZN01Rc0drNlo3T0Y4VW4zUW9abFFpTV83Z3BuVkpGOWZ2NGYtNFVwbnlkTDdmVzRVNV9ZaDVRU3kweU53RHlRSXA4Qi1IY0t5N2hYSFVfNDEwMm1CcU5lX3RiTzNiR2hvaUpNQ2tESy1TYXZNcWF4UQ?oc=5)
-
----
-
-### [Teacher math anxiety lowers student achievement, study says - K-12 Dive](https://news.google.com/rss/articles/CBMimwFBVV95cUxOWC0xTUlabTI1S1Rsa0NzcHJNWkJtV1Ata1lYdjlOMVVDX3BYSjBmRE1LNng4RkQ0MU81UHB1LXhpb2JVV0NzbEdHYzMyWEdSeVU5MFJqVm1XLXdJUEhtQ1NHbnprZzBFOXNvdm0yNVVoQXVIMkhGck9Ocl9jRGk0M3c5VkoycGRuUnNlWUxnSHVMODV6N1BMQ2tTcw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
-
-Source: [K-12 Dive](https://news.google.com/rss/articles/CBMimwFBVV95cUxOWC0xTUlabTI1S1Rsa0NzcHJNWkJtV1Ata1lYdjlOMVVDX3BYSjBmRE1LNng4RkQ0MU81UHB1LXhpb2JVV0NzbEdHYzMyWEdSeVU5MFJqVm1XLXdJUEhtQ1NHbnprZzBFOXNvdm0yNVVoQXVIMkhGck9Ocl9jRGk0M3c5VkoycGRuUnNlWUxnSHVMODV6N1BMQ2tTcw?oc=5)
-
----
-
-### [Suicides During Holidays; ACA Ghost Networks; AI Anxiety Fuels Existential Dread - MedPage Today](https://news.google.com/rss/articles/CBMickFVX3lxTFBTaUhMa3owZDVLSGZzNzh0SUc5WHBlQWJnZWJiemlrVTFnTHdHZzAyOUI4Z1U2QnlCazd6TVRYN3hYZVhqdTdZTFlvZHVsWnlxU2RSTDdxZXhTNG5oa05YNFBKdWp3cWVJaTZTMTZiYU9IUQ?oc=5)
-
-2026-12-23 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMickFVX3lxTFBTaUhMa3owZDVLSGZzNzh0SUc5WHBlQWJnZWJiemlrVTFnTHdHZzAyOUI4Z1U2QnlCazd6TVRYN3hYZVhqdTdZTFlvZHVsWnlxU2RSTDdxZXhTNG5oa05YNFBKdWp3cWVJaTZTMTZiYU9IUQ?oc=5)
-
----
-
-### [This Fabric Workshop Exhibit Turns Climate Anxiety Into Art - Philadelphia Magazine](https://news.google.com/rss/articles/CBMioAFBVV95cUxQc3oxU0pLc0x2SmtzMDVKYnVyZzBCWmppUnFKNE1oclQxX3hMUmVnOGY4RXg0aEhSN1NKX2hHNU9zbk1yUm9RRGlLWk5BWk1Pc3lxUnNuT1k1ZVRSTVR5c2NlVWpBRERBcHBfZ05SRG5QeW1iMW8xYS04UlQ4cFU2UHhDeEdNaXJoMkN0RjlnOWhZWHFrV3hjVkk3enNsNjZj?oc=5)
-
-2026-12-23 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
-
-Source: [Philadelphia Magazine](https://news.google.com/rss/articles/CBMioAFBVV95cUxQc3oxU0pLc0x2SmtzMDVKYnVyZzBCWmppUnFKNE1oclQxX3hMUmVnOGY4RXg0aEhSN1NKX2hHNU9zbk1yUm9RRGlLWk5BWk1Pc3lxUnNuT1k1ZVRSTVR5c2NlVWpBRERBcHBfZ05SRG5QeW1iMW8xYS04UlQ4cFU2UHhDeEdNaXJoMkN0RjlnOWhZWHFrV3hjVkk3enNsNjZj?oc=5)
-
----
-
-### [UM Brain Receptor Research Opens Doors for New Anxiety, Addiction Treatments - University of Montana](https://news.google.com/rss/articles/CBMiW0FVX3lxTE04VDh4NDZrc2lyT0V5eUFUSnhYY2lSU0NzU1Vta3ppTEIzMWVxWkY5cFZLbFBFbUdrWXVDdGFtdURmWEJBWHVGTlBxRVdRd3ZKeW9rVjRMdExaNUE?oc=5)
-
-2026-12-23 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
-
-Source: [University of Montana](https://news.google.com/rss/articles/CBMiW0FVX3lxTE04VDh4NDZrc2lyT0V5eUFUSnhYY2lSU0NzU1Vta3ppTEIzMWVxWkY5cFZLbFBFbUdrWXVDdGFtdURmWEJBWHVGTlBxRVdRd3ZKeW9rVjRMdExaNUE?oc=5)
-
----
-
-### [Journal Club: Noninvasive brain stimulation might be useful for treating ADHD - Contemporary Pediatrics](https://news.google.com/rss/articles/CBMivAFBVV95cUxNSGJnb2JJYkJRTDk3YlZHY3ZsWkJYbUs4QkpmSXB5eHBDR2dIRmV6blAzUnNyeFZ3ektEZko1azF1dTdlU0RiWEU4amlpeDV2ZVd6cUxuMjVUTFJWdG5PcThwcEJRcnFtNmZqRkVRX3lzR0thVWREZlZ6ODA2RWc4YWNGUGFQYno4VW4waW1ydUtaRkJ3c19zRnhGdW55UWNUM2dTSXprTTMwMUJhMzhERk9qN1RLUnJPdm9hWg?oc=5)
-
-2026-12-23 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Link: “ADHD” → predicted indication “attention deficit-hyperactivity disorder” (L3)</span>
-
-Source: [Contemporary Pediatrics](https://news.google.com/rss/articles/CBMivAFBVV95cUxNSGJnb2JJYkJRTDk3YlZHY3ZsWkJYbUs4QkpmSXB5eHBDR2dIRmV6blAzUnNyeFZ3ektEZko1azF1dTdlU0RiWEU4amlpeDV2ZVd6cUxuMjVUTFJWdG5PcThwcEJRcnFtNmZqRkVRX3lzR0thVWREZlZ6ODA2RWc4YWNGUGFQYno4VW4waW1ydUtaRkJ3c19zRnhGdW55UWNUM2dTSXprTTMwMUJhMzhERk9qN1RLUnJPdm9hWg?oc=5)
-
----
-
-### [Election Anxiety Prayer: Find Peace in Uncertain Times](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUk9ELUdNelBsNUNqeHRYQmlualV0MklkWXRXTk9wVVRrNXA2Uk1pdHlnU3hYd2dTb1Y5MG0xRUZLeE4wcFdCelM0MEN2OTBDQURlTU4xaHNNZGMtOTd3TlN6bmZZaURZUVFiTlJUN3llTlBXTnJPZVMtZE5qM0lQUDdkMUIyQ0l5ZkhzVlp4RGFaeklLUUc1cXNkR1JfLVZEbzlMb0lDYWxjM0xIUTc2Mw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">anxiety</span>
-
-<span class="news-basis">Link: “anxiety” → predicted indication “anxiety disorder” (L1)</span>
-
-Source: [Crosswalk.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUk9ELUdNelBsNUNqeHRYQmlualV0MklkWXRXTk9wVVRrNXA2Uk1pdHlnU3hYd2dTb1Y5MG0xRUZLeE4wcFdCelM0MEN2OTBDQURlTU4xaHNNZGMtOTd3TlN6bmZZaURZUVFiTlJUN3llTlBXTnJPZVMtZE5qM0lQUDdkMUIyQ0l5ZkhzVlp4RGFaeklLUUc1cXNkR1JfLVZEbzlMb0lDYWxjM0xIUTc2Mw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Metformin. 5 predicted indications."
 permalink: /news/metformin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Metformin News
@@ -66,6 +66,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOL
 <span class="news-basis">Link: “diabetic” → original (approved) indication</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSzJNLXF1Sy1xM2lueHRoanhYQldzb3U0eTdvOWFPZklMWncwUjMwSzFtblRGOEpTT2RfQUxEMU5PMURGTzVxbC1rRVBzc0syMGdVY0xReG9uN0lEQXQtcnpmTTF2cFltRURtOWtQbmZXVDBVNFhiUmJ0bjRpLWxOamY3WTB2OFV4RGMybmUzZFhsR3BnZ3UxUF9IODc3cFRUWWJ1am5YbFliZTA?oc=5)
+
+---
+
+### [One Diabetes Drug Seems to Also Protect Against Heart Attack And Stroke. Here's Why. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vaV9jT0NzcmZLamhrUGpJLVpjWlZ1c1dMZ1M3aDY5anFqbjJlVnhwUy1HY3JERmozaXdEY3ZyZVctaVUwMzhTY2FDNzJQdjdIYWdOSnBQRWRsa3RlQzNtdV93RzZMSzQz?oc=5)
+
+2026-12-30 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vaV9jT0NzcmZLamhrUGpJLVpjWlZ1c1dMZ1M3aDY5anFqbjJlVnhwUy1HY3JERmozaXdEY3ZyZVctaVUwMzhTY2FDNzJQdjdIYWdOSnBQRWRsa3RlQzNtdV93RzZMSzQz?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxOa
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [MSF - Médecins Sans Frontières](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX2NxNjRES2pZVzdyaHNaeXJhTmNUYXhkeVhSWGVFUUtpWnowTGhkZEdFenA2YnB0aW93T2dUQk42N0JyRUdsY1pLYk9wTWl0ZksyUWpwTnNwN0NPdkRLZmJSd1czMWxDQTcwdWRSV2VMRUdkcTFELTU2bDh4VjJrdldvTmNzUEgwMmJGcnB0dDNhdG9GN1UtNXliU3FJSHFZWUlBQ2gzem94RmRLeEZNS2duY0pYVE0y?oc=5)
-
----
-
-### [Metformin Tied to Reduced Odds of Postoperative Proliferative Vitreoretinopathy - Ophthalmology Advisor](https://news.google.com/rss/articles/CBMimAFBVV95cUxOM1oyOF9WdXJqeEMxT05BNU91ZnlLQkFCcmMxWm84TUdMZmlfYURLWWl4Vm9oRElvVnRBSnl6SUxlamhCcWg2WmFKRUNORHJzcjZRTXhjY1gtdHktMHljRlNZcFE0RFA0TWZEQW42Y2VKMEl4NXlieC1CcGE4OVJkSlhEOW9OSmkzMDdIaUpJelRqdzFSbnVqVg?oc=5)
-
-2026-12-16 <span class="news-drug-tag">Metformin</span>
-
-<span class="news-basis">Link: “metformin” → the news mentions this drug</span>
-
-Source: [Ophthalmology Advisor](https://news.google.com/rss/articles/CBMimAFBVV95cUxOM1oyOF9WdXJqeEMxT05BNU91ZnlLQkFCcmMxWm84TUdMZmlfYURLWWl4Vm9oRElvVnRBSnl6SUxlamhCcWg2WmFKRUNORHJzcjZRTXhjY1gtdHktMHljRlNZcFE0RFA0TWZEQW42Y2VKMEl4NXlieC1CcGE4OVJkSlhEOW9OSmkzMDdIaUpJelRqdzFSbnVqVg?oc=5)
 
 ---
 

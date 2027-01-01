@@ -3,9 +3,9 @@ layout: default
 title: "brain bleed (intracerebral hemorrhage) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about brain bleed (intracerebral hemorrhage). 47 articles, 3 related drugs."
+description: "Health news about brain bleed (intracerebral hemorrhage). 50 articles, 3 related drugs."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # brain bleed (intracerebral hemorrhage) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about brain bleed (intracerebral hemorrhage)?">
-<strong>brain bleed (intracerebral hemorrhage)</strong> currently has <strong>47 news articles</strong> and 3 related drugs.
+<strong>brain bleed (intracerebral hemorrhage)</strong> currently has <strong>50 news articles</strong> and 3 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,31 @@ This page brings together the latest health news about “brain bleed” and lis
 </ul>
 </div>
 
-## Related News (47)
+## Related News (50)
+
+### [Interfacility transfer of male with sepsis and brain bleed, Grand Rapids MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNVJ5Rk1PSWVYNDJhanRKeURVeTJITDlxVm5ab0tuMWU5RmhHekM4VVYyb1BNZV8zNmRfSkJpN3NvYWJsR1pROTBmR1otN0VVMk95amNvWGdmZEJlVzZnMUxxeXM4eTZPLXZfMXhiQWpoYWNtY0xxcG5UQmlocUdzaWlLTEZBLTdzTXU0ZGxIYlAxUmF1b3RxTF9PY3hHZ0Mxa1dzYW1yeGdxNGRGSEpPZ3k3YmFoYUVidTF6OHYzWWdWNjQ3cDJiLW91SlhaNlNUU0E?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNVJ5Rk1PSWVYNDJhanRKeURVeTJITDlxVm5ab0tuMWU5RmhHekM4VVYyb1BNZV8zNmRfSkJpN3NvYWJsR1pROTBmR1otN0VVMk95amNvWGdmZEJlVzZnMUxxeXM4eTZPLXZfMXhiQWpoYWNtY0xxcG5UQmlocUdzaWlLTEZBLTdzTXU0ZGxIYlAxUmF1b3RxTF9PY3hHZ0Mxa1dzYW1yeGdxNGRGSEpPZ3k3YmFoYUVidTF6OHYzWWdWNjQ3cDJiLW91SlhaNlNUU0E?oc=5)
+
+---
+
+### [Dresden's Bünning targets football comeback after brain haemorrhage - Yahoo Sports](https://news.google.com/rss/articles/CBMikwFBVV95cUxOU2FaMHpncWhSQWdFbk1rTXYtWmpxdlk2LXk4LVBuVlJ3cGdXQi1ZRUE1T0llZGVoS3AzODBGU0E2bkNYMGpOTEhtWXBnUl9LUFhKZEh5YUU2bmI4QzFDVndJbXpQNW5kN0NxcW55UXRFY3dfTExrd21hYlNFRUt6QmpoMlhIWDVzSG83cGlWeGdQUTg?oc=5)
+
+2026-12-31
+
+Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMikwFBVV95cUxOU2FaMHpncWhSQWdFbk1rTXYtWmpxdlk2LXk4LVBuVlJ3cGdXQi1ZRUE1T0llZGVoS3AzODBGU0E2bkNYMGpOTEhtWXBnUl9LUFhKZEh5YUU2bmI4QzFDVndJbXpQNW5kN0NxcW55UXRFY3dfTExrd21hYlNFRUt6QmpoMlhIWDVzSG83cGlWeGdQUTg?oc=5)
+
+---
+
+### [Elderly male with traumatic brain bleed transported to hospital, Concord NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNHpoNVV4UnY4TDZNSGFGVXZERkk5V2NfdEhaYmJiYnI3SVgtcUs1emFxNHhIOUZqZXBBTGxXYVoySzBWXzRfZGhFdW9QUVpXRWhzSWxEV3d0OThWcXMtNy14bjhTdV8tN2N0YlduWDk3Wm45dGZrLU01Nm94d2FmaG9KLVEtM2JDZlc3QzF4QU0yMzlQTG02R2wybTRCcjJZMUJVMy0yRFg0ZUdaY1JoTWNuaHRjSm41QXF5TlpMeG1FZEJvcUYxQ3UzcWhjRk5IZzRn?oc=5)
+
+2026-12-31
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNHpoNVV4UnY4TDZNSGFGVXZERkk5V2NfdEhaYmJiYnI3SVgtcUs1emFxNHhIOUZqZXBBTGxXYVoySzBWXzRfZGhFdW9QUVpXRWhzSWxEV3d0OThWcXMtNy14bjhTdV8tN2N0YlduWDk3Wm45dGZrLU01Nm94d2FmaG9KLVEtM2JDZlc3QzF4QU0yMzlQTG02R2wybTRCcjJZMUJVMy0yRFg0ZUdaY1JoTWNuaHRjSm41QXF5TlpMeG1FZEJvcUYxQ3UzcWhjRk5IZzRn?oc=5)
+
+---
 
 ### [Anderson man charged with neglect after infant suffers skull fracture, brain bleed](https://news.google.com/rss/articles/CBMitAFBVV95cUxQdHZFc0RIOVBTUkZFNDF2MHhHY1JQLW9GS3RpUXVvUEM2LW8zNHJwajJPTnJkVzk1ZFQxS2FJWklWWUNJaW1mV0M1YU5qQ3g2dzYyTWRTYTFxVWZOUmtiZFNleDVpVUY0TGVSRWliRWFpSFJpNERTMWxYVGE4Y01Fd0lKcTBIRnFlMmRLRWJQYi1jZzdGNVRPQk9qN1ZSUVRpQ2xKZDgtb2ZHZk5LbmljeThXeTA?oc=5)
 

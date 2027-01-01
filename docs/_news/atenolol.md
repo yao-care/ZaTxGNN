@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atenolol. 5 predicted indications."
 permalink: /news/atenolol/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Atenolol News
@@ -46,6 +46,16 @@ This page combines the AI-predicted indications for Atenolol with the latest hea
 <span class="news-basis">Link: “high blood pressure” → original (approved) indication</span>
 
 Source: [Onlymyhealth](https://news.google.com/rss/articles/CBMivwFBVV95cUxQWktseFZIOW9IM3k5STVsUU1zZHZPQ0tvclpPSTROUWtQNlJ0ei1yRTJoSW1MV1VYYlBFc1AxS2UyWEdxcXpNRzVpTHVNaFRRSURRWHdGbmJwdFRaR05yS3BWeHpIM0ZiWUczcUxsZFdnQkdmTS1nUlFhM01ZMjZxdUFPQmhNSk53ajFjMmphSXQxVEgyOWN4aDVlSTREV3RGNlZWZVV2ZGFuZzJmVlVxQUY4VVJ3VVhQUk5hUXBoSQ?oc=5)
+
+---
+
+### [One Diabetes Drug Seems to Also Protect Against Heart Attack And Stroke. Here's Why. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vaV9jT0NzcmZLamhrUGpJLVpjWlZ1c1dMZ1M3aDY5anFqbjJlVnhwUy1HY3JERmozaXdEY3ZyZVctaVUwMzhTY2FDNzJQdjdIYWdOSnBQRWRsa3RlQzNtdV93RzZMSzQz?oc=5)
+
+2026-12-30 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">heart attack</span>
+
+<span class="news-basis">Link: “heart attack” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vaV9jT0NzcmZLamhrUGpJLVpjWlZ1c1dMZ1M3aDY5anFqbjJlVnhwUy1HY3JERmozaXdEY3ZyZVctaVUwMzhTY2FDNzJQdjdIYWdOSnBQRWRsa3RlQzNtdV93RzZMSzQz?oc=5)
 
 ---
 
@@ -526,16 +536,6 @@ Source: [openPR.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUtzU2
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [MedPage Today](https://news.google.com/rss/articles/CBMiekFVX3lxTFBrYTBHbTk3VXdHRHR6X2h1OFQ1X1dEYWNyUjd1MUwxdnUxbjM0WmNtWUNjOUhXbFlwV0lHUU15TXh1aE5hc0lTb1ZuakV4VnVLLWNzaXFlRGhtVEhoM2pOQnB1RWpkdi0tOWZRLXZOVGpLSnp0cFdKb1FR?oc=5)
-
----
-
-### [CalciMedica appoints Lexicon CEO Mike Exton to its board as it advances pulmonary hypertension drug programs.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1pVU0I2c0RESHFFaXVoX3NXVFJfdkhwMGR2QllQalo4WVQ2UEtaQWY4cWtkb2UtM0lfS0FuSVE1THI2ZVZpczhiSmw5SDNiWDZFYktTNDVCZnhmQlE5VVFScHYwU1o2WkRBdlVTM0Y5aHhDRWo5V2Rjdld2bjk1UzZLZXlzMTJYbV9Z?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Pluang](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1pVU0I2c0RESHFFaXVoX3NXVFJfdkhwMGR2QllQalo4WVQ2UEtaQWY4cWtkb2UtM0lfS0FuSVE1THI2ZVZpczhiSmw5SDNiWDZFYktTNDVCZnhmQlE5VVFScHYwU1o2WkRBdlVTM0Y5aHhDRWo5V2Rjdld2bjk1UzZLZXlzMTJYbV9Z?oc=5)
 
 ---
 

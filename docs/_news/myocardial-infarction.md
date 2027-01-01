@@ -3,9 +3,9 @@ layout: default
 title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 22 articles, 2 related drugs."
+description: "Health news about heart attack (myocardial infarction). 23 articles, 2 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # heart attack (myocardial infarction) News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>22 news articles</strong> and 2 related drugs.
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>23 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [One Diabetes Drug Seems to Also Protect Against Heart Attack And Stroke. Here's Why. - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vaV9jT0NzcmZLamhrUGpJLVpjWlZ1c1dMZ1M3aDY5anFqbjJlVnhwUy1HY3JERmozaXdEY3ZyZVctaVUwMzhTY2FDNzJQdjdIYWdOSnBQRWRsa3RlQzNtdV93RzZMSzQz?oc=5)
+
+2026-12-30
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vaV9jT0NzcmZLamhrUGpJLVpjWlZ1c1dMZ1M3aDY5anFqbjJlVnhwUy1HY3JERmozaXdEY3ZyZVctaVUwMzhTY2FDNzJQdjdIYWdOSnBQRWRsa3RlQzNtdV93RzZMSzQz?oc=5)
+
+---
 
 ### [Dyslipidemia is often asymptomatic but can lead to heart attack and stroke.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOamZvcTZUMmpQdDV0SE0yVWJJOVV1V2NwVks2WnZGbDRKWTZtUjVqTk5VWm92eXV0WUxoX3BIcXdsS085OEVmam9nc2JhZVZJU2pQbVE3dWltbXQyTXZfeElYd1FHbTJUMGNUN0xpSUpncEdpdTFhNy1lcWtxc1BHVlRqYTFLcXRpX3dDeFBkNnRrTUVva3FEU2diQjhSb0Q1Mk1VYXZqcEM?oc=5)
 

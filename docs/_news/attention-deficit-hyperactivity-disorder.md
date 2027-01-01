@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about ADHD (attention deficit-hyperactivity disorder). 50 articles, 6 related drugs."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # ADHD (attention deficit-hyperactivity disorder) News
@@ -37,11 +37,59 @@ This page brings together the latest health news about “ADHD” and lists the 
 
 ## Related News (50)
 
+### [ADHD Brain — How a Severe ADHD Professor Learned to Master Focus - The Korea Daily](https://news.google.com/rss/articles/CBMickFVX3lxTE9QNV8yRW5MenZtT2RQdmwxNXk3NnV6TDJ1dVF6anBrYmlpblBEcXUwV2RueXNCNVhmeUFrenIySDN6ZlVtMjZLeFFfY1cxYkY0dmJ5ek9WWVllSDFfeWM3Z1F2b2RlLV9vYnB6SGx5dTQzdw?oc=5)
+
+2026-12-31
+
+Source: [The Korea Daily](https://news.google.com/rss/articles/CBMickFVX3lxTE9QNV8yRW5MenZtT2RQdmwxNXk3NnV6TDJ1dVF6anBrYmlpblBEcXUwV2RueXNCNVhmeUFrenIySDN6ZlVtMjZLeFFfY1cxYkY0dmJ5ek9WWVllSDFfeWM3Z1F2b2RlLV9vYnB6SGx5dTQzdw?oc=5)
+
+---
+
+### [ADHD and Comorbid SUD: Can One Approach Treat Both?](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVGNvWTZYNHRkUzJfM1c2N0NWQ1ZCa3NfbHBEWHlNb1NRNzQ0eFhhTlYtd1FxZDVhaS1RUk5uczgzc0VYSERKUEkybE9KS2FuRW00b1dfRlhsWWZBbVgtWHBSN08yZlBqNjd1dXdjWUxyZ2tqVmdveXZTcU5MNllxeXBSZmt4TU5yZHJDU1lmQjcxaWZNOGZIQ3J5WDhOYmxmSzFLY0pWckx4Qm8?oc=5)
+
+2026-12-31
+
+Source: [Medscape](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVGNvWTZYNHRkUzJfM1c2N0NWQ1ZCa3NfbHBEWHlNb1NRNzQ0eFhhTlYtd1FxZDVhaS1RUk5uczgzc0VYSERKUEkybE9KS2FuRW00b1dfRlhsWWZBbVgtWHBSN08yZlBqNjd1dXdjWUxyZ2tqVmdveXZTcU5MNllxeXBSZmt4TU5yZHJDU1lmQjcxaWZNOGZIQ3J5WDhOYmxmSzFLY0pWckx4Qm8?oc=5)
+
+---
+
+### [Eating a colourful diet may help ADHD, say scientists](https://news.google.com/rss/articles/CBMif0FVX3lxTE9WY08xM3VlQ1d6T3JwSkFZQ0t6TXhhUTk0Tk1NelV6UDk4bjBTdDdsVGhsWmlqYnk5T1JxWU5vWEctYXVGb0VqcFNBVVdBalRCNkVXUzI3TUV2QU1xM1BmYXhwTndXX3NZQ1BYTFNBajJEd25pTHdpeGJtNUpPQjg?oc=5)
+
+2026-12-31
+
+Source: [AOL.com](https://news.google.com/rss/articles/CBMif0FVX3lxTE9WY08xM3VlQ1d6T3JwSkFZQ0t6TXhhUTk0Tk1NelV6UDk4bjBTdDdsVGhsWmlqYnk5T1JxWU5vWEctYXVGb0VqcFNBVVdBalRCNkVXUzI3TUV2QU1xM1BmYXhwTndXX3NZQ1BYTFNBajJEd25pTHdpeGJtNUpPQjg?oc=5) · [The Telegraph](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTVgxUG95Y2N0Q2JNUEgzdHo2cFBuQVhQcDBZVnZZaEd0X1BpYnlyTzFRRXhfeXdtWmZ6ZmNzd3g0MFZpZjRmWnQ0QS1NVDJ5eU90Q1cyYVBLOUdqV2tNdlBHRzFGSVRCNHZPM2s0NGdOcUdQa1JobWd2aVItSjFLOFRKMU16emtFbDZRX2ZHWEpFMEV1Y1BUYnhhUVZFVXVBTzNZ?oc=5)
+
+---
+
 ### [‘Too many children are misunderstood’: Petition for ADHD education in schools reaches 30k signatures - The Independent](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVElPR1FqWGhBaUZSRHBmb0FxNUVhZXAyWWRSd0VVeTBlWXltX1NISUFiTmY4TWIxS3JLdTJIbHJsaEgxckJ0eFNSXzFiU0JFdnpac2huOUtYYm9kME84d0o2SVBEeVltLWg2aUVDLXNQN3VwOXRjZHl5ckZ1SmhpOEs1TENKT2JiUGRFN1R1U1B5U2RlbmpiMWFlNEYzM1JiSjdhWTZJS3JERlk?oc=5)
 
 2026-12-30
 
 Source: [The Independent](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVElPR1FqWGhBaUZSRHBmb0FxNUVhZXAyWWRSd0VVeTBlWXltX1NISUFiTmY4TWIxS3JLdTJIbHJsaEgxckJ0eFNSXzFiU0JFdnpac2huOUtYYm9kME84d0o2SVBEeVltLWg2aUVDLXNQN3VwOXRjZHl5ckZ1SmhpOEs1TENKT2JiUGRFN1R1U1B5U2RlbmpiMWFlNEYzM1JiSjdhWTZJS3JERlk?oc=5)
+
+---
+
+### [‘Too many children are misunderstood’: Petition for ADHD education in schools reaches 30k signatures](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVmZuOXI5Q3pWN2xxeTVxM2lfOWpFdGFGS3FjQ2ZMS2VsSEJZcEZTb0V1bDl5dHVkSnJXY0NubUlUSW1hUnlPZFlOMTEwVlBVM3N6bjVzTEU1V0YwWlU1b0hrZkJ5RzU2SlBjZ251eFRuZE5YbVdjeHlIb1MyTkFEelpSX1Ayc1FoTlFnZFU0bUE5aFJfaVJMU0dCSUFqX2paZE95VHY3UVc3bGIwWU1fbjhmN0FyUQ?oc=5)
+
+2026-12-30
+
+Source: [Newswav](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVmZuOXI5Q3pWN2xxeTVxM2lfOWpFdGFGS3FjQ2ZMS2VsSEJZcEZTb0V1bDl5dHVkSnJXY0NubUlUSW1hUnlPZFlOMTEwVlBVM3N6bjVzTEU1V0YwWlU1b0hrZkJ5RzU2SlBjZ251eFRuZE5YbVdjeHlIb1MyTkFEelpSX1Ayc1FoTlFnZFU0bUE5aFJfaVJMU0dCSUFqX2paZE95VHY3UVc3bGIwWU1fbjhmN0FyUQ?oc=5) · [inkl](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd2l0Z3hvUXlUdE5JcmNBMGFfQUdqZFh3WjBGbFdhVmpYZWhfSllXc2xJakoyTUg0MGFOYzEwNF9XNUV2bXhzaHY1b0QzMVl4MlNIME9DVWR5MjJIZE1ielk2Z0ZGYWpZMXJoMmZxaHJYekZNaG5GOHZxZXBnTG9aUXlXaG52bldNSU9PVHNZclFNSjEtZUJVSmZtY1pVaWRUeWNNUXQxdC13V2NadmV2SU5qVGJWano3dkxzeFJIVU4?oc=5)
+
+---
+
+### [Researcher from Montreal wins national award for a project supporting workers with ADHD disorder](https://news.google.com/rss/articles/CBMizgFBVV95cUxPS2FqTjBTNmtZNHhfbzlTcVVFOU8tSWcxeU41TWpFc2FYaWRiMzRETWlhbmQtQlBveGI2UDF5bWd3NWJ5M3FpZXQ2TTRSYjR1T2VBTDJWNFYxTDItc0N0X3MzX2VITnhudGlEbV9tSEF1Tm9wYTNHNkJUNUpQenNsNFJkbldpZkZFX1lzV0FhV1JOdldvNTBvbTM2VUN2MlBFakdaVndTWjdldXBLVWRoS1RsS0dFMkotb1pqN0xQc25qMzBKZVBIUW05Rm9aUQ?oc=5)
+
+2026-12-30
+
+Source: [arabcanadanews.ca](https://news.google.com/rss/articles/CBMizgFBVV95cUxPS2FqTjBTNmtZNHhfbzlTcVVFOU8tSWcxeU41TWpFc2FYaWRiMzRETWlhbmQtQlBveGI2UDF5bWd3NWJ5M3FpZXQ2TTRSYjR1T2VBTDJWNFYxTDItc0N0X3MzX2VITnhudGlEbV9tSEF1Tm9wYTNHNkJUNUpQenNsNFJkbldpZkZFX1lzV0FhV1JOdldvNTBvbTM2VUN2MlBFakdaVndTWjdldXBLVWRoS1RsS0dFMkotb1pqN0xQc25qMzBKZVBIUW05Rm9aUQ?oc=5)
+
+---
+
+### [Kids With the Same ADHD Symptoms Can Have Opposite Brain Patterns - Around Prague](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMGNZN1p5SDBYeHlCd25MRDJQRE5MT0hDLWlNOWRkd1JPVkIxX0txQ25HLUpoMS1pNVhaeGVEY0NDMGppTlJkZVRaaUZ3dWFHa1N5T3VCNUZTeHk3cm9ZMkx1X0dSNGJ1Tl9YZ3I1X1JZelhmTi05TWgyMXFPVFhyeFZlUzBoZEhqWkJsR3BYQmJ5YzdVYzVBNnN1bHM1RjF0NWdibS1LT2Y?oc=5)
+
+2026-12-30
+
+Source: [Around Prague](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMGNZN1p5SDBYeHlCd25MRDJQRE5MT0hDLWlNOWRkd1JPVkIxX0txQ25HLUpoMS1pNVhaeGVEY0NDMGppTlJkZVRaaUZ3dWFHa1N5T3VCNUZTeHk3cm9ZMkx1X0dSNGJ1Tl9YZ3I1X1JZelhmTi05TWgyMXFPVFhyeFZlUzBoZEhqWkJsR3BYQmJ5YzdVYzVBNnN1bHM1RjF0NWdibS1LT2Y?oc=5)
 
 ---
 
@@ -386,54 +434,6 @@ Source: [CBS News](https://news.google.com/rss/articles/CBMilwFBVV95cUxPR3k1bzBx
 2026-12-14
 
 Source: [CBS News](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZzMtVmZOZnN4OUY0aXJmSDVjb3R5MVVuOEpxYlNQWmVleEpjdDZSZ09aS2pWd0tHMXU5TDdHay1VMWdSVTNoMWZSWHJIaVlUSHVMSTdhLVF5eDdoajhxcE91dUN6MDRObjlLSzItdlR4a0tLOUFxSzNFZ3F4SkhKR212SEN5WWJLanVJTEJqOGpfLTJfaTNxelpR?oc=5) · [CBS News](https://news.google.com/rss/articles/CBMif0FVX3lxTE1BZ1REcjhIMHQzclJaTlBaSEJxVm1fSUt1bERCcldGMkJpMllkaFdJMHZwNmFteUo3T3l5RjA3dmZlYnhZanExeldJZ2g0VWZkSERUbnJFZFIyZ2E4SkFrMUhzWjZHbG41Y0VzN0Z6QUNYU2QxTnQzYjhCS01MVU0?oc=5)
-
----
-
-### [Nearly 8% of US adults have an ADHD diagnosis, new CDC data shows](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOd0dtdHg0V0ZrOV9xZW9aRzVvRHY1YTVOZkdQRUFCNUxJa3I4dHlhaVF6ZHE0MG96dmlNQUFZSklEWmdEZHZtanJxWmhSZ2VTZ0JPUVpvcktIamQyLVFhbEZXVzNBaUVYX09ValhJZUs5QkxCbzBOUFE1WEkyYUZyZ2J4MkEzcTJaX21YNFQzUVE2RG1wcXlKcE50WWpOcmlaLW5VWFU0S3JZT21IX1JOYnUxVFpVQnQ1TmpvUTRxTVJTanphdGVqM3Q0YmRtaW5FakRVRWQ3ckRiTzQ?oc=5)
-
-2026-12-14
-
-Source: [WUSA9](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOd0dtdHg0V0ZrOV9xZW9aRzVvRHY1YTVOZkdQRUFCNUxJa3I4dHlhaVF6ZHE0MG96dmlNQUFZSklEWmdEZHZtanJxWmhSZ2VTZ0JPUVpvcktIamQyLVFhbEZXVzNBaUVYX09ValhJZUs5QkxCbzBOUFE1WEkyYUZyZ2J4MkEzcTJaX21YNFQzUVE2RG1wcXlKcE50WWpOcmlaLW5VWFU0S3JZT21IX1JOYnUxVFpVQnQ1TmpvUTRxTVJTanphdGVqM3Q0YmRtaW5FakRVRWQ3ckRiTzQ?oc=5)
-
----
-
-### [Researchers: Exercise beneficial for ADHD as add-on treatment](https://news.google.com/rss/articles/CBMijgFBVV95cUxQeU1ETHNYcWEtR1FrUDJXSWpPZ1VtLU9uVExJMWd2cHNURUZ6UU42bFljYmpuM1k5cWM0MTB2elVEcFBMd1FSTDU1NTNJWVFkVmtfX2dWS2xkeE11RF9ZWHFCOGNOMk1jNERJV0tmcTBhbTdYbXo2X09lLWVOUzNXNm9rRmNtWGJtdDFoYl9n?oc=5)
-
-2026-12-14
-
-Source: [WBAL-TV](https://news.google.com/rss/articles/CBMijgFBVV95cUxQeU1ETHNYcWEtR1FrUDJXSWpPZ1VtLU9uVExJMWd2cHNURUZ6UU42bFljYmpuM1k5cWM0MTB2elVEcFBMd1FSTDU1NTNJWVFkVmtfX2dWS2xkeE11RF9ZWHFCOGNOMk1jNERJV0tmcTBhbTdYbXo2X09lLWVOUzNXNm9rRmNtWGJtdDFoYl9n?oc=5)
-
----
-
-### [More adults diagnosed with ADHD later in life, CDC data shows](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSjVBSlZwZWhVc1dlZ2xGeVZDTmJvRWpPLWROR080RmVoVXlSazZFd01zVnQ1eUNheHNtMERwSkpLX0VfTUhSMDFCYUlSM2FNSlRxX2RZOWlmazcwZW55WnFURGxlMjhRSDRmcXJhUG1rd2dsYkdzZDFkZ0VEQlhQSUo3cy1NRFpoT0RidVp2WDRhVmEtRG5yX1VfTFZCWHZwVjZXbjlQc3pDR2hqcXF4NkE3MGZqTzFDSFZMYUlRUzE3cEMyNmtWUVRSQUtZNk1JQkFZX3p3?oc=5)
-
-2026-12-14
-
-Source: [cbs19.tv](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSjVBSlZwZWhVc1dlZ2xGeVZDTmJvRWpPLWROR080RmVoVXlSazZFd01zVnQ1eUNheHNtMERwSkpLX0VfTUhSMDFCYUlSM2FNSlRxX2RZOWlmazcwZW55WnFURGxlMjhRSDRmcXJhUG1rd2dsYkdzZDFkZ0VEQlhQSUo3cy1NRFpoT0RidVp2WDRhVmEtRG5yX1VfTFZCWHZwVjZXbjlQc3pDR2hqcXF4NkE3MGZqTzFDSFZMYUlRUzE3cEMyNmtWUVRSQUtZNk1JQkFZX3p3?oc=5)
-
----
-
-### [Are more adults being diagnosed with ADHD?](https://news.google.com/rss/articles/CBMixgFBVV95cUxONHpNcjQ3S21TVmZmVUp4NTdKd0NONHVsSTc4NG9zcU9Vb3A1MDBDNks3VWFTZE5EQXpDdHc0ejFHZTJWV1d6M3M5cTBzMlRXZ0xpaW1jM25IQ3hvZjREZEhta2cxbXBmWWloY1h4UWtJa2NuN2J4NlYyQy0zNTdkdkFBUWFBNmkydVhmcjNjdUxYWHRVR01lQUwySW9CZFNSeHhYcGRUWmgtRE1RemxucndwbTBDWC1rTTF3Wk5reDEzMC1nSWc?oc=5)
-
-2026-12-14
-
-Source: [THV11](https://news.google.com/rss/articles/CBMixgFBVV95cUxONHpNcjQ3S21TVmZmVUp4NTdKd0NONHVsSTc4NG9zcU9Vb3A1MDBDNks3VWFTZE5EQXpDdHc0ejFHZTJWV1d6M3M5cTBzMlRXZ0xpaW1jM25IQ3hvZjREZEhta2cxbXBmWWloY1h4UWtJa2NuN2J4NlYyQy0zNTdkdkFBUWFBNmkydVhmcjNjdUxYWHRVR01lQUwySW9CZFNSeHhYcGRUWmgtRE1RemxucndwbTBDWC1rTTF3Wk5reDEzMC1nSWc?oc=5)
-
----
-
-### [Live Webinar January 26: One Key to Aging with an ADHD Brain: Learning New Skills](https://news.google.com/rss/articles/CBMiggFBVV95cUxPNG9FLW45NG9XQXRnbTBXRV90alF5eFgzU2YtM1Q4UG0xdWxRb0FKQy1nV2NheWZiMWdMRm1OOTBHcWVXdWZqRXg4S3FOS3Z2VlZHQk1WaUZ4Z0NBYTBWN0VRUTBlT0tMd1JqNHNvLTFmSjY4VHZUYXlWWGh3bjRnNVZn?oc=5)
-
-2026-12-14
-
-Source: [ADDitude](https://news.google.com/rss/articles/CBMiggFBVV95cUxPNG9FLW45NG9XQXRnbTBXRV90alF5eFgzU2YtM1Q4UG0xdWxRb0FKQy1nV2NheWZiMWdMRm1OOTBHcWVXdWZqRXg4S3FOS3Z2VlZHQk1WaUZ4Z0NBYTBWN0VRUTBlT0tMd1JqNHNvLTFmSjY4VHZUYXlWWGh3bjRnNVZn?oc=5)
-
----
-
-### [Does Maternal Antidepressant Use Increase a Child's Risk of ADHD or Autism? - Technology Networks](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1pEOXc2d1czSzNkSnpsWTlFQmliRkg5UG9FOHVjQl84V0JTeTdaT3V4VUNUMmdiMXRLV0VPZ2VMWEs2VnViY2xXSHlqcno0RWwwRk1iaURVbjJsemJnM2xPMUlkM0RsdGlwVExWd0V4cWE5R2FVUDkxRWwtOWFyOVJZd0dpd2podkc0YWphRk54YTJyamN2QVpKREpNNlZpZEhQSGZmWXdUX2llZnVtRjI1TWVOVW9sN1J6b2x5MUE3TzVUM1BSUjRJNDJWalJpUFowZ29Cbw?oc=5)
-
-2026-12-14
-
-Source: [Technology Networks](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa1pEOXc2d1czSzNkSnpsWTlFQmliRkg5UG9FOHVjQl84V0JTeTdaT3V4VUNUMmdiMXRLV0VPZ2VMWEs2VnViY2xXSHlqcno0RWwwRk1iaURVbjJsemJnM2xPMUlkM0RsdGlwVExWd0V4cWE5R2FVUDkxRWwtOWFyOVJZd0dpd2podkc0YWphRk54YTJyamN2QVpKREpNNlZpZEhQSGZmWXdUX2llZnVtRjI1TWVOVW9sN1J6b2x5MUE3TzVUM1BSUjRJNDJWalJpUFowZ29Cbw?oc=5)
 
 ---
 

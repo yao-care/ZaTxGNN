@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amlodipine. 9 predicted indications."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Amlodipine News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Amlodipine?">
-<strong>Amlodipine</strong> currently has <strong>48 news articles</strong>, with 9 predicted indications.
+<strong>Amlodipine</strong> currently has <strong>50 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li>brain stem infarction</li>
+<li class="indication-matched">brain stem infarction<span class="indication-tag">📰 brainstem stroke</span></li>
 <li>pulmonary hypertension owing to lung disease and/or hypoxia</li>
 <li>pulmonary hypertension with unclear multifactorial mechanism</li>
 <li>malignant hypertensive renal disease</li>
@@ -35,13 +35,53 @@ This page combines the AI-predicted indications for Amlodipine with the latest h
 <li>Braddock syndrome</li>
 <li>MRI defined brain infarct</li>
 <li>ABri amyloidosis</li>
-<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 bleed on the brain</span></li>
+<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 intracerebral hemorrhage</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (48)
+## Related News (50)
+
+### [Interfacility transfer of male with sepsis and brain bleed, Grand Rapids MI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNVJ5Rk1PSWVYNDJhanRKeURVeTJITDlxVm5ab0tuMWU5RmhHekM4VVYyb1BNZV8zNmRfSkJpN3NvYWJsR1pROTBmR1otN0VVMk95amNvWGdmZEJlVzZnMUxxeXM4eTZPLXZfMXhiQWpoYWNtY0xxcG5UQmlocUdzaWlLTEZBLTdzTXU0ZGxIYlAxUmF1b3RxTF9PY3hHZ0Mxa1dzYW1yeGdxNGRGSEpPZ3k3YmFoYUVidTF6OHYzWWdWNjQ3cDJiLW91SlhaNlNUU0E?oc=5)
+
+2026-12-31 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNVJ5Rk1PSWVYNDJhanRKeURVeTJITDlxVm5ab0tuMWU5RmhHekM4VVYyb1BNZV8zNmRfSkJpN3NvYWJsR1pROTBmR1otN0VVMk95amNvWGdmZEJlVzZnMUxxeXM4eTZPLXZfMXhiQWpoYWNtY0xxcG5UQmlocUdzaWlLTEZBLTdzTXU0ZGxIYlAxUmF1b3RxTF9PY3hHZ0Mxa1dzYW1yeGdxNGRGSEpPZ3k3YmFoYUVidTF6OHYzWWdWNjQ3cDJiLW91SlhaNlNUU0E?oc=5)
+
+---
+
+### [Dresden's Bünning targets football comeback after brain haemorrhage - Yahoo Sports](https://news.google.com/rss/articles/CBMikwFBVV95cUxOU2FaMHpncWhSQWdFbk1rTXYtWmpxdlk2LXk4LVBuVlJ3cGdXQi1ZRUE1T0llZGVoS3AzODBGU0E2bkNYMGpOTEhtWXBnUl9LUFhKZEh5YUU2bmI4QzFDVndJbXpQNW5kN0NxcW55UXRFY3dfTExrd21hYlNFRUt6QmpoMlhIWDVzSG83cGlWeGdQUTg?oc=5)
+
+2026-12-31 <span class="news-indication-tag">brain haemorrhage</span>
+
+<span class="news-basis">Link: “brain haemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [Yahoo Sports](https://news.google.com/rss/articles/CBMikwFBVV95cUxOU2FaMHpncWhSQWdFbk1rTXYtWmpxdlk2LXk4LVBuVlJ3cGdXQi1ZRUE1T0llZGVoS3AzODBGU0E2bkNYMGpOTEhtWXBnUl9LUFhKZEh5YUU2bmI4QzFDVndJbXpQNW5kN0NxcW55UXRFY3dfTExrd21hYlNFRUt6QmpoMlhIWDVzSG83cGlWeGdQUTg?oc=5)
+
+---
+
+### [Elderly male with traumatic brain bleed transported to hospital, Concord NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNHpoNVV4UnY4TDZNSGFGVXZERkk5V2NfdEhaYmJiYnI3SVgtcUs1emFxNHhIOUZqZXBBTGxXYVoySzBWXzRfZGhFdW9QUVpXRWhzSWxEV3d0OThWcXMtNy14bjhTdV8tN2N0YlduWDk3Wm45dGZrLU01Nm94d2FmaG9KLVEtM2JDZlc3QzF4QU0yMzlQTG02R2wybTRCcjJZMUJVMy0yRFg0ZUdaY1JoTWNuaHRjSm41QXF5TlpMeG1FZEJvcUYxQ3UzcWhjRk5IZzRn?oc=5)
+
+2026-12-31 <span class="news-indication-tag">brain bleed</span>
+
+<span class="news-basis">Link: “brain bleed” → predicted indication “intracerebral hemorrhage” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNHpoNVV4UnY4TDZNSGFGVXZERkk5V2NfdEhaYmJiYnI3SVgtcUs1emFxNHhIOUZqZXBBTGxXYVoySzBWXzRfZGhFdW9QUVpXRWhzSWxEV3d0OThWcXMtNy14bjhTdV8tN2N0YlduWDk3Wm45dGZrLU01Nm94d2FmaG9KLVEtM2JDZlc3QzF4QU0yMzlQTG02R2wybTRCcjJZMUJVMy0yRFg0ZUdaY1JoTWNuaHRjSm41QXF5TlpMeG1FZEJvcUYxQ3UzcWhjRk5IZzRn?oc=5)
+
+---
+
+### [After a Brainstem Stroke at 27, Beth Murphy Lost More Than 70 Kilograms in Two Years](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFpiVHhsam9hOEFxSW1Gem4zeTlXelhnZVN0MXdzNFNYX1JsUm5YdFBVa3V1Q1NScmxNeXowUEtLLWNfN0dlU3ZXR0RTUHcybmtVa0dlX0FtYmxlZnBPeGhjcUFrY0pFTmZOV2tQX0M3T0I3dFdIQ2k5XzhhQjNPVUQ1WWotaTJWSnc?oc=5)
+
+2026-12-29 <span class="news-indication-tag">brainstem stroke</span>
+
+<span class="news-basis">Link: “brainstem stroke” → predicted indication “brain stem infarction” (L5)</span>
+
+Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFpiVHhsam9hOEFxSW1Gem4zeTlXelhnZVN0MXdzNFNYX1JsUm5YdFBVa3V1Q1NScmxNeXowUEtLLWNfN0dlU3ZXR0RTUHcybmtVa0dlX0FtYmxlZnBPeGhjcUFrY0pFTmZOV2tQX0M3T0I3dFdIQ2k5XzhhQjNPVUQ1WWotaTJWSnc?oc=5)
+
+---
 
 ### [Anderson man charged with neglect after infant suffers skull fracture, brain bleed](https://news.google.com/rss/articles/CBMitAFBVV95cUxQdHZFc0RIOVBTUkZFNDF2MHhHY1JQLW9GS3RpUXVvUEM2LW8zNHJwajJPTnJkVzk1ZFQxS2FJWklWWUNJaW1mV0M1YU5qQ3g2dzYyTWRTYTFxVWZOUmtiZFNleDVpVUY0TGVSRWliRWFpSFJpNERTMWxYVGE4Y01Fd0lKcTBIRnFlMmRLRWJQYi1jZzdGNVRPQk9qN1ZSUVRpQ2xKZDgtb2ZHZk5LbmljeThXeTA?oc=5)
 
@@ -516,26 +556,6 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMivwFBVV95cUxQe
 <span class="news-basis">Link: “silent stroke” → predicted indication “MRI defined brain infarct” (L5)</span>
 
 Source: [The New Indian Express](https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlZhLUVPSVoxX2hyLTRxdVFLb2Y5Vl9FR1k4VU1WbFEtR2FSOXo3STV4NGZ0azlDby1wV0tYWGpsZEUwN0Q4cEVIVWhWMmhIU00wdGlNLUdhSUhSODd5d01rQklWX3ZZbVB2LWgyV3NWODlSM2FJZ3dpcW9IcUhyQW4xNUd4Q0REamtjQzVsUUZYS2fSAaABQVVfeXFMTXhoSXFpSW81clFMT0FULS0tWS1IQlVYU0lpMHhhc3dmbDh1aW9iUVptUlJjeFBpN2FydzhkQWpwaDNLZElUMmhGWXBNcHAtWnNOVEtjODdWb0N5RW1pNF9MTlRGTTdDRjZRbUQwVG01cFFhUXB3T3BmQ1VHZVZqVVhJek1XVTl5YWk1cUlHcnNoejJIeDhNN1o0YkhNVkhSLQ?oc=5)
-
----
-
-### [Clinical and Radiological Factors Associated With Hematoma Expansion in Spontaneous Intracerebral Hemorrhage](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc1FMLWRZa3dRQjk4c3prVUJFMThBYlpadW9GZkVoY2g3TTY5RGN5NVQzRER1NXFYdU5YVFFxdEJ3cmNKUHVWMU54RDBzZDFpQUptaTYxejJadHgxc2Q2MmVtRTdEUUJCT29RenlsU3U5R01pMU5EY01CbWdJYXBBQzJTNVZNdldJbzkxZmJ3UDItZ0VyWlZISHNjVUJMdzRsWHdrTnAzd0FqczRHT0Q3NGVOaGwzMElFT0QtajZITjNZdEZ2RHlZNXlZSnF0YVo0cG4tRTlDM3pxeXRiZXJITA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">intracerebral hemorrhage</span>
-
-<span class="news-basis">Link: “intracerebral hemorrhage” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [Cureus](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc1FMLWRZa3dRQjk4c3prVUJFMThBYlpadW9GZkVoY2g3TTY5RGN5NVQzRER1NXFYdU5YVFFxdEJ3cmNKUHVWMU54RDBzZDFpQUptaTYxejJadHgxc2Q2MmVtRTdEUUJCT29RenlsU3U5R01pMU5EY01CbWdJYXBBQzJTNVZNdldJbzkxZmJ3UDItZ0VyWlZISHNjVUJMdzRsWHdrTnAzd0FqczRHT0Q3NGVOaGwzMElFT0QtajZITjNZdEZ2RHlZNXlZSnF0YVo0cG4tRTlDM3pxeXRiZXJITA?oc=5)
-
----
-
-### [Man in his sixties suffers fractured skull and bleed on the brain in Aldi car park attack - West Bridgford Wire](https://news.google.com/rss/articles/CBMivAFBVV95cUxPVkpxcU9PenB5eS1udmViNFpZVUI3bXhKeGdUMHlBUjUxNzF0NDF5a3VvbndnSkcwaVBVYi1rZV9xcVRtaE9MUi1NQTREWHQya3NSQ1BPWUVvMF9xeWxHblo4R1FzRlhLU2djZjBFS1ZBanBsVElDSUFiQU9fejBDeUphSVd2UUZ2LXJwdjlDNUg2NHBWTG5KZmlDQ3p5bXM4SlZFSlVodWZRNnczWkNqSVFURkZfLUxpQ21VdA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">bleed on the brain</span>
-
-<span class="news-basis">Link: “bleed on the brain” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [West Bridgford Wire](https://news.google.com/rss/articles/CBMivAFBVV95cUxPVkpxcU9PenB5eS1udmViNFpZVUI3bXhKeGdUMHlBUjUxNzF0NDF5a3VvbndnSkcwaVBVYi1rZV9xcVRtaE9MUi1NQTREWHQya3NSQ1BPWUVvMF9xeWxHblo4R1FzRlhLU2djZjBFS1ZBanBsVElDSUFiQU9fejBDeUphSVd2UUZ2LXJwdjlDNUg2NHBWTG5KZmlDQ3p5bXM4SlZFSlVodWZRNnczWkNqSVFURkZfLUxpQ21VdA?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Benzylpenicillin. 7 predicted indications."
 permalink: /news/benzylpenicillin/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Benzylpenicillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Benzylpenicillin?">
-<strong>Benzylpenicillin</strong> currently has <strong>10 news articles</strong>, with 7 predicted indications.
+<strong>Benzylpenicillin</strong> currently has <strong>11 news articles</strong>, with 7 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ This page combines the AI-predicted indications for Benzylpenicillin with the la
 <p><a href="{{ '/drugs/benzylpenicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (10)
+## Related News (11)
+
+### [Mentholatum Updates Red Cross Canker Sore Ointment Labeling in DailyMed Database](https://news.google.com/rss/articles/CBMirAFBVV95cUxPeld0d2NMaFBBclNHUGhTenQwWDF2OFZrNUFRVTdZTG96cy0tVzV1ZG8wNjJmS2pwQnd6T3g3MlNEMWY2Wl9YeUswd044VC12QjRmRG9yWENzLTRGLUo1NkxCMk9YNS1Vam9qVExGTlFuX0VXYVpQLTBhWHczVmdIOGZzQkJvVkd5ank2RVNiNFJQMElJRHpKMkYzdjh0XzhBVDFhd1lOZEZyTlRu?oc=5)
+
+2026-12-31 <span class="news-indication-tag">canker sore</span>
+
+<span class="news-basis">Link: “canker sore” → predicted indication “canker sore” (L5)</span>
+
+Source: [GeneOnline](https://news.google.com/rss/articles/CBMirAFBVV95cUxPeld0d2NMaFBBclNHUGhTenQwWDF2OFZrNUFRVTdZTG96cy0tVzV1ZG8wNjJmS2pwQnd6T3g3MlNEMWY2Wl9YeUswd044VC12QjRmRG9yWENzLTRGLUo1NkxCMk9YNS1Vam9qVExGTlFuX0VXYVpQLTBhWHczVmdIOGZzQkJvVkd5ank2RVNiNFJQMElJRHpKMkYzdjh0XzhBVDFhd1lOZEZyTlRu?oc=5)
+
+---
 
 ### [Huge medical breakthrough as experts now think they can cure mouth ulcers quicker - Daily Express](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcjVvUWZnRzdpU056aHdPR1dWbEpuRnhTOXJDOHVKX0xNNjFGODNvQUhNOC1pT0RuaFRnbE9IaWd5cmZKSE53RjFINlpYNDBrTVNRYzJnRTdJWFF1TXB6TTN2VG1EaVdxU1NiQ0ZfZUtzQkJQak1NZThCZUc1Z3RzSnV0MHBkVjE40gGOAUFVX3lxTE5ONkhfMTRrTUJybThqMWZzSWlHWWxUSkJ4c0dXb2xnX09JcVBqUUpzSEhfeFYwbnZ5dV9JMTY1eWRod19zZnYxV2tlQUd0QXNSYXR1cmViSDNmamJSVjJoWGFPYTBEcjhreE1OeG8tRmZmaVBsUWR4anQ4WXhaV0JYTnd4aEFLYV9UVGxsc3c?oc=5)
 

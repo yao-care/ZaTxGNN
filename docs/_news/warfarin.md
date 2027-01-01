@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Warfarin. 7 predicted indications."
 permalink: /news/warfarin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Warfarin News
@@ -31,7 +31,7 @@ This page combines the AI-predicted indications for Warfarin with the latest hea
 <li>factor 5 excess with spontaneous thrombosis</li>
 <li>antithrombin deficiency type 2</li>
 <li>thrombophilia</li>
-<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 rheumatoid arthritis</span></li>
+<li class="indication-matched">rheumatoid arthritis<span class="indication-tag">📰 inflammatory arthritis</span></li>
 <li>breast fibrocystic disease</li>
 <li>benign mammary dysplasia</li>
 </ul></li>
@@ -40,6 +40,66 @@ This page combines the AI-predicted indications for Warfarin with the latest hea
 </div>
 
 ## Related News (50)
+
+### [LeBron, Blood Clots, Phillies Heartbreak, Flyers Miracle: 2026 In Philly Sports](https://news.google.com/rss/articles/CBMitwFBVV95cUxOM2dDU293eDNkbllpNXNVSGZOMkRGQTZIZVhqOHRJRy0ybHZ1UlNmeXZJaEN4YU1XZzNUOUJGOGtMemZmUzlHR2RhZEVKNkdaNG1FRHotaWdQWlZyd29ZNmdacHdDY25XNEhSdVplaUxVbzNPRHFsZVI1VDMtMFlGUXFaano2SEVNX2hWMFZNYV9obmdILTVIY3lxazcyUFRCbk1zWHFYLWw4QlkzQmJKUV9SdElqTzTSAcwBQVVfeXFMUHpXSWxoczRkVGJvb1VqQ3RxaG5VOEJsQlA4OHUwU2FMdzU2MktjSUZiQXlLNTdEd2t5X0ItbHBkMXI2dTZPSWcxNTBnUE8tekQweHJOMVRDVU8yanRzU01NTFRPRDVXWDBzWGxrZEVLM1BWV1N4QVcyZHBfV0ZUV1RuSzJxTXo0bHczNjBFSDhlQmhoZ1lXY3FjQlZ5amlydk5jSHJ2Q185WFhDQVRpUDNRYzZlUlBLcVlFM0RHN2FXX1JwOG5rVVdaSUZZ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → original (approved) indication</span>
+
+Source: [Patch](https://news.google.com/rss/articles/CBMitwFBVV95cUxOM2dDU293eDNkbllpNXNVSGZOMkRGQTZIZVhqOHRJRy0ybHZ1UlNmeXZJaEN4YU1XZzNUOUJGOGtMemZmUzlHR2RhZEVKNkdaNG1FRHotaWdQWlZyd29ZNmdacHdDY25XNEhSdVplaUxVbzNPRHFsZVI1VDMtMFlGUXFaano2SEVNX2hWMFZNYV9obmdILTVIY3lxazcyUFRCbk1zWHFYLWw4QlkzQmJKUV9SdElqTzTSAcwBQVVfeXFMUHpXSWxoczRkVGJvb1VqQ3RxaG5VOEJsQlA4OHUwU2FMdzU2MktjSUZiQXlLNTdEd2t5X0ItbHBkMXI2dTZPSWcxNTBnUE8tekQweHJOMVRDVU8yanRzU01NTFRPRDVXWDBzWGxrZEVLM1BWV1N4QVcyZHBfV0ZUV1RuSzJxTXo0bHczNjBFSDhlQmhoZ1lXY3FjQlZ5amlydk5jSHJ2Q185WFhDQVRpUDNRYzZlUlBLcVlFM0RHN2FXX1JwOG5rVVdaSUZZ?oc=5)
+
+---
+
+### ['Blood clots developed after Moderna shot…': Witness makes explosive COVID vaccine injury claim - The Economic Times](https://news.google.com/rss/articles/CBMigwJBVV95cUxNT3UybzZNLS1RaVNhdmFhTTc4U1lmNHNFbTE3VXJqS2QwTEtZbmJOczc5dnkxS3puSERKUDZTU1ZBbUFwNUx0MjhzVlp5YXNMM2h5M1IzN0g0MTVkVmFWOWVWMlhXSnYtYTYycld2V0ppR3pkcmFHeHQzVXEwVE5tdXdoc0JUX1pDTGllX0lmZFVROGNKcHpFTUZ4VHRqYXVYcXlZMUxUbGdRb0V0bjZSLUJ5Ny1OZTFSbzZOdHgyYUFBbk92V2hfV0c4R0JxNlhEaGNIa0hNT0RtX253NDRjTkNZb2hZT2dDaTJrRFNQNE5UNUVnei00b29EZVpYUzhZOE5R0gGIAkFVX3lxTE95Z3J2TDl1TW1hWFZqV2VvRkFGZkdzbkhNR09GZ3JaaVRrQS1INW55YjdiRzU1SE1TSkV3dFZ4YXdtekFtU2p6V3M0bHUxTDdmd3dOUm5ndm42em9ic1NuXzhUTlV6Z1ZiVC13bGNyRWcydi13cnpHaVpxakpkVEx5REUzWjlUNWs1VlN1emFtNzdHZEZkOXhSR2NSUFNONUdaNV9BMkJrNmdQNW9rQlRQeTVSZ2t5bU90aUlDUDdRUjRIQWdBREFUSXd5MWZRUVdwbkhBc1g3aVFEQS1SNFp4ZmlVNHFEd0NKSkUxS1l6aUpPaklaNUQzTVB0SXF1VTdpOXZDREFDbg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → original (approved) indication</span>
+
+Source: [The Economic Times](https://news.google.com/rss/articles/CBMigwJBVV95cUxNT3UybzZNLS1RaVNhdmFhTTc4U1lmNHNFbTE3VXJqS2QwTEtZbmJOczc5dnkxS3puSERKUDZTU1ZBbUFwNUx0MjhzVlp5YXNMM2h5M1IzN0g0MTVkVmFWOWVWMlhXSnYtYTYycld2V0ppR3pkcmFHeHQzVXEwVE5tdXdoc0JUX1pDTGllX0lmZFVROGNKcHpFTUZ4VHRqYXVYcXlZMUxUbGdRb0V0bjZSLUJ5Ny1OZTFSbzZOdHgyYUFBbk92V2hfV0c4R0JxNlhEaGNIa0hNT0RtX253NDRjTkNZb2hZT2dDaTJrRFNQNE5UNUVnei00b29EZVpYUzhZOE5R0gGIAkFVX3lxTE95Z3J2TDl1TW1hWFZqV2VvRkFGZkdzbkhNR09GZ3JaaVRrQS1INW55YjdiRzU1SE1TSkV3dFZ4YXdtekFtU2p6V3M0bHUxTDdmd3dOUm5ndm42em9ic1NuXzhUTlV6Z1ZiVC13bGNyRWcydi13cnpHaVpxakpkVEx5REUzWjlUNWs1VlN1emFtNzdHZEZkOXhSR2NSUFNONUdaNV9BMkJrNmdQNW9rQlRQeTVSZ2t5bU90aUlDUDdRUjRIQWdBREFUSXd5MWZRUVdwbkhBc1g3aVFEQS1SNFp4ZmlVNHFEd0NKSkUxS1l6aUpPaklaNUQzTVB0SXF1VTdpOXZDREFDbg?oc=5)
+
+---
+
+### [NFL, players' union launch joint investigation into Jalen Hurts' blood clots](https://news.google.com/rss/articles/CBMimAJBVV95cUxPOGEzYTdNdDdqc3JfS24wVTRlSUJBLXRpc3hrTDZaNVF4Q0ZJWFVlcFRRQ0NuVVZ6eEJLN19Idi1HMUxtZHo5NjY1enJhekVxRFRUUXJkYmNtOVJweEhxOHN0TWROSEdHWXA1N25RVjhWcnkySU1lRW1SajBBX01LVnJ3UnY0Nk1vYV9uQlp1RWo1Y0tYb04tUG9YdUFUaWl4NXV5WXlGajFpLUVLQkFWLThrdE5qYWtXM3JCMHlROEg4V3ljQTBieTQxcWZDdDlieGtha3M0SU1iejlSUS1XTXVaU0c0aTU4MGlFVjQ1NDFqZHgzNE9hcmpmV2lscnBLR1Rkak5ZQmxkUFVPWl8tT1NoWkQ5RmR3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → original (approved) indication</span>
+
+Source: [local21news.com](https://news.google.com/rss/articles/CBMimAJBVV95cUxPOGEzYTdNdDdqc3JfS24wVTRlSUJBLXRpc3hrTDZaNVF4Q0ZJWFVlcFRRQ0NuVVZ6eEJLN19Idi1HMUxtZHo5NjY1enJhekVxRFRUUXJkYmNtOVJweEhxOHN0TWROSEdHWXA1N25RVjhWcnkySU1lRW1SajBBX01LVnJ3UnY0Nk1vYV9uQlp1RWo1Y0tYb04tUG9YdUFUaWl4NXV5WXlGajFpLUVLQkFWLThrdE5qYWtXM3JCMHlROEg4V3ljQTBieTQxcWZDdDlieGtha3M0SU1iejlSUS1XTXVaU0c0aTU4MGlFVjQ1NDFqZHgzNE9hcmpmV2lscnBLR1Rkak5ZQmxkUFVPWl8tT1NoWkQ5RmR3?oc=5)
+
+---
+
+### [62-year-old woman with cellulitis and blood clots treated, Groton CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcGIyUUtNMUVXSFdmQXBERE5PRHpyay1hNHllOTZKSVBSZFNnTWtIQXZVcE9icU4zeFVQTGlINTZ1OEwzSk9ncDlweGJJcnpOOHhGYnFRdE42XzI4cEc2aFJNV0EwcXJMR0l0TzRxR2xRQkJfVmtOOTIyc2FSRUF0bnNDMkUzV214M1M1UTFsaGZXRkRfeS0xTWduYkhBRVdyT0UtRk1PSGdSMHhoMkxMRjZhaFFVem15RTJWVUhLblRFdXlmdlFYRQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcGIyUUtNMUVXSFdmQXBERE5PRHpyay1hNHllOTZKSVBSZFNnTWtIQXZVcE9icU4zeFVQTGlINTZ1OEwzSk9ncDlweGJJcnpOOHhGYnFRdE42XzI4cEc2aFJNV0EwcXJMR0l0TzRxR2xRQkJfVmtOOTIyc2FSRUF0bnNDMkUzV214M1M1UTFsaGZXRkRfeS0xTWduYkhBRVdyT0UtRk1PSGdSMHhoMkxMRjZhaFFVem15RTJWVUhLblRFdXlmdlFYRQ?oc=5)
+
+---
+
+### [Jalen Hurts’ scary blood clots leave Eagles future unclear - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPYkg4b2NaV1BKbzBxVEZLUmRFUlNJcnBiS1lyWFJOLTg0eGNBWXZvRFBjdDN4eE01RHdrZjhtN0h5RXlzc3dRbTdUWWNWODZTV2tIZjlLQkhaUG81QkFXdjEwUkxJQm01V2Nlcmg2VDJ0UEZrc0VxT25pNnpnWnYxLVVvemJXVGlfWmZ0SHdHVFdpM0dLczhTa201d1VIaEZKSlJBNVpIVVVrSHdJQ3BJdlE0a3lINVE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPYkg4b2NaV1BKbzBxVEZLUmRFUlNJcnBiS1lyWFJOLTg0eGNBWXZvRFBjdDN4eE01RHdrZjhtN0h5RXlzc3dRbTdUWWNWODZTV2tIZjlLQkhaUG81QkFXdjEwUkxJQm01V2Nlcmg2VDJ0UEZrc0VxT25pNnpnWnYxLVVvemJXVGlfWmZ0SHdHVFdpM0dLczhTa201d1VIaEZKSlJBNVpIVVVrSHdJQ3BJdlE0a3lINVE?oc=5)
+
+---
+
+### [Jalen Hurts’ scary blood clots leave Eagles future unclear - Rolling Out](https://news.google.com/rss/articles/CBMie0FVX3lxTE9fc18zUUFiTTFPT3d5Qlp4WnJnajJ5aHZURUUtVUFuZUFIN3U0Q1N0cWlRX1BFNUJQOWRlMURjcDNHdFI3MzM4MlozWS1GYlFiUHRXX05peFVhTFdrUlBZTXhKeGNMYk1sT3BLSUJVcXVSLXlBdlppTVczSQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → original (approved) indication</span>
+
+Source: [Rolling Out](https://news.google.com/rss/articles/CBMie0FVX3lxTE9fc18zUUFiTTFPT3d5Qlp4WnJnajJ5aHZURUUtVUFuZUFIN3U0Q1N0cWlRX1BFNUJQOWRlMURjcDNHdFI3MzM4MlozWS1GYlFiUHRXX05peFVhTFdrUlBZTXhKeGNMYk1sT3BLSUJVcXVSLXlBdlppTVczSQ?oc=5)
+
+---
 
 ### [More than a symptom: multisite chronic pain reveals neuro–immune–metabolic links between rheumatoid arthritis and depression](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWSDViUF84NjF1ZmJyWVNMM1pMZnJWaW9xTG8zRjIzOWYtU3ZoSVBKNGZ3aHNkaktpaUdjaEN4V3dFT2R4UGRZNllGbF9ydlF0Q2tCNEdWRG1qUGZY?oc=5)
 
@@ -478,66 +538,6 @@ Source: [Medscape](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWjN3OXJ6
 <span class="news-basis">Link: “inflammatory arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
 
 Source: [Medscape](https://news.google.com/rss/articles/CBMiswFBVV95cUxPTU5jZWthNVJZTUw1UjZfcXNxS2ZyaklXZmYtd0QzUzVqSTdkWDlJeXUySllCV1p3UEN6dWQzUG5JbkxZRC1SRnRna0RpcGJXNGp0dmlFQ3owZElscnVlVS1MVktPbURLWmVWZV83dHhoZm5oeDlxVHIweDcyY3JlNjMwelEyWkVwSVQtX2kzcl9NX1dPd25qQnA0R0lDODlRQkdhcktBc0pNNFJsN1hPd2xDcw?oc=5)
-
----
-
-### [EULAR 2026: Redefining Inflammatory Arthritis Care](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVFtV3VBOG9wMWp2NF9RdDRXS0VxWFowckV1TkRBeXZ6ZXJiVG5BcUxCbXFqMUNFeHpQbVIyb2kwSzZNWUlrUFBCZlR1X1RVNmd2UU9YZ2dwWkNxdzhkVzlwazR6Y3pxUlYzbFRZaE1HcWk3ZXQ5dTlobkJfWm1jMjlTcGVTUWFTRzhRdXktY0hWVXYxV0tCd3lHaV8xQ3VyQkRvNkJIbU5KOUtiRXo0TW9YS0YzM05J?oc=5)
-
-2026-12-15 <span class="news-indication-tag">inflammatory arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “inflammatory arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [EMJ](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVFtV3VBOG9wMWp2NF9RdDRXS0VxWFowckV1TkRBeXZ6ZXJiVG5BcUxCbXFqMUNFeHpQbVIyb2kwSzZNWUlrUFBCZlR1X1RVNmd2UU9YZ2dwWkNxdzhkVzlwazR6Y3pxUlYzbFRZaE1HcWk3ZXQ5dTlobkJfWm1jMjlTcGVTUWFTRzhRdXktY0hWVXYxV0tCd3lHaV8xQ3VyQkRvNkJIbU5KOUtiRXo0TW9YS0YzM05J?oc=5)
-
----
-
-### [Can Toxic Air Aggravate Lupus And Rheumatoid Arthritis? Doctors Explain How Pollution Affects People With Auto - Times Now](https://news.google.com/rss/articles/CBMiigJBVV95cUxQZ3Y2akRjTDRSUmRPWXlDMFNZT2YxZ2NuTTZCRDFvLXY0X05Pdmt4bTdQZlV1NGtZcE9DRm1WUndEVXpZZ3pFel81WlFlQy1aQ1kxcGtUd1p0S0xUVncxb1R4RlNLLWRacEpkUmt5WTJmMkRIck90MjkydGw0djhoWkFBeXM1ekJOMTNTcHNmZi1OLWRHOFNKTXp3cUNkT3hUTFRUcWZkV2U2cXJEM1lhcFYyMnh2dU02dHdyeThvYWJrNlBOOUQ4X3VsTHBLdmxXQ3pHbVhFTGxLdWdoQXJVekRVTGlSMUhudHpYQ2g3eEhjdmw2TG9FdHFuYnQ5ZDBfcUF3c2VDTVVhUdIBjwJBVV95cUxOOHB2M3kyNFpQMWc3NlZJeWFxV0dxaHEtVnVFQnFfSTBCc3pIOWE4UTRPdmczN1UzbUI4VlNZZmUzekpWNkoxMTd5WDd6QUJpRkpEQVRoNjI0UFRwMDRCV2VvbWZMZVpMcnpBYnk5ck5lenNVME5FSGtPX01WSGIxVGdoRzF0T2dNWlpNaENjNjc5bmpPREVMZ05YRE9FRGhFaGVNNmd2T29QMVVjNWp1UUNmbmNJbnR1MVpzWXlmLVdxT0RnZk5pRmJvS3dRTlVuamN1QXdoWlBpNWF3Rk5jRWxKUDlYQ2lqRVlQWGNCaXJQQ3M0ZVZWMlhrVFVCSlpaQWRNZXdaQUpwT1Rhd19n?oc=5)
-
-2026-12-13 <span class="news-indication-tag">rheumatoid arthritis</span> <span class="news-indication-tag">arthritis</span>
-
-<span class="news-basis">Link: “rheumatoid arthritis” → predicted indication “rheumatoid arthritis” (L5)</span>
-
-Source: [Times Now](https://news.google.com/rss/articles/CBMiigJBVV95cUxQZ3Y2akRjTDRSUmRPWXlDMFNZT2YxZ2NuTTZCRDFvLXY0X05Pdmt4bTdQZlV1NGtZcE9DRm1WUndEVXpZZ3pFel81WlFlQy1aQ1kxcGtUd1p0S0xUVncxb1R4RlNLLWRacEpkUmt5WTJmMkRIck90MjkydGw0djhoWkFBeXM1ekJOMTNTcHNmZi1OLWRHOFNKTXp3cUNkT3hUTFRUcWZkV2U2cXJEM1lhcFYyMnh2dU02dHdyeThvYWJrNlBOOUQ4X3VsTHBLdmxXQ3pHbVhFTGxLdWdoQXJVekRVTGlSMUhudHpYQ2g3eEhjdmw2TG9FdHFuYnQ5ZDBfcUF3c2VDTVVhUdIBjwJBVV95cUxOOHB2M3kyNFpQMWc3NlZJeWFxV0dxaHEtVnVFQnFfSTBCc3pIOWE4UTRPdmczN1UzbUI4VlNZZmUzekpWNkoxMTd5WDd6QUJpRkpEQVRoNjI0UFRwMDRCV2VvbWZMZVpMcnpBYnk5ck5lenNVME5FSGtPX01WSGIxVGdoRzF0T2dNWlpNaENjNjc5bmpPREVMZ05YRE9FRGhFaGVNNmd2T29QMVVjNWp1UUNmbmNJbnR1MVpzWXlmLVdxT0RnZk5pRmJvS3dRTlVuamN1QXdoWlBpNWF3Rk5jRWxKUDlYQ2lqRVlQWGNCaXJQQ3M0ZVZWMlhrVFVCSlpaQWRNZXdaQUpwT1Rhd19n?oc=5)
-
----
-
-### [Serena Williams Addresses Life-Threatening Blood Clots, Rivalry With Venus in 'Intimate' New Documentary - Parade Magazine](https://news.google.com/rss/articles/CBMihgFBVV95cUxPNS1HWE9iaVRNTWw4dHpUVmJjU0RhZE41dmZReFlqeWtiNTlJeFI0U2wtdEJCVWJfbURSZ1BVeGR5ekUxVEdIVmFucExaLTNSUnhPeGNFZ1JsQ052eXBodnlLMHFaRG1CeTIwQzZ6dHpreXZFVFNUcDBsdWtRRU8tN1BTOUE0QQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">blood clots</span>
-
-<span class="news-basis">Link: “blood clots” → original (approved) indication</span>
-
-Source: [Parade Magazine](https://news.google.com/rss/articles/CBMihgFBVV95cUxPNS1HWE9iaVRNTWw4dHpUVmJjU0RhZE41dmZReFlqeWtiNTlJeFI0U2wtdEJCVWJfbURSZ1BVeGR5ekUxVEdIVmFucExaLTNSUnhPeGNFZ1JsQ052eXBodnlLMHFaRG1CeTIwQzZ6dHpreXZFVFNUcDBsdWtRRU8tN1BTOUE0QQ?oc=5)
-
----
-
-### [Jalen Hurts’ Blood Clots Are Under Review, and Every Man Should Be Paying Attention - The Quintessential Gentleman](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQalBtVnhQSVJ4ZnZHVndSbzdCRHc5QUVpV3JiaDlFNUlnTmNxZzhnTnhsVUNvZlNRUTlmVkpGVDlVMGtzeWlkQXBTR1pIZ2ZoVzIyWmlqWmt0Ykg0ZFRFWVo5d24yeW1kbHFYQkxzRDJQRExpWThIRUlybGxQZ2tyNEVGY1NvaTNMUlhHQVVURURjV3N0RjNfOEszVDFvb01qVTNOOFN2eVRsVkNxUUlEREk1RGVibzQycXRtR3pET0duZGM?oc=5)
-
-2026-12-11 <span class="news-indication-tag">blood clots</span>
-
-<span class="news-basis">Link: “blood clots” → original (approved) indication</span>
-
-Source: [The Quintessential Gentleman](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQalBtVnhQSVJ4ZnZHVndSbzdCRHc5QUVpV3JiaDlFNUlnTmNxZzhnTnhsVUNvZlNRUTlmVkpGVDlVMGtzeWlkQXBTR1pIZ2ZoVzIyWmlqWmt0Ykg0ZFRFWVo5d24yeW1kbHFYQkxzRDJQRExpWThIRUlybGxQZ2tyNEVGY1NvaTNMUlhHQVVURURjV3N0RjNfOEszVDFvb01qVTNOOFN2eVRsVkNxUUlEREk1RGVibzQycXRtR3pET0duZGM?oc=5)
-
----
-
-### [Study looks at coffee and blood clots](https://news.google.com/rss/articles/CBMilAFBVV95cUxNZjg4bW95VWhqd09LRUx6bnNjWmEyMTIxVlI5UDFEUkJVdGJzMXNaNkIzcEZvUVpVT0VWYWo5VEptNTE3bGhtMUhTTEdyUlFVV0N0TEZWZGxzUzQtOG45MU10ZWE0b1VZZ0JNNGpVVExIcUtaX2sxRjUyODBUZ01uNERnc1V2UmcwakdRWm1kNENFd1Rw0gGoAUFVX3lxTE12dzMwc0FjYVhBYmxrSHBtcUZmZ0V2ZzkyeGVxU05SRENFZGY1T2NzU2tEYnpZYjV6REljb3VxQWtjalJldWJVOUZyb3AtNWhVRG1LMHh1YXp1RzIwNm5peXJSRmR4SGQzWDB3YnlmQ2pUeU5uMjBZWXN2d01lWEJ5YnBsZ0YySEpaZFZ0NVFNQWZRWWs2Y1dITWJPZ1Z2SU5KQndUakpndg?oc=5)
-
-2026-12-10 <span class="news-indication-tag">blood clots</span>
-
-<span class="news-basis">Link: “blood clots” → original (approved) indication</span>
-
-Source: [WDBO](https://news.google.com/rss/articles/CBMilAFBVV95cUxNZjg4bW95VWhqd09LRUx6bnNjWmEyMTIxVlI5UDFEUkJVdGJzMXNaNkIzcEZvUVpVT0VWYWo5VEptNTE3bGhtMUhTTEdyUlFVV0N0TEZWZGxzUzQtOG45MU10ZWE0b1VZZ0JNNGpVVExIcUtaX2sxRjUyODBUZ01uNERnc1V2UmcwakdRWm1kNENFd1Rw0gGoAUFVX3lxTE12dzMwc0FjYVhBYmxrSHBtcUZmZ0V2ZzkyeGVxU05SRENFZGY1T2NzU2tEYnpZYjV6REljb3VxQWtjalJldWJVOUZyb3AtNWhVRG1LMHh1YXp1RzIwNm5peXJSRmR4SGQzWDB3YnlmQ2pUeU5uMjBZWXN2d01lWEJ5YnBsZ0YySEpaZFZ0NVFNQWZRWWs2Y1dITWJPZ1Z2SU5KQndUakpndg?oc=5)
-
----
-
-### [Jalen Hurts reportedly is receiving legal consultation while recovering from blood clots - Touchdown Alabama](https://news.google.com/rss/articles/CBMivwFBVV95cUxObTlBa1ZjanFyRXBTZkpFMzV5TlZGcTFHaDFfcjVTam1nejZJdmM0S2gtWnFRdlktTUtIMWZjR01qeU9hME00eHlHVzl5cXBlemFGMFBnOUdVLUZXVldETGJJRmNBYzNEOXpla0RPNGdZVnp2SUt0T08tM3BKdnUwVGtsTnh4bjAyRjNiRnZ6R1pQTzRibjFBeThvakRwancyMmpFZ2FWYXBWQko0ZWFZTlNNaFNBQ2ZNc1hTWWF5UQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">blood clots</span>
-
-<span class="news-basis">Link: “blood clots” → original (approved) indication</span>
-
-Source: [Touchdown Alabama](https://news.google.com/rss/articles/CBMivwFBVV95cUxObTlBa1ZjanFyRXBTZkpFMzV5TlZGcTFHaDFfcjVTam1nejZJdmM0S2gtWnFRdlktTUtIMWZjR01qeU9hME00eHlHVzl5cXBlemFGMFBnOUdVLUZXVldETGJJRmNBYzNEOXpla0RPNGdZVnp2SUt0T08tM3BKdnUwVGtsTnh4bjAyRjNiRnZ6R1pQTzRibjFBeThvakRwancyMmpFZ2FWYXBWQko0ZWFZTlNNaFNBQ2ZNc1hTWWF5UQ?oc=5)
 
 ---
 

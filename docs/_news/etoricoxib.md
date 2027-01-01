@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Etoricoxib. 9 predicted indications."
 permalink: /news/etoricoxib/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Etoricoxib News
@@ -27,7 +27,7 @@ This page combines the AI-predicted indications for Etoricoxib with the latest h
 <ul>
 <li><strong>Evidence level</strong>: L5</li>
 <li><strong>Predicted indications (9)</strong>:<ul>
-<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraine</span></li>
+<li class="indication-matched">migraine disorder<span class="indication-tag">📰 migraines</span></li>
 <li>migraine with brainstem aura</li>
 <li>atrophoderma vermiculata</li>
 <li>ulerythema ophryogenesis</li>
@@ -42,6 +42,16 @@ This page combines the AI-predicted indications for Etoricoxib with the latest h
 </div>
 
 ## Related News (50)
+
+### [Major genetic study uncovers shocking link between migraines and PTSD - The News International](https://news.google.com/rss/articles/CBMisAFBVV95cUxObDhFVi1sSnhVWEE2cy1mamY0N0s2LUotV29KeTVaWkhmY19yc04wYmVtMVZLM203ZmF0Z0YtT0c0RUdVeDNlYkNfUzJWMlFTdl9TbXVWRy1mZGdIek0wVDBralZ1ck1oUTFoSDVHSkNCcW5fVjlRbm5wSUc2b3paUm0ySVB2MUw1MDd0YkpMRV9HRzgweWZCM21EMWJKYWJlZ3lmTE5zS24yRTFzNVBCYtIBrAFBVV95cUxQZTZ0bmpaR0x4NzJzeDNfbzcxQzhqVERQUnktWmU5UWh1TUNjMmo1dkhwejZZRW92bTBnT3I1NGpxdENKbWNUNGZsWExvUWlXLXJTdjd0MHhWTGZpS2dhMVlZak9SV2ZneFowWDVwc0tTNVBWMms2cTktV0h5WUU0OHVRcko4dWxhekNjeE9OcmE0Vk9XN05wRHRQclVnYUhSbUF4U0JMZWhVQnR6?oc=5)
+
+2026-12-31 <span class="news-indication-tag">migraines</span>
+
+<span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
+
+Source: [The News International](https://news.google.com/rss/articles/CBMisAFBVV95cUxObDhFVi1sSnhVWEE2cy1mamY0N0s2LUotV29KeTVaWkhmY19yc04wYmVtMVZLM203ZmF0Z0YtT0c0RUdVeDNlYkNfUzJWMlFTdl9TbXVWRy1mZGdIek0wVDBralZ1ck1oUTFoSDVHSkNCcW5fVjlRbm5wSUc2b3paUm0ySVB2MUw1MDd0YkpMRV9HRzgweWZCM21EMWJKYWJlZ3lmTE5zS24yRTFzNVBCYtIBrAFBVV95cUxQZTZ0bmpaR0x4NzJzeDNfbzcxQzhqVERQUnktWmU5UWh1TUNjMmo1dkhwejZZRW92bTBnT3I1NGpxdENKbWNUNGZsWExvUWlXLXJTdjd0MHhWTGZpS2dhMVlZak9SV2ZneFowWDVwc0tTNVBWMms2cTktV0h5WUU0OHVRcko4dWxhekNjeE9OcmE0Vk9XN05wRHRQclVnYUhSbUF4U0JMZWhVQnR6?oc=5)
+
+---
 
 ### [Acupuncture Linked to an MRI Change in Migraine Study](https://news.google.com/rss/articles/CBMihAFBVV95cUxNVHZ3YlNEVFpnVFBKSF9Da1FRaDZDTnd3ZFNkcDVGUWZSUnVlc0xGdlBUdklERV9icEhZQTRaTWM5R1ZSeDRpeGNBdTZld3o4bnNRakswaUoxSzl2WWdqYTAyODllejVCeXVUa19ndUN3MXJ0Z1ZsSm1hcnBreWlNbGpYQTc?oc=5)
 
@@ -530,16 +540,6 @@ Source: [Women's Health](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMl
 <span class="news-basis">Link: “migraines” → predicted indication “migraine disorder” (L5)</span>
 
 Source: [The Times of India](https://news.google.com/rss/articles/CBMi_wJBVV95cUxNQWFuSlNwei0tdFd1TG1ieVVEdFpORER6Z0ozYWhZaWpiamlCeHlVQTFpNmFzOE9aZU1UUnVLblZVdGQ0RmNiV29SMkJ2dm1hSnRtRlRwbWc0anhfSUVvb0VhTXZNUnk5S0ROWHVYMmZhT2tRZ2hNc2poWW8zZVhQWnhZaFc4bDRrc0hNcFkzTlNzZkU5aFI1b1ZoY1diMGFvVXZEOWJhaTE5Q2hEZVBPZ1VtMXN2dW1fUXJsZEF3Umo2Vmt5RFZLeXJPV2YwNm8tcVlzV2NoWHFKMzkydGd3ekI4ckhUcFNjN1pVUXhUeHFlY3prQmNyOG9JQ1ZaLXpoSkxIdWY0OUxob2ZiVXZSSkZXeURFZmpieGlFV2pIcUpkOEpadzVmRC1PZFA3VHNZMThTZFA3OWQteVJjT2JtZTFkNlctel9QQmE2bWdoQkRjQUIzZGt0QURHOTRCWXFNUVQ2NVhIVVpLMzQwSUlGTE5qWlBrQXZ1ajVGTF9aRdIBhANBVV95cUxQRmxWQkZnUnAxUFJrY21EUGQzRV9qOW1SZzl4NzlrMVRBMldtTE8ydVQ1YWxwdjIwZ0wzVG5jd19jY2Y5dFNvZ3MzV2pUOHpnOVRHMUNLWVhwVTltd0hkRG5jZkNLZDBRNHJSVllhUkl3eW5ScmZRUGhVMlpSbGN0S3ViRUl5MG5tR2VNcG1LSDByYkRJazFVMWtfdFVnYlRELVZqdWVsVHU5Wk5Uc1BwcVA2VVZyRjhxWnA0RHJzVzdTSF9IT21SYVl4ckdYR3hmMDM2LVBZX0JDa3M0MUtmc0R1U1diWXFnT0RaaHpyOXl6WDhHbW40OTk3ZWRKRmhjclNCc3Y4Q3Rhdl9iSE94ZHN0bk43NlBaTFZ2eUo5V2hGQTU3VjN1eDM0NEdGTGlLLTkwU3ZOQmIyelg5cldfNTBrRE5nWXotSjF2NC1zUFh1aXp0eVFsQ1R1RVlFaVJqLVFkX3UyekZlX0xvZ0pJdG9FM19QRUVDSDZqYVpBUkxQS1J3?oc=5)
-
----
-
-### [Drug plan design fails to match migraine's real impact, experts say - Benefits and Pensions Monitor](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUmZrOU4yc3R2VVFvRTJVcTdQelh0amNDaDNjLUVUX3J1ZUE0WWo4NXJJdlRWT1lTckRqc3AwR1JBUVBSM1NiQ2EtMVZEVmJJbmtrR2M1bnZQM0JyUjM0NHF4UjdiYk9rVm93ekMxazJ4RFAtUHVhTTdRYkRjRERwNnF2Qk1LZjFuZzk1SldQTGFPQXlHUV9DY0gtQXo5NWZNWVM3WjhXVFBVaDh3eHFfZXQ5RVNHMk8wTmc5dzFJRl9QMjh6a0M4NWFac0RybGZ1X1lvck5rSmZvdExkSDl5Xy1GdV8yTXFR?oc=5)
-
-2026-12-17 <span class="news-indication-tag">migraine</span>
-
-<span class="news-basis">Link: “migraine” → predicted indication “migraine disorder” (L5)</span>
-
-Source: [Benefits and Pensions Monitor](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUmZrOU4yc3R2VVFvRTJVcTdQelh0amNDaDNjLUVUX3J1ZUE0WWo4NXJJdlRWT1lTckRqc3AwR1JBUVBSM1NiQ2EtMVZEVmJJbmtrR2M1bnZQM0JyUjM0NHF4UjdiYk9rVm93ekMxazJ4RFAtUHVhTTdRYkRjRERwNnF2Qk1LZjFuZzk1SldQTGFPQXlHUV9DY0gtQXo5NWZNWVM3WjhXVFBVaDh3eHFfZXQ5RVNHMk8wTmc5dzFJRl9QMjh6a0M4NWFac0RybGZ1X1lvck5rSmZvdExkSDl5Xy1GdV8yTXFR?oc=5)
 
 ---
 

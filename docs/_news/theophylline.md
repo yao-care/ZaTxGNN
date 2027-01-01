@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Theophylline. 6 predicted indications."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Theophylline News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Theophylline?">
-<strong>Theophylline</strong> currently has <strong>37 news articles</strong>, with 6 predicted indications.
+<strong>Theophylline</strong> currently has <strong>43 news articles</strong>, with 6 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,67 @@ This page combines the AI-predicted indications for Theophylline with the latest
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (37)
+## Related News (43)
+
+### [LeBron, Blood Clots, Phillies Heartbreak, Flyers Miracle: 2026 In Philly Sports](https://news.google.com/rss/articles/CBMitwFBVV95cUxOM2dDU293eDNkbllpNXNVSGZOMkRGQTZIZVhqOHRJRy0ybHZ1UlNmeXZJaEN4YU1XZzNUOUJGOGtMemZmUzlHR2RhZEVKNkdaNG1FRHotaWdQWlZyd29ZNmdacHdDY25XNEhSdVplaUxVbzNPRHFsZVI1VDMtMFlGUXFaano2SEVNX2hWMFZNYV9obmdILTVIY3lxazcyUFRCbk1zWHFYLWw4QlkzQmJKUV9SdElqTzTSAcwBQVVfeXFMUHpXSWxoczRkVGJvb1VqQ3RxaG5VOEJsQlA4OHUwU2FMdzU2MktjSUZiQXlLNTdEd2t5X0ItbHBkMXI2dTZPSWcxNTBnUE8tekQweHJOMVRDVU8yanRzU01NTFRPRDVXWDBzWGxrZEVLM1BWV1N4QVcyZHBfV0ZUV1RuSzJxTXo0bHczNjBFSDhlQmhoZ1lXY3FjQlZ5amlydk5jSHJ2Q185WFhDQVRpUDNRYzZlUlBLcVlFM0RHN2FXX1JwOG5rVVdaSUZZ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [Patch](https://news.google.com/rss/articles/CBMitwFBVV95cUxOM2dDU293eDNkbllpNXNVSGZOMkRGQTZIZVhqOHRJRy0ybHZ1UlNmeXZJaEN4YU1XZzNUOUJGOGtMemZmUzlHR2RhZEVKNkdaNG1FRHotaWdQWlZyd29ZNmdacHdDY25XNEhSdVplaUxVbzNPRHFsZVI1VDMtMFlGUXFaano2SEVNX2hWMFZNYV9obmdILTVIY3lxazcyUFRCbk1zWHFYLWw4QlkzQmJKUV9SdElqTzTSAcwBQVVfeXFMUHpXSWxoczRkVGJvb1VqQ3RxaG5VOEJsQlA4OHUwU2FMdzU2MktjSUZiQXlLNTdEd2t5X0ItbHBkMXI2dTZPSWcxNTBnUE8tekQweHJOMVRDVU8yanRzU01NTFRPRDVXWDBzWGxrZEVLM1BWV1N4QVcyZHBfV0ZUV1RuSzJxTXo0bHczNjBFSDhlQmhoZ1lXY3FjQlZ5amlydk5jSHJ2Q185WFhDQVRpUDNRYzZlUlBLcVlFM0RHN2FXX1JwOG5rVVdaSUZZ?oc=5)
+
+---
+
+### ['Blood clots developed after Moderna shot…': Witness makes explosive COVID vaccine injury claim - The Economic Times](https://news.google.com/rss/articles/CBMigwJBVV95cUxNT3UybzZNLS1RaVNhdmFhTTc4U1lmNHNFbTE3VXJqS2QwTEtZbmJOczc5dnkxS3puSERKUDZTU1ZBbUFwNUx0MjhzVlp5YXNMM2h5M1IzN0g0MTVkVmFWOWVWMlhXSnYtYTYycld2V0ppR3pkcmFHeHQzVXEwVE5tdXdoc0JUX1pDTGllX0lmZFVROGNKcHpFTUZ4VHRqYXVYcXlZMUxUbGdRb0V0bjZSLUJ5Ny1OZTFSbzZOdHgyYUFBbk92V2hfV0c4R0JxNlhEaGNIa0hNT0RtX253NDRjTkNZb2hZT2dDaTJrRFNQNE5UNUVnei00b29EZVpYUzhZOE5R0gGIAkFVX3lxTE95Z3J2TDl1TW1hWFZqV2VvRkFGZkdzbkhNR09GZ3JaaVRrQS1INW55YjdiRzU1SE1TSkV3dFZ4YXdtekFtU2p6V3M0bHUxTDdmd3dOUm5ndm42em9ic1NuXzhUTlV6Z1ZiVC13bGNyRWcydi13cnpHaVpxakpkVEx5REUzWjlUNWs1VlN1emFtNzdHZEZkOXhSR2NSUFNONUdaNV9BMkJrNmdQNW9rQlRQeTVSZ2t5bU90aUlDUDdRUjRIQWdBREFUSXd5MWZRUVdwbkhBc1g3aVFEQS1SNFp4ZmlVNHFEd0NKSkUxS1l6aUpPaklaNUQzTVB0SXF1VTdpOXZDREFDbg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [The Economic Times](https://news.google.com/rss/articles/CBMigwJBVV95cUxNT3UybzZNLS1RaVNhdmFhTTc4U1lmNHNFbTE3VXJqS2QwTEtZbmJOczc5dnkxS3puSERKUDZTU1ZBbUFwNUx0MjhzVlp5YXNMM2h5M1IzN0g0MTVkVmFWOWVWMlhXSnYtYTYycld2V0ppR3pkcmFHeHQzVXEwVE5tdXdoc0JUX1pDTGllX0lmZFVROGNKcHpFTUZ4VHRqYXVYcXlZMUxUbGdRb0V0bjZSLUJ5Ny1OZTFSbzZOdHgyYUFBbk92V2hfV0c4R0JxNlhEaGNIa0hNT0RtX253NDRjTkNZb2hZT2dDaTJrRFNQNE5UNUVnei00b29EZVpYUzhZOE5R0gGIAkFVX3lxTE95Z3J2TDl1TW1hWFZqV2VvRkFGZkdzbkhNR09GZ3JaaVRrQS1INW55YjdiRzU1SE1TSkV3dFZ4YXdtekFtU2p6V3M0bHUxTDdmd3dOUm5ndm42em9ic1NuXzhUTlV6Z1ZiVC13bGNyRWcydi13cnpHaVpxakpkVEx5REUzWjlUNWs1VlN1emFtNzdHZEZkOXhSR2NSUFNONUdaNV9BMkJrNmdQNW9rQlRQeTVSZ2t5bU90aUlDUDdRUjRIQWdBREFUSXd5MWZRUVdwbkhBc1g3aVFEQS1SNFp4ZmlVNHFEd0NKSkUxS1l6aUpPaklaNUQzTVB0SXF1VTdpOXZDREFDbg?oc=5)
+
+---
+
+### [NFL, players' union launch joint investigation into Jalen Hurts' blood clots](https://news.google.com/rss/articles/CBMimAJBVV95cUxPOGEzYTdNdDdqc3JfS24wVTRlSUJBLXRpc3hrTDZaNVF4Q0ZJWFVlcFRRQ0NuVVZ6eEJLN19Idi1HMUxtZHo5NjY1enJhekVxRFRUUXJkYmNtOVJweEhxOHN0TWROSEdHWXA1N25RVjhWcnkySU1lRW1SajBBX01LVnJ3UnY0Nk1vYV9uQlp1RWo1Y0tYb04tUG9YdUFUaWl4NXV5WXlGajFpLUVLQkFWLThrdE5qYWtXM3JCMHlROEg4V3ljQTBieTQxcWZDdDlieGtha3M0SU1iejlSUS1XTXVaU0c0aTU4MGlFVjQ1NDFqZHgzNE9hcmpmV2lscnBLR1Rkak5ZQmxkUFVPWl8tT1NoWkQ5RmR3?oc=5)
+
+2026-12-30 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [local21news.com](https://news.google.com/rss/articles/CBMimAJBVV95cUxPOGEzYTdNdDdqc3JfS24wVTRlSUJBLXRpc3hrTDZaNVF4Q0ZJWFVlcFRRQ0NuVVZ6eEJLN19Idi1HMUxtZHo5NjY1enJhekVxRFRUUXJkYmNtOVJweEhxOHN0TWROSEdHWXA1N25RVjhWcnkySU1lRW1SajBBX01LVnJ3UnY0Nk1vYV9uQlp1RWo1Y0tYb04tUG9YdUFUaWl4NXV5WXlGajFpLUVLQkFWLThrdE5qYWtXM3JCMHlROEg4V3ljQTBieTQxcWZDdDlieGtha3M0SU1iejlSUS1XTXVaU0c0aTU4MGlFVjQ1NDFqZHgzNE9hcmpmV2lscnBLR1Rkak5ZQmxkUFVPWl8tT1NoWkQ5RmR3?oc=5)
+
+---
+
+### [62-year-old woman with cellulitis and blood clots treated, Groton CT - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcGIyUUtNMUVXSFdmQXBERE5PRHpyay1hNHllOTZKSVBSZFNnTWtIQXZVcE9icU4zeFVQTGlINTZ1OEwzSk9ncDlweGJJcnpOOHhGYnFRdE42XzI4cEc2aFJNV0EwcXJMR0l0TzRxR2xRQkJfVmtOOTIyc2FSRUF0bnNDMkUzV214M1M1UTFsaGZXRkRfeS0xTWduYkhBRVdyT0UtRk1PSGdSMHhoMkxMRjZhaFFVem15RTJWVUhLblRFdXlmdlFYRQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcGIyUUtNMUVXSFdmQXBERE5PRHpyay1hNHllOTZKSVBSZFNnTWtIQXZVcE9icU4zeFVQTGlINTZ1OEwzSk9ncDlweGJJcnpOOHhGYnFRdE42XzI4cEc2aFJNV0EwcXJMR0l0TzRxR2xRQkJfVmtOOTIyc2FSRUF0bnNDMkUzV214M1M1UTFsaGZXRkRfeS0xTWduYkhBRVdyT0UtRk1PSGdSMHhoMkxMRjZhaFFVem15RTJWVUhLblRFdXlmdlFYRQ?oc=5)
+
+---
+
+### [Jalen Hurts’ scary blood clots leave Eagles future unclear - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPYkg4b2NaV1BKbzBxVEZLUmRFUlNJcnBiS1lyWFJOLTg0eGNBWXZvRFBjdDN4eE01RHdrZjhtN0h5RXlzc3dRbTdUWWNWODZTV2tIZjlLQkhaUG81QkFXdjEwUkxJQm01V2Nlcmg2VDJ0UEZrc0VxT25pNnpnWnYxLVVvemJXVGlfWmZ0SHdHVFdpM0dLczhTa201d1VIaEZKSlJBNVpIVVVrSHdJQ3BJdlE0a3lINVE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMitwFBVV95cUxPYkg4b2NaV1BKbzBxVEZLUmRFUlNJcnBiS1lyWFJOLTg0eGNBWXZvRFBjdDN4eE01RHdrZjhtN0h5RXlzc3dRbTdUWWNWODZTV2tIZjlLQkhaUG81QkFXdjEwUkxJQm01V2Nlcmg2VDJ0UEZrc0VxT25pNnpnWnYxLVVvemJXVGlfWmZ0SHdHVFdpM0dLczhTa201d1VIaEZKSlJBNVpIVVVrSHdJQ3BJdlE0a3lINVE?oc=5)
+
+---
+
+### [Jalen Hurts’ scary blood clots leave Eagles future unclear - Rolling Out](https://news.google.com/rss/articles/CBMie0FVX3lxTE9fc18zUUFiTTFPT3d5Qlp4WnJnajJ5aHZURUUtVUFuZUFIN3U0Q1N0cWlRX1BFNUJQOWRlMURjcDNHdFI3MzM4MlozWS1GYlFiUHRXX05peFVhTFdrUlBZTXhKeGNMYk1sT3BLSUJVcXVSLXlBdlppTVczSQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">blood clots</span>
+
+<span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
+
+Source: [Rolling Out](https://news.google.com/rss/articles/CBMie0FVX3lxTE9fc18zUUFiTTFPT3d5Qlp4WnJnajJ5aHZURUUtVUFuZUFIN3U0Q1N0cWlRX1BFNUJQOWRlMURjcDNHdFI3MzM4MlozWS1GYlFiUHRXX05peFVhTFdrUlBZTXhKeGNMYk1sT3BLSUJVcXVSLXlBdlppTVczSQ?oc=5)
+
+---
 
 ### [Toddler with suspected croup and mild breathing issues, Sacramento CA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxPbHEzbVNlaWhfMGFDbWtIcDZZOUxpVFdyeUZ5QzhLbkpHa1ZURy15SGZrWWlGMHRZeFdyeE1jTzkzaE9tT2xFdUxJRXpXdXRmWGV1eUdkUGtHT3ZIQzJabll5cEFPWGdyWTJsdDdWWUZXcUpwWFI3aFpFZmZmYU5HWkZkVjdvUUEwZGVLU3RVRFJHUVN1QkhibU5sa2x5V2JyVDB0cHAtSjAyZ3lOM1hpbTE0OVljYlczM2pqM20zS0pJSWkyX3Y2bFZB?oc=5)
 

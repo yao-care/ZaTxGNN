@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about blood cancer (hematopoietic and lymphoid system neoplasm). 50 articles, 1 related drugs."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # blood cancer (hematopoietic and lymphoid system neoplasm) News
@@ -31,6 +31,30 @@ This page brings together the latest health news about “blood cancer” and li
 </div>
 
 ## Related News (50)
+
+### [How Cheaper Is BDR's New Blood Cancer Generic? A Look At The Rs 2,570 Ibrutinib Launch - NDTV Profit](https://news.google.com/rss/articles/CBMixAFBVV95cUxOQTBlbElXYl9hOGplWjZQYmp3SzZGM2kzQXJlLXdoX0x3VVJrVmJGNTlBXzAtRWhBRmdlaTRjbGxhaFF4ckVnWnZPLWFEcnRzcDM4VHZIUFR3U3EtS2RReURnSm9aTExWZy1lQjU4M0pLYzhPMFB0WmJkellOMEo3Z3FzekNlVHJuUk9QR3hOZ0tDSWoxcjE3cTZXdmJtZ05sVVdwV05qN0U4VVFoWnJJMndIcnFvSlBfM2wycEE1R29FSHhu?oc=5)
+
+2026-12-31
+
+Source: [NDTV Profit](https://news.google.com/rss/articles/CBMixAFBVV95cUxOQTBlbElXYl9hOGplWjZQYmp3SzZGM2kzQXJlLXdoX0x3VVJrVmJGNTlBXzAtRWhBRmdlaTRjbGxhaFF4ckVnWnZPLWFEcnRzcDM4VHZIUFR3U3EtS2RReURnSm9aTExWZy1lQjU4M0pLYzhPMFB0WmJkellOMEo3Z3FzekNlVHJuUk9QR3hOZ0tDSWoxcjE3cTZXdmJtZ05sVVdwV05qN0U4VVFoWnJJMndIcnFvSlBfM2wycEE1R29FSHhu?oc=5)
+
+---
+
+### [South Korea to Cover Blood Cancer Drug Costing 25 Million Won a Month](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DWXZZcUhrS3owUzFzT1k3RHZlSC0yajJ6Z2E5YXlUTzkzckRPS3l2TUhJYkNTcG9vaUlLRE16ZzI0YlJLcUVUZFN0WQ?oc=5)
+
+2026-12-31
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DWXZZcUhrS3owUzFzT1k3RHZlSC0yajJ6Z2E5YXlUTzkzckRPS3l2TUhJYkNTcG9vaUlLRE16ZzI0YlJLcUVUZFN0WQ?oc=5)
+
+---
+
+### ['Dehumanising' - Blood cancer patients isolate for weeks with just a commode](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0a3dWNExfT19RZ2hYUFFqRC1tMlZjM0o1d3E0MXVNZUg2ZXpiclJzdURGUjVBYUFqOTEzaTVBRTRKNFdLUkRuZXc2VEtTZjB1dDlSeEtENDhRRGc?oc=5)
+
+2026-12-31
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0a3dWNExfT19RZ2hYUFFqRC1tMlZjM0o1d3E0MXVNZUg2ZXpiclJzdURGUjVBYUFqOTEzaTVBRTRKNFdLUkRuZXc2VEtTZjB1dDlSeEtENDhRRGc?oc=5)
+
+---
 
 ### [India approves third CAR-T therapy for blood cancer](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNmUyX2dBUGFLVmZHa0JlWjVxLVdJZzdLODdwMlpBeUZLUDRoUDVlcXdQOE5xLUJ6OUJ1MWFna2R4RkpBbVBESmszYk5NWEFGcjRCenY2U21ISVZWX21vVDFFWERJWDFpZ2toYkVfZ0EwZUhwNF9IbE5ueERHdkt1T2VOcHV3UW1mRHpCVTJySUxLal9RMXlyS194RHBlLTJzV2FRR01DZloxSmU4SkRKakVlTzVFM210ZFFjYnduVlJmUWxXRFRBQmJfdVRMaFFrcXlNYtIB2gFBVV95cUxPWDQweW83ZlUyUWswYjZOZDQwazBJYzNsLWhUb29oTmh5UTZCQnRIbU1RTXB5Y1dYYUU5Nzd1VlJieENaN3I2REx3bk85akhmVzI1aF8wdW5LRWxkNF9NZEdBMHNUM2pWSkFTdXZLb1pHY0E4RDNCc0l5eW90Zk5UMlVCaXRTaVhDZUNnN2NpbkQ5UGRTcXFJZUh2amZ6SjZ6R19yakdsME1ua3BPLXRrd3FsWHJMb0dnMVRYSURoRmVaSGx6M2tpZEI5cmFzVEhoT0t6QWRMRlZ4Zw?oc=5)
 
@@ -423,30 +447,6 @@ Source: [The New York Times](https://news.google.com/rss/articles/CBMitgFBVV95cU
 2026-12-04
 
 Source: [더바이오](https://news.google.com/rss/articles/CBMicEFVX3lxTE5EQXlweWhWNVZ1VzZ1YnQ3NUpxV3h1LWdzNV9OZk52YzNUUmtKVmRHRnBJa243MVRQbm95VDB5QmtaNWVOU3RocXJlMHB6dlRVREhTbnpKQS1USTRhZ2VIWm51ZG1XM1BwcVhocGNibFfSAXBBVV95cUxOREF5cHloVjVWdVc2dWJ0NzVKcVd4dS1nczVfTmZOdmMzVFJrSlZkR0ZwSWtuNzFUUG5veVQweUJrWjVlTlN0aHFyZTBwenZUVURIU256SkEtVEk0YWdlSFpudWRtVzNQcHFYaHBjYmxX?oc=5)
-
----
-
-### [Arizona Lt. Gov.-elect John Giles diagnosed with blood cancer](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOb2ZQVk1FWkx6aGhzTzBlanhyTVNmZ0xmaHJELS1NOWNjTW9xR3FpRHM1M0NOZm5aNUE5eHhTeE90RnROdnpDNi1jOG82Z0Ftc2R5V1JZRTE4MHZadklYcm5sRXExT19IaF9NWFI4eEVsWmtUUGFjajlsX1ZlVFI0bXVXWkQ3a3hkdzVLc2dLRmQ2MEs2aW5fV3NFSTc5TDJRdmt0b1oySFNPVktLM20xNWU0RG9NMkRGTkpmZVJtUzRjMmE5SnVSb2hTSTdmUXNR?oc=5)
-
-2026-12-04
-
-Source: [KVOA](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOb2ZQVk1FWkx6aGhzTzBlanhyTVNmZ0xmaHJELS1NOWNjTW9xR3FpRHM1M0NOZm5aNUE5eHhTeE90RnROdnpDNi1jOG82Z0Ftc2R5V1JZRTE4MHZadklYcm5sRXExT19IaF9NWFI4eEVsWmtUUGFjajlsX1ZlVFI0bXVXWkQ3a3hkdzVLc2dLRmQ2MEs2aW5fV3NFSTc5TDJRdmt0b1oySFNPVktLM20xNWU0RG9NMkRGTkpmZVJtUzRjMmE5SnVSb2hTSTdmUXNR?oc=5)
-
----
-
-### [Rutgers Cancer Institute and RWJBarnabas Health to Share Discoveries in Blood Cancer Research at Expo - Rutgers University](https://news.google.com/rss/articles/CBMivgFBVV95cUxON3NuT2s0RF9zOGIwNEJvckd5NUNlWnlXWmFXZFZfRTlKLTJnb0JtcU9LelBkSkt6ampwY2ktcXJVQndwWkJoMkZoVGFXZmZhQll5SjRoZVlVZFRFMU1KNmVFVEJvZXAwOWljb3Q4T3I5ejFXMi1xNmtnb3AyX0p5YVpSaWkxWDZCUGM5RXg3dV81LXM4VDRUbmNRM3lyd3VEc0U0ZlQydXctbUhPcy1EVkg4VFhqV3Nhd2k1OUh3?oc=5)
-
-2026-12-02
-
-Source: [Rutgers University](https://news.google.com/rss/articles/CBMivgFBVV95cUxON3NuT2s0RF9zOGIwNEJvckd5NUNlWnlXWmFXZFZfRTlKLTJnb0JtcU9LelBkSkt6ampwY2ktcXJVQndwWkJoMkZoVGFXZmZhQll5SjRoZVlVZFRFMU1KNmVFVEJvZXAwOWljb3Q4T3I5ejFXMi1xNmtnb3AyX0p5YVpSaWkxWDZCUGM5RXg3dV81LXM4VDRUbmNRM3lyd3VEc0U0ZlQydXctbUhPcy1EVkg4VFhqV3Nhd2k1OUh3?oc=5)
-
----
-
-### [Ascend Donates Over $14,000 to Blood Cancer United - Williamson Source](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcURlZmdjT1hBaDVXRnBlS0ZNcFRvR3RVODJNWjVvTTJnZzl0ZUhKWmpqbVdtbVNVNnY3TlpmNi03R1laU2JPX0tQMjd5SnpLZVNLM0hxZkRDemxXTllVS3hmRmhaRllDY1NsTzY2UFNGRUtOYV94Q19EdWJJVlFRVlRValc?oc=5)
-
-2026-12-02
-
-Source: [Williamson Source](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcURlZmdjT1hBaDVXRnBlS0ZNcFRvR3RVODJNWjVvTTJnZzl0ZUhKWmpqbVdtbVNVNnY3TlpmNi03R1laU2JPX0tQMjd5SnpLZVNLM0hxZkRDemxXTllVS3hmRmhaRllDY1NsTzY2UFNGRUtOYV94Q19EdWJJVlFRVlRValc?oc=5)
 
 ---
 

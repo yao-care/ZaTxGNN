@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Tenofovir. 3 predicted indications."
 permalink: /news/tenofovir/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Tenofovir News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Tenofovir?">
-<strong>Tenofovir</strong> currently has <strong>43 news articles</strong>, with 3 predicted indications.
+<strong>Tenofovir</strong> currently has <strong>44 news articles</strong>, with 3 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ This page combines the AI-predicted indications for Tenofovir with the latest he
 <p><a href="{{ '/drugs/tenofovir/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (43)
+## Related News (44)
+
+### [Who Is at Highest Risk for Liver Cancer in Chronic Hepatitis B? - Physicians Weekly](https://news.google.com/rss/articles/CBMiogFBVV95cUxOdGVjOGFQcmxrd196YlFCU2F0LXNtcjBQSHZ3WGtHMk5EampaY19aMFdrd1ctdUgtWUx6dkxXSTNnTXV1bjNXZEZkMHFVY3lWakZvY0pNbFlZN1JROW1UanA5QUxMN0hTbEZPaVdLM3NsSTZtTEFDWnRadUs2c0M1OFdieFlIZGhlYWJxcUduX09qazJLamlOalNkMFh5ZmtKWGc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">hepatitis b</span>
+
+<span class="news-basis">Link: “hepatitis b” → original (approved) indication</span>
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMiogFBVV95cUxOdGVjOGFQcmxrd196YlFCU2F0LXNtcjBQSHZ3WGtHMk5EampaY19aMFdrd1ctdUgtWUx6dkxXSTNnTXV1bjNXZEZkMHFVY3lWakZvY0pNbFlZN1JROW1UanA5QUxMN0hTbEZPaVdLM3NsSTZtTEFDWnRadUs2c0M1OFdieFlIZGhlYWJxcUduX09qazJLamlOalNkMFh5ZmtKWGc?oc=5)
+
+---
 
 ### [Laos faces rising HIV infection rate - Vietnam+ (VietnamPlus)](https://news.google.com/rss/articles/CBMigwFBVV95cUxOdC1oRUphbEtMX1VEbElNS0I5YXdIRF8zeTl5dy1DRDlvYWVob3d2NEdlZWp2STJ3d0pGbUVjUDRMc1hYX2dXRlJHN1h1Q1VfaUlKWF9QTUQxNlpLYi1XSTdwcXk2Y2RvUkMyYktmejIxY2lxUEd6cUlaUmYxaU5ON0IyYw?oc=5)
 

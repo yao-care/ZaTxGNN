@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Moxifloxacin. 9 predicted indications."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Moxifloxacin News
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Moxifloxacin with the latest
 <li>congenital analbuminemia</li>
 <li>blood group incompatibility</li>
 <li>premalignant hematological system disease</li>
-<li class="indication-matched">monoclonal gammopathy<span class="indication-tag">📰 monoclonal gammopathy</span></li>
+<li class="indication-matched">monoclonal gammopathy<span class="indication-tag">📰 MGUS</span></li>
 <li>hematological disease associated with an acquired peripheral neuropathy</li>
 <li>congenital hematological disorder</li>
 <li class="indication-matched">hematopoietic and lymphoid system neoplasm<span class="indication-tag">📰 blood cancer</span></li>
@@ -42,6 +42,36 @@ This page combines the AI-predicted indications for Moxifloxacin with the latest
 </div>
 
 ## Related News (50)
+
+### [How Cheaper Is BDR's New Blood Cancer Generic? A Look At The Rs 2,570 Ibrutinib Launch - NDTV Profit](https://news.google.com/rss/articles/CBMixAFBVV95cUxOQTBlbElXYl9hOGplWjZQYmp3SzZGM2kzQXJlLXdoX0x3VVJrVmJGNTlBXzAtRWhBRmdlaTRjbGxhaFF4ckVnWnZPLWFEcnRzcDM4VHZIUFR3U3EtS2RReURnSm9aTExWZy1lQjU4M0pLYzhPMFB0WmJkellOMEo3Z3FzekNlVHJuUk9QR3hOZ0tDSWoxcjE3cTZXdmJtZ05sVVdwV05qN0U4VVFoWnJJMndIcnFvSlBfM2wycEE1R29FSHhu?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [NDTV Profit](https://news.google.com/rss/articles/CBMixAFBVV95cUxOQTBlbElXYl9hOGplWjZQYmp3SzZGM2kzQXJlLXdoX0x3VVJrVmJGNTlBXzAtRWhBRmdlaTRjbGxhaFF4ckVnWnZPLWFEcnRzcDM4VHZIUFR3U3EtS2RReURnSm9aTExWZy1lQjU4M0pLYzhPMFB0WmJkellOMEo3Z3FzekNlVHJuUk9QR3hOZ0tDSWoxcjE3cTZXdmJtZ05sVVdwV05qN0U4VVFoWnJJMndIcnFvSlBfM2wycEE1R29FSHhu?oc=5)
+
+---
+
+### [South Korea to Cover Blood Cancer Drug Costing 25 Million Won a Month](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DWXZZcUhrS3owUzFzT1k3RHZlSC0yajJ6Z2E5YXlUTzkzckRPS3l2TUhJYkNTcG9vaUlLRE16ZzI0YlJLcUVUZFN0WQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DWXZZcUhrS3owUzFzT1k3RHZlSC0yajJ6Z2E5YXlUTzkzckRPS3l2TUhJYkNTcG9vaUlLRE16ZzI0YlJLcUVUZFN0WQ?oc=5)
+
+---
+
+### ['Dehumanising' - Blood cancer patients isolate for weeks with just a commode](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0a3dWNExfT19RZ2hYUFFqRC1tMlZjM0o1d3E0MXVNZUg2ZXpiclJzdURGUjVBYUFqOTEzaTVBRTRKNFdLUkRuZXc2VEtTZjB1dDlSeEtENDhRRGc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
+
+<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0a3dWNExfT19RZ2hYUFFqRC1tMlZjM0o1d3E0MXVNZUg2ZXpiclJzdURGUjVBYUFqOTEzaTVBRTRKNFdLUkRuZXc2VEtTZjB1dDlSeEtENDhRRGc?oc=5)
+
+---
 
 ### [India approves third CAR-T therapy for blood cancer](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNmUyX2dBUGFLVmZHa0JlWjVxLVdJZzdLODdwMlpBeUZLUDRoUDVlcXdQOE5xLUJ6OUJ1MWFna2R4RkpBbVBESmszYk5NWEFGcjRCenY2U21ISVZWX21vVDFFWERJWDFpZ2toYkVfZ0EwZUhwNF9IbE5ueERHdkt1T2VOcHV3UW1mRHpCVTJySUxLal9RMXlyS194RHBlLTJzV2FRR01DZloxSmU4SkRKakVlTzVFM210ZFFjYnduVlJmUWxXRFRBQmJfdVRMaFFrcXlNYtIB2gFBVV95cUxPWDQweW83ZlUyUWswYjZOZDQwazBJYzNsLWhUb29oTmh5UTZCQnRIbU1RTXB5Y1dYYUU5Nzd1VlJieENaN3I2REx3bk85akhmVzI1aF8wdW5LRWxkNF9NZEdBMHNUM2pWSkFTdXZLb1pHY0E4RDNCc0l5eW90Zk5UMlVCaXRTaVhDZUNnN2NpbkQ5UGRTcXFJZUh2amZ6SjZ6R19yakdsME1ua3BPLXRrd3FsWHJMb0dnMVRYSURoRmVaSGx6M2tpZEI5cmFzVEhoT0t6QWRMRlZ4Zw?oc=5)
 
@@ -528,36 +558,6 @@ Source: [Road.cc](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DY0cyeEtKd
 <span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
 
 Source: [The New York Times](https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ1dscG1oM1dwX2VDSm14VVZnRzRjenNTWFU1Q3dWR3pYNElxb2JhSUt4ZTNpdG81QTBGM2g5alc3TGVWb3lEN1VmMFF5aFNVZHlfTzl1d3NyWk5KZktPdWlRSllaT21rY1UwVXhpSjlES3Z1V0xYZXRUNXh0Sll5aEdYQmFSTlE4a09VUC14ZkJES2ItUEtkWkJaTlFKdjlRTUlhU2UtOVVWSUF2MnR6eGZaSDlRUQ?oc=5)
-
----
-
-### [﻿﻿Celltrion’s blood cancer treatment ‘Truxima’ holds No. 1 U.S. market share for 9 straight months](https://news.google.com/rss/articles/CBMicEFVX3lxTE5EQXlweWhWNVZ1VzZ1YnQ3NUpxV3h1LWdzNV9OZk52YzNUUmtKVmRHRnBJa243MVRQbm95VDB5QmtaNWVOU3RocXJlMHB6dlRVREhTbnpKQS1USTRhZ2VIWm51ZG1XM1BwcVhocGNibFfSAXBBVV95cUxOREF5cHloVjVWdVc2dWJ0NzVKcVd4dS1nczVfTmZOdmMzVFJrSlZkR0ZwSWtuNzFUUG5veVQweUJrWjVlTlN0aHFyZTBwenZUVURIU256SkEtVEk0YWdlSFpudWRtVzNQcHFYaHBjYmxX?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
-
-Source: [더바이오](https://news.google.com/rss/articles/CBMicEFVX3lxTE5EQXlweWhWNVZ1VzZ1YnQ3NUpxV3h1LWdzNV9OZk52YzNUUmtKVmRHRnBJa243MVRQbm95VDB5QmtaNWVOU3RocXJlMHB6dlRVREhTbnpKQS1USTRhZ2VIWm51ZG1XM1BwcVhocGNibFfSAXBBVV95cUxOREF5cHloVjVWdVc2dWJ0NzVKcVd4dS1nczVfTmZOdmMzVFJrSlZkR0ZwSWtuNzFUUG5veVQweUJrWjVlTlN0aHFyZTBwenZUVURIU256SkEtVEk0YWdlSFpudWRtVzNQcHFYaHBjYmxX?oc=5)
-
----
-
-### [Arizona Lt. Gov.-elect John Giles diagnosed with blood cancer](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOb2ZQVk1FWkx6aGhzTzBlanhyTVNmZ0xmaHJELS1NOWNjTW9xR3FpRHM1M0NOZm5aNUE5eHhTeE90RnROdnpDNi1jOG82Z0Ftc2R5V1JZRTE4MHZadklYcm5sRXExT19IaF9NWFI4eEVsWmtUUGFjajlsX1ZlVFI0bXVXWkQ3a3hkdzVLc2dLRmQ2MEs2aW5fV3NFSTc5TDJRdmt0b1oySFNPVktLM20xNWU0RG9NMkRGTkpmZVJtUzRjMmE5SnVSb2hTSTdmUXNR?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cancer</span> <span class="news-indication-tag">blood cancer</span>
-
-<span class="news-basis">Link: “blood cancer” → predicted indication “hematopoietic and lymphoid system neoplasm” (L5)</span>
-
-Source: [KVOA](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOb2ZQVk1FWkx6aGhzTzBlanhyTVNmZ0xmaHJELS1NOWNjTW9xR3FpRHM1M0NOZm5aNUE5eHhTeE90RnROdnpDNi1jOG82Z0Ftc2R5V1JZRTE4MHZadklYcm5sRXExT19IaF9NWFI4eEVsWmtUUGFjajlsX1ZlVFI0bXVXWkQ3a3hkdzVLc2dLRmQ2MEs2aW5fV3NFSTc5TDJRdmt0b1oySFNPVktLM20xNWU0RG9NMkRGTkpmZVJtUzRjMmE5SnVSb2hTSTdmUXNR?oc=5)
-
----
-
-### [Is It Time to Screen for Monoclonal Gammopathy of Undetermined Significance? - MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTFBheTQ0VUxHMDJjWDZGdnhxNHRVZDFMYndXS29SZEk1MnBKblNmSWszU2JnWGJ6LURHaVJjclNZaU1pTEg2VUJKN2VwTlhycElOZWl3anFzQnJ4OXdaRDZ2VDlIRlJidWZuYWNYSWdqaw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">monoclonal gammopathy</span>
-
-<span class="news-basis">Link: “monoclonal gammopathy” → predicted indication “monoclonal gammopathy” (L5)</span>
-
-Source: [MedPage Today](https://news.google.com/rss/articles/CBMib0FVX3lxTFBheTQ0VUxHMDJjWDZGdnhxNHRVZDFMYndXS29SZEk1MnBKblNmSWszU2JnWGJ6LURHaVJjclNZaU1pTEg2VUJKN2VwTlhycElOZWl3anFzQnJ4OXdaRDZ2VDlIRlJidWZuYWNYSWdqaw?oc=5)
 
 ---
 

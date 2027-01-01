@@ -3,9 +3,9 @@ layout: default
 title: "chickenpox News"
 parent: Health News
 nav_exclude: true
-description: "Health news about chickenpox. 43 articles, 2 related drugs."
+description: "Health news about chickenpox. 41 articles, 2 related drugs."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # chickenpox News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about chickenpox?">
-<strong>chickenpox</strong> currently has <strong>43 news articles</strong> and 2 related drugs.
+<strong>chickenpox</strong> currently has <strong>41 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ This page brings together the latest health news about “chickenpox” and list
 </ul>
 </div>
 
-## Related News (43)
+## Related News (41)
 
 ### ["Half of Children Aged 1–4 Have No Chickenpox Antibodies"... After COVID-19, Immunity Gap Shifts to Ages 5–9](https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ0xYSkhZRi1qeU11NXc1LU9WdG0tVWN4d0RtVVp2anBieFlzMWhGZVZ5bU5jeXQzUl9TRjdZMkdpMUlINk9aOU1FXzdaVTdGR2dLbElBdjFJaS1nOFFrbDNtSlhpSi1nUFRlcHJFLWt4WVdiRHl3UF83UUN6X1QzQQ?oc=5)
 
@@ -365,22 +365,6 @@ Source: [rocketcitynow.com](https://news.google.com/rss/articles/CBMi4AFBVV95cUx
 2026-12-03
 
 Source: [rocketcitynow.com](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWlZZWGJORGdpamg1NXNKbkFoTHVpUDNhcGtjeEtCT0RrT1ZaMmRJc2sxdXJYUllpQ1phaEJQMnZJNjQ4YnpETkNFYWswaUdHeUFfMUttaWhOaG5zdWtEcGgydDJEV0lBeXp4ZkJ5VFEtVmFUUzZ2aGFUTjRrd3R2RC1VWDZZR2xadkFHTWVBY1YtZUZYeW5nVGpYWGxYakFXM1RkYmg1dXNOdTJNaG9hNV9YcEEtVm1xYjZiV2dyWTJZb0xtNUV6MDczVUtTdi1oUDE1MUtOamp0VU5JOWRjdUQwdWtmTkN5Qm5meUtaemtfcDB5OWE0V1JKWG1QUQ?oc=5) · [Yahoo Health](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVkJMSFBaR25fU3lqN3pkaUZjNloxam91NThYRHZsQzR1aWJRUl95MUxQZzVUSll3NDFrbzQ4WHBka0xFQ2J4S2l2eXlFZ0pyMXJFcUlqYnlPMkFJSkJ5LWNZeW1kYTNBM3p5dU1DNVVuOTZDai1SSVQwWDBlUlZKNVVyZm5mVjVQSU1qdUhFa2poVEJYcXNqckp1SDl3OVdoYkhLSTNVQV82NVF3ZjVmcDcxVkE4NHdOU05xZlhn?oc=5)
-
----
-
-### [Limestone County Pediatric Clinic Reports Chickenpox Exposure | Dec. 1, 2026 | News 19 at 6 p.m.](https://news.google.com/rss/articles/CBMivwFBVV95cUxQb0NQYm9ER3FvOWMxSDRWN3FqanB6b09GMy16N2d3U0xnOVdpb0psQXVIeXhUM3l6ODZaUVZ2eEN0RWZRRDh1UjB6aGx1RVJTVW5lZTY3ZGhqUnUzeno1X2JyV3FzMDhLWWxiWF9KS2p4M0JQaGVmaTZEbHBLN2pwQXpYRVJZdzJNVVBVRDNyNGRVSUwtNTVqOGJrVnI0dHl6VDBSSkNDd0E3bmZycHRoc2dqbk5UUWdFcnYzLURjZw?oc=5)
-
-2026-12-02
-
-Source: [WHNT.com](https://news.google.com/rss/articles/CBMivwFBVV95cUxQb0NQYm9ER3FvOWMxSDRWN3FqanB6b09GMy16N2d3U0xnOVdpb0psQXVIeXhUM3l6ODZaUVZ2eEN0RWZRRDh1UjB6aGx1RVJTVW5lZTY3ZGhqUnUzeno1X2JyV3FzMDhLWWxiWF9KS2p4M0JQaGVmaTZEbHBLN2pwQXpYRVJZdzJNVVBVRDNyNGRVSUwtNTVqOGJrVnI0dHl6VDBSSkNDd0E3bmZycHRoc2dqbk5UUWdFcnYzLURjZw?oc=5)
-
----
-
-### [Athens medical office alerts patients of possible chickenpox exposure - Athens The News Courier](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOEZvNG5zR2tVSkw1R3I0M3hLTG5KN1BJdXdyamxvNmhrWk1YR2V2U0hRaXdkYms5NG53NmlWS0pPZXF4Y3NsQy02Y1JJaG5hSXdPOV9EM2RKbkhEcGpIN3ZRbTBGdkY0NkdBYWhOX3ROaGQ1RXpvYXNjaUJqUWJoSFkzUTR5RXBXRFVaR3R5YVZSSmtOX1BNNVNpV1ctMzJSVXFmcHJUWWZ3QQ?oc=5)
-
-2026-12-01
-
-Source: [Athens The News Courier](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOEZvNG5zR2tVSkw1R3I0M3hLTG5KN1BJdXdyamxvNmhrWk1YR2V2U0hRaXdkYms5NG53NmlWS0pPZXF4Y3NsQy02Y1JJaG5hSXdPOV9EM2RKbkhEcGpIN3ZRbTBGdkY0NkdBYWhOX3ROaGQ1RXpvYXNjaUJqUWJoSFkzUTR5RXBXRFVaR3R5YVZSSmtOX1BNNVNpV1ctMzJSVXFmcHJUWWZ3QQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Azithromycin. 10 predicted indications."
 permalink: /news/azithromycin/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Azithromycin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="What news is there about Azithromycin?">
-<strong>Azithromycin</strong> currently has <strong>30 news articles</strong>, with 10 predicted indications.
+<strong>Azithromycin</strong> currently has <strong>31 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ This page combines the AI-predicted indications for Azithromycin with the latest
 <p><a href="{{ '/drugs/azithromycin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (30)
+## Related News (31)
+
+### [Warning of drug shortage for catch-all bronchitis, pneumonia, & sinusitis remedy - The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">bronchitis</span>
+
+<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
+
+---
+
+### [Man with suspected lung infection not making sense at US Pantry, Racine WI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNcElTdDlzWGNsN3NGTC13QTU2OFd2UW1QSHBMUXZJZXJCWVdXRzc2TlRpVmkxcm9jZ3VUbUhEVV8xd29RTVN3TV9OQW1pOUJub0I4ekhTazNhYUZaUnBVUTJsN3dtbkNEakxNQkdIVlR1aWtIY1VQYXVjX3c2dnZ1RjlSM2VKZ2doWFpDTlZONXdJZTBWejIyX2VJckpqZnhhUjhxSW1pcGVpS0t1MlRpMjlTdlAyTV9KOUNhQk8ySTBPWnNkS1dXaDNZbw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">lung infection</span>
+
+<span class="news-basis">Link: “lung infection” → original (approved) indication</span>
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNcElTdDlzWGNsN3NGTC13QTU2OFd2UW1QSHBMUXZJZXJCWVdXRzc2TlRpVmkxcm9jZ3VUbUhEVV8xd29RTVN3TV9OQW1pOUJub0I4ekhTazNhYUZaUnBVUTJsN3dtbkNEakxNQkdIVlR1aWtIY1VQYXVjX3c2dnZ1RjlSM2VKZ2doWFpDTlZONXdJZTBWejIyX2VJckpqZnhhUjhxSW1pcGVpS0t1MlRpMjlTdlAyTV9KOUNhQk8ySTBPWnNkS1dXaDNZbw?oc=5)
+
+---
 
 ### [Pneumonia: symptoms, causes, treatment and when to get emergency help - Head Topics](https://news.google.com/rss/articles/CBMilgFBVV95cUxQM2tSbnZWVmNJWGFfemYyTi04LXFqS0VZZ3pYM0pBRUo4WmZXQy04QnJtTm5XaVJQWW1IY2J1N2t0VVhma2dzdUMxb0hDZDlnMXROUjVXamlXcWdPNEJCb2docTRnODBUOVdOWGZaVnlqMnVzQ3d2a2NDR05QaGFpT0l6WGJIZi16Y2wwS25oV05GQWJUREE?oc=5)
 
@@ -331,16 +351,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE90QW
 <span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMinAJBVV95cUxNU0NidW1tWFR5TEpGOGd1b1ZOZUZ1ODF2ZWZoODlSTDBJU1hBWWoxaDRRUXVMOEItbTlaVHhFRkVUVGlJdjR1QWpzcFJiZW9nVVlJREtWZTA1Wno3THdVeS1LeTFmckFkWUlwVnFfUXBVN1VtVlVzMVFibkY5aHZubDY0cHF5VDRib09zbVhxTjJEeWhHRXB3NENYUGJqTlRNX1Bwc3lKdnZaRzlKd21wbms1a2g2Nm9WYVlWemFUaGlsSmpYSW1ibE16TDlNclhaM3NXUTZ5Zy1laWJMcUtubW1ELURUbVNxOFVLTVRmTHlaRlFDYVBBM253RzFIUkxsUWs5LTEwYWxUVGZKTkxpdXEyaGJPU2FhS0Yxag?oc=5)
-
----
-
-### [Pneumocystis Pneumonia and Infected Air Leak Complicate ECMO in Dermatomyositis Case](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">pneumonia</span> <span class="news-indication-tag">pneumocystis pneumonia</span>
-
-<span class="news-basis">Link: “pneumonia” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
 
 ---
 

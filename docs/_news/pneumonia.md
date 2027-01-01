@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "respiratory infection (pneumonia) News"
+title: "lung infection (pneumonia) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about respiratory infection (pneumonia). 27 articles, 2 related drugs."
+description: "Health news about lung infection (pneumonia). 28 articles, 2 related drugs."
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
-# respiratory infection (pneumonia) News
+# lung infection (pneumonia) News
 
 [← Back to News Overview]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="What news is there about respiratory infection (pneumonia)?">
-<strong>respiratory infection (pneumonia)</strong> currently has <strong>27 news articles</strong> and 2 related drugs.
+<p class="key-answer" data-question="What news is there about lung infection (pneumonia)?">
+<strong>lung infection (pneumonia)</strong> currently has <strong>28 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
-This page brings together the latest health news about “respiratory infection” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
+This page brings together the latest health news about “lung infection” and lists the drugs in the ZaTxGNN database whose predicted indications include this disease.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ This page brings together the latest health news about “respiratory infection�
 </ul>
 </div>
 
-## Related News (27)
+## Related News (28)
+
+### [Warning of drug shortage for catch-all bronchitis, pneumonia, & sinusitis remedy - The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
+
+2026-12-29
+
+Source: [The Sun](https://news.google.com/rss/articles/CBMif0FVX3lxTFBpWTRZcUpIb3czZTN6ZzcwbVRZcTV5dFV3UkNDTkJ6NjlxcWx1WDNBZHhKUTlxeE9jLV93bXJDc0paTVZwX0xIRXRxVHJtckRDSUNNanVvSVFidzA2djZ2RDdmQjlMNUx3cUhvdk12N0dQTjNJbVJOSTJnM3BCaDA?oc=5)
+
+---
+
+### [Man with suspected lung infection not making sense at US Pantry, Racine WI - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNcElTdDlzWGNsN3NGTC13QTU2OFd2UW1QSHBMUXZJZXJCWVdXRzc2TlRpVmkxcm9jZ3VUbUhEVV8xd29RTVN3TV9OQW1pOUJub0I4ekhTazNhYUZaUnBVUTJsN3dtbkNEakxNQkdIVlR1aWtIY1VQYXVjX3c2dnZ1RjlSM2VKZ2doWFpDTlZONXdJZTBWejIyX2VJckpqZnhhUjhxSW1pcGVpS0t1MlRpMjlTdlAyTV9KOUNhQk8ySTBPWnNkS1dXaDNZbw?oc=5)
+
+2026-12-29
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiywFBVV95cUxNcElTdDlzWGNsN3NGTC13QTU2OFd2UW1QSHBMUXZJZXJCWVdXRzc2TlRpVmkxcm9jZ3VUbUhEVV8xd29RTVN3TV9OQW1pOUJub0I4ekhTazNhYUZaUnBVUTJsN3dtbkNEakxNQkdIVlR1aWtIY1VQYXVjX3c2dnZ1RjlSM2VKZ2doWFpDTlZONXdJZTBWejIyX2VJckpqZnhhUjhxSW1pcGVpS0t1MlRpMjlTdlAyTV9KOUNhQk8ySTBPWnNkS1dXaDNZbw?oc=5)
+
+---
 
 ### [Pneumonia: symptoms, causes, treatment and when to get emergency help - Head Topics](https://news.google.com/rss/articles/CBMilgFBVV95cUxQM2tSbnZWVmNJWGFfemYyTi04LXFqS0VZZ3pYM0pBRUo4WmZXQy04QnJtTm5XaVJQWW1IY2J1N2t0VVhma2dzdUMxb0hDZDlnMXROUjVXamlXcWdPNEJCb2docTRnODBUOVdOWGZaVnlqMnVzQ3d2a2NDR05QaGFpT0l6WGJIZi16Y2wwS25oV05GQWJUREE?oc=5)
 
@@ -237,14 +253,6 @@ Source: [Medical Xpress](https://news.google.com/rss/articles/CBMif0FVX3lxTE90QW
 2026-12-02
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMinAJBVV95cUxNU0NidW1tWFR5TEpGOGd1b1ZOZUZ1ODF2ZWZoODlSTDBJU1hBWWoxaDRRUXVMOEItbTlaVHhFRkVUVGlJdjR1QWpzcFJiZW9nVVlJREtWZTA1Wno3THdVeS1LeTFmckFkWUlwVnFfUXBVN1VtVlVzMVFibkY5aHZubDY0cHF5VDRib09zbVhxTjJEeWhHRXB3NENYUGJqTlRNX1Bwc3lKdnZaRzlKd21wbms1a2g2Nm9WYVlWemFUaGlsSmpYSW1ibE16TDlNclhaM3NXUTZ5Zy1laWJMcUtubW1ELURUbVNxOFVLTVRmTHlaRlFDYVBBM253RzFIUkxsUWs5LTEwYWxUVGZKTkxpdXEyaGJPU2FhS0Yxag?oc=5)
-
----
-
-### [Pneumocystis Pneumonia and Infected Air Leak Complicate ECMO in Dermatomyositis Case](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
-
-2026-12-02
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNUhGTHZiWUl2V1I5dmhESDRSM09oRmlLVmdHMEQ4Z1FnX1kwZVZneUFYOFVKdjZmcVl4cy1iN3pxNl93bzBBdTNLeHI1TU9XNnVFU29JNFFfckVLSExMdkZYZzRzRlY1Z2ltTDNVMG14TGpDX0Q3ZmR5WTVtek02TjQ5dHpsNHZFemFMUl9OdFE2U01QdTM2UlY4cTRlSkZ3R2w0VXMyZDE3STczckE?oc=5)
 
 ---
 

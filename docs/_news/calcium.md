@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Calcium. 0 predicted indications."
 permalink: /news/calcium/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-01
 ---
 
 # Calcium News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="What news is there about Calcium?">
-<strong>Calcium</strong> currently has <strong>3 news articles</strong>, with 0 predicted indications.
+<strong>Calcium</strong> currently has <strong>4 news articles</strong>, with 0 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ This page combines the AI-predicted indications for Calcium with the latest heal
 <p><a href="{{ '/drugs/calcium/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (3)
+## Related News (4)
+
+### [Chungnam National University study shows how calcium excess hinders muscle regeneration](https://news.google.com/rss/articles/CBMiXEFVX3lxTE14ZTVuMGdBWnBybFJ3cWhDem9UazZRYjM2UU5mQzNkYTljZkIzN3ljSWxYVFhqU21kbDRHWjV5SlJOTXBCZy1Pd3Rpc2J0TVVsRmRtZVoxdDdlbzFR?oc=5)
+
+2026-12-30 <span class="news-drug-tag">Calcium</span>
+
+<span class="news-basis">Link: “calcium” → the news mentions this drug</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE14ZTVuMGdBWnBybFJ3cWhDem9UazZRYjM2UU5mQzNkYTljZkIzN3ljSWxYVFhqU21kbDRHWjV5SlJOTXBCZy1Pd3Rpc2J0TVVsRmRtZVoxdDdlbzFR?oc=5)
+
+---
 
 ### [ARMGO Pharma - Investigating Calcium Channel Repair](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1rMFBZSUxhdk9relhTVWRseUUzXzFSb2hnZ081N3BKUFhIdC1MN0FhYjl6NEZaTGRROG83LWVzQjRrZGhwMW5R?oc=5)
 
