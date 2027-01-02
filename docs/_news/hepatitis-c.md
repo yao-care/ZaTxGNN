@@ -3,7 +3,7 @@ layout: default
 title: "hepatitis c (hepatitis C) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis c (hepatitis C). 34 articles, 1 related drugs."
+description: "Health news about hepatitis c (hepatitis C). 35 articles, 1 related drugs."
 permalink: /news/hepatitis-c/
 last_modified_at: 2027-01-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis c (hepatitis C)?">
-<strong>hepatitis c (hepatitis C)</strong> currently has <strong>34 news articles</strong> and 1 related drugs.
+<strong>hepatitis c (hepatitis C)</strong> currently has <strong>35 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “hepatitis c” and lis
 </ul>
 </div>
 
-## Related News (34)
+## Related News (35)
 
 ### [Australian Clinical Cohort Records Sharp Fall in Hepatitis C Infection](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZUJTM285ZXhqUnlENUVNUGN4cFJuOHBRNENQM1hiTWFBSFNGTFdCWUxKeFlReW1DSXpIbnU0UHNLREZselJtOVFSSFZrN2FYc2RVSUtLUU1NSHg2dnZZdlpnRHlhaWw2QjU5VFgxOGRfeGJZckg4bXQ5My1zM1ZTUjRZZUJqbWNBSlZtZnV4MWlWcW5JWkNTaURXVQ?oc=5)
 
@@ -61,6 +61,14 @@ Source: [Vancouver Sun](https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3Y
 2026-12-31
 
 Source: [CIDRAP](https://news.google.com/rss/articles/CBMixAFBVV95cUxQSkJXZXR3ZWhrQ2Z6cWxGbU9wd3ZDSFdaQlcxa3hlRnV2elpjRGZRaGJ4Q0UyTlRRcTA3MVJ5enQtWW43NUpjTWZ1cGRoN202UWJkWEdWNm9LMk04S0gxLU5ZSW95TEstY1RaX2RDNVNsRVZsLVZBS2lvMkdNVUx4Q1hDa2NTZHYwVlhhTlhZUHMxaVNsVHJ1ZGdrVUw4WEpBYmp4THJFY2Q2WDBYLVR4cDRyUlNwOEpVNVJ5Z0FJYm5QN3BO?oc=5)
+
+---
+
+### [Hepatitis C Drug Incivek Linked To Stevens Johnson Syndrome - Top Class Actions](https://news.google.com/rss/articles/CBMivgFBVV95cUxPT19NZHFKYkRaZmRzNlhKYmctZ2wzVzNtc0k3b0N6MHJ2OEZPQlItMFd3MkNyOHQ5MTcyUmh1Wk1UNDlsZHVQc2RuNjZTZk41MXhlaFNYVWlCLXVYR3pJSE85ZWp3R1BpWHFVT2RjNmFKbXhrNFY0ZXE3dmdGdG0wZHVMYjl4dHAweHEzeklTWVpTSHVhUU0zOXh2WDRVSU4yakJYMHo0Ui13d1pmaDB2R2lXU21LLThVel9VYmFB?oc=5)
+
+2026-12-31
+
+Source: [Top Class Actions](https://news.google.com/rss/articles/CBMivgFBVV95cUxPT19NZHFKYkRaZmRzNlhKYmctZ2wzVzNtc0k3b0N6MHJ2OEZPQlItMFd3MkNyOHQ5MTcyUmh1Wk1UNDlsZHVQc2RuNjZTZk41MXhlaFNYVWlCLXVYR3pJSE85ZWp3R1BpWHFVT2RjNmFKbXhrNFY0ZXE3dmdGdG0wZHVMYjl4dHAweHEzeklTWVpTSHVhUU0zOXh2WDRVSU4yakJYMHo0Ui13d1pmaDB2R2lXU21LLThVel9VYmFB?oc=5)
 
 ---
 

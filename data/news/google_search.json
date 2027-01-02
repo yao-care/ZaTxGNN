@@ -1,6 +1,6 @@
 {
   "source": "google_search",
-  "fetched_at": "2027-01-02T07:06:54.452582+00:00",
+  "fetched_at": "2027-01-02T07:47:11.724162+00:00",
   "count": 134,
   "queries": [
     "gonorrhoea",
@@ -210,19 +210,6 @@
       "query": "gout"
     },
     {
-      "id": "074a243555e7",
-      "title": "People shared the 'geekiest anachronisms’ they’ve spotted in British TV shows - 23 very niche mistakes - The Poke",
-      "published": "2026-12-30T19:25:38+00:00",
-      "summary": "People shared the 'geekiest anachronisms’ they’ve spotted in British TV shows - 23 very niche mistakes&nbsp;&nbsp;The Poke",
-      "sources": [
-        {
-          "name": "The Poke",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQXNLTll3U1gtU1h0SmdXNGVQNUh5ay1IbFdNb0MwcXRJa1FTQTZUNWdSdWpuU2lQc0lOcFlBR2hQeXI1N05uQlVpRzZpM2F5blM4YnVadmJLTmZIZVM5Nk1TcTJTNXdJLXpTbVNRenptZmF6eTFwMlJiMWxwakpFU3JyRy15Q0dKU0ZzUTdDWnlTM3lfWmVBTVhhRU9KemQ4NG5FRWRPR2tIdS1lckM3ekF5ZEsyNDlfRHJWZm9UNXFZN1VUWUszZnJR?oc=5"
-        }
-      ],
-      "query": "gout"
-    },
-    {
       "id": "75a624f79664",
       "title": "Volk's crowning glory; iconic act that rocked a nation: 10 greatest Aussie performances of 2026 - Fox Sports",
       "published": "2026-12-30T19:00:00+00:00",
@@ -231,6 +218,19 @@
         {
           "name": "Fox Sports",
           "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNMFYxU2JkTWRGcWlrM2k1VmFsY3d3S29zZ1RUaXpOZ2YxVlJ3R2o5eE5OXzFudnFfQ0dkalpNN01zVWcwOVFIdXA2Q29RYkJOSnJ2dndWT29ESTFPOEc2ckduWkIzN3pKMEVXSlR4dnd3RmJXQUJ3MjhRQ2loU2czMXdpNDRuanJCZzIxdTdwNTBFWTZmNE1hRU10WWtzbzU2MUstZXlSS1VXLUdOSFoxc0RsMVg4NnJEV1h0cHFPSGtSa3JHQXVweWFuT1hSZ2x4djRBQUZGNEoxeEZtUEhXTzJUUzlUdnlhZ2d1c2RWaFRaNHl5LXRmemJvREViT2s0b0pUdW1RZ2FrSHQ5eVdGMw?oc=5"
+        }
+      ],
+      "query": "gout"
+    },
+    {
+      "id": "291b4249ef93",
+      "title": "Local News & Breaking News - Find out what’s happening in your neighborhood and across the country - NewsBreak: Local News & Alerts",
+      "published": "2026-12-30T15:39:28+00:00",
+      "summary": "Local News & Breaking News - Find out what’s happening in your neighborhood and across the country&nbsp;&nbsp;NewsBreak: Local News & Alerts",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mcWhoeFhSc1cybXM0Uks4T1h4RXVBa0pzU0dIYmJqbXFHdmVfRV9IRG1iMENiUHB6ZWhtaFBwNlR0eFc1MG81bjZUQ2swOWFDZ0NSOXd6UFFKZnAtbmtrUFkxOUtpS25mbG5YekVsbw?oc=5"
         }
       ],
       "query": "gout"
@@ -496,14 +496,14 @@
       "query": "haemorrhagic stroke"
     },
     {
-      "id": "560e3b2c7750",
+      "id": "5c192d7232b3",
       "title": "Wellingborough mum said getting alopecia was heartbreaking - BBC",
-      "published": "2027-01-02T03:59:11+00:00",
+      "published": "2027-01-02T03:59:14+00:00",
       "summary": "Wellingborough mum said getting alopecia was heartbreaking&nbsp;&nbsp;BBC",
       "sources": [
         {
           "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YcndqRFFDTnFkV0xwZ0g1b0VqTnpMWHBHYmlpZ2ZqNGltNlBtaVd4Sk45RFB5M196YThVMnctODFVaHNwak5HaURRR194YjlLaVlZLWt1N09vRkE5ZHc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9janhrTDREMndBZHp1WC13NDdfZE9nYS1IWHpsOTlFZmRoSXJ6WXJHQnNoeVdUWUd3dmpraE9ZMFZwNjhQVVBFWEhzU19pVHFHdWM4N1ZPUi02YUpoM2c?oc=5"
         }
       ],
       "query": "hair loss"
@@ -530,6 +530,19 @@
         {
           "name": "The New Indian Express",
           "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPV29oQlpMRGxWcm82YS11TGViQnJrRVRJYnZSY00xVVZnWkRGTzZWdEN2NVh4SjJqOUEtUzFnU0Z6clNVSlVwQUhJeVNPUEFHd2h1VjZOeGc4ZlhINENwajl4b0ZHWk5ubFpZSXNncDFqV3NEM19LOHF1ejdmdWdQcVFTLXV0WExSbHNJVUFBaE15Y0RpSEZ5Ql9oeXpwbXdreWpNVHdRMVdwZFJSMVB5ajN0Q3JGd01veEpmVklobDRheWU3VkozUnNqX01Pd0NhSTBVRzZWYUtxSmvSAegBQVVfeXFMTWdpeTQ1SFJzV1YtVUZwdTRMWDBobXdCSkNuUHZtY2JkX1VUQnRSTlNKREhaTTQxNTZBMXozNHdvMDRZQzQzZnJUeldNTUR2emYxaXVuYkZlcjNpVUNiUzhYbVdBbko2RGNLN2R1dnNlTEJVMS1jaTc0dHJpOEUyZjFpOW5rczVTaVFZdWFacWdaQXktT1RraFFiTWFBVWdzbDY4MjgzUnRHZWpNa0lId2FFeUdCY0Q0MUFzLTl1cEZ2c2JCeExpZjBqajAtM1cybnpKQ1JISlFVSTBQMUVOU09PSm5lRWVwNg?oc=5"
+        }
+      ],
+      "query": "hair loss"
+    },
+    {
+      "id": "b937f39a5c16",
+      "title": "ABSI Stock Eyes Biggest Single-Day Loss On Record After Hair Loss Trial Results Fail To Impress Retail Investors - Stocktwits",
+      "published": "2027-01-01T18:31:25+00:00",
+      "summary": "ABSI Stock Eyes Biggest Single-Day Loss On Record After Hair Loss Trial Results Fail To Impress Retail Investors&nbsp;&nbsp;Stocktwits",
+      "sources": [
+        {
+          "name": "Stocktwits",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQWN6ckhwcDRRd1NFMURFRTNnV3hOV0xndUhNanBPMEphMVZRX1MzeHZtenhyTlUtV0I3TmNoZFlCbFJkWklhOGlCbUJSNXNKdHVydHRnWmdQdGZ6b0RZUnBIWDJWR0dHRTFYN1pHVFJjTGdLNlF4NENiVVZRdnM1d08tMUtoRjdXNExaLWhrOWtpSTVOd0VpMFh3ZXJqcVlHS2dPTkZCMDl0ZGZWdzRwV0twdlJSYklhM1NHeFZ6ZDBXQzAzMmZjZzNSRzRsYzhPaDYtQTl3eEhYaTlwbUVnWmlCUW55NzJhd2Z2WkMyZkNMR1dEMElQWWIzbHFMSWxya3lsSHN2SQ?oc=5"
         }
       ],
       "query": "hair loss"
@@ -587,19 +600,6 @@
       "query": "hair loss"
     },
     {
-      "id": "b937f39a5c16",
-      "title": "ABSI Stock Eyes Biggest Single-Day Loss On Record After Hair Loss Trial Results Fail To Impress Retail Investors - Stocktwits",
-      "published": "2027-01-01T10:59:22+00:00",
-      "summary": "ABSI Stock Eyes Biggest Single-Day Loss On Record After Hair Loss Trial Results Fail To Impress Retail Investors&nbsp;&nbsp;Stocktwits",
-      "sources": [
-        {
-          "name": "Stocktwits",
-          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQWN6ckhwcDRRd1NFMURFRTNnV3hOV0xndUhNanBPMEphMVZRX1MzeHZtenhyTlUtV0I3TmNoZFlCbFJkWklhOGlCbUJSNXNKdHVydHRnWmdQdGZ6b0RZUnBIWDJWR0dHRTFYN1pHVFJjTGdLNlF4NENiVVZRdnM1d08tMUtoRjdXNExaLWhrOWtpSTVOd0VpMFh3ZXJqcVlHS2dPTkZCMDl0ZGZWdzRwV0twdlJSYklhM1NHeFZ6ZDBXQzAzMmZjZzNSRzRsYzhPaDYtQTl3eEhYaTlwbUVnWmlCUW55NzJhd2Z2WkMyZkNMR1dEMElQWWIzbHFMSWxya3lsSHN2SQ?oc=5"
-        }
-      ],
-      "query": "hair loss"
-    },
-    {
       "id": "a21f661d48ac",
       "title": "Let's be honest about men's hair loss, barber urges - BBC",
       "published": "2027-01-01T07:42:49+00:00",
@@ -647,19 +647,6 @@
         {
           "name": "NewsBreak: Local News & Alerts",
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYzdlNUs1TTd1VFZnZmt0N2dtSUpTT0ZaRUVSMTB4aTFVRE1ZZDhMZXFzeFpkdlRPRC1MMGpoM2JBVlpuUE8zMDN4cklHWDFPYWRULTVmMjRla3pBaDFrZ1dhMTJrM2l3NWtHM0F4dHRYRkQ3RjdvZC1CTzRDY0RMMGoxbGcwV3RISV9BY0dsLTdURWlfZFZDdEptc051dWs0Q1RSbnJPOVpZeExPM0UySGlSaEZRMDZ0bG9jNHFCYUxST3Ft?oc=5"
-        }
-      ],
-      "query": "hantavirus"
-    },
-    {
-      "id": "40199b77143b",
-      "title": "‘Hantavirus’ Outbreak On MV Hondius Cruise Kills 3, WHO initiates probe - Industry Odisha",
-      "published": "2027-01-01T00:00:05+00:00",
-      "summary": "‘Hantavirus’ Outbreak On MV Hondius Cruise Kills 3, WHO initiates probe&nbsp;&nbsp;Industry Odisha",
-      "sources": [
-        {
-          "name": "Industry Odisha",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMzA2U3N6NTJ2QU1xY2ltcEZUZjNGNFFNWWZxSEllMkU1QzU0Ui1EcE1Zak0wbXlSeFhZVndFUHl3NTYzNEVXLUsxbEswUVZIM01uRGJyQkxGTlZHa0IwdnlYeVBLX1VlNkZ2YnBlbVFYc2dKYTBRWkJSSUh4ZThVMFVwZlVxOXpyQURxWmlHRDJoTkxxdzE1czZPbFI4SWV1UFN1OFVyRFZ1ZnJibExQUDBMOA?oc=5"
         }
       ],
       "query": "hantavirus"
@@ -764,6 +751,19 @@
         {
           "name": "WPDE",
           "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPYXByOGNRYkF4UGQzWGt2SmJiZnA0bHpkZ0duemhRVDhtSGE4bnNHbWd5c3M4YUYzYVRfU3pMeTQtNmVmTkZFa21kZGJqUURyVXVNMm5weV8zbUh0MEdmN2hONVBURUl2bXhMSm9RdkRUVlRPNVNEcWtTYzFGTEhhb2NKNjRMeUMwWmNCU2RVcFU0eFpyTHNVd2ZzRGYzYkFqUnFnMldKQzh4NGVEYmNFdktJN1ZsdnB0RGdCUENjMWJYSHRZU3dOTzB3M1pPUXNQbnM1bVpETkVfUlBic0ZYSy11UVJIRHZiYTZjYWhqcjFHd1V1dFRmemc1X0VTdDNvRVQ4dEZ0eTBVUUc1SWtkSURCd0ZLTzhfeEdfWmpWSF9zM01CQmI1QzYwSGItd3kwQkJ0a2N4NS1vYTVKMl9oZGJQTEU5TVVNMHBjd0tPTC1oUQ?oc=5"
+        }
+      ],
+      "query": "hantavirus"
+    },
+    {
+      "id": "dcbfc86aabed",
+      "title": "Argentina reports 3 recent cases of Andes hantavirus - Outbreak News Today",
+      "published": "2026-12-30T02:18:36+00:00",
+      "summary": "Argentina reports 3 recent cases of Andes hantavirus&nbsp;&nbsp;Outbreak News Today",
+      "sources": [
+        {
+          "name": "Outbreak News Today",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16eWRTbjNfV1Jfel91ckpXMWs4YndxQ09jMUU0OFd0VGp4SFFxRUpRc1p5MGdDRXlpT1pGNW1xMUpGZmxtQmN3RURwREVLRTVjRU1CSXVqcW1ROENJWUI3QlZ2cllVMEdUdll4YjNzejhqSHVnWkRSb1RJYmY2QQ?oc=5"
         }
       ],
       "query": "hantavirus"
@@ -912,14 +912,14 @@
       "query": "heart failure"
     },
     {
-      "id": "f4e6c61756f1",
-      "title": "Man with heart failure worsening breathing and swelling, Indianapolis IN - NewsBreak: Local News & Alerts",
-      "published": "2027-01-01T09:03:51+00:00",
-      "summary": "Man with heart failure worsening breathing and swelling, Indianapolis IN&nbsp;&nbsp;NewsBreak: Local News & Alerts",
+      "id": "8cb6827be3b7",
+      "title": "Constipation linked to doubled risk of heart failure, stroke and heart attacks in major health study - The Eastleigh Voice",
+      "published": "2027-01-01T08:39:47+00:00",
+      "summary": "Constipation linked to doubled risk of heart failure, stroke and heart attacks in major health study&nbsp;&nbsp;The Eastleigh Voice",
       "sources": [
         {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaW5mbFhSNlhENUpZb1NqSjJSQm5wUFpXSndta2N6c0RHTm9qVWRxWFUySF9vWTZXYXpTS1pqajdXOUt2TTc2MF9QeWFXa2JjWUpUTlJ6OFZFY3pFeGhoS0FJVXhDU3N1RExyVTdMbTFCazFrU1EwOTZtd05JaEVtSXRmUktfRUNnWWNJTnJiS1U3S2VtUFZrSWx4UDRQVzBEMnBqeklLNzdPYTdzOV94dk5KNTlha3dCOVU2dEQyeVgwbzZpSVVIcUtRcXQ5QTA?oc=5"
+          "name": "The Eastleigh Voice",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcmdFdXNtbnNsYndsV0tRNlNsU1hMOWIzeFVFcjhkM1Z5YkJlcjI5SEdFMTZiRkhFaUZxS3JPcExYV2k1REE2ZWVYX1h5SWV3NjZ0Z1BxTEhLeVptNjA5SnpwQW9DbnRmRjdmT2xEY01qcUxpU0w4S2dvdUVBVXQ3ZnNZU3pDeUY1cjlqbEEzdWE2Tnh2dElHelE4R1ZVeVlEOHZ0RVhicm5sZDRQQk1qYkRyMjI2S0VDRkM3a0tsc0t3OWJ6ei04aWNuTXNOVFRJUHJBdXNYd0dUZw?oc=5"
         }
       ],
       "query": "heart failure"
@@ -985,19 +985,6 @@
         {
           "name": "Marler Blog",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeVAtd1EwQTU0TjlibjhTU0J6YnV2RzZsVTdLb2RvdFJ6bXhBLXF2TVNpNGw2LXZzclJoTkFsWlNYNU1hT01vSkNUNTZsMmp4OEhYVG41SkFzVG9FajlGaWVGUmlKendaamtaMUFDLUswXzNaNUl0MHRxX0d2Mmg5SW9NcWtQeHlwS3ZfWmRNVTFsa3g5X1Z4VlFFcmFxTlg2RmtnVFJzbFRaMDMxa0J4RXJnV0s2bEhHTTllMHJVWmdHVEtiMWZucw?oc=5"
-        }
-      ],
-      "query": "hemolytic uremic syndrome"
-    },
-    {
-      "id": "dcb8a0e646e9",
-      "title": "Make your New Year's Eve celebration safe with these simple tips - Food Safety News",
-      "published": "2026-12-30T05:00:17+00:00",
-      "summary": "Make your New Year's Eve celebration safe with these simple tips&nbsp;&nbsp;Food Safety News",
-      "sources": [
-        {
-          "name": "Food Safety News",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOekJFdko4LVo4a3hQWVJDRVBOd1E5YUcwNHdZVWZ4eTdzZDFDS1p5RGpnLURXVkI2eGg1Wk1LNWFiWm1LTnF0eEhKUUtRYk15ZFJQZ3RYQllJb0YxNjB4Nm1LNFI3SW1ZN3BFMFZ6dlYxci0xLUtHM1VXRDFXb00tODZaWWpPUEhkSEpaXzVqNWFVY3lNQ2psc3ZaZXE1VlFO?oc=5"
         }
       ],
       "query": "hemolytic uremic syndrome"
@@ -1107,6 +1094,19 @@
       "query": "hepatitis C"
     },
     {
+      "id": "5343602bc11b",
+      "title": "Hepatitis C Drug Incivek Linked To Stevens Johnson Syndrome - Top Class Actions",
+      "published": "2026-12-31T15:00:00+00:00",
+      "summary": "Hepatitis C Drug Incivek Linked To Stevens Johnson Syndrome&nbsp;&nbsp;Top Class Actions",
+      "sources": [
+        {
+          "name": "Top Class Actions",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT19NZHFKYkRaZmRzNlhKYmctZ2wzVzNtc0k3b0N6MHJ2OEZPQlItMFd3MkNyOHQ5MTcyUmh1Wk1UNDlsZHVQc2RuNjZTZk41MXhlaFNYVWlCLXVYR3pJSE85ZWp3R1BpWHFVT2RjNmFKbXhrNFY0ZXE3dmdGdG0wZHVMYjl4dHAweHEzeklTWVpTSHVhUU0zOXh2WDRVSU4yakJYMHo0Ui13d1pmaDB2R2lXU21LLThVel9VYmFB?oc=5"
+        }
+      ],
+      "query": "hepatitis C"
+    },
+    {
       "id": "97fd467236dd",
       "title": "Class Action Lawsuit Says Oral Surgeon Exposed Patients to Hepatitis, HIV - Top Class Actions",
       "published": "2026-12-31T15:00:00+00:00",
@@ -1141,19 +1141,6 @@
         {
           "name": "| Associated Press Of Pakistan",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjRSdFQ1d2Rkand1RkdoN29mMll4TU1zeEk5WVFuN2htYlhSN3NfdENnLTR4YVAzVDNvMm5kMlJsZTNrMGNETFZOamFuSjdrckZKcE41eWswa29MbWp6V3FHMFdHX1lpMThJeHdjQS1aekwxTy1ScVAwQjN0LVVRVg?oc=5"
-        }
-      ],
-      "query": "hepatitis C"
-    },
-    {
-      "id": "c936089c9d7e",
-      "title": "Islamabad Health Office Screens AGPR Staff for Hepatitis C - UrduPoint",
-      "published": "2026-12-31T12:05:51+00:00",
-      "summary": "Islamabad Health Office Screens AGPR Staff for Hepatitis C&nbsp;&nbsp;UrduPoint",
-      "sources": [
-        {
-          "name": "UrduPoint",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUXhIZHBrbmllMVo1N1NaOXBEZUNWRFFsekN4V0p4U2ZITUNGQTNBRkcwT2xwUldLU2xkY3R3a0ptSTA4NDF1am5RYkcxOVZzQnUwb1pWcXVyY0hDRk9STWNWbHg1MVN4S0ZsUFJqaEFXTEZwZHVJb1Z4YVozYmE3RVF4dFl5QkkyN29tTmpraFBnVWhhcmt4RQ?oc=5"
         }
       ],
       "query": "hepatitis C"
@@ -1536,6 +1523,19 @@
       "query": "hyperuricemia"
     },
     {
+      "id": "f102904b9b8f",
+      "title": "Vitamin D toxicity-associated hypercalcemia in Duchenne muscular dystrophy: a case report and literature review - Termedia",
+      "published": "2026-12-28T16:33:47+00:00",
+      "summary": "Vitamin D toxicity-associated hypercalcemia in Duchenne muscular dystrophy: a case report and literature review&nbsp;&nbsp;Termedia",
+      "sources": [
+        {
+          "name": "Termedia",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdXlGRkJOd3h2QkhVdVV4NF83eEl6ZzBwVTJKNGtoY1RzTmRhanlvUmlRZWRpWFYzZC1oQUxUdzhYUHVBRXh6YkFzQ2IxLUVrZ3E1bEdsaFkxd2pHY2dKRExmMUlOWHZjODhLNUFaTXg1Q2wwTnRQZ0pscjNWaGRWTmFsQlBldkc0dU96N3dXQWpYN0hwaHRaN3ZlQ2E1QlFqb3JISHpTVjZJc0lxMXN6ZDBLN2RWWl9JX2NGaUFqeWlkMGJPLUUxWEVSSUNrTmpBeE1mWlRaTldCY0RsX1RMeVRSd1RPOXVu?oc=5"
+        }
+      ],
+      "query": "hypervitaminosis"
+    },
+    {
       "id": "cef82d9133a7",
       "title": "Novartis’ Phase III ITP trial misses primary endpoint despite numerical benefit for ianalumab - Indian Pharma Post",
       "published": "2026-12-31T15:26:26+00:00",
@@ -1653,13 +1653,13 @@
       "query": "immune thrombocytopenia"
     },
     {
-      "id": "e040eb31fac0",
-      "title": "Top 5 CLL Content of 2026 - The American Journal of Managed Care",
+      "id": "999e5add3b66",
+      "title": "Top 5 CLL Content of 2026 - The American Journal of Managed Care® (AJMC®)",
       "published": "2026-12-26T16:06:52+00:00",
-      "summary": "Top 5 CLL Content of 2026&nbsp;&nbsp;The American Journal of Managed Care",
+      "summary": "Top 5 CLL Content of 2026&nbsp;&nbsp;The American Journal of Managed Care® (AJMC®)",
       "sources": [
         {
-          "name": "The American Journal of Managed Care",
+          "name": "The American Journal of Managed Care® (AJMC®)",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HRVJ5bVJTNGM4UVV6cVRKWVFGclQya19yOXJoOGpwWXh0aTlMb0szUExmV19zUl9tb2t3dFZHaFl4emtMbk5QNVBuc0Y2aHlyUFphWElLS2NwTmhfc3gteQ?oc=5"
         }
       ],
@@ -1677,6 +1677,19 @@
         }
       ],
       "query": "immune-mediated necrotizing myopathy"
+    },
+    {
+      "id": "e0258d0d5c4e",
+      "title": "“My Parents Told Me to Always Carry It”; ANNIE of the Shinsegae Family Reveals How Much Cash Was in Her Luxury Wallet - 파이낸셜뉴스",
+      "published": "2027-01-02T07:00:00+00:00",
+      "summary": "“My Parents Told Me to Always Carry It”; ANNIE of the Shinsegae Family Reveals How Much Cash Was in Her Luxury Wallet&nbsp;&nbsp;파이낸셜뉴스",
+      "sources": [
+        {
+          "name": "파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YckFjR3ZTNlRSM1kxbDBCUzAyM3UwVEpYUzlhOGxfV0xtZ2hZTkw4bW4yT2FvNmlQV1JKWGppY0o3dzBXeHNseXQ2eGdIVVZ0TmJiOW85SV8?oc=5"
+        }
+      ],
+      "query": "indigestion"
     },
     {
       "id": "abdc345bdcb9",
@@ -1791,19 +1804,6 @@
         {
           "name": "The Mirror",
           "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkVTFKbHdZNkgzR2FQNWlBcXEzcnY5aEZoQjk5SkR5aklJYTFiekJsMkViWUhZWUNoVV9kX2o5azV6WW1MbzdFUkNVNG94a3ZHaTVMcjRoY0JfT016eUlzeWxEQnFBZl9IQWo3aEZvQjk3NnhfdE9rU0lHRmbSAYIBQVVfeXFMUF94eFd0UmFEcWl3UGVmZDFCTkZDSHppUFRtUWxyU2pRQkpTM0JPem04eGc5ZkQyakRfTTRZbU14TGtjbzJVRFFYRXc2aDZhR3ZyOTI3bEt1dzZSZTRfaWJRemthcXZJemxsWkdqeklFbGdLYnZMaTdaTWNoa1NWT2ZuUQ?oc=5"
-        }
-      ],
-      "query": "indigestion"
-    },
-    {
-      "id": "5b6601567e26",
-      "title": "Ginger vs. Wasabi: Which Is Better for Gut Health? - AOL.com",
-      "published": "2026-12-31T13:55:00+00:00",
-      "summary": "Ginger vs. Wasabi: Which Is Better for Gut Health?&nbsp;&nbsp;AOL.com",
-      "sources": [
-        {
-          "name": "AOL.com",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tUnIxaUkxb1RXbzhJdnhYcnp2RlJzMzQ3c01xUnVOYk8zdEJmUi1pTlZfZk1jUVUxZ1JqWGREQUpZVzRzS0VVcmJvZUZsbEgzYUdUS3pfby1rWkhzeEpBRjlQd3hzeU9nb3d2S0dRVmxMYThHN0dHdzdaYw?oc=5"
         }
       ],
       "query": "indigestion"

@@ -1,8 +1,21 @@
 {
-  "last_updated": "2027-01-02T07:10:39.751340+00:00",
-  "total_count": 2714,
-  "matched_count": 2631,
+  "last_updated": "2027-01-02T07:50:34.157922+00:00",
+  "total_count": 2715,
+  "matched_count": 2632,
   "news": [
+    {
+      "id": "e0258d0d5c4e",
+      "title": "“My Parents Told Me to Always Carry It”; ANNIE of the Shinsegae Family Reveals How Much Cash Was in Her Luxury Wallet",
+      "published": "2027-01-02T07:00:00+00:00",
+      "summary": "“My Parents Told Me to Always Carry It”; ANNIE of the Shinsegae Family Reveals How Much Cash Was in Her Luxury Wallet&nbsp;&nbsp;파이낸셜뉴스",
+      "sources": [
+        {
+          "name": "파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YckFjR3ZTNlRSM1kxbDBCUzAyM3UwVEpYUzlhOGxfV0xtZ2hZTkw4bW4yT2FvNmlQV1JKWGppY0o3dzBXeHNseXQ2eGdIVVZ0TmJiOW85SV8?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "abdc345bdcb9",
       "title": "Atorvastatin users told of '4-week' rule when taking medication - Cambridge News",
@@ -51,14 +64,14 @@
       "matched_keywords": []
     },
     {
-      "id": "560e3b2c7750",
+      "id": "5c192d7232b3",
       "title": "Wellingborough mum said getting alopecia was heartbreaking",
-      "published": "2027-01-02T03:59:11+00:00",
+      "published": "2027-01-02T03:59:14+00:00",
       "summary": "Wellingborough mum said getting alopecia was heartbreaking&nbsp;&nbsp;BBC",
       "sources": [
         {
           "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YcndqRFFDTnFkV0xwZ0g1b0VqTnpMWHBHYmlpZ2ZqNGltNlBtaVd4Sk45RFB5M196YThVMnctODFVaHNwak5HaURRR194YjlLaVlZLWt1N09vRkE5ZHc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9janhrTDREMndBZHp1WC13NDdfZE9nYS1IWHpsOTlFZmRoSXJ6WXJHQnNoeVdUWUd3dmpraE9ZMFZwNjhQVVBFWEhzU19pVHFHdWM4N1ZPUi02YUpoM2c?oc=5"
         }
       ],
       "matched_keywords": [
@@ -296,6 +309,25 @@
       "matched_keywords": []
     },
     {
+      "id": "b937f39a5c16",
+      "title": "ABSI Stock Eyes Biggest Single-Day Loss On Record After Hair Loss Trial Results Fail To Impress Retail Investors",
+      "published": "2027-01-01T18:31:25+00:00",
+      "summary": "ABSI Stock Eyes Biggest Single-Day Loss On Record After Hair Loss Trial Results Fail To Impress Retail Investors&nbsp;&nbsp;Stocktwits",
+      "sources": [
+        {
+          "name": "Stocktwits",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQWN6ckhwcDRRd1NFMURFRTNnV3hOV0xndUhNanBPMEphMVZRX1MzeHZtenhyTlUtV0I3TmNoZFlCbFJkWklhOGlCbUJSNXNKdHVydHRnWmdQdGZ6b0RZUnBIWDJWR0dHRTFYN1pHVFJjTGdLNlF4NENiVVZRdnM1d08tMUtoRjdXNExaLWhrOWtpSTVOd0VpMFh3ZXJqcVlHS2dPTkZCMDl0ZGZWdzRwV0twdlJSYklhM1NHeFZ6ZDBXQzAzMmZjZzNSRzRsYzhPaDYtQTl3eEhYaTlwbUVnWmlCUW55NzJhd2Z2WkMyZkNMR1dEMElQWWIzbHFMSWxya3lsSHN2SQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss"
+        }
+      ]
+    },
+    {
       "id": "8d4f270c392b",
       "title": "Top 10 Outbreaks of 2026 Plus Honorable Mentions - Food Poisoning Bulletin",
       "published": "2027-01-01T17:59:41+00:00",
@@ -493,25 +525,6 @@
       "matched_keywords": []
     },
     {
-      "id": "b937f39a5c16",
-      "title": "ABSI Stock Eyes Biggest Single-Day Loss On Record After Hair Loss Trial Results Fail To Impress Retail Investors",
-      "published": "2027-01-01T10:59:22+00:00",
-      "summary": "ABSI Stock Eyes Biggest Single-Day Loss On Record After Hair Loss Trial Results Fail To Impress Retail Investors&nbsp;&nbsp;Stocktwits",
-      "sources": [
-        {
-          "name": "Stocktwits",
-          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQWN6ckhwcDRRd1NFMURFRTNnV3hOV0xndUhNanBPMEphMVZRX1MzeHZtenhyTlUtV0I3TmNoZFlCbFJkWklhOGlCbUJSNXNKdHVydHRnWmdQdGZ6b0RZUnBIWDJWR0dHRTFYN1pHVFJjTGdLNlF4NENiVVZRdnM1d08tMUtoRjdXNExaLWhrOWtpSTVOd0VpMFh3ZXJqcVlHS2dPTkZCMDl0ZGZWdzRwV0twdlJSYklhM1NHeFZ6ZDBXQzAzMmZjZzNSRzRsYzhPaDYtQTl3eEhYaTlwbUVnWmlCUW55NzJhd2Z2WkMyZkNMR1dEMElQWWIzbHFMSWxya3lsSHN2SQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hair loss"
-        }
-      ]
-    },
-    {
       "id": "5de627fdd4f1",
       "title": "Sodium-Glucose Cotransporter 2 (SGLT2) Inhibitor-Associated Euglycemic Ketoacidosis in Patients Without Diabetes: A Narrative Review of Acute Heart Failure and Cardiac Surgery",
       "published": "2027-01-01T10:39:47+00:00",
@@ -620,25 +633,6 @@
       "matched_keywords": []
     },
     {
-      "id": "f4e6c61756f1",
-      "title": "Man with heart failure worsening breathing and swelling, Indianapolis IN - NewsBreak: Local News & Alerts",
-      "published": "2027-01-01T09:03:51+00:00",
-      "summary": "Man with heart failure worsening breathing and swelling, Indianapolis IN&nbsp;&nbsp;NewsBreak: Local News & Alerts",
-      "sources": [
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaW5mbFhSNlhENUpZb1NqSjJSQm5wUFpXSndta2N6c0RHTm9qVWRxWFUySF9vWTZXYXpTS1pqajdXOUt2TTc2MF9QeWFXa2JjWUpUTlJ6OFZFY3pFeGhoS0FJVXhDU3N1RExyVTdMbTFCazFrU1EwOTZtd05JaEVtSXRmUktfRUNnWWNJTnJiS1U3S2VtUFZrSWx4UDRQVzBEMnBqeklLNzdPYTdzOV94dk5KNTlha3dCOVU2dEQyeVgwbzZpSVVIcUtRcXQ5QTA?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "congestive heart failure",
-          "keyword": "heart failure"
-        }
-      ]
-    },
-    {
       "id": "f467a2fc5254",
       "title": "The discovery of autoantibodies against ADAMTS-13 in the pathogenesis of immune thrombotic thrombocytopenic purpura",
       "published": "2027-01-01T08:55:00+00:00",
@@ -650,6 +644,25 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "8cb6827be3b7",
+      "title": "Constipation linked to doubled risk of heart failure, stroke and heart attacks in major health study - The Eastleigh Voice",
+      "published": "2027-01-01T08:39:47+00:00",
+      "summary": "Constipation linked to doubled risk of heart failure, stroke and heart attacks in major health study&nbsp;&nbsp;The Eastleigh Voice",
+      "sources": [
+        {
+          "name": "The Eastleigh Voice",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcmdFdXNtbnNsYndsV0tRNlNsU1hMOWIzeFVFcjhkM1Z5YkJlcjI5SEdFMTZiRkhFaUZxS3JPcExYV2k1REE2ZWVYX1h5SWV3NjZ0Z1BxTEhLeVptNjA5SnpwQW9DbnRmRjdmT2xEY01qcUxpU0w4S2dvdUVBVXQ3ZnNZU3pDeUY1cjlqbEEzdWE2Tnh2dElHelE4R1ZVeVlEOHZ0RVhicm5sZDRQQk1qYkRyMjI2S0VDRkM3a0tsc0t3OWJ6ei04aWNuTXNOVFRJUHJBdXNYd0dUZw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure"
+        }
+      ]
     },
     {
       "id": "274fdfb97d78",
@@ -889,19 +902,6 @@
         {
           "name": "Laodong.vn",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdzZQZkhhajN5VUpURmVwNHJnMmE4U25JZk9JQVNXOUJWczYwT1hBNmx0VTNNbU02RTRJTEVoUm9SX21HVldueFlHNUgzeGVhMm9ncXFpc3k4d3F0TXVrNWowaGpYeGtHRS0zV1R1T1pnNElsZXlQZFdPTkI5S1lGTGFESXlmN21qMWVCbWZMRWd5Q3RUTlZZcHRvZGZIamZYNzZQcnJ3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "40199b77143b",
-      "title": "‘Hantavirus’ Outbreak On MV Hondius Cruise Kills 3, WHO initiates probe - Industry Odisha",
-      "published": "2027-01-01T00:00:05+00:00",
-      "summary": "‘Hantavirus’ Outbreak On MV Hondius Cruise Kills 3, WHO initiates probe&nbsp;&nbsp;Industry Odisha",
-      "sources": [
-        {
-          "name": "Industry Odisha",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMzA2U3N6NTJ2QU1xY2ltcEZUZjNGNFFNWWZxSEllMkU1QzU0Ui1EcE1Zak0wbXlSeFhZVndFUHl3NTYzNEVXLUsxbEswUVZIM01uRGJyQkxGTlZHa0IwdnlYeVBLX1VlNkZ2YnBlbVFYc2dKYTBRWkJSSUh4ZThVMFVwZlVxOXpyQURxWmlHRDJoTkxxdzE1czZPbFI4SWV1UFN1OFVyRFZ1ZnJibExQUDBMOA?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1164,6 +1164,25 @@
       ]
     },
     {
+      "id": "5343602bc11b",
+      "title": "Hepatitis C Drug Incivek Linked To Stevens Johnson Syndrome - Top Class Actions",
+      "published": "2026-12-31T15:00:00+00:00",
+      "summary": "Hepatitis C Drug Incivek Linked To Stevens Johnson Syndrome&nbsp;&nbsp;Top Class Actions",
+      "sources": [
+        {
+          "name": "Top Class Actions",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT19NZHFKYkRaZmRzNlhKYmctZ2wzVzNtc0k3b0N6MHJ2OEZPQlItMFd3MkNyOHQ5MTcyUmh1Wk1UNDlsZHVQc2RuNjZTZk41MXhlaFNYVWlCLXVYR3pJSE85ZWp3R1BpWHFVT2RjNmFKbXhrNFY0ZXE3dmdGdG0wZHVMYjl4dHAweHEzeklTWVpTSHVhUU0zOXh2WDRVSU4yakJYMHo0Ui13d1pmaDB2R2lXU21LLThVel9VYmFB?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis C",
+          "keyword": "hepatitis c"
+        }
+      ]
+    },
+    {
       "id": "97fd467236dd",
       "title": "Class Action Lawsuit Says Oral Surgeon Exposed Patients to Hepatitis, HIV - Top Class Actions",
       "published": "2026-12-31T15:00:00+00:00",
@@ -1228,19 +1247,6 @@
         {
           "name": "Hep Treatment News",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4WktyQ08wZjBBdlJ6WUdwcDZLWXBGb2MzT3JObXM1TFMyMFpZa0tSRFVQZjdoZW1wbW1oZ3ZPZWU3NzZLek94SzFWa3ZyZHVwMUNtb2JSRWZDazB3OFdFZFk5UVA5ZXluRGc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5b6601567e26",
-      "title": "Ginger vs. Wasabi: Which Is Better for Gut Health?",
-      "published": "2026-12-31T13:55:00+00:00",
-      "summary": "Ginger vs. Wasabi: Which Is Better for Gut Health?&nbsp;&nbsp;AOL.com",
-      "sources": [
-        {
-          "name": "AOL.com",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tUnIxaUkxb1RXbzhJdnhYcnp2RlJzMzQ3c01xUnVOYk8zdEJmUi1pTlZfZk1jUVUxZ1JqWGREQUpZVzRzS0VVcmJvZUZsbEgzYUdUS3pfby1rWkhzeEpBRjlQd3hzeU9nb3d2S0dRVmxMYThHN0dHdzdaYw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1311,25 +1317,6 @@
           "type": "indication",
           "name": "alopecia",
           "keyword": "hair loss"
-        }
-      ]
-    },
-    {
-      "id": "c936089c9d7e",
-      "title": "Islamabad Health Office Screens AGPR Staff for Hepatitis C",
-      "published": "2026-12-31T12:05:51+00:00",
-      "summary": "Islamabad Health Office Screens AGPR Staff for Hepatitis C&nbsp;&nbsp;UrduPoint",
-      "sources": [
-        {
-          "name": "UrduPoint",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUXhIZHBrbmllMVo1N1NaOXBEZUNWRFFsekN4V0p4U2ZITUNGQTNBRkcwT2xwUldLU2xkY3R3a0ptSTA4NDF1am5RYkcxOVZzQnUwb1pWcXVyY0hDRk9STWNWbHg1MVN4S0ZsUFJqaEFXTEZwZHVJb1Z4YVozYmE3RVF4dFl5QkkyN29tTmpraFBnVWhhcmt4RQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis C",
-          "keyword": "hepatitis c"
         }
       ]
     },
@@ -1470,19 +1457,6 @@
       "matched_keywords": []
     },
     {
-      "id": "074a243555e7",
-      "title": "People shared the 'geekiest anachronisms’ they’ve spotted in British TV shows - 23 very niche mistakes - The Poke",
-      "published": "2026-12-30T19:25:38+00:00",
-      "summary": "People shared the 'geekiest anachronisms’ they’ve spotted in British TV shows - 23 very niche mistakes&nbsp;&nbsp;The Poke",
-      "sources": [
-        {
-          "name": "The Poke",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQXNLTll3U1gtU1h0SmdXNGVQNUh5ay1IbFdNb0MwcXRJa1FTQTZUNWdSdWpuU2lQc0lOcFlBR2hQeXI1N05uQlVpRzZpM2F5blM4YnVadmJLTmZIZVM5Nk1TcTJTNXdJLXpTbVNRenptZmF6eTFwMlJiMWxwakpFU3JyRy15Q0dKU0ZzUTdDWnlTM3lfWmVBTVhhRU9KemQ4NG5FRWRPR2tIdS1lckM3ekF5ZEsyNDlfRHJWZm9UNXFZN1VUWUszZnJR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "75a624f79664",
       "title": "Volk's crowning glory; iconic act that rocked a nation: 10 greatest Aussie performances of 2026 - Fox Sports",
       "published": "2026-12-30T19:00:00+00:00",
@@ -1530,6 +1504,19 @@
         {
           "name": "WPDE",
           "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPYXByOGNRYkF4UGQzWGt2SmJiZnA0bHpkZ0duemhRVDhtSGE4bnNHbWd5c3M4YUYzYVRfU3pMeTQtNmVmTkZFa21kZGJqUURyVXVNMm5weV8zbUh0MEdmN2hONVBURUl2bXhMSm9RdkRUVlRPNVNEcWtTYzFGTEhhb2NKNjRMeUMwWmNCU2RVcFU0eFpyTHNVd2ZzRGYzYkFqUnFnMldKQzh4NGVEYmNFdktJN1ZsdnB0RGdCUENjMWJYSHRZU3dOTzB3M1pPUXNQbnM1bVpETkVfUlBic0ZYSy11UVJIRHZiYTZjYWhqcjFHd1V1dFRmemc1X0VTdDNvRVQ4dEZ0eTBVUUc1SWtkSURCd0ZLTzhfeEdfWmpWSF9zM01CQmI1QzYwSGItd3kwQkJ0a2N4NS1vYTVKMl9oZGJQTEU5TVVNMHBjd0tPTC1oUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "291b4249ef93",
+      "title": "Local News & Breaking News - Find out what’s happening in your neighborhood and across the country - NewsBreak: Local News & Alerts",
+      "published": "2026-12-30T15:39:28+00:00",
+      "summary": "Local News & Breaking News - Find out what’s happening in your neighborhood and across the country&nbsp;&nbsp;NewsBreak: Local News & Alerts",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mcWhoeFhSc1cybXM0Uks4T1h4RXVBa0pzU0dIYmJqbXFHdmVfRV9IRG1iMENiUHB6ZWhtaFBwNlR0eFc1MG81bjZUQ2swOWFDZ0NSOXd6UFFKZnAtbmtrUFkxOUtpS25mbG5YekVsbw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1606,14 +1593,14 @@
       ]
     },
     {
-      "id": "dcb8a0e646e9",
-      "title": "Make your New Year's Eve celebration safe with these simple tips - Food Safety News",
-      "published": "2026-12-30T05:00:17+00:00",
-      "summary": "Make your New Year's Eve celebration safe with these simple tips&nbsp;&nbsp;Food Safety News",
+      "id": "dcbfc86aabed",
+      "title": "Argentina reports 3 recent cases of Andes hantavirus - Outbreak News Today",
+      "published": "2026-12-30T02:18:36+00:00",
+      "summary": "Argentina reports 3 recent cases of Andes hantavirus&nbsp;&nbsp;Outbreak News Today",
       "sources": [
         {
-          "name": "Food Safety News",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOekJFdko4LVo4a3hQWVJDRVBOd1E5YUcwNHdZVWZ4eTdzZDFDS1p5RGpnLURXVkI2eGg1Wk1LNWFiWm1LTnF0eEhKUUtRYk15ZFJQZ3RYQllJb0YxNjB4Nm1LNFI3SW1ZN3BFMFZ6dlYxci0xLUtHM1VXRDFXb00tODZaWWpPUEhkSEpaXzVqNWFVY3lNQ2psc3ZaZXE1VlFO?oc=5"
+          "name": "Outbreak News Today",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16eWRTbjNfV1Jfel91ckpXMWs4YndxQ09jMUU0OFd0VGp4SFFxRUpRc1p5MGdDRXlpT1pGNW1xMUpGZmxtQmN3RURwREVLRTVjRU1CSXVqcW1ROENJWUI3QlZ2cllVMEdUdll4YjNzejhqSHVnWkRSb1RJYmY2QQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1890,6 +1877,19 @@
       "matched_keywords": []
     },
     {
+      "id": "f102904b9b8f",
+      "title": "Vitamin D toxicity-associated hypercalcemia in Duchenne muscular dystrophy: a case report and literature review",
+      "published": "2026-12-28T16:33:47+00:00",
+      "summary": "Vitamin D toxicity-associated hypercalcemia in Duchenne muscular dystrophy: a case report and literature review&nbsp;&nbsp;Termedia",
+      "sources": [
+        {
+          "name": "Termedia",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdXlGRkJOd3h2QkhVdVV4NF83eEl6ZzBwVTJKNGtoY1RzTmRhanlvUmlRZWRpWFYzZC1oQUxUdzhYUHVBRXh6YkFzQ2IxLUVrZ3E1bEdsaFkxd2pHY2dKRExmMUlOWHZjODhLNUFaTXg1Q2wwTnRQZ0pscjNWaGRWTmFsQlBldkc0dU96N3dXQWpYN0hwaHRaN3ZlQ2E1QlFqb3JISHpTVjZJc0lxMXN6ZDBLN2RWWl9JX2NGaUFqeWlkMGJPLUUxWEVSSUNrTmpBeE1mWlRaTldCY0RsX1RMeVRSd1RPOXVu?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "2bad7283d764",
       "title": "Climb Bio to Present at J.P. Morgan Healthcare on Jan. 14",
       "published": "2026-12-28T12:00:00+00:00",
@@ -2013,17 +2013,74 @@
       "matched_keywords": []
     },
     {
-      "id": "e040eb31fac0",
-      "title": "Top 5 CLL Content of 2026 - The American Journal of Managed Care",
+      "id": "999e5add3b66",
+      "title": "Top 5 CLL Content of 2026 - The American Journal of Managed Care® (AJMC®)",
       "published": "2026-12-26T16:06:52+00:00",
-      "summary": "Top 5 CLL Content of 2026&nbsp;&nbsp;The American Journal of Managed Care",
+      "summary": "Top 5 CLL Content of 2026&nbsp;&nbsp;The American Journal of Managed Care® (AJMC®)",
       "sources": [
         {
-          "name": "The American Journal of Managed Care",
+          "name": "The American Journal of Managed Care® (AJMC®)",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HRVJ5bVJTNGM4UVV6cVRKWVFGclQya19yOXJoOGpwWXh0aTlMb0szUExmV19zUl9tb2t3dFZHaFl4emtMbk5QNVBuc0Y2aHlyUFphWElLS2NwTmhfc3gteQ?oc=5"
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "560e3b2c7750",
+      "title": "Wellingborough mum said getting alopecia was heartbreaking",
+      "published": "2027-01-02T03:59:11+00:00",
+      "summary": "Wellingborough mum said getting alopecia was heartbreaking&nbsp;&nbsp;BBC",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YcndqRFFDTnFkV0xwZ0g1b0VqTnpMWHBHYmlpZ2ZqNGltNlBtaVd4Sk45RFB5M196YThVMnctODFVaHNwak5HaURRR194YjlLaVlZLWt1N09vRkE5ZHc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia"
+        }
+      ]
+    },
+    {
+      "id": "f4e6c61756f1",
+      "title": "Man with heart failure worsening breathing and swelling, Indianapolis IN - NewsBreak: Local News & Alerts",
+      "published": "2027-01-01T09:03:51+00:00",
+      "summary": "Man with heart failure worsening breathing and swelling, Indianapolis IN&nbsp;&nbsp;NewsBreak: Local News & Alerts",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaW5mbFhSNlhENUpZb1NqSjJSQm5wUFpXSndta2N6c0RHTm9qVWRxWFUySF9vWTZXYXpTS1pqajdXOUt2TTc2MF9QeWFXa2JjWUpUTlJ6OFZFY3pFeGhoS0FJVXhDU3N1RExyVTdMbTFCazFrU1EwOTZtd05JaEVtSXRmUktfRUNnWWNJTnJiS1U3S2VtUFZrSWx4UDRQVzBEMnBqeklLNzdPYTdzOV94dk5KNTlha3dCOVU2dEQyeVgwbzZpSVVIcUtRcXQ5QTA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure"
+        }
+      ]
+    },
+    {
+      "id": "c936089c9d7e",
+      "title": "Islamabad Health Office Screens AGPR Staff for Hepatitis C",
+      "published": "2026-12-31T12:05:51+00:00",
+      "summary": "Islamabad Health Office Screens AGPR Staff for Hepatitis C&nbsp;&nbsp;UrduPoint",
+      "sources": [
+        {
+          "name": "UrduPoint",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUXhIZHBrbmllMVo1N1NaOXBEZUNWRFFsekN4V0p4U2ZITUNGQTNBRkcwT2xwUldLU2xkY3R3a0ptSTA4NDF1am5RYkcxOVZzQnUwb1pWcXVyY0hDRk9STWNWbHg1MVN4S0ZsUFJqaEFXTEZwZHVJb1Z4YVozYmE3RVF4dFl5QkkyN29tTmpraFBnVWhhcmt4RQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis C",
+          "keyword": "hepatitis c"
+        }
+      ]
     },
     {
       "id": "e09312f04a8b",
@@ -2589,25 +2646,6 @@
           "type": "indication",
           "name": "anxiety disorder",
           "keyword": "anxiety"
-        }
-      ]
-    },
-    {
-      "id": "8cb6827be3b7",
-      "title": "Constipation linked to doubled risk of heart failure, stroke and heart attacks in major health study - The Eastleigh Voice",
-      "published": "2027-01-01T08:39:47+00:00",
-      "summary": "Constipation linked to doubled risk of heart failure, stroke and heart attacks in major health study&nbsp;&nbsp;The Eastleigh Voice",
-      "sources": [
-        {
-          "name": "The Eastleigh Voice",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcmdFdXNtbnNsYndsV0tRNlNsU1hMOWIzeFVFcjhkM1Z5YkJlcjI5SEdFMTZiRkhFaUZxS3JPcExYV2k1REE2ZWVYX1h5SWV3NjZ0Z1BxTEhLeVptNjA5SnpwQW9DbnRmRjdmT2xEY01qcUxpU0w4S2dvdUVBVXQ3ZnNZU3pDeUY1cjlqbEEzdWE2Tnh2dElHelE4R1ZVeVlEOHZ0RVhicm5sZDRQQk1qYkRyMjI2S0VDRkM3a0tsc0t3OWJ6ei04aWNuTXNOVFRJUHJBdXNYd0dUZw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "congestive heart failure",
-          "keyword": "heart failure"
         }
       ]
     },
@@ -53575,25 +53613,6 @@
         {
           "name": "Eugene Weekly",
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYRndObjVzdUxQZ2lZaVNNZzlla3A2NkYxTjR4RjhSYkVlMHlVd0M5R0JBc282WHpIcWdYTHFUZkN3Wlk0ZncxTjVyRmMwUm40a2N0STdkSnhKVldXSWlYRGd2aXFLdTQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "postural orthostatic tachycardia syndrome",
-          "keyword": "POTS"
-        }
-      ]
-    },
-    {
-      "id": "c6f933f9c292",
-      "title": "When is the Euro 2028 qualifying draw? Date, start time, pots and how to watch - Paddy Power News",
-      "published": "2026-12-03T07:30:00+00:00",
-      "summary": "When is the Euro 2028 qualifying draw? Date, start time, pots and how to watch&nbsp;&nbsp;Paddy Power News",
-      "sources": [
-        {
-          "name": "Paddy Power News",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT3dHak9WZGw3bjRIdGpQaHJMRWxvZ2tiTWxaYUdQV0tUTERoWnRBcmpIN0JHQXZ6R0lRd2Vqd3ZySll1RWxkcmlmMWJoOXg2c0hpR1dENF93aHhLbXZPb3NVREIzekZuWVNmWGtabnZmWTlxYXFXT0tWZmo2Vkw5V2IzMHpkWGNkVEVGNkdlelF6eEtDUDVIWkdYYnpNdzI2UVhWQzN2VHNtbjB4eG03dGJQVng?oc=5"
         }
       ],
       "matched_keywords": [

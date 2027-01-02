@@ -41,6 +41,16 @@ This page combines the AI-predicted indications for Dorzolamide with the latest 
 
 ## Related News (50)
 
+### [Wellingborough mum said getting alopecia was heartbreaking](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9janhrTDREMndBZHp1WC13NDdfZE9nYS1IWHpsOTlFZmRoSXJ6WXJHQnNoeVdUWUd3dmpraE9ZMFZwNjhQVVBFWEhzU19pVHFHdWM4N1ZPUi02YUpoM2c?oc=5)
+
+2027-01-02 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Link: “alopecia” → predicted indication “alopecia” (L5)</span>
+
+Source: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9janhrTDREMndBZHp1WC13NDdfZE9nYS1IWHpsOTlFZmRoSXJ6WXJHQnNoeVdUWUd3dmpraE9ZMFZwNjhQVVBFWEhzU19pVHFHdWM4N1ZPUi02YUpoM2c?oc=5)
+
+---
+
 ### [Wellingborough mum said getting alopecia was heartbreaking](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YcndqRFFDTnFkV0xwZ0g1b0VqTnpMWHBHYmlpZ2ZqNGltNlBtaVd4Sk45RFB5M196YThVMnctODFVaHNwak5HaURRR194YjlLaVlZLWt1N09vRkE5ZHc?oc=5)
 
 2027-01-02 <span class="news-indication-tag">alopecia</span>
@@ -91,6 +101,16 @@ Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMiqgFBVV95cUx
 
 ---
 
+### [ABSI Stock Eyes Biggest Single-Day Loss On Record After Hair Loss Trial Results Fail To Impress Retail Investors](https://news.google.com/rss/articles/CBMihwJBVV95cUxOQWN6ckhwcDRRd1NFMURFRTNnV3hOV0xndUhNanBPMEphMVZRX1MzeHZtenhyTlUtV0I3TmNoZFlCbFJkWklhOGlCbUJSNXNKdHVydHRnWmdQdGZ6b0RZUnBIWDJWR0dHRTFYN1pHVFJjTGdLNlF4NENiVVZRdnM1d08tMUtoRjdXNExaLWhrOWtpSTVOd0VpMFh3ZXJqcVlHS2dPTkZCMDl0ZGZWdzRwV0twdlJSYklhM1NHeFZ6ZDBXQzAzMmZjZzNSRzRsYzhPaDYtQTl3eEhYaTlwbUVnWmlCUW55NzJhd2Z2WkMyZkNMR1dEMElQWWIzbHFMSWxya3lsSHN2SQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">hair loss</span>
+
+<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
+
+Source: [Stocktwits](https://news.google.com/rss/articles/CBMihwJBVV95cUxOQWN6ckhwcDRRd1NFMURFRTNnV3hOV0xndUhNanBPMEphMVZRX1MzeHZtenhyTlUtV0I3TmNoZFlCbFJkWklhOGlCbUJSNXNKdHVydHRnWmdQdGZ6b0RZUnBIWDJWR0dHRTFYN1pHVFJjTGdLNlF4NENiVVZRdnM1d08tMUtoRjdXNExaLWhrOWtpSTVOd0VpMFh3ZXJqcVlHS2dPTkZCMDl0ZGZWdzRwV0twdlJSYklhM1NHeFZ6ZDBXQzAzMmZjZzNSRzRsYzhPaDYtQTl3eEhYaTlwbUVnWmlCUW55NzJhd2Z2WkMyZkNMR1dEMElQWWIzbHFMSWxya3lsSHN2SQ?oc=5)
+
+---
+
 ### [How a Wigan hair salon charity and wig business are making life better for women suffering hair loss - Wigan Today](https://news.google.com/rss/articles/CBMixAFBVV95cUxQLTBVWHhkNTJmVlhEblRaUUxXOGptQm5XNU1XaWxFT2YzTlBkVWxIM28wUXg2TURxcTNONm80bXZtMUNqVXk5ZVJBTVhzajhLNXp5ck1jZEdJOUVRZ2RyUTVDQThMNHVxd3hkckdSbGotN01JTnViZnQ5aHhpejdEVUhxVW5oRXZNbG5iUVJTWmhaWlBzdHMyak0wZGVHT0VaUlJnZkZjY09maV8tYWVablRlcy15dnUtak5NOGJJLU5IRVN0?oc=5)
 
 2027-01-01 <span class="news-indication-tag">hair loss</span>
@@ -128,16 +148,6 @@ Source: [The Hindu](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZlZ5N3J
 <span class="news-basis">Link: “heart failure” → predicted indication “congestive heart failure” (L5)</span>
 
 Source: [The Tribune](https://news.google.com/rss/articles/CBMitgFBVV95cUxNTl9VTlRrOGtqUnpwYzNKamVTNUpQenJHUUN5VENteWpBY0NzUHdjQlg2eUJkbVRNSVhtR3NzYlJyODd5MmVWSU53MlFibU1XM2R1ZVNNSGwyVmc1bHBwNFY5YUwtSFBBSm96dnZ6WkV2TzdoempTdldLZ1NoLTkyRE1lWHU1TUtza01YZ1htR3BfdE56LXVfUEZ1OUNobkg2SXdwLU5jeDJINFZYV0xSWE1IREtKZ9IBugFBVV95cUxPdHJiR3ZnYnJJNHlBQ1owMV9HcGpBM3dXeG1rWl9rckVBUlV5WkNfeng1ZFhhdm1odFFIYnhLdGxGTGpISThBMlVfUFF3WmdxUEEzMnZkeThFbzdLamo3dkVLMG0tSUt4Y0JDNTZiY0J5QmdtUmtmUElLeWNxN2s4VVpYZEg0MEl2dGpaVWM1b2l1REJxYTR5RDNZcHBSZk1ESHE4dDhLVVBvX2pleWJzWWtXemVzLUZXYlE?oc=5)
-
----
-
-### [ABSI Stock Eyes Biggest Single-Day Loss On Record After Hair Loss Trial Results Fail To Impress Retail Investors](https://news.google.com/rss/articles/CBMihwJBVV95cUxOQWN6ckhwcDRRd1NFMURFRTNnV3hOV0xndUhNanBPMEphMVZRX1MzeHZtenhyTlUtV0I3TmNoZFlCbFJkWklhOGlCbUJSNXNKdHVydHRnWmdQdGZ6b0RZUnBIWDJWR0dHRTFYN1pHVFJjTGdLNlF4NENiVVZRdnM1d08tMUtoRjdXNExaLWhrOWtpSTVOd0VpMFh3ZXJqcVlHS2dPTkZCMDl0ZGZWdzRwV0twdlJSYklhM1NHeFZ6ZDBXQzAzMmZjZzNSRzRsYzhPaDYtQTl3eEhYaTlwbUVnWmlCUW55NzJhd2Z2WkMyZkNMR1dEMElQWWIzbHFMSWxya3lsSHN2SQ?oc=5)
-
-2027-01-01 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [Stocktwits](https://news.google.com/rss/articles/CBMihwJBVV95cUxOQWN6ckhwcDRRd1NFMURFRTNnV3hOV0xndUhNanBPMEphMVZRX1MzeHZtenhyTlUtV0I3TmNoZFlCbFJkWklhOGlCbUJSNXNKdHVydHRnWmdQdGZ6b0RZUnBIWDJWR0dHRTFYN1pHVFJjTGdLNlF4NENiVVZRdnM1d08tMUtoRjdXNExaLWhrOWtpSTVOd0VpMFh3ZXJqcVlHS2dPTkZCMDl0ZGZWdzRwV0twdlJSYklhM1NHeFZ6ZDBXQzAzMmZjZzNSRzRsYzhPaDYtQTl3eEhYaTlwbUVnWmlCUW55NzJhd2Z2WkMyZkNMR1dEMElQWWIzbHFMSWxya3lsSHN2SQ?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ Source: [Hickory Daily Record](https://news.google.com/rss/articles/CBMioAFBVV95
 <span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
 
 Source: [Yahoo](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUjQzZjZZR3UyenZRMHdveldMNTB6bzFJNDJVRjBScl9EU0owVTk0S2lnZEV1cUVuRUlLdkFlYVVtRDFVVHhsWS1NUWVnektvRFR6MmMzc0w3azRVRDhoaXN1NUIydk5DUUtKbldSUjlkVW1hRVN3aUl1WEVyT2JHaTZsaW56TF8xOWVRZ2JpNUk2Y3FwbFlUUDhDRDZLWkZ0ZnBjbzdFbkZmU3Y3Z3F5Z1lCTnk5QQ?oc=5)
-
----
-
-### [‘Hair Loss Is A Medical Concern, Not Just A Cosmetic Issue’ – Expert - LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMijwFBVV95cUxQSHYxS3VtNXNnV3ctQWZ1MTg2X1B6SHBBNllXSmozZDVOZkcyMXVkdGpNeVpfMmhCUnk0M1F4TFo0cmg0WVM1MUt0YTB2VEViQ0ktVWVWa3FNZTdmUmJoM3RHRUpQRTVJei03OEgzNFFJSVhBLUMyQmNNY3VlZi1FNHRIRmtUSTRxV2lrOXgyOA?oc=5)
-
-2026-12-26 <span class="news-indication-tag">hair loss</span>
-
-<span class="news-basis">Link: “hair loss” → predicted indication “alopecia” (L5)</span>
-
-Source: [LEADERSHIP Newspapers](https://news.google.com/rss/articles/CBMijwFBVV95cUxQSHYxS3VtNXNnV3ctQWZ1MTg2X1B6SHBBNllXSmozZDVOZkcyMXVkdGpNeVpfMmhCUnk0M1F4TFo0cmg0WVM1MUt0YTB2VEViQ0ktVWVWa3FNZTdmUmJoM3RHRUpQRTVJei03OEgzNFFJSVhBLUMyQmNNY3VlZi1FNHRIRmtUSTRxV2lrOXgyOA?oc=5)
 
 ---
 

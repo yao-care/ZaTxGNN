@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-02T07:10:39.929016+00:00",
-  "count": 2631,
+  "generated": "2027-01-02T07:50:34.465305+00:00",
+  "count": 2632,
   "news": [
     {
       "id": "abdc345bdcb9",
@@ -23,13 +23,13 @@
       ]
     },
     {
-      "id": "560e3b2c7750",
+      "id": "5c192d7232b3",
       "title": "Wellingborough mum said getting alopecia was heartbreaking",
-      "published": "2027-01-02T03:59:11+00:00",
+      "published": "2027-01-02T03:59:14+00:00",
       "sources": [
         {
           "name": "BBC",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YcndqRFFDTnFkV0xwZ0g1b0VqTnpMWHBHYmlpZ2ZqNGltNlBtaVd4Sk45RFB5M196YThVMnctODFVaHNwak5HaURRR194YjlLaVlZLWt1N09vRkE5ZHc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9janhrTDREMndBZHp1WC13NDdfZE9nYS1IWHpsOTlFZmRoSXJ6WXJHQnNoeVdUWUd3dmpraE9ZMFZwNjhQVVBFWEhzU19pVHFHdWM4N1ZPUi02YUpoM2c?oc=5"
         }
       ],
       "keywords": [
@@ -300,6 +300,51 @@
       ]
     },
     {
+      "id": "b937f39a5c16",
+      "title": "ABSI Stock Eyes Biggest Single-Day Loss On Record After Hair Loss Trial Results Fail To Impress Retail Investors",
+      "published": "2027-01-01T18:31:25+00:00",
+      "sources": [
+        {
+          "name": "Stocktwits",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQWN6ckhwcDRRd1NFMURFRTNnV3hOV0xndUhNanBPMEphMVZRX1MzeHZtenhyTlUtV0I3TmNoZFlCbFJkWklhOGlCbUJSNXNKdHVydHRnWmdQdGZ6b0RZUnBIWDJWR0dHRTFYN1pHVFJjTGdLNlF4NENiVVZRdnM1d08tMUtoRjdXNExaLWhrOWtpSTVOd0VpMFh3ZXJqcVlHS2dPTkZCMDl0ZGZWdzRwV0twdlJSYklhM1NHeFZ6ZDBXQzAzMmZjZzNSRzRsYzhPaDYtQTl3eEhYaTlwbUVnWmlCUW55NzJhd2Z2WkMyZkNMR1dEMElQWWIzbHFMSWxya3lsSHN2SQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hair loss",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "bd41084c6792",
       "title": "Pakistan’s Hepatitis C Programme Targets Elimination This Year",
       "published": "2027-01-01T15:45:42+00:00",
@@ -525,51 +570,6 @@
       ]
     },
     {
-      "id": "b937f39a5c16",
-      "title": "ABSI Stock Eyes Biggest Single-Day Loss On Record After Hair Loss Trial Results Fail To Impress Retail Investors",
-      "published": "2027-01-01T10:59:22+00:00",
-      "sources": [
-        {
-          "name": "Stocktwits",
-          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQWN6ckhwcDRRd1NFMURFRTNnV3hOV0xndUhNanBPMEphMVZRX1MzeHZtenhyTlUtV0I3TmNoZFlCbFJkWklhOGlCbUJSNXNKdHVydHRnWmdQdGZ6b0RZUnBIWDJWR0dHRTFYN1pHVFJjTGdLNlF4NENiVVZRdnM1d08tMUtoRjdXNExaLWhrOWtpSTVOd0VpMFh3ZXJqcVlHS2dPTkZCMDl0ZGZWdzRwV0twdlJSYklhM1NHeFZ6ZDBXQzAzMmZjZzNSRzRsYzhPaDYtQTl3eEhYaTlwbUVnWmlCUW55NzJhd2Z2WkMyZkNMR1dEMElQWWIzbHFMSWxya3lsSHN2SQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hair loss",
-          "related_drugs": [
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "candesartan",
-              "name": "Candesartan",
-              "url": "/drugs/candesartan/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "naphazoline",
-              "name": "Naphazoline",
-              "url": "/drugs/naphazoline/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "5de627fdd4f1",
       "title": "Sodium-Glucose Cotransporter 2 (SGLT2) Inhibitor-Associated Euglycemic Ketoacidosis in Patients Without Diabetes: A Narrative Review of Acute Heart Failure and Cardiac Surgery",
       "published": "2027-01-01T10:39:47+00:00",
@@ -668,13 +668,13 @@
       ]
     },
     {
-      "id": "f4e6c61756f1",
-      "title": "Man with heart failure worsening breathing and swelling, Indianapolis IN - NewsBreak: Local News & Alerts",
-      "published": "2027-01-01T09:03:51+00:00",
+      "id": "8cb6827be3b7",
+      "title": "Constipation linked to doubled risk of heart failure, stroke and heart attacks in major health study - The Eastleigh Voice",
+      "published": "2027-01-01T08:39:47+00:00",
       "sources": [
         {
-          "name": "NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaW5mbFhSNlhENUpZb1NqSjJSQm5wUFpXSndta2N6c0RHTm9qVWRxWFUySF9vWTZXYXpTS1pqajdXOUt2TTc2MF9QeWFXa2JjWUpUTlJ6OFZFY3pFeGhoS0FJVXhDU3N1RExyVTdMbTFCazFrU1EwOTZtd05JaEVtSXRmUktfRUNnWWNJTnJiS1U3S2VtUFZrSWx4UDRQVzBEMnBqeklLNzdPYTdzOV94dk5KNTlha3dCOVU2dEQyeVgwbzZpSVVIcUtRcXQ5QTA?oc=5"
+          "name": "The Eastleigh Voice",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcmdFdXNtbnNsYndsV0tRNlNsU1hMOWIzeFVFcjhkM1Z5YkJlcjI5SEdFMTZiRkhFaUZxS3JPcExYV2k1REE2ZWVYX1h5SWV3NjZ0Z1BxTEhLeVptNjA5SnpwQW9DbnRmRjdmT2xEY01qcUxpU0w4S2dvdUVBVXQ3ZnNZU3pDeUY1cjlqbEEzdWE2Tnh2dElHelE4R1ZVeVlEOHZ0RVhicm5sZDRQQk1qYkRyMjI2S0VDRkM3a0tsc0t3OWJ6ei04aWNuTXNOVFRJUHJBdXNYd0dUZw?oc=5"
         }
       ],
       "keywords": [
@@ -1178,6 +1178,25 @@
       ]
     },
     {
+      "id": "5343602bc11b",
+      "title": "Hepatitis C Drug Incivek Linked To Stevens Johnson Syndrome - Top Class Actions",
+      "published": "2026-12-31T15:00:00+00:00",
+      "sources": [
+        {
+          "name": "Top Class Actions",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT19NZHFKYkRaZmRzNlhKYmctZ2wzVzNtc0k3b0N6MHJ2OEZPQlItMFd3MkNyOHQ5MTcyUmh1Wk1UNDlsZHVQc2RuNjZTZk41MXhlaFNYVWlCLXVYR3pJSE85ZWp3R1BpWHFVT2RjNmFKbXhrNFY0ZXE3dmdGdG0wZHVMYjl4dHAweHEzeklTWVpTSHVhUU0zOXh2WDRVSU4yakJYMHo0Ui13d1pmaDB2R2lXU21LLThVel9VYmFB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis C",
+          "keyword": "hepatitis c",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
       "id": "9c51c3afce8a",
       "title": "NHS GP shares 'easy to miss' heart attack symptom mistaken for indigestion at New Year - Daily Express",
       "published": "2026-12-31T14:36:00+00:00",
@@ -1299,25 +1318,6 @@
               "url": "/drugs/tamsulosin/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "c936089c9d7e",
-      "title": "Islamabad Health Office Screens AGPR Staff for Hepatitis C",
-      "published": "2026-12-31T12:05:51+00:00",
-      "sources": [
-        {
-          "name": "UrduPoint",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUXhIZHBrbmllMVo1N1NaOXBEZUNWRFFsekN4V0p4U2ZITUNGQTNBRkcwT2xwUldLU2xkY3R3a0ptSTA4NDF1am5RYkcxOVZzQnUwb1pWcXVyY0hDRk9STWNWbHg1MVN4S0ZsUFJqaEFXTEZwZHVJb1Z4YVozYmE3RVF4dFl5QkkyN29tTmpraFBnVWhhcmt4RQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis C",
-          "keyword": "hepatitis c",
-          "related_drugs": []
         }
       ]
     },
@@ -1531,6 +1531,95 @@
               "url": "/drugs/docetaxel/"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "560e3b2c7750",
+      "title": "Wellingborough mum said getting alopecia was heartbreaking",
+      "published": "2027-01-02T03:59:11+00:00",
+      "sources": [
+        {
+          "name": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YcndqRFFDTnFkV0xwZ0g1b0VqTnpMWHBHYmlpZ2ZqNGltNlBtaVd4Sk45RFB5M196YThVMnctODFVaHNwak5HaURRR194YjlLaVlZLWt1N09vRkE5ZHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "naphazoline",
+              "name": "Naphazoline",
+              "url": "/drugs/naphazoline/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f4e6c61756f1",
+      "title": "Man with heart failure worsening breathing and swelling, Indianapolis IN - NewsBreak: Local News & Alerts",
+      "published": "2027-01-01T09:03:51+00:00",
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaW5mbFhSNlhENUpZb1NqSjJSQm5wUFpXSndta2N6c0RHTm9qVWRxWFUySF9vWTZXYXpTS1pqajdXOUt2TTc2MF9QeWFXa2JjWUpUTlJ6OFZFY3pFeGhoS0FJVXhDU3N1RExyVTdMbTFCazFrU1EwOTZtd05JaEVtSXRmUktfRUNnWWNJTnJiS1U3S2VtUFZrSWx4UDRQVzBEMnBqeklLNzdPYTdzOV94dk5KNTlha3dCOVU2dEQyeVgwbzZpSVVIcUtRcXQ5QTA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "congestive heart failure",
+          "keyword": "heart failure",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c936089c9d7e",
+      "title": "Islamabad Health Office Screens AGPR Staff for Hepatitis C",
+      "published": "2026-12-31T12:05:51+00:00",
+      "sources": [
+        {
+          "name": "UrduPoint",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUXhIZHBrbmllMVo1N1NaOXBEZUNWRFFsekN4V0p4U2ZITUNGQTNBRkcwT2xwUldLU2xkY3R3a0ptSTA4NDF1am5RYkcxOVZzQnUwb1pWcXVyY0hDRk9STWNWbHg1MVN4S0ZsUFJqaEFXTEZwZHVJb1Z4YVozYmE3RVF4dFl5QkkyN29tTmpraFBnVWhhcmt4RQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis C",
+          "keyword": "hepatitis c",
+          "related_drugs": []
         }
       ]
     },
@@ -2461,31 +2550,6 @@
               "slug": "clomipramine",
               "name": "Clomipramine",
               "url": "/drugs/clomipramine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8cb6827be3b7",
-      "title": "Constipation linked to doubled risk of heart failure, stroke and heart attacks in major health study - The Eastleigh Voice",
-      "published": "2027-01-01T08:39:47+00:00",
-      "sources": [
-        {
-          "name": "The Eastleigh Voice",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcmdFdXNtbnNsYndsV0tRNlNsU1hMOWIzeFVFcjhkM1Z5YkJlcjI5SEdFMTZiRkhFaUZxS3JPcExYV2k1REE2ZWVYX1h5SWV3NjZ0Z1BxTEhLeVptNjA5SnpwQW9DbnRmRjdmT2xEY01qcUxpU0w4S2dvdUVBVXQ3ZnNZU3pDeUY1cjlqbEEzdWE2Tnh2dElHelE4R1ZVeVlEOHZ0RVhicm5sZDRQQk1qYkRyMjI2S0VDRkM3a0tsc0t3OWJ6ei04aWNuTXNOVFRJUHJBdXNYd0dUZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "congestive heart failure",
-          "keyword": "heart failure",
-          "related_drugs": [
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
             }
           ]
         }
@@ -92178,41 +92242,6 @@
         {
           "name": "Eugene Weekly",
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYRndObjVzdUxQZ2lZaVNNZzlla3A2NkYxTjR4RjhSYkVlMHlVd0M5R0JBc282WHpIcWdYTHFUZkN3Wlk0ZncxTjVyRmMwUm40a2N0STdkSnhKVldXSWlYRGd2aXFLdTQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "postural orthostatic tachycardia syndrome",
-          "keyword": "POTS",
-          "related_drugs": [
-            {
-              "slug": "fenoterol",
-              "name": "Fenoterol",
-              "url": "/drugs/fenoterol/"
-            },
-            {
-              "slug": "l-tyrosine",
-              "name": "L-Tyrosine",
-              "url": "/drugs/l-tyrosine/"
-            },
-            {
-              "slug": "tyrosine",
-              "name": "Tyrosine",
-              "url": "/drugs/tyrosine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c6f933f9c292",
-      "title": "When is the Euro 2028 qualifying draw? Date, start time, pots and how to watch - Paddy Power News",
-      "published": "2026-12-03T07:30:00+00:00",
-      "sources": [
-        {
-          "name": "Paddy Power News",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT3dHak9WZGw3bjRIdGpQaHJMRWxvZ2tiTWxaYUdQV0tUTERoWnRBcmpIN0JHQXZ6R0lRd2Vqd3ZySll1RWxkcmlmMWJoOXg2c0hpR1dENF93aHhLbXZPb3NVREIzekZuWVNmWGtabnZmWTlxYXFXT0tWZmo2Vkw5V2IzMHpkWGNkVEVGNkdlelF6eEtDUDVIWkdYYnpNdzI2UVhWQzN2VHNtbjB4eG03dGJQVng?oc=5"
         }
       ],
       "keywords": [

@@ -77,6 +77,16 @@ Source: [CIDRAP](https://news.google.com/rss/articles/CBMixAFBVV95cUxQSkJXZXR3ZW
 
 ---
 
+### [Hepatitis C Drug Incivek Linked To Stevens Johnson Syndrome - Top Class Actions](https://news.google.com/rss/articles/CBMivgFBVV95cUxPT19NZHFKYkRaZmRzNlhKYmctZ2wzVzNtc0k3b0N6MHJ2OEZPQlItMFd3MkNyOHQ5MTcyUmh1Wk1UNDlsZHVQc2RuNjZTZk41MXhlaFNYVWlCLXVYR3pJSE85ZWp3R1BpWHFVT2RjNmFKbXhrNFY0ZXE3dmdGdG0wZHVMYjl4dHAweHEzeklTWVpTSHVhUU0zOXh2WDRVSU4yakJYMHo0Ui13d1pmaDB2R2lXU21LLThVel9VYmFB?oc=5)
+
+2026-12-31 <span class="news-indication-tag">hepatitis c</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
+
+Source: [Top Class Actions](https://news.google.com/rss/articles/CBMivgFBVV95cUxPT19NZHFKYkRaZmRzNlhKYmctZ2wzVzNtc0k3b0N6MHJ2OEZPQlItMFd3MkNyOHQ5MTcyUmh1Wk1UNDlsZHVQc2RuNjZTZk41MXhlaFNYVWlCLXVYR3pJSE85ZWp3R1BpWHFVT2RjNmFKbXhrNFY0ZXE3dmdGdG0wZHVMYjl4dHAweHEzeklTWVpTSHVhUU0zOXh2WDRVSU4yakJYMHo0Ui13d1pmaDB2R2lXU21LLThVel9VYmFB?oc=5)
+
+---
+
 ### [ANTH joins hepatitis C drive in Bhara Kahu - | Associated Press Of Pakistan](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjRSdFQ1d2Rkand1RkdoN29mMll4TU1zeEk5WVFuN2htYlhSN3NfdENnLTR4YVAzVDNvMm5kMlJsZTNrMGNETFZOamFuSjdrckZKcE41eWswa29MbWp6V3FHMFdHX1lpMThJeHdjQS1aekwxTy1ScVAwQjN0LVVRVg?oc=5)
 
 2026-12-31 <span class="news-indication-tag">hepatitis c</span> <span class="news-indication-tag">hepatitis C</span>
@@ -524,16 +534,6 @@ Source: [The Standard (HK)](https://news.google.com/rss/articles/CBMiswFBVV95cUx
 <span class="news-basis">Link: “hepatitis c” → original (approved) indication; “hepatitis C” → original (approved) indication</span>
 
 Source: [China Labour Bulletin](https://news.google.com/rss/articles/CBMinwFBVV95cUxNMmFZa0g0YVRWTmhic3R1WWVvTk1nWkNXV3hfSHZiNVdXbHNURURuUTVkTThRS3ByNk16VGpRd0NQbXRRUDdleS13UGthQzRDWk1Dc19QRnN0dDBCSVNIcV9qWkdWc0dobzRpUGFZcEUxb3JYYzlSOGFmZVJZWkxMbVNyV2ZOaHZCWC1Idmx5NHJneTV6M0h4ejNBT1B4VVE?oc=5)
-
----
-
-### [Abbott launches new hepatitis C screening test in India - ET HealthWorld](https://news.google.com/rss/articles/CBMiygFBVV95cUxPWnkycmtldFFsM0Y1dWpoMG5QMlhtcGQydnlfXzFmU21tWmhUVWxJR3ZUWm9LUm0zV05rcUdYV082STliMURodGZVQ1hTYU0yRGZGVVFlYmhFaWZVY1lGNWlSbm9Rd19wTHdHOFJfV2IwcEc3V0VNMG52NldMNmdmQWhGUURjWERtbkZPdFB3ZlEyLW1Hckh3UFRPc2FpOTlBbThWWkxnTnQtT3hqTUF6SjdJUWRKTE9XdVQ4VVE1QlZsZjBFcGtEbk1B0gHPAUFVX3lxTE83dzJTT3ZheVZvdkl1azMteDBGVFp1Nlh0emRVdlZKN3FBLVl1M3RPS0dpY3dHRlNsU2lsU2FubG9tdlF1WUljUWNDVzYtR3l5aFFiZkJqbkhCODVlTmw5YlFhVnpVVF84Y2JGdTRwQ2ZQRmhuX2lGMWI5clJkSmFrNkZRSFN4S2VDNkJYSzFWSFBzbGgwZDFybktOZ2twSGE0US1iei02S2wwRGVyeFdTdHFodE9ZTDNBV2JKWWc1dmhqckh3UGEtT0JmVE93cw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">hepatitis c</span> <span class="news-indication-tag">hepatitis C</span>
-
-<span class="news-basis">Link: “hepatitis c” → original (approved) indication; “hepatitis C” → original (approved) indication</span>
-
-Source: [ET HealthWorld](https://news.google.com/rss/articles/CBMiygFBVV95cUxPWnkycmtldFFsM0Y1dWpoMG5QMlhtcGQydnlfXzFmU21tWmhUVWxJR3ZUWm9LUm0zV05rcUdYV082STliMURodGZVQ1hTYU0yRGZGVVFlYmhFaWZVY1lGNWlSbm9Rd19wTHdHOFJfV2IwcEc3V0VNMG52NldMNmdmQWhGUURjWERtbkZPdFB3ZlEyLW1Hckh3UFRPc2FpOTlBbThWWkxnTnQtT3hqTUF6SjdJUWRKTE9XdVQ4VVE1QlZsZjBFcGtEbk1B0gHPAUFVX3lxTE83dzJTT3ZheVZvdkl1azMteDBGVFp1Nlh0emRVdlZKN3FBLVl1M3RPS0dpY3dHRlNsU2lsU2FubG9tdlF1WUljUWNDVzYtR3l5aFFiZkJqbkhCODVlTmw5YlFhVnpVVF84Y2JGdTRwQ2ZQRmhuX2lGMWI5clJkSmFrNkZRSFN4S2VDNkJYSzFWSFBzbGgwZDFybktOZ2twSGE0US1iei02S2wwRGVyeFdTdHFodE9ZTDNBV2JKWWc1dmhqckh3UGEtT0JmVE93cw?oc=5)
 
 ---
 
