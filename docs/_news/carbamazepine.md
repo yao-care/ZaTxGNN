@@ -77,6 +77,26 @@ Source: [OncLive](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYTItbTZwN
 
 ---
 
+### [Surgeon warns 'never brush off' 5 red-flag cancer symptoms as 'just Christmas' - The Mirror](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcDRBd0RhdFNNMVFMbWtHU2NWSjdsUUlaVFVROVlaVEVOMEx3SE9sbnJpa19RckJfeEFQNFpGMXBTOXRlUXoxVFczZlFBSHRtSExFcU9mR1pPbmpZZ19iVTQ1dGp0QjRfaVdzdXBtSmFuNGJzZHgyZlZqSnI5Yy1DNtIBhgFBVV95cUxOSUxJbWpJbG9Zc3c2eXRtUEduaHl6T21QUmRXQkJmUWZyNG14cFRWVllNSjBQdGdjWk02ZFJsVXhZLTd0bWZUY1NZbVYwb1RqUTQxVGZQN1JuOEFNVk1kYU9uVjhyeWI1S0gya2lpbEZzR1pJcWZDbUNTSHhOSks1TUEzUFduUQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcDRBd0RhdFNNMVFMbWtHU2NWSjdsUUlaVFVROVlaVEVOMEx3SE9sbnJpa19RckJfeEFQNFpGMXBTOXRlUXoxVFczZlFBSHRtSExFcU9mR1pPbmpZZ19iVTQ1dGp0QjRfaVdzdXBtSmFuNGJzZHgyZlZqSnI5Yy1DNtIBhgFBVV95cUxOSUxJbWpJbG9Zc3c2eXRtUEduaHl6T21QUmRXQkJmUWZyNG14cFRWVllNSjBQdGdjWk02ZFJsVXhZLTd0bWZUY1NZbVYwb1RqUTQxVGZQN1JuOEFNVk1kYU9uVjhyeWI1S0gya2lpbEZzR1pJcWZDbUNTSHhOSks1TUEzUFduUQ?oc=5)
+
+---
+
+### [Surgeon warns 'never' blame 'just Christmas' for these 5 cancer symptoms - Wales Online](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWlBoaklzRzdoUFVmd05tMlhpaUU0VllJc1c0N0RDeGJYMUxIdlJTVURLdm1fS2IwNnRxN2owemZidm14U2dmeTJObTg0REg2cXJ0Sk5fMmI1ZF9GaUtBY1kzQzdjOU5tck4zdEpFTUNLYi1QX2lVNVhiZXowUVB6RERwMHFKaXV00gGOAUFVX3lxTE9UbWstaG5CXy1iY0JSNU9paXpDVHFNa3NwWWpXZ243dVF4T1lGam9XUm1iYy1vQ2xDOXh5WGVQZUlWYVI3MkRBekhIY3pESG1Nb1huNGtwR1NZdVZmeVBzVHVwWThjOW1WTmNSd0pkYUVnVzFldHhlU3VraUduMWtMRUJSV2tZUVp2STdTNXc?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
+
+Source: [Wales Online](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWlBoaklzRzdoUFVmd05tMlhpaUU0VllJc1c0N0RDeGJYMUxIdlJTVURLdm1fS2IwNnRxN2owemZidm14U2dmeTJObTg0REg2cXJ0Sk5fMmI1ZF9GaUtBY1kzQzdjOU5tck4zdEpFTUNLYi1QX2lVNVhiZXowUVB6RERwMHFKaXV00gGOAUFVX3lxTE9UbWstaG5CXy1iY0JSNU9paXpDVHFNa3NwWWpXZ243dVF4T1lGam9XUm1iYy1vQ2xDOXh5WGVQZUlWYVI3MkRBekhIY3pESG1Nb1huNGtwR1NZdVZmeVBzVHVwWThjOW1WTmNSd0pkYUVnVzFldHhlU3VraUduMWtMRUJSV2tZUVp2STdTNXc?oc=5)
+
+---
+
 ### [Busy Philipps says rant about Jeffrey Epstein led to brain tumor diagnosis](https://news.google.com/rss/articles/CBMioAFBVV95cUxNVXhMU2daQ1cweVE0TE9Ha2pmUFRhak8tWmxQMnhTMmZmcFhRRE9lVkd5QWZSMV9WU0dBODdiRGstZnFodGJGRngtX1dVeW5PSThBMmFhQ1llWWFsZnAzdGZPWms1Nml0ZUd5SERLcW4tNUVWVUJUR29vRjdYd1FoXzJaRlNtTS1QanFkWVRVLThqcy1reURNVWFHVnU2Mlhq0gGmAUFVX3lxTE5Dckd1TnNUVVNJR2RtUmtlaHhNRHJLa2VfT1V6dlBMNzR3XzdVUnNIcUdWTE5MdVdXVTU4TjNGaEtFb3dYSUp4TDNPRkZuZjg0SXl6Yy01eC1sd0VOenVRQ2Y5UkVvdV9fVzZSRDl4aEYtQlpjeHlOZmNOUDE1QmZhdkxjMFMtcFlkMUhkZFpEYUNqNm5PVmx5aDZ4SHFwV3Y0YWQ3bHc?oc=5)
 
 2027-01-01 <span class="news-indication-tag">tumor</span>
@@ -514,26 +534,6 @@ Source: [SurvivorNet](https://news.google.com/rss/articles/CBMinAFBVV95cUxPdXVXT
 <span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
 
 Source: [Big News Network.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxPMUNQRG5vM09WTkxqVWxMUzNjNXF2eXJVUXhFM0d6NUExMkdHeDJTVlRJWjZHbkhyQjlwQ2xaUkw2OFA4TV9NbkdyZkVXdFpkOUotTVVaMHppa1QwWXRBYXpsRTBKaEFadDV5ME5OMnB4ZHJGMVBmZXI5OUVac21CM1RxRHh6TVRzUEwwd1BrVmQ4VWw2a05CTmJYQ0tEeWhyV21Xa1d0cHl0c0ZKRThwSDNmaHA?oc=5)
-
----
-
-### [Light-Driven Nanorobot Shows T-Cell Activity in Tumor Models](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVVdXUDlYNWRid3hsUnlwR2VYOEh5V3hSSUF5bGg1MDBFenVQMU8zX3FUTlBnalVWWXJvam9Wb0RWeFFrNzZLYmlULTlfTnEzX2xES1NFdkt5RjQtTUwxQVFORmx0eTF1UGJMNWJUTzFxckNVdmpNaTZHcHI4TzJvVllnVlNJaEQ4Uy1WY05R?oc=5)
-
-2026-12-30 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Link: “tumor” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxPVVdXUDlYNWRid3hsUnlwR2VYOEh5V3hSSUF5bGg1MDBFenVQMU8zX3FUTlBnalVWWXJvam9Wb0RWeFFrNzZLYmlULTlfTnEzX2xES1NFdkt5RjQtTUwxQVFORmx0eTF1UGJMNWJUTzFxckNVdmpNaTZHcHI4TzJvVllnVlNJaEQ4Uy1WY05R?oc=5)
-
----
-
-### [Coronation Street’s Tracy Shaw is ‘still fighting’ after second cancer operation](https://news.google.com/rss/articles/CBMikwFBVV95cUxQS1VVTUhLNzZyVmE0eG5MQ2oxNnlFQl9fQ01kUnoyZW5neWthNi1QajRxWExRa2Ywa0xGYXBnOWQ1MDVQclNZaTZORTVPZ2xwTTNOdUR3bVpST3dkZFdmcEZHc0pUSC1xUFlSd1ZHbDRRSkhLWkxKdkVRa0RrRmZ1Z0NZSEdjSkxaSjVMYlRXOHIyLWc?oc=5)
-
-2026-12-30 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Link: “cancer” → predicted indication “trigeminal nerve neoplasm” (L4)</span>
-
-Source: [PinkNews](https://news.google.com/rss/articles/CBMikwFBVV95cUxQS1VVTUhLNzZyVmE0eG5MQ2oxNnlFQl9fQ01kUnoyZW5neWthNi1QajRxWExRa2Ywa0xGYXBnOWQ1MDVQclNZaTZORTVPZ2xwTTNOdUR3bVpST3dkZFdmcEZHc0pUSC1xUFlSd1ZHbDRRSkhLWkxKdkVRa0RrRmZ1Z0NZSEdjSkxaSjVMYlRXOHIyLWc?oc=5)
 
 ---
 

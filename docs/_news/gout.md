@@ -3,9 +3,9 @@ layout: default
 title: "gouty arthritis (gout) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about gouty arthritis (gout). 25 articles, 6 related drugs."
+description: "Health news about gouty arthritis (gout). 27 articles, 6 related drugs."
 permalink: /news/gout/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # gouty arthritis (gout) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about gouty arthritis (gout)?">
-<strong>gouty arthritis (gout)</strong> currently has <strong>25 news articles</strong> and 6 related drugs.
+<strong>gouty arthritis (gout)</strong> currently has <strong>27 news articles</strong> and 6 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ This page brings together the latest health news about “gouty arthritis” and
 </ul>
 </div>
 
-## Related News (25)
+## Related News (27)
+
+### [Acute Gout Masquerading as a Football-Related Toe Injury Despite Normal Serum Urate Levels](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOakh4TGZzUUVpaS1nVlcwVENuanFxMThBZ3dIYjRaNnNESmh3bk1UNXlxVlJfVDRubjFseXlqenVERHhMMmZGWWZLOTdBYmo1ckc1QW16TVhWYktfVmVqejVKczFUS3Jxa2Q2Z0xaTnc3Tkw3bDhaOVd0aGdPNnoxVmlIaUpfQWpLR2lNMHYxOTBQTWRRRlBJTEtadGI5WEItQWdpSzRvQ0twanlYeUl4Xy1QeDZVaVREcGFpNmJ1WGJJWGxnTVVsRQ?oc=5)
+
+2027-01-02
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOakh4TGZzUUVpaS1nVlcwVENuanFxMThBZ3dIYjRaNnNESmh3bk1UNXlxVlJfVDRubjFseXlqenVERHhMMmZGWWZLOTdBYmo1ckc1QW16TVhWYktfVmVqejVKczFUS3Jxa2Q2Z0xaTnc3Tkw3bDhaOVd0aGdPNnoxVmlIaUpfQWpLR2lNMHYxOTBQTWRRRlBJTEtadGI5WEItQWdpSzRvQ0twanlYeUl4Xy1QeDZVaVREcGFpNmJ1WGJJWGxnTVVsRQ?oc=5) · [Cureus](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQTE3TVhrUWowSDl1QXRYMDg4b200VVl4MzdQOXN2dVpuSWtFaU9vNW9MMm5XY3NjZmxSM0x2VTJWVnptcXJIUEFiNS1pVDQ3Mjg4cE5HaUN1Unl5cklzVXFEcmtfWFhTTXJDekdIelZfWGNLbkdlVjZ3TklCR2p3VlVJa3pMajlMazM4cXlJWWx4ckVFV1VxYkM2ZXJucnJLblBlRENGRDRaOXoweldZcm5VUEhqWU5mLWc2MnU0Y0JQMVRwdjlic21KLU9OTVVISW0yc2dnQm9vb0lZR0RqV1RB?oc=5)
+
+---
 
 ### [10 Best Rising Athletes to Watch in 2027: AJ Dybantsa, Fernando Mendoza, Gout Gout and Tennis' Next Big Star - International Business Times Australia](https://news.google.com/rss/articles/CBMibEFVX3lxTFB4OEV0eDlOTWJBY1hQUWZVejNCVDNYckxoTUNEb3dncmpreHNfTURYSC1ZQ1M4LUF2ZnYwbURKM3Z0Q0NvUjdzUUhhT1Z6SVNjYVpLZk5RS2hWWHdFcjhFRU90SjJDckZKMHVCcw?oc=5)
 
@@ -73,6 +81,14 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa
 2026-12-31
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5dEdPZUE4OGRTaXB3enBsdEs5QUxMaC1CdjJlN3Y3X1ZqRjdoS29vY2FFSVFka044UmtLa1VyMmt2MHJnLXVLRFVZYmZvdWlObXRUdW94blgwYjRo?oc=5)
+
+---
+
+### [Hyperuricemia is significantly associated with elevated carotid intima-media thickness in adolescents](https://news.google.com/rss/articles/CBMiXEFVX3lxTE85RGM2cVB1Q1JEUl94ZnpWY2QtMVhWUUgwS0MtbklXY3l6bHV1dTF3TUVYRWp2TmNGazB3UmxGN3RpVXZPX1pzUWlmZm9pVldRTDJkWlV2VTNaV3Nx?oc=5)
+
+2026-12-29
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE85RGM2cVB1Q1JEUl94ZnpWY2QtMVhWUUgwS0MtbklXY3l6bHV1dTF3TUVYRWp2TmNGazB3UmxGN3RpVXZPX1pzUWlmZm9pVldRTDJkWlV2VTNaV3Nx?oc=5)
 
 ---
 

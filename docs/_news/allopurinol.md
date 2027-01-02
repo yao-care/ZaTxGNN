@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Allopurinol. 10 predicted indications."
 permalink: /news/allopurinol/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Allopurinol News
@@ -43,6 +43,16 @@ This page combines the AI-predicted indications for Allopurinol with the latest 
 </div>
 
 ## Related News (50)
+
+### [Acute Gout Masquerading as a Football-Related Toe Injury Despite Normal Serum Urate Levels](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOakh4TGZzUUVpaS1nVlcwVENuanFxMThBZ3dIYjRaNnNESmh3bk1UNXlxVlJfVDRubjFseXlqenVERHhMMmZGWWZLOTdBYmo1ckc1QW16TVhWYktfVmVqejVKczFUS3Jxa2Q2Z0xaTnc3Tkw3bDhaOVd0aGdPNnoxVmlIaUpfQWpLR2lNMHYxOTBQTWRRRlBJTEtadGI5WEItQWdpSzRvQ0twanlYeUl4Xy1QeDZVaVREcGFpNmJ1WGJJWGxnTVVsRQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → original (approved) indication</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOakh4TGZzUUVpaS1nVlcwVENuanFxMThBZ3dIYjRaNnNESmh3bk1UNXlxVlJfVDRubjFseXlqenVERHhMMmZGWWZLOTdBYmo1ckc1QW16TVhWYktfVmVqejVKczFUS3Jxa2Q2Z0xaTnc3Tkw3bDhaOVd0aGdPNnoxVmlIaUpfQWpLR2lNMHYxOTBQTWRRRlBJTEtadGI5WEItQWdpSzRvQ0twanlYeUl4Xy1QeDZVaVREcGFpNmJ1WGJJWGxnTVVsRQ?oc=5) · [Cureus](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQTE3TVhrUWowSDl1QXRYMDg4b200VVl4MzdQOXN2dVpuSWtFaU9vNW9MMm5XY3NjZmxSM0x2VTJWVnptcXJIUEFiNS1pVDQ3Mjg4cE5HaUN1Unl5cklzVXFEcmtfWFhTTXJDekdIelZfWGNLbkdlVjZ3TklCR2p3VlVJa3pMajlMazM4cXlJWWx4ckVFV1VxYkM2ZXJucnJLblBlRENGRDRaOXoweldZcm5VUEhqWU5mLWc2MnU0Y0JQMVRwdjlic21KLU9OTVVISW0yc2dnQm9vb0lZR0RqV1RB?oc=5)
+
+---
 
 ### [10 Best Rising Athletes to Watch in 2027: AJ Dybantsa, Fernando Mendoza, Gout Gout and Tennis' Next Big Star - International Business Times Australia](https://news.google.com/rss/articles/CBMibEFVX3lxTFB4OEV0eDlOTWJBY1hQUWZVejNCVDNYckxoTUNEb3dncmpreHNfTURYSC1ZQ1M4LUF2ZnYwbURKM3Z0Q0NvUjdzUUhhT1Z6SVNjYVpLZk5RS2hWWHdFcjhFRU90SjJDckZKMHVCcw?oc=5)
 
@@ -91,6 +101,16 @@ Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5dEdPZ
 <span class="news-basis">Link: “IMNM” → predicted indication “immune-mediated necrotizing myopathy” (L5)</span>
 
 Source: [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPY0ZxMVR6WU1vVUd6Z01xdWpEYXZ2N2N6bFhlWHNLNFl4OGxVbG9PZThaY3c3RzkyUEVWVXB2RWNycTNucFRJOUNTUDRPZWlKa1BrSEVaQ1pXczZtOTBkTGJLUHRTNExsRG85Z19zVzlBVUhwX1ZpWFJPTXVMYk5YcXBDRVVIN3kzdXRqTFoyRzQ0YkJUaWtaQU11S21ndFRCZWVTMWJHanNUM1hPVEU2U19oVWl0WHR0S2NfTDhINWFkc0oyNkpsUEREd0dzYUxOWnN1VVFXQ1hCd0MxbDdORg?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSENjYjB6aWN3dnA4ZFhFcjlqOGEtT25GR3NfQTI4M0FzOEhQTGVMUXNuVkVYdVJuWnZHZk15bHJxWFd0TUtUSXBPcFcyd2RQbTBYdVlMcDJkUHNvc3VrZEZQS1N2ZWloNVF2WEZjZXhqekdPZ1pwaEZxRG0zWU1TQmd5eFF3YWNHQVl6WkcxR2I2T2dRNHRNMHZiRGZ6Qk9aekRhaVRQZlN0Q29PWVF6REdwSEZVaHZmV2xab0lDM0V1ZXFBUXA1bGhMS0pXNlY0dkpOTnFtRVdEcU0?oc=5) · [Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbzR4SU1GT0lQRHl5b3ZSRkt2Z3Q5dUtlMUNHcmJSSkpXUTJQTEJHTXpBcGgyQXBzSDdLR3ZlSEcwWFIyaldpSG9oNkhWSmM5UUZuNGJPRTZzdFF5UG95d2VQX2FSNEJtV2hNVVBkMTh3eW5TZEtPUnBQZThCczgzeGVZMUhOZmVEWHFRVWhINHVLRXRVSEJycFA2R0oxeWlFQjg5Z3ZkY2dfQlhYX1N6a21RRkFtR0hQM2trNVlSMEtMRUo0MVItQl9nREl1aUtkdDFSZk9oQTBDenhBcFg2NQ?oc=5)
+
+---
+
+### [Hyperuricemia is significantly associated with elevated carotid intima-media thickness in adolescents](https://news.google.com/rss/articles/CBMiXEFVX3lxTE85RGM2cVB1Q1JEUl94ZnpWY2QtMVhWUUgwS0MtbklXY3l6bHV1dTF3TUVYRWp2TmNGazB3UmxGN3RpVXZPX1pzUWlmZm9pVldRTDJkWlV2VTNaV3Nx?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hyperuricemia</span>
+
+<span class="news-basis">Link: “hyperuricemia” → original (approved) indication</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE85RGM2cVB1Q1JEUl94ZnpWY2QtMVhWUUgwS0MtbklXY3l6bHV1dTF3TUVYRWp2TmNGazB3UmxGN3RpVXZPX1pzUWlmZm9pVldRTDJkWlV2VTNaV3Nx?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Source: [EIN News](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNHNxOV93
 <span class="news-basis">Link: “gouty arthritis” → original (approved) indication</span>
 
 Source: [EIN Presswire](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPazFaSTBBX2dNOHBwcE56U3BuLWt0QW8ySTU5VlktVjkxOHVkWC1DV1oxNWU1SnRuSW8zNTVKRVRrX1BTcnBUN2Q0UHJIU2UzWEkwQTM4QUVYMl95SG1xSUFvSXN3N3RXSUFqck5ONEFuMlVMRjVyYVFPUGpuOWdZX0NMeE9ibl84azdWVzdFZ0V3NXhTOVR6VVVESEpkTFVlNFZOZUItUVdWaUpyVXpRZ0d0ZFl2ajBNMjVIT2EyU3lGc0hOWFh2bHpzT2VqVGNpQVFaajA1YWI?oc=5)
-
----
-
-### [The Gouty Arthritis Market Is Projected to Experience Robust Growth at a 6.4% CAGR Through 2030 - EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlWdi1rZS1XOTBoZmp6dXJlUllpOW1RUjBvQjBWWGlsY2NWUVBjeXQyVTZqdjc3d052QU9HNG1OMUxVWHRVc0pUT2s1anE4Z2Jrd1kxTW9URnVzbFNhS0tTdjU1LXZzNFI4LUtLVVpSQkJsMDRfdXBPMGk0aVBGazhzMy1laFViV0E5WC16YXNlS19YaVVXV29WRl9rcUlld1pzdnV1Z2dMQmFxMWpUdE1JdUlVMVoyeTJTblhqZ0xUdzdmQzBueWxqUGFOWVVBbXc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">arthritis</span> <span class="news-indication-tag">gouty arthritis</span>
-
-<span class="news-basis">Link: “gouty arthritis” → original (approved) indication</span>
-
-Source: [EIN News](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNjlWdi1rZS1XOTBoZmp6dXJlUllpOW1RUjBvQjBWWGlsY2NWUVBjeXQyVTZqdjc3d052QU9HNG1OMUxVWHRVc0pUT2s1anE4Z2Jrd1kxTW9URnVzbFNhS0tTdjU1LXZzNFI4LUtLVVpSQkJsMDRfdXBPMGk0aVBGazhzMy1laFViV0E5WC16YXNlS19YaVVXV29WRl9rcUlld1pzdnV1Z2dMQmFxMWpUdE1JdUlVMVoyeTJTblhqZ0xUdzdmQzBueWxqUGFOWVVBbXc?oc=5)
-
----
-
-### [Monte Rosa enrolls first patients in gout Phase 2 trial of MRT-8102 - Investing.com Canada](https://news.google.com/rss/articles/CBMixgFBVV95cUxPUWtXSzFYekkzc2lXZ2FmWDU4MU00dTgyYUNub2g2RVdST0ZDWXFVcGV4Q3ROc1gzRzV2bkQ4dEwzcGNwS3gyb3ZzNVc0OEFPcEF1Z1A0YmFLMU5CQmliaUFScWZ5NEp1TTVxWjVBczVEeksybjVER19pMTJJT01xaG9qTlZfemoxTXM0QXNwcHpCSWk4LXhkLS1qc25Tb3BiNEx2dzlDcXp0cDZCaVZSODJ0c2ZWZlczWEFJYW9oNkd5dEl6MFE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">gout</span>
-
-<span class="news-basis">Link: “gout” → original (approved) indication</span>
-
-Source: [Investing.com Canada](https://news.google.com/rss/articles/CBMixgFBVV95cUxPUWtXSzFYekkzc2lXZ2FmWDU4MU00dTgyYUNub2g2RVdST0ZDWXFVcGV4Q3ROc1gzRzV2bkQ4dEwzcGNwS3gyb3ZzNVc0OEFPcEF1Z1A0YmFLMU5CQmliaUFScWZ5NEp1TTVxWjVBczVEeksybjVER19pMTJJT01xaG9qTlZfemoxTXM0QXNwcHpCSWk4LXhkLS1qc25Tb3BiNEx2dzlDcXp0cDZCaVZSODJ0c2ZWZlczWEFJYW9oNkd5dEl6MFE?oc=5)
 
 ---
 

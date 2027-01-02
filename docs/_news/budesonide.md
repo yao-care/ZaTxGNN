@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Budesonide. 10 predicted indications."
 permalink: /news/budesonide/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Budesonide News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Budesonide?">
-<strong>Budesonide</strong> currently has <strong>38 news articles</strong>, with 10 predicted indications.
+<strong>Budesonide</strong> currently has <strong>37 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ This page combines the AI-predicted indications for Budesonide with the latest h
 <p><a href="{{ '/drugs/budesonide/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (38)
+## Related News (37)
 
 ### [Skin Tag Remover Dr Scholls 2026: The Truth Dermatologists Dont Want You To Know [odqsXwHtSsz]](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcUR1SElrWDhNX1p4clZWdnhHVnBmZktoZDFlSi0xMjZwb3IzRnJGbW95ODdhQUlpLWJQTEE1YWdNeE9zM0JYU1BNYkJtbGE1ZEdFOUhLbzM2T0ZjWmg2VThIbE9ZM1NFX1lPc2JPdm1Ld1lSQnRmWDRhdTRNT0JvM3FMRGp4b0N6VWZnMkNocWYzaWlWeDlQcXlfdnhibUFIN2c?oc=5)
 
@@ -411,16 +411,6 @@ Source: [Наша Ніва](https://news.google.com/rss/articles/CBMiRkFVX3lxTFB
 <span class="news-basis">Link: “allergic rhinitis” → original (approved) indication; “rhinitis” → original (approved) indication</span>
 
 Source: [헬스조선](https://news.google.com/rss/articles/CBMiigFBVV95cUxOR3ZFZlI2MV9PVzF6dVZNZjZHbkVDYjhMSS1oNXFKZGliODZRQ09WWkZFZnZkaTM4YVZkSXNBRUxzbjJEWTN3bUk0OG9NUnJxXzNpZ0JkeVJ4MkR4WDE0ODBYVE9lV1NKRFV4cTZULVNIZ095OVd3N0RuNXNBUWZzQ1hJMkFlUFJBOWc?oc=5)
-
----
-
-### [Health Talk: Dual Use of Cigarettes and E-Cigarettes Linked to Higher Rhinitis Risk](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1keXdTRjRCVlJ2cldLTEd2VnlBRHZLWm5zQV9fZXVMbWdFbjFId0x6bFc1SHZZeFhLdGhET3dWd2ZZa095bkJxRXExSzM0c04ycUtXQk9jR18?oc=5)
-
-2026-12-03 <span class="news-indication-tag">rhinitis</span>
-
-<span class="news-basis">Link: “rhinitis” → original (approved) indication</span>
-
-Source: [파이낸셜뉴스](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1keXdTRjRCVlJ2cldLTEd2VnlBRHZLWm5zQV9fZXVMbWdFbjFId0x6bFc1SHZZeFhLdGhET3dWd2ZZa095bkJxRXExSzM0c04ycUtXQk9jR18?oc=5)
 
 ---
 

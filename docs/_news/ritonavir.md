@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ritonavir. 3 predicted indications."
 permalink: /news/ritonavir/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Ritonavir News
@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Ritonavir with the latest he
 </div>
 
 ## Related News (50)
+
+### [Australian Clinical Cohort Records Sharp Fall in Hepatitis C Infection](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZUJTM285ZXhqUnlENUVNUGN4cFJuOHBRNENQM1hiTWFBSFNGTFdCWUxKeFlReW1DSXpIbnU0UHNLREZselJtOVFSSFZrN2FYc2RVSUtLUU1NSHg2dnZZdlpnRHlhaWw2QjU5VFgxOGRfeGJZckg4bXQ5My1zM1ZTUjRZZUJqbWNBSlZtZnV4MWlWcW5JWkNTaURXVQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">hepatitis c</span>
+
+<span class="news-basis">Link: “hepatitis c” → original (approved) indication</span>
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZUJTM285ZXhqUnlENUVNUGN4cFJuOHBRNENQM1hiTWFBSFNGTFdCWUxKeFlReW1DSXpIbnU0UHNLREZselJtOVFSSFZrN2FYc2RVSUtLUU1NSHg2dnZZdlpnRHlhaWw2QjU5VFgxOGRfeGJZckg4bXQ5My1zM1ZTUjRZZUJqbWNBSlZtZnV4MWlWcW5JWkNTaURXVQ?oc=5)
+
+---
 
 ### [Pakistan’s Hepatitis C Programme Targets Elimination This Year](https://news.google.com/rss/articles/CBMimgFBVV95cUxOa2E2cnQ1Ylk5NnR2T0NzU21IU09tU3Zhamc1MzhtSzZWeks0T2JaeVM1eDdwWXRESXlyc0x1aVVWUlJZQWJHam5vTjR5cUwwclFiaXNXeVNkaHZXdVBRMDNUSHZNQzRmTkwyc0p6Qm9OaTh1T1p2SGY4SzVOdFJZSFYwdUVYbGRJQzhGeXVrek5YMkxCV1FmOW9B?oc=5)
 
@@ -524,16 +534,6 @@ Source: [China Labour Bulletin](https://news.google.com/rss/articles/CBMinwFBVV9
 <span class="news-basis">Link: “hepatitis c” → original (approved) indication; “hepatitis C” → original (approved) indication</span>
 
 Source: [ET HealthWorld](https://news.google.com/rss/articles/CBMiygFBVV95cUxPWnkycmtldFFsM0Y1dWpoMG5QMlhtcGQydnlfXzFmU21tWmhUVWxJR3ZUWm9LUm0zV05rcUdYV082STliMURodGZVQ1hTYU0yRGZGVVFlYmhFaWZVY1lGNWlSbm9Rd19wTHdHOFJfV2IwcEc3V0VNMG52NldMNmdmQWhGUURjWERtbkZPdFB3ZlEyLW1Hckh3UFRPc2FpOTlBbThWWkxnTnQtT3hqTUF6SjdJUWRKTE9XdVQ4VVE1QlZsZjBFcGtEbk1B0gHPAUFVX3lxTE83dzJTT3ZheVZvdkl1azMteDBGVFp1Nlh0emRVdlZKN3FBLVl1M3RPS0dpY3dHRlNsU2lsU2FubG9tdlF1WUljUWNDVzYtR3l5aFFiZkJqbkhCODVlTmw5YlFhVnpVVF84Y2JGdTRwQ2ZQRmhuX2lGMWI5clJkSmFrNkZRSFN4S2VDNkJYSzFWSFBzbGgwZDFybktOZ2twSGE0US1iei02S2wwRGVyeFdTdHFodE9ZTDNBV2JKWWc1dmhqckh3UGEtT0JmVE93cw?oc=5)
-
----
-
-### [Abbott launches new hepatitis C screening test in India - ET HealthWorld](https://news.google.com/rss/articles/CBMizwFBVV95cUxPN3cyU092YXlWb3ZJdWszLXgwRlRadTZYdHpkVXZWSjdxQS1ZdTN0T0tHaWN3R0ZTbFNpbFNhbmxvbXZRdVlJY1FjQ1c2LUd5eWhRYmZCam5IQjg1ZU5sOWJRYVZ6VVRfOGNiRnU0cENmUEZobl9pRjFiOXJSZEphazZGUUhTeEtlQzZCWEsxVkhQc2xoMGQxcm5LTmdrcEhhNFEtYnotNktsMERlcnhXU3RxaHRPWUwzQVdiSllnNXZoanJId1BhLU9CZlRPd3PSAc8BQVVfeXFMTzd3MlNPdmF5Vm92SXVrMy14MEZUWnU2WHR6ZFV2Vko3cUEtWXUzdE9LR2ljd0dGU2xTaWxTYW5sb212UXVZSWNRY0NXNi1HeXloUWJmQmpuSEI4NWVObDliUWFWelVUXzhjYkZ1NHBDZlBGaG5faUYxYjlyUmRKYWs2RlFIU3hLZUM2QlhLMVZIUHNsaDBkMXJuS05na3BIYTRRLWJ6LTZLbDBEZXJ4V1N0cWh0T1lMM0FXYkpZZzV2aGpySHdQYS1PQmZUT3dz?oc=5)
-
-2026-12-09 <span class="news-indication-tag">hepatitis c</span> <span class="news-indication-tag">hepatitis C</span>
-
-<span class="news-basis">Link: “hepatitis c” → original (approved) indication; “hepatitis C” → original (approved) indication</span>
-
-Source: [ET HealthWorld](https://news.google.com/rss/articles/CBMizwFBVV95cUxPN3cyU092YXlWb3ZJdWszLXgwRlRadTZYdHpkVXZWSjdxQS1ZdTN0T0tHaWN3R0ZTbFNpbFNhbmxvbXZRdVlJY1FjQ1c2LUd5eWhRYmZCam5IQjg1ZU5sOWJRYVZ6VVRfOGNiRnU0cENmUEZobl9pRjFiOXJSZEphazZGUUhTeEtlQzZCWEsxVkhQc2xoMGQxcm5LTmdrcEhhNFEtYnotNktsMERlcnhXU3RxaHRPWUwzQVdiSllnNXZoanJId1BhLU9CZlRPd3PSAc8BQVVfeXFMTzd3MlNPdmF5Vm92SXVrMy14MEZUWnU2WHR6ZFV2Vko3cUEtWXUzdE9LR2ljd0dGU2xTaWxTYW5sb212UXVZSWNRY0NXNi1HeXloUWJmQmpuSEI4NWVObDliUWFWelVUXzhjYkZ1NHBDZlBGaG5faUYxYjlyUmRKYWs2RlFIU3hLZUM2QlhLMVZIUHNsaDBkMXJuS05na3BIYTRRLWJ6LTZLbDBEZXJ4V1N0cWh0T1lMM0FXYkpZZzV2aGpySHdQYS1PQmZUT3dz?oc=5)
 
 ---
 

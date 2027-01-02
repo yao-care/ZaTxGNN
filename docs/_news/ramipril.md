@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ramipril. 9 predicted indications."
 permalink: /news/ramipril/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Ramipril News
@@ -33,7 +33,7 @@ This page combines the AI-predicted indications for Ramipril with the latest hea
 <li>Braddock syndrome</li>
 <li class="indication-matched">brain stem infarction<span class="indication-tag">📰 brainstem stroke</span></li>
 <li>Prinzmetal angina</li>
-<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 bleed on the brain</span></li>
+<li class="indication-matched">intracerebral hemorrhage<span class="indication-tag">📰 brain haemorrhage</span></li>
 <li>ABri amyloidosis</li>
 <li>cerebral artery occlusion</li>
 </ul></li>
@@ -42,6 +42,26 @@ This page combines the AI-predicted indications for Ramipril with the latest hea
 </div>
 
 ## Related News (50)
+
+### [Could hypertension make women reach menopause earlier? Study points to possible link - The South First](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS0RhckZxRXU1M3d2RE9wT2VTeE9ZUm9LbDhLLVo1STRXTUFPaVkzemt2dUlMdzExbzZ1bUt4bXVoN1hJaTRKM20xSHN1QnF1cWwyTS02OF9pd1otcG1Rcl9ybDNEOGpVRk5GNmpfbzBfcGpPYkR3UHpFa3lIVlNOWGoydHNMNjNYb21RU3FwZ0hUaDJYdnN3YXEzYmhVMWNIa0ZKcko2SkNTVVF3bV8yX1pOTHFPZ2tG?oc=5)
+
+2027-01-02 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [The South First](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS0RhckZxRXU1M3d2RE9wT2VTeE9ZUm9LbDhLLVo1STRXTUFPaVkzemt2dUlMdzExbzZ1bUt4bXVoN1hJaTRKM20xSHN1QnF1cWwyTS02OF9pd1otcG1Rcl9ybDNEOGpVRk5GNmpfbzBfcGpPYkR3UHpFa3lIVlNOWGoydHNMNjNYb21RU3FwZ0hUaDJYdnN3YXEzYmhVMWNIa0ZKcko2SkNTVVF3bV8yX1pOTHFPZ2tG?oc=5)
+
+---
+
+### [10 vital questions to ask your doctor before fasting Ramadan 2027: A guide for diabetes and hypertension patients - وكالة سوا الإخبارية](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWnhSMG8wbS12OWZ5NThNQzU4aDJPUnZ6THBFYUNOTlJla2F2TnU3bVFxc1N4VktaN3I2TjkwVGNVQnRQdHExU0NPNmZnaWJCZ2ZNaEw5NVhKRVZnYWxFbkdQX21yX2Z4MGJfUWVMWkhMbWJkN1Y4RGFkdkFsVmVsa1VfMXd5aFBmWWszLXBnbG1JMVhvd3paM3YtZERMc254U3dmYjA1SVNJRVRjMU9MVDJqY0JpaHgzaEJKdzFiRGNaUW96dnBUeDdOc2tFOE5YcnY3c1lYMGxocms4TjVCVDVBVVhaMFlp?oc=5)
+
+2027-01-01 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [وكالة سوا الإخبارية](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWnhSMG8wbS12OWZ5NThNQzU4aDJPUnZ6THBFYUNOTlJla2F2TnU3bVFxc1N4VktaN3I2TjkwVGNVQnRQdHExU0NPNmZnaWJCZ2ZNaEw5NVhKRVZnYWxFbkdQX21yX2Z4MGJfUWVMWkhMbWJkN1Y4RGFkdkFsVmVsa1VfMXd5aFBmWWszLXBnbG1JMVhvd3paM3YtZERMc254U3dmYjA1SVNJRVRjMU9MVDJqY0JpaHgzaEJKdzFiRGNaUW96dnBUeDdOc2tFOE5YcnY3c1lYMGxocms4TjVCVDVBVVhaMFlp?oc=5)
+
+---
 
 ### [Blood test may help predict pulmonary hypertension risk - Medical Dialogues](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWpTTVEyTjI5TlRPWW8wM0o0U05PaG5DWW1pdHpzbktJeEJzYU03el9CSXJGTDNaLTYwSHNvY3h1cDRTVThqTTREeHRjR01fN3BRb2VZTUZrbGRvcWFSNW9pT2gxX1ZvczRhMnBDczRRVWI0SGo1MHFwZHItcHN3akRYUVBXd0pRNTdxXzdUbW5Ec1lRWHBaQUJXSkw1V1JjV29KUUlyWU5OX0HSAbABQVVfeXFMTlR4T2dyQVJwYlUyakhEVjlWRmd4UTdpTW5PVERhenpVdExuOXF6VUtJRlJfVUZ5ajdIQkhOaFlyUDZhUzkyMjdwTm8yTUFLaGgzN2RoY3AzU1l4U1JjeHJQank2dnpSd3dTbjlVakpfUEhRdjdBUWR4d2xQWUNlNVM5NTNsOXJBU04yRkVsUWdWU2ItdDhnREM3eWlsbjhjSWE5dG1hOVhVTk1Uc0lKRUs?oc=5)
 
@@ -520,26 +540,6 @@ Source: [The Times of India](https://news.google.com/rss/articles/CBMimgNBVV95cU
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWEsxbjgxbS1VN1VhTm9RalBCdHRXaTBwVnV5ZDdpQlF1NElFVGdJal9jdVJ5NERUNHNKT3RBejNQZFY1RUtMcjZ4QzdNU21Ed2ljMi16NjlNZnNXcDc4R3VhRmtfVXpBSGR5Q3pwcWhoZHJOLU4tNXNMeUt5UW5UUzZ0SzRWVy1ZZE9tZzlFdmQ5cWc4R1lDWlVHc0hsMTF6YXotSGZEMjVyNEo3TnVfTVRpZmJQNEpBWWtyV2VFTmcxbkNXek9aSGl5LTF2WmF3NUFGeVU2TDQ1VnJ2WnFCcmtJcEZ6RlpXNDhPZTdXcWJ3dm90ZkFNcVRUVWwwNkZ5OXUxSHl5SC1MbXZNRmNvS3poZzlkOVpEVG9LMGFpR1NFRGVnbThubV9Gd0wxQWdwbnF0ZVoyVW5YRUE?oc=5)
-
----
-
-### [2 approved drugs effective in PAH with congenital heart disease - Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWi15Rm5Ray14YWJTRUEzV3VTb0NpVmJRdVdwUkppWUJ6bERkR3NXcERaZkE0MnNRcjZqSkNIUXpramE0Z3dEVWJBblZuQnFrSTc1TThwc0xkaVJwNFR6Nkc3WmNXZnVvdC1KUzJKMWppUUxzNW5kLU5LQWlqTTcwRFl1MG9DWmtsSHRhdFRlZVZ3REdnVHM2ZF9tYkVGSlVa?oc=5)
-
-2026-12-21 <span class="news-indication-tag">hypertension</span> <span class="news-indication-tag">pulmonary hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [Pulmonary Hypertension News](https://news.google.com/rss/articles/CBMioAFBVV95cUxNWi15Rm5Ray14YWJTRUEzV3VTb0NpVmJRdVdwUkppWUJ6bERkR3NXcERaZkE0MnNRcjZqSkNIUXpramE0Z3dEVWJBblZuQnFrSTc1TThwc0xkaVJwNFR6Nkc3WmNXZnVvdC1KUzJKMWppUUxzNW5kLU5LQWlqTTcwRFl1MG9DWmtsSHRhdFRlZVZ3REdnVHM2ZF9tYkVGSlVa?oc=5)
-
----
-
-### [Man suffers bleed on the brain and broken leg in early hours Sunderland city centre attack - Chronicle Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM3R5bXd2OTZSdDBGVXFqWVg3ZkVkV2tkUkJvUEl4TWRiVFZSbmJrNTdqTDAzOWlIR19PcDE2MDNKbkpRenNWRF8wVlVJU3dQRkNHenQ2cDdaUjZTdlFWMkFqT3BxQ1B3WDViSGhTME1ya29SWFdjd25xbzRzaEJlMWx1eTAwUmVfNWloMzRMejJ2TmJEUTg40gGcAUFVX3lxTE1qckxFQTdZWWJQTlVfYXhoTDdXajFTRS1FRzhmM0Y4Zy1MUmF4b25JZ2swU0I4ZjBjSkl6QVRQbnhtbk1UZ05tTnlwNUlUc2hMUERma2tUTi1Gd2J5RlJ5cmVaVlF3MkNoTXdkdzhVcTZkRkRqS3MwS3ppbDlXQ2tlM0hLWW1RdktZa2JuSnJ1eXZRdEg5R05CRkFDag?oc=5)
-
-2026-12-21 <span class="news-indication-tag">bleed on the brain</span>
-
-<span class="news-basis">Link: “bleed on the brain” → predicted indication “intracerebral hemorrhage” (L5)</span>
-
-Source: [Chronicle Live](https://news.google.com/rss/articles/CBMilwFBVV95cUxPM3R5bXd2OTZSdDBGVXFqWVg3ZkVkV2tkUkJvUEl4TWRiVFZSbmJrNTdqTDAzOWlIR19PcDE2MDNKbkpRenNWRF8wVlVJU3dQRkNHenQ2cDdaUjZTdlFWMkFqT3BxQ1B3WDViSGhTME1ya29SWFdjd25xbzRzaEJlMWx1eTAwUmVfNWloMzRMejJ2TmJEUTg40gGcAUFVX3lxTE1qckxFQTdZWWJQTlVfYXhoTDdXajFTRS1FRzhmM0Y4Zy1MUmF4b25JZ2swU0I4ZjBjSkl6QVRQbnhtbk1UZ05tTnlwNUlUc2hMUERma2tUTi1Gd2J5RlJ5cmVaVlF3MkNoTXdkdzhVcTZkRkRqS3MwS3ppbDlXQ2tlM0hLWW1RdktZa2JuSnJ1eXZRdEg5R05CRkFDag?oc=5)
 
 ---
 

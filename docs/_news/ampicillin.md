@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Ampicillin. 9 predicted indications."
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-02
 ---
 
 # Ampicillin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="What news is there about Ampicillin?">
-<strong>Ampicillin</strong> currently has <strong>17 news articles</strong>, with 9 predicted indications.
+<strong>Ampicillin</strong> currently has <strong>16 news articles</strong>, with 9 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ This page combines the AI-predicted indications for Ampicillin with the latest h
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (17)
+## Related News (16)
 
 ### [How to Catch Early-Onset Gingivitis in Cats](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdi0tWHBFVUJ0VFItV1YxOHVMVERnM25mVXJaWTdsc2t2dmYzRE1iMU9BZWxGQ2hiTGVXcUlPWUpCNXlhY2lzM2JhNXZWMnVlMV8yUGlTQ1dHWjY1ZEFkdkNVTm5POHdfb2NJZnJRUW5qV2luVmlwdHVIdVEyTW5JbUlyWQ?oc=5)
 
@@ -200,16 +200,6 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMimwJBVV95cUxNSkhRXzVndz
 <span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
 
 Source: [Cureus](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUEJXWHVWYnZUal9wVnU0UzRPd3h4R05EcTZQaVVQckowcmtLT1dJOERuaWk2cG9xaXVWRlFjczN4VEJVVV9NNFBUQXlSWHZkSHZVVkg1dVkxWXVmVURaZml4WHRnNVl5a3Y1OXRRcEZ3anhPU3Bxb2lfWUY4NDg2ZU12cmZ1c1hRbm5iM0NWaFBMQ0lTUHFxcktqS280Q2dmY09MNnJWWkRYMk1WY0FMYTdiNHg5ZWZGME5BdUJDb3pNWnk1Y0M2M3VONXFuTGN4V3JDeXgtT2lnVE9HeGpBa1oxcW0wcTJ6cnJaalRadDZDbnlsTFlR?oc=5)
-
----
-
-### [Drivers of the Chronic Rhinosinusitis With Nasal Polyps Market:](https://news.google.com/rss/articles/CBMinwFBVV95cUxOREEwV1d0dURpVzZ6SFE0Y3ZmaFJmNHZwR2RVZXluR2czWFd0RjRRU0pVc2hJT21mZ2dXYlBqRDUyOEItazc3dGttTXo4NnQyakRubXVTVHFrX0V1TlZHTjFyQ1Fvc3F4NDRpWFRpR3VLX1JNWFQxWlJEY01iREhIVVYyZlFySTc0R3hCcjNNT2ZwWE52enJac3hoWDFBTXM?oc=5)
-
-2026-12-03 <span class="news-indication-tag">chronic rhinosinusitis</span>
-
-<span class="news-basis">Link: “chronic rhinosinusitis” → predicted indication “chronic rhinosinusitis” (L5)</span>
-
-Source: [openPR.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxOREEwV1d0dURpVzZ6SFE0Y3ZmaFJmNHZwR2RVZXluR2czWFd0RjRRU0pVc2hJT21mZ2dXYlBqRDUyOEItazc3dGttTXo4NnQyakRubXVTVHFrX0V1TlZHTjFyQ1Fvc3F4NDRpWFRpR3VLX1JNWFQxWlJEY01iREhIVVYyZlFySTc0R3hCcjNNT2ZwWE52enJac3hoWDFBTXM?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "heart attack (myocardial infarction) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart attack (myocardial infarction). 25 articles, 2 related drugs."
+description: "Health news about heart attack (myocardial infarction). 29 articles, 2 related drugs."
 permalink: /news/myocardial-infarction/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # heart attack (myocardial infarction) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about heart attack (myocardial infarction)?">
-<strong>heart attack (myocardial infarction)</strong> currently has <strong>25 news articles</strong> and 2 related drugs.
+<strong>heart attack (myocardial infarction)</strong> currently has <strong>29 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ This page brings together the latest health news about “heart attack” and li
 </ul>
 </div>
 
-## Related News (25)
+## Related News (29)
 
 ### [Singer Brooke Valentine And Husband Marcus Black Reveal She Suffered A Postpartum Heart Attack After Giving Birth To Twins - Hollywood Unlocked](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQLWNTc3I4Y1dTZFVrMUVzMXBIaUVzb1hQSHE5YjlEbk16VTlRcUlUb3A1Njk5SFQxZDZzcjlMUDNxSTFnUVlBb1JiZWlCd0k1V1o3TlMybko5M1Z4Tm5QajFkZDlzWkgzR2RXYnp4V0RtX1lDSmtZU1UzU2cxT0NNXzV4YmtuQ3hpM1R4YlJBQWFzb3RNSkhoNkF1b3pPSVZXV3FmQ1VzNTZ5WXZEQm5DNnpybkFNOUF6aUd1YmNVNWRhZmZyY0ZQX2RjOGx1d3BpVmhQczJLaWJzejlwMVRPaTRCUUw5YnB3?oc=5)
 
@@ -46,6 +46,38 @@ Source: [Hollywood Unlocked](https://news.google.com/rss/articles/CBMi6AFBVV95cU
 2027-01-01
 
 Source: [Dakota News Now](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcUJrWnAzWnZ4S1JJaThuQTNMT01HQk94elh6clZfc3A3TkV6S1dzVWFJYnVkN1kweGlqZ3M4a2NtZmdabXhvTm95RVY2Nk1PYS1QdFpXaGlUeEF5QzU1VWhXOG9kcW5pQzZVOU9ySDV5LTg0a3B5X2hFQTlKcjRHMlg0NW1WSGM5V3RZN19rb2RqcWc0bUlBQ0JR0gGuAUFVX3lxTE5FRFAwbGU0TnpDelhtZ1JQVktMaW5KZDZNd1dGZmMwcGpmV3RoR1M4TDltMnk2YXhBZ2pzWGtMeFh1S3lhQllSaFctOTZVZ1FhVVA3eGJyeFZSMmRkSDdlaVRHcnlYcGpHVTI4bXBkRGVheWNyb3NtVjlyS1VqUi1jUUg2eTFIZVBvREpiSW9ITndERkhnVkdUSUVXLTFRblFMLWV1NHl2TDRLUF9wUQ?oc=5)
+
+---
+
+### [North East ambulance worker thanks colleagues after major heart attack at work - Hexham Courant](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZjRlTnFBUmZSSHlkN004RVQ3VW01bGdjUTdKejVaZ2dTbF9iX0RvX3BLS0FXN3RvYnJXaFlLVFpuakJzSVlJUmlXclhBZjBkSnB3aVNqT0dCTzhaQUtyNFpHUFZGWE1jQ3V2OVRMalFyTlpYdnowTUFZLTRsU2g3ZV9oLS1iV0lqS3pXVF8ydkJ6N2g4U3RodUVKTUdmd2NOWGpMYkZR?oc=5)
+
+2026-12-31
+
+Source: [Hexham Courant](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZjRlTnFBUmZSSHlkN004RVQ3VW01bGdjUTdKejVaZ2dTbF9iX0RvX3BLS0FXN3RvYnJXaFlLVFpuakJzSVlJUmlXclhBZjBkSnB3aVNqT0dCTzhaQUtyNFpHUFZGWE1jQ3V2OVRMalFyTlpYdnowTUFZLTRsU2g3ZV9oLS1iV0lqS3pXVF8ydkJ6N2g4U3RodUVKTUdmd2NOWGpMYkZR?oc=5)
+
+---
+
+### [Doctor Punam warns never ignore heart attack sign many mistake for indigestion on Hogmanay - Glasgow Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxPR0tRTVh2ZHFxenZiMUl4dTM4YUpUa0w5Tmo1SktleEdIeWlqS2VPRDRNNDJ6XzNwd2lhcFRwM2pzVjRZR2FUazd6N3h1WnkwZEhTWEVhc1pFUzJiYnpCTUdOcFhmbUtxNXdBU01wSG9FbHJNRk9vSzRpcnlaeHQySnhwT0FCV0tfa3fSAY8BQVVfeXFMTklydVVOZjFfc3ZTenV0eHA2bThlUDJsQWhrQ2lfNGZYV0FtZENMaGlLTkpiZ0c5UVFWREsyR3pLQnhwWUhLazFZRF8wTzN6aFBkVkZid0RSZ3lOZ2paOVY4YlVFYW1VbHdhQVBCUmhuNmFZM055bVF2RVRyNHVWTDVhMHZWcVk0VzlPZjhyNnc?oc=5)
+
+2026-12-31
+
+Source: [Glasgow Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxPR0tRTVh2ZHFxenZiMUl4dTM4YUpUa0w5Tmo1SktleEdIeWlqS2VPRDRNNDJ6XzNwd2lhcFRwM2pzVjRZR2FUazd6N3h1WnkwZEhTWEVhc1pFUzJiYnpCTUdOcFhmbUtxNXdBU01wSG9FbHJNRk9vSzRpcnlaeHQySnhwT0FCV0tfa3fSAY8BQVVfeXFMTklydVVOZjFfc3ZTenV0eHA2bThlUDJsQWhrQ2lfNGZYV0FtZENMaGlLTkpiZ0c5UVFWREsyR3pLQnhwWUhLazFZRF8wTzN6aFBkVkZid0RSZ3lOZ2paOVY4YlVFYW1VbHdhQVBCUmhuNmFZM055bVF2RVRyNHVWTDVhMHZWcVk0VzlPZjhyNnc?oc=5)
+
+---
+
+### [NHS GP shares 'easy to miss' heart attack symptom mistaken for indigestion at New Year - Daily Express](https://news.google.com/rss/articles/CBMigAFBVV95cUxQc25hNGhYQkdIN2tlSnN4eFQ3UWtnSUdRc1dGOG43c2xOSjVxT3cyQlUyTlBSV2JLVmpGa1VNZDJLLVpNRF9VcmtZckY3dGNzS2F0cEo5MEVyMkFqYUtIdEJteDNMTTc2c0VHdVBXUmZQZVg4dXhvT0J5LUlwbWJOLdIBhgFBVV95cUxPMnBSYVRpbEFDd0h0OUVyYXBpcmdHM3BrNnRPNEszUmRRX2RtcnVlY1VvdE80QnZ1T19ZNC1HQTNrMDA1c19DSlQ2bElqVWNGWVJZMU5tWUQ5dWY2LWRUbHhLSjVQYjQyZDR3MWhUWXdXOUR1ZkdOcG5XQ3pWVC05a29oR1FXZw?oc=5)
+
+2026-12-31
+
+Source: [Daily Express](https://news.google.com/rss/articles/CBMigAFBVV95cUxQc25hNGhYQkdIN2tlSnN4eFQ3UWtnSUdRc1dGOG43c2xOSjVxT3cyQlUyTlBSV2JLVmpGa1VNZDJLLVpNRF9VcmtZckY3dGNzS2F0cEo5MEVyMkFqYUtIdEJteDNMTTc2c0VHdVBXUmZQZVg4dXhvT0J5LUlwbWJOLdIBhgFBVV95cUxPMnBSYVRpbEFDd0h0OUVyYXBpcmdHM3BrNnRPNEszUmRRX2RtcnVlY1VvdE80QnZ1T19ZNC1HQTNrMDA1c19DSlQ2bElqVWNGWVJZMU5tWUQ5dWY2LWRUbHhLSjVQYjQyZDR3MWhUWXdXOUR1ZkdOcG5XQ3pWVC05a29oR1FXZw?oc=5)
+
+---
+
+### [BBC doctor warns of 'easy to miss' heart attack sign common on December 31 - The Mirror](https://news.google.com/rss/articles/CBMifEFVX3lxTFBkVTFKbHdZNkgzR2FQNWlBcXEzcnY5aEZoQjk5SkR5aklJYTFiekJsMkViWUhZWUNoVV9kX2o5azV6WW1MbzdFUkNVNG94a3ZHaTVMcjRoY0JfT016eUlzeWxEQnFBZl9IQWo3aEZvQjk3NnhfdE9rU0lHRmbSAYIBQVVfeXFMUF94eFd0UmFEcWl3UGVmZDFCTkZDSHppUFRtUWxyU2pRQkpTM0JPem04eGc5ZkQyakRfTTRZbU14TGtjbzJVRFFYRXc2aDZhR3ZyOTI3bEt1dzZSZTRfaWJRemthcXZJemxsWkdqeklFbGdLYnZMaTdaTWNoa1NWT2ZuUQ?oc=5)
+
+2026-12-31
+
+Source: [The Mirror](https://news.google.com/rss/articles/CBMifEFVX3lxTFBkVTFKbHdZNkgzR2FQNWlBcXEzcnY5aEZoQjk5SkR5aklJYTFiekJsMkViWUhZWUNoVV9kX2o5azV6WW1MbzdFUkNVNG94a3ZHaTVMcjRoY0JfT016eUlzeWxEQnFBZl9IQWo3aEZvQjk3NnhfdE9rU0lHRmbSAYIBQVVfeXFMUF94eFd0UmFEcWl3UGVmZDFCTkZDSHppUFRtUWxyU2pRQkpTM0JPem04eGc5ZkQyakRfTTRZbU14TGtjbzJVRFFYRXc2aDZhR3ZyOTI3bEt1dzZSZTRfaWJRemthcXZJemxsWkdqeklFbGdLYnZMaTdaTWNoa1NWT2ZuUQ?oc=5)
 
 ---
 

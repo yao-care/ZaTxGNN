@@ -3,9 +3,9 @@ layout: default
 title: "hepatitis c (hepatitis C) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about hepatitis c (hepatitis C). 33 articles, 1 related drugs."
+description: "Health news about hepatitis c (hepatitis C). 34 articles, 1 related drugs."
 permalink: /news/hepatitis-c/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # hepatitis c (hepatitis C) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about hepatitis c (hepatitis C)?">
-<strong>hepatitis c (hepatitis C)</strong> currently has <strong>33 news articles</strong> and 1 related drugs.
+<strong>hepatitis c (hepatitis C)</strong> currently has <strong>34 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ This page brings together the latest health news about “hepatitis c” and lis
 </ul>
 </div>
 
-## Related News (33)
+## Related News (34)
+
+### [Australian Clinical Cohort Records Sharp Fall in Hepatitis C Infection](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZUJTM285ZXhqUnlENUVNUGN4cFJuOHBRNENQM1hiTWFBSFNGTFdCWUxKeFlReW1DSXpIbnU0UHNLREZselJtOVFSSFZrN2FYc2RVSUtLUU1NSHg2dnZZdlpnRHlhaWw2QjU5VFgxOGRfeGJZckg4bXQ5My1zM1ZTUjRZZUJqbWNBSlZtZnV4MWlWcW5JWkNTaURXVQ?oc=5)
+
+2027-01-01
+
+Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZUJTM285ZXhqUnlENUVNUGN4cFJuOHBRNENQM1hiTWFBSFNGTFdCWUxKeFlReW1DSXpIbnU0UHNLREZselJtOVFSSFZrN2FYc2RVSUtLUU1NSHg2dnZZdlpnRHlhaWw2QjU5VFgxOGRfeGJZckg4bXQ5My1zM1ZTUjRZZUJqbWNBSlZtZnV4MWlWcW5JWkNTaURXVQ?oc=5)
+
+---
 
 ### [Pakistan’s Hepatitis C Programme Targets Elimination This Year](https://news.google.com/rss/articles/CBMimgFBVV95cUxOa2E2cnQ1Ylk5NnR2T0NzU21IU09tU3Zhamc1MzhtSzZWeks0T2JaeVM1eDdwWXRESXlyc0x1aVVWUlJZQWJHam5vTjR5cUwwclFiaXNXeVNkaHZXdVBRMDNUSHZNQzRmTkwyc0p6Qm9OaTh1T1p2SGY4SzVOdFJZSFYwdUVYbGRJQzhGeXVrek5YMkxCV1FmOW9B?oc=5)
 

@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Carbocisteine. 1 predicted indications."
 permalink: /news/carbocisteine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Carbocisteine News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Carbocisteine?">
-<strong>Carbocisteine</strong> currently has <strong>25 news articles</strong>, with 1 predicted indications.
+<strong>Carbocisteine</strong> currently has <strong>27 news articles</strong>, with 1 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ This page combines the AI-predicted indications for Carbocisteine with the lates
 <p><a href="{{ '/drugs/carbocisteine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (25)
+## Related News (27)
+
+### [Acute Gout Masquerading as a Football-Related Toe Injury Despite Normal Serum Urate Levels](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOakh4TGZzUUVpaS1nVlcwVENuanFxMThBZ3dIYjRaNnNESmh3bk1UNXlxVlJfVDRubjFseXlqenVERHhMMmZGWWZLOTdBYmo1ckc1QW16TVhWYktfVmVqejVKczFUS3Jxa2Q2Z0xaTnc3Tkw3bDhaOVd0aGdPNnoxVmlIaUpfQWpLR2lNMHYxOTBQTWRRRlBJTEtadGI5WEItQWdpSzRvQ0twanlYeUl4Xy1QeDZVaVREcGFpNmJ1WGJJWGxnTVVsRQ?oc=5)
+
+2027-01-02 <span class="news-indication-tag">gout</span>
+
+<span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
+
+Source: [Cureus](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOakh4TGZzUUVpaS1nVlcwVENuanFxMThBZ3dIYjRaNnNESmh3bk1UNXlxVlJfVDRubjFseXlqenVERHhMMmZGWWZLOTdBYmo1ckc1QW16TVhWYktfVmVqejVKczFUS3Jxa2Q2Z0xaTnc3Tkw3bDhaOVd0aGdPNnoxVmlIaUpfQWpLR2lNMHYxOTBQTWRRRlBJTEtadGI5WEItQWdpSzRvQ0twanlYeUl4Xy1QeDZVaVREcGFpNmJ1WGJJWGxnTVVsRQ?oc=5) · [Cureus](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQTE3TVhrUWowSDl1QXRYMDg4b200VVl4MzdQOXN2dVpuSWtFaU9vNW9MMm5XY3NjZmxSM0x2VTJWVnptcXJIUEFiNS1pVDQ3Mjg4cE5HaUN1Unl5cklzVXFEcmtfWFhTTXJDekdIelZfWGNLbkdlVjZ3TklCR2p3VlVJa3pMajlMazM4cXlJWWx4ckVFV1VxYkM2ZXJucnJLblBlRENGRDRaOXoweldZcm5VUEhqWU5mLWc2MnU0Y0JQMVRwdjlic21KLU9OTVVISW0yc2dnQm9vb0lZR0RqV1RB?oc=5)
+
+---
 
 ### [10 Best Rising Athletes to Watch in 2027: AJ Dybantsa, Fernando Mendoza, Gout Gout and Tennis' Next Big Star - International Business Times Australia](https://news.google.com/rss/articles/CBMibEFVX3lxTFB4OEV0eDlOTWJBY1hQUWZVejNCVDNYckxoTUNEb3dncmpreHNfTURYSC1ZQ1M4LUF2ZnYwbURKM3Z0Q0NvUjdzUUhhT1Z6SVNjYVpLZk5RS2hWWHdFcjhFRU90SjJDckZKMHVCcw?oc=5)
 
@@ -72,6 +82,16 @@ Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa
 <span class="news-basis">Link: “gout” → predicted indication “gout” (L5)</span>
 
 Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5dEdPZUE4OGRTaXB3enBsdEs5QUxMaC1CdjJlN3Y3X1ZqRjdoS29vY2FFSVFka044UmtLa1VyMmt2MHJnLXVLRFVZYmZvdWlObXRUdW94blgwYjRo?oc=5)
+
+---
+
+### [Hyperuricemia is significantly associated with elevated carotid intima-media thickness in adolescents](https://news.google.com/rss/articles/CBMiXEFVX3lxTE85RGM2cVB1Q1JEUl94ZnpWY2QtMVhWUUgwS0MtbklXY3l6bHV1dTF3TUVYRWp2TmNGazB3UmxGN3RpVXZPX1pzUWlmZm9pVldRTDJkWlV2VTNaV3Nx?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hyperuricemia</span>
+
+<span class="news-basis">Link: “hyperuricemia” → predicted indication “gout” (L5)</span>
+
+Source: [EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE85RGM2cVB1Q1JEUl94ZnpWY2QtMVhWUUgwS0MtbklXY3l6bHV1dTF3TUVYRWp2TmNGazB3UmxGN3RpVXZPX1pzUWlmZm9pVldRTDJkWlV2VTNaV3Nx?oc=5)
 
 ---
 

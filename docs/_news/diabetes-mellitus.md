@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news about diabetes (diabetes mellitus). 50 articles, 5 related drugs."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # diabetes (diabetes mellitus) News
@@ -34,6 +34,14 @@ This page brings together the latest health news about “diabetes” and lists 
 </div>
 
 ## Related News (50)
+
+### [10 vital questions to ask your doctor before fasting Ramadan 2027: A guide for diabetes and hypertension patients - وكالة سوا الإخبارية](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWnhSMG8wbS12OWZ5NThNQzU4aDJPUnZ6THBFYUNOTlJla2F2TnU3bVFxc1N4VktaN3I2TjkwVGNVQnRQdHExU0NPNmZnaWJCZ2ZNaEw5NVhKRVZnYWxFbkdQX21yX2Z4MGJfUWVMWkhMbWJkN1Y4RGFkdkFsVmVsa1VfMXd5aFBmWWszLXBnbG1JMVhvd3paM3YtZERMc254U3dmYjA1SVNJRVRjMU9MVDJqY0JpaHgzaEJKdzFiRGNaUW96dnBUeDdOc2tFOE5YcnY3c1lYMGxocms4TjVCVDVBVVhaMFlp?oc=5)
+
+2027-01-01
+
+Source: [وكالة سوا الإخبارية](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWnhSMG8wbS12OWZ5NThNQzU4aDJPUnZ6THBFYUNOTlJla2F2TnU3bVFxc1N4VktaN3I2TjkwVGNVQnRQdHExU0NPNmZnaWJCZ2ZNaEw5NVhKRVZnYWxFbkdQX21yX2Z4MGJfUWVMWkhMbWJkN1Y4RGFkdkFsVmVsa1VfMXd5aFBmWWszLXBnbG1JMVhvd3paM3YtZERMc254U3dmYjA1SVNJRVRjMU9MVDJqY0JpaHgzaEJKdzFiRGNaUW96dnBUeDdOc2tFOE5YcnY3c1lYMGxocms4TjVCVDVBVVhaMFlp?oc=5)
+
+---
 
 ### [Sodium-Glucose Cotransporter 2 (SGLT2) Inhibitor-Associated Euglycemic Ketoacidosis in Patients Without Diabetes: A Narrative Review of Acute Heart Failure and Cardiac Surgery](https://news.google.com/rss/articles/CBMitgJBVV95cUxOUUlLQVVjMGNPWGhRMzI2dXlad0hhS1dQNmdJLWlGc2hKd2tDTkhJQ2ZNVWltVl8tbUVLNUVKbm51R0tsaS1zU08yd2hjT2c2MG5EdWRFejhzODBILU5EbF9uMVkzRVhtYXlNRDFITmNMTWE1NmY3ZFFjTW5VMjlSYklRZV8yd3dFZXF4OU9naHNrSklmQkRSbHVrNEVjWFpvTV9Va096QkZ4dF81aV9JRWVqS1pOUHVxVTdYd3Fhdlp3T2t1cGVraUVaUDM5SkNJYk5tcXM0WnFTUFRENmJJYkIxZnk0N2VMRkVGQ3ZFWm9DN3BpLWo0OVhuajctd0lpaVR6TmlaUEJIcFh2NVZtY19zSzlPemFwdTl0RFQ1VU1LYVRzcTQ0Skw2cHllM0llV0VHSGR3?oc=5)
 
@@ -424,14 +432,6 @@ Source: [MSF - Médecins Sans Frontières](https://news.google.com/rss/articles/
 2026-12-15
 
 Source: [The Diabetes Times](https://news.google.com/rss/articles/CBMirwFBVV95cUxNVEFhdjRZMUJtbHlqMjFQSWpTVkYxVGIwTUVUVXJpTzlyQklfSFRoZ2NhM0NaNE9wQThaVmRmVlYzR2lIaDFmTU9lMnNTanI0c0wtM1gtbjdvVlBJSDhZVGE0V3NNQUR2eHJSYXZHcUtNNzJIYVl0SnkwSHZ4SnNsU3VSbG9hc3ZreDBMdjZ2N05ERmhWb083cmhmSzFvd0JKRjJXemhsRE9TVDV3ZWVj?oc=5)
-
----
-
-### [COLEC12 linked to shared vascular and neural diabetes risks](https://news.google.com/rss/articles/CBMijAFBVV95cUxQcDk4S2RYWm1yaHZSaGVOTUkzdmZPemhaU05abGdaNjQyNktmSkY2NVVzV2dHTlcxbWpPY0U1Tm84aGdiNHlDZ3NqbldqQnNJTXgyV0c0aUV3cUc4dW5iaVZvc1E5YTVVdGVNVHk1UGJrSDRKcEloNEcxajk1NUxkbFByTUlDdlVqaWUxcA?oc=5)
-
-2026-12-15
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxQcDk4S2RYWm1yaHZSaGVOTUkzdmZPemhaU05abGdaNjQyNktmSkY2NVVzV2dHTlcxbWpPY0U1Tm84aGdiNHlDZ3NqbldqQnNJTXgyV0c0aUV3cUc4dW5iaVZvc1E5YTVVdGVNVHk1UGJrSDRKcEloNEcxajk1NUxkbFByTUlDdlVqaWUxcA?oc=5)
 
 ---
 

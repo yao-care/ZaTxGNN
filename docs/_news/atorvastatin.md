@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Atorvastatin. 4 predicted indications."
 permalink: /news/atorvastatin/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Atorvastatin News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Atorvastatin?">
-<strong>Atorvastatin</strong> currently has <strong>13 news articles</strong>, with 4 predicted indications.
+<strong>Atorvastatin</strong> currently has <strong>14 news articles</strong>, with 4 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ This page combines the AI-predicted indications for Atorvastatin with the latest
 <p><a href="{{ '/drugs/atorvastatin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (13)
+## Related News (14)
+
+### [Atorvastatin users told of '4-week' rule when taking medication - Cambridge News](https://news.google.com/rss/articles/CBMijAFBVV95cUxNSU9jeGVhWUpkYjBlbm9zMFF5RTJDbThQQTIweDZDQVBkQkVkM2IyMzhpM0dHNVkzYWVPTFJJSUZuVXJfdVpIMEhGeTZ4bTI2bmtCNmJkZG9ETHpnTWhCTmxsNDE3anR1ZnFsdWFSb2ZqTWxsbnZRNDhtS29SVmViXzV1Z3RqMXRHMXFkTw?oc=5)
+
+2027-01-02 <span class="news-drug-tag">Atorvastatin</span>
+
+<span class="news-basis">Link: “atorvastatin” → the news mentions this drug</span>
+
+Source: [Cambridge News](https://news.google.com/rss/articles/CBMijAFBVV95cUxNSU9jeGVhWUpkYjBlbm9zMFF5RTJDbThQQTIweDZDQVBkQkVkM2IyMzhpM0dHNVkzYWVPTFJJSUZuVXJfdVpIMEhGeTZ4bTI2bmtCNmJkZG9ETHpnTWhCTmxsNDE3anR1ZnFsdWFSb2ZqTWxsbnZRNDhtS29SVmViXzV1Z3RqMXRHMXFkTw?oc=5)
+
+---
 
 ### [Laos faces rising HIV infection rate - Vietnam+ (VietnamPlus)](https://news.google.com/rss/articles/CBMigwFBVV95cUxOdC1oRUphbEtMX1VEbElNS0I5YXdIRF8zeTl5dy1DRDlvYWVob3d2NEdlZWp2STJ3d0pGbUVjUDRMc1hYX2dXRlJHN1h1Q1VfaUlKWF9QTUQxNlpLYi1XSTdwcXk2Y2RvUkMyYktmejIxY2lxUEd6cUlaUmYxaU5ON0IyYw?oc=5)
 

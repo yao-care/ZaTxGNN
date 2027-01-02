@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Biotin. 2 predicted indications."
 permalink: /news/biotin/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-02
 ---
 
 # Biotin News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="What news is there about Biotin?">
-<strong>Biotin</strong> currently has <strong>16 news articles</strong>, with 2 predicted indications.
+<strong>Biotin</strong> currently has <strong>18 news articles</strong>, with 2 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ This page combines the AI-predicted indications for Biotin with the latest healt
 <p><a href="{{ '/drugs/biotin/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (16)
+## Related News (18)
+
+### [Doctor Punam warns never ignore heart attack sign many mistake for indigestion on Hogmanay - Glasgow Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxPR0tRTVh2ZHFxenZiMUl4dTM4YUpUa0w5Tmo1SktleEdIeWlqS2VPRDRNNDJ6XzNwd2lhcFRwM2pzVjRZR2FUazd6N3h1WnkwZEhTWEVhc1pFUzJiYnpCTUdOcFhmbUtxNXdBU01wSG9FbHJNRk9vSzRpcnlaeHQySnhwT0FCV0tfa3fSAY8BQVVfeXFMTklydVVOZjFfc3ZTenV0eHA2bThlUDJsQWhrQ2lfNGZYV0FtZENMaGlLTkpiZ0c5UVFWREsyR3pLQnhwWUhLazFZRF8wTzN6aFBkVkZid0RSZ3lOZ2paOVY4YlVFYW1VbHdhQVBCUmhuNmFZM055bVF2RVRyNHVWTDVhMHZWcVk0VzlPZjhyNnc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">indigestion</span>
+
+<span class="news-basis">Link: “indigestion” → predicted indication “dyspepsia” (L5)</span>
+
+Source: [Glasgow Live](https://news.google.com/rss/articles/CBMiigFBVV95cUxPR0tRTVh2ZHFxenZiMUl4dTM4YUpUa0w5Tmo1SktleEdIeWlqS2VPRDRNNDJ6XzNwd2lhcFRwM2pzVjRZR2FUazd6N3h1WnkwZEhTWEVhc1pFUzJiYnpCTUdOcFhmbUtxNXdBU01wSG9FbHJNRk9vSzRpcnlaeHQySnhwT0FCV0tfa3fSAY8BQVVfeXFMTklydVVOZjFfc3ZTenV0eHA2bThlUDJsQWhrQ2lfNGZYV0FtZENMaGlLTkpiZ0c5UVFWREsyR3pLQnhwWUhLazFZRF8wTzN6aFBkVkZid0RSZ3lOZ2paOVY4YlVFYW1VbHdhQVBCUmhuNmFZM055bVF2RVRyNHVWTDVhMHZWcVk0VzlPZjhyNnc?oc=5)
+
+---
+
+### [NHS GP shares 'easy to miss' heart attack symptom mistaken for indigestion at New Year - Daily Express](https://news.google.com/rss/articles/CBMigAFBVV95cUxQc25hNGhYQkdIN2tlSnN4eFQ3UWtnSUdRc1dGOG43c2xOSjVxT3cyQlUyTlBSV2JLVmpGa1VNZDJLLVpNRF9VcmtZckY3dGNzS2F0cEo5MEVyMkFqYUtIdEJteDNMTTc2c0VHdVBXUmZQZVg4dXhvT0J5LUlwbWJOLdIBhgFBVV95cUxPMnBSYVRpbEFDd0h0OUVyYXBpcmdHM3BrNnRPNEszUmRRX2RtcnVlY1VvdE80QnZ1T19ZNC1HQTNrMDA1c19DSlQ2bElqVWNGWVJZMU5tWUQ5dWY2LWRUbHhLSjVQYjQyZDR3MWhUWXdXOUR1ZkdOcG5XQ3pWVC05a29oR1FXZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">heart attack</span> <span class="news-indication-tag">indigestion</span>
+
+<span class="news-basis">Link: “indigestion” → predicted indication “dyspepsia” (L5)</span>
+
+Source: [Daily Express](https://news.google.com/rss/articles/CBMigAFBVV95cUxQc25hNGhYQkdIN2tlSnN4eFQ3UWtnSUdRc1dGOG43c2xOSjVxT3cyQlUyTlBSV2JLVmpGa1VNZDJLLVpNRF9VcmtZckY3dGNzS2F0cEo5MEVyMkFqYUtIdEJteDNMTTc2c0VHdVBXUmZQZVg4dXhvT0J5LUlwbWJOLdIBhgFBVV95cUxPMnBSYVRpbEFDd0h0OUVyYXBpcmdHM3BrNnRPNEszUmRRX2RtcnVlY1VvdE80QnZ1T19ZNC1HQTNrMDA1c19DSlQ2bElqVWNGWVJZMU5tWUQ5dWY2LWRUbHhLSjVQYjQyZDR3MWhUWXdXOUR1ZkdOcG5XQ3pWVC05a29oR1FXZw?oc=5)
+
+---
 
 ### [Acharya Balkrishna shares simple home remedy for indigestion: Ajwain and dry ginger powder with honey - The Statesman](https://news.google.com/rss/articles/CBMi9AFBVV95cUxObXlhTEhRTDdLRkJ1bTd5TmlidTAzNFBfMlAwYUlrandpNWwzOXBCOXJvY3VzRTRCMGlmczhNbzE4WGUxNHdPUHd6RjNrMHk2aTJrZXpsR0k3OGpPUmh0NERiZmp1UzJjYW1SNkZPcXdhV1lyeVZpNWRYMVRza2JEWnNWc0wzaGF1Q05NbFlSQW1QVEJpSzdIeVc1Tm1hRGRHcHFXckVvUmd2TU1RYkpMUWpfR2N5Y3hYVlVIQk16WWhDcFVpLU9feGZ2MEVWZ1BYaXF5NnVFSk1jM2lJN0h5MWhHLU1McUFQWUYtN1RLdVhjd3Vn0gH6AUFVX3lxTE1rRnpHUXRNU194UmJSTERMajZwUGhacjhrMjlfYzNFTUVMbk5NYkVyX0ptZEVoSTZFakt3anZ3Zk4zMHFBWFRfS1VDTkdMNXN0TE5UZUFybjlwVUdoS2tPdXVKMUtNSnBHcXdvMUtDSngzOXF1WW9sRGVHbUNnWm5qTWg3LVZLaXVGS0EzTWRKcGVPcHgwQVBSWjk2ZUNncXpSdi0zYlFlV3FYd050cm9JSmZtcFFoWWdVSWhFM1Iwd1c5aWJtZzFxU0xNQk1FOTJkdEFkQWNRc3JndGtkYkhvUE5Da2szdXplZXpueVk0TUpicEUyOTFtaEE?oc=5)
 

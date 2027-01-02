@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Travoprost. 10 predicted indications."
 permalink: /news/travoprost/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Travoprost News
@@ -43,6 +43,26 @@ This page combines the AI-predicted indications for Travoprost with the latest h
 </div>
 
 ## Related News (50)
+
+### [Could hypertension make women reach menopause earlier? Study points to possible link - The South First](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS0RhckZxRXU1M3d2RE9wT2VTeE9ZUm9LbDhLLVo1STRXTUFPaVkzemt2dUlMdzExbzZ1bUt4bXVoN1hJaTRKM20xSHN1QnF1cWwyTS02OF9pd1otcG1Rcl9ybDNEOGpVRk5GNmpfbzBfcGpPYkR3UHpFa3lIVlNOWGoydHNMNjNYb21RU3FwZ0hUaDJYdnN3YXEzYmhVMWNIa0ZKcko2SkNTVVF3bV8yX1pOTHFPZ2tG?oc=5)
+
+2027-01-02 <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [The South First](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS0RhckZxRXU1M3d2RE9wT2VTeE9ZUm9LbDhLLVo1STRXTUFPaVkzemt2dUlMdzExbzZ1bUt4bXVoN1hJaTRKM20xSHN1QnF1cWwyTS02OF9pd1otcG1Rcl9ybDNEOGpVRk5GNmpfbzBfcGpPYkR3UHpFa3lIVlNOWGoydHNMNjNYb21RU3FwZ0hUaDJYdnN3YXEzYmhVMWNIa0ZKcko2SkNTVVF3bV8yX1pOTHFPZ2tG?oc=5)
+
+---
+
+### [10 vital questions to ask your doctor before fasting Ramadan 2027: A guide for diabetes and hypertension patients - وكالة سوا الإخبارية](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWnhSMG8wbS12OWZ5NThNQzU4aDJPUnZ6THBFYUNOTlJla2F2TnU3bVFxc1N4VktaN3I2TjkwVGNVQnRQdHExU0NPNmZnaWJCZ2ZNaEw5NVhKRVZnYWxFbkdQX21yX2Z4MGJfUWVMWkhMbWJkN1Y4RGFkdkFsVmVsa1VfMXd5aFBmWWszLXBnbG1JMVhvd3paM3YtZERMc254U3dmYjA1SVNJRVRjMU9MVDJqY0JpaHgzaEJKdzFiRGNaUW96dnBUeDdOc2tFOE5YcnY3c1lYMGxocms4TjVCVDVBVVhaMFlp?oc=5)
+
+2027-01-01 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
+
+Source: [وكالة سوا الإخبارية](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWnhSMG8wbS12OWZ5NThNQzU4aDJPUnZ6THBFYUNOTlJla2F2TnU3bVFxc1N4VktaN3I2TjkwVGNVQnRQdHExU0NPNmZnaWJCZ2ZNaEw5NVhKRVZnYWxFbkdQX21yX2Z4MGJfUWVMWkhMbWJkN1Y4RGFkdkFsVmVsa1VfMXd5aFBmWWszLXBnbG1JMVhvd3paM3YtZERMc254U3dmYjA1SVNJRVRjMU9MVDJqY0JpaHgzaEJKdzFiRGNaUW96dnBUeDdOc2tFOE5YcnY3c1lYMGxocms4TjVCVDVBVVhaMFlp?oc=5)
+
+---
 
 ### [Blood test may help predict pulmonary hypertension risk - Medical Dialogues](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWpTTVEyTjI5TlRPWW8wM0o0U05PaG5DWW1pdHpzbktJeEJzYU03el9CSXJGTDNaLTYwSHNvY3h1cDRTVThqTTREeHRjR01fN3BRb2VZTUZrbGRvcWFSNW9pT2gxX1ZvczRhMnBDczRRVWI0SGo1MHFwZHItcHN3akRYUVBXd0pRNTdxXzdUbW5Ec1lRWHBaQUJXSkw1V1JjV29KUUlyWU5OX0HSAbABQVVfeXFMTlR4T2dyQVJwYlUyakhEVjlWRmd4UTdpTW5PVERhenpVdExuOXF6VUtJRlJfVUZ5ajdIQkhOaFlyUDZhUzkyMjdwTm8yTUFLaGgzN2RoY3AzU1l4U1JjeHJQank2dnpSd3dTbjlVakpfUEhRdjdBUWR4d2xQWUNlNVM5NTNsOXJBU04yRkVsUWdWU2ItdDhnREM3eWlsbjhjSWE5dG1hOVhVTk1Uc0lKRUs?oc=5)
 
@@ -521,26 +541,6 @@ Source: [Atlanta Magazine](https://news.google.com/rss/articles/CBMi0AFBVV95cUxP
 <span class="news-basis">Link: “hypertension” → original (approved) indication</span>
 
 Source: [FirstWord Pharma](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RQnVVTjQ5b2lwbnhzZFBoelpQeEdZc1YwdE8tZXFVTzBUMHBPZjV4VUZ2TDVLVkptTzNKY2lfUUpWV1phY0JiTFV5VG5OVWxtV0VV?oc=5)
-
----
-
-### [MLYS: FDA approval clears Lohypto for uncontrolled hypertension, with U.S. launch planned for early January 2027](https://news.google.com/rss/articles/CBMiogJBVV95cUxPeVNDeGRyVjlvMzNFWjZTUm85ZWdvYnlvMzZ2RldLZXg5Q3NqWjJyTGZTbVVtMm0xbS1VYURlbVpMVWxyd0Z1dFM4UTBqR3JJWWhpYjhXak1lblNyV09SWHlYdUpUZUtyYkZHLWFUSFRKV3ZDbzNOR2RxZF9oNUVVVWxINmI0VDNZOVBmRVl3R0tWTk9fS0tTOUFLRWRKZnJqRnVnVmF0NjUxUXNXWGNUUFRmMTVDemJFdV96alJKMmdaUHUwa21zX0k3ZHlMQWI1U3BVVWFUSlUyTVlaUExBN3F0b3Z5ekE0MlRXazVUak9fcXRPdGgyLWlheEJ4QmFwV0tGMzFiLXZhalBBQXZhZ19XTUl6cDJwVUNJZndEVnFFdw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">hypertension</span>
-
-<span class="news-basis">Link: “hypertension” → original (approved) indication</span>
-
-Source: [TradingView](https://news.google.com/rss/articles/CBMiogJBVV95cUxPeVNDeGRyVjlvMzNFWjZTUm85ZWdvYnlvMzZ2RldLZXg5Q3NqWjJyTGZTbVVtMm0xbS1VYURlbVpMVWxyd0Z1dFM4UTBqR3JJWWhpYjhXak1lblNyV09SWHlYdUpUZUtyYkZHLWFUSFRKV3ZDbzNOR2RxZF9oNUVVVWxINmI0VDNZOVBmRVl3R0tWTk9fS0tTOUFLRWRKZnJqRnVnVmF0NjUxUXNXWGNUUFRmMTVDemJFdV96alJKMmdaUHUwa21zX0k3ZHlMQWI1U3BVVWFUSlUyTVlaUExBN3F0b3Z5ekE0MlRXazVUak9fcXRPdGgyLWlheEJ4QmFwV0tGMzFiLXZhalBBQXZhZ19XTUl6cDJwVUNJZndEVnFFdw?oc=5)
-
----
-
-### [The Early Signs of Glaucoma May be Hard to Notice](https://news.google.com/rss/articles/CBMikgFBVV95cUxOdTU0Qk1FSUZ3Z21vMHZ4Wml6ZnJhazFMaUt4aGdwU3pzLXNBN3NkX1cxUkgzVGd1LWlyb0RYdUl2SXg4ckpFXy1nbVViaklOUzFSTFFVQkRaVmFnckRyd2owSjhEOGFJazFIbndHOURYY3BFMVp6UFROeFJsdEdVclZReDU5anphWWFLZkIwM0FpQQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">glaucoma</span>
-
-<span class="news-basis">Link: “glaucoma” → original (approved) indication</span>
-
-Source: [NewYork-Presbyterian](https://news.google.com/rss/articles/CBMikgFBVV95cUxOdTU0Qk1FSUZ3Z21vMHZ4Wml6ZnJhazFMaUt4aGdwU3pzLXNBN3NkX1cxUkgzVGd1LWlyb0RYdUl2SXg4ckpFXy1nbVViaklOUzFSTFFVQkRaVmFnckRyd2owSjhEOGFJazFIbndHOURYY3BFMVp6UFROeFJsdEdVclZReDU5anphWWFLZkIwM0FpQQ?oc=5)
 
 ---
 

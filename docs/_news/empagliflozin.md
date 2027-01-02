@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Empagliflozin. 3 predicted indications."
 permalink: /news/empagliflozin/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Empagliflozin News
@@ -36,6 +36,16 @@ This page combines the AI-predicted indications for Empagliflozin with the lates
 </div>
 
 ## Related News (50)
+
+### [10 vital questions to ask your doctor before fasting Ramadan 2027: A guide for diabetes and hypertension patients - وكالة سوا الإخبارية](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWnhSMG8wbS12OWZ5NThNQzU4aDJPUnZ6THBFYUNOTlJla2F2TnU3bVFxc1N4VktaN3I2TjkwVGNVQnRQdHExU0NPNmZnaWJCZ2ZNaEw5NVhKRVZnYWxFbkdQX21yX2Z4MGJfUWVMWkhMbWJkN1Y4RGFkdkFsVmVsa1VfMXd5aFBmWWszLXBnbG1JMVhvd3paM3YtZERMc254U3dmYjA1SVNJRVRjMU9MVDJqY0JpaHgzaEJKdzFiRGNaUW96dnBUeDdOc2tFOE5YcnY3c1lYMGxocms4TjVCVDVBVVhaMFlp?oc=5)
+
+2027-01-01 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertension</span>
+
+<span class="news-basis">Link: “diabetes” → original (approved) indication</span>
+
+Source: [وكالة سوا الإخبارية](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWnhSMG8wbS12OWZ5NThNQzU4aDJPUnZ6THBFYUNOTlJla2F2TnU3bVFxc1N4VktaN3I2TjkwVGNVQnRQdHExU0NPNmZnaWJCZ2ZNaEw5NVhKRVZnYWxFbkdQX21yX2Z4MGJfUWVMWkhMbWJkN1Y4RGFkdkFsVmVsa1VfMXd5aFBmWWszLXBnbG1JMVhvd3paM3YtZERMc254U3dmYjA1SVNJRVRjMU9MVDJqY0JpaHgzaEJKdzFiRGNaUW96dnBUeDdOc2tFOE5YcnY3c1lYMGxocms4TjVCVDVBVVhaMFlp?oc=5)
+
+---
 
 ### [Sodium-Glucose Cotransporter 2 (SGLT2) Inhibitor-Associated Euglycemic Ketoacidosis in Patients Without Diabetes: A Narrative Review of Acute Heart Failure and Cardiac Surgery](https://news.google.com/rss/articles/CBMitgJBVV95cUxOUUlLQVVjMGNPWGhRMzI2dXlad0hhS1dQNmdJLWlGc2hKd2tDTkhJQ2ZNVWltVl8tbUVLNUVKbm51R0tsaS1zU08yd2hjT2c2MG5EdWRFejhzODBILU5EbF9uMVkzRVhtYXlNRDFITmNMTWE1NmY3ZFFjTW5VMjlSYklRZV8yd3dFZXF4OU9naHNrSklmQkRSbHVrNEVjWFpvTV9Va096QkZ4dF81aV9JRWVqS1pOUHVxVTdYd3Fhdlp3T2t1cGVraUVaUDM5SkNJYk5tcXM0WnFTUFRENmJJYkIxZnk0N2VMRkVGQ3ZFWm9DN3BpLWo0OVhuajctd0lpaVR6TmlaUEJIcFh2NVZtY19zSzlPemFwdTl0RFQ1VU1LYVRzcTQ0Skw2cHllM0llV0VHSGR3?oc=5)
 
@@ -524,16 +534,6 @@ Source: [The Hollywood Reporter](https://news.google.com/rss/articles/CBMiswFBVV
 <span class="news-basis">Link: “diabetes” → original (approved) indication</span>
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEtIWTdMVjZ0V1RGWkt1X1NOQTlrQ3ZqdFhkX1VNNXZteTJQYUZGX3ROY01mTDBfZUpQNkhpcVZ0aEQ5Zk5KbFZGdW5GbVUzUE9tZWhkOHZJQ3ExRGx1QmFBQ0I5dEpkRDdQWUx1RnN6VnZVMEszUXk3NWYya19fazRkV05CT2p0UHVwSjRxdlhkUkJoMWVMeE10YkdoNW9a?oc=5)
-
----
-
-### [Inflammation Markers Track Mortality in Diabetic Kidney Disease, but Evidence Is Weak](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdnNhdFU2aGpIR1ZzSzRMaFZSWGRkOExwaG9HQUd2Znc1blFIRWVVSkg5a0g2cGh0ZmNpUXRmMUEzaFR1S0hrNkJLRnpSNmRwWElVWHNmVTY0OWdWa1hESTAtQkNGa2c3eDhuaktWMkZmejA1UmpqcWZ6QUEtbjk1NE1nR2ZiamI0UG15Z3ByUjVqbzhTQ1VXMnBjM1QyekFZOHU1SmU0RHFuYi1WZlE?oc=5)
-
-2026-12-16 <span class="news-indication-tag">diabetic</span> <span class="news-indication-tag">diabetic kidney disease</span>
-
-<span class="news-basis">Link: “diabetic” → original (approved) indication</span>
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxQdnNhdFU2aGpIR1ZzSzRMaFZSWGRkOExwaG9HQUd2Znc1blFIRWVVSkg5a0g2cGh0ZmNpUXRmMUEzaFR1S0hrNkJLRnpSNmRwWElVWHNmVTY0OWdWa1hESTAtQkNGa2c3eDhuaktWMkZmejA1UmpqcWZ6QUEtbjk1NE1nR2ZiamI0UG15Z3ByUjVqbzhTQ1VXMnBjM1QyekFZOHU1SmU0RHFuYi1WZlE?oc=5)
 
 ---
 

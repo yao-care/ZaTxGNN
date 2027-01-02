@@ -3,9 +3,9 @@ layout: default
 title: "heart failure (congestive heart failure) News"
 parent: Health News
 nav_exclude: true
-description: "Health news about heart failure (congestive heart failure). 49 articles, 1 related drugs."
+description: "Health news about heart failure (congestive heart failure). 50 articles, 1 related drugs."
 permalink: /news/congestive-heart-failure/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # heart failure (congestive heart failure) News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about heart failure (congestive heart failure)?">
-<strong>heart failure (congestive heart failure)</strong> currently has <strong>49 news articles</strong> and 1 related drugs.
+<strong>heart failure (congestive heart failure)</strong> currently has <strong>50 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ This page brings together the latest health news about “heart failure” and l
 </ul>
 </div>
 
-## Related News (49)
+## Related News (50)
+
+### [Air transport requested for elderly male with heart failure, Concord NC - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxOdFFCMk1NRU9nWDBWRzkwdUZoa2hZVExXWlltM2k0WW44eFM3OUhSaXEzRnMwbGZNNWFFbzZEaHhleF9XdTNxQ1FERkVZdE45aWNHMUJ3T0xqLVphWnRrOUxOOFhXY1VnVzhnVEVZSmIzV1I3aXZCSkxDcmVQQkJwblZLcW5NUkhIdmw2dVJZU2M5bUp3U0V4cEpGaDlKOThGRVZ5alR4X1BSaVJ4NE5MQ1ZuZzJDV0NEeTFxUnY3c1Q4emJuZDc5NmdvU2xhQQ?oc=5)
+
+2027-01-02
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizgFBVV95cUxOdFFCMk1NRU9nWDBWRzkwdUZoa2hZVExXWlltM2k0WW44eFM3OUhSaXEzRnMwbGZNNWFFbzZEaHhleF9XdTNxQ1FERkVZdE45aWNHMUJ3T0xqLVphWnRrOUxOOFhXY1VnVzhnVEVZSmIzV1I3aXZCSkxDcmVQQkJwblZLcW5NUkhIdmw2dVJZU2M5bUp3U0V4cEpGaDlKOThGRVZ5alR4X1BSaVJ4NE5MQ1ZuZzJDV0NEeTFxUnY3c1Q4emJuZDc5NmdvU2xhQQ?oc=5)
+
+---
+
+### [Man with congestive heart failure and abnormal breathing, Atlanta GA - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQlZicEVSMjJTNm5SNVpPaHItbVJubU82UWU0N3Z4SWk4cFdIMV9WVk9OU3h3dDQ2YUd0MWdISTFUM0tIQmNXNUU0SEZkSVdnZ0JIazQ2T2pDTWpVdFc0SmdQWkJtSG0xQ0pHYks2ZVRKT3lWLVBfNTJoZzY5czRhbVFiTl9tQ09nVWU2LU1sZTFwUTBkMGQ1djAwbnNkdUdGU1M1MXBEQTk1REhweHB2dEk5RGYxc0VWMmJVLVhKLXhUbGVsUDlydTBn?oc=5)
+
+2027-01-02
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiygFBVV95cUxQQlZicEVSMjJTNm5SNVpPaHItbVJubU82UWU0N3Z4SWk4cFdIMV9WVk9OU3h3dDQ2YUd0MWdISTFUM0tIQmNXNUU0SEZkSVdnZ0JIazQ2T2pDTWpVdFc0SmdQWkJtSG0xQ0pHYks2ZVRKT3lWLVBfNTJoZzY5czRhbVFiTl9tQ09nVWU2LU1sZTFwUTBkMGQ1djAwbnNkdUdGU1M1MXBEQTk1REhweHB2dEk5RGYxc0VWMmJVLVhKLXhUbGVsUDlydTBn?oc=5)
+
+---
+
+### [Study Identifies Key Predictors of Heart Failure in Patients With RA - Physicians Weekly](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZGRsVjVEX0FFMW8xTFdmMU1SU3ZUUDFYV0U2eUQ2VXFLVEczQzNyZThUcGNiLTdha3kwejUyWmtaOTNzUGZudktiZUswZnNXZmpubjdZbWQ5VzdONE9qaGVYWTRQSFQ0TzY5SmlGRXNaVE5yQ095MzdrOXpWWEpPblBsMERMa0kwVzJiSFZGaUFzNVREX191ZmZZTkVOSThNSGJlWXhaNnhUQQ?oc=5)
+
+2027-01-02
+
+Source: [Physicians Weekly](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZGRsVjVEX0FFMW8xTFdmMU1SU3ZUUDFYV0U2eUQ2VXFLVEczQzNyZThUcGNiLTdha3kwejUyWmtaOTNzUGZudktiZUswZnNXZmpubjdZbWQ5VzdONE9qaGVYWTRQSFQ0TzY5SmlGRXNaVE5yQ095MzdrOXpWWEpPblBsMERMa0kwVzJiSFZGaUFzNVREX191ZmZZTkVOSThNSGJlWXhaNnhUQQ?oc=5)
+
+---
 
 ### [Husband of elderly farmer who sued Kangana Ranaut dies of heart failure - The Tribune](https://news.google.com/rss/articles/CBMitgFBVV95cUxNTl9VTlRrOGtqUnpwYzNKamVTNUpQenJHUUN5VENteWpBY0NzUHdjQlg2eUJkbVRNSVhtR3NzYlJyODd5MmVWSU53MlFibU1XM2R1ZVNNSGwyVmc1bHBwNFY5YUwtSFBBSm96dnZ6WkV2TzdoempTdldLZ1NoLTkyRE1lWHU1TUtza01YZ1htR3BfdE56LXVfUEZ1OUNobkg2SXdwLU5jeDJINFZYV0xSWE1IREtKZ9IBugFBVV95cUxPdHJiR3ZnYnJJNHlBQ1owMV9HcGpBM3dXeG1rWl9rckVBUlV5WkNfeng1ZFhhdm1odFFIYnhLdGxGTGpISThBMlVfUFF3WmdxUEEzMnZkeThFbzdLamo3dkVLMG0tSUt4Y0JDNTZiY0J5QmdtUmtmUElLeWNxN2s4VVpYZEg0MEl2dGpaVWM1b2l1REJxYTR5RDNZcHBSZk1ESHE4dDhLVVBvX2pleWJzWWtXemVzLUZXYlE?oc=5)
 
@@ -53,6 +77,14 @@ Source: [Cureus](https://news.google.com/rss/articles/CBMitgJBVV95cUxOUUlLQVVjMG
 2027-01-01
 
 Source: [BBC Wildlife Magazine](https://news.google.com/rss/articles/CBMigAFBVV95cUxNZWJzQ19XWU1CdVU2eUxpNnY4UUszWktoMUhwcjA5a3pSSW5XY2ljSGJyMDZLNUVYQ2V2bUxoRVZ1TVdxdHh6d09UZUgzVlVHREtodVVhS2ZzazJPZ3U4NmJxY2Z2d29KMG1xdHRBQ0tDTVMtWkpjUVlQQXRoOGpPNw?oc=5)
+
+---
+
+### [Man with heart failure worsening breathing and swelling, Indianapolis IN - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQaW5mbFhSNlhENUpZb1NqSjJSQm5wUFpXSndta2N6c0RHTm9qVWRxWFUySF9vWTZXYXpTS1pqajdXOUt2TTc2MF9QeWFXa2JjWUpUTlJ6OFZFY3pFeGhoS0FJVXhDU3N1RExyVTdMbTFCazFrU1EwOTZtd05JaEVtSXRmUktfRUNnWWNJTnJiS1U3S2VtUFZrSWx4UDRQVzBEMnBqeklLNzdPYTdzOV94dk5KNTlha3dCOVU2dEQyeVgwbzZpSVVIcUtRcXQ5QTA?oc=5)
+
+2027-01-01
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMizwFBVV95cUxQaW5mbFhSNlhENUpZb1NqSjJSQm5wUFpXSndta2N6c0RHTm9qVWRxWFUySF9vWTZXYXpTS1pqajdXOUt2TTc2MF9QeWFXa2JjWUpUTlJ6OFZFY3pFeGhoS0FJVXhDU3N1RExyVTdMbTFCazFrU1EwOTZtd05JaEVtSXRmUktfRUNnWWNJTnJiS1U3S2VtUFZrSWx4UDRQVzBEMnBqeklLNzdPYTdzOV94dk5KNTlha3dCOVU2dEQyeVgwbzZpSVVIcUtRcXQ5QTA?oc=5)
 
 ---
 
@@ -397,30 +429,6 @@ Source: [NeoTeo](https://news.google.com/rss/articles/CBMimgFBVV95cUxORFVXSHQ2Mj
 2026-12-09
 
 Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOb05VZm4wOHVJNkx2RkNQVlJleXRiUkdmSnNhM2Q5dWJ5cEFYdUJRMm5WU0VBX0lwanQzS181ZHhsTngtQXFoX2N3SjVwS0pnWWpuQjhjRXBrUHNKR3JoMF84OUtaeEVnazlpSS1Yb1plc1ozZ2FSUlhLdUxEMlgzcmhKNVRwSWc5TXFwRm5naHdxQ0ZDZDlxVGp2SXc?oc=5)
-
----
-
-### [The Whale 2022 ‧ Drama⧸Melodrama ‧ 1h 57m 📜 Storyline Confined to his modest apartment and living with severe congestive heart failure, reclusive En [Dfgh B5DcCb] - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOdUdVanRFVW5TNXoyWmhJY09NSnpwLVNjM2J2UnhEZjlxNVNIRnhZaHlxTHUzc1VoSnNaUGZjLVJDVjFCU0FRdlhXaHlQR3FMRkpMS0M4NERvVnhSQUtrLU1hWDlhSzh3RE0xTXFJY3ktUW5tVE9Hclc2SzdYcDBhTExTQXdNVUszOWl1eER0ZXNuYVdMU0QtOVR2NWxsSVRaVEIxeWliS3NWMUUzWjFyb29tdUd3bEd6MDVLMDBMSlZQNnJXSnR0TndFeVVMajZPeGd5aldTTThwcnl5QkhDbjlCX3h5OEQwSmh2RWx6RXpidnZZdm9jVzNYRWI5eGpSY1lTdzFIcGZaNUV3Qm1IVWNncE1UcUFnZ1dPZWJHLTNuYjg0OU9pdTJWeWxxNU5ZWWpoTXN6SVF2TUE?oc=5)
-
-2026-12-09
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuwJBVV95cUxOdUdVanRFVW5TNXoyWmhJY09NSnpwLVNjM2J2UnhEZjlxNVNIRnhZaHlxTHUzc1VoSnNaUGZjLVJDVjFCU0FRdlhXaHlQR3FMRkpMS0M4NERvVnhSQUtrLU1hWDlhSzh3RE0xTXFJY3ktUW5tVE9Hclc2SzdYcDBhTExTQXdNVUszOWl1eER0ZXNuYVdMU0QtOVR2NWxsSVRaVEIxeWliS3NWMUUzWjFyb29tdUd3bEd6MDVLMDBMSlZQNnJXSnR0TndFeVVMajZPeGd5aldTTThwcnl5QkhDbjlCX3h5OEQwSmh2RWx6RXpidnZZdm9jVzNYRWI5eGpSY1lTdzFIcGZaNUV3Qm1IVWNncE1UcUFnZ1dPZWJHLTNuYjg0OU9pdTJWeWxxNU5ZWWpoTXN6SVF2TUE?oc=5)
-
----
-
-### [Sleep apnea test signals flag heart failure without ECG in new study](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcHloX2FjUGdnNER2LVNsWjVIU3Nqc3JqOVdNYTE0MF9VN0lXWE9ocGZLVmtHeDFDRkxUWjVPNVo3SmUxQy10VTN0RXBRSlNqQkRNMmZycXl4Z25USVp6cGRuVkhJRnQ2M3VKVkJVZk5qWldOY1FzWGpqclE5RmJ5TmxSb0thZ0xpcno5SnJXSXl4MmUxYjJPMA?oc=5)
-
-2026-12-06
-
-Source: [Bioengineer.org](https://news.google.com/rss/articles/CBMimAFBVV95cUxNcHloX2FjUGdnNER2LVNsWjVIU3Nqc3JqOVdNYTE0MF9VN0lXWE9ocGZLVmtHeDFDRkxUWjVPNVo3SmUxQy10VTN0RXBRSlNqQkRNMmZycXl4Z25USVp6cGRuVkhJRnQ2M3VKVkJVZk5qWldOY1FzWGpqclE5RmJ5TmxSb0thZ0xpcno5SnJXSXl4MmUxYjJPMA?oc=5)
-
----
-
-### [Popular sleep supplement linked to a 90% higher risk of heart failure - Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZVE5yNjUxX1E0T2tEdUpxZkpRV29QcWZnUFRyZHdlSy1CV3ZZdm55NFFqWG5PUjM0TjBvNzg3ZFppODItNHlPZ3NGS2Raby1nZ2M2d0JLdkgySWFOT200Q3ZBRE41N3pvTVltSi02QQ?oc=5)
-
-2026-12-06
-
-Source: [Science Daily](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZVE5yNjUxX1E0T2tEdUpxZkpRV29QcWZnUFRyZHdlSy1CV3ZZdm55NFFqWG5PUjM0TjBvNzg3ZFppODItNHlPZ3NGS2Raby1nZ2M2d0JLdkgySWFOT200Q3ZBRE41N3pvTVltSi02QQ?oc=5)
 
 ---
 

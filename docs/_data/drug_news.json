@@ -25,7 +25,7 @@
     {
       "url": "/news/chickenpox/",
       "title": "chickenpox News",
-      "count": 43
+      "count": 40
     },
     {
       "url": "/news/common-wart/",
@@ -64,12 +64,12 @@
     {
       "url": "/news/immune-mediated-necrotizing-myopathy/",
       "title": "IMNM (immune-mediated necrotizing myopathy) News",
-      "count": 36
+      "count": 34
     },
     {
       "url": "/news/gout/",
       "title": "gouty arthritis (gout) News",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/disorder-of-phenylalanine-metabolism/",
@@ -96,7 +96,7 @@
     {
       "url": "/news/gout/",
       "title": "gouty arthritis (gout) News",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/trichotillomania/",
@@ -147,7 +147,7 @@
     {
       "url": "/news/ampicillin/",
       "title": "Ampicillin News",
-      "count": 17
+      "count": 16
     },
     {
       "url": "/news/gingivitis/",
@@ -157,7 +157,7 @@
     {
       "url": "/news/chronic-rhinosinusitis/",
       "title": "chronic rhinosinusitis News",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/laryngitis/",
@@ -225,17 +225,17 @@
     {
       "url": "/news/artemether/",
       "title": "Artemether News",
-      "count": 17
+      "count": 16
     },
     {
       "url": "/news/angioedema/",
       "title": "angioedema News",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/hereditary-angioedema/",
       "title": "hereditary angioedema News",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/conjunctivitis/",
@@ -274,14 +274,14 @@
     {
       "url": "/news/myocardial-infarction/",
       "title": "heart attack (myocardial infarction) News",
-      "count": 25
+      "count": 29
     }
   ],
   "/drugs/atorvastatin/": [
     {
       "url": "/news/atorvastatin/",
       "title": "Atorvastatin News",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -405,28 +405,28 @@
     {
       "url": "/news/biotin/",
       "title": "Biotin News",
-      "count": 16
+      "count": 18
     },
     {
       "url": "/news/dyspepsia/",
       "title": "indigestion (dyspepsia) News",
-      "count": 14
+      "count": 16
     }
   ],
   "/drugs/budesonide/": [
     {
       "url": "/news/budesonide/",
       "title": "Budesonide News",
-      "count": 38
-    },
-    {
-      "url": "/news/rhinitis/",
-      "title": "rhinitis News",
-      "count": 11
+      "count": 37
     },
     {
       "url": "/news/bronchitis/",
       "title": "bronchitis News",
+      "count": 10
+    },
+    {
+      "url": "/news/rhinitis/",
+      "title": "rhinitis News",
       "count": 10
     },
     {
@@ -522,7 +522,7 @@
     {
       "url": "/news/calcium/",
       "title": "Calcium News",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/candesartan/": [
@@ -573,12 +573,12 @@
     {
       "url": "/news/carbocisteine/",
       "title": "Carbocisteine News",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/gout/",
       "title": "gouty arthritis (gout) News",
-      "count": 25
+      "count": 27
     }
   ],
   "/drugs/cefazolin/": [
@@ -872,14 +872,14 @@
       "count": 38
     },
     {
-      "url": "/news/rhinitis/",
-      "title": "rhinitis News",
-      "count": 11
-    },
-    {
       "url": "/news/pharyngitis/",
       "title": "sore throat (pharyngitis) News",
       "count": 11
+    },
+    {
+      "url": "/news/rhinitis/",
+      "title": "rhinitis News",
+      "count": 10
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -1153,12 +1153,12 @@
     {
       "url": "/news/diphenylpyraline/",
       "title": "Diphenylpyraline News",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/rhinitis/",
       "title": "rhinitis News",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/allergic-rhinitis/",
@@ -1253,7 +1253,7 @@
     {
       "url": "/news/congestive-heart-failure/",
       "title": "heart failure (congestive heart failure) News",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/respiratory-failure/",
@@ -1460,7 +1460,7 @@
     {
       "url": "/news/chickenpox/",
       "title": "chickenpox News",
-      "count": 43
+      "count": 40
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -2087,7 +2087,7 @@
     {
       "url": "/news/myocardial-infarction/",
       "title": "heart attack (myocardial infarction) News",
-      "count": 25
+      "count": 29
     },
     {
       "url": "/news/trichotillomania/",
@@ -2259,7 +2259,7 @@
     {
       "url": "/news/gout/",
       "title": "gouty arthritis (gout) News",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/diabetic-nephropathy/",
@@ -2353,7 +2353,7 @@
     {
       "url": "/news/oxytetracycline/",
       "title": "Oxytetracycline News",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/chagas-cardiomyopathy/",
@@ -2363,7 +2363,7 @@
     {
       "url": "/news/chronic-rhinosinusitis/",
       "title": "chronic rhinosinusitis News",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/otitis-externa/",
@@ -2435,17 +2435,17 @@
     {
       "url": "/news/phenylpropanolamine/",
       "title": "Phenylpropanolamine News",
-      "count": 25
-    },
-    {
-      "url": "/news/rhinitis/",
-      "title": "rhinitis News",
-      "count": 11
+      "count": 24
     },
     {
       "url": "/news/pharyngitis/",
       "title": "sore throat (pharyngitis) News",
       "count": 11
+    },
+    {
+      "url": "/news/rhinitis/",
+      "title": "rhinitis News",
+      "count": 10
     },
     {
       "url": "/news/allergic-rhinitis/",
@@ -2651,7 +2651,7 @@
     {
       "url": "/news/hepatitis-c/",
       "title": "hepatitis c (hepatitis C) News",
-      "count": 33
+      "count": 34
     },
     {
       "url": "/news/hiv-infection/",
@@ -2683,7 +2683,7 @@
     {
       "url": "/news/gout/",
       "title": "gouty arthritis (gout) News",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -2892,12 +2892,12 @@
     {
       "url": "/news/sodium/",
       "title": "Sodium News",
-      "count": 29
+      "count": 31
     },
     {
       "url": "/news/dyspepsia/",
       "title": "indigestion (dyspepsia) News",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/gonococcal-urethritis/",
@@ -2914,12 +2914,12 @@
     {
       "url": "/news/sulfadoxine/",
       "title": "Sulfadoxine News",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/gout/",
       "title": "gouty arthritis (gout) News",
-      "count": 25
+      "count": 27
     }
   ],
   "/drugs/sulfanilamide/": [
@@ -3025,12 +3025,12 @@
     {
       "url": "/news/tetracycline/",
       "title": "Tetracycline News",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
       "title": "chronic rhinosinusitis News",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/theophylline/": [
@@ -3095,12 +3095,12 @@
     {
       "url": "/news/tocilizumab/",
       "title": "Tocilizumab News",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/ankylosing-spondylitis/",
       "title": "axial spondyloarthritis (ankylosing spondylitis) News",
-      "count": 9
+      "count": 8
     }
   ],
   "/drugs/tramadol/": [
