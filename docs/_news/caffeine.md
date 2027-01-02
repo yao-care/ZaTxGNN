@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Caffeine. 8 predicted indications."
 permalink: /news/caffeine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Caffeine News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about Caffeine?">
-<strong>Caffeine</strong> currently has <strong>46 news articles</strong>, with 8 predicted indications.
+<strong>Caffeine</strong> currently has <strong>45 news articles</strong>, with 8 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <li>papillary conjunctivitis</li>
 <li class="indication-matched">neuralgia<span class="indication-tag">📰 neuralgia</span></li>
 <li>glossodynia</li>
-<li class="indication-matched">coccygodynia<span class="indication-tag">📰 tailbone pain</span></li>
+<li>coccygodynia</li>
 <li class="indication-matched">trigeminal autonomic cephalalgia<span class="indication-tag">📰 cluster headache</span></li>
 <li class="indication-matched">vein disease<span class="indication-tag">📰 vein disease</span></li>
 </ul></li>
@@ -40,7 +40,7 @@ This page combines the AI-predicted indications for Caffeine with the latest hea
 <p><a href="{{ '/drugs/caffeine/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (46)
+## Related News (45)
 
 ### [GP issues 'verdict' on using caffeine shampoo to prevent hair loss - Wales Online](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbHlabzJUNmNvckRhZFE4OVBuVmh0eDNQMWo1WUFmdVNENFVPU2dFUDdmSUFhQU1VbGdzdlNXbzg2a3dHX3Z5QWlUWGQxb0U0QkVOenNZQ0dyZHBEYm82ZG9UVG4wOWhUZE5WN245cTh3dVU5WC1vbnVGMHg5WTZsVjBWeWY0Ukc0S2ZV0gGQAUFVX3lxTE5EVWNhNXY5TGFaRUk5N1VZWS0zZ2E2emRxb1FCRUpjT01XQWNNOGFTd3Yza3JPYjdjdXVnRXYzTXIxdFRqdmdZM3hWdWNCZFExR1UxemFKRzVqRkE0N1ZEaGIteWZVYTZOS2xPWXRJWHFzcWpOcWI2M3ZJWFc0dWVlUE5lMlZmUHU0WDU4d1A4Mg?oc=5)
 
@@ -109,16 +109,6 @@ Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CB
 <span class="news-basis">Link: “blood clots” → predicted indication “thrombotic disease” (L5)</span>
 
 Source: [Rolling Out](https://news.google.com/rss/articles/CBMie0FVX3lxTE9fc18zUUFiTTFPT3d5Qlp4WnJnajJ5aHZURUUtVUFuZUFIN3U0Q1N0cWlRX1BFNUJQOWRlMURjcDNHdFI3MzM4MlozWS1GYlFiUHRXX05peFVhTFdrUlBZTXhKeGNMYk1sT3BLSUJVcXVSLXlBdlppTVczSQ?oc=5)
-
----
-
-### [64-year-old woman reports tailbone pain after fall, Easton MD - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRXRfdzZKc2lXYTFmN2IycHk5Njc1T1VRNWt0MkRwN3ZxX1hTVnNIQWZZU2FhSmtlbTN5UHctei04b2Z6czFWdFRLc0picHZlazBGYzNyMDNFSHBoX0s3Nk9xeWdMYkpycmVRMWFpWGZjaXNfeGxRU0M2dTk5QzRpQ2t5VDlaQS01SlU0V1M4Rk1MZTNydE5INTUwY3Z1cTc4LVdFOTEwdy1ZYkFwaGY5NEpUbU9uSkRhZlE?oc=5)
-
-2026-12-30 <span class="news-indication-tag">tailbone pain</span>
-
-<span class="news-basis">Link: “tailbone pain” → predicted indication “coccygodynia” (L5)</span>
-
-Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRXRfdzZKc2lXYTFmN2IycHk5Njc1T1VRNWt0MkRwN3ZxX1hTVnNIQWZZU2FhSmtlbTN5UHctei04b2Z6czFWdFRLc0picHZlazBGYzNyMDNFSHBoX0s3Nk9xeWdMYkpycmVRMWFpWGZjaXNfeGxRU0M2dTk5QzRpQ2t5VDlaQS01SlU0V1M4Rk1MZTNydE5INTUwY3Z1cTc4LVdFOTEwdy1ZYkFwaGY5NEpUbU9uSkRhZlE?oc=5)
 
 ---
 

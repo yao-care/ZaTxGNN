@@ -5,7 +5,7 @@ parent: Health News
 nav_exclude: true
 description: "Health news related to Amylmetacresol. 10 predicted indications."
 permalink: /news/amylmetacresol/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # Amylmetacresol News
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="What news is there about Amylmetacresol?">
-<strong>Amylmetacresol</strong> currently has <strong>22 news articles</strong>, with 10 predicted indications.
+<strong>Amylmetacresol</strong> currently has <strong>23 news articles</strong>, with 10 predicted indications.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ This page combines the AI-predicted indications for Amylmetacresol with the late
 <p><a href="{{ '/drugs/amylmetacresol/' | relative_url }}">View full drug report →</a></p>
 </div>
 
-## Related News (22)
+## Related News (23)
+
+### [Spiroplasma ixodetis Infection associated with Congenital Cataract and uveitis, Suggests Study - Medical Dialogues](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSEUwdm1zem5RbnlQVnVGb2tOWXpHNWVVSlJsRWlhb1NNMVNvOVFOR2hjanNuODBwR2JJWGtPNEJ3ZHZDQUV3SUF3NmZFMFRrSEliU3hTelBwZmMyVVprZ1dXeWM2a3BaaGN5VTdUck9ObVR1bGVod1BXMk5zcXdBQjB1Q21vUHpnVGdwaVFKLXBiUFJ0TXp0SFZHVzBSVDJ6V3ZjMWZYUWR6ZnBoX1lIMFVLcnpMQ0J2ZzhaUG1qOWQyTDdGVTMtYTQ4UlBmTHlUcXFsQ0ZOZTV1dlRjSl9XStIB5gFBVV95cUxOcVQ0SFdhdUhHSUl5dURZOTdTZUE2OGtueUNpUmNEdGxWNnZ1aGY5M2Z6RWNpc25RMHg1Ul9yVUVVZmVQYVV2RmVzT1BxcWJQenVMUFhqdGlwRW93WTVOUHF0ZWhYQXpfVXBiaTB2Q0lSUFV0RmRKRHhYOVNBVG9USFh1WlJmNDBlX1I1UkRhSGdYNS1VWEpSeUdvUzFrajF2ZldreTlUX09kazhLeHRFZWFRaHRKX3g2QVdsMXJtM3Y2RHM5VGt1c2lURHA5TW8taHFVNnNpN3RHVWp3VjdoVUo0ZU9DZw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">uveitis</span>
+
+<span class="news-basis">Link: “uveitis” → predicted indication “uveitis” (L5)</span>
+
+Source: [Medical Dialogues](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSEUwdm1zem5RbnlQVnVGb2tOWXpHNWVVSlJsRWlhb1NNMVNvOVFOR2hjanNuODBwR2JJWGtPNEJ3ZHZDQUV3SUF3NmZFMFRrSEliU3hTelBwZmMyVVprZ1dXeWM2a3BaaGN5VTdUck9ObVR1bGVod1BXMk5zcXdBQjB1Q21vUHpnVGdwaVFKLXBiUFJ0TXp0SFZHVzBSVDJ6V3ZjMWZYUWR6ZnBoX1lIMFVLcnpMQ0J2ZzhaUG1qOWQyTDdGVTMtYTQ4UlBmTHlUcXFsQ0ZOZTV1dlRjSl9XStIB5gFBVV95cUxOcVQ0SFdhdUhHSUl5dURZOTdTZUE2OGtueUNpUmNEdGxWNnZ1aGY5M2Z6RWNpc25RMHg1Ul9yVUVVZmVQYVV2RmVzT1BxcWJQenVMUFhqdGlwRW93WTVOUHF0ZWhYQXpfVXBiaTB2Q0lSUFV0RmRKRHhYOVNBVG9USFh1WlJmNDBlX1I1UkRhSGdYNS1VWEpSeUdvUzFrajF2ZldreTlUX09kazhLeHRFZWFRaHRKX3g2QVdsMXJtM3Y2RHM5VGt1c2lURHA5TW8taHFVNnNpN3RHVWp3VjdoVUo0ZU9DZw?oc=5)
+
+---
 
 ### [Bimekizumab Tied to Lower Flare Rate in SpA-Related Uveitis](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd2s4NVhLdUJHZzZVWGk1d3RrMWlZOXpXNXZ1UWwydFIwcTZmdDJzLTJfSTZBNlR3OHpaT2x5NWw2c1FIQ0JQeTNkaGtBLThfOElTQWJFZXhvR1JHREdXV3ZGWFgxbjBkT3hreEZPZmlfeC1rdnZZNm5HdzZZZUZYcVZWNlluOXRWNnA0MW0tZ09qOThoaU42eC05cUpVTUYtYkY4OEVDeVE?oc=5)
 

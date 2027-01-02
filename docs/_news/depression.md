@@ -3,9 +3,9 @@ layout: default
 title: "depression News"
 parent: Health News
 nav_exclude: true
-description: "Health news about depression. 35 articles, 1 related drugs."
+description: "Health news about depression. 34 articles, 1 related drugs."
 permalink: /news/depression/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # depression News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about depression?">
-<strong>depression</strong> currently has <strong>35 news articles</strong> and 1 related drugs.
+<strong>depression</strong> currently has <strong>34 news articles</strong> and 1 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ This page brings together the latest health news about “depression” and list
 </ul>
 </div>
 
-## Related News (35)
+## Related News (34)
 
 ### [GMA News. . Food as Medicine — Van Gogh is Bipolar founder Jetro Vin Rafael on choosing life 
 
@@ -311,14 +311,6 @@ Source: [Anadolu Ajansı](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU
 2026-12-04
 
 Source: [Passionate In Marketing](https://news.google.com/rss/articles/CBMiywFBVV95cUxQUWlwbUlDcW50ZnFTLXJjWkhTSVZ0Ym5ISEhUUVhRanpPdHFaU2lHV1pzU2xmeHNpR25Hamlzb0xKMTloYnpiZUFaUU9MUlRUOTNweFB5YmFfbVBUS3NNdUFRZFpTNUY2V1diSlZYZS1sV2tBal9na210ODM4LTZSazF2Q3A1ZlJtdGg0VUVraWlKLWxLOFdOVmRMUVBkZU1LTnVjSzU4ODFJelRlaUtnSm00YmdtN010OHdBSEdEa0VGWVRyRmxhdHlQWQ?oc=5)
-
----
-
-### [Long COVID: Depression, Anxiety Linked To Higher Brain White Matter Volume, Study Finds - Health and Me](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUNMUGM4aVNjMUkxYXFzM00zaEhPZnY3el9MTWhCaVpuZnhrWU8zYUZ1eVk0TkJHWjhpVlRFdXptUGZMYktZMUtBNUNPcG1KMEtTVGJQT3BrV0cwd2QtMzJZRnl1a3FyUjl4YnpFN2d3TkdhTVBDdWxKZDM5T3VLWHdIaURoLTZ3ZGZPMUFsRTZQdWNSUWdZbU53SzBmUDdaVTVtR3BMQlprdEVncnNvZ1hHRkktcDhzbks2TmQzSFdLM0JHVnpoZEF4N1F0c0wtN0NtZjkyS1Axdw?oc=5)
-
-2026-12-02
-
-Source: [Health and Me](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWUNMUGM4aVNjMUkxYXFzM00zaEhPZnY3el9MTWhCaVpuZnhrWU8zYUZ1eVk0TkJHWjhpVlRFdXptUGZMYktZMUtBNUNPcG1KMEtTVGJQT3BrV0cwd2QtMzJZRnl1a3FyUjl4YnpFN2d3TkdhTVBDdWxKZDM5T3VLWHdIaURoLTZ3ZGZPMUFsRTZQdWNSUWdZbU53SzBmUDdaVTVtR3BMQlprdEVncnNvZ1hHRkktcDhzbks2TmQzSFdLM0JHVnpoZEF4N1F0c0wtN0NtZjkyS1Axdw?oc=5)
 
 ---
 

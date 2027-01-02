@@ -3,9 +3,9 @@ layout: default
 title: "chickenpox News"
 parent: Health News
 nav_exclude: true
-description: "Health news about chickenpox. 41 articles, 2 related drugs."
+description: "Health news about chickenpox. 43 articles, 2 related drugs."
 permalink: /news/chickenpox/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # chickenpox News
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="What news is there about chickenpox?">
-<strong>chickenpox</strong> currently has <strong>41 news articles</strong> and 2 related drugs.
+<strong>chickenpox</strong> currently has <strong>43 news articles</strong> and 2 related drugs.
 </p>
 
 <div class="key-takeaway">
@@ -38,13 +38,29 @@ This page brings together the latest health news about “chickenpox” and list
 </ul>
 </div>
 
-## Related News (41)
+## Related News (43)
+
+### [EDITORIAL: Vaccine needed to control chickenpox cases - NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcGRxZ2dCQTB1UVR2ZEd4Qi0tcnM5cEN5RERHaFJVTno3QWxTUlU1NklPYjlGeFY5eHZoZTdfWEFxZm4zVW9RcERLZTlieElwY0RVLTVzbnM3TTBxSWpaQ2lsVFh6S0E1TnVHR2xicTZpWlVlVVFPWk9tdGxWWXJKRzVjX0JZTWduWnJoajZDN25UTG9IZm1OREVMV0tNOHdJOWZVLTFRNWxtVmVicmpRM09NcU9sQUNR?oc=5)
+
+2026-12-30
+
+Source: [NewsBreak: Local News & Alerts](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcGRxZ2dCQTB1UVR2ZEd4Qi0tcnM5cEN5RERHaFJVTno3QWxTUlU1NklPYjlGeFY5eHZoZTdfWEFxZm4zVW9RcERLZTlieElwY0RVLTVzbnM3TTBxSWpaQ2lsVFh6S0E1TnVHR2xicTZpWlVlVVFPWk9tdGxWWXJKRzVjX0JZTWduWnJoajZDN25UTG9IZm1OREVMV0tNOHdJOWZVLTFRNWxtVmVicmpRM09NcU9sQUNR?oc=5)
+
+---
 
 ### ["Half of Children Aged 1–4 Have No Chickenpox Antibodies"... After COVID-19, Immunity Gap Shifts to Ages 5–9](https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ0xYSkhZRi1qeU11NXc1LU9WdG0tVWN4d0RtVVp2anBieFlzMWhGZVZ5bU5jeXQzUl9TRjdZMkdpMUlINk9aOU1FXzdaVTdGR2dLbElBdjFJaS1nOFFrbDNtSlhpSi1nUFRlcHJFLWt4WVdiRHl3UF83UUN6X1QzQQ?oc=5)
 
 2026-12-30
 
 Source: [스포츠조선](https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ0xYSkhZRi1qeU11NXc1LU9WdG0tVWN4d0RtVVp2anBieFlzMWhGZVZ5bU5jeXQzUl9TRjdZMkdpMUlINk9aOU1FXzdaVTdGR2dLbElBdjFJaS1nOFFrbDNtSlhpSi1nUFRlcHJFLWt4WVdiRHl3UF83UUN6X1QzQQ?oc=5)
+
+---
+
+### [Florida Chickenpox Cases Rise 14% as State Moves to Repeal School Vaccine Mandate](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LaEZ5N0Jvd2tWeWhqNDhWY1hfcUpDbDBGTS1MNzRtTV9kbGxPWTQxSENtcVNFc1FaUFZyeVdDR2w1X2ZyVUJJU1k2NzlTdGNKVGtsMEd3?oc=5)
+
+2026-12-27
+
+Source: [FlaglerLive](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LaEZ5N0Jvd2tWeWhqNDhWY1hfcUpDbDBGTS1MNzRtTV9kbGxPWTQxSENtcVNFc1FaUFZyeVdDR2w1X2ZyVUJJU1k2NzlTdGNKVGtsMEd3?oc=5)
 
 ---
 
